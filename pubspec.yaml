@@ -1,0 +1,36 @@
+name: morpheusmath
+description: "모르페우스 훈련소 - 영어·수학 학습 연산 앱"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  audioplayers: ^6.6.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.3.1
+  flutter_tts: ^4.2.5
+  go_router: ^17.2.3
+  google_mlkit_digital_ink_recognition: ^0.14.2
+  intl: any
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/words/elementary_words.json
+    - assets/questions/middle/
+    - assets/questions/high/
+    - assets/sound/background.mp3
+    - assets/sound/correct.mp3
+    - assets/sound/wrong.wav

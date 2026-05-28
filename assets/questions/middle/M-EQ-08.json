@@ -1,0 +1,115 @@
+{
+  "id": "M-EQ-08",
+  "grade": "middle",
+  "sGradeSeconds": 15.0,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x",
+    "y",
+    "/"
+  ],
+  "problems": [
+    {
+      "question": "x + y = 7, x − y = 3",
+      "answer": "x:5,y:2",
+      "explanation": "x = 5, y = 2 → x = 5"
+    },
+    {
+      "question": "x + y = 9, x − y = 1",
+      "answer": "x:5,y:4",
+      "explanation": "x = 5, y = 4 → x = 5"
+    },
+    {
+      "question": "2x + y = 10, x + y = 6",
+      "answer": "x:4,y:2",
+      "explanation": "x = 4, y = 2 → x = 4"
+    },
+    {
+      "question": "x + 2y = 8, x + y = 5",
+      "answer": "x:2,y:3",
+      "explanation": "y = 3, x = 2 → x = 2"
+    },
+    {
+      "question": "3x + y = 11, 2x + y = 8",
+      "answer": "x:3,y:2",
+      "explanation": "x = 3, y = 2 → x = 3"
+    },
+    {
+      "question": "x + y = 6, 2x − y = 3",
+      "answer": "x:3,y:3",
+      "explanation": "x = 3, y = 3 → x = 3"
+    },
+    {
+      "question": "x + 3y = 10, x + y = 6",
+      "answer": "x:4,y:2",
+      "explanation": "y = 2, x = 4 → x = 4"
+    },
+    {
+      "question": "2x + 3y = 13, x + y = 5",
+      "answer": "x:2,y:3",
+      "explanation": "x = 2, y = 3 → x = 2"
+    },
+    {
+      "question": "3x + 2y = 12, x + y = 4",
+      "answer": "x:4,y:0",
+      "explanation": "x = 4, y = 0 → x = 4"
+    },
+    {
+      "question": "x + 4y = 14, x + 2y = 8",
+      "answer": "x:2,y:3",
+      "explanation": "y = 3, x = 2 → x = 2"
+    },
+    {
+      "question": "2x + y = 9, x − y = 3",
+      "answer": "x:4,y:1",
+      "explanation": "x = 4, y = 1 → x = 4"
+    },
+    {
+      "question": "x + y = 11, x − y = 5",
+      "answer": "x:8,y:3",
+      "explanation": "x = 8, y = 3 → x = 8"
+    },
+    {
+      "question": "4x + y = 14, 2x + y = 8",
+      "answer": "x:3,y:2",
+      "explanation": "x = 3, y = 2 → x = 3"
+    },
+    {
+      "question": "x + 2y = 7, 2x + y = 8",
+      "answer": "x:3,y:2",
+      "explanation": "x = 3, y = 2 → x = 3"
+    },
+    {
+      "question": "3x + y = 13, x + y = 5",
+      "answer": "x:4,y:1",
+      "explanation": "x = 4, y = 1 → x = 4"
+    },
+    {
+      "question": "x + y = 4, 3x − y = 8",
+      "answer": "x:3,y:1",
+      "explanation": "x = 3, y = 1 → x = 3"
+    },
+    {
+      "question": "2x + 5y = 19, x + 2y = 7",
+      "answer": "x:3,y:2",
+      "explanation": "x = 3, y = 2 → x = 3"
+    },
+    {
+      "question": "x + 3y = 11, 2x + y = 7",
+      "answer": "x:2,y:3",
+      "explanation": "x = 2, y = 3 → x = 2"
+    },
+    {
+      "question": "5x + y = 16, 3x + y = 10",
+      "answer": "x:3,y:1",
+      "explanation": "x = 3, y = 1 → x = 3"
+    },
+    {
+      "question": "x + y = 8, 4x − y = 7",
+      "answer": "x:3,y:5",
+      "explanation": "x = 3, y = 5 → x = 3"
+    }
+  ]
+}

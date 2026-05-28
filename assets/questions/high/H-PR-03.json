@@ -1,0 +1,111 @@
+{
+  "id": "H-PR-03",
+  "grade": "high",
+  "sGradeSeconds": 9.0,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [],
+  "problems": [
+    {
+      "question": "양의 정수 12의 약수의 개수는? =",
+      "answer": "6",
+      "explanation": "약수 나열·개수 → 6"
+    },
+    {
+      "question": "양의 정수 18의 약수의 개수는? =",
+      "answer": "6",
+      "explanation": "약수 나열·개수 → 6"
+    },
+    {
+      "question": "양의 정수 24의 약수의 개수는? =",
+      "answer": "8",
+      "explanation": "약수 나열·개수 → 8"
+    },
+    {
+      "question": "양의 정수 30의 약수의 개수는? =",
+      "answer": "8",
+      "explanation": "약수 나열·개수 → 8"
+    },
+    {
+      "question": "양의 정수 36의 약수의 개수는? =",
+      "answer": "9",
+      "explanation": "약수 나열·개수 → 9"
+    },
+    {
+      "question": "양의 정수 48의 약수의 개수는? =",
+      "answer": "10",
+      "explanation": "약수 나열·개수 → 10"
+    },
+    {
+      "question": "양의 정수 60의 약수의 개수는? =",
+      "answer": "12",
+      "explanation": "약수 나열·개수 → 12"
+    },
+    {
+      "question": "양의 정수 72의 약수의 개수는? =",
+      "answer": "12",
+      "explanation": "약수 나열·개수 → 12"
+    },
+    {
+      "question": "양의 정수 100의 약수의 개수는? =",
+      "answer": "9",
+      "explanation": "약수 나열·개수 → 9"
+    },
+    {
+      "question": "양의 정수 120의 약수의 개수는? =",
+      "answer": "16",
+      "explanation": "약수 나열·개수 → 16"
+    },
+    {
+      "question": "양의 정수 18와 24의 공약수의 개수는? =",
+      "answer": "4",
+      "explanation": "공약수 = gcd(18,24)=6의 약수 → 4"
+    },
+    {
+      "question": "양의 정수 12와 18의 공약수의 개수는? =",
+      "answer": "4",
+      "explanation": "공약수 = gcd(12,18)=6의 약수 → 4"
+    },
+    {
+      "question": "양의 정수 24와 36의 공약수의 개수는? =",
+      "answer": "6",
+      "explanation": "공약수 = gcd(24,36)=12의 약수 → 6"
+    },
+    {
+      "question": "양의 정수 30와 45의 공약수의 개수는? =",
+      "answer": "4",
+      "explanation": "공약수 = gcd(30,45)=15의 약수 → 4"
+    },
+    {
+      "question": "양의 정수 36와 48의 공약수의 개수는? =",
+      "answer": "6",
+      "explanation": "공약수 = gcd(36,48)=12의 약수 → 6"
+    },
+    {
+      "question": "양의 정수 48와 72의 공약수의 개수는? =",
+      "answer": "8",
+      "explanation": "공약수 = gcd(48,72)=24의 약수 → 8"
+    },
+    {
+      "question": "양의 정수 20와 30의 공약수의 개수는? =",
+      "answer": "4",
+      "explanation": "공약수 = gcd(20,30)=10의 약수 → 4"
+    },
+    {
+      "question": "양의 정수 15와 25의 공약수의 개수는? =",
+      "answer": "2",
+      "explanation": "공약수 = gcd(15,25)=5의 약수 → 2"
+    },
+    {
+      "question": "양의 정수 42와 56의 공약수의 개수는? =",
+      "answer": "4",
+      "explanation": "공약수 = gcd(42,56)=14의 약수 → 4"
+    },
+    {
+      "question": "양의 정수 27와 36의 공약수의 개수는? =",
+      "answer": "3",
+      "explanation": "공약수 = gcd(27,36)=9의 약수 → 3"
+    }
+  ]
+}

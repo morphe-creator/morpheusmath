@@ -1,0 +1,8564 @@
+{
+  "themes": [
+    {
+      "id": "emotions",
+      "grade": "elementary",
+      "name_ko": "감정",
+      "name_en": "Emotions",
+      "words": [
+        {
+          "en": "happy",
+          "ko": "행복한"
+        },
+        {
+          "en": "sad",
+          "ko": "슬픈"
+        },
+        {
+          "en": "angry",
+          "ko": "화난"
+        },
+        {
+          "en": "scared",
+          "ko": "무서운"
+        },
+        {
+          "en": "excited",
+          "ko": "신난"
+        },
+        {
+          "en": "tired",
+          "ko": "피곤한"
+        },
+        {
+          "en": "bored",
+          "ko": "지루한"
+        },
+        {
+          "en": "surprised",
+          "ko": "놀란"
+        },
+        {
+          "en": "proud",
+          "ko": "자랑스러운"
+        },
+        {
+          "en": "shy",
+          "ko": "수줍은"
+        },
+        {
+          "en": "brave",
+          "ko": "용감한"
+        },
+        {
+          "en": "calm",
+          "ko": "차분한"
+        },
+        {
+          "en": "worried",
+          "ko": "걱정하는"
+        },
+        {
+          "en": "lonely",
+          "ko": "외로운"
+        },
+        {
+          "en": "kind",
+          "ko": "친절한"
+        },
+        {
+          "en": "mean",
+          "ko": "못된"
+        },
+        {
+          "en": "funny",
+          "ko": "재미있는"
+        },
+        {
+          "en": "serious",
+          "ko": "진지한"
+        },
+        {
+          "en": "nervous",
+          "ko": "긴장한"
+        },
+        {
+          "en": "glad",
+          "ko": "기쁜"
+        },
+        {
+          "en": "upset",
+          "ko": "속상한"
+        },
+        {
+          "en": "jealous",
+          "ko": "질투하는"
+        },
+        {
+          "en": "thankful",
+          "ko": "감사한"
+        },
+        {
+          "en": "hopeful",
+          "ko": "희망찬"
+        },
+        {
+          "en": "confused",
+          "ko": "혼란스러운"
+        },
+        {
+          "en": "relaxed",
+          "ko": "편안한"
+        },
+        {
+          "en": "guilty",
+          "ko": "죄책감 있는"
+        },
+        {
+          "en": "curious",
+          "ko": "호기심 많은"
+        },
+        {
+          "en": "disappointed",
+          "ko": "실망한"
+        },
+        {
+          "en": "embarrassed",
+          "ko": "당황한"
+        },
+        {
+          "en": "grateful",
+          "ko": "고마운"
+        },
+        {
+          "en": "peaceful",
+          "ko": "평화로운"
+        },
+        {
+          "en": "cheerful",
+          "ko": "명랑한"
+        },
+        {
+          "en": "miserable",
+          "ko": "비참한"
+        },
+        {
+          "en": "delighted",
+          "ko": "매우 기쁜"
+        },
+        {
+          "en": "frightened",
+          "ko": "겁먹은"
+        },
+        {
+          "en": "lovely",
+          "ko": "사랑스러운"
+        },
+        {
+          "en": "hateful",
+          "ko": "미워하는"
+        },
+        {
+          "en": "pleased",
+          "ko": "만족한"
+        },
+        {
+          "en": "annoyed",
+          "ko": "짜증난"
+        },
+        {
+          "en": "content",
+          "ko": "만족하는"
+        },
+        {
+          "en": "moody",
+          "ko": "변덕스러운"
+        },
+        {
+          "en": "patient",
+          "ko": "참을성 있는"
+        },
+        {
+          "en": "impatient",
+          "ko": "참을성 없는"
+        },
+        {
+          "en": "friendly",
+          "ko": "다정한"
+        },
+        {
+          "en": "unfriendly",
+          "ko": "불친절한"
+        },
+        {
+          "en": "confident",
+          "ko": "자신 있는"
+        },
+        {
+          "en": "afraid",
+          "ko": "두려운"
+        },
+        {
+          "en": "joyful",
+          "ko": "즐거운"
+        },
+        {
+          "en": "gloomy",
+          "ko": "우울한"
+        },
+        {
+          "en": "silly",
+          "ko": "바보 같은"
+        },
+        {
+          "en": "smart",
+          "ko": "똑똑한"
+        },
+        {
+          "en": "crazy",
+          "ko": "미친"
+        },
+        {
+          "en": "gentle",
+          "ko": "온화한"
+        },
+        {
+          "en": "rough",
+          "ko": "거친"
+        },
+        {
+          "en": "polite",
+          "ko": "예의 바른"
+        },
+        {
+          "en": "rude",
+          "ko": "무례한"
+        },
+        {
+          "en": "honest",
+          "ko": "정직한"
+        },
+        {
+          "en": "lazy",
+          "ko": "게으른"
+        },
+        {
+          "en": "active",
+          "ko": "활동적인"
+        },
+        {
+          "en": "quiet",
+          "ko": "조용한"
+        },
+        {
+          "en": "loud",
+          "ko": "시끄러운"
+        },
+        {
+          "en": "strong",
+          "ko": "강한"
+        },
+        {
+          "en": "weak",
+          "ko": "약한"
+        },
+        {
+          "en": "warm",
+          "ko": "따뜻한"
+        },
+        {
+          "en": "cold",
+          "ko": "차가운"
+        },
+        {
+          "en": "sweet",
+          "ko": "달콤한"
+        },
+        {
+          "en": "bitter",
+          "ko": "쓴"
+        },
+        {
+          "en": "fresh",
+          "ko": "상쾌한"
+        },
+        {
+          "en": "sleepy",
+          "ko": "졸린"
+        },
+        {
+          "en": "hungry",
+          "ko": "배고픈"
+        },
+        {
+          "en": "thirsty",
+          "ko": "목마른"
+        },
+        {
+          "en": "full",
+          "ko": "배부른"
+        },
+        {
+          "en": "empty",
+          "ko": "빈"
+        },
+        {
+          "en": "sick",
+          "ko": "아픈"
+        },
+        {
+          "en": "healthy",
+          "ko": "건강한"
+        },
+        {
+          "en": "safe",
+          "ko": "안전한"
+        },
+        {
+          "en": "dangerous",
+          "ko": "위험한"
+        },
+        {
+          "en": "lucky",
+          "ko": "운 좋은"
+        },
+        {
+          "en": "unlucky",
+          "ko": "운 나쁜"
+        },
+        {
+          "en": "busy",
+          "ko": "바쁜"
+        },
+        {
+          "en": "free",
+          "ko": "한가한"
+        },
+        {
+          "en": "ready",
+          "ko": "준비된"
+        },
+        {
+          "en": "late",
+          "ko": "늦은"
+        },
+        {
+          "en": "early",
+          "ko": "이른"
+        },
+        {
+          "en": "wrong",
+          "ko": "틀린"
+        },
+        {
+          "en": "right",
+          "ko": "옳은"
+        },
+        {
+          "en": "true",
+          "ko": "진실한"
+        },
+        {
+          "en": "false",
+          "ko": "거짓인"
+        },
+        {
+          "en": "real",
+          "ko": "진짜"
+        },
+        {
+          "en": "fake",
+          "ko": "가짜"
+        },
+        {
+          "en": "special",
+          "ko": "특별한"
+        },
+        {
+          "en": "normal",
+          "ko": "보통의"
+        },
+        {
+          "en": "strange",
+          "ko": "이상한"
+        },
+        {
+          "en": "perfect",
+          "ko": "완벽한"
+        },
+        {
+          "en": "terrible",
+          "ko": "끔찍한"
+        },
+        {
+          "en": "wonderful",
+          "ko": "멋진"
+        },
+        {
+          "en": "awful",
+          "ko": "지독한"
+        },
+        {
+          "en": "great",
+          "ko": "훌륭한"
+        },
+        {
+          "en": "bad",
+          "ko": "나쁜"
+        },
+        {
+          "en": "good",
+          "ko": "좋은"
+        },
+        {
+          "en": "fine",
+          "ko": "괜찮은"
+        },
+        {
+          "en": "okay",
+          "ko": "괜찮아"
+        },
+        {
+          "en": "alright",
+          "ko": "좋아"
+        },
+        {
+          "en": "afraid",
+          "ko": "두려워하다"
+        },
+        {
+          "en": "angry",
+          "ko": "성난"
+        },
+        {
+          "en": "bad",
+          "ko": "나쁜"
+        },
+        {
+          "en": "busy",
+          "ko": "바쁜"
+        },
+        {
+          "en": "cold",
+          "ko": "추운"
+        },
+        {
+          "en": "early",
+          "ko": "일찍"
+        },
+        {
+          "en": "empty",
+          "ko": "텅빈"
+        },
+        {
+          "en": "fine",
+          "ko": "좋은/맑은"
+        },
+        {
+          "en": "free",
+          "ko": "자유로운"
+        },
+        {
+          "en": "fresh",
+          "ko": "신선한"
+        },
+        {
+          "en": "full",
+          "ko": "가득찬"
+        },
+        {
+          "en": "gentle",
+          "ko": "온화한"
+        },
+        {
+          "en": "glad",
+          "ko": "기쁜"
+        },
+        {
+          "en": "good",
+          "ko": "좋은"
+        },
+        {
+          "en": "great",
+          "ko": "큰"
+        },
+        {
+          "en": "happy",
+          "ko": "행복한"
+        },
+        {
+          "en": "hungry",
+          "ko": "배고픈"
+        },
+        {
+          "en": "kind",
+          "ko": "친절한/종류"
+        },
+        {
+          "en": "late",
+          "ko": "늦은"
+        },
+        {
+          "en": "loud",
+          "ko": "소리가큰"
+        },
+        {
+          "en": "okay",
+          "ko": "좋아"
+        },
+        {
+          "en": "quiet",
+          "ko": "조용한"
+        },
+        {
+          "en": "ready",
+          "ko": "준비가된"
+        },
+        {
+          "en": "real",
+          "ko": "실재하는"
+        },
+        {
+          "en": "right",
+          "ko": "오른쪽/옳은"
+        },
+        {
+          "en": "sad",
+          "ko": "슬픈"
+        },
+        {
+          "en": "safe",
+          "ko": "안전한"
+        },
+        {
+          "en": "sick",
+          "ko": "아픈"
+        },
+        {
+          "en": "strange",
+          "ko": "이상한/낯선"
+        },
+        {
+          "en": "sweet",
+          "ko": "달콤한"
+        },
+        {
+          "en": "thirsty",
+          "ko": "목마른/갈망"
+        },
+        {
+          "en": "tired",
+          "ko": "피곤한"
+        },
+        {
+          "en": "TRUE",
+          "ko": "참된/진짜의"
+        },
+        {
+          "en": "warm",
+          "ko": "따뜻한"
+        },
+        {
+          "en": "weak",
+          "ko": "약한"
+        },
+        {
+          "en": "wrong",
+          "ko": "나쁜"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "grade": "elementary",
+      "name_ko": "인체",
+      "name_en": "Body",
+      "words": [
+        {
+          "en": "head",
+          "ko": "머리"
+        },
+        {
+          "en": "hair",
+          "ko": "머리카락"
+        },
+        {
+          "en": "face",
+          "ko": "얼굴"
+        },
+        {
+          "en": "eye",
+          "ko": "눈"
+        },
+        {
+          "en": "ear",
+          "ko": "귀"
+        },
+        {
+          "en": "nose",
+          "ko": "코"
+        },
+        {
+          "en": "mouth",
+          "ko": "입"
+        },
+        {
+          "en": "tooth",
+          "ko": "이"
+        },
+        {
+          "en": "tongue",
+          "ko": "혀"
+        },
+        {
+          "en": "neck",
+          "ko": "목"
+        },
+        {
+          "en": "shoulder",
+          "ko": "어깨"
+        },
+        {
+          "en": "arm",
+          "ko": "팔"
+        },
+        {
+          "en": "elbow",
+          "ko": "팔꿈치"
+        },
+        {
+          "en": "hand",
+          "ko": "손"
+        },
+        {
+          "en": "finger",
+          "ko": "손가락"
+        },
+        {
+          "en": "chest",
+          "ko": "가슴"
+        },
+        {
+          "en": "back",
+          "ko": "등"
+        },
+        {
+          "en": "stomach",
+          "ko": "배"
+        },
+        {
+          "en": "leg",
+          "ko": "다리"
+        },
+        {
+          "en": "knee",
+          "ko": "무릎"
+        },
+        {
+          "en": "foot",
+          "ko": "발"
+        },
+        {
+          "en": "toe",
+          "ko": "발가락"
+        },
+        {
+          "en": "skin",
+          "ko": "피부"
+        },
+        {
+          "en": "bone",
+          "ko": "뼈"
+        },
+        {
+          "en": "muscle",
+          "ko": "근육"
+        },
+        {
+          "en": "blood",
+          "ko": "피"
+        },
+        {
+          "en": "heart",
+          "ko": "심장"
+        },
+        {
+          "en": "brain",
+          "ko": "뇌"
+        },
+        {
+          "en": "lip",
+          "ko": "입술"
+        },
+        {
+          "en": "chin",
+          "ko": "턱"
+        },
+        {
+          "en": "cheek",
+          "ko": "볼"
+        },
+        {
+          "en": "forehead",
+          "ko": "이마"
+        },
+        {
+          "en": "wrist",
+          "ko": "손목"
+        },
+        {
+          "en": "ankle",
+          "ko": "발목"
+        },
+        {
+          "en": "thumb",
+          "ko": "엄지"
+        },
+        {
+          "en": "nail",
+          "ko": "손톱"
+        },
+        {
+          "en": "beard",
+          "ko": "수염"
+        },
+        {
+          "en": "mustache",
+          "ko": "콧수염"
+        },
+        {
+          "en": "vein",
+          "ko": "혈관"
+        },
+        {
+          "en": "joint",
+          "ko": "관절"
+        },
+        {
+          "en": "spine",
+          "ko": "척추"
+        },
+        {
+          "en": "rib",
+          "ko": "갈비뼈"
+        },
+        {
+          "en": "lung",
+          "ko": "폐"
+        },
+        {
+          "en": "liver",
+          "ko": "간"
+        },
+        {
+          "en": "kidney",
+          "ko": "신장"
+        },
+        {
+          "en": "throat",
+          "ko": "목구멍"
+        },
+        {
+          "en": "voice",
+          "ko": "목소리"
+        },
+        {
+          "en": "tear",
+          "ko": "눈물"
+        },
+        {
+          "en": "sweat",
+          "ko": "땀"
+        },
+        {
+          "en": "breath",
+          "ko": "숨"
+        },
+        {
+          "en": "body",
+          "ko": "몸"
+        },
+        {
+          "en": "health",
+          "ko": "건강"
+        },
+        {
+          "en": "pain",
+          "ko": "통증"
+        },
+        {
+          "en": "hurt",
+          "ko": "아픔"
+        },
+        {
+          "en": "sick",
+          "ko": "아픈"
+        },
+        {
+          "en": "well",
+          "ko": "건강한"
+        },
+        {
+          "en": "tall",
+          "ko": "키 큰"
+        },
+        {
+          "en": "short",
+          "ko": "키 작은"
+        },
+        {
+          "en": "fat",
+          "ko": "뚱뚱한"
+        },
+        {
+          "en": "thin",
+          "ko": "마른"
+        },
+        {
+          "en": "young",
+          "ko": "젊은"
+        },
+        {
+          "en": "old",
+          "ko": "늙은"
+        },
+        {
+          "en": "baby",
+          "ko": "아기"
+        },
+        {
+          "en": "child",
+          "ko": "아이"
+        },
+        {
+          "en": "boy",
+          "ko": "소년"
+        },
+        {
+          "en": "girl",
+          "ko": "소녀"
+        },
+        {
+          "en": "man",
+          "ko": "남자"
+        },
+        {
+          "en": "woman",
+          "ko": "여자"
+        },
+        {
+          "en": "people",
+          "ko": "사람들"
+        },
+        {
+          "en": "person",
+          "ko": "사람"
+        },
+        {
+          "en": "human",
+          "ko": "인간"
+        },
+        {
+          "en": "family",
+          "ko": "가족"
+        },
+        {
+          "en": "friend",
+          "ko": "친구"
+        },
+        {
+          "en": "teacher",
+          "ko": "선생님"
+        },
+        {
+          "en": "student",
+          "ko": "학생"
+        },
+        {
+          "en": "doctor",
+          "ko": "의사"
+        },
+        {
+          "en": "nurse",
+          "ko": "간호사"
+        },
+        {
+          "en": "driver",
+          "ko": "운전사"
+        },
+        {
+          "en": "worker",
+          "ko": "일꾼"
+        },
+        {
+          "en": "farmer",
+          "ko": "농부"
+        },
+        {
+          "en": "cook",
+          "ko": "요리사"
+        },
+        {
+          "en": "artist",
+          "ko": "예술가"
+        },
+        {
+          "en": "singer",
+          "ko": "가수"
+        },
+        {
+          "en": "dancer",
+          "ko": "무용수"
+        },
+        {
+          "en": "player",
+          "ko": "선수"
+        },
+        {
+          "en": "hero",
+          "ko": "영웅"
+        },
+        {
+          "en": "king",
+          "ko": "왕"
+        },
+        {
+          "en": "queen",
+          "ko": "여왕"
+        },
+        {
+          "en": "prince",
+          "ko": "왕자"
+        },
+        {
+          "en": "princess",
+          "ko": "공주"
+        },
+        {
+          "en": "infant",
+          "ko": "유아"
+        },
+        {
+          "en": "kid",
+          "ko": "아이"
+        },
+        {
+          "en": "teen",
+          "ko": "십대"
+        },
+        {
+          "en": "adult",
+          "ko": "성인"
+        },
+        {
+          "en": "elder",
+          "ko": "노인"
+        },
+        {
+          "en": "neighbor",
+          "ko": "이웃"
+        },
+        {
+          "en": "guest",
+          "ko": "손님"
+        },
+        {
+          "en": "host",
+          "ko": "주인"
+        },
+        {
+          "en": "leader",
+          "ko": "지도자"
+        },
+        {
+          "en": "member",
+          "ko": "회원"
+        },
+        {
+          "en": "team",
+          "ko": "팀"
+        },
+        {
+          "en": "group",
+          "ko": "그룹"
+        },
+        {
+          "en": "class",
+          "ko": "반"
+        },
+        {
+          "en": "crowd",
+          "ko": "군중"
+        },
+        {
+          "en": "arm",
+          "ko": "팔"
+        },
+        {
+          "en": "baby",
+          "ko": "아기"
+        },
+        {
+          "en": "back",
+          "ko": "뒤에"
+        },
+        {
+          "en": "body",
+          "ko": "몸"
+        },
+        {
+          "en": "boy",
+          "ko": "소년"
+        },
+        {
+          "en": "child",
+          "ko": "어린이"
+        },
+        {
+          "en": "class",
+          "ko": "학급"
+        },
+        {
+          "en": "cook",
+          "ko": "요리하다"
+        },
+        {
+          "en": "doctor",
+          "ko": "의사"
+        },
+        {
+          "en": "ear",
+          "ko": "귀"
+        },
+        {
+          "en": "eye",
+          "ko": "눈"
+        },
+        {
+          "en": "face",
+          "ko": "얼굴"
+        },
+        {
+          "en": "family",
+          "ko": "가족"
+        },
+        {
+          "en": "fat",
+          "ko": "살찐"
+        },
+        {
+          "en": "finger",
+          "ko": "손가락"
+        },
+        {
+          "en": "foot",
+          "ko": "발"
+        },
+        {
+          "en": "friend",
+          "ko": "친구"
+        },
+        {
+          "en": "girl",
+          "ko": "소녀"
+        },
+        {
+          "en": "group",
+          "ko": "단체"
+        },
+        {
+          "en": "hair",
+          "ko": "머리카락"
+        },
+        {
+          "en": "hand",
+          "ko": "손"
+        },
+        {
+          "en": "head",
+          "ko": "머리"
+        },
+        {
+          "en": "heart",
+          "ko": "마음/심정"
+        },
+        {
+          "en": "hurt",
+          "ko": "다치게하다"
+        },
+        {
+          "en": "kid",
+          "ko": "아이"
+        },
+        {
+          "en": "king",
+          "ko": "왕"
+        },
+        {
+          "en": "knee",
+          "ko": "무릎"
+        },
+        {
+          "en": "leg",
+          "ko": "다리"
+        },
+        {
+          "en": "lip",
+          "ko": "입술"
+        },
+        {
+          "en": "man",
+          "ko": "사람/남자"
+        },
+        {
+          "en": "mouth",
+          "ko": "입"
+        },
+        {
+          "en": "neck",
+          "ko": "목"
+        },
+        {
+          "en": "nose",
+          "ko": "코"
+        },
+        {
+          "en": "nurse",
+          "ko": "간호사"
+        },
+        {
+          "en": "old",
+          "ko": "늙은"
+        },
+        {
+          "en": "people",
+          "ko": "사람"
+        },
+        {
+          "en": "queen",
+          "ko": "여왕"
+        },
+        {
+          "en": "short",
+          "ko": "짧은"
+        },
+        {
+          "en": "shoulder",
+          "ko": "어깨"
+        },
+        {
+          "en": "sick",
+          "ko": "아픈"
+        },
+        {
+          "en": "student",
+          "ko": "학생"
+        },
+        {
+          "en": "tall",
+          "ko": "키가 큰"
+        },
+        {
+          "en": "team",
+          "ko": "팀"
+        },
+        {
+          "en": "thin",
+          "ko": "얇은"
+        },
+        {
+          "en": "tooth",
+          "ko": "이"
+        },
+        {
+          "en": "well",
+          "ko": "상당히"
+        },
+        {
+          "en": "woman",
+          "ko": "여자"
+        },
+        {
+          "en": "young",
+          "ko": "젊은"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "grade": "elementary",
+      "name_ko": "학교",
+      "name_en": "School",
+      "words": [
+        {
+          "en": "school",
+          "ko": "학교"
+        },
+        {
+          "en": "class",
+          "ko": "수업"
+        },
+        {
+          "en": "classroom",
+          "ko": "교실"
+        },
+        {
+          "en": "teacher",
+          "ko": "선생님"
+        },
+        {
+          "en": "student",
+          "ko": "학생"
+        },
+        {
+          "en": "desk",
+          "ko": "책상"
+        },
+        {
+          "en": "chair",
+          "ko": "의자"
+        },
+        {
+          "en": "book",
+          "ko": "책"
+        },
+        {
+          "en": "notebook",
+          "ko": "공책"
+        },
+        {
+          "en": "pen",
+          "ko": "펜"
+        },
+        {
+          "en": "pencil",
+          "ko": "연필"
+        },
+        {
+          "en": "eraser",
+          "ko": "지우개"
+        },
+        {
+          "en": "ruler",
+          "ko": "자"
+        },
+        {
+          "en": "bag",
+          "ko": "가방"
+        },
+        {
+          "en": "homework",
+          "ko": "숙제"
+        },
+        {
+          "en": "test",
+          "ko": "시험"
+        },
+        {
+          "en": "exam",
+          "ko": "고사"
+        },
+        {
+          "en": "study",
+          "ko": "공부"
+        },
+        {
+          "en": "learn",
+          "ko": "배우다"
+        },
+        {
+          "en": "read",
+          "ko": "읽다"
+        },
+        {
+          "en": "write",
+          "ko": "쓰다"
+        },
+        {
+          "en": "draw",
+          "ko": "그리다"
+        },
+        {
+          "en": "math",
+          "ko": "수학"
+        },
+        {
+          "en": "science",
+          "ko": "과학"
+        },
+        {
+          "en": "history",
+          "ko": "역사"
+        },
+        {
+          "en": "art",
+          "ko": "미술"
+        },
+        {
+          "en": "music",
+          "ko": "음악"
+        },
+        {
+          "en": "English",
+          "ko": "영어"
+        },
+        {
+          "en": "Korean",
+          "ko": "국어"
+        },
+        {
+          "en": "subject",
+          "ko": "과목"
+        },
+        {
+          "en": "grade",
+          "ko": "성적"
+        },
+        {
+          "en": "score",
+          "ko": "점수"
+        },
+        {
+          "en": "question",
+          "ko": "질문"
+        },
+        {
+          "en": "answer",
+          "ko": "답"
+        },
+        {
+          "en": "problem",
+          "ko": "문제"
+        },
+        {
+          "en": "lesson",
+          "ko": "수업"
+        },
+        {
+          "en": "library",
+          "ko": "도서관"
+        },
+        {
+          "en": "cafeteria",
+          "ko": "급식실"
+        },
+        {
+          "en": "gym",
+          "ko": "체육관"
+        },
+        {
+          "en": "playground",
+          "ko": "운동장"
+        },
+        {
+          "en": "hallway",
+          "ko": "복도"
+        },
+        {
+          "en": "locker",
+          "ko": "사물함"
+        },
+        {
+          "en": "board",
+          "ko": "칠판"
+        },
+        {
+          "en": "chalk",
+          "ko": "분필"
+        },
+        {
+          "en": "marker",
+          "ko": "마커"
+        },
+        {
+          "en": "paper",
+          "ko": "종이"
+        },
+        {
+          "en": "page",
+          "ko": "쪽"
+        },
+        {
+          "en": "word",
+          "ko": "단어"
+        },
+        {
+          "en": "sentence",
+          "ko": "문장"
+        },
+        {
+          "en": "story",
+          "ko": "이야기"
+        },
+        {
+          "en": "poem",
+          "ko": "시"
+        },
+        {
+          "en": "letter",
+          "ko": "편지"
+        },
+        {
+          "en": "number",
+          "ko": "숫자"
+        },
+        {
+          "en": "character",
+          "ko": "글자"
+        },
+        {
+          "en": "alphabet",
+          "ko": "알파벳"
+        },
+        {
+          "en": "dictionary",
+          "ko": "사전"
+        },
+        {
+          "en": "computer",
+          "ko": "컴퓨터"
+        },
+        {
+          "en": "keyboard",
+          "ko": "키보드"
+        },
+        {
+          "en": "screen",
+          "ko": "화면"
+        },
+        {
+          "en": "project",
+          "ko": "프로젝트"
+        },
+        {
+          "en": "group",
+          "ko": "모둠"
+        },
+        {
+          "en": "partner",
+          "ko": "짝"
+        },
+        {
+          "en": "team",
+          "ko": "팀"
+        },
+        {
+          "en": "club",
+          "ko": "동아리"
+        },
+        {
+          "en": "sport",
+          "ko": "운동"
+        },
+        {
+          "en": "game",
+          "ko": "게임"
+        },
+        {
+          "en": "prize",
+          "ko": "상"
+        },
+        {
+          "en": "award",
+          "ko": "상장"
+        },
+        {
+          "en": "rule",
+          "ko": "규칙"
+        },
+        {
+          "en": "bell",
+          "ko": "종"
+        },
+        {
+          "en": "break",
+          "ko": "쉬는 시간"
+        },
+        {
+          "en": "lunch",
+          "ko": "점심"
+        },
+        {
+          "en": "snack",
+          "ko": "간식"
+        },
+        {
+          "en": "uniform",
+          "ko": "교복"
+        },
+        {
+          "en": "schedule",
+          "ko": "시간표"
+        },
+        {
+          "en": "calendar",
+          "ko": "달력"
+        },
+        {
+          "en": "Monday",
+          "ko": "월요일"
+        },
+        {
+          "en": "Tuesday",
+          "ko": "화요일"
+        },
+        {
+          "en": "Wednesday",
+          "ko": "수요일"
+        },
+        {
+          "en": "Thursday",
+          "ko": "목요일"
+        },
+        {
+          "en": "Friday",
+          "ko": "금요일"
+        },
+        {
+          "en": "Saturday",
+          "ko": "토요일"
+        },
+        {
+          "en": "Sunday",
+          "ko": "일요일"
+        },
+        {
+          "en": "morning",
+          "ko": "아침"
+        },
+        {
+          "en": "afternoon",
+          "ko": "오후"
+        },
+        {
+          "en": "evening",
+          "ko": "저녁"
+        },
+        {
+          "en": "today",
+          "ko": "오늘"
+        },
+        {
+          "en": "tomorrow",
+          "ko": "내일"
+        },
+        {
+          "en": "yesterday",
+          "ko": "어제"
+        },
+        {
+          "en": "week",
+          "ko": "주"
+        },
+        {
+          "en": "month",
+          "ko": "달"
+        },
+        {
+          "en": "year",
+          "ko": "년"
+        },
+        {
+          "en": "spring",
+          "ko": "봄"
+        },
+        {
+          "en": "summer",
+          "ko": "여름"
+        },
+        {
+          "en": "fall",
+          "ko": "가을"
+        },
+        {
+          "en": "winter",
+          "ko": "겨울"
+        },
+        {
+          "en": "vacation",
+          "ko": "방학"
+        },
+        {
+          "en": "trip",
+          "ko": "여행"
+        },
+        {
+          "en": "museum",
+          "ko": "박물관"
+        },
+        {
+          "en": "park",
+          "ko": "공원"
+        },
+        {
+          "en": "afternoon",
+          "ko": "오후"
+        },
+        {
+          "en": "answer",
+          "ko": "대답"
+        },
+        {
+          "en": "bag",
+          "ko": "가방"
+        },
+        {
+          "en": "board",
+          "ko": "판자"
+        },
+        {
+          "en": "book",
+          "ko": "책"
+        },
+        {
+          "en": "break",
+          "ko": "깨뜨리다"
+        },
+        {
+          "en": "calendar",
+          "ko": "달력"
+        },
+        {
+          "en": "chair",
+          "ko": "의자"
+        },
+        {
+          "en": "chalk",
+          "ko": "분필"
+        },
+        {
+          "en": "class",
+          "ko": "학급"
+        },
+        {
+          "en": "club",
+          "ko": "클럽"
+        },
+        {
+          "en": "computer",
+          "ko": "컴퓨터"
+        },
+        {
+          "en": "desk",
+          "ko": "책상"
+        },
+        {
+          "en": "dictionary",
+          "ko": "사전"
+        },
+        {
+          "en": "draw",
+          "ko": "그리다"
+        },
+        {
+          "en": "eraser",
+          "ko": "지우개"
+        },
+        {
+          "en": "evening",
+          "ko": "저녁"
+        },
+        {
+          "en": "fall",
+          "ko": "떨어지다/가을"
+        },
+        {
+          "en": "game",
+          "ko": "놀이/경기"
+        },
+        {
+          "en": "group",
+          "ko": "단체"
+        },
+        {
+          "en": "learn",
+          "ko": "배우다"
+        },
+        {
+          "en": "lesson",
+          "ko": "학과"
+        },
+        {
+          "en": "letter",
+          "ko": "편지/"
+        },
+        {
+          "en": "library",
+          "ko": "도서관"
+        },
+        {
+          "en": "lunch",
+          "ko": "점심식사"
+        },
+        {
+          "en": "month",
+          "ko": "달/1개월"
+        },
+        {
+          "en": "morning",
+          "ko": "아침"
+        },
+        {
+          "en": "music",
+          "ko": "음악"
+        },
+        {
+          "en": "number",
+          "ko": "수/번호"
+        },
+        {
+          "en": "page",
+          "ko": "쪽/페이지"
+        },
+        {
+          "en": "paper",
+          "ko": "종이"
+        },
+        {
+          "en": "park",
+          "ko": "공원"
+        },
+        {
+          "en": "pen",
+          "ko": "펜"
+        },
+        {
+          "en": "pencil",
+          "ko": "연필"
+        },
+        {
+          "en": "problem",
+          "ko": "문제"
+        },
+        {
+          "en": "question",
+          "ko": "질문"
+        },
+        {
+          "en": "read",
+          "ko": "읽다"
+        },
+        {
+          "en": "ruler",
+          "ko": "자"
+        },
+        {
+          "en": "school",
+          "ko": "학교"
+        },
+        {
+          "en": "score",
+          "ko": "점수"
+        },
+        {
+          "en": "sport",
+          "ko": "운동경기"
+        },
+        {
+          "en": "spring",
+          "ko": "봄/용수철"
+        },
+        {
+          "en": "story",
+          "ko": "이야기"
+        },
+        {
+          "en": "student",
+          "ko": "학생"
+        },
+        {
+          "en": "study",
+          "ko": "공부"
+        },
+        {
+          "en": "summer",
+          "ko": "여름"
+        },
+        {
+          "en": "team",
+          "ko": "팀"
+        },
+        {
+          "en": "test",
+          "ko": "시험"
+        },
+        {
+          "en": "today",
+          "ko": "오늘/현재"
+        },
+        {
+          "en": "tomorrow",
+          "ko": "내일"
+        },
+        {
+          "en": "trip",
+          "ko": "여행"
+        },
+        {
+          "en": "vacation",
+          "ko": "휴가"
+        },
+        {
+          "en": "week",
+          "ko": "주"
+        },
+        {
+          "en": "winter",
+          "ko": "겨울"
+        },
+        {
+          "en": "word",
+          "ko": "낱말/말"
+        },
+        {
+          "en": "write",
+          "ko": "쓰다"
+        },
+        {
+          "en": "year",
+          "ko": "해/1년"
+        },
+        {
+          "en": "yesterday",
+          "ko": "어제"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "grade": "elementary",
+      "name_ko": "가족",
+      "name_en": "Family",
+      "words": [
+        {
+          "en": "mother",
+          "ko": "엄마"
+        },
+        {
+          "en": "father",
+          "ko": "아빠"
+        },
+        {
+          "en": "parent",
+          "ko": "부모"
+        },
+        {
+          "en": "son",
+          "ko": "아들"
+        },
+        {
+          "en": "daughter",
+          "ko": "딸"
+        },
+        {
+          "en": "brother",
+          "ko": "형제"
+        },
+        {
+          "en": "sister",
+          "ko": "자매"
+        },
+        {
+          "en": "baby",
+          "ko": "아기"
+        },
+        {
+          "en": "grandma",
+          "ko": "할머니"
+        },
+        {
+          "en": "grandpa",
+          "ko": "할아버지"
+        },
+        {
+          "en": "uncle",
+          "ko": "삼촌"
+        },
+        {
+          "en": "aunt",
+          "ko": "이모"
+        },
+        {
+          "en": "cousin",
+          "ko": "사촌"
+        },
+        {
+          "en": "family",
+          "ko": "가족"
+        },
+        {
+          "en": "home",
+          "ko": "집"
+        },
+        {
+          "en": "love",
+          "ko": "사랑"
+        },
+        {
+          "en": "care",
+          "ko": "돌봄"
+        },
+        {
+          "en": "help",
+          "ko": "도움"
+        },
+        {
+          "en": "hug",
+          "ko": "포옹"
+        },
+        {
+          "en": "kiss",
+          "ko": "키스"
+        },
+        {
+          "en": "aunt",
+          "ko": "아주머니"
+        },
+        {
+          "en": "baby",
+          "ko": "아기"
+        },
+        {
+          "en": "brother",
+          "ko": "형제"
+        },
+        {
+          "en": "care",
+          "ko": "걱정/돌보다"
+        },
+        {
+          "en": "cousin",
+          "ko": "사촌"
+        },
+        {
+          "en": "daughter",
+          "ko": "딸"
+        },
+        {
+          "en": "family",
+          "ko": "가족"
+        },
+        {
+          "en": "father",
+          "ko": "아버지"
+        },
+        {
+          "en": "help",
+          "ko": "돕다"
+        },
+        {
+          "en": "home",
+          "ko": "집"
+        },
+        {
+          "en": "love",
+          "ko": "사랑/"
+        },
+        {
+          "en": "mother",
+          "ko": "어머니"
+        },
+        {
+          "en": "parent",
+          "ko": "부모/어버이"
+        },
+        {
+          "en": "sister",
+          "ko": "자매"
+        },
+        {
+          "en": "son",
+          "ko": "아들"
+        },
+        {
+          "en": "uncle",
+          "ko": "삼촌"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "grade": "elementary",
+      "name_ko": "음식",
+      "name_en": "Food",
+      "words": [
+        {
+          "en": "apple",
+          "ko": "사과"
+        },
+        {
+          "en": "banana",
+          "ko": "바나나"
+        },
+        {
+          "en": "bread",
+          "ko": "빵"
+        },
+        {
+          "en": "rice",
+          "ko": "밥"
+        },
+        {
+          "en": "water",
+          "ko": "물"
+        },
+        {
+          "en": "milk",
+          "ko": "우유"
+        },
+        {
+          "en": "egg",
+          "ko": "달걀"
+        },
+        {
+          "en": "meat",
+          "ko": "고기"
+        },
+        {
+          "en": "fish",
+          "ko": "생선"
+        },
+        {
+          "en": "soup",
+          "ko": "국"
+        },
+        {
+          "en": "salad",
+          "ko": "샐러드"
+        },
+        {
+          "en": "cake",
+          "ko": "케이크"
+        },
+        {
+          "en": "cookie",
+          "ko": "쿠키"
+        },
+        {
+          "en": "candy",
+          "ko": "사탕"
+        },
+        {
+          "en": "juice",
+          "ko": "주스"
+        },
+        {
+          "en": "tea",
+          "ko": "차"
+        },
+        {
+          "en": "coffee",
+          "ko": "커피"
+        },
+        {
+          "en": "pizza",
+          "ko": "피자"
+        },
+        {
+          "en": "hamburger",
+          "ko": "햄버거"
+        },
+        {
+          "en": "chicken",
+          "ko": "치킨"
+        },
+        {
+          "en": "apple",
+          "ko": "사과"
+        },
+        {
+          "en": "banana",
+          "ko": "바나나"
+        },
+        {
+          "en": "bread",
+          "ko": "빵"
+        },
+        {
+          "en": "cake",
+          "ko": "케이크"
+        },
+        {
+          "en": "candy",
+          "ko": "사탕"
+        },
+        {
+          "en": "chicken",
+          "ko": "닭"
+        },
+        {
+          "en": "coffee",
+          "ko": "커피"
+        },
+        {
+          "en": "egg",
+          "ko": "계란"
+        },
+        {
+          "en": "fish",
+          "ko": "물고기"
+        },
+        {
+          "en": "hamburger",
+          "ko": "햄버거"
+        },
+        {
+          "en": "juice",
+          "ko": "쥬스"
+        },
+        {
+          "en": "meat",
+          "ko": "고기"
+        },
+        {
+          "en": "milk",
+          "ko": "우유"
+        },
+        {
+          "en": "rice",
+          "ko": "쌀"
+        },
+        {
+          "en": "salad",
+          "ko": "샐러드"
+        },
+        {
+          "en": "soup",
+          "ko": "스프"
+        },
+        {
+          "en": "tea",
+          "ko": "차"
+        },
+        {
+          "en": "water",
+          "ko": "물"
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "grade": "elementary",
+      "name_ko": "동물",
+      "name_en": "Animals",
+      "words": [
+        {
+          "en": "cat",
+          "ko": "고양이"
+        },
+        {
+          "en": "dog",
+          "ko": "개"
+        },
+        {
+          "en": "bird",
+          "ko": "새"
+        },
+        {
+          "en": "goldfish",
+          "ko": "금붕어"
+        },
+        {
+          "en": "horse",
+          "ko": "말"
+        },
+        {
+          "en": "cow",
+          "ko": "소"
+        },
+        {
+          "en": "pig",
+          "ko": "돼지"
+        },
+        {
+          "en": "sheep",
+          "ko": "양"
+        },
+        {
+          "en": "duck",
+          "ko": "오리"
+        },
+        {
+          "en": "chicken",
+          "ko": "닭"
+        },
+        {
+          "en": "rabbit",
+          "ko": "토끼"
+        },
+        {
+          "en": "mouse",
+          "ko": "쥐"
+        },
+        {
+          "en": "lion",
+          "ko": "사자"
+        },
+        {
+          "en": "tiger",
+          "ko": "호랑이"
+        },
+        {
+          "en": "bear",
+          "ko": "곰"
+        },
+        {
+          "en": "elephant",
+          "ko": "코끼리"
+        },
+        {
+          "en": "monkey",
+          "ko": "원숭이"
+        },
+        {
+          "en": "snake",
+          "ko": "뱀"
+        },
+        {
+          "en": "frog",
+          "ko": "개구리"
+        },
+        {
+          "en": "bee",
+          "ko": "벌"
+        },
+        {
+          "en": "bear",
+          "ko": "곰"
+        },
+        {
+          "en": "bird",
+          "ko": "새"
+        },
+        {
+          "en": "cat",
+          "ko": "고양이"
+        },
+        {
+          "en": "chicken",
+          "ko": "닭"
+        },
+        {
+          "en": "cow",
+          "ko": "암소"
+        },
+        {
+          "en": "dog",
+          "ko": "개"
+        },
+        {
+          "en": "duck",
+          "ko": "오리"
+        },
+        {
+          "en": "horse",
+          "ko": "말"
+        },
+        {
+          "en": "lion",
+          "ko": "사자"
+        },
+        {
+          "en": "monkey",
+          "ko": "원숭이"
+        },
+        {
+          "en": "pig",
+          "ko": "돼지"
+        },
+        {
+          "en": "sheep",
+          "ko": "양"
+        },
+        {
+          "en": "tiger",
+          "ko": "호랑이"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "grade": "elementary",
+      "name_ko": "색깔",
+      "name_en": "Colors",
+      "words": [
+        {
+          "en": "red",
+          "ko": "빨간"
+        },
+        {
+          "en": "blue",
+          "ko": "파란"
+        },
+        {
+          "en": "yellow",
+          "ko": "노란"
+        },
+        {
+          "en": "green",
+          "ko": "초록"
+        },
+        {
+          "en": "orange",
+          "ko": "주황"
+        },
+        {
+          "en": "purple",
+          "ko": "보라"
+        },
+        {
+          "en": "pink",
+          "ko": "분홍"
+        },
+        {
+          "en": "brown",
+          "ko": "갈색"
+        },
+        {
+          "en": "black",
+          "ko": "검은"
+        },
+        {
+          "en": "white",
+          "ko": "하얀"
+        },
+        {
+          "en": "gray",
+          "ko": "회색"
+        },
+        {
+          "en": "gold",
+          "ko": "금색"
+        },
+        {
+          "en": "silver",
+          "ko": "은색"
+        },
+        {
+          "en": "color",
+          "ko": "색"
+        },
+        {
+          "en": "light",
+          "ko": "밝은"
+        },
+        {
+          "en": "dark",
+          "ko": "어두운"
+        },
+        {
+          "en": "bright",
+          "ko": "선명한"
+        },
+        {
+          "en": "pale",
+          "ko": "연한"
+        },
+        {
+          "en": "deep",
+          "ko": "진한"
+        },
+        {
+          "en": "rainbow",
+          "ko": "무지개"
+        },
+        {
+          "en": "black",
+          "ko": "검정색"
+        },
+        {
+          "en": "blue",
+          "ko": "푸른"
+        },
+        {
+          "en": "bright",
+          "ko": "밝은"
+        },
+        {
+          "en": "brown",
+          "ko": "갈색"
+        },
+        {
+          "en": "color",
+          "ko": "색깔"
+        },
+        {
+          "en": "dark",
+          "ko": "어두운"
+        },
+        {
+          "en": "deep",
+          "ko": "깊은"
+        },
+        {
+          "en": "gold",
+          "ko": "금"
+        },
+        {
+          "en": "gray",
+          "ko": "회색"
+        },
+        {
+          "en": "green",
+          "ko": "녹색"
+        },
+        {
+          "en": "light",
+          "ko": "빛"
+        },
+        {
+          "en": "orange",
+          "ko": "오렌지"
+        },
+        {
+          "en": "pink",
+          "ko": "연분홍색"
+        },
+        {
+          "en": "rainbow",
+          "ko": "무지개"
+        },
+        {
+          "en": "red",
+          "ko": "빨간"
+        },
+        {
+          "en": "silver",
+          "ko": "은"
+        },
+        {
+          "en": "white",
+          "ko": "백색"
+        },
+        {
+          "en": "yellow",
+          "ko": "노란색"
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "grade": "elementary",
+      "name_ko": "자연",
+      "name_en": "Nature",
+      "words": [
+        {
+          "en": "tree",
+          "ko": "나무"
+        },
+        {
+          "en": "flower",
+          "ko": "꽃"
+        },
+        {
+          "en": "grass",
+          "ko": "풀"
+        },
+        {
+          "en": "leaf",
+          "ko": "잎"
+        },
+        {
+          "en": "sun",
+          "ko": "태양"
+        },
+        {
+          "en": "moon",
+          "ko": "달"
+        },
+        {
+          "en": "star",
+          "ko": "별"
+        },
+        {
+          "en": "sky",
+          "ko": "하늘"
+        },
+        {
+          "en": "cloud",
+          "ko": "구름"
+        },
+        {
+          "en": "rain",
+          "ko": "비"
+        },
+        {
+          "en": "snow",
+          "ko": "눈"
+        },
+        {
+          "en": "wind",
+          "ko": "바람"
+        },
+        {
+          "en": "river",
+          "ko": "강"
+        },
+        {
+          "en": "lake",
+          "ko": "호수"
+        },
+        {
+          "en": "sea",
+          "ko": "바다"
+        },
+        {
+          "en": "mountain",
+          "ko": "산"
+        },
+        {
+          "en": "forest",
+          "ko": "숲"
+        },
+        {
+          "en": "beach",
+          "ko": "해변"
+        },
+        {
+          "en": "island",
+          "ko": "섬"
+        },
+        {
+          "en": "earth",
+          "ko": "지구"
+        },
+        {
+          "en": "beach",
+          "ko": "해변"
+        },
+        {
+          "en": "cloud",
+          "ko": "구름"
+        },
+        {
+          "en": "earth",
+          "ko": "지구"
+        },
+        {
+          "en": "flower",
+          "ko": "꽃"
+        },
+        {
+          "en": "grass",
+          "ko": "풀/잔디"
+        },
+        {
+          "en": "island",
+          "ko": "섬"
+        },
+        {
+          "en": "lake",
+          "ko": "호수"
+        },
+        {
+          "en": "leaf",
+          "ko": "잎"
+        },
+        {
+          "en": "moon",
+          "ko": "달"
+        },
+        {
+          "en": "mountain",
+          "ko": "산"
+        },
+        {
+          "en": "rain",
+          "ko": "비"
+        },
+        {
+          "en": "river",
+          "ko": "강"
+        },
+        {
+          "en": "sea",
+          "ko": "바다"
+        },
+        {
+          "en": "sky",
+          "ko": "하늘"
+        },
+        {
+          "en": "snow",
+          "ko": "눈"
+        },
+        {
+          "en": "star",
+          "ko": "별"
+        },
+        {
+          "en": "sun",
+          "ko": "태양"
+        },
+        {
+          "en": "tree",
+          "ko": "나무"
+        },
+        {
+          "en": "wind",
+          "ko": "바람"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "grade": "elementary",
+      "name_ko": "집",
+      "name_en": "Home",
+      "words": [
+        {
+          "en": "house",
+          "ko": "집"
+        },
+        {
+          "en": "room",
+          "ko": "방"
+        },
+        {
+          "en": "door",
+          "ko": "문"
+        },
+        {
+          "en": "window",
+          "ko": "창문"
+        },
+        {
+          "en": "wall",
+          "ko": "벽"
+        },
+        {
+          "en": "floor",
+          "ko": "바닥"
+        },
+        {
+          "en": "roof",
+          "ko": "지붕"
+        },
+        {
+          "en": "bed",
+          "ko": "침대"
+        },
+        {
+          "en": "table",
+          "ko": "테이블"
+        },
+        {
+          "en": "sofa",
+          "ko": "소파"
+        },
+        {
+          "en": "kitchen",
+          "ko": "부엌"
+        },
+        {
+          "en": "bathroom",
+          "ko": "욕실"
+        },
+        {
+          "en": "garden",
+          "ko": "정원"
+        },
+        {
+          "en": "yard",
+          "ko": "마당"
+        },
+        {
+          "en": "key",
+          "ko": "열쇠"
+        },
+        {
+          "en": "lamp",
+          "ko": "램프"
+        },
+        {
+          "en": "clock",
+          "ko": "시계"
+        },
+        {
+          "en": "phone",
+          "ko": "전화"
+        },
+        {
+          "en": "TV",
+          "ko": "TV"
+        },
+        {
+          "en": "fridge",
+          "ko": "냉장고"
+        },
+        {
+          "en": "bed",
+          "ko": "침대"
+        },
+        {
+          "en": "clock",
+          "ko": "시계"
+        },
+        {
+          "en": "door",
+          "ko": "문"
+        },
+        {
+          "en": "floor",
+          "ko": "마룻바닥"
+        },
+        {
+          "en": "garden",
+          "ko": "정원"
+        },
+        {
+          "en": "house",
+          "ko": "주택"
+        },
+        {
+          "en": "key",
+          "ko": "열쇠"
+        },
+        {
+          "en": "kitchen",
+          "ko": "부엌"
+        },
+        {
+          "en": "lamp",
+          "ko": "등불"
+        },
+        {
+          "en": "roof",
+          "ko": "지붕"
+        },
+        {
+          "en": "room",
+          "ko": "방"
+        },
+        {
+          "en": "table",
+          "ko": "탁자/식탁"
+        },
+        {
+          "en": "wall",
+          "ko": "벽"
+        },
+        {
+          "en": "window",
+          "ko": "창문"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "grade": "elementary",
+      "name_ko": "일상",
+      "name_en": "Daily",
+      "words": [
+        {
+          "en": "wake",
+          "ko": "일어나다"
+        },
+        {
+          "en": "sleep",
+          "ko": "자다"
+        },
+        {
+          "en": "eat",
+          "ko": "먹다"
+        },
+        {
+          "en": "drink",
+          "ko": "마시다"
+        },
+        {
+          "en": "run",
+          "ko": "달리다"
+        },
+        {
+          "en": "walk",
+          "ko": "걷다"
+        },
+        {
+          "en": "jump",
+          "ko": "점프하다"
+        },
+        {
+          "en": "swim",
+          "ko": "수영하다"
+        },
+        {
+          "en": "play",
+          "ko": "놀다"
+        },
+        {
+          "en": "work",
+          "ko": "일하다"
+        },
+        {
+          "en": "clean",
+          "ko": "청소하다"
+        },
+        {
+          "en": "wash",
+          "ko": "씻다"
+        },
+        {
+          "en": "brush",
+          "ko": "닦다"
+        },
+        {
+          "en": "wear",
+          "ko": "입다"
+        },
+        {
+          "en": "open",
+          "ko": "열다"
+        },
+        {
+          "en": "close",
+          "ko": "닫다"
+        },
+        {
+          "en": "go",
+          "ko": "가다"
+        },
+        {
+          "en": "come",
+          "ko": "오다"
+        },
+        {
+          "en": "give",
+          "ko": "주다"
+        },
+        {
+          "en": "take",
+          "ko": "가져가다"
+        },
+        {
+          "en": "brush",
+          "ko": "솔"
+        },
+        {
+          "en": "clean",
+          "ko": "깨끗한"
+        },
+        {
+          "en": "close",
+          "ko": "닫다"
+        },
+        {
+          "en": "come",
+          "ko": "오다"
+        },
+        {
+          "en": "drink",
+          "ko": "마시다"
+        },
+        {
+          "en": "eat",
+          "ko": "먹다"
+        },
+        {
+          "en": "give",
+          "ko": "주다"
+        },
+        {
+          "en": "go",
+          "ko": "가다"
+        },
+        {
+          "en": "jump",
+          "ko": "뛰어오르다"
+        },
+        {
+          "en": "open",
+          "ko": "열린"
+        },
+        {
+          "en": "play",
+          "ko": "놀다"
+        },
+        {
+          "en": "run",
+          "ko": "달리다"
+        },
+        {
+          "en": "sleep",
+          "ko": "잠자다"
+        },
+        {
+          "en": "swim",
+          "ko": "수영"
+        },
+        {
+          "en": "take",
+          "ko": "가져가다/잡다"
+        },
+        {
+          "en": "wake",
+          "ko": "잠이깨다"
+        },
+        {
+          "en": "walk",
+          "ko": "걷다"
+        },
+        {
+          "en": "wash",
+          "ko": "씻다"
+        },
+        {
+          "en": "wear",
+          "ko": "옷입다"
+        },
+        {
+          "en": "work",
+          "ko": "일"
+        }
+      ]
+    },
+    {
+      "id": "abr_people",
+      "grade": "elementary",
+      "name_ko": "ABR · 사람·가족",
+      "name_en": "ABR · People & Family",
+      "words": [
+        {
+          "en": "aunt",
+          "ko": "아주머니"
+        },
+        {
+          "en": "baby",
+          "ko": "아기"
+        },
+        {
+          "en": "boy",
+          "ko": "소년"
+        },
+        {
+          "en": "brother",
+          "ko": "형제"
+        },
+        {
+          "en": "captain",
+          "ko": "우두머리"
+        },
+        {
+          "en": "child",
+          "ko": "어린이"
+        },
+        {
+          "en": "classmate",
+          "ko": "동급생"
+        },
+        {
+          "en": "cousin",
+          "ko": "사촌"
+        },
+        {
+          "en": "dad",
+          "ko": "아빠/아버지"
+        },
+        {
+          "en": "daughter",
+          "ko": "딸"
+        },
+        {
+          "en": "doctor",
+          "ko": "의사"
+        },
+        {
+          "en": "family",
+          "ko": "가족"
+        },
+        {
+          "en": "father",
+          "ko": "아버지"
+        },
+        {
+          "en": "friend",
+          "ko": "친구"
+        },
+        {
+          "en": "girl",
+          "ko": "소녀"
+        },
+        {
+          "en": "grandmother",
+          "ko": "할머니"
+        },
+        {
+          "en": "he",
+          "ko": "그/그남자"
+        },
+        {
+          "en": "I",
+          "ko": "나"
+        },
+        {
+          "en": "kid",
+          "ko": "아이"
+        },
+        {
+          "en": "king",
+          "ko": "왕"
+        },
+        {
+          "en": "lady",
+          "ko": "숙녀"
+        },
+        {
+          "en": "man",
+          "ko": "사람/남자"
+        },
+        {
+          "en": "mom",
+          "ko": "엄마"
+        },
+        {
+          "en": "mother",
+          "ko": "어머니"
+        },
+        {
+          "en": "Mr.",
+          "ko": "~씨"
+        },
+        {
+          "en": "Mrs.",
+          "ko": "~여사"
+        },
+        {
+          "en": "nurse",
+          "ko": "간호사"
+        },
+        {
+          "en": "parent",
+          "ko": "부모/어버이"
+        },
+        {
+          "en": "people",
+          "ko": "사람"
+        },
+        {
+          "en": "pilot",
+          "ko": "조종사"
+        },
+        {
+          "en": "police",
+          "ko": "경찰"
+        },
+        {
+          "en": "queen",
+          "ko": "여왕"
+        },
+        {
+          "en": "she",
+          "ko": "그녀"
+        },
+        {
+          "en": "sir",
+          "ko": "~님/~씨"
+        },
+        {
+          "en": "sister",
+          "ko": "자매"
+        },
+        {
+          "en": "son",
+          "ko": "아들"
+        },
+        {
+          "en": "student",
+          "ko": "학생"
+        },
+        {
+          "en": "they",
+          "ko": "그들"
+        },
+        {
+          "en": "uncle",
+          "ko": "삼촌"
+        },
+        {
+          "en": "we",
+          "ko": "우리"
+        },
+        {
+          "en": "who",
+          "ko": "누구"
+        },
+        {
+          "en": "woman",
+          "ko": "여자"
+        },
+        {
+          "en": "you",
+          "ko": "당신"
+        }
+      ]
+    },
+    {
+      "id": "abr_school",
+      "grade": "elementary",
+      "name_ko": "ABR · 학교·학습",
+      "name_en": "ABR · School & Study",
+      "words": [
+        {
+          "en": "answer",
+          "ko": "대답"
+        },
+        {
+          "en": "book",
+          "ko": "책"
+        },
+        {
+          "en": "chair",
+          "ko": "의자"
+        },
+        {
+          "en": "chalk",
+          "ko": "분필"
+        },
+        {
+          "en": "class",
+          "ko": "학급"
+        },
+        {
+          "en": "computer",
+          "ko": "컴퓨터"
+        },
+        {
+          "en": "count",
+          "ko": "세다"
+        },
+        {
+          "en": "crayon",
+          "ko": "크레용"
+        },
+        {
+          "en": "desk",
+          "ko": "책상"
+        },
+        {
+          "en": "diary",
+          "ko": "일기"
+        },
+        {
+          "en": "dictionary",
+          "ko": "사전"
+        },
+        {
+          "en": "draw",
+          "ko": "그리다"
+        },
+        {
+          "en": "eraser",
+          "ko": "지우개"
+        },
+        {
+          "en": "learn",
+          "ko": "배우다"
+        },
+        {
+          "en": "lesson",
+          "ko": "학과"
+        },
+        {
+          "en": "library",
+          "ko": "도서관"
+        },
+        {
+          "en": "note",
+          "ko": "공책"
+        },
+        {
+          "en": "page",
+          "ko": "쪽/페이지"
+        },
+        {
+          "en": "paper",
+          "ko": "종이"
+        },
+        {
+          "en": "pen",
+          "ko": "펜"
+        },
+        {
+          "en": "pencil",
+          "ko": "연필"
+        },
+        {
+          "en": "problem",
+          "ko": "문제"
+        },
+        {
+          "en": "question",
+          "ko": "질문"
+        },
+        {
+          "en": "read",
+          "ko": "읽다"
+        },
+        {
+          "en": "ruler",
+          "ko": "자"
+        },
+        {
+          "en": "school",
+          "ko": "학교"
+        },
+        {
+          "en": "score",
+          "ko": "점수"
+        },
+        {
+          "en": "spell",
+          "ko": "철자"
+        },
+        {
+          "en": "study",
+          "ko": "공부"
+        },
+        {
+          "en": "test",
+          "ko": "시험"
+        },
+        {
+          "en": "write",
+          "ko": "쓰다"
+        }
+      ]
+    },
+    {
+      "id": "abr_food",
+      "grade": "elementary",
+      "name_ko": "ABR · 음식",
+      "name_en": "ABR · Food & Drink",
+      "words": [
+        {
+          "en": "apple",
+          "ko": "사과"
+        },
+        {
+          "en": "banana",
+          "ko": "바나나"
+        },
+        {
+          "en": "bottle",
+          "ko": "병"
+        },
+        {
+          "en": "bowl",
+          "ko": "사발"
+        },
+        {
+          "en": "bread",
+          "ko": "빵"
+        },
+        {
+          "en": "breakfast",
+          "ko": "아침식사"
+        },
+        {
+          "en": "butter",
+          "ko": "버터"
+        },
+        {
+          "en": "cake",
+          "ko": "케이크"
+        },
+        {
+          "en": "candy",
+          "ko": "사탕"
+        },
+        {
+          "en": "cheese",
+          "ko": "치즈"
+        },
+        {
+          "en": "chicken",
+          "ko": "닭"
+        },
+        {
+          "en": "chopstick",
+          "ko": "젓가락"
+        },
+        {
+          "en": "coffee",
+          "ko": "커피"
+        },
+        {
+          "en": "cook",
+          "ko": "요리하다"
+        },
+        {
+          "en": "cup",
+          "ko": "컵"
+        },
+        {
+          "en": "dinner",
+          "ko": "저녁식사"
+        },
+        {
+          "en": "dish",
+          "ko": "큰접시"
+        },
+        {
+          "en": "drink",
+          "ko": "마시다"
+        },
+        {
+          "en": "eat",
+          "ko": "먹다"
+        },
+        {
+          "en": "egg",
+          "ko": "계란"
+        },
+        {
+          "en": "fish",
+          "ko": "물고기"
+        },
+        {
+          "en": "food",
+          "ko": "음식"
+        },
+        {
+          "en": "fork",
+          "ko": "포크"
+        },
+        {
+          "en": "grape",
+          "ko": "포도"
+        },
+        {
+          "en": "hamburger",
+          "ko": "햄버거"
+        },
+        {
+          "en": "hungry",
+          "ko": "배고픈"
+        },
+        {
+          "en": "juice",
+          "ko": "쥬스"
+        },
+        {
+          "en": "lunch",
+          "ko": "점심식사"
+        },
+        {
+          "en": "meat",
+          "ko": "고기"
+        },
+        {
+          "en": "melon",
+          "ko": "멜론"
+        },
+        {
+          "en": "milk",
+          "ko": "우유"
+        },
+        {
+          "en": "pear",
+          "ko": "배"
+        },
+        {
+          "en": "potato",
+          "ko": "감자"
+        },
+        {
+          "en": "restaurant",
+          "ko": "식당"
+        },
+        {
+          "en": "rice",
+          "ko": "쌀"
+        },
+        {
+          "en": "salt",
+          "ko": "소금"
+        },
+        {
+          "en": "salad",
+          "ko": "샐러드"
+        },
+        {
+          "en": "soup",
+          "ko": "스프"
+        },
+        {
+          "en": "spoon",
+          "ko": "숟가락"
+        },
+        {
+          "en": "strawberry",
+          "ko": "딸기"
+        },
+        {
+          "en": "sugar",
+          "ko": "설탕"
+        },
+        {
+          "en": "supper",
+          "ko": "저녁식사"
+        },
+        {
+          "en": "taste",
+          "ko": "맛보다"
+        },
+        {
+          "en": "tea",
+          "ko": "차"
+        },
+        {
+          "en": "thirsty",
+          "ko": "목마른/갈망"
+        },
+        {
+          "en": "tomato",
+          "ko": "토마토"
+        },
+        {
+          "en": "water",
+          "ko": "물"
+        }
+      ]
+    },
+    {
+      "id": "abr_animals",
+      "grade": "elementary",
+      "name_ko": "ABR · 동물",
+      "name_en": "ABR · Animals",
+      "words": [
+        {
+          "en": "animal",
+          "ko": "동물"
+        },
+        {
+          "en": "bear",
+          "ko": "곰"
+        },
+        {
+          "en": "bird",
+          "ko": "새"
+        },
+        {
+          "en": "cat",
+          "ko": "고양이"
+        },
+        {
+          "en": "chicken",
+          "ko": "닭"
+        },
+        {
+          "en": "cow",
+          "ko": "암소"
+        },
+        {
+          "en": "deer",
+          "ko": "사슴"
+        },
+        {
+          "en": "dog",
+          "ko": "개"
+        },
+        {
+          "en": "dolphin",
+          "ko": "돌고래"
+        },
+        {
+          "en": "duck",
+          "ko": "오리"
+        },
+        {
+          "en": "hen",
+          "ko": "암탉"
+        },
+        {
+          "en": "horse",
+          "ko": "말"
+        },
+        {
+          "en": "lion",
+          "ko": "사자"
+        },
+        {
+          "en": "monkey",
+          "ko": "원숭이"
+        },
+        {
+          "en": "pig",
+          "ko": "돼지"
+        },
+        {
+          "en": "sheep",
+          "ko": "양"
+        },
+        {
+          "en": "tiger",
+          "ko": "호랑이"
+        },
+        {
+          "en": "zoo",
+          "ko": "동물원"
+        }
+      ]
+    },
+    {
+      "id": "abr_nature",
+      "grade": "elementary",
+      "name_ko": "ABR · 자연·날씨",
+      "name_en": "ABR · Nature & Weather",
+      "words": [
+        {
+          "en": "autumn",
+          "ko": "가을"
+        },
+        {
+          "en": "beach",
+          "ko": "해변"
+        },
+        {
+          "en": "cloud",
+          "ko": "구름"
+        },
+        {
+          "en": "cold",
+          "ko": "추운"
+        },
+        {
+          "en": "dry",
+          "ko": "마른"
+        },
+        {
+          "en": "earth",
+          "ko": "지구"
+        },
+        {
+          "en": "fall",
+          "ko": "떨어지다/가을"
+        },
+        {
+          "en": "fire",
+          "ko": "불"
+        },
+        {
+          "en": "flower",
+          "ko": "꽃"
+        },
+        {
+          "en": "garden",
+          "ko": "정원"
+        },
+        {
+          "en": "grass",
+          "ko": "풀/잔디"
+        },
+        {
+          "en": "hot",
+          "ko": "뜨거운"
+        },
+        {
+          "en": "island",
+          "ko": "섬"
+        },
+        {
+          "en": "lake",
+          "ko": "호수"
+        },
+        {
+          "en": "leaf",
+          "ko": "잎"
+        },
+        {
+          "en": "moon",
+          "ko": "달"
+        },
+        {
+          "en": "mountain",
+          "ko": "산"
+        },
+        {
+          "en": "rain",
+          "ko": "비"
+        },
+        {
+          "en": "rainbow",
+          "ko": "무지개"
+        },
+        {
+          "en": "river",
+          "ko": "강"
+        },
+        {
+          "en": "rock",
+          "ko": "바위"
+        },
+        {
+          "en": "sand",
+          "ko": "모래"
+        },
+        {
+          "en": "sea",
+          "ko": "바다"
+        },
+        {
+          "en": "season",
+          "ko": "계절"
+        },
+        {
+          "en": "sky",
+          "ko": "하늘"
+        },
+        {
+          "en": "snow",
+          "ko": "눈"
+        },
+        {
+          "en": "spring",
+          "ko": "봄/용수철"
+        },
+        {
+          "en": "star",
+          "ko": "별"
+        },
+        {
+          "en": "stone",
+          "ko": "돌"
+        },
+        {
+          "en": "storm",
+          "ko": "폭풍우"
+        },
+        {
+          "en": "summer",
+          "ko": "여름"
+        },
+        {
+          "en": "sun",
+          "ko": "태양"
+        },
+        {
+          "en": "tree",
+          "ko": "나무"
+        },
+        {
+          "en": "warm",
+          "ko": "따뜻한"
+        },
+        {
+          "en": "weather",
+          "ko": "날씨"
+        },
+        {
+          "en": "wet",
+          "ko": "젖은"
+        },
+        {
+          "en": "wind",
+          "ko": "바람"
+        },
+        {
+          "en": "winter",
+          "ko": "겨울"
+        }
+      ]
+    },
+    {
+      "id": "abr_home",
+      "grade": "elementary",
+      "name_ko": "ABR · 집·생활",
+      "name_en": "ABR · Home & Daily Life",
+      "words": [
+        {
+          "en": "address",
+          "ko": "주소"
+        },
+        {
+          "en": "apartment",
+          "ko": "아파트"
+        },
+        {
+          "en": "bath",
+          "ko": "목욕"
+        },
+        {
+          "en": "bed",
+          "ko": "침대"
+        },
+        {
+          "en": "brush",
+          "ko": "솔"
+        },
+        {
+          "en": "chair",
+          "ko": "의자"
+        },
+        {
+          "en": "clean",
+          "ko": "깨끗한"
+        },
+        {
+          "en": "clock",
+          "ko": "시계"
+        },
+        {
+          "en": "close",
+          "ko": "닫다"
+        },
+        {
+          "en": "curtain",
+          "ko": "커튼"
+        },
+        {
+          "en": "door",
+          "ko": "문"
+        },
+        {
+          "en": "floor",
+          "ko": "마룻바닥"
+        },
+        {
+          "en": "home",
+          "ko": "집"
+        },
+        {
+          "en": "house",
+          "ko": "주택"
+        },
+        {
+          "en": "key",
+          "ko": "열쇠"
+        },
+        {
+          "en": "kitchen",
+          "ko": "부엌"
+        },
+        {
+          "en": "lamp",
+          "ko": "등불"
+        },
+        {
+          "en": "mirror",
+          "ko": "거울"
+        },
+        {
+          "en": "open",
+          "ko": "열린"
+        },
+        {
+          "en": "roof",
+          "ko": "지붕"
+        },
+        {
+          "en": "room",
+          "ko": "방"
+        },
+        {
+          "en": "sleep",
+          "ko": "잠자다"
+        },
+        {
+          "en": "stairs",
+          "ko": "계단"
+        },
+        {
+          "en": "table",
+          "ko": "탁자/식탁"
+        },
+        {
+          "en": "telephone",
+          "ko": "전화기"
+        },
+        {
+          "en": "television",
+          "ko": "텔레비젼"
+        },
+        {
+          "en": "wake",
+          "ko": "잠이깨다"
+        },
+        {
+          "en": "wall",
+          "ko": "벽"
+        },
+        {
+          "en": "wash",
+          "ko": "씻다"
+        },
+        {
+          "en": "wear",
+          "ko": "옷입다"
+        },
+        {
+          "en": "window",
+          "ko": "창문"
+        }
+      ]
+    },
+    {
+      "id": "abr_body",
+      "grade": "elementary",
+      "name_ko": "ABR · 몸",
+      "name_en": "ABR · Body",
+      "words": [
+        {
+          "en": "arm",
+          "ko": "팔"
+        },
+        {
+          "en": "back",
+          "ko": "뒤에"
+        },
+        {
+          "en": "body",
+          "ko": "몸"
+        },
+        {
+          "en": "ear",
+          "ko": "귀"
+        },
+        {
+          "en": "eye",
+          "ko": "눈"
+        },
+        {
+          "en": "face",
+          "ko": "얼굴"
+        },
+        {
+          "en": "finger",
+          "ko": "손가락"
+        },
+        {
+          "en": "foot",
+          "ko": "발"
+        },
+        {
+          "en": "hair",
+          "ko": "머리카락"
+        },
+        {
+          "en": "hand",
+          "ko": "손"
+        },
+        {
+          "en": "head",
+          "ko": "머리"
+        },
+        {
+          "en": "heart",
+          "ko": "마음/심정"
+        },
+        {
+          "en": "hurt",
+          "ko": "다치게하다"
+        },
+        {
+          "en": "knee",
+          "ko": "무릎"
+        },
+        {
+          "en": "leg",
+          "ko": "다리"
+        },
+        {
+          "en": "lip",
+          "ko": "입술"
+        },
+        {
+          "en": "mouth",
+          "ko": "입"
+        },
+        {
+          "en": "neck",
+          "ko": "목"
+        },
+        {
+          "en": "nose",
+          "ko": "코"
+        },
+        {
+          "en": "shoulder",
+          "ko": "어깨"
+        },
+        {
+          "en": "sick",
+          "ko": "아픈"
+        },
+        {
+          "en": "tired",
+          "ko": "피곤한"
+        },
+        {
+          "en": "tooth",
+          "ko": "이"
+        }
+      ]
+    },
+    {
+      "id": "abr_colors",
+      "grade": "elementary",
+      "name_ko": "ABR · 색·모양·크기",
+      "name_en": "ABR · Colors, Shapes & Size",
+      "words": [
+        {
+          "en": "big",
+          "ko": "큰"
+        },
+        {
+          "en": "black",
+          "ko": "검정색"
+        },
+        {
+          "en": "blue",
+          "ko": "푸른"
+        },
+        {
+          "en": "bright",
+          "ko": "밝은"
+        },
+        {
+          "en": "brown",
+          "ko": "갈색"
+        },
+        {
+          "en": "circle",
+          "ko": "원"
+        },
+        {
+          "en": "color",
+          "ko": "색깔"
+        },
+        {
+          "en": "dark",
+          "ko": "어두운"
+        },
+        {
+          "en": "deep",
+          "ko": "깊은"
+        },
+        {
+          "en": "gold",
+          "ko": "금"
+        },
+        {
+          "en": "gray",
+          "ko": "회색"
+        },
+        {
+          "en": "green",
+          "ko": "녹색"
+        },
+        {
+          "en": "heavy",
+          "ko": "무거운"
+        },
+        {
+          "en": "high",
+          "ko": "높은"
+        },
+        {
+          "en": "large",
+          "ko": "큰/넓은"
+        },
+        {
+          "en": "light",
+          "ko": "빛"
+        },
+        {
+          "en": "line",
+          "ko": "선/"
+        },
+        {
+          "en": "little",
+          "ko": "작은"
+        },
+        {
+          "en": "long",
+          "ko": "긴"
+        },
+        {
+          "en": "low",
+          "ko": "낮은"
+        },
+        {
+          "en": "narrow",
+          "ko": "좁은"
+        },
+        {
+          "en": "orange",
+          "ko": "오렌지"
+        },
+        {
+          "en": "pink",
+          "ko": "연분홍색"
+        },
+        {
+          "en": "red",
+          "ko": "빨간"
+        },
+        {
+          "en": "round",
+          "ko": "둥근"
+        },
+        {
+          "en": "shape",
+          "ko": "모양"
+        },
+        {
+          "en": "short",
+          "ko": "짧은"
+        },
+        {
+          "en": "silver",
+          "ko": "은"
+        },
+        {
+          "en": "size",
+          "ko": "크기"
+        },
+        {
+          "en": "small",
+          "ko": "작은"
+        },
+        {
+          "en": "square",
+          "ko": "정사각형"
+        },
+        {
+          "en": "tall",
+          "ko": "키가 큰"
+        },
+        {
+          "en": "thick",
+          "ko": "두꺼운"
+        },
+        {
+          "en": "thin",
+          "ko": "얇은"
+        },
+        {
+          "en": "white",
+          "ko": "백색"
+        },
+        {
+          "en": "wide",
+          "ko": "넓은"
+        },
+        {
+          "en": "yellow",
+          "ko": "노란색"
+        }
+      ]
+    },
+    {
+      "id": "abr_places",
+      "grade": "elementary",
+      "name_ko": "ABR · 장소·교통",
+      "name_en": "ABR · Places & Transport",
+      "words": [
+        {
+          "en": "airport",
+          "ko": "공항"
+        },
+        {
+          "en": "bank",
+          "ko": "은행"
+        },
+        {
+          "en": "beach",
+          "ko": "해변"
+        },
+        {
+          "en": "bicycle",
+          "ko": "자전거"
+        },
+        {
+          "en": "boat",
+          "ko": "배"
+        },
+        {
+          "en": "bus",
+          "ko": "버스"
+        },
+        {
+          "en": "camp",
+          "ko": "야영지"
+        },
+        {
+          "en": "car",
+          "ko": "자동차"
+        },
+        {
+          "en": "center",
+          "ko": "중앙"
+        },
+        {
+          "en": "church",
+          "ko": "교회"
+        },
+        {
+          "en": "city",
+          "ko": "도시"
+        },
+        {
+          "en": "country",
+          "ko": "지역"
+        },
+        {
+          "en": "east",
+          "ko": "동쪽"
+        },
+        {
+          "en": "farm",
+          "ko": "농장"
+        },
+        {
+          "en": "field",
+          "ko": "들판/경기장"
+        },
+        {
+          "en": "hall",
+          "ko": "회관/넓은방"
+        },
+        {
+          "en": "hospital",
+          "ko": "병원"
+        },
+        {
+          "en": "hotel",
+          "ko": "호텔"
+        },
+        {
+          "en": "map",
+          "ko": "지도"
+        },
+        {
+          "en": "market",
+          "ko": "상점"
+        },
+        {
+          "en": "north",
+          "ko": "북쪽"
+        },
+        {
+          "en": "office",
+          "ko": "사무실"
+        },
+        {
+          "en": "park",
+          "ko": "공원"
+        },
+        {
+          "en": "place",
+          "ko": "장소"
+        },
+        {
+          "en": "plane",
+          "ko": "면/평면"
+        },
+        {
+          "en": "restaurant",
+          "ko": "식당"
+        },
+        {
+          "en": "road",
+          "ko": "길/도로"
+        },
+        {
+          "en": "ship",
+          "ko": "배"
+        },
+        {
+          "en": "shop",
+          "ko": "가게"
+        },
+        {
+          "en": "south",
+          "ko": "남쪽"
+        },
+        {
+          "en": "station",
+          "ko": "정거장"
+        },
+        {
+          "en": "store",
+          "ko": "가게"
+        },
+        {
+          "en": "street",
+          "ko": "거리"
+        },
+        {
+          "en": "subway",
+          "ko": "지하철"
+        },
+        {
+          "en": "supermarket",
+          "ko": "슈퍼마켓"
+        },
+        {
+          "en": "taxi",
+          "ko": "택시"
+        },
+        {
+          "en": "temple",
+          "ko": "절"
+        },
+        {
+          "en": "town",
+          "ko": "도시"
+        },
+        {
+          "en": "train",
+          "ko": "훈련/기차"
+        },
+        {
+          "en": "village",
+          "ko": "마을"
+        },
+        {
+          "en": "west",
+          "ko": "서쪽"
+        },
+        {
+          "en": "world",
+          "ko": "세상"
+        }
+      ]
+    },
+    {
+      "id": "abr_actions",
+      "grade": "elementary",
+      "name_ko": "ABR · 동작·동사",
+      "name_en": "ABR · Actions & Verbs",
+      "words": [
+        {
+          "en": "ask",
+          "ko": "묻다"
+        },
+        {
+          "en": "begin",
+          "ko": "시작하다"
+        },
+        {
+          "en": "believe",
+          "ko": "믿다"
+        },
+        {
+          "en": "break",
+          "ko": "깨뜨리다"
+        },
+        {
+          "en": "bring",
+          "ko": "가져오다"
+        },
+        {
+          "en": "build",
+          "ko": "세우다"
+        },
+        {
+          "en": "buy",
+          "ko": "~을 사다"
+        },
+        {
+          "en": "call",
+          "ko": "부르다"
+        },
+        {
+          "en": "carry",
+          "ko": "나르다"
+        },
+        {
+          "en": "catch",
+          "ko": "붙잡다"
+        },
+        {
+          "en": "change",
+          "ko": "바꾸다"
+        },
+        {
+          "en": "climb",
+          "ko": "오르다"
+        },
+        {
+          "en": "close",
+          "ko": "닫다"
+        },
+        {
+          "en": "come",
+          "ko": "오다"
+        },
+        {
+          "en": "cry",
+          "ko": "울다"
+        },
+        {
+          "en": "cut",
+          "ko": "자르다"
+        },
+        {
+          "en": "dance",
+          "ko": "춤추다"
+        },
+        {
+          "en": "do",
+          "ko": "하다"
+        },
+        {
+          "en": "draw",
+          "ko": "그리다"
+        },
+        {
+          "en": "drink",
+          "ko": "마시다"
+        },
+        {
+          "en": "drive",
+          "ko": "운전하다"
+        },
+        {
+          "en": "eat",
+          "ko": "먹다"
+        },
+        {
+          "en": "feel",
+          "ko": "느끼다"
+        },
+        {
+          "en": "fight",
+          "ko": "싸움"
+        },
+        {
+          "en": "find",
+          "ko": "찾다"
+        },
+        {
+          "en": "finish",
+          "ko": "끝내다"
+        },
+        {
+          "en": "fly",
+          "ko": "날다/파리"
+        },
+        {
+          "en": "forget",
+          "ko": "잊다"
+        },
+        {
+          "en": "get",
+          "ko": "얻다"
+        },
+        {
+          "en": "give",
+          "ko": "주다"
+        },
+        {
+          "en": "go",
+          "ko": "가다"
+        },
+        {
+          "en": "grow",
+          "ko": "성장하다"
+        },
+        {
+          "en": "hate",
+          "ko": "미워하다"
+        },
+        {
+          "en": "hear",
+          "ko": "듣다"
+        },
+        {
+          "en": "help",
+          "ko": "돕다"
+        },
+        {
+          "en": "hit",
+          "ko": "때리다"
+        },
+        {
+          "en": "hope",
+          "ko": "희망"
+        },
+        {
+          "en": "jump",
+          "ko": "뛰어오르다"
+        },
+        {
+          "en": "kick",
+          "ko": "차다"
+        },
+        {
+          "en": "know",
+          "ko": "알다"
+        },
+        {
+          "en": "laugh",
+          "ko": "웃다"
+        },
+        {
+          "en": "learn",
+          "ko": "배우다"
+        },
+        {
+          "en": "like",
+          "ko": "좋아하다"
+        },
+        {
+          "en": "listen",
+          "ko": "듣다"
+        },
+        {
+          "en": "look",
+          "ko": "바라보다"
+        },
+        {
+          "en": "lose",
+          "ko": "잃다"
+        },
+        {
+          "en": "love",
+          "ko": "사랑/"
+        },
+        {
+          "en": "make",
+          "ko": "만들다"
+        },
+        {
+          "en": "move",
+          "ko": "움직이다"
+        },
+        {
+          "en": "need",
+          "ko": "필요하다"
+        },
+        {
+          "en": "open",
+          "ko": "열린"
+        },
+        {
+          "en": "pay",
+          "ko": "지불하다"
+        },
+        {
+          "en": "play",
+          "ko": "놀다"
+        },
+        {
+          "en": "pull",
+          "ko": "끌다"
+        },
+        {
+          "en": "push",
+          "ko": "밀다"
+        },
+        {
+          "en": "put",
+          "ko": "놓다"
+        },
+        {
+          "en": "read",
+          "ko": "읽다"
+        },
+        {
+          "en": "remember",
+          "ko": "기억하다"
+        },
+        {
+          "en": "ride",
+          "ko": "타다"
+        },
+        {
+          "en": "run",
+          "ko": "달리다"
+        },
+        {
+          "en": "say",
+          "ko": "말하다"
+        },
+        {
+          "en": "see",
+          "ko": "보다"
+        },
+        {
+          "en": "sell",
+          "ko": "팔다"
+        },
+        {
+          "en": "send",
+          "ko": "보내다"
+        },
+        {
+          "en": "sing",
+          "ko": "노래하다"
+        },
+        {
+          "en": "smile",
+          "ko": "웃다"
+        },
+        {
+          "en": "speak",
+          "ko": "이야기하다"
+        },
+        {
+          "en": "start",
+          "ko": "출발하다"
+        },
+        {
+          "en": "stop",
+          "ko": "멈추다"
+        },
+        {
+          "en": "stop",
+          "ko": "멈추다"
+        },
+        {
+          "en": "study",
+          "ko": "공부"
+        },
+        {
+          "en": "swim",
+          "ko": "수영"
+        },
+        {
+          "en": "take",
+          "ko": "가져가다/잡다"
+        },
+        {
+          "en": "talk",
+          "ko": "말하다"
+        },
+        {
+          "en": "teach",
+          "ko": "가르치다"
+        },
+        {
+          "en": "tell",
+          "ko": "이야기하다"
+        },
+        {
+          "en": "think",
+          "ko": "생각하다"
+        },
+        {
+          "en": "throw",
+          "ko": "던지다"
+        },
+        {
+          "en": "try",
+          "ko": "노력"
+        },
+        {
+          "en": "turn",
+          "ko": "돌다"
+        },
+        {
+          "en": "visit",
+          "ko": "방문하다"
+        },
+        {
+          "en": "wait",
+          "ko": "기다리다"
+        },
+        {
+          "en": "walk",
+          "ko": "걷다"
+        },
+        {
+          "en": "want",
+          "ko": "원하다"
+        },
+        {
+          "en": "win",
+          "ko": "이기다"
+        },
+        {
+          "en": "work",
+          "ko": "일"
+        },
+        {
+          "en": "write",
+          "ko": "쓰다"
+        }
+      ]
+    },
+    {
+      "id": "abr_emotions",
+      "grade": "elementary",
+      "name_ko": "ABR · 감정·성격",
+      "name_en": "ABR · Feelings & Traits",
+      "words": [
+        {
+          "en": "afraid",
+          "ko": "두려워하다"
+        },
+        {
+          "en": "angry",
+          "ko": "성난"
+        },
+        {
+          "en": "bad",
+          "ko": "나쁜"
+        },
+        {
+          "en": "beautiful",
+          "ko": "아름다운"
+        },
+        {
+          "en": "busy",
+          "ko": "바쁜"
+        },
+        {
+          "en": "danger",
+          "ko": "위험한"
+        },
+        {
+          "en": "enjoy",
+          "ko": "즐기다"
+        },
+        {
+          "en": "famous",
+          "ko": "유명한"
+        },
+        {
+          "en": "free",
+          "ko": "자유로운"
+        },
+        {
+          "en": "fun",
+          "ko": "즐거운"
+        },
+        {
+          "en": "gentle",
+          "ko": "온화한"
+        },
+        {
+          "en": "glad",
+          "ko": "기쁜"
+        },
+        {
+          "en": "good",
+          "ko": "좋은"
+        },
+        {
+          "en": "great",
+          "ko": "큰"
+        },
+        {
+          "en": "happy",
+          "ko": "행복한"
+        },
+        {
+          "en": "kind",
+          "ko": "친절한/종류"
+        },
+        {
+          "en": "loud",
+          "ko": "소리가큰"
+        },
+        {
+          "en": "mad",
+          "ko": "미친"
+        },
+        {
+          "en": "nice",
+          "ko": "좋은"
+        },
+        {
+          "en": "poor",
+          "ko": "가난한"
+        },
+        {
+          "en": "pretty",
+          "ko": "예쁜"
+        },
+        {
+          "en": "quiet",
+          "ko": "조용한"
+        },
+        {
+          "en": "rich",
+          "ko": "부유한"
+        },
+        {
+          "en": "sad",
+          "ko": "슬픈"
+        },
+        {
+          "en": "safe",
+          "ko": "안전한"
+        },
+        {
+          "en": "same",
+          "ko": "같은/동일한"
+        },
+        {
+          "en": "sorry",
+          "ko": "슬픈/유감의"
+        },
+        {
+          "en": "strange",
+          "ko": "이상한/낯선"
+        },
+        {
+          "en": "stupid",
+          "ko": "어리석은"
+        },
+        {
+          "en": "surprise",
+          "ko": "놀라운"
+        },
+        {
+          "en": "wonder",
+          "ko": "놀라다"
+        }
+      ]
+    },
+    {
+      "id": "abr_time",
+      "grade": "elementary",
+      "name_ko": "ABR · 시간·숫자",
+      "name_en": "ABR · Time & Numbers",
+      "words": [
+        {
+          "en": "after",
+          "ko": "~후에"
+        },
+        {
+          "en": "afternoon",
+          "ko": "오후"
+        },
+        {
+          "en": "again",
+          "ko": "다시"
+        },
+        {
+          "en": "ago",
+          "ko": "~전에"
+        },
+        {
+          "en": "always",
+          "ko": "항상"
+        },
+        {
+          "en": "before",
+          "ko": "~전에"
+        },
+        {
+          "en": "birthday",
+          "ko": "생일"
+        },
+        {
+          "en": "calendar",
+          "ko": "달력"
+        },
+        {
+          "en": "date",
+          "ko": "날짜"
+        },
+        {
+          "en": "day",
+          "ko": "낮/하루"
+        },
+        {
+          "en": "early",
+          "ko": "일찍"
+        },
+        {
+          "en": "evening",
+          "ko": "저녁"
+        },
+        {
+          "en": "holiday",
+          "ko": "휴일"
+        },
+        {
+          "en": "hour",
+          "ko": "시간"
+        },
+        {
+          "en": "hundred",
+          "ko": "100"
+        },
+        {
+          "en": "last",
+          "ko": "마지막/최근"
+        },
+        {
+          "en": "late",
+          "ko": "늦은"
+        },
+        {
+          "en": "million",
+          "ko": "100만"
+        },
+        {
+          "en": "minute",
+          "ko": "분/순간"
+        },
+        {
+          "en": "month",
+          "ko": "달/1개월"
+        },
+        {
+          "en": "morning",
+          "ko": "아침"
+        },
+        {
+          "en": "never",
+          "ko": "결코~않다"
+        },
+        {
+          "en": "next",
+          "ko": "다음"
+        },
+        {
+          "en": "night",
+          "ko": "밤"
+        },
+        {
+          "en": "now",
+          "ko": "지금"
+        },
+        {
+          "en": "o'clock",
+          "ko": "시 정각"
+        },
+        {
+          "en": "often",
+          "ko": "흔히/종종"
+        },
+        {
+          "en": "once",
+          "ko": "한번"
+        },
+        {
+          "en": "soon",
+          "ko": "곧"
+        },
+        {
+          "en": "then",
+          "ko": "그때"
+        },
+        {
+          "en": "thousand",
+          "ko": "1,000"
+        },
+        {
+          "en": "time",
+          "ko": "시간"
+        },
+        {
+          "en": "today",
+          "ko": "오늘/현재"
+        },
+        {
+          "en": "tomorrow",
+          "ko": "내일"
+        },
+        {
+          "en": "tonight",
+          "ko": "오늘밤"
+        },
+        {
+          "en": "until",
+          "ko": "~까지"
+        },
+        {
+          "en": "vacation",
+          "ko": "휴가"
+        },
+        {
+          "en": "week",
+          "ko": "주"
+        },
+        {
+          "en": "when",
+          "ko": "언제"
+        },
+        {
+          "en": "year",
+          "ko": "해/1년"
+        },
+        {
+          "en": "yesterday",
+          "ko": "어제"
+        },
+        {
+          "en": "zero",
+          "ko": "숫자0"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_01",
+      "grade": "elementary",
+      "name_ko": "ABR 1일차 (1~30)",
+      "name_en": "ABR Day 1 (1–30)",
+      "words": [
+        {
+          "en": "a,",
+          "ko": "an 하나의"
+        },
+        {
+          "en": "about",
+          "ko": "~에 관하여"
+        },
+        {
+          "en": "across",
+          "ko": "을 가로질러"
+        },
+        {
+          "en": "act",
+          "ko": "행동"
+        },
+        {
+          "en": "address",
+          "ko": "주소"
+        },
+        {
+          "en": "afraid",
+          "ko": "두려워하다"
+        },
+        {
+          "en": "after",
+          "ko": "~후에"
+        },
+        {
+          "en": "afternoon",
+          "ko": "오후"
+        },
+        {
+          "en": "again",
+          "ko": "다시"
+        },
+        {
+          "en": "age",
+          "ko": "나이"
+        },
+        {
+          "en": "ago",
+          "ko": "~전에"
+        },
+        {
+          "en": "air",
+          "ko": "공기"
+        },
+        {
+          "en": "airport",
+          "ko": "공항"
+        },
+        {
+          "en": "album",
+          "ko": "사진첩"
+        },
+        {
+          "en": "all",
+          "ko": "모두"
+        },
+        {
+          "en": "along",
+          "ko": "~을 따라서"
+        },
+        {
+          "en": "always",
+          "ko": "항상"
+        },
+        {
+          "en": "among",
+          "ko": "~사이에서"
+        },
+        {
+          "en": "and",
+          "ko": "그리고"
+        },
+        {
+          "en": "angry",
+          "ko": "성난"
+        },
+        {
+          "en": "animal",
+          "ko": "동물"
+        },
+        {
+          "en": "answer",
+          "ko": "대답"
+        },
+        {
+          "en": "any",
+          "ko": "어떤"
+        },
+        {
+          "en": "apartment",
+          "ko": "아파트"
+        },
+        {
+          "en": "apple",
+          "ko": "사과"
+        },
+        {
+          "en": "arm",
+          "ko": "팔"
+        },
+        {
+          "en": "around",
+          "ko": "주위에"
+        },
+        {
+          "en": "arrive",
+          "ko": "도착하다"
+        },
+        {
+          "en": "as",
+          "ko": "같은,~"
+        },
+        {
+          "en": "ask",
+          "ko": "묻다"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_02",
+      "grade": "elementary",
+      "name_ko": "ABR 2일차 (31~60)",
+      "name_en": "ABR Day 2 (31–60)",
+      "words": [
+        {
+          "en": "at",
+          "ko": "~에"
+        },
+        {
+          "en": "aunt",
+          "ko": "아주머니"
+        },
+        {
+          "en": "autumn",
+          "ko": "가을"
+        },
+        {
+          "en": "away",
+          "ko": "떨어져"
+        },
+        {
+          "en": "baby",
+          "ko": "아기"
+        },
+        {
+          "en": "back",
+          "ko": "뒤에"
+        },
+        {
+          "en": "bad",
+          "ko": "나쁜"
+        },
+        {
+          "en": "bag",
+          "ko": "가방"
+        },
+        {
+          "en": "ball",
+          "ko": "공"
+        },
+        {
+          "en": "balloon",
+          "ko": "풍선"
+        },
+        {
+          "en": "banana",
+          "ko": "바나나"
+        },
+        {
+          "en": "band",
+          "ko": "끈/악단"
+        },
+        {
+          "en": "bank",
+          "ko": "은행"
+        },
+        {
+          "en": "base",
+          "ko": "기초"
+        },
+        {
+          "en": "basket",
+          "ko": "바구니"
+        },
+        {
+          "en": "bath",
+          "ko": "목욕"
+        },
+        {
+          "en": "be",
+          "ko": "~이다"
+        },
+        {
+          "en": "beach",
+          "ko": "해변"
+        },
+        {
+          "en": "bear",
+          "ko": "곰"
+        },
+        {
+          "en": "beautiful",
+          "ko": "아름다운"
+        },
+        {
+          "en": "because",
+          "ko": "~때문에"
+        },
+        {
+          "en": "become",
+          "ko": "~이되다"
+        },
+        {
+          "en": "bed",
+          "ko": "침대"
+        },
+        {
+          "en": "before",
+          "ko": "~전에"
+        },
+        {
+          "en": "begin",
+          "ko": "시작하다"
+        },
+        {
+          "en": "behind",
+          "ko": "~뒤에"
+        },
+        {
+          "en": "believe",
+          "ko": "믿다"
+        },
+        {
+          "en": "below",
+          "ko": "~아래에"
+        },
+        {
+          "en": "bench",
+          "ko": "긴의자"
+        },
+        {
+          "en": "beside",
+          "ko": "~곁에"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_03",
+      "grade": "elementary",
+      "name_ko": "ABR 3일차 (61~90)",
+      "name_en": "ABR Day 3 (61–90)",
+      "words": [
+        {
+          "en": "between",
+          "ko": "~사이에"
+        },
+        {
+          "en": "bicycle",
+          "ko": "자전거"
+        },
+        {
+          "en": "big",
+          "ko": "큰"
+        },
+        {
+          "en": "bird",
+          "ko": "새"
+        },
+        {
+          "en": "birthday",
+          "ko": "생일"
+        },
+        {
+          "en": "black",
+          "ko": "검정색"
+        },
+        {
+          "en": "blow",
+          "ko": "불다"
+        },
+        {
+          "en": "blue",
+          "ko": "푸른"
+        },
+        {
+          "en": "board",
+          "ko": "판자"
+        },
+        {
+          "en": "boat",
+          "ko": "배"
+        },
+        {
+          "en": "body",
+          "ko": "몸"
+        },
+        {
+          "en": "book",
+          "ko": "책"
+        },
+        {
+          "en": "bottle",
+          "ko": "병"
+        },
+        {
+          "en": "bowl",
+          "ko": "사발"
+        },
+        {
+          "en": "box",
+          "ko": "상자"
+        },
+        {
+          "en": "boy",
+          "ko": "소년"
+        },
+        {
+          "en": "bread",
+          "ko": "빵"
+        },
+        {
+          "en": "break",
+          "ko": "깨뜨리다"
+        },
+        {
+          "en": "breakfast",
+          "ko": "아침식사"
+        },
+        {
+          "en": "bridge",
+          "ko": "다리"
+        },
+        {
+          "en": "bright",
+          "ko": "밝은"
+        },
+        {
+          "en": "bring",
+          "ko": "가져오다"
+        },
+        {
+          "en": "brother",
+          "ko": "형제"
+        },
+        {
+          "en": "brown",
+          "ko": "갈색"
+        },
+        {
+          "en": "brush",
+          "ko": "솔"
+        },
+        {
+          "en": "build",
+          "ko": "세우다"
+        },
+        {
+          "en": "burn",
+          "ko": "타다"
+        },
+        {
+          "en": "bus",
+          "ko": "버스"
+        },
+        {
+          "en": "busy",
+          "ko": "바쁜"
+        },
+        {
+          "en": "but",
+          "ko": "그러나"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_04",
+      "grade": "elementary",
+      "name_ko": "ABR 4일차 (91~120)",
+      "name_en": "ABR Day 4 (91–120)",
+      "words": [
+        {
+          "en": "butter",
+          "ko": "버터"
+        },
+        {
+          "en": "button",
+          "ko": "단추"
+        },
+        {
+          "en": "buy",
+          "ko": "~을 사다"
+        },
+        {
+          "en": "by",
+          "ko": "~옆에"
+        },
+        {
+          "en": "bye",
+          "ko": "안녕"
+        },
+        {
+          "en": "calendar",
+          "ko": "달력"
+        },
+        {
+          "en": "cake",
+          "ko": "케이크"
+        },
+        {
+          "en": "call",
+          "ko": "부르다"
+        },
+        {
+          "en": "camera",
+          "ko": "사진기"
+        },
+        {
+          "en": "camp",
+          "ko": "야영지"
+        },
+        {
+          "en": "can",
+          "ko": "할수있다"
+        },
+        {
+          "en": "candle",
+          "ko": "양초"
+        },
+        {
+          "en": "candy",
+          "ko": "사탕"
+        },
+        {
+          "en": "cap",
+          "ko": "모자"
+        },
+        {
+          "en": "capital",
+          "ko": "수도/대문자"
+        },
+        {
+          "en": "captain",
+          "ko": "우두머리"
+        },
+        {
+          "en": "car",
+          "ko": "자동차"
+        },
+        {
+          "en": "card",
+          "ko": "카드"
+        },
+        {
+          "en": "care",
+          "ko": "걱정/돌보다"
+        },
+        {
+          "en": "carry",
+          "ko": "나르다"
+        },
+        {
+          "en": "case",
+          "ko": "경우"
+        },
+        {
+          "en": "cassette",
+          "ko": "카세트"
+        },
+        {
+          "en": "cat",
+          "ko": "고양이"
+        },
+        {
+          "en": "catch",
+          "ko": "붙잡다"
+        },
+        {
+          "en": "ceiling",
+          "ko": "천장"
+        },
+        {
+          "en": "center",
+          "ko": "중앙"
+        },
+        {
+          "en": "chair",
+          "ko": "의자"
+        },
+        {
+          "en": "chalk",
+          "ko": "분필"
+        },
+        {
+          "en": "chance",
+          "ko": "기회"
+        },
+        {
+          "en": "change",
+          "ko": "바꾸다"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_05",
+      "grade": "elementary",
+      "name_ko": "ABR 5일차 (121~150)",
+      "name_en": "ABR Day 5 (121–150)",
+      "words": [
+        {
+          "en": "cheap",
+          "ko": "값싼"
+        },
+        {
+          "en": "cheese",
+          "ko": "치즈"
+        },
+        {
+          "en": "chicken",
+          "ko": "닭"
+        },
+        {
+          "en": "child",
+          "ko": "어린이"
+        },
+        {
+          "en": "chopstick",
+          "ko": "젓가락"
+        },
+        {
+          "en": "church",
+          "ko": "교회"
+        },
+        {
+          "en": "circle",
+          "ko": "원"
+        },
+        {
+          "en": "city",
+          "ko": "도시"
+        },
+        {
+          "en": "class",
+          "ko": "학급"
+        },
+        {
+          "en": "classmate",
+          "ko": "동급생"
+        },
+        {
+          "en": "clean",
+          "ko": "깨끗한"
+        },
+        {
+          "en": "climb",
+          "ko": "오르다"
+        },
+        {
+          "en": "clock",
+          "ko": "시계"
+        },
+        {
+          "en": "close",
+          "ko": "닫다"
+        },
+        {
+          "en": "clothes",
+          "ko": "옷"
+        },
+        {
+          "en": "cloud",
+          "ko": "구름"
+        },
+        {
+          "en": "club",
+          "ko": "클럽"
+        },
+        {
+          "en": "coat",
+          "ko": "코트"
+        },
+        {
+          "en": "coffee",
+          "ko": "커피"
+        },
+        {
+          "en": "coin",
+          "ko": "동전"
+        },
+        {
+          "en": "cold",
+          "ko": "추운"
+        },
+        {
+          "en": "color",
+          "ko": "색깔"
+        },
+        {
+          "en": "come",
+          "ko": "오다"
+        },
+        {
+          "en": "computer",
+          "ko": "컴퓨터"
+        },
+        {
+          "en": "cook",
+          "ko": "요리하다"
+        },
+        {
+          "en": "cool",
+          "ko": "시원한"
+        },
+        {
+          "en": "copy",
+          "ko": "사본/베끼다"
+        },
+        {
+          "en": "corner",
+          "ko": "모퉁이"
+        },
+        {
+          "en": "count",
+          "ko": "세다"
+        },
+        {
+          "en": "country",
+          "ko": "지역"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_06",
+      "grade": "elementary",
+      "name_ko": "ABR 6일차 (151~180)",
+      "name_en": "ABR Day 6 (151–180)",
+      "words": [
+        {
+          "en": "course",
+          "ko": "과정"
+        },
+        {
+          "en": "cousin",
+          "ko": "사촌"
+        },
+        {
+          "en": "cover",
+          "ko": "덮다"
+        },
+        {
+          "en": "cow",
+          "ko": "암소"
+        },
+        {
+          "en": "crayon",
+          "ko": "크레용"
+        },
+        {
+          "en": "cream",
+          "ko": "크림"
+        },
+        {
+          "en": "cross",
+          "ko": "가로지르다"
+        },
+        {
+          "en": "cry",
+          "ko": "울다"
+        },
+        {
+          "en": "cup",
+          "ko": "컵"
+        },
+        {
+          "en": "curtain",
+          "ko": "커튼"
+        },
+        {
+          "en": "cut",
+          "ko": "자르다"
+        },
+        {
+          "en": "dad",
+          "ko": "아빠/아버지"
+        },
+        {
+          "en": "dance",
+          "ko": "춤추다"
+        },
+        {
+          "en": "danger",
+          "ko": "위험한"
+        },
+        {
+          "en": "dark",
+          "ko": "어두운"
+        },
+        {
+          "en": "date",
+          "ko": "날짜"
+        },
+        {
+          "en": "daughter",
+          "ko": "딸"
+        },
+        {
+          "en": "day",
+          "ko": "낮/하루"
+        },
+        {
+          "en": "dead",
+          "ko": "죽은"
+        },
+        {
+          "en": "deep",
+          "ko": "깊은"
+        },
+        {
+          "en": "deer",
+          "ko": "사슴"
+        },
+        {
+          "en": "desk",
+          "ko": "책상"
+        },
+        {
+          "en": "dial",
+          "ko": "다이얼"
+        },
+        {
+          "en": "diary",
+          "ko": "일기"
+        },
+        {
+          "en": "dictionary",
+          "ko": "사전"
+        },
+        {
+          "en": "die",
+          "ko": "죽다"
+        },
+        {
+          "en": "dinner",
+          "ko": "저녁식사"
+        },
+        {
+          "en": "dirty",
+          "ko": "더러운"
+        },
+        {
+          "en": "dish",
+          "ko": "큰접시"
+        },
+        {
+          "en": "do",
+          "ko": "하다"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_07",
+      "grade": "elementary",
+      "name_ko": "ABR 7일차 (181~210)",
+      "name_en": "ABR Day 7 (181–210)",
+      "words": [
+        {
+          "en": "doctor",
+          "ko": "의사"
+        },
+        {
+          "en": "dog",
+          "ko": "개"
+        },
+        {
+          "en": "doll",
+          "ko": "인형"
+        },
+        {
+          "en": "dollar",
+          "ko": "달러"
+        },
+        {
+          "en": "dolphin",
+          "ko": "돌고래"
+        },
+        {
+          "en": "door",
+          "ko": "문"
+        },
+        {
+          "en": "down",
+          "ko": "아래에"
+        },
+        {
+          "en": "draw",
+          "ko": "그리다"
+        },
+        {
+          "en": "dream",
+          "ko": "꿈"
+        },
+        {
+          "en": "dress",
+          "ko": "드레스"
+        },
+        {
+          "en": "drink",
+          "ko": "마시다"
+        },
+        {
+          "en": "drive",
+          "ko": "운전하다"
+        },
+        {
+          "en": "drop",
+          "ko": "떨어지다"
+        },
+        {
+          "en": "drum",
+          "ko": "북"
+        },
+        {
+          "en": "dry",
+          "ko": "마른"
+        },
+        {
+          "en": "duck",
+          "ko": "오리"
+        },
+        {
+          "en": "ear",
+          "ko": "귀"
+        },
+        {
+          "en": "early",
+          "ko": "일찍"
+        },
+        {
+          "en": "earth",
+          "ko": "지구"
+        },
+        {
+          "en": "east",
+          "ko": "동쪽"
+        },
+        {
+          "en": "easy",
+          "ko": "쉬운"
+        },
+        {
+          "en": "eat",
+          "ko": "먹다"
+        },
+        {
+          "en": "egg",
+          "ko": "계란"
+        },
+        {
+          "en": "empty",
+          "ko": "텅빈"
+        },
+        {
+          "en": "end",
+          "ko": "끝"
+        },
+        {
+          "en": "engine",
+          "ko": "엔진"
+        },
+        {
+          "en": "enjoy",
+          "ko": "즐기다"
+        },
+        {
+          "en": "enough",
+          "ko": "충분한"
+        },
+        {
+          "en": "eraser",
+          "ko": "지우개"
+        },
+        {
+          "en": "evening",
+          "ko": "저녁"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_08",
+      "grade": "elementary",
+      "name_ko": "ABR 8일차 (211~240)",
+      "name_en": "ABR Day 8 (211–240)",
+      "words": [
+        {
+          "en": "every",
+          "ko": "모든/모두의"
+        },
+        {
+          "en": "example",
+          "ko": "예/보기"
+        },
+        {
+          "en": "excellent",
+          "ko": "뛰어난"
+        },
+        {
+          "en": "excite",
+          "ko": "흥분시키다"
+        },
+        {
+          "en": "excuse",
+          "ko": "용서하다"
+        },
+        {
+          "en": "exercise",
+          "ko": "연습/운동"
+        },
+        {
+          "en": "eye",
+          "ko": "눈"
+        },
+        {
+          "en": "face",
+          "ko": "얼굴"
+        },
+        {
+          "en": "fact",
+          "ko": "사실"
+        },
+        {
+          "en": "fair",
+          "ko": "공정한"
+        },
+        {
+          "en": "fall",
+          "ko": "떨어지다/가을"
+        },
+        {
+          "en": "family",
+          "ko": "가족"
+        },
+        {
+          "en": "far",
+          "ko": "멀리 떨어진"
+        },
+        {
+          "en": "farm",
+          "ko": "농장"
+        },
+        {
+          "en": "fast",
+          "ko": "빠른"
+        },
+        {
+          "en": "fat",
+          "ko": "살찐"
+        },
+        {
+          "en": "famous",
+          "ko": "유명한"
+        },
+        {
+          "en": "father",
+          "ko": "아버지"
+        },
+        {
+          "en": "feel",
+          "ko": "느끼다"
+        },
+        {
+          "en": "few",
+          "ko": "거의없는"
+        },
+        {
+          "en": "field",
+          "ko": "들판/경기장"
+        },
+        {
+          "en": "fight",
+          "ko": "싸움"
+        },
+        {
+          "en": "fill",
+          "ko": "채우다"
+        },
+        {
+          "en": "film",
+          "ko": "필름"
+        },
+        {
+          "en": "find",
+          "ko": "찾다"
+        },
+        {
+          "en": "fine",
+          "ko": "좋은/맑은"
+        },
+        {
+          "en": "finger",
+          "ko": "손가락"
+        },
+        {
+          "en": "finish",
+          "ko": "끝내다"
+        },
+        {
+          "en": "fire",
+          "ko": "불"
+        },
+        {
+          "en": "fish",
+          "ko": "물고기"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_09",
+      "grade": "elementary",
+      "name_ko": "ABR 9일차 (241~270)",
+      "name_en": "ABR Day 9 (241–270)",
+      "words": [
+        {
+          "en": "fix",
+          "ko": "고정시키다"
+        },
+        {
+          "en": "flag",
+          "ko": "깃발"
+        },
+        {
+          "en": "floor",
+          "ko": "마룻바닥"
+        },
+        {
+          "en": "flower",
+          "ko": "꽃"
+        },
+        {
+          "en": "fly",
+          "ko": "날다/파리"
+        },
+        {
+          "en": "follow",
+          "ko": "뒤를따르다"
+        },
+        {
+          "en": "food",
+          "ko": "음식"
+        },
+        {
+          "en": "fool",
+          "ko": "바보"
+        },
+        {
+          "en": "foot",
+          "ko": "발"
+        },
+        {
+          "en": "for",
+          "ko": "을 위하여"
+        },
+        {
+          "en": "forget",
+          "ko": "잊다"
+        },
+        {
+          "en": "fork",
+          "ko": "포크"
+        },
+        {
+          "en": "free",
+          "ko": "자유로운"
+        },
+        {
+          "en": "fresh",
+          "ko": "신선한"
+        },
+        {
+          "en": "friend",
+          "ko": "친구"
+        },
+        {
+          "en": "from",
+          "ko": "~로부터"
+        },
+        {
+          "en": "front",
+          "ko": "앞/정면"
+        },
+        {
+          "en": "fruit",
+          "ko": "과일"
+        },
+        {
+          "en": "full",
+          "ko": "가득찬"
+        },
+        {
+          "en": "fun",
+          "ko": "즐거운"
+        },
+        {
+          "en": "game",
+          "ko": "놀이/경기"
+        },
+        {
+          "en": "garden",
+          "ko": "정원"
+        },
+        {
+          "en": "gas",
+          "ko": "가스/휘발유"
+        },
+        {
+          "en": "gate",
+          "ko": "문"
+        },
+        {
+          "en": "gentle",
+          "ko": "온화한"
+        },
+        {
+          "en": "get",
+          "ko": "얻다"
+        },
+        {
+          "en": "girl",
+          "ko": "소녀"
+        },
+        {
+          "en": "give",
+          "ko": "주다"
+        },
+        {
+          "en": "glad",
+          "ko": "기쁜"
+        },
+        {
+          "en": "glass",
+          "ko": "유리/컵"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_10",
+      "grade": "elementary",
+      "name_ko": "ABR 10일차 (271~300)",
+      "name_en": "ABR Day 10 (271–300)",
+      "words": [
+        {
+          "en": "glove",
+          "ko": "장갑"
+        },
+        {
+          "en": "go",
+          "ko": "가다"
+        },
+        {
+          "en": "god",
+          "ko": "신/하느님"
+        },
+        {
+          "en": "gold",
+          "ko": "금"
+        },
+        {
+          "en": "good",
+          "ko": "좋은"
+        },
+        {
+          "en": "grandmother",
+          "ko": "할머니"
+        },
+        {
+          "en": "grape",
+          "ko": "포도"
+        },
+        {
+          "en": "grass",
+          "ko": "풀/잔디"
+        },
+        {
+          "en": "gray",
+          "ko": "회색"
+        },
+        {
+          "en": "great",
+          "ko": "큰"
+        },
+        {
+          "en": "green",
+          "ko": "녹색"
+        },
+        {
+          "en": "ground",
+          "ko": "땅/기초"
+        },
+        {
+          "en": "group",
+          "ko": "단체"
+        },
+        {
+          "en": "grow",
+          "ko": "성장하다"
+        },
+        {
+          "en": "guitar",
+          "ko": "기타"
+        },
+        {
+          "en": "hair",
+          "ko": "머리카락"
+        },
+        {
+          "en": "half",
+          "ko": "절반"
+        },
+        {
+          "en": "hall",
+          "ko": "회관/넓은방"
+        },
+        {
+          "en": "hamburger",
+          "ko": "햄버거"
+        },
+        {
+          "en": "hand",
+          "ko": "손"
+        },
+        {
+          "en": "handle",
+          "ko": "손잡이"
+        },
+        {
+          "en": "happen",
+          "ko": "발생하다"
+        },
+        {
+          "en": "happy",
+          "ko": "행복한"
+        },
+        {
+          "en": "hard",
+          "ko": "단단한/굳은"
+        },
+        {
+          "en": "hat",
+          "ko": "모자"
+        },
+        {
+          "en": "hate",
+          "ko": "미워하다"
+        },
+        {
+          "en": "have",
+          "ko": "가지고있다"
+        },
+        {
+          "en": "he",
+          "ko": "그/그남자"
+        },
+        {
+          "en": "head",
+          "ko": "머리"
+        },
+        {
+          "en": "hear",
+          "ko": "듣다"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_11",
+      "grade": "elementary",
+      "name_ko": "ABR 11일차 (301~330)",
+      "name_en": "ABR Day 11 (301–330)",
+      "words": [
+        {
+          "en": "heart",
+          "ko": "마음/심정"
+        },
+        {
+          "en": "heavy",
+          "ko": "무거운"
+        },
+        {
+          "en": "hello",
+          "ko": "여보세요"
+        },
+        {
+          "en": "help",
+          "ko": "돕다"
+        },
+        {
+          "en": "hen",
+          "ko": "암탉"
+        },
+        {
+          "en": "here",
+          "ko": "여기에서"
+        },
+        {
+          "en": "hi",
+          "ko": "안녕하세요"
+        },
+        {
+          "en": "hide",
+          "ko": "숨기다"
+        },
+        {
+          "en": "high",
+          "ko": "높은"
+        },
+        {
+          "en": "hiking",
+          "ko": "하이킹"
+        },
+        {
+          "en": "hill",
+          "ko": "언덕"
+        },
+        {
+          "en": "hit",
+          "ko": "때리다"
+        },
+        {
+          "en": "hold",
+          "ko": "잡다"
+        },
+        {
+          "en": "hole",
+          "ko": "구멍"
+        },
+        {
+          "en": "holiday",
+          "ko": "휴일"
+        },
+        {
+          "en": "home",
+          "ko": "집"
+        },
+        {
+          "en": "hope",
+          "ko": "희망"
+        },
+        {
+          "en": "hose",
+          "ko": "호스"
+        },
+        {
+          "en": "horse",
+          "ko": "말"
+        },
+        {
+          "en": "hospital",
+          "ko": "병원"
+        },
+        {
+          "en": "hot",
+          "ko": "뜨거운"
+        },
+        {
+          "en": "hotel",
+          "ko": "호텔"
+        },
+        {
+          "en": "hour",
+          "ko": "시간"
+        },
+        {
+          "en": "house",
+          "ko": "주택"
+        },
+        {
+          "en": "how",
+          "ko": "어떻게"
+        },
+        {
+          "en": "hundred",
+          "ko": "100"
+        },
+        {
+          "en": "hungry",
+          "ko": "배고픈"
+        },
+        {
+          "en": "hurry",
+          "ko": "서두르다"
+        },
+        {
+          "en": "hurt",
+          "ko": "다치게하다"
+        },
+        {
+          "en": "I",
+          "ko": "나"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_12",
+      "grade": "elementary",
+      "name_ko": "ABR 12일차 (331~360)",
+      "name_en": "ABR Day 12 (331–360)",
+      "words": [
+        {
+          "en": "ice",
+          "ko": "얼음"
+        },
+        {
+          "en": "idea",
+          "ko": "생각"
+        },
+        {
+          "en": "if",
+          "ko": "만약"
+        },
+        {
+          "en": "ill",
+          "ko": "병든"
+        },
+        {
+          "en": "in",
+          "ko": "~안에"
+        },
+        {
+          "en": "ink",
+          "ko": "잉크"
+        },
+        {
+          "en": "interest",
+          "ko": "흥미"
+        },
+        {
+          "en": "into",
+          "ko": "안쪽으로"
+        },
+        {
+          "en": "introduce",
+          "ko": "소개하다"
+        },
+        {
+          "en": "island",
+          "ko": "섬"
+        },
+        {
+          "en": "it",
+          "ko": "그것"
+        },
+        {
+          "en": "job",
+          "ko": "직업/일"
+        },
+        {
+          "en": "join",
+          "ko": "가입하다"
+        },
+        {
+          "en": "juice",
+          "ko": "쥬스"
+        },
+        {
+          "en": "jump",
+          "ko": "뛰어오르다"
+        },
+        {
+          "en": "jungle",
+          "ko": "밀림지대"
+        },
+        {
+          "en": "just",
+          "ko": "올바른/정확히"
+        },
+        {
+          "en": "keep",
+          "ko": "지키다"
+        },
+        {
+          "en": "key",
+          "ko": "열쇠"
+        },
+        {
+          "en": "kick",
+          "ko": "차다"
+        },
+        {
+          "en": "kid",
+          "ko": "아이"
+        },
+        {
+          "en": "kill",
+          "ko": "죽이다"
+        },
+        {
+          "en": "kind",
+          "ko": "친절한/종류"
+        },
+        {
+          "en": "king",
+          "ko": "왕"
+        },
+        {
+          "en": "kitchen",
+          "ko": "부엌"
+        },
+        {
+          "en": "knee",
+          "ko": "무릎"
+        },
+        {
+          "en": "knife",
+          "ko": "칼/나이프"
+        },
+        {
+          "en": "knock",
+          "ko": "두드리다"
+        },
+        {
+          "en": "know",
+          "ko": "알다"
+        },
+        {
+          "en": "lady",
+          "ko": "숙녀"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_13",
+      "grade": "elementary",
+      "name_ko": "ABR 13일차 (361~390)",
+      "name_en": "ABR Day 13 (361–390)",
+      "words": [
+        {
+          "en": "lake",
+          "ko": "호수"
+        },
+        {
+          "en": "lamp",
+          "ko": "등불"
+        },
+        {
+          "en": "land",
+          "ko": "땅"
+        },
+        {
+          "en": "large",
+          "ko": "큰/넓은"
+        },
+        {
+          "en": "last",
+          "ko": "마지막/최근"
+        },
+        {
+          "en": "late",
+          "ko": "늦은"
+        },
+        {
+          "en": "laugh",
+          "ko": "웃다"
+        },
+        {
+          "en": "lead",
+          "ko": "인도하다"
+        },
+        {
+          "en": "leaf",
+          "ko": "잎"
+        },
+        {
+          "en": "learn",
+          "ko": "배우다"
+        },
+        {
+          "en": "leave",
+          "ko": "떠나다"
+        },
+        {
+          "en": "left",
+          "ko": "왼쪽"
+        },
+        {
+          "en": "leg",
+          "ko": "다리"
+        },
+        {
+          "en": "lesson",
+          "ko": "학과"
+        },
+        {
+          "en": "let",
+          "ko": "허락하다"
+        },
+        {
+          "en": "letter",
+          "ko": "편지/"
+        },
+        {
+          "en": "library",
+          "ko": "도서관"
+        },
+        {
+          "en": "lie",
+          "ko": "늡다/거짓말하다"
+        },
+        {
+          "en": "light",
+          "ko": "빛"
+        },
+        {
+          "en": "like",
+          "ko": "좋아하다"
+        },
+        {
+          "en": "line",
+          "ko": "선/"
+        },
+        {
+          "en": "lion",
+          "ko": "사자"
+        },
+        {
+          "en": "lip",
+          "ko": "입술"
+        },
+        {
+          "en": "list",
+          "ko": "목록"
+        },
+        {
+          "en": "listen",
+          "ko": "듣다"
+        },
+        {
+          "en": "little",
+          "ko": "작은"
+        },
+        {
+          "en": "live",
+          "ko": "살다/"
+        },
+        {
+          "en": "long",
+          "ko": "긴"
+        },
+        {
+          "en": "look",
+          "ko": "바라보다"
+        },
+        {
+          "en": "lose",
+          "ko": "잃다"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_14",
+      "grade": "elementary",
+      "name_ko": "ABR 14일차 (391~420)",
+      "name_en": "ABR Day 14 (391–420)",
+      "words": [
+        {
+          "en": "lot",
+          "ko": "많음"
+        },
+        {
+          "en": "loud",
+          "ko": "소리가큰"
+        },
+        {
+          "en": "love",
+          "ko": "사랑/"
+        },
+        {
+          "en": "low",
+          "ko": "낮은"
+        },
+        {
+          "en": "luck",
+          "ko": "행운"
+        },
+        {
+          "en": "lunch",
+          "ko": "점심식사"
+        },
+        {
+          "en": "ma'am",
+          "ko": "아주머니"
+        },
+        {
+          "en": "mad",
+          "ko": "미친"
+        },
+        {
+          "en": "mail",
+          "ko": "우편"
+        },
+        {
+          "en": "make",
+          "ko": "만들다"
+        },
+        {
+          "en": "man",
+          "ko": "사람/남자"
+        },
+        {
+          "en": "many",
+          "ko": "많은"
+        },
+        {
+          "en": "map",
+          "ko": "지도"
+        },
+        {
+          "en": "march",
+          "ko": "행진/3월"
+        },
+        {
+          "en": "market",
+          "ko": "상점"
+        },
+        {
+          "en": "marry",
+          "ko": "결혼하다"
+        },
+        {
+          "en": "matter",
+          "ko": "문제/물체"
+        },
+        {
+          "en": "may",
+          "ko": "해도좋다/5월"
+        },
+        {
+          "en": "meat",
+          "ko": "고기"
+        },
+        {
+          "en": "medal",
+          "ko": "메달"
+        },
+        {
+          "en": "meet",
+          "ko": "만나다"
+        },
+        {
+          "en": "melon",
+          "ko": "멜론"
+        },
+        {
+          "en": "meter",
+          "ko": "미터"
+        },
+        {
+          "en": "middle",
+          "ko": "한가운데"
+        },
+        {
+          "en": "milk",
+          "ko": "우유"
+        },
+        {
+          "en": "million",
+          "ko": "100만"
+        },
+        {
+          "en": "minute",
+          "ko": "분/순간"
+        },
+        {
+          "en": "mirror",
+          "ko": "거울"
+        },
+        {
+          "en": "miss",
+          "ko": "놓치다/그리워하다"
+        },
+        {
+          "en": "model",
+          "ko": "모형"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_15",
+      "grade": "elementary",
+      "name_ko": "ABR 15일차 (421~450)",
+      "name_en": "ABR Day 15 (421–450)",
+      "words": [
+        {
+          "en": "mom",
+          "ko": "엄마"
+        },
+        {
+          "en": "money",
+          "ko": "돈"
+        },
+        {
+          "en": "monkey",
+          "ko": "원숭이"
+        },
+        {
+          "en": "month",
+          "ko": "달/1개월"
+        },
+        {
+          "en": "moon",
+          "ko": "달"
+        },
+        {
+          "en": "morning",
+          "ko": "아침"
+        },
+        {
+          "en": "mother",
+          "ko": "어머니"
+        },
+        {
+          "en": "mouth",
+          "ko": "입"
+        },
+        {
+          "en": "mountain",
+          "ko": "산"
+        },
+        {
+          "en": "move",
+          "ko": "움직이다"
+        },
+        {
+          "en": "movie",
+          "ko": "영화"
+        },
+        {
+          "en": "Mr.",
+          "ko": "~씨"
+        },
+        {
+          "en": "Mrs.",
+          "ko": "~여사"
+        },
+        {
+          "en": "much",
+          "ko": "많은"
+        },
+        {
+          "en": "music",
+          "ko": "음악"
+        },
+        {
+          "en": "must",
+          "ko": "해야한다"
+        },
+        {
+          "en": "name",
+          "ko": "이름"
+        },
+        {
+          "en": "narrow",
+          "ko": "좁은"
+        },
+        {
+          "en": "near",
+          "ko": "가까이"
+        },
+        {
+          "en": "neck",
+          "ko": "목"
+        },
+        {
+          "en": "need",
+          "ko": "필요하다"
+        },
+        {
+          "en": "never",
+          "ko": "결코~않다"
+        },
+        {
+          "en": "new",
+          "ko": "새로운"
+        },
+        {
+          "en": "news",
+          "ko": "뉴스"
+        },
+        {
+          "en": "next",
+          "ko": "다음"
+        },
+        {
+          "en": "nice",
+          "ko": "좋은"
+        },
+        {
+          "en": "night",
+          "ko": "밤"
+        },
+        {
+          "en": "no",
+          "ko": "아니다/없다"
+        },
+        {
+          "en": "noise",
+          "ko": "소음"
+        },
+        {
+          "en": "north",
+          "ko": "북쪽"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_16",
+      "grade": "elementary",
+      "name_ko": "ABR 16일차 (451~480)",
+      "name_en": "ABR Day 16 (451–480)",
+      "words": [
+        {
+          "en": "nose",
+          "ko": "코"
+        },
+        {
+          "en": "not",
+          "ko": "아니다"
+        },
+        {
+          "en": "note",
+          "ko": "공책"
+        },
+        {
+          "en": "now",
+          "ko": "지금"
+        },
+        {
+          "en": "number",
+          "ko": "수/번호"
+        },
+        {
+          "en": "nurse",
+          "ko": "간호사"
+        },
+        {
+          "en": "o'clock",
+          "ko": "시 정각"
+        },
+        {
+          "en": "of",
+          "ko": "~의"
+        },
+        {
+          "en": "off",
+          "ko": "떨어진/뜨다"
+        },
+        {
+          "en": "office",
+          "ko": "사무실"
+        },
+        {
+          "en": "often",
+          "ko": "흔히/종종"
+        },
+        {
+          "en": "oh",
+          "ko": "오!"
+        },
+        {
+          "en": "oil",
+          "ko": "기름"
+        },
+        {
+          "en": "okay",
+          "ko": "좋아"
+        },
+        {
+          "en": "old",
+          "ko": "늙은"
+        },
+        {
+          "en": "on",
+          "ko": "~위에"
+        },
+        {
+          "en": "once",
+          "ko": "한번"
+        },
+        {
+          "en": "only",
+          "ko": "오직/유일한"
+        },
+        {
+          "en": "open",
+          "ko": "열린"
+        },
+        {
+          "en": "or",
+          "ko": "또는"
+        },
+        {
+          "en": "orange",
+          "ko": "오렌지"
+        },
+        {
+          "en": "other",
+          "ko": "그밖의"
+        },
+        {
+          "en": "out",
+          "ko": "밖에"
+        },
+        {
+          "en": "over",
+          "ko": "위쪽에"
+        },
+        {
+          "en": "page",
+          "ko": "쪽/페이지"
+        },
+        {
+          "en": "paint",
+          "ko": "칠하다"
+        },
+        {
+          "en": "pair",
+          "ko": "짝/한쌍"
+        },
+        {
+          "en": "pants",
+          "ko": "바지"
+        },
+        {
+          "en": "paper",
+          "ko": "종이"
+        },
+        {
+          "en": "pardon",
+          "ko": "용서하다"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_17",
+      "grade": "elementary",
+      "name_ko": "ABR 17일차 (481~510)",
+      "name_en": "ABR Day 17 (481–510)",
+      "words": [
+        {
+          "en": "parent",
+          "ko": "부모/어버이"
+        },
+        {
+          "en": "park",
+          "ko": "공원"
+        },
+        {
+          "en": "party",
+          "ko": "파티/모임"
+        },
+        {
+          "en": "pass",
+          "ko": "통과하다"
+        },
+        {
+          "en": "pay",
+          "ko": "지불하다"
+        },
+        {
+          "en": "peace",
+          "ko": "평화"
+        },
+        {
+          "en": "pear",
+          "ko": "배"
+        },
+        {
+          "en": "pen",
+          "ko": "펜"
+        },
+        {
+          "en": "pencil",
+          "ko": "연필"
+        },
+        {
+          "en": "people",
+          "ko": "사람"
+        },
+        {
+          "en": "piano",
+          "ko": "피아노"
+        },
+        {
+          "en": "pick",
+          "ko": "따다/골라잡다"
+        },
+        {
+          "en": "picnic",
+          "ko": "소풍"
+        },
+        {
+          "en": "picture",
+          "ko": "그림"
+        },
+        {
+          "en": "piece",
+          "ko": "조각"
+        },
+        {
+          "en": "pig",
+          "ko": "돼지"
+        },
+        {
+          "en": "pilot",
+          "ko": "조종사"
+        },
+        {
+          "en": "pin",
+          "ko": "핀"
+        },
+        {
+          "en": "pine",
+          "ko": "소나무"
+        },
+        {
+          "en": "pink",
+          "ko": "연분홍색"
+        },
+        {
+          "en": "pipe",
+          "ko": "파이프/관"
+        },
+        {
+          "en": "place",
+          "ko": "장소"
+        },
+        {
+          "en": "plan",
+          "ko": "계획"
+        },
+        {
+          "en": "plane",
+          "ko": "면/평면"
+        },
+        {
+          "en": "plant",
+          "ko": "식물"
+        },
+        {
+          "en": "play",
+          "ko": "놀다"
+        },
+        {
+          "en": "please",
+          "ko": "기쁘게하다"
+        },
+        {
+          "en": "pocket",
+          "ko": "주머니"
+        },
+        {
+          "en": "point",
+          "ko": "점수/요점"
+        },
+        {
+          "en": "police",
+          "ko": "경찰"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_18",
+      "grade": "elementary",
+      "name_ko": "ABR 18일차 (511~540)",
+      "name_en": "ABR Day 18 (511–540)",
+      "words": [
+        {
+          "en": "pool",
+          "ko": "웅덩이"
+        },
+        {
+          "en": "poor",
+          "ko": "가난한"
+        },
+        {
+          "en": "post",
+          "ko": "기둥/우편"
+        },
+        {
+          "en": "poster",
+          "ko": "포스터"
+        },
+        {
+          "en": "potato",
+          "ko": "감자"
+        },
+        {
+          "en": "practice",
+          "ko": "연습/습관"
+        },
+        {
+          "en": "present",
+          "ko": "현재/선물"
+        },
+        {
+          "en": "pretty",
+          "ko": "예쁜"
+        },
+        {
+          "en": "print",
+          "ko": "인쇄하다"
+        },
+        {
+          "en": "problem",
+          "ko": "문제"
+        },
+        {
+          "en": "pull",
+          "ko": "끌다"
+        },
+        {
+          "en": "push",
+          "ko": "밀다"
+        },
+        {
+          "en": "put",
+          "ko": "놓다"
+        },
+        {
+          "en": "queen",
+          "ko": "여왕"
+        },
+        {
+          "en": "question",
+          "ko": "질문"
+        },
+        {
+          "en": "quick",
+          "ko": "빠른"
+        },
+        {
+          "en": "quiet",
+          "ko": "조용한"
+        },
+        {
+          "en": "radio",
+          "ko": "라디오"
+        },
+        {
+          "en": "rain",
+          "ko": "비"
+        },
+        {
+          "en": "rainbow",
+          "ko": "무지개"
+        },
+        {
+          "en": "read",
+          "ko": "읽다"
+        },
+        {
+          "en": "ready",
+          "ko": "준비가된"
+        },
+        {
+          "en": "real",
+          "ko": "실재하는"
+        },
+        {
+          "en": "record",
+          "ko": "기록하다"
+        },
+        {
+          "en": "red",
+          "ko": "빨간"
+        },
+        {
+          "en": "remember",
+          "ko": "기억하다"
+        },
+        {
+          "en": "repeat",
+          "ko": "반복하다"
+        },
+        {
+          "en": "rest",
+          "ko": "휴식"
+        },
+        {
+          "en": "restaurant",
+          "ko": "식당"
+        },
+        {
+          "en": "return",
+          "ko": "되돌아가다"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_19",
+      "grade": "elementary",
+      "name_ko": "ABR 19일차 (541~570)",
+      "name_en": "ABR Day 19 (541–570)",
+      "words": [
+        {
+          "en": "ribbon",
+          "ko": "리본/띠"
+        },
+        {
+          "en": "rice",
+          "ko": "쌀"
+        },
+        {
+          "en": "rich",
+          "ko": "부유한"
+        },
+        {
+          "en": "ride",
+          "ko": "타다"
+        },
+        {
+          "en": "right",
+          "ko": "오른쪽/옳은"
+        },
+        {
+          "en": "ring",
+          "ko": "반지/고리"
+        },
+        {
+          "en": "river",
+          "ko": "강"
+        },
+        {
+          "en": "road",
+          "ko": "길/도로"
+        },
+        {
+          "en": "robot",
+          "ko": "로보트"
+        },
+        {
+          "en": "rock",
+          "ko": "바위"
+        },
+        {
+          "en": "rocket",
+          "ko": "로켓"
+        },
+        {
+          "en": "roll",
+          "ko": "구르다"
+        },
+        {
+          "en": "roof",
+          "ko": "지붕"
+        },
+        {
+          "en": "room",
+          "ko": "방"
+        },
+        {
+          "en": "rose",
+          "ko": "장미"
+        },
+        {
+          "en": "round",
+          "ko": "둥근"
+        },
+        {
+          "en": "ruler",
+          "ko": "자"
+        },
+        {
+          "en": "run",
+          "ko": "달리다"
+        },
+        {
+          "en": "sad",
+          "ko": "슬픈"
+        },
+        {
+          "en": "safe",
+          "ko": "안전한"
+        },
+        {
+          "en": "salt",
+          "ko": "소금"
+        },
+        {
+          "en": "salad",
+          "ko": "샐러드"
+        },
+        {
+          "en": "same",
+          "ko": "같은/동일한"
+        },
+        {
+          "en": "sand",
+          "ko": "모래"
+        },
+        {
+          "en": "say",
+          "ko": "말하다"
+        },
+        {
+          "en": "school",
+          "ko": "학교"
+        },
+        {
+          "en": "score",
+          "ko": "점수"
+        },
+        {
+          "en": "sea",
+          "ko": "바다"
+        },
+        {
+          "en": "season",
+          "ko": "계절"
+        },
+        {
+          "en": "seat",
+          "ko": "의자/좌석"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_20",
+      "grade": "elementary",
+      "name_ko": "ABR 20일차 (571~600)",
+      "name_en": "ABR Day 20 (571–600)",
+      "words": [
+        {
+          "en": "see",
+          "ko": "보다"
+        },
+        {
+          "en": "sell",
+          "ko": "팔다"
+        },
+        {
+          "en": "send",
+          "ko": "보내다"
+        },
+        {
+          "en": "service",
+          "ko": "봉사하다"
+        },
+        {
+          "en": "set",
+          "ko": "놓다/두다"
+        },
+        {
+          "en": "shall",
+          "ko": "일것이다"
+        },
+        {
+          "en": "shape",
+          "ko": "모양"
+        },
+        {
+          "en": "she",
+          "ko": "그녀"
+        },
+        {
+          "en": "sheep",
+          "ko": "양"
+        },
+        {
+          "en": "sheet",
+          "ko": "시트/한장"
+        },
+        {
+          "en": "ship",
+          "ko": "배"
+        },
+        {
+          "en": "shirt",
+          "ko": "셔츠"
+        },
+        {
+          "en": "shoe",
+          "ko": "구두"
+        },
+        {
+          "en": "shoot",
+          "ko": "쏘다"
+        },
+        {
+          "en": "shop",
+          "ko": "가게"
+        },
+        {
+          "en": "short",
+          "ko": "짧은"
+        },
+        {
+          "en": "shoulder",
+          "ko": "어깨"
+        },
+        {
+          "en": "shout",
+          "ko": "외치다"
+        },
+        {
+          "en": "show",
+          "ko": "보이다"
+        },
+        {
+          "en": "shower",
+          "ko": "소나기/샤워"
+        },
+        {
+          "en": "shut",
+          "ko": "닫다"
+        },
+        {
+          "en": "sick",
+          "ko": "아픈"
+        },
+        {
+          "en": "side",
+          "ko": "옆/측면"
+        },
+        {
+          "en": "sign",
+          "ko": "기호/신호"
+        },
+        {
+          "en": "silver",
+          "ko": "은"
+        },
+        {
+          "en": "sing",
+          "ko": "노래하다"
+        },
+        {
+          "en": "sir",
+          "ko": "~님/~씨"
+        },
+        {
+          "en": "sister",
+          "ko": "자매"
+        },
+        {
+          "en": "sit",
+          "ko": "앉다"
+        },
+        {
+          "en": "size",
+          "ko": "크기"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_21",
+      "grade": "elementary",
+      "name_ko": "ABR 21일차 (601~630)",
+      "name_en": "ABR Day 21 (601–630)",
+      "words": [
+        {
+          "en": "skate",
+          "ko": "스케이트"
+        },
+        {
+          "en": "skirt",
+          "ko": "치마"
+        },
+        {
+          "en": "sky",
+          "ko": "하늘"
+        },
+        {
+          "en": "sleep",
+          "ko": "잠자다"
+        },
+        {
+          "en": "slide",
+          "ko": "미끄러지다"
+        },
+        {
+          "en": "slow",
+          "ko": "느린"
+        },
+        {
+          "en": "small",
+          "ko": "작은"
+        },
+        {
+          "en": "smell",
+          "ko": "냄새나다"
+        },
+        {
+          "en": "smile",
+          "ko": "웃다"
+        },
+        {
+          "en": "smoke",
+          "ko": "연기"
+        },
+        {
+          "en": "snow",
+          "ko": "눈"
+        },
+        {
+          "en": "so",
+          "ko": "그와같이"
+        },
+        {
+          "en": "soap",
+          "ko": "비누"
+        },
+        {
+          "en": "soccer",
+          "ko": "축구"
+        },
+        {
+          "en": "socks",
+          "ko": "양말"
+        },
+        {
+          "en": "soft",
+          "ko": "부드러운"
+        },
+        {
+          "en": "some",
+          "ko": "약간의"
+        },
+        {
+          "en": "son",
+          "ko": "아들"
+        },
+        {
+          "en": "song",
+          "ko": "노래"
+        },
+        {
+          "en": "soon",
+          "ko": "곧"
+        },
+        {
+          "en": "sorry",
+          "ko": "슬픈/유감의"
+        },
+        {
+          "en": "sound",
+          "ko": "소리"
+        },
+        {
+          "en": "soup",
+          "ko": "스프"
+        },
+        {
+          "en": "south",
+          "ko": "남쪽"
+        },
+        {
+          "en": "space",
+          "ko": "공간/우주"
+        },
+        {
+          "en": "speak",
+          "ko": "이야기하다"
+        },
+        {
+          "en": "speed",
+          "ko": "속력"
+        },
+        {
+          "en": "spell",
+          "ko": "철자"
+        },
+        {
+          "en": "spend",
+          "ko": "낭비하다"
+        },
+        {
+          "en": "spoon",
+          "ko": "숟가락"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_22",
+      "grade": "elementary",
+      "name_ko": "ABR 22일차 (631~660)",
+      "name_en": "ABR Day 22 (631–660)",
+      "words": [
+        {
+          "en": "sport",
+          "ko": "운동경기"
+        },
+        {
+          "en": "spring",
+          "ko": "봄/용수철"
+        },
+        {
+          "en": "square",
+          "ko": "정사각형"
+        },
+        {
+          "en": "stairs",
+          "ko": "계단"
+        },
+        {
+          "en": "stamp",
+          "ko": "우표"
+        },
+        {
+          "en": "stand",
+          "ko": "서다/일어서다"
+        },
+        {
+          "en": "star",
+          "ko": "별"
+        },
+        {
+          "en": "start",
+          "ko": "출발하다"
+        },
+        {
+          "en": "station",
+          "ko": "정거장"
+        },
+        {
+          "en": "stay",
+          "ko": "머물다"
+        },
+        {
+          "en": "steam",
+          "ko": "증기"
+        },
+        {
+          "en": "step",
+          "ko": "한걸음"
+        },
+        {
+          "en": "stick",
+          "ko": "막대기"
+        },
+        {
+          "en": "stone",
+          "ko": "돌"
+        },
+        {
+          "en": "stop",
+          "ko": "멈추다"
+        },
+        {
+          "en": "store",
+          "ko": "가게"
+        },
+        {
+          "en": "storm",
+          "ko": "폭풍우"
+        },
+        {
+          "en": "story",
+          "ko": "이야기"
+        },
+        {
+          "en": "stove",
+          "ko": "스토브/난로"
+        },
+        {
+          "en": "straight",
+          "ko": "곧은"
+        },
+        {
+          "en": "strange",
+          "ko": "이상한/낯선"
+        },
+        {
+          "en": "strawberry",
+          "ko": "딸기"
+        },
+        {
+          "en": "street",
+          "ko": "거리"
+        },
+        {
+          "en": "strike",
+          "ko": "치다"
+        },
+        {
+          "en": "stop",
+          "ko": "멈추다"
+        },
+        {
+          "en": "student",
+          "ko": "학생"
+        },
+        {
+          "en": "study",
+          "ko": "공부"
+        },
+        {
+          "en": "stupid",
+          "ko": "어리석은"
+        },
+        {
+          "en": "subway",
+          "ko": "지하철"
+        },
+        {
+          "en": "sugar",
+          "ko": "설탕"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_23",
+      "grade": "elementary",
+      "name_ko": "ABR 23일차 (661~690)",
+      "name_en": "ABR Day 23 (661–690)",
+      "words": [
+        {
+          "en": "summer",
+          "ko": "여름"
+        },
+        {
+          "en": "sun",
+          "ko": "태양"
+        },
+        {
+          "en": "supermarket",
+          "ko": "슈퍼마켓"
+        },
+        {
+          "en": "supper",
+          "ko": "저녁식사"
+        },
+        {
+          "en": "sure",
+          "ko": "확실한"
+        },
+        {
+          "en": "surprise",
+          "ko": "놀라운"
+        },
+        {
+          "en": "sweater",
+          "ko": "스웨터"
+        },
+        {
+          "en": "sweet",
+          "ko": "달콤한"
+        },
+        {
+          "en": "swim",
+          "ko": "수영"
+        },
+        {
+          "en": "swing",
+          "ko": "흔들리다"
+        },
+        {
+          "en": "switch",
+          "ko": "스위치"
+        },
+        {
+          "en": "table",
+          "ko": "탁자/식탁"
+        },
+        {
+          "en": "take",
+          "ko": "가져가다/잡다"
+        },
+        {
+          "en": "talk",
+          "ko": "말하다"
+        },
+        {
+          "en": "tall",
+          "ko": "키가 큰"
+        },
+        {
+          "en": "tape",
+          "ko": "테이프"
+        },
+        {
+          "en": "taste",
+          "ko": "맛보다"
+        },
+        {
+          "en": "taxi",
+          "ko": "택시"
+        },
+        {
+          "en": "tea",
+          "ko": "차"
+        },
+        {
+          "en": "teach",
+          "ko": "가르치다"
+        },
+        {
+          "en": "team",
+          "ko": "팀"
+        },
+        {
+          "en": "telephone",
+          "ko": "전화기"
+        },
+        {
+          "en": "television",
+          "ko": "텔레비젼"
+        },
+        {
+          "en": "tell",
+          "ko": "이야기하다"
+        },
+        {
+          "en": "temple",
+          "ko": "절"
+        },
+        {
+          "en": "tennis",
+          "ko": "테니스"
+        },
+        {
+          "en": "test",
+          "ko": "시험"
+        },
+        {
+          "en": "than",
+          "ko": "~보다"
+        },
+        {
+          "en": "thank",
+          "ko": "감사하다"
+        },
+        {
+          "en": "that",
+          "ko": "그것"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_24",
+      "grade": "elementary",
+      "name_ko": "ABR 24일차 (691~720)",
+      "name_en": "ABR Day 24 (691–720)",
+      "words": [
+        {
+          "en": "the",
+          "ko": "그"
+        },
+        {
+          "en": "then",
+          "ko": "그때"
+        },
+        {
+          "en": "there",
+          "ko": "그곳에"
+        },
+        {
+          "en": "they",
+          "ko": "그들"
+        },
+        {
+          "en": "thick",
+          "ko": "두꺼운"
+        },
+        {
+          "en": "thin",
+          "ko": "얇은"
+        },
+        {
+          "en": "thing",
+          "ko": "사물"
+        },
+        {
+          "en": "think",
+          "ko": "생각하다"
+        },
+        {
+          "en": "thirsty",
+          "ko": "목마른/갈망"
+        },
+        {
+          "en": "this",
+          "ko": "이것"
+        },
+        {
+          "en": "thousand",
+          "ko": "1,000"
+        },
+        {
+          "en": "through",
+          "ko": "통해서"
+        },
+        {
+          "en": "throw",
+          "ko": "던지다"
+        },
+        {
+          "en": "ticket",
+          "ko": "표"
+        },
+        {
+          "en": "tie",
+          "ko": "매다"
+        },
+        {
+          "en": "tiger",
+          "ko": "호랑이"
+        },
+        {
+          "en": "till",
+          "ko": "~까지"
+        },
+        {
+          "en": "time",
+          "ko": "시간"
+        },
+        {
+          "en": "tired",
+          "ko": "피곤한"
+        },
+        {
+          "en": "to",
+          "ko": "으로/~까지"
+        },
+        {
+          "en": "today",
+          "ko": "오늘/현재"
+        },
+        {
+          "en": "together",
+          "ko": "함께"
+        },
+        {
+          "en": "tomato",
+          "ko": "토마토"
+        },
+        {
+          "en": "tomorrow",
+          "ko": "내일"
+        },
+        {
+          "en": "tonight",
+          "ko": "오늘밤"
+        },
+        {
+          "en": "too",
+          "ko": "또한/많은"
+        },
+        {
+          "en": "tooth",
+          "ko": "이"
+        },
+        {
+          "en": "top",
+          "ko": "꼭대기"
+        },
+        {
+          "en": "touch",
+          "ko": "만지다"
+        },
+        {
+          "en": "town",
+          "ko": "도시"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_25",
+      "grade": "elementary",
+      "name_ko": "ABR 25일차 (721~750)",
+      "name_en": "ABR Day 25 (721–750)",
+      "words": [
+        {
+          "en": "toy",
+          "ko": "장남감"
+        },
+        {
+          "en": "train",
+          "ko": "훈련/기차"
+        },
+        {
+          "en": "travel",
+          "ko": "여행"
+        },
+        {
+          "en": "tree",
+          "ko": "나무"
+        },
+        {
+          "en": "trip",
+          "ko": "여행"
+        },
+        {
+          "en": "truck",
+          "ko": "화물차"
+        },
+        {
+          "en": "TRUE",
+          "ko": "참된/진짜의"
+        },
+        {
+          "en": "try",
+          "ko": "노력"
+        },
+        {
+          "en": "tulip",
+          "ko": "튤립"
+        },
+        {
+          "en": "turn",
+          "ko": "돌다"
+        },
+        {
+          "en": "twice",
+          "ko": "두번"
+        },
+        {
+          "en": "umbrella",
+          "ko": "우산"
+        },
+        {
+          "en": "uncle",
+          "ko": "삼촌"
+        },
+        {
+          "en": "under",
+          "ko": "~아래에"
+        },
+        {
+          "en": "understand",
+          "ko": "이해하다"
+        },
+        {
+          "en": "until",
+          "ko": "~까지"
+        },
+        {
+          "en": "up",
+          "ko": "위에"
+        },
+        {
+          "en": "use",
+          "ko": "사용하다"
+        },
+        {
+          "en": "usual",
+          "ko": "보통의"
+        },
+        {
+          "en": "vacation",
+          "ko": "휴가"
+        },
+        {
+          "en": "vegetable",
+          "ko": "야채"
+        },
+        {
+          "en": "very",
+          "ko": "대단히/몹시"
+        },
+        {
+          "en": "video",
+          "ko": "비디오"
+        },
+        {
+          "en": "village",
+          "ko": "마을"
+        },
+        {
+          "en": "visit",
+          "ko": "방문하다"
+        },
+        {
+          "en": "violin",
+          "ko": "바이올린"
+        },
+        {
+          "en": "wait",
+          "ko": "기다리다"
+        },
+        {
+          "en": "wake",
+          "ko": "잠이깨다"
+        },
+        {
+          "en": "walk",
+          "ko": "걷다"
+        },
+        {
+          "en": "wall",
+          "ko": "벽"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_26",
+      "grade": "elementary",
+      "name_ko": "ABR 26일차 (751~780)",
+      "name_en": "ABR Day 26 (751–780)",
+      "words": [
+        {
+          "en": "want",
+          "ko": "원하다"
+        },
+        {
+          "en": "war",
+          "ko": "전쟁"
+        },
+        {
+          "en": "warm",
+          "ko": "따뜻한"
+        },
+        {
+          "en": "wash",
+          "ko": "씻다"
+        },
+        {
+          "en": "waste",
+          "ko": "낭비하다"
+        },
+        {
+          "en": "watch",
+          "ko": "시계"
+        },
+        {
+          "en": "water",
+          "ko": "물"
+        },
+        {
+          "en": "way",
+          "ko": "길"
+        },
+        {
+          "en": "we",
+          "ko": "우리"
+        },
+        {
+          "en": "weak",
+          "ko": "약한"
+        },
+        {
+          "en": "wear",
+          "ko": "옷입다"
+        },
+        {
+          "en": "weather",
+          "ko": "날씨"
+        },
+        {
+          "en": "week",
+          "ko": "주"
+        },
+        {
+          "en": "welcome",
+          "ko": "환영하다"
+        },
+        {
+          "en": "well",
+          "ko": "상당히"
+        },
+        {
+          "en": "west",
+          "ko": "서쪽"
+        },
+        {
+          "en": "wet",
+          "ko": "젖은"
+        },
+        {
+          "en": "what",
+          "ko": "무엇"
+        },
+        {
+          "en": "when",
+          "ko": "언제"
+        },
+        {
+          "en": "where",
+          "ko": "어디"
+        },
+        {
+          "en": "which",
+          "ko": "어느 쪽"
+        },
+        {
+          "en": "white",
+          "ko": "백색"
+        },
+        {
+          "en": "who",
+          "ko": "누구"
+        },
+        {
+          "en": "why",
+          "ko": "왜"
+        },
+        {
+          "en": "wide",
+          "ko": "넓은"
+        },
+        {
+          "en": "will",
+          "ko": "~할것이다"
+        },
+        {
+          "en": "win",
+          "ko": "이기다"
+        },
+        {
+          "en": "wind",
+          "ko": "바람"
+        },
+        {
+          "en": "window",
+          "ko": "창문"
+        },
+        {
+          "en": "wing",
+          "ko": "날개"
+        }
+      ]
+    },
+    {
+      "id": "abr_day_27",
+      "grade": "elementary",
+      "name_ko": "ABR 27일차 (781~800)",
+      "name_en": "ABR Day 27 (781–800)",
+      "words": [
+        {
+          "en": "winter",
+          "ko": "겨울"
+        },
+        {
+          "en": "with",
+          "ko": "~와 함께"
+        },
+        {
+          "en": "woman",
+          "ko": "여자"
+        },
+        {
+          "en": "wonder",
+          "ko": "놀라다"
+        },
+        {
+          "en": "wood",
+          "ko": "나무"
+        },
+        {
+          "en": "word",
+          "ko": "낱말/말"
+        },
+        {
+          "en": "work",
+          "ko": "일"
+        },
+        {
+          "en": "world",
+          "ko": "세상"
+        },
+        {
+          "en": "write",
+          "ko": "쓰다"
+        },
+        {
+          "en": "wrong",
+          "ko": "나쁜"
+        },
+        {
+          "en": "yeah",
+          "ko": "예<찬성>"
+        },
+        {
+          "en": "year",
+          "ko": "해/1년"
+        },
+        {
+          "en": "yellow",
+          "ko": "노란색"
+        },
+        {
+          "en": "yes",
+          "ko": "예<대답>"
+        },
+        {
+          "en": "yesterday",
+          "ko": "어제"
+        },
+        {
+          "en": "yet",
+          "ko": "아직"
+        },
+        {
+          "en": "you",
+          "ko": "당신"
+        },
+        {
+          "en": "young",
+          "ko": "젊은"
+        },
+        {
+          "en": "zero",
+          "ko": "숫자0"
+        },
+        {
+          "en": "zoo",
+          "ko": "동물원"
+        }
+      ]
+    },
+    {
+      "id": "middle_emotion_verbs",
+      "grade": "middle",
+      "name_ko": "감정·동사",
+      "name_en": "Emotion Verbs",
+      "words": [
+        {
+          "en": "like",
+          "ko": "좋아하다"
+        },
+        {
+          "en": "love",
+          "ko": "사랑하다"
+        },
+        {
+          "en": "hate",
+          "ko": "싫어하다"
+        },
+        {
+          "en": "want",
+          "ko": "원하다"
+        },
+        {
+          "en": "need",
+          "ko": "필요하다"
+        },
+        {
+          "en": "feel",
+          "ko": "느끼다"
+        },
+        {
+          "en": "hope",
+          "ko": "희망하다"
+        },
+        {
+          "en": "wish",
+          "ko": "바라다"
+        },
+        {
+          "en": "enjoy",
+          "ko": "즐기다"
+        },
+        {
+          "en": "prefer",
+          "ko": "선호하다"
+        },
+        {
+          "en": "agree",
+          "ko": "동의하다"
+        },
+        {
+          "en": "disagree",
+          "ko": "반대하다"
+        },
+        {
+          "en": "believe",
+          "ko": "믿다"
+        },
+        {
+          "en": "think",
+          "ko": "생각하다"
+        },
+        {
+          "en": "know",
+          "ko": "알다"
+        },
+        {
+          "en": "understand",
+          "ko": "이해하다"
+        },
+        {
+          "en": "forget",
+          "ko": "잊다"
+        },
+        {
+          "en": "remember",
+          "ko": "기억하다"
+        },
+        {
+          "en": "worry",
+          "ko": "걱정하다"
+        },
+        {
+          "en": "care",
+          "ko": "아끼다"
+        },
+        {
+          "en": "miss",
+          "ko": "그리워하다"
+        },
+        {
+          "en": "fear",
+          "ko": "두려워하다"
+        },
+        {
+          "en": "surprise",
+          "ko": "놀라게 하다"
+        },
+        {
+          "en": "doubt",
+          "ko": "의심하다"
+        },
+        {
+          "en": "guess",
+          "ko": "추측하다"
+        },
+        {
+          "en": "imagine",
+          "ko": "상상하다"
+        },
+        {
+          "en": "decide",
+          "ko": "결정하다"
+        },
+        {
+          "en": "choose",
+          "ko": "선택하다"
+        },
+        {
+          "en": "try",
+          "ko": "시도하다"
+        },
+        {
+          "en": "expect",
+          "ko": "기대하다"
+        }
+      ]
+    },
+    {
+      "id": "high_emotion_verbs",
+      "grade": "high",
+      "name_ko": "감정·동사",
+      "name_en": "Emotion Verbs",
+      "words": [
+        {
+          "en": "anticipate",
+          "ko": "예상하다"
+        },
+        {
+          "en": "appreciate",
+          "ko": "감사하다"
+        },
+        {
+          "en": "cherish",
+          "ko": "소중히 여기다"
+        },
+        {
+          "en": "despise",
+          "ko": "경멸하다"
+        },
+        {
+          "en": "contemplate",
+          "ko": "숙고하다"
+        },
+        {
+          "en": "persuade",
+          "ko": "설득하다"
+        },
+        {
+          "en": "motivate",
+          "ko": "동기를 붙이다"
+        },
+        {
+          "en": "hesitate",
+          "ko": "망설이다"
+        },
+        {
+          "en": "acknowledge",
+          "ko": "인정하다"
+        },
+        {
+          "en": "comprehend",
+          "ko": "이해하다"
+        },
+        {
+          "en": "sympathize",
+          "ko": "동정하다"
+        },
+        {
+          "en": "empathize",
+          "ko": "공감하다"
+        },
+        {
+          "en": "frustrate",
+          "ko": "좌절시키다"
+        },
+        {
+          "en": "inspire",
+          "ko": "영감을 주다"
+        },
+        {
+          "en": "resent",
+          "ko": "분개하다"
+        },
+        {
+          "en": "adore",
+          "ko": "숭배하다"
+        },
+        {
+          "en": "detest",
+          "ko": "혐오하다"
+        },
+        {
+          "en": "mourn",
+          "ko": "애도하다"
+        },
+        {
+          "en": "rejoice",
+          "ko": "기뻐하다"
+        },
+        {
+          "en": "envy",
+          "ko": "부러워하다"
+        },
+        {
+          "en": "regret",
+          "ko": "후회하다"
+        },
+        {
+          "en": "relieve",
+          "ko": "안도시키다"
+        },
+        {
+          "en": "confuse",
+          "ko": "혼란스럽게 하다"
+        },
+        {
+          "en": "embarrass",
+          "ko": "당황하게 하다"
+        },
+        {
+          "en": "fascinate",
+          "ko": "매료시키다"
+        },
+        {
+          "en": "discourage",
+          "ko": "의기소침하게 하다"
+        },
+        {
+          "en": "encourage",
+          "ko": "격려하다"
+        },
+        {
+          "en": "convince",
+          "ko": "확신시키다"
+        },
+        {
+          "en": "realize",
+          "ko": "깨닫다"
+        },
+        {
+          "en": "overcome",
+          "ko": "극복하다"
+        }
+      ]
+    }
+  ]
+}

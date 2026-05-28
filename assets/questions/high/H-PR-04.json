@@ -1,0 +1,111 @@
+{
+  "id": "H-PR-04",
+  "grade": "high",
+  "sGradeSeconds": 8.5,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [],
+  "problems": [
+    {
+      "question": "(a+b)(c+d+e)의 항의 개수는? =",
+      "answer": "2×3 = 6",
+      "explanation": "각 괄호에서 하나씩 선택 → 2×3 = 6"
+    },
+    {
+      "question": "(a+b+c)(x+y)의 항의 개수는? =",
+      "answer": "3×2 = 6",
+      "explanation": "각 괄호에서 하나씩 선택 → 3×2 = 6"
+    },
+    {
+      "question": "(a+b)(c+d)의 항의 개수는? =",
+      "answer": "2×2 = 4",
+      "explanation": "각 괄호에서 하나씩 선택 → 2×2 = 4"
+    },
+    {
+      "question": "(a+b+c)(x+y+z)의 항의 개수는? =",
+      "answer": "3×3 = 9",
+      "explanation": "각 괄호에서 하나씩 선택 → 3×3 = 9"
+    },
+    {
+      "question": "(a+b)(c+d+e)(x+y)의 항의 개수는? =",
+      "answer": "2×3×2 = 12",
+      "explanation": "각 괄호에서 하나씩 선택 → 2×3×2 = 12"
+    },
+    {
+      "question": "(a+b+c+d)(x+y)의 항의 개수는? =",
+      "answer": "4×2 = 8",
+      "explanation": "각 괄호에서 하나씩 선택 → 4×2 = 8"
+    },
+    {
+      "question": "(a+b)(w+x+y+z)의 항의 개수는? =",
+      "answer": "2×4 = 8",
+      "explanation": "각 괄호에서 하나씩 선택 → 2×4 = 8"
+    },
+    {
+      "question": "(a+b+c)(p+q+r+s)의 항의 개수는? =",
+      "answer": "3×4 = 12",
+      "explanation": "각 괄호에서 하나씩 선택 → 3×4 = 12"
+    },
+    {
+      "question": "(a+b)(c+d)(x+y)의 항의 개수는? =",
+      "answer": "2×2×2 = 8",
+      "explanation": "각 괄호에서 하나씩 선택 → 2×2×2 = 8"
+    },
+    {
+      "question": "(a+b)(c+d+e)(p+q+r)의 항의 개수는? =",
+      "answer": "2×3×3 = 18",
+      "explanation": "각 괄호에서 하나씩 선택 → 2×3×3 = 18"
+    },
+    {
+      "question": "(a+b)²를 전개했을 때 서로 다른 항의 개수는? =",
+      "answer": "3",
+      "explanation": "완전제곱식 전개 → 3"
+    },
+    {
+      "question": "(x+y)²를 전개했을 때 서로 다른 항의 개수는? =",
+      "answer": "3",
+      "explanation": "완전제곱식 전개 → 3"
+    },
+    {
+      "question": "(a+b+c)²를 전개했을 때 서로 다른 항의 개수는? =",
+      "answer": "6",
+      "explanation": "완전제곱식 전개 → 6"
+    },
+    {
+      "question": "(a±b)(c±d)에서 각 ±를 독립 선택할 때 항의 개수는? =",
+      "answer": "4",
+      "explanation": "± 선택 곱의 법칙 → 4"
+    },
+    {
+      "question": "(a±b)(c±d)(x±y)에서 각 ±를 독립 선택할 때 항의 개수는? =",
+      "answer": "8",
+      "explanation": "± 선택 곱의 법칙 → 8"
+    },
+    {
+      "question": "(a±b±c)에서 각 ±를 독립 선택할 때 항의 개수는? =",
+      "answer": "4",
+      "explanation": "± 선택 곱의 법칙 → 4"
+    },
+    {
+      "question": "(x±y±z)에서 각 ±를 독립 선택할 때 항의 개수는? =",
+      "answer": "4",
+      "explanation": "± 선택 곱의 법칙 → 4"
+    },
+    {
+      "question": "(a±b)(x±y±z)에서 각 ±를 독립 선택할 때 항의 개수는? =",
+      "answer": "8",
+      "explanation": "± 선택 곱의 법칙 → 8"
+    },
+    {
+      "question": "(p±q)(r±s)(t±u)에서 각 ±를 독립 선택할 때 항의 개수는? =",
+      "answer": "8",
+      "explanation": "± 선택 곱의 법칙 → 8"
+    },
+    {
+      "question": "(a+b)(c+d+w)의 항의 개수는? =",
+      "answer": "2×3 = 6",
+      "explanation": "각 괄호에서 하나씩 선택 → 2×3 = 6"
+    }
+  ]
+}

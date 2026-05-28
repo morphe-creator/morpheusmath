@@ -1,0 +1,113 @@
+{
+  "id": "M-EQ-01",
+  "grade": "middle",
+  "sGradeSeconds": 5.0,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "answerPrefix": "x=",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "x + 3 = 7",
+      "answer": "x = 4",
+      "explanation": "x = 7 − 3 → x = 4"
+    },
+    {
+      "question": "x + 5 = 12",
+      "answer": "x = 7",
+      "explanation": "x = 12 − 5 → x = 7"
+    },
+    {
+      "question": "x + 8 = 15",
+      "answer": "x = 7",
+      "explanation": "x = 15 − 8 → x = 7"
+    },
+    {
+      "question": "x + 2 = 9",
+      "answer": "x = 7",
+      "explanation": "x = 9 − 2 → x = 7"
+    },
+    {
+      "question": "x + 6 = 14",
+      "answer": "x = 8",
+      "explanation": "x = 14 − 6 → x = 8"
+    },
+    {
+      "question": "x + 4 = 11",
+      "answer": "x = 7",
+      "explanation": "x = 11 − 4 → x = 7"
+    },
+    {
+      "question": "x + 9 = 17",
+      "answer": "x = 8",
+      "explanation": "x = 17 − 9 → x = 8"
+    },
+    {
+      "question": "x + 1 = 6",
+      "answer": "x = 5",
+      "explanation": "x = 6 − 1 → x = 5"
+    },
+    {
+      "question": "x + 7 = 13",
+      "answer": "x = 6",
+      "explanation": "x = 13 − 7 → x = 6"
+    },
+    {
+      "question": "x + 10 = 18",
+      "answer": "x = 8",
+      "explanation": "x = 18 − 10 → x = 8"
+    },
+    {
+      "question": "x − 2 = 5",
+      "answer": "x = 7",
+      "explanation": "x = 5 + 2 → x = 7"
+    },
+    {
+      "question": "x − 4 = 3",
+      "answer": "x = 7",
+      "explanation": "x = 3 + 4 → x = 7"
+    },
+    {
+      "question": "x − 1 = 8",
+      "answer": "x = 9",
+      "explanation": "x = 8 + 1 → x = 9"
+    },
+    {
+      "question": "x − 5 = 2",
+      "answer": "x = 7",
+      "explanation": "x = 2 + 5 → x = 7"
+    },
+    {
+      "question": "x − 3 = 6",
+      "answer": "x = 9",
+      "explanation": "x = 6 + 3 → x = 9"
+    },
+    {
+      "question": "x − 7 = 1",
+      "answer": "x = 8",
+      "explanation": "x = 1 + 7 → x = 8"
+    },
+    {
+      "question": "x − 6 = 4",
+      "answer": "x = 10",
+      "explanation": "x = 4 + 6 → x = 10"
+    },
+    {
+      "question": "x + 12 = 20",
+      "answer": "x = 8",
+      "explanation": "x = 20 − 12 → x = 8"
+    },
+    {
+      "question": "x − 8 = 3",
+      "answer": "x = 11",
+      "explanation": "x = 3 + 8 → x = 11"
+    },
+    {
+      "question": "x + 15 = 23",
+      "answer": "x = 8",
+      "explanation": "x = 23 − 15 → x = 8"
+    }
+  ]
+}

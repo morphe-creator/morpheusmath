@@ -1,0 +1,116 @@
+{
+  "id": "H-PE-04",
+  "grade": "high",
+  "sGradeSeconds": 9.5,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [],
+  "problems": [
+    {
+      "question": "6명을 세울 때 A와 B가 이웃하는 경우의 수 =",
+      "answer": "5! × 2! = 240",
+      "explanation": "AB블록 → 5! × 2! = 240",
+      "hint": "① 이웃하는 것들을 하나의 덩어리(블록)로 묶어 배열합니다."
+    },
+    {
+      "question": "5명을 세울 때 A와 B가 이웃하는 경우의 수 =",
+      "answer": "4! × 2! = 48",
+      "explanation": "AB블록 → 4! × 2! = 48",
+      "hint": "② 덩어리 내부 순서(예: AB↔BA)를 곱합니다."
+    },
+    {
+      "question": "6명을 세울 때 A·B·C가 모두 이웃하는 경우의 수 =",
+      "answer": "4! × 3! = 144",
+      "explanation": "ABC블록 → 4! × 3! = 144",
+      "hint": "③ n명 중 k명이 이웃 → (n−k+1)! × (블록 내부 순열)"
+    },
+    {
+      "question": "BOOK의 네 글자를 나열할 때 O 두 개가 이웃하는 경우의 수 =",
+      "answer": "3! × 2! = 12",
+      "explanation": "OO블록 → 3! × 2! = 12",
+      "hint": "④ 같은 글자가 이웃(BOOK의 OO) → 같은 원리로 블록 처리"
+    },
+    {
+      "question": "7명을 세울 때 A와 B가 이웃하는 경우의 수 =",
+      "answer": "6! × 2! = 1440",
+      "explanation": "AB블록 → 6! × 2! = 1440",
+      "hint": "⑤ 여러 블록이 있으면 블록 수만큼 줄어든 순열 × 각 내부 순열"
+    },
+    {
+      "question": "4명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "12",
+      "explanation": "AB블록 → 12"
+    },
+    {
+      "question": "5명을 세울 때 A·B·C가 이웃하는 경우의 수 =",
+      "answer": "36",
+      "explanation": "ABC블록 → 36"
+    },
+    {
+      "question": "6명을 세울 때 A·B가 이웃하고 C는 고정되지 않은 경우의 수 =",
+      "answer": "240",
+      "explanation": "AB블록 → 240"
+    },
+    {
+      "question": "APPLE 5글자를 나열할 때 PP가 이웃하는 경우의 수 =",
+      "answer": "4! = 24",
+      "explanation": "PP블록, A·L·E → 4! = 24"
+    },
+    {
+      "question": "5명을 세울 때 A·B가 이웃, C·D가 이웃하는 경우의 수 =",
+      "answer": "3!×2×2 = 24",
+      "explanation": "AB·CD 두 블록 → 3!×2×2 = 24"
+    },
+    {
+      "question": "5명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "24×2 = 48",
+      "explanation": "AB블록 → 24×2 = 48"
+    },
+    {
+      "question": "5명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "24×2 = 48",
+      "explanation": "AB블록 → 24×2 = 48"
+    },
+    {
+      "question": "6명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "120×2 = 240",
+      "explanation": "AB블록 → 120×2 = 240"
+    },
+    {
+      "question": "4명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "6×2 = 12",
+      "explanation": "AB블록 → 6×2 = 12"
+    },
+    {
+      "question": "5명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "24×2 = 48",
+      "explanation": "AB블록 → 24×2 = 48"
+    },
+    {
+      "question": "4명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "6×2 = 12",
+      "explanation": "AB블록 → 6×2 = 12"
+    },
+    {
+      "question": "6명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "120×2 = 240",
+      "explanation": "AB블록 → 120×2 = 240"
+    },
+    {
+      "question": "4명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "6×2 = 12",
+      "explanation": "AB블록 → 6×2 = 12"
+    },
+    {
+      "question": "6명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "120×2 = 240",
+      "explanation": "AB블록 → 120×2 = 240"
+    },
+    {
+      "question": "6명을 세울 때 A·B가 이웃하는 경우의 수 =",
+      "answer": "120×2 = 240",
+      "explanation": "AB블록 → 120×2 = 240"
+    }
+  ]
+}

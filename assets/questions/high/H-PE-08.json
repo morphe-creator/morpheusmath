@@ -1,0 +1,116 @@
+{
+  "id": "H-PE-08",
+  "grade": "high",
+  "sGradeSeconds": 11.0,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [],
+  "problems": [
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD 모두 이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD 모두 이웃 96 = 144",
+      "hint": "① \"A·B는 이웃, C·D는 비이웃\" → (AB이웃 전체) − (AB·CD 모두 이웃)"
+    },
+    {
+      "question": "5명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 48 − AB·CD이웃 24 = 24",
+      "explanation": "AB이웃 48 − AB·CD이웃 24 = 24",
+      "hint": "② 또는 경우를 나누어 각각 계산 후 더하기"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, A·C는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − A·B·C 모두 연속 48 = 192",
+      "explanation": "AB이웃 240 − A·B·C 모두 연속 48 = 192",
+      "hint": "③ 이웃 조건과 비이웃 조건을 동시에 쓸 때 포함·배제 활용"
+    },
+    {
+      "question": "5명을 세울 때 A·B는 이웃, B·C는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 48 − ABC연속 12 = 36",
+      "explanation": "AB이웃 48 − ABC연속 12 = 36",
+      "hint": "④ 한 조건을 먼저 만족시키고 다른 조건을 확인"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃, E·F는 이웃하지 않는 경우의 수 =",
+      "answer": "AB·CD블록 4!×2×2 = 96, EF비이웃은 자동 만족(블록 사이)",
+      "explanation": "AB·CD블록 4!×2×2 = 96, EF비이웃은 자동 만족(블록 사이)",
+      "hint": "⑤ 복합 조건은 그림으로 자리를 표시하면 실수가 줄어듭니다."
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "5명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 48 − AB·CD이웃 24 = 24",
+      "explanation": "AB이웃 48 − AB·CD이웃 24 = 24"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "5명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 48 − AB·CD이웃 24 = 24",
+      "explanation": "AB이웃 48 − AB·CD이웃 24 = 24"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "5명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 48 − AB·CD이웃 24 = 24",
+      "explanation": "AB이웃 48 − AB·CD이웃 24 = 24"
+    },
+    {
+      "question": "5명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 48 − AB·CD이웃 24 = 24",
+      "explanation": "AB이웃 48 − AB·CD이웃 24 = 24"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    },
+    {
+      "question": "5명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 48 − AB·CD이웃 24 = 24",
+      "explanation": "AB이웃 48 − AB·CD이웃 24 = 24"
+    },
+    {
+      "question": "6명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수 =",
+      "answer": "AB이웃 240 − AB·CD이웃 96 = 144",
+      "explanation": "AB이웃 240 − AB·CD이웃 96 = 144"
+    }
+  ]
+}

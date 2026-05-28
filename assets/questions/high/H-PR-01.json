@@ -1,0 +1,111 @@
+{
+  "id": "H-PR-01",
+  "grade": "high",
+  "sGradeSeconds": 7.0,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [],
+  "problems": [
+    {
+      "question": "서울에서 부산까지 버스 노선이 3가지, 기차 노선이 5가지일 때, 버스 또는 기차로 가는 전체 경우의 수는? =",
+      "answer": "3+5 = 8",
+      "explanation": "서로 배반 → 합의 법칙 → 3+5 = 8"
+    },
+    {
+      "question": "A에서 B까지 가는 방법이 3가지, B에서 C까지 가는 방법이 4가지일 때, A에서 C까지 가는 경우의 수는? =",
+      "answer": "3×4 = 12",
+      "explanation": "연속 선택 → 곱의 법칙 → 3×4 = 12"
+    },
+    {
+      "question": "아침·점심·저녁 중 한 끼를 고르는 방법이 각각 2, 3, 4가지일 때, 한 끼를 고르는 전체 경우의 수는? =",
+      "answer": "2+3+4 = 9",
+      "explanation": "합의 법칙 → 2+3+4 = 9"
+    },
+    {
+      "question": "1번 출구·2번 출구·3번 출구로 나가는 방법이 각각 2, 2, 3가지일 때, 출구를 하나 고르는 경우의 수는? =",
+      "answer": "2+2+3 = 7",
+      "explanation": "합의 법칙 → 2+2+3 = 7"
+    },
+    {
+      "question": "남학생 4명, 여학생 5명 중 대표 1명을 뽑는 경우의 수는? =",
+      "answer": "4+5 = 9",
+      "explanation": "합의 법칙 → 4+5 = 9"
+    },
+    {
+      "question": "A→B 5가지, B→C 2가지일 때 A→C 경우의 수는? =",
+      "answer": "5×2 = 10",
+      "explanation": "곱의 법칙 → 5×2 = 10"
+    },
+    {
+      "question": "버스 4노선, 지하철 3노선, KTX 2노선 중 하나를 택할 때 경우의 수는? =",
+      "answer": "4+3+2 = 9",
+      "explanation": "합의 법칙 → 4+3+2 = 9"
+    },
+    {
+      "question": "1층→2층 계단 2가지, 2층→3층 계단 3가지일 때 1층→3층 경우의 수는? =",
+      "answer": "2×3 = 6",
+      "explanation": "곱의 법칙 → 2×3 = 6"
+    },
+    {
+      "question": "A에서 B까지 가는 방법이 3가지, B에서 C까지 가는 방법이 4가지일 때, A에서 C까지 가는 경우의 수는? =",
+      "answer": "3×4 = 12",
+      "explanation": "A→B 3, B→C 4 → 3×4 = 12"
+    },
+    {
+      "question": "A에서 B까지 가는 방법이 4가지, B에서 C까지 가는 방법이 4가지일 때, A에서 C까지 가는 경우의 수는? =",
+      "answer": "4×4 = 16",
+      "explanation": "A→B 4, B→C 4 → 4×4 = 16"
+    },
+    {
+      "question": "A→B 3가지, B→C 4가지, C→D 2가지일 때 A→D 경우의 수는? =",
+      "answer": "3×4×2 = 24",
+      "explanation": "A→B 3, B→C 4, C→D 2 → 3×4×2 = 24"
+    },
+    {
+      "question": "A→B 2가지, B→C 3가지, C→B 4가지, B→A 2가지일 때 A→B→C→B→A 경우의 수는? =",
+      "answer": "2×3×4×2 = 48",
+      "explanation": "A→B 2, B→C 3, C→B 4, B→A 2 → 2×3×4×2 = 48"
+    },
+    {
+      "question": "A→B 2가지, B→C 2가지, C→D 5가지일 때 A→D 경우의 수는? =",
+      "answer": "2×2×5 = 20",
+      "explanation": "A→B 2, B→C 2, C→D 5 → 2×2×5 = 20"
+    },
+    {
+      "question": "A→B 3가지, B→C 2가지, C→B 3가지, B→A 3가지일 때 A→B→C→B→A 경우의 수는? =",
+      "answer": "3×2×3×3 = 54",
+      "explanation": "A→B 3, B→C 2, C→B 3, B→A 3 → 3×2×3×3 = 54"
+    },
+    {
+      "question": "A→B 4가지, B→C 3가지, C→D 3가지일 때 A→D 경우의 수는? =",
+      "answer": "4×3×3 = 36",
+      "explanation": "A→B 4, B→C 3, C→D 3 → 4×3×3 = 36"
+    },
+    {
+      "question": "A→B 2가지, B→C 4가지, C→B 2가지, B→A 3가지일 때 A→B→C→B→A 경우의 수는? =",
+      "answer": "2×4×2×3 = 48",
+      "explanation": "A→B 2, B→C 4, C→B 2, B→A 3 → 2×4×2×3 = 48"
+    },
+    {
+      "question": "A→B 3가지, B→C 3가지, C→D 4가지일 때 A→D 경우의 수는? =",
+      "answer": "3×3×4 = 36",
+      "explanation": "A→B 3, B→C 3, C→D 4 → 3×3×4 = 36"
+    },
+    {
+      "question": "A→B 4가지, B→C 2가지, C→B 3가지, B→A 2가지일 때 A→B→C→B→A 경우의 수는? =",
+      "answer": "4×2×3×2 = 48",
+      "explanation": "A→B 4, B→C 2, C→B 3, B→A 2 → 4×2×3×2 = 48"
+    },
+    {
+      "question": "A→B 2가지, B→C 5가지, C→D 3가지일 때 A→D 경우의 수는? =",
+      "answer": "2×5×3 = 30",
+      "explanation": "A→B 2, B→C 5, C→D 3 → 2×5×3 = 30"
+    },
+    {
+      "question": "A→B 3가지, B→C 3가지, C→B 2가지, B→A 4가지일 때 A→B→C→B→A 경우의 수는? =",
+      "answer": "3×3×2×4 = 72",
+      "explanation": "A→B 3, B→C 3, C→B 2, B→A 4 → 3×3×2×4 = 72"
+    }
+  ]
+}

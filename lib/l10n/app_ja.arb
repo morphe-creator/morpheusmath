@@ -1,0 +1,235 @@
+{
+  "@@locale": "ja",
+  "appTitle": "モルpheus 訓練所",
+  "languageSelectionTitle": "言語を選択してください",
+  "languageSelectionSubtitle": "設定から後で変更できます。",
+  "languageKorean": "한국어",
+  "languageEnglish": "English",
+  "languageJapanese": "日本語",
+  "languageChinese": "中文",
+  "confirm": "確認",
+  "introTitle": "モルペウス 学習訓練所",
+  "start": "スタート",
+  "mainMathTraining": "計算道場",
+  "mainWordTraining": "単語道場",
+  "mainGrammar": "文法学習所",
+  "mainPractice": "実戦訓練所",
+  "settings": "設定",
+  "vibration": "振動",
+  "comingSoonTitle": "準備中です",
+  "comingSoonMessage": "現在準備中です。\nもう少しお待ちください！",
+  "comingSoonOk": "OK",
+  "mathTrainingTitle": "計算道場",
+  "wordTrainingTitle": "単語道場",
+  "tabNumbersAndExpressions": "数と式",
+  "tabEquations": "方程式",
+  "tabFunctions": "関数",
+  "tabProbability": "確率",
+  "tabGeometry": "図形",
+  "tabSequences": "数列",
+  "elementary": "初等",
+  "middle": "中等",
+  "high": "高等",
+  "back": "戻る",
+  "wordTrainingPlaceholder": "初等英単語800語・テーマ別\n（感情、体、学校など — 次の段階で実装）",
+  "problemCount": "問題数",
+  "quizTotal": "全体",
+  "cancel": "キャンセル",
+  "quizResult": "結果",
+  "gradeLabel": "ランク",
+  "gradeSelectionHint": "← 学年選択",
+  "scoreCheck": "スコア",
+  "bestScoresTitle": "{grade} 最高スコア",
+  "@bestScoresTitle": {
+    "placeholders": {
+      "grade": {"type": "String"}
+    }
+  },
+  "noScoreYet": "記録なし",
+  "totalScore": "総合点",
+  "timeScore": "時間点",
+  "accuracyScore": "正答点",
+  "correctCount": "正解",
+  "wrongCount": "不正解",
+  "totalTime": "合計時間",
+  "averageTime": "1問平均",
+  "wrongProblems": "不正解番号",
+  "retryWrong": "誤答整理",
+  "backToMap": "マップへ",
+  "tabComingSoon": "準備中",
+  "submitAnswer": "答え合わせ",
+  "scratchPad": "メモ",
+  "scratchPadExpandHint": "下にドラッグして拡張",
+  "quizGraphTab": "グラフ",
+  "penTool": "ペン",
+  "eraserTool": "消しゴム",
+  "correct": "正解!",
+  "incorrect": "不正解",
+  "nextProblem": "次へ",
+  "viewResults": "結果を見る",
+  "levelNotFound": "レベルが見つかりません",
+  "noResult": "結果データがありません",
+  "sGradeTime": "S {seconds}秒 · 間隔 {step}秒",
+  "@sGradeTime": {
+    "placeholders": {
+      "seconds": {"type": "String"},
+      "step": {"type": "String"}
+    }
+  },
+  "levelGradingStandard": "時間満点(50): 1問あたり{seconds}秒以内",
+  "@levelGradingStandard": {
+    "placeholders": {
+      "seconds": {"type": "String"}
+    }
+  },
+  "levelGradingNextStep": "等級: 100点 S · 90~99 A · 80~89 B · 80点未満 C",
+  "divisionRemainderHint": "商 R 余り (例: 7R3)",
+  "divisionRemainderSequentialHint": "商 → R → 余り",
+  "interceptSequentialHint": "x切片 → , → y切片",
+  "singleInterceptHint": "数字のみ入力",
+  "linearEquationSequentialHint": "m → , → b の順",
+  "linearEquationInputHint": "m = · b = をタップして入力（初期: m）",
+  "xyPairInputHint": "x = · y = をタップして入力（初期: x、x 入力後 y へ）",
+  "xyPairSequentialHint": "x → , → y",
+  "linearEquationFieldM": "m (傾き)",
+  "linearEquationFieldB": "b (y切片)",
+  "multipleChoiceHint": "選択肢 (1~{count})",
+  "@multipleChoiceHint": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "slopeRankTouchHint": "選択肢をタップしてください",
+  "solutionHintButton": "ヒント",
+  "solutionHintTapToClose": "画面をタップすると閉じます",
+  "answerHandwriting": "手書き入力",
+  "answerKeyboardInput": "キーパッド",
+  "answerRecognize": "認識",
+  "answerInkClear": "消去",
+  "answerInkUnsupported": "手書き入力は Android/iOS のみ対応です",
+  "answerInkRecognizing": "認識中…",
+  "answerKeypadMode": "手書きモード",
+  "wordSelectTheme": "テーマを選んでください",
+  "wordThemeWordCount": "{count}語",
+  "@wordThemeWordCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordModeStudy": "学習",
+  "wordModeTest": "テスト",
+  "wordModeStudyHint": "意味・綴りをフラッシュ後、似た選択肢から選びます",
+  "wordModeTestHint": "韓国語の意味から英単語を選びます",
+  "wordCountLabel": "単語数",
+  "wordStudyLearnTitle": "学習 — 意味を選ぶ",
+  "wordStudyRecallTitle": "学習 — 英語を選ぶ",
+  "wordStudyProgress": "学習 {current}/{total}",
+  "@wordStudyProgress": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordStudyComplete": "学習完了",
+  "wordStudyFinishedMessage": "{count}語の学習が終わりました",
+  "@wordStudyFinishedMessage": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordStudyWaitChoices": "フラッシュ後に選択肢が表示されます",
+  "wordPickMeaning": "正しい韓国語の意味を選んでください",
+  "wordPickEnglish": "正しい英単語を選んでください",
+  "wordPlayWord": "単語の発音",
+  "wordPlayMeaning": "意味の発音",
+  "wordQuizPrompt": "英語の単語は?",
+  "wordQuizComplete": "テーマ完了!",
+  "wordCorrectCount": "正解: {count}/{total}",
+  "@wordCorrectCount": {
+    "placeholders": {
+      "count": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordWrongPoolTitle": "誤答まとめ",
+  "wordWrongPoolSubtitle": "連続3回正解で誤答リストから削除",
+  "wordWrongPoolCount": "誤答 {count}語",
+  "@wordWrongPoolCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordWrongPoolEmptyHint": "テーマクイズで間違えた単語がここに溜まります",
+  "wordWrongPoolEmpty": "誤答単語がありません",
+  "wordWrongPoolStart": "誤答を復習",
+  "wordWrongPoolPrompt": "誤答 — 英語は?",
+  "wordWrongPoolComplete": "誤答復習完了",
+  "wordWrongPoolStreakHint": "同じ単語を連続3回正解するとリストから消えます",
+  "wordWrongPoolStreakCount": "連続 {current}/{total}",
+  "@wordWrongPoolStreakCount": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordWrongPoolRemoved": "リストから削除",
+  "wordWrongPoolProgress": "誤答 {current}/{total}",
+  "@wordWrongPoolProgress": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "mathWrongPoolButton": "誤答ノート({count})",
+  "@mathWrongPoolButton": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "mathWrongPoolTitle": "誤答ノート",
+  "mathWrongPoolEmpty": "誤答問題がありません",
+  "mathWrongPoolNeedMore": "誤答ノートは{min}問以上から解けます",
+  "@mathWrongPoolNeedMore": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+  "categoryAddition": "足し算",
+  "categorySubtraction": "引き算",
+  "categoryMultiplication": "掛け算",
+  "categoryDivision": "割り算",
+  "categoryExponents": "指数法則",
+  "categoryBasicEquation": "基礎方程式",
+  "categoryDistributiveEquation": "分配・分数",
+  "categoryFractionEquation": "分数式",
+  "categorySystemEquation": "連立方程式",
+  "categoryCountingPrinciple": "和·積の法則",
+  "categoryPermutation": "順列",
+  "categoryCoordinatePlane": "座標平面",
+  "categoryLinearFunction": "一次関数",
+  "sequenceA1dHint": "a₁ 入力後 [入力] → d 入力",
+  "sequenceA1dFieldA1": "a₁ (初項)",
+  "sequenceA1dFieldD": "d (公差)",
+  "sequenceA1dConfirm": "入力",
+  "sequenceSumEvenHint": "① 初項+末項 → ② 同じ和の個数 → ③ 積(和) の順で入力",
+  "sequenceSumEvenFieldEnds": "初項+末項",
+  "sequenceSumEvenFieldPairs": "同じ和の個数",
+  "sequenceSumEvenFieldTotal": "和",
+  "categoryArithmeticSequence": "等差数列",
+  "categoryLineSegmentRay": "線分・半直線・直線",
+  "categorySegmentDistance": "2点間の距離",
+  "categoryVerticalAngles": "対頂角",
+  "categoryPointLinePlane": "点・直線・平面",
+  "categoryParallelAngles": "平行と角",
+  "categoryTriangleCongruence": "合同条件",
+  "geometryBranchPoint": "点",
+  "geometryBranchLine": "線",
+  "geometryBranchPlane": "面",
+  "answerPrefixHint": "答え: {prefix} の後に入力",
+  "@answerPrefixHint": {
+    "placeholders": {
+      "prefix": {"type": "String"}
+    }
+  },
+  "errorPageNotFound": "ページが見つかりません: {path}"
+}

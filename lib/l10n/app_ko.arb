@@ -1,0 +1,235 @@
+{
+  "@@locale": "ko",
+  "appTitle": "모르페우스 훈련소",
+  "languageSelectionTitle": "언어를 선택하세요",
+  "languageSelectionSubtitle": "설정에서 나중에 변경할 수 있습니다.",
+  "languageKorean": "한국어",
+  "languageEnglish": "English",
+  "languageJapanese": "日本語",
+  "languageChinese": "中文",
+  "confirm": "확인",
+  "introTitle": "모르페우스 학습훈련소",
+  "start": "시작",
+  "mainMathTraining": "연산훈련소",
+  "mainWordTraining": "단어훈련소",
+  "mainGrammar": "영문법학습소",
+  "mainPractice": "실전 훈련소",
+  "settings": "설정",
+  "vibration": "진동",
+  "comingSoonTitle": "준비 중입니다",
+  "comingSoonMessage": "열심히 준비하고 있어요!\n조금만 기다려 주세요.",
+  "comingSoonOk": "확인",
+  "mathTrainingTitle": "연산훈련소",
+  "wordTrainingTitle": "단어훈련소",
+  "tabNumbersAndExpressions": "수와식",
+  "tabEquations": "방정식",
+  "tabFunctions": "함수",
+  "tabProbability": "확률",
+  "tabGeometry": "도형",
+  "tabSequences": "수열",
+  "elementary": "초등",
+  "middle": "중등",
+  "high": "고등",
+  "back": "뒤로",
+  "wordTrainingPlaceholder": "초등 영단어 800개 · 테마별 분류\n(감정, 인체, 학교 등 — 다음 단계에서 구현)",
+  "problemCount": "문제 수",
+  "quizTotal": "전체",
+  "cancel": "취소",
+  "quizResult": "결과",
+  "gradeLabel": "등급",
+  "gradeSelectionHint": "← 학년선택",
+  "scoreCheck": "점수확인",
+  "bestScoresTitle": "{grade} 최고 점수",
+  "@bestScoresTitle": {
+    "placeholders": {
+      "grade": {"type": "String"}
+    }
+  },
+  "noScoreYet": "기록 없음",
+  "totalScore": "총점",
+  "timeScore": "시간 점수",
+  "accuracyScore": "정답 점수",
+  "correctCount": "정답",
+  "wrongCount": "오답",
+  "totalTime": "총 소요시간",
+  "averageTime": "문제당 평균",
+  "wrongProblems": "틀린 번호",
+  "retryWrong": "오답정리",
+  "backToMap": "맵으로",
+  "tabComingSoon": "준비 중",
+  "submitAnswer": "정답 확인",
+  "scratchPad": "연습장",
+  "scratchPadExpandHint": "아래로 드래그해 공간 확장",
+  "quizGraphTab": "그래프",
+  "penTool": "펜",
+  "eraserTool": "지우개",
+  "correct": "정답!",
+  "incorrect": "오답",
+  "nextProblem": "다음 문제",
+  "viewResults": "결과 보기",
+  "levelNotFound": "레벨을 찾을 수 없습니다",
+  "noResult": "결과 데이터가 없습니다",
+  "sGradeTime": "S {seconds}초 · 간격 {step}초",
+  "@sGradeTime": {
+    "placeholders": {
+      "seconds": {"type": "String"},
+      "step": {"type": "String"}
+    }
+  },
+  "levelGradingStandard": "시간 만점(50): 문항당 {seconds}초 이내",
+  "@levelGradingStandard": {
+    "placeholders": {
+      "seconds": {"type": "String"}
+    }
+  },
+  "levelGradingNextStep": "등급: 100점 S · 90~99 A · 80~89 B · 80미만 C",
+  "divisionRemainderHint": "몫 R 나머지 (예: 7R3)",
+  "divisionRemainderSequentialHint": "몫 입력 → R → 나머지 입력",
+  "interceptSequentialHint": "x절편 입력 → , → y절편 입력",
+  "singleInterceptHint": "숫자만 입력하세요",
+  "linearEquationSequentialHint": "m 입력 → , → b 입력",
+  "linearEquationInputHint": "m = · b = 칸을 터치한 뒤 필기·키패드로 입력 (기본: m)",
+  "xyPairInputHint": "x = · y = 칸을 터치한 뒤 입력 (기본: x, x 완료 시 y로 이동)",
+  "xyPairSequentialHint": "x 입력 → , → y 입력",
+  "linearEquationFieldM": "m (기울기)",
+  "linearEquationFieldB": "b (y절편)",
+  "multipleChoiceHint": "보기 번호 선택 (1~{count})",
+  "@multipleChoiceHint": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "slopeRankTouchHint": "보기를 터치하세요",
+  "solutionHintButton": "힌트",
+  "solutionHintTapToClose": "화면을 터치하면 닫힙니다",
+  "answerHandwriting": "필기 입력",
+  "answerKeyboardInput": "키패드",
+  "answerRecognize": "인식",
+  "answerInkClear": "지우기",
+  "answerInkUnsupported": "필기 입력은 Android/iOS에서만 지원됩니다",
+  "answerInkRecognizing": "인식 중…",
+  "answerKeypadMode": "필기 모드",
+  "wordSelectTheme": "테마를 선택하세요",
+  "wordThemeWordCount": "{count}개 단어",
+  "@wordThemeWordCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordModeStudy": "학습",
+  "wordModeTest": "테스트",
+  "wordModeStudyHint": "뜻·철자 플래시 후 유사 보기에서 고릅니다",
+  "wordModeTestHint": "한글 뜻을 보고 영어 단어를 고릅니다",
+  "wordCountLabel": "단어 수",
+  "wordStudyLearnTitle": "단어 학습 — 뜻 맞추기",
+  "wordStudyRecallTitle": "단어 학습 — 영어 맞추기",
+  "wordStudyProgress": "학습 {current}/{total}",
+  "@wordStudyProgress": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordStudyComplete": "학습 완료",
+  "wordStudyFinishedMessage": "{count}개 단어 학습을 마쳤습니다",
+  "@wordStudyFinishedMessage": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordStudyWaitChoices": "플래시가 끝나면 보기가 나타납니다",
+  "wordPickMeaning": "알맞은 한글 뜻을 고르세요",
+  "wordPickEnglish": "알맞은 영어 단어를 고르세요",
+  "wordPlayWord": "단어 발음",
+  "wordPlayMeaning": "뜻 발음",
+  "wordQuizPrompt": "영어 단어는?",
+  "wordQuizComplete": "테마 완료!",
+  "wordCorrectCount": "정답: {count}/{total}",
+  "@wordCorrectCount": {
+    "placeholders": {
+      "count": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordWrongPoolTitle": "오답 모아풀기",
+  "wordWrongPoolSubtitle": "연속 3회 정답 시 오답 목록에서 제거됩니다",
+  "wordWrongPoolCount": "오답 {count}개",
+  "@wordWrongPoolCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordWrongPoolEmptyHint": "테마 퀴즈에서 틀린 단어가 여기에 쌓입니다",
+  "wordWrongPoolEmpty": "오답 단어가 없습니다",
+  "wordWrongPoolStart": "오답 풀기",
+  "wordWrongPoolPrompt": "오답 단어 — 영어는?",
+  "wordWrongPoolComplete": "오답 풀기 완료",
+  "wordWrongPoolStreakHint": "같은 단어를 연속 3번 맞히면 오답 목록에서 사라집니다",
+  "wordWrongPoolStreakCount": "연속 {current}/{total}",
+  "@wordWrongPoolStreakCount": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordWrongPoolRemoved": "오답 목록에서 제거됨",
+  "wordWrongPoolProgress": "오답 {current}/{total}",
+  "@wordWrongPoolProgress": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "mathWrongPoolButton": "오답노트({count})",
+  "@mathWrongPoolButton": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "mathWrongPoolTitle": "오답노트",
+  "mathWrongPoolEmpty": "오답 문제가 없습니다",
+  "mathWrongPoolNeedMore": "오답노트는 {min}문제 이상부터 풀 수 있습니다",
+  "@mathWrongPoolNeedMore": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+  "categoryAddition": "덧셈",
+  "categorySubtraction": "뺄셈",
+  "categoryMultiplication": "곱셈",
+  "categoryDivision": "나눗셈",
+  "categoryExponents": "지수법칙",
+  "categoryBasicEquation": "기초 방정식",
+  "categoryDistributiveEquation": "분배·분수",
+  "categoryFractionEquation": "분수식",
+  "categorySystemEquation": "연립방정식",
+  "categoryCountingPrinciple": "합·곱의 법칙",
+  "categoryPermutation": "순열",
+  "categoryCoordinatePlane": "좌표평면",
+  "categoryLinearFunction": "일차함수",
+  "sequenceA1dHint": "a₁ 입력 후 [입력] → d 입력",
+  "sequenceA1dFieldA1": "a₁ (첫째항)",
+  "sequenceA1dFieldD": "d (공차)",
+  "sequenceA1dConfirm": "입력",
+  "sequenceSumEvenHint": "① 처음+마지막 → ② 같은 합 개수 → ③ 곱(합) 순서로 입력",
+  "sequenceSumEvenFieldEnds": "처음+마지막",
+  "sequenceSumEvenFieldPairs": "같은 합 개수",
+  "sequenceSumEvenFieldTotal": "합",
+  "categoryArithmeticSequence": "등차수열",
+  "categoryLineSegmentRay": "선분·반직선·직선",
+  "categorySegmentDistance": "두 점 거리",
+  "categoryVerticalAngles": "맞꼭지각",
+  "categoryPointLinePlane": "점·직선·평면",
+  "categoryParallelAngles": "평행과 각",
+  "categoryTriangleCongruence": "합동조건",
+  "geometryBranchPoint": "점",
+  "geometryBranchLine": "선",
+  "geometryBranchPlane": "면",
+  "answerPrefixHint": "답: {prefix} 뒤에 값 입력",
+  "@answerPrefixHint": {
+    "placeholders": {
+      "prefix": {"type": "String"}
+    }
+  },
+  "errorPageNotFound": "페이지를 찾을 수 없습니다: {path}"
+}

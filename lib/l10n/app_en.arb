@@ -1,0 +1,240 @@
+{
+  "@@locale": "en",
+  "appTitle": "Morpheus Training Center",
+  "languageSelectionTitle": "Choose your language",
+  "languageSelectionSubtitle": "You can change this later in Settings.",
+  "languageKorean": "Korean",
+  "languageEnglish": "English",
+  "languageJapanese": "Japanese",
+  "languageChinese": "Chinese",
+  "confirm": "Confirm",
+  "introTitle": "Morpheus Learning Training Center",
+  "start": "Start",
+  "mainMathTraining": "Math Dojo",
+  "mainWordTraining": "Word Dojo",
+  "mainGrammar": "Grammar Lab",
+  "mainPractice": "Battle Arena",
+  "settings": "Settings",
+  "vibration": "Vibration",
+  "comingSoonTitle": "Coming Soon!",
+  "comingSoonMessage": "This feature is being prepared.\nPlease look forward to it!",
+  "comingSoonOk": "OK",
+  "mathTrainingTitle": "Math Dojo",
+  "wordTrainingTitle": "Word Dojo",
+  "tabNumbersAndExpressions": "Numbers",
+  "tabEquations": "Equations",
+  "tabFunctions": "Functions",
+  "tabProbability": "Probability",
+  "tabGeometry": "Geometry",
+  "tabSequences": "Sequences",
+  "elementary": "Elementary",
+  "middle": "Middle School",
+  "high": "High School",
+  "back": "Back",
+  "wordTrainingPlaceholder": "800 elementary English words by theme\n(emotions, body, school, etc. — coming next)",
+  "problemCount": "Problems",
+  "quizTotal": "Total",
+  "cancel": "Cancel",
+  "quizResult": "Results",
+  "gradeLabel": "Grade",
+  "gradeSelectionHint": "← Select grade",
+  "scoreCheck": "Scores",
+  "bestScoresTitle": "{grade} best scores",
+  "@bestScoresTitle": {
+    "placeholders": {
+      "grade": {"type": "String"}
+    }
+  },
+  "noScoreYet": "No record",
+  "totalScore": "Total Score",
+  "timeScore": "Time Score",
+  "accuracyScore": "Accuracy Score",
+  "correctCount": "Correct",
+  "wrongCount": "Wrong",
+  "totalTime": "Total Time",
+  "averageTime": "Avg. per Question",
+  "wrongProblems": "Wrong #",
+  "retryWrong": "Review Mistakes",
+  "backToMap": "Back to Map",
+  "tabComingSoon": "Coming soon",
+  "submitAnswer": "Check Answer",
+  "scratchPad": "Scratch",
+  "scratchPadExpandHint": "Drag down for more space",
+  "quizGraphTab": "Graph",
+  "penTool": "Pen",
+  "eraserTool": "Eraser",
+  "correct": "Correct!",
+  "incorrect": "Incorrect",
+  "nextProblem": "Next",
+  "viewResults": "View Results",
+  "levelNotFound": "Level not found",
+  "noResult": "No result data",
+  "sGradeTime": "S {seconds}s · step {step}s",
+  "@sGradeTime": {
+    "placeholders": {
+      "seconds": {"type": "String"},
+      "step": {"type": "String"}
+    }
+  },
+  "levelGradingStandard": "Time score 50: within {seconds}s per problem",
+  "@levelGradingStandard": {
+    "placeholders": {
+      "seconds": {"type": "String"}
+    }
+  },
+  "levelGradingNextStep": "Grades: 100 S · 90–99 A · 80–89 B · below 80 C",
+  "divisionRemainderHint": "Quotient R Remainder (e.g. 7R3)",
+  "divisionRemainderSequentialHint": "Quotient → R → Remainder",
+  "interceptSequentialHint": "x-intercept → , → y-intercept",
+  "singleInterceptHint": "Enter the number only",
+  "linearEquationSequentialHint": "Enter m → , → b",
+  "linearEquationInputHint": "Tap m = or b =, then enter via ink or keypad (default: m)",
+  "xyPairInputHint": "Tap x = or y = to enter (default: x; moves to y when x is done)",
+  "xyPairSequentialHint": "Enter x → , → y",
+  "linearEquationFieldM": "m (slope)",
+  "linearEquationFieldB": "b (y-intercept)",
+  "multipleChoiceHint": "Select choice (1–{count})",
+  "@multipleChoiceHint": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "slopeRankTouchHint": "Tap a choice below",
+  "solutionHintButton": "Hint",
+  "solutionHintTapToClose": "Tap anywhere to close",
+  "answerHandwriting": "Handwriting",
+  "answerKeyboardInput": "Keypad",
+  "answerRecognize": "Recognize",
+  "answerInkClear": "Clear",
+  "answerInkUnsupported": "Handwriting input is only supported on Android/iOS",
+  "answerInkRecognizing": "Recognizing…",
+  "answerKeypadMode": "Ink mode",
+  "wordSelectTheme": "Choose a theme",
+  "wordThemeWordCount": "{count} words",
+  "@wordThemeWordCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordModeStudy": "Study",
+  "wordModeTest": "Test",
+  "wordModeStudyHint": "Flash meaning/spelling, then pick the similar-looking choice",
+  "wordModeTestHint": "See the Korean meaning and pick the English word",
+  "wordCountLabel": "Words",
+  "wordStudyLearnTitle": "Study — pick the meaning",
+  "wordStudyRecallTitle": "Study — pick the English word",
+  "wordStudyProgress": "Study {current}/{total}",
+  "@wordStudyProgress": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordStudyComplete": "Study complete",
+  "wordStudyFinishedMessage": "Finished studying {count} words",
+  "@wordStudyFinishedMessage": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordStudyWaitChoices": "Choices appear after the flash",
+  "wordPickMeaning": "Pick the correct Korean meaning",
+  "wordPickEnglish": "Pick the correct English word",
+  "wordPlayWord": "Word sound",
+  "wordPlayMeaning": "Meaning sound",
+  "wordQuizPrompt": "What is the English word?",
+  "wordQuizComplete": "Theme complete!",
+  "wordCorrectCount": "Correct: {count}/{total}",
+  "@wordCorrectCount": {
+    "placeholders": {
+      "count": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordWrongPoolTitle": "Wrong Answer Pool",
+  "wordWrongPoolSubtitle": "Removed after 3 correct answers in a row",
+  "wordWrongPoolCount": "{count} wrong",
+  "@wordWrongPoolCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordWrongPoolEmptyHint": "Words you miss in theme quizzes appear here",
+  "wordWrongPoolEmpty": "No wrong words saved",
+  "wordWrongPoolStart": "Practice Wrong Words",
+  "wordWrongPoolPrompt": "Wrong pool — English word?",
+  "wordWrongPoolComplete": "Wrong pool complete",
+  "wordWrongPoolStreakHint": "Get the same word right 3 times in a row to remove it",
+  "wordWrongPoolStreakCount": "Streak {current}/{total}",
+  "@wordWrongPoolStreakCount": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordWrongPoolRemoved": "Removed from pool",
+  "wordWrongPoolProgress": "Wrong {current}/{total}",
+  "@wordWrongPoolProgress": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "mathWrongPoolButton": "Wrong notes ({count})",
+  "@mathWrongPoolButton": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "mathWrongPoolTitle": "Wrong notes",
+  "mathWrongPoolEmpty": "No wrong problems saved",
+  "mathWrongPoolNeedMore": "Wrong notes unlock at {min} or more problems",
+  "@mathWrongPoolNeedMore": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+  "categoryAddition": "Addition",
+  "categorySubtraction": "Subtraction",
+  "categoryMultiplication": "Multiplication",
+  "categoryDivision": "Division",
+  "categoryExponents": "Exponents",
+  "categoryBasicEquation": "Basic equations",
+  "categoryDistributiveEquation": "Distributive",
+  "categoryFractionEquation": "Fraction equations",
+  "categorySystemEquation": "Systems",
+  "categoryCountingPrinciple": "Counting rules",
+  "categoryPermutation": "Permutation",
+  "categoryCoordinatePlane": "Coordinate plane",
+  "categoryLinearFunction": "Linear functions",
+  "sequenceA1dHint": "Enter a₁, tap [Enter], then enter d",
+  "sequenceA1dFieldA1": "a₁ (first term)",
+  "sequenceA1dFieldD": "d (common difference)",
+  "sequenceA1dConfirm": "Enter",
+  "sequenceSumEvenHint": "Enter ① first+last → ② pair count → ③ product (sum)",
+  "sequenceSumEvenFieldEnds": "first+last",
+  "sequenceSumEvenFieldPairs": "pair count",
+  "sequenceSumEvenFieldTotal": "sum",
+  "categoryArithmeticSequence": "Arithmetic sequences",
+  "categoryLineSegmentRay": "Segment, ray, line",
+  "categorySegmentDistance": "Distance",
+  "categoryVerticalAngles": "Vertical angles",
+  "categoryPointLinePlane": "Points & planes",
+  "categoryParallelAngles": "Parallel angles",
+  "categoryTriangleCongruence": "Congruence",
+  "geometryBranchPoint": "Point",
+  "geometryBranchLine": "Line",
+  "geometryBranchPlane": "Plane",
+  "answerPrefixHint": "Answer: enter value after {prefix}",
+  "@answerPrefixHint": {
+    "placeholders": {
+      "prefix": {"type": "String"}
+    }
+  },
+  "errorPageNotFound": "Page not found: {path}",
+  "@errorPageNotFound": {
+    "placeholders": {
+      "path": {"type": "String"}
+    }
+  }
+}

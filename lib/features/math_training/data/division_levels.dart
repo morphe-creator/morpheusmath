@@ -1,0 +1,66 @@
+import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
+import 'package:morpheusmath/features/math_training/domain/grading_calculator.dart';
+import 'package:morpheusmath/features/math_training/domain/math_skill_tab.dart';
+
+final divisionSkillLevels = [
+  const SkillLevelDefinition(
+    tab: MathSkillTab.numbersAndExpressions,
+    id: 'div_01',
+    category: OperationCategory.division,
+    levelNumber: 1,
+    titleKo: '구구단 (나머지 없음)',
+    titleEn: 'Times table (no remainder)',
+    gradeBand: GradeBand.elementary,
+    sGradeSeconds: 2.0,
+  ),
+  const SkillLevelDefinition(
+    tab: MathSkillTab.numbersAndExpressions,
+    id: 'div_02',
+    category: OperationCategory.division,
+    levelNumber: 2,
+    titleKo: '구구단 (나머지)',
+    titleEn: 'Times table (remainder)',
+    gradeBand: GradeBand.elementary,
+    sGradeSeconds: 2.0,
+  ),
+  const SkillLevelDefinition(
+    tab: MathSkillTab.numbersAndExpressions,
+    id: 'div_03',
+    category: OperationCategory.division,
+    levelNumber: 3,
+    titleKo: '두자리÷한자리',
+    titleEn: '2-digit ÷ 1-digit',
+    gradeBand: GradeBand.elementary,
+    sGradeSeconds: 3.0,
+  ),
+  const SkillLevelDefinition(
+    tab: MathSkillTab.numbersAndExpressions,
+    id: 'div_04',
+    category: OperationCategory.division,
+    levelNumber: 4,
+    titleKo: '두자리÷한자리 (나머지)',
+    titleEn: '2-digit ÷ 1-digit (remainder)',
+    gradeBand: GradeBand.elementary,
+    sGradeSeconds: 3.0,
+  ),
+  const SkillLevelDefinition(
+    tab: MathSkillTab.numbersAndExpressions,
+    id: 'div_05',
+    category: OperationCategory.division,
+    levelNumber: 5,
+    titleKo: '세자리÷한자리',
+    titleEn: '3-digit ÷ 1-digit',
+    gradeBand: GradeBand.elementary,
+    sGradeSeconds: 3.5,
+  ),
+  const SkillLevelDefinition(
+    tab: MathSkillTab.numbersAndExpressions,
+    id: 'div_06',
+    category: OperationCategory.division,
+    levelNumber: 6,
+    titleKo: '세자리÷한자리 (나머지)',
+    titleEn: '3-digit ÷ 1-digit (remainder)',
+    gradeBand: GradeBand.elementary,
+    sGradeSeconds: 3.5,
+  ),
+];

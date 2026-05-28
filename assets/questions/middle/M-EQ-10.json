@@ -1,0 +1,115 @@
+{
+  "id": "M-EQ-10",
+  "grade": "middle",
+  "sGradeSeconds": 20.0,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x",
+    "y",
+    "/"
+  ],
+  "problems": [
+    {
+      "question": "x/2 + y = 5, x + y = 7",
+      "answer": "x:4,y:3",
+      "explanation": "x/2 + y = 5, x + y = 7 → x = 4, y = 3 → x = 4"
+    },
+    {
+      "question": "x/3 + y = 4, x + y = 7",
+      "answer": "x:9/2,y:5/2",
+      "explanation": "x = 9/2, y = 5/2 → x = 9/2"
+    },
+    {
+      "question": "x/2 + y/2 = 3, x − y = 2",
+      "answer": "x:4,y:2",
+      "explanation": "x + y = 6 → x = 4, y = 2 → x = 4"
+    },
+    {
+      "question": "x/4 + y = 3, x + 2y = 10",
+      "answer": "x:4,y:2",
+      "explanation": "x = 4, y = 2 → x = 4"
+    },
+    {
+      "question": "2x/3 + y = 5, x + y = 6",
+      "answer": "x:3,y:3",
+      "explanation": "x = 3, y = 3 → x = 3"
+    },
+    {
+      "question": "x/2 + 2y = 7, x + y = 5",
+      "answer": "x:2,y:3",
+      "explanation": "x = 2, y = 3 → x = 2"
+    },
+    {
+      "question": "x/3 + 2y = 5, x + y = 4",
+      "answer": "x:3,y:1",
+      "explanation": "x = 3, y = 1 → x = 3"
+    },
+    {
+      "question": "x/5 + y = 2, x + 3y = 10",
+      "answer": "x:5,y:1",
+      "explanation": "x = 5, y = 1 → x = 5"
+    },
+    {
+      "question": "x/2 + y/3 = 4, x + y = 10",
+      "answer": "x:4,y:6",
+      "explanation": "3x + 2y = 24, x + y = 10 → x = 4, y = 6 → x = 4"
+    },
+    {
+      "question": "x/4 + y/2 = 3, x − y = 2",
+      "answer": "x:16/3,y:10/3",
+      "explanation": "x + 2y = 12, x − y = 2 → x = 16/3, y = 10/3 → x = 16/3"
+    },
+    {
+      "question": "x/2 + y = 6, 2x + y = 15",
+      "answer": "x:6,y:3",
+      "explanation": "x = 6, y = 3 → x = 6"
+    },
+    {
+      "question": "x/3 + y = 5, 2x + 3y = 18",
+      "answer": "x:9,y:2",
+      "explanation": "x = 9, y = 2 → x = 9"
+    },
+    {
+      "question": "x/2 + y/2 = 4, x − y = 2",
+      "answer": "x:5,y:3",
+      "explanation": "x + y = 8 → x = 5, y = 3 → x = 5"
+    },
+    {
+      "question": "x/4 + y = 4, x + 2y = 12",
+      "answer": "x:8,y:2",
+      "explanation": "x = 8, y = 2 → x = 8"
+    },
+    {
+      "question": "2x/5 + y = 4, x + y = 5",
+      "answer": "x:5,y:0",
+      "explanation": "x = 5, y = 0 → x = 5"
+    },
+    {
+      "question": "x/3 + y/2 = 3, x + y = 6",
+      "answer": "x:0,y:6",
+      "explanation": "2x + 3y = 18, x + y = 6 → x = 0, y = 6 → x = 0"
+    },
+    {
+      "question": "x/2 + 3y = 11, x + y = 7",
+      "answer": "x:4,y:3",
+      "explanation": "x = 4, y = 3 → x = 4"
+    },
+    {
+      "question": "x/4 + 2y = 5, x + y = 6",
+      "answer": "x:4,y:2",
+      "explanation": "x = 4, y = 2 → x = 4"
+    },
+    {
+      "question": "x/6 + y = 3, x + 2y = 12",
+      "answer": "x:6,y:3",
+      "explanation": "x = 6, y = 3 → x = 6"
+    },
+    {
+      "question": "x/2 + y/4 = 5, x + y = 12",
+      "answer": "x:8,y:4",
+      "explanation": "2x + y = 20, x + y = 12 → x = 8, y = 4 → x = 8"
+    }
+  ]
+}

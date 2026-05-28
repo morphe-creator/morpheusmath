@@ -1,0 +1,235 @@
+{
+  "@@locale": "zh",
+  "appTitle": "墨菲斯训练所",
+  "languageSelectionTitle": "请选择语言",
+  "languageSelectionSubtitle": "可在设置中稍后更改。",
+  "languageKorean": "한국어",
+  "languageEnglish": "English",
+  "languageJapanese": "日本語",
+  "languageChinese": "中文",
+  "confirm": "确认",
+  "introTitle": "墨菲斯学习训练所",
+  "start": "开始",
+  "mainMathTraining": "运算训练所",
+  "mainWordTraining": "单词训练所",
+  "mainGrammar": "语法学习所",
+  "mainPractice": "实战训练所",
+  "settings": "设置",
+  "vibration": "振动",
+  "comingSoonTitle": "准备中",
+  "comingSoonMessage": "正在努力准备中，\n请稍候！",
+  "comingSoonOk": "确定",
+  "mathTrainingTitle": "运算训练所",
+  "wordTrainingTitle": "单词训练所",
+  "tabNumbersAndExpressions": "数与式",
+  "tabEquations": "方程",
+  "tabFunctions": "函数",
+  "tabProbability": "概率",
+  "tabGeometry": "图形",
+  "tabSequences": "数列",
+  "elementary": "小学",
+  "middle": "初中",
+  "high": "高中",
+  "back": "返回",
+  "wordTrainingPlaceholder": "800个小学英语单词 · 按主题分类\n（情感、身体、学校等 — 下一阶段实现）",
+  "problemCount": "题目数量",
+  "quizTotal": "全部",
+  "cancel": "取消",
+  "quizResult": "结果",
+  "gradeLabel": "等级",
+  "gradeSelectionHint": "← 选择年级",
+  "scoreCheck": "查看分数",
+  "bestScoresTitle": "{grade} 最高分数",
+  "@bestScoresTitle": {
+    "placeholders": {
+      "grade": {"type": "String"}
+    }
+  },
+  "noScoreYet": "暂无记录",
+  "totalScore": "总分",
+  "timeScore": "时间分",
+  "accuracyScore": "正确分",
+  "correctCount": "正确",
+  "wrongCount": "错误",
+  "totalTime": "总用时",
+  "averageTime": "平均每题",
+  "wrongProblems": "错题号",
+  "retryWrong": "错题整理",
+  "backToMap": "返回地图",
+  "tabComingSoon": "准备中",
+  "submitAnswer": "确认答案",
+  "scratchPad": "草稿",
+  "scratchPadExpandHint": "向下拖动扩展空间",
+  "quizGraphTab": "图表",
+  "penTool": "笔",
+  "eraserTool": "橡皮",
+  "correct": "正确!",
+  "incorrect": "错误",
+  "nextProblem": "下一题",
+  "viewResults": "查看结果",
+  "levelNotFound": "找不到关卡",
+  "noResult": "没有结果数据",
+  "sGradeTime": "S {seconds}秒 · 间隔 {step}秒",
+  "@sGradeTime": {
+    "placeholders": {
+      "seconds": {"type": "String"},
+      "step": {"type": "String"}
+    }
+  },
+  "levelGradingStandard": "时间满分(50): 每题 {seconds} 秒内",
+  "@levelGradingStandard": {
+    "placeholders": {
+      "seconds": {"type": "String"}
+    }
+  },
+  "levelGradingNextStep": "等级: 100分 S · 90~99 A · 80~89 B · 80分以下 C",
+  "divisionRemainderHint": "商 R 余数 (例: 7R3)",
+  "divisionRemainderSequentialHint": "商 → R → 余数",
+  "interceptSequentialHint": "x截距 → , → y截距",
+  "singleInterceptHint": "仅输入数字",
+  "linearEquationSequentialHint": "m → , → b 顺序输入",
+  "linearEquationInputHint": "点击 m = · b = 后用手写或键盘输入（默认: m）",
+  "xyPairInputHint": "点击 x = · y = 后输入（默认: x，x 完成后移到 y）",
+  "xyPairSequentialHint": "x → , → y",
+  "linearEquationFieldM": "m (斜率)",
+  "linearEquationFieldB": "b (y截距)",
+  "multipleChoiceHint": "选择选项 (1~{count})",
+  "@multipleChoiceHint": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "slopeRankTouchHint": "请点击选项",
+  "solutionHintButton": "提示",
+  "solutionHintTapToClose": "点击屏幕关闭",
+  "answerHandwriting": "手写输入",
+  "answerKeyboardInput": "键盘",
+  "answerRecognize": "识别",
+  "answerInkClear": "清除",
+  "answerInkUnsupported": "手写输入仅支持 Android/iOS",
+  "answerInkRecognizing": "识别中…",
+  "answerKeypadMode": "手写模式",
+  "wordSelectTheme": "选择主题",
+  "wordThemeWordCount": "{count}个单词",
+  "@wordThemeWordCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordModeStudy": "学习",
+  "wordModeTest": "测试",
+  "wordModeStudyHint": "闪现释义/拼写后，从相似选项中选择",
+  "wordModeTestHint": "看中文释义，选择英文单词",
+  "wordCountLabel": "单词数",
+  "wordStudyLearnTitle": "学习 — 选释义",
+  "wordStudyRecallTitle": "学习 — 选英文",
+  "wordStudyProgress": "学习 {current}/{total}",
+  "@wordStudyProgress": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordStudyComplete": "学习完成",
+  "wordStudyFinishedMessage": "已完成 {count} 个单词的学习",
+  "@wordStudyFinishedMessage": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordStudyWaitChoices": "闪动结束后显示选项",
+  "wordPickMeaning": "选择正确的韩文释义",
+  "wordPickEnglish": "选择正确的英文单词",
+  "wordPlayWord": "单词发音",
+  "wordPlayMeaning": "释义发音",
+  "wordQuizPrompt": "英语单词是?",
+  "wordQuizComplete": "主题完成!",
+  "wordCorrectCount": "正确: {count}/{total}",
+  "@wordCorrectCount": {
+    "placeholders": {
+      "count": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordWrongPoolTitle": "错题汇总",
+  "wordWrongPoolSubtitle": "连续答对3次将从错题中移除",
+  "wordWrongPoolCount": "错题 {count}个",
+  "@wordWrongPoolCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "wordWrongPoolEmptyHint": "主题测验中答错的单词会显示在这里",
+  "wordWrongPoolEmpty": "没有错题",
+  "wordWrongPoolStart": "练习错题",
+  "wordWrongPoolPrompt": "错题 — 英语单词是?",
+  "wordWrongPoolComplete": "错题练习完成",
+  "wordWrongPoolStreakHint": "同一单词连续答对3次将从错题中移除",
+  "wordWrongPoolStreakCount": "连续 {current}/{total}",
+  "@wordWrongPoolStreakCount": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "wordWrongPoolRemoved": "已从错题中移除",
+  "wordWrongPoolProgress": "错题 {current}/{total}",
+  "@wordWrongPoolProgress": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "mathWrongPoolButton": "错题本({count})",
+  "@mathWrongPoolButton": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "mathWrongPoolTitle": "错题本",
+  "mathWrongPoolEmpty": "没有错题",
+  "mathWrongPoolNeedMore": "错题本需满{min}题才能练习",
+  "@mathWrongPoolNeedMore": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+  "categoryAddition": "加法",
+  "categorySubtraction": "减法",
+  "categoryMultiplication": "乘法",
+  "categoryDivision": "除法",
+  "categoryExponents": "指数法则",
+  "categoryBasicEquation": "基础方程",
+  "categoryDistributiveEquation": "分配·分数",
+  "categoryFractionEquation": "分式方程",
+  "categorySystemEquation": "方程组",
+  "categoryCountingPrinciple": "和·积法则",
+  "categoryPermutation": "排列",
+  "categoryCoordinatePlane": "坐标平面",
+  "categoryLinearFunction": "一次函数",
+  "sequenceA1dHint": "输入 a₁ 后点 [输入] → 再输入 d",
+  "sequenceA1dFieldA1": "a₁ (首项)",
+  "sequenceA1dFieldD": "d (公差)",
+  "sequenceA1dConfirm": "输入",
+  "sequenceSumEvenHint": "按 ① 首项+末项 → ② 相同和的对数 → ③ 积(和) 顺序输入",
+  "sequenceSumEvenFieldEnds": "首项+末项",
+  "sequenceSumEvenFieldPairs": "相同和的对数",
+  "sequenceSumEvenFieldTotal": "和",
+  "categoryArithmeticSequence": "等差数列",
+  "categoryLineSegmentRay": "线段·射线·直线",
+  "categorySegmentDistance": "两点距离",
+  "categoryVerticalAngles": "对顶角",
+  "categoryPointLinePlane": "点·线·面",
+  "categoryParallelAngles": "平行与角",
+  "categoryTriangleCongruence": "全等条件",
+  "geometryBranchPoint": "点",
+  "geometryBranchLine": "线",
+  "geometryBranchPlane": "面",
+  "answerPrefixHint": "答案：在 {prefix} 后输入",
+  "@answerPrefixHint": {
+    "placeholders": {
+      "prefix": {"type": "String"}
+    }
+  },
+  "errorPageNotFound": "找不到页面: {path}"
+}
