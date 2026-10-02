@@ -1,0 +1,352 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:morpheusmath/core/layout/responsive_layout.dart';
+import 'package:morpheusmath/core/theme/app_typography.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/chalkboard_frame.dart';
+import 'package:morpheusmath/features/science/domain/science_models.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/correct_answer_circle_overlay.dart';
+import 'package:morpheusmath/features/science/presentation/widgets/science_answer_tutor.dart';
+import 'package:morpheusmath/features/science/presentation/widgets/science_dual_pane_view.dart';
+
+/// 예측 객관식 — 질문·보기는 왼쪽, 은설/흑설 해설은 오른쪽 말풍선.
+class SciencePracticeBook extends StatelessWidget {
+  const SciencePracticeBook({
+    super.key,
+    required this.title,
+    required this.items,
+    required this.itemIndex,
+    required this.selected,
+    required this.answered,
+    required this.onSelect,
+    required this.onNext,
+    required this.onPrev,
+    this.onBackToList,
+    this.onNextUnit,
+    this.hasNextUnit = false,
+    this.nextUnitLabel = '다음 단원',
+  });
+
+  final String title;
+  final List<SciencePredictItem> items;
+  final int itemIndex;
+  final int? selected;
+  final bool answered;
+  final ValueChanged<int> onSelect;
+  final VoidCallback onNext;
+  final VoidCallback onPrev;
+
+  /// 마지막 문항을 확인한 뒤. 없으면 예전처럼 「처음으로」로 돌아간다.
+  final VoidCallback? onBackToList;
+  final VoidCallback? onNextUnit;
+  final bool hasNextUnit;
+  final String nextUnitLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    if (items.isEmpty) {
+      return const Center(
+        child: Text(
+          '이 별의 연습이 아직 없다.',
+          style: TextStyle(
+            color: Color(0xC0FFFFFF),
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+      );
+    }
+    final item = items[itemIndex.clamp(0, items.length - 1)];
+    final last = itemIndex >= items.length - 1;
+    final correctChoice = item.choices[item.correctIndex];
+
+    return ChalkboardFrame(
+      padding: EdgeInsets.all(scaledSpacing(context, 10)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  title,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTypography.chalkTitle(context),
+                ),
+              ),
+              Text(
+                '${itemIndex + 1}/${items.length}',
+                style: AppTypography.chalkLabel(context),
+              ),
+            ],
+          ),
+          SizedBox(height: scaledSpacing(context, 6)),
+          Expanded(
+            child: LayoutBuilder(
+              builder: (context, constraints) {
+                final sideBySide = constraints.maxWidth >= 420;
+                final question = _QuestionPane(
+                  item: item,
+                  selected: selected,
+                  answered: answered,
+                  onSelect: onSelect,
+                );
+                final tutor = ScienceAnswerTutor(
+                  itemIndex: itemIndex,
+                  answered: answered,
+                  correct: selected == item.correctIndex,
+                  correctChoice: correctChoice,
+                  why: item.why,
+                  whyPoints: item.whyPoints,
+                  compactBust: !sideBySide,
+                  sceneAsset: item.sceneAsset,
+                  graphAsset: item.imageAsset,
+                );
+                if (sideBySide) {
+                  return Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Expanded(flex: 3, child: question),
+                      SizedBox(width: scaledSpacing(context, 8)),
+                      Expanded(flex: 2, child: tutor),
+                    ],
+                  );
+                }
+                return Column(
+                  children: [
+                    Expanded(flex: 3, child: question),
+                    SizedBox(height: scaledSpacing(context, 6)),
+                    Expanded(flex: 2, child: tutor),
+                  ],
+                );
+              },
+            ),
+          ),
+          SizedBox(height: scaledSpacing(context, 6)),
+          Row(
+            children: [
+              TextButton(
+                onPressed: itemIndex > 0 ? onPrev : null,
+                child: const Text('이전'),
+              ),
+              const Spacer(),
+              if (answered && last && onBackToList != null)
+                Flexible(
+                  child: Wrap(
+                    alignment: WrapAlignment.end,
+                    spacing: scaledSpacing(context, 8),
+                    runSpacing: 4,
+                    children: [
+                      if (hasNextUnit && onNextUnit != null)
+                        FilledButton(
+                          onPressed: onNextUnit,
+                          child: Text(nextUnitLabel),
+                        ),
+                      OutlinedButton(
+                        onPressed: onBackToList,
+                        child: const Text('목록으로'),
+                      ),
+                    ],
+                  ),
+                )
+              else
+                FilledButton(
+                  onPressed: answered
+                      ? onNext
+                      : (selected == null
+                            ? null
+                            : () {
+                                HapticFeedback.lightImpact();
+                                onNext();
+                              }),
+                  child: Text(answered ? (last ? '처음으로' : '다음 문제') : '확인'),
+                ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _QuestionPane extends StatelessWidget {
+  const _QuestionPane({
+    required this.item,
+    required this.selected,
+    required this.answered,
+    required this.onSelect,
+  });
+
+  final SciencePredictItem item;
+  final int? selected;
+  final bool answered;
+  final ValueChanged<int> onSelect;
+
+  @override
+  Widget build(BuildContext context) {
+    final showCircle = answered && selected == item.correctIndex;
+    return Stack(
+      children: [
+        SingleChildScrollView(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                item.question,
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: scaledFont(context, 15),
+                  fontWeight: FontWeight.w700,
+                  height: 1.4,
+                ),
+              ),
+              if (item.imageAsset != null || item.sceneAsset != null) ...[
+                SizedBox(height: scaledSpacing(context, 8)),
+                ScienceRefImage(
+                  asset: item.imageAsset ?? item.sceneAsset!,
+                  height: 200,
+                ),
+              ],
+              SizedBox(height: scaledSpacing(context, 10)),
+              _ChoiceList(
+                item: item,
+                selected: selected,
+                answered: answered,
+                onSelect: onSelect,
+              ),
+            ],
+          ),
+        ),
+        if (showCircle)
+          const Positioned.fill(
+            child: IgnorePointer(
+              child: CorrectAnswerCircleOverlay(visible: true),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+class _ChoiceList extends StatelessWidget {
+  const _ChoiceList({
+    required this.item,
+    required this.selected,
+    required this.answered,
+    required this.onSelect,
+  });
+
+  final SciencePredictItem item;
+  final int? selected;
+  final bool answered;
+  final ValueChanged<int> onSelect;
+
+  bool get _grid {
+    if (item.choices.length != 4) return false;
+    return item.choices.every((c) => c.length <= 10);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    Widget tile(int i) => _ChoiceTile(
+      index: i,
+      text: item.choices[i],
+      selected: selected == i,
+      answered: answered,
+      correct: i == item.correctIndex,
+      onTap: answered ? null : () => onSelect(i),
+      compact: _grid,
+    );
+    if (!_grid) {
+      return Column(
+        children: [for (var i = 0; i < item.choices.length; i++) tile(i)],
+      );
+    }
+    return Column(
+      children: [
+        Row(
+          children: [
+            Expanded(child: tile(0)),
+            SizedBox(width: scaledSpacing(context, 8)),
+            Expanded(child: tile(1)),
+          ],
+        ),
+        Row(
+          children: [
+            Expanded(child: tile(2)),
+            SizedBox(width: scaledSpacing(context, 8)),
+            Expanded(child: tile(3)),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+class _ChoiceTile extends StatelessWidget {
+  const _ChoiceTile({
+    required this.index,
+    required this.text,
+    required this.selected,
+    required this.answered,
+    required this.correct,
+    required this.onTap,
+    this.compact = false,
+  });
+
+  final int index;
+  final String text;
+  final bool selected;
+  final bool answered;
+  final bool correct;
+  final VoidCallback? onTap;
+  final bool compact;
+
+  @override
+  Widget build(BuildContext context) {
+    Color border = Colors.white24;
+    Color fill = Colors.white.withValues(alpha: 0.04);
+    if (answered && correct) {
+      border = const Color(0xFF81C784);
+      fill = const Color(0xFF1B5E20).withValues(alpha: 0.45);
+    } else if (answered && selected && !correct) {
+      border = const Color(0xFFE57373);
+      fill = const Color(0xFFB71C1C).withValues(alpha: 0.35);
+    } else if (selected) {
+      border = const Color(0xFFFFF59D);
+      fill = Colors.white.withValues(alpha: 0.12);
+    }
+
+    return Padding(
+      padding: EdgeInsets.only(bottom: scaledSpacing(context, 6)),
+      child: Material(
+        color: fill,
+        borderRadius: BorderRadius.circular(10),
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(10),
+          child: Container(
+            width: double.infinity,
+            alignment: compact ? Alignment.center : Alignment.centerLeft,
+            padding: EdgeInsets.symmetric(
+              horizontal: scaledSpacing(context, 10),
+              vertical: scaledSpacing(context, compact ? 12 : 8),
+            ),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(10),
+              border: Border.all(color: border),
+            ),
+            child: Text(
+              compact ? text : '${index + 1}. $text',
+              style: TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.w700,
+                fontSize: scaledFont(context, 14),
+                height: 1.3,
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
