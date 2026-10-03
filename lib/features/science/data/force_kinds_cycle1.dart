@@ -112,7 +112,7 @@ class ForceKindsCycle1 {
       kind: ScienceNodeKind.theory,
       titleKo: '탄성력',
       subtitleKo: '늘인 만큼 되돌리려 한다',
-      goalKo: '방향은 변형의 반대, 세기는 늘어난 길이에 비례함을 읽는다. F=−kx 이름은 부르지 않는다.',
+      goalKo: '방향은 변형의 반대, 세기는 늘어난 길이에 비례함을 읽는다.',
       playable: true,
     ),
     ScienceLevel(
@@ -148,7 +148,7 @@ class ForceKindsCycle1 {
       kind: ScienceNodeKind.theory,
       titleKo: '알짜힘과 운동',
       subtitleKo: '남는 힘이 속력·방향을 가르는 이유',
-      goalKo: '알짜힘 0이면 정지 또는 등속. 나란하면 속력, 수직이면 방향, 비스듬하면 둘 다. F=ma는 쓰지 않는다.',
+      goalKo: '알짜힘 0이면 정지 또는 등속. 나란하면 속력, 수직이면 방향, 비스듬하면 둘 다.',
       playable: true,
     ),
     ScienceLevel(

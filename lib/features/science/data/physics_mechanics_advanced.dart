@@ -120,7 +120,7 @@ class PhysicsMechanicsAdvanced {
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-A-5',
-      question: '한 줄이 아닌 옆에서 미는 손은 이 별의 합성 규칙으로?',
+      question: '한 줄이 아닌 옆에서 미는 손은 합성 규칙으로?',
       choices: [
         '지금은 같은 줄만 더하고 뺀다',
         '그냥 숫자만 더하면 된다',
@@ -627,7 +627,7 @@ class PhysicsMechanicsAdvanced {
       question: '주사기를 눌러 부피를 반으로 줄였다(온도 비슷). 압력은?',
       choices: ['거의 두 배', '반', '그대로', '0'],
       correctIndex: 0,
-      why: '같은 공기 덩어리를 줄이면 벽이 더 자주 맞는다. 곱 숙제 전에 장면.',
+      why: '같은 공기 덩어리를 줄이면 벽이 더 자주 맞는다. 곱 계산 전에 장면부터.',
     ),
     SciencePredictItem(
       id: 'P-FL-04-A-2',
@@ -674,12 +674,12 @@ class PhysicsMechanicsAdvanced {
     ),
     SciencePredictItem(
       id: 'P-FL-05-A-3',
-      question: '보일 별의 과자봉지와 샤를 별의 따뜻한 풍선을 가르면?',
+      question: '보일 법칙의 과자봉지와 샤를 법칙의 따뜻한 풍선을 가르면?',
       choices: [
         '하나는 바깥 압력, 하나는 온도가 칸을 민다',
         '둘 다 질량이 0이다',
         '둘 다 전류다',
-        '이름이 같아서 한 별이다',
+        '이름이 같아서 한 법칙이다',
       ],
       correctIndex: 0,
       why: '무엇을 붙잡았는지가 갈래다.',

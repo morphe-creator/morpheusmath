@@ -867,7 +867,7 @@ class ForceKindsPractice {
       choices: ['점토', '둘 다 중력', '스펀지', '둘 다 없다'],
       correctIndex: 2,
       why: '스펀지만 모양을 되찾는 장면이다. '
-          '점토처럼 눌러도 그대로인 것은 이 별의 탄성이 아니다.',
+          '점토처럼 눌러도 그대로인 것은 탄성이 아니다.',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-03-P-23',

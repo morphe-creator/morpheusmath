@@ -544,7 +544,7 @@ class PhysicsForest {
       kind: ScienceNodeKind.lab,
       titleKo: '보일·샤를·몰수 실험',
       subtitleKo: '실린더 입자, 고정핀, 넣는 기체, 절대 0도',
-      goalKo: '온도를 붙잡으면 보일, 압력을 대기에 맞추면 샤를, 기체를 더 넣으면 몰수. 식은 쓰지 않는다.',
+      goalKo: '온도를 붙잡으면 보일, 압력을 대기에 맞추면 샤를, 기체를 더 넣으면 몰수.',
       playable: true,
     ),
     ScienceLevel(
@@ -949,7 +949,7 @@ class PhysicsForest {
       kind: ScienceNodeKind.lab,
       titleKo: '열이 옮기는 세 길 실험',
       subtitleKo: '금속 막대, 공기 순환, 태양과 지구',
-      goalKo: '전도·대류·복사를 장면으로 가른다. 식은 쓰지 않는다.',
+      goalKo: '전도·대류·복사를 장면으로 가른다.',
       playable: true,
     ),
     ScienceLevel(
@@ -958,7 +958,7 @@ class PhysicsForest {
       kind: ScienceNodeKind.theory,
       titleKo: '비열과 열팽창',
       subtitleKo: '같은 열인데 온도가 다른 이유, 자리가 넓어지는 이유',
-      goalKo: '비열은 정성으로, 팽창은 입자 거리로 읽는다. Q=cmΔT 계산은 하지 않는다.',
+      goalKo: '비열은 정성으로, 팽창은 입자 거리로 읽는다.',
       playable: true,
     ),
     ScienceLevel(
@@ -976,7 +976,7 @@ class PhysicsForest {
       kind: ScienceNodeKind.lab,
       titleKo: '비열과 열팽창 실험',
       subtitleKo: '바이메탈, 철길 틈, 물과 기름',
-      goalKo: '잘 늘어나는 쪽으로 휘고, 물은 온도가 잘 안 변한다. 식은 계산하지 않는다.',
+      goalKo: '잘 늘어나는 쪽으로 휘고, 물은 온도가 잘 안 변한다.',
       playable: true,
     ),
     ScienceLevel(

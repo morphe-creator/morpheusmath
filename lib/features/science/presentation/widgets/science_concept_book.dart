@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/theme/app_typography.dart';
@@ -23,6 +25,7 @@ class ScienceConceptBook extends StatefulWidget {
     this.onQuizResult,
     this.pointsLabel = '요점',
     this.storyLabel = '이야기',
+    this.random,
   });
 
   final List<ScienceDualPage> pages;
@@ -39,6 +42,9 @@ class ScienceConceptBook extends StatefulWidget {
   final String pointsLabel;
   final String storyLabel;
 
+  /// 암기 퀴즈 보기 섞기용. 테스트에서 시드를 넣을 수 있다.
+  final Random? random;
+
   @override
   State<ScienceConceptBook> createState() => _ScienceConceptBookState();
 }
@@ -47,6 +53,17 @@ class _ScienceConceptBookState extends State<ScienceConceptBook> {
   late final PageController _controller;
   int? _quizSelected;
   var _quizAnswered = false;
+
+  /// 암기 퀴즈 보기를 한 번만 섞어 둔 사본. 쪽을 오가도 순서가 바뀌지 않는다.
+  final Map<int, SciencePredictItem> _shuffledQuizzes = {};
+  late final Random _random = widget.random ?? Random();
+
+  SciencePredictItem _shuffledQuizAt(int qi) {
+    return _shuffledQuizzes.putIfAbsent(
+      qi,
+      () => widget.memory!.quizzes[qi].shuffledChoices(_random),
+    );
+  }
 
   int get _storyCount => widget.pages.length;
 
@@ -73,7 +90,7 @@ class _ScienceConceptBookState extends State<ScienceConceptBook> {
     final quizzes = widget.memory?.quizzes ?? const <SciencePredictItem>[];
     final qi = widget.pageIndex - _storyCount - 1;
     if (qi < 0 || qi >= quizzes.length) return null;
-    return quizzes[qi];
+    return _shuffledQuizAt(qi);
   }
 
   @override
@@ -85,6 +102,9 @@ class _ScienceConceptBookState extends State<ScienceConceptBook> {
   @override
   void didUpdateWidget(covariant ScienceConceptBook oldWidget) {
     super.didUpdateWidget(oldWidget);
+    if (!identical(oldWidget.memory, widget.memory)) {
+      _shuffledQuizzes.clear();
+    }
     if (oldWidget.pageIndex != widget.pageIndex &&
         _controller.hasClients &&
         _controller.page?.round() != widget.pageIndex) {
@@ -124,6 +144,8 @@ class _ScienceConceptBookState extends State<ScienceConceptBook> {
     if (_onQuiz && !_quizAnswered) {
       final item = _quizItem;
       if (item == null) return;
+      // 보기를 고르기 전에는 확인을 눌러도 기록하지 않는다.
+      if (_quizSelected == null) return;
       setState(() => _quizAnswered = true);
       widget.onQuizResult?.call(_quizSelected == item.correctIndex);
       return;
@@ -191,6 +213,9 @@ class _ScienceConceptBookState extends State<ScienceConceptBook> {
     );
   }
 
+  bool get _quizNeedsSelection =>
+      _onQuiz && !_quizAnswered && _quizSelected == null;
+
   String get _nextLabel {
     final last = widget.pageIndex >= _totalCount - 1;
     if (_onQuiz && !_quizAnswered) return '확인';
@@ -251,7 +276,7 @@ class _ScienceConceptBookState extends State<ScienceConceptBook> {
                 if (i == _storyCount) {
                   return _MemoryView(pack: widget.memory!);
                 }
-                final quiz = widget.memory!.quizzes[i - _storyCount - 1];
+                final quiz = _shuffledQuizAt(i - _storyCount - 1);
                 return _MemoryQuizView(
                   item: quiz,
                   selected: _quizSelected,
@@ -302,7 +327,7 @@ class _ScienceConceptBookState extends State<ScienceConceptBook> {
                 )
               else
                 TextButton(
-                  onPressed: _next,
+                  onPressed: _quizNeedsSelection ? null : _next,
                   child: Text(_nextLabel),
                 ),
             ],

@@ -1920,7 +1920,7 @@ class ScienceSubjectPractice {
         '뼈 대신 세포를 둘러싼다',
       ],
       correctIndex: 1,
-      why: '③은 마이토콘드리아다. 2022 용어. 엽록체(⑥)와 하는 일을 구별한다.',
+      why: '③은 마이토콘드리아다. 엽록체(⑥)와 하는 일을 구별한다.',
       imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
@@ -3703,7 +3703,7 @@ class ScienceSubjectPractice {
         '별들이 북극성을 중심으로 돈다',
       ],
       correctIndex: 0,
-      why: '족보 단골. 별자리의 철은 공전.',
+      why: '계절에 따라 보이는 별자리가 달라지는 것은 지구의 공전 때문이다.',
     ),
     SciencePredictItem(
       id: 'E-SUN-02-P-7',
@@ -3818,7 +3818,7 @@ class ScienceSubjectPractice {
         '별들이 북극성을 중심으로 돈다',
       ],
       correctIndex: 0,
-      why: '족보의 반대 보기. 일주·낮밤·북극성 둘레는 자전.',
+      why: '계절에 따라 별자리가 달라지는 것은 공전 때문이다. 낮과 밤, 일주 운동, 북극성 둘레의 회전은 자전 때문이다.',
     ),
     SciencePredictItem(
       id: 'E-SUN-02-P-17',
@@ -3897,7 +3897,7 @@ class ScienceSubjectPractice {
         '자전은 하루의 낮밤·일주이지, 한 달의 상대 위치가 아니라서',
       ],
       correctIndex: 3,
-      why: '이웃 별(달의 운동)과 시계를 구별한다. 하루와 한 달이 다르다.',
+      why: '달의 운동과 시계를 구별한다. 하루와 한 달이 다르다.',
     ),
     SciencePredictItem(
       id: 'E-SUN-02-P-24',
@@ -3968,7 +3968,7 @@ class ScienceSubjectPractice {
     ),
     SciencePredictItem(
       id: 'E-SUN-03-P-7',
-      question: '일식에서 태양이 가려지는 방향으로 알맞은 것은?',
+      question: '북반구에서 남쪽 하늘을 볼 때, 일식에서 태양이 가려지는 방향으로 알맞은 것은?',
       choices: [
         '오른쪽부터 가려지고 오른쪽부터 빠져나온다',
         '왼쪽부터 가려지고 왼쪽부터 빠져나온다',
@@ -3976,7 +3976,7 @@ class ScienceSubjectPractice {
         '아래부터만 빠져나온다',
       ],
       correctIndex: 0,
-      why: '월식은 왼쪽부터. 족보 단골 방향.',
+      why: '달은 태양 앞을 서쪽에서 동쪽으로 지나간다. 그래서 태양의 서쪽(남쪽을 보고 선 사람 기준 오른쪽)부터 가려지고, 같은 오른쪽부터 다시 드러난다.',
     ),
     SciencePredictItem(
       id: 'E-SUN-03-P-8',
@@ -4056,7 +4056,7 @@ class ScienceSubjectPractice {
     ),
     SciencePredictItem(
       id: 'E-SUN-03-P-16',
-      question: '월식에서 달이 가려지는 방향으로 알맞은 것은?',
+      question: '북반구에서 남쪽 하늘을 볼 때, 월식에서 달이 가려지는 방향으로 알맞은 것은?',
       choices: [
         '왼쪽부터 가려지고 왼쪽부터 빠져나온다',
         '오른쪽부터 가려지고 오른쪽부터 빠져나온다',
@@ -4064,7 +4064,7 @@ class ScienceSubjectPractice {
         '아래부터만 빠져나온다',
       ],
       correctIndex: 0,
-      why: '일식은 오른쪽부터. 족보 단골 방향을 구별한다.',
+      why: '달은 서쪽에서 동쪽으로 움직여 지구 그림자 속으로 들어간다. 그래서 달의 동쪽(남쪽을 보고 선 사람 기준 왼쪽)부터 가려지고, 같은 왼쪽부터 다시 밝아진다.',
     ),
     SciencePredictItem(
       id: 'E-SUN-03-P-17',
@@ -4771,7 +4771,7 @@ class ScienceSubjectPractice {
         '기관차가 물건을 멀리 옮긴 것',
       ],
       correctIndex: 0,
-      why: '가설 문장은 탐구 별의 도구다. 문명의 영향 사례가 아니다.',
+      why: '가설 문장은 탐구 과정의 도구다. 문명의 영향 사례가 아니다.',
     ),
     SciencePredictItem(
       id: 'S-LIFE-01-P-7',
@@ -4804,7 +4804,7 @@ class ScienceSubjectPractice {
         '판의 경계를 그린 것',
       ],
       correctIndex: 2,
-      why: '문명의 지도가 바뀐 자리다. 가설 문장은 탐구 별의 도구다.',
+      why: '문명의 지도가 바뀐 자리다. 가설 문장은 탐구 과정의 도구다.',
     ),
     SciencePredictItem(
       id: 'S-LIFE-01-P-11',
@@ -4939,15 +4939,15 @@ class ScienceSubjectPractice {
     ),
     SciencePredictItem(
       id: 'S-LIFE-01-P-24',
-      question: '이 단원의 숙제에 가까운 것은?',
+      question: '화석 연료를 많이 태울 때 생기는 문제로 알맞은 것은?',
       choices: [
-        '에너지 사용을 줄이는 실천',
-        '공식 목록을 늘리는 일',
-        '에이크만의 가설 문장을 외우는 일',
-        '가열 곡선 숫자를 외우는 일',
+        '지구가 더 빨리 돈다',
+        '산소가 지구에서 모두 없어진다',
+        '별빛이 어두워진다',
+        '이산화탄소가 늘어 지구 온난화에 영향을 준다',
       ],
-      correctIndex: 0,
-      why: '문명의 사례를 남기고, 쓰는 양을 줄이는 쪽으로 돌린다.',
+      correctIndex: 3,
+      why: '화석 연료를 태우면 이산화탄소가 나온다. 이산화탄소는 열을 가두는 기체라 많아질수록 지구가 더 따뜻해진다.',
     ),
     SciencePredictItem(
       id: 'S-LIFE-01-P-25',
