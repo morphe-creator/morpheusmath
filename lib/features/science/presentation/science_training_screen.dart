@@ -1,12 +1,17 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/widgets/pannable_map_viewport.dart';
 import 'package:morpheusmath/core/services/content_progression.dart';
 import 'package:morpheusmath/core/services/homework_play_session.dart';
+import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
+import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/features/science/data/science_exam.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/wallet_star_app_bar_action.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/science/data/force_mechanics_cycle2.dart';
@@ -16,9 +21,12 @@ import 'package:morpheusmath/features/science/data/science_lab_forest.dart';
 import 'package:morpheusmath/features/science/data/science_middle1.dart';
 import 'package:morpheusmath/features/science/data/science_subject_forest.dart';
 import 'package:morpheusmath/features/science/data/science_score_repository.dart';
+import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/lab_chrome.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
+import 'package:morpheusmath/features/science/presentation/science_infographic_gallery_screen.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_constellation.dart';
+import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 
 enum ScienceCampus { learning, lab }
 
@@ -26,7 +34,7 @@ enum ScienceGradeFilter { all, middle1, middle2, high1IntegratedScience2 }
 
 enum ScienceBrowseMode { concept, grade }
 
-/// 과학학습소 · 과학실험소 맵. 비관리자는 경로 순차 해금(이전 클리어 필요).
+/// 과학학습소는 경로를 순차로 열고, 과학실험소는 무료로 전면 개방한다.
 class ScienceTrainingScreen extends ConsumerStatefulWidget {
   const ScienceTrainingScreen({
     super.key,
@@ -189,37 +197,44 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
     super.dispose();
   }
 
-  List<double> _zoneStarts() {
+  List<double> _zoneStarts(double scale) {
     final starts = <double>[];
-    var x = _mapStartPadding;
+    var x = _mapStartPadding * scale;
     for (final zone in _zones) {
       starts.add(x);
-      x += math.max(zone.levels.length, 1) * _nodeSpacing + _zoneGap;
+      x +=
+          math.max(zone.levels.length, 1) * _nodeSpacing * scale +
+          _zoneGap * scale;
     }
     return starts;
   }
 
-  double get _mapWidth {
-    final starts = _zoneStarts();
+  double _mapWidth(double scale) {
+    final starts = _zoneStarts(scale);
     if (starts.isEmpty) return 400;
     final last = _zones.last;
     return starts.last +
-        math.max(last.levels.length, 1) * _nodeSpacing +
-        _mapEndPadding;
+        math.max(last.levels.length, 1) * _nodeSpacing * scale +
+        _mapEndPadding * scale;
   }
 
-  Offset _nodePoint(int zoneIndex, int localIndex, double height) {
-    final starts = _zoneStarts();
-    final x = starts[zoneIndex] + localIndex * _nodeSpacing;
+  Offset _nodePoint(
+    int zoneIndex,
+    int localIndex,
+    double height,
+    double scale,
+  ) {
+    final starts = _zoneStarts(scale);
+    final x = starts[zoneIndex] + localIndex * _nodeSpacing * scale;
     final wave = math.sin(localIndex * 0.72 + zoneIndex * 0.35 + 0.4);
-    return Offset(x, height * 0.50 + wave * _pathAmplitude);
+    return Offset(x, height * 0.50 + wave * _pathAmplitude * scale);
   }
 
-  List<Offset> _allPoints(double height) {
+  List<Offset> _allPoints(double height, double scale) {
     final points = <Offset>[];
     for (var z = 0; z < _zones.length; z++) {
       for (var i = 0; i < _zones[z].levels.length; i++) {
-        points.add(_nodePoint(z, i, height));
+        points.add(_nodePoint(z, i, height, scale));
       }
     }
     return points;
@@ -233,8 +248,12 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
     ScienceLevel level,
     bool unlockAll,
     ScienceScoreRepository scores,
+    Set<String> directUnlocks,
   ) {
+    // 과학실험소는 성적·진도·별과 관계없이 처음부터 모두 이용한다.
+    if (_isLabCampus || level.isLab) return level.playable;
     if (unlockAll) return true;
+    if (directUnlocks.contains(level.id)) return true;
     if (!level.playable) return false;
     final levels = _flatLevels;
     final index = levels.indexWhere((l) => l.id == level.id);
@@ -249,15 +268,66 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
     );
   }
 
-  void _onLevelTap(
+  Future<void> _onLevelTap(
     ScienceLevel level,
     bool unlockAll,
     ScienceScoreRepository scores,
-  ) {
-    if (!_unlocked(level, unlockAll, scores)) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text(ContentProgression.lockedMessageKo)),
+    Set<String> directUnlocks,
+  ) async {
+    if (!level.playable) return;
+    if (_isLabCampus || level.isLab) {
+      _showLevelSheet(level);
+      return;
+    }
+    if (!_unlocked(level, unlockAll, scores, directUnlocks)) {
+      final prefs = ref.read(sharedPreferencesProvider);
+      final wallet = ref.read(gamificationRepositoryProvider);
+      final cost = ContentProgression.directUnlockCost(
+        wholeTreeCost: StarEconomy.curriculumTreePassRedCost,
+        activeContentCount: _flatLevels.where((item) => item.playable).length,
       );
+      final confirmed = await showDialog<bool>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          title: const Text('과학 레벨 바로 열기'),
+          content: Text(
+            '순서대로 학습하지 않아도 이 레벨을 바로 열 수 있어요.\n\n'
+            '만능별 $cost개를 사용할까요?\n'
+            '현재 보유: 만능별 ${wallet.redStars}개',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(dialogContext).pop(false),
+              child: const Text('취소'),
+            ),
+            FilledButton(
+              onPressed: wallet.redStars < cost
+                  ? null
+                  : () => Navigator.of(dialogContext).pop(true),
+              child: Text('만능별 $cost개로 열기'),
+            ),
+          ],
+        ),
+      );
+      if (confirmed != true || !mounted) return;
+      final spent = await wallet.spendStars(
+        StarKind.red,
+        cost,
+        category: StarLedgerCategory.scienceLesson,
+        labelKo: '과학 레벨 바로 해금',
+        contentId: level.id,
+      );
+      if (!spent) {
+        if (mounted) {
+          ScaffoldMessenger.of(
+            context,
+          ).showSnackBar(const SnackBar(content: Text('만능별이 부족해요.')));
+        }
+        return;
+      }
+      await ContentProgression.addDirectUnlock(prefs, level.id);
+      ref.read(cloudSyncServiceProvider).pushTreePasses().ignore();
+      if (mounted) setState(() {});
       return;
     }
     _showLevelSheet(level);
@@ -354,6 +424,27 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
                   height: 1.4,
                 ),
               ),
+              if (level.isLab) ...[
+                const SizedBox(height: 12),
+                const Row(
+                  children: [
+                    Icon(
+                      Icons.lock_open_rounded,
+                      color: Color(0xFF80CBC4),
+                      size: 18,
+                    ),
+                    SizedBox(width: 7),
+                    Text(
+                      '무료 콘텐츠 · 별 소모 없음',
+                      style: TextStyle(
+                        color: Color(0xFFB2DFDB),
+                        fontSize: 13,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ],
+                ),
+              ],
               const SizedBox(height: 16),
               FilledButton(
                 onPressed: level.playable
@@ -379,11 +470,61 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
     );
   }
 
+  List<Widget> _labChips() => [
+    for (final domain in const [PhysicsDomain.physics, PhysicsDomain.chemistry])
+      Padding(
+        padding: const EdgeInsets.only(right: 8),
+        child: _DomainChip(
+          label: domain.titleKo,
+          selected: _labDomain == domain,
+          onTap: () => _selectDomain(domain),
+        ),
+      ),
+  ];
+
+  List<Widget> _conceptChips() => [
+    Padding(
+      padding: const EdgeInsets.only(right: 8),
+      child: _DomainChip(
+        label: '전체 개념',
+        selected: _showAllConcepts,
+        onTap: _selectAllConcepts,
+      ),
+    ),
+    for (final domain in PhysicsDomain.values)
+      Padding(
+        padding: const EdgeInsets.only(right: 8),
+        child: _DomainChip(
+          label: domain.titleKo,
+          selected: !_showAllConcepts && _domain == domain,
+          onTap: () => _selectDomain(domain),
+        ),
+      ),
+  ];
+
+  List<Widget> _gradeChips() => [
+    for (final grade in ScienceGradeFilter.values)
+      Padding(
+        padding: const EdgeInsets.only(right: 8),
+        child: _DomainChip(
+          label: switch (grade) {
+            ScienceGradeFilter.all => '전체 학년',
+            ScienceGradeFilter.middle1 => '중1',
+            ScienceGradeFilter.middle2 => '중2',
+            ScienceGradeFilter.high1IntegratedScience2 => '고1 통합과학',
+          },
+          selected: _gradeFilter == grade,
+          onTap: () => _selectGrade(grade),
+        ),
+      ),
+  ];
+
   @override
   Widget build(BuildContext context) {
     final prefs = ref.watch(sharedPreferencesProvider);
     final testerActive = prefs.getBool(_testerUnlockKey) ?? false;
     final unlockAll = testerActive || ContentProgression.unlockAll(prefs);
+    final directUnlocks = ContentProgression.directUnlockIds(prefs);
     final scores = ref.watch(scienceScoreRepositoryProvider);
     return PopScope(
       canPop: context.canPop(),
@@ -415,8 +556,8 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
                     title: _isLabCampus ? '과학실험소' : '과학학습소',
                     subtitle: _isLabCampus
                         ? (_labDomain == PhysicsDomain.chemistry
-                              ? '중화점 · 자리바꿈 · 불꽃색'
-                              : '수레·낙하·열·전기·기체·광학')
+                              ? '모든 실험 무료 · 중화점·자리바꿈·불꽃색'
+                              : '모든 실험 무료 · 수레·낙하·열·전기·기체·광학')
                         : (_showAllConcepts
                               ? '물리·화학·생명·지구과학 전체 개념'
                               : _domain.subtitleKo),
@@ -434,133 +575,91 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
                         context.go(AppRoutes.classroomScience);
                       }
                     },
-                    trailing: const WalletStarAppBarAction(
-                      focus: StarKind.blue,
+                    trailing: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        if (!_isLabCampus) ...[
+                          TextButton(
+                            key: const ValueKey('science-exam-open'),
+                            onPressed: () => context.push(
+                              AppRoutes.curriculumExam,
+                              extra: ScienceExam.setupArgs(
+                                zones: _zones,
+                                accent: _mapAccent,
+                              ),
+                            ),
+                            style: TextButton.styleFrom(
+                              foregroundColor: LabChrome.cream,
+                              backgroundColor: Colors.black.withValues(
+                                alpha: 0.35,
+                              ),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 8,
+                              ),
+                              minimumSize: Size.zero,
+                              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                              side: BorderSide(
+                                color: LabChrome.cream.withValues(alpha: 0.45),
+                              ),
+                            ),
+                            child: const Text(
+                              '모의시험',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w800,
+                                fontSize: 12,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                        ],
+                        const WalletStarAppBarAction(
+                          focus: StarKind.blue,
+                        ),
+                      ],
                     ),
                   ),
-                  if (!_isLabCampus)
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(12, 0, 12, 4),
-                      child: SizedBox(
-                        height: 34,
-                        child: Row(
-                          children: [
-                            Expanded(
-                              child: _DomainChip(
-                                label: '개념별 보기',
-                                selected:
-                                    _browseMode == ScienceBrowseMode.concept,
-                                onTap: () => _selectBrowseMode(
-                                  ScienceBrowseMode.concept,
-                                ),
-                              ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 0, 12, 4),
+                    child: SizedBox(
+                      height: 34,
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: ListView(
+                              scrollDirection: Axis.horizontal,
+                              children: _isLabCampus
+                                  ? _labChips()
+                                  : (_browseMode == ScienceBrowseMode.concept
+                                        ? _conceptChips()
+                                        : _gradeChips()),
                             ),
+                          ),
+                          if (!_isLabCampus) ...[
                             const SizedBox(width: 8),
-                            Expanded(
-                              child: _DomainChip(
-                                label: '학년별 보기',
-                                selected:
-                                    _browseMode == ScienceBrowseMode.grade,
-                                onTap: () =>
-                                    _selectBrowseMode(ScienceBrowseMode.grade),
-                              ),
+                            ScienceBrowseModeToggle(
+                              mode: _browseMode,
+                              onChanged: _selectBrowseMode,
                             ),
                           ],
-                        ),
+                        ],
                       ),
                     ),
-                  if (_isLabCampus)
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(12, 0, 12, 4),
-                      child: SizedBox(
-                        height: 34,
-                        child: ListView(
-                          scrollDirection: Axis.horizontal,
-                          children: [
-                            for (final domain in const [
-                              PhysicsDomain.physics,
-                              PhysicsDomain.chemistry,
-                            ])
-                              Padding(
-                                padding: const EdgeInsets.only(right: 8),
-                                child: _DomainChip(
-                                  label: domain.titleKo,
-                                  selected: _labDomain == domain,
-                                  onTap: () => _selectDomain(domain),
-                                ),
-                              ),
-                          ],
-                        ),
-                      ),
-                    )
-                  else if (_browseMode == ScienceBrowseMode.concept)
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(12, 0, 12, 4),
-                      child: SizedBox(
-                        height: 34,
-                        child: ListView(
-                          scrollDirection: Axis.horizontal,
-                          children: [
-                            Padding(
-                              padding: const EdgeInsets.only(right: 8),
-                              child: _DomainChip(
-                                label: '전체 개념',
-                                selected: _showAllConcepts,
-                                onTap: _selectAllConcepts,
-                              ),
-                            ),
-                            for (final domain in PhysicsDomain.values)
-                              Padding(
-                                padding: const EdgeInsets.only(right: 8),
-                                child: _DomainChip(
-                                  label: domain.titleKo,
-                                  selected:
-                                      !_showAllConcepts && _domain == domain,
-                                  onTap: () => _selectDomain(domain),
-                                ),
-                              ),
-                          ],
-                        ),
-                      ),
-                    )
-                  else
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(12, 0, 12, 4),
-                      child: SizedBox(
-                        height: 34,
-                        child: ListView(
-                          scrollDirection: Axis.horizontal,
-                          children: [
-                            for (final grade in ScienceGradeFilter.values)
-                              Padding(
-                                padding: const EdgeInsets.only(right: 8),
-                                child: _DomainChip(
-                                  label: switch (grade) {
-                                    ScienceGradeFilter.all => '전체 학년',
-                                    ScienceGradeFilter.middle1 => '중1',
-                                    ScienceGradeFilter.middle2 => '중2',
-                                    ScienceGradeFilter
-                                        .high1IntegratedScience2 =>
-                                      '고1 통합과학2',
-                                  },
-                                  selected: _gradeFilter == grade,
-                                  onTap: () => _selectGrade(grade),
-                                ),
-                              ),
-                          ],
-                        ),
-                      ),
-                    ),
+                  ),
                   Expanded(
                     child: LayoutBuilder(
                       builder: (context, constraints) {
-                        final height = constraints.maxHeight;
-                        final mapWidth = _mapWidth;
-                        final points = _allPoints(height);
-                        return SingleChildScrollView(
-                          controller: _scrollController,
-                          scrollDirection: Axis.horizontal,
-                          physics: const BouncingScrollPhysics(),
+                        final height = math.max(constraints.maxHeight, 320.0);
+                        final mapScale = responsiveValue(
+                          context: context,
+                          phone: 1.0,
+                          tablet: 1.18,
+                        );
+                        final mapWidth = _mapWidth(mapScale);
+                        final points = _allPoints(height, mapScale);
+                        return PannableMapViewport(
+                          horizontalController: _scrollController,
+                          horizontalPhysics: const BouncingScrollPhysics(),
                           child: SizedBox(
                             width: mapWidth,
                             height: height,
@@ -579,12 +678,27 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
                                 ),
                                 for (var z = 0; z < _zones.length; z++)
                                   Positioned(
-                                    left: _zoneStarts()[z] - 20,
+                                    left:
+                                        _zoneStarts(mapScale)[z] -
+                                        20 * mapScale,
                                     top: 10,
                                     child: ScienceZoneBanner(
                                       title: _zones[z].titleKo,
                                       subtitle: _zones[z].subtitleKo,
                                       accent: Color(_zones[z].accentValue),
+                                      actionLabel:
+                                          ScienceInfographicGalleryTarget.fromZoneId(
+                                                _zones[z].id,
+                                              ) ==
+                                              null
+                                          ? null
+                                          : '인포그래픽 모아보기',
+                                      onAction: () =>
+                                          openScienceInfographicGallery(
+                                            context,
+                                            zoneId: _zones[z].id,
+                                            zoneTitle: _zones[z].titleKo,
+                                          ),
                                     ),
                                   ),
                                 for (var z = 0; z < _zones.length; z++)
@@ -594,14 +708,29 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
                                     i++
                                   )
                                     Positioned(
-                                      left: _nodePoint(z, i, height).dx - 40,
-                                      top: _nodePoint(z, i, height).dy - 40,
+                                      left:
+                                          _nodePoint(
+                                            z,
+                                            i,
+                                            height,
+                                            mapScale,
+                                          ).dx -
+                                          40 * mapScale,
+                                      top:
+                                          _nodePoint(
+                                            z,
+                                            i,
+                                            height,
+                                            mapScale,
+                                          ).dy -
+                                          40 * mapScale,
                                       child: ScienceLevelNode(
                                         level: _zones[z].levels[i],
                                         unlocked: _unlocked(
                                           _zones[z].levels[i],
                                           unlockAll,
                                           scores,
+                                          directUnlocks,
                                         ),
                                         isCurrent: z == 0 && i == 0,
                                         stars: scores.starsForLevel(
@@ -610,11 +739,17 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
                                         letterGrade: scores.letterGradeForLevel(
                                           _zones[z].levels[i],
                                         ),
-                                        onTap: () => _onLevelTap(
-                                          _zones[z].levels[i],
-                                          unlockAll,
-                                          scores,
-                                        ),
+                                        scale: mapScale,
+                                        onTap: () {
+                                          unawaited(
+                                            _onLevelTap(
+                                              _zones[z].levels[i],
+                                              unlockAll,
+                                              scores,
+                                              directUnlocks,
+                                            ),
+                                          );
+                                        },
                                       ),
                                     ),
                               ],
@@ -667,6 +802,71 @@ class _DomainChip extends StatelessWidget {
             label,
             style: TextStyle(
               color: selected ? LabChrome.creamSoft : LabChrome.cream,
+              fontSize: 12,
+              fontWeight: FontWeight.w800,
+              height: 1.0,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// 개념별/학년별 보기 전환. 칩 줄 오른쪽에 붙는 작은 두 칸 버튼(칩과 다른 주황 계열).
+class ScienceBrowseModeToggle extends StatelessWidget {
+  const ScienceBrowseModeToggle({
+    super.key,
+    required this.mode,
+    required this.onChanged,
+  });
+
+  final ScienceBrowseMode mode;
+  final ValueChanged<ScienceBrowseMode> onChanged;
+
+  static const _accent = Color(0xFFFFB74D);
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: Colors.black.withValues(alpha: 0.35),
+        borderRadius: BorderRadius.circular(999),
+        border: Border.all(color: _accent.withValues(alpha: 0.7)),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          _segment('개념별', '개념별 보기', ScienceBrowseMode.concept),
+          _segment('학년별', '학년별 보기', ScienceBrowseMode.grade),
+        ],
+      ),
+    );
+  }
+
+  Widget _segment(String label, String semantics, ScienceBrowseMode value) {
+    final selected = mode == value;
+    return Semantics(
+      button: true,
+      selected: selected,
+      label: semantics,
+      excludeSemantics: true,
+      child: InkWell(
+        onTap: () => onChanged(value),
+        borderRadius: BorderRadius.circular(999),
+        child: Container(
+          height: 34,
+          alignment: Alignment.center,
+          padding: const EdgeInsets.symmetric(horizontal: 10),
+          decoration: BoxDecoration(
+            color: selected ? _accent : Colors.transparent,
+            borderRadius: BorderRadius.circular(999),
+          ),
+          child: Text(
+            label,
+            maxLines: 1,
+            style: TextStyle(
+              color: selected ? const Color(0xFF2B1B00) : _accent,
               fontSize: 12,
               fontWeight: FontWeight.w800,
               height: 1.0,

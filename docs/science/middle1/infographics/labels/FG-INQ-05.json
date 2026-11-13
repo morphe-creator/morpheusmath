@@ -1,0 +1,419 @@
+{
+ "figureId": "FG-INQ-05",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "물의 온도",
+   "x": 0.1938,
+   "y": 0.0817,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1회",
+   "x": 0.3375,
+   "y": 0.0817,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2회",
+   "x": 0.4625,
+   "y": 0.0817,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3회",
+   "x": 0.5875,
+   "y": 0.0817,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평균",
+   "x": 0.7312,
+   "y": 0.0817,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C",
+   "x": 0.1938,
+   "y": 0.145,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "58",
+   "x": 0.3375,
+   "y": 0.145,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.4625,
+   "y": 0.145,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "62",
+   "x": 0.5875,
+   "y": 0.145,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.7312,
+   "y": 0.145,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 °C",
+   "x": 0.1938,
+   "y": 0.2083,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "38",
+   "x": 0.3375,
+   "y": 0.2083,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.4625,
+   "y": 0.2083,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "42",
+   "x": 0.5875,
+   "y": 0.2083,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.7312,
+   "y": 0.2083,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 °C",
+   "x": 0.1938,
+   "y": 0.2717,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "19",
+   "x": 0.3375,
+   "y": 0.2717,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.4625,
+   "y": 0.2717,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "21",
+   "x": 0.5875,
+   "y": 0.2717,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.7312,
+   "y": 0.2717,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0",
+   "x": 0.1075,
+   "y": 0.9083,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.1075,
+   "y": 0.7883,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.1075,
+   "y": 0.6683,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.1075,
+   "y": 0.5483,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.1075,
+   "y": 0.4283,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "녹는 시간 (초)",
+   "x": 0.1313,
+   "y": 0.3587,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "58",
+   "x": 0.2137,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.2687,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "62",
+   "x": 0.3237,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평균 60",
+   "x": 0.3825,
+   "y": 0.5483,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C",
+   "x": 0.2687,
+   "y": 0.9383,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "38",
+   "x": 0.4763,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.5312,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "42",
+   "x": 0.5863,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평균 40",
+   "x": 0.645,
+   "y": 0.6683,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 °C",
+   "x": 0.5312,
+   "y": 0.9383,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "19",
+   "x": 0.7388,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.7937,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "21",
+   "x": 0.8488,
+   "y": 0.8833,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평균 20",
+   "x": 0.9075,
+   "y": 0.7883,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 °C",
+   "x": 0.7937,
+   "y": 0.9383,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -55,11 +55,10 @@ class _LevelSpec {
 }
 
 class _Problem {
-  _Problem(this.question, this.answer, this.explanation, {this.hint});
+  _Problem(this.question, this.answer, this.explanation);
   final String question;
   final String answer;
   final String explanation;
-  final String? hint;
 }
 
 String _renderMd(String id, _LevelSpec spec) {
@@ -79,12 +78,6 @@ String _renderMd(String id, _LevelSpec spec) {
     buf
       ..writeln('### 문제 ${i + 1}')
       ..writeln(p.question);
-    if (p.hint != null && p.hint!.isNotEmpty) {
-      buf
-        ..writeln()
-        ..writeln('### 힌트 ${i + 1}')
-        ..writeln(p.hint);
-    }
     buf
       ..writeln()
       ..writeln('### 해설 ${i + 1}')
@@ -133,7 +126,7 @@ int _segmentWays() => 2 + _rng.nextInt(4);
 _Problem _abcPathProblem(int abWays, int bcWays) {
   final ans = abWays * bcWays;
   return _Problem(
-    'A에서 B까지 가는 방법이 ${abWays}가지, B에서 C까지 가는 방법이 ${bcWays}가지일 때, A에서 C까지 가는 경우의 수는? =',
+    'A에서 B까지 가는 방법이 $abWays가지, B에서 C까지 가는 방법이 $bcWays가지일 때, A에서 C까지 가는 경우의 수는?',
     '$abWays×$bcWays = $ans',
     'A→B $abWays, B→C $bcWays → $abWays×$bcWays = $ans',
   );
@@ -142,7 +135,7 @@ _Problem _abcPathProblem(int abWays, int bcWays) {
 _Problem _abcdPathProblem(int abWays, int bcWays, int cdWays) {
   final ans = abWays * bcWays * cdWays;
   return _Problem(
-    'A→B ${abWays}가지, B→C ${bcWays}가지, C→D ${cdWays}가지일 때 A→D 경우의 수는? =',
+    'A→B $abWays가지, B→C $bcWays가지, C→D $cdWays가지일 때 A→D 경우의 수는?',
     '$abWays×$bcWays×$cdWays = $ans',
     'A→B $abWays, B→C $bcWays, C→D $cdWays → $abWays×$bcWays×$cdWays = $ans',
   );
@@ -151,14 +144,15 @@ _Problem _abcdPathProblem(int abWays, int bcWays, int cdWays) {
 _Problem _roundTripPathProblem(
   int abWays,
   int bcWays,
-  int cbWays,
-  int baWays,
 ) {
+  // 왕복 대칭: B→C=C→B, A→B=B→A (반대 방향 가짓수 동일)
+  final cbWays = bcWays;
+  final baWays = abWays;
   final ans = abWays * bcWays * cbWays * baWays;
   return _Problem(
-    'A→B ${abWays}가지, B→C ${bcWays}가지, C→B ${cbWays}가지, B→A ${baWays}가지일 때 A→B→C→B→A 경우의 수는? =',
-    '$abWays×$bcWays×$cbWays×$baWays = $ans',
-    'A→B $abWays, B→C $bcWays, C→B $cbWays, B→A $baWays → $abWays×$bcWays×$cbWays×$baWays = $ans',
+    'A↔B $abWays가지, B↔C $bcWays가지(왕복 동일)일 때 A→B→C→B→A 경우의 수는?',
+    '$abWays×$bcWays×$bcWays×$abWays = $ans',
+    '왕복 대칭: A→B=B→A=$abWays, B→C=C→B=$bcWays → $abWays×$bcWays×$bcWays×$abWays = $ans',
   );
 }
 
@@ -207,7 +201,8 @@ List<_Problem> _pr01Problems() {
   ];
 
   final out = <_Problem>[
-    for (final d in earlyBasics) _Problem('${d.$1} =', d.$2, d.$3),
+    // 문항 끝은 '?' 만 (빈칸 '?=' 표기 금지)
+    for (final d in earlyBasics) _Problem(d.$1, d.$2, d.$3),
   ];
 
   // 1~10번: A-B-C 경로 (구간별 전체 개수)
@@ -217,15 +212,15 @@ List<_Problem> _pr01Problems() {
 
   // 11번 이후: A-B-C-D, A-B-C-B-A 유형
   out.add(_abcdPathProblem(3, 4, 2));
-  out.add(_roundTripPathProblem(2, 3, 4, 2));
+  out.add(_roundTripPathProblem(2, 3));
   out.add(_abcdPathProblem(2, 2, 5));
-  out.add(_roundTripPathProblem(3, 2, 3, 3));
+  out.add(_roundTripPathProblem(3, 2));
   out.add(_abcdPathProblem(4, 3, 3));
-  out.add(_roundTripPathProblem(2, 4, 2, 3));
+  out.add(_roundTripPathProblem(2, 4));
   out.add(_abcdPathProblem(3, 3, 4));
-  out.add(_roundTripPathProblem(4, 2, 3, 2));
+  out.add(_roundTripPathProblem(4, 2));
   out.add(_abcdPathProblem(2, 5, 3));
-  out.add(_roundTripPathProblem(3, 3, 2, 4));
+  out.add(_roundTripPathProblem(3, 3));
 
   return out.take(20).toList();
 }
@@ -283,9 +278,10 @@ List<_Problem> _pr02Problems() {
       '합의 법칙 → 3',
     ),
     (
-      'A, B, C 중 회장·부회장 2명을 순서대로 뽑는 경우의 수는?',
-      '6',
-      '3×2 = 6',
+      // 회장·부회장(복수 직책)은 조합·순열과 혼동 → 합·곱 도입에서는 제외
+      '도시 A, B, C 중 여행지 하나만 고르는 경우의 수는?',
+      '3',
+      '합의 법칙 → 3',
     ),
     (
       '주사위 1개에서 소수의 눈이 나오는 경우의 수는?',
@@ -485,7 +481,7 @@ List<_Problem> _pr05Problems() {
     final ans = _gridPaths(right, up);
     if (ans > 20) return;
     final q =
-        '가로 ${right}칸, 세로 ${up}칸인 직사각형 격자에서 왼쪽 아래 A에서 오른쪽 위 B까지 오른쪽·위쪽만으로 가는 최단 경로의 수는?';
+        '가로 $right칸, 세로 $up칸인 직사각형 격자에서 왼쪽 아래 A에서 오른쪽 위 B까지 오른쪽·위쪽만으로 가는 최단 경로의 수는?';
     if (!seen.add(q)) return;
     out.add(_Problem(
       '$q =',
@@ -500,7 +496,7 @@ List<_Problem> _pr05Problems() {
     final ans = toP * fromP;
     if (ans > 20) return;
     final q =
-        '가로 ${right}칸, 세로 ${up}칸 격자에서 A(왼쪽 아래)에서 B(오른쪽 위)까지 반드시 P(오른쪽 ${pr}칸, 위쪽 ${pu}칸)를 지나는 최단 경로의 수는?';
+        '가로 $right칸, 세로 $up칸 격자에서 A(왼쪽 아래)에서 B(오른쪽 위)까지 반드시 P(오른쪽 $pr칸, 위쪽 $pu칸)를 지나는 최단 경로의 수는?';
     if (!seen.add(q)) return;
     out.add(_Problem(
       '$q =',

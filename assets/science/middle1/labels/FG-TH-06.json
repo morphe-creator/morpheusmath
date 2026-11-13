@@ -1,0 +1,169 @@
+{
+ "figureId": "FG-TH-06",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "1",
+   "x": 0.0656,
+   "y": 0.0825,
+   "size": 0.0287,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음",
+   "x": 0.1156,
+   "y": 0.15,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "따로 있어요",
+   "x": 0.1094,
+   "y": 0.2208,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜨거운 물체",
+   "x": 0.375,
+   "y": 0.0517,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "찬 물체",
+   "x": 0.7562,
+   "y": 0.0517,
+   "size": 0.0271,
+   "color": "#2F6FCB",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.0656,
+   "y": 0.3908,
+   "size": 0.0287,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "닿은 뒤",
+   "x": 0.1156,
+   "y": 0.4583,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열이 이동해요",
+   "x": 0.1094,
+   "y": 0.5292,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜨거운 물체",
+   "x": 0.375,
+   "y": 0.36,
+   "size": 0.0271,
+   "color": "#E8703B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "찬 물체",
+   "x": 0.7125,
+   "y": 0.36,
+   "size": 0.0271,
+   "color": "#4C93D8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.0656,
+   "y": 0.6992,
+   "size": 0.0287,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열평형",
+   "x": 0.1156,
+   "y": 0.7667,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "활발한 정도가\n같아져요",
+   "x": 0.1094,
+   "y": 0.8375,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음에 뜨거웠던 물체",
+   "x": 0.375,
+   "y": 0.6683,
+   "size": 0.0271,
+   "color": "#C46A9A",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음에 찼던 물체",
+   "x": 0.7125,
+   "y": 0.6683,
+   "size": 0.0271,
+   "color": "#C46A9A",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화살표가 길수록 입자가 활발하게 움직여요",
+   "x": 0.5,
+   "y": 0.9708,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

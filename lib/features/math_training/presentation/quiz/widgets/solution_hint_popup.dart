@@ -43,7 +43,7 @@ class SolutionHintPopup extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     SequenceFormulaHint(text: text),
-                    if (diagram != null) diagram!,
+                    ?diagram,
                     SizedBox(height: scaledSpacing(context, 8)),
                     Text(
                       l10n.solutionHintTapToClose,

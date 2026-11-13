@@ -1,0 +1,1260 @@
+{
+  "description": "중등 -al 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-al",
+    "meaning_ko": "~의, ~적인",
+    "note_ko": "-al은 '~의, ~적인(of, relating to)'는 뜻의 형용사 접미어입니다. nature→natural(자연의), nation→national(국가의), music→musical(음악의)처럼 명사·라틴어 어근 뒤에 붙어 '~에 관한, ~와 관련된' 성질을 나타냅니다. person→personal(개인의), emotion→emotional(감정적인)처럼 사람·사물의 특성을 형용사로 만듭니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_al",
+      "grade": "middle",
+      "name_ko": "-al 접미어",
+      "name_en": "Suffix -al",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adjective",
+      "words": [
+        {
+          "en": "personal",
+          "ko": "개인적인, 사적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Please keep your personal information safe online.",
+          "example_ko": "온라인에서 개인 정보를 안전하게 지키세요."
+        },
+        {
+          "en": "natural",
+          "ko": "자연의, 자연스러운",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "We visited a natural park during our field trip.",
+          "example_ko": "현장 학습 중에 자연 공원을 방문했다."
+        },
+        {
+          "en": "national",
+          "ko": "국가의, 전국적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The national anthem played before the game started.",
+          "example_ko": "경기가 시작되기 전에 국가가 연주되었다."
+        },
+        {
+          "en": "normal",
+          "ko": "정상적인, 보통의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "It is normal to feel nervous on the first day of school.",
+          "example_ko": "학교 첫날 긴장하는 것은 정상이다."
+        },
+        {
+          "en": "final",
+          "ko": "마지막의, 최종의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The final exam will cover all chapters we studied.",
+          "example_ko": "기말 시험은 우리가 공부한 모든 단원을 다룬다."
+        },
+        {
+          "en": "special",
+          "ko": "특별한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Our class prepared a special performance for parents day.",
+          "example_ko": "우리 반은 학부모 날을 위해 특별한 공연을 준비했다."
+        },
+        {
+          "en": "practical",
+          "ko": "실용적인, 실제적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The teacher gave us practical tips for note-taking.",
+          "example_ko": "선생님이 필기에 대한 실용적인 팁을 주셨다."
+        },
+        {
+          "en": "medical",
+          "ko": "의학의, 의료의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Students learned basic medical vocabulary in health class.",
+          "example_ko": "학생들은 보건 수업에서 기본 의료 어휘를 배웠다."
+        },
+        {
+          "en": "cultural",
+          "ko": "문화의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The festival showed many cultural traditions from Asia.",
+          "example_ko": "축제는 아시아의 여러 문화 전통을 보여 주었다."
+        },
+        {
+          "en": "musical",
+          "ko": "음악의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "She joined the musical club to practice the piano.",
+          "example_ko": "그녀는 피아노 연습을 위해 음악 동아리에 가입했다."
+        },
+        {
+          "en": "regional",
+          "ko": "지역의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Each regional team brought food from its hometown.",
+          "example_ko": "각 지역 팀이 고향 음식을 가져왔다."
+        },
+        {
+          "en": "seasonal",
+          "ko": "계절의, 제철의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The menu changes with seasonal vegetables from local farms.",
+          "example_ko": "메뉴는 지역 농장의 제철 채소에 따라 바뀐다."
+        },
+        {
+          "en": "historical",
+          "ko": "역사적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "We read a historical novel about the Korean War.",
+          "example_ko": "우리는 한국 전쟁에 관한 역사 소설을 읽었다."
+        },
+        {
+          "en": "emotional",
+          "ko": "감정적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The graduation speech was emotional for everyone.",
+          "example_ko": "졸업 연설은 모두에게 감동적이었다."
+        },
+        {
+          "en": "additional",
+          "ko": "추가의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The teacher assigned additional homework over the weekend.",
+          "example_ko": "선생님이 주말 동안 추가 숙제를 내 주셨다."
+        },
+        {
+          "en": "original",
+          "ko": "원래의, 독창적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Please submit your original ideas for the science project.",
+          "example_ko": "과학 프로젝트를 위한 독창적인 아이디어를 제출하세요."
+        },
+        {
+          "en": "critical",
+          "ko": "비판적인, 중요한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Clean water is critical for health in our community.",
+          "example_ko": "깨끗한 물은 우리 지역 사회의 건강에 매우 중요하다."
+        },
+        {
+          "en": "legal",
+          "ko": "법적인, 합법적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Students discussed legal rights in civics class.",
+          "example_ko": "학생들은 시민 수업에서 법적 권리에 대해 토론했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "personal",
+            "ko": "개인적인, 사적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "person(사람) + -al(~의) = 개인의",
+            "parts": [
+              {
+                "form": "person",
+                "role": "root",
+                "meaning_ko": "사람"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Please keep your personal information safe online.",
+          "example_ko": "온라인에서 개인 정보를 안전하게 지키세요.",
+          "synonyms": [
+            {
+              "en": "private",
+              "ko": "사적인"
+            },
+            {
+              "en": "individual",
+              "ko": "개인의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "public",
+              "ko": "공적인"
+            },
+            {
+              "en": "general",
+              "ko": "일반적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please keep your _____ information safe online.",
+            "blank_form": "personal",
+            "example_ko": "온라인에서 개인 정보를 안전하게 지키세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "personal",
+              "past": "personal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "natural",
+            "ko": "자연의, 자연스러운",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "nature(자연) + -al(~의) = 자연의",
+            "parts": [
+              {
+                "form": "nature",
+                "role": "root",
+                "meaning_ko": "자연"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "We visited a natural park during our field trip.",
+          "example_ko": "현장 학습 중에 자연 공원을 방문했다.",
+          "synonyms": [
+            {
+              "en": "organic",
+              "ko": "자연의"
+            },
+            {
+              "en": "innate",
+              "ko": "타고난"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "artificial",
+              "ko": "인공의"
+            },
+            {
+              "en": "unnatural",
+              "ko": "부자연스러운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We visited a _____ park during our field trip.",
+            "blank_form": "natural",
+            "example_ko": "현장 학습 중에 자연 공원을 방문했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "natural",
+              "past": "natural"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "national",
+            "ko": "국가의, 전국적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "nation(국가) + -al(~의) = 국가의",
+            "parts": [
+              {
+                "form": "nation",
+                "role": "root",
+                "meaning_ko": "국가"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The national anthem played before the game started.",
+          "example_ko": "경기가 시작되기 전에 국가가 연주되었다.",
+          "synonyms": [
+            {
+              "en": "nationwide",
+              "ko": "전국적인"
+            },
+            {
+              "en": "federal",
+              "ko": "연방의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "local",
+              "ko": "지역의"
+            },
+            {
+              "en": "international",
+              "ko": "국제적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ anthem played before the game started.",
+            "blank_form": "national",
+            "example_ko": "경기가 시작되기 전에 국가가 연주되었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "national",
+              "past": "national"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "normal",
+            "ko": "정상적인, 보통의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "norm(규범) + -al(~적인) = 정상적인",
+            "parts": [
+              {
+                "form": "norm",
+                "role": "root",
+                "meaning_ko": "규범, 기준"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "It is normal to feel nervous on the first day of school.",
+          "example_ko": "학교 첫날 긴장하는 것은 정상이다.",
+          "synonyms": [
+            {
+              "en": "usual",
+              "ko": "보통의"
+            },
+            {
+              "en": "typical",
+              "ko": "전형적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "abnormal",
+              "ko": "비정상적인"
+            },
+            {
+              "en": "unusual",
+              "ko": "특이한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is _____ to feel nervous on the first day of school.",
+            "blank_form": "normal",
+            "example_ko": "학교 첫날 긴장하는 것은 정상이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "normal",
+              "past": "normal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "final",
+            "ko": "마지막의, 최종의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fin(끝) + -al(~의) = 마지막의",
+            "parts": [
+              {
+                "form": "fin",
+                "role": "root",
+                "meaning_ko": "끝"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The final exam will cover all chapters we studied.",
+          "example_ko": "기말 시험은 우리가 공부한 모든 단원을 다룬다.",
+          "synonyms": [
+            {
+              "en": "last",
+              "ko": "마지막의"
+            },
+            {
+              "en": "ultimate",
+              "ko": "최종의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "first",
+              "ko": "첫 번째의"
+            },
+            {
+              "en": "initial",
+              "ko": "초기의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ exam will cover all chapters we studied.",
+            "blank_form": "final",
+            "example_ko": "기말 시험은 우리가 공부한 모든 단원을 다룬다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "future",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "final",
+              "past": "final"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "special",
+            "ko": "특별한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "speci(특별) + -al(~한) = 특별한",
+            "parts": [
+              {
+                "form": "speci",
+                "role": "root",
+                "meaning_ko": "특별"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "Our class prepared a special performance for parents day.",
+          "example_ko": "우리 반은 학부모 날을 위해 특별한 공연을 준비했다.",
+          "synonyms": [
+            {
+              "en": "unique",
+              "ko": "특별한"
+            },
+            {
+              "en": "particular",
+              "ko": "특정한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ordinary",
+              "ko": "평범한"
+            },
+            {
+              "en": "common",
+              "ko": "흔한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class prepared a _____ performance for parents day.",
+            "blank_form": "special",
+            "example_ko": "우리 반은 학부모 날을 위해 특별한 공연을 준비했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "special",
+              "past": "special"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "practical",
+            "ko": "실용적인, 실제적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pract(실천) + -al(~적인) = 실용적인",
+            "parts": [
+              {
+                "form": "pract",
+                "role": "root",
+                "meaning_ko": "실천, 행동"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The teacher gave us practical tips for note-taking.",
+          "example_ko": "선생님이 필기에 대한 실용적인 팁을 주셨다.",
+          "synonyms": [
+            {
+              "en": "useful",
+              "ko": "유용한"
+            },
+            {
+              "en": "realistic",
+              "ko": "현실적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "impractical",
+              "ko": "비현실적인"
+            },
+            {
+              "en": "theoretical",
+              "ko": "이론적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher gave us _____ tips for note-taking.",
+            "blank_form": "practical",
+            "example_ko": "선생님이 필기에 대한 실용적인 팁을 주셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "practical",
+              "past": "practical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "medical",
+            "ko": "의학의, 의료의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "medic(의학) + -al(~의) = 의학의",
+            "parts": [
+              {
+                "form": "medic",
+                "role": "root",
+                "meaning_ko": "의학, 치료"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Students learned basic medical vocabulary in health class.",
+          "example_ko": "학생들은 보건 수업에서 기본 의료 어휘를 배웠다.",
+          "synonyms": [
+            {
+              "en": "clinical",
+              "ko": "임상의"
+            },
+            {
+              "en": "therapeutic",
+              "ko": "치료의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "nonmedical",
+              "ko": "비의학적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students learned basic _____ vocabulary in health class.",
+            "blank_form": "medical",
+            "example_ko": "학생들은 보건 수업에서 기본 의료 어휘를 배웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "medical",
+              "past": "medical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "cultural",
+            "ko": "문화의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "culture(문화) + -al(~의) = 문화의",
+            "parts": [
+              {
+                "form": "culture",
+                "role": "root",
+                "meaning_ko": "문화"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The festival showed many cultural traditions from Asia.",
+          "example_ko": "축제는 아시아의 여러 문화 전통을 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "traditional",
+              "ko": "전통적인"
+            },
+            {
+              "en": "artistic",
+              "ko": "예술적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "modern",
+              "ko": "현대적인"
+            },
+            {
+              "en": "foreign",
+              "ko": "외국의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The festival showed many _____ traditions from Asia.",
+            "blank_form": "cultural",
+            "example_ko": "축제는 아시아의 여러 문화 전통을 보여 주었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "cultural",
+              "past": "cultural"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "musical",
+            "ko": "음악의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "music(음악) + -al(~의) = 음악의",
+            "parts": [
+              {
+                "form": "music",
+                "role": "root",
+                "meaning_ko": "음악"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "She joined the musical club to practice the piano.",
+          "example_ko": "그녀는 피아노 연습을 위해 음악 동아리에 가입했다.",
+          "synonyms": [
+            {
+              "en": "melodic",
+              "ko": "멜로디 있는"
+            },
+            {
+              "en": "tuneful",
+              "ko": "음악적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unmusical",
+              "ko": "음악적이지 않은"
+            },
+            {
+              "en": "toneless",
+              "ko": "음정 없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She joined the _____ club to practice the piano.",
+            "blank_form": "musical",
+            "example_ko": "그녀는 피아노 연습을 위해 음악 동아리에 가입했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "musical",
+              "past": "musical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "regional",
+            "ko": "지역의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "region(지역) + -al(~의) = 지역의",
+            "parts": [
+              {
+                "form": "region",
+                "role": "root",
+                "meaning_ko": "지역"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Each regional team brought food from its hometown.",
+          "example_ko": "각 지역 팀이 고향 음식을 가져왔다.",
+          "synonyms": [
+            {
+              "en": "local",
+              "ko": "지역의"
+            },
+            {
+              "en": "territorial",
+              "ko": "영토의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "national",
+              "ko": "국가의"
+            },
+            {
+              "en": "global",
+              "ko": "세계적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each _____ team brought food from its hometown.",
+            "blank_form": "regional",
+            "example_ko": "각 지역 팀이 고향 음식을 가져왔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "regional",
+              "past": "regional"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "seasonal",
+            "ko": "계절의, 제철의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "season(계절) + -al(~의) = 계절의",
+            "parts": [
+              {
+                "form": "season",
+                "role": "root",
+                "meaning_ko": "계절"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The menu changes with seasonal vegetables from local farms.",
+          "example_ko": "메뉴는 지역 농장의 제철 채소에 따라 바뀐다.",
+          "synonyms": [
+            {
+              "en": "periodic",
+              "ko": "주기적인"
+            },
+            {
+              "en": "cyclical",
+              "ko": "순환하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "continuous",
+              "ko": "연중무휴의"
+            },
+            {
+              "en": "perpetual",
+              "ko": "영구적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The menu changes with _____ vegetables from local farms.",
+            "blank_form": "seasonal",
+            "example_ko": "메뉴는 지역 농장의 제철 채소에 따라 바뀐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "seasonal",
+              "past": "seasonal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "historical",
+            "ko": "역사적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "history(역사) + -al(~적인) = 역사적인",
+            "parts": [
+              {
+                "form": "history",
+                "role": "root",
+                "meaning_ko": "역사"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "We read a historical novel about the Korean War.",
+          "example_ko": "우리는 한국 전쟁에 관한 역사 소설을 읽었다.",
+          "synonyms": [
+            {
+              "en": "past",
+              "ko": "과거의"
+            },
+            {
+              "en": "ancient",
+              "ko": "고대의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "contemporary",
+              "ko": "현대의"
+            },
+            {
+              "en": "current",
+              "ko": "현재의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We read a _____ novel about the Korean War.",
+            "blank_form": "historical",
+            "example_ko": "우리는 한국 전쟁에 관한 역사 소설을 읽었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "historical",
+              "past": "historical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "emotional",
+            "ko": "감정적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "emotion(감정) + -al(~적인) = 감정적인",
+            "parts": [
+              {
+                "form": "emotion",
+                "role": "root",
+                "meaning_ko": "감정"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The graduation speech was emotional for everyone.",
+          "example_ko": "졸업 연설은 모두에게 감동적이었다.",
+          "synonyms": [
+            {
+              "en": "feeling",
+              "ko": "감정적인"
+            },
+            {
+              "en": "sensitive",
+              "ko": "민감한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unemotional",
+              "ko": "감정 없는"
+            },
+            {
+              "en": "stoic",
+              "ko": "냉정한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The graduation speech was _____ for everyone.",
+            "blank_form": "emotional",
+            "example_ko": "졸업 연설은 모두에게 감동적이었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "emotional",
+              "past": "emotional"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "additional",
+            "ko": "추가의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "addition(추가) + -al(~의) = 추가의",
+            "parts": [
+              {
+                "form": "addition",
+                "role": "root",
+                "meaning_ko": "추가"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The teacher assigned additional homework over the weekend.",
+          "example_ko": "선생님이 주말 동안 추가 숙제를 내 주셨다.",
+          "synonyms": [
+            {
+              "en": "extra",
+              "ko": "추가의"
+            },
+            {
+              "en": "further",
+              "ko": "더 많은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "basic",
+              "ko": "기본의"
+            },
+            {
+              "en": "essential",
+              "ko": "필수의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher assigned _____ homework over the weekend.",
+            "blank_form": "additional",
+            "example_ko": "선생님이 주말 동안 추가 숙제를 내 주셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "additional",
+              "past": "additional"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "original",
+            "ko": "원래의, 독창적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "origin(기원) + -al(~의) = 원래의",
+            "parts": [
+              {
+                "form": "origin",
+                "role": "root",
+                "meaning_ko": "기원, 출발"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Please submit your original ideas for the science project.",
+          "example_ko": "과학 프로젝트를 위한 독창적인 아이디어를 제출하세요.",
+          "synonyms": [
+            {
+              "en": "initial",
+              "ko": "원래의"
+            },
+            {
+              "en": "creative",
+              "ko": "창의적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "copied",
+              "ko": "복사된"
+            },
+            {
+              "en": "derivative",
+              "ko": "파생적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please submit your _____ ideas for the science project.",
+            "blank_form": "original",
+            "example_ko": "과학 프로젝트를 위한 독창적인 아이디어를 제출하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "original",
+              "past": "original"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "critical",
+            "ko": "비판적인, 중요한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "critic(비판) + -al(~적인) = 비판적인",
+            "parts": [
+              {
+                "form": "critic",
+                "role": "root",
+                "meaning_ko": "비판, 판단"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "Clean water is critical for health in our community.",
+          "example_ko": "깨끗한 물은 우리 지역 사회의 건강에 매우 중요하다.",
+          "synonyms": [
+            {
+              "en": "crucial",
+              "ko": "중요한"
+            },
+            {
+              "en": "vital",
+              "ko": "필수적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unimportant",
+              "ko": "중요하지 않은"
+            },
+            {
+              "en": "trivial",
+              "ko": "사소한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Clean water is _____ for health in our community.",
+            "blank_form": "critical",
+            "example_ko": "깨끗한 물은 우리 지역 사회의 건강에 매우 중요하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "critical",
+              "past": "critical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "legal",
+            "ko": "법적인, 합법적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "leg(법) + -al(~의) = 법적인",
+            "parts": [
+              {
+                "form": "leg",
+                "role": "root",
+                "meaning_ko": "법"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Students discussed legal rights in civics class.",
+          "example_ko": "학생들은 시민 수업에서 법적 권리에 대해 토론했다.",
+          "synonyms": [
+            {
+              "en": "lawful",
+              "ko": "합법적인"
+            },
+            {
+              "en": "valid",
+              "ko": "유효한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "illegal",
+              "ko": "불법의"
+            },
+            {
+              "en": "unlawful",
+              "ko": "위법의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students discussed _____ rights in civics class.",
+            "blank_form": "legal",
+            "example_ko": "학생들은 시민 수업에서 법적 권리에 대해 토론했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "legal",
+              "past": "legal"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

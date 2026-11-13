@@ -1,0 +1,1252 @@
+{
+  "description": "중등 semi- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "semi-",
+    "meaning_ko": "반, 절반 / 부분적으로",
+    "note_ko": "semi-는 'half / partly'의 뜻으로, circle→semicircle(반원), final→semifinal(준결승), colon→semicolon(반쌍점)처럼 완전하지 않고 절반이거나 부분적인 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_semi",
+      "grade": "middle",
+      "name_ko": "semi- 접두어",
+      "name_en": "Prefix semi-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "semicircle",
+          "ko": "반원",
+          "pos": "noun",
+          "example_en": "Draw a semicircle above the doorway as a decoration.",
+          "example_ko": "문 위에 장식으로 반원을 그리세요.",
+          "priority": 3
+        },
+        {
+          "en": "semicircular",
+          "ko": "반원형의",
+          "pos": "adjective",
+          "example_en": "The semicircular window let in soft afternoon light.",
+          "example_ko": "반원형 창문이 부드러운 오후 햇빛을 들여왔다.",
+          "priority": 2
+        },
+        {
+          "en": "semifinal",
+          "ko": "준결승",
+          "pos": "noun",
+          "example_en": "Our team reached the semifinal after a close game.",
+          "example_ko": "우리 팀은 접전 끝에 준결승에 진출했다.",
+          "priority": 3
+        },
+        {
+          "en": "semicolon",
+          "ko": "세미콜론(;) , 반쌍점",
+          "pos": "noun",
+          "example_en": "Use a semicolon to join two related sentences.",
+          "example_ko": "관련 있는 두 문장을 이을 때 세미콜론을 사용하세요.",
+          "priority": 3
+        },
+        {
+          "en": "semiannual",
+          "ko": "반년마다의, 연 2회의",
+          "pos": "adjective",
+          "example_en": "The club publishes a semiannual newsletter in June and December.",
+          "example_ko": "그 동아리는 6월과 12월에 반기 소식지를 발행한다.",
+          "priority": 3
+        },
+        {
+          "en": "semitransparent",
+          "ko": "반투명한",
+          "pos": "adjective",
+          "example_en": "The semitransparent curtain softens the morning sunlight.",
+          "example_ko": "반투명 커튼이 아침 햇빛을 부드럽게 만든다.",
+          "priority": 3
+        },
+        {
+          "en": "semiconscious",
+          "ko": "반의식적인, 몽롱한",
+          "pos": "adjective",
+          "example_en": "He was semiconscious after waking from a deep nap.",
+          "example_ko": "깊은 낮잠에서 깨어난 그는 반의식 상태였다.",
+          "priority": 2
+        },
+        {
+          "en": "semidetached",
+          "ko": "겹집의(한쪽 벽을 공유하는)",
+          "pos": "adjective",
+          "example_en": "They live in a semidetached house with a small garden.",
+          "example_ko": "그들은 작은 정원이 있는 겹집에 산다.",
+          "priority": 2
+        },
+        {
+          "en": "semiskilled",
+          "ko": "준숙련의",
+          "pos": "adjective",
+          "example_en": "Semiskilled workers operate basic factory machines.",
+          "example_ko": "준숙련 노동자들이 기본 공장 기계를 조작한다.",
+          "priority": 2
+        },
+        {
+          "en": "semisweet",
+          "ko": "준단맛의, 약간 단맛의",
+          "pos": "adjective",
+          "example_en": "She baked semisweet chocolate cookies for the class.",
+          "example_ko": "그녀는 반에 준단맛 초콜릿 쿠키를 구웠다.",
+          "priority": 3
+        },
+        {
+          "en": "semiprecious",
+          "ko": "준보석의",
+          "pos": "adjective",
+          "example_en": "The ring has a semiprecious amethyst stone.",
+          "example_ko": "그 반지에는 준보석 자수정이 박혀 있다.",
+          "priority": 2
+        },
+        {
+          "en": "semiconductor",
+          "ko": "반도체",
+          "pos": "noun",
+          "example_en": "Smartphones rely on advanced semiconductor chips.",
+          "example_ko": "스마트폰은 첨단 반도체 칩에 의존한다.",
+          "priority": 2
+        },
+        {
+          "en": "semitone",
+          "ko": "반음",
+          "pos": "noun",
+          "example_en": "Moving up one semitone changes the pitch slightly.",
+          "example_ko": "반음만큼 올리면 음높이가 조금 변한다.",
+          "priority": 1
+        },
+        {
+          "en": "semiarid",
+          "ko": "반건조의",
+          "pos": "adjective",
+          "example_en": "Cacti grow well in semiarid regions.",
+          "example_ko": "선인장은 반건조 지역에서 잘 자란다.",
+          "priority": 2
+        },
+        {
+          "en": "semiautomatic",
+          "ko": "반자동의",
+          "pos": "adjective",
+          "example_en": "The semiautomatic door opens when it senses motion.",
+          "example_ko": "반자동 문은 움직임을 감지하면 열린다.",
+          "priority": 2
+        },
+        {
+          "en": "semiofficial",
+          "ko": "준공식의",
+          "pos": "adjective",
+          "example_en": "A semiofficial report confirmed the event date.",
+          "example_ko": "준공식 보고서가 행사 날짜를 확인했다.",
+          "priority": 1
+        },
+        {
+          "en": "semiprofessional",
+          "ko": "준프로의, 반프로의",
+          "pos": "adjective",
+          "example_en": "He plays in a semiprofessional basketball league.",
+          "example_ko": "그는 준프로 농구 리그에서 뛴다.",
+          "priority": 2
+        },
+        {
+          "en": "semitrailer",
+          "ko": "세미 트레일러(대형 트럭 적재 트레일러)",
+          "pos": "noun",
+          "example_en": "A long semitrailer carried goods across the highway.",
+          "example_ko": "긴 세미 트레일러가 고속도로를 가로질러 화물을 실어 나르고 있었다.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "semicircle",
+            "ko": "반원",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + circle(원) = 반원",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반, 절반"
+              },
+              {
+                "form": "circle",
+                "role": "root",
+                "meaning_ko": "원"
+              }
+            ]
+          },
+          "mainExample": "Draw a semicircle above the doorway as a decoration.",
+          "example_ko": "문 위에 장식으로 반원을 그리세요.",
+          "synonyms": [
+            {
+              "en": "half circle",
+              "ko": "반원"
+            },
+            {
+              "en": "arc",
+              "ko": "호"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "full circle",
+              "ko": "완전한 원"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Draw a _____ above the doorway as a decoration.",
+            "blank_form": "semicircle",
+            "example_ko": "문 위에 장식으로 반원을 그리세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semicircle",
+              "past": "semicircle"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semicircular",
+            "ko": "반원형의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + circular(원형의) = 반원형의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "circular",
+                "role": "root",
+                "meaning_ko": "원형의"
+              }
+            ]
+          },
+          "mainExample": "The semicircular window let in soft afternoon light.",
+          "example_ko": "반원형 창문이 부드러운 오후 햇빛을 들여왔다.",
+          "synonyms": [
+            {
+              "en": "half-round",
+              "ko": "반원형의"
+            },
+            {
+              "en": "curved",
+              "ko": "곡선의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "straight",
+              "ko": "직선의"
+            },
+            {
+              "en": "angular",
+              "ko": "각진"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ window let in soft afternoon light.",
+            "blank_form": "semicircular",
+            "example_ko": "반원형 창문이 부드러운 오후 햇빛을 들여왔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semicircular",
+              "past": "semicircular"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semifinal",
+            "ko": "준결승",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + final(결승) = 결승 직전 = 준결승",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반, 직전"
+              },
+              {
+                "form": "final",
+                "role": "root",
+                "meaning_ko": "결승"
+              }
+            ]
+          },
+          "mainExample": "Our team reached the semifinal after a close game.",
+          "example_ko": "우리 팀은 접전 끝에 준결승에 진출했다.",
+          "synonyms": [
+            {
+              "en": "semi-final round",
+              "ko": "준결승전"
+            },
+            {
+              "en": "penultimate match",
+              "ko": "결승 직전 경기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "final",
+              "ko": "결승"
+            },
+            {
+              "en": "opening round",
+              "ko": "예선"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our team reached the _____ after a close game.",
+            "blank_form": "semifinal",
+            "example_ko": "우리 팀은 접전 끝에 준결승에 진출했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "semifinal",
+              "past": "semifinal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semicolon",
+            "ko": "세미콜론(;) , 반쌍점",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + colon(쌍점) = 반쌍점 = 세미콜론",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "colon",
+                "role": "root",
+                "meaning_ko": "쌍점(:)"
+              }
+            ]
+          },
+          "mainExample": "Use a semicolon to join two related sentences.",
+          "example_ko": "관련 있는 두 문장을 이을 때 세미콜론을 사용하세요.",
+          "synonyms": [
+            {
+              "en": "punctuation mark",
+              "ko": "구두점"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "comma",
+              "ko": "쉼표"
+            },
+            {
+              "en": "period",
+              "ko": "마침표"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Use a _____ to join two related sentences.",
+            "blank_form": "semicolon",
+            "example_ko": "관련 있는 두 문장을 이을 때 세미콜론을 사용하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semicolon",
+              "past": "semicolon"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiannual",
+            "ko": "반년마다의, 연 2회의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + annual(매년의) = 반년마다 = 연 2회의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "annual",
+                "role": "root",
+                "meaning_ko": "매년의"
+              }
+            ]
+          },
+          "mainExample": "The club publishes a semiannual newsletter in June and December.",
+          "example_ko": "그 동아리는 6월과 12월에 반기 소식지를 발행한다.",
+          "synonyms": [
+            {
+              "en": "twice a year",
+              "ko": "연 2회"
+            },
+            {
+              "en": "biannual",
+              "ko": "반기마다의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "annual",
+              "ko": "연 1회의"
+            },
+            {
+              "en": "monthly",
+              "ko": "매월의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The club publishes a _____ newsletter in June and December.",
+            "blank_form": "semiannual",
+            "example_ko": "그 동아리는 6월과 12월에 반기 소식지를 발행한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semiannual",
+              "past": "semiannual"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semitransparent",
+            "ko": "반투명한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + transparent(투명한) = 반투명한",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반, 부분적으로"
+              },
+              {
+                "form": "transparent",
+                "role": "root",
+                "meaning_ko": "투명한"
+              }
+            ]
+          },
+          "mainExample": "The semitransparent curtain softens the morning sunlight.",
+          "example_ko": "반투명 커튼이 아침 햇빛을 부드럽게 만든다.",
+          "synonyms": [
+            {
+              "en": "translucent",
+              "ko": "반투명한"
+            },
+            {
+              "en": "see-through partly",
+              "ko": "부분적으로 비치는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "opaque",
+              "ko": "불투명한"
+            },
+            {
+              "en": "transparent",
+              "ko": "완전히 투명한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ curtain softens the morning sunlight.",
+            "blank_form": "semitransparent",
+            "example_ko": "반투명 커튼이 아침 햇빛을 부드럽게 만든다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semitransparent",
+              "past": "semitransparent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiconscious",
+            "ko": "반의식적인, 몽롱한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + conscious(의식하는) = 반쯤 의식하는",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "conscious",
+                "role": "root",
+                "meaning_ko": "의식하는"
+              }
+            ]
+          },
+          "mainExample": "He was semiconscious after waking from a deep nap.",
+          "example_ko": "깊은 낮잠에서 깨어난 그는 반의식 상태였다.",
+          "synonyms": [
+            {
+              "en": "drowsy",
+              "ko": "몽롱한"
+            },
+            {
+              "en": "half-awake",
+              "ko": "반쯤 깨어 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fully conscious",
+              "ko": "완전히 의식하는"
+            },
+            {
+              "en": "alert",
+              "ko": "정신이 드는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He was _____ after waking from a deep nap.",
+            "blank_form": "semiconscious",
+            "example_ko": "깊은 낮잠에서 깨어난 그는 반의식 상태였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semiconscious",
+              "past": "semiconscious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semidetached",
+            "ko": "겹집의(한쪽 벽을 공유하는)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + detached(분리된) = 완전히 떨어지지 않은 = 겹집의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반, 부분적으로"
+              },
+              {
+                "form": "detached",
+                "role": "root",
+                "meaning_ko": "분리된"
+              }
+            ]
+          },
+          "mainExample": "They live in a semidetached house with a small garden.",
+          "example_ko": "그들은 작은 정원이 있는 겹집에 산다.",
+          "synonyms": [
+            {
+              "en": "duplex",
+              "ko": "연립의"
+            },
+            {
+              "en": "shared-wall house",
+              "ko": "벽 공유 주택"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "detached",
+              "ko": "단독의"
+            },
+            {
+              "en": "apartment",
+              "ko": "아파트"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They live in a _____ house with a small garden.",
+            "blank_form": "semidetached",
+            "example_ko": "그들은 작은 정원이 있는 겹집에 산다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "semidetached",
+              "past": "semidetached"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiskilled",
+            "ko": "준숙련의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + skilled(숙련된) = 반쯤 숙련된 = 준숙련의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "skilled",
+                "role": "root",
+                "meaning_ko": "숙련된"
+              }
+            ]
+          },
+          "mainExample": "Semiskilled workers operate basic factory machines.",
+          "example_ko": "준숙련 노동자들이 기본 공장 기계를 조작한다.",
+          "synonyms": [
+            {
+              "en": "partly trained",
+              "ko": "부분 훈련된"
+            },
+            {
+              "en": "intermediate",
+              "ko": "중급의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "skilled",
+              "ko": "숙련된"
+            },
+            {
+              "en": "unskilled",
+              "ko": "미숙련의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ workers operate basic factory machines.",
+            "blank_form": "Semiskilled",
+            "example_ko": "준숙련 노동자들이 기본 공장 기계를 조작한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "semiskilled",
+              "past": "semiskilled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semisweet",
+            "ko": "준단맛의, 약간 단맛의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + sweet(단) = 반쯤 단 = 준단맛의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "sweet",
+                "role": "root",
+                "meaning_ko": "단맛의"
+              }
+            ]
+          },
+          "mainExample": "She baked semisweet chocolate cookies for the class.",
+          "example_ko": "그녀는 반에 준단맛 초콜릿 쿠키를 구웠다.",
+          "synonyms": [
+            {
+              "en": "lightly sweet",
+              "ko": "약간 단"
+            },
+            {
+              "en": "medium sweet",
+              "ko": "중간 단맛"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bittersweet",
+              "ko": "쓴맛 섞인"
+            },
+            {
+              "en": "very sweet",
+              "ko": "매우 단"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She baked _____ chocolate cookies for the class.",
+            "blank_form": "semisweet",
+            "example_ko": "그녀는 반에 준단맛 초콜릿 쿠키를 구웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semisweet",
+              "past": "semisweet"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiprecious",
+            "ko": "준보석의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + precious(귀한) = 완전히 귀하지 않은 = 준보석의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반, 부분적으로"
+              },
+              {
+                "form": "precious",
+                "role": "root",
+                "meaning_ko": "귀한, 보석"
+              }
+            ]
+          },
+          "mainExample": "The ring has a semiprecious amethyst stone.",
+          "example_ko": "그 반지에는 준보석 자수정이 박혀 있다.",
+          "synonyms": [
+            {
+              "en": "semi-precious stone",
+              "ko": "준보석"
+            },
+            {
+              "en": "ornamental stone",
+              "ko": "장식용 돌"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "precious",
+              "ko": "귀보석의"
+            },
+            {
+              "en": "diamond",
+              "ko": "다이아몬드"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The ring has a _____ amethyst stone.",
+            "blank_form": "semiprecious",
+            "example_ko": "그 반지에는 준보석 자수정이 박혀 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semiprecious",
+              "past": "semiprecious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiconductor",
+            "ko": "반도체",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + conductor(전도체) = 반쯤 전도하는 = 반도체",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "conductor",
+                "role": "root",
+                "meaning_ko": "전도체"
+              }
+            ]
+          },
+          "mainExample": "Smartphones rely on advanced semiconductor chips.",
+          "example_ko": "스마트폰은 첨단 반도체 칩에 의존한다.",
+          "synonyms": [
+            {
+              "en": "chip material",
+              "ko": "칩 재료"
+            },
+            {
+              "en": "silicon device",
+              "ko": "실리콘 소자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conductor",
+              "ko": "도체"
+            },
+            {
+              "en": "insulator",
+              "ko": "절연체"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Smartphones rely on advanced _____ chips.",
+            "blank_form": "semiconductor",
+            "example_ko": "스마트폰은 첨단 반도체 칩에 의존한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "semiconductor",
+              "past": "semiconductor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semitone",
+            "ko": "반음",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + tone(음) = 반음",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "tone",
+                "role": "root",
+                "meaning_ko": "음, 음정"
+              }
+            ]
+          },
+          "mainExample": "Moving up one semitone changes the pitch slightly.",
+          "example_ko": "반음만큼 올리면 음높이가 조금 변한다.",
+          "synonyms": [
+            {
+              "en": "half step",
+              "ko": "반음계"
+            },
+            {
+              "en": "half tone",
+              "ko": "반음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "whole tone",
+              "ko": "온음"
+            },
+            {
+              "en": "octave",
+              "ko": "8도"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Moving up one _____ changes the pitch slightly.",
+            "blank_form": "semitone",
+            "example_ko": "반음만큼 올리면 음높이가 조금 변한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semitone",
+              "past": "semitone"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiarid",
+            "ko": "반건조의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + arid(건조한) = 반쯤 건조한 = 반건조의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "arid",
+                "role": "root",
+                "meaning_ko": "건조한"
+              }
+            ]
+          },
+          "mainExample": "Cacti grow well in semiarid regions.",
+          "example_ko": "선인장은 반건조 지역에서 잘 자란다.",
+          "synonyms": [
+            {
+              "en": "dry",
+              "ko": "건조한"
+            },
+            {
+              "en": "semi-desert",
+              "ko": "반사막의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "humid",
+              "ko": "습한"
+            },
+            {
+              "en": "rainy",
+              "ko": "비가 많은"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Cacti grow well in _____ regions.",
+            "blank_form": "semiarid",
+            "example_ko": "선인장은 반건조 지역에서 잘 자란다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "semiarid",
+              "past": "semiarid"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiautomatic",
+            "ko": "반자동의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + automatic(자동의) = 반자동의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "automatic",
+                "role": "root",
+                "meaning_ko": "자동의"
+              }
+            ]
+          },
+          "mainExample": "The semiautomatic door opens when it senses motion.",
+          "example_ko": "반자동 문은 움직임을 감지하면 열린다.",
+          "synonyms": [
+            {
+              "en": "partly automatic",
+              "ko": "부분 자동"
+            },
+            {
+              "en": "assisted",
+              "ko": "보조되는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual",
+              "ko": "수동의"
+            },
+            {
+              "en": "fully automatic",
+              "ko": "완전 자동"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ door opens when it senses motion.",
+            "blank_form": "semiautomatic",
+            "example_ko": "반자동 문은 움직임을 감지하면 열린다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semiautomatic",
+              "past": "semiautomatic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiofficial",
+            "ko": "준공식의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + official(공식의) = 반쯤 공식적인 = 준공식의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "official",
+                "role": "root",
+                "meaning_ko": "공식의"
+              }
+            ]
+          },
+          "mainExample": "A semiofficial report confirmed the event date.",
+          "example_ko": "준공식 보고서가 행사 날짜를 확인했다.",
+          "synonyms": [
+            {
+              "en": "partly official",
+              "ko": "부분 공식"
+            },
+            {
+              "en": "informal official",
+              "ko": "비공식 공식"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "official",
+              "ko": "공식의"
+            },
+            {
+              "en": "unofficial",
+              "ko": "비공식의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ report confirmed the event date.",
+            "blank_form": "semiofficial",
+            "example_ko": "준공식 보고서가 행사 날짜를 확인했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semiofficial",
+              "past": "semiofficial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semiprofessional",
+            "ko": "준프로의, 반프로의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + professional(전문가의) = 반쯤 전문가 = 준프로의",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반"
+              },
+              {
+                "form": "professional",
+                "role": "root",
+                "meaning_ko": "전문가의"
+              }
+            ]
+          },
+          "mainExample": "He plays in a semiprofessional basketball league.",
+          "example_ko": "그는 준프로 농구 리그에서 뛴다.",
+          "synonyms": [
+            {
+              "en": "amateur-pro",
+              "ko": "아마추어-프로 중간"
+            },
+            {
+              "en": "part-time pro",
+              "ko": "부분 전문"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "professional",
+              "ko": "프로의"
+            },
+            {
+              "en": "amateur",
+              "ko": "아마추어의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He plays in a _____ basketball league.",
+            "blank_form": "semiprofessional",
+            "example_ko": "그는 준프로 농구 리그에서 뛴다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semiprofessional",
+              "past": "semiprofessional"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "semitrailer",
+            "ko": "세미 트레일러(대형 트럭 적재 트레일러)",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "semi(반) + trailer(트레일러) = 트럭에 반쯤 연결된 = 세미 트레일러",
+            "parts": [
+              {
+                "form": "semi",
+                "role": "prefix",
+                "meaning_ko": "반, 부분 연결"
+              },
+              {
+                "form": "trailer",
+                "role": "root",
+                "meaning_ko": "트레일러"
+              }
+            ]
+          },
+          "mainExample": "A long semitrailer carried goods across the highway.",
+          "example_ko": "긴 세미 트레일러가 고속도로를 가로질러 화물을 실어 나르고 있었다.",
+          "synonyms": [
+            {
+              "en": "big rig trailer",
+              "ko": "대형 트레일러"
+            },
+            {
+              "en": "freight trailer",
+              "ko": "화물 트레일러"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "small truck",
+              "ko": "소형 트럭"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A long _____ carried goods across the highway.",
+            "blank_form": "semitrailer",
+            "example_ko": "긴 세미 트레일러가 고속도로를 가로질러 화물을 실어 나르고 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "semitrailer",
+              "past": "semitrailer"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,892 @@
+{
+  "id": "E-GR-B-03-T",
+  "familyId": "E-GR-B-03",
+  "titleKo": "09 2형식",
+  "subtitleKo": "주어를 설명하는 말이 있어야 완성되는 핵심문장",
+  "goalKo": "2형식의 핵심 구조가 주어(S) + 동사(V) + 주격보어(SC)임을 이해합니다. 주격보어가 주어가 무엇인지, 어떤 상태인지 설명하는 자리임을 익힙니다. 목적어와 보어를 “주어를 설명하는가?”라는 기준으로 가볍게 구분합니다. 시간·장소 같은 수식어구가 붙어도 2형식의 핵심 구조는 그대로임을 확인합니다. 2형식으로 자주 쓰이는 동사를 뜻의 무리로 가볍게 익힙니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 1형식에서 한 자리 더",
+      "paragraphs": [
+        "앞 단원에서 1형식은 주어와 동사만으로 핵심문장이 완성된다고 배웠습니다.",
+        "<<Birds fly.>>  →  새들이 난다.\n↳ <<Birds>> + <<fly>>만으로 핵심문장이 완성됩니다. → 1형식",
+        "2형식은 동사 뒤에 “주어를 설명하는 자리”가 하나 더 있는 구조입니다.",
+        "<<She is happy.>>  →  그녀는 행복하다.\n↳ 이 문장에서 <<is>>는 <<She>>가 어떤 상태인지 설명하는 <<happy>>와 함께 읽어야 합니다. → 2형식",
+        "이 단원의 핵심  S+V+C라는 글자를 먼저 외우기보다 “동사 뒤의 말이 주어를 설명하고 있는가?”를 먼저 봅니다. 보어의 종류를 한꺼번에 암기하지 않고, 짧은 문장을 반복해서 읽으며 감각을 익힙니다.",
+        "한 줄 정리  2형식 = 주어(S) + 동사(V) + 주어를 설명하는 말(SC)."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b03-a1",
+          "prompt": "2형식의 핵심 구조로 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "S + V + SC",
+            "S + V",
+            "S + V + O",
+            "S + V + O + OC"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  S + V + SC",
+          "explanation": "2형식은 주어와 동사 뒤에 주어를 설명하는 주격보어가 있어 핵심문장이 완성됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 보어는 주어를 설명한다",
+      "paragraphs": [
+        "보어는 C를 약자로 쓰는데 complement의 약자로 뜻은 ‘보충, 보완하다.’입니다.",
+        "2형식에서 동사 뒤에 와서 주어가 무엇인지, 어떤 상태인지 설명하는 말을 주격보어라고 합니다.",
+        "<<She is happy.>>  →  <<happy>>가 <<She>>의 상태를 설명(행복함)  ·  She → happy\n<<Tom is a student.>>  →  <<a student>>가 <<Tom>>이 무엇인지 설명(학생)  ·  Tom → a student",
+        "<<The soup smells good.>>  →  <<good>>이 <<The soup>>의 상태를 설명(좋음)  ·  The soup → good",
+        "초입에서는 “S = C”처럼 생각해도 도움이 됩니다. 정확히는 수학의 등호라기보다, C가 S에 대한 설명이라는 뜻입니다.",
+        "한 줄 정리  주격보어(SC) = 주어가 무엇인지·어떤 상태인지 설명하는 말."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b03-a2",
+          "prompt": "She is happy.에서 happy의 역할은?",
+          "sentence": "She is happy.",
+          "options": [
+            "is 동사가 취하는 목적어",
+            "She를 설명하는 주격보어",
+            "때나 시간을 덧붙이는 수식어구",
+            "문장에서 역할을 하는 본동사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  She를 설명하는 주격보어",
+          "explanation": "happy는 She가 어떤 상태인지 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-a3",
+          "prompt": "Tom is a student.에서 a student가 목적어가 아닌 가장 큰 이유는?",
+          "sentence": "Tom is a student.",
+          "options": [
+            "a student가 Tom과 전혀 관계없는 말이라서",
+            "student가 명사 품사이기 때문에 목적어가 아니라서",
+            "a student가 Tom이 무엇인지 설명해서",
+            "is가 과거형이 아니라 현재형이기 때문"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  a student가 Tom이 무엇인지 설명해서",
+          "explanation": "a student는 Tom이 무엇인지 설명합니다. Tom → a student 관계입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 보어와 목적어를 가볍게 구분하기",
+      "paragraphs": [
+        "동사 뒤에 명사나 형용사가 있다고 모두 목적어인 것은 아닙니다. “뒤의 말이 주어를 설명하는가?”를 먼저 확인합니다.",
+        "2형식 · 주어 설명  <<Tom is a student.>>  →  Tom → a student · 보어\n3형식 · 대상  <<Tom likes music.>>  →  Tom ≠ music · 목적어",
+        "2형식 · 주어 설명  <<She looks tired.>>  →  She → tired · 보어\n3형식 · 대상  <<She likes coffee.>>  →  She ≠ coffee · 목적어",
+        "3형식은 뒤 단원에서 자세히 배웁니다. 지금은 “주어를 설명하면 보어”라는 감각만 잡으면 충분합니다.",
+        "판단 질문  동사 뒤의 말이 “주어가 무엇인지 / 어떤 상태인지”를 설명하고 있는가? → 그렇다면 2형식의 주격보어일 가능성이 큽니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b03-a4",
+          "prompt": "다음 중 2형식의 핵심문장으로 가장 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "Birds fly.",
+            "I like music.",
+            "He gave me a book.",
+            "She looks tired."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  She looks tired.",
+          "explanation": "tired가 She의 상태를 설명하므로 S + V + SC입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-a8",
+          "prompt": "2형식에서 보어를 판단할 때 가장 중요한 질문은?",
+          "sentence": "",
+          "options": [
+            "동사 뒤의 말이 주어를 설명하는가?",
+            "뒤에 오는 단어가 몇 글자인지 세는가?",
+            "문장 안에 전치사가 들어 있는지만 보는가?",
+            "나오는 명사가 복수로 쓰였는지만 보는가?"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  동사 뒤의 말이 주어를 설명하는가?",
+          "explanation": "2형식에서는 동사 뒤의 말이 주어를 설명하는지 확인하는 것이 핵심입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 보어 자리에는 무엇이 올까?",
+      "paragraphs": [
+        "2형식의 보어 자리에는 초급 단계에서 주로 형용사나 명사가 옵니다. 지금은 두 모습만 익히면 충분합니다.",
+        "형용사 · 상태를 설명  <<She is happy.>>  /  <<The soup tastes good.>>  /  <<The sky became dark.>>",
+        "명사 · 주어가 무엇인지 설명  <<Tom is a student.>>  /  <<My brother became a doctor.>>",
+        "형용사냐 명사냐를 따로 외우기보다, 둘 다 “주어를 설명한다”는 공통점에 먼저 집중합니다.",
+        "한 줄 정리  보어는 모양보다 역할이 중요하다: 주어를 설명하면 주격보어."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b03-a5",
+          "prompt": "The soup tastes good.에서 good이 설명하는 것은?",
+          "sentence": "The soup tastes good.",
+          "options": [
+            "tastes",
+            "The soup",
+            "숨겨진 목적어",
+            "시간"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  The soup",
+          "explanation": "good은 수프가 어떤 상태로 맛이 나는지 설명합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 문장이 길어져도 핵심은 그대로",
+      "paragraphs": [
+        "전치사구 단원에서 배운 것처럼, 2형식에도 시간·장소 같은 수식어구가 붙을 수 있습니다.",
+        "<<She was happy at school.>>  →  핵심 <<She was happy.>> (S + V + SC)  /  <<at school>> = 어디서?",
+        "<<Tom became a doctor in 2020.>>  →  핵심 <<Tom became a doctor.>> (S + V + SC)  /  <<in 2020>> = 언제?",
+        "<<The soup smells good in the kitchen.>>  →  핵심 <<The soup smells good.>> (S + V + SC)  /  <<in the kitchen>> = 어디서?",
+        "수식어구를 걷어내도 주어를 설명하는 보어는 남아 있어야 2형식의 핵심문장이 유지됩니다.",
+        "한 줄 정리  수식어구가 붙어 길어져도 핵심은 S + V + SC."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b03-a6",
+          "prompt": "She was happy at school.에서 at school을 빼면 핵심 형식이 바뀌는가?",
+          "sentence": "She was happy at school.",
+          "options": [
+            "바뀌지 않는다",
+            "바뀐다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  바뀌지 않는다",
+          "explanation": "핵심은 She was happy이고 at school은 장소를 더하는 수식어구입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. be만 2형식인 것은 아니다",
+      "paragraphs": [
+        "처음에는 be동사가 가장 쉽지만, 2형식에서는 “주어의 상태·변화·느낌”을 연결하는 여러 동사를 만납니다.",
+        "상태·정체  be  ·  예: <<She is happy.>>  ·  She → happy\n변화  become, get, grow, turn  ·  예: <<The sky became dark.>>  ·  sky → dark",
+        "감각·인상  look, sound, smell, taste, feel  ·  예: <<The soup tastes good.>>  ·  soup → good\n유지·계속  stay, remain  ·  예: <<He stayed calm.>>  ·  He → calm",
+        "겉보기·판단  seem  ·  예: <<She seems tired.>>  ·  She → tired",
+        "지금은 이 동사들을 한꺼번에 외우지 않습니다. “뒤의 보어가 주어를 설명한다”는 공통점만 먼저 봅니다.",
+        "한 줄 정리  2형식 동사는 주어와 보어를 이어 주는 역할을 합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b03-a7",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "2형식에서는 be동사만 사용할 수 있다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "be 외에도 become, look, sound, smell, taste, feel, stay, seem 등이 2형식으로 자주 쓰입니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "7. 감각동사 뒤에서는 주어의 상태를 설명한다",
+      "paragraphs": [
+        "look, sound, smell, taste, feel은 2형식에서 주어가 어떻게 보이고·들리고·느껴지는지를 설명합니다.",
+        "<<The soup tastes good.>>  →  수프가 good한 상태로 맛이 난다. → <<good>>은 soup 설명",
+        "<<The music sounds beautiful.>>  →  음악이 beautiful하게 들린다. → <<beautiful>>은 music 설명",
+        "<<She looks tired.>>  →  그녀가 tired해 보인다. → <<tired>>는 She 설명",
+        "여기서는 “어떻게 동작했는가?”보다 “주어가 어떤 상태로 느껴지는가?”를 표현합니다. 자세한 형용사·부사 구분은 해당 단원에서 다시 다룹니다.",
+        "읽는 질문  동사 뒤의 말이 행동 방식을 꾸미는가, 아니면 주어의 상태를 설명하는가? 2형식에서는 주어의 상태를 설명합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 2형식 읽는 순서 · 세 단계만",
+      "paragraphs": [
+        "예문  <<The soup tastes good.>>",
+        "1단계  동사는 무엇인가?  →  <<Tastes>>",
+        "2단계  동사 뒤의 말은 누구를 설명하는가?  →  <<good>>은 <<The soup>>를 설명",
+        "3단계  주어 설명이 맞다면?  →  S + V + SC → 2형식",
+        "한 줄 정리  동사를 찾습니다 → 뒤의 말이 주어를 설명하는지 봅니다 → S + V + SC를 확인합니다. 해석은 “주어는 보어입니다.”"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "9. 마지막 정리 · 2형식으로 자주 쓰이는 동사",
+      "paragraphs": [
+        "아래 표는 외우기 위한 목록이라기보다, 2형식에서 자주 만나는 동사의 의미를 눈에 익히기 위한 지도입니다. 지금은 “이 동사 뒤의 말이 주어를 설명하는구나” 정도로 기억하면 충분합니다.",
+        "상태·정체  be  ·  예: <<She is happy.>>\n변화  become, get, grow, turn  ·  예: <<The sky became dark.>>",
+        "감각·인상  look, sound, smell, taste, feel  ·  예: <<The soup tastes good.>>",
+        "유지·계속  stay, remain  ·  예: <<He stayed calm.>>\n겉보기·판단  seem  ·  예: <<She seems tired.>>",
+        "기억할 것  지금은 이 동사들의 대표적인 2형식 쓰임을 먼저 익힙니다. 1~5형식을 모두 배운 뒤에는 같은 동사가 다른 형식으로 쓰이는 경우를 별도의 단원에서 비교합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b03-b1",
+          "prompt": "The sky became dark.에서 주격보어는?",
+          "sentence": "The sky became dark.",
+          "options": [
+            "The sky",
+            "became",
+            "dark",
+            "없음"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  dark",
+          "explanation": "dark가 The sky의 상태를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b2",
+          "prompt": "My brother is a doctor.에서 a doctor가 설명하는 것은?",
+          "sentence": "My brother is a doctor.",
+          "options": [
+            "is",
+            "숨겨진 목적어",
+            "doctor 자신",
+            "My brother"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  My brother",
+          "explanation": "a doctor는 My brother가 무엇인지 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b3",
+          "prompt": "다음 중 2형식인 문장은?",
+          "sentence": "",
+          "options": [
+            "The milk smells fresh.",
+            "The baby slept.",
+            "I opened the door.",
+            "She bought a book."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  The milk smells fresh.",
+          "explanation": "fresh가 The milk를 설명하므로 2형식입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b4",
+          "prompt": "He stayed calm during the test.에서 핵심문장은?",
+          "sentence": "He stayed calm during the test.",
+          "options": [
+            "during the test",
+            "He stayed calm",
+            "stayed during",
+            "calm during"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  He stayed calm",
+          "explanation": "during the test는 시간을 더하는 수식어구입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b5",
+          "prompt": "The music sounds beautiful.에서 beautiful의 역할은?",
+          "sentence": "The music sounds beautiful.",
+          "options": [
+            "sounds의 목적어",
+            "방법 부사",
+            "music을 설명하는 주격보어",
+            "주어"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  music을 설명하는 주격보어",
+          "explanation": "beautiful은 The music의 느낌을 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b6",
+          "prompt": "다음 중 보어가 명사인 2형식 문장은?",
+          "sentence": "",
+          "options": [
+            "She is kind.",
+            "The soup tastes good.",
+            "The room looks clean.",
+            "Tom became a teacher."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Tom became a teacher.",
+          "explanation": "a teacher는 명사이고 Tom이 무엇이 되었는지 설명하는 보어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b7",
+          "prompt": "다음 중 보어가 형용사인 2형식 문장은?",
+          "sentence": "",
+          "options": [
+            "The water feels cold.",
+            "My father is a teacher.",
+            "She became a doctor.",
+            "Tom is my friend."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  The water feels cold.",
+          "explanation": "cold는 형용사이고 The water의 상태를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b8",
+          "prompt": "She looks tired in the morning.에서 in the morning은?",
+          "sentence": "She looks tired in the morning.",
+          "options": [
+            "주격보어",
+            "시간 수식어구",
+            "목적어",
+            "주어"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  시간 수식어구",
+          "explanation": "핵심은 She looks tired이고 in the morning이 시간을 더합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b9",
+          "prompt": "다음 중 1형식과 2형식의 차이를 가장 잘 설명한 것은?",
+          "sentence": "",
+          "options": [
+            "1형식의 문장은 언제나 짧고 2형식의 문장은 언제나 더 길다고 본다",
+            "2형식 문장에는 동사 자리가 아예 하나도 들어가지 않는다고 본다",
+            "1형식은 S+V로 완성되고 2형식은 주어 설명인 SC가 더 필요하다",
+            "1형식 문장에는 주어 자리가 아예 하나도 들어가지 않는다고 본다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  1형식은 S+V로 완성되고 2형식은 주어 설명인 SC가 더 필요하다",
+          "explanation": "1형식은 S + V로 완성되지만 2형식은 주어 설명인 SC가 더 필요합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b03-b10",
+          "prompt": "The cookies smell sweet.를 읽는 방법으로 알맞은 것은?",
+          "sentence": "The cookies smell sweet.",
+          "options": [
+            "sweet가 숨겨진 대상을 뜻한다",
+            "cookies가 sweet를 목적어로 가진다",
+            "smell이 주어다",
+            "sweet가 cookies의 상태를 설명한다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  sweet가 cookies의 상태를 설명한다",
+          "explanation": "sweet는 cookies의 상태·느낌을 설명하는 주격보어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "2형식",
+      "definition": "주어(S) + 동사(V) + 주격보어(SC)로 핵심문장이 완성되는 형식입니다."
+    },
+    {
+      "term": "보어(C)",
+      "definition": "앞에 나온 대상을 설명하여 문장의 의미를 완성하는 말입니다."
+    },
+    {
+      "term": "주격보어(SC)",
+      "definition": "주어가 무엇인지·어떤 상태인지 설명하는 보어입니다."
+    },
+    {
+      "term": "연결동사",
+      "definition": "주어와 주격보어를 이어 주는 2형식 동사를 설명할 때 쓰는 표현. be, become, look 등이 대표적입니다."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심문장에 시간·장소 등의 추가 정보를 더하는 말입니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b03-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 행복하다.",
+      "correctWords": [
+        "She",
+        "is",
+        "happy"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–is–happy입니다. happy가 She의 상태를 설명하는 주격보어입니다. S + V + SC 2형식입니다."
+    },
+    {
+      "id": "b03-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "톰은 학생이다.",
+      "correctWords": [
+        "Tom",
+        "is",
+        "a",
+        "student"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 Tom–is–a student입니다. a student가 Tom이 무엇인지 설명하는 주격보어입니다. S + V + SC 2형식입니다."
+    },
+    {
+      "id": "b03-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "하늘이 어두워졌다.",
+      "correctWords": [
+        "The",
+        "sky",
+        "became",
+        "dark"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The sky–became–dark입니다. dark가 The sky의 상태를 설명하는 주격보어입니다. become은 변화를 잇는 2형식 동사입니다."
+    },
+    {
+      "id": "b03-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 수프는 맛이 좋다.",
+      "correctWords": [
+        "The",
+        "soup",
+        "tastes",
+        "good"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The soup–tastes–good입니다. good이 The soup의 상태를 설명하는 주격보어입니다. 감각동사 taste 뒤의 보어는 주어를 설명합니다."
+    },
+    {
+      "id": "b03-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 음악은 아름답게 들린다.",
+      "correctWords": [
+        "The",
+        "music",
+        "sounds",
+        "beautiful"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The music–sounds–beautiful입니다. beautiful이 The music의 느낌을 설명하는 주격보어입니다. S + V + SC 2형식입니다."
+    },
+    {
+      "id": "b03-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 물은 차갑게 느껴진다.",
+      "correctWords": [
+        "The",
+        "water",
+        "feels",
+        "cold"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The water–feels–cold입니다. cold가 The water의 상태를 설명하는 주격보어입니다. 감각동사 feel 뒤의 보어는 주어를 설명합니다."
+    },
+    {
+      "id": "b03-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 시험 중에도 침착했다.",
+      "correctWords": [
+        "He",
+        "stayed",
+        "calm",
+        "during",
+        "the",
+        "test"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–stayed–calm입니다. calm이 He의 상태를 설명하는 주격보어입니다. during the test는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 학교에서 행복하다.",
+      "correctWords": [
+        "She",
+        "is",
+        "happy",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–is–happy입니다. happy가 She의 상태를 설명하는 주격보어입니다. at school은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내 형은 의사가 되었다.",
+      "correctWords": [
+        "My",
+        "brother",
+        "became",
+        "a",
+        "doctor"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 My brother–became–a doctor입니다. a doctor가 My brother가 무엇인지 설명하는 주격보어입니다. S + V + SC 2형식입니다."
+    },
+    {
+      "id": "b03-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 아이들은 조용해 보인다.",
+      "correctWords": [
+        "The",
+        "children",
+        "seem",
+        "quiet"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The children–seem–quiet입니다. quiet가 The children의 상태를 설명하는 주격보어입니다. seem은 겉보기·판단을 잇는 2형식 동사입니다."
+    },
+    {
+      "id": "b03-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 방은 깨끗해 보인다.",
+      "correctWords": [
+        "The",
+        "room",
+        "looks",
+        "clean"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The room–looks–clean입니다. clean이 The room의 상태를 설명하는 주격보어입니다. 감각동사 look 뒤의 보어는 주어를 설명합니다."
+    },
+    {
+      "id": "b03-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 피곤해 보인다.",
+      "correctWords": [
+        "She",
+        "seems",
+        "tired"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–seems–tired입니다. tired가 She의 상태를 설명하는 주격보어입니다. S + V + SC 2형식입니다."
+    },
+    {
+      "id": "b03-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 꽃들은 달콤한 냄새가 난다.",
+      "correctWords": [
+        "The",
+        "flowers",
+        "smell",
+        "sweet"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The flowers–smell–sweet입니다. sweet가 The flowers의 상태를 설명하는 주격보어입니다. 감각동사 smell 뒤의 보어는 주어를 설명합니다."
+    },
+    {
+      "id": "b03-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 화가 났다.",
+      "correctWords": [
+        "He",
+        "got",
+        "angry"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–got–angry입니다. angry가 He의 상태를 설명하는 주격보어입니다. get은 변화를 잇는 2형식 동사입니다."
+    },
+    {
+      "id": "b03-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "낮이 길어진다.",
+      "correctWords": [
+        "The",
+        "days",
+        "grow",
+        "longer"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The days–grow–longer입니다. longer가 The days의 상태를 설명하는 주격보어입니다. grow는 변화를 잇는 2형식 동사입니다."
+    },
+    {
+      "id": "b03-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 조용히 있었다.",
+      "correctWords": [
+        "She",
+        "stayed",
+        "quiet"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–stayed–quiet입니다. quiet가 She의 상태를 설명하는 주격보어입니다. stay는 유지를 잇는 2형식 동사입니다."
+    },
+    {
+      "id": "b03-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "톰은 선생님이 되었다.",
+      "correctWords": [
+        "Tom",
+        "became",
+        "a",
+        "teacher"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 Tom–became–a teacher입니다. a teacher가 Tom이 무엇인지 설명하는 주격보어입니다. S + V + SC 2형식입니다."
+    },
+    {
+      "id": "b03-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 쿠키는 부엌에서 달콤하게 냄새가 난다.",
+      "correctWords": [
+        "The",
+        "cookies",
+        "smell",
+        "sweet",
+        "in",
+        "the",
+        "kitchen"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The cookies–smell–sweet입니다. sweet가 The cookies의 상태를 설명하는 주격보어입니다. in the kitchen은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 아침에 피곤해 보인다.",
+      "correctWords": [
+        "She",
+        "looks",
+        "tired",
+        "in",
+        "the",
+        "morning"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–looks–tired입니다. tired가 She의 상태를 설명하는 주격보어입니다. in the morning은 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 방과 후에 행복하게 느껴진다.",
+      "correctWords": [
+        "He",
+        "feels",
+        "happy",
+        "after",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–feels–happy입니다. happy가 He의 상태를 설명하는 주격보어입니다. after school은 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "하늘은 파랗다.",
+      "correctWords": [
+        "The",
+        "sky",
+        "is",
+        "blue"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The sky–is–blue입니다. blue가 The sky의 상태를 설명하는 주격보어입니다. S + V + SC 2형식입니다."
+    },
+    {
+      "id": "b03-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 침착한 채로 있었다.",
+      "correctWords": [
+        "We",
+        "remained",
+        "calm"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–remained–calm입니다. calm이 We의 상태를 설명하는 주격보어입니다. remain은 유지를 잇는 2형식 동사입니다."
+    },
+    {
+      "id": "b03-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 우유는 신선한 냄새가 난다.",
+      "correctWords": [
+        "The",
+        "milk",
+        "smells",
+        "fresh"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The milk–smells–fresh입니다. fresh가 The milk의 상태를 설명하는 주격보어입니다. 감각동사 smell 뒤의 보어는 주어를 설명합니다."
+    },
+    {
+      "id": "b03-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 아침에 준비가 되었다.",
+      "correctWords": [
+        "She",
+        "got",
+        "ready",
+        "in",
+        "the",
+        "morning"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–got–ready입니다. ready가 She의 상태를 설명하는 주격보어입니다. in the morning은 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날씨가 2020년에 추워졌다.",
+      "correctWords": [
+        "The",
+        "weather",
+        "became",
+        "cold",
+        "in",
+        "2020"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The weather–became–cold입니다. cold가 The weather의 상태를 설명하는 주격보어입니다. in 2020은 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리 아버지는 선생님이다.",
+      "correctWords": [
+        "My",
+        "father",
+        "is",
+        "a",
+        "teacher"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 My father–is–a teacher입니다. a teacher가 My father가 무엇인지 설명하는 주격보어입니다. S + V + SC 2형식입니다."
+    },
+    {
+      "id": "b03-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아기는 행복해 보인다.",
+      "correctWords": [
+        "The",
+        "baby",
+        "looks",
+        "happy"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The baby–looks–happy입니다. happy가 The baby의 상태를 설명하는 주격보어입니다. 감각동사 look 뒤의 보어는 주어를 설명합니다."
+    },
+    {
+      "id": "b03-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 학교에서 바빠 보인다.",
+      "correctWords": [
+        "They",
+        "seem",
+        "busy",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–seem–busy입니다. busy가 They의 상태를 설명하는 주격보어입니다. at school은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 물은 아침에 따뜻하게 느껴진다.",
+      "correctWords": [
+        "The",
+        "water",
+        "feels",
+        "warm",
+        "in",
+        "the",
+        "morning"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The water–feels–warm입니다. warm이 The water의 상태를 설명하는 주격보어입니다. in the morning은 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b03-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 키가 커졌다.",
+      "correctWords": [
+        "She",
+        "grew",
+        "tall"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–grew–tall입니다. tall이 She의 상태를 설명하는 주격보어입니다. grow는 변화를 잇는 2형식 동사입니다."
+    }
+  ]
+}

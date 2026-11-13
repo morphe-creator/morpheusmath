@@ -1,0 +1,32 @@
+{
+  "id": "M-QUAD-21",
+  "grade": "middle",
+  "title": "운동과 포물선의 최고점",
+  "sGradeSeconds": 10.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": ["t"],
+  "problems": [
+    {"question": "높이 h=−5t²+30t인 물체가 최고점에 도달하는 시간은?\n1. 2초\n2. 3초\n3. 4초\n4. 5초", "answer": "2", "explanation": "포물선의 축 t=−30/(2×(−5))=3이야. 따라서 최고점에 도달하는 시간은 3초야."},
+    {"question": "h=−5t²+20t일 때 최고점에 도달하는 시간은?\n1. 2초\n2. 3초\n3. 4초\n4. 1초", "answer": "1", "explanation": "축의 시각은 t=−20/(2×(−5))=2야. 최고점은 2초에 도달해."},
+    {"question": "h=−t²+8t인 물체가 최고점에 도달하는 시간은?\n1. 2초\n2. 3초\n3. 4초\n4. 8초", "answer": "3", "explanation": "t=−8/(2×(−1))=4야. 그래서 최고점의 시각은 4초야."},
+    {"question": "h=−2t²+16t의 최고점 도달 시간은?\n1. 3초\n2. 4초\n3. 5초\n4. 8초", "answer": "2", "explanation": "t=−16/(2×(−2))=4야. 4초일 때 가장 높아."},
+    {"question": "h=−3t²+18t의 최고점 도달 시간은?\n1. 1초\n2. 3초\n3. 4초\n4. 6초", "answer": "2", "explanation": "t=−18/(2×(−3))=3이므로 최고점은 3초야."},
+    {"question": "h=−4t²+24t의 최고점 도달 시간은?\n1. 2초\n2. 3초\n3. 4초\n4. 6초", "answer": "2", "explanation": "t=−24/(2×(−4))=3이야. 따라서 답은 3초야."},
+    {"question": "h=−t²+10t의 최고 높이는?\n1. 20m\n2. 30m\n3. 10m\n4. 25m", "answer": "4", "explanation": "최고점의 시각은 5초이고 h(5)=−25+50=25야."},
+    {"question": "h=−2t²+12t의 최고 높이는?\n1. 16m\n2. 18m\n3. 20m\n4. 12m", "answer": "2", "explanation": "t=3에서 최고점이고 h(3)=−18+36=18이야."},
+    {"question": "h=−5t²+40t의 최고 높이는?\n1. 70m\n2. 80m\n3. 90m\n4. 75m", "answer": "2", "explanation": "t=4에서 h=−5×16+40×4=80이야."},
+    {"question": "h=−t²+6t+7의 최고점 도달 시간은?\n1. 2초\n2. 3초\n3. 6초\n4. 7초", "answer": "2", "explanation": "상수항은 시각을 바꾸지 않아. 축은 t=−6/(−2)=3이야."},
+    {"question": "h=−2t²+8t+5의 최고 높이는?\n1. 11m\n2. 13m\n3. 15m\n4. 9m", "answer": "2", "explanation": "t=2에서 h=−8+16+5=13이야."},
+    {"question": "높이가 h=−3t²+12t+2일 때 최고점의 시각은?\n1. 1초\n2. 2초\n3. 3초\n4. 4초", "answer": "2", "explanation": "t=−12/(2×(−3))=2야. 최고점은 2초에 나타나."},
+    {"question": "h=−2t²+20t의 최고점 도달 시간은?\n1. 3초\n2. 4초\n3. 5초\n4. 6초", "answer": "3", "explanation": "t=−20/(2×(−2))=5야. 최고점은 5초에 도달해."},
+    {"question": "h=−4t²+32t의 최고 높이는?\n1. 60m\n2. 64m\n3. 72m\n4. 56m", "answer": "2", "explanation": "t=4에서 h=−4×16+32×4=64야."},
+    {"question": "h=−t²+12t의 최고점 도달 시간은?\n1. 4초\n2. 5초\n3. 6초\n4. 12초", "answer": "3", "explanation": "t=−12/(2×(−1))=6이야."},
+    {"question": "h=−3t²+24t의 최고 높이는?\n1. 36m\n2. 42m\n3. 48m\n4. 54m", "answer": "3", "explanation": "t=4에서 h=−3×16+24×4=48이야."},
+    {"question": "h=−2t²+12t의 최고 높이는?\n1. 12m\n2. 16m\n3. 14m\n4. 18m", "answer": "4", "explanation": "t=3에서 h=−18+36=18이야."},
+    {"question": "h=−5t²+10t의 최고점 도달 시간은?\n1. 2초\n2. 3초\n3. 1초\n4. 5초", "answer": "3", "explanation": "t=−10/(2×(−5))=1이야."},
+    {"question": "h=−t²+4t+6의 최고점 도달 시간은?\n1. 1초\n2. 2초\n3. 3초\n4. 4초", "answer": "2", "explanation": "상수항은 시각에 영향을 주지 않아. t=−4/(2×(−1))=2야."},
+    {"question": "h=−2t²+16t+3의 최고 높이는?\n1. 32m\n2. 35m\n3. 36m\n4. 40m", "answer": "2", "explanation": "t=4에서 h=−2×16+64+3=35야."}
+  ]
+}

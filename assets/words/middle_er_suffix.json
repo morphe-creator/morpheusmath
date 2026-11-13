@@ -1,0 +1,1204 @@
+{
+  "description": "중등 -er / -or 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-er / -or",
+    "meaning_ko": "~하는 사람·것",
+    "note_ko": "-er / -or는 동사·명사 어근 뒤에 붙어 '~하는 사람' 또는 '~하는 도구·것'을 만듭니다. teach→teacher(가르치는 사람), act→actor(연기하는 사람), visit→visitor(방문하는 사람)처럼 행위자를 나타낼 때 자주 씁니다. 같은 뜻이라도 어근에 따라 -er와 -or 철자가 달라질 수 있습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_er",
+      "grade": "middle",
+      "name_ko": "-er / -or 접미어",
+      "name_en": "Suffix -er / -or",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "teacher",
+          "ko": "선생님, 교사",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Our English teacher gave us a short quiz today.",
+          "example_ko": "우리 영어 선생님이 오늘 짧은 퀴즈를 냈다."
+        },
+        {
+          "en": "player",
+          "ko": "선수, 운동선수",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The best player on our basketball team scored twenty points.",
+          "example_ko": "우리 농구팀 최고의 선수가 20점을 득점했다."
+        },
+        {
+          "en": "writer",
+          "ko": "작가, 저자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The writer spent two years finishing her first novel.",
+          "example_ko": "그 작가는 첫 소설을 끝내는 데 2년을 보냈다."
+        },
+        {
+          "en": "runner",
+          "ko": "주자, 달리기 선수",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The fastest runner crossed the finish line first.",
+          "example_ko": "가장 빠른 주자가 먼저 결승선을 통과했다."
+        },
+        {
+          "en": "visitor",
+          "ko": "방문객, 방문자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Each visitor must sign in at the front desk.",
+          "example_ko": "모든 방문객은 안내 데스크에 서명해야 한다."
+        },
+        {
+          "en": "singer",
+          "ko": "가수",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The singer practiced the song before the school concert.",
+          "example_ko": "그 가수는 학교 콘서트 전에 노래를 연습했다."
+        },
+        {
+          "en": "painter",
+          "ko": "화가, 도장공",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The painter used bright colors in the school mural.",
+          "example_ko": "그 화가는 학교 벽화에 밝은 색을 사용했다."
+        },
+        {
+          "en": "speaker",
+          "ko": "연설자, 발표자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The guest speaker talked about careers in science.",
+          "example_ko": "초청 연설자는 과학 분야 진로에 대해 이야기했다."
+        },
+        {
+          "en": "trainer",
+          "ko": "트레이너, 훈련사",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The trainer helped athletes stretch before practice.",
+          "example_ko": "트레이너는 연습 전에 선수들의 스트레칭을 도왔다."
+        },
+        {
+          "en": "actor",
+          "ko": "배우, 행위자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The lead actor remembered every line in the play.",
+          "example_ko": "주연 배우는 연극의 모든 대사를 외웠다."
+        },
+        {
+          "en": "inventor",
+          "ko": "발명가",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The inventor built a small robot for the science fair.",
+          "example_ko": "그 발명가는 과학 박람회를 위해 작은 로봇을 만들었다."
+        },
+        {
+          "en": "reporter",
+          "ko": "기자, 보도자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The reporter interviewed students about the recycling program.",
+          "example_ko": "그 기자는 재활용 프로그램에 대해 학생들을 인터뷰했다."
+        },
+        {
+          "en": "operator",
+          "ko": "조작자, 운영자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The machine operator fixed the error before lunch.",
+          "example_ko": "기계 조작자는 점심 전에 오류를 고쳤다."
+        },
+        {
+          "en": "spectator",
+          "ko": "관중, 구경꾼",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Thousands of spectators filled the stadium for the final game.",
+          "example_ko": "수천 명의 관중이 결승전을 보기 위해 경기장을 가득 채웠다."
+        },
+        {
+          "en": "contractor",
+          "ko": "도급업자, 계약업체",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The contractor repaired the school roof during vacation.",
+          "example_ko": "도급업체는 방학 동안 학교 지붕을 수리했다."
+        },
+        {
+          "en": "employer",
+          "ko": "고용주, 사업주",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The employer offered part-time jobs to senior students.",
+          "example_ko": "그 고용주는 고학년 학생들에게 아르바이트 자리를 제공했다."
+        },
+        {
+          "en": "performer",
+          "ko": "연주자, 공연자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Each performer bowed after the talent show.",
+          "example_ko": "각 공연자는 재능 쇼가 끝난 뒤 인사를 했다."
+        },
+        {
+          "en": "distributor",
+          "ko": "유통업체, 배급업자",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The distributor delivered textbooks to our school.",
+          "example_ko": "유통업체가 우리 학교에 교과서를 배송했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "teacher",
+            "ko": "선생님, 교사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "teach(가르치다) + -er = 가르치는 사람",
+            "parts": [
+              {
+                "form": "teach",
+                "role": "root",
+                "meaning_ko": "가르치다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Our English teacher gave us a short quiz today.",
+          "example_ko": "우리 영어 선생님이 오늘 짧은 퀴즈를 냈다.",
+          "synonyms": [
+            {
+              "en": "instructor",
+              "ko": "강사"
+            },
+            {
+              "en": "educator",
+              "ko": "교육자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "student",
+              "ko": "학생"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our English _____ gave us a short quiz today.",
+            "blank_form": "teacher",
+            "example_ko": "우리 영어 선생님이 오늘 짧은 퀴즈를 냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "teacher",
+              "past": "teacher"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "player",
+            "ko": "선수, 운동선수",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "play(경기하다) + -er = 경기하는 사람",
+            "parts": [
+              {
+                "form": "play",
+                "role": "root",
+                "meaning_ko": "경기하다, 놀다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The best player on our basketball team scored twenty points.",
+          "example_ko": "우리 농구팀 최고의 선수가 20점을 득점했다.",
+          "synonyms": [
+            {
+              "en": "athlete",
+              "ko": "운동선수"
+            },
+            {
+              "en": "teammate",
+              "ko": "팀원"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "spectator",
+              "ko": "관중"
+            },
+            {
+              "en": "coach",
+              "ko": "코치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The best _____ on our basketball team scored twenty points.",
+            "blank_form": "player",
+            "example_ko": "우리 농구팀 최고의 선수가 20점을 득점했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "player",
+              "past": "player"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "writer",
+            "ko": "작가, 저자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "write(쓰다) + -er = 글을 쓰는 사람",
+            "parts": [
+              {
+                "form": "write",
+                "role": "root",
+                "meaning_ko": "쓰다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The writer spent two years finishing her first novel.",
+          "example_ko": "그 작가는 첫 소설을 끝내는 데 2년을 보냈다.",
+          "synonyms": [
+            {
+              "en": "author",
+              "ko": "작가"
+            },
+            {
+              "en": "novelist",
+              "ko": "소설가"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reader",
+              "ko": "독자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ spent two years finishing her first novel.",
+            "blank_form": "writer",
+            "example_ko": "그 작가는 첫 소설을 끝내는 데 2년을 보냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "writer",
+              "past": "writer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "runner",
+            "ko": "주자, 달리기 선수",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "run(달리다) + -er = 달리는 사람",
+            "parts": [
+              {
+                "form": "run",
+                "role": "root",
+                "meaning_ko": "달리다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The fastest runner crossed the finish line first.",
+          "example_ko": "가장 빠른 주자가 먼저 결승선을 통과했다.",
+          "synonyms": [
+            {
+              "en": "sprinter",
+              "ko": "단거리 주자"
+            },
+            {
+              "en": "jogger",
+              "ko": "조깅하는 사람"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "walker",
+              "ko": "걷는 사람"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The fastest _____ crossed the finish line first.",
+            "blank_form": "runner",
+            "example_ko": "가장 빠른 주자가 먼저 결승선을 통과했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "runner",
+              "past": "runner"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "visitor",
+            "ko": "방문객, 방문자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "visit(방문하다) + -or = 방문하는 사람",
+            "parts": [
+              {
+                "form": "visit",
+                "role": "root",
+                "meaning_ko": "방문하다"
+              },
+              {
+                "form": "-or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Each visitor must sign in at the front desk.",
+          "example_ko": "모든 방문객은 안내 데스크에 서명해야 한다.",
+          "synonyms": [
+            {
+              "en": "guest",
+              "ko": "손님"
+            },
+            {
+              "en": "tourist",
+              "ko": "관광객"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "host",
+              "ko": "주인"
+            },
+            {
+              "en": "resident",
+              "ko": "거주자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each _____ must sign in at the front desk.",
+            "blank_form": "visitor",
+            "example_ko": "모든 방문객은 안내 데스크에 서명해야 한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "visitor",
+              "past": "visitor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "singer",
+            "ko": "가수",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sing(노래하다) + -er = 노래하는 사람",
+            "parts": [
+              {
+                "form": "sing",
+                "role": "root",
+                "meaning_ko": "노래하다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The singer practiced the song before the school concert.",
+          "example_ko": "그 가수는 학교 콘서트 전에 노래를 연습했다.",
+          "synonyms": [
+            {
+              "en": "vocalist",
+              "ko": "보컬"
+            },
+            {
+              "en": "performer",
+              "ko": "공연자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "listener",
+              "ko": "청취자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ practiced the song before the school concert.",
+            "blank_form": "singer",
+            "example_ko": "그 가수는 학교 콘서트 전에 노래를 연습했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "singer",
+              "past": "singer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "painter",
+            "ko": "화가, 도장공",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "paint(그리다·칠하다) + -er = 그리거나 칠하는 사람",
+            "parts": [
+              {
+                "form": "paint",
+                "role": "root",
+                "meaning_ko": "그리다, 칠하다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The painter used bright colors in the school mural.",
+          "example_ko": "그 화가는 학교 벽화에 밝은 색을 사용했다.",
+          "synonyms": [
+            {
+              "en": "artist",
+              "ko": "화가"
+            },
+            {
+              "en": "decorator",
+              "ko": "도장공"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "viewer",
+              "ko": "감상자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ used bright colors in the school mural.",
+            "blank_form": "painter",
+            "example_ko": "그 화가는 학교 벽화에 밝은 색을 사용했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "painter",
+              "past": "painter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "speaker",
+            "ko": "연설자, 발표자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "speak(말하다) + -er = 말하는 사람",
+            "parts": [
+              {
+                "form": "speak",
+                "role": "root",
+                "meaning_ko": "말하다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The guest speaker talked about careers in science.",
+          "example_ko": "초청 연설자는 과학 분야 진로에 대해 이야기했다.",
+          "synonyms": [
+            {
+              "en": "orator",
+              "ko": "연설가"
+            },
+            {
+              "en": "presenter",
+              "ko": "발표자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "listener",
+              "ko": "청중"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The guest _____ talked about careers in science.",
+            "blank_form": "speaker",
+            "example_ko": "초청 연설자는 과학 분야 진로에 대해 이야기했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "speaker",
+              "past": "speaker"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "trainer",
+            "ko": "트레이너, 훈련사",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "train(훈련하다) + -er = 훈련시키는 사람",
+            "parts": [
+              {
+                "form": "train",
+                "role": "root",
+                "meaning_ko": "훈련하다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The trainer helped athletes stretch before practice.",
+          "example_ko": "트레이너는 연습 전에 선수들의 스트레칭을 도왔다.",
+          "synonyms": [
+            {
+              "en": "coach",
+              "ko": "코치"
+            },
+            {
+              "en": "instructor",
+              "ko": "지도자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "trainee",
+              "ko": "수련생"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ helped athletes stretch before practice.",
+            "blank_form": "trainer",
+            "example_ko": "트레이너는 연습 전에 선수들의 스트레칭을 도왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "trainer",
+              "past": "trainer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "actor",
+            "ko": "배우, 행위자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "act(연기하다) + -or = 연기하는 사람",
+            "parts": [
+              {
+                "form": "act",
+                "role": "root",
+                "meaning_ko": "연기하다, 행동하다"
+              },
+              {
+                "form": "-or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The lead actor remembered every line in the play.",
+          "example_ko": "주연 배우는 연극의 모든 대사를 외웠다.",
+          "synonyms": [
+            {
+              "en": "performer",
+              "ko": "연기자"
+            },
+            {
+              "en": "thespian",
+              "ko": "연기자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "audience",
+              "ko": "관객"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The lead _____ remembered every line in the play.",
+            "blank_form": "actor",
+            "example_ko": "주연 배우는 연극의 모든 대사를 외웠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "actor",
+              "past": "actor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inventor",
+            "ko": "발명가",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "invent(발명하다) + -or = 발명하는 사람",
+            "parts": [
+              {
+                "form": "invent",
+                "role": "root",
+                "meaning_ko": "발명하다"
+              },
+              {
+                "form": "-or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The inventor built a small robot for the science fair.",
+          "example_ko": "그 발명가는 과학 박람회를 위해 작은 로봇을 만들었다.",
+          "synonyms": [
+            {
+              "en": "creator",
+              "ko": "창작자"
+            },
+            {
+              "en": "designer",
+              "ko": "설계자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "copier",
+              "ko": "모방자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ built a small robot for the science fair.",
+            "blank_form": "inventor",
+            "example_ko": "그 발명가는 과학 박람회를 위해 작은 로봇을 만들었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "inventor",
+              "past": "inventor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "reporter",
+            "ko": "기자, 보도자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "report(보도하다) + -er = 보도하는 사람",
+            "parts": [
+              {
+                "form": "report",
+                "role": "root",
+                "meaning_ko": "보도하다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The reporter interviewed students about the recycling program.",
+          "example_ko": "그 기자는 재활용 프로그램에 대해 학생들을 인터뷰했다.",
+          "synonyms": [
+            {
+              "en": "journalist",
+              "ko": "기자"
+            },
+            {
+              "en": "correspondent",
+              "ko": "특파원"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "source",
+              "ko": "정보 제공자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ interviewed students about the recycling program.",
+            "blank_form": "reporter",
+            "example_ko": "그 기자는 재활용 프로그램에 대해 학생들을 인터뷰했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "reporter",
+              "past": "reporter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "operator",
+            "ko": "조작자, 운영자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "operate(조작하다) + -or = 조작하는 사람",
+            "parts": [
+              {
+                "form": "operate",
+                "role": "root",
+                "meaning_ko": "조작하다, 운영하다"
+              },
+              {
+                "form": "-or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The machine operator fixed the error before lunch.",
+          "example_ko": "기계 조작자는 점심 전에 오류를 고쳤다.",
+          "synonyms": [
+            {
+              "en": "controller",
+              "ko": "조작자"
+            },
+            {
+              "en": "handler",
+              "ko": "담당자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "observer",
+              "ko": "관찰자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The machine _____ fixed the error before lunch.",
+            "blank_form": "operator",
+            "example_ko": "기계 조작자는 점심 전에 오류를 고쳤다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "operator",
+              "past": "operator"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "spectator",
+            "ko": "관중, 구경꾼",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "spectate(구경하다) + -or = 구경하는 사람",
+            "parts": [
+              {
+                "form": "spectate",
+                "role": "root",
+                "meaning_ko": "구경하다"
+              },
+              {
+                "form": "-or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Thousands of spectators filled the stadium for the final game.",
+          "example_ko": "수천 명의 관중이 결승전을 보기 위해 경기장을 가득 채웠다.",
+          "synonyms": [
+            {
+              "en": "onlooker",
+              "ko": "구경꾼"
+            },
+            {
+              "en": "bystander",
+              "ko": "방관자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "player",
+              "ko": "선수"
+            },
+            {
+              "en": "performer",
+              "ko": "공연자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Thousands of _____ filled the stadium for the final game.",
+            "blank_form": "spectators",
+            "example_ko": "수천 명의 관중이 결승전을 보기 위해 경기장을 가득 채웠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "spectator",
+              "past": "spectators"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "contractor",
+            "ko": "도급업자, 계약업체",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "contract(계약하다) + -or = 계약을 맺은 업체",
+            "parts": [
+              {
+                "form": "contract",
+                "role": "root",
+                "meaning_ko": "계약하다"
+              },
+              {
+                "form": "-or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람·업체"
+              }
+            ]
+          },
+          "mainExample": "The contractor repaired the school roof during vacation.",
+          "example_ko": "도급업체는 방학 동안 학교 지붕을 수리했다.",
+          "synonyms": [
+            {
+              "en": "builder",
+              "ko": "건설업자"
+            },
+            {
+              "en": "supplier",
+              "ko": "납품업체"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "client",
+              "ko": "발주자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ repaired the school roof during vacation.",
+            "blank_form": "contractor",
+            "example_ko": "도급업체는 방학 동안 학교 지붕을 수리했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "contractor",
+              "past": "contractor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "employer",
+            "ko": "고용주, 사업주",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "employ(고용하다) + -er = 고용하는 사람",
+            "parts": [
+              {
+                "form": "employ",
+                "role": "root",
+                "meaning_ko": "고용하다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The employer offered part-time jobs to senior students.",
+          "example_ko": "그 고용주는 고학년 학생들에게 아르바이트 자리를 제공했다.",
+          "synonyms": [
+            {
+              "en": "boss",
+              "ko": "상사"
+            },
+            {
+              "en": "executive",
+              "ko": "경영자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "employee",
+              "ko": "직원"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ offered part-time jobs to senior students.",
+            "blank_form": "employer",
+            "example_ko": "그 고용주는 고학년 학생들에게 아르바이트 자리를 제공했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "employer",
+              "past": "employer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "performer",
+            "ko": "연주자, 공연자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "perform(공연하다) + -er = 공연하는 사람",
+            "parts": [
+              {
+                "form": "perform",
+                "role": "root",
+                "meaning_ko": "공연하다"
+              },
+              {
+                "form": "-er",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Each performer bowed after the talent show.",
+          "example_ko": "각 공연자는 재능 쇼가 끝난 뒤 인사를 했다.",
+          "synonyms": [
+            {
+              "en": "entertainer",
+              "ko": "연예인"
+            },
+            {
+              "en": "musician",
+              "ko": "연주자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "spectator",
+              "ko": "관객"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each _____ bowed after the talent show.",
+            "blank_form": "performer",
+            "example_ko": "각 공연자는 재능 쇼가 끝난 뒤 인사를 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "performer",
+              "past": "performer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "distributor",
+            "ko": "유통업체, 배급업자",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "distribute(배급하다) + -or = 배급하는 업체",
+            "parts": [
+              {
+                "form": "distribute",
+                "role": "root",
+                "meaning_ko": "배급하다"
+              },
+              {
+                "form": "-or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람·업체"
+              }
+            ]
+          },
+          "mainExample": "The distributor delivered textbooks to our school.",
+          "example_ko": "유통업체가 우리 학교에 교과서를 배송했다.",
+          "synonyms": [
+            {
+              "en": "supplier",
+              "ko": "공급업체"
+            },
+            {
+              "en": "dealer",
+              "ko": "판매업자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manufacturer",
+              "ko": "제조업체"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ delivered textbooks to our school.",
+            "blank_form": "distributor",
+            "example_ko": "유통업체가 우리 학교에 교과서를 배송했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "distributor",
+              "past": "distributor"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/science/presentation/widgets/science_scroll_widgets.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/practice_mode_tab_bar.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/kinematics_graphs.dart';
+import 'package:morpheusmath/features/science/presentation/widgets/science_figure_view.dart';
 
 /// 이야기 본문에서 ‘한 줄 정리’를 떼어 이전·다음 행에 둔다.
 class ScienceStorySplit {
@@ -36,17 +38,25 @@ class ScienceDualPaneView extends StatelessWidget {
     required this.page,
     this.pointsLabel = '요점',
     this.storyLabel = '이야기',
+    this.onStoryMoreBelow,
   });
 
   final ScienceDualPage page;
   final String pointsLabel;
   final String storyLabel;
 
+  /// 이야기 칸에 아래로 더 읽을 내용이 남았는지(true)·없는지(false) 알려 준다.
+  /// 개념 쪽 아래 「내용이 더 있으니 …」 안내에 쓴다.
+  final ValueChanged<bool>? onStoryMoreBelow;
+
   @override
   Widget build(BuildContext context) {
     final glossaryText = page.glossary?.trim();
     final hasGlossary =
         glossaryText != null && glossaryText.isNotEmpty;
+    final additionalText = page.additionalExplanation?.trim();
+    final hasAdditional =
+        additionalText != null && additionalText.isNotEmpty;
     final refAsset = page.illustAsset;
     final motion = page.motionGraph;
 
@@ -61,6 +71,14 @@ class ScienceDualPaneView extends StatelessWidget {
         const _PaneTab(
           icon: Icons.article_outlined,
           label: '용어정리',
+        ),
+      );
+    }
+    if (hasAdditional) {
+      rightTabs.add(
+        const _PaneTab(
+          icon: Icons.forum_outlined,
+          label: '쉬운 설명',
         ),
       );
     }
@@ -92,6 +110,8 @@ class ScienceDualPaneView extends StatelessWidget {
       label: multiRight ? '' : storyLabel,
       body: storySplit.body,
       accent: Colors.white,
+      paragraphs: true,
+      onMoreBelow: onStoryMoreBelow,
     );
     final glossaryBody = () {
       final g = glossaryText;
@@ -102,9 +122,20 @@ class ScienceDualPaneView extends StatelessWidget {
         accent: const Color(0xFF80DEEA),
       );
     }();
+    final additionalBody = () {
+      final text = additionalText;
+      if (text == null || text.isEmpty) return null;
+      return ScienceChalkBlock(
+        label: multiRight ? '' : '쉬운 설명',
+        body: text,
+        accent: const Color(0xFF80CBC4),
+        paragraphs: true,
+      );
+    }();
 
     final tabChildren = <Widget>[storyBody];
     if (glossaryBody != null) tabChildren.add(glossaryBody);
+    if (additionalBody != null) tabChildren.add(additionalBody);
     if (motion != null) {
       tabChildren.add(ScienceMotionGraphPane(graph: motion));
     } else if (refAsset != null) {
@@ -142,12 +173,34 @@ class ScienceDualPaneView extends StatelessWidget {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            page.title,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
-            style: titleStyle,
-          ),
+          if (page.figures.isEmpty)
+            Text(
+              page.title,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: titleStyle,
+            )
+          else
+            LayoutBuilder(
+              builder: (context, constraints) => Row(
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  Expanded(
+                    child: Text(
+                      page.title,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: titleStyle,
+                    ),
+                  ),
+                  SizedBox(width: scaledSpacing(context, 6)),
+                  ScienceFigureButtons(
+                    figures: page.figures,
+                    maxWidth: constraints.maxWidth * 0.55,
+                  ),
+                ],
+              ),
+            ),
           if (page.steps.isNotEmpty) ScienceChalkSteps(steps: page.steps),
           SizedBox(height: scaledSpacing(context, 8)),
           Expanded(child: panesRow(rightChild: storyBody)),
@@ -164,37 +217,46 @@ class ScienceDualPaneView extends StatelessWidget {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Row(
-                crossAxisAlignment: CrossAxisAlignment.center,
-                children: [
-                  Expanded(
-                    child: Text(
-                      page.title,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: titleStyle,
-                    ),
-                  ),
-                  SizedBox(width: scaledSpacing(context, 6)),
-                  Flexible(
-                    child: Align(
-                      alignment: Alignment.centerRight,
-                      child: practiceModeTabBar(
-                        context: context,
-                        controller: tab,
-                        isScrollable: true,
-                        tabs: [
-                          for (final t in rightTabs)
-                            practiceModeTab(
-                              context,
-                              icon: t.icon,
-                              label: t.label,
-                            ),
-                        ],
+              LayoutBuilder(
+                builder: (context, constraints) => Row(
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  children: [
+                    Expanded(
+                      child: Text(
+                        page.title,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: titleStyle,
                       ),
                     ),
-                  ),
-                ],
+                    SizedBox(width: scaledSpacing(context, 6)),
+                    Flexible(
+                      child: Align(
+                        alignment: Alignment.centerRight,
+                        child: practiceModeTabBar(
+                          context: context,
+                          controller: tab,
+                          isScrollable: true,
+                          tabs: [
+                            for (final t in rightTabs)
+                              practiceModeTab(
+                                context,
+                                icon: t.icon,
+                                label: t.label,
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                    if (page.figures.isNotEmpty) ...[
+                      SizedBox(width: scaledSpacing(context, 6)),
+                      ScienceFigureButtons(
+                        figures: page.figures,
+                        maxWidth: constraints.maxWidth * 0.4,
+                      ),
+                    ],
+                  ],
+                ),
               ),
               if (page.steps.isNotEmpty) ScienceChalkSteps(steps: page.steps),
               SizedBox(height: scaledSpacing(context, 8)),
@@ -432,6 +494,13 @@ class ScienceChalkTable extends StatelessWidget {
     return n < 1 ? 1 : n;
   }
 
+  /// [ScienceTheoryTable.columnFlex]가 있으면 그 비율, 없으면 1.
+  int _flexOf(int column) {
+    final flex = table.columnFlex;
+    if (flex == null || column >= flex.length || flex[column] < 1) return 1;
+    return flex[column];
+  }
+
   static List<String> _paddedRow(List<String> row, int cols) {
     if (row.length >= cols) return row.sublist(0, cols);
     return [...row, for (var i = row.length; i < cols; i++) ''];
@@ -471,7 +540,7 @@ class ScienceChalkTable extends StatelessWidget {
               defaultVerticalAlignment: TableCellVerticalAlignment.top,
               columnWidths: {
                 for (var i = 0; i < colCount; i++)
-                  i: const FlexColumnWidth(1),
+                  i: FlexColumnWidth(_flexOf(i).toDouble()),
               },
               children: [
                 if (table.headers.isNotEmpty)
@@ -542,12 +611,25 @@ class ScienceChalkBlock extends StatelessWidget {
     required this.body,
     required this.accent,
     this.extras = const [],
+    this.paragraphs = false,
+    this.onMoreBelow,
+    this.controller,
   });
 
   final String label;
   final String body;
   final Color accent;
   final List<Widget> extras;
+
+  /// 주어지면 이 칸의 세로 스크롤에 아래로 더 읽을 내용이 남았는지 알려 준다.
+  final ValueChanged<bool>? onMoreBelow;
+
+  /// 주어지면 이 칸의 스크롤을 직접 다룬다(맨 위로 되돌리기 등).
+  final ScrollController? controller;
+
+  /// true면 본문을 빈 줄 기준 문단으로 나눠 문단 사이를 띄우고(줄 간격 넉넉히),
+  /// 「· 」로 시작하는 줄은 들여 쓴 목록으로, 「…」로 시작하는 문단은 상자로 보여 준다.
+  final bool paragraphs;
 
   @override
   Widget build(BuildContext context) {
@@ -559,7 +641,8 @@ class ScienceChalkBlock extends StatelessWidget {
       ),
       child: Padding(
         padding: EdgeInsets.all(scaledSpacing(context, 8)),
-        child: SingleChildScrollView(
+        child: _wrapReporter(SingleChildScrollView(
+          controller: controller,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -576,20 +659,150 @@ class ScienceChalkBlock extends StatelessWidget {
                 ),
                 SizedBox(height: scaledSpacing(context, 4)),
               ],
-              Text(
-                body,
-                style: TextStyle(
-                  color: Colors.white.withValues(alpha: 0.94),
-                  fontSize: scaledFont(context, 14),
-                  height: 1.45,
-                  fontWeight: FontWeight.w500,
+              if (body.trim().isNotEmpty && paragraphs)
+                ScienceParagraphs(body: body)
+              else if (body.trim().isNotEmpty)
+                Text(
+                  body,
+                  style: TextStyle(
+                    color: Colors.white.withValues(alpha: 0.94),
+                    fontSize: scaledFont(context, 14),
+                    height: 1.45,
+                    fontWeight: FontWeight.w500,
+                  ),
                 ),
-              ),
               ...extras,
             ],
           ),
+        )),
+      ),
+    );
+  }
+
+  Widget _wrapReporter(Widget scroll) {
+    final cb = onMoreBelow;
+    if (cb == null) return scroll;
+    return ScienceMoreBelowReporter(onChanged: cb, child: scroll);
+  }
+}
+
+/// 이야기 칸 본문. 빈 줄로 나뉜 문단마다 따로 그려 문단 사이를 띄운다.
+/// - 줄이 「· 」로 시작하면 들여 쓴 목록 줄(줄이 길어져도 글자 아래로 감기지 않는다).
+/// - 「…」로 시작하고 첫 줄이 」로 끝나는 문단(예: 「이걸 더 알고 싶다면」)은 상자로 보여 준다.
+class ScienceParagraphs extends StatelessWidget {
+  const ScienceParagraphs({super.key, required this.body});
+
+  final String body;
+
+  @override
+  Widget build(BuildContext context) {
+    final paras = body
+        .split(RegExp(r'\n\s*\n'))
+        .map((e) => e.trim())
+        .where((e) => e.isNotEmpty)
+        .toList();
+    final gap = scaledSpacing(context, 10);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        for (var i = 0; i < paras.length; i++) ...[
+          if (i > 0) SizedBox(height: gap),
+          _paragraph(context, paras[i]),
+        ],
+      ],
+    );
+  }
+
+  static const _white = Colors.white;
+
+  TextStyle _style(BuildContext context,
+      {double size = 14, double alpha = 0.94}) {
+    return TextStyle(
+      color: _white.withValues(alpha: alpha),
+      fontSize: scaledFont(context, size),
+      height: 1.6,
+      fontWeight: FontWeight.w500,
+    );
+  }
+
+  Widget _paragraph(BuildContext context, String para) {
+    final lines = para.split('\n');
+    final isBox = lines.first.startsWith('「') && lines.first.endsWith('」');
+    final children = _lines(context, isBox ? lines.sublist(1) : lines,
+        size: isBox ? 13 : 14, alpha: isBox ? 0.86 : 0.94);
+    if (!isBox) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: children,
+      );
+    }
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.06),
+        borderRadius: BorderRadius.circular(8),
+        border: Border.all(color: Colors.white24),
+      ),
+      child: Padding(
+        padding: EdgeInsets.all(scaledSpacing(context, 8)),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              lines.first,
+              style: _style(context, size: 13, alpha: 1).copyWith(
+                fontWeight: FontWeight.w800,
+                color: const Color(0xFFB2DFDB),
+              ),
+            ),
+            SizedBox(height: scaledSpacing(context, 4)),
+            ...children,
+          ],
         ),
       ),
     );
+  }
+
+  /// 이어지는 일반 줄은 한 덩어리로, 「· 」 줄은 줄마다 목록 모양으로.
+  List<Widget> _lines(BuildContext context, List<String> lines,
+      {required double size, required double alpha}) {
+    final out = <Widget>[];
+    final buf = <String>[];
+    void flush() {
+      if (buf.isEmpty) return;
+      out.add(Text(buf.join('\n'),
+          style: _style(context, size: size, alpha: alpha)));
+      buf.clear();
+    }
+
+    final gap = scaledSpacing(context, 4);
+    for (final line in lines) {
+      if (line.startsWith('· ')) {
+        flush();
+        if (out.isNotEmpty) out.add(SizedBox(height: gap));
+        out.add(
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              SizedBox(
+                width: scaledFont(context, size) * 0.9,
+                child:
+                    Text('·', style: _style(context, size: size, alpha: alpha)),
+              ),
+              Expanded(
+                child: Text(
+                  line.substring(2),
+                  style: _style(context, size: size, alpha: alpha),
+                ),
+              ),
+            ],
+          ),
+        );
+      } else {
+        if (buf.isEmpty && out.isNotEmpty) out.add(SizedBox(height: gap));
+        buf.add(line);
+      }
+    }
+    flush();
+    return out;
   }
 }

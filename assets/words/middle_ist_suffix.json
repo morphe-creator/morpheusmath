@@ -1,0 +1,1209 @@
+{
+  "description": "중등 -ist 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ist",
+    "meaning_ko": "～하는 사람, 전문가, ~주의자",
+    "note_ko": "-ist는 특정 분야·기술·신념과 관련된 사람을 뜻하는 접미어입니다. art→artist(예술가), science→scientist(과학자), tour→tourist(관광객)처럼 「~을 하는 사람·전문가」를 만듭니다. optimist(낙관주의자), pacifist(평화주의자)처럼 신념·사상을 나타내기도 합니다. antagonist(적대자)처럼 anti- 접두어와 겹치는 단어는 anti- 테마에서 다룹니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ist",
+      "grade": "middle",
+      "name_ko": "-ist 접미어",
+      "name_en": "Suffix -ist",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "artist",
+          "ko": "예술가, 화가",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The young artist displayed her paintings at the school fair.",
+          "example_ko": "그 젊은 예술가는 학교 박람회에 그림을 전시했다."
+        },
+        {
+          "en": "scientist",
+          "ko": "과학자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A scientist explained how plants make food from sunlight.",
+          "example_ko": "한 과학자가 식물이 햇빛으로 양분을 만드는 방법을 설명했다."
+        },
+        {
+          "en": "pianist",
+          "ko": "피아니스트",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The pianist played a calm piece at the graduation ceremony.",
+          "example_ko": "그 피아니스트는 졸업식에서 잔잔한 곡을 연주했다."
+        },
+        {
+          "en": "tourist",
+          "ko": "관광객",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Many tourists took photos in front of the old palace.",
+          "example_ko": "많은 관광객이 옛 궁전 앞에서 사진을 찍었다."
+        },
+        {
+          "en": "dentist",
+          "ko": "치과 의사",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The dentist reminded students to brush twice a day.",
+          "example_ko": "치과 의사는 학생들에게 하루 두 번 양치하라고 일렀다."
+        },
+        {
+          "en": "novelist",
+          "ko": "소설가",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The novelist read a chapter from her new book.",
+          "example_ko": "그 소설가는 새 책의 한 장을 낭독했다."
+        },
+        {
+          "en": "optimist",
+          "ko": "낙관주의자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "As an optimist, he always looked for a bright side.",
+          "example_ko": "낙관주의자로서 그는 항상 긍정적인 면을 찾았다."
+        },
+        {
+          "en": "specialist",
+          "ko": "전문가",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A heart specialist visited our health class.",
+          "example_ko": "심장 전문의가 우리 보건 수업에 방문했다."
+        },
+        {
+          "en": "journalist",
+          "ko": "기자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The journalist interviewed students about the science project.",
+          "example_ko": "그 기자는 과학 프로젝트에 대해 학생들을 인터뷰했다."
+        },
+        {
+          "en": "biologist",
+          "ko": "생물학자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The biologist showed us cells under a microscope.",
+          "example_ko": "그 생물학자는 현미경으로 세포를 보여 주었다."
+        },
+        {
+          "en": "chemist",
+          "ko": "화학자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A chemist tested the water sample for harmful metals.",
+          "example_ko": "한 화학자가 수질 시료에서 유해 금속을 검사했다."
+        },
+        {
+          "en": "violinist",
+          "ko": "바이올리니스트",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The violinist tuned her instrument before the concert.",
+          "example_ko": "그 바이올리니스트는 콘서트 전에 악기를 조율했다."
+        },
+        {
+          "en": "realist",
+          "ko": "현실주의자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "She is a realist who plans with limited time and money.",
+          "example_ko": "그녀는 시간과 돈이 한정된 상황에서 계획하는 현실주의자다."
+        },
+        {
+          "en": "idealist",
+          "ko": "이상주의자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The idealist believed schools could change society.",
+          "example_ko": "그 이상주의자는 학교가 사회를 바꿀 수 있다고 믿었다."
+        },
+        {
+          "en": "feminist",
+          "ko": "여성주의자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The feminist speaker discussed fair chances for all students.",
+          "example_ko": "그 여성주의 연사는 모든 학생의 공정한 기회를 이야기했다."
+        },
+        {
+          "en": "economist",
+          "ko": "경제학자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "An economist explained why prices rose last year.",
+          "example_ko": "한 경제학자가 작년 물가가 오른 이유를 설명했다."
+        },
+        {
+          "en": "strategist",
+          "ko": "전략가",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The team strategist drew a plan for the debate finals.",
+          "example_ko": "팀 전략가는 토론 결승을 위한 계획을 그렸다."
+        },
+        {
+          "en": "pacifist",
+          "ko": "평화주의자",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The pacifist wrote an essay against solving problems with violence.",
+          "example_ko": "그 평화주의자는 폭력으로 문제를 해결하는 것에 반대하는 글을 썼다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "artist",
+            "ko": "예술가, 화가",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "art(예술) + ist(～하는 사람) = 예술가",
+            "parts": [
+              {
+                "form": "art",
+                "role": "root",
+                "meaning_ko": "예술"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The young artist displayed her paintings at the school fair.",
+          "example_ko": "그 젊은 예술가는 학교 박람회에 그림을 전시했다.",
+          "synonyms": [
+            {
+              "en": "painter",
+              "ko": "화가"
+            },
+            {
+              "en": "creator",
+              "ko": "창작자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "amateur",
+              "ko": "아마추어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The young _____ displayed her paintings at the school fair.",
+            "blank_form": "artist",
+            "example_ko": "그 젊은 예술가는 학교 박람회에 그림을 전시했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "artist",
+              "past": "artist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "scientist",
+            "ko": "과학자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "scienc(과학) + ist(～하는 사람) = 과학자",
+            "parts": [
+              {
+                "form": "scienc",
+                "role": "root",
+                "meaning_ko": "과학"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "A scientist explained how plants make food from sunlight.",
+          "example_ko": "한 과학자가 식물이 햇빛으로 양분을 만드는 방법을 설명했다.",
+          "synonyms": [
+            {
+              "en": "researcher",
+              "ko": "연구자"
+            },
+            {
+              "en": "scholar",
+              "ko": "학자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "layperson",
+              "ko": "일반인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ explained how plants make food from sunlight.",
+            "blank_form": "scientist",
+            "example_ko": "한 과학자가 식물이 햇빛으로 양분을 만드는 방법을 설명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "scientist",
+              "past": "scientist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pianist",
+            "ko": "피아니스트",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "piano(피아노) + ist(～하는 사람) = 피아니스트",
+            "parts": [
+              {
+                "form": "piano",
+                "role": "root",
+                "meaning_ko": "피아노"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The pianist played a calm piece at the graduation ceremony.",
+          "example_ko": "그 피아니스트는 졸업식에서 잔잔한 곡을 연주했다.",
+          "synonyms": [
+            {
+              "en": "musician",
+              "ko": "음악가"
+            },
+            {
+              "en": "soloist",
+              "ko": "독주자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "beginner",
+              "ko": "초보자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ played a calm piece at the graduation ceremony.",
+            "blank_form": "pianist",
+            "example_ko": "그 피아니스트는 졸업식에서 잔잔한 곡을 연주했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pianist",
+              "past": "pianist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tourist",
+            "ko": "관광객",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tour(여행) + ist(～하는 사람) = 관광객",
+            "parts": [
+              {
+                "form": "tour",
+                "role": "root",
+                "meaning_ko": "여행, 관광"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Many tourists took photos in front of the old palace.",
+          "example_ko": "많은 관광객이 옛 궁전 앞에서 사진을 찍었다.",
+          "synonyms": [
+            {
+              "en": "traveler",
+              "ko": "여행자"
+            },
+            {
+              "en": "visitor",
+              "ko": "방문객"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "local",
+              "ko": "현지인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Many _____ took photos in front of the old palace.",
+            "blank_form": "tourists",
+            "example_ko": "많은 관광객이 옛 궁전 앞에서 사진을 찍었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "tourist",
+              "past": "tourist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dentist",
+            "ko": "치과 의사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dent(이) + ist(～하는 사람) = 치과 의사",
+            "parts": [
+              {
+                "form": "dent",
+                "role": "root",
+                "meaning_ko": "이"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "The dentist reminded students to brush twice a day.",
+          "example_ko": "치과 의사는 학생들에게 하루 두 번 양치하라고 일렀다.",
+          "synonyms": [
+            {
+              "en": "odontologist",
+              "ko": "치과 의사"
+            },
+            {
+              "en": "surgeon",
+              "ko": "외과 의사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "patient",
+              "ko": "환자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ reminded students to brush twice a day.",
+            "blank_form": "dentist",
+            "example_ko": "치과 의사는 학생들에게 하루 두 번 양치하라고 일렀다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dentist",
+              "past": "dentist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "novelist",
+            "ko": "소설가",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "novel(소설) + ist(～하는 사람) = 소설가",
+            "parts": [
+              {
+                "form": "novel",
+                "role": "root",
+                "meaning_ko": "소설"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The novelist read a chapter from her new book.",
+          "example_ko": "그 소설가는 새 책의 한 장을 낭독했다.",
+          "synonyms": [
+            {
+              "en": "writer",
+              "ko": "작가"
+            },
+            {
+              "en": "author",
+              "ko": "저자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reader",
+              "ko": "독자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ read a chapter from her new book.",
+            "blank_form": "novelist",
+            "example_ko": "그 소설가는 새 책의 한 장을 낭독했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "novelist",
+              "past": "novelist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "optimist",
+            "ko": "낙관주의자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "optim(최선) + ist(～주의자) = 낙관주의자",
+            "parts": [
+              {
+                "form": "optim",
+                "role": "root",
+                "meaning_ko": "최선, 좋은 쪽"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～주의자"
+              }
+            ]
+          },
+          "mainExample": "As an optimist, he always looked for a bright side.",
+          "example_ko": "낙관주의자로서 그는 항상 긍정적인 면을 찾았다.",
+          "synonyms": [
+            {
+              "en": "cheerful",
+              "ko": "명랑한"
+            },
+            {
+              "en": "hopeful",
+              "ko": "희망적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pessimist",
+              "ko": "비관주의자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "As an _____, he always looked for a bright side.",
+            "blank_form": "optimist",
+            "example_ko": "낙관주의자로서 그는 항상 긍정적인 면을 찾았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "optimist",
+              "past": "optimist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "specialist",
+            "ko": "전문가",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "special(특별한) + ist(～하는 사람) = 전문가",
+            "parts": [
+              {
+                "form": "special",
+                "role": "root",
+                "meaning_ko": "특별한, 전문의"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "A heart specialist visited our health class.",
+          "example_ko": "심장 전문의가 우리 보건 수업에 방문했다.",
+          "synonyms": [
+            {
+              "en": "expert",
+              "ko": "전문가"
+            },
+            {
+              "en": "professional",
+              "ko": "전문직 종사자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "generalist",
+              "ko": "다방면인 사람"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A heart _____ visited our health class.",
+            "blank_form": "specialist",
+            "example_ko": "심장 전문의가 우리 보건 수업에 방문했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "specialist",
+              "past": "specialist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "journalist",
+            "ko": "기자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "journal(일지·신문) + ist(～하는 사람) = 기자",
+            "parts": [
+              {
+                "form": "journal",
+                "role": "root",
+                "meaning_ko": "일지, 신문"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The journalist interviewed students about the science project.",
+          "example_ko": "그 기자는 과학 프로젝트에 대해 학생들을 인터뷰했다.",
+          "synonyms": [
+            {
+              "en": "reporter",
+              "ko": "기자"
+            },
+            {
+              "en": "correspondent",
+              "ko": "특파원"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "source",
+              "ko": "정보 제공자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ interviewed students about the science project.",
+            "blank_form": "journalist",
+            "example_ko": "그 기자는 과학 프로젝트에 대해 학생들을 인터뷰했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "journalist",
+              "past": "journalist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "biologist",
+            "ko": "생물학자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bio(생명) + log(학문) + ist(～하는 사람) = 생물학자",
+            "parts": [
+              {
+                "form": "bio",
+                "role": "root",
+                "meaning_ko": "생명"
+              },
+              {
+                "form": "log",
+                "role": "root",
+                "meaning_ko": "학문"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The biologist showed us cells under a microscope.",
+          "example_ko": "그 생물학자는 현미경으로 세포를 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "naturalist",
+              "ko": "자연 연구자"
+            },
+            {
+              "en": "zoologist",
+              "ko": "동물학자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "nonscientist",
+              "ko": "비과학자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ showed us cells under a microscope.",
+            "blank_form": "biologist",
+            "example_ko": "그 생물학자는 현미경으로 세포를 보여 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "biologist",
+              "past": "biologist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "chemist",
+            "ko": "화학자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "chem(화학) + ist(～하는 사람) = 화학자",
+            "parts": [
+              {
+                "form": "chem",
+                "role": "root",
+                "meaning_ko": "화학"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "A chemist tested the water sample for harmful metals.",
+          "example_ko": "한 화학자가 수질 시료에서 유해 금속을 검사했다.",
+          "synonyms": [
+            {
+              "en": "pharmacist",
+              "ko": "약사"
+            },
+            {
+              "en": "analyst",
+              "ko": "분석가"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "student",
+              "ko": "학생"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ tested the water sample for harmful metals.",
+            "blank_form": "chemist",
+            "example_ko": "한 화학자가 수질 시료에서 유해 금속을 검사했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "chemist",
+              "past": "chemist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "violinist",
+            "ko": "바이올리니스트",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "violin(바이올린) + ist(～하는 사람) = 바이올리니스트",
+            "parts": [
+              {
+                "form": "violin",
+                "role": "root",
+                "meaning_ko": "바이올린"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The violinist tuned her instrument before the concert.",
+          "example_ko": "그 바이올리니스트는 콘서트 전에 악기를 조율했다.",
+          "synonyms": [
+            {
+              "en": "soloist",
+              "ko": "독주자"
+            },
+            {
+              "en": "musician",
+              "ko": "음악가"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "nonmusician",
+              "ko": "비음악가"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ tuned her instrument before the concert.",
+            "blank_form": "violinist",
+            "example_ko": "그 바이올리니스트는 콘서트 전에 악기를 조율했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "violinist",
+              "past": "violinist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "realist",
+            "ko": "현실주의자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "real(현실) + ist(～주의자) = 현실주의자",
+            "parts": [
+              {
+                "form": "real",
+                "role": "root",
+                "meaning_ko": "현실"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～주의자"
+              }
+            ]
+          },
+          "mainExample": "She is a realist who plans with limited time and money.",
+          "example_ko": "그녀는 시간과 돈이 한정된 상황에서 계획하는 현실주의자다.",
+          "synonyms": [
+            {
+              "en": "pragmatist",
+              "ko": "실용주의자"
+            },
+            {
+              "en": "pragmatic",
+              "ko": "실용적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "idealist",
+              "ko": "이상주의자"
+            },
+            {
+              "en": "dreamer",
+              "ko": "몽상가"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She is a _____ who plans with limited time and money.",
+            "blank_form": "realist",
+            "example_ko": "그녀는 시간과 돈이 한정된 상황에서 계획하는 현실주의자다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "realist",
+              "past": "realist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "idealist",
+            "ko": "이상주의자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ideal(이상) + ist(～주의자) = 이상주의자",
+            "parts": [
+              {
+                "form": "ideal",
+                "role": "root",
+                "meaning_ko": "이상"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～주의자"
+              }
+            ]
+          },
+          "mainExample": "The idealist believed schools could change society.",
+          "example_ko": "그 이상주의자는 학교가 사회를 바꿀 수 있다고 믿었다.",
+          "synonyms": [
+            {
+              "en": "visionary",
+              "ko": "몽상가"
+            },
+            {
+              "en": "utopian",
+              "ko": "유토피아적 사상가"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "realist",
+              "ko": "현실주의자"
+            },
+            {
+              "en": "cynic",
+              "ko": "냉소가"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ believed schools could change society.",
+            "blank_form": "idealist",
+            "example_ko": "그 이상주의자는 학교가 사회를 바꿀 수 있다고 믿었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "idealist",
+              "past": "idealist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "feminist",
+            "ko": "여성주의자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "femin(여성) + ist(～주의자) = 여성주의자",
+            "parts": [
+              {
+                "form": "femin",
+                "role": "root",
+                "meaning_ko": "여성"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～주의자"
+              }
+            ]
+          },
+          "mainExample": "The feminist speaker discussed fair chances for all students.",
+          "example_ko": "그 여성주의 연사는 모든 학생의 공정한 기회를 이야기했다.",
+          "synonyms": [
+            {
+              "en": "activist",
+              "ko": "활동가"
+            },
+            {
+              "en": "advocate",
+              "ko": "옹호자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sexist",
+              "ko": "성차별주의자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ speaker discussed fair chances for all students.",
+            "blank_form": "feminist",
+            "example_ko": "그 여성주의 연사는 모든 학생의 공정한 기회를 이야기했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "feminist",
+              "past": "feminist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "economist",
+            "ko": "경제학자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "econom(경제) + ist(～하는 사람) = 경제학자",
+            "parts": [
+              {
+                "form": "econom",
+                "role": "root",
+                "meaning_ko": "경제"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "An economist explained why prices rose last year.",
+          "example_ko": "한 경제학자가 작년 물가가 오른 이유를 설명했다.",
+          "synonyms": [
+            {
+              "en": "analyst",
+              "ko": "분석가"
+            },
+            {
+              "en": "planner",
+              "ko": "기획자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "consumer",
+              "ko": "소비자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "An _____ explained why prices rose last year.",
+            "blank_form": "economist",
+            "example_ko": "한 경제학자가 작년 물가가 오른 이유를 설명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "economist",
+              "past": "economist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "strategist",
+            "ko": "전략가",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "strateg(전략) + ist(～하는 사람) = 전략가",
+            "parts": [
+              {
+                "form": "strateg",
+                "role": "root",
+                "meaning_ko": "전략"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The team strategist drew a plan for the debate finals.",
+          "example_ko": "팀 전략가는 토론 결승을 위한 계획을 그렸다.",
+          "synonyms": [
+            {
+              "en": "planner",
+              "ko": "기획자"
+            },
+            {
+              "en": "tactician",
+              "ko": "전술가"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "improviser",
+              "ko": "즉흥가"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The team _____ drew a plan for the debate finals.",
+            "blank_form": "strategist",
+            "example_ko": "팀 전략가는 토론 결승을 위한 계획을 그렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "strategist",
+              "past": "strategist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pacifist",
+            "ko": "평화주의자",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "pac(평화) + ist(～주의자) = 평화주의자",
+            "parts": [
+              {
+                "form": "pac",
+                "role": "root",
+                "meaning_ko": "평화"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "～주의자"
+              }
+            ]
+          },
+          "mainExample": "The pacifist wrote an essay against solving problems with violence.",
+          "example_ko": "그 평화주의자는 폭력으로 문제를 해결하는 것에 반대하는 글을 썼다.",
+          "synonyms": [
+            {
+              "en": "peacemaker",
+              "ko": "평화 중재자"
+            },
+            {
+              "en": "mediator",
+              "ko": "중재자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "militarist",
+              "ko": "군국주의자"
+            },
+            {
+              "en": "aggressor",
+              "ko": "침략자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ wrote an essay against solving problems with violence.",
+            "blank_form": "pacifist",
+            "example_ko": "그 평화주의자는 폭력으로 문제를 해결하는 것에 반대하는 글을 썼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pacifist",
+              "past": "pacifist"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

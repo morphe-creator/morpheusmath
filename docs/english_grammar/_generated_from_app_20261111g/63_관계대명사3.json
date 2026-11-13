@@ -1,0 +1,1098 @@
+{
+  "id": "E-GR-D-52L-T",
+  "familyId": "E-GR-D-52L",
+  "titleKo": "63 관계대명사3",
+  "subtitleKo": "주격과 목적격 · 선행사는 관계절 안에서 무엇을 하고 있었을까?",
+  "goalKo": "관계대명사의 격은 선행사가 관계절 안에서 주체인지 대상인지로 판단합니다. 목적격은 생략되는 경우가 많고, 주격은 단독 생략하지 않습니다. 주격 + be의 축약은 단순 삭제가 아니라 후위수식 구조로 줄어드는 것입니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "관계대명사의 격은 앞의 선행사가 관계절 안에서 원래 어떤 역할을 했는지를 보고 판단합니다.",
+        "선행사가 관계절 안에서 행동의 주체이면 주격, 행동의 대상이면 목적격입니다. who / which / that의 모양만 보고 격을 판단하지 않습니다.",
+        "목적격 관계대명사는 관계절 안에 별도의 주어가 있어 생략할 수 있는 경우가 많고, 주격은 관계절의 주어이므로 기본적으로 단독 생략하지 않습니다.",
+        "주격 관계대명사 + be가 줄어드는 경우는 단순 삭제가 아니라, 뒤에 남는 표현이 선행사를 직접 설명하는 후위수식 구조로 축약되는 것입니다.",
+        "목적격 관계대명사가 보이지 않는 문장에서도, 명사 뒤에 끼어든 새로운 주어+동사와 뒤의 중심 동사를 보고 생략된 관계절을 예측합니다.",
+        "한 줄 정리 : 주격·목적격은 관계대명사의 모양이 아니라, 선행사가 관계절 안에서 ‘누가?’인지 ‘누구를/무엇을?’인지로 결정합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "<<The boy who helped me was kind.>>  →  관계절: ___ helped me → 누가 도왔나? the boy → 주격",
+        "<<The boy who I helped was kind.>>  →  관계절: I helped ___ → 누구를 도왔나? the boy → 목적격",
+        "두 문장은 who라는 같은 형태를 쓰지만, 관계절 안에서 하는 역할이 다릅니다. 따라서 who=주격, that=목적격처럼 단어 모양으로 외우면 안 됩니다.",
+        "한 줄 정리 : 선행사를 관계절 안에 다시 넣어 보면 주격과 목적격이 보입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 주격과 목적격 · 선행사를 관계절 안에 복원하기",
+      "paragraphs": [
+        "주격: <<The girl who sings well is my sister.>>  →  ___ sings well → the girl이 sings의 주어",
+        "주격: <<The dog that runs fast is mine.>>  /  <<The computer which works well is expensive.>>",
+        "목적격: <<The book that I bought was expensive.>>  →  I bought ___ → 무엇을 샀나? the book",
+        "목적격: <<The girl who I met was kind.>>  /  <<The movie which we watched was interesting.>>",
+        "판단 질문: 선행사를 관계절 안에 다시 넣는다면 어느 자리에 들어갈까? The student helped me.면 주격, I helped the student.면 목적격입니다.",
+        "한 줄 정리 : 선행사를 관계절 안에 복원했을 때 들어가는 자리가 곧 격을 결정합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52l-a1",
+          "prompt": "who의 역할은?",
+          "sentence": "The boy who helped me was kind.",
+          "options": [
+            "주격",
+            "목적격",
+            "보어",
+            "전치사"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  주격",
+          "explanation": "___ helped me에서 who가 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-a2",
+          "prompt": "who의 역할은?",
+          "sentence": "The boy who I helped was kind.",
+          "options": [
+            "주격",
+            "목적격",
+            "장소",
+            "보어"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  목적격",
+          "explanation": "I helped ___에서 who가 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-a3",
+          "prompt": "주격/목적격을 판단하는 가장 좋은 기준은?",
+          "sentence": "The student who helped me / The student who I helped",
+          "options": [
+            "who인지 that인지 보이는 형태만으로 정한다",
+            "선행사의 글자 길이만 보고 주격과 목적격을 정한다",
+            "선행사를 관계절 안에 넣었을 때의 자리",
+            "문장의 현재·과거 시제만 보고 격을 정한다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  선행사를 관계절 안에 넣었을 때의 자리",
+          "explanation": "선행사가 관계절 안에서 주어인지 목적어인지가 핵심입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 모양만 보고 격을 판단할 수 없다",
+      "paragraphs": [
+        "<<The boy who called me is Tom.>>  →  who = called의 주어 → 주격",
+        "<<The boy who I called is Tom.>>  →  who = called의 목적어 → 목적격",
+        "<<The dog that bit me ran away.>>  →  that = bit의 주어 → 주격  /  <<The dog that I saw ran away.>>  →  that = saw의 목적어 → 목적격",
+        "빠른 단서: 관계대명사 + 동사면 주격 가능성이 크고, 관계대명사 + 주어 + 동사면 목적격 가능성이 큽니다. 최종 판단은 반드시 선행사를 관계절 안에 복원해 확인합니다.",
+        "한 줄 정리 : who·which·that의 모양보다, 관계절 안에서 하는 역할을 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 목적격은 생략, 주격은 단독 생략하지 않는다",
+      "paragraphs": [
+        "<<The book that I bought was expensive.>>  →  <<The book I bought was expensive.>>  목적격 that이 빠져도 I + bought는 남습니다.",
+        "<<The movie which we watched was interesting.>>  →  which 생략 가능.  <<The man whom I met was kind.>>  →  whom 생략 가능.",
+        "<<The boy who lives next door is my friend.>>에서 who만 빼면 관계절의 주어 자리가 사라지고 두 절의 경계도 무너집니다.",
+        "주격 관계대명사는 관계절 안의 실제 주어이므로 기본적으로 관계대명사만 단독으로 지울 수 없습니다.",
+        "한 줄 정리 : 목적격은 관계절 안에 별도 주어가 있어 생략 가능한 경우가 많고, 주격은 관계절의 주어이므로 단독 생략하지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52l-b1",
+          "prompt": "that을 생략할 수 있는 이유는?",
+          "sentence": "The book that I bought was expensive.",
+          "options": [
+            "that이 전치사라서 생략된다",
+            "book이 사물이라서 생략된다",
+            "과거형이라서 생략된다",
+            "목적격이고 절에 주어가 있어서"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  목적격이고 절에 주어가 있어서",
+          "explanation": "목적격 관계대명사는 생략 가능한 경우가 많습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-b2",
+          "prompt": "who만 단독으로 생략하기 어려운 이유는?",
+          "sentence": "The boy who lives next door is my friend.",
+          "options": [
+            "who가 관계절의 주어라서",
+            "사람이라서",
+            "현재형이라서",
+            "next door가 있어서"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  who가 관계절의 주어라서",
+          "explanation": "who를 빼면 관계절의 주어가 사라집니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-b3",
+          "prompt": "목적격 관계대명사가 생략된 자연스러운 형태는?",
+          "sentence": "the book / I bought",
+          "options": [
+            "The boy lives next door is my friend.",
+            "The book I bought was expensive.",
+            "The dog runs fast is mine.",
+            "The girl sings well is my sister."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  The book I bought was expensive.",
+          "explanation": "I bought ___의 목적어가 선행사와 연결됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 주격 + be는 단순 생략이 아니라 관계절 축약",
+      "paragraphs": [
+        "학교 문법에서는 “주격 관계대명사 + be동사는 생략할 수 있다”라고 자주 정리합니다. 더 정확하게는, 남는 표현이 선행사를 직접 뒤에서 설명할 수 있을 때 더 짧은 후위수식 구조로 축약되는 것입니다.",
+        "<<The girl who is wearing a red dress is Mina.>>  →  wearing a red dress : 현재분사구가 girl을 뒤에서 설명",
+        "<<The book that was written by Orwell is famous.>>  →  written by Orwell : 과거분사구가 book을 뒤에서 설명",
+        "<<Students who are interested in science can join.>>  →  Students interested in science.  <<The books that are on the desk are mine.>>  →  The books on the desk.",
+        "현재분사·과거분사뿐 아니라 형용사구나 전치사구가 명사를 자연스럽게 후위수식할 수 있다면 관계절이 짧아질 수 있습니다.",
+        "한 줄 정리 : 주격 관계대명사 + be의 축약은 남은 표현이 선행사를 직접 수식할 수 있을 때 자연스럽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52l-c1",
+          "prompt": "The girl who is wearing a hat → The girl wearing a hat에서 일어난 변화는?",
+          "sentence": "who is wearing → wearing",
+          "options": [
+            "목적격 관계대명사 생략",
+            "명사절 축약",
+            "관계절이 분사구 후위수식으로 축약",
+            "전치사 생략"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  관계절이 분사구 후위수식으로 축약",
+          "explanation": "wearing a hat가 girl을 직접 설명하는 분사구로 남습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-c2",
+          "prompt": "The books that are on the desk → The books on the desk가 자연스러운 이유는?",
+          "sentence": "on the desk",
+          "options": [
+            "desk가 문장의 주어라서",
+            "that이 목적격 관계사라서",
+            "are가 과거형 동사라서",
+            "전치사구라 books를 뒤에서 꾸며서"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  전치사구라 books를 뒤에서 꾸며서",
+          "explanation": "전치사구가 후위수식어로 자연스럽게 남습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-c3",
+          "prompt": "The boy who is happy → The boy happy를 일반 규칙으로 만들면 안 되는 이유는?",
+          "sentence": "who is happy",
+          "options": [
+            "형용사 하나로는 뒤에 잘 안 붙어서",
+            "happy가 동사라서 뒤에 못 와서",
+            "boy가 사람이라 who가 남아서",
+            "who가 목적격이라 be를 남겨서"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  형용사 하나로는 뒤에 잘 안 붙어서",
+          "explanation": "남는 표현이 자연스러운 후위수식어인지 확인해야 합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 기계적으로 지우면 안 되는 경우",
+      "paragraphs": [
+        "<<The boy who is happy is my brother.>>에서 who is를 기계적으로 없애 The boy happy is my brother.라고 하는 것은 일반적으로 자연스럽지 않습니다. happy처럼 보통 명사 앞에서 쓰이는 단일 형용사는 명사 뒤에 놓기 어렵습니다.",
+        "<<The man who is a doctor lives next door.>>에서 who is를 지워 The man a doctor ...로 만들 수 없습니다. a doctor는 그대로 the man 뒤에 붙는 일반 후위수식어가 아닙니다.",
+        "<<Mr. Kim, a doctor, lives next door.>>의 a doctor는 동격 명사구로, 관계절 축약과 다른 구조입니다.",
+        "목적격 생략(the book that I bought → the book I bought)과 주격+be 축약(the girl who is running → the girl running)은 겉으로 단어가 줄어도 문법적으로 같은 현상이 아닙니다.",
+        "한 줄 정리 : 형용사·명사 보어라고 기계적으로 지우지 말고, 목적격 생략과 주격+be 축약을 구분해 이해합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52l-d1",
+          "prompt": "who is를 지워 The man a doctor ...로 만들 수 없는 이유는?",
+          "sentence": "The man who is a doctor lives next door.",
+          "options": [
+            "doctor가 복수라서 who is 축약이 불가능해서",
+            "a doctor가 일반적인 후위수식어가 아니어서",
+            "who는 목적격이라서 주격 관계절처럼 지울 수 없어서",
+            "lives가 현재형이라서 이런 관계절은 축약할 수 없어서"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  a doctor가 일반적인 후위수식어가 아니어서",
+          "explanation": "명사 보어는 그대로 명사 뒤에 붙는 일반 후위수식어가 아닙니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-d2",
+          "prompt": "a doctor는?",
+          "sentence": "Mr. Kim, a doctor, lives next door.",
+          "options": [
+            "관계대명사 생략 결과",
+            "목적격 관계대명사",
+            "동격 명사구",
+            "부사절"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  동격 명사구",
+          "explanation": "관계절 축약과 다른 동격 구조입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-d3",
+          "prompt": "목적격 생략과 주격+be 축약의 차이로 알맞은 것은?",
+          "sentence": "the book I bought / the girl running",
+          "options": [
+            "둘은 완전히 같은 생략이다",
+            "주격만 빠지고 목적격은 그대로다",
+            "목적격은 시제가 빠지고 주격은 남는다",
+            "목적격은 관계사 생략, 주격+be는 후위수식"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  목적격은 관계사 생략, 주격+be는 후위수식",
+          "explanation": "목적격은 관계대명사만 빠지고, 주격+be는 후위수식으로 축약됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. whom · 중심절과 관계절의 동사",
+      "paragraphs": [
+        "<<The man whom I met was kind.>>  →  whom은 사람 선행사의 목적격입니다. 일상에서는 who나 생략도 흔합니다. 전치사 + whom은 뒤의 심화 단원에서 다룹니다.",
+        "<<The students who study hard get good grades.>>  →  중심 주어 The students, 중심 동사 get, 관계절 동사 study. 한 문장 안에 동사가 여러 개 있어도 같은 층이 아닙니다.",
+        "<<The book that I bought yesterday was expensive.>>  →  중심: The book was expensive. / 관계절: that I bought yesterday",
+        "한 줄 정리 : 관계절의 동사와 중심절의 동사는 서로 다른 층에 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52l-e1",
+          "prompt": "중심 동사는?",
+          "sentence": "The students who study hard get good grades.",
+          "options": [
+            "get",
+            "study",
+            "who",
+            "grades"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  get",
+          "explanation": "who study hard는 관계절이고 중심 동사는 get입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-e2",
+          "prompt": "관계절 동사는?",
+          "sentence": "The book that I bought yesterday was expensive.",
+          "options": [
+            "was",
+            "bought",
+            "book",
+            "expensive"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  bought",
+          "explanation": "that I bought yesterday 안의 동사는 bought입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-e3",
+          "prompt": "긴 관계사 문장을 읽는 좋은 순서는?",
+          "sentence": "The students who study hard get good grades.",
+          "options": [
+            "관계대명사의 형태와 이름부터 먼저 암기하고 바로 끝낸다",
+            "문장에 동사가 몇 개인지 숫자만 세고 층은 나누지 않는다",
+            "중심절 → 선행사 → 관계절 → 관계절 안의 자리",
+            "한국어 해석을 먼저 통째로 외우고 구조 분석은 생략한다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  중심절 → 선행사 → 관계절 → 관계절 안의 자리",
+          "explanation": "문장 층을 나누어 읽는 것이 가장 안정적입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "7. 목적격 관계대명사가 보이지 않아도 구조로 찾기",
+      "paragraphs": [
+        "<<The book I bought yesterday was expensive.>>  →  The book 뒤에 I + bought가 끼어들고, 뒤에서 중심 동사 was가 다시 나옵니다. The book [I bought yesterday] was expensive.",
+        "<<The boy I met lives next door.>>  →  중심 동사는 lives이고, I met는 boy를 설명하는 관계절입니다.",
+        "명사만 중심 주어라고 생각한 상태에서 바로 또 다른 주어+동사가 나오면 어색합니다. 뒤에 중심 서술이 이어지면 중간의 주어+동사를 앞 명사의 설명으로 묶는 것이 자연스럽습니다.",
+        "관계절 안을 복원하면 I bought ___ yesterday가 되고, 빈 목적어 자리가 the book과 연결됩니다. “완성된 문장 뒤에 다시 주어+동사가 나오면 무조건 관계절”은 아닙니다.",
+        "한 줄 정리 : 관계대명사가 보이지 않아도, 명사 뒤에 끼어든 주어+동사와 뒤의 중심 동사를 보면 목적격 관계대명사가 생략된 관계절을 예측할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52l-f1",
+          "prompt": "I bought yesterday의 역할은?",
+          "sentence": "The book I bought yesterday was expensive.",
+          "options": [
+            "문장의 핵심을 말하는 중심절이다",
+            "산 이유를 설명하는 부사절이다",
+            "book을 대신하는 명사절이다",
+            "book을 설명하는 관계절"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  book을 설명하는 관계절",
+          "explanation": "I bought yesterday는 앞의 book을 설명하며, I bought ___의 빈 목적어가 book과 연결됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-f2",
+          "prompt": "중심 동사는?",
+          "sentence": "The boy I met lives next door.",
+          "options": [
+            "lives",
+            "met",
+            "boy",
+            "I"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  lives",
+          "explanation": "The boy의 중심 서술은 lives next door이고, I met는 관계절입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52l-f3",
+          "prompt": "목적격 관계대명사가 생략된 관계절을 예측하는 단서로 가장 알맞은 것은?",
+          "sentence": "The book I bought was expensive.",
+          "options": [
+            "문장의 동사는 bought 하나뿐이고 was는 없는 것으로 본다",
+            "명사 뒤에 주어+동사가 끼고, 중심 동사는 뒤에 있다",
+            "명사 뒤에는 절이 아니라 형용사 하나만 붙어 수식한다고 본다",
+            "목적격 관계대명사가 눈에 다 보여 생략된 자리는 없다고 본다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  명사 뒤에 주어+동사가 끼고, 중심 동사는 뒤에 있다",
+          "explanation": "명사 뒤에 별도 주어+동사가 끼어들고 뒤에서 원래 중심 동사가 이어지면 생략된 목적격 관계절을 의심할 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "관계대명사의 주격과 목적격은 관계대명사의 모양이 아니라, 앞의 선행사가 관계절 안에서 ‘누가/무엇이?’의 자리였는지 ‘누구를/무엇을?’의 자리였는지를 보고 결정합니다.",
+        "목적격 관계대명사는 생략될 수 있는 경우가 많지만, 주격 관계대명사는 관계절의 주어이므로 기본적으로 단독 생략하지 않습니다.",
+        "주격 관계대명사 + be가 줄어드는 경우에는 뒤에 남는 분사구·형용사구·전치사구 등이 선행사를 자연스럽게 후위수식할 수 있는지까지 확인해야 합니다.",
+        "다음 단원 관계대명사4에서는 선행사의 + 명사 관계를 whose로 연결합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. 접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태. to-V, V-ing, p.p."
+    },
+    {
+      "term": "주격 관계대명사",
+      "definition": "선행사가 관계절 안에서 ‘누가/무엇이?’의 주어 자리입니다. The boy who helped me."
+    },
+    {
+      "term": "목적격 관계대명사",
+      "definition": "선행사가 관계절 안에서 ‘누구를/무엇을?’의 목적어 자리입니다. The book that I bought."
+    },
+    {
+      "term": "목적격 생략",
+      "definition": "관계절 안에 별도 주어가 있으면 목적격 관계대명사를 빼도 되는 경우가 많습니다. the book I bought."
+    },
+    {
+      "term": "주격 + be 축약",
+      "definition": "단순 삭제가 아니라, 남는 분사구·형용사구·전치사구가 선행사를 뒤에서 설명할 때 관계절이 짧아집니다."
+    },
+    {
+      "term": "whom",
+      "definition": "사람 목적격의 격식 있는 형태. 일상에서는 who나 생략도 흔합니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52l-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나를 도와준 그 소년은 친절했다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "who",
+        "helped",
+        "me",
+        "was",
+        "kind"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who helped me가 boy를 설명합니다. who가 helped의 주어이므로 목적어처럼 생략할 수 없는 주격 관계대명사입니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 도와준 그 소년은 친절했다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "who",
+        "I",
+        "helped",
+        "was",
+        "kind"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who I helped가 boy를 설명합니다. I helped ___에서 boy가 목적어이므로 목적격 관계대명사 who를 썼습니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 산 그 책은 비쌌다.",
+      "correctWords": [
+        "The",
+        "book",
+        "I",
+        "bought",
+        "was",
+        "expensive"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "I bought가 book을 설명하는 관계절이고, book은 bought의 목적어입니다. 목적격 관계대명사 that/which는 생략할 수 있습니다. 목적격은 생략하거나 which 또는 that을 쓸 수 있습니다."
+    },
+    {
+      "id": "d52l-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "옆집에 사는 그 남자는 의사이다.",
+      "correctWords": [
+        "The",
+        "man",
+        "who",
+        "lives",
+        "next",
+        "door",
+        "is",
+        "a",
+        "doctor"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who lives next door가 man을 설명합니다. who가 lives의 주어이므로 관계대명사를 생략하지 않습니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "빨간 드레스를 입고 있는 소녀는 미나이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "wearing",
+        "a",
+        "red",
+        "dress",
+        "is",
+        "Mina"
+      ],
+      "distractors": [
+        "because",
+        "where"
+      ],
+      "explanation": "who is wearing a red dress를 현재분사구 wearing a red dress로 줄인 구조입니다. wearing 앞에 관계대명사를 따로 넣지 않습니다."
+    },
+    {
+      "id": "d52l-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "오웰이 쓴 그 책은 유명하다.",
+      "correctWords": [
+        "The",
+        "book",
+        "written",
+        "by",
+        "Orwell",
+        "is",
+        "famous"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "that was written by Orwell을 과거분사구 written by Orwell로 줄였습니다. 책이 쓰인 대상이므로 수동 의미의 과거분사를 씁니다."
+    },
+    {
+      "id": "d52l-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "과학에 관심이 있는 학생들은 참여할 수 있다.",
+      "correctWords": [
+        "Students",
+        "interested",
+        "in",
+        "science",
+        "can",
+        "join"
+      ],
+      "distractors": [
+        "because",
+        "where"
+      ],
+      "explanation": "interested in science가 Students를 뒤에서 꾸미는 형용사구입니다. ‘과학에 관심이 있는’이라는 상태를 나타냅니다."
+    },
+    {
+      "id": "d52l-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "책상 위에 있는 책들은 내 것이다.",
+      "correctWords": [
+        "The",
+        "books",
+        "on",
+        "the",
+        "desk",
+        "are",
+        "mine"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "on the desk가 books를 뒤에서 꾸미는 전치사구입니다. that are를 넣지 않고도 책의 위치를 나타낼 수 있습니다."
+    },
+    {
+      "id": "d52l-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 만난 그 남자는 친절했다.",
+      "correctWords": [
+        "The",
+        "man",
+        "I",
+        "met",
+        "was",
+        "kind"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "I met가 man을 설명하는 관계절이고 man은 met의 목적어입니다. 목적격 who/whom은 생략할 수 있습니다. 목적격은 생략하거나 who 또는 that을 쓸 수 있습니다."
+    },
+    {
+      "id": "d52l-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "열심히 공부하는 학생들은 좋은 성적을 받는다.",
+      "correctWords": [
+        "The",
+        "students",
+        "who",
+        "study",
+        "hard",
+        "get",
+        "good",
+        "grades"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who study hard가 students를 설명하고, The students get good grades가 중심 문장입니다. 중심 동사는 get입니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "노래를 잘 부르는 그 소녀는 내 여동생이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "who",
+        "sings",
+        "well",
+        "is",
+        "my",
+        "sister"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who sings well이 girl을 설명합니다. who가 sings의 주어이므로 주격 관계대명사이며 생략할 수 없습니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 만난 그 소녀는 친절했다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "who",
+        "I",
+        "met",
+        "was",
+        "kind"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who I met가 girl을 설명합니다. I met ___에서 girl이 목적어이므로 목적격 관계대명사이고 생략할 수 있습니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 본 그 영화는 재미있었다.",
+      "correctWords": [
+        "The",
+        "movie",
+        "we",
+        "watched",
+        "was",
+        "interesting"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "we watched가 movie를 설명하고 movie는 watched의 목적어입니다. 목적격 that/which가 생략된 형태입니다. 목적격은 생략하거나 which 또는 that을 쓸 수 있습니다."
+    },
+    {
+      "id": "d52l-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "빨리 달리는 그 개는 내 것이다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "that",
+        "runs",
+        "fast",
+        "is",
+        "mine"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "that runs fast가 dog를 설명합니다. that이 runs의 주어인 주격 관계대명사이므로 생략하지 않습니다. 사물 선행사에는 which 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 어제 산 그 책은 비쌌다.",
+      "correctWords": [
+        "The",
+        "book",
+        "I",
+        "bought",
+        "yesterday",
+        "was",
+        "expensive"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "I bought yesterday가 book을 설명하고, The book was expensive가 중심 문장입니다. book은 bought의 목적어라 관계대명사를 생략할 수 있습니다. 목적격은 생략하거나 which 또는 that을 쓸 수 있습니다."
+    },
+    {
+      "id": "d52l-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "모자를 쓰고 있는 그 소녀는 미나이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "wearing",
+        "a",
+        "hat",
+        "is",
+        "Mina"
+      ],
+      "distractors": [
+        "because",
+        "where"
+      ],
+      "explanation": "who is wearing a hat을 wearing a hat으로 줄인 현재분사구입니다. who나 that을 따로 넣는 구조가 아닙니다."
+    },
+    {
+      "id": "d52l-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "책상 위에 있는 그 책은 내 것이다.",
+      "correctWords": [
+        "The",
+        "book",
+        "on",
+        "the",
+        "desk",
+        "is",
+        "mine"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "on the desk가 book을 뒤에서 꾸미는 전치사구입니다. 관계절을 쓰지 않고도 책의 위치를 표현합니다."
+    },
+    {
+      "id": "d52l-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 만난 그 소년은 옆집에 산다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "I",
+        "met",
+        "lives",
+        "next",
+        "door"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "I met가 boy를 설명하고 boy는 met의 목적어입니다. 중심 문장의 동사는 lives이므로 관계절과 구분해야 합니다. 목적격은 생략하거나 who 또는 that을 쓸 수 있습니다."
+    },
+    {
+      "id": "d52l-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "미술에 관심이 있는 학생들은 참여할 수 있다.",
+      "correctWords": [
+        "The",
+        "students",
+        "interested",
+        "in",
+        "art",
+        "can",
+        "join"
+      ],
+      "distractors": [
+        "because",
+        "where"
+      ],
+      "explanation": "interested in art가 students를 뒤에서 꾸미는 형용사구입니다. can join이 중심 문장의 동사구입니다."
+    },
+    {
+      "id": "d52l-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나에게 전화한 그 소년은 톰이다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "who",
+        "called",
+        "me",
+        "is",
+        "Tom"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who called me가 boy를 설명합니다. who가 called의 주어이므로 주격 관계대명사를 생략할 수 없습니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 전화한 그 소년은 톰이다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "who",
+        "I",
+        "called",
+        "is",
+        "Tom"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who I called가 boy를 설명합니다. I called ___에서 boy가 목적어이므로 목적격 관계대명사이고 생략할 수 있습니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 본 그 개는 도망갔다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "I",
+        "saw",
+        "ran",
+        "away"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "I saw가 dog를 설명하고 dog는 saw의 목적어입니다. 목적격 that이 생략된 형태입니다. 목적격은 생략하거나 which 또는 that을 쓸 수 있습니다."
+    },
+    {
+      "id": "d52l-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "잘 작동하는 그 컴퓨터는 비싸다.",
+      "correctWords": [
+        "The",
+        "computer",
+        "which",
+        "works",
+        "well",
+        "is",
+        "expensive"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "which works well이 computer를 설명합니다. which가 works의 주어인 주격 관계대명사이므로 생략하지 않습니다. 사물 선행사에는 which 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "오웰이 쓴 그 책은 유명하다.",
+      "correctWords": [
+        "The",
+        "book",
+        "that",
+        "was",
+        "written",
+        "by",
+        "Orwell",
+        "is",
+        "famous"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "that was written by Orwell이 book을 설명하는 완전한 관계절입니다. was written은 수동태이고, 이를 written by Orwell로 줄일 수 있습니다. 사물 선행사에는 which 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "프로젝트를 책임지는 사람들이 오늘 만났다.",
+      "correctWords": [
+        "The",
+        "people",
+        "responsible",
+        "for",
+        "the",
+        "project",
+        "met",
+        "today"
+      ],
+      "distractors": [
+        "because",
+        "where"
+      ],
+      "explanation": "responsible for the project가 people을 뒤에서 꾸미는 형용사구입니다. met today가 중심 문장의 동사입니다."
+    },
+    {
+      "id": "d52l-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "옆집에 사는 그 소년은 내 친구이다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "who",
+        "lives",
+        "next",
+        "door",
+        "is",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who lives next door가 boy를 설명합니다. who가 lives의 주어이므로 주격 관계대명사를 생략하지 않습니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 만난 그 남자는 친절했다.",
+      "correctWords": [
+        "The",
+        "man",
+        "whom",
+        "I",
+        "met",
+        "was",
+        "kind"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "whom I met가 man을 설명합니다. whom은 사람을 가리키는 목적격 관계대명사의 격식 있는 형태입니다."
+    },
+    {
+      "id": "d52l-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀가 쓴 그 책은 유명하다.",
+      "correctWords": [
+        "The",
+        "book",
+        "she",
+        "wrote",
+        "is",
+        "famous"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "she wrote가 book을 설명하고 book은 wrote의 목적어입니다. 목적격 that/which가 생략되었습니다. 목적격은 생략하거나 which 또는 that을 쓸 수 있습니다."
+    },
+    {
+      "id": "d52l-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "빨간 드레스를 입고 있는 그 소녀는 미나이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "who",
+        "is",
+        "wearing",
+        "a",
+        "red",
+        "dress",
+        "is",
+        "Mina"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who is wearing a red dress가 girl을 설명합니다. who가 wearing의 의미상 주어인 주격 관계대명사입니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52l-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "열심히 공부하는 그 학생은 좋은 성적을 받는다.",
+      "correctWords": [
+        "The",
+        "student",
+        "who",
+        "studies",
+        "hard",
+        "gets",
+        "good",
+        "grades"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who studies hard가 student를 설명하고, gets good grades가 중심 문장의 동사입니다. 단수 선행사 student에 맞춰 studies와 gets를 씁니다. 사람 선행사에는 who 또는 that을 씁니다."
+    }
+  ]
+}

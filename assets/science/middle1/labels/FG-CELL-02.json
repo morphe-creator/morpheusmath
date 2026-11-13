@@ -1,0 +1,309 @@
+{
+ "figureId": "FG-CELL-02",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "1",
+   "x": 0.25,
+   "y": 0.3675,
+   "size": 0.0287,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.0612,
+   "y": 0.4342,
+   "size": 0.0287,
+   "color": "#E08A2C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.3688,
+   "y": 0.2425,
+   "size": 0.0287,
+   "color": "#B8860B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.4875,
+   "y": 0.2092,
+   "size": 0.0287,
+   "color": "#C4661C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.4375,
+   "y": 0.3758,
+   "size": 0.0287,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6",
+   "x": 0.35,
+   "y": 0.0658,
+   "size": 0.0287,
+   "color": "#3B7D2A",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.6763,
+   "y": 0.1292,
+   "size": 0.0287,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵",
+   "x": 0.7063,
+   "y": 0.1117,
+   "size": 0.0336,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생명 활동을 조절해요",
+   "x": 0.7063,
+   "y": 0.15,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.6763,
+   "y": 0.2333,
+   "size": 0.0287,
+   "color": "#E08A2C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포막",
+   "x": 0.7063,
+   "y": 0.2158,
+   "size": 0.0336,
+   "color": "#E08A2C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물질의 출입을 조절해요",
+   "x": 0.7063,
+   "y": 0.2542,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.6763,
+   "y": 0.3375,
+   "size": 0.0287,
+   "color": "#B8860B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포질",
+   "x": 0.7063,
+   "y": 0.32,
+   "size": 0.0336,
+   "color": "#B8860B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "여러 화학 반응이 일어나요",
+   "x": 0.7063,
+   "y": 0.3583,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.6763,
+   "y": 0.4417,
+   "size": 0.0287,
+   "color": "#C4661C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마이토콘드리아",
+   "x": 0.7063,
+   "y": 0.4242,
+   "size": 0.0336,
+   "color": "#C4661C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지를 얻는 세포 호흡",
+   "x": 0.7063,
+   "y": 0.4625,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.6763,
+   "y": 0.5458,
+   "size": 0.0287,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엽록체",
+   "x": 0.7063,
+   "y": 0.5283,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성이 일어나요",
+   "x": 0.7063,
+   "y": 0.5667,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6",
+   "x": 0.6763,
+   "y": 0.65,
+   "size": 0.0287,
+   "color": "#3B7D2A",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포벽",
+   "x": 0.7063,
+   "y": 0.6325,
+   "size": 0.0336,
+   "color": "#3B7D2A",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양을 유지하고 보호해요",
+   "x": 0.7063,
+   "y": 0.6708,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식물 세포에만 있는 것",
+   "x": 0.275,
+   "y": 0.81,
+   "size": 0.0299,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "⑥ 세포벽",
+   "x": 0.275,
+   "y": 0.8625,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "⑤ 엽록체 (광합성을 하는 세포에만)",
+   "x": 0.275,
+   "y": 0.9125,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동물 세포에도 있는 것",
+   "x": 0.75,
+   "y": 0.81,
+   "size": 0.0299,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "① 핵  ② 세포막  ③ 세포질",
+   "x": 0.75,
+   "y": 0.8625,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "④ 마이토콘드리아",
+   "x": 0.75,
+   "y": 0.9125,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

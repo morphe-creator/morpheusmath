@@ -1,0 +1,983 @@
+{
+  "id": "E-GR-D-52H-T",
+  "familyId": "E-GR-D-52H",
+  "titleKo": "59 명사절접속사3",
+  "subtitleKo": "간접의문문 · 질문의 내용을 문장 안에 넣다",
+  "goalKo": "직접의문문은 상대에게 답을 요구하고, 간접의문문은 질문의 내용을 하나의 명사절로 다른 문장 안에 넣음을 이해합니다. 안쪽 절은 도치나 do / does / did 대신 기본 주어-동사 순서를 쓰고, 의문사와 whether / if를 한 체계로 연결합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "직접의문문은 상대에게 직접 답을 요구하는 문장이고, 간접의문문은 질문의 내용을 하나의 명사절로 다른 문장 안에 넣는 구조입니다.",
+        "따옴표를 사용한 직접화법과 간접의문문의 목적이 다릅니다. 전자는 실제 말을 그대로, 후자는 질문의 내용만 전달합니다.",
+        "간접의문문은 앞 동사의 목적어 자리에서 ‘무엇인지 / 어디인지 / 왜인지 / 어떻게인지’라는 내용을 나타냅니다.",
+        "직접의문문의 도치나 do / does / did가 간접의문문 안에서는 기본 주어-동사 순서로 돌아가는 이유를 이해합니다.",
+        "what / who / when / where / why / how가 안쪽 절에서도 의미와 역할을 가지며, 의문사가 주어이면 겉모양이 크게 달라지지 않을 수 있습니다.",
+        "한 줄 정리 : 간접의문문은 질문을 직접 던지는 것이 아니라, 그 질문의 내용을 하나의 명사절로 문장 안에 넣는 구조입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "<<Where does he live?>>  →  문장 전체가 상대에게 직접 질문하므로 직접의문문입니다.",
+        "<<I know where he lives.>>  →  where he lives 전체가 know의 목적어가 되는 간접의문문입니다.",
+        "두 문장 모두 ‘어디에 사는가’라는 정보를 다루지만, 직접의문문은 답을 요구하고 간접의문문은 그 질문 내용을 하나의 정보 덩어리로 사용합니다.",
+        "한 줄 정리 : 직접의문문은 질문 자체이고, 간접의문문은 질문의 내용을 명사 자리에서 사용합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 따옴표가 있는데 왜 간접의문문이 필요할까?",
+      "paragraphs": [
+        "<<She asked, \"Where do you live?\">>  →  상대가 실제로 한 말을 그대로 옮기는 직접화법입니다.",
+        "<<She asked where I lived.>>  →  실제 말을 그대로 인용하지 않고 질문의 내용만 자신의 문장 안에 넣어 전달합니다.",
+        "따옴표는 실제 발화를 그대로 보여 줄 때 유용합니다. 간접의문문은 원래 문장을 재현하지 않아도 ‘무엇을 물었는가’를 전달할 수 있습니다.",
+        "<<I know where he lives.>>처럼 누군가가 실제로 질문한 적이 없어도, ‘어디에 사는지’라는 의문 내용을 목적어로 사용할 수 있습니다.",
+        "한 줄 정리 : 간접의문문은 따옴표를 없애는 기술이 아니라, 의문 내용을 하나의 명사절로 만드는 방법입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 간접의문문은 동사의 목적어가 될 수 있다",
+      "paragraphs": [
+        "<<I know where she lives.>>  →  where she lives 전체가 know의 목적어입니다.",
+        "<<I wonder why he left.>>  →  why he left 전체가 wonder의 내용입니다.",
+        "<<Tell me what you want.>>  →  what you want 전체가 tell의 내용 목적어입니다.",
+        "바깥: I → know → [where she lives]  /  안쪽: she → lives → where",
+        "명사절 that·whether / if와 같습니다. 바깥에서는 한 자리의 목적어이고, 안쪽에서는 주어와 동사를 가진 절입니다.",
+        "한 줄 정리 : 간접의문문 전체는 문장 바깥에서 하나의 명사 목적어처럼 쓰일 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52h-a1",
+          "prompt": "이 문장은 어떤 문장인가?",
+          "sentence": "Where does he live?",
+          "options": [
+            "직접의문문",
+            "간접의문문",
+            "명사절 없는 평서문",
+            "전치사구"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  직접의문문",
+          "explanation": "문장 전체가 상대에게 직접 답을 요구합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52h-a2",
+          "prompt": "where he lives의 역할은?",
+          "sentence": "I know where he lives.",
+          "options": [
+            "문장 전체의 주어",
+            "know가 받는 명사절",
+            "시간을 나타내는 부사절",
+            "명사를 꾸미는 형용사절"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  know가 받는 명사절",
+          "explanation": "‘무엇을 아는가?’의 내용 전체를 채웁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52h-a3",
+          "prompt": "두 문장의 차이는?",
+          "sentence": "She asked, \"Where do you live?\" / She asked where I lived.",
+          "options": [
+            "두 문장 모두 화자의 원래 말을 그대로 옮긴 직접화법이다",
+            "앞은 질문의 명사절이고 뒤는 양보를 나타내는 부사절이다",
+            "앞은 실제 발화 인용, 뒤는 질문 내용을 간접 전달",
+            "따옴표의 유무만 다를 뿐 두 문장의 전달 방식은 같다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  앞은 실제 발화 인용, 뒤는 질문 내용을 간접 전달",
+          "explanation": "따옴표는 원래 말을 그대로, 간접의문문은 내용만 전달합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 왜 의문문 어순이 사라질까?",
+      "paragraphs": [
+        "<<Where does he live?>>  →  직접 질문이므로 does + he + live라는 의문문 구조를 사용합니다.",
+        "<<I know where he lives.>>  →  안쪽에서는 질문을 직접 던지지 않으므로 he + lives라는 기본 순서로 돌아갑니다.",
+        "간접의문문 안쪽은 더 이상 독립된 질문 문장이 아닙니다. ‘어디에 사는지’라는 내용을 명사절로 넣은 것이므로 도치나 do / does / did가 필요하지 않습니다.",
+        "<<Where does she live?>> → <<where she lives>>  /  <<What did he buy?>> → <<what he bought>>",
+        "does가 하던 현재·수일치 정보는 lives에, did가 하던 과거시제는 bought에 나타납니다. 조동사를 단순히 지운다고 이해하면 안 됩니다.",
+        "한 줄 정리 : 질문 기능이 바깥으로 사라지고, do / does / did의 시제·수일치 정보는 본동사로 돌아갑니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52h-b1",
+          "prompt": "Where does she live?를 I know 뒤에 넣은 형태는?",
+          "sentence": "I know ___",
+          "options": [
+            "I know where does she live.",
+            "I know where she live does.",
+            "I know does where she live.",
+            "I know where she lives."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  I know where she lives.",
+          "explanation": "간접의문문에서는 기본 주어-동사 순서가 됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52h-b2",
+          "prompt": "What did he buy?를 간접의문문으로 바꾼 것은?",
+          "sentence": "I know ___",
+          "options": [
+            "I know what he bought.",
+            "I know what did he buy.",
+            "I know what he buy did.",
+            "I know did what he buy."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  I know what he bought.",
+          "explanation": "did의 과거 정보가 본동사 bought에 나타납니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52h-b3",
+          "prompt": "Where is Tom?의 간접의문문 형태는?",
+          "sentence": "I know ___",
+          "options": [
+            "I know where is Tom.",
+            "I know where Tom is.",
+            "I know Tom where is.",
+            "I know is where Tom."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  I know where Tom is.",
+          "explanation": "be동사도 주어 뒤의 기본 위치로 돌아갑니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. be동사도 같은 원리로 기본 순서로 돌아간다",
+      "paragraphs": [
+        "<<Where is Tom?>>  →  직접의문문에서는 is + Tom 순서입니다.",
+        "<<I know where Tom is.>>  →  간접의문문에서는 Tom + is 순서입니다.",
+        "<<Why was she angry?>>  →  직접의문문에서는 was + she",
+        "<<I know why she was angry.>>  →  간접의문문에서는 she + was",
+        "한 줄 정리 : be동사도 간접의문문 안에서는 주어 뒤의 기본 위치로 돌아갑니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 의문사는 안쪽 절에서도 역할이 있다",
+      "paragraphs": [
+        "what: <<I know what he wants.>>  →  무엇을 / 안쪽에서 wants의 목적어",
+        "who: <<I know who she is.>>  →  누구인지  /  <<I know who called me.>>  →  who가 called의 주어",
+        "when / where / why / how는 언제·어디·왜·어떻게라는 정보를 나타냅니다.",
+        "<<Tell me when he arrived.>>  /  <<I know where he lives.>>  /  <<I wonder why she left.>>  /  <<I know how he did it.>>",
+        "의문사는 절의 시작 표지만이 아니라, 안쪽 절에서도 ‘무엇 / 누구 / 언제 / 어디 / 왜 / 어떻게’의 의미와 문장 성분을 유지합니다.",
+        "한 줄 정리 : 의문사는 간접의문문을 이끌면서 안쪽 절에서도 자신의 의미와 역할을 가집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52h-c1",
+          "prompt": "what의 안쪽 역할은?",
+          "sentence": "I know what he wants.",
+          "options": [
+            "he의 보어",
+            "문장 전체의 주어",
+            "wants의 목적어",
+            "전치사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  wants의 목적어",
+          "explanation": "he wants what의 관계에서 what이 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52h-c2",
+          "prompt": "who의 안쪽 역할은?",
+          "sentence": "I know who called me.",
+          "options": [
+            "called의 목적어",
+            "장소부사",
+            "접속사만",
+            "called의 주어"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  called의 주어",
+          "explanation": "who 자체가 ‘누가’라는 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52h-c3",
+          "prompt": "who가 주어인 직접의문문이 간접의문문으로 들어가도 어순이 크게 달라지지 않는 이유는?",
+          "sentence": "Who came here? / I know who came here.",
+          "options": [
+            "처음부터 주어+동사 순서라서",
+            "who가 동사라 어순이 같아서",
+            "과거형이라 어순이 같아서",
+            "물음표가 없어 어순이 같아서"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  처음부터 주어+동사 순서라서",
+          "explanation": "도치가 원래 없었기 때문입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 의문사가 주어라면 어순이 크게 달라지지 않을 수 있다",
+      "paragraphs": [
+        "<<Who came here?>>  →  who 자체가 주어이므로 이미 who + came 순서입니다.",
+        "<<I know who came here.>>  →  간접의문문으로 들어가도 who + came 순서가 그대로입니다.",
+        "따라서 ‘간접의문문은 무조건 어순을 바꾼다’라고 외우면 안 됩니다. 직접의문문에서 도치가 있었던 경우에만 기본 주어-동사 순서로 복원됩니다.",
+        "한 줄 정리 : 의문사가 주어라면 직접의문문에서도 이미 기본 순서이므로 겉모양이 크게 달라지지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. whether / if와 물음표를 한 체계로 보기",
+      "paragraphs": [
+        "<<Will he come?>>는 Yes/No로 답할 수 있는 직접의문문입니다. 여부는 whether / if 명사절로 넣습니다.",
+        "<<I don't know whether he will come.>>  /  <<I don't know if he will come.>>",
+        "특정 정보(무엇·어디·왜·어떻게)는 의문사로, 맞는지 아닌지는 whether / if로 명사절을 만듭니다.",
+        "물음표는 안쪽 의문사 때문이 아니라 문장 전체가 질문인지로 결정합니다.",
+        "<<I know where she lives.>>는 평서문이므로 마침표, <<Do you know where she lives?>>는 전체가 질문이므로 물음표입니다.",
+        "한 줄 정리 : 질문 자체인지 → 질문의 내용인지 → 안쪽 주어-동사 순서 → 문장 전체의 기능을 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52h-d1",
+          "prompt": "whether절은?",
+          "sentence": "I don't know whether he will come.",
+          "options": [
+            "조건을 다는 부사절",
+            "여부를 묻는 명사절",
+            "명사를 꾸미는 절",
+            "직접 묻는 의문문"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  여부를 묻는 명사절",
+          "explanation": "‘그가 올지’라는 여부가 know의 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52h-d2",
+          "prompt": "물음표를 쓰는 이유는?",
+          "sentence": "Do you know where she lives?",
+          "options": [
+            "where가 문장 안에 있어서 물음표를 쓴 것이기 때문이다",
+            "간접의문문은 어느 경우에도 항상 물음표로 끝내야 하기 때문이다",
+            "전체 문장 Do you know ...?가 질문이기 때문에",
+            "lives가 현재형이라는 이유만으로 물음표가 꼭 필요해서이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  전체 문장 Do you know ...?가 질문이기 때문에",
+          "explanation": "문장부호는 전체 문장의 기능으로 결정합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52h-d3",
+          "prompt": "마침표를 쓰는 이유는?",
+          "sentence": "I know where she lives.",
+          "options": [
+            "where가 의문사가 아니어서",
+            "간접의문문에서는 항상 마침표라서",
+            "know가 과거형이라서",
+            "전체 문장이 평서문이기 때문에"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  전체 문장이 평서문이기 때문에",
+          "explanation": "안쪽에 의문 내용이 있어도 전체는 평서문입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "간접의문문은 질문을 직접 던지는 문장이 아니라, ‘무엇인지·누구인지·언제인지·어디인지·왜인지·어떻게인지’라는 질문의 내용을 하나의 명사절로 만들어 다른 문장 안에서 사용하는 구조입니다.",
+        "그래서 안쪽 절은 직접의문문의 도치 대신 기본 주어-동사 순서를 사용하고, do / does / did의 시제·수일치 정보는 본동사로 돌아갑니다.",
+        "여부를 묻는 내용은 whether / if로 같은 명사절 자리에 넣습니다.",
+        "다음 단원 접속사총정리에서는 등위·부사절·명사절을 한 지도로 묶어 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. 접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태. to-V, V-ing, p.p."
+    },
+    {
+      "term": "직접의문문",
+      "definition": "상대에게 직접 답을 요구하는 질문 문장. Where does he live?"
+    },
+    {
+      "term": "간접의문문",
+      "definition": "질문의 내용을 하나의 명사절로 다른 문장 안에 넣는 구조. I know where he lives."
+    },
+    {
+      "term": "기본 주어-동사 순서",
+      "definition": "간접의문문 안쪽은 더 이상 독립된 질문이 아니므로 he lives, Tom is처럼 평서 순서를 쓴다."
+    },
+    {
+      "term": "do / does / did의 정보",
+      "definition": "직접의문문의 조동사가 맡던 시제·수일치는 간접의문문에서 본동사로 돌아간다. lives / bought."
+    },
+    {
+      "term": "여부 명사절",
+      "definition": "Yes/No 질문의 내용은 whether / if로 넣는다. I don't know whether he will come."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52h-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 어디에 사는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "where",
+        "he",
+        "lives"
+      ],
+      "distractors": [
+        "does",
+        "live",
+        "did"
+      ],
+      "explanation": "where he lives 전체가 know의 목적어인 간접의문문입니다. 안쪽은 he + lives의 평서문 어순입니다."
+    },
+    {
+      "id": "d52h-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 왜 떠났는지 궁금하다.",
+      "correctWords": [
+        "I",
+        "wonder",
+        "why",
+        "she",
+        "left"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "why she left가 wonder의 내용인 명사절입니다. 의문문처럼 did를 앞에 두지 않습니다."
+    },
+    {
+      "id": "d52h-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "네가 무엇을 원하는지 말해 줘.",
+      "correctWords": [
+        "Tell",
+        "me",
+        "what",
+        "you",
+        "want"
+      ],
+      "distractors": [
+        "do",
+        "does",
+        "did"
+      ],
+      "explanation": "what은 want의 목적어 역할을 하며, what you want 전체가 tell me의 내용입니다."
+    },
+    {
+      "id": "d52h-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 톰이 어디에 있는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "where",
+        "Tom",
+        "is"
+      ],
+      "distractors": [
+        "does",
+        "did",
+        "because"
+      ],
+      "explanation": "where Tom is가 know의 목적어인 간접의문문입니다. Tom이 주어이므로 be동사 is가 뒤에 옵니다."
+    },
+    {
+      "id": "d52h-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 무엇을 샀는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "what",
+        "he",
+        "bought"
+      ],
+      "distractors": [
+        "did",
+        "buy",
+        "does"
+      ],
+      "explanation": "what he bought가 know의 목적어입니다. 직접의문문의 did는 사라지고 bought에 과거가 남습니다."
+    },
+    {
+      "id": "d52h-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 누가 여기에 왔는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "who",
+        "came",
+        "here"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "who가 안쪽 절의 주어이므로 who came here의 어순이 그대로입니다. 불필요한 did를 쓰지 않습니다."
+    },
+    {
+      "id": "d52h-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 올지 모르겠다.",
+      "correctWords": [
+        "I",
+        "don't",
+        "know",
+        "whether",
+        "he",
+        "will",
+        "come"
+      ],
+      "distractors": [
+        "if",
+        "because",
+        "although"
+      ],
+      "explanation": "whether he will come이 know의 목적어인 여부 명사절입니다."
+    },
+    {
+      "id": "d52h-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 내가 어디에 사는지 물었다.",
+      "correctWords": [
+        "She",
+        "asked",
+        "where",
+        "I",
+        "lived"
+      ],
+      "distractors": [
+        "do",
+        "live",
+        "does"
+      ],
+      "explanation": "where I lived가 asked의 목적어인 간접의문문입니다. 직접 질문 어순이 아니라 I + lived 순서입니다."
+    },
+    {
+      "id": "d52h-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "너는 그녀가 어디에 사는지 아니?",
+      "correctWords": [
+        "Do",
+        "you",
+        "know",
+        "where",
+        "she",
+        "lives"
+      ],
+      "distractors": [
+        "did",
+        "because",
+        "although"
+      ],
+      "explanation": "전체 문장은 질문이지만 where she lives는 평서문 어순의 명사절입니다."
+    },
+    {
+      "id": "d52h-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 어떻게 그것을 했는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "how",
+        "he",
+        "did",
+        "it"
+      ],
+      "distractors": [
+        "does",
+        "do",
+        "because"
+      ],
+      "explanation": "how he did it 전체가 know의 목적어입니다. how 뒤에는 he가 주어로 먼저 옵니다."
+    },
+    {
+      "id": "d52h-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 언제 도착했는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "when",
+        "he",
+        "arrived"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "when he arrived 전체가 know의 목적어인 시간 관련 명사절입니다."
+    },
+    {
+      "id": "d52h-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 어디에 사는지 궁금하다.",
+      "correctWords": [
+        "I",
+        "wonder",
+        "where",
+        "she",
+        "lives"
+      ],
+      "distractors": [
+        "does",
+        "live",
+        "did"
+      ],
+      "explanation": "where she lives에서 does를 쓰지 않습니다. 간접의문문은 she + lives의 평서문 어순입니다."
+    },
+    {
+      "id": "d52h-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 왜 화가 났는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "why",
+        "she",
+        "was",
+        "angry"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "why she was angry가 know의 목적어입니다. be동사 was는 주어 she 뒤에 옵니다."
+    },
+    {
+      "id": "d52h-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 누구인지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "who",
+        "she",
+        "is"
+      ],
+      "distractors": [
+        "does",
+        "did",
+        "because"
+      ],
+      "explanation": "who she is가 know의 목적어입니다. 간접의문문에서는 she + is 순서를 씁니다."
+    },
+    {
+      "id": "d52h-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그가 언제 도착했는지 말해 줘.",
+      "correctWords": [
+        "Tell",
+        "me",
+        "when",
+        "he",
+        "arrived"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "when he arrived가 tell me의 내용인 명사절입니다. 의문문 어순인 did he arrive를 쓰지 않습니다."
+    },
+    {
+      "id": "d52h-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 무엇을 원하는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "what",
+        "she",
+        "wants"
+      ],
+      "distractors": [
+        "does",
+        "did",
+        "want"
+      ],
+      "explanation": "what she wants 전체가 know의 목적어이고, what은 wants의 목적어 역할을 합니다."
+    },
+    {
+      "id": "d52h-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 올지 모르겠다.",
+      "correctWords": [
+        "I",
+        "don't",
+        "know",
+        "if",
+        "he",
+        "will",
+        "come"
+      ],
+      "distractors": [
+        "because",
+        "although",
+        "when"
+      ],
+      "explanation": "if he will come이 know의 목적어인 명사절입니다. 여기서 if는 조건이 아니라 ‘~인지’를 뜻합니다."
+    },
+    {
+      "id": "d52h-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 누가 나에게 전화했는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "who",
+        "called",
+        "me"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "who가 called의 주어이므로 who called me 순서를 그대로 씁니다. do/does/did를 덧붙이지 않습니다."
+    },
+    {
+      "id": "d52h-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "너는 그가 무엇을 원하는지 아니?",
+      "correctWords": [
+        "Do",
+        "you",
+        "know",
+        "what",
+        "he",
+        "wants"
+      ],
+      "distractors": [
+        "did",
+        "because",
+        "although"
+      ],
+      "explanation": "what he wants가 know의 목적어인 명사절입니다. 전체 문장은 질문이어도 안쪽은 평서문 어순입니다."
+    },
+    {
+      "id": "d52h-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 어디에 사는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "where",
+        "she",
+        "lives"
+      ],
+      "distractors": [
+        "does",
+        "live",
+        "did"
+      ],
+      "explanation": "where she lives 전체가 know의 목적어인 간접의문문입니다."
+    },
+    {
+      "id": "d52h-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 어떻게 그것을 했는지 궁금하다.",
+      "correctWords": [
+        "I",
+        "wonder",
+        "how",
+        "he",
+        "did",
+        "it"
+      ],
+      "distractors": [
+        "does",
+        "do",
+        "because"
+      ],
+      "explanation": "how he did it이 wonder의 목적어인 명사절입니다. 안쪽 절의 어순은 he + did입니다."
+    },
+    {
+      "id": "d52h-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 내가 무엇을 원하는지 물었다.",
+      "correctWords": [
+        "She",
+        "asked",
+        "what",
+        "I",
+        "wanted"
+      ],
+      "distractors": [
+        "do",
+        "want",
+        "does"
+      ],
+      "explanation": "what I wanted가 asked의 목적어이고, 간접 전달에 맞춰 want가 wanted로 바뀝니다."
+    },
+    {
+      "id": "d52h-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그들이 왜 떠났는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "why",
+        "they",
+        "left"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "why they left가 know의 목적어인 명사절입니다. why 뒤에 they가 주어로 옵니다."
+    },
+    {
+      "id": "d52h-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그가 어디에 사는지 말해 줄래?",
+      "correctWords": [
+        "Can",
+        "you",
+        "tell",
+        "me",
+        "where",
+        "he",
+        "lives"
+      ],
+      "distractors": [
+        "does",
+        "did",
+        "because"
+      ],
+      "explanation": "where he lives가 tell me의 내용인 간접의문문입니다. does를 쓰지 않고 he + lives로 씁니다."
+    },
+    {
+      "id": "d52h-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그들이 언제 떠났는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "when",
+        "they",
+        "left"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "when they left 전체가 know의 목적어입니다. 의문문 어순인 did they leave를 쓰지 않습니다."
+    },
+    {
+      "id": "d52h-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 어떻게 그것을 했는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "how",
+        "she",
+        "did",
+        "it"
+      ],
+      "distractors": [
+        "does",
+        "do",
+        "because"
+      ],
+      "explanation": "how she did it 전체가 know의 목적어인 명사절입니다."
+    },
+    {
+      "id": "d52h-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 내가 어디에 사는지 물었다.",
+      "correctWords": [
+        "They",
+        "asked",
+        "where",
+        "I",
+        "lived"
+      ],
+      "distractors": [
+        "do",
+        "live",
+        "does"
+      ],
+      "explanation": "where I lived가 asked의 목적어입니다. 간접 전달에서는 질문 어순이 아닌 I + lived 순서를 씁니다."
+    },
+    {
+      "id": "d52h-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그들이 무엇을 샀는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "what",
+        "they",
+        "bought"
+      ],
+      "distractors": [
+        "did",
+        "buy",
+        "does"
+      ],
+      "explanation": "what they bought가 know의 목적어입니다. did는 사라지고 bought가 과거를 나타냅니다."
+    },
+    {
+      "id": "d52h-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "너는 그녀가 누구인지 아니?",
+      "correctWords": [
+        "Do",
+        "you",
+        "know",
+        "who",
+        "she",
+        "is"
+      ],
+      "distractors": [
+        "did",
+        "because",
+        "although"
+      ],
+      "explanation": "who she is가 know의 목적어입니다. 간접의문문에서는 who is she가 아니라 who she is입니다."
+    },
+    {
+      "id": "d52h-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 왜 떠났는지 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "why",
+        "he",
+        "left"
+      ],
+      "distractors": [
+        "did",
+        "does",
+        "because"
+      ],
+      "explanation": "why he left 전체가 know의 목적어인 명사절입니다."
+    }
+  ]
+}

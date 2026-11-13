@@ -1,0 +1,160 @@
+{
+ "figureId": "FG-IGEO-01",
+ "canvas": [
+  1600,
+  1240
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "화폐석",
+   "x": 0.5594,
+   "y": 0.1863,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "표준 화석",
+   "x": 0.7078,
+   "y": 0.1863,
+   "size": 0.02581,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신생대의 지층",
+   "x": 0.8931,
+   "y": 0.1863,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "암모나이트",
+   "x": 0.5594,
+   "y": 0.3718,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "표준 화석",
+   "x": 0.7078,
+   "y": 0.3718,
+   "size": 0.02581,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중생대의 지층",
+   "x": 0.8931,
+   "y": 0.3718,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "삼엽충",
+   "x": 0.5594,
+   "y": 0.5653,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "표준 화석",
+   "x": 0.7078,
+   "y": 0.5653,
+   "size": 0.02581,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고생대의 지층",
+   "x": 0.8931,
+   "y": 0.5653,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산호",
+   "x": 0.2344,
+   "y": 0.7911,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시상 화석",
+   "x": 0.3969,
+   "y": 0.7911,
+   "size": 0.02581,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "따뜻하고 얕은 바다",
+   "x": 0.6937,
+   "y": 0.7911,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고사리",
+   "x": 0.2344,
+   "y": 0.9081,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시상 화석",
+   "x": 0.3969,
+   "y": 0.9081,
+   "size": 0.02581,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "따뜻하고 습한 육지",
+   "x": 0.6937,
+   "y": 0.9081,
+   "size": 0.02742,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

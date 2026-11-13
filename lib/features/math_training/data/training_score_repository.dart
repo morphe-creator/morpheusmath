@@ -27,14 +27,20 @@ class LevelBestRecord {
   const LevelBestRecord({
     required this.score,
     this.grade,
+    this.avgMsPerQuestion,
+    this.playedAt,
   });
 
   final int score;
   final MathGrade? grade;
+  final double? avgMsPerQuestion;
+  final DateTime? playedAt;
 
   Map<String, dynamic> toJson() => {
         'score': score,
         if (grade != null) 'grade': grade!.name,
+        if (avgMsPerQuestion != null) 'avgMs': avgMsPerQuestion,
+        if (playedAt != null) 'playedAt': playedAt!.toIso8601String(),
       };
 
   static LevelBestRecord? fromStored(dynamic value) {
@@ -54,7 +60,15 @@ class LevelBestRecord {
           }
         }
       }
-      return LevelBestRecord(score: score, grade: grade);
+      final avgMs = (value['avgMs'] as num?)?.toDouble();
+      final playedAtRaw = value['playedAt'] as String?;
+      final playedAt = playedAtRaw == null ? null : DateTime.tryParse(playedAtRaw);
+      return LevelBestRecord(
+        score: score,
+        grade: grade,
+        avgMsPerQuestion: avgMs,
+        playedAt: playedAt,
+      );
     }
     return null;
   }
@@ -91,6 +105,26 @@ class TrainingScoreRepository {
 
   LevelBestRecord? getBestRecord(String levelId) => _readAll()[levelId];
 
+  /// 클라우드 진도 요약용 — 전체 최고 기록 맵.
+  Map<String, LevelBestRecord> getAllBestRecords() => _readAll();
+
+  /// 클라우드에서 복원한 기록을 로컬 최고 기록과 병합한다.
+  /// 기존 로컬 기록이 더 좋으면 그대로 유지한다.
+  Future<void> mergeStoredRecords(Map<String, dynamic> stored) async {
+    final all = _readAll();
+    var changed = false;
+    for (final entry in stored.entries) {
+      final remote = LevelBestRecord.fromStored(entry.value);
+      if (remote == null ||
+          !_isImprovement(all[entry.key], remote.score, remote.grade)) {
+        continue;
+      }
+      all[entry.key] = remote;
+      changed = true;
+    }
+    if (changed) await _writeAll(all);
+  }
+
   int? getBestScore(String levelId) => getBestRecord(levelId)?.score;
 
   MathGrade? getBestGrade(String levelId) => getBestRecord(levelId)?.grade;
@@ -110,17 +144,35 @@ class TrainingScoreRepository {
     return {for (final id in levelIds) id: all[id]?.grade};
   }
 
+  Map<String, double?> avgTimesForLevels(Iterable<String> levelIds) {
+    final all = _readAll();
+    return {for (final id in levelIds) id: all[id]?.avgMsPerQuestion};
+  }
+
   Future<bool> recordIfBest(
     String levelId,
     int score, {
     MathGrade? grade,
+    double? avgMsPerQuestion,
   }) async {
     final all = _readAll();
     final previous = all[levelId];
-    if (!_isImprovement(previous, score, grade)) return false;
-    all[levelId] = LevelBestRecord(score: score, grade: grade);
+    final improved = _isImprovement(previous, score, grade);
+    all[levelId] = improved
+        ? LevelBestRecord(
+            score: score,
+            grade: grade,
+            avgMsPerQuestion: avgMsPerQuestion,
+            playedAt: DateTime.now(),
+          )
+        : LevelBestRecord(
+            score: previous!.score,
+            grade: previous.grade,
+            avgMsPerQuestion: previous.avgMsPerQuestion,
+            playedAt: DateTime.now(),
+          );
     await _writeAll(all);
-    return true;
+    return improved;
   }
 
   bool _isImprovement(LevelBestRecord? previous, int score, MathGrade? grade) {
@@ -133,4 +185,11 @@ class TrainingScoreRepository {
     if (grade.index > prevGrade.index) return false;
     return score > previous.score;
   }
+
+  Future<void> clearAll() async {
+    await _prefs.remove(StorageKeys.mathBestScores);
+  }
+
+  /// 퀴즈를 한 번이라도 기록하면 클리어(순차 해금 선행 조건).
+  bool isLevelCleared(String levelId) => getBestRecord(levelId) != null;
 }

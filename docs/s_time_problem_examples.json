@@ -1,0 +1,760 @@
+{
+  "exportedAt": "2026-10-27T19:41:44.413269",
+  "bucketCount": 35,
+  "buckets": [
+    {
+      "sGradeSeconds": 1.5,
+      "levelCount": 20,
+      "examples": [
+        {
+          "levelId": "add_01",
+          "titleKo": "Lv 덧셈 한자리 덧셈",
+          "grade": "elementary",
+          "sGradeSeconds": 1.5,
+          "question": "4 + 1 =",
+          "answer": "5"
+        },
+        {
+          "levelId": "add_02",
+          "titleKo": "Lv 덧셈 한자리 덧셈 (올림)",
+          "grade": "elementary",
+          "sGradeSeconds": 1.5,
+          "question": "6 + 7 =",
+          "answer": "13"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 2.0,
+      "levelCount": 13,
+      "examples": [
+        {
+          "levelId": "add_04",
+          "titleKo": "Lv 덧셈 연속 덧셈",
+          "grade": "elementary",
+          "sGradeSeconds": 2.0,
+          "question": "4 + 7 + 3 =",
+          "answer": "14"
+        },
+        {
+          "levelId": "add_05",
+          "titleKo": "Lv 덧셈 두자리+한자리",
+          "grade": "elementary",
+          "sGradeSeconds": 2.0,
+          "question": "14 + 3 =",
+          "answer": "17"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 2.5,
+      "levelCount": 10,
+      "examples": [
+        {
+          "levelId": "mul_11",
+          "titleKo": "Lv10 곱셈(줄넘김) 11단",
+          "grade": "elementary",
+          "sGradeSeconds": 2.5,
+          "question": "11 × 3 =",
+          "answer": "33"
+        },
+        {
+          "levelId": "mul_12",
+          "titleKo": "Lv11 곱셈(줄넘김) 12단",
+          "grade": "elementary",
+          "sGradeSeconds": 2.5,
+          "question": "12 × 3 =",
+          "answer": "36"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 3.0,
+      "levelCount": 43,
+      "examples": [
+        {
+          "levelId": "add_08",
+          "titleKo": "Lv 덧셈 2+1 연속 덧셈",
+          "grade": "elementary",
+          "sGradeSeconds": 3.0,
+          "question": "73 + 1 + 4 + 1 =",
+          "answer": "79"
+        },
+        {
+          "levelId": "add_09",
+          "titleKo": "Lv 덧셈 두자리 덧셈",
+          "grade": "elementary",
+          "sGradeSeconds": 3.0,
+          "question": "67 + 10 =",
+          "answer": "77"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 3.5,
+      "levelCount": 4,
+      "examples": [
+        {
+          "levelId": "div_adv_03",
+          "titleKo": "Lv 나눗셈 세자리÷한자리",
+          "grade": "elementary",
+          "sGradeSeconds": 3.5,
+          "question": "144 ÷ 6 =",
+          "answer": "24"
+        },
+        {
+          "levelId": "div_adv_04",
+          "titleKo": "Lv 나눗셈 세자리÷한자리 (나머지)",
+          "grade": "elementary",
+          "sGradeSeconds": 3.5,
+          "question": "566 ÷ 7 =",
+          "answer": "80R6"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 4.0,
+      "levelCount": 10,
+      "examples": [
+        {
+          "levelId": "add_12",
+          "titleKo": "Lv 덧셈 세자리+세자리",
+          "grade": "elementary",
+          "sGradeSeconds": 4.0,
+          "question": "326 + 873 =",
+          "answer": "1199"
+        },
+        {
+          "levelId": "add_20",
+          "titleKo": "Lv 덧셈 대분수 덧셈",
+          "grade": "elementary",
+          "sGradeSeconds": 4.0,
+          "question": "리본이 4 1/9m 있었고 3 1/9m를 더했습니다. 모두 몇 m인가요?",
+          "answer": "7 2/9"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 4.5,
+      "levelCount": 4,
+      "examples": [
+        {
+          "levelId": "E-NUM-02",
+          "titleKo": "Lv 여러가지 수 소수자리값 찾기",
+          "grade": "elementary",
+          "sGradeSeconds": 4.5,
+          "question": "0.279에서 소수 셋째 자리 숫자는?",
+          "answer": "9"
+        },
+        {
+          "levelId": "E-ADD-20",
+          "titleKo": "Lv 덧셈 4자리 이상 덧셈의 전략적 계산",
+          "grade": "elementary",
+          "sGradeSeconds": 4.5,
+          "question": "4883과 5117의 합은 얼마인가요?",
+          "answer": "10000"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 5.0,
+      "levelCount": 22,
+      "examples": [
+        {
+          "levelId": "E-NUM-04",
+          "titleKo": "Lv 여러가지 수 음수의 의미와 수직선",
+          "grade": "elementary",
+          "sGradeSeconds": 5.0,
+          "question": "수직선에서 -1에서 오른쪽으로 3칸 이동하면?",
+          "answer": "2"
+        },
+        {
+          "levelId": "E-ADD-28",
+          "titleKo": "Lv 덧셈 받아올림 없이 암산하기",
+          "grade": "elementary",
+          "sGradeSeconds": 5.0,
+          "question": "암산 연습: 67 + 39",
+          "answer": "106"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 5.5,
+      "levelCount": 43,
+      "examples": [
+        {
+          "levelId": "E-NUM-03",
+          "titleKo": "Lv 여러가지 수 분수와 소수의 자유로운 변환",
+          "grade": "elementary",
+          "sGradeSeconds": 5.5,
+          "question": "1/2을 소수로 나타내면?",
+          "answer": "0.5"
+        },
+        {
+          "levelId": "E-SUB-23",
+          "titleKo": "Lv 뺄셈 받아내림 줄여가기",
+          "grade": "elementary",
+          "sGradeSeconds": 5.5,
+          "question": "받아내림을 머릿속으로: 93 − 64",
+          "answer": "29"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 6.0,
+      "levelCount": 70,
+      "examples": [
+        {
+          "levelId": "E-SUB-22",
+          "titleKo": "Lv 뺄셈 받아내림 연습 (시각 + 계산)",
+          "grade": "elementary",
+          "sGradeSeconds": 6.0,
+          "question": "73 − 47 =",
+          "answer": "26"
+        },
+        {
+          "levelId": "E-ADD-21",
+          "titleKo": "Lv 덧셈과 뺄셈 괄호가 있는 복잡한 덧셈·뺄셈",
+          "grade": "elementary",
+          "sGradeSeconds": 6.0,
+          "question": "(31 + 13)을 먼저 계산한 뒤 66에서 빼기",
+          "answer": "22"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 6.5,
+      "levelCount": 57,
+      "examples": [
+        {
+          "levelId": "E-SUB-21",
+          "titleKo": "Lv 뺄셈 받아내림의 의미와 과정 (시각 지원)",
+          "grade": "elementary",
+          "sGradeSeconds": 6.5,
+          "question": "빌림이 필요한 뺄셈: 52 − 40",
+          "answer": "12"
+        },
+        {
+          "levelId": "E-ADD-22",
+          "titleKo": "Lv 덧셈과 뺄셈 덧셈·뺄셈의 성질(교환·결합) 활용",
+          "grade": "elementary",
+          "sGradeSeconds": 6.5,
+          "question": "17 + 83 + 5 = ?",
+          "answer": "105"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 7.0,
+      "levelCount": 73,
+      "examples": [
+        {
+          "levelId": "E-ADD-24",
+          "titleKo": "Lv 덧셈과 뺄셈 문장제를 식으로 바꾸기 (덧셈·뺄셈)",
+          "grade": "elementary",
+          "sGradeSeconds": 7.0,
+          "question": "스티커가 65장 있었는데 20장을 더 샀습니다. 그중 10장을 친구에게 주었습니다. 남은 스티커는 몇 장인가요?",
+          "answer": "75"
+        },
+        {
+          "levelId": "E-DM-03",
+          "titleKo": "Lv 곱셈 소수(둘째 자리) × 자연수",
+          "grade": "elementary",
+          "sGradeSeconds": 7.0,
+          "question": "0.55 × □ = 1.65 일 때 □는?",
+          "answer": "3"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 7.5,
+      "levelCount": 47,
+      "examples": [
+        {
+          "levelId": "E-MUL-12",
+          "titleKo": "Lv 여러가지 수 최대공약수와 최소공배수 (개념)",
+          "grade": "elementary",
+          "sGradeSeconds": 7.5,
+          "question": "30과 18의 최대공약수는 어느 것인가요?\n(답: 번호만 1~4)\n1. 6\n2. 7\n3. 12\n4. 5",
+          "answer": "1"
+        },
+        {
+          "levelId": "E-PAT-02",
+          "titleKo": "Lv 여러가지 수 규칙을 식으로 표현하기 (기초)",
+          "grade": "elementary",
+          "sGradeSeconds": 7.5,
+          "question": "n번째 수가 4 × n + 3인 규칙에서 5번째 수는?",
+          "answer": "23"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 8.0,
+      "levelCount": 96,
+      "examples": [
+        {
+          "levelId": "E-FM-06",
+          "titleKo": "Lv 곱셈 분수 곱셈 문장제 (실생활)",
+          "grade": "elementary",
+          "sGradeSeconds": 8.0,
+          "question": "4 × 2/7 = ?",
+          "answer": "8/7"
+        },
+        {
+          "levelId": "E-FD-04",
+          "titleKo": "Lv 나눗셈 분수 ÷ 분수 (역수·곱셈으로 바꾸기)",
+          "grade": "elementary",
+          "sGradeSeconds": 8.0,
+          "question": "7/10 ÷ 1/8을 역수의 곱셈으로 바꾸어 계산할 때, 약분하기 전 분자는 얼마인가요?",
+          "answer": "56"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 8.5,
+      "levelCount": 55,
+      "examples": [
+        {
+          "levelId": "E-FD-06",
+          "titleKo": "Lv 나눗셈 분수 나눗셈 문장제 (실생활)",
+          "grade": "elementary",
+          "sGradeSeconds": 8.5,
+          "question": "6 ÷ 1/4 = ?",
+          "answer": "24"
+        },
+        {
+          "levelId": "E-RT-06",
+          "titleKo": "Lv 비율 비례식 고급 문장제",
+          "grade": "elementary",
+          "sGradeSeconds": 8.5,
+          "question": "A:B = 3:5, B:C = 2:4 일 때 A:C는?",
+          "answer": "3:10"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 9.0,
+      "levelCount": 109,
+      "examples": [
+        {
+          "levelId": "E-RT-10",
+          "titleKo": "Lv 비율 비와 비례식 종합",
+          "grade": "elementary",
+          "sGradeSeconds": 9.0,
+          "question": "5 : 9 = 5 : □ , □은?",
+          "answer": "9"
+        },
+        {
+          "levelId": "E-PCT-13",
+          "titleKo": "실생활 퍼센트 종합 문제",
+          "grade": "elementary",
+          "sGradeSeconds": 9.0,
+          "question": "정가 30000 원인 물건을 40% 할인하면 판매가는?",
+          "answer": "18000"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 9.2,
+      "levelCount": 1,
+      "examples": [
+        {
+          "levelId": "H-CPX-09",
+          "titleKo": "복소수근을 이용한 이차방정식의 계수 구하기",
+          "grade": "high",
+          "sGradeSeconds": 9.2,
+          "question": "3x² + b x + 60 = 0 (a=3, c=60) 의 한 근이 4+2i 일 때 b의 값은?\n1. -12\n2. -24\n3. -8\n4. 24",
+          "answer": "2"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 9.5,
+      "levelCount": 34,
+      "examples": [
+        {
+          "levelId": "E-EX-14",
+          "titleKo": "식 만들기와 대입 종합 문제",
+          "grade": "elementary",
+          "sGradeSeconds": 9.5,
+          "question": "한 달 수입 = 기본급 35000 + (근무시간 6 × 시간당 1500) − 벌금 3000\n실제 수입은?",
+          "answer": "41000"
+        },
+        {
+          "levelId": "M-POLY-20",
+          "titleKo": "5. 활용3 · 두 근의 제곱의 합·차",
+          "grade": "middle",
+          "sGradeSeconds": 9.5,
+          "question": "이차방정식 x²−6x+8=0 의 두 근을 α, β라 할 때\nα²+β²+αβ 의 값은?\n1. 28\n2. 29\n3. 20\n4. 36",
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 10.0,
+      "levelCount": 91,
+      "examples": [
+        {
+          "levelId": "M-POLY-21",
+          "titleKo": "10. ax²+bx+c 인수분해",
+          "grade": "middle",
+          "sGradeSeconds": 10.0,
+          "question": "2x²−4x−6 를 인수분해하면?\n1. (2x+6)(x+1)\n2. (2x+2)(x-3)\n3. (2x-6)(x-4)\n4. (2x-3)(x+2)",
+          "answer": "2"
+        },
+        {
+          "levelId": "M-EQ-05",
+          "titleKo": "분수·소수",
+          "grade": "middle",
+          "sGradeSeconds": 10.0,
+          "question": "x/3 − 4 = −2",
+          "answer": "6"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 10.5,
+      "levelCount": 29,
+      "examples": [
+        {
+          "levelId": "M-POLY-22",
+          "titleKo": "11. 인수분해 종합",
+          "grade": "middle",
+          "sGradeSeconds": 10.5,
+          "question": "3x² − 12 를 인수분해하면?\n1. (3x−2)(x+2)\n2. 3(x−2)(x+2)\n3. 3(x−4)(x+4)\n4. 3(x−12)",
+          "answer": "2"
+        },
+        {
+          "levelId": "H-GEO-59",
+          "titleKo": "Lv24. 평행·수직 종합",
+          "grade": "high",
+          "sGradeSeconds": 10.5,
+          "question": "y=-2x+1 과 y=-2x-4 의 위치 관계는?\n1. 평행\n2. 일치\n3. 한 점에서 만남(수직 아님)\n4. 수직",
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 11.0,
+      "levelCount": 55,
+      "examples": [
+        {
+          "levelId": "M-EQ-18",
+          "titleKo": "절댓값 일차방정식",
+          "grade": "middle",
+          "sGradeSeconds": 11.0,
+          "question": "|x + 4| = 0 의 해는?\n1. 해 없음\n2. x = −4\n3. x = −4 또는 x = 4\n4. x = 4",
+          "answer": "2"
+        },
+        {
+          "levelId": "M-INEQ-18",
+          "titleKo": "절댓값 부등식",
+          "grade": "middle",
+          "sGradeSeconds": 11.0,
+          "question": "|x − 2| ≥ 6 의 해는?\n1. x < −4 또는 x > 8\n2. −4 < x < 8\n3. x ≤ −4 또는 x ≥ 8\n4. −4 ≤ x ≤ 8",
+          "answer": "3"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 11.5,
+      "levelCount": 12,
+      "examples": [
+        {
+          "levelId": "H-GEO-68",
+          "titleKo": "미적분 · 배각·반각 공식",
+          "grade": "high",
+          "sGradeSeconds": 11.5,
+          "question": "cos 2θ 와 같지 않은 것은?\n1. 2 sin θ cos θ\n2. 1 − 2 sin²θ\n3. cos²θ − sin²θ\n4. 2 cos²θ − 1",
+          "answer": "1"
+        },
+        {
+          "levelId": "H-EST-03",
+          "titleKo": "Lv3. 모평균의 추정·신뢰구간",
+          "grade": "high",
+          "sGradeSeconds": 11.5,
+          "question": "X̄=170, z=2, σ=10, n=25 일 때\n신뢰구간의 왼쪽 끝은?",
+          "answer": "166"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 12.0,
+      "levelCount": 34,
+      "examples": [
+        {
+          "levelId": "M-EQ-06",
+          "titleKo": "분자 다항",
+          "grade": "middle",
+          "sGradeSeconds": 12.0,
+          "question": "(2x + 4)/2 = −3",
+          "answer": "-5"
+        },
+        {
+          "levelId": "M-QUAD-28",
+          "titleKo": "이차방정식 종합",
+          "grade": "middle",
+          "sGradeSeconds": 12.0,
+          "question": "x² + 3x − 1 = 0의 해는?\n1. x=(−3±√7)/2\n2. x=(−3±√13)/2\n3. x=(3±√13)/2\n4. x=−3±√13",
+          "answer": "2"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 12.5,
+      "levelCount": 3,
+      "examples": [
+        {
+          "levelId": "H-GEO-70",
+          "titleKo": "삼각함수 부등식",
+          "grade": "high",
+          "sGradeSeconds": 12.5,
+          "question": "0 ≤ x ≤ 2π 에서 sin x = 0 인 x 의 개수는?\n1. 1\n2. 3\n3. 4\n4. 2",
+          "answer": "2"
+        },
+        {
+          "levelId": "H-PE-15",
+          "titleKo": "Lv15. 순열을 이용한 확률 1",
+          "grade": "high",
+          "sGradeSeconds": 12.5,
+          "question": "5명 중 특정 2명이 나란히 서게 될 확률은? (기약분수)",
+          "answer": "2/5"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 13.0,
+      "levelCount": 18,
+      "examples": [
+        {
+          "levelId": "H-PE-16",
+          "titleKo": "Lv16. 순열을 이용한 확률 2",
+          "grade": "high",
+          "sGradeSeconds": 13.0,
+          "question": "7명을 임의로 일렬로 세울 때, A가 맨 앞에 설 확률은? (기약분수)",
+          "answer": "1/7"
+        },
+        {
+          "levelId": "H-FN-29",
+          "titleKo": "함수7 (역함수)",
+          "grade": "high",
+          "sGradeSeconds": 13.0,
+          "question": "f(x)=4x+3 의 역함수는? (실수→실수)\n(답: 번호만 1~5)\n1. f⁻¹(x)=(x+3)/4\n2. f⁻¹(x)=(x−3)/4\n3. f⁻¹(x)=4(x−3)\n4. f⁻¹(x)=4x−3\n5. f⁻¹(x)=x/4+3",
+          "answer": "2"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 14.0,
+      "levelCount": 22,
+      "examples": [
+        {
+          "levelId": "M-EQ-07",
+          "titleKo": "분모에 미지수가 있는 분수방정식",
+          "grade": "middle",
+          "sGradeSeconds": 14.0,
+          "question": "24/(x + 4) = 4",
+          "answer": "2"
+        },
+        {
+          "levelId": "H-FN-30",
+          "titleKo": "함수8 (일반 종합)",
+          "grade": "high",
+          "sGradeSeconds": 14.0,
+          "question": "일대일이고 치역이 공역과 같으면?\n(답: 번호만 1~5)\n1. 정의역만 있다\n2. 함수가 아니다\n3. 일대일대응이고 역함수가 있다\n4. 상수함수이다\n5. 치역이 비어 있다",
+          "answer": "3"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 15.0,
+      "levelCount": 17,
+      "examples": [
+        {
+          "levelId": "M-EQ-08",
+          "titleKo": "연립일차 1",
+          "grade": "middle",
+          "sGradeSeconds": 15.0,
+          "question": "다음 연립방정식의 해 (x, y)는?\n4x + 4y = −16\n2x + 4y = −16",
+          "answer": "x:0,y:-4"
+        },
+        {
+          "levelId": "H-FN-46",
+          "titleKo": "지수로그 실전 종합",
+          "grade": "high",
+          "sGradeSeconds": 15.0,
+          "question": "(1/2)^2 와 (1/2)^5 의 크기 비교로 옳은 것은?\n(답: 번호만 1~5)\n1. 둘 다 음수\n2. (1/2)^2 = (1/2)^5\n3. (1/2)^2 > (1/2)^5\n4. (1/2)^2 < (1/2)^5\n5. 비교 불가",
+          "answer": "3"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 16.0,
+      "levelCount": 13,
+      "examples": [
+        {
+          "levelId": "M-EQ-16",
+          "titleKo": "연립 가감법",
+          "grade": "middle",
+          "sGradeSeconds": 16.0,
+          "question": "【가감법】다음 연립방정식의 해 (x, y)를 구해.\n3x + 3y = −6\n3x + 4y = −8",
+          "answer": "x:0,y:-2"
+        },
+        {
+          "levelId": "H-LIM-11",
+          "titleKo": "극한11 (∞−∞ · 무리함수 유리화)",
+          "grade": "high",
+          "sGradeSeconds": 16.0,
+          "question": "f(x)=√(x+4)-√(x+2) 에 대하여 lim_{x→∞} f(x) 의 값은?\n(답: 번호만 1~5)\n1. 2\n2. 1\n3. -∞\n4. 0\n5. ∞",
+          "answer": "4"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 17.0,
+      "levelCount": 1,
+      "examples": [
+        {
+          "levelId": "H-DER-11",
+          "titleKo": "미분11 (그래프·방정식·부등식 활용)",
+          "grade": "high",
+          "sGradeSeconds": 17.0,
+          "question": "그래프 개형에 미분이 주는 정보는?\n(답: 번호만 1~5)\n1. 증가·감소 구간과 극대·극소\n2. 이산 점만\n3. 복소수 근\n4. 적분값만\n5. 정의역만",
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 18.0,
+      "levelCount": 5,
+      "examples": [
+        {
+          "levelId": "M-EQ-09",
+          "titleKo": "연립일차 2 (괄호)",
+          "grade": "middle",
+          "sGradeSeconds": 18.0,
+          "question": "다음 연립방정식의 해 (x, y)를 구해.\n2(x + y) + y = 0\nx − 2y = 7",
+          "answer": "x:3,y:-2"
+        },
+        {
+          "levelId": "H-DER-17",
+          "titleKo": "미분17 (그래프 · 극한·연속·미분가능 점 개수)",
+          "grade": "high",
+          "sGradeSeconds": 18.0,
+          "question": "오른쪽 그래프는 열린 구간 (−3, 3) 에서 정의된\n함수 y=f(x) 의 일부이다.\n이 구간 위의 정수 x 에 대하여\n극한값(유한)이 존재하는 점의 개수는?\n(답: 번호만 1~5)\n1. 4\n2. 2\n3. 5\n4. 3\n5. 1",
+          "answer": "4"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 19.0,
+      "levelCount": 2,
+      "examples": [
+        {
+          "levelId": "H-DER-13",
+          "titleKo": "미분13 (곡선 밖 점에서의 접선)",
+          "grade": "high",
+          "sGradeSeconds": 19.0,
+          "question": "곡선 위 점에서의 접선(미분8)과 곡선 밖 점에서의 접선(미분13)의 가장 큰 차이는?\n(답: 번호만 1~5)\n1. 밖 점에서는 미분을 쓰지 않는다\n2. 둘은 완전히 같은 절차이다\n3. 밖 점에서는 접선이 항상 하나뿐이다\n4. 밖 점에서는 접점의 x좌표 t를 미지수로 두고 조건식을 세운다\n5. 곡선 위에서는 f'를 쓰지 않는다",
+          "answer": "4"
+        },
+        {
+          "levelId": "H-DER-14",
+          "titleKo": "미분14 (접선의 개수 · 기울기 조건)",
+          "grade": "high",
+          "sGradeSeconds": 19.0,
+          "question": "곡선 y=x³ 과 직선 y=mx+k 가\nx=2 에서 접할 때 m+k의 값은?",
+          "answer": "-4"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 20.0,
+      "levelCount": 4,
+      "examples": [
+        {
+          "levelId": "M-EQ-10",
+          "titleKo": "연립일차 3 (분수)",
+          "grade": "middle",
+          "sGradeSeconds": 20.0,
+          "question": "다음 연립방정식의 해 (x, y)를 구해.\nx/2 + y/2 = 8\nx − y = 0",
+          "answer": "x:8,y:8"
+        },
+        {
+          "levelId": "H-DER-19",
+          "titleKo": "미분19 (변화율 비교 ㄱㄴㄷ · 심화)",
+          "grade": "high",
+          "sGradeSeconds": 20.0,
+          "question": "오른쪽 그래프를 보고 다음 판단의 옳은 조합을 고르세요.\nㄱ. f'(a) ≤ 평균변화율\nㄴ. (f(a))/(a) > 1\nㄷ. f'(a) > f'(b)\n(답: 번호만 1~5)\n1. ㄴ, ㄷ\n2. ㄴ\n3. ㄱ\n4. ㄱ, ㄴ, ㄷ\n5. ㄱ, ㄴ",
+          "answer": "3"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 30.0,
+      "levelCount": 4,
+      "examples": [
+        {
+          "levelId": "H-GEO-44",
+          "titleKo": "Lv30. 원과 직선의 위치 관계",
+          "grade": "high",
+          "sGradeSeconds": 30.0,
+          "question": "원 x²+y²=25 과 직선 3x+4y+15=0 의 교점 개수는?\n1. 0\n2. 2\n3. 4\n4. 1",
+          "answer": "2"
+        },
+        {
+          "levelId": "H-GEO-45",
+          "titleKo": "Lv31. 원과 직선의 교점",
+          "grade": "high",
+          "sGradeSeconds": 30.0,
+          "question": "원 x²+y²=4 과 직선 x=0 의 교점의 양수 y좌표는?",
+          "answer": "2"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 40.0,
+      "levelCount": 4,
+      "examples": [
+        {
+          "levelId": "H-GEO-24",
+          "titleKo": "Lv3. 거리·미지 좌표 (이차)",
+          "grade": "high",
+          "sGradeSeconds": 40.0,
+          "question": "두 점 A(−1, 0), B(3, k) 사이의 거리가 5일 때 k>0인 k의 값은?",
+          "answer": "3"
+        },
+        {
+          "levelId": "H-GEO-25",
+          "titleKo": "Lv4. 축 위 등거리 점",
+          "grade": "high",
+          "sGradeSeconds": 40.0,
+          "question": "x축 위의 점 P가 A(−4, 2), B(2, −4)에서 같은 거리에 있다. P의 x좌표는?",
+          "answer": "0"
+        }
+      ]
+    },
+    {
+      "sGradeSeconds": 60.0,
+      "levelCount": 6,
+      "examples": [
+        {
+          "levelId": "H-EQ-07",
+          "titleKo": "절댓값 부등식 (2) 두 개",
+          "grade": "high",
+          "sGradeSeconds": 60.0,
+          "question": "|x - 2| + |x - 5| > 5 의 해는?\n1. x < 0 또는 x > 6\n2. 1 < x < 6\n3. 1 < x < 7\n4. x < 1 또는 x > 6",
+          "answer": "4"
+        },
+        {
+          "levelId": "SEQ-23",
+          "titleKo": "등비11 (원리합계)",
+          "grade": "high",
+          "sGradeSeconds": 60.0,
+          "question": "원금 30000원에 연이율 25%로 2년 동안 복리로 예금했습니다. 원리합계를 구하세요.\n\n【참고】\n(1+25/100)^1 ≈ 1.25\n(1+25/100)^2 ≈ 1.563",
+          "answer": "46875"
+        }
+      ]
+    }
+  ]
+}

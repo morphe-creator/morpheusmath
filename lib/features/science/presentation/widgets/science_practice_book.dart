@@ -7,8 +7,9 @@ import 'package:morpheusmath/features/science/domain/science_models.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/correct_answer_circle_overlay.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_answer_tutor.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_dual_pane_view.dart';
+import 'package:morpheusmath/features/science/presentation/widgets/science_scroll_widgets.dart';
 
-/// 예측 객관식 — 질문·보기는 왼쪽, 은설/흑설 해설은 오른쪽 말풍선.
+/// 예측 객관식 — 질문·보기는 왼쪽, 해설은 오른쪽.
 class SciencePracticeBook extends StatelessWidget {
   const SciencePracticeBook({
     super.key,
@@ -24,6 +25,9 @@ class SciencePracticeBook extends StatelessWidget {
     this.onNextUnit,
     this.hasNextUnit = false,
     this.nextUnitLabel = '다음 단원',
+    this.onShowResult,
+    this.favorite = false,
+    this.onToggleFavorite,
   });
 
   final String title;
@@ -40,6 +44,11 @@ class SciencePracticeBook extends StatelessWidget {
   final VoidCallback? onNextUnit;
   final bool hasNextUnit;
   final String nextUnitLabel;
+
+  /// 주어지면 마지막 문항을 확인한 뒤 「결과 보기」 버튼만 보여 준다(결과 화면이 있는 단원).
+  final VoidCallback? onShowResult;
+  final bool favorite;
+  final VoidCallback? onToggleFavorite;
 
   @override
   Widget build(BuildContext context) {
@@ -77,6 +86,17 @@ class SciencePracticeBook extends StatelessWidget {
                 '${itemIndex + 1}/${items.length}',
                 style: AppTypography.chalkLabel(context),
               ),
+              if (answered && onToggleFavorite != null)
+                IconButton(
+                  key: const ValueKey('science-item-favorite'),
+                  tooltip: favorite ? '다시 보기에서 제거' : '다시 보기에 추가',
+                  visualDensity: VisualDensity.compact,
+                  onPressed: onToggleFavorite,
+                  icon: Icon(
+                    favorite ? Icons.star_rounded : Icons.star_border_rounded,
+                    color: favorite ? const Color(0xFFFFD54F) : Colors.white70,
+                  ),
+                ),
             ],
           ),
           SizedBox(height: scaledSpacing(context, 6)),
@@ -86,6 +106,7 @@ class SciencePracticeBook extends StatelessWidget {
                 final sideBySide = constraints.maxWidth >= 420;
                 final question = _QuestionPane(
                   item: item,
+                  itemIndex: itemIndex,
                   selected: selected,
                   answered: answered,
                   onSelect: onSelect,
@@ -100,6 +121,9 @@ class SciencePracticeBook extends StatelessWidget {
                   compactBust: !sideBySide,
                   sceneAsset: item.sceneAsset,
                   graphAsset: item.imageAsset,
+                  tables: item.tables,
+                  materials: item.materials,
+                  wrongReasons: scienceWrongReasonsOf(item),
                 );
                 if (sideBySide) {
                   return Row(
@@ -129,7 +153,12 @@ class SciencePracticeBook extends StatelessWidget {
                 child: const Text('이전'),
               ),
               const Spacer(),
-              if (answered && last && onBackToList != null)
+              if (answered && last && onShowResult != null)
+                FilledButton(
+                  onPressed: onShowResult,
+                  child: const Text('결과 보기'),
+                )
+              else if (answered && last && onBackToList != null)
                 Flexible(
                   child: Wrap(
                     alignment: WrapAlignment.end,
@@ -171,12 +200,14 @@ class SciencePracticeBook extends StatelessWidget {
 class _QuestionPane extends StatelessWidget {
   const _QuestionPane({
     required this.item,
+    required this.itemIndex,
     required this.selected,
     required this.answered,
     required this.onSelect,
   });
 
   final SciencePredictItem item;
+  final int itemIndex;
   final int? selected;
   final bool answered;
   final ValueChanged<int> onSelect;
@@ -186,34 +217,44 @@ class _QuestionPane extends StatelessWidget {
     final showCircle = answered && selected == item.correctIndex;
     return Stack(
       children: [
-        SingleChildScrollView(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Text(
-                item.question,
-                style: TextStyle(
-                  color: Colors.white,
-                  fontSize: scaledFont(context, 15),
-                  fontWeight: FontWeight.w700,
-                  height: 1.4,
+        // 다음 문제로 넘어가면 스크롤이 맨 위로 돌아온다(문항 id·문항 번호가 바뀔 때).
+        ScienceTopScroll(
+          resetKey: '${item.id}#$itemIndex',
+          builder: (context, controller) => SingleChildScrollView(
+            controller: controller,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(
+                  item.question,
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: scaledFont(context, 15),
+                    fontWeight: FontWeight.w700,
+                    height: 1.4,
+                  ),
                 ),
-              ),
-              if (item.imageAsset != null || item.sceneAsset != null) ...[
-                SizedBox(height: scaledSpacing(context, 8)),
-                ScienceRefImage(
-                  asset: item.imageAsset ?? item.sceneAsset!,
-                  height: 200,
+                for (final (tableIndex, table) in item.tables.indexed)
+                  ScienceChalkTable(
+                    key: ValueKey(tableIndex == 0 ? 'science-question-table' : 'science-question-table-$tableIndex'),
+                    table: table,
+                  ),
+                if (item.imageAsset != null || item.sceneAsset != null) ...[
+                  SizedBox(height: scaledSpacing(context, 8)),
+                  ScienceRefImage(
+                    asset: item.imageAsset ?? item.sceneAsset!,
+                    height: 200,
+                  ),
+                ],
+                SizedBox(height: scaledSpacing(context, 10)),
+                _ChoiceList(
+                  item: item,
+                  selected: selected,
+                  answered: answered,
+                  onSelect: onSelect,
                 ),
               ],
-              SizedBox(height: scaledSpacing(context, 10)),
-              _ChoiceList(
-                item: item,
-                selected: selected,
-                answered: answered,
-                onSelect: onSelect,
-              ),
-            ],
+            ),
           ),
         ),
         if (showCircle)

@@ -1,0 +1,1296 @@
+{
+  "description": "중등 under- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "under-",
+    "meaning_ko": "아래, 밑 / 부족하게, 미만으로",
+    "note_ko": "under-는 'below / beneath'의 뜻으로 위치가 아래임을 나타내거나, pay→underpay처럼 정도가 부족함을 나타냅니다. over-의 반대 느낌으로 학습하면 좋습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_under",
+      "grade": "middle",
+      "name_ko": "under- 접두어",
+      "name_en": "Prefix under-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "understand",
+          "ko": "이해하다",
+          "pos": "verb",
+          "example_en": "I understand the main idea of this passage.",
+          "example_ko": "나는 이 지문의 중심 내용을 이해한다.",
+          "priority": 3
+        },
+        {
+          "en": "underground",
+          "ko": "지하의, 지하에",
+          "pos": "adjective",
+          "example_en": "We took the underground train to the city center.",
+          "example_ko": "우리는 도심까지 지하철을 탔다.",
+          "priority": 3
+        },
+        {
+          "en": "underwater",
+          "ko": "수중의, 물속의",
+          "pos": "adjective",
+          "example_en": "The documentary shows colorful underwater plants.",
+          "example_ko": "그 다큐멘터리는 알록달록한 수중 식물을 보여 준다.",
+          "priority": 3
+        },
+        {
+          "en": "underestimate",
+          "ko": "과소평가하다",
+          "pos": "verb",
+          "example_en": "Never underestimate the power of steady practice.",
+          "example_ko": "꾸준한 연습의 힘을 결코 과소평가하지 마라.",
+          "priority": 3
+        },
+        {
+          "en": "underpay",
+          "ko": "적게 지불하다, 저임금을 주다",
+          "pos": "verb",
+          "example_en": "Some workers feel they are underpaid for long hours.",
+          "example_ko": "일부 근로자들은 장시간 일에 비해 적게 받는다고 느낀다.",
+          "priority": 2
+        },
+        {
+          "en": "undercook",
+          "ko": "덜 익히다",
+          "pos": "verb",
+          "example_en": "Be careful not to undercook chicken for safety.",
+          "example_ko": "안전을 위해 닭고기를 덜 익히지 않도록 주의하세요.",
+          "priority": 2
+        },
+        {
+          "en": "underdog",
+          "ko": "약자, 열세자",
+          "pos": "noun",
+          "example_en": "Everyone cheered for the underdog team in the final.",
+          "example_ko": "모두가 결승전에서 열세 팀을 응원했다.",
+          "priority": 3
+        },
+        {
+          "en": "undergo",
+          "ko": "겪다, (치료·검사 등을) 받다",
+          "pos": "verb",
+          "example_en": "He will undergo a simple medical checkup tomorrow.",
+          "example_ko": "그는 내일 간단한 건강 검진을 받을 것이다.",
+          "priority": 2
+        },
+        {
+          "en": "underline",
+          "ko": "밑줄 긋다, 강조하다",
+          "pos": "verb",
+          "example_en": "Please underline the key sentence in your notebook.",
+          "example_ko": "노트에서 핵심 문장에 밑줄을 그어 주세요.",
+          "priority": 3
+        },
+        {
+          "en": "undermine",
+          "ko": "약화시키다, 손상시키다",
+          "pos": "verb",
+          "example_en": "Spreading rumors can undermine trust in a team.",
+          "example_ko": "소문을 퍼뜨리면 팀의 신뢰를 약화시킬 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "underweight",
+          "ko": "저체중의",
+          "pos": "adjective",
+          "example_en": "The doctor said the puppy was slightly underweight.",
+          "example_ko": "수의사는 그 강아지가 약간 저체중이라고 말했다.",
+          "priority": 2
+        },
+        {
+          "en": "undervalue",
+          "ko": "과소평가하다, 가치를 낮게 보다",
+          "pos": "verb",
+          "example_en": "Do not undervalue small acts of kindness.",
+          "example_ko": "작은 친절의 가치를 과소평가하지 마라.",
+          "priority": 2
+        },
+        {
+          "en": "underachieve",
+          "ko": "기대에 못 미치다, 성취가 낮다",
+          "pos": "verb",
+          "example_en": "He underachieved on the test despite studying hard.",
+          "example_ko": "그는 열심히 공부했지만 시험에서 기대에 못 미쳤다.",
+          "priority": 2
+        },
+        {
+          "en": "underneath",
+          "ko": "아래에, 밑에",
+          "pos": "other",
+          "example_en": "The cat hid underneath the table during the storm.",
+          "example_ko": "그 고양이는 폭풍 동안 탁자 아래에 숨었다.",
+          "priority": 3
+        },
+        {
+          "en": "underpass",
+          "ko": "지하도, 고가도 아래 통로",
+          "pos": "noun",
+          "example_en": "We walked through the underpass to cross the busy road.",
+          "example_ko": "우리는 바쁜 도로를 건너기 위해 지하도를 걸어 갔다.",
+          "priority": 2
+        },
+        {
+          "en": "underfed",
+          "ko": "영양이 부족한, 밥을 충분히 못 먹은",
+          "pos": "adjective",
+          "example_en": "The rescued dog looked tired and underfed.",
+          "example_ko": "구조된 개는 피곤하고 영양이 부족해 보였다.",
+          "priority": 2
+        },
+        {
+          "en": "understaffed",
+          "ko": "인력이 부족한",
+          "pos": "adjective",
+          "example_en": "The hospital was understaffed during the holiday.",
+          "example_ko": "그 병원은 휴일 동안 인력이 부족했다.",
+          "priority": 2
+        },
+        {
+          "en": "undercharge",
+          "ko": "적게 청구하다",
+          "pos": "verb",
+          "example_en": "The cashier undercharged me by mistake.",
+          "example_ko": "계산원이 실수로 나에게 적게 청구했다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "understand",
+            "ko": "이해하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "under(그 가운데) + stand(서다) = 그 뜻 가운데 서다 = 이해하다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "그 가운데, 아래"
+              },
+              {
+                "form": "stand",
+                "role": "root",
+                "meaning_ko": "서다"
+              }
+            ]
+          },
+          "mainExample": "I understand the main idea of this passage.",
+          "example_ko": "나는 이 지문의 중심 내용을 이해한다.",
+          "synonyms": [
+            {
+              "en": "comprehend",
+              "ko": "이해하다"
+            },
+            {
+              "en": "grasp",
+              "ko": "파악하다"
+            },
+            {
+              "en": "get",
+              "ko": "알다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "misunderstand",
+              "ko": "오해하다"
+            },
+            {
+              "en": "confuse",
+              "ko": "혼동하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ the main idea of this passage.",
+            "blank_form": "understand",
+            "example_ko": "나는 이 지문의 중심 내용을 이해한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "understand",
+              "third_singular": "understands",
+              "past": "understood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underground",
+            "ko": "지하의, 지하에",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "under(아래) + ground(땅) = 땅 아래 = 지하의",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "ground",
+                "role": "root",
+                "meaning_ko": "땅"
+              }
+            ]
+          },
+          "mainExample": "We took the underground train to the city center.",
+          "example_ko": "우리는 도심까지 지하철을 탔다.",
+          "synonyms": [
+            {
+              "en": "below ground",
+              "ko": "지하의"
+            },
+            {
+              "en": "subway",
+              "ko": "지하의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "aboveground",
+              "ko": "지상의"
+            },
+            {
+              "en": "surface",
+              "ko": "지표의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We took the _____ train to the city center.",
+            "blank_form": "underground",
+            "example_ko": "우리는 도심까지 지하철을 탔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "underground",
+              "past": "underground"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underwater",
+            "ko": "수중의, 물속의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "under(아래) + water(물) = 물 아래 = 수중의",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "water",
+                "role": "root",
+                "meaning_ko": "물"
+              }
+            ]
+          },
+          "mainExample": "The documentary shows colorful underwater plants.",
+          "example_ko": "그 다큐멘터리는 알록달록한 수중 식물을 보여 준다.",
+          "synonyms": [
+            {
+              "en": "submerged",
+              "ko": "잠긴"
+            },
+            {
+              "en": "beneath the water",
+              "ko": "물밑의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "above water",
+              "ko": "수면 위의"
+            },
+            {
+              "en": "dry",
+              "ko": "마른"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The documentary shows colorful _____ plants.",
+            "blank_form": "underwater",
+            "example_ko": "그 다큐멘터리는 알록달록한 수중 식물을 보여 준다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "underwater",
+              "past": "underwater"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underestimate",
+            "ko": "과소평가하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + estimate(평가하다) = 평가가 낮음 = 과소평가하다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게, 미만"
+              },
+              {
+                "form": "estimate",
+                "role": "root",
+                "meaning_ko": "평가하다"
+              }
+            ]
+          },
+          "mainExample": "Never underestimate the power of steady practice.",
+          "example_ko": "꾸준한 연습의 힘을 결코 과소평가하지 마라.",
+          "synonyms": [
+            {
+              "en": "underrate",
+              "ko": "평가를 낮추다"
+            },
+            {
+              "en": "miscalculate",
+              "ko": "잘못 계산하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overestimate",
+              "ko": "과대평가하다"
+            },
+            {
+              "en": "overrate",
+              "ko": "과대평가하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Never _____ the power of steady practice.",
+            "blank_form": "underestimate",
+            "example_ko": "꾸준한 연습의 힘을 결코 과소평가하지 마라.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "underestimate",
+              "third_singular": "underestimates",
+              "past": "underestimated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underpay",
+            "ko": "적게 지불하다, 저임금을 주다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + pay(지불하다) = 덜 지불하다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게"
+              },
+              {
+                "form": "pay",
+                "role": "root",
+                "meaning_ko": "지불하다"
+              }
+            ]
+          },
+          "mainExample": "Some workers feel they are underpaid for long hours.",
+          "example_ko": "일부 근로자들은 장시간 일에 비해 적게 받는다고 느낀다.",
+          "synonyms": [
+            {
+              "en": "pay too little",
+              "ko": "너무 적게 주다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overpay",
+              "ko": "과다 지불하다"
+            },
+            {
+              "en": "reward",
+              "ko": "보상하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Some workers feel they are _____ for long hours.",
+            "blank_form": "underpaid",
+            "example_ko": "일부 근로자들은 장시간 일에 비해 적게 받는다고 느낀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "underpay",
+              "third_singular": "underpays",
+              "past": "underpaid"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "undercook",
+            "ko": "덜 익히다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + cook(요리하다) = 충분히 익히지 않다 = 덜 익히다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게"
+              },
+              {
+                "form": "cook",
+                "role": "root",
+                "meaning_ko": "요리하다, 익히다"
+              }
+            ]
+          },
+          "mainExample": "Be careful not to undercook chicken for safety.",
+          "example_ko": "안전을 위해 닭고기를 덜 익히지 않도록 주의하세요.",
+          "synonyms": [
+            {
+              "en": "leave raw",
+              "ko": "덜 익히다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overcook",
+              "ko": "너무 익히다"
+            },
+            {
+              "en": "bake well",
+              "ko": "잘 굽다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Be careful not to _____ chicken for safety.",
+            "blank_form": "undercook",
+            "example_ko": "안전을 위해 닭고기를 덜 익히지 않도록 주의하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "undercook",
+              "third_singular": "undercooks",
+              "past": "undercooked"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underdog",
+            "ko": "약자, 열세자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "under(아래) + dog(개) = 아래에 있는 쪽 = 열세자, 약자",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "dog",
+                "role": "root",
+                "meaning_ko": "개 (열세 쪽)"
+              }
+            ]
+          },
+          "mainExample": "Everyone cheered for the underdog team in the final.",
+          "example_ko": "모두가 결승전에서 열세 팀을 응원했다.",
+          "synonyms": [
+            {
+              "en": "loser",
+              "ko": "패배자"
+            },
+            {
+              "en": "weaker team",
+              "ko": "약한 팀"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "favorite",
+              "ko": "우세자"
+            },
+            {
+              "en": "champion",
+              "ko": "우승자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Everyone cheered for the _____ team in the final.",
+            "blank_form": "underdog",
+            "example_ko": "모두가 결승전에서 열세 팀을 응원했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "underdog",
+              "past": "underdog"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "undergo",
+            "ko": "겪다, (치료·검사 등을) 받다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(아래로) + go(가다) = 아래로 들어가다 = (과정을) 겪다, 받다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "아래로, 속으로"
+              },
+              {
+                "form": "go",
+                "role": "root",
+                "meaning_ko": "가다"
+              }
+            ]
+          },
+          "mainExample": "He will undergo a simple medical checkup tomorrow.",
+          "example_ko": "그는 내일 간단한 건강 검진을 받을 것이다.",
+          "synonyms": [
+            {
+              "en": "experience",
+              "ko": "경험하다"
+            },
+            {
+              "en": "endure",
+              "ko": "견디다"
+            },
+            {
+              "en": "receive",
+              "ko": "받다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "avoid",
+              "ko": "피하다"
+            },
+            {
+              "en": "skip",
+              "ko": "건너뛰다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He will _____ a simple medical checkup tomorrow.",
+            "blank_form": "undergo",
+            "example_ko": "그는 내일 간단한 건강 검진을 받을 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "undergo",
+              "third_singular": "undergoes",
+              "past": "underwent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underline",
+            "ko": "밑줄 긋다, 강조하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "under(아래) + line(선) = 아래에 선을 긋다 = 밑줄 긋다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "line",
+                "role": "root",
+                "meaning_ko": "선"
+              }
+            ]
+          },
+          "mainExample": "Please underline the key sentence in your notebook.",
+          "example_ko": "노트에서 핵심 문장에 밑줄을 그어 주세요.",
+          "synonyms": [
+            {
+              "en": "highlight",
+              "ko": "강조하다"
+            },
+            {
+              "en": "mark",
+              "ko": "표시하다"
+            },
+            {
+              "en": "emphasize",
+              "ko": "강조하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "erase",
+              "ko": "지우다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ the key sentence in your notebook.",
+            "blank_form": "underline",
+            "example_ko": "노트에서 핵심 문장에 밑줄을 그어 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "underline",
+              "third_singular": "underlines",
+              "past": "underlined"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "undermine",
+            "ko": "약화시키다, 손상시키다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(아래) + mine(파다) = 아래를 파다 = 기초를 약화시키다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "mine",
+                "role": "root",
+                "meaning_ko": "파다"
+              }
+            ]
+          },
+          "mainExample": "Spreading rumors can undermine trust in a team.",
+          "example_ko": "소문을 퍼뜨리면 팀의 신뢰를 약화시킬 수 있다.",
+          "synonyms": [
+            {
+              "en": "weaken",
+              "ko": "약화시키다"
+            },
+            {
+              "en": "sabotage",
+              "ko": "방해하다"
+            },
+            {
+              "en": "damage",
+              "ko": "손상시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "support",
+              "ko": "지지하다"
+            },
+            {
+              "en": "strengthen",
+              "ko": "강화하다"
+            },
+            {
+              "en": "build up",
+              "ko": "세우다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Spreading rumors can _____ trust in a team.",
+            "blank_form": "undermine",
+            "example_ko": "소문을 퍼뜨리면 팀의 신뢰를 약화시킬 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "undermine",
+              "third_singular": "undermines",
+              "past": "undermined"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underweight",
+            "ko": "저체중의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + weight(무게) = 무게가 부족한 = 저체중의",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게"
+              },
+              {
+                "form": "weight",
+                "role": "root",
+                "meaning_ko": "무게"
+              }
+            ]
+          },
+          "mainExample": "The doctor said the puppy was slightly underweight.",
+          "example_ko": "수의사는 그 강아지가 약간 저체중이라고 말했다.",
+          "synonyms": [
+            {
+              "en": "too light",
+              "ko": "너무 가벼운"
+            },
+            {
+              "en": "thin",
+              "ko": "마른"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overweight",
+              "ko": "과체중의"
+            },
+            {
+              "en": "heavy",
+              "ko": "무거운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The doctor said the puppy was slightly _____.",
+            "blank_form": "underweight",
+            "example_ko": "수의사는 그 강아지가 약간 저체중이라고 말했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "underweight",
+              "past": "underweight"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "undervalue",
+            "ko": "과소평가하다, 가치를 낮게 보다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + value(가치) = 가치를 낮게 보다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게"
+              },
+              {
+                "form": "value",
+                "role": "root",
+                "meaning_ko": "가치"
+              }
+            ]
+          },
+          "mainExample": "Do not undervalue small acts of kindness.",
+          "example_ko": "작은 친절의 가치를 과소평가하지 마라.",
+          "synonyms": [
+            {
+              "en": "underestimate",
+              "ko": "과소평가하다"
+            },
+            {
+              "en": "belittle",
+              "ko": "깎아내리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overvalue",
+              "ko": "과대평가하다"
+            },
+            {
+              "en": "appreciate",
+              "ko": "소중히 여기다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ small acts of kindness.",
+            "blank_form": "undervalue",
+            "example_ko": "작은 친절의 가치를 과소평가하지 마라.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "undervalue",
+              "third_singular": "undervalues",
+              "past": "undervalued"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underachieve",
+            "ko": "기대에 못 미치다, 성취가 낮다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + achieve(성취하다) = 성취가 부족하다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게"
+              },
+              {
+                "form": "achieve",
+                "role": "root",
+                "meaning_ko": "성취하다"
+              }
+            ]
+          },
+          "mainExample": "He underachieved on the test despite studying hard.",
+          "example_ko": "그는 열심히 공부했지만 시험에서 기대에 못 미쳤다.",
+          "synonyms": [
+            {
+              "en": "fall short",
+              "ko": "미치지 못하다"
+            },
+            {
+              "en": "do poorly",
+              "ko": "실적이 낮다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overachieve",
+              "ko": "뛰어나다"
+            },
+            {
+              "en": "excel",
+              "ko": "뛰어나다"
+            },
+            {
+              "en": "succeed",
+              "ko": "성공하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He _____ on the test despite studying hard.",
+            "blank_form": "underachieved",
+            "example_ko": "그는 열심히 공부했지만 시험에서 기대에 못 미쳤다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "underachieve",
+              "third_singular": "underachieves",
+              "past": "underachieved"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underneath",
+            "ko": "아래에, 밑에",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "under(아래) + neath(아래) = 아래에, 밑에",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "neath",
+                "role": "root",
+                "meaning_ko": "아래"
+              }
+            ]
+          },
+          "mainExample": "The cat hid underneath the table during the storm.",
+          "example_ko": "그 고양이는 폭풍 동안 탁자 아래에 숨었다.",
+          "synonyms": [
+            {
+              "en": "below",
+              "ko": "아래에"
+            },
+            {
+              "en": "beneath",
+              "ko": "밑에"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "above",
+              "ko": "위에"
+            },
+            {
+              "en": "on top",
+              "ko": "위에"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The cat hid _____ the table during the storm.",
+            "blank_form": "underneath",
+            "example_ko": "그 고양이는 폭풍 동안 탁자 아래에 숨었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "underneath",
+              "past": "underneath"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underpass",
+            "ko": "지하도, 고가도 아래 통로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(아래) + pass(지나가다) = 아래로 지나가는 길 = 지하도",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "pass",
+                "role": "root",
+                "meaning_ko": "지나가다"
+              }
+            ]
+          },
+          "mainExample": "We walked through the underpass to cross the busy road.",
+          "example_ko": "우리는 바쁜 도로를 건너기 위해 지하도를 걸어 갔다.",
+          "synonyms": [
+            {
+              "en": "tunnel",
+              "ko": "터널"
+            },
+            {
+              "en": "subway",
+              "ko": "지하 통로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overpass",
+              "ko": "고가도"
+            },
+            {
+              "en": "bridge",
+              "ko": "다리"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We walked through the _____ to cross the busy road.",
+            "blank_form": "underpass",
+            "example_ko": "우리는 바쁜 도로를 건너기 위해 지하도를 걸어 갔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "underpass",
+              "past": "underpass"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "underfed",
+            "ko": "영양이 부족한, 밥을 충분히 못 먹은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + fed(먹인) = 충분히 먹이지 않은",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게"
+              },
+              {
+                "form": "feed",
+                "role": "root",
+                "meaning_ko": "먹이다"
+              },
+              {
+                "form": "d",
+                "role": "suffix",
+                "meaning_ko": "과거분사"
+              }
+            ]
+          },
+          "mainExample": "The rescued dog looked tired and underfed.",
+          "example_ko": "구조된 개는 피곤하고 영양이 부족해 보였다.",
+          "synonyms": [
+            {
+              "en": "malnourished",
+              "ko": "영양실조의"
+            },
+            {
+              "en": "hungry",
+              "ko": "굶주린"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "well-fed",
+              "ko": "잘 먹은"
+            },
+            {
+              "en": "nourished",
+              "ko": "영양을 받은"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The rescued dog looked tired and _____.",
+            "blank_form": "underfed",
+            "example_ko": "구조된 개는 피곤하고 영양이 부족해 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "underfed",
+              "past": "underfed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "understaffed",
+            "ko": "인력이 부족한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + staffed(인력이 있는) = 인력이 부족한",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게"
+              },
+              {
+                "form": "staff",
+                "role": "root",
+                "meaning_ko": "직원, 인력"
+              },
+              {
+                "form": "ed",
+                "role": "suffix",
+                "meaning_ko": "~된"
+              }
+            ]
+          },
+          "mainExample": "The hospital was understaffed during the holiday.",
+          "example_ko": "그 병원은 휴일 동안 인력이 부족했다.",
+          "synonyms": [
+            {
+              "en": "short-staffed",
+              "ko": "인력 부족의"
+            },
+            {
+              "en": "undermanned",
+              "ko": "인원이 부족한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fully staffed",
+              "ko": "인력이 충분한"
+            },
+            {
+              "en": "overstaffed",
+              "ko": "인력이 과한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The hospital was _____ during the holiday.",
+            "blank_form": "understaffed",
+            "example_ko": "그 병원은 휴일 동안 인력이 부족했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "understaffed",
+              "past": "understaffed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "undercharge",
+            "ko": "적게 청구하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "under(부족하게) + charge(청구하다) = 덜 청구하다",
+            "parts": [
+              {
+                "form": "under",
+                "role": "prefix",
+                "meaning_ko": "부족하게"
+              },
+              {
+                "form": "charge",
+                "role": "root",
+                "meaning_ko": "청구하다"
+              }
+            ]
+          },
+          "mainExample": "The cashier undercharged me by mistake.",
+          "example_ko": "계산원이 실수로 나에게 적게 청구했다.",
+          "synonyms": [
+            {
+              "en": "bill too little",
+              "ko": "적게 청구하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overcharge",
+              "ko": "과다 청구하다"
+            },
+            {
+              "en": "overbill",
+              "ko": "초과 청구하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The cashier _____ me by mistake.",
+            "blank_form": "undercharged",
+            "example_ko": "계산원이 실수로 나에게 적게 청구했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "undercharge",
+              "third_singular": "undercharges",
+              "past": "undercharged"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

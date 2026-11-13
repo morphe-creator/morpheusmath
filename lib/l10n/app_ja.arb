@@ -11,9 +11,19 @@
   "introTitle": "モルペウス 学習訓練所",
   "start": "スタート",
   "mainMathTraining": "計算道場",
+  "mainMathAdvanced": "数学高等学習所",
+  "mathAdvancedTitle": "数学高等学習所",
   "mainWordTraining": "単語道場",
+  "mainEnglishMaker": "問題制作所",
   "mainGrammar": "文法学習所",
-  "mainPractice": "実戦訓練所",
+  "mainPractice": "科学訓練所",
+  "mainKoreanTraining": "国語学習所",
+  "koreanGrammarStudio": "国語文法学習所",
+  "koreanGrammarStudioDesc": "音韻・単語・文・談話を丁寧に解き、過去問型で練習します",
+  "koreanProblemStudio": "非文学分析室",
+  "koreanProblemStudioDesc": "保存した非文学文章で主題・内容・順序・挿入問題を演習",
+  "koreanDataStudio": "データ制作所",
+  "koreanDataStudioDesc": "非文学文章の入力・OCR・AI抽出",
   "settings": "設定",
   "vibration": "振動",
   "comingSoonTitle": "準備中です",
@@ -27,22 +37,29 @@
   "tabProbability": "確率",
   "tabGeometry": "図形",
   "tabSequences": "数列",
+  "tabMatrices": "行列",
+  "tabSets": "集合",
+  "tabCalculus": "微積分",
   "elementary": "初等",
   "middle": "中等",
   "high": "高等",
   "back": "戻る",
-  "wordTrainingPlaceholder": "初等英単語800語・テーマ別\n（感情、体、学校など — 次の段階で実装）",
+  "wordTrainingPlaceholder": "初等英単語・品詞別\n（名詞、動詞、形容詞など）",
   "problemCount": "問題数",
   "quizTotal": "全体",
   "cancel": "キャンセル",
   "quizResult": "結果",
   "gradeLabel": "ランク",
   "gradeSelectionHint": "← 学年選択",
+  "mathStarGradeNoConsumeHint": "S・A評価は星を消費しません。",
+  "hideTutorial": "チュートリアルを隠す",
   "scoreCheck": "スコア",
   "bestScoresTitle": "{grade} 最高スコア",
   "@bestScoresTitle": {
     "placeholders": {
-      "grade": {"type": "String"}
+      "grade": {
+        "type": "String"
+      }
     }
   },
   "noScoreYet": "記録なし",
@@ -61,6 +78,9 @@
   "scratchPad": "メモ",
   "scratchPadExpandHint": "下にドラッグして拡張",
   "quizGraphTab": "グラフ",
+  "quizDiagramTab": "図形",
+  "quizReferenceGraphTab": "参考グラフ",
+  "quizReferenceDiagramTab": "参考図形",
   "penTool": "ペン",
   "eraserTool": "消しゴム",
   "correct": "正解!",
@@ -72,14 +92,20 @@
   "sGradeTime": "S {seconds}秒 · 間隔 {step}秒",
   "@sGradeTime": {
     "placeholders": {
-      "seconds": {"type": "String"},
-      "step": {"type": "String"}
+      "seconds": {
+        "type": "String"
+      },
+      "step": {
+        "type": "String"
+      }
     }
   },
   "levelGradingStandard": "時間満点(50): 1問あたり{seconds}秒以内",
   "@levelGradingStandard": {
     "placeholders": {
-      "seconds": {"type": "String"}
+      "seconds": {
+        "type": "String"
+      }
     }
   },
   "levelGradingNextStep": "等級: 100点 S · 90~99 A · 80~89 B · 80点未満 C",
@@ -96,7 +122,9 @@
   "multipleChoiceHint": "選択肢 (1~{count})",
   "@multipleChoiceHint": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "slopeRankTouchHint": "選択肢をタップしてください",
@@ -110,31 +138,70 @@
   "answerInkRecognizing": "認識中…",
   "answerKeypadMode": "手書きモード",
   "wordSelectTheme": "テーマを選んでください",
+  "wordViewWordList": "単語を確認",
   "wordThemeWordCount": "{count}語",
   "@wordThemeWordCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordModeStudy": "学習",
   "wordModeTest": "テスト",
   "wordModeStudyHint": "意味・綴りをフラッシュ後、似た選択肢から選びます",
   "wordModeTestHint": "韓国語の意味から英単語を選びます",
+  "wordClozeStudyHint": "例文と意味で単語を学習します",
+  "wordClozeTestHint": "例文の空欄に英単語を手書きで入力します",
+  "wordVocabModeLabel": "学習範囲",
+  "wordClozeQuizPrompt": "空欄に入る単語を手書きで入力してください",
+  "wordClozeInkUnavailable": "この端末では手書き入力を利用できません",
+  "wordClozeCorrectAnswer": "正解",
+  "wordClozeSubmitAnswer": "解答入力",
+  "wordClozeShowTranslation": "訳を表示",
+  "wordClozeHideTranslation": "訳を隠す",
+  "wordAnswerLetterCount": "正解 {count}文字",
+  "@wordAnswerLetterCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordTestFormatLabel": "テスト形式",
+  "wordTestSubjectiveHint": "例文の空欄に英単語を手書きで入力します",
+  "wordTestMcHint": "日本語の意味から4択で英単語を選びます",
+  "wordMcChoicesShort": "選択肢が4つに足りません",
   "wordCountLabel": "単語数",
+  "wordAllWordsChip": "全単語",
+  "wordAllWordsTotal": "全単語 {count}語",
+  "@wordAllWordsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "wordStudyLearnTitle": "学習 — 意味を選ぶ",
   "wordStudyRecallTitle": "学習 — 英語を選ぶ",
   "wordStudyProgress": "学習 {current}/{total}",
   "@wordStudyProgress": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordStudyComplete": "学習完了",
   "wordStudyFinishedMessage": "{count}語の学習が終わりました",
   "@wordStudyFinishedMessage": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordStudyWaitChoices": "フラッシュ後に選択肢が表示されます",
@@ -147,8 +214,12 @@
   "wordCorrectCount": "正解: {count}/{total}",
   "@wordCorrectCount": {
     "placeholders": {
-      "count": {"type": "int"},
-      "total": {"type": "int"}
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolTitle": "誤答まとめ",
@@ -156,7 +227,9 @@
   "wordWrongPoolCount": "誤答 {count}語",
   "@wordWrongPoolCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolEmptyHint": "テーマクイズで間違えた単語がここに溜まります",
@@ -168,22 +241,32 @@
   "wordWrongPoolStreakCount": "連続 {current}/{total}",
   "@wordWrongPoolStreakCount": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolRemoved": "リストから削除",
   "wordWrongPoolProgress": "誤答 {current}/{total}",
   "@wordWrongPoolProgress": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "mathWrongPoolButton": "誤答ノート({count})",
   "@mathWrongPoolButton": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "mathWrongPoolTitle": "誤答ノート",
@@ -191,9 +274,24 @@
   "mathWrongPoolNeedMore": "誤答ノートは{min}問以上から解けます",
   "@mathWrongPoolNeedMore": {
     "placeholders": {
-      "min": {"type": "int"}
+      "min": {
+        "type": "int"
+      }
     }
   },
+  "mathWrongPoolStartConfirm": "誤答ノートに保存された{count}問を開始しますか？",
+  "@mathWrongPoolStartConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mathWrongPoolStartAction": "開始する",
+  "mathWrongPoolClearAction": "誤答ノートを空にする",
+  "mathWrongPoolClearConfirm": "連続3回以上正解した誤答はすでに一覧から削除されています。\nそれでも削除しますか？",
+  "mathWrongPoolClearDone": "誤答ノートを空にしました。",
+  "mathWrongPoolStreakHint": "同じ問題を連続3回正解すると誤答ノートから自動で消えます。",
   "categoryAddition": "足し算",
   "categorySubtraction": "引き算",
   "categoryMultiplication": "掛け算",
@@ -202,19 +300,21 @@
   "categoryBasicEquation": "基礎方程式",
   "categoryDistributiveEquation": "分配・分数",
   "categoryFractionEquation": "分数式",
-  "categorySystemEquation": "連立方程式",
+  "categorySystemEquation": "連立一次方程式",
   "categoryCountingPrinciple": "和·積の法則",
   "categoryPermutation": "順列",
+  "categoryCombination": "組合せ",
   "categoryCoordinatePlane": "座標平面",
   "categoryLinearFunction": "一次関数",
+  "categoryQuadraticFunction": "二次関数",
   "sequenceA1dHint": "a₁ 入力後 [入力] → d 入力",
   "sequenceA1dFieldA1": "a₁ (初項)",
   "sequenceA1dFieldD": "d (公差)",
   "sequenceA1dConfirm": "入力",
-  "sequenceSumEvenHint": "① 初項+末項 → ② 同じ和の個数 → ③ 積(和) の順で入力",
+  "sequenceSumEvenHint": "枠をタップして入力 · 3枠を埋めて確認",
   "sequenceSumEvenFieldEnds": "初項+末項",
   "sequenceSumEvenFieldPairs": "同じ和の個数",
-  "sequenceSumEvenFieldTotal": "和",
+  "sequenceSumEvenFieldTotal": "数列の和",
   "categoryArithmeticSequence": "等差数列",
   "categoryLineSegmentRay": "線分・半直線・直線",
   "categorySegmentDistance": "2点間の距離",
@@ -228,8 +328,900 @@
   "answerPrefixHint": "答え: {prefix} の後に入力",
   "@answerPrefixHint": {
     "placeholders": {
-      "prefix": {"type": "String"}
+      "prefix": {
+        "type": "String"
+      }
     }
   },
-  "errorPageNotFound": "ページが見つかりません: {path}"
+  "errorPageNotFound": "ページが見つかりません: {path}",
+  "on": "オン",
+  "off": "オフ",
+  "close": "閉じる",
+  "save": "保存",
+  "delete": "削除",
+  "generate": "生成",
+  "skip": "スキップ",
+  "enter": "入る",
+  "apply": "適用",
+  "done": "完了",
+  "hint": "ヒント",
+  "explanation": "解説",
+  "problem": "問題",
+  "options": "選択肢",
+  "checkAnswer": "正解確認",
+  "backToStudio": "制作所に戻る",
+  "fontSize": "文字サイズ",
+  "settingsBackgroundMusic": "BGM",
+  "settingsSoundEffects": "効果音（正解/不正解）",
+  "settingsGeminiNotConfigured": "Gemini: 未設定",
+  "settingsGeminiConfigured": "Gemini: ...{suffix}",
+  "@settingsGeminiConfigured": {
+    "placeholders": {
+      "suffix": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsCloudAiApiKeyTitle": "Cloud AI APIキー（英語問題制作所）",
+  "settingsCloudAiApiKeySubtitle": "Gemini（既定）/ OpenAI（GPT）/ xAI（Grok）。いつでも切替可能",
+  "settingsCloudAiManageButton": "AIキー入力・管理・テスト",
+  "englishMakerTitle": "英語問題制作所",
+  "englishMakerProblemStudio": "問題制作所",
+  "englishMakerProblemStudioDesc": "保存した文章から様々な問題タイプを制作",
+  "englishMakerDataStudio": "問題データ制作所",
+  "englishMakerDataStudioDesc": "新規文章入力・OCRでデータ追加",
+  "englishMakerHint": "文章を制作して問題にするか、新しい文章を追加してください。",
+  "problemProductionTitle": "問題制作所",
+  "problemProductionMultiSelect": "問題制作所（{count}件選択）",
+  "@problemProductionMultiSelect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practicalExamPractice": "実戦総合練習",
+  "retryWrongOnly": "誤答のみ再挑戦",
+  "retryWrongButton": "誤答再挑戦（{count}）",
+  "@retryWrongButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examSelectPassageRequired": "試験に含める文章を1つ以上選択してください。",
+  "examNoQuestionsAvailable": "出題可能な問題がありません。各文章のAI DB・文数を確認してください。",
+  "examPartialQuestionsIssued": "要求{requested}問のうち{actual}問のみ出題。（文章ごとの制限）",
+  "@examPartialQuestionsIssued": {
+    "placeholders": {
+      "requested": {
+        "type": "int"
+      },
+      "actual": {
+        "type": "int"
+      }
+    }
+  },
+  "wrongNoteEmpty": "誤答ノートに保存された問題がありません。",
+  "clearWrongNote": "誤答ノートを空にする",
+  "clearWrongNoteTitle": "誤答ノートを空にする",
+  "clearWrongNoteConfirm": "保存された誤答 {count}問をすべて削除しますか？",
+  "@clearWrongNoteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearWrongNoteDone": "誤答ノートを空にしました。",
+  "examSheetCustomizeTitle": "試験用紙作成（カスタム）",
+  "examSheetSelectedPassages": "選択した文章 {count}件",
+  "@examSheetSelectedPassages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sentenceCount": "{count}文",
+  "@sentenceCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supplementaryLabel": "補助",
+  "examSheetLayoutTwoColumn": "レイアウト：試験用紙スタイル（2段）",
+  "examSheetLayoutTwoColumnDesc": "1ページ左右2段配置。Wordで確認してください。",
+  "generateWordExamSheet": "Word試験用紙を生成",
+  "examSheetGenerated": "Word試験用紙を作成しました：{filename}",
+  "@examSheetGenerated": {
+    "placeholders": {
+      "filename": {
+        "type": "String"
+      }
+    }
+  },
+  "examSheetGenerateFailed": "試験用紙の生成に失敗：{error}",
+  "@examSheetGenerateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "passageDeleteTitle": "文章を削除",
+  "passageDeleteConfirm": "「{title}」を削除しますか？元に戻せません。",
+  "@passageDeleteConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "passageDeleted": "「{title}」を削除しました。",
+  "@passageDeleted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "examSheetWordButton": "試験用紙（Word）",
+  "multiSelectEnd": "複数選択を終了",
+  "multiSelectStart": "複数選択（試験用紙）",
+  "clearSelection": "選択解除",
+  "examSelectPassagesHint": "試験に追加する文章を選択してください。",
+  "savedPassagesHeader": "保存した文章",
+  "noSavedPassages": "保存された文章がありません。\nデータ制作所で追加してください。",
+  "selectionComplete": "選択完了",
+  "practicalExam": "実戦試験",
+  "problemProductionFooter": "複数選択→Word試験用紙・右下「実戦試験」・「誤答再挑戦」",
+  "passageProductionLaunchTitle": "文章制作を開始",
+  "passageProductionLaunchButton": "文章制作",
+  "passageAiDataCount": "AIデータ {count}種",
+  "@passageAiDataCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passageNoAiData": "AIデータなし",
+  "passageProductionLaunchDesc": "この文章から様々な英語問題を制作・保存できます。",
+  "availableProductionTypes": "制作可能タイプ",
+  "typeReorder": "文順並べ替え",
+  "typeWordArrangement": "作文並べ",
+  "typeInsertion": "文挿入",
+  "typeVocabReinforcement": "語彙強化",
+  "typeAiProblem": "AI問題",
+  "typePassageAnalysis": "文章分析",
+  "practicalExamCountTitle": "問題数を選択",
+  "practicalExamCountSubtitle": "選択{passageCount}篇・最大{max}問（1篇あたり{perPassage}）",
+  "@practicalExamCountSubtitle": {
+    "placeholders": {
+      "passageCount": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      },
+      "perPassage": {
+        "type": "int"
+      }
+    }
+  },
+  "practicalExamCountPrompt": "問題数を選んでください。",
+  "practicalExamCountOption": "{n}問",
+  "@practicalExamCountOption": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeQuizLaunchTitle": "総合タイプ出題設定",
+  "compositeQuizLaunchBody": "出題するタイプと問題数を選択。\n選択したタイプのみ混ぜて出題します。",
+  "compositeTypeAvailableWithAi": "利用可能 {count}個・AI DB",
+  "@compositeTypeAvailableWithAi": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeTypeUnavailable": "利用可能な問題なし",
+  "compositeQuizTotalQuestions": "合計{total}問出題",
+  "@compositeQuizTotalQuestions": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeQuizLaunchButton": "{total}問出題",
+  "@compositeQuizLaunchButton": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "englishLearningSettingsTitle": "学習設定",
+  "dataProductionTitle": "問題データ制作所",
+  "passageEnterContentRequired": "文章の内容を入力してください。",
+  "passageSaveComplete": "文章を保存しました：{title}",
+  "@passageSaveComplete": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "passageSave": "文章を保存",
+  "passageSaving": "保存中…",
+  "newPassageInputHeader": "新規文章（タイトル＋本文）",
+  "passageTitleLabel": "文章タイトル（任意）",
+  "passageContentLabel": "文章本文",
+  "passageContentHint": "英語文章を入力するかOCR/AI抽出を使用",
+  "ocrRecognizing": "OCR認識中…",
+  "ocrCompleteCheckAndSave": "OCR完了。内容を確認して保存してください。",
+  "ocrFailed": "OCR失敗：{error}",
+  "@ocrFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "captureWithCamera": "カメラで撮影",
+  "selectFromGallery": "ギャラリーから選択",
+  "aiRequestAttemptProgress": "{attempt} / {maxAttempts} 回目",
+  "@aiRequestAttemptProgress": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "maxAttempts": {
+        "type": "int"
+      }
+    }
+  },
+  "aiRequestPreparing": "準備中",
+  "aiRequestGenerationStatus": "生成状況",
+  "aiRequestRetryHint": "不足項目のみAIに再リクエストします。",
+  "cloudAiErrorRateLimitTitle": "リクエストが多すぎます",
+  "cloudAiErrorRateLimitMessage": "{actionPrefix}{provider}はリクエスト過多のため一時停止しました。\n\n30秒〜1分待って再試行してください。",
+  "@cloudAiErrorRateLimitMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorRateLimitHint": "同じ文章ではタイプを1つずつ生成すると安定します。",
+  "cloudAiErrorQuotaTitle": "使用上限を超えました",
+  "cloudAiErrorQuotaMessage": "{actionPrefix}{provider}の無料/日次上限に達しました。\n\nダッシュボードで確認するか後で再試行してください。",
+  "@cloudAiErrorQuotaMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorQuotaHintGemini": "設定でAPIキーを確認し、aistudio.google.comで使用量を確認してください。",
+  "cloudAiErrorQuotaHintOther": "設定でAPIキーと料金/クレジットを確認してください。",
+  "cloudAiErrorAuthTitle": "APIキー認証失敗",
+  "cloudAiErrorAuthMessage": "{actionPrefix}{provider}のAPIキーが無効または権限がありません。\n\n設定でキーを貼り直し「テスト」を実行してください。",
+  "@cloudAiErrorAuthMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorAuthHintGemini": "Vertex AIではなくGoogle AI Studioの個人APIキー（AQ.で始まる）を使用してください。",
+  "cloudAiErrorModelNotFoundTitle": "AIモデルが見つかりません",
+  "cloudAiErrorModelNotFoundMessage": "{actionPrefix}モデル（gemini-2.5-flash等）が{provider}で利用できません。",
+  "@cloudAiErrorModelNotFoundMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorModelNotFoundHint": "後で再試行するか、設定で別プロバイダーに切り替えてください。",
+  "cloudAiErrorNetworkTitle": "ネットワークエラー",
+  "cloudAiErrorNetworkMessage": "{actionPrefix}インターネット不安定または{provider}に接続できません。",
+  "@cloudAiErrorNetworkMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorEmptyResponseTitle": "AI応答が空です",
+  "cloudAiErrorEmptyResponseMessage": "{actionPrefix}{provider}が結果を返しませんでした。",
+  "@cloudAiErrorEmptyResponseMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorServerTitle": "AIサーバー一時エラー",
+  "cloudAiErrorServerMessage": "{actionPrefix}{provider}に一時的な問題があります。",
+  "@cloudAiErrorServerMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorGenericTitle": "AIリクエスト失敗",
+  "cloudAiErrorGenericMessage": "{actionPrefix}{provider}リクエストを完了できませんでした。",
+  "@cloudAiErrorGenericMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorGenericHint": "繰り返す場合は設定でキーテストを実行してください。",
+  "questionProgress": "問題 {current} / {total}",
+  "@questionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "presentedSentence": "提示文",
+  "passageLabelDefault": "文章（Passage）",
+  "correctAnswerNumber": "正解：{index}番",
+  "@correctAnswerNumber": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "quizCompleteTitle": "{title} 完了",
+  "@quizCompleteTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "quizCompleteMessage": "全{total}問の正解と解説を確認しました。",
+  "@quizCompleteMessage": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultTitle": "{subtitle} 結果",
+  "@examResultTitle": {
+    "placeholders": {
+      "subtitle": {
+        "type": "String"
+      }
+    }
+  },
+  "scorePoints": "{score}点",
+  "@scorePoints": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "totalProblems": "全問題",
+  "correctProblems": "正解",
+  "accuracy": "正答率",
+  "elapsedTime": "所要時間",
+  "andMoreCount": "他{count}件…",
+  "@andMoreCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "correctColon": "正解：",
+  "myChoiceColon": "あなたの選択：",
+  "resultReport": "結果レポート",
+  "saveToWrongNote": "誤答ノートに保存",
+  "savedToWrongNote": "誤答ノートに保存しました。",
+  "passageProductionTitle": "文章制作 — {title}",
+  "@passageProductionTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "autoTranslate": "自動翻訳",
+  "saveTranslation": "翻訳を保存",
+  "passageAndTranslation": "文章・訳",
+  "selectProblemTypeDb": "問題タイプ",
+  "selectProblemTypeNotGenerated": "問題タイプ [未生成]",
+  "passageAnalysisAiDb": "文章分析 (AI)",
+  "passageAnalysisAiNotGenerated": "文章分析 (AI) [未生成]",
+  "analysisDifficulty": "分析難易度",
+  "dbEdit": "DB編集",
+  "problemTypeSelectTitle": "問題タイプを選択",
+  "compositeType": "総合タイプ",
+  "aiGenerate": "AI生成",
+  "aiGenerateConfirmTitle": "AI生成の確認",
+  "translationSaved": "翻訳を保存しました。",
+  "autoTranslateComplete": "自動翻訳が完了し、保存されました。必要に応じて編集してください。",
+  "autoTranslateFailed": "自動翻訳失敗：{error}",
+  "@autoTranslateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mlKitTranslating": "ML Kit翻訳中…",
+  "aiTranslating": "AI翻訳中…",
+  "reorderMinSentences": "文順並べ替えには4文以上必要です。",
+  "insertionMinSentences": "文挿入には5文以上必要です。",
+  "noAiProblemData": "保存されたAI問題データがありません。先にAIタイプを生成してください。",
+  "passageAnalysisTitle": "文章分析 (AI)",
+  "passageMemorizationTitle": "文章暗記練習所",
+  "passageLearning": "文章学習",
+  "passageMemorization": "文章暗記",
+  "vocabReinforcementTitle": "語彙強化",
+  "englishTrainingTitle": "英語学習訓練所",
+  "aiGenerateConfirmMessage": "「{typeLabel}」をAIで生成しますか？\n\n完了するとDBに保存され、緑枠で表示されます。",
+  "@aiGenerateConfirmMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "enterConfirmTitle": "入場確認",
+  "enterConfirmAnalysisScreen": "文章分析画面",
+  "enterConfirmQuizScreen": "問題画面",
+  "enterConfirmMessage": "DBに保存された「{typeLabel}」データで\n{dest}に入りますか？",
+  "@enterConfirmMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      },
+      "dest": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationCompleteTitle": "生成完了",
+  "aiGenerationCompleteMessage": "「{typeLabel}」がAIで生成されDBに保存されました。\n\n{enterHint}",
+  "@aiGenerationCompleteMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      },
+      "enterHint": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationCompleteHintAnalysis": "文章分析 (AI) の緑枠 [DB] をタップすると\n学習または暗記を選べます。",
+  "aiGenerationCompleteHintProblem": "問題タイプ選択の緑枠 [DB] 項目をタップして入場できます。",
+  "aiGenerationCompleteEnterPrompt": "「{typeLabel}」の生成が完了しました。\n今すぐ問題に入りますか？",
+  "@aiGenerationCompleteEnterPrompt": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationEnterLater": "あとで",
+  "aiGenerationEnterNow": "今すぐ",
+  "aiProblemTypeDialogTitle": "AI問題タイプ",
+  "aiProblemTypeDialogBody": "AI問題タイプを選択します。\n\n• 黄枠 [未生成]: タップで確認後AIが問題を作成\n• 緑枠 [DB]: タップで確認後保存済み問題へ",
+  "selectType": "タイプ選択",
+  "passageAnalysisUsageTitle": "文章分析の活用",
+  "passageAnalysisUsageBody": "保存された文章分析DBをどう活用しますか？\n\n• 文章学習: AI分析画面で語彙・文法・直訳・要約を確認\n• 文章暗記: 直訳ベースの暗記練習",
+  "noMemorizationSentences": "暗記する文がありません。",
+  "typeTitleFindingAi": "タイトル探し (AI)",
+  "typeGrammarErrorAi": "文法誤り探し (AI)",
+  "typeContentMatchKoAi": "内容一致（韓国語）(AI)",
+  "typeContentMatchEnAi": "内容一致（英語）(AI)",
+  "typeVocabTransformAi": "語彙変形 (AI)",
+  "typeAiVocabReinforcement": "AI語彙強化",
+  "statusDbSuffix": "  [DB]",
+  "statusNotGeneratedSuffix": "  [未生成]",
+  "dbEditModeTitle": "データベース編集モード",
+  "dbEditModeSubtitle": "オン時、保存済みAI DB（緑）をタップすると確認後編集画面が開きます。（最大50件）",
+  "compositeTypeMixDesc": "タイプと問題数を選びAI・基本タイプを混ぜて出題します。",
+  "compositeTypeNoProblemsDesc": "出題可能な問題がありません。（2文以上またはAI DBが必要）",
+  "aiProblemTypesHeader": "AI生成問題タイプ（DB状態）",
+  "aiBulkGenerateButton": "AIタイプ一括生成",
+  "aiBulkGenerateButtonPending": "AIタイプ一括生成（{count}件）",
+  "@aiBulkGenerateButtonPending": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "aiBulkGenerateSubtitle": "未生成のAI問題タイプを一度に生成します。（タイプごとに星2個）",
+  "aiBulkGenerateAllDone": "すべてのAI問題タイプが既に生成されています。",
+  "aiBulkGenerateConfirmTitle": "AIタイプ一括生成",
+  "aiBulkGenerateConfirmBody": "次の{count}タイプを生成します。\n星{stars}個を使用します。\n\n{typeList}",
+  "@aiBulkGenerateConfirmBody": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "stars": { "type": "int" },
+      "typeList": { "type": "String" }
+    }
+  },
+  "aiBulkGenerateProgress": "{current}/{total} — {typeName} 生成中…",
+  "@aiBulkGenerateProgress": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" },
+      "typeName": { "type": "String" }
+    }
+  },
+  "aiBulkGenerateComplete": "一括生成完了: 成功{succeeded}件、失敗{failed}件",
+  "@aiBulkGenerateComplete": {
+    "placeholders": {
+      "succeeded": { "type": "int" },
+      "failed": { "type": "int" }
+    }
+  },
+  "aiBulkGenerateActionLabel": "AI問題タイプ一括生成",
+  "basicProblemTypesHeader": "基本問題タイプ",
+  "typeTitleFindingDesc": "適切/不適切なタイトル＋理由。DBがあれば再利用・編集可能。",
+  "typeGrammarErrorDesc": "長文5文選別→変形10プール→連続文章（最大10文）+5択（誤り文）。",
+  "typeContentMatchKoDesc": "文章と一致/不一致の韓国語文を選ぶ（correct/incorrect＋解説）。最大50。",
+  "typeContentMatchEnDesc": "文章と一致/不一致の英文を選ぶ。最大50。",
+  "typeVocabTransformDesc": "文ごと同義語・反義語変形DB→連続文章（最大8文）下線5択（高校模試スタイル）。",
+  "typeAiVocabReinforcementDesc": "AIが単語＋同義反義語を抽出、選択後保存（文章連動単語帳）",
+  "typeReorderDesc": "4文提示・5択順序選択（実データ）",
+  "typeWordArrangementDesc": "単語カード並べで文完成",
+  "typeInsertionDesc": "提示文→(1)~(5)挿入位置を探す",
+  "typeVocabReinforcementDesc": "品詞別単語選択＋ML Kit意味（MLボタン）",
+  "dbEditEntryTitle": "DB編集画面へ",
+  "dbEditEntryMessage": "保存された「{screenTitle}」を編集画面で開きますか？\n\n編集・削除・AI追加生成が可能です。変更はDBに保存されます。",
+  "@dbEditEntryMessage": {
+    "placeholders": {
+      "screenTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "openEditScreen": "編集画面を開く",
+  "dbEditSaved": "{screenTitle} DB編集を保存しました。",
+  "@dbEditSaved": {
+    "placeholders": {
+      "screenTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDataViewTitle": "AI生成データ表示\n文章: {title}",
+  "@aiDataViewTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDataItemsSaved": "{count}件保存済み",
+  "@aiDataItemsSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiDataResetAll": "すべてリセット",
+  "aiDataResetComplete": "AIデータをすべてリセットしました。",
+  "noCompositeProblems": "総合出題に使える問題がありません。AIタイプを生成するか文数を確認してください。",
+  "vocabTransformDbNeededTitle": "語彙変形DBが必要",
+  "vocabTransformDbNeededMessage": "語彙変形問題DBがありません。\nAIで文ごとの変形データを先に生成しますか？",
+  "noProblemsForSelectedTypes": "選択したタイプに使える問題がありません。",
+  "aiVocabSelectTitle": "AI語彙強化 — 単語選択 ({difficulty})",
+  "@aiVocabSelectTitle": {
+    "placeholders": {
+      "difficulty": {
+        "type": "String"
+      }
+    }
+  },
+  "essentialVocab": "必須語彙",
+  "synonymLabel": "同義語",
+  "antonymLabel": "反義語",
+  "noneLabel": "なし",
+  "aiVocabSaveCompleteTitle": "保存完了",
+  "aiVocabSaveCompleteMessage": "AI語彙を保存しました。\n文章制作に戻りますか、生成した単語帳へ行きますか？",
+  "backToPassageProduction": "文章制作に戻る",
+  "goToGeneratedWordbook": "生成した単語帳へ",
+  "saveWithCounts": "保存（必須{mainCount}＋関連{relatedCount}）",
+  "@saveWithCounts": {
+    "placeholders": {
+      "mainCount": {
+        "type": "int"
+      },
+      "relatedCount": {
+        "type": "int"
+      }
+    }
+  },
+  "oneLineKoreanTranslation": "一行韓国語訳",
+  "oneLineKoreanHint": "自動翻訳または手入力",
+  "productionFooterHint": "※ 一行訳編集・問題タイプはポップアップで選択",
+  "problemPrintTesting": "問題印刷 (testing) — Word(.docx) 2段試験用紙",
+  "passageLabelFallback": "文章",
+  "wordbookSaveSuccess": "「{themeTitle}」をマイ単語帳に保存しました。（必須＋選択同義/反義）",
+  "@wordbookSaveSuccess": {
+    "placeholders": {
+      "themeTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "wordbookSaveFailed": "単語帳の保存に失敗：{error}",
+  "@wordbookSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mlKitTranslateFailed": "ML Kit文翻訳失敗：{error}",
+  "@mlKitTranslateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "exportNoAiData": "エクスポートするAI問題データがありません。先にタイプを生成/保存してください。",
+  "exportShareText": "英語問題集：{title}",
+  "@exportShareText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "exportShareSubject": "英語問題集 — {title}",
+  "@exportShareSubject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWordReady": "Wordファイル共有/保存準備完了：{filename}",
+  "@exportWordReady": {
+    "placeholders": {
+      "filename": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWordFailed": "Wordエクスポート失敗：{error}",
+  "@exportWordFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "passageAnalysisPartialGenerate": "文章分析（不足分のみAI生成）",
+  "passageAnalysisShort": "文章分析",
+  "optionsInsertionSentence": "選択肢（挿入する文）",
+  "passageLabelGrammar": "文章（連続文・最大10文）",
+  "passageLabelInsertion": "文章（挿入位置）",
+  "passageLabelVocabTransform": "文章（下線語彙変形・最大8文）",
+  "givenWords": "与えられた単語",
+  "correctAnswerWithCaption": "正解：{index}番 {caption}",
+  "@correctAnswerWithCaption": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "caption": {
+        "type": "String"
+      }
+    }
+  },
+  "questionNumberAndType": "{index}番・{type}",
+  "@questionNumberAndType": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "shopTab": "ショップ",
+  "shopTitle": "スターショップ",
+  "shopMyStars": "所持スター",
+  "shopStarCount": "{count}個",
+  "@shopStarCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shopBuyStars": "スターを購入",
+  "shopWatchAd": "広告視聴でスター獲得",
+  "shopBuy": "購入",
+  "shopPricePerStar": "1スター約{price}ウォン",
+  "@shopPricePerStar": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopPurchaseConfirmTitle": "スター購入",
+  "shopPurchaseConfirmBody": "{stars}個のスターを{price}で購入しますか？\n（ストアのアプリ内課金が開きます）",
+  "@shopPurchaseConfirmBody": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPurchaseSuccess": "{granted}個のスターを獲得しました！（所持: {balance}個）",
+  "@shopPurchaseSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "shopIapSectionHint": "以下の購入は Google Play / App Store のアプリ内課金です。",
+  "shopIapProcessing": "決済処理中…",
+  "shopIapReadyNotice": "アプリ内課金(IAP)準備完了。ストアに商品登録が必要です。",
+  "shopIapUnavailable": "この端末ではストア決済を使えません。テストチャージをご利用ください。",
+  "shopIapProductNotFound": "ストアに商品がありません。Play Console の商品IDを確認してください。",
+  "shopIapCanceled": "購入がキャンセルされました。",
+  "shopIapFailed": "購入に失敗しました。しばらくしてから再試行してください。",
+  "shopStorePriceHint": "ストア価格",
+  "shopTestChargeTitle": "テスト・スターチャージ",
+  "shopTestChargeHint": "決済なしでスターを付与します。開発・社内テスト用で、リリースでは無効化できます。",
+  "shopTestChargeButton": "+{amount} テスト",
+  "@shopTestChargeButton": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "shopTestChargeLoading": "テストチャージ中…",
+  "shopTestChargeSuccess": "テストでスター{granted}個付与！（所持: {balance}個）",
+  "@shopTestChargeSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "shopTestChargeDisabled": "テスト・スターチャージは無効です。",
+  "shopAdDescription": "短い広告を視聴するとスター{stars}個を獲得できます。",
+  "@shopAdDescription": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "shopAdRemaining": "本日の残り: {remaining}/{max}回",
+  "@shopAdRemaining": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "shopWatchAdButton": "広告を視聴",
+  "shopAdDailyLimit": "本日の広告視聴回数を使い切りました。明日またお試しください。",
+  "shopAdRewardSuccess": "スター{granted}個獲得！（所持: {balance}個、本日残り{remaining}回）",
+  "@shopAdRewardSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "shopFutureUseHint": "所持スターは英語長文分析などのプレミアム機能に使用されます。",
+  "shopBetaPaymentNotice": "スター購入はストア課金です。無料テストは下の別セクションを使ってください。",
+  "shopAdmobNotice": "広告視聴報酬はAdMobリワード広告です。（現在はテスト広告ID）",
+  "shopAdSimulatedNotice": "この端末ではAdMobが使えないため、開発用シミュレーションでスターを付与します。",
+  "shopAdLoading": "広告を読み込み中…",
+  "shopAdLoadFailed": "広告を読み込めませんでした。ネットワークを確認して再試行してください。",
+  "shopAdDismissed": "スターを得るには広告を最後まで視聴してください。",
+  "shopAdNotSupported": "この端末では広告視聴に対応していません。",
+  "googleAccountTitle": "Googleアカウント",
+  "googleAccountNotLinked": "未連携",
+  "googleAccountSettingsHint": "アカウント連携後、ショップと広告報酬をより安全に利用できます。",
+  "googleSignIn": "Googleでログイン",
+  "googleSignOut": "連携解除",
+  "googleSignInLoading": "Googleログイン中…",
+  "googleSignInSuccess": "{name} で連携しました。",
+  "@googleSignInSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "googleSignInFailed": "Googleログインに失敗しました。ネットワークとPlayサービスを確認してください。",
+  "googleSignOutSuccess": "Googleアカウント連携を解除しました。",
+  "settingsAboutTitle": "アプリ情報",
+  "settingsAppVersion": "バージョン {version}",
+  "@settingsAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSupportEmail": "サポート",
+  "settingsSupportEmailPending": "準備中（メール未設定）",
+  "settingsPrivacyPolicy": "プライバシーポリシー",
+  "settingsTermsOfService": "利用規約",
+  "settingsPolicyPending": "文書準備中",
+  "settingsPolicyOpenFailed": "リンクを開けませんでした"
 }

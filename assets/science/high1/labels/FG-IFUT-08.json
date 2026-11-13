@@ -1,0 +1,210 @@
+{
+ "figureId": "FG-IFUT-08",
+ "canvas": [
+  1600,
+  921
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "센서",
+   "x": 0.0844,
+   "y": 0.0847,
+   "size": 0.03692,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "제어 장치",
+   "x": 0.4125,
+   "y": 0.1607,
+   "size": 0.03692,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구동 장치",
+   "x": 0.1,
+   "y": 0.443,
+   "size": 0.03692,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사물인터넷",
+   "x": 0.6937,
+   "y": 0.0749,
+   "size": 0.03692,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "스마트폰",
+   "x": 0.8344,
+   "y": 0.3887,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구성",
+   "x": 0.1231,
+   "y": 0.559,
+   "size": 0.03474,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.4119,
+   "y": 0.559,
+   "size": 0.03474,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.7887,
+   "y": 0.559,
+   "size": 0.03474,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "센서",
+   "x": 0.1231,
+   "y": 0.641,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주변 상태를 감지",
+   "x": 0.4119,
+   "y": 0.641,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "거리 센서가 벽을 감지",
+   "x": 0.7887,
+   "y": 0.641,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "제어 장치",
+   "x": 0.1231,
+   "y": 0.7231,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료를 처리해 판단하고 명령",
+   "x": 0.4119,
+   "y": 0.7231,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가야 할 방향을 결정",
+   "x": 0.7887,
+   "y": 0.7231,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구동 장치",
+   "x": 0.1231,
+   "y": 0.8052,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "명령대로 움직임",
+   "x": 0.4119,
+   "y": 0.8052,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바퀴 모터가 돎",
+   "x": 0.7887,
+   "y": 0.8052,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사물인터넷",
+   "x": 0.1231,
+   "y": 0.9099,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "센서를 단 사물이 인터넷으로 정보를\n주고받음",
+   "x": 0.4119,
+   "y": 0.9099,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "스마트폰으로 청소를 시작",
+   "x": 0.7887,
+   "y": 0.9099,
+   "size": 0.03474,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

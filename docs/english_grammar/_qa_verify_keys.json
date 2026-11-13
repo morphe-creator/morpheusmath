@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "files": 91,
+    "questions": 117,
+    "keysChecked": 84,
+    "mismatch": 1,
+    "filesWithMismatch": 1
+  },
+  "mismatches": [
+    {
+      "file": "E-GR-B-08.docx",
+      "sec": "본문",
+      "id": "1",
+      "key": 2,
+      "explHit": 1,
+      "stem": "I live near the station.",
+      "keyed": "일반 사실·진리",
+      "hitText": "현재의 사실·상태",
+      "expl": "현재의 사실·상태"
+    }
+  ]
+}

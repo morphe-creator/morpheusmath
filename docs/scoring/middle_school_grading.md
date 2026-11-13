@@ -29,6 +29,19 @@ C:  t > T + 2Δ  (+ 오답 페널티 반영 후)
 `Δ`(등급 간격) 예: 초등 연산 **0.7초** (S기준은 레벨 정의값 **+1초**) · 중등 방정식 0.75~1.5초 · 함수·수열 1.0~1.5초  
 → `LevelGradingPolicy` (`lib/features/math_training/domain/level_grading_policy.dart`)
 
+### 이차 이상 방정식 (고등·공통 방침)
+
+이차(또는 그 이상) 방정식이 핵심인 문제는 다음을 **기본값**으로 한다.
+
+| 항목 | 값 |
+|------|-----|
+| S등급 기준 (문항당) | **40초** |
+| 등급 시간 간격 Δ | **30초** |
+
+- 코드: `LevelGradingPolicy.quadraticOrHigherSGradeSeconds` / `quadraticOrHigherGradeStepSeconds`
+- 적용: `SkillLevelDefinition.usesQuadraticOrHigherEquation = true` 이거나 `OperationCategory.quadraticEquation`
+- 신규 레벨 추가 시에도 동일 방침을 따른다.
+
 ### C등급 해당 시간 (오답 페널티용)
 
 ```
@@ -83,11 +96,14 @@ C_threshold = T + 2Δ
 
 | ID | 파트 | S기준 T | 비고 |
 |----|------|---------|------|
-| M-EXP-01 | 지수의 합의 법칙 (계수 없음, 2~4항) | 5.0 | |
-| M-EXP-02 | 계수 있는 합의 법칙 1 (지수 ≤20) | 6.0 | 2항 10 + 3항 10 |
-| M-EXP-03 | 계수 있는 합의 법칙 2 (유리수 계수) | 7.0 | |
-| M-EXP-04 | 지수의 곱의 법칙 1 (괄호, 계수 없음) | 5.5 | |
-| M-EXP-05 | 지수의 곱의 법칙 2 (계수 있음) | 7.0 | 2항 10 + 3항 10 |
+| M-EXP-01 | 거듭제곱의 뜻 | 5.0 | 위첨자 표기 |
+| M-EXP-02 | 같은 밑의 곱 | 5.5 | aᵐ×aⁿ |
+| M-EXP-03 | 같은 밑의 나눗셈 | 6.0 | aᵐ÷aⁿ |
+| M-EXP-04 | 거듭제곱의 거듭제곱 | 6.5 | (aᵐ)ⁿ |
+| M-EXP-05 | 곱의 거듭제곱 | 7.0 | (ab)ⁿ |
+| M-EXP-06 | 지수가 0 | 6.5 | a⁰=1 |
+| M-EXP-07~10 | 혼합·계수·여러 문자·부호 | 7.0~8.5 | |
+| M-EXP-11 | 음수의 거듭제곱 | 7.0 | (−a)ⁿ vs −aⁿ |
 
 ### 3-3. 방정식
 

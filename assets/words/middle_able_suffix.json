@@ -1,0 +1,1256 @@
+{
+  "description": "중등 -able/-ible 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-able / -ible",
+    "meaning_ko": "~할 수 있는, ~하기 쉬운",
+    "note_ko": "-able/-ible은 '~할 수 있다(can be ~ed)' 또는 '~하기 쉽다'는 뜻의 형용사 접미어입니다. read→readable(읽을 수 있는), break→breakable(깨지기 쉬운), vis→visible(볼 수 있는)처럼 동사·명사 어근 뒤에 붙습니다. 철자는 -able과 -ible 두 가지가 있으나 뜻은 같습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_able",
+      "grade": "middle",
+      "name_ko": "-able/-ible 접미어",
+      "name_en": "Suffix -able / -ible",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adjective",
+      "words": [
+        {
+          "en": "valuable",
+          "ko": "가치 있는, 귀중한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Volunteer work can be a valuable learning experience.",
+          "example_ko": "봉사 활동은 가치 있는 학습 경험이 될 수 있다."
+        },
+        {
+          "en": "readable",
+          "ko": "읽기 쉬운, 읽을 만한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The teacher chose a readable book for beginners.",
+          "example_ko": "선생님은 초보자를 위해 읽기 쉬운 책을 골랐다."
+        },
+        {
+          "en": "washable",
+          "ko": "세탁 가능한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "This washable jacket is perfect for messy art class.",
+          "example_ko": "이 세탁 가능한 재킷은 지저분한 미술 수업에 딱이다."
+        },
+        {
+          "en": "breakable",
+          "ko": "깨지기 쉬운",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Pack the breakable dishes with extra paper.",
+          "example_ko": "깨지기 쉬운 접시는 종이를 더 넣어 포장하라."
+        },
+        {
+          "en": "likable",
+          "ko": "호감이 가는, 좋아할 만한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The new student is likable and easy to talk to.",
+          "example_ko": "새 전학생은 호감이 가고 대화하기 쉽다."
+        },
+        {
+          "en": "enjoyable",
+          "ko": "즐거운, 재미있는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The school trip was an enjoyable experience for everyone.",
+          "example_ko": "수학여행은 모두에게 즐거운 경험이었다."
+        },
+        {
+          "en": "portable",
+          "ko": "휴대 가능한, 이동식의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "She brought a portable speaker to the picnic.",
+          "example_ko": "그녀는 소풍에 휴대용 스피커를 가져왔다."
+        },
+        {
+          "en": "flexible",
+          "ko": "유연한, 융통성 있는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Yoga helps you stay flexible and healthy.",
+          "example_ko": "요가는 유연하고 건강하게 지내는 데 도움이 된다."
+        },
+        {
+          "en": "visible",
+          "ko": "보이는, 눈에 띄는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The moon was clearly visible through the window.",
+          "example_ko": "달이 창문 너머로 선명하게 보였다."
+        },
+        {
+          "en": "credible",
+          "ko": "믿을 만한, 신뢰할 수 있는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The witness gave a credible account of the accident.",
+          "example_ko": "목격자는 사고에 대한 믿을 만한 설명을 했다."
+        },
+        {
+          "en": "sensible",
+          "ko": "분별 있는, 합리적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Wearing a coat in winter is a sensible choice.",
+          "example_ko": "겨울에 코트를 입는 것은 합리적인 선택이다."
+        },
+        {
+          "en": "affordable",
+          "ko": "감당할 수 있는, 저렴한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The cafe serves affordable meals for students.",
+          "example_ko": "그 카페는 학생들을 위한 저렴한 식사를 제공한다."
+        },
+        {
+          "en": "convertible",
+          "ko": "전환 가능한, 개폐식의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The convertible sofa turns into a bed at night.",
+          "example_ko": "개폐식 소파는 밤에 침대로 바뀐다."
+        },
+        {
+          "en": "perceptible",
+          "ko": "감지할 수 있는, 느낄 수 있는",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "There was a perceptible change in her attitude.",
+          "example_ko": "그녀의 태도에 눈에 띄는 변화가 있었다."
+        },
+        {
+          "en": "susceptible",
+          "ko": "~하기 쉬운, 영향받기 쉬운",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Young children are susceptible to colds in winter.",
+          "example_ko": "어린 아이들은 겨울에 감기에 걸리기 쉽다."
+        },
+        {
+          "en": "comprehensible",
+          "ko": "이해할 수 있는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The teacher explained the rule in comprehensible English.",
+          "example_ko": "선생님은 이해할 수 있는 영어로 규칙을 설명했다."
+        },
+        {
+          "en": "tangible",
+          "ko": "만질 수 있는, 실질적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Hard work brought tangible results by the end of term.",
+          "example_ko": "열심히 일한 결과 학기 말에 실질적인 성과가 나타났다."
+        },
+        {
+          "en": "indispensable",
+          "ko": "없어서는 안 될, 필수적인",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "A good dictionary is indispensable for language study.",
+          "example_ko": "좋은 사전은 언어 공부에 없어서는 안 될 것이다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "valuable",
+            "ko": "가치 있는, 귀중한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "value(가치) + -able(~할 수 있는) = 가치를 지닐 수 있는",
+            "parts": [
+              {
+                "form": "value",
+                "role": "root",
+                "meaning_ko": "가치"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "Volunteer work can be a valuable learning experience.",
+          "example_ko": "봉사 활동은 가치 있는 학습 경험이 될 수 있다.",
+          "synonyms": [
+            {
+              "en": "precious",
+              "ko": "귀중한"
+            },
+            {
+              "en": "useful",
+              "ko": "유용한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "worthless",
+              "ko": "쓸모없는"
+            },
+            {
+              "en": "cheap",
+              "ko": "값싼"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Volunteer work can be a _____ learning experience.",
+            "blank_form": "valuable",
+            "example_ko": "봉사 활동은 가치 있는 학습 경험이 될 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "valuable",
+              "past": "valuable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "readable",
+            "ko": "읽기 쉬운, 읽을 만한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "read(읽다) + -able(~할 수 있는) = 읽을 수 있는",
+            "parts": [
+              {
+                "form": "read",
+                "role": "root",
+                "meaning_ko": "읽다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "The teacher chose a readable book for beginners.",
+          "example_ko": "선생님은 초보자를 위해 읽기 쉬운 책을 골랐다.",
+          "synonyms": [
+            {
+              "en": "legible",
+              "ko": "읽기 쉬운"
+            },
+            {
+              "en": "clear",
+              "ko": "명료한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "illegible",
+              "ko": "읽기 어려운"
+            },
+            {
+              "en": "confusing",
+              "ko": "혼란스러운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher chose a _____ book for beginners.",
+            "blank_form": "readable",
+            "example_ko": "선생님은 초보자를 위해 읽기 쉬운 책을 골랐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "readable",
+              "past": "readable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "washable",
+            "ko": "세탁 가능한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "wash(씻다) + -able(~할 수 있는) = 세탁할 수 있는",
+            "parts": [
+              {
+                "form": "wash",
+                "role": "root",
+                "meaning_ko": "씻다, 세탁하다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "This washable jacket is perfect for messy art class.",
+          "example_ko": "이 세탁 가능한 재킷은 지저분한 미술 수업에 딱이다.",
+          "synonyms": [
+            {
+              "en": "cleanable",
+              "ko": "세척 가능한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "delicate",
+              "ko": "섬세한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This _____ jacket is perfect for messy art class.",
+            "blank_form": "washable",
+            "example_ko": "이 세탁 가능한 재킷은 지저분한 미술 수업에 딱이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "washable",
+              "past": "washable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "breakable",
+            "ko": "깨지기 쉬운",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "break(깨다) + -able(~하기 쉬운) = 깨지기 쉬운",
+            "parts": [
+              {
+                "form": "break",
+                "role": "root",
+                "meaning_ko": "깨다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~하기 쉬운"
+              }
+            ]
+          },
+          "mainExample": "Pack the breakable dishes with extra paper.",
+          "example_ko": "깨지기 쉬운 접시는 종이를 더 넣어 포장하라.",
+          "synonyms": [
+            {
+              "en": "fragile",
+              "ko": "깨지기 쉬운"
+            },
+            {
+              "en": "delicate",
+              "ko": "연약한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "durable",
+              "ko": "내구성 있는"
+            },
+            {
+              "en": "unbreakable",
+              "ko": "깨지지 않는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Pack the _____ dishes with extra paper.",
+            "blank_form": "breakable",
+            "example_ko": "깨지기 쉬운 접시는 종이를 더 넣어 포장하라.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "breakable",
+              "past": "breakable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "likable",
+            "ko": "호감이 가는, 좋아할 만한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "like(좋아하다) + -able(~할 수 있는) = 좋아할 수 있는",
+            "parts": [
+              {
+                "form": "like",
+                "role": "root",
+                "meaning_ko": "좋아하다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "The new student is likable and easy to talk to.",
+          "example_ko": "새 전학생은 호감이 가고 대화하기 쉽다.",
+          "synonyms": [
+            {
+              "en": "pleasant",
+              "ko": "유쾌한"
+            },
+            {
+              "en": "friendly",
+              "ko": "친근한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unpleasant",
+              "ko": "불쾌한"
+            },
+            {
+              "en": "disagreeable",
+              "ko": "싫은"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The new student is _____ and easy to talk to.",
+            "blank_form": "likable",
+            "example_ko": "새 전학생은 호감이 가고 대화하기 쉽다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "likable",
+              "past": "likable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enjoyable",
+            "ko": "즐거운, 재미있는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "enjoy(즐기다) + -able(~할 수 있는) = 즐길 수 있는",
+            "parts": [
+              {
+                "form": "enjoy",
+                "role": "root",
+                "meaning_ko": "즐기다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "The school trip was an enjoyable experience for everyone.",
+          "example_ko": "수학여행은 모두에게 즐거운 경험이었다.",
+          "synonyms": [
+            {
+              "en": "fun",
+              "ko": "재미있는"
+            },
+            {
+              "en": "pleasant",
+              "ko": "유쾌한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "boring",
+              "ko": "지루한"
+            },
+            {
+              "en": "unpleasant",
+              "ko": "불쾌한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The school trip was an _____ experience for everyone.",
+            "blank_form": "enjoyable",
+            "example_ko": "수학여행은 모두에게 즐거운 경험이었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enjoyable",
+              "past": "enjoyable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "portable",
+            "ko": "휴대 가능한, 이동식의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "port(나르다) + -able(~할 수 있는) = 옮길 수 있는",
+            "parts": [
+              {
+                "form": "port",
+                "role": "root",
+                "meaning_ko": "나르다, 옮기다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "She brought a portable speaker to the picnic.",
+          "example_ko": "그녀는 소풍에 휴대용 스피커를 가져왔다.",
+          "synonyms": [
+            {
+              "en": "movable",
+              "ko": "이동 가능한"
+            },
+            {
+              "en": "handy",
+              "ko": "휴대용의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fixed",
+              "ko": "고정된"
+            },
+            {
+              "en": "immovable",
+              "ko": "움직일 수 없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She brought a _____ speaker to the picnic.",
+            "blank_form": "portable",
+            "example_ko": "그녀는 소풍에 휴대용 스피커를 가져왔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "portable",
+              "past": "portable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "flexible",
+            "ko": "유연한, 융통성 있는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "flex(구부리다) + -ible(~할 수 있는) = 구부릴 수 있는",
+            "parts": [
+              {
+                "form": "flex",
+                "role": "root",
+                "meaning_ko": "구부리다"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "Yoga helps you stay flexible and healthy.",
+          "example_ko": "요가는 유연하고 건강하게 지내는 데 도움이 된다.",
+          "synonyms": [
+            {
+              "en": "adaptable",
+              "ko": "적응력 있는"
+            },
+            {
+              "en": "bendable",
+              "ko": "구부릴 수 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rigid",
+              "ko": "경직된"
+            },
+            {
+              "en": "inflexible",
+              "ko": "융통성 없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Yoga helps you stay _____ and healthy.",
+            "blank_form": "flexible",
+            "example_ko": "요가는 유연하고 건강하게 지내는 데 도움이 된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "flexible",
+              "past": "flexible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "visible",
+            "ko": "보이는, 눈에 띄는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "vis(보다) + -ible(~할 수 있는) = 볼 수 있는",
+            "parts": [
+              {
+                "form": "vis",
+                "role": "root",
+                "meaning_ko": "보다"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "The moon was clearly visible through the window.",
+          "example_ko": "달이 창문 너머로 선명하게 보였다.",
+          "synonyms": [
+            {
+              "en": "noticeable",
+              "ko": "눈에 띄는"
+            },
+            {
+              "en": "clear",
+              "ko": "뚜렷한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "invisible",
+              "ko": "보이지 않는"
+            },
+            {
+              "en": "hidden",
+              "ko": "숨겨진"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The moon was clearly _____ through the window.",
+            "blank_form": "visible",
+            "example_ko": "달이 창문 너머로 선명하게 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "visible",
+              "past": "visible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "credible",
+            "ko": "믿을 만한, 신뢰할 수 있는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "cred(믿다) + -ible(~할 수 있는) = 믿을 수 있는",
+            "parts": [
+              {
+                "form": "cred",
+                "role": "root",
+                "meaning_ko": "믿다"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "The witness gave a credible account of the accident.",
+          "example_ko": "목격자는 사고에 대한 믿을 만한 설명을 했다.",
+          "synonyms": [
+            {
+              "en": "believable",
+              "ko": "믿을 만한"
+            },
+            {
+              "en": "trustworthy",
+              "ko": "신뢰할 만한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "incredible",
+              "ko": "믿기 어려운"
+            },
+            {
+              "en": "doubtful",
+              "ko": "의심스러운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The witness gave a _____ account of the accident.",
+            "blank_form": "credible",
+            "example_ko": "목격자는 사고에 대한 믿을 만한 설명을 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "credible",
+              "past": "credible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sensible",
+            "ko": "분별 있는, 합리적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sens(느끼다) + -ible(~할 수 있는) = 분별력 있는",
+            "parts": [
+              {
+                "form": "sens",
+                "role": "root",
+                "meaning_ko": "느끼다, 감각"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "Wearing a coat in winter is a sensible choice.",
+          "example_ko": "겨울에 코트를 입는 것은 합리적인 선택이다.",
+          "synonyms": [
+            {
+              "en": "reasonable",
+              "ko": "합리적인"
+            },
+            {
+              "en": "practical",
+              "ko": "실용적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "foolish",
+              "ko": "어리석은"
+            },
+            {
+              "en": "irrational",
+              "ko": "비합리적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Wearing a coat in winter is a _____ choice.",
+            "blank_form": "sensible",
+            "example_ko": "겨울에 코트를 입는 것은 합리적인 선택이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sensible",
+              "past": "sensible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "affordable",
+            "ko": "감당할 수 있는, 저렴한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "afford(감당하다) + -able(~할 수 있는) = 살 수 있는",
+            "parts": [
+              {
+                "form": "afford",
+                "role": "root",
+                "meaning_ko": "감당하다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "The cafe serves affordable meals for students.",
+          "example_ko": "그 카페는 학생들을 위한 저렴한 식사를 제공한다.",
+          "synonyms": [
+            {
+              "en": "inexpensive",
+              "ko": "저렴한"
+            },
+            {
+              "en": "reasonable",
+              "ko": "합리적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expensive",
+              "ko": "비싼"
+            },
+            {
+              "en": "costly",
+              "ko": "값비싼"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The cafe serves _____ meals for students.",
+            "blank_form": "affordable",
+            "example_ko": "그 카페는 학생들을 위한 저렴한 식사를 제공한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "affordable",
+              "past": "affordable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "convertible",
+            "ko": "전환 가능한, 개폐식의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "convert(바꾸다) + -ible(~할 수 있는) = 바꿀 수 있는",
+            "parts": [
+              {
+                "form": "convert",
+                "role": "root",
+                "meaning_ko": "바꾸다, 전환하다"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "The convertible sofa turns into a bed at night.",
+          "example_ko": "개폐식 소파는 밤에 침대로 바뀐다.",
+          "synonyms": [
+            {
+              "en": "changeable",
+              "ko": "변경 가능한"
+            },
+            {
+              "en": "adaptable",
+              "ko": "전환 가능한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fixed",
+              "ko": "고정된"
+            },
+            {
+              "en": "permanent",
+              "ko": "영구적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ sofa turns into a bed at night.",
+            "blank_form": "convertible",
+            "example_ko": "개폐식 소파는 밤에 침대로 바뀐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "convertible",
+              "past": "convertible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "perceptible",
+            "ko": "감지할 수 있는, 느낄 수 있는",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "percept(느끼다) + -ible(~할 수 있는) = 감지할 수 있는",
+            "parts": [
+              {
+                "form": "percept",
+                "role": "root",
+                "meaning_ko": "느끼다, 인지하다"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "There was a perceptible change in her attitude.",
+          "example_ko": "그녀의 태도에 눈에 띄는 변화가 있었다.",
+          "synonyms": [
+            {
+              "en": "noticeable",
+              "ko": "눈에 띄는"
+            },
+            {
+              "en": "detectable",
+              "ko": "감지 가능한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "imperceptible",
+              "ko": "감지할 수 없는"
+            },
+            {
+              "en": "invisible",
+              "ko": "보이지 않는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "There was a _____ change in her attitude.",
+            "blank_form": "perceptible",
+            "example_ko": "그녀의 태도에 눈에 띄는 변화가 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "perceptible",
+              "past": "perceptible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "susceptible",
+            "ko": "~하기 쉬운, 영향받기 쉬운",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "suscept(받다) + -ible(~하기 쉬운) = 영향받기 쉬운",
+            "parts": [
+              {
+                "form": "suscept",
+                "role": "root",
+                "meaning_ko": "받다, 받아들이다"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~하기 쉬운"
+              }
+            ]
+          },
+          "mainExample": "Young children are susceptible to colds in winter.",
+          "example_ko": "어린 아이들은 겨울에 감기에 걸리기 쉽다.",
+          "synonyms": [
+            {
+              "en": "vulnerable",
+              "ko": "취약한"
+            },
+            {
+              "en": "prone",
+              "ko": "~하기 쉬운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "resistant",
+              "ko": "저항하는"
+            },
+            {
+              "en": "immune",
+              "ko": "면역의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Young children are _____ to colds in winter.",
+            "blank_form": "susceptible",
+            "example_ko": "어린 아이들은 겨울에 감기에 걸리기 쉽다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "susceptible",
+              "past": "susceptible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "comprehensible",
+            "ko": "이해할 수 있는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "comprehens(이해하다) + -ible(~할 수 있는) = 이해할 수 있는",
+            "parts": [
+              {
+                "form": "comprehens",
+                "role": "root",
+                "meaning_ko": "이해하다"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "The teacher explained the rule in comprehensible English.",
+          "example_ko": "선생님은 이해할 수 있는 영어로 규칙을 설명했다.",
+          "synonyms": [
+            {
+              "en": "understandable",
+              "ko": "이해할 만한"
+            },
+            {
+              "en": "clear",
+              "ko": "명확한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "incomprehensible",
+              "ko": "이해할 수 없는"
+            },
+            {
+              "en": "confusing",
+              "ko": "혼란스러운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher explained the rule in _____ English.",
+            "blank_form": "comprehensible",
+            "example_ko": "선생님은 이해할 수 있는 영어로 규칙을 설명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "comprehensible",
+              "past": "comprehensible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tangible",
+            "ko": "만질 수 있는, 실질적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tang(만지다) + -ible(~할 수 있는) = 만질 수 있는",
+            "parts": [
+              {
+                "form": "tang",
+                "role": "root",
+                "meaning_ko": "만지다"
+              },
+              {
+                "form": "ible",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "Hard work brought tangible results by the end of term.",
+          "example_ko": "열심히 일한 결과 학기 말에 실질적인 성과가 나타났다.",
+          "synonyms": [
+            {
+              "en": "touchable",
+              "ko": "만질 수 있는"
+            },
+            {
+              "en": "concrete",
+              "ko": "구체적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "intangible",
+              "ko": "무형의"
+            },
+            {
+              "en": "abstract",
+              "ko": "추상적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Hard work brought _____ results by the end of term.",
+            "blank_form": "tangible",
+            "example_ko": "열심히 일한 결과 학기 말에 실질적인 성과가 나타났다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "tangible",
+              "past": "tangible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "indispensable",
+            "ko": "없어서는 안 될, 필수적인",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "indispens(없앨 수 없다) + -able(~할 수 있는) = 없어서는 안 될",
+            "parts": [
+              {
+                "form": "indispens",
+                "role": "root",
+                "meaning_ko": "없앨 수 없다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "A good dictionary is indispensable for language study.",
+          "example_ko": "좋은 사전은 언어 공부에 없어서는 안 될 것이다.",
+          "synonyms": [
+            {
+              "en": "essential",
+              "ko": "필수적인"
+            },
+            {
+              "en": "vital",
+              "ko": "매우 중요한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unnecessary",
+              "ko": "불필요한"
+            },
+            {
+              "en": "optional",
+              "ko": "선택적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A good dictionary is _____ for language study.",
+            "blank_form": "indispensable",
+            "example_ko": "좋은 사전은 언어 공부에 없어서는 안 될 것이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "indispensable",
+              "past": "indispensable"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

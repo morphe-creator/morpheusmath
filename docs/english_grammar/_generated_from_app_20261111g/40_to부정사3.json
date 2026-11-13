@@ -1,0 +1,614 @@
+{
+  "id": "E-GR-B-21C-T",
+  "familyId": "E-GR-B-21C",
+  "titleKo": "40 to부정사3",
+  "subtitleKo": "동명사와 to부정사 · 같은 행동을 다르게 바라보기",
+  "goalKo": "현재분사·동명사·to부정사를 쓰임으로 구분하고, 동사별 결합과 stop/remember/forget/try, 의문사 + to V를 관계로 읽습니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "현재분사·동명사·to부정사는 모두 동사에서 출발하지만, 문장에서 맡는 자리와 바라보는 의미가 다름을 이해합니다.",
+        "어떤 동사는 뒤에 동명사를, 어떤 동사는 to부정사를 자연스럽게 이어 쓰는 결합 습관이 있음을 이해합니다.",
+        "stop / remember / forget / try처럼 동명사와 to부정사가 모두 가능하지만 의미가 달라지는 대표 표현을 관계로 구분합니다.",
+        "what to do, how to use it처럼 의문사 + to부정사가 ‘무엇을 할지 / 어떻게 할지’라는 내용을 만든다는 점을 이해합니다.",
+        "형태를 단순 암기하기보다 앞 동사의 의미, 뒤 행동과의 시간·의도 관계, 문장에서 하는 일을 함께 판단합니다.",
+        "한 줄 정리 : 형태가 비슷해도 하는 일과 의미 관계가 다르면 문법 역할도 달라집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "동사의 행동은 여러 방식으로 문장에 들어갈 수 있습니다. -ing가 명사를 설명하면 현재분사, -ing 덩어리 자체가 명사 자리에 들어가면 동명사, to + 동사원형이 다른 말에 행동을 연결하면 to부정사입니다.",
+        "현재분사: <<a student studying English>>  →  영어를 공부하고 있는 학생. 명사를 설명.",
+        "동명사: <<Studying English is useful.>>  →  영어를 공부하는 것은 유용하다. 행동을 하나의 활동·사실처럼 다룸.",
+        "to부정사: <<I want to study English.>>  →  나는 영어를 공부하고 싶다. 마음·목표·의도가 향하는 행동을 연결.",
+        "특히 동명사와 to부정사는 모두 명사 자리에 들어갈 수 있어 겉으로 비슷해 보입니다. 그러나 앞동사와 결합하는 방식과, 행동을 바라보는 의미가 다를 수 있습니다.",
+        "한 줄 정리 : 현재분사·동명사·to부정사는 모양보다 자리와 의미 관계로 구분합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 현재분사 · 동명사 · to부정사를 한 번에 가르기",
+      "paragraphs": [
+        "<<I saw a boy running in the park.>>  →  나는 공원에서 달리고 있는 소년을 보았다. running이 boy를 설명하므로 현재분사입니다.",
+        "<<Running in the park is fun.>>  →  공원에서 달리는 것은 재미있다. Running in the park 전체가 주어이므로 동명사입니다.",
+        "<<I want to run in the park.>>  →  나는 공원에서 달리고 싶다. to run in the park가 want가 가리키는 행동입니다.",
+        "세 표현 모두 run이라는 동사에서 출발하지만, 하나는 명사를 설명하고, 하나는 활동 자체를 명사 자리에서 다루며, 하나는 마음이 향하는 행동을 연결합니다.",
+        "한 줄 정리 : 명사 설명인가 → 행동 자체를 명사처럼 다루는가 → to V로 다른 말에 행동을 연결하는가를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 동사마다 뒤에 자연스럽게 이어지는 형태가 다릅니다",
+      "paragraphs": [
+        "영어 동사는 뒤에 오는 행동을 모두 같은 형태로 받지 않습니다. 어떤 동사는 동명사를, 어떤 동사는 to부정사를 자연스럽게 이어 쓰는 경향이 있습니다.",
+        "동명사를 자주 취하는 동사: enjoy, finish, avoid, mind, practice. <<I enjoy reading.>> <<She finished doing her homework.>>",
+        "to부정사를 자주 취하는 동사: want, hope, plan, decide, promise, refuse. <<I want to leave.>> <<She decided to study harder.>>",
+        "동명사와 to부정사의 대표 이미지는 도움을 주지만, 그것만으로 모든 동사의 결합을 예측할 수는 없습니다.",
+        "한 줄 정리 : 의미를 이해하되, 동사별 결합 습관도 함께 익힙니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 둘 다 가능하지만 의미가 달라지는 대표 표현",
+      "paragraphs": [
+        "일부 동사는 뒤에 동명사와 to부정사를 모두 쓸 수 있습니다. 이때는 형태 선택이 단순 문법 문제가 아니라, 앞 행동과 뒤 행동의 관계를 바꿉니다.",
+        "stop: <<He stopped smoking.>> 담배 피우는 것을 그만두었다. / <<He stopped to smoke.>> 담배를 피우려고 멈췄다.",
+        "remember: <<I remember meeting her.>> 이미 있었던 만남. / <<Remember to call her.>> 해야 할 행동을 잊지 마라.",
+        "forget: <<I will never forget meeting you.>> 경험의 기억. / <<I forgot to lock the door.>> 해야 할 행동을 실행하지 않음.",
+        "try: <<Try restarting the computer.>> 방법으로 시험. / <<I tried to restart the computer.>> 해내려고 노력.",
+        "한 줄 정리 : 같은 동사라도 doing과 to do가 앞뒤 행동의 관계를 바꿀 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 의미 차이는 시간만으로 설명하지 않습니다",
+      "paragraphs": [
+        "동명사는 활동·경험·사실을 하나의 대상으로 다루는 경우가 많고, to부정사는 목표·의도·해야 할 행동을 바라보는 경우가 많습니다. 하지만 이를 “동명사 = 과거, to부정사 = 미래”라고 단순화하면 정확하지 않습니다.",
+        "<<I like reading before bed.>>  →  현재의 습관도 동명사로 표현할 수 있습니다.",
+        "<<I like to read before bed.>>  →  일반적인 선택·습관을 to부정사로 표현할 수도 있습니다.",
+        "두 형태가 모두 가능한 동사도 있고, 차이가 아주 작거나 문맥에 따라 달라지는 경우도 있습니다.",
+        "한 줄 정리 : 동명사와 to부정사의 차이는 ‘과거/미래’가 아니라, 앞동사와 뒤 행동의 의미 관계로 판단합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 의문사 + to부정사 · 어떤 행동을 할지",
+      "paragraphs": [
+        "의문사와 to부정사가 함께 쓰이면 “무엇을 할지, 어디로 갈지, 어떻게 할지”처럼 아직 정해지지 않은 행동의 내용을 간단히 나타낼 수 있습니다.",
+        "<<I don't know what to do.>>  →  나는 무엇을 해야 할지 모르겠다.",
+        "<<Tell me how to use this app.>>  →  이 앱을 어떻게 사용하는지 알려 줘. how가 방법을 나타냅니다.",
+        "<<She decided where to go.>>  →  어디로 갈지. <<We need to decide when to leave.>>  →  언제 떠날지.",
+        "의문사 + to V 전체는 문장에서 하나의 내용 덩어리로 움직입니다. 단순히 의문문을 만드는 것이 아니라 “무엇을/어디서/어떻게 할지”라는 내용을 나타냅니다.",
+        "한 줄 정리 : 의문사 + to V = 필요한 정보 + 할 행동을 하나의 내용으로 묶습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "판단 순서",
+      "paragraphs": [
+        "① -ing인가 to V인가를 보고 형태를 확인합니다.",
+        "② -ing라면 명사를 설명하는 현재분사인지, 명사 자리에 들어간 동명사인지 봅니다.",
+        "③ 앞동사가 뒤의 행동을 어떤 형태로 이어 쓰는지 확인합니다.",
+        "④ doing과 to do가 모두 가능하다면, 두 행동 사이의 의미 관계가 달라지는지 봅니다.",
+        "⑤ 의문사 + to V라면 무엇을/어디서/어떻게 할지라는 하나의 내용 덩어리로 읽고, 전체 문맥에서 가장 자연스러운 의미를 선택합니다.",
+        "한 줄 정리 : 형태 → 하는 일 → 앞 동사의 결합 → 두 행동의 의미 관계 → 전체 문맥의 순서로 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 세 형태 구분",
+      "paragraphs": [
+        "모양보다 자리를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21c-a1",
+          "prompt": "studying의 역할은?",
+          "sentence": "a student studying English",
+          "options": [
+            "student를 설명하는 현재분사",
+            "이 덩어리 전체의 주어로 쓰인 동명사",
+            "to가 생략된 to부정사 형태이다",
+            "이미 끝난 공부를 나타내는 과거형"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  student를 설명하는 현재분사",
+          "explanation": "studying English가 student를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-a2",
+          "prompt": "Studying English는?",
+          "sentence": "Studying English is useful.",
+          "options": [
+            "현재분사 수식",
+            "주어 역할의 동명사",
+            "to부정사",
+            "전치사구"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  주어 역할의 동명사",
+          "explanation": "전체가 문장의 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-a3",
+          "prompt": "to study English는?",
+          "sentence": "I want to study English.",
+          "options": [
+            "student를 꾸미는 분사",
+            "과거형",
+            "want가 가리키는 행동",
+            "수동태"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  want가 가리키는 행동",
+          "explanation": "마음이 향하는 행동입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 동사별 결합",
+      "paragraphs": [
+        "앞동사가 어떤 형태를 이어 쓰는지 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21c-b1",
+          "prompt": "자연스러운 문장은?",
+          "sentence": "enjoy + 뒤 행동",
+          "options": [
+            "I enjoy to read.",
+            "I enjoy read.",
+            "I enjoy to reading.",
+            "I enjoy reading."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  I enjoy reading.",
+          "explanation": "enjoy는 동명사를 목적어로 자주 취합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-b2",
+          "prompt": "자연스러운 문장은?",
+          "sentence": "decide + 뒤 행동",
+          "options": [
+            "She decided to study harder.",
+            "She decided studying harder.",
+            "She decided study harder.",
+            "She decided to studying harder."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  She decided to study harder.",
+          "explanation": "decide는 to부정사를 자주 취합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-b3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "모든 동사의 뒤 행동 형태를 하나의 의미 규칙만으로 완전히 예측할 수 있다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "동사별 결합 습관도 함께 익혀야 합니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "개념확인 C · 의미가 달라지는 경우",
+      "paragraphs": [
+        "doing과 to do가 만드는 관계를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21c-c1",
+          "prompt": "He stopped smoking.의 뜻으로 알맞은 것은?",
+          "sentence": "He stopped smoking.",
+          "options": [
+            "담배를 피우려고 멈췄다",
+            "담배 피우는 것을 그만두었다",
+            "담배를 피우려고 노력했다",
+            "담배 피운 일을 기억했다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  담배 피우는 것을 그만두었다",
+          "explanation": "smoking이라는 행동 자체를 중단했습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-c2",
+          "prompt": "He stopped to smoke.의 뜻으로 알맞은 것은?",
+          "sentence": "He stopped to smoke.",
+          "options": [
+            "담배 피우는 것을 그만두었다",
+            "담배 피운 것을 잊었다",
+            "담배를 피우려고 멈췄다",
+            "담배를 피워 보았다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  담배를 피우려고 멈췄다",
+          "explanation": "멈춘 목적이 to smoke입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-c3",
+          "prompt": "I forgot to lock the door.의 의미는?",
+          "sentence": "I forgot to lock the door.",
+          "options": [
+            "문을 잠갔던 기억을 잊었다",
+            "문을 잠가 보았다",
+            "문을 잠그는 것을 그만두었다",
+            "문을 잠그는 것을 깜빡했다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  문을 잠그는 것을 깜빡했다",
+          "explanation": "해야 할 행동을 기억하지 못했습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-c4",
+          "prompt": "Try restarting the computer.의 의미에 가까운 것은?",
+          "sentence": "Try restarting the computer.",
+          "options": [
+            "해결 방법으로 다시 시작해 봐라",
+            "다시 시작하려고 애써라",
+            "다시 시작한 일을 기억해라",
+            "다시 시작하는 것을 멈춰라"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  해결 방법으로 다시 시작해 봐라",
+          "explanation": "try doing은 방법을 시험하는 이미지입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 D · 의문사 + to V",
+      "paragraphs": [
+        "필요한 정보와 할 행동을 하나의 내용으로 묶습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21c-d1",
+          "prompt": "what to do는?",
+          "sentence": "I don't know what to do.",
+          "options": [
+            "앞의 명사를 꾸미는 현재분사 수식이다",
+            "무엇을 해야 할지라는 내용",
+            "이미 끝난 과거의 시제를 나타낸다",
+            "do가 당하는 수동태 구조이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  무엇을 해야 할지라는 내용",
+          "explanation": "의문사 + to V가 하나의 내용 덩어리를 만듭니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-d2",
+          "prompt": "how는?",
+          "sentence": "Tell me how to use this app.",
+          "options": [
+            "시간",
+            "장소",
+            "방법",
+            "사람"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  방법",
+          "explanation": "how가 어떻게 사용할지를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21c-d3",
+          "prompt": "where to go는?",
+          "sentence": "She decided where to go.",
+          "options": [
+            "언제 갈지",
+            "왜 갔는지",
+            "이미 갔던 장소",
+            "어디로 갈지"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  어디로 갈지",
+          "explanation": "where가 장소 정보를 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "동명사와 to부정사는 모두 행동을 문장에 넣는 방법이지만, 앞동사와 결합하는 방식과 행동을 바라보는 의미가 다를 수 있습니다. 둘 다 가능한 경우에는 doing과 to do가 만드는 관계 차이를 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "동사별 결합",
+      "definition": "enjoy/finish 등은 동명사, want/hope/decide 등은 to부정사를 자주 취하는 습관입니다."
+    },
+    {
+      "term": "stop doing / stop to do",
+      "definition": "doing은 그 행동 자체를 중단, to do는 멈춘 목적입니다. He stopped smoking / He stopped to smoke"
+    },
+    {
+      "term": "의문사 + to V",
+      "definition": "무엇을/어디서/어떻게 할지라는 내용을 하나의 덩어리로 묶음입니다. what to do / how to use it"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b21c-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 독서를 즐긴다.",
+      "correctWords": [
+        "I",
+        "enjoy",
+        "reading"
+      ],
+      "distractors": [
+        "to",
+        "read",
+        "reads"
+      ],
+      "explanation": "enjoy 뒤에는 동명사가 자연스럽습니다. to read를 두면 결합 습관에 맞지 않습니다. 독서라는 활동 자체를 즐깁니다."
+    },
+    {
+      "id": "b21c-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 더 열심히 공부하기로 결정했다.",
+      "correctWords": [
+        "She",
+        "decided",
+        "to",
+        "study",
+        "harder"
+      ],
+      "distractors": [
+        "studying",
+        "studied",
+        "studies"
+      ],
+      "explanation": "decide 뒤에는 to부정사가 자연스럽습니다. 결정한 내용이 to study harder입니다. studying harder는 이 결합에서 어색합니다."
+    },
+    {
+      "id": "b21c-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 담배 피우는 것을 그만두었다.",
+      "correctWords": [
+        "He",
+        "stopped",
+        "smoking"
+      ],
+      "distractors": [
+        "to",
+        "smoke",
+        "smokes"
+      ],
+      "explanation": "smoking이라는 행동 자체를 중단했습니다. stop doing은 그 행동을 멈춥니다. stop to smoke와 의미가 다릅니다."
+    },
+    {
+      "id": "b21c-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 담배를 피우려고 멈췄다.",
+      "correctWords": [
+        "He",
+        "stopped",
+        "to",
+        "smoke"
+      ],
+      "distractors": [
+        "smoking",
+        "smoked",
+        "smokes"
+      ],
+      "explanation": "멈춘 목적이 to smoke입니다. 먼저 멈추는 행동이 있고 to V가 목적을 설명합니다. stop smoking과 관계가 다릅니다."
+    },
+    {
+      "id": "b21c-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀를 만났던 것을 기억한다.",
+      "correctWords": [
+        "I",
+        "remember",
+        "meeting",
+        "her"
+      ],
+      "distractors": [
+        "to",
+        "meet",
+        "meets"
+      ],
+      "explanation": "이미 있었던 경험을 기억합니다. remember doing은 기억 속 내용입니다. remember to do와 시간·의도 관계가 다릅니다."
+    },
+    {
+      "id": "b21c-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀에게 전화할 것을 기억해라.",
+      "correctWords": [
+        "Remember",
+        "to",
+        "call",
+        "her"
+      ],
+      "distractors": [
+        "calling",
+        "called",
+        "calls"
+      ],
+      "explanation": "해야 할 행동을 잊지 말라는 뜻입니다. remember to do는 실행할 행동을 기억하라는 관계입니다. calling her는 이미 한 일의 기억에 가깝습니다."
+    },
+    {
+      "id": "b21c-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 문 잠그는 것을 깜빡했다.",
+      "correctWords": [
+        "I",
+        "forgot",
+        "to",
+        "lock",
+        "the",
+        "door"
+      ],
+      "distractors": [
+        "locking",
+        "locked",
+        "locks"
+      ],
+      "explanation": "해야 할 행동을 기억하지 못했습니다. forget to do는 실행하지 않은 할 일입니다. locking은 경험의 기억 쪽에 가깝습니다."
+    },
+    {
+      "id": "b21c-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "컴퓨터를 다시 시작해 봐.",
+      "correctWords": [
+        "Try",
+        "restarting",
+        "the",
+        "computer"
+      ],
+      "distractors": [
+        "to",
+        "restart",
+        "restarts"
+      ],
+      "explanation": "방법으로 시험해 보는 뜻입니다. try doing은 한 번 시험하는 이미지입니다. try to restart는 해내려고 노력하는 이미지입니다."
+    },
+    {
+      "id": "b21c-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 컴퓨터를 다시 시작하려고 애썼다.",
+      "correctWords": [
+        "I",
+        "tried",
+        "to",
+        "restart",
+        "the",
+        "computer"
+      ],
+      "distractors": [
+        "restarting",
+        "restarted",
+        "restarts"
+      ],
+      "explanation": "그 행동을 해내려고 노력했습니다. try to do는 노력의 이미지입니다. restarting은 방법을 시험하는 쪽에 가깝습니다."
+    },
+    {
+      "id": "b21c-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 무엇을 해야 할지 모르겠다.",
+      "correctWords": [
+        "I",
+        "don't",
+        "know",
+        "what",
+        "to",
+        "do"
+      ],
+      "distractors": [
+        "doing",
+        "did",
+        "does"
+      ],
+      "explanation": "what to do가 하나의 내용입니다. 의문사 + to V는 무엇을 할지라는 덩어리입니다. 단순히 의문문을 만드는 것이 아닙니다."
+    },
+    {
+      "id": "b21c-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "이 앱을 어떻게 사용하는지 알려 줘.",
+      "correctWords": [
+        "Tell",
+        "me",
+        "how",
+        "to",
+        "use",
+        "this",
+        "app"
+      ],
+      "distractors": [
+        "using",
+        "used",
+        "uses"
+      ],
+      "explanation": "how가 방법을 나타냅니다. how to use this app이 하나의 내용입니다. 의문사 + to V로 할 행동을 묶습니다."
+    },
+    {
+      "id": "b21c-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 어디로 갈지 결정했다.",
+      "correctWords": [
+        "She",
+        "decided",
+        "where",
+        "to",
+        "go"
+      ],
+      "distractors": [
+        "going",
+        "went",
+        "goes"
+      ],
+      "explanation": "where to go가 결정한 내용입니다. where가 장소 정보를 나타냅니다. 의문사 + to V 전체가 하나의 덩어리입니다."
+    }
+  ]
+}

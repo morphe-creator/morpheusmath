@@ -1,0 +1,3159 @@
+{
+  "description": "중등 감정 어휘 — 예문 빈칸·필기 입력 (유의어/반의어 확장)",
+  "themes": [
+    {
+      "id": "middle_emotion_verbs",
+      "grade": "middle",
+      "name_ko": "감정동사",
+      "name_en": "Emotion Verbs",
+      "quiz_type": "cloze_handwriting",
+      "words": [
+        {
+          "en": "interest",
+          "ko": "흥미를 끌다, 관심을 가지게 하다",
+          "pos": "verb",
+          "example_en": "Space travel interests many students.",
+          "example_ko": "우주여행은 많은 학생들의 흥미를 끈다.",
+          "priority": 3
+        },
+        {
+          "en": "shame",
+          "ko": "부끄럽게 하다, 망신시키다",
+          "pos": "verb",
+          "example_en": "My sudden mistake shamed me in front of my friends.",
+          "example_ko": "나의 갑작스러운 실수는 친구들 앞에서 나를 부끄럽게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "frighten",
+          "ko": "겁먹게 하다, 놀라게 하다",
+          "pos": "verb",
+          "example_en": "The sudden lightning frightened the children.",
+          "example_ko": "갑작스러운 번개가 아이들을 겁먹게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "shock",
+          "ko": "충격을 주다, 깜짝 놀라게 하다",
+          "pos": "verb",
+          "example_en": "The bad news shocked the whole country.",
+          "example_ko": "그 나쁜 소식은 온 나라에 충격을 주었다.",
+          "priority": 3
+        },
+        {
+          "en": "comfort",
+          "ko": "위로하다, 편안하게 하다",
+          "pos": "verb",
+          "example_en": "The warm tea comforted my cold body.",
+          "example_ko": "따뜻한 차가 추위에 떨던 내 몸을 편안하게 해 주었다.",
+          "priority": 3
+        },
+        {
+          "en": "regret",
+          "ko": "후회하다, 아쉬워하다",
+          "pos": "verb",
+          "example_en": "I deeply regret my harsh words to her.",
+          "example_ko": "나는 그녀에게 심한 말을 한 것을 깊이 후회한다.",
+          "priority": 3
+        },
+        {
+          "en": "fascinate",
+          "ko": "매료시키다, 마음을 빼앗다",
+          "pos": "verb",
+          "example_en": "The beautiful night view of Seoul fascinated the tourists.",
+          "example_ko": "서울의 아름다운 야경은 관광객들을 매료시켰다.",
+          "priority": 2
+        },
+        {
+          "en": "disgust",
+          "ko": "혐오감을 주다, 역겹게 하다",
+          "pos": "verb",
+          "example_en": "The terrible smell from the trash disgusted everyone.",
+          "example_ko": "쓰레기에서 나는 끔찍한 냄새가 모두를 역겹게 했다.",
+          "priority": 2
+        },
+        {
+          "en": "grieve",
+          "ko": "비통해하다, 슬프게 하다",
+          "pos": "verb",
+          "example_en": "The loss of his pet dog grieved him deeply.",
+          "example_ko": "그의 반려견을 잃은 일은 그를 깊이 슬프게 했다.",
+          "priority": 1
+        },
+        {
+          "en": "hate",
+          "ko": "미워하다, 싫어하다",
+          "pos": "verb",
+          "example_en": "I hate waking up early on Sundays.",
+          "example_ko": "나는 일요일에 일찍 일어나는 것을 싫어한다.",
+          "priority": 3
+        },
+        {
+          "en": "amuse",
+          "ko": "즐겁게 하다, 재미있게 하다",
+          "pos": "verb",
+          "example_en": "The funny clown amused the children.",
+          "example_ko": "재미있는 광대가 아이들을 즐겁게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "annoy",
+          "ko": "짜증나게 하다, 성가시게 하다",
+          "pos": "verb",
+          "example_en": "The loud noise annoyed everyone.",
+          "example_ko": "시끄러운 소음이 모두를 짜증 나게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "surprise",
+          "ko": "놀라게 하다",
+          "pos": "verb",
+          "example_en": "The birthday party surprised my sister.",
+          "example_ko": "생일 파티가 내 여동생을 놀라게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "amaze",
+          "ko": "매우 놀라게 하다, 감탄하게 하다",
+          "pos": "verb",
+          "example_en": "The magician amazed the audience.",
+          "example_ko": "그 마술사는 관객들을 매우 놀라게 했다.",
+          "priority": 2
+        },
+        {
+          "en": "astonish",
+          "ko": "깜짝 놀라게 하다",
+          "pos": "verb",
+          "example_en": "His excellent performance astonished everyone.",
+          "example_ko": "그의 뛰어난 공연은 모두를 깜짝 놀라게 했다.",
+          "priority": 2
+        },
+        {
+          "en": "disappoint",
+          "ko": "실망시키다",
+          "pos": "verb",
+          "example_en": "The movie disappointed many fans.",
+          "example_ko": "그 영화는 많은 팬들을 실망시켰다.",
+          "priority": 3
+        },
+        {
+          "en": "satisfy",
+          "ko": "만족시키다",
+          "pos": "verb",
+          "example_en": "The result satisfied our teacher.",
+          "example_ko": "그 결과는 우리 선생님을 만족시켰다.",
+          "priority": 3
+        },
+        {
+          "en": "upset",
+          "ko": "속상하게 하다, 마음을 상하게 하다",
+          "pos": "verb",
+          "example_en": "His rude words upset me.",
+          "example_ko": "그의 무례한 말이 나를 속상하게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "encourage",
+          "ko": "용기를 주다, 격려하다",
+          "pos": "verb",
+          "example_en": "My parents always encourage me.",
+          "example_ko": "부모님은 항상 나를 격려해 주신다.",
+          "priority": 3
+        },
+        {
+          "en": "discourage",
+          "ko": "낙담시키다, 의욕을 꺾다",
+          "pos": "verb",
+          "example_en": "The failure discouraged him.",
+          "example_ko": "그 실패는 그를 낙담하게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "worry",
+          "ko": "걱정시키다",
+          "pos": "verb",
+          "example_en": "The test results worried my parents.",
+          "example_ko": "시험 결과가 부모님을 걱정시켰다.",
+          "priority": 3
+        },
+        {
+          "en": "please",
+          "ko": "기쁘게 하다",
+          "pos": "verb",
+          "example_en": "The gift pleased my little brother.",
+          "example_ko": "그 선물이 내 남동생을 기쁘게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "delight",
+          "ko": "기쁘게 하다",
+          "pos": "verb",
+          "example_en": "The good news delighted everyone.",
+          "example_ko": "그 좋은 소식은 모두를 기쁘게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "excite",
+          "ko": "신나게 하다, 흥분시키다",
+          "pos": "verb",
+          "example_en": "The school trip excited the students.",
+          "example_ko": "수학여행이 학생들을 신나게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "tire",
+          "ko": "지치게 하다",
+          "pos": "verb",
+          "example_en": "The long walk tired the children.",
+          "example_ko": "긴 산책이 아이들을 지치게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "bore",
+          "ko": "지루하게 하다",
+          "pos": "verb",
+          "example_en": "The long speech bored the students.",
+          "example_ko": "긴 연설이 학생들을 지루하게 했다.",
+          "priority": 3
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "interest",
+            "ko": "흥미를 끌다, 관심을 가지게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "attract",
+              "ko": "끌다"
+            },
+            {
+              "en": "fascinate",
+              "ko": "매료시키다"
+            },
+            {
+              "en": "excite",
+              "ko": "신나게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bore",
+              "ko": "지루하게 하다"
+            },
+            {
+              "en": "tire",
+              "ko": "지치게 하다"
+            }
+          ],
+          "mainExample": "Space travel interests many students.",
+          "example_ko": "우주여행은 많은 학생들의 흥미를 끈다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "Space travel _____ many students.",
+            "blank_form": "interests",
+            "example_ko": "우주여행은 많은 학생들의 흥미를 끈다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "interest",
+              "third_singular": "interests",
+              "past": "interested",
+              "present_participle": "interesting",
+              "past_participle": "interested"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "shame",
+            "ko": "부끄럽게 하다, 망신시키다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "embarrass",
+              "ko": "당황하게 하다"
+            },
+            {
+              "en": "humiliate",
+              "ko": "굴욕감을 주다"
+            },
+            {
+              "en": "disgrace",
+              "ko": "체면을 깎다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "honor",
+              "ko": "명예롭게 하다"
+            },
+            {
+              "en": "praise",
+              "ko": "칭찬하다"
+            }
+          ],
+          "mainExample": "My sudden mistake shamed me in front of my friends.",
+          "example_ko": "나의 갑작스러운 실수는 친구들 앞에서 나를 부끄럽게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "My sudden mistake _____ me in front of my friends.",
+            "blank_form": "shamed",
+            "example_ko": "나의 갑작스러운 실수는 친구들 앞에서 나를 부끄럽게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "shame",
+              "past": "shamed",
+              "present_participle": "shameing",
+              "past_participle": "shamed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "frighten",
+            "ko": "겁먹게 하다, 놀라게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "scare",
+              "ko": "무섭게 하다"
+            },
+            {
+              "en": "terrify",
+              "ko": "겁에 질리게 하다"
+            },
+            {
+              "en": "alarm",
+              "ko": "불안하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "진정시키다"
+            },
+            {
+              "en": "comfort",
+              "ko": "위로하다"
+            },
+            {
+              "en": "soothe",
+              "ko": "달래다"
+            }
+          ],
+          "mainExample": "The sudden lightning frightened the children.",
+          "example_ko": "갑작스러운 번개가 아이들을 겁먹게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The sudden lightning _____ the children.",
+            "blank_form": "frightened",
+            "example_ko": "갑작스러운 번개가 아이들을 겁먹게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "frighten",
+              "past": "frightened",
+              "present_participle": "frightening",
+              "past_participle": "frightened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "shock",
+            "ko": "충격을 주다, 깜짝 놀라게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "surprise",
+              "ko": "놀라게 하다"
+            },
+            {
+              "en": "startle",
+              "ko": "깜짝 놀라게 하다"
+            },
+            {
+              "en": "stun",
+              "ko": "큰 충격을 주다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expect",
+              "ko": "예상하다"
+            },
+            {
+              "en": "comfort",
+              "ko": "안심시키다"
+            }
+          ],
+          "mainExample": "The bad news shocked the whole country.",
+          "example_ko": "그 나쁜 소식은 온 나라에 충격을 주었다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The bad news _____ the whole country.",
+            "blank_form": "shocked",
+            "example_ko": "그 나쁜 소식은 온 나라에 충격을 주었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "shock",
+              "past": "shocked",
+              "present_participle": "shocking",
+              "past_participle": "shocked"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "comfort",
+            "ko": "위로하다, 편안하게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "soothe",
+              "ko": "진정시키다"
+            },
+            {
+              "en": "calm",
+              "ko": "차분하게 하다"
+            },
+            {
+              "en": "reassure",
+              "ko": "안심시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "worry",
+              "ko": "걱정시키다"
+            },
+            {
+              "en": "annoy",
+              "ko": "짜증나게 하다"
+            },
+            {
+              "en": "upset",
+              "ko": "속상하게 하다"
+            }
+          ],
+          "mainExample": "The warm tea comforted my cold body.",
+          "example_ko": "따뜻한 차가 추위에 떨던 내 몸을 편안하게 해 주었다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The warm tea _____ my cold body.",
+            "blank_form": "comforted",
+            "example_ko": "따뜻한 차가 추위에 떨던 내 몸을 편안하게 해 주었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "comfort",
+              "past": "comforted",
+              "present_participle": "comforting",
+              "past_participle": "comforted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "regret",
+            "ko": "후회하다, 아쉬워하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "repent",
+              "ko": "뉘우치다"
+            },
+            {
+              "en": "rue",
+              "ko": "후회하다"
+            },
+            {
+              "en": "lament",
+              "ko": "한탄하다",
+              "example": "I deeply lament my harsh words to her."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "celebrate",
+              "ko": "축하하다"
+            },
+            {
+              "en": "welcome",
+              "ko": "반가워하다"
+            }
+          ],
+          "mainExample": "I deeply regret my harsh words to her.",
+          "example_ko": "나는 그녀에게 심한 말을 한 것을 깊이 후회한다.",
+          "difference": "regret/rue: 후회하다 · repent: 뉘우치다 · lament: 한탄하다(슬퍼 아쉬워하다). 빈칸 예문에는 네 단어 모두 원형으로 들어간다.",
+          "cloze": {
+            "sentence": "I deeply _____ my harsh words to her.",
+            "blank_form": "regret",
+            "example_ko": "나는 그녀에게 심한 말을 한 것을 깊이 후회한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "regret",
+              "third_singular": "regrets",
+              "past": "regretted",
+              "present_participle": "regretting",
+              "past_participle": "regretted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fascinate",
+            "ko": "매료시키다, 마음을 빼앗다",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "attract",
+              "ko": "끌다"
+            },
+            {
+              "en": "interest",
+              "ko": "흥미를 끌다"
+            },
+            {
+              "en": "charm",
+              "ko": "매력으로 사로잡다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bore",
+              "ko": "지루하게 하다"
+            },
+            {
+              "en": "disgust",
+              "ko": "혐오감을 주다"
+            }
+          ],
+          "mainExample": "The beautiful night view of Seoul fascinated the tourists.",
+          "example_ko": "서울의 아름다운 야경은 관광객들을 매료시켰다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The beautiful night view of Seoul _____ the tourists.",
+            "blank_form": "fascinated",
+            "example_ko": "서울의 아름다운 야경은 관광객들을 매료시켰다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fascinate",
+              "past": "fascinated",
+              "present_participle": "fascinateing",
+              "past_participle": "fascinated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disgust",
+            "ko": "혐오감을 주다, 역겹게 하다",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "sicken",
+              "ko": "메스껍게 하다, 불쾌하게 하다"
+            },
+            {
+              "en": "revolt",
+              "ko": "역겹게 하다",
+              "example": "The terrible smell from the trash revolted everyone."
+            },
+            {
+              "en": "repel",
+              "ko": "거부감을 일으키다",
+              "example": "The terrible smell from the trash repelled everyone."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "please",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "attract",
+              "ko": "끌다"
+            },
+            {
+              "en": "delight",
+              "ko": "기쁘게 하다"
+            }
+          ],
+          "mainExample": "The terrible smell from the trash disgusted everyone.",
+          "example_ko": "쓰레기에서 나는 끔찍한 냄새가 모두를 역겹게 했다.",
+          "difference": "disgust/sicken/revolt/repel: 혐오·역겨움·거부감을 주다. revolt 동사 ‘역겹게 하다’ (반란을 일으키다와 다른 뜻). 예문 The smell … everyone 자리에 과거형 모두 가능: disgusted/sickened/revolted/repelled.",
+          "cloze": {
+            "sentence": "The terrible smell from the trash _____ everyone.",
+            "blank_form": "disgusted",
+            "example_ko": "쓰레기에서 나는 끔찍한 냄새가 모두를 역겹게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disgust",
+              "third_singular": "disgusts",
+              "past": "disgusted",
+              "present_participle": "disgusting",
+              "past_participle": "disgusted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "grieve",
+            "ko": "비통해하다, 슬프게 하다",
+            "priority": 1
+          },
+          "synonyms": [
+            {
+              "en": "sadden",
+              "ko": "슬프게 하다"
+            },
+            {
+              "en": "distress",
+              "ko": "괴롭히다"
+            },
+            {
+              "en": "pain",
+              "ko": "마음 아프게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rejoice",
+              "ko": "기뻐하다"
+            },
+            {
+              "en": "delight",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "cheer",
+              "ko": "기운을 북돋우다"
+            }
+          ],
+          "mainExample": "The loss of his pet dog grieved him deeply.",
+          "example_ko": "그의 반려견을 잃은 일은 그를 깊이 슬프게 했다.",
+          "difference": "grieve/sadden/distress/pain: 타인을 슬프게·괴롭게 하다. 한탄하다(lament)는 regret 그룹 유의어로만 둔다.",
+          "cloze": {
+            "sentence": "The loss of his pet dog _____ him deeply.",
+            "blank_form": "grieved",
+            "example_ko": "그의 반려견을 잃은 일은 그를 깊이 슬프게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "grieve",
+              "third_singular": "grieves",
+              "past": "grieved",
+              "present_participle": "grieving",
+              "past_participle": "grieved"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hate",
+            "ko": "미워하다, 싫어하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "dislike",
+              "ko": "싫어하다"
+            },
+            {
+              "en": "detest",
+              "ko": "혐오하다"
+            },
+            {
+              "en": "loathe",
+              "ko": "몹시 싫어하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "love",
+              "ko": "사랑하다"
+            },
+            {
+              "en": "like",
+              "ko": "좋아하다"
+            },
+            {
+              "en": "admire",
+              "ko": "존경하다"
+            }
+          ],
+          "mainExample": "I hate waking up early on Sundays.",
+          "example_ko": "나는 일요일에 일찍 일어나는 것을 싫어한다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ waking up early on Sundays.",
+            "blank_form": "hate",
+            "example_ko": "나는 일요일에 일찍 일어나는 것을 싫어한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hate",
+              "present_participle": "hateing",
+              "past_participle": "hateed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "amuse",
+            "ko": "즐겁게 하다, 재미있게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "entertain",
+              "ko": "즐겁게 하다"
+            },
+            {
+              "en": "delight",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "please",
+              "ko": "기쁘게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bore",
+              "ko": "지루하게 하다"
+            },
+            {
+              "en": "annoy",
+              "ko": "짜증나게 하다"
+            }
+          ],
+          "mainExample": "The funny clown amused the children.",
+          "example_ko": "재미있는 광대가 아이들을 즐겁게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The funny clown _____ the children.",
+            "blank_form": "amused",
+            "example_ko": "재미있는 광대가 아이들을 즐겁게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "amuse",
+              "past": "amused",
+              "present_participle": "amuseing",
+              "past_participle": "amused"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "annoy",
+            "ko": "짜증나게 하다, 성가시게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "bother",
+              "ko": "귀찮게 하다"
+            },
+            {
+              "en": "irritate",
+              "ko": "짜증나게 하다"
+            },
+            {
+              "en": "upset",
+              "ko": "속상하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "please",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "satisfy",
+              "ko": "만족시키다"
+            },
+            {
+              "en": "comfort",
+              "ko": "위로하다"
+            }
+          ],
+          "mainExample": "The loud noise annoyed everyone.",
+          "example_ko": "시끄러운 소음이 모두를 짜증 나게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The loud noise _____ everyone.",
+            "blank_form": "annoyed",
+            "example_ko": "시끄러운 소음이 모두를 짜증 나게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "annoy",
+              "past": "annoyed",
+              "present_participle": "annoying",
+              "past_participle": "annoyed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "surprise",
+            "ko": "놀라게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "astonish",
+              "ko": "깜짝 놀라게 하다"
+            },
+            {
+              "en": "amaze",
+              "ko": "매우 놀라게 하다"
+            },
+            {
+              "en": "shock",
+              "ko": "충격을 주다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expect",
+              "ko": "예상하다"
+            }
+          ],
+          "mainExample": "The birthday party surprised my sister.",
+          "example_ko": "생일 파티가 내 여동생을 놀라게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The birthday party _____ my sister.",
+            "blank_form": "surprised",
+            "example_ko": "생일 파티가 내 여동생을 놀라게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "surprise",
+              "past": "surprised",
+              "present_participle": "surpriseing",
+              "past_participle": "surprised"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "amaze",
+            "ko": "매우 놀라게 하다, 감탄하게 하다",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "astonish",
+              "ko": "깜짝 놀라게 하다"
+            },
+            {
+              "en": "surprise",
+              "ko": "놀라게 하다"
+            },
+            {
+              "en": "impress",
+              "ko": "감명을 주다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disappoint",
+              "ko": "실망시키다"
+            },
+            {
+              "en": "bore",
+              "ko": "지루하게 하다"
+            }
+          ],
+          "mainExample": "The magician amazed the audience.",
+          "example_ko": "그 마술사는 관객들을 매우 놀라게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The magician _____ the audience.",
+            "blank_form": "amazed",
+            "example_ko": "그 마술사는 관객들을 매우 놀라게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "amaze",
+              "past": "amazed",
+              "present_participle": "amazeing",
+              "past_participle": "amazed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "astonish",
+            "ko": "깜짝 놀라게 하다",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "amaze",
+              "ko": "매우 놀라게 하다"
+            },
+            {
+              "en": "surprise",
+              "ko": "놀라게 하다"
+            },
+            {
+              "en": "shock",
+              "ko": "충격을 주다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expect",
+              "ko": "예상하다"
+            },
+            {
+              "en": "calm",
+              "ko": "진정시키다"
+            }
+          ],
+          "mainExample": "His excellent performance astonished everyone.",
+          "example_ko": "그의 뛰어난 공연은 모두를 깜짝 놀라게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "His excellent performance _____ everyone.",
+            "blank_form": "astonished",
+            "example_ko": "그의 뛰어난 공연은 모두를 깜짝 놀라게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "astonish",
+              "past": "astonished",
+              "present_participle": "astonishing",
+              "past_participle": "astonished"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disappoint",
+            "ko": "실망시키다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "discourage",
+              "ko": "낙담시키다"
+            },
+            {
+              "en": "upset",
+              "ko": "속상하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "satisfy",
+              "ko": "만족시키다"
+            },
+            {
+              "en": "please",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "delight",
+              "ko": "기쁘게 하다"
+            }
+          ],
+          "mainExample": "The movie disappointed many fans.",
+          "example_ko": "그 영화는 많은 팬들을 실망시켰다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The movie _____ many fans.",
+            "blank_form": "disappointed",
+            "example_ko": "그 영화는 많은 팬들을 실망시켰다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disappoint",
+              "past": "disappointed",
+              "present_participle": "disappointing",
+              "past_participle": "disappointed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "satisfy",
+            "ko": "만족시키다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "please",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "fulfill",
+              "ko": "충족시키다"
+            },
+            {
+              "en": "content",
+              "ko": "만족시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disappoint",
+              "ko": "실망시키다"
+            },
+            {
+              "en": "frustrate",
+              "ko": "좌절시키다"
+            }
+          ],
+          "mainExample": "The result satisfied our teacher.",
+          "example_ko": "그 결과는 우리 선생님을 만족시켰다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The result _____ our teacher.",
+            "blank_form": "satisfied",
+            "example_ko": "그 결과는 우리 선생님을 만족시켰다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "satisfy",
+              "past": "satisfied",
+              "present_participle": "satisfying",
+              "past_participle": "satisfied"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "upset",
+            "ko": "속상하게 하다, 마음을 상하게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "sadden",
+              "ko": "슬프게 하다"
+            },
+            {
+              "en": "annoy",
+              "ko": "짜증나게 하다"
+            },
+            {
+              "en": "distress",
+              "ko": "괴롭히다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "comfort",
+              "ko": "위로하다"
+            },
+            {
+              "en": "cheer",
+              "ko": "기운을 북돋우다"
+            },
+            {
+              "en": "encourage",
+              "ko": "격려하다"
+            }
+          ],
+          "mainExample": "His rude words upset me.",
+          "example_ko": "그의 무례한 말이 나를 속상하게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "His rude words _____ me.",
+            "blank_form": "upset",
+            "example_ko": "그의 무례한 말이 나를 속상하게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "upset",
+              "past": "upset",
+              "present_participle": "upseting",
+              "past_participle": "upset"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "encourage",
+            "ko": "용기를 주다, 격려하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "inspire",
+              "ko": "격려하다"
+            },
+            {
+              "en": "support",
+              "ko": "지지하다"
+            },
+            {
+              "en": "cheer",
+              "ko": "응원하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "discourage",
+              "ko": "낙담시키다"
+            },
+            {
+              "en": "disappoint",
+              "ko": "실망시키다"
+            }
+          ],
+          "mainExample": "My parents always encourage me.",
+          "example_ko": "부모님은 항상 나를 격려해 주신다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "My parents always _____ me.",
+            "blank_form": "encourage",
+            "example_ko": "부모님은 항상 나를 격려해 주신다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "encourage",
+              "present_participle": "encourageing",
+              "past_participle": "encourageed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "discourage",
+            "ko": "낙담시키다, 의욕을 꺾다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "disappoint",
+              "ko": "실망시키다"
+            },
+            {
+              "en": "depress",
+              "ko": "의기소침하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "encourage",
+              "ko": "격려하다"
+            },
+            {
+              "en": "inspire",
+              "ko": "고무하다"
+            },
+            {
+              "en": "motivate",
+              "ko": "동기를 부여하다"
+            }
+          ],
+          "mainExample": "The failure discouraged him.",
+          "example_ko": "그 실패는 그를 낙담하게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The failure _____ him.",
+            "blank_form": "discouraged",
+            "example_ko": "그 실패는 그를 낙담하게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "discourage",
+              "past": "discouraged",
+              "present_participle": "discourageing",
+              "past_participle": "discouraged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "worry",
+            "ko": "걱정시키다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "concern",
+              "ko": "걱정시키다"
+            },
+            {
+              "en": "trouble",
+              "ko": "괴롭히다"
+            },
+            {
+              "en": "upset",
+              "ko": "속상하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reassure",
+              "ko": "안심시키다"
+            },
+            {
+              "en": "comfort",
+              "ko": "위로하다"
+            },
+            {
+              "en": "calm",
+              "ko": "진정시키다"
+            }
+          ],
+          "mainExample": "The test results worried my parents.",
+          "example_ko": "시험 결과가 부모님을 걱정시켰다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The test results _____ my parents.",
+            "blank_form": "worried",
+            "example_ko": "시험 결과가 부모님을 걱정시켰다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "worry",
+              "past": "worried",
+              "present_participle": "worrying",
+              "past_participle": "worried"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "please",
+            "ko": "기쁘게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "satisfy",
+              "ko": "만족시키다"
+            },
+            {
+              "en": "delight",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "amuse",
+              "ko": "즐겁게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "annoy",
+              "ko": "짜증나게 하다"
+            },
+            {
+              "en": "disappoint",
+              "ko": "실망시키다"
+            },
+            {
+              "en": "upset",
+              "ko": "속상하게 하다"
+            }
+          ],
+          "mainExample": "The gift pleased my little brother.",
+          "example_ko": "그 선물이 내 남동생을 기쁘게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The gift _____ my little brother.",
+            "blank_form": "pleased",
+            "example_ko": "그 선물이 내 남동생을 기쁘게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "please",
+              "past": "pleased",
+              "present_participle": "pleaseing",
+              "past_participle": "pleased"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "delight",
+            "ko": "기쁘게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "please",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "satisfy",
+              "ko": "만족시키다"
+            },
+            {
+              "en": "amuse",
+              "ko": "즐겁게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disappoint",
+              "ko": "실망시키다"
+            },
+            {
+              "en": "upset",
+              "ko": "속상하게 하다"
+            },
+            {
+              "en": "sadden",
+              "ko": "슬프게 하다"
+            }
+          ],
+          "mainExample": "The good news delighted everyone.",
+          "example_ko": "그 좋은 소식은 모두를 기쁘게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The good news _____ everyone.",
+            "blank_form": "delighted",
+            "example_ko": "그 좋은 소식은 모두를 기쁘게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "delight",
+              "past": "delighted",
+              "present_participle": "delighting",
+              "past_participle": "delighted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "excite",
+            "ko": "신나게 하다, 흥분시키다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "thrill",
+              "ko": "신나게 하다"
+            },
+            {
+              "en": "interest",
+              "ko": "흥미를 끌다"
+            },
+            {
+              "en": "stimulate",
+              "ko": "자극하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bore",
+              "ko": "지루하게 하다"
+            },
+            {
+              "en": "calm",
+              "ko": "진정시키다"
+            },
+            {
+              "en": "tire",
+              "ko": "지치게 하다"
+            }
+          ],
+          "mainExample": "The school trip excited the students.",
+          "example_ko": "수학여행이 학생들을 신나게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The school trip _____ the students.",
+            "blank_form": "excited",
+            "example_ko": "수학여행이 학생들을 신나게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "excite",
+              "past": "excited",
+              "present_participle": "exciteing",
+              "past_participle": "excited"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tire",
+            "ko": "지치게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "exhaust",
+              "ko": "기진맥진하게 하다"
+            },
+            {
+              "en": "fatigue",
+              "ko": "피곤하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "refresh",
+              "ko": "상쾌하게 하다"
+            },
+            {
+              "en": "energize",
+              "ko": "활력을 주다"
+            },
+            {
+              "en": "excite",
+              "ko": "신나게 하다"
+            }
+          ],
+          "mainExample": "The long walk tired the children.",
+          "example_ko": "긴 산책이 아이들을 지치게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The long walk _____ the children.",
+            "blank_form": "tired",
+            "example_ko": "긴 산책이 아이들을 지치게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "tire",
+              "past": "tired",
+              "present_participle": "tireing",
+              "past_participle": "tired"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bore",
+            "ko": "지루하게 하다",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "tire",
+              "ko": "지치게 하다"
+            },
+            {
+              "en": "dull",
+              "ko": "따분하게 하다"
+            },
+            {
+              "en": "weary",
+              "ko": "지루하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "interest",
+              "ko": "흥미를 끌다"
+            },
+            {
+              "en": "amuse",
+              "ko": "즐겁게 하다"
+            },
+            {
+              "en": "excite",
+              "ko": "신나게 하다"
+            }
+          ],
+          "mainExample": "The long speech bored the students.",
+          "example_ko": "긴 연설이 학생들을 지루하게 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The long speech _____ the students.",
+            "blank_form": "bored",
+            "example_ko": "긴 연설이 학생들을 지루하게 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bore",
+              "past": "bored",
+              "present_participle": "boreing",
+              "past_participle": "bored"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_emotion_adjectives",
+      "grade": "middle",
+      "name_ko": "감정형용사",
+      "name_en": "Emotion Adjectives",
+      "quiz_type": "cloze_handwriting",
+      "words": [
+        {
+          "en": "happy",
+          "ko": "행복한, 기쁜",
+          "pos": "adjective",
+          "example_en": "She felt very happy on her birthday.",
+          "example_ko": "그녀는 생일에 매우 행복했다.",
+          "priority": 3
+        },
+        {
+          "en": "sad",
+          "ko": "슬픈, 슬퍼하는",
+          "pos": "adjective",
+          "example_en": "He looked sad after hearing the news.",
+          "example_ko": "그는 그 소식을 듣고 슬퍼 보였다.",
+          "priority": 3
+        },
+        {
+          "en": "angry",
+          "ko": "화난, 성난",
+          "pos": "adjective",
+          "example_en": "My father was angry about the broken window.",
+          "example_ko": "아버지는 깨진 창문 때문에 화가 나셨다.",
+          "priority": 3
+        },
+        {
+          "en": "excited",
+          "ko": "신이 난, 흥분한",
+          "pos": "adjective",
+          "example_en": "The children were excited about the school trip.",
+          "example_ko": "아이들은 수학여행에 신이 났다.",
+          "priority": 3
+        },
+        {
+          "en": "bored",
+          "ko": "지루한, 심심한",
+          "pos": "adjective",
+          "example_en": "The students were bored during the long speech.",
+          "example_ko": "학생들은 긴 연설 동안 지루해했다.",
+          "priority": 3
+        },
+        {
+          "en": "tired",
+          "ko": "피곤한, 지친",
+          "pos": "adjective",
+          "example_en": "I was too tired to finish my homework.",
+          "example_ko": "나는 너무 피곤해서 숙제를 끝낼 수 없었다.",
+          "priority": 3
+        },
+        {
+          "en": "afraid",
+          "ko": "두려운, 겁이 나는",
+          "pos": "adjective",
+          "example_en": "The little boy was afraid of the dark.",
+          "example_ko": "그 어린 소년은 어둠이 무서웠다.",
+          "priority": 3
+        },
+        {
+          "en": "brave",
+          "ko": "용감한, 대담한",
+          "pos": "adjective",
+          "example_en": "The brave firefighter saved the cat.",
+          "example_ko": "용감한 소방관이 고양이를 구했다.",
+          "priority": 3
+        },
+        {
+          "en": "nervous",
+          "ko": "긴장한, 초조한",
+          "pos": "adjective",
+          "example_en": "She felt nervous before the piano recital.",
+          "example_ko": "그녀는 피아노 연주회 전에 긴장했다.",
+          "priority": 3
+        },
+        {
+          "en": "calm",
+          "ko": "차분한, 평온한",
+          "pos": "adjective",
+          "example_en": "Stay calm and take a deep breath.",
+          "example_ko": "침착하게 심호흡을 하세요.",
+          "priority": 3
+        },
+        {
+          "en": "proud",
+          "ko": "자랑스러운, 뿌듯한",
+          "pos": "adjective",
+          "example_en": "Her parents were proud of her good grades.",
+          "example_ko": "부모님은 그녀의 좋은 성적이 자랑스러우셨다.",
+          "priority": 3
+        },
+        {
+          "en": "shy",
+          "ko": "수줍은, 부끄러운",
+          "pos": "adjective",
+          "example_en": "The shy girl hid behind her mother.",
+          "example_ko": "수줍은 소녀는 엄마 뒤에 숨었다.",
+          "priority": 3
+        },
+        {
+          "en": "lonely",
+          "ko": "외로운, 고독한",
+          "pos": "adjective",
+          "example_en": "He felt lonely in the new city.",
+          "example_ko": "그는 새 도시에서 외로움을 느꼈다.",
+          "priority": 3
+        },
+        {
+          "en": "jealous",
+          "ko": "질투하는, 시기하는",
+          "pos": "adjective",
+          "example_en": "She was jealous of her friend's new bike.",
+          "example_ko": "그녀는 친구의 새 자전거가 부러웠다.",
+          "priority": 2
+        },
+        {
+          "en": "surprised",
+          "ko": "놀란, 깜짝 놀란",
+          "pos": "adjective",
+          "example_en": "We were surprised by the sudden gift.",
+          "example_ko": "우리는 갑작스러운 선물에 놀랐다.",
+          "priority": 3
+        },
+        {
+          "en": "disappointed",
+          "ko": "실망한",
+          "pos": "adjective",
+          "example_en": "The fans were disappointed with the movie.",
+          "example_ko": "팬들은 그 영화에 실망했다.",
+          "priority": 3
+        },
+        {
+          "en": "worried",
+          "ko": "걱정하는, 불안한",
+          "pos": "adjective",
+          "example_en": "My mother was worried about my health.",
+          "example_ko": "어머니는 내 건강을 걱정하셨다.",
+          "priority": 3
+        },
+        {
+          "en": "embarrassed",
+          "ko": "당황한, 부끄러운",
+          "pos": "adjective",
+          "example_en": "I was embarrassed by my mistake on stage.",
+          "example_ko": "나는 무대에서 실수해서 부끄러웠다.",
+          "priority": 3
+        },
+        {
+          "en": "grateful",
+          "ko": "감사하는, 고마워하는",
+          "pos": "adjective",
+          "example_en": "We are grateful for your kind help.",
+          "example_ko": "우리는 당신의 친절한 도움에 감사합니다.",
+          "priority": 2
+        },
+        {
+          "en": "curious",
+          "ko": "호기심 많은, 궁금한",
+          "pos": "adjective",
+          "example_en": "The curious boy asked many questions.",
+          "example_ko": "호기심 많은 소년은 많은 질문을 했다.",
+          "priority": 3
+        },
+        {
+          "en": "interested",
+          "ko": "관심 있는, 흥미 있는",
+          "pos": "adjective",
+          "example_en": "I am interested in space science.",
+          "example_ko": "나는 우주 과학에 관심이 있다.",
+          "priority": 3
+        },
+        {
+          "en": "hopeful",
+          "ko": "희망에 찬",
+          "pos": "adjective",
+          "example_en": "She stayed hopeful during hard times.",
+          "example_ko": "그녀는 힘든 시기에도 희망을 잃지 않았다.",
+          "priority": 2
+        },
+        {
+          "en": "miserable",
+          "ko": "비참한, 불행한",
+          "pos": "adjective",
+          "example_en": "He felt miserable on the rainy day.",
+          "example_ko": "그는 비 오는 날 비참하게 느꼈다.",
+          "priority": 2
+        },
+        {
+          "en": "relieved",
+          "ko": "안도하는, 후련한",
+          "pos": "adjective",
+          "example_en": "I was relieved when the test was over.",
+          "example_ko": "시험이 끝나서 안도했다.",
+          "priority": 2
+        },
+        {
+          "en": "confident",
+          "ko": "자신 있는, 확신하는",
+          "pos": "adjective",
+          "example_en": "She felt confident before the speech.",
+          "example_ko": "그녀는 연설 전에 자신감을 느꼈다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "happy",
+            "ko": "행복한, 기쁜",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "glad",
+              "ko": "기쁜"
+            },
+            {
+              "en": "cheerful",
+              "ko": "쾌활한"
+            },
+            {
+              "en": "joyful",
+              "ko": "즐거운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sad",
+              "ko": "슬픈"
+            },
+            {
+              "en": "unhappy",
+              "ko": "불행한"
+            },
+            {
+              "en": "miserable",
+              "ko": "비참한"
+            }
+          ],
+          "mainExample": "She felt very happy on her birthday.",
+          "example_ko": "그녀는 생일에 매우 행복했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "She felt very _____ on her birthday.",
+            "blank_form": "happy",
+            "example_ko": "그녀는 생일에 매우 행복했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "happy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sad",
+            "ko": "슬픈, 슬퍼하는",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "unhappy",
+              "ko": "불행한"
+            },
+            {
+              "en": "sorrowful",
+              "ko": "슬픔에 잠긴"
+            },
+            {
+              "en": "gloomy",
+              "ko": "우울한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "happy",
+              "ko": "행복한"
+            },
+            {
+              "en": "glad",
+              "ko": "기쁜"
+            },
+            {
+              "en": "cheerful",
+              "ko": "쾌활한"
+            }
+          ],
+          "mainExample": "He looked sad after hearing the news.",
+          "example_ko": "그는 그 소식을 듣고 슬퍼 보였다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "He looked _____ after hearing the news.",
+            "blank_form": "sad",
+            "example_ko": "그는 그 소식을 듣고 슬퍼 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sad"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "angry",
+            "ko": "화난, 성난",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "mad",
+              "ko": "화난"
+            },
+            {
+              "en": "furious",
+              "ko": "몹시 화난"
+            },
+            {
+              "en": "upset",
+              "ko": "속상한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "peaceful",
+              "ko": "평화로운"
+            },
+            {
+              "en": "pleased",
+              "ko": "기쁜"
+            }
+          ],
+          "mainExample": "My father was angry about the broken window.",
+          "example_ko": "아버지는 깨진 창문 때문에 화가 나셨다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "My father was _____ about the broken window.",
+            "blank_form": "angry",
+            "example_ko": "아버지는 깨진 창문 때문에 화가 나셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "angry",
+              "past": "angry"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "excited",
+            "ko": "신이 난, 흥분한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "thrilled",
+              "ko": "매우 신이 난"
+            },
+            {
+              "en": "eager",
+              "ko": "열망하는"
+            },
+            {
+              "en": "enthusiastic",
+              "ko": "열정적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bored",
+              "ko": "지루한"
+            },
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "tired",
+              "ko": "피곤한"
+            }
+          ],
+          "mainExample": "The children were excited about the school trip.",
+          "example_ko": "아이들은 수학여행에 신이 났다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The children were _____ about the school trip.",
+            "blank_form": "excited",
+            "example_ko": "아이들은 수학여행에 신이 났다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "excited",
+              "past": "excited"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bored",
+            "ko": "지루한, 심심한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "tired",
+              "ko": "지친"
+            },
+            {
+              "en": "weary",
+              "ko": "지루한"
+            },
+            {
+              "en": "restless",
+              "ko": "안절부절한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "excited",
+              "ko": "신이 난"
+            },
+            {
+              "en": "interested",
+              "ko": "관심 있는"
+            },
+            {
+              "en": "amused",
+              "ko": "즐거운"
+            }
+          ],
+          "mainExample": "The students were bored during the long speech.",
+          "example_ko": "학생들은 긴 연설 동안 지루해했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The students were _____ during the long speech.",
+            "blank_form": "bored",
+            "example_ko": "학생들은 긴 연설 동안 지루해했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bored",
+              "past": "bored"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tired",
+            "ko": "피곤한, 지친",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "exhausted",
+              "ko": "기진맥진한"
+            },
+            {
+              "en": "weary",
+              "ko": "지친"
+            },
+            {
+              "en": "sleepy",
+              "ko": "졸린"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "energetic",
+              "ko": "활기찬"
+            },
+            {
+              "en": "refreshed",
+              "ko": "상쾌한"
+            },
+            {
+              "en": "lively",
+              "ko": "활발한"
+            }
+          ],
+          "mainExample": "I was too tired to finish my homework.",
+          "example_ko": "나는 너무 피곤해서 숙제를 끝낼 수 없었다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "I was too _____ to finish my homework.",
+            "blank_form": "tired",
+            "example_ko": "나는 너무 피곤해서 숙제를 끝낼 수 없었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "tired",
+              "past": "tired"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "afraid",
+            "ko": "두려운, 겁이 나는",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "scared",
+              "ko": "무서운"
+            },
+            {
+              "en": "frightened",
+              "ko": "겁에 질린"
+            },
+            {
+              "en": "fearful",
+              "ko": "두려워하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "brave",
+              "ko": "용감한"
+            },
+            {
+              "en": "bold",
+              "ko": "대담한"
+            },
+            {
+              "en": "confident",
+              "ko": "자신 있는"
+            }
+          ],
+          "mainExample": "The little boy was afraid of the dark.",
+          "example_ko": "그 어린 소년은 어둠이 무서웠다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The little boy was _____ of the dark.",
+            "blank_form": "afraid",
+            "example_ko": "그 어린 소년은 어둠이 무서웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "afraid",
+              "past": "afraid"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "brave",
+            "ko": "용감한, 대담한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "courageous",
+              "ko": "용기 있는"
+            },
+            {
+              "en": "bold",
+              "ko": "대담한"
+            },
+            {
+              "en": "fearless",
+              "ko": "겁 없는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "afraid",
+              "ko": "두려운"
+            },
+            {
+              "en": "scared",
+              "ko": "무서운"
+            },
+            {
+              "en": "timid",
+              "ko": "소심한"
+            }
+          ],
+          "mainExample": "The brave firefighter saved the cat.",
+          "example_ko": "용감한 소방관이 고양이를 구했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ firefighter saved the cat.",
+            "blank_form": "brave",
+            "example_ko": "용감한 소방관이 고양이를 구했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "brave"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "nervous",
+            "ko": "긴장한, 초조한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "anxious",
+              "ko": "불안한"
+            },
+            {
+              "en": "worried",
+              "ko": "걱정하는"
+            },
+            {
+              "en": "tense",
+              "ko": "긴장한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "relaxed",
+              "ko": "편안한"
+            },
+            {
+              "en": "confident",
+              "ko": "자신 있는"
+            }
+          ],
+          "mainExample": "She felt nervous before the piano recital.",
+          "example_ko": "그녀는 피아노 연주회 전에 긴장했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "She felt _____ before the piano recital.",
+            "blank_form": "nervous",
+            "example_ko": "그녀는 피아노 연주회 전에 긴장했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "nervous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "calm",
+            "ko": "차분한, 평온한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "peaceful",
+              "ko": "평화로운"
+            },
+            {
+              "en": "relaxed",
+              "ko": "편안한"
+            },
+            {
+              "en": "quiet",
+              "ko": "조용한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "nervous",
+              "ko": "긴장한"
+            },
+            {
+              "en": "excited",
+              "ko": "흥분한"
+            },
+            {
+              "en": "worried",
+              "ko": "걱정하는"
+            }
+          ],
+          "mainExample": "Stay calm and take a deep breath.",
+          "example_ko": "침착하게 심호흡을 하세요.",
+          "difference": "",
+          "cloze": {
+            "sentence": "Stay _____ and take a deep breath.",
+            "blank_form": "calm",
+            "example_ko": "침착하게 심호흡을 하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "calm"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "proud",
+            "ko": "자랑스러운, 뿌듯한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "pleased",
+              "ko": "기쁜"
+            },
+            {
+              "en": "satisfied",
+              "ko": "만족한"
+            },
+            {
+              "en": "honored",
+              "ko": "영광스러운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ashamed",
+              "ko": "부끄러운"
+            },
+            {
+              "en": "embarrassed",
+              "ko": "당황한"
+            },
+            {
+              "en": "humble",
+              "ko": "겸손한"
+            }
+          ],
+          "mainExample": "Her parents were proud of her good grades.",
+          "example_ko": "부모님은 그녀의 좋은 성적이 자랑스러우셨다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "Her parents were _____ of her good grades.",
+            "blank_form": "proud",
+            "example_ko": "부모님은 그녀의 좋은 성적이 자랑스러우셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "proud",
+              "past": "proud"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "shy",
+            "ko": "수줍은, 부끄러운",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "timid",
+              "ko": "소심한"
+            },
+            {
+              "en": "bashful",
+              "ko": "수줍은"
+            },
+            {
+              "en": "reserved",
+              "ko": "내성적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bold",
+              "ko": "대담한"
+            },
+            {
+              "en": "confident",
+              "ko": "자신 있는"
+            },
+            {
+              "en": "outgoing",
+              "ko": "외향적인"
+            }
+          ],
+          "mainExample": "The shy girl hid behind her mother.",
+          "example_ko": "수줍은 소녀는 엄마 뒤에 숨었다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ girl hid behind her mother.",
+            "blank_form": "shy",
+            "example_ko": "수줍은 소녀는 엄마 뒤에 숨었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "shy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "lonely",
+            "ko": "외로운, 고독한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "alone",
+              "ko": "혼자인"
+            },
+            {
+              "en": "isolated",
+              "ko": "고립된"
+            },
+            {
+              "en": "homesick",
+              "ko": "향수병에 걸린"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "popular",
+              "ko": "인기 있는"
+            },
+            {
+              "en": "cheerful",
+              "ko": "쾌활한"
+            },
+            {
+              "en": "surrounded",
+              "ko": "둘러싸인"
+            }
+          ],
+          "mainExample": "He felt lonely in the new city.",
+          "example_ko": "그는 새 도시에서 외로움을 느꼈다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "He felt _____ in the new city.",
+            "blank_form": "lonely",
+            "example_ko": "그는 새 도시에서 외로움을 느꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "lonely"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "jealous",
+            "ko": "질투하는, 시기하는",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "envious",
+              "ko": "부러워하는"
+            },
+            {
+              "en": "covetous",
+              "ko": "탐내는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "generous",
+              "ko": "관대한"
+            },
+            {
+              "en": "content",
+              "ko": "만족한"
+            },
+            {
+              "en": "grateful",
+              "ko": "감사하는"
+            }
+          ],
+          "mainExample": "She was jealous of her friend's new bike.",
+          "example_ko": "그녀는 친구의 새 자전거가 부러웠다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "She was _____ of her friend's new bike.",
+            "blank_form": "jealous",
+            "example_ko": "그녀는 친구의 새 자전거가 부러웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "jealous",
+              "past": "jealous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "surprised",
+            "ko": "놀란, 깜짝 놀란",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "amazed",
+              "ko": "매우 놀란"
+            },
+            {
+              "en": "astonished",
+              "ko": "깜짝 놀란"
+            },
+            {
+              "en": "shocked",
+              "ko": "충격받은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "prepared",
+              "ko": "준비된"
+            },
+            {
+              "en": "expected",
+              "ko": "예상한"
+            },
+            {
+              "en": "calm",
+              "ko": "차분한"
+            }
+          ],
+          "mainExample": "We were surprised by the sudden gift.",
+          "example_ko": "우리는 갑작스러운 선물에 놀랐다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "We were _____ by the sudden gift.",
+            "blank_form": "surprised",
+            "example_ko": "우리는 갑작스러운 선물에 놀랐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "surprised",
+              "past": "surprised"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disappointed",
+            "ko": "실망한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "discouraged",
+              "ko": "낙담한"
+            },
+            {
+              "en": "upset",
+              "ko": "속상한"
+            },
+            {
+              "en": "frustrated",
+              "ko": "좌절한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pleased",
+              "ko": "기쁜"
+            },
+            {
+              "en": "satisfied",
+              "ko": "만족한"
+            },
+            {
+              "en": "delighted",
+              "ko": "매우 기쁜"
+            }
+          ],
+          "mainExample": "The fans were disappointed with the movie.",
+          "example_ko": "팬들은 그 영화에 실망했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The fans were _____ with the movie.",
+            "blank_form": "disappointed",
+            "example_ko": "팬들은 그 영화에 실망했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disappointed",
+              "past": "disappointed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "worried",
+            "ko": "걱정하는, 불안한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "anxious",
+              "ko": "불안한"
+            },
+            {
+              "en": "concerned",
+              "ko": "걱정하는"
+            },
+            {
+              "en": "uneasy",
+              "ko": "불편한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "relaxed",
+              "ko": "편안한"
+            },
+            {
+              "en": "relieved",
+              "ko": "안도하는"
+            }
+          ],
+          "mainExample": "My mother was worried about my health.",
+          "example_ko": "어머니는 내 건강을 걱정하셨다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "My mother was _____ about my health.",
+            "blank_form": "worried",
+            "example_ko": "어머니는 내 건강을 걱정하셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "worried",
+              "past": "worried"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "embarrassed",
+            "ko": "당황한, 부끄러운",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "ashamed",
+              "ko": "부끄러운"
+            },
+            {
+              "en": "awkward",
+              "ko": "어색한"
+            },
+            {
+              "en": "humiliated",
+              "ko": "굴욕감을 느낀"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "proud",
+              "ko": "자랑스러운"
+            },
+            {
+              "en": "confident",
+              "ko": "자신 있는"
+            },
+            {
+              "en": "comfortable",
+              "ko": "편안한"
+            }
+          ],
+          "mainExample": "I was embarrassed by my mistake on stage.",
+          "example_ko": "나는 무대에서 실수해서 부끄러웠다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "I was _____ by my mistake on stage.",
+            "blank_form": "embarrassed",
+            "example_ko": "나는 무대에서 실수해서 부끄러웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "embarrassed",
+              "past": "embarrassed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "grateful",
+            "ko": "감사하는, 고마워하는",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "thankful",
+              "ko": "고마운"
+            },
+            {
+              "en": "appreciative",
+              "ko": "감사하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ungrateful",
+              "ko": "배은망덕한"
+            },
+            {
+              "en": "unthankful",
+              "ko": "고마움을 모르는"
+            }
+          ],
+          "mainExample": "We are grateful for your kind help.",
+          "example_ko": "우리는 당신의 친절한 도움에 감사합니다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "We are _____ for your kind help.",
+            "blank_form": "grateful",
+            "example_ko": "우리는 당신의 친절한 도움에 감사합니다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "grateful",
+              "past": "grateful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "curious",
+            "ko": "호기심 많은, 궁금한",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "interested",
+              "ko": "관심 있는"
+            },
+            {
+              "en": "eager",
+              "ko": "열망하는"
+            },
+            {
+              "en": "inquisitive",
+              "ko": "알고 싶어 하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "indifferent",
+              "ko": "무관심한"
+            },
+            {
+              "en": "bored",
+              "ko": "지루한"
+            },
+            {
+              "en": "uninterested",
+              "ko": "관심 없는"
+            }
+          ],
+          "mainExample": "The curious boy asked many questions.",
+          "example_ko": "호기심 많은 소년은 많은 질문을 했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ boy asked many questions.",
+            "blank_form": "curious",
+            "example_ko": "호기심 많은 소년은 많은 질문을 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "curious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interested",
+            "ko": "관심 있는, 흥미 있는",
+            "priority": 3
+          },
+          "synonyms": [
+            {
+              "en": "curious",
+              "ko": "호기심 있는"
+            },
+            {
+              "en": "eager",
+              "ko": "열망하는"
+            },
+            {
+              "en": "fascinated",
+              "ko": "매료된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bored",
+              "ko": "지루한"
+            },
+            {
+              "en": "indifferent",
+              "ko": "무관심한"
+            },
+            {
+              "en": "uninterested",
+              "ko": "관심 없는"
+            }
+          ],
+          "mainExample": "I am interested in space science.",
+          "example_ko": "나는 우주 과학에 관심이 있다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "I am _____ in space science.",
+            "blank_form": "interested",
+            "example_ko": "나는 우주 과학에 관심이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "interested",
+              "past": "interested"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hopeful",
+            "ko": "희망에 찬",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "optimistic",
+              "ko": "낙관적인"
+            },
+            {
+              "en": "confident",
+              "ko": "자신 있는"
+            },
+            {
+              "en": "positive",
+              "ko": "긍정적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hopeless",
+              "ko": "절망적인"
+            },
+            {
+              "en": "pessimistic",
+              "ko": "비관적인"
+            },
+            {
+              "en": "desperate",
+              "ko": "절망한"
+            }
+          ],
+          "mainExample": "She stayed hopeful during hard times.",
+          "example_ko": "그녀는 힘든 시기에도 희망을 잃지 않았다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "She stayed _____ during hard times.",
+            "blank_form": "hopeful",
+            "example_ko": "그녀는 힘든 시기에도 희망을 잃지 않았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hopeful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "miserable",
+            "ko": "비참한, 불행한",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "unhappy",
+              "ko": "불행한"
+            },
+            {
+              "en": "gloomy",
+              "ko": "우울한"
+            },
+            {
+              "en": "depressed",
+              "ko": "우울한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "happy",
+              "ko": "행복한"
+            },
+            {
+              "en": "cheerful",
+              "ko": "쾌활한"
+            },
+            {
+              "en": "joyful",
+              "ko": "즐거운"
+            }
+          ],
+          "mainExample": "He felt miserable on the rainy day.",
+          "example_ko": "그는 비 오는 날 비참하게 느꼈다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "He felt _____ on the rainy day.",
+            "blank_form": "miserable",
+            "example_ko": "그는 비 오는 날 비참하게 느꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "miserable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "relieved",
+            "ko": "안도하는, 후련한",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "comforted",
+              "ko": "위로받은"
+            },
+            {
+              "en": "reassured",
+              "ko": "안심한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "worried",
+              "ko": "걱정하는"
+            },
+            {
+              "en": "anxious",
+              "ko": "불안한"
+            },
+            {
+              "en": "stressed",
+              "ko": "스트레스받은"
+            }
+          ],
+          "mainExample": "I was relieved when the test was over.",
+          "example_ko": "시험이 끝나서 안도했다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "I was _____ when the test was over.",
+            "blank_form": "relieved",
+            "example_ko": "시험이 끝나서 안도했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "relieved",
+              "past": "relieved"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "confident",
+            "ko": "자신 있는, 확신하는",
+            "priority": 2
+          },
+          "synonyms": [
+            {
+              "en": "sure",
+              "ko": "확신하는"
+            },
+            {
+              "en": "bold",
+              "ko": "대담한"
+            },
+            {
+              "en": "self-assured",
+              "ko": "자신감 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shy",
+              "ko": "수줍은"
+            },
+            {
+              "en": "timid",
+              "ko": "소심한"
+            },
+            {
+              "en": "insecure",
+              "ko": "불안한"
+            }
+          ],
+          "mainExample": "She felt confident before the speech.",
+          "example_ko": "그녀는 연설 전에 자신감을 느꼈다.",
+          "difference": "",
+          "cloze": {
+            "sentence": "She felt _____ before the speech.",
+            "blank_form": "confident",
+            "example_ko": "그녀는 연설 전에 자신감을 느꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "confident"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1294 @@
+{
+  "description": "중등 -en 접미어(형용사→동사) — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-en",
+    "meaning_ko": "~하게 하다, ~해지다 (동사형)",
+    "note_ko": "-en은 형용사에 붙어 '~하게 하다', '~해지다'의 뜻을 나타내는 동사 접미어입니다. wide(넓은) + en→widen(넓히다), soft(부드러운) + en→soften(부드럽게 하다), short(짧은) + en→shorten(짧게 하다)처럼 상태·정도를 바꾸는 동작을 나타냅니다. en- 접두어(enter, enable)와 달리, 이 -en은 어근 뒤에 붙는 접미어입니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_en",
+      "grade": "middle",
+      "name_ko": "-en 접미어 (동사)",
+      "name_en": "Suffix -en (verbs)",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "verb",
+      "words": [
+        {
+          "en": "widen",
+          "ko": "넓히다, 넓어지다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Workers widen the road before the festival.",
+          "example_ko": "노동자들은 축제 전에 도로를 넓힌다."
+        },
+        {
+          "en": "deepen",
+          "ko": "깊게 하다, 깊어지다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Rain deepens the stream overnight.",
+          "example_ko": "비는 밤새 시내를 더 깊게 만든다."
+        },
+        {
+          "en": "soften",
+          "ko": "부드럽게 하다, 부드러워지다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Heat softens the butter in minutes.",
+          "example_ko": "열은 몇 분 만에 버터를 부드럽게 한다."
+        },
+        {
+          "en": "strengthen",
+          "ko": "강화하다, 강해지다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Exercise strengthens your muscles.",
+          "example_ko": "운동은 근육을 강화한다."
+        },
+        {
+          "en": "shorten",
+          "ko": "짧게 하다, 짧아지다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Editors shorten the article for the magazine.",
+          "example_ko": "편집자들은 잡지를 위해 기사를 짧게 한다."
+        },
+        {
+          "en": "sharpen",
+          "ko": "날카롭게 하다, 예리해지다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Students sharpen their pencils before class.",
+          "example_ko": "학생들은 수업 전에 연필을 날카롭게 한다."
+        },
+        {
+          "en": "brighten",
+          "ko": "밝게 하다, 밝아지다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Sunshine brightens the classroom each morning.",
+          "example_ko": "햇빛은 매일 아침 교실을 밝게 한다."
+        },
+        {
+          "en": "darken",
+          "ko": "어둡게 하다, 어두워지다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Clouds darken the sky before the storm.",
+          "example_ko": "구름은 폭풍 전에 하늘을 어둡게 한다."
+        },
+        {
+          "en": "lighten",
+          "ko": "가볍게 하다, 밝게 하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Fresh paint lightens the old hallway.",
+          "example_ko": "새 페인트는 낡은 복도를 밝게 한다."
+        },
+        {
+          "en": "thicken",
+          "ko": "두껍게 하다, 걸쭉해지다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Cold air thickens the fog near the river.",
+          "example_ko": "찬 공기는 강가 근처 안개를 더 짙게 만든다."
+        },
+        {
+          "en": "loosen",
+          "ko": "느슨하게 하다, 풀리다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Workers loosen the bolts before loading the truck.",
+          "example_ko": "노동자들은 트럭에 싣기 전에 볼트를 푼다."
+        },
+        {
+          "en": "tighten",
+          "ko": "단단히 조이다, 조여지다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Runners tighten their shoelaces before the race.",
+          "example_ko": "달리기 선수들은 경주 전에 신발 끈을 조인다."
+        },
+        {
+          "en": "weaken",
+          "ko": "약하게 하다, 약해지다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Illness weakens the patient for several days.",
+          "example_ko": "병은 환자를 며칠 동안 약하게 만든다."
+        },
+        {
+          "en": "ripen",
+          "ko": "익다, 익히다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Tomatoes ripen faster in warm sunlight.",
+          "example_ko": "토마토는 따뜻한 햇빛에서 더 빨리 익는다."
+        },
+        {
+          "en": "flatten",
+          "ko": "평평하게 하다, 납작해지다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Rollers flatten the dough on the counter.",
+          "example_ko": "롤러는 조리대 위 반죽을 평평하게 한다."
+        },
+        {
+          "en": "broaden",
+          "ko": "넓히다, 넓어지다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Travel broadens your view of the world.",
+          "example_ko": "여행은 세상에 대한 시야를 넓힌다."
+        },
+        {
+          "en": "lengthen",
+          "ko": "길게 하다, 길어지다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Dancers lengthen their steps during practice.",
+          "example_ko": "무용수들은 연습 중에 걸음을 길게 한다."
+        },
+        {
+          "en": "hasten",
+          "ko": "서두르다, 재촉하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Urgent news hastens their decision.",
+          "example_ko": "긴급한 소식은 그들의 결정을 재촉한다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "widen",
+            "ko": "넓히다, 넓어지다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "wide(넓은) + en(~하게 하다) = 넓히다",
+            "parts": [
+              {
+                "form": "wide",
+                "role": "root",
+                "meaning_ko": "넓은"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Workers widen the road before the festival.",
+          "example_ko": "노동자들은 축제 전에 도로를 넓힌다.",
+          "synonyms": [
+            {
+              "en": "broaden",
+              "ko": "넓히다"
+            },
+            {
+              "en": "expand",
+              "ko": "확장하다"
+            },
+            {
+              "en": "stretch",
+              "ko": "늘리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "narrow",
+              "ko": "좁히다"
+            },
+            {
+              "en": "shrink",
+              "ko": "줄이다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Workers _____ the road before the festival.",
+            "blank_form": "widen",
+            "example_ko": "노동자들은 축제 전에 도로를 넓힌다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "widen",
+              "third_singular": "widens",
+              "past": "widened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "deepen",
+            "ko": "깊게 하다, 깊어지다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "deep(깊은) + en(~하게 하다) = 깊게 하다",
+            "parts": [
+              {
+                "form": "deep",
+                "role": "root",
+                "meaning_ko": "깊은"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Rain deepens the stream overnight.",
+          "example_ko": "비는 밤새 시내를 더 깊게 만든다.",
+          "synonyms": [
+            {
+              "en": "intensify",
+              "ko": "심화시키다"
+            },
+            {
+              "en": "strengthen",
+              "ko": "강화하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shallow",
+              "ko": "얕게 하다"
+            },
+            {
+              "en": "lessen",
+              "ko": "줄이다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rain _____ the stream overnight.",
+            "blank_form": "deepens",
+            "example_ko": "비는 밤새 시내를 더 깊게 만든다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "deepen",
+              "third_singular": "deepens",
+              "past": "deepened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "soften",
+            "ko": "부드럽게 하다, 부드러워지다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "soft(부드러운) + en(~하게 하다) = 부드럽게 하다",
+            "parts": [
+              {
+                "form": "soft",
+                "role": "root",
+                "meaning_ko": "부드러운"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Heat softens the butter in minutes.",
+          "example_ko": "열은 몇 분 만에 버터를 부드럽게 한다.",
+          "synonyms": [
+            {
+              "en": "mellow",
+              "ko": "부드럽게 하다"
+            },
+            {
+              "en": "ease",
+              "ko": "완화하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "harden",
+              "ko": "딱딱하게 하다"
+            },
+            {
+              "en": "stiffen",
+              "ko": "굳게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Heat _____ the butter in minutes.",
+            "blank_form": "softens",
+            "example_ko": "열은 몇 분 만에 버터를 부드럽게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "soften",
+              "third_singular": "softens",
+              "past": "softened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "strengthen",
+            "ko": "강화하다, 강해지다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "strong(강한) + en(~하게 하다) = 강화하다",
+            "parts": [
+              {
+                "form": "strong",
+                "role": "root",
+                "meaning_ko": "강한"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Exercise strengthens your muscles.",
+          "example_ko": "운동은 근육을 강화한다.",
+          "synonyms": [
+            {
+              "en": "reinforce",
+              "ko": "강화하다"
+            },
+            {
+              "en": "fortify",
+              "ko": "견고하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "weaken",
+              "ko": "약화하다"
+            },
+            {
+              "en": "undermine",
+              "ko": "약화시키다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Exercise _____ your muscles.",
+            "blank_form": "strengthens",
+            "example_ko": "운동은 근육을 강화한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "strengthen",
+              "third_singular": "strengthens",
+              "past": "strengthened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "shorten",
+            "ko": "짧게 하다, 짧아지다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "short(짧은) + en(~하게 하다) = 짧게 하다",
+            "parts": [
+              {
+                "form": "short",
+                "role": "root",
+                "meaning_ko": "짧은"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Editors shorten the article for the magazine.",
+          "example_ko": "편집자들은 잡지를 위해 기사를 짧게 한다.",
+          "synonyms": [
+            {
+              "en": "cut",
+              "ko": "줄이다"
+            },
+            {
+              "en": "reduce",
+              "ko": "단축하다"
+            },
+            {
+              "en": "trim",
+              "ko": "다듬다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lengthen",
+              "ko": "길게 하다"
+            },
+            {
+              "en": "extend",
+              "ko": "늘리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Editors _____ the article for the magazine.",
+            "blank_form": "shorten",
+            "example_ko": "편집자들은 잡지를 위해 기사를 짧게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "shorten",
+              "third_singular": "shortens",
+              "past": "shortened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sharpen",
+            "ko": "날카롭게 하다, 예리해지다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sharp(날카로운) + en(~하게 하다) = 날카롭게 하다",
+            "parts": [
+              {
+                "form": "sharp",
+                "role": "root",
+                "meaning_ko": "날카로운"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Students sharpen their pencils before class.",
+          "example_ko": "학생들은 수업 전에 연필을 날카롭게 한다.",
+          "synonyms": [
+            {
+              "en": "hone",
+              "ko": "갈다"
+            },
+            {
+              "en": "grind",
+              "ko": "갈다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dull",
+              "ko": "무디게 하다"
+            },
+            {
+              "en": "blunt",
+              "ko": "무디게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students _____ their pencils before class.",
+            "blank_form": "sharpen",
+            "example_ko": "학생들은 수업 전에 연필을 날카롭게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "sharpen",
+              "third_singular": "sharpens",
+              "past": "sharpened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "brighten",
+            "ko": "밝게 하다, 밝아지다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bright(밝은) + en(~하게 하다) = 밝게 하다",
+            "parts": [
+              {
+                "form": "bright",
+                "role": "root",
+                "meaning_ko": "밝은"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Sunshine brightens the classroom each morning.",
+          "example_ko": "햇빛은 매일 아침 교실을 밝게 한다.",
+          "synonyms": [
+            {
+              "en": "lighten",
+              "ko": "밝게 하다"
+            },
+            {
+              "en": "gladden",
+              "ko": "기쁘게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "darken",
+              "ko": "어둡게 하다"
+            },
+            {
+              "en": "dim",
+              "ko": "흐리게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Sunshine _____ the classroom each morning.",
+            "blank_form": "brightens",
+            "example_ko": "햇빛은 매일 아침 교실을 밝게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "brighten",
+              "third_singular": "brightens",
+              "past": "brightened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "darken",
+            "ko": "어둡게 하다, 어두워지다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dark(어두운) + en(~하게 하다) = 어둡게 하다",
+            "parts": [
+              {
+                "form": "dark",
+                "role": "root",
+                "meaning_ko": "어두운"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Clouds darken the sky before the storm.",
+          "example_ko": "구름은 폭풍 전에 하늘을 어둡게 한다.",
+          "synonyms": [
+            {
+              "en": "dim",
+              "ko": "흐리게 하다"
+            },
+            {
+              "en": "blacken",
+              "ko": "검게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "brighten",
+              "ko": "밝게 하다"
+            },
+            {
+              "en": "lighten",
+              "ko": "밝게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Clouds _____ the sky before the storm.",
+            "blank_form": "darken",
+            "example_ko": "구름은 폭풍 전에 하늘을 어둡게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "darken",
+              "third_singular": "darkens",
+              "past": "darkened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "lighten",
+            "ko": "가볍게 하다, 밝게 하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "light(가벼운·밝은) + en(~하게 하다) = 가볍게·밝게 하다",
+            "parts": [
+              {
+                "form": "light",
+                "role": "root",
+                "meaning_ko": "가벼운, 밝은"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Fresh paint lightens the old hallway.",
+          "example_ko": "새 페인트는 낡은 복도를 밝게 한다.",
+          "synonyms": [
+            {
+              "en": "brighten",
+              "ko": "밝게 하다"
+            },
+            {
+              "en": "ease",
+              "ko": "완화하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "darken",
+              "ko": "어둡게 하다"
+            },
+            {
+              "en": "burden",
+              "ko": "무겁게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fresh paint _____ the old hallway.",
+            "blank_form": "lightens",
+            "example_ko": "새 페인트는 낡은 복도를 밝게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "lighten",
+              "third_singular": "lightens",
+              "past": "lightened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "thicken",
+            "ko": "두껍게 하다, 걸쭉해지다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "thick(두꺼운) + en(~하게 하다) = 두껍게 하다",
+            "parts": [
+              {
+                "form": "thick",
+                "role": "root",
+                "meaning_ko": "두꺼운"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Cold air thickens the fog near the river.",
+          "example_ko": "찬 공기는 강가 근처 안개를 더 짙게 만든다.",
+          "synonyms": [
+            {
+              "en": "solidify",
+              "ko": "굳게 하다"
+            },
+            {
+              "en": "concentrate",
+              "ko": "농축하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "thin",
+              "ko": "묽게 하다"
+            },
+            {
+              "en": "dilute",
+              "ko": "묽게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Cold air _____ the fog near the river.",
+            "blank_form": "thickens",
+            "example_ko": "찬 공기는 강가 근처 안개를 더 짙게 만든다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "thicken",
+              "third_singular": "thickens",
+              "past": "thickened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "loosen",
+            "ko": "느슨하게 하다, 풀리다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "loose(헐거운) + en(~하게 하다) = 느슨하게 하다",
+            "parts": [
+              {
+                "form": "loose",
+                "role": "root",
+                "meaning_ko": "헐거운, 느슨한"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Workers loosen the bolts before loading the truck.",
+          "example_ko": "노동자들은 트럭에 싣기 전에 볼트를 푼다.",
+          "synonyms": [
+            {
+              "en": "relax",
+              "ko": "풀다"
+            },
+            {
+              "en": "untie",
+              "ko": "풀다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "tighten",
+              "ko": "조이다"
+            },
+            {
+              "en": "fasten",
+              "ko": "고정하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Workers _____ the bolts before loading the truck.",
+            "blank_form": "loosen",
+            "example_ko": "노동자들은 트럭에 싣기 전에 볼트를 푼다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "loosen",
+              "third_singular": "loosens",
+              "past": "loosened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tighten",
+            "ko": "단단히 조이다, 조여지다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tight(단단한) + en(~하게 하다) = 단단히 조이다",
+            "parts": [
+              {
+                "form": "tight",
+                "role": "root",
+                "meaning_ko": "단단한, 꽉 조인"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Runners tighten their shoelaces before the race.",
+          "example_ko": "달리기 선수들은 경주 전에 신발 끈을 조인다.",
+          "synonyms": [
+            {
+              "en": "fasten",
+              "ko": "조이다"
+            },
+            {
+              "en": "secure",
+              "ko": "고정하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "loosen",
+              "ko": "느슨하게 하다"
+            },
+            {
+              "en": "relax",
+              "ko": "풀다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Runners _____ their shoelaces before the race.",
+            "blank_form": "tighten",
+            "example_ko": "달리기 선수들은 경주 전에 신발 끈을 조인다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "tighten",
+              "third_singular": "tightens",
+              "past": "tightened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "weaken",
+            "ko": "약하게 하다, 약해지다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "weak(약한) + en(~하게 하다) = 약하게 하다",
+            "parts": [
+              {
+                "form": "weak",
+                "role": "root",
+                "meaning_ko": "약한"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Illness weakens the patient for several days.",
+          "example_ko": "병은 환자를 며칠 동안 약하게 만든다.",
+          "synonyms": [
+            {
+              "en": "reduce",
+              "ko": "약화시키다"
+            },
+            {
+              "en": "undermine",
+              "ko": "약화시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "strengthen",
+              "ko": "강화하다"
+            },
+            {
+              "en": "fortify",
+              "ko": "견고하게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Illness _____ the patient for several days.",
+            "blank_form": "weakens",
+            "example_ko": "병은 환자를 며칠 동안 약하게 만든다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "weaken",
+              "third_singular": "weakens",
+              "past": "weakened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "ripen",
+            "ko": "익다, 익히다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ripe(익은) + en(~하게 하다) = 익다",
+            "parts": [
+              {
+                "form": "ripe",
+                "role": "root",
+                "meaning_ko": "익은"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Tomatoes ripen faster in warm sunlight.",
+          "example_ko": "토마토는 따뜻한 햇빛에서 더 빨리 익는다.",
+          "synonyms": [
+            {
+              "en": "mature",
+              "ko": "숙성되다"
+            },
+            {
+              "en": "mellow",
+              "ko": "숙성되다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "spoil",
+              "ko": "상하다"
+            },
+            {
+              "en": "rot",
+              "ko": "썩다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Tomatoes _____ faster in warm sunlight.",
+            "blank_form": "ripen",
+            "example_ko": "토마토는 따뜻한 햇빛에서 더 빨리 익는다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "ripen",
+              "third_singular": "ripens",
+              "past": "ripened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "flatten",
+            "ko": "평평하게 하다, 납작해지다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "flat(평평한) + en(~하게 하다) = 평평하게 하다",
+            "parts": [
+              {
+                "form": "flat",
+                "role": "root",
+                "meaning_ko": "평평한"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Rollers flatten the dough on the counter.",
+          "example_ko": "롤러는 조리대 위 반죽을 평평하게 한다.",
+          "synonyms": [
+            {
+              "en": "level",
+              "ko": "평평하게 하다"
+            },
+            {
+              "en": "smooth",
+              "ko": "평탄하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "raise",
+              "ko": "올리다"
+            },
+            {
+              "en": "bulge",
+              "ko": "부풀다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rollers _____ the dough on the counter.",
+            "blank_form": "flatten",
+            "example_ko": "롤러는 조리대 위 반죽을 평평하게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "flatten",
+              "third_singular": "flattens",
+              "past": "flattened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "broaden",
+            "ko": "넓히다, 넓어지다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "broad(넓은) + en(~하게 하다) = 넓히다",
+            "parts": [
+              {
+                "form": "broad",
+                "role": "root",
+                "meaning_ko": "넓은"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Travel broadens your view of the world.",
+          "example_ko": "여행은 세상에 대한 시야를 넓힌다.",
+          "synonyms": [
+            {
+              "en": "widen",
+              "ko": "넓히다"
+            },
+            {
+              "en": "expand",
+              "ko": "확장하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "narrow",
+              "ko": "좁히다"
+            },
+            {
+              "en": "limit",
+              "ko": "제한하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Travel _____ your view of the world.",
+            "blank_form": "broadens",
+            "example_ko": "여행은 세상에 대한 시야를 넓힌다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "broaden",
+              "third_singular": "broadens",
+              "past": "broadened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "lengthen",
+            "ko": "길게 하다, 길어지다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "long(긴) + en(~하게 하다) = 길게 하다",
+            "parts": [
+              {
+                "form": "long",
+                "role": "root",
+                "meaning_ko": "긴"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~해지다"
+              }
+            ]
+          },
+          "mainExample": "Dancers lengthen their steps during practice.",
+          "example_ko": "무용수들은 연습 중에 걸음을 길게 한다.",
+          "synonyms": [
+            {
+              "en": "extend",
+              "ko": "늘리다"
+            },
+            {
+              "en": "prolong",
+              "ko": "연장하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shorten",
+              "ko": "짧게 하다"
+            },
+            {
+              "en": "cut",
+              "ko": "줄이다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Dancers _____ their steps during practice.",
+            "blank_form": "lengthen",
+            "example_ko": "무용수들은 연습 중에 걸음을 길게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "lengthen",
+              "third_singular": "lengthens",
+              "past": "lengthened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hasten",
+            "ko": "서두르다, 재촉하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "haste(서두름) + en(~하게 하다) = 서두르다",
+            "parts": [
+              {
+                "form": "haste",
+                "role": "root",
+                "meaning_ko": "서두름, 급함"
+              },
+              {
+                "form": "en",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Urgent news hastens their decision.",
+          "example_ko": "긴급한 소식은 그들의 결정을 재촉한다.",
+          "synonyms": [
+            {
+              "en": "hurry",
+              "ko": "서두르다"
+            },
+            {
+              "en": "rush",
+              "ko": "재촉하다"
+            },
+            {
+              "en": "accelerate",
+              "ko": "빠르게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "delay",
+              "ko": "지연시키다"
+            },
+            {
+              "en": "slow",
+              "ko": "늦추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Urgent news _____ their decision.",
+            "blank_form": "hastens",
+            "example_ko": "긴급한 소식은 그들의 결정을 재촉한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hasten",
+              "third_singular": "hastens",
+              "past": "hastened"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

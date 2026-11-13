@@ -1,0 +1,260 @@
+{
+ "figureId": "FG-IHEA-02",
+ "canvas": [
+  1600,
+  994
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "에너지",
+   "x": 0.1344,
+   "y": 0.0654,
+   "size": 0.03219,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응물",
+   "x": 0.225,
+   "y": 0.3592,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생성물",
+   "x": 0.5062,
+   "y": 0.1137,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열을 흡수함",
+   "x": 0.2375,
+   "y": 0.2404,
+   "size": 0.03421,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 내려감",
+   "x": 0.8187,
+   "y": 0.0654,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응",
+   "x": 0.1281,
+   "y": 0.5288,
+   "size": 0.03219,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나타내는 식 또는 설명",
+   "x": 0.3987,
+   "y": 0.5288,
+   "size": 0.03219,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "관찰되는 현상",
+   "x": 0.7131,
+   "y": 0.5288,
+   "size": 0.03219,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지의\n이동",
+   "x": 0.9213,
+   "y": 0.5288,
+   "size": 0.03219,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "냉각 팩",
+   "x": 0.1281,
+   "y": 0.6258,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질산 암모늄이 물에 녹음",
+   "x": 0.3987,
+   "y": 0.6258,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "팩이 차가워짐",
+   "x": 0.7131,
+   "y": 0.6258,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡수",
+   "x": 0.9213,
+   "y": 0.6258,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수산화 바륨 + 염화\n암모늄",
+   "x": 0.1281,
+   "y": 0.7227,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "두 고체를 섞음",
+   "x": 0.3987,
+   "y": 0.7227,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 크게 내려감",
+   "x": 0.7131,
+   "y": 0.7227,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡수",
+   "x": 0.9213,
+   "y": 0.7227,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "탄산수소 나트륨의\n가열 분해",
+   "x": 0.1281,
+   "y": 0.8406,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2NaHCO₃ → Na₂CO₃ + H₂O +\nCO₂",
+   "x": 0.3987,
+   "y": 0.8406,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열을 계속 공급해야 함",
+   "x": 0.7131,
+   "y": 0.8406,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡수",
+   "x": 0.9213,
+   "y": 0.8406,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성",
+   "x": 0.1281,
+   "y": 0.9376,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "x": 0.3987,
+   "y": 0.9376,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지가 필요함",
+   "x": 0.7131,
+   "y": 0.9376,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡수",
+   "x": 0.9213,
+   "y": 0.9376,
+   "size": 0.03219,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

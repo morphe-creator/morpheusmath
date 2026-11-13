@@ -1,0 +1,1107 @@
+{
+  "id": "E-GR-D-52M-T",
+  "familyId": "E-GR-D-52M",
+  "titleKo": "64 관계대명사4",
+  "subtitleKo": "whose · 선행사와 뒤 명사의 소유·관련 관계를 연결하다",
+  "goalKo": "whose는 선행사 자체를 관계절의 주어·목적어로 넣는 것이 아니라, 선행사와 관계절 안의 명사를 “선행사의 + 명사” 관계로 연결합니다. whose + 명사를 한 덩어리로 읽고, 그 전체가 관계절에서 주어인지 목적어인지 확인합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "whose가 선행사 자체를 관계절의 주어·목적어로 넣는 것이 아니라, 선행사와 관계절 안의 명사 사이의 소유·관련 관계를 연결한다는 원리를 이해합니다.",
+        "whose를 혼자 떼어 보기보다 whose + 명사를 하나의 덩어리로 읽습니다. 그 전체가 관계절 안에서 주어가 될 수도 있고 목적어가 될 수도 있습니다.",
+        "주격·목적격 관계대명사와 소유격 whose를 선행사를 관계절 안에 복원하는 방식으로 비교합니다.",
+        "whose의 소유 관계는 물건의 소유뿐 아니라 가족·이름·부분·제품처럼 넓은 관련 관계까지 포함하고, 사람뿐 아니라 사물·단체 선행사에도 쓸 수 있습니다.",
+        "whose와 who's를 구분하고, whose 뒤에 또 다른 소유격이나 관사를 겹쳐 쓰지 않습니다. 관계절 동사의 수일치는 선행사가 아니라 관계절 안의 실제 주어를 기준으로 합니다.",
+        "한 줄 정리 : whose는 선행사와 관계절 안의 명사를 “선행사의 + 명사” 관계로 연결합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "<<The girl whose father is a doctor is my friend.>>  →  중심: The girl is my friend. / 설명: whose father is a doctor",
+        "관계절 안의 주어는 girl이 아니라 father입니다. 하지만 father는 앞의 the girl과 관련되어 있습니다. 원래 관계는 her father, 즉 the girl's father입니다.",
+        "<<The student whose name I forgot called me.>>  →  whose name = the student's name. 관계절 안에서는 I forgot ___의 목적어입니다.",
+        "한 줄 정리 : 선행사 자체가 아니라 “선행사의 + 명사”가 관계절 안에 필요할 때 whose를 생각합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 주격·목적격에서 소유격으로 확장하기",
+      "paragraphs": [
+        "주격: the girl sings → the girl who sings.  목적격: I met the girl → the girl who I met.",
+        "소유격: the girl's father is a doctor → the girl whose father is a doctor.",
+        "61에서는 선행사 자체를 관계절 안에 넣어 주어인지 목적어인지 확인했습니다. 이번에는 “선행사의 + 명사”라는 관계가 필요한지 확인합니다.",
+        "whose는 반드시 뒤의 명사와 함께 읽습니다. [whose father] / [whose name] / [whose roof]처럼 한 덩어리로 묶습니다.",
+        "한 줄 정리 : 선행사 자체가 아니라 선행사와 연결된 명사가 필요하면 whose입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52m-a1",
+          "prompt": "whose가 연결하는 관계는?",
+          "sentence": "The girl whose father is a doctor is my friend.",
+          "options": [
+            "girl과 father의 소유·가족 관계",
+            "girl이 father의 목적어",
+            "father가 girl을 수식하지 않음",
+            "시간 관계"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  girl과 father의 소유·가족 관계",
+          "explanation": "whose father = the girl's father입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-a2",
+          "prompt": "선행사는?",
+          "sentence": "The house whose roof is red is mine.",
+          "options": [
+            "roof",
+            "the house",
+            "red",
+            "whose"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  the house",
+          "explanation": "roof의 “무엇의 지붕?”이 the house와 연결됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-a3",
+          "prompt": "whose의 소유 관계에 대한 설명으로 알맞은 것은?",
+          "sentence": "whose father / whose name / whose roof",
+          "options": [
+            "돈으로 살 수 있는 실제 물건의 소유만 가능하다",
+            "사람 선행사에만 가능하고 사물 선행사는 쓸 수 없다",
+            "가족·이름·부분·소속 같은 관련 관계도 포함",
+            "whose는 항상 목적어만 잇고 주어는 안 된다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  가족·이름·부분·소속 같은 관련 관계도 포함",
+          "explanation": "넓은 “~의” 관계를 나타낼 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. whose + 명사는 주어일 수도 목적어일 수도 있다",
+      "paragraphs": [
+        "주어: <<The boy whose bicycle was stolen called the police.>>  →  관계절 주어 = whose bicycle / 동사 = was stolen",
+        "주어: <<The girl whose parents live in Busan studies hard.>>  →  whose parents가 live의 주어. 수일치는 parents를 따릅니다.",
+        "목적어: <<The student whose name I forgot called me.>>  →  I → forgot → whose name",
+        "목적어: <<I met a writer whose books many students read.>>  →  many students → read → whose books",
+        "“whose + 명사는 항상 관계절의 주어”라고 외우면 안 됩니다. 소유 관계를 표시하는 것은 whose이고, whose + 명사 전체가 관계절 안에서 실제 필요한 자리를 맡습니다.",
+        "한 줄 정리 : whose는 소유 관계를 표시하고, whose + 명사의 문장 성분은 관계절 구조를 보고 판단합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52m-c1",
+          "prompt": "whose father는?",
+          "sentence": "The girl whose father is a doctor is my friend.",
+          "options": [
+            "관계절의 목적어",
+            "중심절의 동사",
+            "부사",
+            "관계절의 주어"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  관계절의 주어",
+          "explanation": "father가 is a doctor의 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-c2",
+          "prompt": "whose name은?",
+          "sentence": "The student whose name I forgot called me.",
+          "options": [
+            "forgot의 목적어",
+            "forgot의 주어",
+            "중심절 주어",
+            "시간 표현"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  forgot의 목적어",
+          "explanation": "I forgot the student's name의 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-c3",
+          "prompt": "whose + 명사는 항상 관계절의 주어이다.",
+          "sentence": "whose father is / whose name I forgot",
+          "options": [
+            "맞다",
+            "아니다",
+            "사람만 그렇다",
+            "사물만 그렇다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  아니다",
+          "explanation": "관계절 안에서 목적어 역할도 할 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 소유는 넓고, whose는 사람만이 아니다",
+      "paragraphs": [
+        "가족: <<The girl whose father is a doctor is my friend.>>  /  이름: <<The student whose name I forgot called me.>>",
+        "회사와 제품: <<The company whose products are popular is growing quickly.>>  /  전체와 부분: <<The house whose roof is red is mine.>>",
+        "whose의 “소유”는 돈을 주고 가진 물건만 뜻하지 않습니다. 앞의 대상과 뒤 명사가 자연스럽게 “~의” 관계로 연결되는지를 봅니다.",
+        "사물에서는 of which 같은 구조도 가능하지만, whose 역시 자연스럽고 널리 사용됩니다. “whose = 사람만”이라는 잘못된 규칙을 만들지 않습니다.",
+        "한 줄 정리 : whose는 소유뿐 아니라 가족·이름·부분·소속처럼 넓은 관련 관계를 연결하고, 선행사는 사람·사물·단체 모두 가능할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. whose와 who's · 겹치지 않기 · 생략하지 않기",
+      "paragraphs": [
+        "<<The girl whose father is a doctor is my friend.>>  →  whose = 소유·관련 관계.  <<Who's there?>>  →  who's = who is.  <<Who's finished the work?>>  →  who has의 축약일 수도 있습니다.",
+        "whose에는 apostrophe가 없습니다. who's는 who is 또는 who has가 줄어든 별도의 형태입니다.",
+        "whose father는 맞고, whose her father / whose the father는 일반적인 관계절에서 쓰지 않습니다. whose 자체가 뒤 명사를 한정하므로 다른 소유격·관사를 겹치지 않습니다.",
+        "목적격 that은 생략 가능한 경우가 많지만, whose를 지우면 girl과 father의 “~의” 관계가 사라집니다. The girl father is a doctor ...처럼 만들 수 없습니다.",
+        "한 줄 정리 : whose = 소유 관계, who's = who is / who has. whose는 소유 관계를 표시하므로 일반적으로 생략하지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52m-e1",
+          "prompt": "소유격 관계대명사로 알맞은 철자는?",
+          "sentence": "The girl ___ father is a doctor",
+          "options": [
+            "who's",
+            "whos'",
+            "whose",
+            "whom"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  whose",
+          "explanation": "whose가 소유 관계, who's는 who is / who has입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-e2",
+          "prompt": "다음 중 틀린 구조는?",
+          "sentence": "whose + 명사",
+          "options": [
+            "whose father",
+            "whose name",
+            "whose products",
+            "whose her father"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  whose her father",
+          "explanation": "whose 자체가 소유 한정 역할을 하므로 her를 겹치지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-e3",
+          "prompt": "whose를 목적격 관계대명사처럼 일반적으로 생략하기 어려운 이유는?",
+          "sentence": "The girl whose father is a doctor ...",
+          "options": [
+            "소유 관계를 나타내서",
+            "과거형 관계대명사라서",
+            "사람 선행사 뒤라서",
+            "뒤 절에 동사가 없어서"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  소유 관계를 나타내서",
+          "explanation": "whose를 빼면 선행사와 뒤 명사의 관계가 사라집니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 수일치와 문장의 층",
+      "paragraphs": [
+        "<<The girl whose father is a doctor is my friend.>>  →  관계절 주어 father가 단수 → is",
+        "<<The girl whose parents are doctors is my friend.>>  →  관계절 주어 parents가 복수 → are. 중심 주어 girl은 단수라 중심 동사는 is입니다.",
+        "<<The company whose products are popular is growing.>>  →  관계절 주어 products가 복수 → are / 중심 주어 company가 단수 → is",
+        "<<The student whose parents live in Busan studies hard.>>  →  중심: The student studies hard. / 관계절: whose parents live in Busan. 동사가 여러 개여도 같은 층이 아닙니다.",
+        "한 줄 정리 : 관계절 동사의 수일치는 whose의 선행사가 아니라 관계절 안의 실제 주어를 따릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52m-d1",
+          "prompt": "빈칸에 알맞은 것은?",
+          "sentence": "The girl whose father ___ a doctor is my friend.",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "be"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  is",
+          "explanation": "관계절 주어 father가 단수입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-d2",
+          "prompt": "빈칸에 알맞은 것은?",
+          "sentence": "The girl whose parents ___ doctors is my friend.",
+          "options": [
+            "is",
+            "was만",
+            "are",
+            "be"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  are",
+          "explanation": "관계절 주어 parents가 복수입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-d3",
+          "prompt": "다음 중 자연스러운 것은?",
+          "sentence": "the house / roof / red",
+          "options": [
+            "The house who roof is red is mine.",
+            "The house whose the roof is red is mine.",
+            "The house who's roof is red is mine.",
+            "The house whose roof is red is mine."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  The house whose roof is red is mine.",
+          "explanation": "whose는 사물 선행사에도 가능하고 뒤 명사와 바로 연결됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 주격·목적격·소유격을 한 번에 비교하기",
+      "paragraphs": [
+        "<<The student who helped me is kind.>>  →  the student helped me → 주격. 선행사 자체가 주어.",
+        "<<The student who I helped is kind.>>  →  I helped the student → 목적격. 선행사 자체가 목적어.",
+        "<<The student whose brother helped me is kind.>>  →  the student's brother helped me → 소유격. 선행사의 + 명사가 필요.",
+        "선행사를 관계절 안에 복원할 때 선행사 자체가 들어가는지, 아니면 선행사의 + 명사가 들어가는지가 핵심입니다.",
+        "한 줄 정리 : 선행사 자체면 주격/목적격, 선행사의 + 명사면 whose를 생각합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52m-b1",
+          "prompt": "The boy ___ called me에서 알맞은 관계는?",
+          "sentence": "The boy ___ called me is Tom.",
+          "options": [
+            "who - 주격",
+            "whose - 소유격",
+            "whom - 소유격",
+            "whose - 목적격"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  who - 주격",
+          "explanation": "선행사 boy 자체가 called의 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-b2",
+          "prompt": "The boy ___ I called에서 선행사의 역할은?",
+          "sentence": "The boy who I called is Tom.",
+          "options": [
+            "주어",
+            "목적어",
+            "소유 관계",
+            "보어"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  목적어",
+          "explanation": "I called the boy의 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52m-b3",
+          "prompt": "The boy ___ mother called me에 가장 알맞은 것은?",
+          "sentence": "The boy ___ mother called me is kind.",
+          "options": [
+            "who",
+            "whom",
+            "whose",
+            "which"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  whose",
+          "explanation": "the boy's mother라는 관계가 필요합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "소유격 관계대명사 whose는 선행사 자체를 관계절의 주어나 목적어로 넣는 것이 아니라, 선행사와 관계절 안의 명사 사이에 “선행사의 + 명사”라는 소유·관련 관계를 연결합니다.",
+        "따라서 whose는 뒤의 명사와 함께 읽고, whose + 명사가 관계절 안에서 실제로 주어인지 목적어인지까지 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. 접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태. to-V, V-ing, p.p."
+    },
+    {
+      "term": "whose",
+      "definition": "선행사와 관계절 안의 명사를 “선행사의 + 명사” 관계로 연결한다. the girl whose father ..."
+    },
+    {
+      "term": "whose + 명사",
+      "definition": "한 덩어리로 읽는다. 관계절 안에서 주어가 될 수도, 목적어가 될 수도 있다."
+    },
+    {
+      "term": "whose vs who's",
+      "definition": "whose는 소유·관련 관계. who's는 who is / who has의 축약."
+    },
+    {
+      "term": "whose 생략",
+      "definition": "목적격 관계대명사와 달리 whose는 소유 관계 자체를 표시하므로 일반적으로 생략하지 않는다."
+    },
+    {
+      "term": "관계절 수일치",
+      "definition": "관계절 동사는 whose의 선행사가 아니라 whose 뒤의 실제 주어 명사의 수를 따른다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52m-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아버지가 의사인 그 소녀는 내 친구이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "whose",
+        "father",
+        "is",
+        "a",
+        "doctor",
+        "is",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose father가 girl과 아버지의 소유 관계를 나타냅니다. father가 관계절의 주어이고, The girl is my friend가 중심 문장입니다."
+    },
+    {
+      "id": "d52m-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 이름을 잊은 그 학생이 나에게 전화했다.",
+      "correctWords": [
+        "The",
+        "student",
+        "whose",
+        "name",
+        "I",
+        "forgot",
+        "called",
+        "me"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose name은 student의 이름을 뜻하며, I forgot ___에서 목적어 역할을 합니다."
+    },
+    {
+      "id": "d52m-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "자전거를 도난당한 그 소년은 경찰에 전화했다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "whose",
+        "bicycle",
+        "was",
+        "stolen",
+        "called",
+        "the",
+        "police"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose bicycle이 boy의 자전거를 나타내고 관계절의 주어가 됩니다. was stolen은 자전거가 도난당한 수동태입니다."
+    },
+    {
+      "id": "d52m-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "부모님이 부산에 사는 그 학생은 열심히 공부한다.",
+      "correctWords": [
+        "The",
+        "student",
+        "whose",
+        "parents",
+        "live",
+        "in",
+        "Busan",
+        "studies",
+        "hard"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose parents가 student의 부모님을 나타냅니다. parents가 복수이므로 관계절 동사는 live이고, studies는 중심 문장의 동사입니다."
+    },
+    {
+      "id": "d52m-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "지붕이 빨간 그 집은 내 것이다.",
+      "correctWords": [
+        "The",
+        "house",
+        "whose",
+        "roof",
+        "is",
+        "red",
+        "is",
+        "mine"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "사물 선행사 house에도 whose를 쓸 수 있습니다. whose roof가 집의 지붕이라는 소유·부분 관계를 나타냅니다."
+    },
+    {
+      "id": "d52m-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "제품이 인기 있는 그 회사는 빠르게 성장하고 있다.",
+      "correctWords": [
+        "The",
+        "company",
+        "whose",
+        "products",
+        "are",
+        "popular",
+        "is",
+        "growing",
+        "quickly"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose products가 company의 제품을 나타냅니다. products가 복수이므로 are를 쓰고, company가 단수 주어인 중심 문장에는 is를 씁니다."
+    },
+    {
+      "id": "d52m-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 책을 읽은 그 작가는 유명하다.",
+      "correctWords": [
+        "The",
+        "writer",
+        "whose",
+        "book",
+        "I",
+        "read",
+        "is",
+        "famous"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose book은 writer의 책을 뜻하며, I read ___에서 read의 목적어 역할을 합니다."
+    },
+    {
+      "id": "d52m-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "창문이 큰 그 방은 밝다.",
+      "correctWords": [
+        "The",
+        "room",
+        "whose",
+        "windows",
+        "are",
+        "large",
+        "is",
+        "bright"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose windows가 room의 창문을 나타냅니다. windows가 복수이므로 are이고, room은 중심 문장의 단수 주어입니다."
+    },
+    {
+      "id": "d52m-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "남동생이 나를 도와준 그 학생은 친절하다.",
+      "correctWords": [
+        "The",
+        "student",
+        "whose",
+        "brother",
+        "helped",
+        "me",
+        "is",
+        "kind"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose brother가 student의 남동생을 나타냅니다. brother가 관계절의 주어이고 me는 helped의 목적어입니다."
+    },
+    {
+      "id": "d52m-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "이름을 내가 기억하지 못하는 그 회사는 오래되었다.",
+      "correctWords": [
+        "The",
+        "company",
+        "whose",
+        "name",
+        "I",
+        "cannot",
+        "remember",
+        "is",
+        "old"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose name은 company의 이름을 뜻하며, I cannot remember ___에서 목적어 역할을 합니다."
+    },
+    {
+      "id": "d52m-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아버지가 의사인 그 소년은 내 친구이다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "whose",
+        "father",
+        "is",
+        "a",
+        "doctor",
+        "is",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose father가 boy의 아버지를 나타냅니다. father가 단수이므로 is를 쓰고, The boy is my friend가 중심 문장입니다."
+    },
+    {
+      "id": "d52m-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "부모님이 의사인 그 소녀는 내 친구이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "whose",
+        "parents",
+        "are",
+        "doctors",
+        "is",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose parents가 girl의 부모님을 나타냅니다. parents가 복수이므로 관계절에는 are doctors를 씁니다."
+    },
+    {
+      "id": "d52m-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "지붕이 빨간 그 집은 내 것이다.",
+      "correctWords": [
+        "The",
+        "house",
+        "whose",
+        "roof",
+        "is",
+        "red",
+        "is",
+        "mine"
+      ],
+      "distractors": [
+        "who",
+        "who's",
+        "which"
+      ],
+      "explanation": "whose roof 자체에 집의 지붕이라는 소유 관계가 포함되어 있으므로 뒤에 the를 다시 쓰지 않습니다."
+    },
+    {
+      "id": "d52m-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 이름을 잊은 그 작가는 유명하다.",
+      "correctWords": [
+        "The",
+        "writer",
+        "whose",
+        "name",
+        "I",
+        "forgot",
+        "is",
+        "famous"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose name은 writer의 이름을 뜻하고, I forgot ___에서 forgot의 목적어가 됩니다."
+    },
+    {
+      "id": "d52m-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "제품이 인기 있는 그 회사는 성장하고 있다.",
+      "correctWords": [
+        "The",
+        "company",
+        "whose",
+        "products",
+        "are",
+        "popular",
+        "is",
+        "growing"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "사물·단체 선행사 company에도 whose를 사용할 수 있습니다. whose products가 회사와 제품의 관계를 나타냅니다."
+    },
+    {
+      "id": "d52m-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "자전거를 도난당한 그 소녀는 경찰에 전화했다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "whose",
+        "bicycle",
+        "was",
+        "stolen",
+        "called",
+        "the",
+        "police"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose bicycle이 girl의 자전거를 나타내는 관계절의 주어입니다. was stolen은 자전거를 주어로 한 수동태입니다."
+    },
+    {
+      "id": "d52m-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "창문이 큰 그 집은 밝다.",
+      "correctWords": [
+        "The",
+        "house",
+        "whose",
+        "windows",
+        "are",
+        "large",
+        "is",
+        "bright"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose windows가 house의 창문을 나타냅니다. windows가 복수이므로 are large를 쓰고, is bright는 house에 맞춘 중심 동사입니다."
+    },
+    {
+      "id": "d52m-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "남동생이 나를 도와준 그 소녀는 친절하다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "whose",
+        "brother",
+        "helped",
+        "me",
+        "is",
+        "kind"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose brother가 girl의 남동생을 뜻합니다. brother가 단수 주어로 helped를 이끌고, girl은 중심 문장의 주어입니다."
+    },
+    {
+      "id": "d52m-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 책을 읽은 그 학생은 유명하다.",
+      "correctWords": [
+        "The",
+        "student",
+        "whose",
+        "book",
+        "I",
+        "read",
+        "is",
+        "famous"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose book은 student의 책을 뜻하며, I read ___에서 book이 read의 목적어가 됩니다."
+    },
+    {
+      "id": "d52m-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "부모님이 부산에 사는 그 소녀는 열심히 공부한다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "whose",
+        "parents",
+        "live",
+        "in",
+        "Busan",
+        "studies",
+        "hard"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose parents가 girl의 부모님을 나타냅니다. parents가 복수이므로 live를 쓰고, girl에 맞춰 studies를 씁니다."
+    },
+    {
+      "id": "d52m-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "이름을 내가 기억하지 못하는 그 학생은 친절하다.",
+      "correctWords": [
+        "The",
+        "student",
+        "whose",
+        "name",
+        "I",
+        "cannot",
+        "remember",
+        "is",
+        "kind"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose name은 student의 이름을 뜻하고, I cannot remember ___에서 remember의 목적어가 됩니다."
+    },
+    {
+      "id": "d52m-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아버지가 의사인 그 학생은 내 친구이다.",
+      "correctWords": [
+        "The",
+        "student",
+        "whose",
+        "father",
+        "is",
+        "a",
+        "doctor",
+        "is",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose father에 이미 student의 아버지라는 소유 관계가 들어 있으므로 뒤에 her를 겹쳐 쓰지 않습니다."
+    },
+    {
+      "id": "d52m-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "지붕이 빨간 그 방은 내 것이다.",
+      "correctWords": [
+        "The",
+        "room",
+        "whose",
+        "roof",
+        "is",
+        "red",
+        "is",
+        "mine"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose roof가 room의 지붕을 나타냅니다. roof가 단수이므로 is red를 씁니다."
+    },
+    {
+      "id": "d52m-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "책이 인기 있는 그 작가는 유명하다.",
+      "correctWords": [
+        "The",
+        "writer",
+        "whose",
+        "books",
+        "are",
+        "popular",
+        "is",
+        "famous"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose books가 writer의 책들을 나타냅니다. books가 복수 주어이므로 are popular를 씁니다."
+    },
+    {
+      "id": "d52m-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "많은 학생들이 책을 읽는 한 작가를 나는 만났다.",
+      "correctWords": [
+        "I",
+        "met",
+        "a",
+        "writer",
+        "whose",
+        "books",
+        "many",
+        "students",
+        "read"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose books가 writer의 책들을 뜻하고, many students read ___에서 books가 read의 목적어입니다."
+    },
+    {
+      "id": "d52m-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "자전거를 도난당한 그 학생은 경찰에 전화했다.",
+      "correctWords": [
+        "The",
+        "student",
+        "whose",
+        "bicycle",
+        "was",
+        "stolen",
+        "called",
+        "the",
+        "police"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose bicycle이 student의 자전거를 나타내고 관계절의 주어가 됩니다. was stolen은 수동태입니다."
+    },
+    {
+      "id": "d52m-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 이름을 잊은 그 회사는 오래되었다.",
+      "correctWords": [
+        "The",
+        "company",
+        "whose",
+        "name",
+        "I",
+        "forgot",
+        "is",
+        "old"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose name이 company의 이름을 나타냅니다. 단체를 가리키는 company에도 소유를 나타내는 whose를 쓸 수 있습니다."
+    },
+    {
+      "id": "d52m-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아버지가 의사인 그 소녀는 내 친구이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "whose",
+        "father",
+        "is",
+        "a",
+        "doctor",
+        "is",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose father가 girl의 아버지를 뜻합니다. father가 단수 주어이므로 is a doctor를 씁니다."
+    },
+    {
+      "id": "d52m-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "창문이 큰 그 집은 밝다.",
+      "correctWords": [
+        "The",
+        "house",
+        "whose",
+        "windows",
+        "are",
+        "large",
+        "is",
+        "bright"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "whose windows가 house의 창문들을 나타냅니다. windows가 복수이므로 are large이고, is bright는 house에 맞춥니다."
+    },
+    {
+      "id": "d52m-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "남동생이 나를 도와준 그 소년은 친절하다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "whose",
+        "brother",
+        "helped",
+        "me",
+        "is",
+        "kind"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "who's"
+      ],
+      "explanation": "whose brother가 boy의 남동생을 나타냅니다. 선행사 boy 자체가 아니라 boy와 소유 관계인 brother가 관계절의 주어입니다."
+    }
+  ]
+}

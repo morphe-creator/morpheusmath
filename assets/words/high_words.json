@@ -1,0 +1,1375 @@
+{
+  "description": "고등 필수 영단어 (유의어·반의어 포함) Day별 구성",
+  "themes": [
+    {
+      "id": "high_day_01",
+      "grade": "high",
+      "name_ko": "Day 1",
+      "name_en": "Day 1",
+      "words": [
+        {
+          "en": "appreciate",
+          "ko": "고맙게 여기다, 감사하다"
+        },
+        {
+          "en": "thank",
+          "ko": "감사하다"
+        },
+        {
+          "en": "be grateful for",
+          "ko": "감사하다"
+        },
+        {
+          "en": "take for granted",
+          "ko": "당연하게 여기다"
+        },
+        {
+          "en": "provide",
+          "ko": "제공하다, 공급하다"
+        },
+        {
+          "en": "supply",
+          "ko": "공급하다"
+        },
+        {
+          "en": "offer",
+          "ko": "제안하다"
+        },
+        {
+          "en": "deprive",
+          "ko": "빼앗다"
+        },
+        {
+          "en": "realize",
+          "ko": "깨닫다, 인식하다"
+        },
+        {
+          "en": "become aware of",
+          "ko": "알게 되다"
+        },
+        {
+          "en": "notice",
+          "ko": "알아차리다"
+        },
+        {
+          "en": "ignore",
+          "ko": "무시하다"
+        },
+        {
+          "en": "decline",
+          "ko": "쇠퇴하다, 악화되다"
+        },
+        {
+          "en": "deteriorate",
+          "ko": "악화되다"
+        },
+        {
+          "en": "worsen",
+          "ko": "악화되다"
+        },
+        {
+          "en": "improve",
+          "ko": "개선되다"
+        },
+        {
+          "en": "threat",
+          "ko": "위협"
+        },
+        {
+          "en": "danger",
+          "ko": "위험"
+        },
+        {
+          "en": "risk",
+          "ko": "위험"
+        },
+        {
+          "en": "safety",
+          "ko": "안전"
+        },
+        {
+          "en": "sustainable",
+          "ko": "지속 가능한"
+        },
+        {
+          "en": "eco-friendly",
+          "ko": "환경친화적인"
+        },
+        {
+          "en": "renewable",
+          "ko": "재생 가능한"
+        },
+        {
+          "en": "unsustainable",
+          "ko": "지속 불가능한"
+        },
+        {
+          "en": "canopy",
+          "ko": "수관, 나무 지붕"
+        },
+        {
+          "en": "tree cover",
+          "ko": "나무 피복"
+        },
+        {
+          "en": "urban",
+          "ko": "도시의"
+        },
+        {
+          "en": "metropolitan",
+          "ko": "대도시의"
+        },
+        {
+          "en": "city",
+          "ko": "도시의"
+        },
+        {
+          "en": "rural",
+          "ko": "시골의"
+        },
+        {
+          "en": "strategy",
+          "ko": "전략"
+        },
+        {
+          "en": "plan",
+          "ko": "계획"
+        },
+        {
+          "en": "policy",
+          "ko": "정책"
+        },
+        {
+          "en": "drought",
+          "ko": "가뭄"
+        },
+        {
+          "en": "dry spell",
+          "ko": "건조 기간"
+        },
+        {
+          "en": "water shortage",
+          "ko": "물 부족"
+        },
+        {
+          "en": "flood",
+          "ko": "홍수"
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "appreciate",
+            "ko": "고맙게 여기다, 감사하다"
+          },
+          "synonyms": [
+            {
+              "en": "thank",
+              "ko": "감사하다",
+              "example": "I thank you for your help."
+            },
+            {
+              "en": "be grateful for",
+              "ko": "감사하다",
+              "example": "I am grateful for the fresh air."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "take for granted",
+              "ko": "당연하게 여기다",
+              "example": "Many people take fresh air for granted."
+            }
+          ],
+          "mainExample": "I appreciate the oxygen that you produce.",
+          "difference": "appreciate는 가치나 중요성을 깊이 인식하고 감사하는 뉘앙스가 강함. thank는 단순한 감사 표현. take for granted는 ‘당연시하다’로 정반대."
+        },
+        {
+          "essential": {
+            "en": "provide",
+            "ko": "제공하다, 공급하다"
+          },
+          "synonyms": [
+            {
+              "en": "supply",
+              "ko": "공급하다",
+              "example": "Trees supply us with oxygen."
+            },
+            {
+              "en": "offer",
+              "ko": "제안하다",
+              "example": "The school offers free lunch."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "deprive",
+              "ko": "빼앗다",
+              "example": "Pollution can deprive us of clean air."
+            }
+          ],
+          "mainExample": "It’s so kind of you to provide them with a home.",
+          "difference": "provide는 필요에 맞춰 준비해서 주는 의미가 강함. deprive는 ‘~을 못하게 하다’로 정반대."
+        },
+        {
+          "essential": {
+            "en": "realize",
+            "ko": "깨닫다, 인식하다"
+          },
+          "synonyms": [
+            {
+              "en": "become aware of",
+              "ko": "알게 되다",
+              "example": "I became aware of the environmental problem."
+            },
+            {
+              "en": "notice",
+              "ko": "알아차리다",
+              "example": "Did you notice the change?"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다",
+              "example": "Don’t ignore the importance of trees."
+            }
+          ],
+          "mainExample": "I hope that more people realize how important you are.",
+          "difference": "realize는 깊은 이해, ignore는 의도적 외면."
+        },
+        {
+          "essential": {
+            "en": "decline",
+            "ko": "쇠퇴하다, 악화되다"
+          },
+          "synonyms": [
+            {
+              "en": "deteriorate",
+              "ko": "악화되다",
+              "example": "The situation continues to deteriorate."
+            },
+            {
+              "en": "worsen",
+              "ko": "악화되다",
+              "example": "His health worsened."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "improve",
+              "ko": "개선되다",
+              "example": "Tree health will improve with better care."
+            }
+          ],
+          "mainExample": "40 percent of the trees were in a state of declining health.",
+          "difference": "decline은 점진적 악화, improve는 반대 방향의 긍정적 변화."
+        },
+        {
+          "essential": {
+            "en": "threat",
+            "ko": "위협"
+          },
+          "synonyms": [
+            {
+              "en": "danger",
+              "ko": "위험",
+              "example": "Climate change is a serious danger."
+            },
+            {
+              "en": "risk",
+              "ko": "위험",
+              "example": "There is a risk of heat exhaustion."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "safety",
+              "ko": "안전",
+              "example": "Trees provide safety for many animals."
+            }
+          ],
+          "mainExample": "The loss of canopy cover is a major threat to urban environments.",
+          "difference": "threat는 잠재적 해악, safety는 보호된 상태."
+        },
+        {
+          "essential": {
+            "en": "sustainable",
+            "ko": "지속 가능한"
+          },
+          "synonyms": [
+            {
+              "en": "eco-friendly",
+              "ko": "환경친화적인",
+              "example": "We need eco-friendly solutions."
+            },
+            {
+              "en": "renewable",
+              "ko": "재생 가능한",
+              "example": "Renewable energy is important."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unsustainable",
+              "ko": "지속 불가능한",
+              "example": "Current consumption is unsustainable."
+            }
+          ],
+          "mainExample": "building a more sustainable world",
+          "difference": "sustainable은 장기적으로 유지 가능, unsustainable은 곧 한계에 도달."
+        },
+        {
+          "essential": {
+            "en": "canopy",
+            "ko": "수관, 나무 지붕"
+          },
+          "synonyms": [
+            {
+              "en": "tree cover",
+              "ko": "나무 피복",
+              "example": "The dense tree cover provides shade."
+            }
+          ],
+          "antonyms": [],
+          "mainExample": "canopy cover decreased",
+          "difference": "수관은 나무 꼭대기 부분의 잎이 덮는 영역을 의미."
+        },
+        {
+          "essential": {
+            "en": "urban",
+            "ko": "도시의"
+          },
+          "synonyms": [
+            {
+              "en": "metropolitan",
+              "ko": "대도시의",
+              "example": "Metropolitan areas face serious heat issues."
+            },
+            {
+              "en": "city",
+              "ko": "도시의",
+              "example": "City life can be busy."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rural",
+              "ko": "시골의",
+              "example": "Rural areas have more trees."
+            }
+          ],
+          "mainExample": "urban environments",
+          "difference": "urban은 도시 지역, rural은 시골 지역으로 정반대."
+        },
+        {
+          "essential": {
+            "en": "strategy",
+            "ko": "전략"
+          },
+          "synonyms": [
+            {
+              "en": "plan",
+              "ko": "계획",
+              "example": "The city announced a new plan to plant more trees."
+            },
+            {
+              "en": "policy",
+              "ko": "정책",
+              "example": "The new policy aims to protect forests."
+            }
+          ],
+          "antonyms": [],
+          "mainExample": "Urban Forest Strategy plan",
+          "difference": "전략은 장기적인 큰 그림의 계획."
+        },
+        {
+          "essential": {
+            "en": "drought",
+            "ko": "가뭄"
+          },
+          "synonyms": [
+            {
+              "en": "dry spell",
+              "ko": "건조 기간",
+              "example": "The long dry spell damaged many crops."
+            },
+            {
+              "en": "water shortage",
+              "ko": "물 부족",
+              "example": "The region suffers from water shortage."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "flood",
+              "ko": "홍수",
+              "example": "Heavy rain caused a severe flood."
+            }
+          ],
+          "mainExample": "Australia’s millennium drought",
+          "difference": "drought는 물 부족 현상, flood는 물 과잉 현상으로 정반대."
+        }
+      ]
+    },
+    {
+      "id": "high_day_02",
+      "grade": "high",
+      "name_ko": "Day 2",
+      "name_en": "Day 2",
+      "words": [
+        {
+          "en": "decrease",
+          "ko": "감소하다"
+        },
+        {
+          "en": "decline",
+          "ko": "감소하다"
+        },
+        {
+          "en": "reduce",
+          "ko": "감소하다"
+        },
+        {
+          "en": "diminish",
+          "ko": "감소하다"
+        },
+        {
+          "en": "increase",
+          "ko": "증가하다"
+        },
+        {
+          "en": "raise",
+          "ko": "높이다"
+        },
+        {
+          "en": "elevate",
+          "ko": "높이다"
+        },
+        {
+          "en": "increase",
+          "ko": "증가하다"
+        },
+        {
+          "en": "lower",
+          "ko": "낮추다"
+        },
+        {
+          "en": "exhaustion",
+          "ko": "탈진, 지침"
+        },
+        {
+          "en": "fatigue",
+          "ko": "피로"
+        },
+        {
+          "en": "weariness",
+          "ko": "피로"
+        },
+        {
+          "en": "energy",
+          "ko": "활력"
+        },
+        {
+          "en": "consumption",
+          "ko": "소비"
+        },
+        {
+          "en": "use",
+          "ko": "사용"
+        },
+        {
+          "en": "expenditure",
+          "ko": "소비"
+        },
+        {
+          "en": "conservation",
+          "ko": "절약"
+        },
+        {
+          "en": "emission",
+          "ko": "배출"
+        },
+        {
+          "en": "discharge",
+          "ko": "배출"
+        },
+        {
+          "en": "release",
+          "ko": "배출"
+        },
+        {
+          "en": "absorption",
+          "ko": "흡수"
+        },
+        {
+          "en": "ambitious",
+          "ko": "야심찬"
+        },
+        {
+          "en": "bold",
+          "ko": "대담한"
+        },
+        {
+          "en": "challenging",
+          "ko": "도전적인"
+        },
+        {
+          "en": "modest",
+          "ko": "소박한"
+        },
+        {
+          "en": "interactive",
+          "ko": "대화형"
+        },
+        {
+          "en": "two-way",
+          "ko": "양방향의"
+        },
+        {
+          "en": "responsive",
+          "ko": "반응형"
+        },
+        {
+          "en": "passive",
+          "ko": "수동적인"
+        },
+        {
+          "en": "indicate",
+          "ko": "나타내다"
+        },
+        {
+          "en": "show",
+          "ko": "보여주다"
+        },
+        {
+          "en": "signify",
+          "ko": "의미하다"
+        },
+        {
+          "en": "hide",
+          "ko": "숨기다"
+        },
+        {
+          "en": "species",
+          "ko": "종"
+        },
+        {
+          "en": "type",
+          "ko": "종류"
+        },
+        {
+          "en": "variety",
+          "ko": "다양성"
+        },
+        {
+          "en": "purpose",
+          "ko": "목적"
+        },
+        {
+          "en": "aim",
+          "ko": "목적"
+        },
+        {
+          "en": "objective",
+          "ko": "목표"
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "decrease",
+            "ko": "감소하다"
+          },
+          "synonyms": [
+            {
+              "en": "decline",
+              "ko": "감소하다",
+              "example": "The number of healthy trees declined."
+            },
+            {
+              "en": "reduce",
+              "ko": "감소하다",
+              "example": "We must reduce emissions."
+            },
+            {
+              "en": "diminish",
+              "ko": "감소하다",
+              "example": "The light diminished."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "increase",
+              "ko": "증가하다",
+              "example": "Canopy cover is expected to increase by 2040."
+            }
+          ],
+          "mainExample": "canopy cover decreased",
+          "difference": "decrease는 양이나 정도가 줄어드는 것, increase는 그 반대."
+        },
+        {
+          "essential": {
+            "en": "raise",
+            "ko": "높이다"
+          },
+          "synonyms": [
+            {
+              "en": "elevate",
+              "ko": "높이다",
+              "example": "Higher temperatures elevate the risk of heat exhaustion."
+            },
+            {
+              "en": "increase",
+              "ko": "증가하다",
+              "example": "The price will increase."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lower",
+              "ko": "낮추다",
+              "example": "Planting more trees can lower city temperatures."
+            }
+          ],
+          "mainExample": "it raises temperatures",
+          "difference": "raise는 수치나 정도를 올리는 것, lower는 그 반대."
+        },
+        {
+          "essential": {
+            "en": "exhaustion",
+            "ko": "탈진, 지침"
+          },
+          "synonyms": [
+            {
+              "en": "fatigue",
+              "ko": "피로",
+              "example": "Extreme heat can cause severe fatigue."
+            },
+            {
+              "en": "weariness",
+              "ko": "피로",
+              "example": "He felt weariness after the long walk."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "energy",
+              "ko": "활력",
+              "example": "Regular exercise improves energy levels."
+            }
+          ],
+          "mainExample": "risk of heat exhaustion",
+          "difference": "exhaustion은 극도의 피로, energy는 그 반대 상태."
+        },
+        {
+          "essential": {
+            "en": "consumption",
+            "ko": "소비"
+          },
+          "synonyms": [
+            {
+              "en": "use",
+              "ko": "사용",
+              "example": "High energy use accelerates climate change."
+            },
+            {
+              "en": "expenditure",
+              "ko": "소비",
+              "example": "Energy expenditure is high in summer."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conservation",
+              "ko": "절약",
+              "example": "Energy conservation helps protect the environment."
+            }
+          ],
+          "mainExample": "increasing energy consumption",
+          "difference": "consumption은 자원을 사용하는 것, conservation은 자원을 아끼는 것."
+        },
+        {
+          "essential": {
+            "en": "emission",
+            "ko": "배출"
+          },
+          "synonyms": [
+            {
+              "en": "discharge",
+              "ko": "배출",
+              "example": "The factory discharge is regulated."
+            },
+            {
+              "en": "release",
+              "ko": "배출",
+              "example": "Factories release large amounts of CO₂."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "absorption",
+              "ko": "흡수",
+              "example": "Forests help with carbon absorption."
+            }
+          ],
+          "mainExample": "greenhouse gas emissions",
+          "difference": "emission은 물질을 내보내는 것, absorption은 물질을 흡수하는 것."
+        },
+        {
+          "essential": {
+            "en": "ambitious",
+            "ko": "야심찬"
+          },
+          "synonyms": [
+            {
+              "en": "bold",
+              "ko": "대담한",
+              "example": "The government set a bold target."
+            },
+            {
+              "en": "challenging",
+              "ko": "도전적인",
+              "example": "It is a challenging goal."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "modest",
+              "ko": "소박한",
+              "example": "They had a modest plan."
+            }
+          ],
+          "mainExample": "ambitious goal",
+          "difference": "ambitious는 목표가 크고 도전적, modest는 규모가 작고 현실적."
+        },
+        {
+          "essential": {
+            "en": "interactive",
+            "ko": "대화형"
+          },
+          "synonyms": [
+            {
+              "en": "two-way",
+              "ko": "양방향의",
+              "example": "The communication is two-way."
+            },
+            {
+              "en": "responsive",
+              "ko": "반응형",
+              "example": "The app has a responsive interface."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "passive",
+              "ko": "수동적인",
+              "example": "The old system was completely passive."
+            }
+          ],
+          "mainExample": "interactive map",
+          "difference": "interactive는 사용자와 상호작용, passive는 일방적."
+        },
+        {
+          "essential": {
+            "en": "indicate",
+            "ko": "나타내다"
+          },
+          "synonyms": [
+            {
+              "en": "show",
+              "ko": "보여주다",
+              "example": "The color shows the tree’s health."
+            },
+            {
+              "en": "signify",
+              "ko": "의미하다",
+              "example": "This color signifies danger."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hide",
+              "ko": "숨기다",
+              "example": "Some problems are hidden from view."
+            }
+          ],
+          "mainExample": "indicate each tree’s age",
+          "difference": "indicate는 정보를 드러내는 것, hide는 정보를 감추는 것."
+        },
+        {
+          "essential": {
+            "en": "species",
+            "ko": "종"
+          },
+          "synonyms": [
+            {
+              "en": "type",
+              "ko": "종류",
+              "example": "There are many types of trees in the city."
+            },
+            {
+              "en": "variety",
+              "ko": "다양성",
+              "example": "The forest has great variety."
+            }
+          ],
+          "antonyms": [],
+          "mainExample": "find out its species",
+          "difference": "생물 분류상의 종."
+        },
+        {
+          "essential": {
+            "en": "purpose",
+            "ko": "목적"
+          },
+          "synonyms": [
+            {
+              "en": "aim",
+              "ko": "목적",
+              "example": "The main aim of the project is to increase tree cover."
+            },
+            {
+              "en": "objective",
+              "ko": "목표",
+              "example": "Our objective is clear."
+            }
+          ],
+          "antonyms": [],
+          "mainExample": "had a specific purpose",
+          "difference": "목적은 의도나 목표."
+        }
+      ]
+    },
+    {
+      "id": "high_day_03",
+      "grade": "high",
+      "name_ko": "Day 3",
+      "name_en": "Day 3",
+      "words": [
+        {
+          "en": "inform",
+          "ko": "알리다"
+        },
+        {
+          "en": "notify",
+          "ko": "알리다"
+        },
+        {
+          "en": "tell",
+          "ko": "알리다"
+        },
+        {
+          "en": "conceal",
+          "ko": "숨기다"
+        },
+        {
+          "en": "unexpected",
+          "ko": "예상치 못한"
+        },
+        {
+          "en": "surprising",
+          "ko": "놀라운"
+        },
+        {
+          "en": "unforeseen",
+          "ko": "예상치 못한"
+        },
+        {
+          "en": "expected",
+          "ko": "예상된"
+        },
+        {
+          "en": "appreciation",
+          "ko": "감사, 고마움"
+        },
+        {
+          "en": "gratitude",
+          "ko": "감사"
+        },
+        {
+          "en": "thankfulness",
+          "ko": "감사"
+        },
+        {
+          "en": "indifference",
+          "ko": "무관심"
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "inform",
+            "ko": "알리다"
+          },
+          "synonyms": [
+            {
+              "en": "notify",
+              "ko": "알리다",
+              "example": "Please notify me of any changes."
+            },
+            {
+              "en": "tell",
+              "ko": "알리다",
+              "example": "Please tell the truth."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conceal",
+              "ko": "숨기다",
+              "example": "They tried to conceal the truth."
+            }
+          ],
+          "mainExample": "inform council workers",
+          "difference": "inform은 정보를 전달, conceal은 정보를 감추는 것."
+        },
+        {
+          "essential": {
+            "en": "unexpected",
+            "ko": "예상치 못한"
+          },
+          "synonyms": [
+            {
+              "en": "surprising",
+              "ko": "놀라운",
+              "example": "The results were surprising."
+            },
+            {
+              "en": "unforeseen",
+              "ko": "예상치 못한",
+              "example": "It was an unforeseen event."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expected",
+              "ko": "예상된",
+              "example": "The increase was expected."
+            }
+          ],
+          "mainExample": "something unexpected happened",
+          "difference": "unexpected는 예상 밖, expected는 미리 예상된 것."
+        },
+        {
+          "essential": {
+            "en": "appreciation",
+            "ko": "감사, 고마움"
+          },
+          "synonyms": [
+            {
+              "en": "gratitude",
+              "ko": "감사",
+              "example": "She expressed her gratitude."
+            },
+            {
+              "en": "thankfulness",
+              "ko": "감사",
+              "example": "We felt thankfulness."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "indifference",
+              "ko": "무관심",
+              "example": "His indifference was disappointing."
+            }
+          ],
+          "mainExample": "messages expressing appreciation",
+          "difference": "appreciation은 감사하는 마음, indifference는 관심 없음."
+        }
+      ]
+    },
+    {
+      "id": "high_day_04",
+      "grade": "high",
+      "name_ko": "Day 4",
+      "name_en": "Day 4",
+      "words": [
+        {
+          "en": "branch",
+          "ko": "가지"
+        },
+        {
+          "en": "limb",
+          "ko": "큰 가지"
+        },
+        {
+          "en": "bough",
+          "ko": "큰 가지"
+        },
+        {
+          "en": "root",
+          "ko": "뿌리"
+        },
+        {
+          "en": "nest",
+          "ko": "둥지"
+        },
+        {
+          "en": "home",
+          "ko": "집"
+        },
+        {
+          "en": "shelter",
+          "ko": "은신처"
+        },
+        {
+          "en": "environment",
+          "ko": "환경"
+        },
+        {
+          "en": "surroundings",
+          "ko": "주변 환경"
+        },
+        {
+          "en": "nature",
+          "ko": "자연"
+        },
+        {
+          "en": "healthy",
+          "ko": "건강한"
+        },
+        {
+          "en": "strong",
+          "ko": "튼튼한"
+        },
+        {
+          "en": "thriving",
+          "ko": "번성하는"
+        },
+        {
+          "en": "unhealthy",
+          "ko": "건강하지 않은"
+        },
+        {
+          "en": "declining",
+          "ko": "악화되는"
+        },
+        {
+          "en": "locally",
+          "ko": "지역적으로"
+        },
+        {
+          "en": "regionally",
+          "ko": "지역적으로"
+        },
+        {
+          "en": "globally",
+          "ko": "전 세계적으로"
+        },
+        {
+          "en": "resident",
+          "ko": "주민"
+        },
+        {
+          "en": "inhabitant",
+          "ko": "거주자"
+        },
+        {
+          "en": "citizen",
+          "ko": "시민"
+        },
+        {
+          "en": "measure",
+          "ko": "측정하다"
+        },
+        {
+          "en": "assess",
+          "ko": "평가하다"
+        },
+        {
+          "en": "gauge",
+          "ko": "측정하다"
+        },
+        {
+          "en": "on track",
+          "ko": "계획대로 진행 중인"
+        },
+        {
+          "en": "on schedule",
+          "ko": "일정대로"
+        },
+        {
+          "en": "off track",
+          "ko": "계획에서 벗어난"
+        },
+        {
+          "en": "engage",
+          "ko": "참여하다, 교류하다"
+        },
+        {
+          "en": "participate",
+          "ko": "참여하다"
+        },
+        {
+          "en": "involve",
+          "ko": "참여하다"
+        },
+        {
+          "en": "withdraw",
+          "ko": "철수하다"
+        },
+        {
+          "en": "myth",
+          "ko": "신화"
+        },
+        {
+          "en": "legend",
+          "ko": "전설"
+        },
+        {
+          "en": "folklore",
+          "ko": "민속"
+        },
+        {
+          "en": "fact",
+          "ko": "사실"
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "branch",
+            "ko": "가지"
+          },
+          "synonyms": [
+            {
+              "en": "limb",
+              "ko": "큰 가지",
+              "example": "A large limb broke off during the storm."
+            },
+            {
+              "en": "bough",
+              "ko": "큰 가지",
+              "example": "The bough was heavy with fruit."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "root",
+              "ko": "뿌리",
+              "example": "The roots of the tree go deep into the ground."
+            }
+          ],
+          "mainExample": "a family of birds has made a nest in your branches.",
+          "difference": "branch는 나무의 가지 전체를 가리키는 일반적인 단어. root는 나무의 아래쪽 부분으로 위치와 기능이 정반대."
+        },
+        {
+          "essential": {
+            "en": "nest",
+            "ko": "둥지"
+          },
+          "synonyms": [
+            {
+              "en": "home",
+              "ko": "집",
+              "example": "The birds built their home high up in the tree."
+            },
+            {
+              "en": "shelter",
+              "ko": "은신처",
+              "example": "The cave provided shelter."
+            }
+          ],
+          "antonyms": [],
+          "mainExample": "a family of birds has made a nest in your branches.",
+          "difference": "둥지는 새나 동물의 집."
+        },
+        {
+          "essential": {
+            "en": "environment",
+            "ko": "환경"
+          },
+          "synonyms": [
+            {
+              "en": "surroundings",
+              "ko": "주변 환경",
+              "example": "We must protect our natural surroundings."
+            },
+            {
+              "en": "nature",
+              "ko": "자연",
+              "example": "We love nature."
+            }
+          ],
+          "antonyms": [],
+          "mainExample": "how important you and all the other trees are to the environment.",
+          "difference": "주변의 자연적·인공적 조건."
+        },
+        {
+          "essential": {
+            "en": "healthy",
+            "ko": "건강한"
+          },
+          "synonyms": [
+            {
+              "en": "strong",
+              "ko": "튼튼한",
+              "example": "The trees are strong after rain."
+            },
+            {
+              "en": "thriving",
+              "ko": "번성하는",
+              "example": "The trees are thriving after the rain."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unhealthy",
+              "ko": "건강하지 않은",
+              "example": "Many trees became unhealthy due to pollution."
+            },
+            {
+              "en": "declining",
+              "ko": "악화되는",
+              "example": "The tree is in declining health."
+            }
+          ],
+          "mainExample": "stay healthy and strong",
+          "difference": "healthy는 정상적인 상태, unhealthy는 건강이 나빠진 상태로 정반대."
+        },
+        {
+          "essential": {
+            "en": "locally",
+            "ko": "지역적으로"
+          },
+          "synonyms": [
+            {
+              "en": "regionally",
+              "ko": "지역적으로",
+              "example": "The problem needs to be solved regionally first."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "globally",
+              "ko": "전 세계적으로",
+              "example": "The issue has become a globally recognized problem."
+            }
+          ],
+          "mainExample": "Locally, the tree mail phenomenon has inspired many residents.",
+          "difference": "locally는 특정 지역에 한정된 것, globally는 세계 전체 규모."
+        },
+        {
+          "essential": {
+            "en": "resident",
+            "ko": "주민"
+          },
+          "synonyms": [
+            {
+              "en": "inhabitant",
+              "ko": "거주자",
+              "example": "The inhabitants of the city welcomed the project."
+            },
+            {
+              "en": "citizen",
+              "ko": "시민",
+              "example": "Good citizens help the community."
+            }
+          ],
+          "antonyms": [],
+          "mainExample": "Melbourne residents",
+          "difference": "특정 지역에 사는 사람."
+        },
+        {
+          "essential": {
+            "en": "measure",
+            "ko": "측정하다"
+          },
+          "synonyms": [
+            {
+              "en": "assess",
+              "ko": "평가하다",
+              "example": "Scientists assess the health of the forest every year."
+            },
+            {
+              "en": "gauge",
+              "ko": "측정하다",
+              "example": "He gauged the distance."
+            }
+          ],
+          "antonyms": [],
+          "mainExample": "volunteered to measure trees",
+          "difference": "크기, 양 등을 재다."
+        },
+        {
+          "essential": {
+            "en": "on track",
+            "ko": "계획대로 진행 중인"
+          },
+          "synonyms": [
+            {
+              "en": "on schedule",
+              "ko": "일정대로",
+              "example": "The planting program is on schedule."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "off track",
+              "ko": "계획에서 벗어난",
+              "example": "The project went off track due to lack of funding."
+            }
+          ],
+          "mainExample": "the project has remained on track",
+          "difference": "on track은 계획을 잘 따르고 있는 상태, off track은 계획에서 벗어난 상태."
+        },
+        {
+          "essential": {
+            "en": "engage",
+            "ko": "참여하다, 교류하다"
+          },
+          "synonyms": [
+            {
+              "en": "participate",
+              "ko": "참여하다",
+              "example": "Students should participate in environmental programs."
+            },
+            {
+              "en": "involve",
+              "ko": "참여하다",
+              "example": "We need to involve the community."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "withdraw",
+              "ko": "철수하다",
+              "example": "He decided to withdraw from the project."
+            }
+          ],
+          "mainExample": "engage in outdoor activities",
+          "difference": "engage는 적극적으로 참여하는 것, withdraw는 참여를 중단하는 것."
+        },
+        {
+          "essential": {
+            "en": "myth",
+            "ko": "신화"
+          },
+          "synonyms": [
+            {
+              "en": "legend",
+              "ko": "전설",
+              "example": "Many legends are passed down through generations."
+            },
+            {
+              "en": "folklore",
+              "ko": "민속",
+              "example": "The folklore of the region is rich."
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fact",
+              "ko": "사실",
+              "example": "We need to separate myth from fact."
+            }
+          ],
+          "mainExample": "Iceland’s folk culture and myths",
+          "difference": "myth는 전통적으로 전해지는 이야기, fact는 실제로 일어난 일."
+        }
+      ]
+    }
+  ]
+}

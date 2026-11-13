@@ -1,0 +1,390 @@
+{
+ "figureId": "FG-ICLM-04",
+ "canvas": [
+  1600,
+  1191
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "250",
+   "x": 0.0656,
+   "y": 0.2527,
+   "size": 0.02687,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "300",
+   "x": 0.0656,
+   "y": 0.2107,
+   "size": 0.02687,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "350",
+   "x": 0.0656,
+   "y": 0.1688,
+   "size": 0.02687,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "400",
+   "x": 0.0656,
+   "y": 0.1268,
+   "size": 0.02687,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "450",
+   "x": 0.0656,
+   "y": 0.0848,
+   "size": 0.02687,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소 농도(ppm)",
+   "x": 0.2687,
+   "y": 0.0344,
+   "size": 0.02687,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.0",
+   "x": 0.0656,
+   "y": 0.461,
+   "size": 0.02687,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.5",
+   "x": 0.0656,
+   "y": 0.4072,
+   "size": 0.02687,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1.0",
+   "x": 0.0656,
+   "y": 0.3535,
+   "size": 0.02687,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평균 기온 편차(℃)",
+   "x": 0.2437,
+   "y": 0.2997,
+   "size": 0.02687,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1900",
+   "x": 0.1688,
+   "y": 0.4903,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1925",
+   "x": 0.3038,
+   "y": 0.4903,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1950",
+   "x": 0.4387,
+   "y": 0.4903,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1975",
+   "x": 0.5737,
+   "y": 0.4903,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2000",
+   "x": 0.7087,
+   "y": 0.4903,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2025",
+   "x": 0.8438,
+   "y": 0.4903,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연도",
+   "x": 0.95,
+   "y": 0.4903,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연도",
+   "x": 0.1187,
+   "y": 0.5666,
+   "size": 0.02687,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소 농도(ppm)",
+   "x": 0.4053,
+   "y": 0.5666,
+   "size": 0.02687,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평균 기온 편차(℃)",
+   "x": 0.7866,
+   "y": 0.5666,
+   "size": 0.02687,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1900",
+   "x": 0.1187,
+   "y": 0.6301,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "295",
+   "x": 0.4053,
+   "y": 0.6301,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.0",
+   "x": 0.7866,
+   "y": 0.6301,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1925",
+   "x": 0.1187,
+   "y": 0.6935,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "300",
+   "x": 0.4053,
+   "y": 0.6935,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.1",
+   "x": 0.7866,
+   "y": 0.6935,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1950",
+   "x": 0.1187,
+   "y": 0.757,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "310",
+   "x": 0.4053,
+   "y": 0.757,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.2",
+   "x": 0.7866,
+   "y": 0.757,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1975",
+   "x": 0.1187,
+   "y": 0.8205,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "330",
+   "x": 0.4053,
+   "y": 0.8205,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.3",
+   "x": 0.7866,
+   "y": 0.8205,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2000",
+   "x": 0.1187,
+   "y": 0.884,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "370",
+   "x": 0.4053,
+   "y": 0.884,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.6",
+   "x": 0.7866,
+   "y": 0.884,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2025",
+   "x": 0.1187,
+   "y": 0.9474,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "420",
+   "x": 0.4053,
+   "y": 0.9474,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1.0",
+   "x": 0.7866,
+   "y": 0.9474,
+   "size": 0.02687,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

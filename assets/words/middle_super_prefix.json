@@ -1,0 +1,1320 @@
+{
+  "description": "중등 super- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "super-",
+    "meaning_ko": "위, 넘어서 / 아주, 매우 / 뛰어난",
+    "note_ko": "super-는 'above / beyond / very'의 뜻으로, market→supermarket(큰 시장), natural→supernatural(자연을 넘어선)처럼 크기·정도·우위가 더함을 나타냅니다. sub-의 반대 느낌으로 학습하면 좋습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_super",
+      "grade": "middle",
+      "name_ko": "super- 접두어",
+      "name_en": "Prefix super-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "supermarket",
+          "ko": "슈퍼마켓, 대형 마트",
+          "pos": "noun",
+          "example_en": "My mother buys fresh fruit at the supermarket every week.",
+          "example_ko": "어머니는 매주 슈퍼마켓에서 신선한 과일을 산다.",
+          "priority": 3
+        },
+        {
+          "en": "superstar",
+          "ko": "슈퍼스타, 최고 인기 스타",
+          "pos": "noun",
+          "example_en": "The young singer became a superstar after her first album.",
+          "example_ko": "그 젊은 가수는 첫 앨범 후 슈퍼스타가 되었다.",
+          "priority": 3
+        },
+        {
+          "en": "supernatural",
+          "ko": "초자연적인",
+          "pos": "adjective",
+          "example_en": "The movie is about supernatural events in an old village.",
+          "example_ko": "그 영화는 오래된 마을의 초자연적 사건을 다룬다.",
+          "priority": 3
+        },
+        {
+          "en": "supervisor",
+          "ko": "감독자, 관리자",
+          "pos": "noun",
+          "example_en": "Our lab supervisor checked the safety rules carefully.",
+          "example_ko": "우리 실험실 감독자는 안전 규칙을 꼼꼼히 확인했다.",
+          "priority": 3
+        },
+        {
+          "en": "superior",
+          "ko": "우수한, 상급의 / 상사",
+          "pos": "adjective",
+          "example_en": "This brand is superior in quality to the cheaper one.",
+          "example_ko": "이 브랜드는 값싼 것보다 품질이 우수하다.",
+          "priority": 3
+        },
+        {
+          "en": "superhuman",
+          "ko": "초인적인, 인간의 힘을 넘는",
+          "pos": "adjective",
+          "example_en": "Finishing the race in that heat seemed almost superhuman.",
+          "example_ko": "그 더위에서 경주를 끝낸 것은 거의 초인적으로 보였다.",
+          "priority": 3
+        },
+        {
+          "en": "superpower",
+          "ko": "초강대국 / 초능력",
+          "pos": "noun",
+          "example_en": "The comic hero used a superpower to stop the falling bridge.",
+          "example_ko": "그 만화 영웅은 떨어지는 다리를 막기 위해 초능력을 사용했다.",
+          "priority": 3
+        },
+        {
+          "en": "superhero",
+          "ko": "슈퍼히어로",
+          "pos": "noun",
+          "example_en": "Children dressed as superheroes for the school festival.",
+          "example_ko": "아이들은 학교 축제에 슈퍼히어로 복장을 하고 왔다.",
+          "priority": 3
+        },
+        {
+          "en": "superglue",
+          "ko": "강력 접착제, 순간 접착제",
+          "pos": "noun",
+          "example_en": "Be careful when you use superglue on plastic models.",
+          "example_ko": "플라스틱 모형에 강력 접착제를 쓸 때는 조심하세요.",
+          "priority": 2
+        },
+        {
+          "en": "superheat",
+          "ko": "과열시키다",
+          "pos": "verb",
+          "example_en": "Do not superheat the milk in the microwave.",
+          "example_ko": "전자레인지에서 우유를 과열시키지 마세요.",
+          "priority": 2
+        },
+        {
+          "en": "supercharge",
+          "ko": "강화하다, (엔진에) 과급을 걸다",
+          "pos": "verb",
+          "example_en": "The coach tried to supercharge the team before the final.",
+          "example_ko": "코치는 결승 전에 팀의 사기를 끌어올리려 했다.",
+          "priority": 2
+        },
+        {
+          "en": "superimpose",
+          "ko": "겹쳐 놓다, 덧씌우다",
+          "pos": "verb",
+          "example_en": "You can superimpose one image on another in this app.",
+          "example_ko": "이 앱에서는 한 이미지를 다른 이미지 위에 겹칠 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "superstructure",
+          "ko": "상부 구조, 상층 구조",
+          "pos": "noun",
+          "example_en": "Engineers inspected the bridge superstructure after the storm.",
+          "example_ko": "기술자들은 폭풍 후 다리의 상부 구조를 점검했다.",
+          "priority": 2
+        },
+        {
+          "en": "supersede",
+          "ko": "대체하다, 이어받다",
+          "pos": "verb",
+          "example_en": "New safety rules will supersede the old ones next month.",
+          "example_ko": "새 안전 규정이 다음 달에 기존 규정을 대체할 것이다.",
+          "priority": 2
+        },
+        {
+          "en": "superintendent",
+          "ko": "관리자, 학교장(미)",
+          "pos": "noun",
+          "example_en": "The superintendent visited our school last spring.",
+          "example_ko": "교육감이 지난봄에 우리 학교를 방문했다.",
+          "priority": 2
+        },
+        {
+          "en": "supercontinent",
+          "ko": "초대륙",
+          "pos": "noun",
+          "example_en": "Scientists study how a supercontinent later broke apart.",
+          "example_ko": "과학자들은 초대륙이 나중에 어떻게 갈라졌는지 연구한다.",
+          "priority": 2
+        },
+        {
+          "en": "supersize",
+          "ko": "특대로 하다, 크기를 키우다",
+          "pos": "verb",
+          "example_en": "He chose to supersize his drink at the fast-food restaurant.",
+          "example_ko": "그는 패스트푸드점에서 음료를 특대 사이즈로 골랐다.",
+          "priority": 2
+        },
+        {
+          "en": "superfluous",
+          "ko": "불필요한, 과잉의",
+          "pos": "adjective",
+          "example_en": "Remove superfluous words to make your essay clearer.",
+          "example_ko": "에세이를 더 분명하게 하려면 불필요한 단어를 제거하세요.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "supermarket",
+            "ko": "슈퍼마켓, 대형 마트",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "super(크고) + market(시장) = 큰 시장 = 슈퍼마켓",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "크고, 뛰어난"
+              },
+              {
+                "form": "market",
+                "role": "root",
+                "meaning_ko": "시장"
+              }
+            ]
+          },
+          "mainExample": "My mother buys fresh fruit at the supermarket every week.",
+          "example_ko": "어머니는 매주 슈퍼마켓에서 신선한 과일을 산다.",
+          "synonyms": [
+            {
+              "en": "grocery store",
+              "ko": "식료품점"
+            },
+            {
+              "en": "mart",
+              "ko": "마트"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "small shop",
+              "ko": "작은 가게"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My mother buys fresh fruit at the _____ every week.",
+            "blank_form": "supermarket",
+            "example_ko": "어머니는 매주 슈퍼마켓에서 신선한 과일을 산다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "supermarket",
+              "past": "supermarket"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superstar",
+            "ko": "슈퍼스타, 최고 인기 스타",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "super(최고) + star(스타) = 최고의 스타 = 슈퍼스타",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "최고의"
+              },
+              {
+                "form": "star",
+                "role": "root",
+                "meaning_ko": "스타"
+              }
+            ]
+          },
+          "mainExample": "The young singer became a superstar after her first album.",
+          "example_ko": "그 젊은 가수는 첫 앨범 후 슈퍼스타가 되었다.",
+          "synonyms": [
+            {
+              "en": "celebrity",
+              "ko": "유명인"
+            },
+            {
+              "en": "idol",
+              "ko": "아이돌"
+            },
+            {
+              "en": "top performer",
+              "ko": "톱스타"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unknown",
+              "ko": "무명인"
+            },
+            {
+              "en": "amateur",
+              "ko": "아마추어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The young singer became a _____ after her first album.",
+            "blank_form": "superstar",
+            "example_ko": "그 젊은 가수는 첫 앨범 후 슈퍼스타가 되었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superstar",
+              "past": "superstar"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "supernatural",
+            "ko": "초자연적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "super(넘어서) + natural(자연의) = 자연을 넘어선 = 초자연적인",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "natural",
+                "role": "root",
+                "meaning_ko": "자연의"
+              }
+            ]
+          },
+          "mainExample": "The movie is about supernatural events in an old village.",
+          "example_ko": "그 영화는 오래된 마을의 초자연적 사건을 다룬다.",
+          "synonyms": [
+            {
+              "en": "magical",
+              "ko": "마법적인"
+            },
+            {
+              "en": "mysterious",
+              "ko": "신비한"
+            },
+            {
+              "en": "paranormal",
+              "ko": "초자연적"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "natural",
+              "ko": "자연의"
+            },
+            {
+              "en": "ordinary",
+              "ko": "평범한"
+            },
+            {
+              "en": "scientific",
+              "ko": "과학적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The movie is about _____ events in an old village.",
+            "blank_form": "supernatural",
+            "example_ko": "그 영화는 오래된 마을의 초자연적 사건을 다룬다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "supernatural",
+              "past": "supernatural"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "supervisor",
+            "ko": "감독자, 관리자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "super(위) + visor(보는 사람) = 위에서 보는 사람 = 감독자",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "위, 감독"
+              },
+              {
+                "form": "vis",
+                "role": "root",
+                "meaning_ko": "보다"
+              },
+              {
+                "form": "or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Our lab supervisor checked the safety rules carefully.",
+          "example_ko": "우리 실험실 감독자는 안전 규칙을 꼼꼼히 확인했다.",
+          "synonyms": [
+            {
+              "en": "manager",
+              "ko": "관리자"
+            },
+            {
+              "en": "overseer",
+              "ko": "감독관"
+            },
+            {
+              "en": "boss",
+              "ko": "상사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "worker",
+              "ko": "근로자"
+            },
+            {
+              "en": "subordinate",
+              "ko": "부하"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our lab _____ checked the safety rules carefully.",
+            "blank_form": "supervisor",
+            "example_ko": "우리 실험실 감독자는 안전 규칙을 꼼꼼히 확인했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "supervisor",
+              "past": "supervisor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superior",
+            "ko": "우수한, 상급의 / 상사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "super(위) + ior(비교) = 더 위의 = 우수한, 상급의",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "위, 더"
+              },
+              {
+                "form": "ior",
+                "role": "suffix",
+                "meaning_ko": "비교(더 ~한)"
+              }
+            ]
+          },
+          "mainExample": "This brand is superior in quality to the cheaper one.",
+          "example_ko": "이 브랜드는 값싼 것보다 품질이 우수하다.",
+          "synonyms": [
+            {
+              "en": "better",
+              "ko": "더 나은"
+            },
+            {
+              "en": "higher",
+              "ko": "상위의"
+            },
+            {
+              "en": "excellent",
+              "ko": "뛰어난"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inferior",
+              "ko": "열등한"
+            },
+            {
+              "en": "lower",
+              "ko": "하위의"
+            },
+            {
+              "en": "worse",
+              "ko": "더 나쁜"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This brand is _____ in quality to the cheaper one.",
+            "blank_form": "superior",
+            "example_ko": "이 브랜드는 값싼 것보다 품질이 우수하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superior",
+              "past": "superior"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superhuman",
+            "ko": "초인적인, 인간의 힘을 넘는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "super(넘어서) + human(인간) = 인간을 넘어선 = 초인적인",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "human",
+                "role": "root",
+                "meaning_ko": "인간"
+              }
+            ]
+          },
+          "mainExample": "Finishing the race in that heat seemed almost superhuman.",
+          "example_ko": "그 더위에서 경주를 끝낸 것은 거의 초인적으로 보였다.",
+          "synonyms": [
+            {
+              "en": "extraordinary",
+              "ko": "비범한"
+            },
+            {
+              "en": "heroic",
+              "ko": "영웅적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ordinary",
+              "ko": "평범한"
+            },
+            {
+              "en": "human",
+              "ko": "인간적인"
+            },
+            {
+              "en": "weak",
+              "ko": "약한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Finishing the race in that heat seemed almost _____.",
+            "blank_form": "superhuman",
+            "example_ko": "그 더위에서 경주를 끝낸 것은 거의 초인적으로 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superhuman",
+              "past": "superhuman"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superpower",
+            "ko": "초강대국 / 초능력",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "super(초) + power(힘, 국력) = 초(級) 힘 = 초강대국, 초능력",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "초, 넘치는"
+              },
+              {
+                "form": "power",
+                "role": "root",
+                "meaning_ko": "힘, 국력"
+              }
+            ]
+          },
+          "mainExample": "The comic hero used a superpower to stop the falling bridge.",
+          "example_ko": "그 만화 영웅은 떨어지는 다리를 막기 위해 초능력을 사용했다.",
+          "synonyms": [
+            {
+              "en": "great power",
+              "ko": "강대국"
+            },
+            {
+              "en": "special ability",
+              "ko": "특수 능력"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "weak nation",
+              "ko": "약소국"
+            },
+            {
+              "en": "ordinary ability",
+              "ko": "평범한 능력"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The comic hero used a _____ to stop the falling bridge.",
+            "blank_form": "superpower",
+            "example_ko": "그 만화 영웅은 떨어지는 다리를 막기 위해 초능력을 사용했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superpower",
+              "past": "superpower"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superhero",
+            "ko": "슈퍼히어로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "super(초) + hero(영웅) = 초영웅 = 슈퍼히어로",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "초, 뛰어난"
+              },
+              {
+                "form": "hero",
+                "role": "root",
+                "meaning_ko": "영웅"
+              }
+            ]
+          },
+          "mainExample": "Children dressed as superheroes for the school festival.",
+          "example_ko": "아이들은 학교 축제에 슈퍼히어로 복장을 하고 왔다.",
+          "synonyms": [
+            {
+              "en": "champion",
+              "ko": "영웅"
+            },
+            {
+              "en": "crime fighter",
+              "ko": "범죄와 싸우는 영웅"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "villain",
+              "ko": "악당"
+            },
+            {
+              "en": "ordinary person",
+              "ko": "평범한 사람"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Children dressed as _____ for the school festival.",
+            "blank_form": "superheroes",
+            "example_ko": "아이들은 학교 축제에 슈퍼히어로 복장을 하고 왔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "superhero",
+              "past": "superhero"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superglue",
+            "ko": "강력 접착제, 순간 접착제",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(매우) + glue(접착제) = 아주 강한 접착제",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "매우, 강한"
+              },
+              {
+                "form": "glue",
+                "role": "root",
+                "meaning_ko": "접착제"
+              }
+            ]
+          },
+          "mainExample": "Be careful when you use superglue on plastic models.",
+          "example_ko": "플라스틱 모형에 강력 접착제를 쓸 때는 조심하세요.",
+          "synonyms": [
+            {
+              "en": "strong adhesive",
+              "ko": "강력 접착제"
+            },
+            {
+              "en": "instant glue",
+              "ko": "순간 접착제"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "weak glue",
+              "ko": "약한 접착제"
+            },
+            {
+              "en": "tape",
+              "ko": "테이프"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Be careful when you use _____ on plastic models.",
+            "blank_form": "superglue",
+            "example_ko": "플라스틱 모형에 강력 접착제를 쓸 때는 조심하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superglue",
+              "past": "superglue"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superheat",
+            "ko": "과열시키다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(지나치게) + heat(가열하다) = 지나치게 가열하다 = 과열시키다",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "heat",
+                "role": "root",
+                "meaning_ko": "가열하다"
+              }
+            ]
+          },
+          "mainExample": "Do not superheat the milk in the microwave.",
+          "example_ko": "전자레인지에서 우유를 과열시키지 마세요.",
+          "synonyms": [
+            {
+              "en": "overheat",
+              "ko": "과열시키다"
+            },
+            {
+              "en": "heat excessively",
+              "ko": "지나치게 데우다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cool",
+              "ko": "식히다"
+            },
+            {
+              "en": "warm gently",
+              "ko": "살짝 데우다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ the milk in the microwave.",
+            "blank_form": "superheat",
+            "example_ko": "전자레인지에서 우유를 과열시키지 마세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superheat",
+              "third_singular": "superheats",
+              "past": "superheated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "supercharge",
+            "ko": "강화하다, (엔진에) 과급을 걸다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(강하게) + charge(충전·가압) = 강하게 충전·가압 = 강화하다",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "강하게, 초"
+              },
+              {
+                "form": "charge",
+                "role": "root",
+                "meaning_ko": "충전, 가압"
+              }
+            ]
+          },
+          "mainExample": "The coach tried to supercharge the team before the final.",
+          "example_ko": "코치는 결승 전에 팀의 사기를 끌어올리려 했다.",
+          "synonyms": [
+            {
+              "en": "boost",
+              "ko": "강화하다"
+            },
+            {
+              "en": "power up",
+              "ko": "파워를 높이다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "weaken",
+              "ko": "약화시키다"
+            },
+            {
+              "en": "drain",
+              "ko": "방전시키다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The coach tried to _____ the team before the final.",
+            "blank_form": "supercharge",
+            "example_ko": "코치는 결승 전에 팀의 사기를 끌어올리려 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "supercharge",
+              "third_singular": "supercharges",
+              "past": "supercharged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superimpose",
+            "ko": "겹쳐 놓다, 덧씌우다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(위) + impose(놓다) = 위에 놓다 = 겹쳐 놓다",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "위에"
+              },
+              {
+                "form": "impose",
+                "role": "root",
+                "meaning_ko": "놓다, 얹다"
+              }
+            ]
+          },
+          "mainExample": "You can superimpose one image on another in this app.",
+          "example_ko": "이 앱에서는 한 이미지를 다른 이미지 위에 겹칠 수 있다.",
+          "synonyms": [
+            {
+              "en": "overlay",
+              "ko": "덧씌우다"
+            },
+            {
+              "en": "place over",
+              "ko": "위에 놓다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "remove",
+              "ko": "제거하다"
+            },
+            {
+              "en": "separate",
+              "ko": "분리하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "You can _____ one image on another in this app.",
+            "blank_form": "superimpose",
+            "example_ko": "이 앱에서는 한 이미지를 다른 이미지 위에 겹칠 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superimpose",
+              "third_singular": "superimposes",
+              "past": "superimposed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superstructure",
+            "ko": "상부 구조, 상층 구조",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(위) + structure(구조) = 위쪽 구조 = 상부 구조",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "위"
+              },
+              {
+                "form": "structure",
+                "role": "root",
+                "meaning_ko": "구조"
+              }
+            ]
+          },
+          "mainExample": "Engineers inspected the bridge superstructure after the storm.",
+          "example_ko": "기술자들은 폭풍 후 다리의 상부 구조를 점검했다.",
+          "synonyms": [
+            {
+              "en": "upper structure",
+              "ko": "상부 구조"
+            },
+            {
+              "en": "top part",
+              "ko": "윗부분"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "foundation",
+              "ko": "기초"
+            },
+            {
+              "en": "substructure",
+              "ko": "하부 구조"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Engineers inspected the bridge _____ after the storm.",
+            "blank_form": "superstructure",
+            "example_ko": "기술자들은 폭풍 후 다리의 상부 구조를 점검했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "superstructure",
+              "past": "superstructure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "supersede",
+            "ko": "대체하다, 이어받다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(위) + sede(앉다) = 위 자리에 앉다 = 대체하다, 이어받다",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "위, 대신"
+              },
+              {
+                "form": "sede",
+                "role": "root",
+                "meaning_ko": "앉다"
+              }
+            ]
+          },
+          "mainExample": "New safety rules will supersede the old ones next month.",
+          "example_ko": "새 안전 규정이 다음 달에 기존 규정을 대체할 것이다.",
+          "synonyms": [
+            {
+              "en": "replace",
+              "ko": "대체하다"
+            },
+            {
+              "en": "take over",
+              "ko": "이어받다"
+            },
+            {
+              "en": "supplant",
+              "ko": "대신하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            },
+            {
+              "en": "retain",
+              "ko": "보유하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "New safety rules will _____ the old ones next month.",
+            "blank_form": "supersede",
+            "example_ko": "새 안전 규정이 다음 달에 기존 규정을 대체할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "supersede",
+              "third_singular": "supersedes",
+              "past": "superseded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superintendent",
+            "ko": "관리자, 학교장(미)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(위) + intend(관리하다) + ent(사람) = 위에서 관리하는 사람",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "위"
+              },
+              {
+                "form": "intend",
+                "role": "root",
+                "meaning_ko": "관리하다, 목적하다"
+              },
+              {
+                "form": "ent",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The superintendent visited our school last spring.",
+          "example_ko": "교육감이 지난봄에 우리 학교를 방문했다.",
+          "synonyms": [
+            {
+              "en": "director",
+              "ko": "관리자"
+            },
+            {
+              "en": "principal",
+              "ko": "교장"
+            },
+            {
+              "en": "manager",
+              "ko": "관리자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "staff",
+              "ko": "직원"
+            },
+            {
+              "en": "student",
+              "ko": "학생"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ visited our school last spring.",
+            "blank_form": "superintendent",
+            "example_ko": "교육감이 지난봄에 우리 학교를 방문했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superintendent",
+              "past": "superintendent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "supercontinent",
+            "ko": "초대륙",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(초) + continent(대륙) = 거대한 대륙 = 초대륙",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "초, 거대한"
+              },
+              {
+                "form": "continent",
+                "role": "root",
+                "meaning_ko": "대륙"
+              }
+            ]
+          },
+          "mainExample": "Scientists study how a supercontinent later broke apart.",
+          "example_ko": "과학자들은 초대륙이 나중에 어떻게 갈라졌는지 연구한다.",
+          "synonyms": [
+            {
+              "en": "giant landmass",
+              "ko": "거대 육지"
+            },
+            {
+              "en": "Pangaea",
+              "ko": "판게아"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "island",
+              "ko": "섬"
+            },
+            {
+              "en": "small land",
+              "ko": "작은 땅"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists study how a _____ later broke apart.",
+            "blank_form": "supercontinent",
+            "example_ko": "과학자들은 초대륙이 나중에 어떻게 갈라졌는지 연구한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "supercontinent",
+              "past": "supercontinent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "supersize",
+            "ko": "특대로 하다, 크기를 키우다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "super(초) + size(크기) = 크기를 초과하게 = 특대로 하다",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "초, 매우"
+              },
+              {
+                "form": "size",
+                "role": "root",
+                "meaning_ko": "크기"
+              }
+            ]
+          },
+          "mainExample": "He chose to supersize his drink at the fast-food restaurant.",
+          "example_ko": "그는 패스트푸드점에서 음료를 특대 사이즈로 골랐다.",
+          "synonyms": [
+            {
+              "en": "enlarge",
+              "ko": "크게 하다"
+            },
+            {
+              "en": "upgrade size",
+              "ko": "사이즈 업하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shrink",
+              "ko": "줄이다"
+            },
+            {
+              "en": "downsize",
+              "ko": "축소하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He chose to _____ his drink at the fast-food restaurant.",
+            "blank_form": "supersize",
+            "example_ko": "그는 패스트푸드점에서 음료를 특대 사이즈로 골랐다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "supersize",
+              "third_singular": "supersizes",
+              "past": "supersized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "superfluous",
+            "ko": "불필요한, 과잉의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "super(넘침) + flu(흐르다) + ous = 넘쳐 흐르는 = 불필요한, 과잉의",
+            "parts": [
+              {
+                "form": "super",
+                "role": "prefix",
+                "meaning_ko": "넘침"
+              },
+              {
+                "form": "flu",
+                "role": "root",
+                "meaning_ko": "흐르다"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "Remove superfluous words to make your essay clearer.",
+          "example_ko": "에세이를 더 분명하게 하려면 불필요한 단어를 제거하세요.",
+          "synonyms": [
+            {
+              "en": "unnecessary",
+              "ko": "불필요한"
+            },
+            {
+              "en": "extra",
+              "ko": "여분의"
+            },
+            {
+              "en": "redundant",
+              "ko": "중복된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "necessary",
+              "ko": "필요한"
+            },
+            {
+              "en": "essential",
+              "ko": "필수적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Remove _____ words to make your essay clearer.",
+            "blank_form": "superfluous",
+            "example_ko": "에세이를 더 분명하게 하려면 불필요한 단어를 제거하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "superfluous",
+              "past": "superfluous"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

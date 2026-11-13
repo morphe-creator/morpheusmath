@@ -1,0 +1,62 @@
+{
+  "description": "최근 모의고사 어휘 유형화 시범 데이터. 출처 단어만 참고하고 예문은 새로 작성함.",
+  "themes": [
+    {
+      "id": "H1.26.6.rich",
+      "grade": "high",
+      "name_ko": "고1 최근 기출 핵심어 · 사고와 판단",
+      "name_en": "High 1 Recent Core Words · Thinking and Judgment",
+      "subtitle_ko": "유의어·반의어·예문",
+      "words": [
+        {"en": "ideal", "ko": "이상적인", "pos": "adjective", "priority": 1},
+        {"en": "encounter", "ko": "마주치다", "pos": "verb", "priority": 1},
+        {"en": "evaluate", "ko": "평가하다", "pos": "verb", "priority": 1},
+        {"en": "creative", "ko": "창의적인", "pos": "adjective", "priority": 1}
+      ],
+      "groups": [
+        {"essential": {"en": "ideal", "ko": "이상적인"}, "synonyms": [{"en": "perfect", "ko": "완벽한", "example": "No plan is perfect, but this one is practical."}], "antonyms": [{"en": "flawed", "ko": "결함 있는", "example": "The flawed design needed revision."}], "mainExample": "An ideal solution should be useful as well as elegant.", "example_ko": "이상적인 해결책은 우아할 뿐 아니라 유용해야 한다.", "difference": "Ideal describes the best imagined standard; perfect emphasizes having no faults."},
+        {"essential": {"en": "encounter", "ko": "마주치다"}, "synonyms": [{"en": "come across", "ko": "우연히 발견하다", "example": "I came across an interesting idea in an old book."}], "antonyms": [{"en": "avoid", "ko": "피하다", "example": "She avoided unnecessary arguments."}], "mainExample": "Students often encounter unfamiliar ideas in science.", "example_ko": "학생들은 과학에서 낯선 생각을 자주 접한다.", "difference": "Encounter means meet or face something; avoid means deliberately stay away."},
+        {"essential": {"en": "evaluate", "ko": "평가하다"}, "synonyms": [{"en": "assess", "ko": "평가하다", "example": "The team assessed the risks before acting."}], "antonyms": [{"en": "ignore", "ko": "무시하다", "example": "We should not ignore the evidence."}], "mainExample": "We need time to evaluate the evidence fairly.", "example_ko": "우리는 증거를 공정하게 평가할 시간이 필요하다.", "difference": "Evaluate focuses on judging value or quality; assess often emphasizes careful measurement."},
+        {"essential": {"en": "creative", "ko": "창의적인"}, "synonyms": [{"en": "inventive", "ko": "창의력이 풍부한", "example": "Her inventive use of recycled materials impressed us."}], "antonyms": [{"en": "conventional", "ko": "전통적인", "example": "The conventional method is easy to repeat."}], "mainExample": "A creative question can lead to a better investigation.", "example_ko": "창의적인 질문은 더 나은 탐구로 이어질 수 있다.", "difference": "Creative highlights original ideas; inventive suggests skill in making or solving something."}
+      ]
+    },
+    {
+      "id": "H2.26.6.rich",
+      "grade": "high",
+      "name_ko": "고2 최근 기출 핵심어 · 변화와 사회",
+      "name_en": "High 2 Recent Core Words · Change and Society",
+      "subtitle_ko": "유의어·반의어·예문",
+      "words": [
+        {"en": "innovation", "ko": "혁신", "pos": "noun", "priority": 1},
+        {"en": "pioneer", "ko": "선구자", "pos": "noun", "priority": 1},
+        {"en": "decline", "ko": "쇠퇴", "pos": "noun", "priority": 1},
+        {"en": "sustainable", "ko": "지속 가능한", "pos": "adjective", "priority": 1}
+      ],
+      "groups": [
+        {"essential": {"en": "innovation", "ko": "혁신"}, "synonyms": [{"en": "advancement", "ko": "발전", "example": "The advancement of medical tools saved time."}], "antonyms": [{"en": "stagnation", "ko": "정체", "example": "Stagnation can make an organization lose talent."}], "mainExample": "Innovation often begins with a small change in an old process.", "example_ko": "혁신은 흔히 오래된 과정의 작은 변화에서 시작된다.", "difference": "Innovation is a new idea or method; advancement stresses movement toward a better state."},
+        {"essential": {"en": "pioneer", "ko": "선구자"}, "synonyms": [{"en": "trailblazer", "ko": "개척자", "example": "The trailblazer opened a path for younger researchers."}], "antonyms": [{"en": "follower", "ko": "추종자", "example": "A follower adopts an idea after others test it."}], "mainExample": "The pioneer tested a technology that few people understood.", "example_ko": "그 선구자는 아는 사람이 거의 없는 기술을 시험했다.", "difference": "A pioneer is among the first to develop an area; a trailblazer emphasizes opening a path for others."},
+        {"essential": {"en": "decline", "ko": "쇠퇴"}, "synonyms": [{"en": "decrease", "ko": "감소", "example": "A decrease in waste benefits the whole community."}], "antonyms": [{"en": "growth", "ko": "성장", "example": "The city experienced steady growth."}], "mainExample": "The decline of a useful habit may be difficult to notice at first.", "example_ko": "유용한 습관의 쇠퇴는 처음에는 알아차리기 어려울 수 있다.", "difference": "Decline often suggests a gradual fall; decrease simply means become less."},
+        {"essential": {"en": "sustainable", "ko": "지속 가능한"}, "synonyms": [{"en": "eco-friendly", "ko": "친환경적인", "example": "The school chose eco-friendly packaging."}], "antonyms": [{"en": "wasteful", "ko": "낭비하는", "example": "Wasteful use of water harms local farms."}], "mainExample": "A sustainable plan protects resources for future generations.", "example_ko": "지속 가능한 계획은 미래 세대를 위해 자원을 보호한다.", "difference": "Sustainable can continue without exhausting resources; eco-friendly focuses on reducing environmental harm."}
+      ]
+    },
+    {
+      "id": "H3.26.6.rich",
+      "grade": "high",
+      "name_ko": "고3 최근 기출 핵심어 · 분석과 근거",
+      "name_en": "High 3 Recent Core Words · Analysis and Evidence",
+      "subtitle_ko": "유의어·반의어·예문",
+      "words": [
+        {"en": "evidence", "ko": "증거", "pos": "noun", "priority": 1},
+        {"en": "interpret", "ko": "해석하다", "pos": "verb", "priority": 1},
+        {"en": "assume", "ko": "가정하다", "pos": "verb", "priority": 1},
+        {"en": "relevant", "ko": "관련 있는", "pos": "adjective", "priority": 1}
+      ],
+      "groups": [
+        {"essential": {"en": "evidence", "ko": "증거"}, "synonyms": [{"en": "proof", "ko": "입증 자료", "example": "The video provided proof of the event."}], "antonyms": [{"en": "speculation", "ko": "추측", "example": "The claim was based on speculation, not data."}], "mainExample": "Strong evidence can change a reasonable person's conclusion.", "example_ko": "강력한 증거는 합리적인 사람의 결론을 바꿀 수 있다.", "difference": "Evidence supports a conclusion; proof usually suggests evidence strong enough to establish it."},
+        {"essential": {"en": "interpret", "ko": "해석하다"}, "synonyms": [{"en": "explain", "ko": "설명하다", "example": "The diagram explains how the system works."}], "antonyms": [{"en": "misunderstand", "ko": "오해하다", "example": "Readers may misunderstand a sentence without context."}], "mainExample": "Different readers may interpret the same image differently.", "example_ko": "서로 다른 독자들은 같은 이미지를 다르게 해석할 수 있다.", "difference": "Interpret means give meaning to information; explain focuses on making meaning clear."},
+        {"essential": {"en": "assume", "ko": "가정하다"}, "synonyms": [{"en": "suppose", "ko": "추정하다", "example": "Suppose the temperature stays constant for an hour."}], "antonyms": [{"en": "verify", "ko": "검증하다", "example": "We must verify the result before publishing it."}], "mainExample": "Do not assume that a familiar answer is necessarily correct.", "example_ko": "익숙한 답이 반드시 옳다고 가정하지 마라.", "difference": "Assume accepts something as true without proof; verify checks whether it is true."},
+        {"essential": {"en": "relevant", "ko": "관련 있는"}, "synonyms": [{"en": "pertinent", "ko": "적절한", "example": "Please include only pertinent details in the summary."}], "antonyms": [{"en": "irrelevant", "ko": "관련 없는", "example": "That detail is irrelevant to the question."}], "mainExample": "Choose relevant information before comparing the two theories.", "example_ko": "두 이론을 비교하기 전에 관련 있는 정보를 선택하라.", "difference": "Relevant directly relates to the issue; pertinent is a formal synonym for useful details."}
+      ]
+    }
+  ]
+}

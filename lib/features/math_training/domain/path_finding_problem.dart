@@ -38,38 +38,76 @@ class PathFindingExtras {
       };
 }
 
-/// '직선 n·곡선 m' 패턴이 2구간 이상인 길찾기 문제만 도식화
+/// 길찾기 문제 문장에서 구간 수를 읽어 도식용 데이터를 만든다.
+///
+/// 지원 형식:
+/// 1) `직선 n·곡선 m` (2구간 이상) — 그림에 직선/곡선 구분
+/// 2) `A→B n가지, B→C m가지` … — 총 가지만 있을 때 평행 직선으로 표시
 PathFindingExtras? parsePathFindingQuestion(String question) {
   final normalized = question.replaceAll(' ', '');
-  if (!normalized.contains('직선') || !normalized.contains('곡선')) {
-    return null;
-  }
 
-  final segments = <PathSegmentCounts>[];
-  final pattern = RegExp(r'직선(\d+)(?:가지)?[·.]?곡선(\d+)(?:가지)?');
-  for (final match in pattern.allMatches(normalized)) {
-    segments.add(
+  // 1) 직선·곡선 명시
+  final curveSegs = <PathSegmentCounts>[];
+  final curvePattern = RegExp(r'직선(\d+)(?:가지)?[·.]?곡선(\d+)(?:가지)?');
+  for (final match in curvePattern.allMatches(normalized)) {
+    curveSegs.add(
       PathSegmentCounts(
         straight: int.parse(match.group(1)!),
         curve: int.parse(match.group(2)!),
       ),
     );
   }
+  if (curveSegs.length >= 2) {
+    final layout = _detectPathLayout(normalized, curveSegs.length);
+    final segmentCount = _segmentCountFor(layout);
+    return PathFindingExtras(
+      segments: curveSegs.take(segmentCount).toList(),
+      layout: layout,
+    );
+  }
 
-  if (segments.length < 2) return null;
+  // 2) A→B n가지 (총 가지만)
+  final simpleSegs = <PathSegmentCounts>[];
+  final simplePattern = RegExp(r'[A-Z]→[A-Z](\d+)가지');
+  for (final match in simplePattern.allMatches(normalized)) {
+    final n = int.parse(match.group(1)!);
+    // 총 n을 직선 n으로 (그림용)
+    simpleSegs.add(PathSegmentCounts(straight: n, curve: 0));
+  }
+  // "A에서 B까지 … n가지" 서술형 (2구간 이상 연속 서술)
+  if (simpleSegs.length < 2) {
+    final narr = RegExp(
+      r'(?:A에서\s*B|A→B)[^\d]*(\d+)가지[^\d]*(?:B에서\s*C|B→C)[^\d]*(\d+)가지',
+    ).firstMatch(question.replaceAll('\n', ' '));
+    if (narr != null) {
+      simpleSegs
+        ..clear()
+        ..add(PathSegmentCounts(
+          straight: int.parse(narr.group(1)!),
+          curve: 0,
+        ))
+        ..add(PathSegmentCounts(
+          straight: int.parse(narr.group(2)!),
+          curve: 0,
+        ));
+    }
+  }
 
-  final layout = _detectPathLayout(normalized, segments.length);
-  final segmentCount = switch (layout) {
-    PathFindingLayout.abc => 2,
-    PathFindingLayout.abcd => 3,
-    PathFindingLayout.roundTrip => 4,
-  };
+  if (simpleSegs.length < 2) return null;
 
+  final layout = _detectPathLayout(normalized, simpleSegs.length);
+  final segmentCount = _segmentCountFor(layout);
   return PathFindingExtras(
-    segments: segments.take(segmentCount).toList(),
+    segments: simpleSegs.take(segmentCount).toList(),
     layout: layout,
   );
 }
+
+int _segmentCountFor(PathFindingLayout layout) => switch (layout) {
+      PathFindingLayout.abc => 2,
+      PathFindingLayout.abcd => 3,
+      PathFindingLayout.roundTrip => 4,
+    };
 
 PathFindingLayout _detectPathLayout(String normalized, int segmentCount) {
   final isRoundTrip = segmentCount >= 4 &&
@@ -78,7 +116,8 @@ PathFindingLayout _detectPathLayout(String normalized, int segmentCount) {
           normalized.contains('C→B') ||
           normalized.contains('C->B') ||
           normalized.contains('B→C→B→A') ||
-          normalized.contains('A→B→C→B→A'));
+          normalized.contains('A→B→C→B→A') ||
+          normalized.contains('왕복'));
   if (isRoundTrip) return PathFindingLayout.roundTrip;
 
   final isAbcd = segmentCount >= 3 &&

@@ -1,13 +1,20 @@
 name: morpheusmath
 description: "모르페우스 훈련소 - 영어·수학 학습 연산 앱"
 publish_to: 'none'
-version: 0.1.0+1
+version: 0.1.4+33
 
 environment:
   sdk: ^3.11.5
 
 dependencies:
   audioplayers: ^6.6.0
+  archive: ^3.6.1
+  cloud_firestore: 6.10.0
+  cloud_functions: 6.5.0
+  firebase_auth: 6.7.0
+  firebase_core: 4.15.0
+  firebase_messaging: ^16.1.0
+  firebase_storage: ^13.0.0
   flutter:
     sdk: flutter
   flutter_localizations:
@@ -15,11 +22,33 @@ dependencies:
   flutter_riverpod: ^3.3.1
   flutter_tts: ^4.2.5
   go_router: ^17.2.3
-  google_mlkit_digital_ink_recognition: ^0.14.2
+  google_mlkit_digital_ink_recognition: ^0.16.1
+  google_generative_ai: ^0.4.7
+  google_mlkit_text_recognition: ^0.17.1
+  google_mlkit_translation: ^0.15.1
+  google_mobile_ads: ^9.1.0
+  google_sign_in: ^6.3.0
+  image_picker: ^1.2.2
+  image_picker_android: ^0.8.13+19
+  image_picker_platform_interface: ^2.11.1
+  in_app_purchase: ^3.3.0
   intl: any
+  just_audio: ^0.9.46
   shared_preferences: ^2.5.5
+  # 2.5.0의 Android JNI 브리지에서 릴리스(R8) 빌드의 getAll 오류가 발생해
+  # 현재 사용 중인 레거시 SharedPreferences API와 호환되는 구현체를 고정한다.
+  shared_preferences_android: 2.4.28
+  openai_dart: ^0.4.5
+  path_provider: ^2.1.5
+  record: ^7.1.2
+  permission_handler: ^11.4.0
+  share_plus: ^13.1.0
+  url_launcher: ^6.3.2
+  package_info_plus: ^10.2.2
 
 dev_dependencies:
+  fake_cloud_firestore: ^4.3.0
+  firebase_auth_mocks: ^0.15.2
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
@@ -28,9 +57,130 @@ flutter:
   uses-material-design: true
   generate: true
   assets:
-    - assets/words/elementary_words.json
-    - assets/questions/middle/
+    - assets/image/
+    - assets/image/cast/
+    - assets/image/cast/expr/
+    - assets/image/cast/expr/eunseol/
+    - assets/image/cast/expr/heukseol/
+    - assets/image/cast/supporters/
+    - assets/image/history/
+    - assets/image/intro/
+    - assets/image/profile/
+    - assets/image/profile/backgrounds/
+    - assets/image/profile/characters/
+    - assets/image/profile/frames/
+    - assets/image/profile/teachers/
+    - assets/image/teachers/
+    - assets/image/hangul/
+    - assets/image/word/
+    - assets/image/math_theory/
+    - assets/image/early_math/
+    - assets/questions/
     - assets/questions/high/
-    - assets/sound/background.mp3
-    - assets/sound/correct.mp3
-    - assets/sound/wrong.wav
+    - assets/questions/middle/
+    - assets/science/
+    - assets/science/concept/
+    - assets/science/heat_cast/
+    - assets/science/img/P-FL-01/
+    - assets/science/img/P-FL-03/
+    - assets/science/practice/
+    - assets/science/high1/data/
+    - assets/science/high1/infographics/
+    - assets/science/high1/labels/
+    - assets/science/middle1/data/
+    - assets/science/middle1/infographics/
+    - assets/sound/
+    - assets/social/int1/
+    - assets/social/int2/
+    - assets/words/elementary_words.json
+    - assets/words/high_recent_mock_2025_2026.json
+    - assets/words/high_recent_rich_samples.json
+    - assets/words/high_vocabulary_metadata.json
+    - assets/words/high_words.json
+    - assets/words/high1_2026_6.json
+    - assets/words/high2_2026_6.json
+    - assets/words/high3_2026_6.json
+    - assets/words/korean_basic_vocabulary_grade1_3.json
+    - assets/words/korean_basic_vocabulary_grade4_5.json
+    - assets/words/middle_able_suffix.json
+    - assets/words/middle_age_suffix.json
+    - assets/words/middle_al_suffix.json
+    - assets/words/middle_ance_suffix.json
+    - assets/words/middle_anti_prefix.json
+    - assets/words/middle_ary_suffix.json
+    - assets/words/middle_ate_suffix.json
+    - assets/words/middle_auto_prefix.json
+    - assets/words/middle_bi_prefix.json
+    - assets/words/middle_circum_prefix.json
+    - assets/words/middle_co_prefix.json
+    - assets/words/middle_com_prefix.json
+    - assets/words/middle_con_prefix.json
+    - assets/words/middle_conjunctions.json
+    - assets/words/middle_core_topics.json
+    - assets/words/middle_counter_prefix.json
+    - assets/words/middle_de_prefix.json
+    - assets/words/middle_dis_prefix.json
+    - assets/words/middle_dom_suffix.json
+    - assets/words/middle_ee_suffix.json
+    - assets/words/middle_en_prefix.json
+    - assets/words/middle_en_suffix.json
+    - assets/words/middle_er_suffix.json
+    - assets/words/middle_ex_prefix.json
+    - assets/words/middle_extra_prefix.json
+    - assets/words/middle_fore_prefix.json
+    - assets/words/middle_ful_suffix.json
+    - assets/words/middle_hood_suffix.json
+    - assets/words/middle_hyper_prefix.json
+    - assets/words/middle_hypo_prefix.json
+    - assets/words/middle_ian_suffix.json
+    - assets/words/middle_ic_suffix.json
+    - assets/words/middle_in_prefix.json
+    - assets/words/middle_inter_prefix.json
+    - assets/words/middle_ism_suffix.json
+    - assets/words/middle_ist_suffix.json
+    - assets/words/middle_ity_suffix.json
+    - assets/words/middle_ive_suffix.json
+    - assets/words/middle_ize_suffix.json
+    - assets/words/middle_less_suffix.json
+    - assets/words/middle_ly_suffix.json
+    - assets/words/middle_macro_prefix.json
+    - assets/words/middle_ment_suffix.json
+    - assets/words/middle_meta_prefix.json
+    - assets/words/middle_micro_prefix.json
+    - assets/words/middle_mis_prefix.json
+    - assets/words/middle_mono_prefix.json
+    - assets/words/middle_multi_prefix.json
+    - assets/words/middle_ness_suffix.json
+    - assets/words/middle_non_prefix.json
+    - assets/words/middle_noun_types.json
+    - assets/words/middle_ous_suffix.json
+    - assets/words/middle_over_prefix.json
+    - assets/words/middle_passive_idioms.json
+    - assets/words/middle_poly_prefix.json
+    - assets/words/middle_post_prefix.json
+    - assets/words/middle_pre_prefix.json
+    - assets/words/middle_prepositions.json
+    - assets/words/middle_pro_prefix.json
+    - assets/words/middle_re_prefix.json
+    - assets/words/middle_semi_prefix.json
+    - assets/words/middle_ship_suffix.json
+    - assets/words/middle_sub_prefix.json
+    - assets/words/middle_super_prefix.json
+    - assets/words/middle_sym_prefix.json
+    - assets/words/middle_tele_prefix.json
+    - assets/words/middle_tion_suffix.json
+    - assets/words/middle_trans_prefix.json
+    - assets/words/middle_un_prefix.json
+    - assets/words/middle_under_prefix.json
+    - assets/words/middle_ure_suffix.json
+    - assets/words/middle_ward_suffix.json
+    - assets/words/middle_words.json
+    - assets/words/verb_conjugation.json
+    - docs/english_grammar/applied_manuscripts/
+    - docs/korean_grammar/applied_manuscripts/KG-PH/
+    - docs/korean_grammar/applied_manuscripts/KG-WD/
+    - docs/korean_grammar/applied_manuscripts/KG-ST/
+    - docs/korean_grammar/applied_manuscripts/KG-DC/
+    - docs/korean_grammar/applied_manuscripts/KG-OR/
+    - docs/korean_grammar/applied_manuscripts/KG-HS/
+    - docs/history/concept_notes/고등한국사/

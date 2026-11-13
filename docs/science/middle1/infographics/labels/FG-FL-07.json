@@ -1,0 +1,129 @@
+{
+ "figureId": "FG-FL-07",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "0 °C",
+   "x": 0.1391,
+   "y": 0.08,
+   "size": 0.0448,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍선 속 공기",
+   "x": 0.1388,
+   "y": 0.7833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50 mL",
+   "x": 0.1388,
+   "y": 0.85,
+   "size": 0.0523,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C",
+   "x": 0.3828,
+   "y": 0.08,
+   "size": 0.0448,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍선 속 공기",
+   "x": 0.3825,
+   "y": 0.7833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "55 mL",
+   "x": 0.3825,
+   "y": 0.85,
+   "size": 0.0523,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 °C",
+   "x": 0.6266,
+   "y": 0.08,
+   "size": 0.0448,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍선 속 공기",
+   "x": 0.6262,
+   "y": 0.7833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 mL",
+   "x": 0.6262,
+   "y": 0.85,
+   "size": 0.0523,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 °C",
+   "x": 0.8703,
+   "y": 0.08,
+   "size": 0.0448,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍선 속 공기",
+   "x": 0.87,
+   "y": 0.7833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "65 mL",
+   "x": 0.87,
+   "y": 0.85,
+   "size": 0.0523,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

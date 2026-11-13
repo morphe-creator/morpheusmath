@@ -1,0 +1,130 @@
+{
+ "figureId": "FG-IGEO-06",
+ "canvas": [
+  1600,
+  1000
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "가설",
+   "x": 0.1625,
+   "y": 0.073,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지지하는 증거",
+   "x": 0.4813,
+   "y": 0.073,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "설명하기 어려운 점",
+   "x": 0.8187,
+   "y": 0.073,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소행성 충돌",
+   "x": 0.2172,
+   "y": 0.2585,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "경계층에 이리듐이 많음\n큰 충돌 구덩이가 있음",
+   "x": 0.4813,
+   "y": 0.2585,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "충돌 전부터 줄어들던\n생물이 있음",
+   "x": 0.8063,
+   "y": 0.2585,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대규모\n화산 폭발",
+   "x": 0.2172,
+   "y": 0.5435,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "넓게 분포한 용암 지대\n이산화 탄소 증가에 따른\n기후 변화",
+   "x": 0.4813,
+   "y": 0.5435,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화산 활동이 오래 이어져\n갑작스러운 멸종 속도를\n설명하기 어려움",
+   "x": 0.8063,
+   "y": 0.5435,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기후·해수면 변화,\n해양 산소 감소",
+   "x": 0.2172,
+   "y": 0.8285,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해양 생물이 줄어든 시기의\n산소 부족 흔적(검은 퇴적층)",
+   "x": 0.4813,
+   "y": 0.8285,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "육상 생물의 멸종까지\n설명하기 어려움",
+   "x": 0.8063,
+   "y": 0.8285,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

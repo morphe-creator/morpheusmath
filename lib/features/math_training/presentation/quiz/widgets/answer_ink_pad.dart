@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/services/digital_ink_service.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_control_bar.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
 class AnswerInkPad extends StatefulWidget {
@@ -14,16 +15,27 @@ class AnswerInkPad extends StatefulWidget {
     this.hideHeaderBar = false,
     this.sideSymbols = const [],
     this.onSideSymbol,
+    this.onInkChanged,
+    this.onRecognizedCandidates,
+    this.recognitionMode = InkRecognitionMode.math,
+    this.strokeColor = Colors.white,
   });
 
   final bool enabled;
   final ValueChanged<String> onRecognized;
   final double? height;
   final bool expand;
-  /// true이면 상단 바를 숨기고 인식·지우기만 필기 영역 우측 상단에 표시
+
+  /// true이면 상단 바 없이 필기판만 표시 (컨트롤 바는 [HandwritingAnswerSurface] 등 상위에서 배치).
   final bool hideHeaderBar;
   final List<String> sideSymbols;
   final ValueChanged<String>? onSideSymbol;
+  final VoidCallback? onInkChanged;
+
+  /// 정규화된 인식 후보(우선순위 순). 있으면 한 번의 인식으로 함께 전달된다.
+  final ValueChanged<List<String>>? onRecognizedCandidates;
+  final InkRecognitionMode recognitionMode;
+  final Color strokeColor;
 
   @override
   State<AnswerInkPad> createState() => AnswerInkPadState();
@@ -39,6 +51,8 @@ class AnswerInkPadState extends State<AnswerInkPad> {
   bool get hasInk =>
       _strokes.isNotEmpty || (_current != null && _current!.isNotEmpty);
 
+  bool get recognizing => _recognizing;
+
   void clear() {
     _recognizeDebounce?.cancel();
     setState(() {
@@ -46,6 +60,7 @@ class AnswerInkPadState extends State<AnswerInkPad> {
       _current = null;
       _recognizing = false;
     });
+    widget.onInkChanged?.call();
   }
 
   Future<void> recognizeNow() => _recognize();
@@ -80,55 +95,31 @@ class AnswerInkPadState extends State<AnswerInkPad> {
         if (widget.expand)
           Expanded(child: inkArea)
         else
-          SizedBox(
-            height: widget.height ?? 96,
-            child: inkArea,
-          ),
+          SizedBox(height: widget.height ?? 96, child: inkArea),
       ],
     );
   }
 
   Widget _buildInkArea(BuildContext context) {
     final pad = _buildPadArea();
-    final content = widget.sideSymbols.isEmpty
-        ? pad
-        : Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Expanded(child: pad),
-              const SizedBox(width: 8),
-              _InkSideSymbolColumn(
-                symbols: widget.sideSymbols,
-                enabled: widget.enabled,
-                onSymbol: widget.onSideSymbol,
-              ),
-            ],
-          );
+    if (widget.sideSymbols.isEmpty) return pad;
 
-    if (!widget.hideHeaderBar) return content;
-
-    return Stack(
-      clipBehavior: Clip.none,
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        content,
-        Positioned(
-          top: 4,
-          right: 4,
-          child: _InkHeaderBar(
-            recognizing: _recognizing,
-            hasInk: hasInk,
-            enabled: widget.enabled,
-            onRecognize: recognizeNow,
-            onClear: clear,
-            compact: true,
-          ),
+        Expanded(child: pad),
+        const SizedBox(width: 8),
+        _InkSideSymbolColumn(
+          symbols: widget.sideSymbols,
+          enabled: widget.enabled,
+          onSymbol: widget.onSideSymbol,
         ),
       ],
     );
   }
 
   Widget _buildPadArea() {
-    final pad = ClipRRect(
+    return ClipRRect(
       borderRadius: BorderRadius.circular(8),
       child: Container(
         decoration: BoxDecoration(
@@ -144,7 +135,11 @@ class AnswerInkPadState extends State<AnswerInkPad> {
               onPanUpdate: widget.enabled ? _onUpdate : null,
               onPanEnd: widget.enabled ? _onEnd : null,
               child: CustomPaint(
-                painter: _InkPainter(strokes: _strokes, current: _current),
+                painter: _InkPainter(
+                  strokes: _strokes,
+                  current: _current,
+                  strokeColor: widget.strokeColor,
+                ),
                 size: Size.infinite,
               ),
             );
@@ -152,20 +147,17 @@ class AnswerInkPadState extends State<AnswerInkPad> {
         ),
       ),
     );
-
-    if (!widget.hideHeaderBar) return pad;
-
-    return Padding(
-      padding: const EdgeInsets.only(top: 36),
-      child: pad,
-    );
   }
 
   void _onStart(DragStartDetails details) {
+    // 새 획을 시작하면 이전 획의 자동 인식 예약은 취소하고, 전체 필기를
+    // 한 번에 다시 인식합니다.
+    _recognizeDebounce?.cancel();
     setState(() {
       _current = [details.localPosition];
       _strokes.add(_current!);
     });
+    widget.onInkChanged?.call();
   }
 
   void _onUpdate(DragUpdateDetails details) {
@@ -176,6 +168,7 @@ class AnswerInkPadState extends State<AnswerInkPad> {
 
   void _onEnd(DragEndDetails details) {
     _current = null;
+    widget.onInkChanged?.call();
     _scheduleRecognize();
   }
 
@@ -187,20 +180,61 @@ class AnswerInkPadState extends State<AnswerInkPad> {
   Future<void> _recognize() async {
     if (!widget.enabled || !hasInk || _recognizing) return;
     setState(() => _recognizing = true);
+    widget.onInkChanged?.call();
     try {
       final ink = buildInkFromStrokes(_strokes);
-      final text = await DigitalInkService.instance.recognize(
-        ink: ink,
-        writingWidth: _padSize.width,
-        writingHeight: _padSize.height,
-      );
+      var candidates = const <String>[];
+      String? text;
+      if (widget.onRecognizedCandidates != null) {
+        candidates = await DigitalInkService.instance.recognizeCandidates(
+          ink: ink,
+          writingWidth: _padSize.width,
+          writingHeight: _padSize.height,
+          mode: widget.recognitionMode,
+        );
+        if (candidates.isNotEmpty) text = candidates.first;
+      } else {
+        text = await DigitalInkService.instance.recognize(
+          ink: ink,
+          writingWidth: _padSize.width,
+          writingHeight: _padSize.height,
+          mode: widget.recognitionMode,
+        );
+      }
       if (!mounted) return;
       if (text != null && text.isNotEmpty) {
         widget.onRecognized(text);
+        widget.onRecognizedCandidates?.call(candidates);
+      } else if (mounted) {
+        widget.onRecognizedCandidates?.call(const []);
+        final reason = DigitalInkService.instance.lastError;
+        ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+          SnackBar(
+            content: Text(
+              reason == null
+                  ? (widget.recognitionMode == InkRecognitionMode.korean
+                        ? '필기를 인식하지 못했어. 낱말을 조금 크게 다시 써 보자.'
+                        : '필기를 인식하지 못했어요. 숫자를 조금 크게 다시 써 주세요.')
+                  : '필기 모델을 준비하지 못했어요. 인터넷 연결 후 다시 시도해 주세요.',
+            ),
+            duration: const Duration(seconds: 2),
+          ),
+        );
+      }
+    } catch (error) {
+      debugPrint('AnswerInkPad: recognize failed: $error');
+      if (mounted) {
+        ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+          const SnackBar(
+            content: Text('필기 인식을 준비하지 못했어요. 잠시 후 다시 써 주세요.'),
+            duration: Duration(seconds: 2),
+          ),
+        );
       }
     } finally {
       if (mounted) {
         setState(() => _recognizing = false);
+        widget.onInkChanged?.call();
       }
     }
   }
@@ -213,7 +247,6 @@ class _InkHeaderBar extends StatelessWidget {
     required this.enabled,
     required this.onRecognize,
     required this.onClear,
-    this.compact = false,
   });
 
   final bool recognizing;
@@ -221,25 +254,21 @@ class _InkHeaderBar extends StatelessWidget {
   final bool enabled;
   final Future<void> Function() onRecognize;
   final VoidCallback onClear;
-  final bool compact;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
 
-    final bar = Row(
-      mainAxisSize: compact ? MainAxisSize.min : MainAxisSize.max,
+    return Row(
       children: [
-        if (!compact) ...[
-          Text(
-            l10n.answerHandwriting,
-            style: Theme.of(context).textTheme.labelSmall?.copyWith(
-              color: Colors.white60,
-            ),
-          ),
-        ],
+        Text(
+          l10n.answerHandwriting,
+          style: Theme.of(
+            context,
+          ).textTheme.labelSmall?.copyWith(color: Colors.white60),
+        ),
         if (recognizing) ...[
-          if (!compact) const SizedBox(width: 8),
+          const SizedBox(width: 8),
           SizedBox(
             width: 12,
             height: 12,
@@ -257,7 +286,7 @@ class _InkHeaderBar extends StatelessWidget {
             ),
           ),
         ],
-        if (!compact) const Spacer(),
+        const Spacer(),
         TextButton.icon(
           onPressed: enabled && hasInk && !recognizing ? onRecognize : null,
           icon: const Icon(Icons.text_fields, size: 14),
@@ -281,29 +310,24 @@ class _InkHeaderBar extends StatelessWidget {
         ),
       ],
     );
-
-    if (!compact) return bar;
-
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: Colors.black.withValues(alpha: 0.55),
-        borderRadius: BorderRadius.circular(6),
-      ),
-      child: bar,
-    );
   }
 }
 
 class _InkPainter extends CustomPainter {
-  _InkPainter({required this.strokes, required this.current});
+  _InkPainter({
+    required this.strokes,
+    required this.current,
+    required this.strokeColor,
+  });
 
   final List<List<Offset>> strokes;
   final List<Offset>? current;
+  final Color strokeColor;
 
   @override
   void paint(Canvas canvas, Size size) {
     final paint = Paint()
-      ..color = Colors.white.withValues(alpha: 0.92)
+      ..color = strokeColor.withValues(alpha: 0.92)
       ..strokeWidth = 2.8
       ..strokeCap = StrokeCap.round
       ..style = PaintingStyle.stroke;
@@ -346,26 +370,34 @@ class _InkSideSymbolColumn extends StatelessWidget {
           return Expanded(
             child: Padding(
               padding: const EdgeInsets.only(bottom: 4),
-              child: Material(
-                color: enabled ? Colors.white12 : Colors.white10,
-                borderRadius: BorderRadius.circular(8),
-                child: InkWell(
-                  onTap: enabled && onSymbol != null
-                      ? () => onSymbol!(symbol)
-                      : null,
-                  borderRadius: BorderRadius.circular(8),
-                  child: Center(
-                    child: Text(
-                      symbol,
-                      style: TextStyle(
-                        color: enabled ? Colors.amber : Colors.white38,
-                        fontWeight: FontWeight.w700,
-                        fontSize: symbol == '√' ? 28 : 22,
+              child: symbol == 'R'
+                  ? AnswerInkEnterButton(
+                      enabled: enabled,
+                      onPressed: enabled && onSymbol != null
+                          ? () => onSymbol!('R')
+                          : null,
+                      height: 36,
+                    )
+                  : Material(
+                      color: enabled ? Colors.white12 : Colors.white10,
+                      borderRadius: BorderRadius.circular(8),
+                      child: InkWell(
+                        onTap: enabled && onSymbol != null
+                            ? () => onSymbol!(symbol)
+                            : null,
+                        borderRadius: BorderRadius.circular(8),
+                        child: Center(
+                          child: Text(
+                            symbol,
+                            style: TextStyle(
+                              color: enabled ? Colors.amber : Colors.white38,
+                              fontWeight: FontWeight.w700,
+                              fontSize: symbol == '√' ? 28 : 22,
+                            ),
+                          ),
+                        ),
                       ),
                     ),
-                  ),
-                ),
-              ),
             ),
           );
         }).toList(),

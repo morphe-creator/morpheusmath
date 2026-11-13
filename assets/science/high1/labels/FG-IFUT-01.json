@@ -1,0 +1,200 @@
+{
+ "figureId": "FG-IFUT-01",
+ "canvas": [
+  1600,
+  830
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "진단",
+   "x": 0.1375,
+   "y": 0.3687,
+   "size": 0.04096,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추적",
+   "x": 0.375,
+   "y": 0.3687,
+   "size": 0.04096,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "치료",
+   "x": 0.6125,
+   "y": 0.3687,
+   "size": 0.04096,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예방",
+   "x": 0.85,
+   "y": 0.3687,
+   "size": 0.04096,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단계",
+   "x": 0.105,
+   "y": 0.56,
+   "size": 0.03855,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.3619,
+   "y": 0.56,
+   "size": 0.03855,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과학 기술의 예",
+   "x": 0.7569,
+   "y": 0.56,
+   "size": 0.03855,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "진단",
+   "x": 0.105,
+   "y": 0.6511,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "어떤 병원체 때문에 걸렸는지 확인",
+   "x": 0.3619,
+   "y": 0.6511,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵산·단백질 검사 키트",
+   "x": 0.7569,
+   "y": 0.6511,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추적",
+   "x": 0.105,
+   "y": 0.7422,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "감염 경로와 확산을 파악",
+   "x": 0.3619,
+   "y": 0.7422,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환자 자료 분석, 접촉자 조사",
+   "x": 0.7569,
+   "y": 0.7422,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "치료",
+   "x": 0.105,
+   "y": 0.8333,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "병원체를 없애거나 증상을 줄임",
+   "x": 0.3619,
+   "y": 0.8333,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항생제(세균), 항바이러스제(바이러스)",
+   "x": 0.7569,
+   "y": 0.8333,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예방",
+   "x": 0.105,
+   "y": 0.9243,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "감염이 퍼지기 전에 막음",
+   "x": 0.3619,
+   "y": 0.9243,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "백신, 손 씻기, 환기",
+   "x": 0.7569,
+   "y": 0.9243,
+   "size": 0.03855,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

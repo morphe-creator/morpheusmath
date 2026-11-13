@@ -1,0 +1,109 @@
+{
+ "figureId": "FG-ST-02",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "공기",
+   "x": 0.2562,
+   "y": 0.0758,
+   "size": 0.0448,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음 20 mL",
+   "x": 0.2687,
+   "y": 0.3333,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누른 뒤 10 mL",
+   "x": 0.2687,
+   "y": 0.6667,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "피스톤을 누른다",
+   "x": 0.2812,
+   "y": 0.4208,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 사이가 가까워져\n부피가 줄어든다",
+   "x": 0.2562,
+   "y": 0.8708,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물",
+   "x": 0.7438,
+   "y": 0.0758,
+   "size": 0.0448,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음 20 mL",
+   "x": 0.7562,
+   "y": 0.3333,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누른 뒤 20 mL",
+   "x": 0.7562,
+   "y": 0.6667,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "피스톤을 누른다",
+   "x": 0.7688,
+   "y": 0.4208,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자가 이미 가까워서\n부피가 그대로이다",
+   "x": 0.7438,
+   "y": 0.8708,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

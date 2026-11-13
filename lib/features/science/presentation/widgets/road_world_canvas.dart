@@ -1,4 +1,4 @@
-﻿import 'dart:ui' as ui;
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/science/domain/cart_kinematics.dart';
@@ -18,7 +18,7 @@ class RoadWorldCanvas extends StatelessWidget {
   final double timeS;
   final double acceleration;
 
-  static const String carAsset = 'assets/science/lab_car_rear.png';
+  static const String carAsset = 'assets/science/lab_car_rear.webp';
 
   @override
   Widget build(BuildContext context) {

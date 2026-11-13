@@ -1,0 +1,1196 @@
+{
+  "description": "중등 macro- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "macro-",
+    "meaning_ko": "크게, 전체의, 거시적인",
+    "note_ko": "macro-는 'large / overall'의 뜻으로, micro-(작은)와 짝을 이룹니다. scopic→macroscopic(크게 보는), climate→macroclimate(큰 범위 기후), nutrient→macronutrient(많이 필요한 영양소)처럼 크기·범위가 큰 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_macro",
+      "grade": "middle",
+      "name_ko": "macro- 접두어",
+      "name_en": "Prefix macro-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "macroscopic",
+          "ko": "육안으로 보이는, 거시적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Macroscopic cracks in the wall were easy to spot.",
+          "example_ko": "벽의 거시적 균열은 쉽게 발견할 수 있었다."
+        },
+        {
+          "en": "macroclimate",
+          "ko": "대규모 기후, 거시 기후",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Deserts have a dry macroclimate across large regions.",
+          "example_ko": "사막은 넓은 지역에 걸쳐 건조한 거시 기후를 갖는다."
+        },
+        {
+          "en": "macronutrient",
+          "ko": "다량 영양소",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Protein is a macronutrient that builds strong muscles.",
+          "example_ko": "단백질은 강한 근육을 만드는 다량 영양소이다."
+        },
+        {
+          "en": "macroscale",
+          "ko": "대규모의, 거시 규모의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Engineers study river flow at the macroscale.",
+          "example_ko": "엔지니어들은 거시 규모에서 강 흐름을 연구한다."
+        },
+        {
+          "en": "macroeconomic",
+          "ko": "거시경제의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Our class discussed macroeconomic trends after the news.",
+          "example_ko": "우리 반은 뉴스 후 거시경제 동향을 논의했다."
+        },
+        {
+          "en": "macrostructure",
+          "ko": "거시 구조, 큰 구조",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The bridge macrostructure supports heavy trucks safely.",
+          "example_ko": "그 다리의 거시 구조는 무거운 트럭을 안전하게 지탱한다."
+        },
+        {
+          "en": "macroeconomics",
+          "ko": "거시경제학",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Macroeconomics explains inflation and unemployment rates.",
+          "example_ko": "거시경제학은 인플레이션과 실업률을 설명한다."
+        },
+        {
+          "en": "macromolecule",
+          "ko": "고분자, 거대 분자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "DNA is a macromolecule that stores genetic information.",
+          "example_ko": "DNA는 유전 정보를 저장하는 고분자이다."
+        },
+        {
+          "en": "macrofossil",
+          "ko": "대화석",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Students found a macrofossil shell on the cliff trail.",
+          "example_ko": "학생들은 절벽 길에서 대화석 조개를 발견했다."
+        },
+        {
+          "en": "macrofauna",
+          "ko": "대형 동물군",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Reef macrofauna includes fish and sea turtles.",
+          "example_ko": "산호초 대형 동물군에는 물고기와 바다거북이 포함된다."
+        },
+        {
+          "en": "macroeconomy",
+          "ko": "거시 경제",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Tourism growth helped the national macroeconomy recover.",
+          "example_ko": "관광 성장이 국가 거시 경제 회복을 도왔다."
+        },
+        {
+          "en": "macrocosm",
+          "ko": "대우주, 거시 세계",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Ancient thinkers compared society to the macrocosm.",
+          "example_ko": "고대 사상가들은 사회를 대우주에 비유했다."
+        },
+        {
+          "en": "macrophage",
+          "ko": "대식세포",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Macrophages swallow harmful bacteria in the blood.",
+          "example_ko": "대식세포는 혈액 속 해로운 세균을 삼킨다."
+        },
+        {
+          "en": "macromolecular",
+          "ko": "거대 분자의, 고분자의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "The lab studies macromolecular chains in rubber.",
+          "example_ko": "그 연구실은 고무 속 고분자 사슬을 연구한다."
+        },
+        {
+          "en": "macrostructural",
+          "ko": "거시 구조의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Macrostructural damage closed the highway for repairs.",
+          "example_ko": "거시 구조 손상으로 고속도로가 수리를 위해 통제됐다."
+        },
+        {
+          "en": "macrobiotic",
+          "ko": "장수 식품의, 자연식의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "She cooks macrobiotic meals with grains and vegetables.",
+          "example_ko": "그녀는 곡물과 채소로 장수 식단을 요리한다."
+        },
+        {
+          "en": "macroaggregate",
+          "ko": "거시 집합체(경제·토양)",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Soil macroaggregates help roots get air and water.",
+          "example_ko": "토양 거시 집합체는 뿌리가 공기와 물을 얻도록 돕는다."
+        },
+        {
+          "en": "macroevolution",
+          "ko": "거시 진화",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The museum exhibit explains macroevolution over millions of years.",
+          "example_ko": "박물관 전시는 수백만 년에 걸친 거시 진화를 설명한다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "macroscopic",
+            "ko": "육안으로 보이는, 거시적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + scopic(보는) = 크게 보이는 = 거시적인",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "scopic",
+                "role": "root",
+                "meaning_ko": "보는"
+              }
+            ]
+          },
+          "mainExample": "Macroscopic cracks in the wall were easy to spot.",
+          "example_ko": "벽의 거시적 균열은 쉽게 발견할 수 있었다.",
+          "synonyms": [
+            {
+              "en": "visible",
+              "ko": "보이는"
+            },
+            {
+              "en": "large-scale",
+              "ko": "대규모의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microscopic",
+              "ko": "현미경의"
+            },
+            {
+              "en": "invisible",
+              "ko": "보이지 않는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ cracks in the wall were easy to spot.",
+            "blank_form": "Macroscopic",
+            "example_ko": "벽의 거시적 균열은 쉽게 발견할 수 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "macroscopic",
+              "past": "macroscopic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macroclimate",
+            "ko": "대규모 기후, 거시 기후",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + climate(기후) = 넓은 지역의 기후",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "climate",
+                "role": "root",
+                "meaning_ko": "기후"
+              }
+            ]
+          },
+          "mainExample": "Deserts have a dry macroclimate across large regions.",
+          "example_ko": "사막은 넓은 지역에 걸쳐 건조한 거시 기후를 갖는다.",
+          "synonyms": [
+            {
+              "en": "regional climate",
+              "ko": "지역 기후"
+            },
+            {
+              "en": "broad weather pattern",
+              "ko": "넓은 기후 패턴"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microclimate",
+              "ko": "국지 기후"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Deserts have a dry _____ across large regions.",
+            "blank_form": "macroclimate",
+            "example_ko": "사막은 넓은 지역에 걸쳐 건조한 거시 기후를 갖는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macroclimate",
+              "past": "macroclimate"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macronutrient",
+            "ko": "다량 영양소",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "macro(많은) + nutrient(영양소) = 많이 필요한 영양소",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "많은, 큰"
+              },
+              {
+                "form": "nutrient",
+                "role": "root",
+                "meaning_ko": "영양소"
+              }
+            ]
+          },
+          "mainExample": "Protein is a macronutrient that builds strong muscles.",
+          "example_ko": "단백질은 강한 근육을 만드는 다량 영양소이다.",
+          "synonyms": [
+            {
+              "en": "major nutrient",
+              "ko": "주요 영양소"
+            },
+            {
+              "en": "essential nutrient",
+              "ko": "필수 영양소"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "micronutrient",
+              "ko": "미량 영양소"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Protein is a _____ that builds strong muscles.",
+            "blank_form": "macronutrient",
+            "example_ko": "단백질은 강한 근육을 만드는 다량 영양소이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macronutrient",
+              "past": "macronutrient"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macroscale",
+            "ko": "대규모의, 거시 규모의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + scale(규모) = 큰 규모의",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "scale",
+                "role": "root",
+                "meaning_ko": "규모"
+              }
+            ]
+          },
+          "mainExample": "Engineers study river flow at the macroscale.",
+          "example_ko": "엔지니어들은 거시 규모에서 강 흐름을 연구한다.",
+          "synonyms": [
+            {
+              "en": "large scale",
+              "ko": "대규모"
+            },
+            {
+              "en": "big-picture level",
+              "ko": "큰 그림 수준"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microscale",
+              "ko": "미세 규모"
+            },
+            {
+              "en": "small scale",
+              "ko": "소규모"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Engineers study river flow at the _____.",
+            "blank_form": "macroscale",
+            "example_ko": "엔지니어들은 거시 규모에서 강 흐름을 연구한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macroscale",
+              "past": "macroscale"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macroeconomic",
+            "ko": "거시경제의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "macro(전체) + economic(경제의) = 전체 경제의 = 거시경제의",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "전체, 큰"
+              },
+              {
+                "form": "economic",
+                "role": "root",
+                "meaning_ko": "경제의"
+              }
+            ]
+          },
+          "mainExample": "Our class discussed macroeconomic trends after the news.",
+          "example_ko": "우리 반은 뉴스 후 거시경제 동향을 논의했다.",
+          "synonyms": [
+            {
+              "en": "national economy",
+              "ko": "국가 경제"
+            },
+            {
+              "en": "economy-wide",
+              "ko": "경제 전반"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microeconomic",
+              "ko": "미시경제의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class discussed _____ trends after the news.",
+            "blank_form": "macroeconomic",
+            "example_ko": "우리 반은 뉴스 후 거시경제 동향을 논의했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "macroeconomic",
+              "past": "macroeconomic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macrostructure",
+            "ko": "거시 구조, 큰 구조",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + structure(구조) = 큰 구조",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "structure",
+                "role": "root",
+                "meaning_ko": "구조"
+              }
+            ]
+          },
+          "mainExample": "The bridge macrostructure supports heavy trucks safely.",
+          "example_ko": "그 다리의 거시 구조는 무거운 트럭을 안전하게 지탱한다.",
+          "synonyms": [
+            {
+              "en": "overall structure",
+              "ko": "전체 구조"
+            },
+            {
+              "en": "large framework",
+              "ko": "큰 틀"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microstructure",
+              "ko": "미세 구조"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The bridge _____ supports heavy trucks safely.",
+            "blank_form": "macrostructure",
+            "example_ko": "그 다리의 거시 구조는 무거운 트럭을 안전하게 지탱한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macrostructure",
+              "past": "macrostructure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macroeconomics",
+            "ko": "거시경제학",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "macro(전체) + economics(경제학) = 전체 경제를 다루는 학문",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "전체"
+              },
+              {
+                "form": "economics",
+                "role": "root",
+                "meaning_ko": "경제학"
+              }
+            ]
+          },
+          "mainExample": "Macroeconomics explains inflation and unemployment rates.",
+          "example_ko": "거시경제학은 인플레이션과 실업률을 설명한다.",
+          "synonyms": [
+            {
+              "en": "national economy study",
+              "ko": "국가 경제 연구"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microeconomics",
+              "ko": "미시경제학"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ explains inflation and unemployment rates.",
+            "blank_form": "Macroeconomics",
+            "example_ko": "거시경제학은 인플레이션과 실업률을 설명한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macroeconomics",
+              "past": "macroeconomics"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macromolecule",
+            "ko": "고분자, 거대 분자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + molecule(분자) = 아주 큰 분자 = 고분자",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "molecule",
+                "role": "root",
+                "meaning_ko": "분자"
+              }
+            ]
+          },
+          "mainExample": "DNA is a macromolecule that stores genetic information.",
+          "example_ko": "DNA는 유전 정보를 저장하는 고분자이다.",
+          "synonyms": [
+            {
+              "en": "polymer",
+              "ko": "고분자"
+            },
+            {
+              "en": "large molecule",
+              "ko": "큰 분자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "small molecule",
+              "ko": "소분자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "DNA is a _____ that stores genetic information.",
+            "blank_form": "macromolecule",
+            "example_ko": "DNA는 유전 정보를 저장하는 고분자이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macromolecule",
+              "past": "macromolecule"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macrofossil",
+            "ko": "대화석",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + fossil(화석) = 크게 보이는 화석",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "fossil",
+                "role": "root",
+                "meaning_ko": "화석"
+              }
+            ]
+          },
+          "mainExample": "Students found a macrofossil shell on the cliff trail.",
+          "example_ko": "학생들은 절벽 길에서 대화석 조개를 발견했다.",
+          "synonyms": [
+            {
+              "en": "large fossil",
+              "ko": "큰 화석"
+            },
+            {
+              "en": "visible fossil",
+              "ko": "눈에 보이는 화석"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microfossil",
+              "ko": "미화석"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students found a _____ shell on the cliff trail.",
+            "blank_form": "macrofossil",
+            "example_ko": "학생들은 절벽 길에서 대화석 조개를 발견했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macrofossil",
+              "past": "macrofossil"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macrofauna",
+            "ko": "대형 동물군",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + fauna(동물군) = 크게 보이는 동물들",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "fauna",
+                "role": "root",
+                "meaning_ko": "동물군"
+              }
+            ]
+          },
+          "mainExample": "Reef macrofauna includes fish and sea turtles.",
+          "example_ko": "산호초 대형 동물군에는 물고기와 바다거북이 포함된다.",
+          "synonyms": [
+            {
+              "en": "large animals",
+              "ko": "큰 동물들"
+            },
+            {
+              "en": "visible wildlife",
+              "ko": "눈에 보이는 야생동물"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microfauna",
+              "ko": "미소동물군"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Reef _____ includes fish and sea turtles.",
+            "blank_form": "macrofauna",
+            "example_ko": "산호초 대형 동물군에는 물고기와 바다거북이 포함된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macrofauna",
+              "past": "macrofauna"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macroeconomy",
+            "ko": "거시 경제",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "macro(전체) + economy(경제) = 국가·전체 규모 경제",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "전체"
+              },
+              {
+                "form": "economy",
+                "role": "root",
+                "meaning_ko": "경제"
+              }
+            ]
+          },
+          "mainExample": "Tourism growth helped the national macroeconomy recover.",
+          "example_ko": "관광 성장이 국가 거시 경제 회복을 도왔다.",
+          "synonyms": [
+            {
+              "en": "national economy",
+              "ko": "국가 경제"
+            },
+            {
+              "en": "overall economy",
+              "ko": "전체 경제"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "local economy",
+              "ko": "지역 경제"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Tourism growth helped the national _____ recover.",
+            "blank_form": "macroeconomy",
+            "example_ko": "관광 성장이 국가 거시 경제 회복을 도왔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macroeconomy",
+              "past": "macroeconomy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macrocosm",
+            "ko": "대우주, 거시 세계",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + cosm(우주) = 큰 우주 = 대우주",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "cosm",
+                "role": "root",
+                "meaning_ko": "우주, 세계"
+              }
+            ]
+          },
+          "mainExample": "Ancient thinkers compared society to the macrocosm.",
+          "example_ko": "고대 사상가들은 사회를 대우주에 비유했다.",
+          "synonyms": [
+            {
+              "en": "universe",
+              "ko": "우주"
+            },
+            {
+              "en": "large world",
+              "ko": "큰 세계"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microcosm",
+              "ko": "소우주"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Ancient thinkers compared society to the _____.",
+            "blank_form": "macrocosm",
+            "example_ko": "고대 사상가들은 사회를 대우주에 비유했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macrocosm",
+              "past": "macrocosm"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macrophage",
+            "ko": "대식세포",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + phage(먹다) = 크게 먹는 세포 = 대식세포",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "phage",
+                "role": "root",
+                "meaning_ko": "먹다"
+              }
+            ]
+          },
+          "mainExample": "Macrophages swallow harmful bacteria in the blood.",
+          "example_ko": "대식세포는 혈액 속 해로운 세균을 삼킨다.",
+          "synonyms": [
+            {
+              "en": "immune cell",
+              "ko": "면역 세포"
+            },
+            {
+              "en": "germ eater",
+              "ko": "균을 잡아먹는 세포"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pathogen",
+              "ko": "병원체"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ swallow harmful bacteria in the blood.",
+            "blank_form": "Macrophages",
+            "example_ko": "대식세포는 혈액 속 해로운 세균을 삼킨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "macrophage",
+              "past": "macrophage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macromolecular",
+            "ko": "거대 분자의, 고분자의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + molecular(분자의) = 큰 분자의",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "molecular",
+                "role": "root",
+                "meaning_ko": "분자의"
+              }
+            ]
+          },
+          "mainExample": "The lab studies macromolecular chains in rubber.",
+          "example_ko": "그 연구실은 고무 속 고분자 사슬을 연구한다.",
+          "synonyms": [
+            {
+              "en": "polymer-based",
+              "ko": "고분자 기반"
+            },
+            {
+              "en": "large-molecule",
+              "ko": "대분자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "atomic",
+              "ko": "원자의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The lab studies _____ chains in rubber.",
+            "blank_form": "macromolecular",
+            "example_ko": "그 연구실은 고무 속 고분자 사슬을 연구한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "macromolecular",
+              "past": "macromolecular"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macrostructural",
+            "ko": "거시 구조의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + structural(구조의) = 큰 구조의",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "structural",
+                "role": "root",
+                "meaning_ko": "구조의"
+              }
+            ]
+          },
+          "mainExample": "Macrostructural damage closed the highway for repairs.",
+          "example_ko": "거시 구조 손상으로 고속도로가 수리를 위해 통제됐다.",
+          "synonyms": [
+            {
+              "en": "large-frame",
+              "ko": "큰 골격의"
+            },
+            {
+              "en": "overall structural",
+              "ko": "전체 구조의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microstructural",
+              "ko": "미세 구조의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ damage closed the highway for repairs.",
+            "blank_form": "Macrostructural",
+            "example_ko": "거시 구조 손상으로 고속도로가 수리를 위해 통제됐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macrostructural",
+              "past": "macrostructural"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macrobiotic",
+            "ko": "장수 식품의, 자연식의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "macro(긴) + biotic(생명의) = 생명을 길게 하는 = 장수 식품의",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "긴, 큰"
+              },
+              {
+                "form": "biotic",
+                "role": "root",
+                "meaning_ko": "생명의"
+              }
+            ]
+          },
+          "mainExample": "She cooks macrobiotic meals with grains and vegetables.",
+          "example_ko": "그녀는 곡물과 채소로 장수 식단을 요리한다.",
+          "synonyms": [
+            {
+              "en": "whole-food diet",
+              "ko": "자연식"
+            },
+            {
+              "en": "long-life food",
+              "ko": "장수 음식"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "processed food",
+              "ko": "가공식품"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She cooks _____ meals with grains and vegetables.",
+            "blank_form": "macrobiotic",
+            "example_ko": "그녀는 곡물과 채소로 장수 식단을 요리한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macrobiotic",
+              "past": "macrobiotic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macroaggregate",
+            "ko": "거시 집합체(경제·토양)",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + aggregate(모은 것) = 큰 단위로 모인 것",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "aggregate",
+                "role": "root",
+                "meaning_ko": "모은 것, 집합"
+              }
+            ]
+          },
+          "mainExample": "Soil macroaggregates help roots get air and water.",
+          "example_ko": "토양 거시 집합체는 뿌리가 공기와 물을 얻도록 돕는다.",
+          "synonyms": [
+            {
+              "en": "large cluster",
+              "ko": "큰 덩어리"
+            },
+            {
+              "en": "combined mass",
+              "ko": "합쳐진 덩어리"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single unit",
+              "ko": "단일 단위"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Soil _____ help roots get air and water.",
+            "blank_form": "macroaggregates",
+            "example_ko": "토양 거시 집합체는 뿌리가 공기와 물을 얻도록 돕는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "macroaggregate",
+              "past": "macroaggregate"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "macroevolution",
+            "ko": "거시 진화",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "macro(큰) + evolution(진화) = 큰 규모의 진화",
+            "parts": [
+              {
+                "form": "macro",
+                "role": "prefix",
+                "meaning_ko": "큰"
+              },
+              {
+                "form": "evolution",
+                "role": "root",
+                "meaning_ko": "진화"
+              }
+            ]
+          },
+          "mainExample": "The museum exhibit explains macroevolution over millions of years.",
+          "example_ko": "박물관 전시는 수백만 년에 걸친 거시 진화를 설명한다.",
+          "synonyms": [
+            {
+              "en": "large-scale evolution",
+              "ko": "대규모 진화"
+            },
+            {
+              "en": "species-level change",
+              "ko": "종 수준 변화"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microevolution",
+              "ko": "미세 진화"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The museum exhibit explains _____ over millions of years.",
+            "blank_form": "macroevolution",
+            "example_ko": "박물관 전시는 수백만 년에 걸친 거시 진화를 설명한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "macroevolution",
+              "past": "macroevolution"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

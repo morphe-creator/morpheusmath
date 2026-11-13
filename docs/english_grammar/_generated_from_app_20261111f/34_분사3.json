@@ -1,0 +1,981 @@
+{
+  "id": "E-GR-B-19-T",
+  "familyId": "E-GR-B-19",
+  "titleKo": "34 분사3",
+  "subtitleKo": "3단변화 · -ed와 불규칙",
+  "goalKo": "많은 규칙동사는 -ed, 불규칙동사는 원형·과거·과거분사를 한 세트로 익힙니다. AAA·ABB 묶음과 cutted 같은 함정을 구분합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "영어가 동사 모양을 바꿔 과거 시제의 자리(과거형)와 완료·수동·결과 등에 쓰이는 자리(과거분사)를 구분함을 이해합니다.",
+        "-ed가 지금의 일반 규칙임을 잡고, walk – walked – walked처럼 평범한 동사는 이 표를 씀을 확인합니다.",
+        "불규칙을 하나씩만 외우지 않고 AAA / ABB / ABC / ABA / AAC처럼 같은 모양끼리 묶습니다.",
+        "많은 불규칙 동사에 영어의 오래된 변화 방식이 남아 있음을 이해하고, 모음 변화나 -en/-n 같은 옛 과거분사 표지를 가볍게 살펴봅니다.",
+        "cutted / goed / buyed / writed 같은 함정을 피해 과거형·과거분사 자리를 골라 문장을 만듭니다.",
+        "한 줄 정리 : 많은 규칙동사 = -ed. 불규칙동사 = 원형·과거·과거분사를 한 세트로."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "분사2에서 과거형 자리와 과거분사 자리를 갈랐습니다. 규칙 동사는 두 자리가 둘 다 -ed라 형태만으로는 안 갈립니다. 불규칙은 형태가 갈라져서, 자리를 맞추려면 세 칸을 한 세트로 알아야 합니다.",
+        "<<walk – walked – walked>>  →  일반 규칙. -ed",
+        "<<cut – cut – cut>>  →  세 칸이 같음. cutted는 함정",
+        "<<go – went – gone>>  →  셋이 모두 다름. goed는 함정",
+        "한 줄 정리 : 3단변화 = 원형(A) · 과거(B) · 과거분사(C). 같은 모양끼리 묶으면 이유가 보입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 왜 원형·과거·과거분사를 한 세트로 익히나",
+      "paragraphs": [
+        "영어는 동사 모양을 바꿔 과거 시제의 핵심 동사 자리에는 과거형을, 완료·수동·명사 수식 등의 자리에는 과거분사를 사용합니다.",
+        "많은 규칙동사는 과거형과 과거분사에 -ed를 사용합니다. walk – walked – walked, open – opened – opened, play – played – played처럼 두 칸의 모양이 같을 수 있습니다. 이 -ed 패턴이 현대 영어의 대표적인 규칙입니다.",
+        "그런데 go, buy, cut, write처럼 -ed 규칙을 따르지 않는 불규칙동사가 있습니다. 많은 불규칙 형태는 영어의 오래된 변화 방식이 남은 것이며, 자주 쓰이는 동사일수록 이런 옛 형태가 오래 유지된 경우가 많습니다. 이런 동사는 세 모양을 한 세트로 익힙니다.",
+        "한 줄 정리 : -ed는 대표적인 규칙. 불규칙동사는 세 칸을 한 세트로."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. AAA · ABB · ABC · ABA · AAC",
+      "paragraphs": [
+        "불규칙을 하나씩만 외우면 금방 섞입니다. 같은 ‘모양’끼리 묶으면 기억하기 쉬워집니다. 단어 훈련소 3단변화 탭의 AAA1, ABB1 같은 이름이 바로 이 분류입니다. 이 묶음은 학습을 돕는 형태 분류이며, 모든 동사가 같은 역사적 이유로 변했다는 뜻은 아닙니다.",
+        "AAA  세 칸이 같음  →  cut–cut–cut, put–put–put, hit–hit–hit",
+        "ABB  과거 = 과거분사  →  buy–bought–bought, think–thought–thought",
+        "ABC  셋이 모두 다름  →  go–went–gone, write–wrote–written, break–broke–broken",
+        "ABA  원형 = 과거분사  →  come–came–come, run–ran–run",
+        "AAC  원형 = 과거, 분사만 다름  →  beat–beat–beaten",
+        "AAA에는 cut–cut–cut처럼 세 형태가 같게 굳은 동사가 있습니다. ABC에는 모음이 바뀌거나 과거분사에 -en/-n 같은 오래된 표지가 남은 동사가 많습니다. -en/-n은 일부 동사에 남아 있는 오래된 과거분사 표지입니다.",
+        "한 줄 정리 : 같은 모양끼리 모으면 불규칙을 낱개가 아니라 패턴으로 기억할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 왜 -ed를 안 쓰는 동사가 남았나",
+      "paragraphs": [
+        "현대 영어에서는 -ed가 대표적인 규칙이지만, 오래전 영어에는 여러 가지 과거·과거분사 변화 방식이 있었습니다. 그중 일부가 오늘날 불규칙 형태로 남아 있습니다.",
+        "① 자주 쓰이는 오래된 동사에는 옛 형태가 오래 유지된 경우가 많습니다. go, be, have, come처럼 매우 자주 쓰는 동사에서 불규칙 형태를 쉽게 만납니다.",
+        "② 모음을 바꾸는 오래된 변화 방식도 남아 있습니다. sing–sang–sung, drink–drank–drunk처럼 가운데 모양이 달라집니다.",
+        "③ 일부 과거분사에는 오래된 -en/-n 표지가 남아 있습니다. write–written, eat–eaten, break–broken처럼 세 번째 칸을 기억하는 단서가 됩니다.",
+        "④ cut–cut–cut, put–put–put, hit–hit–hit처럼 세 칸이 같은 동사도 있습니다. 현대 영어에서는 이 형태가 불규칙 변화로 굳어 있으므로 cutted·putted·hitted를 새로 만들지 않습니다.",
+        "한 줄 정리 : 많은 규칙동사는 -ed를 쓰고, 불규칙동사는 오래된 변화 방식이 남은 세 칸을 한 세트로 익힙니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 함정 형태",
+      "paragraphs": [
+        "규칙에 익숙해지면 불규칙에도 -ed를 붙이려 합니다. cutted, goed, buyed, writed가 대표적인 함정입니다.",
+        "cutted  →  cut – cut – cut",
+        "goed / wented  →  go – went – gone",
+        "buyed  →  buy – bought – bought",
+        "writed  →  write – wrote – written",
+        "catched  →  catch – caught – caught",
+        "eated  →  eat – ate – eaten",
+        "단어 훈련소 3단변화에서 원형·과거·과거분사를 한 세트로 익히면, 분사2에서 배운 “과거형 자리 vs 과거분사 자리”와 맞춰 쓸 수 있습니다. 분사구문은 뒤 순환입니다.",
+        "한 줄 정리 : 함정은 -ed를 불규칙에 붙인 형태입니다. 세 칸을 통째로 보면 구분됩니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 원리",
+      "paragraphs": [
+        "-ed 규칙과 불규칙 세 칸을 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b19-a1",
+          "prompt": "설명으로 옳은 것은?",
+          "sentence": "walk – walked – walked",
+          "options": [
+            "-ed 규칙의 일반 형태이다",
+            "불규칙이라 통째로만 외운다",
+            "cutted와 같은 함정이다",
+            "분사구문이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  -ed 규칙의 일반 형태이다",
+          "explanation": "walk처럼 평범한 동사는 -ed 표를 씁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-a2",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "많은 불규칙동사는 영어의 오래된 변화 방식이 남아 있는 형태이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "많은 불규칙동사는 오래된 변화 방식이 남아 있는 형태입니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b19-a3",
+          "prompt": "cut의 과거형·과거분사에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "cut",
+          "options": [
+            "형용사라 과거형이 없다",
+            "세 형태가 모두 cut이다",
+            "현재분사만 있는 동사이다",
+            "조동사라 3단변화가 없다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  세 형태가 모두 cut이다",
+          "explanation": "cut은 불규칙동사이며 세 형태가 cut–cut–cut으로 같습니다. 끝소리 때문에 -ed를 못 붙이는 일반 규칙이 있는 것은 아닙니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-a4",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "모든 동사의 과거형과 과거분사는 -ed를 붙여서 만든다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "규칙동사는 보통 -ed를 쓰지만, 불규칙동사는 별도의 과거형·과거분사를 익혀야 합니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 묶음 고르기",
+      "paragraphs": [
+        "AAA / ABB / ABC / ABA / AAC를 고릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b19-b1",
+          "prompt": "cut – cut – cut의 구조는?",
+          "sentence": "cut",
+          "options": [
+            "ABC",
+            "ABB",
+            "AAA",
+            "cutted가 과거분사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  AAA",
+          "explanation": "AAA. 세 칸이 같습니다. cutted는 함정입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-b2",
+          "prompt": "go – went – gone의 구조는?",
+          "sentence": "go",
+          "options": [
+            "AAA",
+            "ABB",
+            "ABA",
+            "ABC"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  ABC",
+          "explanation": "ABC. 원형·과거·분사가 모두 다릅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-b3",
+          "prompt": "buy – bought – bought의 구조는?",
+          "sentence": "buy",
+          "options": [
+            "ABB",
+            "AAA",
+            "ABC",
+            "AAC"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  ABB",
+          "explanation": "ABB. 과거와 과거분사가 같습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-b4",
+          "prompt": "come – came – come의 구조는?",
+          "sentence": "come",
+          "options": [
+            "ABC",
+            "ABA",
+            "ABB",
+            "AAA"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  ABA",
+          "explanation": "ABA. 원형과 과거분사가 같습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-b5",
+          "prompt": "beat – beat – beaten의 구조는?",
+          "sentence": "beat",
+          "options": [
+            "AAA",
+            "ABB",
+            "AAC",
+            "ABA"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  AAC",
+          "explanation": "AAC. 원형과 과거가 같고 분사만 다릅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-b6",
+          "prompt": "write – wrote – written의 구조는?",
+          "sentence": "write",
+          "options": [
+            "AAA",
+            "ABB",
+            "ABA",
+            "ABC"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  ABC",
+          "explanation": "ABC. written에 옛 표 -en이 남습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 C · 함정",
+      "paragraphs": [
+        "cutted / goed / buyed / catched / eated를 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b19-c1",
+          "prompt": "올바른 3단변화는?",
+          "sentence": "go",
+          "options": [
+            "go – went – gone",
+            "go – goed – gone",
+            "go – wented – gone",
+            "go – go – goed"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  go – went – gone",
+          "explanation": "go – went – gone. goed / wented는 함정입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-c2",
+          "prompt": "올바른 3단변화는?",
+          "sentence": "buy",
+          "options": [
+            "buy – buyed – buyed",
+            "buy – bought – bought",
+            "buy – bought – buyed",
+            "buy – buy – bought"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  buy – bought – bought",
+          "explanation": "buy – bought – bought. buyed는 함정입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-c3",
+          "prompt": "이 3단변화는?",
+          "sentence": "cut – cutted – cutted",
+          "options": [
+            "cutted가 들어가도 올바른 AAA형 변화이다",
+            "세 형태가 모두 다른 ABC형 변화이다",
+            "틀린 형태이다. cut–cut–cut이 맞다",
+            "-ed를 규칙처럼 붙인 올바른 변화의 정석이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  틀린 형태이다. cut–cut–cut이 맞다",
+          "explanation": "cut–cut–cut이 맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-c4",
+          "prompt": "이 3단변화는?",
+          "sentence": "catch – catched – catched",
+          "options": [
+            "올바른 ABB 변화이다",
+            "올바른 AAA 변화이다",
+            "올바른 AAC 변화이다",
+            "틀렸고 caught가 맞다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  틀렸고 caught가 맞다",
+          "explanation": "catch–caught–caught이 맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-c5",
+          "prompt": "올바른 3단변화는?",
+          "sentence": "eat",
+          "options": [
+            "eat – ate – eaten",
+            "eat – eated – eated",
+            "eat – ate – ate만 가능",
+            "eat – eat – eaten이 AAA"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  eat – ate – eaten",
+          "explanation": "eat – ate – eaten. eated는 함정입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b19-c6",
+          "prompt": "put – put – put에 대한 설명으로 알맞은 것은?",
+          "sentence": "put",
+          "options": [
+            "putted가 과거이다",
+            "올바른 AAA이다",
+            "ABB이다",
+            "ABC이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  올바른 AAA이다",
+          "explanation": "putted는 함정입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "많은 규칙동사는 -ed를 사용하고, 불규칙동사는 원형·과거·과거분사를 한 세트로 익힙니다. cutted / goed / buyed는 함정입니다.",
+        "다음 단원 예고 · 동명사1: 동사를 명사처럼 쓰는 방법을 봅니다. 현재분사와 하는 일을 구분합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "3단변화",
+      "definition": "원형(A) · 과거(B) · 과거분사(C)를 한 세트로 보는 표"
+    },
+    {
+      "term": "-ed 규칙",
+      "definition": "많은 규칙동사의 과거형·과거분사. walk – walked – walked"
+    },
+    {
+      "term": "AAA·ABB·ABC",
+      "definition": "같은 모양끼리 묶는 학습용 분류. cut–cut–cut / buy–bought–bought / go–went–gone"
+    },
+    {
+      "term": "함정",
+      "definition": "불규칙에 -ed를 붙인 형태. cutted, goed, buyed, writed"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b19-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 종이를 잘랐다.",
+      "correctWords": [
+        "She",
+        "cut",
+        "the",
+        "paper"
+      ],
+      "distractors": [
+        "cutted",
+        "cuted",
+        "cutting"
+      ],
+      "explanation": "과거형 cut. cutted는 함정."
+    },
+    {
+      "id": "b19-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "종이가 작은 조각으로 잘렸다.",
+      "correctWords": [
+        "The",
+        "paper",
+        "was",
+        "cut",
+        "into",
+        "small",
+        "pieces"
+      ],
+      "distractors": [
+        "cutted",
+        "cuted",
+        "cutting"
+      ],
+      "explanation": "과거분사 cut."
+    },
+    {
+      "id": "b19-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 열쇠를 주머니에 넣었다.",
+      "correctWords": [
+        "He",
+        "put",
+        "the",
+        "keys",
+        "in",
+        "his",
+        "pocket"
+      ],
+      "distractors": [
+        "putted",
+        "puted",
+        "putting"
+      ],
+      "explanation": "과거형 put. putted는 함정."
+    },
+    {
+      "id": "b19-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "책들이 선반에 다시 놓였다.",
+      "correctWords": [
+        "The",
+        "books",
+        "were",
+        "put",
+        "back",
+        "on",
+        "the",
+        "shelf"
+      ],
+      "distractors": [
+        "putted",
+        "puted",
+        "putting"
+      ],
+      "explanation": "과거분사 put."
+    },
+    {
+      "id": "b19-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 학교에 갔다.",
+      "correctWords": [
+        "We",
+        "went",
+        "to",
+        "school"
+      ],
+      "distractors": [
+        "goed",
+        "wented",
+        "gone"
+      ],
+      "explanation": "과거형 went. goed는 함정."
+    },
+    {
+      "id": "b19-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 이미 집에 가 버렸다.",
+      "correctWords": [
+        "He",
+        "has",
+        "gone",
+        "home"
+      ],
+      "distractors": [
+        "goed",
+        "wented",
+        "went"
+      ],
+      "explanation": "과거분사 gone."
+    },
+    {
+      "id": "b19-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 책을 샀다.",
+      "correctWords": [
+        "I",
+        "bought",
+        "the",
+        "book"
+      ],
+      "distractors": [
+        "buyed",
+        "boughted",
+        "buying"
+      ],
+      "explanation": "과거형 bought. buyed는 함정."
+    },
+    {
+      "id": "b19-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 책은 어제 구매되었다.",
+      "correctWords": [
+        "The",
+        "book",
+        "was",
+        "bought",
+        "yesterday"
+      ],
+      "distractors": [
+        "buyed",
+        "boughted",
+        "buying"
+      ],
+      "explanation": "과거분사 bought."
+    },
+    {
+      "id": "b19-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 편지를 썼다.",
+      "correctWords": [
+        "She",
+        "wrote",
+        "a",
+        "letter"
+      ],
+      "distractors": [
+        "writed",
+        "wroted",
+        "written"
+      ],
+      "explanation": "과거형 wrote. writed는 함정."
+    },
+    {
+      "id": "b19-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "편지가 쓰여졌다.",
+      "correctWords": [
+        "The",
+        "letter",
+        "was",
+        "written"
+      ],
+      "distractors": [
+        "writed",
+        "wrote",
+        "writing"
+      ],
+      "explanation": "과거분사 written."
+    },
+    {
+      "id": "b19-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 물을 마셨다.",
+      "correctWords": [
+        "I",
+        "drank",
+        "water"
+      ],
+      "distractors": [
+        "drinked",
+        "drinkt",
+        "drunk"
+      ],
+      "explanation": "과거형 drank. drinked는 함정."
+    },
+    {
+      "id": "b19-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "물이 모두 마셔졌다.",
+      "correctWords": [
+        "All",
+        "the",
+        "water",
+        "was",
+        "drunk"
+      ],
+      "distractors": [
+        "drinked",
+        "drank",
+        "drinking"
+      ],
+      "explanation": "과거분사 drunk."
+    },
+    {
+      "id": "b19-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "공이 벽에 맞았다.",
+      "correctWords": [
+        "The",
+        "ball",
+        "hit",
+        "the",
+        "wall"
+      ],
+      "distractors": [
+        "hitted",
+        "hitten",
+        "hitting"
+      ],
+      "explanation": "과거형 hit. hitted는 함정."
+    },
+    {
+      "id": "b19-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "과녁이 화살에 맞았다.",
+      "correctWords": [
+        "The",
+        "target",
+        "was",
+        "hit",
+        "by",
+        "an",
+        "arrow"
+      ],
+      "distractors": [
+        "hitted",
+        "hitten",
+        "hitting"
+      ],
+      "explanation": "과거분사 hit."
+    },
+    {
+      "id": "b19-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아이들은 공원에서 뛰었다.",
+      "correctWords": [
+        "The",
+        "children",
+        "ran",
+        "in",
+        "the",
+        "park"
+      ],
+      "distractors": [
+        "runned",
+        "raned",
+        "running"
+      ],
+      "explanation": "과거형 ran. runned는 함정."
+    },
+    {
+      "id": "b19-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 어제 집에 왔다.",
+      "correctWords": [
+        "She",
+        "came",
+        "home",
+        "yesterday"
+      ],
+      "distractors": [
+        "comed",
+        "comeed",
+        "coming"
+      ],
+      "explanation": "과거형 came. comed는 함정."
+    },
+    {
+      "id": "b19-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 이미 집에 와 있다.",
+      "correctWords": [
+        "He",
+        "has",
+        "come",
+        "home"
+      ],
+      "distractors": [
+        "comed",
+        "came",
+        "coming"
+      ],
+      "explanation": "과거분사 come."
+    },
+    {
+      "id": "b19-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 공을 잡았다.",
+      "correctWords": [
+        "We",
+        "caught",
+        "the",
+        "ball"
+      ],
+      "distractors": [
+        "catched",
+        "caughten",
+        "catching"
+      ],
+      "explanation": "과거형 caught. catched는 함정."
+    },
+    {
+      "id": "b19-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 빵을 먹었다.",
+      "correctWords": [
+        "We",
+        "ate",
+        "the",
+        "bread"
+      ],
+      "distractors": [
+        "eated",
+        "aten",
+        "eating"
+      ],
+      "explanation": "과거형 ate. eated는 함정."
+    },
+    {
+      "id": "b19-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "빵이 다 먹혔다.",
+      "correctWords": [
+        "All",
+        "the",
+        "bread",
+        "was",
+        "eaten"
+      ],
+      "distractors": [
+        "eated",
+        "ate",
+        "eating"
+      ],
+      "explanation": "과거분사 eaten."
+    },
+    {
+      "id": "b19-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 문제를 생각했다.",
+      "correctWords": [
+        "I",
+        "thought",
+        "about",
+        "the",
+        "problem"
+      ],
+      "distractors": [
+        "thinked",
+        "thoughted",
+        "thinking"
+      ],
+      "explanation": "과거형 thought. thinked는 함정."
+    },
+    {
+      "id": "b19-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "누군가에 의해 창문이 깨졌다. (수동태로 쓰세요.)",
+      "correctWords": [
+        "The",
+        "window",
+        "was",
+        "broken"
+      ],
+      "distractors": [
+        "broke",
+        "breaking",
+        "break"
+      ],
+      "explanation": "수동태의 과거분사 broken."
+    },
+    {
+      "id": "b19-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 창문을 깨뜨렸다.",
+      "correctWords": [
+        "He",
+        "broke",
+        "the",
+        "window"
+      ],
+      "distractors": [
+        "broken",
+        "breaked",
+        "breaking"
+      ],
+      "explanation": "과거형 broke."
+    },
+    {
+      "id": "b19-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 노래를 불렀다.",
+      "correctWords": [
+        "She",
+        "sang",
+        "a",
+        "song"
+      ],
+      "distractors": [
+        "singed",
+        "sung",
+        "singing"
+      ],
+      "explanation": "과거형 sang. singed는 함정."
+    },
+    {
+      "id": "b19-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "노래가 불렸다.",
+      "correctWords": [
+        "The",
+        "song",
+        "was",
+        "sung"
+      ],
+      "distractors": [
+        "sang",
+        "singed",
+        "singing"
+      ],
+      "explanation": "과거분사 sung."
+    },
+    {
+      "id": "b19-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 문을 열었다.",
+      "correctWords": [
+        "I",
+        "opened",
+        "the",
+        "door"
+      ],
+      "distractors": [
+        "opening",
+        "opens",
+        "open"
+      ],
+      "explanation": "규칙 -ed 과거형."
+    },
+    {
+      "id": "b19-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "누군가에 의해 문이 열렸다. (수동태로 쓰세요.)",
+      "correctWords": [
+        "The",
+        "door",
+        "was",
+        "opened"
+      ],
+      "distractors": [
+        "opening",
+        "opens",
+        "open"
+      ],
+      "explanation": "규칙 -ed 과거분사. 자동사 open과 가름."
+    },
+    {
+      "id": "b19-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 공을 던졌다.",
+      "correctWords": [
+        "They",
+        "threw",
+        "the",
+        "ball"
+      ],
+      "distractors": [
+        "throwed",
+        "thrown",
+        "throwing"
+      ],
+      "explanation": "과거형 threw. throwed는 함정."
+    },
+    {
+      "id": "b19-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "공이 던져졌다.",
+      "correctWords": [
+        "The",
+        "ball",
+        "was",
+        "thrown"
+      ],
+      "distractors": [
+        "threw",
+        "throwed",
+        "throwing"
+      ],
+      "explanation": "과거분사 thrown."
+    },
+    {
+      "id": "b19-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 숙제를 했다.",
+      "correctWords": [
+        "I",
+        "did",
+        "my",
+        "homework"
+      ],
+      "distractors": [
+        "doed",
+        "done",
+        "doing"
+      ],
+      "explanation": "과거형 did. doed는 함정."
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-SUN-09",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "북극 위에서 본 지구",
+   "x": 0.25,
+   "y": 0.125,
+   "size": 0.0355,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자전 방향: 서 → 동",
+   "x": 0.25,
+   "y": 0.1708,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오전 6시",
+   "x": 0.25,
+   "y": 0.65,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮 12시",
+   "x": 0.3375,
+   "y": 0.5333,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오후 6시",
+   "x": 0.25,
+   "y": 0.4167,
+   "size": 0.0317,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양",
+   "x": 0.55,
+   "y": 0.6458,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오전 6시 · 0°",
+   "x": 0.6375,
+   "y": 0.0708,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동",
+   "x": 0.6687,
+   "y": 0.2667,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남",
+   "x": 0.7969,
+   "y": 0.2667,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서",
+   "x": 0.925,
+   "y": 0.2667,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동쪽 지평선 근처",
+   "x": 0.7969,
+   "y": 0.3025,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮 12시 · 90°",
+   "x": 0.6375,
+   "y": 0.3792,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동",
+   "x": 0.6687,
+   "y": 0.575,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남",
+   "x": 0.7969,
+   "y": 0.575,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서",
+   "x": 0.925,
+   "y": 0.575,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남쪽 하늘 높은 곳",
+   "x": 0.7969,
+   "y": 0.6108,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오후 6시 · 180°",
+   "x": 0.6375,
+   "y": 0.6875,
+   "size": 0.0355,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동",
+   "x": 0.6687,
+   "y": 0.8833,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남",
+   "x": 0.7969,
+   "y": 0.8833,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서",
+   "x": 0.925,
+   "y": 0.8833,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서쪽 지평선 근처",
+   "x": 0.7969,
+   "y": 0.9192,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

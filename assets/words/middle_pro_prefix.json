@@ -1,0 +1,1341 @@
+{
+  "description": "중등 pro- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "pro-",
+    "meaning_ko": "앞으로, 앞에 / 찬성, 대신",
+    "note_ko": "pro-는 'forward / for / in favor of'의 뜻으로, gress→progress(앞으로 가다), mote→promote(앞으로 올리다), tect→protect(앞에서 막다)처럼 앞으로 나아가거나 지지·보호하는 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_pro",
+      "grade": "middle",
+      "name_ko": "pro- 접두어",
+      "name_en": "Prefix pro-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "progress",
+          "ko": "진보, 진행 / 진행하다",
+          "pos": "noun",
+          "example_en": "Steady practice leads to real progress in English.",
+          "example_ko": "꾸준한 연습은 영어 실력의 실질적 진전으로 이어진다.",
+          "priority": 3
+        },
+        {
+          "en": "promote",
+          "ko": "촉진하다, 승진시키다, 홍보하다",
+          "pos": "verb",
+          "example_en": "Good coaches promote teamwork among players.",
+          "example_ko": "좋은 코치는 선수들 사이의 팀워크를 촉진한다.",
+          "priority": 3
+        },
+        {
+          "en": "protect",
+          "ko": "보호하다, 지키다",
+          "pos": "verb",
+          "example_en": "Sunscreen helps protect your skin from UV rays.",
+          "example_ko": "선크림은 피부를 자외선으로부터 보호하는 데 도움이 된다.",
+          "priority": 3
+        },
+        {
+          "en": "produce",
+          "ko": "생산하다, 만들어 내다",
+          "pos": "verb",
+          "example_en": "Local farms produce fresh vegetables every season.",
+          "example_ko": "지역 농장은 매 시즌 신선한 채소를 생산한다.",
+          "priority": 3
+        },
+        {
+          "en": "proclaim",
+          "ko": "선포하다, 공표하다",
+          "pos": "verb",
+          "example_en": "The mayor will proclaim the start of the festival.",
+          "example_ko": "시장이 축제의 시작을 선포할 것이다.",
+          "priority": 2
+        },
+        {
+          "en": "propose",
+          "ko": "제안하다, 청혼하다",
+          "pos": "verb",
+          "example_en": "Students propose ideas for the school science fair.",
+          "example_ko": "학생들은 학교 과학 박람회 아이디어를 제안한다.",
+          "priority": 2
+        },
+        {
+          "en": "provide",
+          "ko": "제공하다, 공급하다",
+          "pos": "verb",
+          "example_en": "The library will provide free study guides online.",
+          "example_ko": "도서관은 무료 학습 안내서를 온라인으로 제공할 것이다.",
+          "priority": 3
+        },
+        {
+          "en": "prolong",
+          "ko": "연장하다, 길게 하다",
+          "pos": "verb",
+          "example_en": "Do not prolong the meeting past the scheduled time.",
+          "example_ko": "회의를 예정된 시간 넘어서 연장하지 마세요.",
+          "priority": 2
+        },
+        {
+          "en": "propel",
+          "ko": "추진하다, 밀어 나가다",
+          "pos": "verb",
+          "example_en": "Strong winds propelled the sailboat across the lake.",
+          "example_ko": "강한 바람이 돛단배를 호수 건너편으로 추진했다.",
+          "priority": 2
+        },
+        {
+          "en": "pronoun",
+          "ko": "대명사",
+          "pos": "noun",
+          "example_en": "Replace the repeated noun with a clear pronoun.",
+          "example_ko": "반복되는 명사를 분명한 대명사로 바꾸세요.",
+          "priority": 3
+        },
+        {
+          "en": "prologue",
+          "ko": "서문, 머리말",
+          "pos": "noun",
+          "example_en": "The novel opens with a short prologue about the town.",
+          "example_ko": "그 소설은 마을에 관한 짧은 서문으로 시작한다.",
+          "priority": 2
+        },
+        {
+          "en": "professor",
+          "ko": "교수",
+          "pos": "noun",
+          "example_en": "The professor explained climate data with simple charts.",
+          "example_ko": "교수는 간단한 도표로 기후 데이터를 설명했다.",
+          "priority": 3
+        },
+        {
+          "en": "prototype",
+          "ko": "원형, 시제품",
+          "pos": "noun",
+          "example_en": "Engineers tested a prototype of the new robot.",
+          "example_ko": "엔지니어들은 새 로봇의 시제품을 테스트했다.",
+          "priority": 1
+        },
+        {
+          "en": "progressive",
+          "ko": "진보적인, 점진적인",
+          "pos": "adjective",
+          "example_en": "The school uses progressive methods in science class.",
+          "example_ko": "그 학교는 과학 수업에서 진보적인 방법을 사용한다.",
+          "priority": 2
+        },
+        {
+          "en": "proactive",
+          "ko": "선제적인, 적극적인",
+          "pos": "adjective",
+          "example_en": "Be proactive about fixing small bugs before they spread.",
+          "example_ko": "작은 버그가 퍼지기 전에 선제적으로 고치세요.",
+          "priority": 2
+        },
+        {
+          "en": "professional",
+          "ko": "전문적인, 프로의",
+          "pos": "adjective",
+          "example_en": "She gave a professional presentation at the conference.",
+          "example_ko": "그녀는 학술대회에서 전문적인 발표를 했다.",
+          "priority": 3
+        },
+        {
+          "en": "prosperous",
+          "ko": "번영하는, 번창하는",
+          "pos": "adjective",
+          "example_en": "The once quiet port became a prosperous trade hub.",
+          "example_ko": "한때 조용한 항구는 번영하는 무역 중심지가 되었다.",
+          "priority": 2
+        },
+        {
+          "en": "procedural",
+          "ko": "절차적인, 절차상의",
+          "pos": "adjective",
+          "example_en": "Follow procedural rules during the student council election.",
+          "example_ko": "학생회 선거 중에는 절차적 규칙을 따르세요.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "progress",
+            "ko": "진보, 진행 / 진행하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + gress(가다) = 앞으로 가다 = 진보, 진행",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "gress",
+                "role": "root",
+                "meaning_ko": "가다"
+              }
+            ]
+          },
+          "mainExample": "Steady practice leads to real progress in English.",
+          "example_ko": "꾸준한 연습은 영어 실력의 실질적 진전으로 이어진다.",
+          "synonyms": [
+            {
+              "en": "advance",
+              "ko": "전진"
+            },
+            {
+              "en": "development",
+              "ko": "발전"
+            },
+            {
+              "en": "improvement",
+              "ko": "개선"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "regress",
+              "ko": "퇴보"
+            },
+            {
+              "en": "decline",
+              "ko": "쇠퇴"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Steady practice leads to real _____ in English.",
+            "blank_form": "progress",
+            "example_ko": "꾸준한 연습은 영어 실력의 실질적 진전으로 이어진다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "progress",
+              "past": "progress"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "promote",
+            "ko": "촉진하다, 승진시키다, 홍보하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + mote(움직이다) = 앞으로 올리다 = 촉진하다, 승진시키다",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "mote",
+                "role": "root",
+                "meaning_ko": "움직이다"
+              }
+            ]
+          },
+          "mainExample": "Good coaches promote teamwork among players.",
+          "example_ko": "좋은 코치는 선수들 사이의 팀워크를 촉진한다.",
+          "synonyms": [
+            {
+              "en": "advance",
+              "ko": "진급시키다"
+            },
+            {
+              "en": "encourage",
+              "ko": "촉진하다"
+            },
+            {
+              "en": "advertise",
+              "ko": "홍보하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "demote",
+              "ko": "강등하다"
+            },
+            {
+              "en": "hinder",
+              "ko": "방해하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good coaches _____ teamwork among players.",
+            "blank_form": "promote",
+            "example_ko": "좋은 코치는 선수들 사이의 팀워크를 촉진한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "promote",
+              "third_singular": "promotes",
+              "past": "promoted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "protect",
+            "ko": "보호하다, 지키다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞에서) + tect(덮다) = 앞에서 덮어 막다 = 보호하다",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞에서"
+              },
+              {
+                "form": "tect",
+                "role": "root",
+                "meaning_ko": "덮다, 막다"
+              }
+            ]
+          },
+          "mainExample": "Sunscreen helps protect your skin from UV rays.",
+          "example_ko": "선크림은 피부를 자외선으로부터 보호하는 데 도움이 된다.",
+          "synonyms": [
+            {
+              "en": "guard",
+              "ko": "지키다"
+            },
+            {
+              "en": "defend",
+              "ko": "방어하다"
+            },
+            {
+              "en": "shield",
+              "ko": "보호하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "attack",
+              "ko": "공격하다"
+            },
+            {
+              "en": "harm",
+              "ko": "해치다"
+            },
+            {
+              "en": "expose",
+              "ko": "노출시키다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Sunscreen helps _____ your skin from UV rays.",
+            "blank_form": "protect",
+            "example_ko": "선크림은 피부를 자외선으로부터 보호하는 데 도움이 된다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "protect",
+              "third_singular": "protects",
+              "past": "protected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "produce",
+            "ko": "생산하다, 만들어 내다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + duce(이끌다) = 앞으로 이끌어 내다 = 생산하다",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "duce",
+                "role": "root",
+                "meaning_ko": "이끌다"
+              }
+            ]
+          },
+          "mainExample": "Local farms produce fresh vegetables every season.",
+          "example_ko": "지역 농장은 매 시즌 신선한 채소를 생산한다.",
+          "synonyms": [
+            {
+              "en": "make",
+              "ko": "만들다"
+            },
+            {
+              "en": "create",
+              "ko": "생성하다"
+            },
+            {
+              "en": "manufacture",
+              "ko": "제조하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "consume",
+              "ko": "소비하다"
+            },
+            {
+              "en": "destroy",
+              "ko": "파괴하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Local farms _____ fresh vegetables every season.",
+            "blank_form": "produce",
+            "example_ko": "지역 농장은 매 시즌 신선한 채소를 생산한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "produce",
+              "third_singular": "produces",
+              "past": "produced"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "proclaim",
+            "ko": "선포하다, 공표하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + claim(외치다) = 앞에 외치다 = 선포하다",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로, 공개적으로"
+              },
+              {
+                "form": "claim",
+                "role": "root",
+                "meaning_ko": "외치다, 주장하다"
+              }
+            ]
+          },
+          "mainExample": "The mayor will proclaim the start of the festival.",
+          "example_ko": "시장이 축제의 시작을 선포할 것이다.",
+          "synonyms": [
+            {
+              "en": "announce",
+              "ko": "발표하다"
+            },
+            {
+              "en": "declare",
+              "ko": "선언하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            },
+            {
+              "en": "conceal",
+              "ko": "감추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The mayor will _____ the start of the festival.",
+            "blank_form": "proclaim",
+            "example_ko": "시장이 축제의 시작을 선포할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "proclaim",
+              "third_singular": "proclaims",
+              "past": "proclaimed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "propose",
+            "ko": "제안하다, 청혼하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + pose(놓다) = 앞에 내놓다 = 제안하다",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "pose",
+                "role": "root",
+                "meaning_ko": "놓다"
+              }
+            ]
+          },
+          "mainExample": "Students propose ideas for the school science fair.",
+          "example_ko": "학생들은 학교 과학 박람회 아이디어를 제안한다.",
+          "synonyms": [
+            {
+              "en": "suggest",
+              "ko": "제안하다"
+            },
+            {
+              "en": "offer",
+              "ko": "제시하다"
+            },
+            {
+              "en": "present",
+              "ko": "제출하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reject",
+              "ko": "거절하다"
+            },
+            {
+              "en": "withdraw",
+              "ko": "철회하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students _____ ideas for the school science fair.",
+            "blank_form": "propose",
+            "example_ko": "학생들은 학교 과학 박람회 아이디어를 제안한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "propose",
+              "third_singular": "proposes",
+              "past": "proposed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "provide",
+            "ko": "제공하다, 공급하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + vide(보다, 준비하다) = 앞서 마련하다 = 제공하다",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞서"
+              },
+              {
+                "form": "vide",
+                "role": "root",
+                "meaning_ko": "보다, 준비하다"
+              }
+            ]
+          },
+          "mainExample": "The library will provide free study guides online.",
+          "example_ko": "도서관은 무료 학습 안내서를 온라인으로 제공할 것이다.",
+          "synonyms": [
+            {
+              "en": "supply",
+              "ko": "공급하다"
+            },
+            {
+              "en": "give",
+              "ko": "주다"
+            },
+            {
+              "en": "offer",
+              "ko": "제공하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "withhold",
+              "ko": "주지 않다"
+            },
+            {
+              "en": "deny",
+              "ko": "거부하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The library will _____ free study guides online.",
+            "blank_form": "provide",
+            "example_ko": "도서관은 무료 학습 안내서를 온라인으로 제공할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "provide",
+              "third_singular": "provides",
+              "past": "provided"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prolong",
+            "ko": "연장하다, 길게 하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + long(길다) = 더 길게 하다 = 연장하다",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로, 더"
+              },
+              {
+                "form": "long",
+                "role": "root",
+                "meaning_ko": "길다"
+              }
+            ]
+          },
+          "mainExample": "Do not prolong the meeting past the scheduled time.",
+          "example_ko": "회의를 예정된 시간 넘어서 연장하지 마세요.",
+          "synonyms": [
+            {
+              "en": "extend",
+              "ko": "연장하다"
+            },
+            {
+              "en": "lengthen",
+              "ko": "길게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shorten",
+              "ko": "줄이다"
+            },
+            {
+              "en": "cut",
+              "ko": "단축하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ the meeting past the scheduled time.",
+            "blank_form": "prolong",
+            "example_ko": "회의를 예정된 시간 넘어서 연장하지 마세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prolong",
+              "third_singular": "prolongs",
+              "past": "prolonged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "propel",
+            "ko": "추진하다, 밀어 나가다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + pel(밀다) = 앞으로 밀다 = 추진하다",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "pel",
+                "role": "root",
+                "meaning_ko": "밀다"
+              }
+            ]
+          },
+          "mainExample": "Strong winds propelled the sailboat across the lake.",
+          "example_ko": "강한 바람이 돛단배를 호수 건너편으로 추진했다.",
+          "synonyms": [
+            {
+              "en": "push",
+              "ko": "밀다"
+            },
+            {
+              "en": "drive",
+              "ko": "구동하다"
+            },
+            {
+              "en": "thrust",
+              "ko": "밀어 올리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hold back",
+              "ko": "막다"
+            },
+            {
+              "en": "stop",
+              "ko": "멈추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Strong winds _____ the sailboat across the lake.",
+            "blank_form": "propelled",
+            "example_ko": "강한 바람이 돛단배를 호수 건너편으로 추진했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "propel",
+              "third_singular": "propels",
+              "past": "propelled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pronoun",
+            "ko": "대명사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pro(대신) + noun(명사) = 명사 대신 = 대명사",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "대신"
+              },
+              {
+                "form": "noun",
+                "role": "root",
+                "meaning_ko": "명사"
+              }
+            ]
+          },
+          "mainExample": "Replace the repeated noun with a clear pronoun.",
+          "example_ko": "반복되는 명사를 분명한 대명사로 바꾸세요.",
+          "synonyms": [
+            {
+              "en": "substitute word",
+              "ko": "대용어"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "noun",
+              "ko": "명사"
+            },
+            {
+              "en": "proper noun",
+              "ko": "고유명사"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Replace the repeated noun with a clear _____.",
+            "blank_form": "pronoun",
+            "example_ko": "반복되는 명사를 분명한 대명사로 바꾸세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pronoun",
+              "past": "pronoun"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prologue",
+            "ko": "서문, 머리말",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞) + logue(말하다) = 앞에서 말하는 글 = 서문",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "logue",
+                "role": "root",
+                "meaning_ko": "말하다"
+              }
+            ]
+          },
+          "mainExample": "The novel opens with a short prologue about the town.",
+          "example_ko": "그 소설은 마을에 관한 짧은 서문으로 시작한다.",
+          "synonyms": [
+            {
+              "en": "introduction",
+              "ko": "도입"
+            },
+            {
+              "en": "preface",
+              "ko": "서문"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "epilogue",
+              "ko": "에필로그"
+            },
+            {
+              "en": "ending",
+              "ko": "결말"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The novel opens with a short _____ about the town.",
+            "blank_form": "prologue",
+            "example_ko": "그 소설은 마을에 관한 짧은 서문으로 시작한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prologue",
+              "past": "prologue"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "professor",
+            "ko": "교수",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞서) + fess(말하다) + or = 앞서 가르치는 사람 = 교수",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞서, 공개적으로"
+              },
+              {
+                "form": "fess",
+                "role": "root",
+                "meaning_ko": "말하다, 가르치다"
+              },
+              {
+                "form": "or",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The professor explained climate data with simple charts.",
+          "example_ko": "교수는 간단한 도표로 기후 데이터를 설명했다.",
+          "synonyms": [
+            {
+              "en": "lecturer",
+              "ko": "강사"
+            },
+            {
+              "en": "instructor",
+              "ko": "지도자"
+            },
+            {
+              "en": "scholar",
+              "ko": "학자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "student",
+              "ko": "학생"
+            },
+            {
+              "en": "novice",
+              "ko": "초심자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ explained climate data with simple charts.",
+            "blank_form": "professor",
+            "example_ko": "교수는 간단한 도표로 기후 데이터를 설명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "professor",
+              "past": "professor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prototype",
+            "ko": "원형, 시제품",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞) + totype(형) = 앞에 나오는 형 = 원형, 시제품",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞, 최초"
+              },
+              {
+                "form": "totype",
+                "role": "root",
+                "meaning_ko": "형, 모형"
+              }
+            ]
+          },
+          "mainExample": "Engineers tested a prototype of the new robot.",
+          "example_ko": "엔지니어들은 새 로봇의 시제품을 테스트했다.",
+          "synonyms": [
+            {
+              "en": "model",
+              "ko": "모형"
+            },
+            {
+              "en": "first version",
+              "ko": "초기 버전"
+            },
+            {
+              "en": "sample",
+              "ko": "견본"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "final product",
+              "ko": "완성품"
+            },
+            {
+              "en": "copy",
+              "ko": "복제품"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Engineers tested a _____ of the new robot.",
+            "blank_form": "prototype",
+            "example_ko": "엔지니어들은 새 로봇의 시제품을 테스트했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "prototype",
+              "past": "prototype"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "progressive",
+            "ko": "진보적인, 점진적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + gress(가다) + ive = 앞으로 가는 = 진보적인",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "gress",
+                "role": "root",
+                "meaning_ko": "가다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The school uses progressive methods in science class.",
+          "example_ko": "그 학교는 과학 수업에서 진보적인 방법을 사용한다.",
+          "synonyms": [
+            {
+              "en": "forward-looking",
+              "ko": "미래 지향적인"
+            },
+            {
+              "en": "gradual",
+              "ko": "점진적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conservative",
+              "ko": "보수적인"
+            },
+            {
+              "en": "regressive",
+              "ko": "퇴보적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The school uses _____ methods in science class.",
+            "blank_form": "progressive",
+            "example_ko": "그 학교는 과학 수업에서 진보적인 방법을 사용한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "progressive",
+              "past": "progressive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "proactive",
+            "ko": "선제적인, 적극적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞서) + active(행동하는) = 앞서 행동하는 = 선제적인",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞서"
+              },
+              {
+                "form": "active",
+                "role": "root",
+                "meaning_ko": "행동하는"
+              }
+            ]
+          },
+          "mainExample": "Be proactive about fixing small bugs before they spread.",
+          "example_ko": "작은 버그가 퍼지기 전에 선제적으로 고치세요.",
+          "synonyms": [
+            {
+              "en": "initiative",
+              "ko": "주도적인"
+            },
+            {
+              "en": "preventive",
+              "ko": "예방적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reactive",
+              "ko": "반응적인"
+            },
+            {
+              "en": "passive",
+              "ko": "수동적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Be _____ about fixing small bugs before they spread.",
+            "blank_form": "proactive",
+            "example_ko": "작은 버그가 퍼지기 전에 선제적으로 고치세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "proactive",
+              "past": "proactive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "professional",
+            "ko": "전문적인, 프로의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞서) + fess(말하다) + ional = 전문적으로 하는 = 전문적인",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞서, 전문적으로"
+              },
+              {
+                "form": "fess",
+                "role": "root",
+                "meaning_ko": "말하다, 숙달하다"
+              },
+              {
+                "form": "ional",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "She gave a professional presentation at the conference.",
+          "example_ko": "그녀는 학술대회에서 전문적인 발표를 했다.",
+          "synonyms": [
+            {
+              "en": "skilled",
+              "ko": "숙련된"
+            },
+            {
+              "en": "expert",
+              "ko": "전문가의"
+            },
+            {
+              "en": "qualified",
+              "ko": "자격 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "amateur",
+              "ko": "아마추어의"
+            },
+            {
+              "en": "unskilled",
+              "ko": "미숙련의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She gave a _____ presentation at the conference.",
+            "blank_form": "professional",
+            "example_ko": "그녀는 학술대회에서 전문적인 발표를 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "professional",
+              "past": "professional"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prosperous",
+            "ko": "번영하는, 번창하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + sper(희망) + ous = 잘 되어가는 = 번영하는",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로, 잘"
+              },
+              {
+                "form": "sper",
+                "role": "root",
+                "meaning_ko": "희망, 번영"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "The once quiet port became a prosperous trade hub.",
+          "example_ko": "한때 조용한 항구는 번영하는 무역 중심지가 되었다.",
+          "synonyms": [
+            {
+              "en": "thriving",
+              "ko": "번창하는"
+            },
+            {
+              "en": "successful",
+              "ko": "성공한"
+            },
+            {
+              "en": "wealthy",
+              "ko": "부유한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "poor",
+              "ko": "가난한"
+            },
+            {
+              "en": "struggling",
+              "ko": "어려운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The once quiet port became a _____ trade hub.",
+            "blank_form": "prosperous",
+            "example_ko": "한때 조용한 항구는 번영하는 무역 중심지가 되었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prosperous",
+              "past": "prosperous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "procedural",
+            "ko": "절차적인, 절차상의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "pro(앞으로) + ced(가다) + ural = 절차를 따라가는 = 절차적인",
+            "parts": [
+              {
+                "form": "pro",
+                "role": "prefix",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "ced",
+                "role": "root",
+                "meaning_ko": "가다, 진행"
+              },
+              {
+                "form": "ural",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Follow procedural rules during the student council election.",
+          "example_ko": "학생회 선거 중에는 절차적 규칙을 따르세요.",
+          "synonyms": [
+            {
+              "en": "step-by-step",
+              "ko": "단계별"
+            },
+            {
+              "en": "process-related",
+              "ko": "절차 관련"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "substantive",
+              "ko": "실질적인"
+            },
+            {
+              "en": "random",
+              "ko": "무작위의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Follow _____ rules during the student council election.",
+            "blank_form": "procedural",
+            "example_ko": "학생회 선거 중에는 절차적 규칙을 따르세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "procedural",
+              "past": "procedural"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

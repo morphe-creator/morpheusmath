@@ -33,7 +33,7 @@ class ForceKindsPages {
           '손은 떠났는데, 그 순간 상자가 살짝 움직이려 했지. '
           '공식 이름은 아직 없어도 돼. '
           '손이 닿아 움직임을 바꾸려던 그 느낌을, 힘이라고 부를게.',
-      illustAsset: 'assets/science/concept/eun_push.png',
+      illustAsset: 'assets/science/concept/eun_push.webp',
     ),
     ScienceDualPage(
       title: '2. 밀기와 당기기',
@@ -47,7 +47,7 @@ class ForceKindsPages {
           '같은 ‘힘’인데 방향이 다르면 이야기가 달라져. '
           '세게 밀면 더 크게 바뀌고, 약하게 밀면 조금만 바뀌어. '
           '먼저 장면을 잡고, 구체적인 계산은 나중에.',
-      illustAsset: 'assets/science/concept/eun_pull.png',
+      illustAsset: 'assets/science/concept/eun_pull.webp',
     ),
     ScienceDualPage(
       title: '3. 움직임이 바뀔 때',
@@ -123,8 +123,8 @@ class ForceKindsPages {
           '복도 상자를 밀 때, 손바닥이 아픈 건 상자가 손을 밀고 있어서야. '
           '은설 → 상자, 상자 → 은설. 두 손이 한 장면의 짝이다. '
           '이 짝을 작용·반작용이라고 부른다. 서로 반대쪽으로 밀고 당기는 손이다. '
-          '크기를 식으로 푸는 것은 아직이다. 지금은 이름과 장면만 남기면 된다.',
-      illustAsset: 'assets/science/concept/both_push.png',
+          '크기를 식으로 푸는 칸은 아직 아니야. 지금은 이름과 장면만 보면 돼.',
+      illustAsset: 'assets/science/concept/both_push.webp',
     ),
     ScienceDualPage(
       title: '9. 모양도 바꾼다',
@@ -160,7 +160,7 @@ class ForceKindsPages {
           '흑설이 지우개를 놓으면 바닥으로 떨어져. '
           '공이든 책이든, 놓는 순간 이야기는 아래야. '
           '누가 발로 차는 게 아닌데. 눈에 안 보여도 아래로 당기는 힘이 있어.',
-      illustAsset: 'assets/science/concept/gravity_drop_sd.jpg',
+      illustAsset: 'assets/science/concept/gravity_drop_sd.webp',
     ),
     ScienceDualPage(
       title: '2. 서로 당기는 힘',
@@ -176,7 +176,7 @@ class ForceKindsPages {
           '주변에 질량이 없는, 아무 존재도 없는 우주 공간에서는 떨어진다는 개념이 없어. '
           '대신 달에서는 지구보다 작지만 꽤 큰 질량이 있어서 당기는 힘을 느낄 수 있어. '
           '반대로 지구보다 더 무거운 행성에 간다면, 우리는 서 있는 것도 힘들 수도 있지.',
-      illustAsset: 'assets/science/concept/gravity_friends_sd.jpg',
+      illustAsset: 'assets/science/concept/gravity_friends_sd.webp',
     ),
     ScienceDualPage(
       title: '3. 우주에서는',
@@ -189,7 +189,7 @@ class ForceKindsPages {
           '은설과 흑설이 아무 행성도 없는 자리에 떠 있어. '
           '아래가 없으니 떨어질 곳이 없어. '
           '질량은 그대로지만 중력에 의한 힘이 거의 없으므로 무게는 거의 0이야.',
-      illustAsset: 'assets/science/concept/gravity_space_sd.jpg',
+      illustAsset: 'assets/science/concept/gravity_space_sd.webp',
     ),
     ScienceDualPage(
       title: '4. 질량과 무게',
@@ -236,7 +236,7 @@ class ForceKindsPages {
           '본질적인 양인 물체의 질량은 그대로였지만, 달의 질량이 작아서 당기는 힘이 약해. '
           '그래서 가볍게 느껴지고 높이 뛸 수 있어. '
           '‘가벼워졌다’는 당김이 약해졌다는 말이지, 돌이 줄어든 게 아니야.',
-      illustAsset: 'assets/science/concept/gravity_moon_sd.jpg',
+      illustAsset: 'assets/science/concept/gravity_moon_sd.webp',
     ),
     ScienceDualPage(
       title: '7. 힘을 주면 빨라진다',
@@ -249,7 +249,7 @@ class ForceKindsPages {
           '속도는 한 시간에 얼마나 많은 거리를 가느냐야. '
           '가속도는 한 시간에 얼마나 많이 빨라지느냐야. '
           '힘을 주면 그냥 가는 게 아니라, 점점 빨라지는 이야기가 붙어. 그걸 가속도라고 해.',
-      illustAsset: 'assets/science/concept/gravity_accel_sd.jpg',
+      illustAsset: 'assets/science/concept/gravity_accel_sd.webp',
     ),
     ScienceDualPage(
       title: '8. 중력가속도',
@@ -262,14 +262,14 @@ class ForceKindsPages {
           '손을 놓은 지우개는 같은 빠르기로 가지 않아. 아래로 갈수록 속도가 점점 빨라져. '
           '중력이 만드는 그 빨라짐을 중력가속도라고 해. '
           '여기서는 g = 10 N/kg 로 세. W = mg 의 g가 바로 그 이야기야.',
-      illustAsset: 'assets/science/concept/gravity_accel_sd.jpg',
+      illustAsset: 'assets/science/concept/gravity_accel_sd.webp',
     ),
     ScienceDualPage(
       title: '요약',
       points:
           '① 질량 있는 것끼리 당김. 아주 작아서 지구·달 정도여야 느껴짐\n'
           '② 질량 kg, 무게 N. 질량은 변하지 않고 무게는 중력에 따라 달라진다\n'
-          '③ 달에선 g가 약 10/6. 3 kg면 5 N으로 훨씬 가볍게 느껴짐\n'
+          '③ 달에선 무게가 지구의 6분의 1. 3 kg면 30 N ÷ 6 = 5 N으로 훨씬 가볍게 느껴짐\n'
           '④ 힘이 있으면 가속도. 중력이 만드는 가속도가 중력가속도. 속도가 점점 빨라짐',
       story:
           '질량과 무게를 혼동하지 않으면 이 단원은 끝이다. '
@@ -290,7 +290,7 @@ class ForceKindsPages {
           '은설이 고무줄을 양쪽으로 늘이면, 손가락이 가운데로 당겨져. '
           '고무줄이 ‘돌아가고 싶다’고 손을 잡아당기는 거야. '
           '그 되돌리려는 힘이 탄성력이야.',
-      illustAsset: 'assets/science/concept/eun_elastic.png',
+      illustAsset: 'assets/science/concept/eun_elastic.webp',
     ),
     ScienceDualPage(
       title: '2. 누르면',
@@ -402,7 +402,7 @@ class ForceKindsPages {
           '은설이 상자를 앞으로 밀면, 바닥 마찰은 뒤로 잡아. '
           '그래서 미끄러운 얼음보다 카펫에서 더 세게 밀어야 해. '
           '마찰력의 첫 규칙은 방향이야. 미끄러움의 반대.',
-      illustAsset: 'assets/science/concept/eun_friction.png',
+      illustAsset: 'assets/science/concept/eun_friction.webp',
     ),
     ScienceDualPage(
       title: '3. 멈추게도 하고',

@@ -1,0 +1,1227 @@
+{
+  "description": "중등 hyper- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "hyper-",
+    "meaning_ko": "과도하게, 초-, 넘어서",
+    "note_ko": "hyper-는 'over / excessive / beyond'의 뜻으로, link→hyperlink(넘어 연결), active→hyperactive(지나치게 활동적인), sensitive→hypersensitive(지나치게 민감한)처럼 정도가 지나치거나 한계를 넘음을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_hyper",
+      "grade": "middle",
+      "name_ko": "hyper- 접두어",
+      "name_en": "Prefix hyper-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "hyperlink",
+          "ko": "하이퍼링크, 초연결",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Click the hyperlink to open the science article.",
+          "example_ko": "하이퍼링크를 클릭해 과학 기사를 여세요."
+        },
+        {
+          "en": "hyperactive",
+          "ko": "과잉 행동의, 지나치게 활동적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The hyperactive puppy ran around the yard all morning.",
+          "example_ko": "그 과잉 활동적인 강아지는 아침 내내 마당을 뛰어다녔다."
+        },
+        {
+          "en": "hyperbole",
+          "ko": "과장법, 과장",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Saying I ate a million cookies is pure hyperbole.",
+          "example_ko": "쿠키를 백만 개 먹었다는 말은 순전한 과장이다."
+        },
+        {
+          "en": "hypersensitive",
+          "ko": "과민한, 지나치게 민감한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "He is hypersensitive to loud noises in the cafeteria.",
+          "example_ko": "그는 급식실 큰 소리에 과민하게 반응한다."
+        },
+        {
+          "en": "hypertext",
+          "ko": "하이퍼텍스트",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Early websites used simple hypertext with blue links.",
+          "example_ko": "초기 웹사이트는 파란 링크가 있는 단순 하이퍼텍스트를 썼다."
+        },
+        {
+          "en": "hypermarket",
+          "ko": "대형 할인마트, 하이퍼마켓",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "We bought snacks at a huge hypermarket outside town.",
+          "example_ko": "우리는 시밖 대형 할인마트에서 간식을 샀다."
+        },
+        {
+          "en": "hypertension",
+          "ko": "고혈압",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Doctors monitor hypertension with regular checkups.",
+          "example_ko": "의사들은 정기 검진으로 고혈압을 관리한다."
+        },
+        {
+          "en": "hyperventilate",
+          "ko": "과호흡하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Nervous runners sometimes hyperventilate before a race.",
+          "example_ko": "긴장한 주자들은 경주 전에 과호흡하기도 한다."
+        },
+        {
+          "en": "hypercritical",
+          "ko": "지나치게 비판적인, 세심한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "A hypercritical editor marked every tiny spelling mistake.",
+          "example_ko": "지나치게 비판적인 편집자는 작은 철자 실수마다 표시했다."
+        },
+        {
+          "en": "hyperaware",
+          "ko": "과도하게 의식하는, 극도로 민감한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "She felt hyperaware of every eye in the quiet room.",
+          "example_ko": "그녀는 조용한 방 안의 모든 시선을 과도하게 의식했다."
+        },
+        {
+          "en": "hyperfocus",
+          "ko": "과도한 집중, 몰입",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Video games can trigger hyperfocus for hours.",
+          "example_ko": "비디오 게임은 몇 시간 동안 과도한 집중을 일으킬 수 있다."
+        },
+        {
+          "en": "hypermodern",
+          "ko": "초현대적인, 하이퍼모던",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The museum shows hypermodern glass architecture.",
+          "example_ko": "그 박물관은 초현대적 유리 건축을 전시한다."
+        },
+        {
+          "en": "hyperthermia",
+          "ko": "고체온증, 과열",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Athletes risk hyperthermia on very hot summer days.",
+          "example_ko": "운동선수들은 여름 더위에 고체온증 위험이 있다."
+        },
+        {
+          "en": "hyperinflation",
+          "ko": "초인플레이션, 극심한 물가 상승",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "History class studied hyperinflation in the 1920s.",
+          "example_ko": "역사 수업에서 1920년대 초인플레이션을 공부했다."
+        },
+        {
+          "en": "hyperbolic",
+          "ko": "쌍곡선의 / 과장된",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "His hyperbolic promise amazed the whole team.",
+          "example_ko": "그의 과장된 약속은 팀 전체를 놀라게 했다."
+        },
+        {
+          "en": "hypercube",
+          "ko": "초정육면체, 하이퍼큐브",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The math club built a paper model of a hypercube.",
+          "example_ko": "수학 동아리는 종이로 하이퍼큐브 모형을 만들었다."
+        },
+        {
+          "en": "hypernova",
+          "ko": "하이퍼노바, 초신성 폭발",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "A hypernova can outshine an entire galaxy briefly.",
+          "example_ko": "하이퍼노바는 잠시 은하 전체보다 밝게 빛날 수 있다."
+        },
+        {
+          "en": "hyperdrive",
+          "ko": "하이퍼드라이브, 초광속 추진(상상 과학)",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The spaceship jumped to hyperdrive and left the planet.",
+          "example_ko": "우주선은 하이퍼드라이브로 점프해 그 행성을 떠났다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "hyperlink",
+            "ko": "하이퍼링크, 초연결",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hyper(넘어) + link(연결) = 넘어서 연결 = 하이퍼링크",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "넘어, 초-"
+              },
+              {
+                "form": "link",
+                "role": "root",
+                "meaning_ko": "연결"
+              }
+            ]
+          },
+          "mainExample": "Click the hyperlink to open the science article.",
+          "example_ko": "하이퍼링크를 클릭해 과학 기사를 여세요.",
+          "synonyms": [
+            {
+              "en": "web link",
+              "ko": "웹 링크"
+            },
+            {
+              "en": "clickable link",
+              "ko": "클릭 링크"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "plain text",
+              "ko": "일반 텍스트"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Click the _____ to open the science article.",
+            "blank_form": "hyperlink",
+            "example_ko": "하이퍼링크를 클릭해 과학 기사를 여세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hyperlink",
+              "past": "hyperlink"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperactive",
+            "ko": "과잉 행동의, 지나치게 활동적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hyper(지나치게) + active(활동적인) = 지나치게 활동적인",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "active",
+                "role": "root",
+                "meaning_ko": "활동적인"
+              }
+            ]
+          },
+          "mainExample": "The hyperactive puppy ran around the yard all morning.",
+          "example_ko": "그 과잉 활동적인 강아지는 아침 내내 마당을 뛰어다녔다.",
+          "synonyms": [
+            {
+              "en": "overactive",
+              "ko": "과활동적인"
+            },
+            {
+              "en": "restless",
+              "ko": "들뜬"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "inactive",
+              "ko": "비활성의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ puppy ran around the yard all morning.",
+            "blank_form": "hyperactive",
+            "example_ko": "그 과잉 활동적인 강아지는 아침 내내 마당을 뛰어다녔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hyperactive",
+              "past": "hyperactive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperbole",
+            "ko": "과장법, 과장",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hyper(넘어) + bole(던지다, 말하다) = 넘치게 말함 = 과장",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "넘어, 과도하게"
+              },
+              {
+                "form": "bole",
+                "role": "root",
+                "meaning_ko": "던지다, 말하다"
+              }
+            ]
+          },
+          "mainExample": "Saying I ate a million cookies is pure hyperbole.",
+          "example_ko": "쿠키를 백만 개 먹었다는 말은 순전한 과장이다.",
+          "synonyms": [
+            {
+              "en": "exaggeration",
+              "ko": "과장"
+            },
+            {
+              "en": "overstatement",
+              "ko": "지나친 표현"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "understatement",
+              "ko": "절제된 표현"
+            },
+            {
+              "en": "literal truth",
+              "ko": "문자 그대로의 진실"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Saying I ate a million cookies is pure _____.",
+            "blank_form": "hyperbole",
+            "example_ko": "쿠키를 백만 개 먹었다는 말은 순전한 과장이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hyperbole",
+              "past": "hyperbole"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypersensitive",
+            "ko": "과민한, 지나치게 민감한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hyper(지나치게) + sensitive(민감한) = 지나치게 민감한",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "sensitive",
+                "role": "root",
+                "meaning_ko": "민감한"
+              }
+            ]
+          },
+          "mainExample": "He is hypersensitive to loud noises in the cafeteria.",
+          "example_ko": "그는 급식실 큰 소리에 과민하게 반응한다.",
+          "synonyms": [
+            {
+              "en": "overly sensitive",
+              "ko": "지나치게 예민한"
+            },
+            {
+              "en": "touchy",
+              "ko": "예민한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "thick-skinned",
+              "ko": "둔감한"
+            },
+            {
+              "en": "calm",
+              "ko": "차분한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He is _____ to loud noises in the cafeteria.",
+            "blank_form": "hypersensitive",
+            "example_ko": "그는 급식실 큰 소리에 과민하게 반응한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypersensitive",
+              "past": "hypersensitive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypertext",
+            "ko": "하이퍼텍스트",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hyper(넘어) + text(글) = 연결된 글 = 하이퍼텍스트",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "넘어, 초-"
+              },
+              {
+                "form": "text",
+                "role": "root",
+                "meaning_ko": "글, 텍스트"
+              }
+            ]
+          },
+          "mainExample": "Early websites used simple hypertext with blue links.",
+          "example_ko": "초기 웹사이트는 파란 링크가 있는 단순 하이퍼텍스트를 썼다.",
+          "synonyms": [
+            {
+              "en": "linked text",
+              "ko": "연결된 텍스트"
+            },
+            {
+              "en": "web text",
+              "ko": "웹 텍스트"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "printed page only",
+              "ko": "인쇄 페이지만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Early websites used simple _____ with blue links.",
+            "blank_form": "hypertext",
+            "example_ko": "초기 웹사이트는 파란 링크가 있는 단순 하이퍼텍스트를 썼다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypertext",
+              "past": "hypertext"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypermarket",
+            "ko": "대형 할인마트, 하이퍼마켓",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hyper(초대형) + market(시장) = 아주 큰 마트",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "초-, 넘어서 큰"
+              },
+              {
+                "form": "market",
+                "role": "root",
+                "meaning_ko": "시장, 마트"
+              }
+            ]
+          },
+          "mainExample": "We bought snacks at a huge hypermarket outside town.",
+          "example_ko": "우리는 시밖 대형 할인마트에서 간식을 샀다.",
+          "synonyms": [
+            {
+              "en": "superstore",
+              "ko": "대형 매장"
+            },
+            {
+              "en": "megastore",
+              "ko": "메가스토어"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "corner shop",
+              "ko": "동네 가게"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We bought snacks at a huge _____ outside town.",
+            "blank_form": "hypermarket",
+            "example_ko": "우리는 시밖 대형 할인마트에서 간식을 샀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "hypermarket",
+              "past": "hypermarket"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypertension",
+            "ko": "고혈압",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hyper(높은) + tension(긴장, 압력) = 혈압이 높음 = 고혈압",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "높은, 과도한"
+              },
+              {
+                "form": "tension",
+                "role": "root",
+                "meaning_ko": "긴장, 압력"
+              }
+            ]
+          },
+          "mainExample": "Doctors monitor hypertension with regular checkups.",
+          "example_ko": "의사들은 정기 검진으로 고혈압을 관리한다.",
+          "synonyms": [
+            {
+              "en": "high blood pressure",
+              "ko": "높은 혈압"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hypotension",
+              "ko": "저혈압"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Doctors monitor _____ with regular checkups.",
+            "blank_form": "hypertension",
+            "example_ko": "의사들은 정기 검진으로 고혈압을 관리한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypertension",
+              "past": "hypertension"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperventilate",
+            "ko": "과호흡하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hyper(과도하게) + ventilate(숨쉬다) = 지나치게 숨을 쉬다",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "과도하게"
+              },
+              {
+                "form": "ventilate",
+                "role": "root",
+                "meaning_ko": "환기하다, 숨쉬다"
+              }
+            ]
+          },
+          "mainExample": "Nervous runners sometimes hyperventilate before a race.",
+          "example_ko": "긴장한 주자들은 경주 전에 과호흡하기도 한다.",
+          "synonyms": [
+            {
+              "en": "breathe too fast",
+              "ko": "너무 빨리 숨쉬다"
+            },
+            {
+              "en": "overbreathe",
+              "ko": "과호흡하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "breathe calmly",
+              "ko": "차분히 숨쉬다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Nervous runners sometimes _____ before a race.",
+            "blank_form": "hyperventilate",
+            "example_ko": "긴장한 주자들은 경주 전에 과호흡하기도 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "hyperventilate",
+              "third_singular": "hyperventilates",
+              "past": "hyperventilated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypercritical",
+            "ko": "지나치게 비판적인, 세심한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hyper(지나치게) + critical(비판적인) = 지나치게 비판적인",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "critical",
+                "role": "root",
+                "meaning_ko": "비판적인"
+              }
+            ]
+          },
+          "mainExample": "A hypercritical editor marked every tiny spelling mistake.",
+          "example_ko": "지나치게 비판적인 편집자는 작은 철자 실수마다 표시했다.",
+          "synonyms": [
+            {
+              "en": "overly critical",
+              "ko": "지나치게 까다로운"
+            },
+            {
+              "en": "nitpicking",
+              "ko": "트집 잡는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lenient",
+              "ko": "관대한"
+            },
+            {
+              "en": "praising",
+              "ko": "칭찬하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ editor marked every tiny spelling mistake.",
+            "blank_form": "hypercritical",
+            "example_ko": "지나치게 비판적인 편집자는 작은 철자 실수마다 표시했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypercritical",
+              "past": "hypercritical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperaware",
+            "ko": "과도하게 의식하는, 극도로 민감한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hyper(지나치게) + aware(알아채는) = 지나치게 의식하는",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "aware",
+                "role": "root",
+                "meaning_ko": "알아채는"
+              }
+            ]
+          },
+          "mainExample": "She felt hyperaware of every eye in the quiet room.",
+          "example_ko": "그녀는 조용한 방 안의 모든 시선을 과도하게 의식했다.",
+          "synonyms": [
+            {
+              "en": "very alert",
+              "ko": "매우 경계하는"
+            },
+            {
+              "en": "overly conscious",
+              "ko": "지나치게 의식하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unaware",
+              "ko": "모르는"
+            },
+            {
+              "en": "careless",
+              "ko": "부주의한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She felt _____ of every eye in the quiet room.",
+            "blank_form": "hyperaware",
+            "example_ko": "그녀는 조용한 방 안의 모든 시선을 과도하게 의식했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hyperaware",
+              "past": "hyperaware"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperfocus",
+            "ko": "과도한 집중, 몰입",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hyper(지나치게) + focus(집중) = 지나친 집중",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "focus",
+                "role": "root",
+                "meaning_ko": "집중"
+              }
+            ]
+          },
+          "mainExample": "Video games can trigger hyperfocus for hours.",
+          "example_ko": "비디오 게임은 몇 시간 동안 과도한 집중을 일으킬 수 있다.",
+          "synonyms": [
+            {
+              "en": "deep focus",
+              "ko": "깊은 집중"
+            },
+            {
+              "en": "intense concentration",
+              "ko": "강한 집중"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "distraction",
+              "ko": "산만함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Video games can trigger _____ for hours.",
+            "blank_form": "hyperfocus",
+            "example_ko": "비디오 게임은 몇 시간 동안 과도한 집중을 일으킬 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hyperfocus",
+              "past": "hyperfocus"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypermodern",
+            "ko": "초현대적인, 하이퍼모던",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hyper(넘어) + modern(현대의) = 현대를 넘어선",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "넘어, 초-"
+              },
+              {
+                "form": "modern",
+                "role": "root",
+                "meaning_ko": "현대의"
+              }
+            ]
+          },
+          "mainExample": "The museum shows hypermodern glass architecture.",
+          "example_ko": "그 박물관은 초현대적 유리 건축을 전시한다.",
+          "synonyms": [
+            {
+              "en": "ultra-modern",
+              "ko": "초현대적"
+            },
+            {
+              "en": "cutting-edge",
+              "ko": "최첨단"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "old-fashioned",
+              "ko": "구식의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The museum shows _____ glass architecture.",
+            "blank_form": "hypermodern",
+            "example_ko": "그 박물관은 초현대적 유리 건축을 전시한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypermodern",
+              "past": "hypermodern"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperthermia",
+            "ko": "고체온증, 과열",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hyper(높은) + therm(열) + ia = 체온이 너무 높음",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "높은, 과도한"
+              },
+              {
+                "form": "therm",
+                "role": "root",
+                "meaning_ko": "열"
+              },
+              {
+                "form": "ia",
+                "role": "suffix",
+                "meaning_ko": "상태"
+              }
+            ]
+          },
+          "mainExample": "Athletes risk hyperthermia on very hot summer days.",
+          "example_ko": "운동선수들은 여름 더위에 고체온증 위험이 있다.",
+          "synonyms": [
+            {
+              "en": "overheating",
+              "ko": "과열"
+            },
+            {
+              "en": "high body heat",
+              "ko": "높은 체온"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hypothermia",
+              "ko": "저체온증"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Athletes risk _____ on very hot summer days.",
+            "blank_form": "hyperthermia",
+            "example_ko": "운동선수들은 여름 더위에 고체온증 위험이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hyperthermia",
+              "past": "hyperthermia"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperinflation",
+            "ko": "초인플레이션, 극심한 물가 상승",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hyper(지나친) + inflation(인플레이션) = 극심한 물가 상승",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "지나친"
+              },
+              {
+                "form": "inflation",
+                "role": "root",
+                "meaning_ko": "인플레이션"
+              }
+            ]
+          },
+          "mainExample": "History class studied hyperinflation in the 1920s.",
+          "example_ko": "역사 수업에서 1920년대 초인플레이션을 공부했다.",
+          "synonyms": [
+            {
+              "en": "runaway prices",
+              "ko": "통제 불가 물가"
+            },
+            {
+              "en": "extreme inflation",
+              "ko": "극단적 인플레이션"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "deflation",
+              "ko": "디플레이션"
+            },
+            {
+              "en": "stable prices",
+              "ko": "안정된 물가"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "History class studied _____ in the 1920s.",
+            "blank_form": "hyperinflation",
+            "example_ko": "역사 수업에서 1920년대 초인플레이션을 공부했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "hyperinflation",
+              "past": "hyperinflation"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperbolic",
+            "ko": "쌍곡선의 / 과장된",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hyper(넘어) + bol(던지다) + ic = 넘치게 던지는 = 과장된",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "bol",
+                "role": "root",
+                "meaning_ko": "던지다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "His hyperbolic promise amazed the whole team.",
+          "example_ko": "그의 과장된 약속은 팀 전체를 놀라게 했다.",
+          "synonyms": [
+            {
+              "en": "exaggerated",
+              "ko": "과장된"
+            },
+            {
+              "en": "curved math shape",
+              "ko": "쌍곡선 모양"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "literal",
+              "ko": "문자 그대로의"
+            },
+            {
+              "en": "linear",
+              "ko": "직선의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "His _____ promise amazed the whole team.",
+            "blank_form": "hyperbolic",
+            "example_ko": "그의 과장된 약속은 팀 전체를 놀라게 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hyperbolic",
+              "past": "hyperbolic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypercube",
+            "ko": "초정육면체, 하이퍼큐브",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hyper(초-) + cube(정육면체) = 차원을 넘은 정육면체",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "초-, 넘어서"
+              },
+              {
+                "form": "cube",
+                "role": "root",
+                "meaning_ko": "정육면체"
+              }
+            ]
+          },
+          "mainExample": "The math club built a paper model of a hypercube.",
+          "example_ko": "수학 동아리는 종이로 하이퍼큐브 모형을 만들었다.",
+          "synonyms": [
+            {
+              "en": "4D cube model",
+              "ko": "4차원 큐브 모델"
+            },
+            {
+              "en": "math solid",
+              "ko": "수학 입체"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "square",
+              "ko": "정사각형"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The math club built a paper model of a _____.",
+            "blank_form": "hypercube",
+            "example_ko": "수학 동아리는 종이로 하이퍼큐브 모형을 만들었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypercube",
+              "past": "hypercube"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypernova",
+            "ko": "하이퍼노바, 초신성 폭발",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hyper(초-) + nova(새별) = 일반 초신성보다 강한 폭발",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "초-, 넘어서"
+              },
+              {
+                "form": "nova",
+                "role": "root",
+                "meaning_ko": "새별, 폭발"
+              }
+            ]
+          },
+          "mainExample": "A hypernova can outshine an entire galaxy briefly.",
+          "example_ko": "하이퍼노바는 잠시 은하 전체보다 밝게 빛날 수 있다.",
+          "synonyms": [
+            {
+              "en": "supernova burst",
+              "ko": "초신성 폭발"
+            },
+            {
+              "en": "stellar explosion",
+              "ko": "별 폭발"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stable star",
+              "ko": "안정한 별"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ can outshine an entire galaxy briefly.",
+            "blank_form": "hypernova",
+            "example_ko": "하이퍼노바는 잠시 은하 전체보다 밝게 빛날 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypernova",
+              "past": "hypernova"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hyperdrive",
+            "ko": "하이퍼드라이브, 초광속 추진(상상 과학)",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hyper(초-) + drive(추진) = 초고속 추진 장치",
+            "parts": [
+              {
+                "form": "hyper",
+                "role": "prefix",
+                "meaning_ko": "초-"
+              },
+              {
+                "form": "drive",
+                "role": "root",
+                "meaning_ko": "추진, 구동"
+              }
+            ]
+          },
+          "mainExample": "The spaceship jumped to hyperdrive and left the planet.",
+          "example_ko": "우주선은 하이퍼드라이브로 점프해 그 행성을 떠났다.",
+          "synonyms": [
+            {
+              "en": "faster-than-light engine",
+              "ko": "초광속 엔진"
+            },
+            {
+              "en": "warp drive",
+              "ko": "워프 추진"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "normal engine",
+              "ko": "일반 엔진"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The spaceship jumped to _____ and left the planet.",
+            "blank_form": "hyperdrive",
+            "example_ko": "우주선은 하이퍼드라이브로 점프해 그 행성을 떠났다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hyperdrive",
+              "past": "hyperdrive"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

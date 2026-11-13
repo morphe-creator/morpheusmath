@@ -2,7 +2,7 @@
 
 현재 앱 코드 기준 기입용 초안입니다.  
 브랜드 표기: **모패스쿨 (Morpheschool)** · 지원 메일: `morpheschool@gmail.com`  
-버전: `0.1.4` (versionCode 23) · 패키지: `com.morpheus_academy.app`
+버전: `0.1.4` (versionCode 27) · 패키지: `com.morpheus_academy.app`
 
 가격·상품 이름은 Play Console에 등록된 값을 따릅니다. 아래 금액은 앱에 적어 둔 폴백입니다.
 
@@ -16,7 +16,7 @@
 | 카테고리 | 교육 |
 | 연락 이메일 | morpheschool@gmail.com |
 | 개인정보처리방침 | `https://morphe-creator.github.io/morpheusmath/privacy-policy.html` |
-| 버전 | 0.1.4 (23) |
+| 버전 | 0.1.4 (26) |
 
 로컬 방침·약관은 2026-10-12 개정입니다. 위 URL은 `main`에 push된 뒤에 그 내용으로 바뀝니다.
 

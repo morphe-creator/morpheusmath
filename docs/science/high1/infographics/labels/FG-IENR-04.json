@@ -1,0 +1,200 @@
+{
+ "figureId": "FG-IENR-04",
+ "canvas": [
+  1600,
+  1035
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "자석을 코일 속으로 넣는다",
+   "x": 0.2687,
+   "y": 0.0686,
+   "size": 0.03285,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽으로 2눈금",
+   "x": 0.3875,
+   "y": 0.1324,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "막대자석",
+   "x": 0.1219,
+   "y": 0.2242,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "코일",
+   "x": 0.225,
+   "y": 0.2242,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "검류계",
+   "x": 0.4,
+   "y": 0.4077,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자석을 코일에서 뺀다",
+   "x": 0.7312,
+   "y": 0.0686,
+   "size": 0.03285,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "왼쪽으로 2눈금",
+   "x": 0.85,
+   "y": 0.1324,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상황",
+   "x": 0.3244,
+   "y": 0.5747,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "검류계 바늘",
+   "x": 0.8019,
+   "y": 0.5747,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자석을 코일 속에 가만히 둔다",
+   "x": 0.3244,
+   "y": 0.6477,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "움직이지 않는다",
+   "x": 0.8019,
+   "y": 0.6477,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자석을 코일 속으로 넣는다",
+   "x": 0.3244,
+   "y": 0.7208,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽으로 2눈금",
+   "x": 0.8019,
+   "y": 0.7208,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자석을 코일에서 뺀다",
+   "x": 0.3244,
+   "y": 0.7938,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "왼쪽으로 2눈금",
+   "x": 0.8019,
+   "y": 0.7938,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자석을 두 배 빠르게 넣는다",
+   "x": 0.3244,
+   "y": 0.8669,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽으로 4눈금",
+   "x": 0.8019,
+   "y": 0.8669,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "코일을 두 배로 감고 같은 속도로 넣는다",
+   "x": 0.3244,
+   "y": 0.9399,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽으로 4눈금",
+   "x": 0.8019,
+   "y": 0.9399,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

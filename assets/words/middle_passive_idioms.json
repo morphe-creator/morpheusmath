@@ -1,0 +1,1727 @@
+{
+  "description": "중등 수동태 숙어 — be + 과거분사 + 전치사 (전치사 단어장 다음 · 예문 빈칸·필기)",
+  "themes": [
+    {
+      "id": "middle_passive_with",
+      "grade": "middle",
+      "pos": "phrase",
+      "name_ko": "수동 숙어 1",
+      "name_en": "Passive Idioms 1",
+      "subtitle_ko": "be + 과거분사 + with (상태·도구)",
+      "subtitle_en": "be + p.p. + with",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "phrase",
+      "words": [
+        {
+          "en": "covered with",
+          "ko": "~로 덮여 있다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The desk was covered with colorful stickers after art class.",
+          "example_ko": "미술 수업 후 책상이 알록달록한 스티커로 덮여 있었다."
+        },
+        {
+          "en": "filled with",
+          "ko": "~로 가득 차 있다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "My backpack was filled with heavy textbooks and a snack.",
+          "example_ko": "내 가방은 무거운 교과서와 간식으로 가득 차 있었다."
+        },
+        {
+          "en": "packed with",
+          "ko": "~로 빽빽하다, 가득하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The lunch box was packed with kimbap and fruit.",
+          "example_ko": "도시락은 김밥과 과일로 빽빽했다."
+        },
+        {
+          "en": "crowded with",
+          "ko": "~로 붐비다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The hallway was crowded with students before the first bell.",
+          "example_ko": "첫 종 전에 복도가 학생들로 붐볐다."
+        },
+        {
+          "en": "decorated with",
+          "ko": "~로 장식되어 있다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The classroom was decorated with balloons for the festival.",
+          "example_ko": "교실이 축제용 풍선으로 장식되어 있었다."
+        },
+        {
+          "en": "equipped with",
+          "ko": "~을 갖추고 있다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The new lab is equipped with microscopes and tablets.",
+          "example_ko": "새 실험실은 현미경과 태블릿을 갖추고 있다."
+        },
+        {
+          "en": "faced with",
+          "ko": "~에 직면하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "We were faced with a hard choice between two clubs.",
+          "example_ko": "우리는 두 동아리 사이에서 어려운 선택에 직면했다."
+        },
+        {
+          "en": "satisfied with",
+          "ko": "~에 만족하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "She was satisfied with her score on the English quiz.",
+          "example_ko": "그녀는 영어 퀴즈 점수에 만족했다."
+        },
+        {
+          "en": "pleased with",
+          "ko": "~에 기뻐하다, 만족하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "My teacher was pleased with our teamwork on the project.",
+          "example_ko": "선생님은 우리 프로젝트 팀워크에 기뻐하셨다."
+        },
+        {
+          "en": "bored with",
+          "ko": "~에 지루해하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "I got bored with the same game after three hours.",
+          "example_ko": "세 시간 후 같은 게임에 지루해졌다."
+        },
+        {
+          "en": "busy with",
+          "ko": "~로 바쁘다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Dad is busy with work emails even on Saturday.",
+          "example_ko": "아빠는 토요일에도 업무 이메일로 바쁘시다."
+        },
+        {
+          "en": "connected with",
+          "ko": "~와 관련되다, 연결되다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "This story is connected with last week’s lesson on kindness.",
+          "example_ko": "이 이야기는 지난주 친절 수업과 관련된다."
+        },
+        {
+          "en": "associated with",
+          "ko": "~와 연관되다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Spicy food is often associated with winter snacks in our club.",
+          "example_ko": "매운 음식은 우리 동아리에서 겨울 간식과 자주 연관된다."
+        },
+        {
+          "en": "charged with",
+          "ko": "(혐의로) 기소되다 / (임무를) 맡다",
+          "pos": "phrase",
+          "priority": 2,
+          "example_en": "In the play, the hero was charged with protecting the village.",
+          "example_ko": "연극에서 주인공은 마을을 지키는 임무를 맡았다."
+        },
+        {
+          "en": "armed with",
+          "ko": "~을 갖추고, ~을 들고",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "I entered the exam room armed with a pencil and eraser.",
+          "example_ko": "연필과 지우개를 갖추고 시험장에 들어갔다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "covered with",
+            "ko": "~로 덮여 있다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The desk was covered with colorful stickers after art class.",
+          "example_ko": "미술 수업 후 책상이 알록달록한 스티커로 덮여 있었다.",
+          "synonyms": [
+            {
+              "en": "coated with",
+              "ko": "~로 코팅되다",
+              "example": "The fries were coated with salt."
+            }
+          ],
+          "antonyms": [],
+          "difference": "be covered with: 표면이 ~로 덮임. filled with: 속이 ~로 가득 참.",
+          "cloze": {
+            "sentence": "The desk was _____ colorful stickers after art class.",
+            "blank_form": "covered with",
+            "example_ko": "미술 수업 후 책상이 알록달록한 스티커로 덮여 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "covered with",
+              "past": "covered with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "filled with",
+            "ko": "~로 가득 차 있다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "My backpack was filled with heavy textbooks and a snack.",
+          "example_ko": "내 가방은 무거운 교과서와 간식으로 가득 차 있었다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "filled with: 내부가 참. covered with: 겉이 덮임.",
+          "cloze": {
+            "sentence": "My backpack was _____ heavy textbooks and a snack.",
+            "blank_form": "filled with",
+            "example_ko": "내 가방은 무거운 교과서와 간식으로 가득 차 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "filled with",
+              "past": "filled with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "packed with",
+            "ko": "~로 빽빽하다, 가득하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The lunch box was packed with kimbap and fruit.",
+          "example_ko": "도시락은 김밥과 과일로 빽빽했다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "packed with: 아주 빽빽히 채움(강조). filled with: 일반적인 가득 참.",
+          "cloze": {
+            "sentence": "The lunch box was _____ kimbap and fruit.",
+            "blank_form": "packed with",
+            "example_ko": "도시락은 김밥과 과일로 빽빽했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "packed with",
+              "past": "packed with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "crowded with",
+            "ko": "~로 붐비다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The hallway was crowded with students before the first bell.",
+          "example_ko": "첫 종 전에 복도가 학생들로 붐볐다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "crowded with: 사람·사물이 많아 붐빔. filled with: 더 넓은 쓰임.",
+          "cloze": {
+            "sentence": "The hallway was _____ students before the first bell.",
+            "blank_form": "crowded with",
+            "example_ko": "첫 종 전에 복도가 학생들로 붐볐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "crowded with",
+              "past": "crowded with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "decorated with",
+            "ko": "~로 장식되어 있다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The classroom was decorated with balloons for the festival.",
+          "example_ko": "교실이 축제용 풍선으로 장식되어 있었다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "decorated with: 꾸미다. covered with: 덮다(장식 의도 아님).",
+          "cloze": {
+            "sentence": "The classroom was _____ balloons for the festival.",
+            "blank_form": "decorated with",
+            "example_ko": "교실이 축제용 풍선으로 장식되어 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "decorated with",
+              "past": "decorated with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "equipped with",
+            "ko": "~을 갖추고 있다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The new lab is equipped with microscopes and tablets.",
+          "example_ko": "새 실험실은 현미경과 태블릿을 갖추고 있다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "equipped with: 필요한 장비를 갖춤. armed with: 무기·도구를 들고 있음(비유도 가능).",
+          "cloze": {
+            "sentence": "The new lab is _____ microscopes and tablets.",
+            "blank_form": "equipped with",
+            "example_ko": "새 실험실은 현미경과 태블릿을 갖추고 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "equipped with",
+              "past": "equipped with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "faced with",
+            "ko": "~에 직면하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "We were faced with a hard choice between two clubs.",
+          "example_ko": "우리는 두 동아리 사이에서 어려운 선택에 직면했다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "faced with: 어려운 상황에 맞닥뜨림. charged with: 혐의를 받다/임무를 맡다.",
+          "cloze": {
+            "sentence": "We were _____ a hard choice between two clubs.",
+            "blank_form": "faced with",
+            "example_ko": "우리는 두 동아리 사이에서 어려운 선택에 직면했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "faced with",
+              "past": "faced with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "satisfied with",
+            "ko": "~에 만족하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "She was satisfied with her score on the English quiz.",
+          "example_ko": "그녀는 영어 퀴즈 점수에 만족했다.",
+          "synonyms": [
+            {
+              "en": "content with",
+              "ko": "~에 만족하다",
+              "example": "He seemed content with the simple meal."
+            }
+          ],
+          "antonyms": [],
+          "difference": "satisfied with: 만족. pleased with: 기쁨·만족(더 감정 표현).",
+          "cloze": {
+            "sentence": "She was _____ her score on the English quiz.",
+            "blank_form": "satisfied with",
+            "example_ko": "그녀는 영어 퀴즈 점수에 만족했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "satisfied with",
+              "past": "satisfied with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pleased with",
+            "ko": "~에 기뻐하다, 만족하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "My teacher was pleased with our teamwork on the project.",
+          "example_ko": "선생님은 우리 프로젝트 팀워크에 기뻐하셨다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "pleased with: 기쁘고 만족. bored with: 지루함(반대 감정).",
+          "cloze": {
+            "sentence": "My teacher was _____ our teamwork on the project.",
+            "blank_form": "pleased with",
+            "example_ko": "선생님은 우리 프로젝트 팀워크에 기뻐하셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pleased with",
+              "past": "pleased with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bored with",
+            "ko": "~에 지루해하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "I got bored with the same game after three hours.",
+          "example_ko": "세 시간 후 같은 게임에 지루해졌다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "bored with: 질림. busy with: 바쁘게 매달림.",
+          "cloze": {
+            "sentence": "I got _____ the same game after three hours.",
+            "blank_form": "bored with",
+            "example_ko": "세 시간 후 같은 게임에 지루해졌다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bored with",
+              "past": "bored with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "busy with",
+            "ko": "~로 바쁘다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Dad is busy with work emails even on Saturday.",
+          "example_ko": "아빠는 토요일에도 업무 이메일로 바쁘시다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "busy with: ~하느라 바쁨. connected with: ~와 관련됨.",
+          "cloze": {
+            "sentence": "Dad is _____ work emails even on Saturday.",
+            "blank_form": "busy with",
+            "example_ko": "아빠는 토요일에도 업무 이메일로 바쁘시다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "busy with",
+              "past": "busy with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "connected with",
+            "ko": "~와 관련되다, 연결되다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "This story is connected with last week’s lesson on kindness.",
+          "example_ko": "이 이야기는 지난주 친절 수업과 관련된다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "connected with: 연결·관련. associated with: 연상·결부.",
+          "cloze": {
+            "sentence": "This story is _____ last week’s lesson on kindness.",
+            "blank_form": "connected with",
+            "example_ko": "이 이야기는 지난주 친절 수업과 관련된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "connected with",
+              "past": "connected with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "associated with",
+            "ko": "~와 연관되다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Spicy food is often associated with winter snacks in our club.",
+          "example_ko": "매운 음식은 우리 동아리에서 겨울 간식과 자주 연관된다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "associated with: 이미지·관계가 맺어짐. charged with: 법적 혐의/임무.",
+          "cloze": {
+            "sentence": "Spicy food is often _____ winter snacks in our club.",
+            "blank_form": "associated with",
+            "example_ko": "매운 음식은 우리 동아리에서 겨울 간식과 자주 연관된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "associated with",
+              "past": "associated with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "charged with",
+            "ko": "(혐의로) 기소되다 / (임무를) 맡다",
+            "priority": 2,
+            "pos": "phrase"
+          },
+          "mainExample": "In the play, the hero was charged with protecting the village.",
+          "example_ko": "연극에서 주인공은 마을을 지키는 임무를 맡았다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "charged with: 혐의/임무. armed with: 무기·도구를 지님.",
+          "cloze": {
+            "sentence": "In the play, the hero was _____ protecting the village.",
+            "blank_form": "charged with",
+            "example_ko": "연극에서 주인공은 마을을 지키는 임무를 맡았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "charged with",
+              "past": "charged with"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "armed with",
+            "ko": "~을 갖추고, ~을 들고",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "I entered the exam room armed with a pencil and eraser.",
+          "example_ko": "연필과 지우개를 갖추고 시험장에 들어갔다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "armed with: (비유) 필요한 것을 들고. equipped with: 장비를 설치·보유.",
+          "cloze": {
+            "sentence": "I entered the exam room _____ a pencil and eraser.",
+            "blank_form": "armed with",
+            "example_ko": "연필과 지우개를 갖추고 시험장에 들어갔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "armed with",
+              "past": "armed with"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_passive_in_for_at",
+      "grade": "middle",
+      "pos": "phrase",
+      "name_ko": "수동 숙어 2",
+      "name_en": "Passive Idioms 2",
+      "subtitle_ko": "be + 과거분사 + in/for/at",
+      "subtitle_en": "be + p.p. + in / for / at",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "phrase",
+      "words": [
+        {
+          "en": "interested in",
+          "ko": "~에 관심이 있다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Many students are interested in space and robots.",
+          "example_ko": "많은 학생이 우주와 로봇에 관심이 있다."
+        },
+        {
+          "en": "involved in",
+          "ko": "~에 관여하다, 참여하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "She is involved in the school newspaper every week.",
+          "example_ko": "그녀는 매주 학교 신문에 참여한다."
+        },
+        {
+          "en": "absorbed in",
+          "ko": "~에 몰두하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "He was absorbed in a comic book during the break.",
+          "example_ko": "쉬는 시간에 그는 만화책에 몰두해 있었다."
+        },
+        {
+          "en": "engaged in",
+          "ko": "~에 종사하다, 참여하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The class was engaged in a heated debate about phones.",
+          "example_ko": "반은 휴대폰에 대한 열띤 토론에 참여하고 있었다."
+        },
+        {
+          "en": "known for",
+          "ko": "~로 유명하다, 알려지다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Our school is known for its strong choir.",
+          "example_ko": "우리 학교는 강한 합창단으로 알려져 있다."
+        },
+        {
+          "en": "famous for",
+          "ko": "~로 유명하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Jeju is famous for its beautiful beaches and oranges.",
+          "example_ko": "제주도는 아름다운 해변과 감귤로 유명하다."
+        },
+        {
+          "en": "responsible for",
+          "ko": "~에 책임이 있다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "I am responsible for cleaning the whiteboard today.",
+          "example_ko": "오늘 나는 칠판 청소를 맡을 책임이 있다."
+        },
+        {
+          "en": "prepared for",
+          "ko": "~을 준비하다, ~에 대비하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "We were prepared for the fire drill at noon.",
+          "example_ko": "우리는 정오 소방 훈련에 대비되어 있었다."
+        },
+        {
+          "en": "ready for",
+          "ko": "~할 준비가 되다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Are you ready for the final presentation tomorrow?",
+          "example_ko": "내일 최종 발표 준비됐어?"
+        },
+        {
+          "en": "suited for",
+          "ko": "~에 적합하다",
+          "pos": "phrase",
+          "priority": 2,
+          "example_en": "This quiet corner is suited for focused reading.",
+          "example_ko": "이 조용한 모퉁이는 집중 독서에 적합하다."
+        },
+        {
+          "en": "noted for",
+          "ko": "~로 유명하다, 주목받다",
+          "pos": "phrase",
+          "priority": 2,
+          "example_en": "The chef is noted for creative school-lunch recipes.",
+          "example_ko": "그 요리사는 창의적인 급식 레시피로 유명하다."
+        },
+        {
+          "en": "surprised at",
+          "ko": "~에 놀라다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "I was surprised at the sudden pop quiz on Friday.",
+          "example_ko": "금요일 갑작스러운 쪽지 시험에 놀랐다."
+        },
+        {
+          "en": "amazed at",
+          "ko": "~에 감탄하다, 놀라다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "We were amazed at how fast the robot finished the maze.",
+          "example_ko": "로봇이 미로를 끝내는 속도에 감탄했다."
+        },
+        {
+          "en": "shocked at",
+          "ko": "~에 충격을 받다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Students were shocked at the broken window in the gym.",
+          "example_ko": "학생들은 체육관의 깨진 창문에 충격을 받았다."
+        },
+        {
+          "en": "angry at",
+          "ko": "~에 화나다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Mom was angry at the muddy footprints on the floor.",
+          "example_ko": "엄마는 바닥에 난 진흙 발자국에 화가 나셨다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "interested in",
+            "ko": "~에 관심이 있다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Many students are interested in space and robots.",
+          "example_ko": "많은 학생이 우주와 로봇에 관심이 있다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "interested in: 관심. involved in: 참여·관여.",
+          "cloze": {
+            "sentence": "Many students are _____ space and robots.",
+            "blank_form": "interested in",
+            "example_ko": "많은 학생이 우주와 로봇에 관심이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "interested in",
+              "past": "interested in"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "involved in",
+            "ko": "~에 관여하다, 참여하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "She is involved in the school newspaper every week.",
+          "example_ko": "그녀는 매주 학교 신문에 참여한다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "involved in: 활동에 끼어 있음. absorbed in: 몰두.",
+          "cloze": {
+            "sentence": "She is _____ the school newspaper every week.",
+            "blank_form": "involved in",
+            "example_ko": "그녀는 매주 학교 신문에 참여한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "involved in",
+              "past": "involved in"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "absorbed in",
+            "ko": "~에 몰두하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "He was absorbed in a comic book during the break.",
+          "example_ko": "쉬는 시간에 그는 만화책에 몰두해 있었다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "absorbed in: 깊게 빠짐. engaged in: 활동에 참여 중.",
+          "cloze": {
+            "sentence": "He was _____ a comic book during the break.",
+            "blank_form": "absorbed in",
+            "example_ko": "쉬는 시간에 그는 만화책에 몰두해 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "absorbed in",
+              "past": "absorbed in"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "engaged in",
+            "ko": "~에 종사하다, 참여하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The class was engaged in a heated debate about phones.",
+          "example_ko": "반은 휴대폰에 대한 열띤 토론에 참여하고 있었다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "engaged in: 공식적으로 참여. known for: ~로 알려짐.",
+          "cloze": {
+            "sentence": "The class was _____ a heated debate about phones.",
+            "blank_form": "engaged in",
+            "example_ko": "반은 휴대폰에 대한 열띤 토론에 참여하고 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "engaged in",
+              "past": "engaged in"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "known for",
+            "ko": "~로 유명하다, 알려지다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Our school is known for its strong choir.",
+          "example_ko": "우리 학교는 강한 합창단으로 알려져 있다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "known for: ~로 유명. famous for: 더 대중적으로 유명.",
+          "cloze": {
+            "sentence": "Our school is _____ its strong choir.",
+            "blank_form": "known for",
+            "example_ko": "우리 학교는 강한 합창단으로 알려져 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "known for",
+              "past": "known for"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "famous for",
+            "ko": "~로 유명하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Jeju is famous for its beautiful beaches and oranges.",
+          "example_ko": "제주도는 아름다운 해변과 감귤로 유명하다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "famous for: 명소·특산. responsible for: 책임이 있음.",
+          "cloze": {
+            "sentence": "Jeju is _____ its beautiful beaches and oranges.",
+            "blank_form": "famous for",
+            "example_ko": "제주도는 아름다운 해변과 감귤로 유명하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "famous for",
+              "past": "famous for"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "responsible for",
+            "ko": "~에 책임이 있다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "I am responsible for cleaning the whiteboard today.",
+          "example_ko": "오늘 나는 칠판 청소를 맡을 책임이 있다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "responsible for: 책임. prepared for: 준비됨.",
+          "cloze": {
+            "sentence": "I am _____ cleaning the whiteboard today.",
+            "blank_form": "responsible for",
+            "example_ko": "오늘 나는 칠판 청소를 맡을 책임이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "responsible for",
+              "past": "responsible for"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prepared for",
+            "ko": "~을 준비하다, ~에 대비하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "We were prepared for the fire drill at noon.",
+          "example_ko": "우리는 정오 소방 훈련에 대비되어 있었다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "prepared for: 준비 완료. ready for: 비슷한 뜻, 더 일상적.",
+          "cloze": {
+            "sentence": "We were _____ the fire drill at noon.",
+            "blank_form": "prepared for",
+            "example_ko": "우리는 정오 소방 훈련에 대비되어 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prepared for",
+              "past": "prepared for"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "ready for",
+            "ko": "~할 준비가 되다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Are you ready for the final presentation tomorrow?",
+          "example_ko": "내일 최종 발표 준비됐어?",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "ready for: 준비 OK. suited for: 적성에 맞음.",
+          "cloze": {
+            "sentence": "Are you _____ the final presentation tomorrow?",
+            "blank_form": "ready for",
+            "example_ko": "내일 최종 발표 준비됐어?",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "ready for",
+              "past": "ready for"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "suited for",
+            "ko": "~에 적합하다",
+            "priority": 2,
+            "pos": "phrase"
+          },
+          "mainExample": "This quiet corner is suited for focused reading.",
+          "example_ko": "이 조용한 모퉁이는 집중 독서에 적합하다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "suited for: 어울림·적성. noted for: 특히 ~로 유명.",
+          "cloze": {
+            "sentence": "This quiet corner is _____ focused reading.",
+            "blank_form": "suited for",
+            "example_ko": "이 조용한 모퉁이는 집중 독서에 적합하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "suited for",
+              "past": "suited for"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "noted for",
+            "ko": "~로 유명하다, 주목받다",
+            "priority": 2,
+            "pos": "phrase"
+          },
+          "mainExample": "The chef is noted for creative school-lunch recipes.",
+          "example_ko": "그 요리사는 창의적인 급식 레시피로 유명하다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "noted for: 전문성·특징이 눈에 띔. surprised at: 놀람.",
+          "cloze": {
+            "sentence": "The chef is _____ creative school-lunch recipes.",
+            "blank_form": "noted for",
+            "example_ko": "그 요리사는 창의적인 급식 레시피로 유명하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "noted for",
+              "past": "noted for"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "surprised at",
+            "ko": "~에 놀라다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "I was surprised at the sudden pop quiz on Friday.",
+          "example_ko": "금요일 갑작스러운 쪽지 시험에 놀랐다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "surprised at: 놀람. amazed at: 더 강한 감탄·놀람.",
+          "cloze": {
+            "sentence": "I was _____ the sudden pop quiz on Friday.",
+            "blank_form": "surprised at",
+            "example_ko": "금요일 갑작스러운 쪽지 시험에 놀랐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "surprised at",
+              "past": "surprised at"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "amazed at",
+            "ko": "~에 감탄하다, 놀라다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "We were amazed at how fast the robot finished the maze.",
+          "example_ko": "로봇이 미로를 끝내는 속도에 감탄했다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "amazed at: 강한 감탄. shocked at: 충격적 놀람.",
+          "cloze": {
+            "sentence": "We were _____ how fast the robot finished the maze.",
+            "blank_form": "amazed at",
+            "example_ko": "로봇이 미로를 끝내는 속도에 감탄했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "amazed at",
+              "past": "amazed at"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "shocked at",
+            "ko": "~에 충격을 받다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Students were shocked at the broken window in the gym.",
+          "example_ko": "학생들은 체육관의 깨진 창문에 충격을 받았다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "shocked at: 충격. angry at: 화남.",
+          "cloze": {
+            "sentence": "Students were _____ the broken window in the gym.",
+            "blank_form": "shocked at",
+            "example_ko": "학생들은 체육관의 깨진 창문에 충격을 받았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "shocked at",
+              "past": "shocked at"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "angry at",
+            "ko": "~에 화나다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Mom was angry at the muddy footprints on the floor.",
+          "example_ko": "엄마는 바닥에 난 진흙 발자국에 화가 나셨다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "angry at: (사람·사물)에 화. interested in: 관심(감정 반대 아님).",
+          "cloze": {
+            "sentence": "Mom was _____ the muddy footprints on the floor.",
+            "blank_form": "angry at",
+            "example_ko": "엄마는 바닥에 난 진흙 발자국에 화가 나셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "angry at",
+              "past": "angry at"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_passive_of_to_on",
+      "grade": "middle",
+      "pos": "phrase",
+      "name_ko": "수동 숙어 3",
+      "name_en": "Passive Idioms 3",
+      "subtitle_ko": "be + 과거분사 + of/to/on/as",
+      "subtitle_en": "be + p.p. + of / to / on / as",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "phrase",
+      "words": [
+        {
+          "en": "made of",
+          "ko": "~로 만들어지다 (재료가 보임)",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "This desk is made of wood from a local forest.",
+          "example_ko": "이 책상은 지역 숲의 나무로 만들어졌다."
+        },
+        {
+          "en": "made from",
+          "ko": "~로 만들어지다 (원료가 변함)",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Paper is made from wood pulp and recycled notes.",
+          "example_ko": "종이는 목재 펄프와 재활용 노트에서 만들어진다."
+        },
+        {
+          "en": "composed of",
+          "ko": "~로 구성되다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The team is composed of six players and one coach.",
+          "example_ko": "팀은 선수 여섯과 코치 한 명으로 구성된다."
+        },
+        {
+          "en": "full of",
+          "ko": "~로 가득하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The hallway was full of laughter after the game.",
+          "example_ko": "경기 후 복도가 웃음으로 가득했다."
+        },
+        {
+          "en": "tired of",
+          "ko": "~에 싫증나다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "I am tired of hearing the same alarm every morning.",
+          "example_ko": "매일 아침 같은 알람 소리에 질렸다."
+        },
+        {
+          "en": "proud of",
+          "ko": "~을 자랑스러워하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "We are proud of our class for winning the science fair.",
+          "example_ko": "우리는 과학 경진대회 우승에 우리 반을 자랑스러워한다."
+        },
+        {
+          "en": "afraid of",
+          "ko": "~을 두려워하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Some kids are afraid of speaking in front of the class.",
+          "example_ko": "어떤 아이들은 반 앞에서 말하는 것을 두려워한다."
+        },
+        {
+          "en": "aware of",
+          "ko": "~을 알고 있다, 인식하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "Please be aware of the wet floor near the water fountain.",
+          "example_ko": "정수기 근처 젖은 바닥에 주의하세요."
+        },
+        {
+          "en": "capable of",
+          "ko": "~을 할 수 있다",
+          "pos": "phrase",
+          "priority": 2,
+          "example_en": "She is capable of solving hard math problems alone.",
+          "example_ko": "그녀는 어려운 수학 문제를 혼자 풀 수 있다."
+        },
+        {
+          "en": "related to",
+          "ko": "~와 관련되다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "This question is related to yesterday’s reading.",
+          "example_ko": "이 문제는 어제 읽기와 관련된다."
+        },
+        {
+          "en": "used to",
+          "ko": "~에 익숙하다 (be used to)",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "I am used to waking up early for morning club.",
+          "example_ko": "나는 아침 동아리 때문에 일찍 일어나는 것에 익숙하다."
+        },
+        {
+          "en": "accustomed to",
+          "ko": "~에 익숙하다",
+          "pos": "phrase",
+          "priority": 2,
+          "example_en": "After a month, I became accustomed to the new timetable.",
+          "example_ko": "한 달 후 새 시간표에 익숙해졌다."
+        },
+        {
+          "en": "based on",
+          "ko": "~에 기초하다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "The movie is based on a true story from our town.",
+          "example_ko": "그 영화는 우리 동네의 실화에 기초한다."
+        },
+        {
+          "en": "known as",
+          "ko": "~로 알려지다, ~라고 불리다",
+          "pos": "phrase",
+          "priority": 3,
+          "example_en": "She is known as the queen of the science club.",
+          "example_ko": "그녀는 과학 동아리의 여왕으로 알려져 있다."
+        },
+        {
+          "en": "regarded as",
+          "ko": "~로 여겨지다",
+          "pos": "phrase",
+          "priority": 2,
+          "example_en": "Honesty is regarded as the most important rule in our class.",
+          "example_ko": "정직은 우리 반에서 가장 중요한 규칙으로 여겨진다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "made of",
+            "ko": "~로 만들어지다 (재료가 보임)",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "This desk is made of wood from a local forest.",
+          "example_ko": "이 책상은 지역 숲의 나무로 만들어졌다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "made of: 재료가 그대로 보임. made from: 재료가 변해 잘 안 보임.",
+          "cloze": {
+            "sentence": "This desk is _____ wood from a local forest.",
+            "blank_form": "made of",
+            "example_ko": "이 책상은 지역 숲의 나무로 만들어졌다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "made of",
+              "past": "made of"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "made from",
+            "ko": "~로 만들어지다 (원료가 변함)",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Paper is made from wood pulp and recycled notes.",
+          "example_ko": "종이는 목재 펄프와 재활용 노트에서 만들어진다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "made from: 원료 변형. composed of: 구성 요소 나열.",
+          "cloze": {
+            "sentence": "Paper is _____ wood pulp and recycled notes.",
+            "blank_form": "made from",
+            "example_ko": "종이는 목재 펄프와 재활용 노트에서 만들어진다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "made from",
+              "past": "made from"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "composed of",
+            "ko": "~로 구성되다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The team is composed of six players and one coach.",
+          "example_ko": "팀은 선수 여섯과 코치 한 명으로 구성된다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "composed of: 구성원·성분. full of: 가득 참.",
+          "cloze": {
+            "sentence": "The team is _____ six players and one coach.",
+            "blank_form": "composed of",
+            "example_ko": "팀은 선수 여섯과 코치 한 명으로 구성된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "composed of",
+              "past": "composed of"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "full of",
+            "ko": "~로 가득하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The hallway was full of laughter after the game.",
+          "example_ko": "경기 후 복도가 웃음으로 가득했다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "full of: 가득. tired of: 질림.",
+          "cloze": {
+            "sentence": "The hallway was _____ laughter after the game.",
+            "blank_form": "full of",
+            "example_ko": "경기 후 복도가 웃음으로 가득했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "full of",
+              "past": "full of"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tired of",
+            "ko": "~에 싫증나다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "I am tired of hearing the same alarm every morning.",
+          "example_ko": "매일 아침 같은 알람 소리에 질렸다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "tired of: 싫증. proud of: 자랑.",
+          "cloze": {
+            "sentence": "I am _____ hearing the same alarm every morning.",
+            "blank_form": "tired of",
+            "example_ko": "매일 아침 같은 알람 소리에 질렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "tired of",
+              "past": "tired of"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "proud of",
+            "ko": "~을 자랑스러워하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "We are proud of our class for winning the science fair.",
+          "example_ko": "우리는 과학 경진대회 우승에 우리 반을 자랑스러워한다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "proud of: 자랑. afraid of: 두려움.",
+          "cloze": {
+            "sentence": "We are _____ our class for winning the science fair.",
+            "blank_form": "proud of",
+            "example_ko": "우리는 과학 경진대회 우승에 우리 반을 자랑스러워한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "proud of",
+              "past": "proud of"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "afraid of",
+            "ko": "~을 두려워하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Some kids are afraid of speaking in front of the class.",
+          "example_ko": "어떤 아이들은 반 앞에서 말하는 것을 두려워한다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "afraid of: 두려움. aware of: 알고 있음.",
+          "cloze": {
+            "sentence": "Some kids are _____ speaking in front of the class.",
+            "blank_form": "afraid of",
+            "example_ko": "어떤 아이들은 반 앞에서 말하는 것을 두려워한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "afraid of",
+              "past": "afraid of"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "aware of",
+            "ko": "~을 알고 있다, 인식하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "Please be aware of the wet floor near the water fountain.",
+          "example_ko": "정수기 근처 젖은 바닥에 주의하세요.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "aware of: 인지. capable of: 능력 있음.",
+          "cloze": {
+            "sentence": "Please be _____ the wet floor near the water fountain.",
+            "blank_form": "aware of",
+            "example_ko": "정수기 근처 젖은 바닥에 주의하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "aware of",
+              "past": "aware of"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "capable of",
+            "ko": "~을 할 수 있다",
+            "priority": 2,
+            "pos": "phrase"
+          },
+          "mainExample": "She is capable of solving hard math problems alone.",
+          "example_ko": "그녀는 어려운 수학 문제를 혼자 풀 수 있다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "capable of: 능력. related to: 관련.",
+          "cloze": {
+            "sentence": "She is _____ solving hard math problems alone.",
+            "blank_form": "capable of",
+            "example_ko": "그녀는 어려운 수학 문제를 혼자 풀 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "capable of",
+              "past": "capable of"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "related to",
+            "ko": "~와 관련되다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "This question is related to yesterday’s reading.",
+          "example_ko": "이 문제는 어제 읽기와 관련된다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "related to: 주제 관련. used to: 익숙함(be used to).",
+          "cloze": {
+            "sentence": "This question is _____ yesterday’s reading.",
+            "blank_form": "related to",
+            "example_ko": "이 문제는 어제 읽기와 관련된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "related to",
+              "past": "related to"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "used to",
+            "ko": "~에 익숙하다 (be used to)",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "I am used to waking up early for morning club.",
+          "example_ko": "나는 아침 동아리 때문에 일찍 일어나는 것에 익숙하다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "be used to + -ing/명사: 익숙함. used to + 동사원형: 과거에 ~하곤 했다(다른 구문).",
+          "cloze": {
+            "sentence": "I am _____ waking up early for morning club.",
+            "blank_form": "used to",
+            "example_ko": "나는 아침 동아리 때문에 일찍 일어나는 것에 익숙하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "used to",
+              "past": "used to"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "accustomed to",
+            "ko": "~에 익숙하다",
+            "priority": 2,
+            "pos": "phrase"
+          },
+          "mainExample": "After a month, I became accustomed to the new timetable.",
+          "example_ko": "한 달 후 새 시간표에 익숙해졌다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "accustomed to: 익숙해짐(격식). used to: 더 일상적.",
+          "cloze": {
+            "sentence": "After a month, I became _____ the new timetable.",
+            "blank_form": "accustomed to",
+            "example_ko": "한 달 후 새 시간표에 익숙해졌다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "accustomed to",
+              "past": "accustomed to"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "based on",
+            "ko": "~에 기초하다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "The movie is based on a true story from our town.",
+          "example_ko": "그 영화는 우리 동네의 실화에 기초한다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "based on: 근거·원작. known as: ~로 불림.",
+          "cloze": {
+            "sentence": "The movie is _____ a true story from our town.",
+            "blank_form": "based on",
+            "example_ko": "그 영화는 우리 동네의 실화에 기초한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "based on",
+              "past": "based on"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "known as",
+            "ko": "~로 알려지다, ~라고 불리다",
+            "priority": 3,
+            "pos": "phrase"
+          },
+          "mainExample": "She is known as the queen of the science club.",
+          "example_ko": "그녀는 과학 동아리의 여왕으로 알려져 있다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "known as: 호칭·별명. regarded as: ~로 여겨짐.",
+          "cloze": {
+            "sentence": "She is _____ the queen of the science club.",
+            "blank_form": "known as",
+            "example_ko": "그녀는 과학 동아리의 여왕으로 알려져 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "known as",
+              "past": "known as"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "regarded as",
+            "ko": "~로 여겨지다",
+            "priority": 2,
+            "pos": "phrase"
+          },
+          "mainExample": "Honesty is regarded as the most important rule in our class.",
+          "example_ko": "정직은 우리 반에서 가장 중요한 규칙으로 여겨진다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "regarded as: 평가·인식. known as: 이름으로 알려짐.",
+          "cloze": {
+            "sentence": "Honesty is _____ the most important rule in our class.",
+            "blank_form": "regarded as",
+            "example_ko": "정직은 우리 반에서 가장 중요한 규칙으로 여겨진다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "regarded as",
+              "past": "regarded as"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

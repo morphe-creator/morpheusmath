@@ -1,0 +1,1276 @@
+{
+  "description": "중등 fore- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "fore-",
+    "meaning_ko": "앞, 미리 / 앞서",
+    "note_ko": "fore-는 'before / in front / ahead'의 뜻으로, cast→forecast(미리 던져 말하다), head→forehead(앞머리), see→foresee(미리 보다)처럼 시간·공간상 앞이거나 미리 하는 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_fore",
+      "grade": "middle",
+      "name_ko": "fore- 접두어",
+      "name_en": "Prefix fore-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "forecast",
+          "ko": "예보하다 / 예보",
+          "pos": "verb",
+          "example_en": "Meteorologists forecast rain for the weekend.",
+          "example_ko": "기상학자들은 주말에 비가 올 것이라고 예보했다.",
+          "priority": 3
+        },
+        {
+          "en": "foresee",
+          "ko": "예견하다, 미리 알다",
+          "pos": "verb",
+          "example_en": "Few people could foresee the rapid growth of the internet.",
+          "example_ko": "인터넷의 급속한 성장을 예견할 수 있는 사람은 거의 없었다.",
+          "priority": 3
+        },
+        {
+          "en": "foretell",
+          "ko": "예언하다, 예고하다",
+          "pos": "verb",
+          "example_en": "Old legends foretell a hero who saves the village.",
+          "example_ko": "오래된 전설은 마을을 구하는 영웅을 예언한다.",
+          "priority": 2
+        },
+        {
+          "en": "forewarn",
+          "ko": "미리 경고하다",
+          "pos": "verb",
+          "example_en": "Signs forewarn hikers about steep cliffs ahead.",
+          "example_ko": "표지판이 등산객들에게 앞의 가파른 절벽을 미리 경고한다.",
+          "priority": 2
+        },
+        {
+          "en": "foreshadow",
+          "ko": "전조가 되다, 암시하다",
+          "pos": "verb",
+          "example_en": "Dark clouds foreshadow a sudden summer storm.",
+          "example_ko": "먹구름은 갑작스러운 여름 폭풍의 전조가 된다.",
+          "priority": 2
+        },
+        {
+          "en": "forestall",
+          "ko": "미리 막다, 선수치다",
+          "pos": "verb",
+          "example_en": "Extra staff forestall long lines at the ticket booth.",
+          "example_ko": "추가 직원이 매표소의 긴 줄을 미리 막아 준다.",
+          "priority": 2
+        },
+        {
+          "en": "forehead",
+          "ko": "이마",
+          "pos": "noun",
+          "example_en": "He wiped sweat from his forehead after the race.",
+          "example_ko": "그는 경주 후 이마의 땀을 닦았다.",
+          "priority": 3
+        },
+        {
+          "en": "foresight",
+          "ko": "선견지명, 미리 내다보는 힘",
+          "pos": "noun",
+          "example_en": "Saving money early shows good financial foresight.",
+          "example_ko": "일찍 저축하는 것은 좋은 재정적 선견지명을 보여 준다.",
+          "priority": 3
+        },
+        {
+          "en": "forefather",
+          "ko": "조상, 선조",
+          "pos": "noun",
+          "example_en": "The museum honors the forefathers of the local town.",
+          "example_ko": "박물관은 지역 마을의 조상들을 기린다.",
+          "priority": 3
+        },
+        {
+          "en": "foreground",
+          "ko": "전경, 앞쪽",
+          "pos": "noun",
+          "example_en": "Place the main subject in the foreground of the photo.",
+          "example_ko": "사진에서 주요 피사체를 전경에 배치하세요.",
+          "priority": 3
+        },
+        {
+          "en": "forefinger",
+          "ko": "검지",
+          "pos": "noun",
+          "example_en": "Point with your forefinger, not with chopsticks.",
+          "example_ko": "젓가락이 아니라 검지로 가리키세요.",
+          "priority": 2
+        },
+        {
+          "en": "forecourt",
+          "ko": "안마당, 앞뜰",
+          "pos": "noun",
+          "example_en": "Buses wait in the forecourt of the railway station.",
+          "example_ko": "버스들이 기차역 안마당에서 대기한다.",
+          "priority": 2
+        },
+        {
+          "en": "forehand",
+          "ko": "포핸드(테니스 등 앞손 스트로크)",
+          "pos": "noun",
+          "example_en": "She improved her forehand during tennis practice.",
+          "example_ko": "그녀는 테니스 연습 중 포핸드를 향상시켰다.",
+          "priority": 2
+        },
+        {
+          "en": "forensics",
+          "ko": "법의학, 과학 수사",
+          "pos": "noun",
+          "example_en": "Forensics helped identify the cause of the fire.",
+          "example_ko": "법의학이 화재 원인 규명에 도움이 되었다.",
+          "priority": 2
+        },
+        {
+          "en": "foremost",
+          "ko": "최고의, 맨 앞의",
+          "pos": "adjective",
+          "example_en": "Safety is our foremost concern on school trips.",
+          "example_ko": "안전은 학교 수학여행에서 우리의 최우선 관심사이다.",
+          "priority": 2
+        },
+        {
+          "en": "foregone",
+          "ko": "이미 지나간, 예정된",
+          "pos": "adjective",
+          "example_en": "Winning felt like a foregone conclusion after the first half.",
+          "example_ko": "전반전 후 승리는 예정된 결말처럼 느껴졌다.",
+          "priority": 1
+        },
+        {
+          "en": "forensic",
+          "ko": "법의학의, 과학 수사의",
+          "pos": "adjective",
+          "example_en": "Forensic evidence linked the suspect to the scene.",
+          "example_ko": "법의학적 증거가 용의자를 현장과 연결했다.",
+          "priority": 2
+        },
+        {
+          "en": "foreboding",
+          "ko": "불길한 예감 / 불길한",
+          "pos": "adjective",
+          "example_en": "A sudden silence gave her a sense of foreboding.",
+          "example_ko": "갑작스러운 침묵이 그녀에게 불길한 예감을 주었다.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "forecast",
+            "ko": "예보하다 / 예보",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fore(미리) + cast(던지다, 말하다) = 미리 말하다 = 예보하다",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "cast",
+                "role": "root",
+                "meaning_ko": "던지다, 말하다"
+              }
+            ]
+          },
+          "mainExample": "Meteorologists forecast rain for the weekend.",
+          "example_ko": "기상학자들은 주말에 비가 올 것이라고 예보했다.",
+          "synonyms": [
+            {
+              "en": "predict",
+              "ko": "예측하다"
+            },
+            {
+              "en": "project",
+              "ko": "전망하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "recall",
+              "ko": "회상하다"
+            },
+            {
+              "en": "report past",
+              "ko": "과거 보고"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Meteorologists _____ rain for the weekend.",
+            "blank_form": "forecast",
+            "example_ko": "기상학자들은 주말에 비가 올 것이라고 예보했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "forecast",
+              "third_singular": "forecasts",
+              "past": "forecast"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "foresee",
+            "ko": "예견하다, 미리 알다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fore(미리) + see(보다) = 미리 보다 = 예견하다",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "see",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "Few people could foresee the rapid growth of the internet.",
+          "example_ko": "인터넷의 급속한 성장을 예견할 수 있는 사람은 거의 없었다.",
+          "synonyms": [
+            {
+              "en": "anticipate",
+              "ko": "예상하다"
+            },
+            {
+              "en": "predict",
+              "ko": "예측하다"
+            },
+            {
+              "en": "expect",
+              "ko": "예상하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overlook",
+              "ko": "간과하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Few people could _____ the rapid growth of the internet.",
+            "blank_form": "foresee",
+            "example_ko": "인터넷의 급속한 성장을 예견할 수 있는 사람은 거의 없었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "foresee",
+              "third_singular": "foresees",
+              "past": "foresaw"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "foretell",
+            "ko": "예언하다, 예고하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(미리) + tell(말하다) = 미리 말하다 = 예언하다",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "tell",
+                "role": "root",
+                "meaning_ko": "말하다"
+              }
+            ]
+          },
+          "mainExample": "Old legends foretell a hero who saves the village.",
+          "example_ko": "오래된 전설은 마을을 구하는 영웅을 예언한다.",
+          "synonyms": [
+            {
+              "en": "predict",
+              "ko": "예측하다"
+            },
+            {
+              "en": "prophesy",
+              "ko": "예언하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "deny",
+              "ko": "부인하다"
+            },
+            {
+              "en": "hide future",
+              "ko": "미래 숨기다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Old legends _____ a hero who saves the village.",
+            "blank_form": "foretell",
+            "example_ko": "오래된 전설은 마을을 구하는 영웅을 예언한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "foretell",
+              "third_singular": "foretells",
+              "past": "foretold"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forewarn",
+            "ko": "미리 경고하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(미리) + warn(경고하다) = 미리 경고하다",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "warn",
+                "role": "root",
+                "meaning_ko": "경고하다"
+              }
+            ]
+          },
+          "mainExample": "Signs forewarn hikers about steep cliffs ahead.",
+          "example_ko": "표지판이 등산객들에게 앞의 가파른 절벽을 미리 경고한다.",
+          "synonyms": [
+            {
+              "en": "alert",
+              "ko": "알리다"
+            },
+            {
+              "en": "caution",
+              "ko": "주의 주다"
+            },
+            {
+              "en": "notify early",
+              "ko": "미리 알리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "surprise",
+              "ko": "놀라게 하다"
+            },
+            {
+              "en": "hide danger",
+              "ko": "위험 숨기다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Signs _____ hikers about steep cliffs ahead.",
+            "blank_form": "forewarn",
+            "example_ko": "표지판이 등산객들에게 앞의 가파른 절벽을 미리 경고한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "forewarn",
+              "third_singular": "forewarns",
+              "past": "forewarned"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "foreshadow",
+            "ko": "전조가 되다, 암시하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(미리) + shadow(그림자) = 미리 그림자를 비추다 = 전조가 되다",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "shadow",
+                "role": "root",
+                "meaning_ko": "그림자"
+              }
+            ]
+          },
+          "mainExample": "Dark clouds foreshadow a sudden summer storm.",
+          "example_ko": "먹구름은 갑작스러운 여름 폭풍의 전조가 된다.",
+          "synonyms": [
+            {
+              "en": "hint",
+              "ko": "암시하다"
+            },
+            {
+              "en": "suggest",
+              "ko": "나타내다"
+            },
+            {
+              "en": "signal",
+              "ko": "징후를 보이다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            },
+            {
+              "en": "conceal",
+              "ko": "감추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Dark clouds _____ a sudden summer storm.",
+            "blank_form": "foreshadow",
+            "example_ko": "먹구름은 갑작스러운 여름 폭풍의 전조가 된다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "foreshadow",
+              "third_singular": "foreshadows",
+              "past": "foreshadowed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forestall",
+            "ko": "미리 막다, 선수치다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞서) + stall(멈추게 하다) = 앞서 막다 = 미리 막다",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "앞서, 미리"
+              },
+              {
+                "form": "stall",
+                "role": "root",
+                "meaning_ko": "멈추게 하다"
+              }
+            ]
+          },
+          "mainExample": "Extra staff forestall long lines at the ticket booth.",
+          "example_ko": "추가 직원이 매표소의 긴 줄을 미리 막아 준다.",
+          "synonyms": [
+            {
+              "en": "prevent",
+              "ko": "막다"
+            },
+            {
+              "en": "preempt",
+              "ko": "선제하다"
+            },
+            {
+              "en": "block early",
+              "ko": "미리 차단하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "allow",
+              "ko": "허락하다"
+            },
+            {
+              "en": "encourage",
+              "ko": "조장하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Extra staff _____ long lines at the ticket booth.",
+            "blank_form": "forestall",
+            "example_ko": "추가 직원이 매표소의 긴 줄을 미리 막아 준다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "forestall",
+              "third_singular": "forestalls",
+              "past": "forestalled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forehead",
+            "ko": "이마",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞) + head(머리) = 앞머리 = 이마",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "head",
+                "role": "root",
+                "meaning_ko": "머리"
+              }
+            ]
+          },
+          "mainExample": "He wiped sweat from his forehead after the race.",
+          "example_ko": "그는 경주 후 이마의 땀을 닦았다.",
+          "synonyms": [
+            {
+              "en": "brow",
+              "ko": "이마"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "back of head",
+              "ko": "뒤통수"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He wiped sweat from his _____ after the race.",
+            "blank_form": "forehead",
+            "example_ko": "그는 경주 후 이마의 땀을 닦았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forehead",
+              "past": "forehead"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "foresight",
+            "ko": "선견지명, 미리 내다보는 힘",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fore(미리) + sight(보다) = 미리 보는 힘 = 선견지명",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "sight",
+                "role": "root",
+                "meaning_ko": "보다, 시야"
+              }
+            ]
+          },
+          "mainExample": "Saving money early shows good financial foresight.",
+          "example_ko": "일찍 저축하는 것은 좋은 재정적 선견지명을 보여 준다.",
+          "synonyms": [
+            {
+              "en": "planning ahead",
+              "ko": "미리 계획"
+            },
+            {
+              "en": "vision",
+              "ko": "통찰"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hindsight",
+              "ko": "뒤늦은 깨달음"
+            },
+            {
+              "en": "shortsightedness",
+              "ko": "근시안"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Saving money early shows good financial _____.",
+            "blank_form": "foresight",
+            "example_ko": "일찍 저축하는 것은 좋은 재정적 선견지명을 보여 준다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "foresight",
+              "past": "foresight"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forefather",
+            "ko": "조상, 선조",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞선) + father(아버지) = 앞선 세대 아버지 = 조상",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "앞선, 이전"
+              },
+              {
+                "form": "father",
+                "role": "root",
+                "meaning_ko": "아버지"
+              }
+            ]
+          },
+          "mainExample": "The museum honors the forefathers of the local town.",
+          "example_ko": "박물관은 지역 마을의 조상들을 기린다.",
+          "synonyms": [
+            {
+              "en": "ancestor",
+              "ko": "조상"
+            },
+            {
+              "en": "forebear",
+              "ko": "선조"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "descendant",
+              "ko": "후손"
+            },
+            {
+              "en": "offspring",
+              "ko": "자손"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The museum honors the _____ of the local town.",
+            "blank_form": "forefathers",
+            "example_ko": "박물관은 지역 마을의 조상들을 기린다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "forefather",
+              "past": "forefather"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "foreground",
+            "ko": "전경, 앞쪽",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞) + ground(땅) = 앞쪽 = 전경",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "ground",
+                "role": "root",
+                "meaning_ko": "땅, 바닥"
+              }
+            ]
+          },
+          "mainExample": "Place the main subject in the foreground of the photo.",
+          "example_ko": "사진에서 주요 피사체를 전경에 배치하세요.",
+          "synonyms": [
+            {
+              "en": "front",
+              "ko": "앞쪽"
+            },
+            {
+              "en": "forefront",
+              "ko": "최전방"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "background",
+              "ko": "배경"
+            },
+            {
+              "en": "distance",
+              "ko": "원경"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Place the main subject in the _____ of the photo.",
+            "blank_form": "foreground",
+            "example_ko": "사진에서 주요 피사체를 전경에 배치하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "foreground",
+              "past": "foreground"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forefinger",
+            "ko": "검지",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞) + finger(손가락) = 앞손가락 = 검지",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "finger",
+                "role": "root",
+                "meaning_ko": "손가락"
+              }
+            ]
+          },
+          "mainExample": "Point with your forefinger, not with chopsticks.",
+          "example_ko": "젓가락이 아니라 검지로 가리키세요.",
+          "synonyms": [
+            {
+              "en": "index finger",
+              "ko": "검지"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pinky",
+              "ko": "새끼손가락"
+            },
+            {
+              "en": "thumb",
+              "ko": "엄지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Point with your _____, not with chopsticks.",
+            "blank_form": "forefinger",
+            "example_ko": "젓가락이 아니라 검지로 가리키세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forefinger",
+              "past": "forefinger"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forecourt",
+            "ko": "안마당, 앞뜰",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞) + court(뜰) = 앞뜰 = 안마당",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "court",
+                "role": "root",
+                "meaning_ko": "뜰"
+              }
+            ]
+          },
+          "mainExample": "Buses wait in the forecourt of the railway station.",
+          "example_ko": "버스들이 기차역 안마당에서 대기한다.",
+          "synonyms": [
+            {
+              "en": "front yard",
+              "ko": "앞마당"
+            },
+            {
+              "en": "entrance area",
+              "ko": "입구 공간"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "backyard",
+              "ko": "뒷마당"
+            },
+            {
+              "en": "interior",
+              "ko": "내부"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Buses wait in the _____ of the railway station.",
+            "blank_form": "forecourt",
+            "example_ko": "버스들이 기차역 안마당에서 대기한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forecourt",
+              "past": "forecourt"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forehand",
+            "ko": "포핸드(테니스 등 앞손 스트로크)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞) + hand(손) = 앞손 = 포핸드",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "hand",
+                "role": "root",
+                "meaning_ko": "손"
+              }
+            ]
+          },
+          "mainExample": "She improved her forehand during tennis practice.",
+          "example_ko": "그녀는 테니스 연습 중 포핸드를 향상시켰다.",
+          "synonyms": [
+            {
+              "en": "front-hand stroke",
+              "ko": "앞손 스트로크"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "backhand",
+              "ko": "백핸드"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She improved her _____ during tennis practice.",
+            "blank_form": "forehand",
+            "example_ko": "그녀는 테니스 연습 중 포핸드를 향상시켰다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forehand",
+              "past": "forehand"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forensics",
+            "ko": "법의학, 과학 수사",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞) +nsics(법정) = 법정 앞 증거 과학 = 법의학",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "법정 앞, 공개"
+              },
+              {
+                "form": "nsic",
+                "role": "root",
+                "meaning_ko": "법정, 논쟁"
+              }
+            ]
+          },
+          "mainExample": "Forensics helped identify the cause of the fire.",
+          "example_ko": "법의학이 화재 원인 규명에 도움이 되었다.",
+          "synonyms": [
+            {
+              "en": "crime science",
+              "ko": "범죄 과학"
+            },
+            {
+              "en": "scientific investigation",
+              "ko": "과학 수사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "guesswork",
+              "ko": "추측"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ helped identify the cause of the fire.",
+            "blank_form": "Forensics",
+            "example_ko": "법의학이 화재 원인 규명에 도움이 되었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forensics",
+              "past": "forensics"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "foremost",
+            "ko": "최고의, 맨 앞의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(앞) + most(가장) = 가장 앞의 = 최고의",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "most",
+                "role": "root",
+                "meaning_ko": "가장"
+              }
+            ]
+          },
+          "mainExample": "Safety is our foremost concern on school trips.",
+          "example_ko": "안전은 학교 수학여행에서 우리의 최우선 관심사이다.",
+          "synonyms": [
+            {
+              "en": "leading",
+              "ko": "선도적인"
+            },
+            {
+              "en": "primary",
+              "ko": "주요한"
+            },
+            {
+              "en": "top",
+              "ko": "최고의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "least",
+              "ko": "가장 덜한"
+            },
+            {
+              "en": "last",
+              "ko": "마지막의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Safety is our _____ concern on school trips.",
+            "blank_form": "foremost",
+            "example_ko": "안전은 학교 수학여행에서 우리의 최우선 관심사이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "foremost",
+              "past": "foremost"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "foregone",
+            "ko": "이미 지나간, 예정된",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "fore(미리) + gone(지나간) = 미리 정해진 = 예정된",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "gone",
+                "role": "root",
+                "meaning_ko": "지나간"
+              }
+            ]
+          },
+          "mainExample": "Winning felt like a foregone conclusion after the first half.",
+          "example_ko": "전반전 후 승리는 예정된 결말처럼 느껴졌다.",
+          "synonyms": [
+            {
+              "en": "predetermined",
+              "ko": "예정된"
+            },
+            {
+              "en": "inevitable",
+              "ko": "불가피한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uncertain",
+              "ko": "불확실한"
+            },
+            {
+              "en": "unexpected",
+              "ko": "뜻밖의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Winning felt like a _____ conclusion after the first half.",
+            "blank_form": "foregone",
+            "example_ko": "전반전 후 승리는 예정된 결말처럼 느껴졌다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "foregone",
+              "past": "foregone"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forensic",
+            "ko": "법의학의, 과학 수사의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fore(법정 앞) +nsic(법정) + ic = 법의학의",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "법정 앞"
+              },
+              {
+                "form": "nsic",
+                "role": "root",
+                "meaning_ko": "법정, 논쟁"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Forensic evidence linked the suspect to the scene.",
+          "example_ko": "법의학적 증거가 용의자를 현장과 연결했다.",
+          "synonyms": [
+            {
+              "en": "scientific legal",
+              "ko": "과학 법률의"
+            },
+            {
+              "en": "investigative",
+              "ko": "수사의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unscientific",
+              "ko": "비과학적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ evidence linked the suspect to the scene.",
+            "blank_form": "Forensic",
+            "example_ko": "법의학적 증거가 용의자를 현장과 연결했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forensic",
+              "past": "forensic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "foreboding",
+            "ko": "불길한 예감 / 불길한",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "fore(미리) + bode(징조) + ing = 미리 나타나는 징조 = 불길한 예감",
+            "parts": [
+              {
+                "form": "fore",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "bode",
+                "role": "root",
+                "meaning_ko": "징조, 예고하다"
+              },
+              {
+                "form": "ing",
+                "role": "suffix",
+                "meaning_ko": "~하는, ~감"
+              }
+            ]
+          },
+          "mainExample": "A sudden silence gave her a sense of foreboding.",
+          "example_ko": "갑작스러운 침묵이 그녀에게 불길한 예감을 주었다.",
+          "synonyms": [
+            {
+              "en": "omen",
+              "ko": "징조"
+            },
+            {
+              "en": "bad feeling",
+              "ko": "불길한 느낌"
+            },
+            {
+              "en": "dread",
+              "ko": "두려움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hope",
+              "ko": "희망"
+            },
+            {
+              "en": "confidence",
+              "ko": "확신"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A sudden silence gave her a sense of _____.",
+            "blank_form": "foreboding",
+            "example_ko": "갑작스러운 침묵이 그녀에게 불길한 예감을 주었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "foreboding",
+              "past": "foreboding"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -hood 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-hood",
+    "meaning_ko": "시기·상태·집단 명사",
+    "note_ko": "-hood는 명사(또는 형용사) 뒤에 붙어 '그 시기·상태·집단'을 나타내는 명사를 만듭니다. child→childhood(어린 시절), neighbor→neighborhood(동네), false→falsehood(거짓)처럼 사람의 시기·신분·공동체를 구체적인 명사로 바꿀 때 씁니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_hood",
+      "grade": "middle",
+      "name_ko": "-hood 접미어",
+      "name_en": "Suffix -hood",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "childhood",
+          "ko": "어린 시절",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "She kept a box of drawings from her childhood.",
+          "example_ko": "그녀는 어린 시절 그림을 상자에 보관했다."
+        },
+        {
+          "en": "neighborhood",
+          "ko": "동네, 이웃",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Families in the neighborhood organized a weekend cleanup.",
+          "example_ko": "동네 가족들이 주말 대청소를 조직했다."
+        },
+        {
+          "en": "adulthood",
+          "ko": "성인기",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Moving out marked the start of his adulthood.",
+          "example_ko": "독립한 것이 그의 성인기의 시작을 알렸다."
+        },
+        {
+          "en": "motherhood",
+          "ko": "어머니됨, 모성",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Motherhood changed her daily routine completely.",
+          "example_ko": "어머니가 된 것이 그녀의 일상을 완전히 바꾸었다."
+        },
+        {
+          "en": "fatherhood",
+          "ko": "아버지됨, 부성",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "He read books about fatherhood before the baby arrived.",
+          "example_ko": "아기가 오기 전에 그는 아버지됨에 관한 책을 읽었다."
+        },
+        {
+          "en": "brotherhood",
+          "ko": "형제 관계, 형제단",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The soldiers spoke of brotherhood after months on the same team.",
+          "example_ko": "군인들은 같은 팀에서 몇 달을 보낸 뒤 형제 관계를 이야기했다."
+        },
+        {
+          "en": "sisterhood",
+          "ko": "자매 관계, 자매단",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The club celebrated sisterhood through shared volunteer work.",
+          "example_ko": "그 동아리는 함께하는 봉사로 자매 관계를 기념했다."
+        },
+        {
+          "en": "parenthood",
+          "ko": "부모됨",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Parenthood taught them patience they never needed before.",
+          "example_ko": "부모가 된 것이 그들에게 전에는 필요 없던 인내를 가르쳐 주었다."
+        },
+        {
+          "en": "likelihood",
+          "ko": "가능성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Dark clouds raised the likelihood of rain during the picnic.",
+          "example_ko": "먹구름이 소풍 중 비 올 가능성을 높였다."
+        },
+        {
+          "en": "livelihood",
+          "ko": "생계, 생활 수단",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Fishing was the main livelihood for families along the coast.",
+          "example_ko": "낚시가 해안 마을 가족들의 주된 생계였다."
+        },
+        {
+          "en": "falsehood",
+          "ko": "거짓, 허위",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The reporter exposed a falsehood in the online article.",
+          "example_ko": "기자는 온라인 기사 속 거짓을 폭로했다."
+        },
+        {
+          "en": "boyhood",
+          "ko": "소년 시절",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "He learned to swim during his boyhood summers at the lake.",
+          "example_ko": "그는 호수에서 보낸 소년 시절 여름에 수영을 배웠다."
+        },
+        {
+          "en": "girlhood",
+          "ko": "소녀 시절",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Her diary captured everyday moments from her girlhood.",
+          "example_ko": "그녀의 일기는 소녀 시절의 일상을 담고 있었다."
+        },
+        {
+          "en": "manhood",
+          "ko": "남성성, 장성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The ceremony marked his passage into manhood.",
+          "example_ko": "그 의식은 그가 장성함을 알리는 자리였다."
+        },
+        {
+          "en": "womanhood",
+          "ko": "여성성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The essay explored pride and challenges of womanhood.",
+          "example_ko": "그 수필은 여성성의 자부심과 어려움을 다루었다."
+        },
+        {
+          "en": "priesthood",
+          "ko": "성직, 사제직",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "He studied for years before entering the priesthood.",
+          "example_ko": "그는 성직에 들어가기 전에 수년간 공부했다."
+        },
+        {
+          "en": "widowhood",
+          "ko": "과부 생활",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "She wrote poems about life during widowhood.",
+          "example_ko": "그녀는 과부 생활 동안의 삶에 관한 시를 썼다."
+        },
+        {
+          "en": "orphanhood",
+          "ko": "고아 신분",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The novel follows a character from orphanhood to adulthood.",
+          "example_ko": "그 소설은 고아 신분에서 성인기까지 한 인물을 따라간다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "childhood",
+            "ko": "어린 시절",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "child(어린이) + hood(시기) = 어린 시절",
+            "parts": [
+              {
+                "form": "child",
+                "role": "root",
+                "meaning_ko": "어린이"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "She kept a box of drawings from her childhood.",
+          "example_ko": "그녀는 어린 시절 그림을 상자에 보관했다.",
+          "synonyms": [
+            {
+              "en": "youth",
+              "ko": "어린 시절"
+            },
+            {
+              "en": "infancy",
+              "ko": "유아기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "adulthood",
+              "ko": "성인기"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She kept a box of drawings from her _____.",
+            "blank_form": "childhood",
+            "example_ko": "그녀는 어린 시절 그림을 상자에 보관했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "childhood",
+              "past": "childhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "neighborhood",
+            "ko": "동네, 이웃",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "neighbor(이웃) + hood(집단) = 동네",
+            "parts": [
+              {
+                "form": "neighbor",
+                "role": "root",
+                "meaning_ko": "이웃"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "집단·지역"
+              }
+            ]
+          },
+          "mainExample": "Families in the neighborhood organized a weekend cleanup.",
+          "example_ko": "동네 가족들이 주말 대청소를 조직했다.",
+          "synonyms": [
+            {
+              "en": "community",
+              "ko": "공동체"
+            },
+            {
+              "en": "district",
+              "ko": "지역"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "isolation",
+              "ko": "고립"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Families in the _____ organized a weekend cleanup.",
+            "blank_form": "neighborhood",
+            "example_ko": "동네 가족들이 주말 대청소를 조직했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "neighborhood",
+              "past": "neighborhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "adulthood",
+            "ko": "성인기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "adult(성인) + hood(시기) = 성인기",
+            "parts": [
+              {
+                "form": "adult",
+                "role": "root",
+                "meaning_ko": "성인"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "Moving out marked the start of his adulthood.",
+          "example_ko": "독립한 것이 그의 성인기의 시작을 알렸다.",
+          "synonyms": [
+            {
+              "en": "maturity",
+              "ko": "성숙"
+            },
+            {
+              "en": "seniority",
+              "ko": "장년"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "childhood",
+              "ko": "어린 시절"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Moving out marked the start of his _____.",
+            "blank_form": "adulthood",
+            "example_ko": "독립한 것이 그의 성인기의 시작을 알렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "adulthood",
+              "past": "adulthood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "motherhood",
+            "ko": "어머니됨, 모성",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mother(어머니) + hood(상태) = 어머니됨",
+            "parts": [
+              {
+                "form": "mother",
+                "role": "root",
+                "meaning_ko": "어머니"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "Motherhood changed her daily routine completely.",
+          "example_ko": "어머니가 된 것이 그녀의 일상을 완전히 바꾸었다.",
+          "synonyms": [
+            {
+              "en": "maternity",
+              "ko": "모성"
+            },
+            {
+              "en": "parenthood",
+              "ko": "부모됨"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "childlessness",
+              "ko": "무자녀"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ changed her daily routine completely.",
+            "blank_form": "motherhood",
+            "example_ko": "어머니가 된 것이 그녀의 일상을 완전히 바꾸었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "motherhood",
+              "past": "motherhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fatherhood",
+            "ko": "아버지됨, 부성",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "father(아버지) + hood(상태) = 아버지됨",
+            "parts": [
+              {
+                "form": "father",
+                "role": "root",
+                "meaning_ko": "아버지"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "He read books about fatherhood before the baby arrived.",
+          "example_ko": "아기가 오기 전에 그는 아버지됨에 관한 책을 읽었다.",
+          "synonyms": [
+            {
+              "en": "paternity",
+              "ko": "부성"
+            },
+            {
+              "en": "parenthood",
+              "ko": "부모됨"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "childlessness",
+              "ko": "무자녀"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He read books about _____ before the baby arrived.",
+            "blank_form": "fatherhood",
+            "example_ko": "아기가 오기 전에 그는 아버지됨에 관한 책을 읽었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fatherhood",
+              "past": "fatherhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "brotherhood",
+            "ko": "형제 관계, 형제단",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "brother(형제) + hood(집단) = 형제 관계",
+            "parts": [
+              {
+                "form": "brother",
+                "role": "root",
+                "meaning_ko": "형제"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "집단·관계"
+              }
+            ]
+          },
+          "mainExample": "The soldiers spoke of brotherhood after months on the same team.",
+          "example_ko": "군인들은 같은 팀에서 몇 달을 보낸 뒤 형제 관계를 이야기했다.",
+          "synonyms": [
+            {
+              "en": "fraternity",
+              "ko": "형제애"
+            },
+            {
+              "en": "fellowship",
+              "ko": "동지 관계"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rivalry",
+              "ko": "경쟁"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The soldiers spoke of _____ after months on the same team.",
+            "blank_form": "brotherhood",
+            "example_ko": "군인들은 같은 팀에서 몇 달을 보낸 뒤 형제 관계를 이야기했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "brotherhood",
+              "past": "brotherhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sisterhood",
+            "ko": "자매 관계, 자매단",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sister(자매) + hood(집단) = 자매 관계",
+            "parts": [
+              {
+                "form": "sister",
+                "role": "root",
+                "meaning_ko": "자매"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "집단·관계"
+              }
+            ]
+          },
+          "mainExample": "The club celebrated sisterhood through shared volunteer work.",
+          "example_ko": "그 동아리는 함께하는 봉사로 자매 관계를 기념했다.",
+          "synonyms": [
+            {
+              "en": "sorority",
+              "ko": "자매단"
+            },
+            {
+              "en": "bond",
+              "ko": "유대"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "estrangement",
+              "ko": "소원"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The club celebrated _____ through shared volunteer work.",
+            "blank_form": "sisterhood",
+            "example_ko": "그 동아리는 함께하는 봉사로 자매 관계를 기념했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sisterhood",
+              "past": "sisterhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "parenthood",
+            "ko": "부모됨",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "parent(부모) + hood(상태) = 부모됨",
+            "parts": [
+              {
+                "form": "parent",
+                "role": "root",
+                "meaning_ko": "부모"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "Parenthood taught them patience they never needed before.",
+          "example_ko": "부모가 된 것이 그들에게 전에는 필요 없던 인내를 가르쳐 주었다.",
+          "synonyms": [
+            {
+              "en": "guardianship",
+              "ko": "양육"
+            },
+            {
+              "en": "nurturing",
+              "ko": "양육"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "childlessness",
+              "ko": "무자녀"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ taught them patience they never needed before.",
+            "blank_form": "parenthood",
+            "example_ko": "부모가 된 것이 그들에게 전에는 필요 없던 인내를 가르쳐 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "parenthood",
+              "past": "parenthood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "likelihood",
+            "ko": "가능성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "likely(가능한) + hood(상태) = 가능성",
+            "parts": [
+              {
+                "form": "likely",
+                "role": "root",
+                "meaning_ko": "가능한"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "상태·정도"
+              }
+            ]
+          },
+          "mainExample": "Dark clouds raised the likelihood of rain during the picnic.",
+          "example_ko": "먹구름이 소풍 중 비 올 가능성을 높였다.",
+          "synonyms": [
+            {
+              "en": "probability",
+              "ko": "확률"
+            },
+            {
+              "en": "chance",
+              "ko": "가능성"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "improbability",
+              "ko": "불가능성"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Dark clouds raised the _____ of rain during the picnic.",
+            "blank_form": "likelihood",
+            "example_ko": "먹구름이 소풍 중 비 올 가능성을 높였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "likelihood",
+              "past": "likelihood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "livelihood",
+            "ko": "생계, 생활 수단",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "live(살다) + hood(상태) = 생계",
+            "parts": [
+              {
+                "form": "live",
+                "role": "root",
+                "meaning_ko": "살다"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "상태·수단"
+              }
+            ]
+          },
+          "mainExample": "Fishing was the main livelihood for families along the coast.",
+          "example_ko": "낚시가 해안 마을 가족들의 주된 생계였다.",
+          "synonyms": [
+            {
+              "en": "income",
+              "ko": "수입"
+            },
+            {
+              "en": "living",
+              "ko": "생활"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unemployment",
+              "ko": "실업"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fishing was the main _____ for families along the coast.",
+            "blank_form": "livelihood",
+            "example_ko": "낚시가 해안 마을 가족들의 주된 생계였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "livelihood",
+              "past": "livelihood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "falsehood",
+            "ko": "거짓, 허위",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "false(거짓의) + hood(상태) = 거짓",
+            "parts": [
+              {
+                "form": "false",
+                "role": "root",
+                "meaning_ko": "거짓의"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The reporter exposed a falsehood in the online article.",
+          "example_ko": "기자는 온라인 기사 속 거짓을 폭로했다.",
+          "synonyms": [
+            {
+              "en": "lie",
+              "ko": "거짓말"
+            },
+            {
+              "en": "deception",
+              "ko": "기만"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "truth",
+              "ko": "진실"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The reporter exposed a _____ in the online article.",
+            "blank_form": "falsehood",
+            "example_ko": "기자는 온라인 기사 속 거짓을 폭로했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "falsehood",
+              "past": "falsehood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "boyhood",
+            "ko": "소년 시절",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "boy(소년) + hood(시기) = 소년 시절",
+            "parts": [
+              {
+                "form": "boy",
+                "role": "root",
+                "meaning_ko": "소년"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "He learned to swim during his boyhood summers at the lake.",
+          "example_ko": "그는 호수에서 보낸 소년 시절 여름에 수영을 배웠다.",
+          "synonyms": [
+            {
+              "en": "youth",
+              "ko": "어린 시절"
+            },
+            {
+              "en": "childhood",
+              "ko": "어린 시절"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manhood",
+              "ko": "장성"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He learned to swim during his _____ summers at the lake.",
+            "blank_form": "boyhood",
+            "example_ko": "그는 호수에서 보낸 소년 시절 여름에 수영을 배웠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "boyhood",
+              "past": "boyhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "girlhood",
+            "ko": "소녀 시절",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "girl(소녀) + hood(시기) = 소녀 시절",
+            "parts": [
+              {
+                "form": "girl",
+                "role": "root",
+                "meaning_ko": "소녀"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "Her diary captured everyday moments from her girlhood.",
+          "example_ko": "그녀의 일기는 소녀 시절의 일상을 담고 있었다.",
+          "synonyms": [
+            {
+              "en": "youth",
+              "ko": "어린 시절"
+            },
+            {
+              "en": "childhood",
+              "ko": "어린 시절"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "womanhood",
+              "ko": "여성성"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her diary captured everyday moments from her _____.",
+            "blank_form": "girlhood",
+            "example_ko": "그녀의 일기는 소녀 시절의 일상을 담고 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "girlhood",
+              "past": "girlhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "manhood",
+            "ko": "남성성, 장성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "man(남자) + hood(상태) = 남성성",
+            "parts": [
+              {
+                "form": "man",
+                "role": "root",
+                "meaning_ko": "남자"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "The ceremony marked his passage into manhood.",
+          "example_ko": "그 의식은 그가 장성함을 알리는 자리였다.",
+          "synonyms": [
+            {
+              "en": "maturity",
+              "ko": "성숙"
+            },
+            {
+              "en": "adulthood",
+              "ko": "성인기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "boyhood",
+              "ko": "소년 시절"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The ceremony marked his passage into _____.",
+            "blank_form": "manhood",
+            "example_ko": "그 의식은 그가 장성함을 알리는 자리였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "manhood",
+              "past": "manhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "womanhood",
+            "ko": "여성성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "woman(여자) + hood(상태) = 여성성",
+            "parts": [
+              {
+                "form": "woman",
+                "role": "root",
+                "meaning_ko": "여자"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "The essay explored pride and challenges of womanhood.",
+          "example_ko": "그 수필은 여성성의 자부심과 어려움을 다루었다.",
+          "synonyms": [
+            {
+              "en": "femininity",
+              "ko": "여성성"
+            },
+            {
+              "en": "adulthood",
+              "ko": "성인기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "girlhood",
+              "ko": "소녀 시절"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The essay explored pride and challenges of _____.",
+            "blank_form": "womanhood",
+            "example_ko": "그 수필은 여성성의 자부심과 어려움을 다루었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "womanhood",
+              "past": "womanhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "priesthood",
+            "ko": "성직, 사제직",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "priest(사제) + hood(상태) = 성직",
+            "parts": [
+              {
+                "form": "priest",
+                "role": "root",
+                "meaning_ko": "사제"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "직분·상태"
+              }
+            ]
+          },
+          "mainExample": "He studied for years before entering the priesthood.",
+          "example_ko": "그는 성직에 들어가기 전에 수년간 공부했다.",
+          "synonyms": [
+            {
+              "en": "ministry",
+              "ko": "목회"
+            },
+            {
+              "en": "clergy",
+              "ko": "성직"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "laity",
+              "ko": "평신도"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He studied for years before entering the _____.",
+            "blank_form": "priesthood",
+            "example_ko": "그는 성직에 들어가기 전에 수년간 공부했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "priesthood",
+              "past": "priesthood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "widowhood",
+            "ko": "과부 생활",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "widow(과부) + hood(상태) = 과부 생활",
+            "parts": [
+              {
+                "form": "widow",
+                "role": "root",
+                "meaning_ko": "과부"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "She wrote poems about life during widowhood.",
+          "example_ko": "그녀는 과부 생활 동안의 삶에 관한 시를 썼다.",
+          "synonyms": [
+            {
+              "en": "bereavement",
+              "ko": "상실"
+            },
+            {
+              "en": "solitude",
+              "ko": "고독"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "marriage",
+              "ko": "결혼"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She wrote poems about life during _____.",
+            "blank_form": "widowhood",
+            "example_ko": "그녀는 과부 생활 동안의 삶에 관한 시를 썼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "widowhood",
+              "past": "widowhood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "orphanhood",
+            "ko": "고아 신분",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "orphan(고아) + hood(상태) = 고아 신분",
+            "parts": [
+              {
+                "form": "orphan",
+                "role": "root",
+                "meaning_ko": "고아"
+              },
+              {
+                "form": "hood",
+                "role": "suffix",
+                "meaning_ko": "시기·상태"
+              }
+            ]
+          },
+          "mainExample": "The novel follows a character from orphanhood to adulthood.",
+          "example_ko": "그 소설은 고아 신분에서 성인기까지 한 인물을 따라간다.",
+          "synonyms": [
+            {
+              "en": "abandonment",
+              "ko": "유기"
+            },
+            {
+              "en": "homelessness",
+              "ko": "보호 없음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "adoption",
+              "ko": "입양"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The novel follows a character from _____ to adulthood.",
+            "blank_form": "orphanhood",
+            "example_ko": "그 소설은 고아 신분에서 성인기까지 한 인물을 따라간다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "orphanhood",
+              "past": "orphanhood"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

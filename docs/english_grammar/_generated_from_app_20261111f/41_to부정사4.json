@@ -1,0 +1,598 @@
+{
+  "id": "E-GR-B-21D-T",
+  "familyId": "E-GR-B-21D",
+  "titleKo": "41 to부정사4",
+  "subtitleKo": "It과 to부정사 · 긴 행동 내용을 자연스럽게 배치하기",
+  "goalKo": "가주어·가목적어 it, for + 사람 + to V, of와 for의 평가 대상 차이를 역할과 앞뒤 관계로 이해합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "긴 to부정사 주어를 문장 뒤에 두고 앞자리에 it을 놓는 It … to V 구조를 이해합니다.",
+        "가주어 it과 뒤의 to부정사가 각각 어떤 역할을 하는지 자리와 의미로 설명합니다.",
+        "for + 사람 + to V가 to부정사의 행동 주체를 나타내는 구조임을 이해합니다.",
+        "of + 사람 + to V에서는 형용사가 그 사람의 태도·성질을 평가한다는 점을 for와 구분합니다.",
+        "find / think / make 등의 구조에서 가목적어 it을 사용해 긴 to부정사 내용을 뒤에 둘 수 있음을 이해합니다.",
+        "한 줄 정리 : 긴 to V 내용을 뒤에 두고 it을 앞자리에 놓으면 문장의 중심 구조가 먼저 보입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "to부정사 덩어리가 주어나 목적어가 되면 매우 길어질 수 있습니다. 영어는 이런 긴 내용을 문장 뒤에 두고, 앞의 필요한 자리를 it으로 먼저 채우는 구조를 자주 사용합니다.",
+        "<<To learn a new language takes time.>>  →  긴 to부정사 주어가 문장 앞에 있습니다.",
+        "<<It takes time to learn a new language.>>  →  it이 주어 자리를 먼저 채우고 실제 내용인 to learn a new language가 뒤에 옵니다.",
+        "두 문장은 기본 의미가 비슷하지만, 두 번째 문장은 짧은 it으로 문장의 뼈대를 먼저 보여 준 뒤 긴 내용을 뒤에서 제시합니다.",
+        "한 줄 정리 : it은 자리를 먼저 채우고, 뒤의 to V가 실제 행동 내용을 보여 줄 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. It … to V · 긴 주어를 뒤로 보내기",
+      "paragraphs": [
+        "to V 전체가 주어 역할을 할 수 있지만, 길어지면 문장 앞부분이 무거워질 수 있습니다. 그래서 영어는 it을 주어 자리에 두고 to V를 뒤에 놓는 표현을 매우 자주 사용합니다.",
+        "<<To solve this problem is difficult.>>  →  to solve this problem 전체가 주어입니다.",
+        "<<It is difficult to solve this problem.>>  →  it이 앞의 주어 자리를 채우고, to solve this problem이 실제 판단 내용을 보여 줍니다.",
+        "학교 문법에서는 앞의 it을 가주어, 뒤의 to부정사를 진주어라고 부릅니다. 용어보다 중요한 것은 it 자체가 구체적인 사물을 가리키는 것이 아니라 문장 구조를 먼저 세우는 역할을 한다는 점입니다.",
+        "한 줄 정리 : 가주어 it = 주어 자리를 먼저 채움 / 진주어 to V = 실제 행동 내용."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. for + 사람 + to V · 누가 그 행동을 하는가",
+      "paragraphs": [
+        "to부정사만으로는 그 행동을 누가 하는지 문맥상 분명하지 않을 때가 있습니다. 이때 for + 사람을 넣어 to V의 행동 주체를 나타낼 수 있습니다.",
+        "<<It is difficult to solve this problem.>>  →  누가 푸는지는 문맥에 맡겨져 있습니다.",
+        "<<It is difficult for me to solve this problem.>>  →  for me가 solve의 행동 주체를 나타냅니다.",
+        "<<It is important for students to get enough sleep.>>  →  students가 get enough sleep의 행동 주체입니다.",
+        "for + 사람은 “그 사람에게 어렵다”라고만 해석하는 것이 아니라, 뒤의 to V를 실제로 하는 사람이 누구인지 보여 주는 역할이 핵심입니다.",
+        "한 줄 정리 : for + 사람 + to V = 그 사람이 V하는 것."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. for와 of의 차이 · 무엇을 평가하는가",
+      "paragraphs": [
+        "for와 of가 모두 사람 앞에 올 수 있지만 의미 관계는 다릅니다. 판단할 때는 형용사가 행동·상황을 평가하는지, 그 행동을 한 사람의 성질·태도를 평가하는지 봅니다.",
+        "for · 행동이나 상황을 평가: <<It is hard for me to wake up early.>>  →  hard는 일찍 일어나는 행동의 어려움을 말합니다.",
+        "of · 사람의 태도나 성질을 평가: <<It was kind of you to help me.>>  →  kind라는 평가는 help라는 행동을 한 you에게 돌아갑니다.",
+        "<<It was rude of him to interrupt her.>>  →  rude가 him의 태도를 평가합니다. kind, nice, polite, rude, careless, foolish처럼 사람의 태도·성질을 평가하는 형용사와 자주 어울립니다.",
+        "한 줄 정리 : for = 행동·상황 평가 / of = 그 행동에서 드러난 사람의 성질·태도 평가."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 가목적어 it · 긴 목적어를 뒤에 두기",
+      "paragraphs": [
+        "긴 to V가 목적어 역할을 할 때도 비슷한 원리가 나타납니다. 목적어 자리에 it을 먼저 두고, 실제 내용인 to V를 뒤에 놓을 수 있습니다.",
+        "<<I find it difficult to understand this book.>>  →  뼈대는 find + 목적어 + 목적격보어. I find it difficult를 먼저 세우고, 뒤의 to V가 무엇이 어려운지 설명합니다.",
+        "<<She thinks it important to keep promises.>>  →  it이 목적어 자리, important가 목적격보어, to keep promises가 실제 내용입니다.",
+        "<<The new app makes it easy to review vocabulary.>>  →  it이 목적어 자리를 채우고 to review vocabulary가 실제 행동 내용입니다.",
+        "학교 문법에서는 이런 it을 가목적어라고 부릅니다. 핵심은 it이 특별한 사물을 뜻하는 것이 아니라, 긴 목적어 내용을 뒤에 놓기 위해 앞의 목적어 자리를 먼저 채운다는 점입니다.",
+        "한 줄 정리 : 가목적어 it = 목적어 자리를 먼저 채우고, 실제 to V 내용을 뒤에 둡니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 가주어와 가목적어를 구분하기",
+      "paragraphs": [
+        "<<It is important to study.>>  →  it은 주어 자리, 뒤 to V는 실제 주어 내용.",
+        "<<It is hard for me to study at night.>>  →  it은 주어 자리, for me가 행동 주체인 실제 주어 내용.",
+        "<<I find it hard to study at night.>>  →  it은 목적어 자리, 실제 목적어 내용.",
+        "가주어인지 가목적어인지는 it의 모양으로 구분하지 않습니다. it이 문장의 주어 자리에 있는지, 동사 뒤 목적어 자리에 있는지를 먼저 확인합니다.",
+        "한 줄 정리 : it의 이름은 모양이 아니라 자리로 결정합니다: 주어 자리면 가주어, 목적어 자리면 가목적어."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "판단 순서",
+      "paragraphs": [
+        "① it이 주어 자리인가, 동사 뒤 목적어 자리인가를 확인합니다.",
+        "② 뒤의 to V가 실제로 어떤 행동 내용을 나타내는지 찾습니다.",
+        "③ for + 사람이 있다면 그 사람이 to V의 행동 주체인지 확인합니다.",
+        "④ of + 사람이 있다면 형용사가 그 사람의 태도·성질을 평가하는지 봅니다.",
+        "⑤ 가목적어 구조라면 목적격보어와 실제 to V 내용을 함께 묶어 읽고, 전체 문장을 자연스러운 한국어 한 줄로 정리합니다.",
+        "한 줄 정리 : 자리 → 행동 주체 → 평가 대상 → 실제 to V 내용의 순서로 판단합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 가주어 it",
+      "paragraphs": [
+        "it이 주어 자리를 먼저 채우는지 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21d-a1",
+          "prompt": "it의 역할은?",
+          "sentence": "It is difficult to solve this problem.",
+          "options": [
+            "가주어",
+            "일반 대명사로 특정 물건을 가리킴",
+            "목적어",
+            "접속사"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  가주어",
+          "explanation": "뒤의 to solve this problem이 실제 판단 내용입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21d-a2",
+          "prompt": "두 문장의 관계로 알맞은 것은?",
+          "sentence": "To solve this problem is difficult. / It is difficult to solve this problem.",
+          "options": [
+            "앞은 능동태이고 뒤는 같은 내용의 수동태 관계이다",
+            "기본 의미가 비슷하고 긴 주어를 뒤로 보낸 표현",
+            "앞은 현재 시제이고 뒤는 과거 시제로 바꾼 관계",
+            "두 문장은 서로 뜻이 완전히 다른 별개의 표현이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  기본 의미가 비슷하고 긴 주어를 뒤로 보낸 표현",
+          "explanation": "it이 주어 자리를 먼저 채웁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21d-a3",
+          "prompt": "가주어 it을 판단할 때 가장 먼저 볼 것은?",
+          "sentence": "It is difficult to solve this problem.",
+          "options": [
+            "it의 철자가 맞는지부터 확인한다",
+            "to의 발음이 약한지 센지만 듣는다",
+            "it이 주어 자리에 있는가",
+            "뒤 형용사가 긴지 짧은지만 본다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  it이 주어 자리에 있는가",
+          "explanation": "문법 역할은 자리로 판단합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · for와 of",
+      "paragraphs": [
+        "무엇을 평가하는지, 누가 행동하는지를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21d-b1",
+          "prompt": "for me는?",
+          "sentence": "It is difficult for me to solve it.",
+          "options": [
+            "difficult를 꾸미는 부사만",
+            "목적어",
+            "과거분사",
+            "solve의 행동 주체"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  solve의 행동 주체",
+          "explanation": "me가 solve하는 사람입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21d-b2",
+          "prompt": "kind가 평가하는 쪽은?",
+          "sentence": "It was kind of you to help me.",
+          "options": [
+            "you의 태도·성질",
+            "help의 난이도",
+            "me의 성격",
+            "과거시제"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  you의 태도·성질",
+          "explanation": "도와준 행동에서 you의 친절함을 평가합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21d-b3",
+          "prompt": "for와 of의 대표 차이로 알맞은 것은?",
+          "sentence": "It is difficult for me / It was kind of you",
+          "options": [
+            "for와 of는 누구를 평가하든 나타내는 뜻이 언제나 같다",
+            "for는 행동·상황 평가, of는 사람의 성질·태도 평가",
+            "of 뒤에는 사람을 행동의 주체로 절대 놓을 수 없다",
+            "for는 뒤 절의 시제를 미래로만 표시하는 문법 표지다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  for는 행동·상황 평가, of는 사람의 성질·태도 평가",
+          "explanation": "평가 대상이 다릅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 C · 가목적어 it",
+      "paragraphs": [
+        "it이 목적어 자리에 있는지 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21d-c1",
+          "prompt": "it은?",
+          "sentence": "I find it difficult to understand this book.",
+          "options": [
+            "가주어",
+            "전치사",
+            "가목적어",
+            "현재분사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  가목적어",
+          "explanation": "find 뒤 목적어 자리를 먼저 채웁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21d-c2",
+          "prompt": "difficult의 역할은?",
+          "sentence": "I find it difficult to understand this book.",
+          "options": [
+            "주어",
+            "전치사",
+            "과거형",
+            "목적격보어"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  목적격보어",
+          "explanation": "find + O + C 구조에서 it을 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21d-c3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "가주어와 가목적어는 it의 모양으로 구분한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "it이 어느 자리에 있는지를 봐야 합니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "개념확인 D · 전체 구조",
+      "paragraphs": [
+        "자리 → 행동 주체 → 평가 대상 → 실제 to V를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21d-d1",
+          "prompt": "to sleep enough의 행동 주체는?",
+          "sentence": "It is important for students to sleep enough.",
+          "options": [
+            "students",
+            "it",
+            "important",
+            "enough"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  students",
+          "explanation": "for students가 to V의 행동 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21d-d2",
+          "prompt": "careless가 평가하는 것은?",
+          "sentence": "It was careless of him to lose the key.",
+          "options": [
+            "key의 상태",
+            "him의 태도·성질",
+            "lose의 시제",
+            "it이라는 물건"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  him의 태도·성질",
+          "explanation": "열쇠를 잃은 행동에서 그의 부주의함을 평가합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21d-d3",
+          "prompt": "it은?",
+          "sentence": "I find it hard for beginners to understand this rule.",
+          "options": [
+            "이 문장 전체에서 주어 자리를 맡는 말이다",
+            "hard 앞의 전치사가 요구하는 목적어이다",
+            "find의 목적어 자리를 채우는 가목적어",
+            "문장 속의 실제 사람을 직접 가리키는 대명사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  find의 목적어 자리를 채우는 가목적어",
+          "explanation": "실제 내용은 뒤의 to understand this rule입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "It … to V 구조는 긴 행동 내용을 뒤에 두고, it으로 필요한 위치를 먼저 채우는 방법입니다. for는 to V의 행동 주체를 나타낼 수 있고, of는 그 행동에서 드러난 사람의 태도·성질을 평가할 때 쓰입니다. it의 역할은 모양이 아니라, 주어로 쓰였는지 목적어로 쓰였는지를 보고 판단합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "가주어 it",
+      "definition": "주어 자리를 먼저 채우고, 실제 내용인 to V를 뒤에 두는 it. It is difficult to solve this problem"
+    },
+    {
+      "term": "for + 사람 + to V",
+      "definition": "그 사람이 to V의 행동 주체. It is difficult for me to solve this problem"
+    },
+    {
+      "term": "of + 사람 + to V",
+      "definition": "형용사가 그 사람의 태도·성질을 평가. It was kind of you to help me"
+    },
+    {
+      "term": "가목적어 it",
+      "definition": "목적어 자리를 먼저 채우고 실제 to V를 뒤에 둠. I find it difficult to understand this book"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b21d-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "이 문제를 푸는 것은 어렵다.",
+      "correctWords": [
+        "It",
+        "is",
+        "difficult",
+        "to",
+        "solve",
+        "this",
+        "problem"
+      ],
+      "distractors": [
+        "solving",
+        "solved",
+        "solves"
+      ],
+      "explanation": "it이 가주어이고 to V가 실제 내용입니다. 긴 주어를 뒤로 보냅니다. it은 특정 물건을 가리키지 않습니다."
+    },
+    {
+      "id": "b21d-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "새로운 언어를 배우는 데는 시간이 걸린다.",
+      "correctWords": [
+        "It",
+        "takes",
+        "time",
+        "to",
+        "learn",
+        "a",
+        "new",
+        "language"
+      ],
+      "distractors": [
+        "learning",
+        "learned",
+        "learns"
+      ],
+      "explanation": "긴 행동 내용을 뒤에 둡니다. it이 주어 자리를 먼저 채웁니다. to learn a new language가 실제 내용입니다."
+    },
+    {
+      "id": "b21d-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 이 문제를 푸는 것은 어렵다.",
+      "correctWords": [
+        "It",
+        "is",
+        "difficult",
+        "for",
+        "me",
+        "to",
+        "solve",
+        "this",
+        "problem"
+      ],
+      "distractors": [
+        "of",
+        "solving",
+        "solved"
+      ],
+      "explanation": "for me가 solve의 행동 주체입니다. 그 사람이 V하는 것을 나타냅니다. difficult는 행동의 난이도를 평가합니다."
+    },
+    {
+      "id": "b21d-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학생들이 충분히 자는 것은 중요하다.",
+      "correctWords": [
+        "It",
+        "is",
+        "important",
+        "for",
+        "students",
+        "to",
+        "get",
+        "enough",
+        "sleep"
+      ],
+      "distractors": [
+        "of",
+        "getting",
+        "got"
+      ],
+      "explanation": "students가 행동 주체입니다. for + 사람이 to V를 실제로 하는 사람입니다. important는 그 행동의 중요성을 평가합니다."
+    },
+    {
+      "id": "b21d-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나를 도와주다니 너는 친절했다.",
+      "correctWords": [
+        "It",
+        "was",
+        "kind",
+        "of",
+        "you",
+        "to",
+        "help",
+        "me"
+      ],
+      "distractors": [
+        "for",
+        "helping",
+        "helped"
+      ],
+      "explanation": "kind가 you의 태도를 평가합니다. of + 사람은 성질·태도 평가에 쓰입니다. to help me가 판단의 근거입니다."
+    },
+    {
+      "id": "b21d-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀의 말을 끊다니 그는 무례했다.",
+      "correctWords": [
+        "It",
+        "was",
+        "rude",
+        "of",
+        "him",
+        "to",
+        "interrupt",
+        "her"
+      ],
+      "distractors": [
+        "for",
+        "interrupting",
+        "interrupted"
+      ],
+      "explanation": "rude가 him의 태도를 평가합니다. of 구조는 사람의 성질·태도를 봅니다. to interrupt her가 그 판단의 근거입니다."
+    },
+    {
+      "id": "b21d-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 이 책을 이해하는 것이 어렵다고 느낀다.",
+      "correctWords": [
+        "I",
+        "find",
+        "it",
+        "difficult",
+        "to",
+        "understand",
+        "this",
+        "book"
+      ],
+      "distractors": [
+        "understanding",
+        "understood",
+        "understands"
+      ],
+      "explanation": "it은 가목적어입니다. find + 목적어 + 목적격보어 뼈대를 먼저 세웁니다. to understand this book이 실제 내용입니다."
+    },
+    {
+      "id": "b21d-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 약속을 지키는 것이 중요하다고 생각한다.",
+      "correctWords": [
+        "She",
+        "thinks",
+        "it",
+        "important",
+        "to",
+        "keep",
+        "promises"
+      ],
+      "distractors": [
+        "keeping",
+        "kept",
+        "keeps"
+      ],
+      "explanation": "it이 목적어 자리, important가 목적격보어입니다. 가목적어 구조입니다. to keep promises가 실제 내용입니다."
+    },
+    {
+      "id": "b21d-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "새 앱은 어휘를 복습하기 쉽게 해 준다.",
+      "correctWords": [
+        "The",
+        "new",
+        "app",
+        "makes",
+        "it",
+        "easy",
+        "to",
+        "review",
+        "vocabulary"
+      ],
+      "distractors": [
+        "reviewing",
+        "reviewed",
+        "reviews"
+      ],
+      "explanation": "it이 목적어 자리를 먼저 채웁니다. makes + it + easy가 뼈대입니다. to review vocabulary가 실제 행동 내용입니다."
+    },
+    {
+      "id": "b21d-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 초보자들이 이 규칙을 이해하는 것이 어렵다고 생각한다.",
+      "correctWords": [
+        "I",
+        "find",
+        "it",
+        "difficult",
+        "for",
+        "beginners",
+        "to",
+        "understand",
+        "this",
+        "rule"
+      ],
+      "distractors": [
+        "of",
+        "understanding",
+        "understood"
+      ],
+      "explanation": "it은 find의 가목적어입니다. for beginners가 understand의 행동 주체입니다. 실제 내용은 뒤의 to understand this rule입니다."
+    }
+  ]
+}

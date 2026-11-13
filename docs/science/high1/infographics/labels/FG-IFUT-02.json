@@ -1,0 +1,200 @@
+{
+ "figureId": "FG-IFUT-02",
+ "canvas": [
+  1600,
+  849
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "핵산 검사",
+   "x": 0.18,
+   "y": 0.3852,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항원 검사",
+   "x": 0.5,
+   "y": 0.3852,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항체 검사",
+   "x": 0.82,
+   "y": 0.3852,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방법",
+   "x": 0.0997,
+   "y": 0.5121,
+   "size": 0.03769,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "찾는 것",
+   "x": 0.2822,
+   "y": 0.5121,
+   "size": 0.03769,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원리",
+   "x": 0.53,
+   "y": 0.5121,
+   "size": 0.03769,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "특징",
+   "x": 0.825,
+   "y": 0.5121,
+   "size": 0.03769,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵산 검사",
+   "x": 0.0997,
+   "y": 0.6257,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "병원체의\n핵산(DNA·RNA)",
+   "x": 0.2822,
+   "y": 0.6257,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵산의 특정 부분을 많이\n복제해 있는지 확인",
+   "x": 0.53,
+   "y": 0.6257,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "정확하지만 시간이 걸리고 장비가\n필요",
+   "x": 0.825,
+   "y": 0.6257,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항원 검사",
+   "x": 0.0997,
+   "y": 0.7637,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "병원체의\n단백질(항원)",
+   "x": 0.2822,
+   "y": 0.7637,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항원에 달라붙는 항체를 이용해\n확인",
+   "x": 0.53,
+   "y": 0.7637,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빠르고 간편하지만 적은 양은\n놓칠 수 있음",
+   "x": 0.825,
+   "y": 0.7637,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항체 검사",
+   "x": 0.0997,
+   "y": 0.9018,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "몸이 만든 항체",
+   "x": 0.2822,
+   "y": 0.9018,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "병원체의 단백질과 결합하는지\n확인",
+   "x": 0.53,
+   "y": 0.9018,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과거 감염이나 면역 여부를 확인",
+   "x": 0.825,
+   "y": 0.9018,
+   "size": 0.03769,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

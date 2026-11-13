@@ -1,0 +1,264 @@
+{
+  "id": "M-QUAD-16",
+  "grade": "middle",
+  "title": "테두리·길 문제",
+  "sGradeSeconds": 11.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "바깥 한 변 7cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 25cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 7−2x이고, 7−2x=5야."
+    },
+    {
+      "question": "바깥 한 변 10cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 36cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 10−2x이고, 10−2x=6이야."
+    },
+    {
+      "question": "바깥 한 변 13cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 49cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 13−2x이고, 13−2x=7이야."
+    },
+    {
+      "question": "바깥 한 변 16cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 64cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 16−2x이고, 16−2x=8이야."
+    },
+    {
+      "question": "바깥 한 변 11cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 81cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 11−2x이고, 11−2x=9야."
+    },
+    {
+      "question": "바깥 한 변 14cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 100cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 14−2x이고, 14−2x=10이야."
+    },
+    {
+      "question": "바깥 한 변 17cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 121cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 17−2x이고, 17−2x=11이야."
+    },
+    {
+      "question": "바깥 한 변 20cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 144cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 20−2x이고, 20−2x=12야."
+    },
+    {
+      "question": "바깥 한 변 15cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 169cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 15−2x이고, 15−2x=13이야."
+    },
+    {
+      "question": "바깥 한 변 18cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 196cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 18−2x이고, 18−2x=14야."
+    },
+    {
+      "question": "바깥 한 변 21cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 225cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 21−2x이고, 21−2x=15야."
+    },
+    {
+      "question": "바깥 한 변 24cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 256cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 24−2x이고, 24−2x=16이야."
+    },
+    {
+      "question": "바깥 한 변 19cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 289cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 19−2x이고, 19−2x=17이야."
+    },
+    {
+      "question": "바깥 한 변 22cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 324cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 22−2x이고, 22−2x=18이야."
+    },
+    {
+      "question": "바깥 한 변 25cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 361cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 25−2x이고, 25−2x=19야."
+    },
+    {
+      "question": "바깥 한 변 28cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 400cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 28−2x이고, 28−2x=20이야."
+    },
+    {
+      "question": "바깥 한 변 23cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 441cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 23−2x이고, 23−2x=21이야."
+    },
+    {
+      "question": "바깥 한 변 26cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 484cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 26−2x이고, 26−2x=22야."
+    },
+    {
+      "question": "바깥 한 변 29cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 529cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 29−2x이고, 29−2x=23이야."
+    },
+    {
+      "question": "바깥 한 변 32cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 576cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 32−2x이고, 32−2x=24야."
+    },
+    {
+      "question": "바깥 한 변 27cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 625cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 27−2x이고, 27−2x=25야."
+    },
+    {
+      "question": "바깥 한 변 30cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 676cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 30−2x이고, 30−2x=26이야."
+    },
+    {
+      "question": "바깥 한 변 33cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 729cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 33−2x이고, 33−2x=27이야."
+    },
+    {
+      "question": "바깥 한 변 36cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 784cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 36−2x이고, 36−2x=28이야."
+    },
+    {
+      "question": "바깥 한 변 31cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 841cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 31−2x이고, 31−2x=29야."
+    },
+    {
+      "question": "바깥 한 변 34cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 900cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 34−2x이고, 34−2x=30이야."
+    },
+    {
+      "question": "바깥 한 변 37cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 961cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 37−2x이고, 37−2x=31이야."
+    },
+    {
+      "question": "바깥 한 변 40cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1024cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 40−2x이고, 40−2x=32야."
+    },
+    {
+      "question": "바깥 한 변 35cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1089cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 35−2x이고, 35−2x=33이야."
+    },
+    {
+      "question": "바깥 한 변 38cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1156cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 38−2x이고, 38−2x=34야."
+    },
+    {
+      "question": "바깥 한 변 41cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1225cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 41−2x이고, 41−2x=35야."
+    },
+    {
+      "question": "바깥 한 변 44cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1296cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 44−2x이고, 44−2x=36이야."
+    },
+    {
+      "question": "바깥 한 변 39cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1369cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 39−2x이고, 39−2x=37이야."
+    },
+    {
+      "question": "바깥 한 변 42cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1444cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 42−2x이고, 42−2x=38이야."
+    },
+    {
+      "question": "바깥 한 변 45cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1521cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 45−2x이고, 45−2x=39야."
+    },
+    {
+      "question": "바깥 한 변 48cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1600cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 48−2x이고, 48−2x=40이야."
+    },
+    {
+      "question": "바깥 한 변 43cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1681cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 43−2x이고, 43−2x=41이야."
+    },
+    {
+      "question": "바깥 한 변 46cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1764cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 46−2x이고, 46−2x=42야."
+    },
+    {
+      "question": "바깥 한 변 49cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1849cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 49−2x이고, 49−2x=43이야."
+    },
+    {
+      "question": "바깥 한 변 52cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 1936cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 52−2x이고, 52−2x=44야."
+    },
+    {
+      "question": "바깥 한 변 47cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2025cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 47−2x이고, 47−2x=45야."
+    },
+    {
+      "question": "바깥 한 변 50cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2116cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 50−2x이고, 50−2x=46이야."
+    },
+    {
+      "question": "바깥 한 변 53cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2209cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 53−2x이고, 53−2x=47이야."
+    },
+    {
+      "question": "바깥 한 변 56cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2304cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 56−2x이고, 56−2x=48이야."
+    },
+    {
+      "question": "바깥 한 변 51cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2401cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 51−2x이고, 51−2x=49야."
+    },
+    {
+      "question": "바깥 한 변 54cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2500cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 54−2x이고, 54−2x=50이야."
+    },
+    {
+      "question": "바깥 한 변 57cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2601cm²일 때 x는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 5cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n안쪽 한 변은 57−2x이고, 57−2x=51이야."
+    },
+    {
+      "question": "바깥 한 변 60cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2704cm²일 때 x는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 6cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n안쪽 한 변은 60−2x이고, 60−2x=52야."
+    },
+    {
+      "question": "바깥 한 변 55cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2809cm²일 때 x는?\n1. 0cm\n2. 1cm\n3. 2cm\n4. 3cm",
+      "answer": "2",
+      "explanation": "정답: 1cm\n안쪽 한 변은 55−2x이고, 55−2x=53이야."
+    },
+    {
+      "question": "바깥 한 변 58cm인 정사각형 안쪽에 폭 xcm의 테두리를 두었어. 안쪽 넓이가 2916cm²일 때 x는?\n1. 1cm\n2. 2cm\n3. 3cm\n4. 4cm",
+      "answer": "2",
+      "explanation": "정답: 2cm\n안쪽 한 변은 58−2x이고, 58−2x=54야."
+    }
+  ]
+}

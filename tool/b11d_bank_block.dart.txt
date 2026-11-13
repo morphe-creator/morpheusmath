@@ -1,0 +1,36 @@
+
+final b11dPracticeBank = <GrammarPracticeItem>[
+  // Word 작문 1–4 (형태 제공)
+  gCompose('b11d-c1', '나는 열 시까지 숙제를 끝내 놓았을 것이다.', ['I', 'will', 'have', 'finished', 'my', 'homework', 'by', 'ten'], '열 시라는 미래 기준점까지 끝내 놓음 → will have finished.', distractors: ['will finish', 'have finished'], hint: '미래완료'),
+  gCompose('b11d-c2', '그녀는 다음 주까지 그 책을 다 읽었을 것이다.', ['She', 'will', 'have', 'read', 'the', 'book', 'by', 'next', 'week'], '다음 주까지 읽어 놓음 → will have read.', distractors: ['will read', 'has read'], hint: '미래완료'),
+  gCompose('b11d-c3', '우리가 도착할 때쯤이면 영화는 이미 시작했을 것이다.', ['By', 'the', 'time', 'we', 'arrive', 'the', 'movie', 'will', 'have', 'started'], '도착 기준점까지 이미 시작 → will have started.', distractors: ['will start', 'has started'], hint: '미래완료'),
+  gCompose('b11d-c4', '내년이면 나는 이곳에서 산 지 5년이 된다.', ['By', 'next', 'year', 'I', 'will', 'have', 'lived', 'here', 'for', 'five', 'years'], '내년 기준점까지 이어진 기간 → will have lived.', distractors: ['will live', 'have lived'], hint: '미래완료'),
+  // Word 작문 5–10 (단순미래 vs 미래완료)
+  gCompose('b11d-c5', '나는 내일 보고서를 끝낼 것이다.', ['I', 'will', 'finish', 'the', 'report', 'tomorrow'], '내일 일어날 미래 행동 → will finish.', distractors: ['will have finished', 'have finished'], hint: '단순미래'),
+  gCompose('b11d-c6', '내일 저녁까지는 보고서를 끝내 놓았을 것이다.', ['By', 'tomorrow', 'evening', 'I', 'will', 'have', 'finished', 'the', 'report'], '내일 저녁 기준점까지 완료 → will have finished.', distractors: ['will finish', 'have finished'], hint: '미래완료'),
+  gCompose('b11d-c7', '그녀는 열 시에 도착할 것이다.', ['She', 'will', 'arrive', 'at', 'ten'], '열 시가 도착 시점 → will arrive.', distractors: ['will have arrived', 'has arrived'], hint: '단순미래'),
+  gCompose('b11d-c8', '그녀는 열 시까지는 도착해 있을 것이다.', ['She', 'will', 'have', 'arrived', 'by', 'ten'], '열 시 기준점까지 이미 도착 → will have arrived.', distractors: ['will arrive', 'has arrived'], hint: '미래완료'),
+  gCompose('b11d-c9', '네가 집에 도착할 때쯤이면 나는 저녁을 다 먹었을 것이다.', ['By', 'the', 'time', 'you', 'get', 'home', 'I', 'will', 'have', 'eaten', 'dinner'], '도착 기준점까지 이미 먹음 → will have eaten.', distractors: ['will eat', 'have eaten'], hint: '미래완료'),
+  gCompose('b11d-c10', '다음 달이면 나는 Tom을 안 지 10년이 된다.', ['By', 'next', 'month', 'I', 'will', 'have', 'known', 'Tom', 'for', 'ten', 'years'], '다음 달 기준점까지 이어진 기간 → will have known.', distractors: ['will know', 'have known'], hint: '미래완료'),
+  // 확장 11–30
+  gCompose('b11d-c11', '다음 주 금요일까지 우리는 그 프로젝트를 끝내 놓았을 것이다.', ['By', 'next', 'Friday', 'we', 'will', 'have', 'finished', 'the', 'project'], '금요일 기준점까지 완료 → will have finished.', distractors: ['will finish', 'have finished'], hint: '미래완료'),
+  gCompose('b11d-c12', '그녀는 열 시까지는 도착해 있을 것이다.', ['She', 'will', 'have', 'arrived', 'by', 'ten'], '열 시까지 이미 도착 → will have arrived.', distractors: ['will arrive', 'arrived'], hint: '미래완료'),
+  gCompose('b11d-c13', '정오까지 나는 보고서를 끝내 놓았을 것이다.', ['By', 'noon', 'I', 'will', 'have', 'finished', 'the', 'report'], '정오 기준점까지 완료 → will have finished.', distractors: ['will finish', 'finish'], hint: '미래완료'),
+  gCompose('b11d-c14', '내년이 되면 그녀는 열 개 나라를 방문한 경험이 쌓여 있을 것이다.', ['By', 'next', 'year', 'she', 'will', 'have', 'visited', 'ten', 'countries'], '내년까지 경험 누적 → will have visited.', distractors: ['will visit', 'has visited'], hint: '미래완료'),
+  gCompose('b11d-c15', '다음 달이 되면 나는 이곳에서 산 지 10년이 된다.', ['By', 'next', 'month', 'I', 'will', 'have', 'lived', 'here', 'for', 'ten', 'years'], '다음 달까지 이어진 기간 → will have lived.', distractors: ['will live', 'lived'], hint: '미래완료'),
+  gCompose('b11d-c16', '여섯 시까지는 일을 끝내 놓았을 것이다.', ['By', 'six', 'I', 'will', 'have', 'finished', 'the', 'work'], '여섯 시 기준점까지 완료 → will have finished.', distractors: ['will finish', 'have finished'], hint: '미래완료'),
+  gCompose('b11d-c17', '나는 열 시까지 일을 끝낼 것이다.', ['I', 'will', 'finish', 'the', 'work', 'by', 'ten'], 'by는 힌트일 뿐 단순미래도 가능 → will finish.', distractors: ['will have finished', 'finish'], hint: '단순미래'),
+  gCompose('b11d-c18', '열 시가 되었을 때는 일을 이미 끝내 놓았을 것이다.', ['By', 'ten', 'I', 'will', 'have', 'finished', 'the', 'work'], '열 시 기준점에서 이미 완료 → will have finished.', distractors: ['will finish', 'finished'], hint: '미래완료'),
+  gCompose('b11d-c19', '네가 도착할 때쯤이면 나는 저녁을 다 먹었을 것이다.', ['By', 'the', 'time', 'you', 'arrive', 'I', 'will', 'have', 'finished', 'dinner'], '도착 전까지 저녁 완료 → will have finished.', distractors: ['will finish', 'have finished'], hint: '미래완료'),
+  gCompose('b11d-c20', '그녀는 열 시에 도착할 것이다.', ['She', 'will', 'arrive', 'at', 'ten'], '언제 도착할까 → will arrive.', distractors: ['will have arrived', 'arrives'], hint: '단순미래'),
+  gCompose('b11d-c21', '나는 오늘 밤 숙제를 끝낼 것이다.', ['I', 'will', 'finish', 'my', 'homework', 'tonight'], '오늘 밤 미래 행동 → will finish.', distractors: ['will have finished', 'have finished'], hint: '단순미래'),
+  gCompose('b11d-c22', '나는 열 시까지는 숙제를 다 끝내 놓았을 것이다.', ['I', 'will', 'have', 'finished', 'my', 'homework', 'by', 'ten'], '열 시까지 이미 끝남 → will have finished.', distractors: ['will finish', 'finished'], hint: '미래완료'),
+  gCompose('b11d-c23', '그때가 되면 그녀는 파리를 두 번 방문한 경험이 있게 될 것이다.', ['By', 'then', 'she', 'will', 'have', 'visited', 'Paris', 'twice'], '그때까지 경험 누적 → will have visited.', distractors: ['will visit', 'visited'], hint: '미래완료'),
+  gCompose('b11d-c24', '금요일까지 보고서를 끝내겠다는 계획이다.', ['I', 'will', 'finish', 'the', 'report', 'by', 'Friday'], '기한 안의 미래 행동 → will finish도 자연스러움.', distractors: ['will have finished', 'finish'], hint: '단순미래'),
+  gCompose('b11d-c25', '금요일까지는 보고서를 끝내 놓았을 것이다.', ['I', 'will', 'have', 'finished', 'the', 'report', 'by', 'Friday'], '금요일 기준점에서 이미 완료 → will have finished.', distractors: ['will finish', 'have finished'], hint: '미래완료'),
+  gCompose('b11d-c26', '우리가 도착할 때쯤이면 영화는 이미 시작했을 것이다.', ['By', 'the', 'time', 'we', 'arrive', 'the', 'movie', 'will', 'have', 'started'], '도착 전 시작 → will have started.', distractors: ['will start', 'started'], hint: '미래완료'),
+  gCompose('b11d-c27', '내년이면 나는 이곳에서 산 지 5년이 된다.', ['By', 'next', 'year', 'I', 'will', 'have', 'lived', 'here', 'for', 'five', 'years'], '내년까지 기간 → will have lived.', distractors: ['will live', 'lived'], hint: '미래완료'),
+  gCompose('b11d-c28', '그녀는 다음 주까지 그 책을 다 읽었을 것이다.', ['She', 'will', 'have', 'read', 'the', 'book', 'by', 'next', 'week'], '다음 주까지 읽음 → will have read.', distractors: ['will read', 'reads'], hint: '미래완료'),
+  gCompose('b11d-c29', '나는 내일 보고서를 끝낼 것이다.', ['I', 'will', 'finish', 'the', 'report', 'tomorrow'], '내일 행동 → will finish.', distractors: ['will have finished', 'finish'], hint: '단순미래'),
+  gCompose('b11d-c30', '네가 집에 도착할 때쯤이면 나는 저녁을 다 먹었을 것이다.', ['By', 'the', 'time', 'you', 'get', 'home', 'I', 'will', 'have', 'eaten', 'dinner'], '도착 기준점까지 먹음 → will have eaten.', distractors: ['will eat', 'ate'], hint: '미래완료'),
+];

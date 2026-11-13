@@ -1,0 +1,199 @@
+{
+ "figureId": "FG-INQ-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "탐구 계획서",
+   "x": 0.5,
+   "y": 0.0833,
+   "size": 0.0504,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주제",
+   "x": 0.1469,
+   "y": 0.1718,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛 받는 시간이 강낭콩의 키에 미치는 영향",
+   "x": 0.2687,
+   "y": 0.1718,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가설",
+   "x": 0.1469,
+   "y": 0.2653,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하루에 빛을 오래 받을수록 강낭콩이 더 크게 자랄 것이다",
+   "x": 0.2687,
+   "y": 0.2653,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "조작 변인",
+   "x": 0.1469,
+   "y": 0.3588,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하루에 빛을 받는 시간 (2시간, 4시간, 6시간)",
+   "x": 0.2687,
+   "y": 0.3588,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종속 변인",
+   "x": 0.1469,
+   "y": 0.4523,
+   "size": 0.0355,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30일 뒤 강낭콩의 키 (cm)",
+   "x": 0.2687,
+   "y": 0.4523,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "통제 변인",
+   "x": 0.1469,
+   "y": 0.5458,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 양, 흙의 양, 콩의 종류, 온도",
+   "x": 0.2687,
+   "y": 0.5458,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "준비물",
+   "x": 0.1469,
+   "y": 0.6394,
+   "size": 0.0355,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화분 3개, 강낭콩, 흙, 자, 물뿌리개",
+   "x": 0.2687,
+   "y": 0.6394,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "탐구 방법",
+   "x": 0.1469,
+   "y": 0.7329,
+   "size": 0.0355,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "① 화분 3개에 같은 흙과 같은 콩을 심는다\n② 빛 받는 시간을 다르게 한다 ③ 30일 뒤 키를 잰다",
+   "x": 0.2687,
+   "y": 0.7329,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "결과 기록",
+   "x": 0.1469,
+   "y": 0.8264,
+   "size": 0.0355,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화분마다 키(cm)를 표에 적고 사진을 찍는다",
+   "x": 0.2687,
+   "y": 0.8264,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "안전 유의점",
+   "x": 0.1469,
+   "y": 0.9199,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화분을 옮길 때 떨어뜨리지 않게 조심하고, 끝난 뒤 손을 씻는다",
+   "x": 0.2687,
+   "y": 0.9199,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

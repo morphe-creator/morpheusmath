@@ -1,0 +1,943 @@
+{
+  "id": "E-GR-D-49B-T",
+  "familyId": "E-GR-D-49B",
+  "titleKo": "48 지각동사2",
+  "subtitleKo": "목적어가 행동을 받는 경우 · V / V-ing / p.p.",
+  "goalKo": "O + p.p.는 목적어가 행동을 받거나 결과 상태에 놓인 관계임을 가릅니다. 목적격보어의 수동 관계와 문장 전체의 수동태, be seen/heard + to V를 구분합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "지각동사 뒤 목적격보어로 과거분사(p.p.)가 올 때, 목적어가 뒤 행동을 하는 쪽이 아니라 행동을 받거나 결과 상태에 놓인 쪽임을 이해합니다.",
+        "O + V / O + V-ing / O + p.p.를 목적어와 뒤말의 관계로 비교합니다.",
+        "과거분사 목적격보어가 만드는 수동 관계와 문장 전체의 수동태를 구분합니다.",
+        "과거분사가 단순히 ‘받은 행동’만이 아니라, 그 행동 뒤의 결과·상태 이미지를 나타낼 수도 있음을 이해합니다.",
+        "지각동사 문장 자체가 수동태가 될 때 원형부정사가 to부정사로 바뀌는 대표 구조를 이해합니다.",
+        "한 줄 정리 : 지각동사 뒤의 목적격보어는 목적어가 행동하는지, 진행 중인지, 행동을 받는지를 보여 줍니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "지각동사1에서는 목적어가 뒤 행동의 의미상 주어가 되는 관계를 배웠습니다. <<I heard her sing.>> her → sing.",
+        "하지만 과거분사가 오면 관계의 방향이 달라질 수 있습니다.",
+        "<<I heard my name called.>>  →  my name ← called. my name은 부르는 주체가 아니라 불림을 받는 대상입니다.",
+        "따라서 지각동사 뒤의 형태를 판단할 때는 단순히 V / V-ing / p.p.의 모양만 보는 것이 아니라, 목적어가 그 행동을 하는지 받는지를 먼저 봐야 합니다.",
+        "한 줄 정리 : O → V / V-ing인지, O ← p.p.인지 관계의 방향을 먼저 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. O + p.p. · 목적어가 행동을 받는 경우",
+      "paragraphs": [
+        "<<I heard my name called.>>  →  my name ← called.",
+        "<<We saw the man surrounded by reporters.>>  →  the man ← surrounded.",
+        "<<I felt my arm pulled.>>  →  my arm ← pulled.",
+        "이 구조에서도 문장의 핵심 동사는 heard / saw / felt입니다. called / surrounded / pulled는 목적어가 어떤 상태나 관계에 놓여 있는지를 설명하는 목적격보어입니다.",
+        "한 줄 정리 : O + p.p. = 목적어가 뒤 행동을 받거나 그 결과 상태에 놓인 관계."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d49b-a1",
+          "prompt": "called의 역할은?",
+          "sentence": "I heard my name called.",
+          "options": [
+            "목적격보어",
+            "핵심 동사",
+            "현재분사",
+            "접속사"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  목적격보어",
+          "explanation": "called는 my name과 수동 관계를 만듭니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49b-a2",
+          "prompt": "실제로 call의 행동을 받는 것은?",
+          "sentence": "I heard my name called.",
+          "options": [
+            "I",
+            "my name",
+            "heard",
+            "called"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  my name",
+          "explanation": "my name이 불림을 받는 대상입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49b-a3",
+          "prompt": "관계로 알맞은 것은?",
+          "sentence": "We saw the man surrounded by reporters.",
+          "options": [
+            "the man → surround",
+            "reporters ← the man",
+            "the man ← surrounded",
+            "saw → surrounded"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  the man ← surrounded",
+          "explanation": "the man은 둘러싸임을 받는 대상입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. V / V-ing / p.p. 세 형태를 한 번에 비교",
+      "paragraphs": [
+        "<<I heard her sing.>>  →  her → sing. 목적어가 하는 행동 전체.",
+        "<<I heard her singing.>>  →  her → singing. 진행 중 행동.",
+        "<<I heard my name called.>>  →  my name ← called. 받은 행동 또는 결과 상태.",
+        "세 구조를 구분하는 가장 좋은 질문은 ‘목적어가 뒤 행동을 하는가, 아니면 그 행동을 받는가?’입니다.",
+        "한 줄 정리 : V / V-ing는 목적어가 행동하는 쪽, p.p.는 목적어가 행동을 받는 쪽의 대표 관계입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d49b-b1",
+          "prompt": "her와 singing의 관계는?",
+          "sentence": "I heard her singing.",
+          "options": [
+            "her ← singing",
+            "singing → heard",
+            "수동태",
+            "her → singing"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  her → singing",
+          "explanation": "her가 노래하고 있는 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49b-b2",
+          "prompt": "my name과 called의 관계는?",
+          "sentence": "I heard my name called.",
+          "options": [
+            "my name ← called",
+            "my name → called",
+            "called → heard",
+            "능동태"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  my name ← called",
+          "explanation": "my name은 불림을 받습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49b-b3",
+          "prompt": "O + p.p.의 대표 이미지로 가장 가까운 것은?",
+          "sentence": "I heard my name called.",
+          "options": [
+            "O가 행동의 주체",
+            "O가 행동을 받거나 결과 상태에 놓임",
+            "O가 항상 미래 행동을 함",
+            "O가 문장의 주어"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  O가 행동을 받거나 결과 상태에 놓임",
+          "explanation": "p.p.는 받은 일·결과 상태 쪽의 이미지입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 수동 관계와 문장 전체의 수동태는 다릅니다",
+      "paragraphs": [
+        "과거분사가 보인다고 문장 전체가 수동태인 것은 아닙니다.",
+        "<<I heard my name called.>>  →  핵심 동사는 heard. called는 my name과 수동 관계를 만드는 목적격보어입니다.",
+        "<<My name was called.>>  →  was called가 문장의 핵심이므로 문장 전체가 수동태입니다.",
+        "한 줄 정리 : 수동 관계 ≠ 항상 수동태. 문장의 핵심이 be + p.p.인지 따로 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d49b-c1",
+          "prompt": "문장 전체 핵심 동사는?",
+          "sentence": "I heard my name called.",
+          "options": [
+            "called",
+            "my name",
+            "heard",
+            "was called"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  heard",
+          "explanation": "called는 목적격보어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49b-c2",
+          "prompt": "문장 전체 수동태인 이유는?",
+          "sentence": "My name was called.",
+          "options": [
+            "my name 뒤에 p.p.가 있어서",
+            "called가 목적격보어라서",
+            "see가 생략되어서",
+            "was called가 문장의 핵심을 이루어서"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  was called가 문장의 핵심을 이루어서",
+          "explanation": "be + p.p.가 핵심 동사 구조입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49b-c3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "목적어 + p.p.가 보이면 문장 전체는 항상 수동태이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "목적어와 p.p.의 수동 관계일 수 있습니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "4. 과거분사는 받은 행동과 결과 상태를 함께 보여 줄 수 있습니다",
+      "paragraphs": [
+        "<<I saw the door closed.>>  →  closed는 문이 닫힌 결과 상태를 나타낼 수 있습니다.",
+        "<<We saw the man surrounded by reporters.>>  →  둘러싸인 관계와 그 상태를 함께 보여 줍니다.",
+        "<<I found the window broken.>>  →  broken은 깨진 결과 상태를 설명합니다. find는 지각동사가 아니라 일반 5형식입니다.",
+        "문맥에 따라 ‘행동을 받는 순간’보다 ‘그 결과 어떤 상태인가’가 더 중요할 수 있습니다.",
+        "한 줄 정리 : p.p. = 받은 행동만이 아니라, 그 뒤의 결과·상태 이미지까지 나타낼 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 지각동사 문장 자체가 수동태가 되면",
+      "paragraphs": [
+        "<<People saw him enter the building.>>  →  능동 saw + him + enter.",
+        "<<He was seen to enter the building.>>  →  수동 was seen + to enter.",
+        "<<They heard her sing.>> / <<She was heard to sing.>>",
+        "여기서 to V는 I heard my name called.의 목적격보어 p.p.와 다른 구조입니다. 문장 핵심이 be seen/heard입니다.",
+        "한 줄 정리 : 능동의 지각동사 + O + 원형부정사는 수동에서 be seen/heard + to V 형태로 나타날 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 두 종류의 ‘수동’을 구분하기",
+      "paragraphs": [
+        "지각동사 + O + p.p.: <<I heard my name called.>>  →  O와 p.p. 사이가 수동 관계. 핵심은 heard.",
+        "지각동사 문장 자체의 수동태: <<She was heard to sing.>>  →  hear라는 문장 핵심 동사가 수동태.",
+        "두 구조는 겉으로 p.p.가 보인다는 점 때문에 혼동하기 쉽지만, 핵심 동사가 무엇인지 보면 구분할 수 있습니다.",
+        "한 줄 정리 : 목적격보어의 p.p.인지, 핵심 동사의 be + p.p.인지 먼저 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "판단 순서",
+      "paragraphs": [
+        "① 문장의 핵심 지각동사를 찾습니다. → see / hear / watch / feel 또는 그 수동형인지 확인합니다.",
+        "② 목적어가 있다면 그 목적어와 뒤 목적격보어를 묶고, V / V-ing / p.p. 중 무엇인지 확인합니다.",
+        "③ V / V-ing라면 O가 행동의 주체인지, p.p.라면 O가 행동을 받거나 결과 상태에 놓이는지 봅니다.",
+        "④ p.p.가 보여도 문장 전체의 핵심이 be + p.p.인지 따로 확인하여 수동태 여부를 판단합니다.",
+        "⑤ 문장 자체가 지각동사의 수동태라면 be seen/heard + to V 구조인지 확인합니다.",
+        "한 줄 정리 : 핵심 동사 → 목적어 → 목적격보어 형태 → O-C 관계 → 문장 전체의 수동태 여부 순서로 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 B · 지각동사의 수동태",
+      "paragraphs": [
+        "앞에서 본 관계를 한 번에 확인해 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d49b-d1",
+          "prompt": "자연스러운 수동형은?",
+          "sentence": "People saw him enter the building.",
+          "options": [
+            "He was seen to enter the building.",
+            "He was seen enter the building.",
+            "He seen to enter the building.",
+            "He was saw entering the building."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  He was seen to enter the building.",
+          "explanation": "지각동사의 원형부정사는 수동에서 to V가 나타납니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49b-d2",
+          "prompt": "수동형으로 알맞은 것은?",
+          "sentence": "They heard her sing.",
+          "options": [
+            "She was heard sing.",
+            "She was heard to sing.",
+            "She heard to sing.",
+            "She was hearing sing."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  She was heard to sing.",
+          "explanation": "be heard + to V 형태입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49b-d3",
+          "prompt": "수동태의 핵심 동사는?",
+          "sentence": "She was heard to sing.",
+          "options": [
+            "to sing",
+            "sing",
+            "was heard",
+            "She"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  was heard",
+          "explanation": "hear 자체가 수동태가 되었습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "지각동사 뒤에서 V와 V-ing는 목적어가 행동하는 쪽, p.p.는 목적어가 행동을 받거나 결과 상태에 놓인 쪽을 나타내는 경우가 많습니다. 목적격보어의 수동 관계와 문장 전체의 수동태는 구분하며, 지각동사 문장 자체가 수동태가 되면 be seen/heard + to V 형태가 나타날 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "O + p.p.",
+      "definition": "목적어가 뒤 행동을 받거나 결과 상태에 놓입니다. I heard my name called"
+    },
+    {
+      "term": "수동 관계 ≠ 수동태",
+      "definition": "목적격보어 p.p.는 O와 p.p.의 관계. 문장 전체 수동태는 핵심이 be + p.p.입니다."
+    },
+    {
+      "term": "be seen/heard + to V",
+      "definition": "지각동사 + O + 원형의 수동입니다. He was seen to enter the building"
+    }
+  ],
+  "practice": [
+    {
+      "id": "d49b-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내 이름이 불리는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "my",
+        "name",
+        "called"
+      ],
+      "distractors": [
+        "call",
+        "calling",
+        "calls"
+      ],
+      "explanation": "my name은 불리는 대상이므로 called라는 과거분사가 수동 관계를 나타냅니다. heard는 지각동사입니다."
+    },
+    {
+      "id": "d49b-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그 남자가 기자들에게 둘러싸여 있는 것을 보았다.",
+      "correctWords": [
+        "We",
+        "saw",
+        "the",
+        "man",
+        "surrounded",
+        "by",
+        "reporters"
+      ],
+      "distractors": [
+        "surround",
+        "surrounding",
+        "surrounds"
+      ],
+      "explanation": "the man은 기자들에게 둘러싸이는 대상이므로 surrounded by가 수동 관계를 나타냅니다."
+    },
+    {
+      "id": "d49b-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내 팔이 잡아당겨지는 것을 느꼈다.",
+      "correctWords": [
+        "I",
+        "felt",
+        "my",
+        "arm",
+        "pulled"
+      ],
+      "distractors": [
+        "pull",
+        "pulling",
+        "pulls"
+      ],
+      "explanation": "my arm은 잡아당김을 받는 대상이므로 pulled라는 과거분사를 목적격보어로 씁니다."
+    },
+    {
+      "id": "d49b-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 노래하는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "her",
+        "sing"
+      ],
+      "distractors": [
+        "sung",
+        "singing",
+        "sings"
+      ],
+      "explanation": "her가 노래하는 주체이므로 sing은 원형 목적격보어입니다. 능동 관계이며 과거분사가 아닙니다."
+    },
+    {
+      "id": "d49b-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 노래하고 있는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "her",
+        "singing"
+      ],
+      "distractors": [
+        "sung",
+        "sing",
+        "sings"
+      ],
+      "explanation": "her가 노래하는 주체이고 singing은 노래가 진행 중인 장면을 나타냅니다."
+    },
+    {
+      "id": "d49b-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 문이 닫혀 있는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "the",
+        "door",
+        "closed"
+      ],
+      "distractors": [
+        "close",
+        "closing",
+        "closes"
+      ],
+      "explanation": "the door가 닫힌 결과 상태에 있으므로 closed를 목적격보어로 씁니다."
+    },
+    {
+      "id": "d49b-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 문이 잠겨 있는 것을 발견했다.",
+      "correctWords": [
+        "I",
+        "found",
+        "the",
+        "door",
+        "locked"
+      ],
+      "distractors": [
+        "lock",
+        "locking",
+        "locks"
+      ],
+      "explanation": "the door와 locked가 상태 관계를 이루며, find 뒤의 목적격보어가 문 상태를 설명합니다."
+    },
+    {
+      "id": "d49b-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 문을 닫힌 상태로 두었다.",
+      "correctWords": [
+        "She",
+        "kept",
+        "the",
+        "door",
+        "closed"
+      ],
+      "distractors": [
+        "close",
+        "closing",
+        "closes"
+      ],
+      "explanation": "keep the door closed는 문을 닫힌 상태로 계속 두었다는 5형식입니다. closed가 목적격보어입니다."
+    },
+    {
+      "id": "d49b-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "사람들은 그가 건물에 들어가는 것을 보았다.",
+      "correctWords": [
+        "People",
+        "saw",
+        "him",
+        "enter",
+        "the",
+        "building"
+      ],
+      "distractors": [
+        "enters",
+        "entered",
+        "to"
+      ],
+      "explanation": "능동 지각동사 saw 뒤에서 him이 enter의 주체이므로 원형 enter를 씁니다."
+    },
+    {
+      "id": "d49b-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그가 건물에 들어가는 것이 목격되었다.",
+      "correctWords": [
+        "He",
+        "was",
+        "seen",
+        "to",
+        "enter",
+        "the",
+        "building"
+      ],
+      "distractors": [
+        "entering",
+        "entered",
+        "enters"
+      ],
+      "explanation": "지각동사가 수동태 was seen이 되면 능동의 원형 enter 앞에 to가 붙어 to enter가 됩니다."
+    },
+    {
+      "id": "d49b-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 그녀가 노래하는 것을 들었다.",
+      "correctWords": [
+        "They",
+        "heard",
+        "her",
+        "sing"
+      ],
+      "distractors": [
+        "sung",
+        "to",
+        "sings"
+      ],
+      "explanation": "능동 구조에서 her가 sing의 주체이므로 원형 sing을 씁니다. heard가 시제를 담당합니다."
+    },
+    {
+      "id": "d49b-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀가 노래하는 것이 들렸다.",
+      "correctWords": [
+        "She",
+        "was",
+        "heard",
+        "to",
+        "sing"
+      ],
+      "distractors": [
+        "singing",
+        "sang",
+        "sings"
+      ],
+      "explanation": "hear가 수동태 was heard가 되면서 능동의 원형 sing 앞에 to가 붙어 to sing이 됩니다."
+    },
+    {
+      "id": "d49b-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 창문이 깨진 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "the",
+        "window",
+        "broken"
+      ],
+      "distractors": [
+        "break",
+        "breaking",
+        "breaks"
+      ],
+      "explanation": "the window가 깨진 대상이므로 broken이라는 과거분사가 수동 관계와 결과 상태를 나타냅니다."
+    },
+    {
+      "id": "d49b-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내 손이 잡히는 것을 느꼈다.",
+      "correctWords": [
+        "I",
+        "felt",
+        "my",
+        "hand",
+        "held"
+      ],
+      "distractors": [
+        "hold",
+        "holding",
+        "holds"
+      ],
+      "explanation": "my hand는 잡히는 대상이므로 held라는 과거분사를 목적격보어로 씁니다."
+    },
+    {
+      "id": "d49b-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 결과가 발표되는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "the",
+        "results",
+        "announced"
+      ],
+      "distractors": [
+        "announce",
+        "announcing",
+        "announces"
+      ],
+      "explanation": "the results는 발표되는 대상이므로 announced라는 과거분사가 수동 관계를 나타냅니다. heard가 지각동사입니다."
+    },
+    {
+      "id": "d49b-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 뛰는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "him",
+        "run"
+      ],
+      "distractors": [
+        "ran",
+        "running",
+        "runs"
+      ],
+      "explanation": "him이 뛰는 주체이므로 원형 run을 씁니다. 목적어와 목적격보어가 능동 관계입니다."
+    },
+    {
+      "id": "d49b-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 뛰고 있는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "him",
+        "running"
+      ],
+      "distractors": [
+        "run",
+        "ran",
+        "runs"
+      ],
+      "explanation": "him이 뛰는 주체이고 running은 달리기가 진행 중인 장면을 나타냅니다."
+    },
+    {
+      "id": "d49b-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 붙잡히는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "him",
+        "caught"
+      ],
+      "distractors": [
+        "catch",
+        "catching",
+        "catches"
+      ],
+      "explanation": "him은 붙잡히는 대상이므로 caught라는 과거분사가 수동 관계를 나타냅니다."
+    },
+    {
+      "id": "d49b-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 창문이 깨진 것을 발견했다.",
+      "correctWords": [
+        "I",
+        "found",
+        "the",
+        "window",
+        "broken"
+      ],
+      "distractors": [
+        "break",
+        "breaking",
+        "breaks"
+      ],
+      "explanation": "the window가 깨진 결과 상태에 있으므로 broken을 목적격보어로 씁니다. find는 상태를 발견하는 5형식입니다."
+    },
+    {
+      "id": "d49b-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 창문을 닫힌 상태로 두었다.",
+      "correctWords": [
+        "She",
+        "kept",
+        "the",
+        "window",
+        "closed"
+      ],
+      "distractors": [
+        "close",
+        "closing",
+        "closes"
+      ],
+      "explanation": "keep the window closed는 창문을 닫힌 상태로 계속 두었다는 5형식입니다."
+    },
+    {
+      "id": "d49b-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "누군가 그녀가 방을 나가는 것을 보았다.",
+      "correctWords": [
+        "Someone",
+        "saw",
+        "her",
+        "leave",
+        "the",
+        "room"
+      ],
+      "distractors": [
+        "leaves",
+        "left",
+        "to"
+      ],
+      "explanation": "her가 방을 나가는 주체이므로 능동 지각동사 saw 뒤에 원형 leave를 씁니다."
+    },
+    {
+      "id": "d49b-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀가 방을 나가는 것이 목격되었다.",
+      "correctWords": [
+        "She",
+        "was",
+        "seen",
+        "to",
+        "leave",
+        "the",
+        "room"
+      ],
+      "distractors": [
+        "leaving",
+        "left",
+        "leaves"
+      ],
+      "explanation": "see가 수동태 was seen이 되면서 능동의 원형 leave 앞에 to가 붙어 to leave가 됩니다."
+    },
+    {
+      "id": "d49b-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "사람들이 그가 소리치는 것을 들었다.",
+      "correctWords": [
+        "People",
+        "heard",
+        "him",
+        "shout"
+      ],
+      "distractors": [
+        "shouts",
+        "to",
+        "shouting"
+      ],
+      "explanation": "him이 소리치는 주체이므로 능동 지각동사 heard 뒤에 원형 shout를 씁니다."
+    },
+    {
+      "id": "d49b-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그가 소리치는 것이 들렸다.",
+      "correctWords": [
+        "He",
+        "was",
+        "heard",
+        "to",
+        "shout"
+      ],
+      "distractors": [
+        "shouting",
+        "shouted",
+        "shouts"
+      ],
+      "explanation": "hear가 수동태 was heard가 되면서 원형 shout 앞에 to가 붙어 to shout가 됩니다."
+    },
+    {
+      "id": "d49b-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 노래가 불리는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "the",
+        "song",
+        "sung"
+      ],
+      "distractors": [
+        "sing",
+        "singing",
+        "sings"
+      ],
+      "explanation": "the song은 불리는 대상이므로 sung이라는 과거분사가 수동 관계를 나타냅니다."
+    },
+    {
+      "id": "d49b-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 문이 잠겨 있는 것을 보았다.",
+      "correctWords": [
+        "We",
+        "saw",
+        "the",
+        "door",
+        "locked"
+      ],
+      "distractors": [
+        "lock",
+        "locking",
+        "locks"
+      ],
+      "explanation": "the door가 잠긴 결과 상태에 있으므로 locked를 목적격보어로 씁니다."
+    },
+    {
+      "id": "d49b-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 편지가 쓰여 있는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "the",
+        "letter",
+        "written"
+      ],
+      "distractors": [
+        "write",
+        "writing",
+        "writes"
+      ],
+      "explanation": "the letter가 쓰이는 대상이므로 written이라는 과거분사가 수동 관계를 나타냅니다."
+    },
+    {
+      "id": "d49b-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 우리가 들어가는 것을 보았다.",
+      "correctWords": [
+        "They",
+        "saw",
+        "us",
+        "enter"
+      ],
+      "distractors": [
+        "we",
+        "enters",
+        "to"
+      ],
+      "explanation": "us가 들어가는 주체이므로 능동 지각동사 saw 뒤에 목적격 us와 원형 enter를 씁니다."
+    },
+    {
+      "id": "d49b-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 들어가는 것이 목격되었다.",
+      "correctWords": [
+        "We",
+        "were",
+        "seen",
+        "to",
+        "enter"
+      ],
+      "distractors": [
+        "entering",
+        "entered",
+        "enters"
+      ],
+      "explanation": "see가 수동태 were seen이 되면서 능동의 원형 enter 앞에 to가 붙어 to enter가 됩니다."
+    },
+    {
+      "id": "d49b-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 문을 잠근 상태로 두었다.",
+      "correctWords": [
+        "I",
+        "kept",
+        "the",
+        "door",
+        "locked"
+      ],
+      "distractors": [
+        "lock",
+        "locking",
+        "locks"
+      ],
+      "explanation": "keep the door locked는 문을 잠긴 상태로 계속 두었다는 5형식이며 locked가 목적격보어입니다."
+    }
+  ]
+}

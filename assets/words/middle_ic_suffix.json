@@ -1,0 +1,1264 @@
+{
+  "description": "중등 -ic/-ical 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ic / -ical",
+    "meaning_ko": "~의, ~적인, ~와 관련된",
+    "note_ko": "-ic, -ical은 '~의, ~적인(of, relating to)'는 뜻의 형용사 접미어입니다. atom→atomic(원자의), music→musical(음악의), history→historic(역사적인)처럼 명사·그리스어·라틴어 어근 뒤에 붙어 '~에 관한, ~와 관련된' 성질을 나타냅니다. hero→heroic(영웅적인), drama→dramatic(극적인)처럼 사물·사건의 특성을 형용사로 만듭니다. -ic과 -ical은 뜻이 비슷하며, -ical은 종종 -ic보다 좀 더 '~와 관련된' 느낌을 줍니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ic",
+      "grade": "middle",
+      "name_ko": "-ic/-ical 접미어",
+      "name_en": "Suffix -ic / -ical",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adjective",
+      "words": [
+        {
+          "en": "classic",
+          "ko": "고전의, 클래식한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "We listened to classic music during art class.",
+          "example_ko": "미술 시간에 클래식 음악을 들었다."
+        },
+        {
+          "en": "magic",
+          "ko": "마법의, 신기한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The magic trick amazed everyone at the school festival.",
+          "example_ko": "마법 트릭이 학교 축제에서 모두를 놀라게 했다."
+        },
+        {
+          "en": "electric",
+          "ko": "전기의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Please unplug the electric fan before cleaning it.",
+          "example_ko": "청소하기 전에 전기 선풍기 플러그를 뽑으세요."
+        },
+        {
+          "en": "specific",
+          "ko": "구체적인, 특정한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Give specific examples when you write your essay.",
+          "example_ko": "에세이를 쓸 때 구체적인 예를 들어 주세요."
+        },
+        {
+          "en": "basic",
+          "ko": "기본의, 기초적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Students learned basic math skills in the first unit.",
+          "example_ko": "학생들은 첫 단원에서 기본 수학 능력을 배웠다."
+        },
+        {
+          "en": "plastic",
+          "ko": "플라스틱의, 가소성 있는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "We recycle plastic bottles at our school.",
+          "example_ko": "우리 학교에서는 플라스틱 병을 재활용한다."
+        },
+        {
+          "en": "historic",
+          "ko": "역사적인, 유서 깊은",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Our class visited a historic palace downtown.",
+          "example_ko": "우리 반은 시내의 역사적인 궁궐을 방문했다."
+        },
+        {
+          "en": "academic",
+          "ko": "학업의, 학문적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Good academic habits help you succeed in exams.",
+          "example_ko": "좋은 학업 습관은 시험에서 성공하는 데 도움이 된다."
+        },
+        {
+          "en": "dramatic",
+          "ko": "극적인, 연극의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The dramatic ending surprised everyone in the audience.",
+          "example_ko": "극적인 결말이 관객 모두를 놀라게 했다."
+        },
+        {
+          "en": "economic",
+          "ko": "경제의, 경제적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "We discussed economic issues in social studies class.",
+          "example_ko": "사회 수업에서 경제 문제를 토론했다."
+        },
+        {
+          "en": "romantic",
+          "ko": "로맨틱한, 낭만적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The romantic movie was popular among our friends.",
+          "example_ko": "그 로맨틱 영화는 우리 친구들 사이에서 인기가 있었다."
+        },
+        {
+          "en": "athletic",
+          "ko": "운동의, 체육의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "He joined the athletic club to improve his running.",
+          "example_ko": "그는 달리기 실력을 키우려고 운동 동아리에 가입했다."
+        },
+        {
+          "en": "terrific",
+          "ko": "굉장한, 대단한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "You did a terrific job on your science presentation.",
+          "example_ko": "과학 발표를 정말 잘했어요."
+        },
+        {
+          "en": "domestic",
+          "ko": "국내의, 가정의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The news reported on domestic travel during the holiday.",
+          "example_ko": "뉴스는 휴일 동안의 국내 여행 소식을 보도했다."
+        },
+        {
+          "en": "symbolic",
+          "ko": "상징적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The dove is symbolic of peace in many cultures.",
+          "example_ko": "비둘기는 많은 문화에서 평화를 상징한다."
+        },
+        {
+          "en": "characteristic",
+          "ko": "특징적인, 전형적인",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Curiosity is characteristic of a good scientist.",
+          "example_ko": "호기심은 좋은 과학자의 특징이다."
+        },
+        {
+          "en": "photographic",
+          "ko": "사진의, 사진 같은",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "She has a photographic memory for historical dates.",
+          "example_ko": "그녀는 역사 날짜를 사진처럼 기억하는 기억력이 있다."
+        },
+        {
+          "en": "exotic",
+          "ko": "이국적인, 특이한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The cafeteria served exotic fruit from Southeast Asia.",
+          "example_ko": "급식실에서 동남아시아의 이국적인 과일을 제공했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "classic",
+            "ko": "고전의, 클래식한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "class(등급, 유형) + -ic(~의) = 고전의",
+            "parts": [
+              {
+                "form": "class",
+                "role": "root",
+                "meaning_ko": "등급, 유형"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "We listened to classic music during art class.",
+          "example_ko": "미술 시간에 클래식 음악을 들었다.",
+          "synonyms": [
+            {
+              "en": "traditional",
+              "ko": "전통적인"
+            },
+            {
+              "en": "timeless",
+              "ko": "변치 않는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "modern",
+              "ko": "현대의"
+            },
+            {
+              "en": "contemporary",
+              "ko": "현대적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We listened to _____ music during art class.",
+            "blank_form": "classic",
+            "example_ko": "미술 시간에 클래식 음악을 들었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "classic",
+              "past": "classic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "magic",
+            "ko": "마법의, 신기한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mag(마법) + -ic(~의) = 마법의",
+            "parts": [
+              {
+                "form": "mag",
+                "role": "root",
+                "meaning_ko": "마법"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The magic trick amazed everyone at the school festival.",
+          "example_ko": "마법 트릭이 학교 축제에서 모두를 놀라게 했다.",
+          "synonyms": [
+            {
+              "en": "magical",
+              "ko": "마법 같은"
+            },
+            {
+              "en": "enchanting",
+              "ko": "매혹적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ordinary",
+              "ko": "평범한"
+            },
+            {
+              "en": "mundane",
+              "ko": "일상적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ trick amazed everyone at the school festival.",
+            "blank_form": "magic",
+            "example_ko": "마법 트릭이 학교 축제에서 모두를 놀라게 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "magic",
+              "past": "magic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "electric",
+            "ko": "전기의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "electr(전기) + -ic(~의) = 전기의",
+            "parts": [
+              {
+                "form": "electr",
+                "role": "root",
+                "meaning_ko": "전기"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Please unplug the electric fan before cleaning it.",
+          "example_ko": "청소하기 전에 전기 선풍기 플러그를 뽑으세요.",
+          "synonyms": [
+            {
+              "en": "electrical",
+              "ko": "전기의"
+            },
+            {
+              "en": "powered",
+              "ko": "동력의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual",
+              "ko": "수동의"
+            },
+            {
+              "en": "gas",
+              "ko": "가스의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please unplug the _____ fan before cleaning it.",
+            "blank_form": "electric",
+            "example_ko": "청소하기 전에 전기 선풍기 플러그를 뽑으세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "electric",
+              "past": "electric"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "specific",
+            "ko": "구체적인, 특정한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "specif(특별히 정하다) + -ic(~적인) = 구체적인",
+            "parts": [
+              {
+                "form": "specif",
+                "role": "root",
+                "meaning_ko": "특별히 정하다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "Give specific examples when you write your essay.",
+          "example_ko": "에세이를 쓸 때 구체적인 예를 들어 주세요.",
+          "synonyms": [
+            {
+              "en": "particular",
+              "ko": "특정한"
+            },
+            {
+              "en": "precise",
+              "ko": "정확한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "general",
+              "ko": "일반적인"
+            },
+            {
+              "en": "vague",
+              "ko": "모호한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Give _____ examples when you write your essay.",
+            "blank_form": "specific",
+            "example_ko": "에세이를 쓸 때 구체적인 예를 들어 주세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "specific",
+              "past": "specific"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "basic",
+            "ko": "기본의, 기초적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bas(기초) + -ic(~의) = 기본의",
+            "parts": [
+              {
+                "form": "bas",
+                "role": "root",
+                "meaning_ko": "기초, 바닥"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Students learned basic math skills in the first unit.",
+          "example_ko": "학생들은 첫 단원에서 기본 수학 능력을 배웠다.",
+          "synonyms": [
+            {
+              "en": "fundamental",
+              "ko": "기본적인"
+            },
+            {
+              "en": "essential",
+              "ko": "필수적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "advanced",
+              "ko": "고급의"
+            },
+            {
+              "en": "complex",
+              "ko": "복잡한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students learned _____ math skills in the first unit.",
+            "blank_form": "basic",
+            "example_ko": "학생들은 첫 단원에서 기본 수학 능력을 배웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "basic",
+              "past": "basic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "plastic",
+            "ko": "플라스틱의, 가소성 있는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "plast(성형하다) + -ic(~의) = 플라스틱의",
+            "parts": [
+              {
+                "form": "plast",
+                "role": "root",
+                "meaning_ko": "성형하다, 빚다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "We recycle plastic bottles at our school.",
+          "example_ko": "우리 학교에서는 플라스틱 병을 재활용한다.",
+          "synonyms": [
+            {
+              "en": "synthetic",
+              "ko": "합성의"
+            },
+            {
+              "en": "flexible",
+              "ko": "유연한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "metal",
+              "ko": "금속의"
+            },
+            {
+              "en": "rigid",
+              "ko": "단단한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We recycle _____ bottles at our school.",
+            "blank_form": "plastic",
+            "example_ko": "우리 학교에서는 플라스틱 병을 재활용한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "plastic",
+              "past": "plastic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "historic",
+            "ko": "역사적인, 유서 깊은",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "histor(역사) + -ic(~적인) = 역사적인",
+            "parts": [
+              {
+                "form": "histor",
+                "role": "root",
+                "meaning_ko": "역사"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "Our class visited a historic palace downtown.",
+          "example_ko": "우리 반은 시내의 역사적인 궁궐을 방문했다.",
+          "synonyms": [
+            {
+              "en": "significant",
+              "ko": "중요한"
+            },
+            {
+              "en": "landmark",
+              "ko": "획기적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "insignificant",
+              "ko": "중요하지 않은"
+            },
+            {
+              "en": "ordinary",
+              "ko": "평범한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class visited a _____ palace downtown.",
+            "blank_form": "historic",
+            "example_ko": "우리 반은 시내의 역사적인 궁궐을 방문했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "historic",
+              "past": "historic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "academic",
+            "ko": "학업의, 학문적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "academ(학문) + -ic(~의) = 학업의",
+            "parts": [
+              {
+                "form": "academ",
+                "role": "root",
+                "meaning_ko": "학문, 학원"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Good academic habits help you succeed in exams.",
+          "example_ko": "좋은 학업 습관은 시험에서 성공하는 데 도움이 된다.",
+          "synonyms": [
+            {
+              "en": "scholarly",
+              "ko": "학문적인"
+            },
+            {
+              "en": "educational",
+              "ko": "교육의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "practical",
+              "ko": "실용적인"
+            },
+            {
+              "en": "nonacademic",
+              "ko": "비학문적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good _____ habits help you succeed in exams.",
+            "blank_form": "academic",
+            "example_ko": "좋은 학업 습관은 시험에서 성공하는 데 도움이 된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "academic",
+              "past": "academic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dramatic",
+            "ko": "극적인, 연극의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dramat(연극) + -ic(~적인) = 극적인",
+            "parts": [
+              {
+                "form": "dramat",
+                "role": "root",
+                "meaning_ko": "연극, 드라마"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The dramatic ending surprised everyone in the audience.",
+          "example_ko": "극적인 결말이 관객 모두를 놀라게 했다.",
+          "synonyms": [
+            {
+              "en": "theatrical",
+              "ko": "연극적인"
+            },
+            {
+              "en": "striking",
+              "ko": "눈에 띄는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "subtle",
+              "ko": "미묘한"
+            },
+            {
+              "en": "understated",
+              "ko": "절제된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ ending surprised everyone in the audience.",
+            "blank_form": "dramatic",
+            "example_ko": "극적인 결말이 관객 모두를 놀라게 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dramatic",
+              "past": "dramatic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "economic",
+            "ko": "경제의, 경제적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "econom(경제) + -ic(~의) = 경제의",
+            "parts": [
+              {
+                "form": "econom",
+                "role": "root",
+                "meaning_ko": "경제, 절약"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "We discussed economic issues in social studies class.",
+          "example_ko": "사회 수업에서 경제 문제를 토론했다.",
+          "synonyms": [
+            {
+              "en": "financial",
+              "ko": "재정의"
+            },
+            {
+              "en": "monetary",
+              "ko": "화폐의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "political",
+              "ko": "정치의"
+            },
+            {
+              "en": "personal",
+              "ko": "개인의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We discussed _____ issues in social studies class.",
+            "blank_form": "economic",
+            "example_ko": "사회 수업에서 경제 문제를 토론했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "economic",
+              "past": "economic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "romantic",
+            "ko": "로맨틱한, 낭만적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "romant(로맨스) + -ic(~적인) = 낭만적인",
+            "parts": [
+              {
+                "form": "romant",
+                "role": "root",
+                "meaning_ko": "로맨스, 낭만"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The romantic movie was popular among our friends.",
+          "example_ko": "그 로맨틱 영화는 우리 친구들 사이에서 인기가 있었다.",
+          "synonyms": [
+            {
+              "en": "loving",
+              "ko": "사랑스러운"
+            },
+            {
+              "en": "sentimental",
+              "ko": "감상적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unromantic",
+              "ko": "비낭만적인"
+            },
+            {
+              "en": "practical",
+              "ko": "현실적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ movie was popular among our friends.",
+            "blank_form": "romantic",
+            "example_ko": "그 로맨틱 영화는 우리 친구들 사이에서 인기가 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "romantic",
+              "past": "romantic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "athletic",
+            "ko": "운동의, 체육의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "athlet(운동) + -ic(~의) = 운동의",
+            "parts": [
+              {
+                "form": "athlet",
+                "role": "root",
+                "meaning_ko": "운동, 경기"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "He joined the athletic club to improve his running.",
+          "example_ko": "그는 달리기 실력을 키우려고 운동 동아리에 가입했다.",
+          "synonyms": [
+            {
+              "en": "sporty",
+              "ko": "스포츠적인"
+            },
+            {
+              "en": "physical",
+              "ko": "신체의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unathletic",
+              "ko": "운동을 못하는"
+            },
+            {
+              "en": "sedentary",
+              "ko": "앉아 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He joined the _____ club to improve his running.",
+            "blank_form": "athletic",
+            "example_ko": "그는 달리기 실력을 키우려고 운동 동아리에 가입했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "athletic",
+              "past": "athletic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "terrific",
+            "ko": "굉장한, 대단한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "terrif(강렬함) + -ic(~적인) = 굉장한",
+            "parts": [
+              {
+                "form": "terrif",
+                "role": "root",
+                "meaning_ko": "강렬함, 두려움"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "You did a terrific job on your science presentation.",
+          "example_ko": "과학 발표를 정말 잘했어요.",
+          "synonyms": [
+            {
+              "en": "wonderful",
+              "ko": "훌륭한"
+            },
+            {
+              "en": "amazing",
+              "ko": "놀라운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "terrible",
+              "ko": "끔찍한"
+            },
+            {
+              "en": "awful",
+              "ko": "지독한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "You did a _____ job on your science presentation.",
+            "blank_form": "terrific",
+            "example_ko": "과학 발표를 정말 잘했어요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "terrific",
+              "past": "terrific"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "domestic",
+            "ko": "국내의, 가정의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "domest(집) + -ic(~의) = 국내의, 가정의",
+            "parts": [
+              {
+                "form": "domest",
+                "role": "root",
+                "meaning_ko": "집, 가정"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The news reported on domestic travel during the holiday.",
+          "example_ko": "뉴스는 휴일 동안의 국내 여행 소식을 보도했다.",
+          "synonyms": [
+            {
+              "en": "household",
+              "ko": "가정의"
+            },
+            {
+              "en": "home",
+              "ko": "가정의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "foreign",
+              "ko": "외국의"
+            },
+            {
+              "en": "international",
+              "ko": "국제적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The news reported on _____ travel during the holiday.",
+            "blank_form": "domestic",
+            "example_ko": "뉴스는 휴일 동안의 국내 여행 소식을 보도했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "domestic",
+              "past": "domestic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "symbolic",
+            "ko": "상징적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "symbol(상징) + -ic(~적인) = 상징적인",
+            "parts": [
+              {
+                "form": "symbol",
+                "role": "root",
+                "meaning_ko": "상징"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The dove is symbolic of peace in many cultures.",
+          "example_ko": "비둘기는 많은 문화에서 평화를 상징한다.",
+          "synonyms": [
+            {
+              "en": "representative",
+              "ko": "대표적인"
+            },
+            {
+              "en": "emblematic",
+              "ko": "상징적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "literal",
+              "ko": "문자 그대로의"
+            },
+            {
+              "en": "actual",
+              "ko": "실제의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The dove is _____ of peace in many cultures.",
+            "blank_form": "symbolic",
+            "example_ko": "비둘기는 많은 문화에서 평화를 상징한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "symbolic",
+              "past": "symbolic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "characteristic",
+            "ko": "특징적인, 전형적인",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "character(특징) + -istic(~적인) = 특징적인",
+            "parts": [
+              {
+                "form": "character",
+                "role": "root",
+                "meaning_ko": "특징, 성격"
+              },
+              {
+                "form": "istic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "Curiosity is characteristic of a good scientist.",
+          "example_ko": "호기심은 좋은 과학자의 특징이다.",
+          "synonyms": [
+            {
+              "en": "typical",
+              "ko": "전형적인"
+            },
+            {
+              "en": "distinctive",
+              "ko": "독특한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uncharacteristic",
+              "ko": "전형적이지 않은"
+            },
+            {
+              "en": "atypical",
+              "ko": "비전형적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Curiosity is _____ of a good scientist.",
+            "blank_form": "characteristic",
+            "example_ko": "호기심은 좋은 과학자의 특징이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "characteristic",
+              "past": "characteristic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "photographic",
+            "ko": "사진의, 사진 같은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "photograph(사진) + -ic(~의) = 사진의",
+            "parts": [
+              {
+                "form": "photograph",
+                "role": "root",
+                "meaning_ko": "사진"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "She has a photographic memory for historical dates.",
+          "example_ko": "그녀는 역사 날짜를 사진처럼 기억하는 기억력이 있다.",
+          "synonyms": [
+            {
+              "en": "pictorial",
+              "ko": "그림 같은"
+            },
+            {
+              "en": "visual",
+              "ko": "시각적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "blurry",
+              "ko": "흐릿한"
+            },
+            {
+              "en": "indistinct",
+              "ko": "불분명한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She has a _____ memory for historical dates.",
+            "blank_form": "photographic",
+            "example_ko": "그녀는 역사 날짜를 사진처럼 기억하는 기억력이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "photographic",
+              "past": "photographic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "exotic",
+            "ko": "이국적인, 특이한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "exot(외국) + -ic(~적인) = 이국적인",
+            "parts": [
+              {
+                "form": "exot",
+                "role": "root",
+                "meaning_ko": "외국, 밖"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The cafeteria served exotic fruit from Southeast Asia.",
+          "example_ko": "급식실에서 동남아시아의 이국적인 과일을 제공했다.",
+          "synonyms": [
+            {
+              "en": "foreign",
+              "ko": "외국의"
+            },
+            {
+              "en": "unusual",
+              "ko": "특이한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "familiar",
+              "ko": "익숙한"
+            },
+            {
+              "en": "common",
+              "ko": "흔한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The cafeteria served _____ fruit from Southeast Asia.",
+            "blank_form": "exotic",
+            "example_ko": "급식실에서 동남아시아의 이국적인 과일을 제공했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "exotic",
+              "past": "exotic"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

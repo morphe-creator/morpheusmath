@@ -1,0 +1,735 @@
+{
+  "copied": [
+    {
+      "familyId": "E-GR-B-00",
+      "assetFile": "E-GR-B-00.docx",
+      "source": "순환1_맵00-53/앱맵00__00_영어기본문법_문법이란_개정최종본.docx",
+      "displayNumber": "00",
+      "title": "문법이란",
+      "unitIndex": 0
+    },
+    {
+      "familyId": "E-GR-B-01",
+      "assetFile": "E-GR-B-01.docx",
+      "displayNumber": "01",
+      "title": "문장의 핵심",
+      "unitIndex": 1,
+      "source": "앱 맵 기준표/01_문장의 핵심"
+    },
+    {
+      "familyId": "E-GR-B-01B",
+      "assetFile": "E-GR-B-01B.docx",
+      "source": "순환1_맵00-53/앱맵02__02_주어의_수_문법정리_개선본.docx",
+      "displayNumber": "02",
+      "title": "주어의 수",
+      "unitIndex": 2
+    },
+    {
+      "familyId": "E-GR-B-ART",
+      "assetFile": "E-GR-B-ART.docx",
+      "source": "순환1_맵00-53/앱맵03__03_관사1_문법정리_개선본.docx",
+      "displayNumber": "03",
+      "title": "관사1",
+      "unitIndex": 3
+    },
+    {
+      "familyId": "E-GR-B-ARTB",
+      "assetFile": "E-GR-B-ARTB.docx",
+      "source": "순환1_맵00-53/앱맵04__04_관사2_문법정리_개선버전2.docx",
+      "displayNumber": "04",
+      "title": "관사2",
+      "unitIndex": 4
+    },
+    {
+      "familyId": "E-GR-B-NOUN",
+      "assetFile": "E-GR-B-NOUN.docx",
+      "source": "순환1_맵00-53/앱맵05__명사_종류의_길_개정본.docx",
+      "displayNumber": "05",
+      "title": "명사 종류의 길",
+      "unitIndex": 5
+    },
+    {
+      "familyId": "E-GR-B-FIVE",
+      "assetFile": "E-GR-B-FIVE.docx",
+      "source": "순환1_맵00-53/앱맵06__05_핵심문장의_5가지_종류_개정본.docx",
+      "displayNumber": "06",
+      "title": "핵심문장의 5가지",
+      "unitIndex": 6
+    },
+    {
+      "familyId": "E-GR-B-PREP",
+      "assetFile": "E-GR-B-PREP.docx",
+      "source": "순환1_맵00-53/앱맵07__06_전치사구_내용정리_개정본.docx",
+      "displayNumber": "07",
+      "title": "전치사구",
+      "unitIndex": 7
+    },
+    {
+      "familyId": "E-GR-B-QTY",
+      "assetFile": "E-GR-B-QTY.docx",
+      "source": "순환1_맵00-53/앱맵07B__49_수일치심화1_전치사와수량표현_내용정리_개정최종본.docx",
+      "displayNumber": "07B",
+      "title": "수량표현",
+      "unitIndex": 7
+    },
+    {
+      "familyId": "E-GR-B-02",
+      "assetFile": "E-GR-B-02.docx",
+      "source": "순환1_맵00-53/앱맵08__07_1형식_내용정리_개정본.docx",
+      "displayNumber": "08",
+      "title": "1형식",
+      "unitIndex": 8
+    },
+    {
+      "familyId": "E-GR-B-03",
+      "assetFile": "E-GR-B-03.docx",
+      "source": "순환1_맵00-53/앱맵09__08_2형식_내용정리_개정본2.docx",
+      "displayNumber": "09",
+      "title": "2형식",
+      "unitIndex": 9
+    },
+    {
+      "familyId": "E-GR-B-04",
+      "assetFile": "E-GR-B-04.docx",
+      "source": "순환1_맵00-53/앱맵10__09_3형식_내용정리_개정본.docx",
+      "displayNumber": "10",
+      "title": "3형식",
+      "unitIndex": 10
+    },
+    {
+      "familyId": "E-GR-B-05",
+      "assetFile": "E-GR-B-05.docx",
+      "source": "순환1_맵00-53/앱맵11__10_4형식_내용정리_개정본.docx",
+      "displayNumber": "11",
+      "title": "4형식",
+      "unitIndex": 11
+    },
+    {
+      "familyId": "E-GR-B-06",
+      "assetFile": "E-GR-B-06.docx",
+      "source": "순환1_맵00-53/앱맵12__11_5형식_내용정리_개정본.docx",
+      "displayNumber": "12",
+      "title": "5형식",
+      "unitIndex": 12
+    },
+    {
+      "familyId": "E-GR-B-07",
+      "assetFile": "E-GR-B-07.docx",
+      "source": "순환1_맵00-53/앱맵13__12_여러_형식으로_쓰이는_동사_내용정리_개정본3.docx",
+      "displayNumber": "13",
+      "title": "여러형식인 동사",
+      "unitIndex": 13
+    },
+    {
+      "familyId": "E-GR-B-08",
+      "assetFile": "E-GR-B-08.docx",
+      "source": "순환1_맵00-53/앱맵14__13_시제_현재_내용정리_개정본.docx",
+      "displayNumber": "14",
+      "title": "시제 · 현재",
+      "unitIndex": 14
+    },
+    {
+      "familyId": "E-GR-B-08B",
+      "assetFile": "E-GR-B-08B.docx",
+      "source": "순환1_맵00-53/앱맵15__14_현재진행_내용정리_개정본2.docx",
+      "displayNumber": "15",
+      "title": "시제 · 현재진행",
+      "unitIndex": 15
+    },
+    {
+      "familyId": "E-GR-B-09",
+      "assetFile": "E-GR-B-09.docx",
+      "source": "순환1_맵00-53/앱맵16__15_시제_과거_내용정리_개정본.docx",
+      "displayNumber": "16",
+      "title": "시제 · 과거",
+      "unitIndex": 16
+    },
+    {
+      "familyId": "E-GR-B-10",
+      "assetFile": "E-GR-B-10.docx",
+      "source": "순환1_맵00-53/앱맵17__16_시제_미래_내용정리_개정본.docx",
+      "displayNumber": "17",
+      "title": "시제 · 미래",
+      "unitIndex": 17
+    },
+    {
+      "familyId": "E-GR-B-10B",
+      "assetFile": "E-GR-B-10B.docx",
+      "source": "순환1_맵00-53/앱맵18__17_시제_미래진행_내용정리_개정본.docx",
+      "displayNumber": "18",
+      "title": "시제 · 미래진행",
+      "unitIndex": 18
+    },
+    {
+      "familyId": "E-GR-B-11",
+      "assetFile": "E-GR-B-11.docx",
+      "source": "순환1_맵00-53/앱맵19__18_시제_종합_내용정리_최종본.docx",
+      "displayNumber": "19",
+      "title": "시제 종합",
+      "unitIndex": 19
+    },
+    {
+      "familyId": "E-GR-B-11B",
+      "assetFile": "E-GR-B-11B.docx",
+      "source": "순환1_맵00-53/앱맵20__21_시제_현재완료_내용정리_개정본.docx",
+      "displayNumber": "20",
+      "title": "시제 · 현재완료",
+      "unitIndex": 20
+    },
+    {
+      "familyId": "E-GR-B-11C",
+      "assetFile": "E-GR-B-11C.docx",
+      "source": "순환1_맵00-53/앱맵21__22_시제_과거완료_내용정리_최종본.docx",
+      "displayNumber": "21",
+      "title": "시제 · 과거완료",
+      "unitIndex": 21
+    },
+    {
+      "familyId": "E-GR-B-11D",
+      "assetFile": "E-GR-B-11D.docx",
+      "source": "순환1_맵00-53/앱맵22__23_시제_미래완료_내용정리_개정본.docx",
+      "displayNumber": "22",
+      "title": "시제 · 미래완료",
+      "unitIndex": 22
+    },
+    {
+      "familyId": "E-GR-B-11E",
+      "assetFile": "E-GR-B-11E.docx",
+      "source": "순환1_맵00-53/앱맵23__20_구동사_내용정리_개정본.docx",
+      "displayNumber": "23",
+      "title": "구동사",
+      "unitIndex": 23
+    },
+    {
+      "familyId": "E-GR-B-12",
+      "assetFile": "E-GR-B-12.docx",
+      "source": "순환1_맵00-53/앱맵24__B12_전치사1_내용.docx",
+      "displayNumber": "24",
+      "title": "전치사1",
+      "unitIndex": 24
+    },
+    {
+      "familyId": "E-GR-B-13",
+      "assetFile": "E-GR-B-13.docx",
+      "source": "순환1_맵00-53/앱맵25__25_수동태1_내용정리_감정동사추가_개정최종본.docx",
+      "displayNumber": "25",
+      "title": "수동태1",
+      "unitIndex": 25
+    },
+    {
+      "familyId": "E-GR-B-14",
+      "assetFile": "E-GR-B-14.docx",
+      "source": "순환1_맵00-53/앱맵26__26_수동태2_내용정리_최종본.docx",
+      "displayNumber": "26",
+      "title": "수동태2",
+      "unitIndex": 26
+    },
+    {
+      "familyId": "E-GR-B-14B",
+      "assetFile": "E-GR-B-14B.docx",
+      "source": "순환1_맵00-53/앱맵27__27_수동태3_내용정리_최종본.docx",
+      "displayNumber": "27",
+      "title": "수동태3",
+      "unitIndex": 27
+    },
+    {
+      "familyId": "E-GR-B-14C",
+      "assetFile": "E-GR-B-14C.docx",
+      "source": "순환1_맵00-53/앱맵28__28_수동태4_내용정리_최종본.docx",
+      "displayNumber": "28",
+      "title": "수동태4",
+      "unitIndex": 28
+    },
+    {
+      "familyId": "E-GR-B-14D",
+      "assetFile": "E-GR-B-14D.docx",
+      "source": "순환1_맵00-53/앱맵29__29_수동태(심화)5_자동사와_수동태_내용정리_최종본.docx",
+      "displayNumber": "29",
+      "title": "수동태(심화)5",
+      "unitIndex": 29
+    },
+    {
+      "familyId": "E-GR-B-14E",
+      "assetFile": "E-GR-B-14E.docx",
+      "source": "순환1_맵00-53/앱맵30__30_수동태6_전체정리_내용정리_최종본.docx",
+      "displayNumber": "30",
+      "title": "수동태6",
+      "unitIndex": 30
+    },
+    {
+      "familyId": "E-GR-B-15",
+      "assetFile": "E-GR-B-15.docx",
+      "source": "순환1_맵00-53/앱맵31__27_조동사1_내용정리_개정본.docx",
+      "displayNumber": "31",
+      "title": "조동사1",
+      "unitIndex": 31
+    },
+    {
+      "familyId": "E-GR-B-17",
+      "assetFile": "E-GR-B-17.docx",
+      "source": "순환1_맵00-53/앱맵32__29_분사1_내용정리_최종본.docx",
+      "displayNumber": "32",
+      "title": "분사1",
+      "unitIndex": 32
+    },
+    {
+      "familyId": "E-GR-B-18",
+      "assetFile": "E-GR-B-18.docx",
+      "source": "순환1_맵00-53/앱맵33__30_분사2_내용정리_최종본.docx",
+      "displayNumber": "33",
+      "title": "분사2",
+      "unitIndex": 33
+    },
+    {
+      "familyId": "E-GR-B-19",
+      "assetFile": "E-GR-B-19.docx",
+      "source": "순환1_맵00-53/앱맵34__31_분사3_내용정리_최종본.docx",
+      "displayNumber": "34",
+      "title": "분사3",
+      "unitIndex": 34
+    },
+    {
+      "familyId": "E-GR-B-20",
+      "assetFile": "E-GR-B-20.docx",
+      "source": "순환1_맵00-53/앱맵35__32_동명사1_내용정리_최종본.docx",
+      "displayNumber": "35",
+      "title": "동명사1",
+      "unitIndex": 35
+    },
+    {
+      "familyId": "E-GR-B-20B",
+      "assetFile": "E-GR-B-20B.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵36__33_동명사2_내용정리_최종본.docx",
+      "displayNumber": "36",
+      "title": "동명사2",
+      "unitIndex": 36
+    },
+    {
+      "familyId": "E-GR-B-20C",
+      "assetFile": "E-GR-B-20C.docx",
+      "source": "순환1_맵00-53/앱맵37__34_동명사3_내용정리_최종본.docx",
+      "displayNumber": "37",
+      "title": "동명사3",
+      "unitIndex": 37
+    },
+    {
+      "familyId": "E-GR-B-21",
+      "assetFile": "E-GR-B-21.docx",
+      "source": "순환1_맵00-53/앱맵38__35_to부정사1_내용정리_개정최종본.docx",
+      "displayNumber": "38",
+      "title": "to부정사1",
+      "unitIndex": 38
+    },
+    {
+      "familyId": "E-GR-B-21B",
+      "assetFile": "E-GR-B-21B.docx",
+      "source": "순환1_맵00-53/앱맵39__36_to부정사2_내용정리_개정최종본.docx",
+      "displayNumber": "39",
+      "title": "to부정사2",
+      "unitIndex": 39
+    },
+    {
+      "familyId": "E-GR-B-21C",
+      "assetFile": "E-GR-B-21C.docx",
+      "source": "순환1_맵00-53/앱맵40__37_to부정사3_내용정리_개정최종본.docx",
+      "displayNumber": "40",
+      "title": "to부정사3",
+      "unitIndex": 40
+    },
+    {
+      "familyId": "E-GR-B-21D",
+      "assetFile": "E-GR-B-21D.docx",
+      "source": "순환1_맵00-53/앱맵41__38_to부정사4_내용정리_개정최종본.docx",
+      "displayNumber": "41",
+      "title": "to부정사4",
+      "unitIndex": 41
+    },
+    {
+      "familyId": "E-GR-B-21E",
+      "assetFile": "E-GR-B-21E.docx",
+      "source": "순환1_맵00-53/앱맵42__39_to부정사5_숙어적표현_내용정리_개정최종본.docx",
+      "displayNumber": "42",
+      "title": "to부정사5",
+      "unitIndex": 42
+    },
+    {
+      "familyId": "E-GR-D-46",
+      "assetFile": "E-GR-D-46.docx",
+      "source": "순환1_맵00-53/앱맵43__40_사역동사1_내용정리_개정최종본.docx",
+      "displayNumber": "43",
+      "title": "사역동사1",
+      "unitIndex": 43
+    },
+    {
+      "familyId": "E-GR-D-47",
+      "assetFile": "E-GR-D-47.docx",
+      "source": "순환1_맵00-53/앱맵44__41_사역동사2_내용정리_개정최종본.docx",
+      "displayNumber": "44",
+      "title": "사역동사2",
+      "unitIndex": 44
+    },
+    {
+      "familyId": "E-GR-D-48",
+      "assetFile": "E-GR-D-48.docx",
+      "source": "순환1_맵00-53/앱맵45__42_사역동사3_내용정리_개정최종본.docx",
+      "displayNumber": "45",
+      "title": "사역동사3",
+      "unitIndex": 45
+    },
+    {
+      "familyId": "E-GR-D-48B",
+      "assetFile": "E-GR-D-48B.docx",
+      "source": "순환1_맵00-53/앱맵46__43_사역동사4_총정리_내용정리_개정최종본.docx",
+      "displayNumber": "46",
+      "title": "사역동사4",
+      "unitIndex": 46
+    },
+    {
+      "familyId": "E-GR-D-49",
+      "assetFile": "E-GR-D-49.docx",
+      "source": "순환1_맵00-53/앱맵47__44_지각동사1_내용정리_개정최종본.docx",
+      "displayNumber": "47",
+      "title": "지각동사1",
+      "unitIndex": 47
+    },
+    {
+      "familyId": "E-GR-D-49B",
+      "assetFile": "E-GR-D-49B.docx",
+      "source": "순환1_맵00-53/앱맵48__45_지각동사2_내용정리_개정최종본.docx",
+      "displayNumber": "48",
+      "title": "지각동사2",
+      "unitIndex": 48
+    },
+    {
+      "familyId": "E-GR-D-49C",
+      "assetFile": "E-GR-D-49C.docx",
+      "source": "순환1_맵00-53/앱맵49__46_지각동사3_감각동사와_지각동사_내용정리_개정최종본.docx",
+      "displayNumber": "49",
+      "title": "지각동사3",
+      "unitIndex": 49
+    },
+    {
+      "familyId": "E-GR-D-50",
+      "assetFile": "E-GR-D-50.docx",
+      "source": "순환1_맵00-53/앱맵50__47_문장의형식_총괄평가1_문장의뼈대를읽다_개정최종본.docx",
+      "displayNumber": "50",
+      "title": "총괄평가1",
+      "unitIndex": 50
+    },
+    {
+      "familyId": "E-GR-D-51",
+      "assetFile": "E-GR-D-51.docx",
+      "source": "순환1_맵00-53/앱맵51__48_문장의형식_총괄평가2_문장안쪽의관계를읽다_개정최종본.docx",
+      "displayNumber": "51",
+      "title": "총괄평가2",
+      "unitIndex": 51
+    },
+    {
+      "familyId": "E-GR-D-52",
+      "assetFile": "E-GR-D-52.docx",
+      "source": "순환1_맵00-53/앱맵52__50_접속사1_등위접속사의원리_내용정리_개정최종본.docx",
+      "displayNumber": "52",
+      "title": "등위접속사1",
+      "unitIndex": 52
+    },
+    {
+      "familyId": "E-GR-D-52B",
+      "assetFile": "E-GR-D-52B.docx",
+      "source": "순환1_맵00-53/앱맵53__51_접속사2_병렬구조와생략_내용정리_개정최종본.docx",
+      "displayNumber": "53",
+      "title": "접속사2",
+      "unitIndex": 53
+    },
+    {
+      "familyId": "E-GR-D-52C",
+      "assetFile": "E-GR-D-52C.docx",
+      "source": "순환1_맵00-53/앱맵54__52_접속사3_종속접속사의원리_내용정리_개정최종본.docx",
+      "displayNumber": "54",
+      "title": "접속사3",
+      "unitIndex": 54
+    },
+    {
+      "familyId": "E-GR-D-52D",
+      "assetFile": "E-GR-D-52D.docx",
+      "source": "순환1_맵00-53/앱맵55__53_접속사4_접속사와전치사_내용정리_개정최종본.docx",
+      "displayNumber": "55",
+      "title": "접속사4",
+      "unitIndex": 55
+    },
+    {
+      "familyId": "E-GR-D-52E",
+      "assetFile": "E-GR-D-52E.docx",
+      "source": "순환1_맵00-53/앱맵56__54_부사절접속사_시간조건이유양보목적결과_내용정리_개정최종본.docx",
+      "displayNumber": "56",
+      "title": "부사절접속사",
+      "unitIndex": 56
+    },
+    {
+      "familyId": "E-GR-D-52F",
+      "assetFile": "E-GR-D-52F.docx",
+      "source": "순환1_맵00-53/앱맵57__55_명사절접속사1_that_내용정리_개정최종본.docx",
+      "displayNumber": "57",
+      "title": "명사절접속사1",
+      "unitIndex": 57
+    },
+    {
+      "familyId": "E-GR-D-52G",
+      "assetFile": "E-GR-D-52G.docx",
+      "source": "순환1_맵00-53/앱맵58__56_명사절접속사2_whether_if_내용정리_개정최종본.docx",
+      "displayNumber": "58",
+      "title": "명사절접속사2",
+      "unitIndex": 58
+    },
+    {
+      "familyId": "E-GR-D-52H",
+      "assetFile": "E-GR-D-52H.docx",
+      "source": "순환1_맵00-53/앱맵59__57_명사절접속사3_간접의문문_내용정리_개정최종본.docx",
+      "displayNumber": "59",
+      "title": "명사절접속사3",
+      "unitIndex": 59
+    },
+    {
+      "familyId": "E-GR-D-52I",
+      "assetFile": "E-GR-D-52I.docx",
+      "source": "순환1_맵00-53/앱맵60__58_접속사_총정리_내용정리_개정최종본.docx",
+      "displayNumber": "60",
+      "title": "접속사총정리",
+      "unitIndex": 60
+    },
+    {
+      "familyId": "E-GR-D-52J",
+      "assetFile": "E-GR-D-52J.docx",
+      "source": "순환1_맵00-53/앱맵61__59_관계대명사1_관계대명사의원리_내용정리_개정최종본.docx",
+      "displayNumber": "61",
+      "title": "관계대명사1",
+      "unitIndex": 61
+    },
+    {
+      "familyId": "E-GR-D-52K",
+      "assetFile": "E-GR-D-52K.docx",
+      "source": "순환1_맵00-53/앱맵62__60_관계대명사2_who_which_that_내용정리_개정최종본.docx",
+      "displayNumber": "62",
+      "title": "관계대명사2",
+      "unitIndex": 62
+    },
+    {
+      "familyId": "E-GR-D-52L",
+      "assetFile": "E-GR-D-52L.docx",
+      "source": "순환1_맵00-53/앱맵63__61_관계대명사3_주격과목적격_내용정리_보완개정최종본.docx",
+      "displayNumber": "63",
+      "title": "관계대명사3",
+      "unitIndex": 63
+    },
+    {
+      "familyId": "E-GR-D-52M",
+      "assetFile": "E-GR-D-52M.docx",
+      "source": "순환1_맵00-53/앱맵64__62_관계대명사4_whose_소유관계_내용정리_개정최종본.docx",
+      "displayNumber": "64",
+      "title": "관계대명사4",
+      "unitIndex": 64
+    },
+    {
+      "familyId": "E-GR-D-52N",
+      "assetFile": "E-GR-D-52N.docx",
+      "source": "순환1_맵00-53/앱맵65__63_관계대명사5_what_내용정리_개정최종본.docx",
+      "displayNumber": "65",
+      "title": "관계대명사5",
+      "unitIndex": 65
+    },
+    {
+      "familyId": "E-GR-D-52O",
+      "assetFile": "E-GR-D-52O.docx",
+      "source": "순환1_맵00-53/앱맵66__64_관계부사1_개정최종본.docx",
+      "displayNumber": "66",
+      "title": "관계부사1",
+      "unitIndex": 66
+    },
+    {
+      "familyId": "E-GR-D-52P",
+      "assetFile": "E-GR-D-52P.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵67__65_관계부사2_개정안.docx",
+      "displayNumber": "67",
+      "title": "관계부사2",
+      "unitIndex": 67
+    },
+    {
+      "familyId": "E-GR-D-52Q",
+      "assetFile": "E-GR-D-52Q.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵68__66_관계대명사_관계부사_총정리_개선본.docx",
+      "displayNumber": "68",
+      "title": "관계대명사·관계부사 총정리",
+      "unitIndex": 68
+    },
+    {
+      "familyId": "E-GR-D-52R",
+      "assetFile": "E-GR-D-52R.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵69__67_분사구문1_내용정리_개선본_v3.docx",
+      "displayNumber": "69",
+      "title": "분사구문1",
+      "unitIndex": 69
+    },
+    {
+      "familyId": "E-GR-D-52S",
+      "assetFile": "E-GR-D-52S.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵70__68_분사구문2_내용정리_개선본_v3.docx",
+      "displayNumber": "70",
+      "title": "분사구문2",
+      "unitIndex": 70
+    },
+    {
+      "familyId": "E-GR-D-52T",
+      "assetFile": "E-GR-D-52T.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵71__69_분사구문3_내용정리_개선본_v2.docx",
+      "displayNumber": "71",
+      "title": "분사구문3",
+      "unitIndex": 71
+    },
+    {
+      "familyId": "E-GR-D-52U",
+      "assetFile": "E-GR-D-52U.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵72__70_분사구문_총정리_내용정리_개정초안.docx",
+      "displayNumber": "72",
+      "title": "분사구문 총정리",
+      "unitIndex": 72
+    },
+    {
+      "familyId": "E-GR-D-52V",
+      "assetFile": "E-GR-D-52V.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵73__71_비교1_내용정리_최종검토개선본_v3.docx",
+      "displayNumber": "73",
+      "title": "비교1",
+      "unitIndex": 73
+    },
+    {
+      "familyId": "E-GR-D-52W",
+      "assetFile": "E-GR-D-52W.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵74__72_비교2_내용정리_최종검토개선본_v2.docx",
+      "displayNumber": "74",
+      "title": "비교2",
+      "unitIndex": 74
+    },
+    {
+      "familyId": "E-GR-D-52X",
+      "assetFile": "E-GR-D-52X.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵75__73_비교3_내용정리_개정초안.docx",
+      "displayNumber": "75",
+      "title": "비교3",
+      "unitIndex": 75
+    },
+    {
+      "familyId": "E-GR-D-52Y",
+      "assetFile": "E-GR-D-52Y.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵76__74_비교_총정리_내용정리_개정초안.docx",
+      "displayNumber": "76",
+      "title": "비교 총정리",
+      "unitIndex": 76
+    },
+    {
+      "familyId": "E-GR-D-52Z",
+      "assetFile": "E-GR-D-52Z.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵77__75_가정법1_내용정리_최종개선본_v5.docx",
+      "displayNumber": "77",
+      "title": "가정법1",
+      "unitIndex": 77
+    },
+    {
+      "familyId": "E-GR-D-53",
+      "assetFile": "E-GR-D-53.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵78__76_가정법2_내용정리_최종개선본_v3.docx",
+      "displayNumber": "78",
+      "title": "가정법2",
+      "unitIndex": 78
+    },
+    {
+      "familyId": "E-GR-D-53B",
+      "assetFile": "E-GR-D-53B.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵79__77_가정법3_내용정리_최종개선본_v4.docx",
+      "displayNumber": "79",
+      "title": "가정법3",
+      "unitIndex": 79
+    },
+    {
+      "familyId": "E-GR-D-53C",
+      "assetFile": "E-GR-D-53C.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵80__78_가정법_총정리_내용정리_최종개선본_v2.docx",
+      "displayNumber": "80",
+      "title": "가정법 총정리",
+      "unitIndex": 80
+    },
+    {
+      "familyId": "E-GR-D-54",
+      "assetFile": "E-GR-D-54.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵81__79_도치1_내용정리_최종개선본_v3.docx",
+      "displayNumber": "81",
+      "title": "도치1",
+      "unitIndex": 81
+    },
+    {
+      "familyId": "E-GR-D-54B",
+      "assetFile": "E-GR-D-54B.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵82__80_도치2_내용정리_최종개선본_v3.docx",
+      "displayNumber": "82",
+      "title": "도치2",
+      "unitIndex": 82
+    },
+    {
+      "familyId": "E-GR-D-55",
+      "assetFile": "E-GR-D-55.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵83__81_강조부정표현_내용정리_최종개선본_v3.docx",
+      "displayNumber": "83",
+      "title": "강조·부정표현",
+      "unitIndex": 83
+    },
+    {
+      "familyId": "E-GR-D-56",
+      "assetFile": "E-GR-D-56.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵84__82_도치강조부정_총정리_내용정리_최종개선본_v3.docx",
+      "displayNumber": "84",
+      "title": "도치·강조·부정 총정리",
+      "unitIndex": 84
+    },
+    {
+      "familyId": "E-GR-D-57",
+      "assetFile": "E-GR-D-57.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵85__83_시제-심화1_완료진행형_내용정리_검토개선본_v2.docx",
+      "displayNumber": "85",
+      "title": "시제-심화1 · 완료진행형",
+      "unitIndex": 85
+    },
+    {
+      "familyId": "E-GR-D-58",
+      "assetFile": "E-GR-D-58.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵86__84_문장구조-심화1_that의다양한역할_내용정리_검토개선본_v2.docx",
+      "displayNumber": "86",
+      "title": "문장구조-심화1 · that의 다양한 역할",
+      "unitIndex": 86
+    },
+    {
+      "familyId": "E-GR-D-58B",
+      "assetFile": "E-GR-D-58B.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵87__85_문장구조-심화2_that과what_내용정리_개정초안_v4.docx",
+      "displayNumber": "87",
+      "title": "문장구조-심화2 · that인가 what인가",
+      "unitIndex": 87
+    },
+    {
+      "familyId": "E-GR-D-59",
+      "assetFile": "E-GR-D-59.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵88__86_준동사-심화1_to부정사인가V-ing인가_내용정리_개정초안.docx",
+      "displayNumber": "88",
+      "title": "준동사-심화1 · to V인가 V-ing인가",
+      "unitIndex": 88
+    },
+    {
+      "familyId": "E-GR-D-59B",
+      "assetFile": "E-GR-D-59B.docx",
+      "source": "순환2_개정후반_맵54-75/앱맵89__87_준동사-심화2_동사인가준동사인가_내용정리_개정초안.docx",
+      "displayNumber": "89",
+      "title": "준동사-심화2 · 동사인가 준동사인가",
+      "unitIndex": 89
+    }
+  ],
+  "missing": [],
+  "syncedFrom": "grammar_app_map_manifest.csv",
+  "syncedAtKst": "2026-11-01T20:43:18+09:00"
+}

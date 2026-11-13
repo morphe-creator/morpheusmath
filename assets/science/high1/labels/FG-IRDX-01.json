@@ -1,0 +1,250 @@
+{
+ "figureId": "FG-IRDX-01",
+ "canvas": [
+  1600,
+  1013
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "산화",
+   "x": 0.0938,
+   "y": 0.0721,
+   "size": 0.03554,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 얻음",
+   "x": 0.3094,
+   "y": 0.0721,
+   "size": 0.03356,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.5813,
+   "y": 0.0721,
+   "size": 0.03554,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 잃음",
+   "x": 0.7969,
+   "y": 0.0721,
+   "size": 0.03356,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소",
+   "x": 0.0681,
+   "y": 0.2804,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소",
+   "x": 0.5556,
+   "y": 0.2804,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화",
+   "x": 0.2562,
+   "y": 0.3601,
+   "size": 0.03159,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소의 이동",
+   "x": 0.6238,
+   "y": 0.3601,
+   "size": 0.03159,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.8662,
+   "y": 0.3601,
+   "size": 0.03159,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu → CuO\n(구리를 가열함)",
+   "x": 0.2562,
+   "y": 0.4553,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 얻음",
+   "x": 0.6238,
+   "y": 0.4553,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.8662,
+   "y": 0.4553,
+   "size": 0.03159,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg → MgO\n(마그네슘이 탐)",
+   "x": 0.2562,
+   "y": 0.571,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 얻음",
+   "x": 0.6238,
+   "y": 0.571,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.8662,
+   "y": 0.571,
+   "size": 0.03159,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe → Fe₂O₃\n(철이 녹슮)",
+   "x": 0.2562,
+   "y": 0.6867,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 얻음",
+   "x": 0.6238,
+   "y": 0.6867,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.8662,
+   "y": 0.6867,
+   "size": 0.03159,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CuO → Cu\n(산화 구리에서 구리를 얻음)",
+   "x": 0.2562,
+   "y": 0.8024,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 잃음",
+   "x": 0.6238,
+   "y": 0.8024,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.8662,
+   "y": 0.8024,
+   "size": 0.03159,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃ → Fe\n(철광석에서 철을 얻음)",
+   "x": 0.2562,
+   "y": 0.9181,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 잃음",
+   "x": 0.6238,
+   "y": 0.9181,
+   "size": 0.03159,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.8662,
+   "y": 0.9181,
+   "size": 0.03159,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

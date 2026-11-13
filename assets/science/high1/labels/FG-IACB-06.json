@@ -1,0 +1,220 @@
+{
+ "figureId": "FG-IACB-06",
+ "canvas": [
+  1600,
+  1110
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "0",
+   "x": 0.1187,
+   "y": 0.5054,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.2725,
+   "y": 0.5054,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.4263,
+   "y": 0.5054,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.5031,
+   "y": 0.5054,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.58,
+   "y": 0.5054,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.7338,
+   "y": 0.5054,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.8875,
+   "y": 0.5054,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.0625,
+   "y": 0.3815,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "22",
+   "x": 0.0625,
+   "y": 0.2937,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "24",
+   "x": 0.0625,
+   "y": 0.2059,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.0625,
+   "y": 0.1619,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "혼합 용액의 최고 온도(℃)",
+   "x": 0.3,
+   "y": 0.0532,
+   "size": 0.02883,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl 수용액의 부피(mL)",
+   "x": 0.7438,
+   "y": 0.5667,
+   "size": 0.02883,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "BTB 용액의 색",
+   "x": 0.2125,
+   "y": 0.6793,
+   "size": 0.02883,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "파란색",
+   "x": 0.1187,
+   "y": 0.9117,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "파란색",
+   "x": 0.2725,
+   "y": 0.9117,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "파란색",
+   "x": 0.4263,
+   "y": 0.9117,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "초록색",
+   "x": 0.5031,
+   "y": 0.9117,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "노란색",
+   "x": 0.58,
+   "y": 0.9117,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "노란색",
+   "x": 0.7338,
+   "y": 0.9117,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "노란색",
+   "x": 0.8875,
+   "y": 0.9117,
+   "size": 0.02883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

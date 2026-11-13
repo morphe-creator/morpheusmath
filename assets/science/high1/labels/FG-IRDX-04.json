@@ -1,0 +1,220 @@
+{
+ "figureId": "FG-IRDX-04",
+ "canvas": [
+  1600,
+  895
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "산화: 전자를 잃음",
+   "x": 0.2031,
+   "y": 0.0816,
+   "size": 0.03799,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원: 전자를 얻음",
+   "x": 0.6906,
+   "y": 0.0816,
+   "size": 0.03799,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자",
+   "x": 0.3713,
+   "y": 0.4022,
+   "size": 0.03575,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화",
+   "x": 0.1875,
+   "y": 0.5082,
+   "size": 0.03575,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자의 이동",
+   "x": 0.5363,
+   "y": 0.5082,
+   "size": 0.03575,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.8475,
+   "y": 0.5082,
+   "size": 0.03575,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Zn → Zn²⁺",
+   "x": 0.1875,
+   "y": 0.5941,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자 2개를 잃음",
+   "x": 0.5363,
+   "y": 0.5941,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.8475,
+   "y": 0.5941,
+   "size": 0.03799,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg → Mg²⁺",
+   "x": 0.1875,
+   "y": 0.6815,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자 2개를 잃음",
+   "x": 0.5363,
+   "y": 0.6815,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.8475,
+   "y": 0.6815,
+   "size": 0.03799,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu → Cu²⁺",
+   "x": 0.1875,
+   "y": 0.7688,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자 2개를 잃음",
+   "x": 0.5363,
+   "y": 0.7688,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.8475,
+   "y": 0.7688,
+   "size": 0.03799,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu²⁺ → Cu",
+   "x": 0.1875,
+   "y": 0.8562,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자 2개를 얻음",
+   "x": 0.5363,
+   "y": 0.8562,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.8475,
+   "y": 0.8562,
+   "size": 0.03799,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Ag⁺ → Ag",
+   "x": 0.1875,
+   "y": 0.9436,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자 1개를 얻음",
+   "x": 0.5363,
+   "y": 0.9436,
+   "size": 0.03799,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.8475,
+   "y": 0.9436,
+   "size": 0.03799,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

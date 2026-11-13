@@ -1,0 +1,1153 @@
+{
+  "id": "E-GR-D-52T-T",
+  "familyId": "E-GR-D-52T",
+  "titleKo": "71 분사구문3",
+  "subtitleKo": "주어가 다를 때와 굳어진 표현 · 독립분사구문과 with + O + 분사",
+  "goalKo": "주어가 다르면 그 주어를 남겨야 관계가 유지됨을 이해합니다. 독립분사구문과 with + O + 분사에서 분사 쪽 주어를 읽고, generally speaking처럼 굳어진 표현은 중심 주어와 억지로 연결하지 않습니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "일반적인 분사구문에서 주어를 줄일 수 있는 이유를 다시 확인하고, 주어가 다르면 왜 그 주어를 남겨야 하는지 이해합니다.",
+        "독립분사구문에서 분사 앞의 명사가 그 분사의 의미상 주어가 되는 원리를 이해합니다.",
+        "with + O + V-ing / p.p.에서 O와 분사의 관계를 읽고, 중심 문장에 동반 상황을 덧붙이는 방법을 익힙니다.",
+        "generally speaking, judging from, considering처럼 굳어진 분사 표현은 일반적인 주어 일치 규칙과 구별하여 문맥에 맞게 해석합니다.",
+        "한 줄 정리 : 같은 주어는 줄일 수 있지만, 다른 주어는 줄이면 관계가 바뀝니다. 그래서 주어가 다르면 그 주어를 남기고, 굳어진 표현은 하나의 관용적 연결 표현으로 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이전 단원의 핵심",
+      "paragraphs": [
+        "분사구문1에서는 일반적인 분사구문의 의미상 주어가 중심 문장의 주어와 같다는 원리와, 분사 자체에는 독립된 시제가 없어 시간 관계를 중심 문장과 문맥에서 읽는다는 점을 배웠습니다.",
+        "분사구문2에서는 같은 주어와 분사의 관계 방향, 그리고 사건의 선후 관계를 형태로 더 정확하게 나타내는 방법을 배웠습니다.",
+        "<<Seeing the dog, Mina stopped.>>  →  Mina가 see의 동작 주체이므로 V-ing 관계입니다.",
+        "<<Surprised by the news, Mina said nothing.>>  →  Mina가 surprise의 동작을 받거나 그 결과 상태에 있으므로 p.p. 관계입니다.",
+        "<<Having finished her homework, Mina went outside.>>  →  완료형 분사구문(Having + p.p.)이 숙제를 끝낸 일이 중심 사건보다 먼저임을 나타냅니다.",
+        "<<Having been invited to the party, Mina bought a gift.>>  →  먼저 일어난 사건이 수동이면 완료형 수동 분사구문(Having been + p.p.)으로 나타낼 수 있습니다.",
+        "<<Not knowing the answer, I stayed quiet.>>  →  부정할 때는 Not을 분사 앞에 둡니다. 지금까지의 일반적인 분사구문에서는 이 모든 분사의 의미상 주어가 중심 문장의 주어와 같았습니다.",
+        "한 줄 정리 : 일반적인 분사구문은 중심 문장과 주어를 공유하지만, 독립분사구문과 with + O + 분사에서는 분사 쪽의 주어를 따로 밝혀 관계를 보존합니다."
+      ],
+      "tables": [
+        {
+          "caption": "분사구문 1·2에서 가져온 관계",
+          "headers": [
+            "형태",
+            "관계",
+            "예문"
+          ],
+          "rows": [
+            [
+              "V-ing",
+              "중심 주어가 한다",
+              "Seeing the dog, Mina stopped."
+            ],
+            [
+              "p.p.",
+              "중심 주어가 받는다 / 상태",
+              "Surprised by the news, Mina said nothing."
+            ],
+            [
+              "완료형 분사구문",
+              "사건이 먼저",
+              "Having finished her homework, Mina went outside."
+            ]
+          ],
+          "afterParagraphIndex": -1
+        }
+      ],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 다른 주어는 줄이면 관계가 바뀐다",
+      "paragraphs": [
+        "<<Feeling tired, Mina went to bed early.>>  →  두 절의 주어가 Mina로 같으므로 반복을 줄일 수 있습니다.",
+        "<<Because the weather was cold, Mina wore a coat.>>  →  cold의 대상은 the weather, wore의 주어는 Mina.",
+        "<<Being cold, Mina wore a coat.>>  →  being cold의 주체가 Mina로 연결되어 다른 의미가 됩니다.",
+        "<<The weather being cold, Mina wore a coat.>>  →  the weather를 남겨 분사구문 안의 주어를 따로 밝혔습니다.",
+        "한 줄 정리 : 생략은 반복되는 정보에만 적용합니다. 분사의 주어가 중심 문장의 주어와 다르면 그 주어를 남겨야 원래 관계가 유지됩니다."
+      ],
+      "tables": [
+        {
+          "caption": "같은 주어 / 다른 주어",
+          "headers": [
+            "원래 관계",
+            "줄인 형태",
+            "의미"
+          ],
+          "rows": [
+            [
+              "Mina felt tired → Mina went to bed",
+              "Feeling tired, Mina went to bed early.",
+              "같은 주어라서 줄여도 됨"
+            ],
+            [
+              "the weather was cold → Mina wore a coat",
+              "The weather being cold, Mina wore a coat.",
+              "다른 주어는 남겨야 함"
+            ]
+          ],
+          "afterParagraphIndex": -1
+        }
+      ],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 독립분사구문 · 분사 앞의 명사가 자체 주어",
+      "paragraphs": [
+        "“독립”은 문장 전체와 완전히 떨어져 있다는 뜻이 아닙니다. 분사구문 안에 중심 문장과 다른 자체 주어를 명시한다는 뜻입니다.",
+        "<<The weather being fine, we went for a walk.>>  →  the weather = being fine의 의미상 주어, we = went의 주어.",
+        "<<The meeting being over, everyone left the room.>>  →  the meeting은 being over의 주어입니다.",
+        "<<The work completed, we went home.>>  →  the work ← completed. 일이 완료된 쪽입니다.",
+        "해석 기준 : 먼저 분사 바로 앞의 명사를 찾고, 그 명사가 V-ing의 주체인지 p.p.의 받는 쪽인지를 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52t-a1",
+          "prompt": "being warm의 주체는?",
+          "sentence": "The weather being warm, we opened the windows.",
+          "options": [
+            "the weather",
+            "we",
+            "the windows",
+            "알 수 없다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  the weather",
+          "explanation": "the weather가 being warm의 자체 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52t-a2",
+          "prompt": "the work와 completed의 관계는?",
+          "sentence": "The work completed, the team went home.",
+          "options": [
+            "the work가 complete의 행동을 한다",
+            "the work가 완료된 상태에 있다",
+            "the team이 completed의 주어이다",
+            "completed가 과거시제를 나타낸다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  the work가 완료된 상태에 있다",
+          "explanation": "the work가 완료된 상태에 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52t-a3",
+          "prompt": "자체 주어를 남긴 독립분사구문은?",
+          "sentence": "독립분사구문",
+          "options": [
+            "Feeling tired, Mina went home.",
+            "Knowing the answer, Joon raised his hand.",
+            "The weather being cold, we stayed inside.",
+            "Walking home, I called my friend."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  The weather being cold, we stayed inside.",
+          "explanation": "the weather가 분사 앞의 자체 주어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. there / it도 자체 주어로 남을 수 있다",
+      "paragraphs": [
+        "<<There being no bus, we walked to the station.>>  →  there는 being no bus 구조 안에 남아 있고, 중심 문장의 주어는 we입니다.",
+        "<<It being Sunday, most stores were closed.>>  →  it은 being Sunday의 주어 역할을 유지합니다.",
+        "there being / it being 형태는 일상 대화보다 글이나 격식 있는 표현에서 더 자주 보일 수 있습니다. 뜻을 이해할 때는 원래의 완전한 부사절을 복원해 보면 쉽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. with + O + 분사 · 동반 상황",
+      "paragraphs": [
+        "with 뒤의 O는 분사와 작은 주어-서술 관계를 만들고, 그 전체가 중심 문장에 함께 일어난 상황이나 상태를 덧붙입니다.",
+        "<<With the baby sleeping, we spoke quietly.>>  →  the baby → sleeping. O가 sleep의 주체이므로 V-ing.",
+        "<<With the door locked, we waited outside.>>  →  the door ← locked. O가 lock되는 쪽이므로 p.p.",
+        "<<Mina sat by the window with her eyes closed.>>  →  her eyes ← closed. with 구는 문장 뒤에도 올 수 있습니다.",
+        "한 줄 정리 : with + O + V-ing에서는 O가 분사의 동작·상태 주체이고, with + O + p.p.에서는 O가 그 동작을 받거나 결과 상태에 놓입니다."
+      ],
+      "tables": [
+        {
+          "caption": "with 뒤 O와 분사의 관계",
+          "headers": [
+            "형태",
+            "관계",
+            "예문"
+          ],
+          "rows": [
+            [
+              "with + O + V-ing",
+              "O가 V한다",
+              "With the children playing outside, I finished my work."
+            ],
+            [
+              "with + O + p.p.",
+              "O가 V된다 / V된 상태",
+              "With the windows closed, the room became warm."
+            ]
+          ],
+          "afterParagraphIndex": 0
+        }
+      ],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52t-a4",
+          "prompt": "playing의 주체는?",
+          "sentence": "With the children playing outside, I finished my work.",
+          "options": [
+            "I",
+            "my work",
+            "outside",
+            "the children"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  the children",
+          "explanation": "the children이 playing의 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52t-a5",
+          "prompt": "the windows와 closed의 관계는?",
+          "sentence": "With the windows closed, the room became warm.",
+          "options": [
+            "the windows가 닫힌 상태에 있다",
+            "the windows가 close의 행동을 한다",
+            "the room이 closed의 주어이다",
+            "closed가 과거시제를 나타낸다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  the windows가 닫힌 상태에 있다",
+          "explanation": "the windows가 닫힌 상태에 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52t-a6",
+          "prompt": "with + O + 분사의 관계를 올바르게 설명한 것은?",
+          "sentence": "with + O + 분사",
+          "options": [
+            "with 뒤의 O는 언제나 중심 문장의 목적어이다",
+            "with 뒤의 O와 분사가 작은 주어-서술 관계를 만든다",
+            "V-ing와 p.p.는 모두 현재시제를 나타낸다",
+            "with가 있으면 분사의 주체를 확인할 필요가 없다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  with 뒤의 O와 분사가 작은 주어-서술 관계를 만든다",
+          "explanation": "O와 분사가 작은 주어-서술 관계를 만듭니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 독립분사구문과 with 구문은 어떻게 다를까?",
+      "paragraphs": [
+        "두 구조 모두 중심 문장과 다른 주어를 분사 쪽에 남길 수 있습니다. 하지만 with는 “그 상태를 함께 지닌 채 / 그런 상황과 함께”라는 동반 상황을 더 직접적으로 연결합니다.",
+        "<<The sun shining brightly, we ate lunch outside.>>  →  독립분사구문.",
+        "<<With the sun shining brightly, we ate lunch outside.>>  →  with가 동반 정보로 연결합니다.",
+        "독립분사구문은 비교적 글말·격식체 느낌이 날 수 있고, with 구문은 동반 상태를 보여 줄 때 매우 자연스럽게 쓰입니다. 언제나 서로 바꿀 수 있다고 생각하지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6–7. 굳어진 분사 표현",
+      "paragraphs": [
+        "일부 분사 표현은 화자의 판단·관점·화제 전환을 나타내는 표현으로 굳어졌습니다. 중심 문장의 주어가 실제로 그 행동을 한다고 억지로 연결하지 않습니다.",
+        "<<Generally speaking, exercise is good for health.>>  →  exercise가 speak하는 것이 아닙니다.",
+        "<<Judging from the dark clouds, it may rain soon.>>  →  it이 judge하는 것이 아니라 화자가 근거를 보고 판단합니다.",
+        "<<Considering his age, he did very well.>>  →  “~을 고려하면”.",
+        "<<Speaking of movies, have you seen this one?>>  →  화제를 꺼내거나 바꾸는 표현.",
+        "<<Weather permitting, we will have a picnic tomorrow.>>  →  weather → permitting.",
+        "한 줄 정리 : 관용적 분사 표현은 중심 문장의 주어와 억지로 주어 일치를 시키지 말고, 전체 표현의 기능을 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52t-a7",
+          "prompt": "Generally speaking에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "Generally speaking, children learn languages quickly.",
+          "options": [
+            "children이 generally speaking의 의미상 주어로 직접 연결된다",
+            "generally speaking의 speaking은 아이들이 지금 하는 현재진행형이다",
+            "generally speaking은 화자의 일반적 관점을 나타내는 굳어진 표현이다",
+            "languages가 generally speaking이 받는 직접 목적어라고 본다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  generally speaking은 화자의 일반적 관점을 나타내는 굳어진 표현이다",
+          "explanation": "화자의 일반적 관점을 나타내는 굳어진 표현입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52t-a8",
+          "prompt": "Judging from의 기능으로 가장 알맞은 것은?",
+          "sentence": "Judging from the footprints, someone was here.",
+          "options": [
+            "someone이 judge하는 행동을 나타낸다",
+            "footprints를 꾸미는 현재분사이다",
+            "과거시제를 나타낸다",
+            "근거를 바탕으로 화자가 판단한다는 뜻을 나타낸다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  근거를 바탕으로 화자가 판단한다는 뜻을 나타낸다",
+          "explanation": "근거를 바탕으로 화자가 판단한다는 뜻입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52t-a9",
+          "prompt": "Speaking of music의 뜻으로 가장 자연스러운 것은?",
+          "sentence": "Speaking of music, do you know this song?",
+          "options": [
+            "음악 이야기가 나와서 말인데, 이 노래를 아니?",
+            "음악을 말하고 있는 동안 이 노래를 아니?",
+            "음악이 이 노래를 말한다",
+            "이 노래가 음악에 대해 말한다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  음악 이야기가 나와서 말인데, 이 노래를 아니?",
+          "explanation": "화제를 꺼내는 굳어진 표현입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념유형 B · 구별하기",
+      "paragraphs": [
+        "일반적인 분사구문 · 독립분사구문 · with 구문 · 관용적 표현을 문장 전체에서 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52t-b1",
+          "prompt": "독립분사구문은?",
+          "sentence": "구별",
+          "options": [
+            "Walking home, I met my teacher.",
+            "The weather being fine, we went for a walk.",
+            "Generally speaking, exercise is good.",
+            "With the door locked, we waited."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  The weather being fine, we went for a walk.",
+          "explanation": "the weather가 분사 앞의 자체 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52t-b2",
+          "prompt": "with + O + 분사는?",
+          "sentence": "동반 상황",
+          "options": [
+            "Feeling tired, I sat down.",
+            "There being no bus, we walked.",
+            "With the baby sleeping, we spoke quietly.",
+            "Judging from the clouds, it may rain."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  With the baby sleeping, we spoke quietly.",
+          "explanation": "the baby와 sleeping이 작은 주어-서술 관계를 만듭니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52t-b3",
+          "prompt": "관용적 분사 표현은?",
+          "sentence": "굳어진 표현",
+          "options": [
+            "Knowing the answer to the question, she raised her hand quietly.",
+            "The meeting being over at last, everyone left the room quietly.",
+            "With her eyes closed for a moment, Mina sat still in the classroom.",
+            "Generally speaking, regular exercise is good for your health."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Generally speaking, regular exercise is good for your health.",
+          "explanation": "generally speaking은 화자의 관점 표현입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "같은 주어는 줄일 수 있지만 다른 주어는 줄이면 관계가 바뀝니다. 독립분사구문과 with + O + 분사는 분사 쪽 주어를 남겨 관계를 보존하고, 굳어진 표현은 중심 주어와 억지로 연결하지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. 접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태. to-V, V-ing, p.p."
+    },
+    {
+      "term": "독립분사구문",
+      "definition": "분사구문 안에 중심 문장과 다른 자체 주어를 명시한 구조. The weather being fine, we went out."
+    },
+    {
+      "term": "with + O + 분사",
+      "definition": "with 뒤의 O와 분사가 작은 주어-서술 관계를 만들고 중심 문장에 동반 상황을 덧붙인다."
+    },
+    {
+      "term": "관용적 분사 표현",
+      "definition": "중심 주어와 억지로 일치시키지 않는 굳어진 표현. generally speaking, judging from, considering, speaking of."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52t-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날씨가 좋아서 우리는 산책을 나갔다.",
+      "correctWords": [
+        "The",
+        "weather",
+        "being",
+        "fine",
+        "we",
+        "went",
+        "for",
+        "a",
+        "walk"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "After"
+      ],
+      "explanation": "The weather가 being fine의 자체 주어인 독립분사구문입니다. 날씨가 좋다는 배경과 we went for a walk를 연결합니다."
+    },
+    {
+      "id": "d52t-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "회의가 끝났기 때문에 모두가 방을 나갔다.",
+      "correctWords": [
+        "The",
+        "meeting",
+        "being",
+        "over",
+        "everyone",
+        "left",
+        "the",
+        "room"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "After"
+      ],
+      "explanation": "The meeting이 being over의 주어인 독립분사구문입니다. 회의가 끝난 상황을 배경으로 everyone left the room이 이어집니다."
+    },
+    {
+      "id": "d52t-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "버스가 없어서 우리는 역까지 걸어갔다.",
+      "correctWords": [
+        "There",
+        "being",
+        "no",
+        "bus",
+        "we",
+        "walked",
+        "to",
+        "the",
+        "station"
+      ],
+      "distractors": [
+        "It",
+        "Because",
+        "When"
+      ],
+      "explanation": "There being no bus에서 there가 존재 상황의 주어 역할을 하고, 버스가 없다는 이유가 we walked to the station으로 이어집니다."
+    },
+    {
+      "id": "d52t-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아기가 자고 있는 가운데 우리는 조용히 말했다.",
+      "correctWords": [
+        "With",
+        "the",
+        "baby",
+        "sleeping",
+        "we",
+        "spoke",
+        "quietly"
+      ],
+      "distractors": [
+        "Because",
+        "While",
+        "When"
+      ],
+      "explanation": "with the baby sleeping에서 the baby가 sleeping의 주체입니다. 아기가 자는 상태를 배경으로 we spoke quietly가 이어집니다."
+    },
+    {
+      "id": "d52t-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "문이 잠긴 채 우리는 밖에서 기다렸다.",
+      "correctWords": [
+        "With",
+        "the",
+        "door",
+        "locked",
+        "we",
+        "waited",
+        "outside"
+      ],
+      "distractors": [
+        "Because",
+        "While",
+        "When"
+      ],
+      "explanation": "with the door locked에서 the door가 잠긴 대상이고 locked가 그 상태를 나타냅니다."
+    },
+    {
+      "id": "d52t-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "일반적으로 말하면 규칙적인 운동은 건강에 좋다.",
+      "correctWords": [
+        "Generally",
+        "speaking",
+        "regular",
+        "exercise",
+        "is",
+        "good",
+        "for",
+        "your",
+        "health"
+      ],
+      "distractors": [
+        "If",
+        "Because",
+        "When"
+      ],
+      "explanation": "Generally speaking은 일반적인 관점에서 말하면이라는 관용 표현입니다. speaking의 주체를 exercise로 해석하지 않습니다."
+    },
+    {
+      "id": "d52t-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "먹구름으로 판단하면 곧 비가 올지도 모른다.",
+      "correctWords": [
+        "Judging",
+        "from",
+        "the",
+        "dark",
+        "clouds",
+        "it",
+        "may",
+        "rain",
+        "soon"
+      ],
+      "distractors": [
+        "Judged",
+        "Because",
+        "When"
+      ],
+      "explanation": "Judging from the dark clouds는 먹구름을 근거로 판단하면이라는 관용 표현입니다. 뒤의 it may rain soon이 판단의 내용입니다."
+    },
+    {
+      "id": "d52t-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그의 나이를 고려하면 그는 아주 잘했다.",
+      "correctWords": [
+        "Considering",
+        "his",
+        "age",
+        "he",
+        "did",
+        "very",
+        "well"
+      ],
+      "distractors": [
+        "Considered",
+        "Because",
+        "When"
+      ],
+      "explanation": "Considering his age는 그의 나이를 고려하면이라는 관점 표현입니다. considering 뒤에 판단의 기준인 his age가 옵니다."
+    },
+    {
+      "id": "d52t-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "영화 이야기가 나와서 말인데, 이 영화를 본 적 있니?",
+      "correctWords": [
+        "Speaking",
+        "of",
+        "movies",
+        "have",
+        "you",
+        "seen",
+        "this",
+        "movie"
+      ],
+      "distractors": [
+        "Spoken",
+        "Because",
+        "When"
+      ],
+      "explanation": "Speaking of movies는 영화 이야기가 나와서 말인데라는 화제 전환 표현입니다. 뒤의 have you seen this movie가 주절입니다."
+    },
+    {
+      "id": "d52t-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날씨가 허락한다면 우리는 내일 소풍을 갈 것이다.",
+      "correctWords": [
+        "Weather",
+        "permitting",
+        "we",
+        "will",
+        "have",
+        "a",
+        "picnic",
+        "tomorrow"
+      ],
+      "distractors": [
+        "Permitted",
+        "If",
+        "When"
+      ],
+      "explanation": "Weather permitting에서 weather가 permitting의 주어입니다. 날씨가 허락하면이라는 조건을 we will have a picnic과 연결합니다."
+    },
+    {
+      "id": "d52t-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날씨가 좋아서 우리는 공원에서 점심을 먹기로 했다.",
+      "correctWords": [
+        "The",
+        "weather",
+        "being",
+        "fine",
+        "we",
+        "decided",
+        "to",
+        "eat",
+        "lunch",
+        "in",
+        "the",
+        "park"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "After"
+      ],
+      "explanation": "The weather가 being fine의 주어인 독립분사구문이고, to eat lunch in the park는 공원에서 점심을 먹기로 한 목적·내용을 나타냅니다."
+    },
+    {
+      "id": "d52t-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "버스가 없어서 우리는 역까지 걸어가야 했다.",
+      "correctWords": [
+        "There",
+        "being",
+        "no",
+        "bus",
+        "we",
+        "had",
+        "to",
+        "walk",
+        "to",
+        "the",
+        "station"
+      ],
+      "distractors": [
+        "It",
+        "Because",
+        "When"
+      ],
+      "explanation": "There being no bus가 버스가 없다는 이유를 나타냅니다. there는 존재를 나타내는 독립분사구문의 주어 역할을 합니다."
+    },
+    {
+      "id": "d52t-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아이들이 밖에서 노는 가운데 나는 네가 준 책을 다 읽었다.",
+      "correctWords": [
+        "With",
+        "the",
+        "children",
+        "playing",
+        "outside",
+        "I",
+        "finished",
+        "reading",
+        "the",
+        "book",
+        "that",
+        "you",
+        "gave",
+        "me"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "who"
+      ],
+      "explanation": "with the children playing에서 children이 playing의 주체입니다. that you gave me가 book을 설명하는 관계절입니다."
+    },
+    {
+      "id": "d52t-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "문이 잠긴 채 우리는 회의가 열린 방에 들어갈 수 없었다.",
+      "correctWords": [
+        "With",
+        "the",
+        "door",
+        "locked",
+        "we",
+        "could",
+        "not",
+        "enter",
+        "the",
+        "room",
+        "where",
+        "the",
+        "meeting",
+        "was",
+        "held"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "which"
+      ],
+      "explanation": "with the door locked에서 door가 잠긴 상태이고, where the meeting was held가 room을 설명합니다."
+    },
+    {
+      "id": "d52t-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그가 말하는 방식으로 판단하면 그는 답을 아는 것 같다.",
+      "correctWords": [
+        "Judging",
+        "from",
+        "the",
+        "way",
+        "he",
+        "speaks",
+        "he",
+        "seems",
+        "to",
+        "know",
+        "the",
+        "answer"
+      ],
+      "distractors": [
+        "Judged",
+        "Because",
+        "When"
+      ],
+      "explanation": "Judging from the way he speaks는 그가 말하는 방식을 근거로 판단하면이라는 표현입니다. he speaks가 the way를 설명합니다."
+    },
+    {
+      "id": "d52t-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "시간이 거의 없었다는 점을 고려하면 그녀는 훌륭한 일을 해냈다.",
+      "correctWords": [
+        "Considering",
+        "that",
+        "she",
+        "had",
+        "little",
+        "time",
+        "she",
+        "did",
+        "an",
+        "excellent",
+        "job"
+      ],
+      "distractors": [
+        "Considered",
+        "Because",
+        "When"
+      ],
+      "explanation": "Considering that she had little time은 시간이 거의 없었다는 점을 고려하면이라는 관점절입니다. that절이 고려할 내용을 나타냅니다."
+    },
+    {
+      "id": "d52t-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "일반적으로 말하면 규칙적으로 복습하는 학생들이 더 오래 기억한다.",
+      "correctWords": [
+        "Generally",
+        "speaking",
+        "students",
+        "who",
+        "review",
+        "regularly",
+        "remember",
+        "longer"
+      ],
+      "distractors": [
+        "If",
+        "Because",
+        "which"
+      ],
+      "explanation": "Generally speaking은 일반적으로 말하면이라는 관용 표현이고, who review regularly가 students를 설명합니다."
+    },
+    {
+      "id": "d52t-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "눈을 감은 채 미나는 선생님이 규칙을 설명하는 것을 들었다.",
+      "correctWords": [
+        "With",
+        "her",
+        "eyes",
+        "closed",
+        "Mina",
+        "heard",
+        "the",
+        "teacher",
+        "explain",
+        "the",
+        "rule"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "After"
+      ],
+      "explanation": "with her eyes closed에서 her eyes가 감긴 상태입니다. heard the teacher explain은 지각동사 뒤 목적어와 동사원형 구조입니다."
+    },
+    {
+      "id": "d52t-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리를 도와줄 사람이 없어서 우리는 스스로 문제를 풀기로 했다.",
+      "correctWords": [
+        "There",
+        "being",
+        "no",
+        "one",
+        "to",
+        "help",
+        "us",
+        "we",
+        "decided",
+        "to",
+        "solve",
+        "the",
+        "problem",
+        "ourselves"
+      ],
+      "distractors": [
+        "It",
+        "Because",
+        "When"
+      ],
+      "explanation": "There being no one to help us가 도와줄 사람이 없다는 이유를 나타냅니다. to help us가 no one을 설명하고 to solve는 결정한 행동입니다."
+    },
+    {
+      "id": "d52t-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "모든 것을 고려하면 우리가 머물렀던 장소는 생각보다 나았다.",
+      "correctWords": [
+        "All",
+        "things",
+        "considered",
+        "the",
+        "place",
+        "where",
+        "we",
+        "stayed",
+        "was",
+        "better",
+        "than",
+        "we",
+        "expected"
+      ],
+      "distractors": [
+        "Considering",
+        "Because",
+        "which"
+      ],
+      "explanation": "All things considered는 모든 것을 고려하면이라는 관용적 독립분사 표현입니다. where we stayed가 the place를 설명합니다."
+    },
+    {
+      "id": "d52t-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날씨가 추워서 우리는 안에 머물렀다.",
+      "correctWords": [
+        "The",
+        "weather",
+        "being",
+        "cold",
+        "we",
+        "stayed",
+        "inside"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "After"
+      ],
+      "explanation": "The weather가 being cold의 자체 주어인 독립분사구문입니다. 추운 날씨를 배경으로 we stayed inside가 이어집니다."
+    },
+    {
+      "id": "d52t-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "일이 끝난 뒤 우리는 집에 갔다.",
+      "correctWords": [
+        "The",
+        "work",
+        "completed",
+        "we",
+        "went",
+        "home"
+      ],
+      "distractors": [
+        "Completing",
+        "Because",
+        "After"
+      ],
+      "explanation": "The work가 completed의 의미상 주어이고, 일이 끝난 상태를 배경으로 we went home이 이어집니다."
+    },
+    {
+      "id": "d52t-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "일요일이어서 대부분의 가게가 문을 닫았다.",
+      "correctWords": [
+        "It",
+        "being",
+        "Sunday",
+        "most",
+        "stores",
+        "were",
+        "closed"
+      ],
+      "distractors": [
+        "There",
+        "Because",
+        "When"
+      ],
+      "explanation": "It이 being Sunday의 주어인 독립분사구문입니다. 일요일이라는 배경 때문에 most stores were closed가 이어집니다."
+    },
+    {
+      "id": "d52t-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "창문이 닫힌 채 방이 따뜻해졌다.",
+      "correctWords": [
+        "With",
+        "the",
+        "windows",
+        "closed",
+        "the",
+        "room",
+        "became",
+        "warm"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "After"
+      ],
+      "explanation": "with the windows closed에서 windows가 닫힌 대상이고 closed가 그 상태를 나타냅니다. the room became warm이 주절입니다."
+    },
+    {
+      "id": "d52t-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아이들이 밖에서 노는 가운데 나는 일을 끝냈다.",
+      "correctWords": [
+        "With",
+        "the",
+        "children",
+        "playing",
+        "outside",
+        "I",
+        "finished",
+        "my",
+        "work"
+      ],
+      "distractors": [
+        "Because",
+        "While",
+        "When"
+      ],
+      "explanation": "with the children playing에서 children이 playing의 주체입니다. 아이들이 노는 동안 I finished my work가 이루어집니다."
+    },
+    {
+      "id": "d52t-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "엄밀히 말하면 이 답은 정확하지 않다.",
+      "correctWords": [
+        "Strictly",
+        "speaking",
+        "this",
+        "answer",
+        "is",
+        "not",
+        "correct"
+      ],
+      "distractors": [
+        "Spoken",
+        "Because",
+        "When"
+      ],
+      "explanation": "Strictly speaking은 엄밀히 말하면이라는 관용적인 관점 표현입니다. 뒤의 this answer is not correct가 판단 내용입니다."
+    },
+    {
+      "id": "d52t-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "햇빛이 밝게 비치는 가운데 우리는 밖에서 점심을 먹었다.",
+      "correctWords": [
+        "With",
+        "the",
+        "sun",
+        "shining",
+        "brightly",
+        "we",
+        "ate",
+        "lunch",
+        "outside"
+      ],
+      "distractors": [
+        "Because",
+        "When",
+        "After"
+      ],
+      "explanation": "with the sun shining brightly에서 the sun이 shining의 주체입니다. 햇빛이 비치는 동반 상황과 we ate lunch outside를 연결합니다."
+    },
+    {
+      "id": "d52t-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날씨가 허락한다면 우리는 밖에서 점심을 먹을 것이다.",
+      "correctWords": [
+        "Weather",
+        "permitting",
+        "we",
+        "will",
+        "eat",
+        "lunch",
+        "outside"
+      ],
+      "distractors": [
+        "Permitted",
+        "If",
+        "When"
+      ],
+      "explanation": "Weather permitting에서 weather가 permitting의 주어입니다. 날씨가 허락한다는 조건을 we will eat lunch outside와 연결합니다."
+    },
+    {
+      "id": "d52t-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "눈을 감은 채 미나는 창가에 앉아 있었다.",
+      "correctWords": [
+        "Mina",
+        "sat",
+        "by",
+        "the",
+        "window",
+        "with",
+        "her",
+        "eyes",
+        "closed"
+      ],
+      "distractors": [
+        "closing",
+        "Because",
+        "When"
+      ],
+      "explanation": "with her eyes closed에서 her eyes가 감긴 상태를 나타냅니다. with 뒤에 명사와 과거분사를 둔 구조입니다."
+    },
+    {
+      "id": "d52t-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "모든 것을 고려하면 그 계획은 괜찮다.",
+      "correctWords": [
+        "All",
+        "things",
+        "considered",
+        "the",
+        "plan",
+        "is",
+        "fine"
+      ],
+      "distractors": [
+        "Considering",
+        "Because",
+        "When"
+      ],
+      "explanation": "All things considered는 모든 사정을 고려하면이라는 관용적 독립분사 표현입니다. the plan is fine이 판단의 내용입니다."
+    }
+  ]
+}

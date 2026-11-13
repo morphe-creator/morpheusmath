@@ -11,9 +11,19 @@
   "introTitle": "墨菲斯学习训练所",
   "start": "开始",
   "mainMathTraining": "运算训练所",
+  "mainMathAdvanced": "数学高等学习所",
+  "mathAdvancedTitle": "数学高等学习所",
   "mainWordTraining": "单词训练所",
+  "mainEnglishMaker": "问题制作所",
   "mainGrammar": "语法学习所",
-  "mainPractice": "实战训练所",
+  "mainPractice": "科学训练所",
+  "mainKoreanTraining": "国语学习所",
+  "koreanGrammarStudio": "国语语法学习所",
+  "koreanGrammarStudioDesc": "用浅显讲解学习音韵、词语、句子和话语，并配有考题型练习",
+  "koreanProblemStudio": "非文学分析室",
+  "koreanProblemStudioDesc": "用已保存的非文学文章练习主题、内容、顺序与插入题",
+  "koreanDataStudio": "数据制作所",
+  "koreanDataStudioDesc": "非文学文章的输入、OCR与AI提取",
   "settings": "设置",
   "vibration": "振动",
   "comingSoonTitle": "准备中",
@@ -27,22 +37,29 @@
   "tabProbability": "概率",
   "tabGeometry": "图形",
   "tabSequences": "数列",
+  "tabMatrices": "矩阵",
+  "tabSets": "集合",
+  "tabCalculus": "微积分",
   "elementary": "小学",
   "middle": "初中",
   "high": "高中",
   "back": "返回",
-  "wordTrainingPlaceholder": "800个小学英语单词 · 按主题分类\n（情感、身体、学校等 — 下一阶段实现）",
+  "wordTrainingPlaceholder": "小学英语单词 · 按词性分类\n（名词、动词、形容词等）",
   "problemCount": "题目数量",
   "quizTotal": "全部",
   "cancel": "取消",
   "quizResult": "结果",
   "gradeLabel": "等级",
   "gradeSelectionHint": "← 选择年级",
+  "mathStarGradeNoConsumeHint": "S或A等级不消耗星星。",
+  "hideTutorial": "隐藏教程",
   "scoreCheck": "查看分数",
   "bestScoresTitle": "{grade} 最高分数",
   "@bestScoresTitle": {
     "placeholders": {
-      "grade": {"type": "String"}
+      "grade": {
+        "type": "String"
+      }
     }
   },
   "noScoreYet": "暂无记录",
@@ -61,6 +78,9 @@
   "scratchPad": "草稿",
   "scratchPadExpandHint": "向下拖动扩展空间",
   "quizGraphTab": "图表",
+  "quizDiagramTab": "图形",
+  "quizReferenceGraphTab": "参考图表",
+  "quizReferenceDiagramTab": "参考图形",
   "penTool": "笔",
   "eraserTool": "橡皮",
   "correct": "正确!",
@@ -72,14 +92,20 @@
   "sGradeTime": "S {seconds}秒 · 间隔 {step}秒",
   "@sGradeTime": {
     "placeholders": {
-      "seconds": {"type": "String"},
-      "step": {"type": "String"}
+      "seconds": {
+        "type": "String"
+      },
+      "step": {
+        "type": "String"
+      }
     }
   },
   "levelGradingStandard": "时间满分(50): 每题 {seconds} 秒内",
   "@levelGradingStandard": {
     "placeholders": {
-      "seconds": {"type": "String"}
+      "seconds": {
+        "type": "String"
+      }
     }
   },
   "levelGradingNextStep": "等级: 100分 S · 90~99 A · 80~89 B · 80分以下 C",
@@ -96,7 +122,9 @@
   "multipleChoiceHint": "选择选项 (1~{count})",
   "@multipleChoiceHint": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "slopeRankTouchHint": "请点击选项",
@@ -110,31 +138,70 @@
   "answerInkRecognizing": "识别中…",
   "answerKeypadMode": "手写模式",
   "wordSelectTheme": "选择主题",
+  "wordViewWordList": "查看单词",
   "wordThemeWordCount": "{count}个单词",
   "@wordThemeWordCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordModeStudy": "学习",
   "wordModeTest": "测试",
   "wordModeStudyHint": "闪现释义/拼写后，从相似选项中选择",
   "wordModeTestHint": "看中文释义，选择英文单词",
+  "wordClozeStudyHint": "通过例句和释义学习单词",
+  "wordClozeTestHint": "在例句空格处手写英文单词",
+  "wordVocabModeLabel": "记忆范围",
+  "wordClozeQuizPrompt": "请手写填入空格处的单词",
+  "wordClozeInkUnavailable": "此设备不支持手写输入",
+  "wordClozeCorrectAnswer": "正确答案",
+  "wordClozeSubmitAnswer": "提交答案",
+  "wordClozeShowTranslation": "显示译文",
+  "wordClozeHideTranslation": "隐藏译文",
+  "wordAnswerLetterCount": "答案 {count} 个字母",
+  "@wordAnswerLetterCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordTestFormatLabel": "测试方式",
+  "wordTestSubjectiveHint": "在例句空格处手写英文单词",
+  "wordTestMcHint": "根据中文释义从四个选项中选择英文单词",
+  "wordMcChoicesShort": "选项不足，无法组成四选一",
   "wordCountLabel": "单词数",
+  "wordAllWordsChip": "全部单词",
+  "wordAllWordsTotal": "全部 {count} 个",
+  "@wordAllWordsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "wordStudyLearnTitle": "学习 — 选释义",
   "wordStudyRecallTitle": "学习 — 选英文",
   "wordStudyProgress": "学习 {current}/{total}",
   "@wordStudyProgress": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordStudyComplete": "学习完成",
   "wordStudyFinishedMessage": "已完成 {count} 个单词的学习",
   "@wordStudyFinishedMessage": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordStudyWaitChoices": "闪动结束后显示选项",
@@ -147,8 +214,12 @@
   "wordCorrectCount": "正确: {count}/{total}",
   "@wordCorrectCount": {
     "placeholders": {
-      "count": {"type": "int"},
-      "total": {"type": "int"}
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolTitle": "错题汇总",
@@ -156,7 +227,9 @@
   "wordWrongPoolCount": "错题 {count}个",
   "@wordWrongPoolCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolEmptyHint": "主题测验中答错的单词会显示在这里",
@@ -168,22 +241,32 @@
   "wordWrongPoolStreakCount": "连续 {current}/{total}",
   "@wordWrongPoolStreakCount": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolRemoved": "已从错题中移除",
   "wordWrongPoolProgress": "错题 {current}/{total}",
   "@wordWrongPoolProgress": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "mathWrongPoolButton": "错题本({count})",
   "@mathWrongPoolButton": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "mathWrongPoolTitle": "错题本",
@@ -191,7 +274,9 @@
   "mathWrongPoolNeedMore": "错题本需满{min}题才能练习",
   "@mathWrongPoolNeedMore": {
     "placeholders": {
-      "min": {"type": "int"}
+      "min": {
+        "type": "int"
+      }
     }
   },
   "categoryAddition": "加法",
@@ -202,19 +287,21 @@
   "categoryBasicEquation": "基础方程",
   "categoryDistributiveEquation": "分配·分数",
   "categoryFractionEquation": "分式方程",
-  "categorySystemEquation": "方程组",
+  "categorySystemEquation": "联立一次方程",
   "categoryCountingPrinciple": "和·积法则",
   "categoryPermutation": "排列",
+  "categoryCombination": "组合",
   "categoryCoordinatePlane": "坐标平面",
   "categoryLinearFunction": "一次函数",
+  "categoryQuadraticFunction": "二次函数",
   "sequenceA1dHint": "输入 a₁ 后点 [输入] → 再输入 d",
   "sequenceA1dFieldA1": "a₁ (首项)",
   "sequenceA1dFieldD": "d (公差)",
   "sequenceA1dConfirm": "输入",
-  "sequenceSumEvenHint": "按 ① 首项+末项 → ② 相同和的对数 → ③ 积(和) 顺序输入",
+  "sequenceSumEvenHint": "点选方框输入 · 三项填完后确认",
   "sequenceSumEvenFieldEnds": "首项+末项",
   "sequenceSumEvenFieldPairs": "相同和的对数",
-  "sequenceSumEvenFieldTotal": "和",
+  "sequenceSumEvenFieldTotal": "数列和",
   "categoryArithmeticSequence": "等差数列",
   "categoryLineSegmentRay": "线段·射线·直线",
   "categorySegmentDistance": "两点距离",
@@ -228,8 +315,900 @@
   "answerPrefixHint": "答案：在 {prefix} 后输入",
   "@answerPrefixHint": {
     "placeholders": {
-      "prefix": {"type": "String"}
+      "prefix": {
+        "type": "String"
+      }
     }
   },
-  "errorPageNotFound": "找不到页面: {path}"
+  "errorPageNotFound": "找不到页面: {path}",
+  "on": "开",
+  "off": "关",
+  "close": "关闭",
+  "save": "保存",
+  "delete": "删除",
+  "generate": "生成",
+  "skip": "跳过",
+  "enter": "进入",
+  "apply": "应用",
+  "done": "完成",
+  "hint": "提示",
+  "explanation": "解析",
+  "problem": "题目",
+  "options": "选项",
+  "checkAnswer": "核对答案",
+  "backToStudio": "返回制作室",
+  "fontSize": "字体大小",
+  "settingsBackgroundMusic": "背景音乐",
+  "settingsSoundEffects": "音效（对/错）",
+  "settingsGeminiNotConfigured": "Gemini：未配置",
+  "settingsGeminiConfigured": "Gemini：...{suffix}",
+  "@settingsGeminiConfigured": {
+    "placeholders": {
+      "suffix": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsCloudAiApiKeyTitle": "Cloud AI API 密钥（英语题制作室）",
+  "settingsCloudAiApiKeySubtitle": "Gemini（默认）/ OpenAI（GPT）/ xAI（Grok）。可随时切换",
+  "settingsCloudAiManageButton": "AI 密钥输入 / 管理 / 测试",
+  "englishMakerTitle": "英语题制作室",
+  "englishMakerProblemStudio": "题目制作室",
+  "englishMakerProblemStudioDesc": "用已保存文章生成多种题型",
+  "englishMakerDataStudio": "题目数据制作室",
+  "englishMakerDataStudioDesc": "输入新文章或通过 OCR 添加数据",
+  "englishMakerHint": "制作文章生成题目，或添加新文章。",
+  "problemProductionTitle": "题目制作室",
+  "problemProductionMultiSelect": "题目制作室（已选 {count}）",
+  "@problemProductionMultiSelect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practicalExamPractice": "实战综合练习",
+  "retryWrongOnly": "只重做错题",
+  "retryWrongButton": "错题重做（{count}）",
+  "@retryWrongButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examSelectPassageRequired": "请至少选择一篇文章纳入考试。",
+  "examNoQuestionsAvailable": "没有可出题目。请检查各文章的 AI 数据库和句子数。",
+  "examPartialQuestionsIssued": "请求 {requested} 题，实际出 {actual} 题。（每篇限制）",
+  "@examPartialQuestionsIssued": {
+    "placeholders": {
+      "requested": {
+        "type": "int"
+      },
+      "actual": {
+        "type": "int"
+      }
+    }
+  },
+  "wrongNoteEmpty": "错题本中没有保存的题目。",
+  "clearWrongNote": "清空错题本",
+  "clearWrongNoteTitle": "清空错题本",
+  "clearWrongNoteConfirm": "要删除全部 {count} 道错题吗？",
+  "@clearWrongNoteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearWrongNoteDone": "错题本已清空。",
+  "examSheetCustomizeTitle": "试卷制作（自定义）",
+  "examSheetSelectedPassages": "已选 {count} 篇文章",
+  "@examSheetSelectedPassages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sentenceCount": "{count} 句",
+  "@sentenceCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supplementaryLabel": "附加",
+  "examSheetLayoutTwoColumn": "版式：试卷风格（双栏）",
+  "examSheetLayoutTwoColumnDesc": "每页左右双栏。请在 Word 中打开预览。",
+  "generateWordExamSheet": "生成 Word 试卷",
+  "examSheetGenerated": "Word 试卷已生成：{filename}",
+  "@examSheetGenerated": {
+    "placeholders": {
+      "filename": {
+        "type": "String"
+      }
+    }
+  },
+  "examSheetGenerateFailed": "试卷生成失败：{error}",
+  "@examSheetGenerateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "passageDeleteTitle": "删除文章",
+  "passageDeleteConfirm": "删除「{title}」？删除后无法恢复。",
+  "@passageDeleteConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "passageDeleted": "已删除「{title}」。",
+  "@passageDeleted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "examSheetWordButton": "试卷制作（Word）",
+  "multiSelectEnd": "退出多选",
+  "multiSelectStart": "多选（试卷）",
+  "clearSelection": "取消选择",
+  "examSelectPassagesHint": "请选择要加入考试的文章。",
+  "savedPassagesHeader": "已保存文章",
+  "noSavedPassages": "尚无保存文章。\n请在数据制作室添加。",
+  "selectionComplete": "选择完成",
+  "practicalExam": "实战考试",
+  "problemProductionFooter": "多选→Word 试卷 · 右下角「实战考试」·「错题重做」",
+  "passageProductionLaunchTitle": "开始文章制作",
+  "passageProductionLaunchButton": "制作文章",
+  "passageAiDataCount": "AI 数据 {count} 种",
+  "@passageAiDataCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passageNoAiData": "无 AI 数据",
+  "passageProductionLaunchDesc": "可用此文章制作并保存多种英语题。",
+  "availableProductionTypes": "可制作类型",
+  "typeReorder": "句子排序",
+  "typeWordArrangement": "组词成句",
+  "typeInsertion": "句子插入",
+  "typeVocabReinforcement": "词汇强化",
+  "typeAiProblem": "AI 题目",
+  "typePassageAnalysis": "文章分析",
+  "practicalExamCountTitle": "选择题数",
+  "practicalExamCountSubtitle": "已选 {passageCount} 篇 · 最多 {max} 题（每篇 {perPassage}）",
+  "@practicalExamCountSubtitle": {
+    "placeholders": {
+      "passageCount": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      },
+      "perPassage": {
+        "type": "int"
+      }
+    }
+  },
+  "practicalExamCountPrompt": "请选择题数。",
+  "practicalExamCountOption": "{n} 题",
+  "@practicalExamCountOption": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeQuizLaunchTitle": "综合题型出题设置",
+  "compositeQuizLaunchBody": "选择题型和题数。\n仅混合所选题型出题。",
+  "compositeTypeAvailableWithAi": "可用 {count} 个 · AI DB",
+  "@compositeTypeAvailableWithAi": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeTypeUnavailable": "无可用题目",
+  "compositeQuizTotalQuestions": "共出 {total} 题",
+  "@compositeQuizTotalQuestions": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeQuizLaunchButton": "出 {total} 题",
+  "@compositeQuizLaunchButton": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "englishLearningSettingsTitle": "学习设置",
+  "dataProductionTitle": "题目数据制作室",
+  "passageEnterContentRequired": "请输入文章内容。",
+  "passageSaveComplete": "文章已保存：{title}",
+  "@passageSaveComplete": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "passageSave": "保存文章",
+  "passageSaving": "保存中…",
+  "newPassageInputHeader": "新文章（标题 + 正文）",
+  "passageTitleLabel": "文章标题（可选）",
+  "passageContentLabel": "文章正文",
+  "passageContentHint": "输入英语文章或使用 OCR / AI 提取",
+  "ocrRecognizing": "OCR 识别中…",
+  "ocrCompleteCheckAndSave": "OCR 完成。请核对后保存。",
+  "ocrFailed": "OCR 失败：{error}",
+  "@ocrFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "captureWithCamera": "用相机拍摄",
+  "selectFromGallery": "从相册选择",
+  "aiRequestAttemptProgress": "第 {attempt} / {maxAttempts} 次尝试",
+  "@aiRequestAttemptProgress": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "maxAttempts": {
+        "type": "int"
+      }
+    }
+  },
+  "aiRequestPreparing": "准备中",
+  "aiRequestGenerationStatus": "生成状态",
+  "aiRequestRetryHint": "仅对缺失项向 AI 重试。",
+  "cloudAiErrorRateLimitTitle": "请求过多",
+  "cloudAiErrorRateLimitMessage": "{actionPrefix}{provider} 因请求过多已暂停。\n\n请等待 30 秒至 1 分钟后重试。",
+  "@cloudAiErrorRateLimitMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorRateLimitHint": "同一篇文章建议逐一生成题型。",
+  "cloudAiErrorQuotaTitle": "超出使用限额",
+  "cloudAiErrorQuotaMessage": "{actionPrefix}{provider} 免费/每日配额已满。\n\n请在控制台查看或稍后重试。",
+  "@cloudAiErrorQuotaMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorQuotaHintGemini": "请在设置中检查 API 密钥，并在 aistudio.google.com 查看用量。",
+  "cloudAiErrorQuotaHintOther": "请在设置中检查 API 密钥和计费/额度。",
+  "cloudAiErrorAuthTitle": "API 密钥认证失败",
+  "cloudAiErrorAuthMessage": "{actionPrefix}{provider} API 密钥无效或无权限。\n\n请在设置中重新粘贴并运行「测试」。",
+  "@cloudAiErrorAuthMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorAuthHintGemini": "请使用 Google AI Studio 个人 API 密钥（以 AQ. 开头），而非 Vertex AI。",
+  "cloudAiErrorModelNotFoundTitle": "未找到 AI 模型",
+  "cloudAiErrorModelNotFoundMessage": "{actionPrefix}模型（如 gemini-2.5-flash）在 {provider} 上不可用。",
+  "@cloudAiErrorModelNotFoundMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorModelNotFoundHint": "请稍后重试，或在设置中切换提供商（OpenAI/Grok）。",
+  "cloudAiErrorNetworkTitle": "网络连接错误",
+  "cloudAiErrorNetworkMessage": "{actionPrefix}网络不稳定或无法连接 {provider}。",
+  "@cloudAiErrorNetworkMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorEmptyResponseTitle": "AI 响应为空",
+  "cloudAiErrorEmptyResponseMessage": "{actionPrefix}{provider} 未返回结果。",
+  "@cloudAiErrorEmptyResponseMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorServerTitle": "AI 服务器临时错误",
+  "cloudAiErrorServerMessage": "{actionPrefix}{provider} 出现临时问题。",
+  "@cloudAiErrorServerMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorGenericTitle": "AI 请求失败",
+  "cloudAiErrorGenericMessage": "{actionPrefix}{provider} 请求未完成。",
+  "@cloudAiErrorGenericMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorGenericHint": "若持续出现，请在设置中运行密钥测试。",
+  "questionProgress": "第 {current} / {total} 题",
+  "@questionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "presentedSentence": "给定句子",
+  "passageLabelDefault": "文章（Passage）",
+  "correctAnswerNumber": "答案：第 {index} 项",
+  "@correctAnswerNumber": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "quizCompleteTitle": "{title} 完成",
+  "@quizCompleteTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "quizCompleteMessage": "您已查看全部 {total} 题的答案与解析。",
+  "@quizCompleteMessage": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultTitle": "{subtitle} 结果",
+  "@examResultTitle": {
+    "placeholders": {
+      "subtitle": {
+        "type": "String"
+      }
+    }
+  },
+  "scorePoints": "{score} 分",
+  "@scorePoints": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "totalProblems": "总题数",
+  "correctProblems": "答对",
+  "accuracy": "正确率",
+  "elapsedTime": "用时",
+  "andMoreCount": "另有 {count} 题…",
+  "@andMoreCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "correctColon": "答案：",
+  "myChoiceColon": "你的选择：",
+  "resultReport": "成绩报告",
+  "saveToWrongNote": "保存到错题本",
+  "savedToWrongNote": "已保存到错题本。",
+  "passageProductionTitle": "文章制作 — {title}",
+  "@passageProductionTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "autoTranslate": "自动翻译",
+  "saveTranslation": "保存翻译",
+  "passageAndTranslation": "文章与译文",
+  "selectProblemTypeDb": "题型选择",
+  "selectProblemTypeNotGenerated": "题型选择 [未生成]",
+  "passageAnalysisAiDb": "文章分析 (AI)",
+  "passageAnalysisAiNotGenerated": "文章分析 (AI) [未生成]",
+  "analysisDifficulty": "分析难度",
+  "dbEdit": "编辑 DB",
+  "problemTypeSelectTitle": "选择题型",
+  "compositeType": "综合题型",
+  "aiGenerate": "AI 生成",
+  "aiGenerateConfirmTitle": "确认 AI 生成",
+  "translationSaved": "翻译已保存。",
+  "autoTranslateComplete": "自动翻译完成并已保存。可按需修改。",
+  "autoTranslateFailed": "自动翻译失败：{error}",
+  "@autoTranslateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mlKitTranslating": "ML Kit 翻译中…",
+  "aiTranslating": "AI 翻译中…",
+  "reorderMinSentences": "句子排序至少需要 4 句。",
+  "insertionMinSentences": "句子插入至少需要 5 句。",
+  "noAiProblemData": "没有已保存的 AI 题目数据。请先生成 AI 题型。",
+  "passageAnalysisTitle": "文章分析 (AI)",
+  "passageMemorizationTitle": "文章背诵练习室",
+  "passageLearning": "文章学习",
+  "passageMemorization": "文章背诵",
+  "vocabReinforcementTitle": "词汇强化",
+  "englishTrainingTitle": "英语训练室",
+  "aiGenerateConfirmMessage": "用 AI 生成「{typeLabel}」？\n\n完成后将保存到数据库并显示绿色边框。",
+  "@aiGenerateConfirmMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "enterConfirmTitle": "进入确认",
+  "enterConfirmAnalysisScreen": "文章分析界面",
+  "enterConfirmQuizScreen": "答题界面",
+  "enterConfirmMessage": "使用数据库中已保存的「{typeLabel}」数据\n进入{dest}？",
+  "@enterConfirmMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      },
+      "dest": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationCompleteTitle": "生成完成",
+  "aiGenerationCompleteMessage": "「{typeLabel}」已由 AI 生成并保存到数据库。\n\n{enterHint}",
+  "@aiGenerationCompleteMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      },
+      "enterHint": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationCompleteHintAnalysis": "点击文章分析 (AI) 的绿色 [DB] 边框\n可选择学习或背诵。",
+  "aiGenerationCompleteHintProblem": "在题型选择中点击绿色 [DB] 项即可进入。",
+  "aiGenerationCompleteEnterPrompt": "「{typeLabel}」已生成完成。\n是否立即开始做题？",
+  "@aiGenerationCompleteEnterPrompt": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationEnterLater": "稍后",
+  "aiGenerationEnterNow": "立即开始",
+  "aiProblemTypeDialogTitle": "AI 题型",
+  "aiProblemTypeDialogBody": "选择 AI 题型。\n\n• 黄框 [未生成]：点击确认后 AI 生成题目\n• 绿框 [DB]：点击确认后打开已保存题目",
+  "selectType": "选择类型",
+  "passageAnalysisUsageTitle": "文章分析用法",
+  "passageAnalysisUsageBody": "如何使用已保存的文章分析数据库？\n\n• 文章学习：在 AI 分析界面查看词汇、语法、直译、摘要\n• 文章背诵：基于直译的背诵练习",
+  "noMemorizationSentences": "没有可背诵的句子。",
+  "typeTitleFindingAi": "找标题 (AI)",
+  "typeGrammarErrorAi": "找语法错误 (AI)",
+  "typeContentMatchKoAi": "内容一致（韩语）(AI)",
+  "typeContentMatchEnAi": "内容一致（英语）(AI)",
+  "typeVocabTransformAi": "词汇变形 (AI)",
+  "typeAiVocabReinforcement": "AI 词汇强化",
+  "statusDbSuffix": "  [DB]",
+  "statusNotGeneratedSuffix": "  [未生成]",
+  "dbEditModeTitle": "数据库编辑模式",
+  "dbEditModeSubtitle": "开启后，点击已保存的 AI 数据库（绿）经确认后打开编辑界面。（最多 50 项）",
+  "compositeTypeMixDesc": "选择题型和题数，混合 AI 与基本题型出题。",
+  "compositeTypeNoProblemsDesc": "没有可出题目。（需 2 句以上或 AI 数据库）",
+  "aiProblemTypesHeader": "AI 生成题型（数据库状态）",
+  "aiBulkGenerateButton": "批量生成 AI 题型",
+  "aiBulkGenerateButtonPending": "批量生成 AI 题型（{count}个）",
+  "@aiBulkGenerateButtonPending": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "aiBulkGenerateSubtitle": "一次性生成所有未生成的 AI 题型。（每个题型 2 星）",
+  "aiBulkGenerateAllDone": "所有 AI 题型已生成。",
+  "aiBulkGenerateConfirmTitle": "批量生成 AI 题型",
+  "aiBulkGenerateConfirmBody": "将生成以下 {count} 个题型。\n消耗 {stars} 颗星。\n\n{typeList}",
+  "@aiBulkGenerateConfirmBody": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "stars": { "type": "int" },
+      "typeList": { "type": "String" }
+    }
+  },
+  "aiBulkGenerateProgress": "{current}/{total} — 正在生成 {typeName}…",
+  "@aiBulkGenerateProgress": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" },
+      "typeName": { "type": "String" }
+    }
+  },
+  "aiBulkGenerateComplete": "批量生成完成：成功 {succeeded} 个，失败 {failed} 个",
+  "@aiBulkGenerateComplete": {
+    "placeholders": {
+      "succeeded": { "type": "int" },
+      "failed": { "type": "int" }
+    }
+  },
+  "aiBulkGenerateActionLabel": "AI 题型批量生成",
+  "basicProblemTypesHeader": "基本题型",
+  "typeTitleFindingDesc": "合适/不合适标题 + 理由。有数据库可复用/编辑。",
+  "typeGrammarErrorDesc": "选 5 个长句 → 10 个变形池 → 连续文章（最多 10 句）+ 5 选 1（错误句）。",
+  "typeContentMatchKoDesc": "选择与文章一致/不一致的韩语句子（correct/incorrect + 解析）。最多 50。",
+  "typeContentMatchEnDesc": "选择与文章一致/不一致的英语句子。最多 50。",
+  "typeVocabTransformDesc": "逐句同义/反义变形数据库 → 连续文章（最多 8 句）下划线 5 选 1（高考风格）。",
+  "typeAiVocabReinforcementDesc": "AI 提取单词及同义/反义词，选择后保存（关联文章单词本）",
+  "typeReorderDesc": "给出 4 句 · 5 选 1 排序（生产数据）",
+  "typeWordArrangementDesc": "排列单词卡完成句子",
+  "typeInsertionDesc": "给定句子 → 找 (1)~(5) 插入位置",
+  "typeVocabReinforcementDesc": "按词性选词 + ML Kit 释义（显式 ML 按钮）",
+  "dbEditEntryTitle": "进入数据库编辑",
+  "dbEditEntryMessage": "在编辑界面打开已保存的「{screenTitle}」？\n\n可编辑、删除、AI 追加生成。更改将保存到数据库。",
+  "@dbEditEntryMessage": {
+    "placeholders": {
+      "screenTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "openEditScreen": "打开编辑界面",
+  "dbEditSaved": "已保存 {screenTitle} 数据库编辑。",
+  "@dbEditSaved": {
+    "placeholders": {
+      "screenTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDataViewTitle": "查看 AI 生成数据\n文章：{title}",
+  "@aiDataViewTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDataItemsSaved": "已保存 {count} 项",
+  "@aiDataItemsSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiDataResetAll": "全部重置",
+  "aiDataResetComplete": "AI 数据已全部重置。",
+  "noCompositeProblems": "没有可用于综合出题的题目。请生成 AI 题型或检查句子数。",
+  "vocabTransformDbNeededTitle": "需要词汇变形数据库",
+  "vocabTransformDbNeededMessage": "没有词汇变形题目数据库。\n先用 AI 生成逐句变形数据？",
+  "noProblemsForSelectedTypes": "所选题型没有可用题目。",
+  "aiVocabSelectTitle": "AI 词汇强化 — 选词 ({difficulty})",
+  "@aiVocabSelectTitle": {
+    "placeholders": {
+      "difficulty": {
+        "type": "String"
+      }
+    }
+  },
+  "essentialVocab": "必备词汇",
+  "synonymLabel": "同义词",
+  "antonymLabel": "反义词",
+  "noneLabel": "无",
+  "aiVocabSaveCompleteTitle": "保存完成",
+  "aiVocabSaveCompleteMessage": "AI 词汇已保存。\n返回文章制作还是前往生成的单词本？",
+  "backToPassageProduction": "返回文章制作",
+  "goToGeneratedWordbook": "前往生成的单词本",
+  "saveWithCounts": "保存（必备 {mainCount} + 相关 {relatedCount}）",
+  "@saveWithCounts": {
+    "placeholders": {
+      "mainCount": {
+        "type": "int"
+      },
+      "relatedCount": {
+        "type": "int"
+      }
+    }
+  },
+  "oneLineKoreanTranslation": "一行韩语译文",
+  "oneLineKoreanHint": "自动翻译或手动输入",
+  "productionFooterHint": "※ 编辑逐行译文 · 在弹窗中选择题型",
+  "problemPrintTesting": "题目打印 (testing) — Word(.docx) 双栏试卷",
+  "passageLabelFallback": "文章",
+  "wordbookSaveSuccess": "「{themeTitle}」已保存到我的单词本。（必备 + 所选同义/反义）",
+  "@wordbookSaveSuccess": {
+    "placeholders": {
+      "themeTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "wordbookSaveFailed": "单词本保存失败：{error}",
+  "@wordbookSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mlKitTranslateFailed": "ML Kit 句子翻译失败：{error}",
+  "@mlKitTranslateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "exportNoAiData": "没有可导出的 AI 题目数据。请先生成/保存题型。",
+  "exportShareText": "英语题集：{title}",
+  "@exportShareText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "exportShareSubject": "英语题集 — {title}",
+  "@exportShareSubject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWordReady": "Word 文件已可分享/保存：{filename}",
+  "@exportWordReady": {
+    "placeholders": {
+      "filename": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWordFailed": "Word 导出失败：{error}",
+  "@exportWordFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "passageAnalysisPartialGenerate": "文章分析（仅 AI 生成缺失部分）",
+  "passageAnalysisShort": "文章分析",
+  "optionsInsertionSentence": "选项（要插入的句子）",
+  "passageLabelGrammar": "文章（连续句·最多10句）",
+  "passageLabelInsertion": "文章（插入位置）",
+  "passageLabelVocabTransform": "文章（下划线词汇变形·最多8句）",
+  "givenWords": "给定单词",
+  "correctAnswerWithCaption": "答案：第 {index} 项 {caption}",
+  "@correctAnswerWithCaption": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "caption": {
+        "type": "String"
+      }
+    }
+  },
+  "questionNumberAndType": "第 {index} 题 · {type}",
+  "@questionNumberAndType": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "shopTab": "商店",
+  "shopTitle": "星星商店",
+  "shopMyStars": "持有星星",
+  "shopStarCount": "{count}个",
+  "@shopStarCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shopBuyStars": "购买星星",
+  "shopWatchAd": "观看广告获得星星",
+  "shopBuy": "购买",
+  "shopPricePerStar": "每颗约{price}韩元",
+  "@shopPricePerStar": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopPurchaseConfirmTitle": "购买星星",
+  "shopPurchaseConfirmBody": "以{price}购买{stars}颗星星？\n（将打开商店应用内购买）",
+  "@shopPurchaseConfirmBody": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPurchaseSuccess": "已获得{granted}颗星星！（持有：{balance}颗）",
+  "@shopPurchaseSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "shopIapSectionHint": "以下购买使用 Google Play / App Store 应用内购买。",
+  "shopIapProcessing": "正在处理支付…",
+  "shopIapReadyNotice": "应用内购买已就绪。需在商店控制台注册商品。",
+  "shopIapUnavailable": "此设备无法使用商店支付，请使用测试充值。",
+  "shopIapProductNotFound": "商店中未找到该商品，请检查 Play Console 商品 ID。",
+  "shopIapCanceled": "已取消购买。",
+  "shopIapFailed": "购买失败，请稍后重试。",
+  "shopStorePriceHint": "商店价格",
+  "shopTestChargeTitle": "测试充值星星",
+  "shopTestChargeHint": "无需支付即可发放星星。仅用于开发/内部测试，正式版可关闭。",
+  "shopTestChargeButton": "+{amount} 测试",
+  "@shopTestChargeButton": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "shopTestChargeLoading": "测试充值中…",
+  "shopTestChargeSuccess": "测试获得{granted}颗星星！（持有：{balance}颗）",
+  "@shopTestChargeSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "shopTestChargeDisabled": "测试充值已关闭。",
+  "shopAdDescription": "观看短广告可获得{stars}颗星星。",
+  "@shopAdDescription": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "shopAdRemaining": "今日剩余：{remaining}/{max}次",
+  "@shopAdRemaining": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "shopWatchAdButton": "观看广告",
+  "shopAdDailyLimit": "今日广告观看次数已用完，请明天再试。",
+  "shopAdRewardSuccess": "获得{granted}颗星星！（持有：{balance}颗，今日剩余{remaining}次）",
+  "@shopAdRewardSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "shopFutureUseHint": "星星将用于英语语篇分析等高级功能。",
+  "shopBetaPaymentNotice": "星星套餐使用商店应用内购买。免费测试请使用下方独立区块。",
+  "shopAdmobNotice": "观看广告奖励由 AdMob 激励广告提供。（当前使用测试广告 ID）",
+  "shopAdSimulatedNotice": "此设备无法使用 AdMob，将通过开发模拟发放星星。",
+  "shopAdLoading": "正在加载广告…",
+  "shopAdLoadFailed": "无法加载广告，请检查网络后重试。",
+  "shopAdDismissed": "需完整观看广告才能获得星星。",
+  "shopAdNotSupported": "此设备不支持观看广告。",
+  "googleAccountTitle": "Google 账号",
+  "googleAccountNotLinked": "未关联",
+  "googleAccountSettingsHint": "关联账号后可更安全地使用商店与广告奖励。",
+  "googleSignIn": "使用 Google 登录",
+  "googleSignOut": "解除关联",
+  "googleSignInLoading": "正在通过 Google 登录…",
+  "googleSignInSuccess": "已关联为 {name}。",
+  "@googleSignInSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "googleSignInFailed": "Google 登录失败，请检查网络与 Google Play 服务。",
+  "googleSignOutSuccess": "已解除 Google 账号关联。",
+  "settingsAboutTitle": "应用信息",
+  "settingsAppVersion": "版本 {version}",
+  "@settingsAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSupportEmail": "客户支持",
+  "settingsSupportEmailPending": "准备中（未设置邮箱）",
+  "settingsPrivacyPolicy": "隐私政策",
+  "settingsTermsOfService": "服务条款",
+  "settingsPolicyPending": "文档准备中",
+  "settingsPolicyOpenFailed": "无法打开链接"
 }

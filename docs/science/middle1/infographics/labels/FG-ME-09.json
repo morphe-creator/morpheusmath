@@ -1,0 +1,229 @@
+{
+ "figureId": "FG-ME-09",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "가  책상 위의 책",
+   "x": 0.175,
+   "y": 0.0875,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "책",
+   "x": 0.0875,
+   "y": 0.425,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "받치는 힘\n5 N",
+   "x": 0.2062,
+   "y": 0.2167,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중력\n5 N",
+   "x": 0.2062,
+   "y": 0.3833,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.0413,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘 0 N",
+   "x": 0.175,
+   "y": 0.5792,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동",
+   "x": 0.0413,
+   "y": 0.675,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "계속 정지해 있다",
+   "x": 0.175,
+   "y": 0.8208,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나  얼음 위의 퍽",
+   "x": 0.5,
+   "y": 0.0875,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 속력으로 이동",
+   "x": 0.5188,
+   "y": 0.3167,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수평 방향의\n힘 없음",
+   "x": 0.5,
+   "y": 0.2417,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.3663,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘 0 N",
+   "x": 0.5,
+   "y": 0.5792,
+   "size": 0.0373,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동",
+   "x": 0.3663,
+   "y": 0.675,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 속력으로\n직선 운동을\n계속한다",
+   "x": 0.5,
+   "y": 0.8208,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다  일정한 속력으로\n미는 상자",
+   "x": 0.825,
+   "y": 0.0875,
+   "size": 0.0289,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미는 힘 20 N",
+   "x": 0.6937,
+   "y": 0.225,
+   "size": 0.0299,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력 20 N",
+   "x": 0.6937,
+   "y": 0.275,
+   "size": 0.0299,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.6913,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘 0 N",
+   "x": 0.825,
+   "y": 0.5792,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동",
+   "x": 0.6913,
+   "y": 0.675,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 속력으로\n계속 움직인다",
+   "x": 0.825,
+   "y": 0.8208,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

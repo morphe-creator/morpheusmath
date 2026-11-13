@@ -1,0 +1,901 @@
+{
+  "id": "E-GR-B-04-T",
+  "familyId": "E-GR-B-04",
+  "titleKo": "10 3형식",
+  "subtitleKo": "동사가 필요로 하는 대상을 목적어로 채우는 핵심문장",
+  "goalKo": "3형식의 핵심 구조가 주어(S) + 동사(V) + 목적어(O)임을 이해합니다. 목적어가 동사가 필요로 하는 대상이나 내용을 채우는 자리임을 익힙니다. 2형식의 주격보어와 3형식의 목적어를 역할로 구분합니다. 시간·장소 같은 수식어구가 붙어도 3형식의 핵심 구조는 그대로임을 확인합니다. 3형식으로 자주 쓰이는 동사를 뜻의 무리로 가볍게 익힙니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 2형식과 3형식은 무엇이 다를까?",
+      "paragraphs": [
+        "앞 단원에서 2형식은 동사 뒤의 말이 주어를 설명한다고 배웠습니다. 3형식에서는 동사 뒤에 “주어를 설명하는 말”이 아니라, 동사가 필요로 하는 대상이 옵니다.",
+        "<<She is happy.>>  →  그녀는 행복하다.\n↳ <<happy>>가 <<She>>의 상태를 설명 → 2형식",
+        "<<I like music.>>  →  나는 음악을 좋아한다.\n↳ <<music>>은 <<like>>의 대상 → 3형식",
+        "<<Tom knows Mina.>>  →  톰은 미나를 안다.\n↳ <<Mina>>는 <<know>>의 대상 → 3형식",
+        "이 단원의 약속  S+V+O라는 글자를 먼저 외우기보다 “이 동사는 무엇을? 누구를? 어디를? 같은 대상이 더 필요한가?”를 먼저 봅니다. 목적어를 단순히 ‘행동을 받는 것’으로 외우지 않고, 동사의 뜻을 완성하는 대상·내용의 자리로 이해합니다.",
+        "한 줄 정리  2형식은 주어를 설명하고, 3형식은 동사가 필요로 하는 대상을 목적어로 채웁니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b04-a1",
+          "prompt": "3형식의 핵심 구조로 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "S + V + O",
+            "S + V",
+            "S + V + SC",
+            "S + V + IO + DO"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  S + V + O",
+          "explanation": "3형식은 주어와 동사 뒤에 동사가 필요로 하는 목적어가 있어 핵심문장이 완성됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 3형식의 기본 모습",
+      "paragraphs": [
+        "다음 문장을 읽어 봅시다.",
+        "<<I like music.>>  →  I = 누가? / like = 좋아한다 / music = 무엇을?",
+        "<<She needs water.>>  →  She = 누가? / needs = 필요로 한다 / water = 무엇을?",
+        "<<We visited the museum.>>  →  We = 누가? / visited = 방문했다 / the museum = 어디를?",
+        "이 문장들에서는 동사 뒤에 대상이 있어야 우리가 말하려는 뜻이 완성됩니다. “I like ...”, “She needs ...”처럼 끝내면 보통 무엇을 좋아하는지, 무엇이 필요한지 더 알고 싶어집니다.",
+        "한 줄 정리  3형식 = 주어(S) + 동사(V) + 목적어(O)."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b04-a2",
+          "prompt": "I like music.에서 music의 역할은?",
+          "sentence": "I like music.",
+          "options": [
+            "I를 설명하는 주격보어",
+            "like의 목적어",
+            "시간 수식어구",
+            "동사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  like의 목적어",
+          "explanation": "music은 I를 설명하는 말이 아니라 “무엇을 좋아하는가?”를 채웁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-a4",
+          "prompt": "다음 중 3형식의 핵심문장으로 가장 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "Birds fly.",
+            "She is happy.",
+            "I need water.",
+            "Tom became tired."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  I need water.",
+          "explanation": "need가 “무엇이 필요한가?”라는 대상을 요구하고 water가 그 자리를 채웁니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 목적어는 동사가 필요로 하는 대상을 채운다",
+      "paragraphs": [
+        "3형식에서 동사 뒤에 와서 “무엇을?”, “누구를?”, “어디를?”처럼 동사가 필요로 하는 대상·내용을 채우는 자리를 목적어라고 합니다.",
+        "목적어를 “행동을 받는 것”이라고만 외우면 like, know, have 같은 동사를 설명하기 어렵습니다. 실제로는 물리적인 행동이 없어도 동사가 필요로 하는 대상·내용을 채우면 목적어가 될 수 있습니다.",
+        "<<I like music.>>  →  목적어 <<music>>  ·  무엇을 좋아하는가? → music",
+        "<<She knows him.>>  →  목적어 <<him>>  ·  누구를 아는가? → him",
+        "<<We have a car.>>  →  목적어 <<a car>>  ·  무엇을 가지고 있는가? → a car",
+        "<<They need help.>>  →  목적어 <<help>>  ·  무엇이 필요한가? → help",
+        "한 줄 정리  목적어(O) = 동사의 뜻을 완성하기 위해 필요한 대상이나 내용을 채우는 말."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b04-a3",
+          "prompt": "목적어에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "언제나 물리적인 행동을 직접 받는 대상만을 말함",
+            "주어가 어떤 상태인지만 설명하는 보어를 말함",
+            "언제나 전치사 바로 뒤에만 놓이는 말을 가리킴",
+            "동사가 필요로 하는 대상이나 내용을 채우는 말"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  동사가 필요로 하는 대상이나 내용을 채우는 말",
+          "explanation": "목적어는 물리적인 행동 여부와 상관없이 동사가 필요로 하는 대상·내용을 채울 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-a6",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "목적어는 반드시 행동을 직접 받는 사물이어야 한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "like music, know him, have a bike처럼 행동을 직접 받지 않아도 목적어가 될 수 있습니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "4. 보어와 목적어는 역할이 다르다",
+      "paragraphs": [
+        "동사 뒤에 명사가 온다고 모두 목적어는 아닙니다. 2형식에서는 뒤의 말이 주어를 설명했고, 3형식에서는 뒤의 말이 동사의 대상입니다.",
+        "2형식 · 주어 설명  <<Tom is a student.>>  →  Tom → a student  ·  a student가 Tom을 설명 → SC\n3형식 · 동사의 대상  <<Tom likes music.>>  →  Tom ≠ music  ·  music은 likes의 대상 → O",
+        "2형식 · 주어 설명  <<Mina became a doctor.>>  →  Mina → a doctor  ·  a doctor가 Mina를 설명 → SC\n3형식 · 동사의 대상  <<Mina knows the doctor.>>  →  Mina ≠ the doctor  ·  the doctor는 knows의 대상 → O",
+        "판단 질문  동사 뒤의 말이 “주어가 무엇인지·어떤 상태인지” 설명하는가? → 보어. 동사가 “무엇을·누구를·어디를” 같은 대상을 요구하고 있는가? → 목적어."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b04-a5",
+          "prompt": "Tom is a student.와 Tom likes music.의 차이를 가장 잘 설명한 것은?",
+          "sentence": "",
+          "options": [
+            "a student는 Tom을 설명하고 music은 likes의 대상이다",
+            "두 문장 모두 동사 뒤의 명사가 목적어 자리라고 본다",
+            "music이 Tom이 어떤 사람인지 설명하는 보어라고 본다",
+            "a student와 music은 둘 다 문장을 꾸며 주는 수식어라고 본다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  a student는 Tom을 설명하고 music은 likes의 대상이다",
+          "explanation": "a student는 Tom이 무엇인지 설명하는 보어이고, music은 likes의 대상인 목적어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 목적어 자리에는 명사와 대명사가 자주 온다",
+      "paragraphs": [
+        "목적어 자리에는 사람·사물·생각 등을 나타내는 명사나 대명사가 자주 옵니다. 지금은 모양을 많이 외우기보다 “동사의 대상 자리”라는 역할에 집중합니다.",
+        "명사·명사구  <<I read a book.>>  /  <<She likes chocolate.>>  /  <<We visited the park.>>",
+        "대명사  <<I know him.>>  /  <<She helped me.>>  /  <<We saw them.>>",
+        "me, him, her, us, them 같은 목적격 대명사의 자세한 변화는 대명사 단원에서 다시 배웁니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 타동사라는 이름",
+      "paragraphs": [
+        "목적어를 취하는 동사 또는 그런 쓰임을 타동사라고 합니다. 3형식에서는 타동사가 목적어 하나와 함께 핵심문장을 만듭니다.",
+        "<<I like music.>>  →  I(S) + like(V) + music(O)",
+        "<<She needs water.>>  →  She(S) + needs(V) + water(O)",
+        "<<They watched the movie.>>  →  They(S) + watched(V) + the movie(O)",
+        "기억할 것  지금은 “타동사 = 목적어가 필요한 동사 또는 쓰임” 정도로 이해하면 충분합니다. 4형식과 5형식에서도 목적어가 등장하므로, 더 자세한 구분은 뒤에서 자연스럽게 확장합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 문장이 길어져도 핵심은 그대로",
+      "paragraphs": [
+        "전치사구 단원에서 배운 것처럼, 3형식에도 시간·장소 등의 수식어구가 붙을 수 있습니다. 수식어구를 걷어내면 S + V + O의 핵심문장이 남습니다.",
+        "<<I read a book at home.>>  →  핵심 <<I read a book.>> (S + V + O)  /  <<at home>> = 어디서?",
+        "<<She watches TV after dinner.>>  →  핵심 <<She watches TV.>> (S + V + O)  /  <<after dinner>> = 언제?",
+        "<<We visited the museum on Sunday.>>  →  핵심 <<We visited the museum.>> (S + V + O)  /  <<on Sunday>> = 언제?",
+        "한 줄 정리  수식어구가 붙어 길어져도 핵심은 S + V + O."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b04-a7",
+          "prompt": "I read a book at home.에서 3형식의 목적어는?",
+          "sentence": "I read a book at home.",
+          "options": [
+            "I",
+            "a book",
+            "read",
+            "at home"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  a book",
+          "explanation": "read의 대상은 a book이고 at home은 장소를 더하는 수식어구입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "8. 전치사 뒤의 명사와 3형식 목적어를 섞지 않기",
+      "paragraphs": [
+        "예를 들어 <<I read a book in the library.>>에서 3형식의 목적어는 <<a book>>입니다. <<in the library>>는 장소를 더하는 전치사구입니다.",
+        "I  →  주어 S\nread  →  동사 V\na book  →  목적어 O · read의 대상\nin the library  →  장소 수식어구 · 이번 문장의 핵심 형식 밖의 추가 정보",
+        "문법에서는 전치사 뒤의 명사를 “전치사의 목적어”라고 부르기도 하지만, 문장의 1~5형식을 찾을 때 말하는 O와는 역할을 구분해서 봅니다. 지금은 전치사구 전체를 한 덩어리로 읽으면 충분합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "9. 3형식 읽는 순서 · 세 단계만",
+      "paragraphs": [
+        "예문  <<She likes music.>>",
+        "1단계  동사는 무엇인가?  →  <<likes>>",
+        "2단계  동사가 필요로 하는 대상은 무엇인가?  →  무엇을 좋아하는가? → <<music>>",
+        "3단계  대상까지 채우면?  →  She + likes + music → S + V + O → 3형식",
+        "한 줄 정리  동사를 찾습니다 → 무엇을·누구를·어디를 같은 대상이 필요한지 봅니다 → 목적어까지 채워 S + V + O를 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b04-a8",
+          "prompt": "3형식을 판단할 때 가장 중요한 질문은?",
+          "sentence": "",
+          "options": [
+            "이 문장은 단어가 몇 개인가?",
+            "이 문장에 전치사가 있나?",
+            "동사가 목적어를 필요로 하는가?",
+            "이 문장의 주어가 사람인가?"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  동사가 목적어를 필요로 하는가?",
+          "explanation": "3형식은 동사가 무엇을·누구를·어디를 같은 대상을 필요로 하는지 확인하는 것이 핵심입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "10. 마지막 정리 · 3형식으로 자주 쓰이는 동사",
+      "paragraphs": [
+        "아래 표는 외우기 위한 긴 목록이라기보다, 3형식에서 자주 만나는 동사의 뜻을 무리로 눈에 익히기 위한 지도입니다. 지금은 “이 동사는 뒤에 대상 하나를 자주 데리고 오는구나” 정도로 기억하면 충분합니다.",
+        "좋아함·원함·필요  like, love, want, need, prefer  ·  예: <<I like music.>>  /  <<She needs help.>>",
+        "앎·이해·기억  know, understand, remember, forget  ·  예: <<I know him.>>  /  <<She remembers the name.>>",
+        "소유  have, own  ·  예: <<We have a car.>>  /  <<He owns a bike.>>",
+        "보고·읽고·사용  watch, read, use  ·  예: <<They watched the movie.>>  /  <<I use a computer.>>",
+        "만남·방문  meet, visit  ·  예: <<We met Mina.>>  /  <<They visited Seoul.>>",
+        "먹고·마심  eat, drink  ·  예: <<He ate lunch.>>  /  <<She drank water.>>",
+        "대상에 하는 행동  open, close, help  ·  예: <<She opened the door.>>  /  <<I helped him.>>",
+        "기억할 것  지금은 위 동사들의 대표적인 3형식 쓰임을 먼저 익힙니다. 한 동사가 언제나 한 형식으로만 쓰이는 것은 아니며, 1~5형식을 모두 배운 뒤 「여러 형식으로 쓰이는 동사」에서 문장 구조와 의미를 함께 비교합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b04-b1",
+          "prompt": "She needs help.에서 목적어는?",
+          "sentence": "She needs help.",
+          "options": [
+            "She",
+            "needs",
+            "없음",
+            "help"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  help",
+          "explanation": "help가 needs의 대상입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b2",
+          "prompt": "We visited the park yesterday.에서 핵심문장은?",
+          "sentence": "We visited the park yesterday.",
+          "options": [
+            "We visited the park",
+            "We visited",
+            "the park yesterday",
+            "yesterday"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  We visited the park",
+          "explanation": "yesterday는 시간을 더하는 수식어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b3",
+          "prompt": "다음 중 3형식인 문장은?",
+          "sentence": "",
+          "options": [
+            "The baby cried.",
+            "I know Mina.",
+            "The soup smells good.",
+            "The sky became dark."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  I know Mina.",
+          "explanation": "Mina가 know의 대상이므로 S + V + O입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b4",
+          "prompt": "I have a bike.에서 a bike의 역할은?",
+          "sentence": "I have a bike.",
+          "options": [
+            "I를 설명하는 보어",
+            "장소 수식어",
+            "have의 목적어",
+            "동사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  have의 목적어",
+          "explanation": "a bike는 “무엇을 가지고 있는가?”를 채웁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b5",
+          "prompt": "She is a teacher.에서 a teacher와 같은 역할을 하는 것은?",
+          "sentence": "She is a teacher.",
+          "options": [
+            "I like music.의 music",
+            "We visited Seoul.의 Seoul",
+            "She needs water.의 water",
+            "Tom became a doctor.의 a doctor"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Tom became a doctor.의 a doctor",
+          "explanation": "두 표현 모두 주어가 무엇인지 설명하는 주격보어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b6",
+          "prompt": "They watched the movie at home.에서 at home은?",
+          "sentence": "They watched the movie at home.",
+          "options": [
+            "장소 수식어구",
+            "목적어",
+            "주격보어",
+            "주어"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  장소 수식어구",
+          "explanation": "핵심은 They watched the movie이고 at home은 장소를 더합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b7",
+          "prompt": "I know him.에서 him은 무엇을 채우는가?",
+          "sentence": "I know him.",
+          "options": [
+            "누가 아는가?",
+            "누구를 아는가?",
+            "어디에서 아는가?",
+            "어떤 상태인가?"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  누구를 아는가?",
+          "explanation": "him은 know가 필요로 하는 사람 대상을 채웁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b8",
+          "prompt": "다음 중 목적어가 대명사인 문장은?",
+          "sentence": "",
+          "options": [
+            "She likes apples.",
+            "Tom is happy.",
+            "We know him.",
+            "Birds fly."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  We know him.",
+          "explanation": "him은 목적격 대명사로 목적어 자리에 쓰였습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b9",
+          "prompt": "다음 중 2형식과 3형식의 차이를 가장 잘 설명한 것은?",
+          "sentence": "",
+          "options": [
+            "2형식은 언제나 be동사만 쓰고 3형식은 언제나 과거 시제만 쓴다고 본다",
+            "3형식 문장에는 동사 자리가 하나도 필요하지 않다고 본다",
+            "2형식 문장에는 주어 자리가 하나도 필요하지 않다고 본다",
+            "2형식의 뒤 말은 주어를 설명하고 3형식의 뒤 말은 동사의 대상이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  2형식의 뒤 말은 주어를 설명하고 3형식의 뒤 말은 동사의 대상이다",
+          "explanation": "2형식은 주어 설명, 3형식은 동사의 대상이라는 역할 차이가 핵심입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b04-b10",
+          "prompt": "We use computers at school.을 읽는 방법으로 알맞은 것은?",
+          "sentence": "We use computers at school.",
+          "options": [
+            "computers는 use의 대상이고 at school은 장소 정보다",
+            "computers가 We라는 사람이 무엇인지 설명해 주는 보어라고 본다",
+            "at school이 use가 필요로 하는 목적어의 자리라고 본다",
+            "use가 문장의 주어이고 computers가 동사 자리라고 본다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  computers는 use의 대상이고 at school은 장소 정보다",
+          "explanation": "computers는 use의 목적어이고 at school은 장소 수식어구입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "3형식",
+      "definition": "주어(S) + 동사(V) + 목적어(O)로 핵심문장이 완성되는 형식입니다."
+    },
+    {
+      "term": "목적어(O)",
+      "definition": "동사가 필요로 하는 대상이나 내용을 채우는 말입니다."
+    },
+    {
+      "term": "타동사",
+      "definition": "목적어를 취하는 동사 또는 그런 쓰임입니다."
+    },
+    {
+      "term": "주격보어(SC)",
+      "definition": "주어를 설명하는 말. 2형식에서 배운 자리입니다."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심문장에 시간·장소 등의 추가 정보를 더하는 말입니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b04-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 음악을 좋아한다.",
+      "correctWords": [
+        "I",
+        "like",
+        "music"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–like–music입니다. music이 “무엇을 좋아하는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 물이 필요하다.",
+      "correctWords": [
+        "She",
+        "needs",
+        "water"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–needs–water입니다. water가 “무엇이 필요한가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그 공원을 방문했다.",
+      "correctWords": [
+        "We",
+        "visited",
+        "the",
+        "park"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–visited–the park입니다. the park가 “어디를 방문했는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그를 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "him"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–know–him입니다. him이 “누구를 아는가?”를 채우는 목적어입니다. 목적격 대명사도 목적어 자리에 올 수 있습니다."
+    },
+    {
+      "id": "b04-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 영화를 봤다.",
+      "correctWords": [
+        "They",
+        "watched",
+        "the",
+        "movie"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–watched–the movie입니다. the movie가 “무엇을 봤는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 책을 읽는다.",
+      "correctWords": [
+        "She",
+        "reads",
+        "a",
+        "book"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–reads–a book입니다. a book이 “무엇을 읽는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 자전거를 가지고 있다.",
+      "correctWords": [
+        "I",
+        "have",
+        "a",
+        "bike"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–have–a bike입니다. a bike가 “무엇을 가지고 있는가?”를 채우는 목적어입니다. 물리적인 행동이 없어도 목적어가 됩니다."
+    },
+    {
+      "id": "b04-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 학교에서 컴퓨터를 사용한다.",
+      "correctWords": [
+        "We",
+        "use",
+        "computers",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–use–computers입니다. computers가 “무엇을 사용하는가?”를 채우는 목적어입니다. at school은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 저녁 식사 후에 TV를 본다.",
+      "correctWords": [
+        "He",
+        "watches",
+        "TV",
+        "after",
+        "dinner"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–watches–TV입니다. TV가 “무엇을 보는가?”를 채우는 목적어입니다. after dinner는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 그 질문을 이해한다.",
+      "correctWords": [
+        "She",
+        "understands",
+        "the",
+        "question"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–understands–the question입니다. the question이 “무엇을 이해하는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 집에서 책을 읽는다.",
+      "correctWords": [
+        "I",
+        "read",
+        "a",
+        "book",
+        "at",
+        "home"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–read–a book입니다. a book이 “무엇을 읽는가?”를 채우는 목적어입니다. at home은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나를 도와주었다.",
+      "correctWords": [
+        "She",
+        "helped",
+        "me"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–helped–me입니다. me가 “누구를 도왔는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 일요일에 박물관을 방문했다.",
+      "correctWords": [
+        "He",
+        "visited",
+        "the",
+        "museum",
+        "on",
+        "Sunday"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–visited–the museum입니다. the museum이 “어디를 방문했는가?”를 채우는 목적어입니다. on Sunday는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 점심을 먹었다.",
+      "correctWords": [
+        "We",
+        "ate",
+        "lunch"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–ate–lunch입니다. lunch가 “무엇을 먹었는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 물을 마셨다.",
+      "correctWords": [
+        "She",
+        "drank",
+        "water"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–drank–water입니다. water가 “무엇을 마셨는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 도서관에서 친구를 만났다.",
+      "correctWords": [
+        "I",
+        "met",
+        "a",
+        "friend",
+        "in",
+        "the",
+        "library"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–met–a friend입니다. a friend가 “누구를 만났는가?”를 채우는 목적어입니다. in the library는 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 선물을 샀다.",
+      "correctWords": [
+        "They",
+        "bought",
+        "a",
+        "gift"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–bought–a gift입니다. a gift가 “무엇을 샀는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그를 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "him"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–saw–him입니다. him이 “누구를 보았는가?”를 채우는 목적어입니다. 목적격 대명사도 목적어 자리에 올 수 있습니다."
+    },
+    {
+      "id": "b04-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 열쇠를 찾았다.",
+      "correctWords": [
+        "She",
+        "found",
+        "the",
+        "key"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–found–the key입니다. the key가 “무엇을 찾았는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 케이크를 만들었다.",
+      "correctWords": [
+        "He",
+        "made",
+        "a",
+        "cake"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–made–a cake입니다. a cake가 “무엇을 만들었는가?”를 채우는 목적어입니다. 여기서 make는 목적어만 취하는 3형식입니다."
+    },
+    {
+      "id": "b04-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 학교에서 영어를 좋아한다.",
+      "correctWords": [
+        "We",
+        "like",
+        "English",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–like–English입니다. English가 “무엇을 좋아하는가?”를 채우는 목적어입니다. at school은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 도움이 필요하다.",
+      "correctWords": [
+        "She",
+        "needs",
+        "help"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–needs–help입니다. help가 “무엇이 필요한가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 이름을 기억한다.",
+      "correctWords": [
+        "I",
+        "remember",
+        "the",
+        "name"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–remember–the name입니다. the name이 “무엇을 기억하는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 집에서 영화를 봤다.",
+      "correctWords": [
+        "They",
+        "watched",
+        "the",
+        "movie",
+        "at",
+        "home"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–watched–the movie입니다. the movie가 “무엇을 봤는가?”를 채우는 목적어입니다. at home은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 차를 가지고 있다.",
+      "correctWords": [
+        "We",
+        "have",
+        "a",
+        "car"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–have–a car입니다. a car가 “무엇을 가지고 있는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 문을 열었다.",
+      "correctWords": [
+        "He",
+        "opened",
+        "the",
+        "door"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–opened–the door입니다. the door가 “무엇을 열었는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 저녁 식사 후에 창문을 닫았다.",
+      "correctWords": [
+        "She",
+        "closed",
+        "the",
+        "window",
+        "after",
+        "dinner"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–closed–the window입니다. the window가 “무엇을 닫았는가?”를 채우는 목적어입니다. after dinner는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 미나를 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "Mina"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–know–Mina입니다. Mina가 “누구를 아는가?”를 채우는 목적어입니다. S + V + O 3형식입니다."
+    },
+    {
+      "id": "b04-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 도서관에서 컴퓨터를 사용한다.",
+      "correctWords": [
+        "They",
+        "use",
+        "computers",
+        "in",
+        "the",
+        "library"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–use–computers입니다. computers가 “무엇을 사용하는가?”를 채우는 목적어입니다. in the library는 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b04-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 일요일에 서울을 방문했다.",
+      "correctWords": [
+        "We",
+        "visited",
+        "Seoul",
+        "on",
+        "Sunday"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–visited–Seoul입니다. Seoul이 “어디를 방문했는가?”를 채우는 목적어입니다. on Sunday는 시간을 더하는 수식어구입니다."
+    }
+  ]
+}

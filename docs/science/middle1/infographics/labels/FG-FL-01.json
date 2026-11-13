@@ -1,0 +1,159 @@
+{
+ "figureId": "FG-FL-01",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "공기 중",
+   "x": 0.175,
+   "y": 0.08,
+   "size": 0.0411,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 N",
+   "x": 0.2469,
+   "y": 0.2125,
+   "size": 0.0523,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "A",
+   "x": 0.1313,
+   "y": 0.3583,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공기 중 무게",
+   "x": 0.175,
+   "y": 0.5833,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기준값 10 N",
+   "x": 0.175,
+   "y": 0.7125,
+   "size": 0.0411,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물속",
+   "x": 0.5,
+   "y": 0.08,
+   "size": 0.0411,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6 N",
+   "x": 0.5719,
+   "y": 0.2125,
+   "size": 0.0523,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "A",
+   "x": 0.4562,
+   "y": 0.5917,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력\n4 N",
+   "x": 0.5406,
+   "y": 0.5833,
+   "size": 0.0299,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력 = 10 − 6 = 4 N",
+   "x": 0.5,
+   "y": 0.8792,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소금물 속",
+   "x": 0.825,
+   "y": 0.08,
+   "size": 0.0411,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5 N",
+   "x": 0.8969,
+   "y": 0.2125,
+   "size": 0.0523,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "A",
+   "x": 0.7812,
+   "y": 0.5917,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력\n5 N",
+   "x": 0.8656,
+   "y": 0.5833,
+   "size": 0.0299,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력 = 10 − 5 = 5 N",
+   "x": 0.825,
+   "y": 0.8792,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

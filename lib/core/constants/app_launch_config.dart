@@ -4,12 +4,12 @@ abstract final class AppLaunchConfig {
   static const packageId = 'com.morpheus_academy.app';
 
   /// Play Console·App Store 스토어 표기명.
-  static const storeDisplayNameKo = '모페 학습훈련소';
-  static const storeDisplayNameEn = 'Morpheus Training Center';
+  static const storeDisplayNameKo = '모패스쿨';
+  static const storeDisplayNameEn = 'Morpheschool';
 
   /// [pubspec.yaml] version 과 동기화.
-  static const appVersion = '0.1.0';
-  static const buildNumber = 1;
+  static const appVersion = '0.1.4';
+  static const buildNumber = 32;
 
   static String get versionLabel => '$appVersion+$buildNumber';
 
@@ -18,8 +18,7 @@ abstract final class AppLaunchConfig {
 
   /// GitHub Pages 배포 시 docs/store/HOSTING.md 참고.
   /// 저장소: https://github.com/morphe-creator/morpheusmath
-  static const _policyBaseUrl =
-      'https://morphe-creator.github.io/morpheusmath'
+  static const _policyBaseUrl = 'https://morphe-creator.github.io/morpheusmath';
 
   /// Phase 1 — 개인정보처리방침 공개 URL (Notion, GitHub Pages 등).
   static const privacyPolicyUrl = '$_policyBaseUrl/privacy-policy.html';
@@ -38,6 +37,5 @@ abstract final class AppLaunchConfig {
   static bool get hasTermsOfService => termsOfServiceUrl.isNotEmpty;
 
   /// 스토어 심사 전 최소 요건: 지원 이메일 + 개인정보처리방침 URL.
-  static bool get isStoreListingReady =>
-      hasSupportEmail && hasPrivacyPolicy;
+  static bool get isStoreListingReady => hasSupportEmail && hasPrivacyPolicy;
 }

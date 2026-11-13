@@ -1,0 +1,149 @@
+{
+ "figureId": "FG-DIV-04",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "진돗개",
+   "x": 0.1313,
+   "y": 0.3583,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "푸들",
+   "x": 0.3875,
+   "y": 0.3583,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "×",
+   "x": 0.2594,
+   "y": 0.225,
+   "size": 0.084,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "짝짓기",
+   "x": 0.3156,
+   "y": 0.4167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "강아지",
+   "x": 0.2594,
+   "y": 0.7083,
+   "size": 0.0392,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "○ 번식 능력이 있어요",
+   "x": 0.2594,
+   "y": 0.7917,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 종",
+   "x": 0.2594,
+   "y": 0.9,
+   "size": 0.0429,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "말",
+   "x": 0.6312,
+   "y": 0.3583,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "당나귀",
+   "x": 0.8875,
+   "y": 0.3583,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "×",
+   "x": 0.7594,
+   "y": 0.225,
+   "size": 0.084,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "짝짓기",
+   "x": 0.8156,
+   "y": 0.4167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "노새",
+   "x": 0.7594,
+   "y": 0.7083,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "× 대부분 번식 능력이 없어요",
+   "x": 0.7594,
+   "y": 0.7917,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서로 다른 종",
+   "x": 0.7594,
+   "y": 0.9,
+   "size": 0.0429,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

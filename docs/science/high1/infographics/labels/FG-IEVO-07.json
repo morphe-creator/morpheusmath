@@ -1,0 +1,190 @@
+{
+ "figureId": "FG-IEVO-07",
+ "canvas": [
+  1600,
+  900
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "감소 원인",
+   "x": 0.1313,
+   "y": 0.0733,
+   "size": 0.03778,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "보전 방법",
+   "x": 0.4594,
+   "y": 0.0733,
+   "size": 0.03778,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.8172,
+   "y": 0.0733,
+   "size": 0.03778,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서식지 파괴·단편화",
+   "x": 0.1313,
+   "y": 0.2122,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "보호 구역 지정,\n생태 통로 설치",
+   "x": 0.4594,
+   "y": 0.2122,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "국립공원,\n도로 위 동물 이동 통로",
+   "x": 0.8172,
+   "y": 0.2122,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남획·불법 거래",
+   "x": 0.1313,
+   "y": 0.3789,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포획 금지,\n국제 거래 규제",
+   "x": 0.4594,
+   "y": 0.3789,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "멸종 위기 야생생물 보호법,\n사이테스",
+   "x": 0.8172,
+   "y": 0.3789,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "외래종",
+   "x": 0.1313,
+   "y": 0.5456,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반입 관리, 함부로\n풀어놓지 않기, 제거",
+   "x": 0.4594,
+   "y": 0.5456,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "큰입배스·황소개구리 관리",
+   "x": 0.8172,
+   "y": 0.5456,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "멸종 위험이 커진 종",
+   "x": 0.1313,
+   "y": 0.7122,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "복원 사업, 종자 은행",
+   "x": 0.4594,
+   "y": 0.7122,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지리산 반달가슴곰 복원,\n씨앗 보관",
+   "x": 0.8172,
+   "y": 0.7122,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오염·기후 변화",
+   "x": 0.1313,
+   "y": 0.8789,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오염 물질과\n온실가스 줄이기",
+   "x": 0.4594,
+   "y": 0.8789,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일회용품 줄이기, 재활용",
+   "x": 0.8172,
+   "y": 0.8789,
+   "size": 0.03556,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

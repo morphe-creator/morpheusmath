@@ -1,0 +1,249 @@
+{
+ "figureId": "FG-SUN-12",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "음력 15일",
+   "x": 0.1391,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동쪽",
+   "x": 0.0475,
+   "y": 0.1567,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달이 뜨는 시각",
+   "x": 0.1388,
+   "y": 0.45,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오후 6시",
+   "x": 0.1388,
+   "y": 0.7325,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전날과 비교",
+   "x": 0.1388,
+   "y": 0.8208,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "—",
+   "x": 0.1388,
+   "y": 0.8958,
+   "size": 0.0373,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음력 16일",
+   "x": 0.3828,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동쪽",
+   "x": 0.2913,
+   "y": 0.1567,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달이 뜨는 시각",
+   "x": 0.3825,
+   "y": 0.45,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오후 6시 50분",
+   "x": 0.3825,
+   "y": 0.7325,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전날과 비교",
+   "x": 0.3825,
+   "y": 0.8208,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50분 늦다",
+   "x": 0.3825,
+   "y": 0.8958,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음력 17일",
+   "x": 0.6266,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동쪽",
+   "x": 0.535,
+   "y": 0.1567,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달이 뜨는 시각",
+   "x": 0.6262,
+   "y": 0.45,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오후 7시 40분",
+   "x": 0.6262,
+   "y": 0.7325,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전날과 비교",
+   "x": 0.6262,
+   "y": 0.8208,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50분 늦다",
+   "x": 0.6262,
+   "y": 0.8958,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음력 18일",
+   "x": 0.8703,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동쪽",
+   "x": 0.7788,
+   "y": 0.1567,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달이 뜨는 시각",
+   "x": 0.87,
+   "y": 0.45,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오후 8시 30분",
+   "x": 0.87,
+   "y": 0.7325,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전날과 비교",
+   "x": 0.87,
+   "y": 0.8208,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50분 늦다",
+   "x": 0.87,
+   "y": 0.8958,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

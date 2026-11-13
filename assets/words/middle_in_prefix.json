@@ -1,0 +1,1280 @@
+{
+  "description": "중등 in- 접두어(부정) — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "in- / im- / il- / ir-",
+    "meaning_ko": "아닌, 없는 / 부정",
+    "note_ko": "in-(부정)은 'not / without'의 뜻으로, possible→impossible(불가능한), legal→illegal(불법의), regular→irregular(불규칙한)처럼 뒤 단어를 부정합니다. m, l, r 앞에서는 im-, il-, ir-로 형태가 바뀝니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_in",
+      "grade": "middle",
+      "name_ko": "in- 접두어 (부정)",
+      "name_en": "Prefix in- (not)",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "impossible",
+          "ko": "불가능한",
+          "pos": "adjective",
+          "example_en": "It is impossible to finish the project in one hour.",
+          "example_ko": "한 시간 안에 그 프로젝트를 끝내는 것은 불가능하다.",
+          "priority": 3
+        },
+        {
+          "en": "incorrect",
+          "ko": "틀린, 부정확한",
+          "pos": "adjective",
+          "example_en": "Three students gave incorrect answers on the quiz.",
+          "example_ko": "세 학생이 퀴즈에서 틀린 답을 냈다.",
+          "priority": 3
+        },
+        {
+          "en": "incomplete",
+          "ko": "불완전한, 미완성의",
+          "pos": "adjective",
+          "example_en": "Submitting incomplete homework may lower your grade.",
+          "example_ko": "미완성 숙제를 제출하면 성적이 낮아질 수 있다.",
+          "priority": 3
+        },
+        {
+          "en": "independent",
+          "ko": "독립적인",
+          "pos": "adjective",
+          "example_en": "Teenagers learn to make independent decisions.",
+          "example_ko": "청소년들은 독립적인 결정을 내는 법을 배운다.",
+          "priority": 3
+        },
+        {
+          "en": "invisible",
+          "ko": "보이지 않는",
+          "pos": "adjective",
+          "example_en": "Dust mites are nearly invisible to the naked eye.",
+          "example_ko": "집먼지진드기는 육안으로 거의 보이지 않는다.",
+          "priority": 3
+        },
+        {
+          "en": "informal",
+          "ko": "비공식의, 격식 없는",
+          "pos": "adjective",
+          "example_en": "Friday is an informal dress day at our school.",
+          "example_ko": "금요일은 우리 학교의 비공식 복장 날이다.",
+          "priority": 3
+        },
+        {
+          "en": "inactive",
+          "ko": "비활성의, 활동하지 않는",
+          "pos": "adjective",
+          "example_en": "The app deletes inactive accounts after six months.",
+          "example_ko": "그 앱은 6개월 동안 비활성 계정을 삭제한다.",
+          "priority": 2
+        },
+        {
+          "en": "inaccurate",
+          "ko": "부정확한",
+          "pos": "adjective",
+          "example_en": "Inaccurate weather data can mislead travelers.",
+          "example_ko": "부정확한 기상 데이터는 여행자를 오도할 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "illegal",
+          "ko": "불법의",
+          "pos": "adjective",
+          "example_en": "It is illegal to cross the street on a red light.",
+          "example_ko": "빨간 불에 길을 건너는 것은 불법이다.",
+          "priority": 2
+        },
+        {
+          "en": "irregular",
+          "ko": "불규칙한",
+          "pos": "adjective",
+          "example_en": "His irregular sleep schedule made him tired in class.",
+          "example_ko": "불규칙한 수면 일정 때문에 수업 시간에 피곤했다.",
+          "priority": 2
+        },
+        {
+          "en": "immature",
+          "ko": "미성숙한",
+          "pos": "adjective",
+          "example_en": "Laughing at others is an immature response.",
+          "example_ko": "다른 사람을 비웃는 것은 미성숙한 반응이다.",
+          "priority": 2
+        },
+        {
+          "en": "impatient",
+          "ko": "참을성 없는",
+          "pos": "adjective",
+          "example_en": "Impatient drivers honked in the traffic jam.",
+          "example_ko": "참을성 없는 운전자들이 교통 체증에서 경적을 울렸다.",
+          "priority": 2
+        },
+        {
+          "en": "impolite",
+          "ko": "무례한",
+          "pos": "adjective",
+          "example_en": "It is impolite to interrupt someone while they speak.",
+          "example_ko": "누군가 말하는 중에 끼어드는 것은 무례하다.",
+          "priority": 3
+        },
+        {
+          "en": "imbalance",
+          "ko": "불균형",
+          "pos": "noun",
+          "example_en": "Too much screen time can cause an imbalance in daily habits.",
+          "example_ko": "과도한 스크린 타임은 일상 습관의 불균형을 일으킬 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "inexpensive",
+          "ko": "저렴한",
+          "pos": "adjective",
+          "example_en": "We found an inexpensive cafe near the library.",
+          "example_ko": "우리는 도서관 근처에서 저렴한 카페를 찾았다.",
+          "priority": 3
+        },
+        {
+          "en": "inconvenient",
+          "ko": "불편한",
+          "pos": "adjective",
+          "example_en": "The meeting time was inconvenient for many students.",
+          "example_ko": "회의 시간이 많은 학생들에게 불편했다.",
+          "priority": 2
+        },
+        {
+          "en": "indefinite",
+          "ko": "무기한의, 불명확한",
+          "pos": "adjective",
+          "example_en": "The team faced an indefinite delay due to heavy snow.",
+          "example_ko": "팀은 폭설로 무기한 지연에 직면했다.",
+          "priority": 2
+        },
+        {
+          "en": "insignificant",
+          "ko": "중요하지 않은, 하찮은",
+          "pos": "adjective",
+          "example_en": "Do not worry about insignificant spelling mistakes in drafts.",
+          "example_ko": "초안의 사소한 철자 실수는 걱정하지 마세요.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "impossible",
+            "ko": "불가능한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "im(아닌) + possible(가능한) = 불가능한",
+            "parts": [
+              {
+                "form": "im",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "possible",
+                "role": "root",
+                "meaning_ko": "가능한"
+              }
+            ]
+          },
+          "mainExample": "It is impossible to finish the project in one hour.",
+          "example_ko": "한 시간 안에 그 프로젝트를 끝내는 것은 불가능하다.",
+          "synonyms": [
+            {
+              "en": "unachievable",
+              "ko": "달성 불가능한"
+            },
+            {
+              "en": "cannot be done",
+              "ko": "할 수 없는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "possible",
+              "ko": "가능한"
+            },
+            {
+              "en": "feasible",
+              "ko": "실현 가능한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is _____ to finish the project in one hour.",
+            "blank_form": "impossible",
+            "example_ko": "한 시간 안에 그 프로젝트를 끝내는 것은 불가능하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "impossible",
+              "past": "impossible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "incorrect",
+            "ko": "틀린, 부정확한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + correct(맞는) = 틀린",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "correct",
+                "role": "root",
+                "meaning_ko": "맞는"
+              }
+            ]
+          },
+          "mainExample": "Three students gave incorrect answers on the quiz.",
+          "example_ko": "세 학생이 퀴즈에서 틀린 답을 냈다.",
+          "synonyms": [
+            {
+              "en": "wrong",
+              "ko": "틀린"
+            },
+            {
+              "en": "inaccurate",
+              "ko": "부정확한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "correct",
+              "ko": "맞는"
+            },
+            {
+              "en": "right",
+              "ko": "옳은"
+            },
+            {
+              "en": "accurate",
+              "ko": "정확한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Three students gave _____ answers on the quiz.",
+            "blank_form": "incorrect",
+            "example_ko": "세 학생이 퀴즈에서 틀린 답을 냈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "incorrect",
+              "past": "incorrect"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "incomplete",
+            "ko": "불완전한, 미완성의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + complete(완전한) = 불완전한",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "complete",
+                "role": "root",
+                "meaning_ko": "완전한"
+              }
+            ]
+          },
+          "mainExample": "Submitting incomplete homework may lower your grade.",
+          "example_ko": "미완성 숙제를 제출하면 성적이 낮아질 수 있다.",
+          "synonyms": [
+            {
+              "en": "unfinished",
+              "ko": "미완성의"
+            },
+            {
+              "en": "partial",
+              "ko": "부분적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "complete",
+              "ko": "완전한"
+            },
+            {
+              "en": "finished",
+              "ko": "완성된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Submitting _____ homework may lower your grade.",
+            "blank_form": "incomplete",
+            "example_ko": "미완성 숙제를 제출하면 성적이 낮아질 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "incomplete",
+              "past": "incomplete"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "independent",
+            "ko": "독립적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + dependent(의존하는) = 독립적인",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "dependent",
+                "role": "root",
+                "meaning_ko": "의존하는"
+              }
+            ]
+          },
+          "mainExample": "Teenagers learn to make independent decisions.",
+          "example_ko": "청소년들은 독립적인 결정을 내는 법을 배운다.",
+          "synonyms": [
+            {
+              "en": "self-reliant",
+              "ko": "자립하는"
+            },
+            {
+              "en": "free",
+              "ko": "자유로운"
+            },
+            {
+              "en": "autonomous",
+              "ko": "자율적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dependent",
+              "ko": "의존하는"
+            },
+            {
+              "en": "reliant",
+              "ko": "의지하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Teenagers learn to make _____ decisions.",
+            "blank_form": "independent",
+            "example_ko": "청소년들은 독립적인 결정을 내는 법을 배운다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "independent",
+              "past": "independent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "invisible",
+            "ko": "보이지 않는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + visible(보이는) = 보이지 않는",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "visible",
+                "role": "root",
+                "meaning_ko": "보이는"
+              }
+            ]
+          },
+          "mainExample": "Dust mites are nearly invisible to the naked eye.",
+          "example_ko": "집먼지진드기는 육안으로 거의 보이지 않는다.",
+          "synonyms": [
+            {
+              "en": "unseen",
+              "ko": "보이지 않는"
+            },
+            {
+              "en": "hidden",
+              "ko": "숨겨진"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "visible",
+              "ko": "보이는"
+            },
+            {
+              "en": "clear",
+              "ko": "뚜렷한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Dust mites are nearly _____ to the naked eye.",
+            "blank_form": "invisible",
+            "example_ko": "집먼지진드기는 육안으로 거의 보이지 않는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "invisible",
+              "past": "invisible"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "informal",
+            "ko": "비공식의, 격식 없는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + formal(공식의) = 비공식의",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "formal",
+                "role": "root",
+                "meaning_ko": "공식의"
+              }
+            ]
+          },
+          "mainExample": "Friday is an informal dress day at our school.",
+          "example_ko": "금요일은 우리 학교의 비공식 복장 날이다.",
+          "synonyms": [
+            {
+              "en": "casual",
+              "ko": "격식 없는"
+            },
+            {
+              "en": "relaxed",
+              "ko": "편안한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "formal",
+              "ko": "공식의"
+            },
+            {
+              "en": "official",
+              "ko": "공식적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Friday is an _____ dress day at our school.",
+            "blank_form": "informal",
+            "example_ko": "금요일은 우리 학교의 비공식 복장 날이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "informal",
+              "past": "informal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inactive",
+            "ko": "비활성의, 활동하지 않는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + active(활동하는) = 비활성의",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "active",
+                "role": "root",
+                "meaning_ko": "활동하는"
+              }
+            ]
+          },
+          "mainExample": "The app deletes inactive accounts after six months.",
+          "example_ko": "그 앱은 6개월 동안 비활성 계정을 삭제한다.",
+          "synonyms": [
+            {
+              "en": "idle",
+              "ko": "유휴의"
+            },
+            {
+              "en": "dormant",
+              "ko": "휴면의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "active",
+              "ko": "활동적인"
+            },
+            {
+              "en": "busy",
+              "ko": "바쁜"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The app deletes _____ accounts after six months.",
+            "blank_form": "inactive",
+            "example_ko": "그 앱은 6개월 동안 비활성 계정을 삭제한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "inactive",
+              "past": "inactive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inaccurate",
+            "ko": "부정확한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + accurate(정확한) = 부정확한",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "accurate",
+                "role": "root",
+                "meaning_ko": "정확한"
+              }
+            ]
+          },
+          "mainExample": "Inaccurate weather data can mislead travelers.",
+          "example_ko": "부정확한 기상 데이터는 여행자를 오도할 수 있다.",
+          "synonyms": [
+            {
+              "en": "wrong",
+              "ko": "틀린"
+            },
+            {
+              "en": "incorrect",
+              "ko": "부정확한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "accurate",
+              "ko": "정확한"
+            },
+            {
+              "en": "precise",
+              "ko": "정밀한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ weather data can mislead travelers.",
+            "blank_form": "Inaccurate",
+            "example_ko": "부정확한 기상 데이터는 여행자를 오도할 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "inaccurate",
+              "past": "inaccurate"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "illegal",
+            "ko": "불법의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "il(아닌) + legal(합법의) = 불법의",
+            "parts": [
+              {
+                "form": "il",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "legal",
+                "role": "root",
+                "meaning_ko": "합법의"
+              }
+            ]
+          },
+          "mainExample": "It is illegal to cross the street on a red light.",
+          "example_ko": "빨간 불에 길을 건너는 것은 불법이다.",
+          "synonyms": [
+            {
+              "en": "unlawful",
+              "ko": "불법의"
+            },
+            {
+              "en": "against the law",
+              "ko": "법에 어긋나는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "legal",
+              "ko": "합법의"
+            },
+            {
+              "en": "lawful",
+              "ko": "법적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is _____ to cross the street on a red light.",
+            "blank_form": "illegal",
+            "example_ko": "빨간 불에 길을 건너는 것은 불법이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "illegal",
+              "past": "illegal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "irregular",
+            "ko": "불규칙한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ir(아닌) + regular(규칙적인) = 불규칙한",
+            "parts": [
+              {
+                "form": "ir",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "regular",
+                "role": "root",
+                "meaning_ko": "규칙적인"
+              }
+            ]
+          },
+          "mainExample": "His irregular sleep schedule made him tired in class.",
+          "example_ko": "불규칙한 수면 일정 때문에 수업 시간에 피곤했다.",
+          "synonyms": [
+            {
+              "en": "uneven",
+              "ko": "고르지 않은"
+            },
+            {
+              "en": "unpredictable",
+              "ko": "예측 불가한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "regular",
+              "ko": "규칙적인"
+            },
+            {
+              "en": "steady",
+              "ko": "꾸준한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "His _____ sleep schedule made him tired in class.",
+            "blank_form": "irregular",
+            "example_ko": "불규칙한 수면 일정 때문에 수업 시간에 피곤했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "irregular",
+              "past": "irregular"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "immature",
+            "ko": "미성숙한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "im(아닌) + mature(성숙한) = 미성숙한",
+            "parts": [
+              {
+                "form": "im",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "mature",
+                "role": "root",
+                "meaning_ko": "성숙한"
+              }
+            ]
+          },
+          "mainExample": "Laughing at others is an immature response.",
+          "example_ko": "다른 사람을 비웃는 것은 미성숙한 반응이다.",
+          "synonyms": [
+            {
+              "en": "childish",
+              "ko": "유치한"
+            },
+            {
+              "en": "undeveloped",
+              "ko": "미발달한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mature",
+              "ko": "성숙한"
+            },
+            {
+              "en": "grown-up",
+              "ko": "어른스러운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Laughing at others is an _____ response.",
+            "blank_form": "immature",
+            "example_ko": "다른 사람을 비웃는 것은 미성숙한 반응이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "immature",
+              "past": "immature"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "impatient",
+            "ko": "참을성 없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "im(아닌) + patient(참을성 있는) = 참을성 없는",
+            "parts": [
+              {
+                "form": "im",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "patient",
+                "role": "root",
+                "meaning_ko": "참을성 있는"
+              }
+            ]
+          },
+          "mainExample": "Impatient drivers honked in the traffic jam.",
+          "example_ko": "참을성 없는 운전자들이 교통 체증에서 경적을 울렸다.",
+          "synonyms": [
+            {
+              "en": "restless",
+              "ko": "조급한"
+            },
+            {
+              "en": "eager",
+              "ko": "성급한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "patient",
+              "ko": "참을성 있는"
+            },
+            {
+              "en": "calm",
+              "ko": "차분한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ drivers honked in the traffic jam.",
+            "blank_form": "Impatient",
+            "example_ko": "참을성 없는 운전자들이 교통 체증에서 경적을 울렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "impatient",
+              "past": "impatient"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "impolite",
+            "ko": "무례한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "im(아닌) + polite(예의 바른) = 무례한",
+            "parts": [
+              {
+                "form": "im",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "polite",
+                "role": "root",
+                "meaning_ko": "예의 바른"
+              }
+            ]
+          },
+          "mainExample": "It is impolite to interrupt someone while they speak.",
+          "example_ko": "누군가 말하는 중에 끼어드는 것은 무례하다.",
+          "synonyms": [
+            {
+              "en": "rude",
+              "ko": "무례한"
+            },
+            {
+              "en": "discourteous",
+              "ko": "예의 없는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "polite",
+              "ko": "예의 바른"
+            },
+            {
+              "en": "courteous",
+              "ko": "공손한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is _____ to interrupt someone while they speak.",
+            "blank_form": "impolite",
+            "example_ko": "누군가 말하는 중에 끼어드는 것은 무례하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "impolite",
+              "past": "impolite"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "imbalance",
+            "ko": "불균형",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "im(아닌) + balance(균형) = 불균형",
+            "parts": [
+              {
+                "form": "im",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "balance",
+                "role": "root",
+                "meaning_ko": "균형"
+              }
+            ]
+          },
+          "mainExample": "Too much screen time can cause an imbalance in daily habits.",
+          "example_ko": "과도한 스크린 타임은 일상 습관의 불균형을 일으킬 수 있다.",
+          "synonyms": [
+            {
+              "en": "unevenness",
+              "ko": "불균형"
+            },
+            {
+              "en": "instability",
+              "ko": "불안정"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "balance",
+              "ko": "균형"
+            },
+            {
+              "en": "harmony",
+              "ko": "조화"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Too much screen time can cause an _____ in daily habits.",
+            "blank_form": "imbalance",
+            "example_ko": "과도한 스크린 타임은 일상 습관의 불균형을 일으킬 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "imbalance",
+              "past": "imbalance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inexpensive",
+            "ko": "저렴한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + expensive(비싼) = 비싸지 않은 = 저렴한",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "expensive",
+                "role": "root",
+                "meaning_ko": "비싼"
+              }
+            ]
+          },
+          "mainExample": "We found an inexpensive cafe near the library.",
+          "example_ko": "우리는 도서관 근처에서 저렴한 카페를 찾았다.",
+          "synonyms": [
+            {
+              "en": "cheap",
+              "ko": "저렴한"
+            },
+            {
+              "en": "affordable",
+              "ko": "감당 가능한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expensive",
+              "ko": "비싼"
+            },
+            {
+              "en": "costly",
+              "ko": "값비싼"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We found an _____ cafe near the library.",
+            "blank_form": "inexpensive",
+            "example_ko": "우리는 도서관 근처에서 저렴한 카페를 찾았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "inexpensive",
+              "past": "inexpensive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inconvenient",
+            "ko": "불편한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + convenient(편리한) = 불편한",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "convenient",
+                "role": "root",
+                "meaning_ko": "편리한"
+              }
+            ]
+          },
+          "mainExample": "The meeting time was inconvenient for many students.",
+          "example_ko": "회의 시간이 많은 학생들에게 불편했다.",
+          "synonyms": [
+            {
+              "en": "awkward",
+              "ko": "곤란한"
+            },
+            {
+              "en": "troublesome",
+              "ko": "번거로운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "convenient",
+              "ko": "편리한"
+            },
+            {
+              "en": "handy",
+              "ko": "간편한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The meeting time was _____ for many students.",
+            "blank_form": "inconvenient",
+            "example_ko": "회의 시간이 많은 학생들에게 불편했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "inconvenient",
+              "past": "inconvenient"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "indefinite",
+            "ko": "무기한의, 불명확한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + definite(명확한) = 불명확한, 무기한의",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "definite",
+                "role": "root",
+                "meaning_ko": "명확한"
+              }
+            ]
+          },
+          "mainExample": "The team faced an indefinite delay due to heavy snow.",
+          "example_ko": "팀은 폭설로 무기한 지연에 직면했다.",
+          "synonyms": [
+            {
+              "en": "unclear",
+              "ko": "불분명한"
+            },
+            {
+              "en": "open-ended",
+              "ko": "기한 없는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "definite",
+              "ko": "명확한"
+            },
+            {
+              "en": "fixed",
+              "ko": "정해진"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The team faced an _____ delay due to heavy snow.",
+            "blank_form": "indefinite",
+            "example_ko": "팀은 폭설로 무기한 지연에 직면했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "indefinite",
+              "past": "indefinite"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "insignificant",
+            "ko": "중요하지 않은, 하찮은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "in(아닌) + significant(중요한) = 중요하지 않은",
+            "parts": [
+              {
+                "form": "in",
+                "role": "prefix",
+                "meaning_ko": "아닌"
+              },
+              {
+                "form": "significant",
+                "role": "root",
+                "meaning_ko": "중요한"
+              }
+            ]
+          },
+          "mainExample": "Do not worry about insignificant spelling mistakes in drafts.",
+          "example_ko": "초안의 사소한 철자 실수는 걱정하지 마세요.",
+          "synonyms": [
+            {
+              "en": "unimportant",
+              "ko": "중요하지 않은"
+            },
+            {
+              "en": "minor",
+              "ko": "사소한"
+            },
+            {
+              "en": "trivial",
+              "ko": "하찮은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "significant",
+              "ko": "중요한"
+            },
+            {
+              "en": "major",
+              "ko": "주요한"
+            },
+            {
+              "en": "important",
+              "ko": "중요한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not worry about _____ spelling mistakes in drafts.",
+            "blank_form": "insignificant",
+            "example_ko": "초안의 사소한 철자 실수는 걱정하지 마세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "insignificant",
+              "past": "insignificant"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

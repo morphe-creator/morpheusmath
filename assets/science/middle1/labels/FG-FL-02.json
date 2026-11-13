@@ -1,0 +1,229 @@
+{
+ "figureId": "FG-FL-02",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "쇠구슬",
+   "x": 0.1388,
+   "y": 0.45,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "속이 빈 쇠그릇",
+   "x": 0.3844,
+   "y": 0.25,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나무토막",
+   "x": 0.6281,
+   "y": 0.25,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "돌",
+   "x": 0.8719,
+   "y": 0.4333,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물",
+   "x": 0.0688,
+   "y": 0.1583,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쇠구슬",
+   "x": 0.1388,
+   "y": 0.6958,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무게 8 N",
+   "x": 0.0413,
+   "y": 0.7458,
+   "size": 0.0289,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력 1 N",
+   "x": 0.0413,
+   "y": 0.8208,
+   "size": 0.0289,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가라앉는다",
+   "x": 0.1388,
+   "y": 0.9208,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "속이 빈 쇠그릇",
+   "x": 0.3825,
+   "y": 0.6958,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무게 8 N",
+   "x": 0.285,
+   "y": 0.7458,
+   "size": 0.0289,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력 16 N",
+   "x": 0.285,
+   "y": 0.8208,
+   "size": 0.0289,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜬다",
+   "x": 0.3825,
+   "y": 0.9208,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나무토막",
+   "x": 0.6262,
+   "y": 0.6958,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무게 5 N",
+   "x": 0.5288,
+   "y": 0.7458,
+   "size": 0.0289,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력 10 N",
+   "x": 0.5288,
+   "y": 0.8208,
+   "size": 0.0289,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜬다",
+   "x": 0.6262,
+   "y": 0.9208,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "돌",
+   "x": 0.87,
+   "y": 0.6958,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무게 20 N",
+   "x": 0.7725,
+   "y": 0.7458,
+   "size": 0.0289,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력 8 N",
+   "x": 0.7725,
+   "y": 0.8208,
+   "size": 0.0289,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가라앉는다",
+   "x": 0.87,
+   "y": 0.9208,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.5,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

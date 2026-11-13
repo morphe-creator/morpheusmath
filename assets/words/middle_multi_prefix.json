@@ -1,0 +1,1242 @@
+{
+  "description": "중등 multi- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "multi-",
+    "meaning_ko": "많은, 여러",
+    "note_ko": "multi-는 'many / more than one'의 뜻으로, media→multimedia(여러 매체), lingual→multilingual(여러 언어), purpose→multipurpose(여러 목적)처럼 수나 종류가 여럿임을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_multi",
+      "grade": "middle",
+      "name_ko": "multi- 접두어",
+      "name_en": "Prefix multi-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "multimedia",
+          "ko": "멀티미디어",
+          "pos": "noun",
+          "example_en": "The project uses multimedia with video, audio, and images.",
+          "example_ko": "그 프로젝트는 영상·음성·이미지가 있는 멀티미디어를 사용한다.",
+          "priority": 3
+        },
+        {
+          "en": "multivitamin",
+          "ko": "종합 비타민",
+          "pos": "noun",
+          "example_en": "She takes a multivitamin every morning after breakfast.",
+          "example_ko": "그녀는 아침 식사 후 매일 종합 비타민을 복용한다.",
+          "priority": 2
+        },
+        {
+          "en": "multiplier",
+          "ko": "배수, 승수",
+          "pos": "noun",
+          "example_en": "In math, a multiplier of 3 triples the original number.",
+          "example_ko": "수학에서 배수 3은 원래 수를 세 배로 만든다.",
+          "priority": 1
+        },
+        {
+          "en": "multimeter",
+          "ko": "멀티미터, 만능 측정기",
+          "pos": "noun",
+          "example_en": "Use a multimeter to check the battery voltage safely.",
+          "example_ko": "멀티미터로 배터리 전압을 안전하게 확인하세요.",
+          "priority": 1
+        },
+        {
+          "en": "multiverse",
+          "ko": "멀티버스, 다중 우주",
+          "pos": "noun",
+          "example_en": "The science fiction story explores a vast multiverse.",
+          "example_ko": "그 SF 소설은 거대한 멀티버스를 탐험한다.",
+          "priority": 1
+        },
+        {
+          "en": "multiculturalism",
+          "ko": "다문화주의",
+          "pos": "noun",
+          "example_en": "Our school celebrates multiculturalism through global food day.",
+          "example_ko": "우리 학교는 세계 음식의 날로 다문화주의를 기린다.",
+          "priority": 2
+        },
+        {
+          "en": "multitasking",
+          "ko": "멀티태스킹, 동시에 여러 일 하기",
+          "pos": "noun",
+          "example_en": "Multitasking while studying often lowers your focus.",
+          "example_ko": "공부하면서 멀티태스킹을 하면 집중력이 떨어지기 쉽다.",
+          "priority": 2
+        },
+        {
+          "en": "multimillionaire",
+          "ko": "수백만 장자",
+          "pos": "noun",
+          "example_en": "The startup founder became a multimillionaire in five years.",
+          "example_ko": "그 스타트업 창업자는 5년 만에 수백만 장자가 되었다.",
+          "priority": 2
+        },
+        {
+          "en": "multiplex",
+          "ko": "멀티플렉스, 복합 영화관",
+          "pos": "noun",
+          "example_en": "We bought tickets at the downtown multiplex on Saturday.",
+          "example_ko": "우리는 토요일에 시내 멀티플렉스에서 표를 샀다.",
+          "priority": 2
+        },
+        {
+          "en": "multichannel",
+          "ko": "다채널",
+          "pos": "noun",
+          "example_en": "The store uses a multichannel strategy online and in shops.",
+          "example_ko": "그 가게는 온라인과 매장을 함께 쓰는 다채널 전략을 쓴다.",
+          "priority": 2
+        },
+        {
+          "en": "multitrack",
+          "ko": "다중 트랙, 여러 선로",
+          "pos": "noun",
+          "example_en": "The band recorded vocals on a separate multitrack layer.",
+          "example_ko": "그 밴드는 보컬을 별도의 다중 트랙 레이어에 녹음했다.",
+          "priority": 2
+        },
+        {
+          "en": "multicultural",
+          "ko": "다문화의",
+          "pos": "adjective",
+          "example_en": "We live in a multicultural city with many languages.",
+          "example_ko": "우리는 여러 언어가 쓰이는 다문화 도시에 산다.",
+          "priority": 3
+        },
+        {
+          "en": "multilingual",
+          "ko": "다국어의, 여러 언어를 하는",
+          "pos": "adjective",
+          "example_en": "The multilingual guide helped tourists from three countries.",
+          "example_ko": "다국어 가이드가 세 나라 관광객을 도왔다.",
+          "priority": 3
+        },
+        {
+          "en": "multipurpose",
+          "ko": "다목적의",
+          "pos": "adjective",
+          "example_en": "This multipurpose hall hosts concerts and school events.",
+          "example_ko": "이 다목적 홀에서는 콘서트와 학교 행사가 열린다.",
+          "priority": 3
+        },
+        {
+          "en": "multicolor",
+          "ko": "여러 색의, 다색의",
+          "pos": "adjective",
+          "example_en": "Children drew a multicolor rainbow across the sky.",
+          "example_ko": "아이들은 하늘에 여러 색 무지개를 그렸다.",
+          "priority": 3
+        },
+        {
+          "en": "multilateral",
+          "ko": "다자간의, 여러 당사자의",
+          "pos": "adjective",
+          "example_en": "Nations signed a multilateral agreement on climate action.",
+          "example_ko": "여러 나라가 기후 대응 다자간 협정에 서명했다.",
+          "priority": 2
+        },
+        {
+          "en": "multinational",
+          "ko": "다국적의",
+          "pos": "adjective",
+          "example_en": "The multinational firm has offices in twelve countries.",
+          "example_ko": "그 다국적 기업은 12개국에 사무소가 있다.",
+          "priority": 3
+        },
+        {
+          "en": "multigrain",
+          "ko": "여러 곡물의, 잡곡의",
+          "pos": "adjective",
+          "example_en": "She bought multigrain bread for a healthier breakfast.",
+          "example_ko": "그녀는 더 건강한 아침을 위해 잡곡 빵을 샀다.",
+          "priority": 3
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "multimedia",
+            "ko": "멀티미디어",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + media(매체) = 여러 매체 = 멀티미디어",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "media",
+                "role": "root",
+                "meaning_ko": "매체"
+              }
+            ]
+          },
+          "mainExample": "The project uses multimedia with video, audio, and images.",
+          "example_ko": "그 프로젝트는 영상·음성·이미지가 있는 멀티미디어를 사용한다.",
+          "synonyms": [
+            {
+              "en": "mixed media",
+              "ko": "혼합 매체"
+            },
+            {
+              "en": "digital content",
+              "ko": "디지털 콘텐츠"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single medium",
+              "ko": "단일 매체"
+            },
+            {
+              "en": "text only",
+              "ko": "텍스트만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The project uses _____ with video, audio, and images.",
+            "blank_form": "multimedia",
+            "example_ko": "그 프로젝트는 영상·음성·이미지가 있는 멀티미디어를 사용한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multimedia",
+              "past": "multimedia"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multivitamin",
+            "ko": "종합 비타민",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + vitamin(비타민) = 여러 비타민 = 종합 비타민",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "vitamin",
+                "role": "root",
+                "meaning_ko": "비타민"
+              }
+            ]
+          },
+          "mainExample": "She takes a multivitamin every morning after breakfast.",
+          "example_ko": "그녀는 아침 식사 후 매일 종합 비타민을 복용한다.",
+          "synonyms": [
+            {
+              "en": "vitamin supplement",
+              "ko": "비타민 보충제"
+            },
+            {
+              "en": "daily vitamins",
+              "ko": "일일 비타민"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single vitamin",
+              "ko": "단일 비타민"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She takes a _____ every morning after breakfast.",
+            "blank_form": "multivitamin",
+            "example_ko": "그녀는 아침 식사 후 매일 종합 비타민을 복용한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multivitamin",
+              "past": "multivitamin"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multiplier",
+            "ko": "배수, 승수",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러 번) + plier(곱하다) = 여러 번 곱하는 수 = 배수",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러 번"
+              },
+              {
+                "form": "plier",
+                "role": "root",
+                "meaning_ko": "곱하다"
+              }
+            ]
+          },
+          "mainExample": "In math, a multiplier of 3 triples the original number.",
+          "example_ko": "수학에서 배수 3은 원래 수를 세 배로 만든다.",
+          "synonyms": [
+            {
+              "en": "factor",
+              "ko": "인수"
+            },
+            {
+              "en": "amplifier",
+              "ko": "증폭기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "divisor",
+              "ko": "나누는 수"
+            },
+            {
+              "en": "reducer",
+              "ko": "감소 장치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "In math, a _____ of 3 triples the original number.",
+            "blank_form": "multiplier",
+            "example_ko": "수학에서 배수 3은 원래 수를 세 배로 만든다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multiplier",
+              "past": "multiplier"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multimeter",
+            "ko": "멀티미터, 만능 측정기",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + meter(측정) = 여러 값을 재는 기구 = 멀티미터",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "meter",
+                "role": "root",
+                "meaning_ko": "측정하다"
+              }
+            ]
+          },
+          "mainExample": "Use a multimeter to check the battery voltage safely.",
+          "example_ko": "멀티미터로 배터리 전압을 안전하게 확인하세요.",
+          "synonyms": [
+            {
+              "en": "test meter",
+              "ko": "시험용 계기"
+            },
+            {
+              "en": "volt-ohm meter",
+              "ko": "전압·저항 계기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single-purpose gauge",
+              "ko": "단일 용도 계기"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Use a _____ to check the battery voltage safely.",
+            "blank_form": "multimeter",
+            "example_ko": "멀티미터로 배터리 전압을 안전하게 확인하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multimeter",
+              "past": "multimeter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multiverse",
+            "ko": "멀티버스, 다중 우주",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + verse(우주) = 여러 우주 = 멀티버스",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "verse",
+                "role": "root",
+                "meaning_ko": "우주, 전환"
+              }
+            ]
+          },
+          "mainExample": "The science fiction story explores a vast multiverse.",
+          "example_ko": "그 SF 소설은 거대한 멀티버스를 탐험한다.",
+          "synonyms": [
+            {
+              "en": "parallel worlds",
+              "ko": "평행 세계"
+            },
+            {
+              "en": "many universes",
+              "ko": "다중 우주"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single universe",
+              "ko": "단일 우주"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The science fiction story explores a vast _____.",
+            "blank_form": "multiverse",
+            "example_ko": "그 SF 소설은 거대한 멀티버스를 탐험한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multiverse",
+              "past": "multiverse"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multiculturalism",
+            "ko": "다문화주의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + cultural(문화의) + ism(주의) = 여러 문화를 인정하는 사상",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "cultural",
+                "role": "root",
+                "meaning_ko": "문화의"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "Our school celebrates multiculturalism through global food day.",
+          "example_ko": "우리 학교는 세계 음식의 날로 다문화주의를 기린다.",
+          "synonyms": [
+            {
+              "en": "cultural diversity",
+              "ko": "문화 다양성"
+            },
+            {
+              "en": "pluralism",
+              "ko": "다원주의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monoculturalism",
+              "ko": "단일 문화주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our school celebrates _____ through global food day.",
+            "blank_form": "multiculturalism",
+            "example_ko": "우리 학교는 세계 음식의 날로 다문화주의를 기린다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "multiculturalism",
+              "past": "multiculturalism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multitasking",
+            "ko": "멀티태스킹, 동시에 여러 일 하기",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + tasking(일) = 여러 일을 동시에 하는 것",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "tasking",
+                "role": "root",
+                "meaning_ko": "일, 과업"
+              }
+            ]
+          },
+          "mainExample": "Multitasking while studying often lowers your focus.",
+          "example_ko": "공부하면서 멀티태스킹을 하면 집중력이 떨어지기 쉽다.",
+          "synonyms": [
+            {
+              "en": "doing many tasks",
+              "ko": "여러 일 동시에"
+            },
+            {
+              "en": "parallel work",
+              "ko": "병행 작업"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single focus",
+              "ko": "한 가지에 집중"
+            },
+            {
+              "en": "monotasking",
+              "ko": "단일 작업"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ while studying often lowers your focus.",
+            "blank_form": "Multitasking",
+            "example_ko": "공부하면서 멀티태스킹을 하면 집중력이 떨어지기 쉽다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multitasking",
+              "past": "multitasking"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multimillionaire",
+            "ko": "수백만 장자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + million(백만) + aire(소유자) = 수백만을 가진 사람",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "million",
+                "role": "root",
+                "meaning_ko": "백만"
+              },
+              {
+                "form": "aire",
+                "role": "suffix",
+                "meaning_ko": "~을 가진 사람"
+              }
+            ]
+          },
+          "mainExample": "The startup founder became a multimillionaire in five years.",
+          "example_ko": "그 스타트업 창업자는 5년 만에 수백만 장자가 되었다.",
+          "synonyms": [
+            {
+              "en": "very wealthy person",
+              "ko": "매우 부유한 사람"
+            },
+            {
+              "en": "rich investor",
+              "ko": "부유한 투자자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pauper",
+              "ko": "거지"
+            },
+            {
+              "en": "ordinary worker",
+              "ko": "평범한 근로자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The startup founder became a _____ in five years.",
+            "blank_form": "multimillionaire",
+            "example_ko": "그 스타트업 창업자는 5년 만에 수백만 장자가 되었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multimillionaire",
+              "past": "multimillionaire"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multiplex",
+            "ko": "멀티플렉스, 복합 영화관",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + plex(겹치다) = 여러 개가 겹친 = 복합 영화관",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "plex",
+                "role": "root",
+                "meaning_ko": "겹치다, 접다"
+              }
+            ]
+          },
+          "mainExample": "We bought tickets at the downtown multiplex on Saturday.",
+          "example_ko": "우리는 토요일에 시내 멀티플렉스에서 표를 샀다.",
+          "synonyms": [
+            {
+              "en": "cinema complex",
+              "ko": "복합 영화관"
+            },
+            {
+              "en": "movie theater chain",
+              "ko": "영화관 체인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single-screen theater",
+              "ko": "단관 극장"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We bought tickets at the downtown _____ on Saturday.",
+            "blank_form": "multiplex",
+            "example_ko": "우리는 토요일에 시내 멀티플렉스에서 표를 샀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "multiplex",
+              "past": "multiplex"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multichannel",
+            "ko": "다채널",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + channel(채널) = 여러 채널",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "channel",
+                "role": "root",
+                "meaning_ko": "채널, 통로"
+              }
+            ]
+          },
+          "mainExample": "The store uses a multichannel strategy online and in shops.",
+          "example_ko": "그 가게는 온라인과 매장을 함께 쓰는 다채널 전략을 쓴다.",
+          "synonyms": [
+            {
+              "en": "many channels",
+              "ko": "여러 채널"
+            },
+            {
+              "en": "broadcast network",
+              "ko": "방송망"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single channel",
+              "ko": "단일 채널"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The store uses a _____ strategy online and in shops.",
+            "blank_form": "multichannel",
+            "example_ko": "그 가게는 온라인과 매장을 함께 쓰는 다채널 전략을 쓴다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multichannel",
+              "past": "multichannel"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multitrack",
+            "ko": "다중 트랙, 여러 선로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + track(선로·트랙) = 여러 트랙",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "track",
+                "role": "root",
+                "meaning_ko": "선로, 트랙"
+              }
+            ]
+          },
+          "mainExample": "The band recorded vocals on a separate multitrack layer.",
+          "example_ko": "그 밴드는 보컬을 별도의 다중 트랙 레이어에 녹음했다.",
+          "synonyms": [
+            {
+              "en": "several lanes",
+              "ko": "여러 차선"
+            },
+            {
+              "en": "multi-lane path",
+              "ko": "다차선 경로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single track",
+              "ko": "단일 선로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The band recorded vocals on a separate _____ layer.",
+            "blank_form": "multitrack",
+            "example_ko": "그 밴드는 보컬을 별도의 다중 트랙 레이어에 녹음했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multitrack",
+              "past": "multitrack"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multicultural",
+            "ko": "다문화의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + cultural(문화의) = 여러 문화의",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "cultural",
+                "role": "root",
+                "meaning_ko": "문화의"
+              }
+            ]
+          },
+          "mainExample": "We live in a multicultural city with many languages.",
+          "example_ko": "우리는 여러 언어가 쓰이는 다문화 도시에 산다.",
+          "synonyms": [
+            {
+              "en": "diverse",
+              "ko": "다양한"
+            },
+            {
+              "en": "cross-cultural",
+              "ko": "문화 간의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monocultural",
+              "ko": "단일 문화의"
+            },
+            {
+              "en": "homogeneous",
+              "ko": "동질적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We live in a _____ city with many languages.",
+            "blank_form": "multicultural",
+            "example_ko": "우리는 여러 언어가 쓰이는 다문화 도시에 산다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "multicultural",
+              "past": "multicultural"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multilingual",
+            "ko": "다국어의, 여러 언어를 하는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + lingual(언어의) = 여러 언어의",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "lingual",
+                "role": "root",
+                "meaning_ko": "언어의"
+              }
+            ]
+          },
+          "mainExample": "The multilingual guide helped tourists from three countries.",
+          "example_ko": "다국어 가이드가 세 나라 관광객을 도왔다.",
+          "synonyms": [
+            {
+              "en": "polyglot",
+              "ko": "다국어 사용자"
+            },
+            {
+              "en": "bilingual plus",
+              "ko": "두 언어 이상"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monolingual",
+              "ko": "단일 언어의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ guide helped tourists from three countries.",
+            "blank_form": "multilingual",
+            "example_ko": "다국어 가이드가 세 나라 관광객을 도왔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multilingual",
+              "past": "multilingual"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multipurpose",
+            "ko": "다목적의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + purpose(목적) = 여러 목적의",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "purpose",
+                "role": "root",
+                "meaning_ko": "목적"
+              }
+            ]
+          },
+          "mainExample": "This multipurpose hall hosts concerts and school events.",
+          "example_ko": "이 다목적 홀에서는 콘서트와 학교 행사가 열린다.",
+          "synonyms": [
+            {
+              "en": "versatile",
+              "ko": "다용도의"
+            },
+            {
+              "en": "all-purpose",
+              "ko": "만능의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single-purpose",
+              "ko": "단일 목적의"
+            },
+            {
+              "en": "specialized",
+              "ko": "전문적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This _____ hall hosts concerts and school events.",
+            "blank_form": "multipurpose",
+            "example_ko": "이 다목적 홀에서는 콘서트와 학교 행사가 열린다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multipurpose",
+              "past": "multipurpose"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multicolor",
+            "ko": "여러 색의, 다색의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + color(색) = 여러 색의",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "color",
+                "role": "root",
+                "meaning_ko": "색"
+              }
+            ]
+          },
+          "mainExample": "Children drew a multicolor rainbow across the sky.",
+          "example_ko": "아이들은 하늘에 여러 색 무지개를 그렸다.",
+          "synonyms": [
+            {
+              "en": "colorful",
+              "ko": "다채로운"
+            },
+            {
+              "en": "polychrome",
+              "ko": "다색의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monochrome",
+              "ko": "단색의"
+            },
+            {
+              "en": "colorless",
+              "ko": "무색의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Children drew a _____ rainbow across the sky.",
+            "blank_form": "multicolor",
+            "example_ko": "아이들은 하늘에 여러 색 무지개를 그렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "multicolor",
+              "past": "multicolor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multilateral",
+            "ko": "다자간의, 여러 당사자의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + lateral(측면의) = 여러 쪽이 관여하는 = 다자간의",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "lateral",
+                "role": "root",
+                "meaning_ko": "측면의, 측의"
+              }
+            ]
+          },
+          "mainExample": "Nations signed a multilateral agreement on climate action.",
+          "example_ko": "여러 나라가 기후 대응 다자간 협정에 서명했다.",
+          "synonyms": [
+            {
+              "en": "many-sided",
+              "ko": "여러 방면의"
+            },
+            {
+              "en": "international joint",
+              "ko": "국제 공동의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bilateral",
+              "ko": "양자간의"
+            },
+            {
+              "en": "unilateral",
+              "ko": "일방적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Nations signed a _____ agreement on climate action.",
+            "blank_form": "multilateral",
+            "example_ko": "여러 나라가 기후 대응 다자간 협정에 서명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "multilateral",
+              "past": "multilateral"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multinational",
+            "ko": "다국적의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + national(국가의) = 여러 국가에 걸친",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "national",
+                "role": "root",
+                "meaning_ko": "국가의"
+              }
+            ]
+          },
+          "mainExample": "The multinational firm has offices in twelve countries.",
+          "example_ko": "그 다국적 기업은 12개국에 사무소가 있다.",
+          "synonyms": [
+            {
+              "en": "global company",
+              "ko": "글로벌 기업"
+            },
+            {
+              "en": "international",
+              "ko": "국제적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "local",
+              "ko": "지역의"
+            },
+            {
+              "en": "domestic",
+              "ko": "국내의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ firm has offices in twelve countries.",
+            "blank_form": "multinational",
+            "example_ko": "그 다국적 기업은 12개국에 사무소가 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multinational",
+              "past": "multinational"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "multigrain",
+            "ko": "여러 곡물의, 잡곡의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "multi(여러) + grain(곡물) = 여러 곡물의",
+            "parts": [
+              {
+                "form": "multi",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "grain",
+                "role": "root",
+                "meaning_ko": "곡물"
+              }
+            ]
+          },
+          "mainExample": "She bought multigrain bread for a healthier breakfast.",
+          "example_ko": "그녀는 더 건강한 아침을 위해 잡곡 빵을 샀다.",
+          "synonyms": [
+            {
+              "en": "mixed grain",
+              "ko": "혼합 곡물"
+            },
+            {
+              "en": "whole-grain blend",
+              "ko": "통곡물 혼합"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single grain",
+              "ko": "단일 곡물"
+            },
+            {
+              "en": "refined flour",
+              "ko": "정제 밀가루"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She bought _____ bread for a healthier breakfast.",
+            "blank_form": "multigrain",
+            "example_ko": "그녀는 더 건강한 아침을 위해 잡곡 빵을 샀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "multigrain",
+              "past": "multigrain"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "id": "H-GEO-12",
+  "grade": "high",
+  "sGradeSeconds": 9.0,
+  "defaultCount": 10,
+  "problems": [
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. 4π\n3. π/2\n4. π",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. √2\n3. 2\n4. -1",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최솟값은?\n1. -1\n2. 1\n3. 0\n4. 1/2",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=π 에서 -1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 에서 최댓값과 최솟값의 합은?\n1. 0\n2. 1\n3. 2\n4. -1",
+      "answer": "1",
+      "explanation": "1 + (-1)=0. 대칭.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "0 ≤ x ≤ 4π 에서 y=cos x 그래프 몇 번 반복?\n1. 2\n2. 3\n3. 0\n4. 1",
+      "answer": "1",
+      "explanation": "22π / 2π = 2 회.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "cos(2π/3) 와 같은 값을 가지는 각도는? (0≤θ≤2π)\n1. 4π/3\n2. π/3\n3. π\n4. 2π/3",
+      "answer": "1",
+      "explanation": "cos(2π-θ)=cosθ → 4π/3.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. π/2",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. √2\n3. 0\n4. 2",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최솟값은?\n1. -1\n2. 1/2\n3. 1\n4. -2",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=π 에서 -1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 에서 최댓값과 최솟값의 합은?\n1. 0\n2. 1\n3. π\n4. -1",
+      "answer": "1",
+      "explanation": "1 + (-1)=0. 대칭.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "0 ≤ x ≤ 4π 에서 y=cos x 그래프 몇 번 반복?\n1. 2\n2. 1\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "22π / 2π = 2 회.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "cos(2π/3) 와 같은 값을 가지는 각도는? (0≤θ≤2π)\n1. 4π/3\n2. π/3\n3. π\n4. 5π/3",
+      "answer": "1",
+      "explanation": "cos(2π-θ)=cosθ → 4π/3.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. π\n3. π/2\n4. 4π",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. 0\n3. 2\n4. -1",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최솟값은?\n1. -1\n2. 0\n3. -2\n4. 1",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=π 에서 -1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 에서 최댓값과 최솟값의 합은?\n1. 0\n2. 2\n3. 1\n4. π",
+      "answer": "1",
+      "explanation": "1 + (-1)=0. 대칭.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "0 ≤ x ≤ 4π 에서 y=cos x 그래프 몇 번 반복?\n1. 2\n2. 3\n3. 0\n4. 1",
+      "answer": "1",
+      "explanation": "22π / 2π = 2 회.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "cos(2π/3) 와 같은 값을 가지는 각도는? (0≤θ≤2π)\n1. 4π/3\n2. 5π/3\n3. π/3\n4. π",
+      "answer": "1",
+      "explanation": "cos(2π-θ)=cosθ → 4π/3.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. 3π\n3. π/2\n4. 4π",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. 2\n3. -1\n4. 0",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최솟값은?\n1. -1\n2. 0\n3. 1/2\n4. 1",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=π 에서 -1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 에서 최댓값과 최솟값의 합은?\n1. 0\n2. -1\n3. π\n4. 2",
+      "answer": "1",
+      "explanation": "1 + (-1)=0. 대칭.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "0 ≤ x ≤ 4π 에서 y=cos x 그래프 몇 번 반복?\n1. 2\n2. 3\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "22π / 2π = 2 회.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "cos(2π/3) 와 같은 값을 가지는 각도는? (0≤θ≤2π)\n1. 4π/3\n2. 2π/3\n3. π/3\n4. 5π/3",
+      "answer": "1",
+      "explanation": "cos(2π-θ)=cosθ → 4π/3.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. π/2\n3. 3π\n4. 4π",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. 0\n3. √2\n4. -1",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최솟값은?\n1. -1\n2. 1/2\n3. -2\n4. 0",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=π 에서 -1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 에서 최댓값과 최솟값의 합은?\n1. 0\n2. 2\n3. π\n4. 1",
+      "answer": "1",
+      "explanation": "1 + (-1)=0. 대칭.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "0 ≤ x ≤ 4π 에서 y=cos x 그래프 몇 번 반복?\n1. 2\n2. 0\n3. 1\n4. 3",
+      "answer": "1",
+      "explanation": "22π / 2π = 2 회.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "cos(2π/3) 와 같은 값을 가지는 각도는? (0≤θ≤2π)\n1. 4π/3\n2. π/3\n3. 2π/3\n4. π",
+      "answer": "1",
+      "explanation": "cos(2π-θ)=cosθ → 4π/3.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. π/2\n3. π\n4. 3π",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. √2\n3. -1\n4. 2",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최솟값은?\n1. -1\n2. 1\n3. -2\n4. 1/2",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=π 에서 -1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 에서 최댓값과 최솟값의 합은?\n1. 0\n2. 1\n3. π\n4. 2",
+      "answer": "1",
+      "explanation": "1 + (-1)=0. 대칭.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "0 ≤ x ≤ 4π 에서 y=cos x 그래프 몇 번 반복?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "22π / 2π = 2 회.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "cos(2π/3) 와 같은 값을 가지는 각도는? (0≤θ≤2π)\n1. 4π/3\n2. π/3\n3. π\n4. 5π/3",
+      "answer": "1",
+      "explanation": "cos(2π-θ)=cosθ → 4π/3.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. π/2\n3. 3π\n4. π",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. 0\n3. 2\n4. -1",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최솟값은?\n1. -1\n2. 1\n3. 0\n4. -2",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=π 에서 -1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 에서 최댓값과 최솟값의 합은?\n1. 0\n2. 2\n3. π\n4. -1",
+      "answer": "1",
+      "explanation": "1 + (-1)=0. 대칭.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "0 ≤ x ≤ 4π 에서 y=cos x 그래프 몇 번 반복?\n1. 2\n2. 3\n3. 0\n4. 1",
+      "answer": "1",
+      "explanation": "22π / 2π = 2 회.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "cos(2π/3) 와 같은 값을 가지는 각도는? (0≤θ≤2π)\n1. 4π/3\n2. π\n3. 5π/3\n4. 2π/3",
+      "answer": "1",
+      "explanation": "cos(2π-θ)=cosθ → 4π/3.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. 3π\n3. 4π\n4. π/2",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. √2\n3. 2\n4. -1",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최솟값은?\n1. -1\n2. 0\n3. -2\n4. 1/2",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=π 에서 -1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 에서 최댓값과 최솟값의 합은?\n1. 0\n2. π\n3. -1\n4. 2",
+      "answer": "1",
+      "explanation": "1 + (-1)=0. 대칭.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "0 ≤ x ≤ 4π 에서 y=cos x 그래프 몇 번 반복?\n1. 2\n2. 0\n3. 3\n4. 1",
+      "answer": "1",
+      "explanation": "22π / 2π = 2 회.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "cos(2π/3) 와 같은 값을 가지는 각도는? (0≤θ≤2π)\n1. 4π/3\n2. π\n3. π/3\n4. 5π/3",
+      "answer": "1",
+      "explanation": "cos(2π-θ)=cosθ → 4π/3.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 주기는?\n1. 2π\n2. π/2\n3. π\n4. 4π",
+      "answer": "1",
+      "explanation": "cos x 는 2π 마다 반복 (sin(x+π/2)와 동일 주기).",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    },
+    {
+      "question": "y = cos x 의 최댓값은?\n1. 1\n2. -1\n3. 0\n4. 2",
+      "answer": "1",
+      "explanation": "cos x 범위 [-1,1]. x=0+k*2π 에서 최대 1.",
+      "hint": "cos x = sin(x + π/2). 범위/주기 sin과 동일."
+    }
+  ]
+}

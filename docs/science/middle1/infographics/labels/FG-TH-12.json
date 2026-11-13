@@ -1,0 +1,289 @@
+{
+ "figureId": "FG-TH-12",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "0",
+   "x": 0.095,
+   "y": 0.7833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.095,
+   "y": 0.6533,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.095,
+   "y": 0.5233,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.095,
+   "y": 0.3933,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.095,
+   "y": 0.2633,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.095,
+   "y": 0.1333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2분 동안 오른 온도(°C)",
+   "x": 0.1025,
+   "y": 0.1017,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5 °C",
+   "x": 0.1594,
+   "y": 0.69,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물",
+   "x": 0.1594,
+   "y": 0.8208,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 °C",
+   "x": 0.2656,
+   "y": 0.625,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식용유",
+   "x": 0.2656,
+   "y": 0.8208,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25 °C",
+   "x": 0.3719,
+   "y": 0.43,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모래",
+   "x": 0.3719,
+   "y": 0.8208,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "45 °C",
+   "x": 0.4781,
+   "y": 0.17,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철",
+   "x": 0.4781,
+   "y": 0.8208,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 적게 오를수록 비열이 크다",
+   "x": 0.2938,
+   "y": 0.9042,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물주머니",
+   "x": 0.7812,
+   "y": 0.0717,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 조금만",
+   "x": 0.7312,
+   "y": 0.14,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변해서 오래",
+   "x": 0.7312,
+   "y": 0.1883,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "따뜻하다",
+   "x": 0.7312,
+   "y": 0.2367,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자동차 냉각수",
+   "x": 0.7812,
+   "y": 0.3967,
+   "size": 0.0355,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열을 많이 받아도",
+   "x": 0.7312,
+   "y": 0.465,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 덜 올라",
+   "x": 0.7312,
+   "y": 0.5133,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엔진을 식힌다",
+   "x": 0.7312,
+   "y": 0.5617,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바닷가",
+   "x": 0.7812,
+   "y": 0.7217,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮에 모래는",
+   "x": 0.7312,
+   "y": 0.79,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜨겁고 바닷물은",
+   "x": 0.7312,
+   "y": 0.8383,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "덜 뜨겁다",
+   "x": 0.7312,
+   "y": 0.8867,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

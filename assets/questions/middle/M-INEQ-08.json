@@ -1,0 +1,264 @@
+{
+  "id": "M-INEQ-08",
+  "grade": "middle",
+  "title": "ax+b>c",
+  "sGradeSeconds": 8.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "2x − 3 > −13의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\n상수항을 이항한 뒤 양수 2로 나누면 x > −5야."
+    },
+    {
+      "question": "3x − 2 > −14의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\n상수항을 이항한 뒤 양수 3으로 나누면 x > −4야."
+    },
+    {
+      "question": "4x − 1 > −13의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\n상수항을 이항한 뒤 양수 4로 나누면 x > −3이야."
+    },
+    {
+      "question": "5x > −10의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\n상수항을 이항한 뒤 양수 5로 나누면 x > −2야."
+    },
+    {
+      "question": "6x + 1 > −5의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\n상수항을 이항한 뒤 양수 6으로 나누면 x > −1이야."
+    },
+    {
+      "question": "2x + 2 > 2의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\n상수항을 이항한 뒤 양수 2로 나누면 x > 0이야."
+    },
+    {
+      "question": "3x + 3 > 6의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\n상수항을 이항한 뒤 양수 3으로 나누면 x > 1이야."
+    },
+    {
+      "question": "4x − 3 > 5의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\n상수항을 이항한 뒤 양수 4로 나누면 x > 2야."
+    },
+    {
+      "question": "5x − 2 > 13의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\n상수항을 이항한 뒤 양수 5로 나누면 x > 3이야."
+    },
+    {
+      "question": "6x − 1 > 23의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\n상수항을 이항한 뒤 양수 6으로 나누면 x > 4야."
+    },
+    {
+      "question": "2x > 10의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\n상수항을 이항한 뒤 양수 2로 나누면 x > 5야."
+    },
+    {
+      "question": "3x + 1 > −14의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\n상수항을 이항한 뒤 양수 3으로 나누면 x > −5야."
+    },
+    {
+      "question": "4x + 2 > −14의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\n상수항을 이항한 뒤 양수 4로 나누면 x > −4야."
+    },
+    {
+      "question": "5x + 3 > −12의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\n상수항을 이항한 뒤 양수 5로 나누면 x > −3이야."
+    },
+    {
+      "question": "6x − 3 > −15의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\n상수항을 이항한 뒤 양수 6으로 나누면 x > −2야."
+    },
+    {
+      "question": "2x − 2 > −4의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\n상수항을 이항한 뒤 양수 2로 나누면 x > −1이야."
+    },
+    {
+      "question": "3x − 1 > −1의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\n상수항을 이항한 뒤 양수 3으로 나누면 x > 0이야."
+    },
+    {
+      "question": "4x > 4의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\n상수항을 이항한 뒤 양수 4로 나누면 x > 1이야."
+    },
+    {
+      "question": "5x + 1 > 11의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\n상수항을 이항한 뒤 양수 5로 나누면 x > 2야."
+    },
+    {
+      "question": "6x + 2 > 20의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\n상수항을 이항한 뒤 양수 6으로 나누면 x > 3이야."
+    },
+    {
+      "question": "2x + 3 > 11의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\n상수항을 이항한 뒤 양수 2로 나누면 x > 4야."
+    },
+    {
+      "question": "3x − 3 > 12의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\n상수항을 이항한 뒤 양수 3으로 나누면 x > 5야."
+    },
+    {
+      "question": "4x − 2 > −22의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\n상수항을 이항한 뒤 양수 4로 나누면 x > −5야."
+    },
+    {
+      "question": "5x − 1 > −21의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\n상수항을 이항한 뒤 양수 5로 나누면 x > −4야."
+    },
+    {
+      "question": "6x > −18의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\n상수항을 이항한 뒤 양수 6으로 나누면 x > −3이야."
+    },
+    {
+      "question": "2x + 1 > −3의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\n상수항을 이항한 뒤 양수 2로 나누면 x > −2야."
+    },
+    {
+      "question": "3x + 2 > −1의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\n상수항을 이항한 뒤 양수 3으로 나누면 x > −1이야."
+    },
+    {
+      "question": "4x + 3 > 3의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\n상수항을 이항한 뒤 양수 4로 나누면 x > 0이야."
+    },
+    {
+      "question": "5x − 3 > 2의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\n상수항을 이항한 뒤 양수 5로 나누면 x > 1이야."
+    },
+    {
+      "question": "6x − 2 > 10의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\n상수항을 이항한 뒤 양수 6으로 나누면 x > 2야."
+    },
+    {
+      "question": "2x − 1 > 5의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\n상수항을 이항한 뒤 양수 2로 나누면 x > 3이야."
+    },
+    {
+      "question": "3x > 12의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\n상수항을 이항한 뒤 양수 3으로 나누면 x > 4야."
+    },
+    {
+      "question": "4x + 1 > 21의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\n상수항을 이항한 뒤 양수 4로 나누면 x > 5야."
+    },
+    {
+      "question": "5x + 2 > −23의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\n상수항을 이항한 뒤 양수 5로 나누면 x > −5야."
+    },
+    {
+      "question": "6x + 3 > −21의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\n상수항을 이항한 뒤 양수 6으로 나누면 x > −4야."
+    },
+    {
+      "question": "2x − 3 > −9의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\n상수항을 이항한 뒤 양수 2로 나누면 x > −3이야."
+    },
+    {
+      "question": "3x − 2 > −8의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\n상수항을 이항한 뒤 양수 3으로 나누면 x > −2야."
+    },
+    {
+      "question": "4x − 1 > −5의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\n상수항을 이항한 뒤 양수 4로 나누면 x > −1이야."
+    },
+    {
+      "question": "5x > 0의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\n상수항을 이항한 뒤 양수 5로 나누면 x > 0이야."
+    },
+    {
+      "question": "6x + 1 > 7의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\n상수항을 이항한 뒤 양수 6으로 나누면 x > 1이야."
+    },
+    {
+      "question": "2x + 2 > 6의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\n상수항을 이항한 뒤 양수 2로 나누면 x > 2야."
+    },
+    {
+      "question": "3x + 3 > 12의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\n상수항을 이항한 뒤 양수 3으로 나누면 x > 3이야."
+    },
+    {
+      "question": "4x − 3 > 13의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\n상수항을 이항한 뒤 양수 4로 나누면 x > 4야."
+    },
+    {
+      "question": "5x − 2 > 23의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\n상수항을 이항한 뒤 양수 5로 나누면 x > 5야."
+    },
+    {
+      "question": "6x − 1 > −31의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\n상수항을 이항한 뒤 양수 6으로 나누면 x > −5야."
+    },
+    {
+      "question": "2x > −8의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\n상수항을 이항한 뒤 양수 2로 나누면 x > −4야."
+    },
+    {
+      "question": "3x + 1 > −8의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\n상수항을 이항한 뒤 양수 3으로 나누면 x > −3이야."
+    },
+    {
+      "question": "4x + 2 > −6의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\n상수항을 이항한 뒤 양수 4로 나누면 x > −2야."
+    },
+    {
+      "question": "5x + 3 > −2의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\n상수항을 이항한 뒤 양수 5로 나누면 x > −1이야."
+    },
+    {
+      "question": "6x − 3 > −3의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\n상수항을 이항한 뒤 양수 6으로 나누면 x > 0이야."
+    }
+  ]
+}

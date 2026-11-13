@@ -1,0 +1,1243 @@
+{
+  "description": "중등 hypo- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "hypo-",
+    "meaning_ko": "아래, 부족한, 낮은",
+    "note_ko": "hypo-는 'under / below / deficient'의 뜻으로, hyper-(과도한)와 짝을 이룹니다. thesis→hypothesis(아래에 두는 가정), therm→hypothermia(체온이 낮음), tension→hypotension(압력이 낮음)처럼 정도가 부족하거나 아래임을 나타냅니다. hyphen(하이픈)은 hypo- 접두어와 어원이 달라 이 테마에 포함하지 않습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_hypo",
+      "grade": "middle",
+      "name_ko": "hypo- 접두어",
+      "name_en": "Prefix hypo-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "hypothesis",
+          "ko": "가설",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Our hypothesis was that plants grow faster with more light.",
+          "example_ko": "우리의 가설은 빛이 많을수록 식물이 더 빨리 자란다는 것이었다."
+        },
+        {
+          "en": "hypodermic",
+          "ko": "피하 주사의, 피부 아래의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Nurses use a hypodermic needle for some vaccines.",
+          "example_ko": "간호사는 일부 백신에 피하 주사 바늘을 사용한다."
+        },
+        {
+          "en": "hypothermia",
+          "ko": "저체온증",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Wet clothes can cause hypothermia in winter hiking.",
+          "example_ko": "젖은 옷은 겨울 등산에서 저체온증을 일으킬 수 있다."
+        },
+        {
+          "en": "hypoallergenic",
+          "ko": "저알레르기성의, 알레르기 유발이 적은",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "She bought hypoallergenic soap for sensitive skin.",
+          "example_ko": "그녀는 민감한 피부를 위해 저알레르기 비누를 샀다."
+        },
+        {
+          "en": "hypotension",
+          "ko": "저혈압",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Standing up quickly sometimes causes mild hypotension.",
+          "example_ko": "갑자기 일어서면 가벼운 저혈압이 생기기도 한다."
+        },
+        {
+          "en": "hypocrite",
+          "ko": "위선자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A hypocrite says one thing but does another.",
+          "example_ko": "위선자는 한 가지를 말하고 다른 행동을 한다."
+        },
+        {
+          "en": "hypoactive",
+          "ko": "활동 저하의, 덜 활동적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The doctor said the hypoactive gland needed more tests.",
+          "example_ko": "의사는 활동이 저하된 샘에 더 많은 검사가 필요하다고 했다."
+        },
+        {
+          "en": "hypocritical",
+          "ko": "위선적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "It is hypocritical to cheat after preaching honesty.",
+          "example_ko": "정직을 설교한 뒤 부정행위를 하는 것은 위선적이다."
+        },
+        {
+          "en": "hypoglycemia",
+          "ko": "저혈당",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Skipping lunch can lead to hypoglycemia and dizziness.",
+          "example_ko": "점심을 거르면 저혈당과 어지러움이 올 수 있다."
+        },
+        {
+          "en": "hypoxia",
+          "ko": "저산소증, 산소 부족",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Climbers risk hypoxia at very high altitudes.",
+          "example_ko": "등반가들은 고도가 매우 높으면 저산소증 위험이 있다."
+        },
+        {
+          "en": "hypocenter",
+          "ko": "진앙, 지진 중심(지하)",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Scientists mapped the quake hypocenter under the bay.",
+          "example_ko": "과학자들은 만 아래 지진 진앙을 표시했다."
+        },
+        {
+          "en": "hypothermic",
+          "ko": "저체온의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Rescuers warmed the hypothermic hiker with blankets.",
+          "example_ko": "구조대는 담요로 저체온 등반가를 따뜻하게 했다."
+        },
+        {
+          "en": "hypochondria",
+          "ko": "건강염려증, 건강 과민",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The article explained hypochondria without making fun of patients.",
+          "example_ko": "그 기사는 환자를 비웃지 않고 건강염려증을 설명했다."
+        },
+        {
+          "en": "hypomania",
+          "ko": "경조증, 가벼운 조증",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The textbook briefly described hypomania in psychology class.",
+          "example_ko": "심리 수업 교과서는 경조증을 간략히 소개했다."
+        },
+        {
+          "en": "hypotonic",
+          "ko": "저장성의, 삼투압이 낮은",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Plant cells swell in a hypotonic solution.",
+          "example_ko": "식물 세포는 저장성 용액에서 부풀어 오른다."
+        },
+        {
+          "en": "hypoglycemic",
+          "ko": "저혈당의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "The patient felt shaky during a hypoglycemic episode.",
+          "example_ko": "환자는 저혈당 발작 중 몸이 떨리는 느낌을 받았다."
+        },
+        {
+          "en": "hypoxemic",
+          "ko": "저산소혈증의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Doctors treated the hypoxemic patient with extra oxygen.",
+          "example_ko": "의사들은 저산소혈증 환자에게 추가 산소를 공급했다."
+        },
+        {
+          "en": "hypogeal",
+          "ko": "지하의, 땅속에서 발아하는",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Corn shows hypogeal germination in the soil lab demo.",
+          "example_ko": "옥수수는 토양 실험에서 지하 발아를 보여 준다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "hypothesis",
+            "ko": "가설",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hypo(아래) + thesis(놓다) = 아래에 깔아 둔 생각 = 가설",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "thesis",
+                "role": "root",
+                "meaning_ko": "놓다, 주장"
+              }
+            ]
+          },
+          "mainExample": "Our hypothesis was that plants grow faster with more light.",
+          "example_ko": "우리의 가설은 빛이 많을수록 식물이 더 빨리 자란다는 것이었다.",
+          "synonyms": [
+            {
+              "en": "theory",
+              "ko": "이론"
+            },
+            {
+              "en": "guess to test",
+              "ko": "검증할 추측"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "proven fact",
+              "ko": "입증된 사실"
+            },
+            {
+              "en": "conclusion",
+              "ko": "결론"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our _____ was that plants grow faster with more light.",
+            "blank_form": "hypothesis",
+            "example_ko": "우리의 가설은 빛이 많을수록 식물이 더 빨리 자란다는 것이었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "hypothesis",
+              "past": "hypothesis"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypodermic",
+            "ko": "피하 주사의, 피부 아래의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hypo(아래) + derm(피부) + ic = 피부 아래의",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "derm",
+                "role": "root",
+                "meaning_ko": "피부"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Nurses use a hypodermic needle for some vaccines.",
+          "example_ko": "간호사는 일부 백신에 피하 주사 바늘을 사용한다.",
+          "synonyms": [
+            {
+              "en": "under-skin",
+              "ko": "피부 아래"
+            },
+            {
+              "en": "injection needle",
+              "ko": "주사 바늘"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "oral medicine",
+              "ko": "경구 약"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Nurses use a _____ needle for some vaccines.",
+            "blank_form": "hypodermic",
+            "example_ko": "간호사는 일부 백신에 피하 주사 바늘을 사용한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "hypodermic",
+              "past": "hypodermic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypothermia",
+            "ko": "저체온증",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hypo(낮은) + therm(열) + ia = 체온이 너무 낮음",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "낮은, 부족한"
+              },
+              {
+                "form": "therm",
+                "role": "root",
+                "meaning_ko": "열"
+              },
+              {
+                "form": "ia",
+                "role": "suffix",
+                "meaning_ko": "상태"
+              }
+            ]
+          },
+          "mainExample": "Wet clothes can cause hypothermia in winter hiking.",
+          "example_ko": "젖은 옷은 겨울 등산에서 저체온증을 일으킬 수 있다.",
+          "synonyms": [
+            {
+              "en": "low body heat",
+              "ko": "낮은 체온"
+            },
+            {
+              "en": "cold exposure illness",
+              "ko": "한랭 질환"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hyperthermia",
+              "ko": "고체온증"
+            },
+            {
+              "en": "fever",
+              "ko": "발열"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Wet clothes can cause _____ in winter hiking.",
+            "blank_form": "hypothermia",
+            "example_ko": "젖은 옷은 겨울 등산에서 저체온증을 일으킬 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypothermia",
+              "past": "hypothermia"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypoallergenic",
+            "ko": "저알레르기성의, 알레르기 유발이 적은",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hypo(낮은) + allergenic(알레르기 유발) = 알레르기 반응이 적은",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "낮은, 적은"
+              },
+              {
+                "form": "allergenic",
+                "role": "root",
+                "meaning_ko": "알레르기 유발의"
+              }
+            ]
+          },
+          "mainExample": "She bought hypoallergenic soap for sensitive skin.",
+          "example_ko": "그녀는 민감한 피부를 위해 저알레르기 비누를 샀다.",
+          "synonyms": [
+            {
+              "en": "gentle on skin",
+              "ko": "피부에 순한"
+            },
+            {
+              "en": "low-allergy",
+              "ko": "저알레르기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "allergenic",
+              "ko": "알레르기 유발의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She bought _____ soap for sensitive skin.",
+            "blank_form": "hypoallergenic",
+            "example_ko": "그녀는 민감한 피부를 위해 저알레르기 비누를 샀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypoallergenic",
+              "past": "hypoallergenic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypotension",
+            "ko": "저혈압",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hypo(낮은) + tension(압력) = 혈압이 낮음",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "낮은"
+              },
+              {
+                "form": "tension",
+                "role": "root",
+                "meaning_ko": "압력, 긴장"
+              }
+            ]
+          },
+          "mainExample": "Standing up quickly sometimes causes mild hypotension.",
+          "example_ko": "갑자기 일어서면 가벼운 저혈압이 생기기도 한다.",
+          "synonyms": [
+            {
+              "en": "low blood pressure",
+              "ko": "낮은 혈압"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hypertension",
+              "ko": "고혈압"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Standing up quickly sometimes causes mild _____.",
+            "blank_form": "hypotension",
+            "example_ko": "갑자기 일어서면 가벼운 저혈압이 생기기도 한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypotension",
+              "past": "hypotension"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypocrite",
+            "ko": "위선자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hypo(아래/겉) + crite(판단하다) = 겉과 다른 사람 = 위선자",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "아래, 겉"
+              },
+              {
+                "form": "crite",
+                "role": "root",
+                "meaning_ko": "판단하다"
+              }
+            ]
+          },
+          "mainExample": "A hypocrite says one thing but does another.",
+          "example_ko": "위선자는 한 가지를 말하고 다른 행동을 한다.",
+          "synonyms": [
+            {
+              "en": "pretender",
+              "ko": "가식적인 사람"
+            },
+            {
+              "en": "faker",
+              "ko": "사기꾼"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "honest person",
+              "ko": "정직한 사람"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ says one thing but does another.",
+            "blank_form": "hypocrite",
+            "example_ko": "위선자는 한 가지를 말하고 다른 행동을 한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypocrite",
+              "past": "hypocrite"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypoactive",
+            "ko": "활동 저하의, 덜 활동적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hypo(낮은) + active(활동적인) = 활동이 낮은",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "낮은, 부족한"
+              },
+              {
+                "form": "active",
+                "role": "root",
+                "meaning_ko": "활동적인"
+              }
+            ]
+          },
+          "mainExample": "The doctor said the hypoactive gland needed more tests.",
+          "example_ko": "의사는 활동이 저하된 샘에 더 많은 검사가 필요하다고 했다.",
+          "synonyms": [
+            {
+              "en": "underactive",
+              "ko": "활동 부족의"
+            },
+            {
+              "en": "sluggish",
+              "ko": "느린"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hyperactive",
+              "ko": "과잉 활동의"
+            },
+            {
+              "en": "energetic",
+              "ko": "활기찬"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The doctor said the _____ gland needed more tests.",
+            "blank_form": "hypoactive",
+            "example_ko": "의사는 활동이 저하된 샘에 더 많은 검사가 필요하다고 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypoactive",
+              "past": "hypoactive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypocritical",
+            "ko": "위선적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hypo(겉) + critical(비판) + al = 위선적인",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "겉, 아래"
+              },
+              {
+                "form": "critical",
+                "role": "root",
+                "meaning_ko": "비판하는"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "It is hypocritical to cheat after preaching honesty.",
+          "example_ko": "정직을 설교한 뒤 부정행위를 하는 것은 위선적이다.",
+          "synonyms": [
+            {
+              "en": "insincere",
+              "ko": "진심 없는"
+            },
+            {
+              "en": "two-faced",
+              "ko": "이중적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "honest",
+              "ko": "정직한"
+            },
+            {
+              "en": "genuine",
+              "ko": "진실한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is _____ to cheat after preaching honesty.",
+            "blank_form": "hypocritical",
+            "example_ko": "정직을 설교한 뒤 부정행위를 하는 것은 위선적이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypocritical",
+              "past": "hypocritical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypoglycemia",
+            "ko": "저혈당",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hypo(낮은) + glyc(포도당) + emia = 혈당이 낮음",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "낮은"
+              },
+              {
+                "form": "glyc",
+                "role": "root",
+                "meaning_ko": "포도당"
+              },
+              {
+                "form": "emia",
+                "role": "suffix",
+                "meaning_ko": "혈액 상태"
+              }
+            ]
+          },
+          "mainExample": "Skipping lunch can lead to hypoglycemia and dizziness.",
+          "example_ko": "점심을 거르면 저혈당과 어지러움이 올 수 있다.",
+          "synonyms": [
+            {
+              "en": "low blood sugar",
+              "ko": "낮은 혈당"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hyperglycemia",
+              "ko": "고혈당"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Skipping lunch can lead to _____ and dizziness.",
+            "blank_form": "hypoglycemia",
+            "example_ko": "점심을 거르면 저혈당과 어지러움이 올 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypoglycemia",
+              "past": "hypoglycemia"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypoxia",
+            "ko": "저산소증, 산소 부족",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hypo(부족한) + ox(산소) + ia = 산소가 부족함",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "부족한"
+              },
+              {
+                "form": "ox",
+                "role": "root",
+                "meaning_ko": "산소"
+              },
+              {
+                "form": "ia",
+                "role": "suffix",
+                "meaning_ko": "상태"
+              }
+            ]
+          },
+          "mainExample": "Climbers risk hypoxia at very high altitudes.",
+          "example_ko": "등반가들은 고도가 매우 높으면 저산소증 위험이 있다.",
+          "synonyms": [
+            {
+              "en": "oxygen shortage",
+              "ko": "산소 부족"
+            },
+            {
+              "en": "low oxygen",
+              "ko": "저산소"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "normal oxygen",
+              "ko": "정상 산소"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Climbers risk _____ at very high altitudes.",
+            "blank_form": "hypoxia",
+            "example_ko": "등반가들은 고도가 매우 높으면 저산소증 위험이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypoxia",
+              "past": "hypoxia"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypocenter",
+            "ko": "진앙, 지진 중심(지하)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hypo(아래) + center(중심) = 지하의 중심 = 진앙",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "center",
+                "role": "root",
+                "meaning_ko": "중심"
+              }
+            ]
+          },
+          "mainExample": "Scientists mapped the quake hypocenter under the bay.",
+          "example_ko": "과학자들은 만 아래 지진 진앙을 표시했다.",
+          "synonyms": [
+            {
+              "en": "earthquake focus",
+              "ko": "지진 초점"
+            },
+            {
+              "en": "underground center",
+              "ko": "지하 중심"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "epicenter surface",
+              "ko": "지표 진앙만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists mapped the quake _____ under the bay.",
+            "blank_form": "hypocenter",
+            "example_ko": "과학자들은 만 아래 지진 진앙을 표시했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypocenter",
+              "past": "hypocenter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypothermic",
+            "ko": "저체온의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hypo(낮은) + therm(열) + ic = 체온이 낮은",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "낮은"
+              },
+              {
+                "form": "therm",
+                "role": "root",
+                "meaning_ko": "열"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Rescuers warmed the hypothermic hiker with blankets.",
+          "example_ko": "구조대는 담요로 저체온 등반가를 따뜻하게 했다.",
+          "synonyms": [
+            {
+              "en": "very cold body",
+              "ko": "몸이 매우 차가운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "feverish",
+              "ko": "열이 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rescuers warmed the _____ hiker with blankets.",
+            "blank_form": "hypothermic",
+            "example_ko": "구조대는 담요로 저체온 등반가를 따뜻하게 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypothermic",
+              "past": "hypothermic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypochondria",
+            "ko": "건강염려증, 건강 과민",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hypo(아래) + chondr(갈비뼈·장) + ia = 몸속을 과도하게 걱정",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "chondr",
+                "role": "root",
+                "meaning_ko": "연골, 장 부위"
+              },
+              {
+                "form": "ia",
+                "role": "suffix",
+                "meaning_ko": "상태"
+              }
+            ]
+          },
+          "mainExample": "The article explained hypochondria without making fun of patients.",
+          "example_ko": "그 기사는 환자를 비웃지 않고 건강염려증을 설명했다.",
+          "synonyms": [
+            {
+              "en": "health anxiety",
+              "ko": "건강 불안"
+            },
+            {
+              "en": "illness worry",
+              "ko": "질병 걱정"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "carefree health",
+              "ko": "건강 걱정 없음"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The article explained _____ without making fun of patients.",
+            "blank_form": "hypochondria",
+            "example_ko": "그 기사는 환자를 비웃지 않고 건강염려증을 설명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypochondria",
+              "past": "hypochondria"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypomania",
+            "ko": "경조증, 가벼운 조증",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hypo(약한) + mania(광기) = 완전한 조증보다 약한 상태",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "약한, 낮은"
+              },
+              {
+                "form": "mania",
+                "role": "root",
+                "meaning_ko": "광기, 흥분"
+              }
+            ]
+          },
+          "mainExample": "The textbook briefly described hypomania in psychology class.",
+          "example_ko": "심리 수업 교과서는 경조증을 간략히 소개했다.",
+          "synonyms": [
+            {
+              "en": "mild mania",
+              "ko": "가벼운 조증"
+            },
+            {
+              "en": "elevated mood",
+              "ko": "들뜬 기분"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "depression",
+              "ko": "우울"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The textbook briefly described _____ in psychology class.",
+            "blank_form": "hypomania",
+            "example_ko": "심리 수업 교과서는 경조증을 간략히 소개했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypomania",
+              "past": "hypomania"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypotonic",
+            "ko": "저장성의, 삼투압이 낮은",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hypo(낮은) + ton(긴장·압) + ic = 압력이 낮은",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "낮은"
+              },
+              {
+                "form": "ton",
+                "role": "root",
+                "meaning_ko": "압력, 긴장"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Plant cells swell in a hypotonic solution.",
+          "example_ko": "식물 세포는 저장성 용액에서 부풀어 오른다.",
+          "synonyms": [
+            {
+              "en": "low concentration",
+              "ko": "농도가 낮은"
+            },
+            {
+              "en": "weak saline",
+              "ko": "약한 염수"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hypertonic",
+              "ko": "고장성의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Plant cells swell in a _____ solution.",
+            "blank_form": "hypotonic",
+            "example_ko": "식물 세포는 저장성 용액에서 부풀어 오른다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypotonic",
+              "past": "hypotonic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypoglycemic",
+            "ko": "저혈당의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hypo(낮은) + glyc(포도당) + emic = 저혈당의",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "낮은"
+              },
+              {
+                "form": "glyc",
+                "role": "root",
+                "meaning_ko": "포도당"
+              },
+              {
+                "form": "emic",
+                "role": "suffix",
+                "meaning_ko": "혈액 상태의"
+              }
+            ]
+          },
+          "mainExample": "The patient felt shaky during a hypoglycemic episode.",
+          "example_ko": "환자는 저혈당 발작 중 몸이 떨리는 느낌을 받았다.",
+          "synonyms": [
+            {
+              "en": "low-sugar",
+              "ko": "혈당 낮은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hyperglycemic",
+              "ko": "고혈당의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The patient felt shaky during a _____ episode.",
+            "blank_form": "hypoglycemic",
+            "example_ko": "환자는 저혈당 발작 중 몸이 떨리는 느낌을 받았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypoglycemic",
+              "past": "hypoglycemic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypoxemic",
+            "ko": "저산소혈증의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hypo(부족) + ox(산소) + emic = 혈중 산소가 낮은",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "부족한"
+              },
+              {
+                "form": "ox",
+                "role": "root",
+                "meaning_ko": "산소"
+              },
+              {
+                "form": "emic",
+                "role": "suffix",
+                "meaning_ko": "혈액의"
+              }
+            ]
+          },
+          "mainExample": "Doctors treated the hypoxemic patient with extra oxygen.",
+          "example_ko": "의사들은 저산소혈증 환자에게 추가 산소를 공급했다.",
+          "synonyms": [
+            {
+              "en": "oxygen-poor blood",
+              "ko": "산소 부족 혈액"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "well-oxygenated",
+              "ko": "산소 충분한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Doctors treated the _____ patient with extra oxygen.",
+            "blank_form": "hypoxemic",
+            "example_ko": "의사들은 저산소혈증 환자에게 추가 산소를 공급했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypoxemic",
+              "past": "hypoxemic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hypogeal",
+            "ko": "지하의, 땅속에서 발아하는",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "hypo(아래) + ge(땅) + al = 땅 아래의",
+            "parts": [
+              {
+                "form": "hypo",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "ge",
+                "role": "root",
+                "meaning_ko": "땅"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Corn shows hypogeal germination in the soil lab demo.",
+          "example_ko": "옥수수는 토양 실험에서 지하 발아를 보여 준다.",
+          "synonyms": [
+            {
+              "en": "underground",
+              "ko": "지하의"
+            },
+            {
+              "en": "below soil",
+              "ko": "토양 아래"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "epigeal",
+              "ko": "지상 발아의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Corn shows _____ germination in the soil lab demo.",
+            "blank_form": "hypogeal",
+            "example_ko": "옥수수는 토양 실험에서 지하 발아를 보여 준다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hypogeal",
+              "past": "hypogeal"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

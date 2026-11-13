@@ -1,0 +1,129 @@
+{
+ "figureId": "FG-FL-09",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "깊이 0 m",
+   "x": 0.4313,
+   "y": 0.1083,
+   "size": 0.0411,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1기압",
+   "x": 0.9563,
+   "y": 0.1083,
+   "size": 0.0411,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공기 방울의 부피",
+   "x": 0.4313,
+   "y": 0.2042,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 mL",
+   "x": 0.9563,
+   "y": 0.2042,
+   "size": 0.0523,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "깊이 10 m",
+   "x": 0.4313,
+   "y": 0.4625,
+   "size": 0.0411,
+   "color": "#1E9AA0",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2기압",
+   "x": 0.9563,
+   "y": 0.4625,
+   "size": 0.0411,
+   "color": "#1E9AA0",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공기 방울의 부피",
+   "x": 0.4313,
+   "y": 0.5583,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30 mL",
+   "x": 0.9563,
+   "y": 0.5583,
+   "size": 0.0523,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "깊이 20 m",
+   "x": 0.4313,
+   "y": 0.8125,
+   "size": 0.0411,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3기압",
+   "x": 0.9563,
+   "y": 0.8125,
+   "size": 0.0411,
+   "color": "#6D4FA8",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공기 방울의 부피",
+   "x": 0.4313,
+   "y": 0.9083,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 mL",
+   "x": 0.9563,
+   "y": 0.9083,
+   "size": 0.0523,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

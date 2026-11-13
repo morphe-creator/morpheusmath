@@ -1,0 +1,283 @@
+40 사역동사1
+목적어가 하는 행동을 붙이다 · 왜 동사원형을 쓸까?
+앱 맵 40 · E-GR-B-26
+이 단원의 목표
+1. 사역동사가 주어의 행동만 말하는 것이 아니라, 목적어가 어떤 행동을 하도록 만드는 관계를 나타냄을 이해합니다.
+2. 일반 문장과 사역 구조를 비교하여 목적어 뒤에 또 하나의 동사가 필요한 이유를 이해합니다.
+3. 사역동사 뒤의 동사원형이 독립된 핵심 동사가 아니라, 목적어가 하는 행동을 나타내는 목적격보어임을 이해합니다.
+4. 문장의 시제와 주어 일치는 앞의 사역동사가 담당하고, 뒤의 동사원형은 시제가 없는 형태로 행동 내용만 나타냄을 이해합니다.
+5. 목적어가 바깥에서는 사역동사의 목적어이면서, 안쪽에서는 뒤 행동의 의미상 주체가 되는 관계를 읽습니다.
+6. make의 일반적인 쓰임과 사역 구조의 쓰임을 문장 구조로 구분합니다.
+한 줄 정리  사역 구조는 “누가 → 누구에게 → 무엇을 하게 하는가”를 한 문장 안에 나타냅니다.
+이번 단원의 핵심
+보통 한 문장에서는 주어가 핵심 동사의 행동을 합니다.
+He cleans the room.그는 방을 청소한다.→ He가 직접 clean의 행동을 합니다.
+하지만 다른 사람이 어떤 행동을 하도록 만들고 싶다면, 한 문장 안에 두 사람의 관계와 두 행동의 관계를 함께 넣어야 합니다.
+I made him clean the room.나는 그에게 방을 청소하게 했다.→ I가 made의 주어이고, 실제 clean의 행동은 him이 합니다.
+이 문장의 핵심 동사는 made입니다. clean은 새로운 독립 문장의 핵심 동사가 아니라, 목적어 him이 어떤 행동을 하게 되었는지를 보여 줍니다.
+한 줄 정리  사역동사 = 주어가 목적어의 행동에 영향을 주어, 목적어가 어떤 행동을 하게 만드는 동사.
+1. 일반 문장과 사역 문장은 무엇이 다를까?
+먼저 같은 clean을 일반 문장과 사역 문장에서 비교해 봅시다.
+일반 문장
+사역 문장
+He cleans the room.그는 방을 청소한다.
+I make him clean the room.나는 그에게 방을 청소하게 한다.
+He → cleans → the room
+I → make → him → clean → the room
+He가 직접 행동함
+I가 원인이 되고 him이 clean함
+일반 문장에서는 He가 주어이고 cleans가 문장의 핵심 동사입니다. 반면 사역 문장에서는 I가 주어이고 make가 핵심 동사입니다. him은 make의 목적어지만, 동시에 clean이라는 행동을 실제로 하는 대상입니다.
+The teacher made us stay after school.선생님은 우리를 방과 후에 남게 했다.→ us는 made의 목적어이면서 stay의 행동 주체입니다.
+The joke made everyone laugh.그 농담은 모두를 웃게 했다.→ everyone이 실제로 laugh합니다.
+한 줄 정리  일반 문장에서는 주어가 직접 행동하고, 사역 문장에서는 목적어가 뒤의 행동을 하게 됩니다.
+2. 왜 목적어 뒤에 또 동사가 올까?
+사역동사는 “누구에게 영향을 주었는가?”만 말하면 의미가 충분하지 않은 경우가 많습니다. 그 목적어가 결국 무엇을 하게 되었는지까지 이어야 사건이 완성됩니다.
+I made him wait.나는 그를 기다리게 했다.→ wait가 him이 하게 된 행동을 구체적으로 보여 줍니다.
+그래서 make + 목적어 + 동사원형의 사역 구조에서는 목적어 뒤에 그 목적어가 하게 되는 행동이 이어집니다. 목적어만으로는 드러나지 않는 행동 내용을 동사원형이 구체적으로 보여 줍니다.
+문장 전체의 관계는 다음처럼 나누어 볼 수 있습니다.
+바깥 관계
+안쪽 행동 관계
+I → made → him
+him → wait
+She → made → me
+me → apologize
+The news → made → him
+him → cry
+목적어 him, me는 바깥에서는 made의 목적어이지만, 안쪽에서는 wait, apologize, cry를 하는 주체입니다. 문법에서는 이런 관계를 “목적어가 뒤 동사의 의미상 주어가 된다”고 설명할 수 있습니다.
+한 줄 정리  목적어 뒤의 동사는 “그 목적어가 무엇을 하는가”를 보여 줍니다.
+3. 왜 동사원형을 사용할까?
+여기가 사역 구조의 핵심입니다. 독립된 문장의 핵심 동사는 시제와 주어에 따라 형태가 바뀝니다.
+He cleans the room every day.그는 매일 방을 청소한다.→ 현재시제이고 주어가 3인칭 단수이므로 cleans가 됩니다.
+He cleaned the room yesterday.그는 어제 방을 청소했다.→ 과거시제를 나타내기 위해 cleaned가 됩니다.
+하지만 사역 문장에서는 문장의 시제와 주어 일치를 앞의 사역동사가 담당합니다.
+I make him clean the room.나는 그에게 방을 청소하게 한다.→ 현재의 핵심 동사는 make이고, clean은 목적어 him의 행동 내용입니다.
+I made him clean the room.나는 그에게 방을 청소하게 했다.→ 과거 정보는 made가 나타냅니다. clean은 그대로입니다.
+She makes him clean the room.그녀는 그에게 방을 청소하게 한다.→ 3인칭 단수 표지는 makes에 붙고, clean에는 붙지 않습니다.
+뒤의 clean은 독립된 핵심 동사가 아니므로 자체적으로 현재·과거·3인칭 단수 형태를 표시하지 않습니다. 이렇게 시제가 없는 동사 기본 형태를 이 구조에서는 동사원형으로 사용합니다.
+독립 문장의 핵심 동사
+사역동사 뒤의 행동
+He cleans the room.
+I make him clean the room.
+He cleaned the room.
+I made him clean the room.
+시제·주어 일치를 직접 표시함
+앞의 사역동사가 시제를 표시하고, 뒤 동사는 행동 내용만 나타냄
+학교 문법에서는 이렇게 to 없이 동사원형만 쓰인 형태를 원형부정사라고 부릅니다. 먼저 “목적어가 하는 행동을 동사원형으로 붙인다”는 관계를 이해한 뒤 용어를 붙이면 됩니다.
+한 줄 정리  문장의 시제는 사역동사가 담당하고, 목적어의 행동은 시제가 없는 동사원형으로 나타냅니다.
+4. 목적격보어 · 목적어가 어떤 행동을 하는지 설명
+앞에서 5형식은 목적어 뒤에 목적어를 설명하는 말이 오는 구조라고 배웠습니다. 사역동사의 동사원형도 같은 목적격보어 자리에서 목적어의 행동을 설명합니다.
+The news made me sad.그 소식은 나를 슬프게 만들었다.→ sad가 목적어 me의 상태를 설명합니다.
+The news made me cry.그 소식은 나를 울게 했다.→ cry가 목적어 me가 하게 된 행동을 설명합니다.
+문장
+목적어
+목적격보어
+무엇을 설명하나
+The news made me sad.
+me
+sad
+me의 상태
+The news made me cry.
+me
+cry
+me의 행동
+She made him clean the room.
+him
+clean the room
+him이 하는 행동
+형용사가 오면 목적어의 상태를, 동사원형이 오면 목적어가 하는 행동을 보여 줍니다. 중요한 공통점은 둘 다 목적어에 대한 정보를 보충한다는 것입니다.
+한 줄 정리  목적격보어는 목적어를 보충 설명하고, 동사원형 목적보어는 목적어가 하는 행동을 나타냅니다.
+5. make의 일반적인 쓰임과 사역 구조
+make를 보면 무조건 사역동사라고 판단하면 안 됩니다. 같은 make라도 뒤에 어떤 구조가 이어지는지에 따라 의미와 문장형식이 달라집니다.
+① make + 명사 · 무언가를 만들다
+She made a cake.그녀는 케이크를 만들었다.→ a cake는 만들어진 대상입니다. 목적어 뒤에 별도의 보어가 없습니다.
+② make + 목적어 + 형용사 · 어떤 상태가 되게 만들다
+The song made me happy.그 노래는 나를 행복하게 만들었다.→ happy가 me의 상태를 설명합니다.
+③ make + 목적어 + 동사원형 · 어떤 행동을 하게 하다
+She made me clean the room.그녀는 나에게 방을 청소하게 했다.→ me가 clean의 행동 주체이고, clean the room이 목적격보어입니다.
+구조
+예
+핵심 관계
+make + O
+She made a cake.
+무언가를 만듦
+make + O + 형용사
+The song made me happy.
+O가 어떤 상태가 되게 함
+make + O + 동사원형
+She made me clean the room.
+O가 어떤 행동을 하게 함
+따라서 “make = 만들다” 또는 “make = ~하게 하다”라는 번역만 외우기보다, make 뒤에 어떤 자리가 채워졌는지 확인해야 합니다.
+한 줄 정리  같은 make라도 뒤 구조가 달라지면 “만들다 / 상태가 되게 하다 / 행동하게 하다”의 관계가 달라집니다.
+6. 목적어가 바깥에서는 목적어, 안쪽에서는 행동의 주체
+사역 문장을 정확하게 읽으려면 한 단어가 문장 안에서 두 관계에 동시에 참여할 수 있다는 점을 이해해야 합니다.
+The teacher made us read the book.선생님은 우리에게 그 책을 읽게 했다.→ 바깥: teacher → made → us / 안쪽: us → read → the book
+My mother made me wash the dishes.어머니는 나에게 설거지를 하게 했다.→ 바깥: mother → made → me / 안쪽: me → wash → the dishes
+us와 me는 문장 전체에서 사역동사의 목적어입니다. 동시에 read와 wash라는 뒤 행동의 의미상 주체입니다. 이 관계를 읽으면 목적격보어가 왜 필요한지도 자연스럽게 이해할 수 있습니다.
+또한 뒤의 동사도 원래 동사의 성질을 유지합니다. read는 the book을 목적어로 받고, wash는 the dishes를 목적어로 받습니다.
+She made him speak English slowly.그녀는 그에게 영어를 천천히 말하게 했다.→ 안쪽에서는 speak → English, slowly → speak의 관계가 남아 있습니다.
+한 줄 정리  사역 구조 안에서도 뒤 동사는 원래의 목적어·부사 관계를 그대로 유지합니다.
+판단 순서
+① 문장의 핵심 동사를 찾습니다. → make / made / makes처럼 시제를 가진 동사가 무엇인지 봅니다.
+② 그 핵심 동사의 목적어를 찾습니다. → 누가 영향을 받는 대상인지 확인합니다.
+③ 목적어 뒤에 동사원형이 있는지 봅니다. → 목적어가 하게 되는 행동인지 확인합니다.
+④ 목적어와 동사원형 사이에 “O가 V한다”는 안쪽 행동 관계가 성립하는지 확인합니다.
+⑤ 뒤 동사 안에 목적어·부사·전치사구가 더 있다면 원래 동사의 관계대로 묶습니다.
+⑥ 주어가 직접 행동한 문장인지, 목적어가 행동하도록 만든 사역 구조인지 전체 의미를 정리합니다.
+한 줄 정리  핵심 동사 → 목적어 → 목적어가 하는 행동 → 안쪽 동사 관계 순서로 읽습니다.
+개념확인 A · 일반 문장과 사역 구조
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+A1  I made him clean the room.에서 문장의 핵심 동사는?
+① made
+② him
+③ clean
+④ room
+A2  위 문장에서 실제로 clean하는 사람은?
+① I
+② him
+③ the room
+④ made
+A3  다음 설명은 맞을까요? “사역 문장에서는 주어가 뒤의 모든 행동을 직접 한다.”
+① O
+② X
+개념확인 B · 왜 동사원형인가
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+B1  She makes him clean the room.에서 3인칭 단수 -s가 붙는 곳은?
+① makes
+② him
+③ clean
+④ room
+B2  I made him clean the room.에서 과거를 나타내는 말은?
+① made
+② clean
+③ him
+④ room
+B3  사역동사 뒤의 동사원형에 대한 설명으로 알맞은 것은?
+① 독립된 핵심 동사라서 자체 시제를 표시한다
+② 목적어가 하는 행동 내용을 나타내는 시제 없는 형태이다
+③ 항상 명사를 꾸민다
+④ 과거분사이다
+개념확인 C · 목적격보어
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+C1  The news made me sad.에서 sad의 역할은?
+① me의 상태를 설명하는 목적격보어
+② 주어
+③ 목적어
+④ 핵심 동사
+C2  The news made me cry.에서 cry의 역할은?
+① me가 하는 행동을 나타내는 목적격보어
+② 주어
+③ 과거형
+④ 전치사
+C3  목적어와 동사원형의 안쪽 관계로 알맞은 것은? The teacher made us read the book.
+① teacher → read
+② us → read
+③ book → read
+④ made → book
+개념확인 D · make의 구조
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+D1  She made a cake.의 make는?
+① 케이크를 만들었다
+② 케이크가 행동하게 했다
+③ a cake가 목적격보어이다
+④ 동사원형 목적보어를 가진다
+D2  The song made me happy.에서 happy는?
+① me의 상태
+② me가 하는 행동
+③ 핵심 동사
+④ 주어
+D3  She made me clean the room.에서 clean the room은?
+① me가 하는 행동
+② She의 상태
+③ room의 상태
+④ 과거시제
+작문
+한국어와 제시어를 보고 사역 구조를 만듭니다. 핵심 동사와 목적어, 목적어가 하는 행동을 순서대로 확인합니다.
+1. 나는 그에게 방을 청소하게 한다.
+제시어: I / make / him / clean the room
+답: ________________________________________________
+2. 나는 그에게 방을 청소하게 했다.
+제시어: I / made / him / clean the room
+답: ________________________________________________
+3. 그녀는 그에게 방을 청소하게 한다.
+제시어: She / makes / him / clean the room
+답: ________________________________________________
+4. 선생님은 우리를 방과 후에 남게 했다.
+제시어: The teacher / made / us / stay after school
+답: ________________________________________________
+5. 그 농담은 모두를 웃게 했다.
+제시어: The joke / made / everyone / laugh
+답: ________________________________________________
+6. 그 소식은 나를 울게 했다.
+제시어: The news / made / me / cry
+답: ________________________________________________
+7. 어머니는 나에게 설거지를 하게 했다.
+제시어: My mother / made / me / wash the dishes
+답: ________________________________________________
+8. 선생님은 우리에게 그 책을 읽게 했다.
+제시어: The teacher / made / us / read the book
+답: ________________________________________________
+9. 그녀는 그에게 영어를 천천히 말하게 했다.
+제시어: She / made / him / speak English slowly
+답: ________________________________________________
+10. 그 노래는 나를 행복하게 만들었다.
+제시어: The song / made / me / happy
+답: ________________________________________________
+11. 그녀는 케이크를 만들었다.
+제시어: She / made / a cake
+답: ________________________________________________
+12. 그 영화는 나를 웃게 했다.
+제시어: The movie / made / me / laugh
+답: ________________________________________________
+13. 그의 말은 나를 다시 생각하게 했다.
+제시어: His words / made / me / think again
+답: ________________________________________________
+14. 비는 우리를 집에 머물게 했다.
+제시어: The rain / made / us / stay home
+답: ________________________________________________
+15. 그 문제는 나를 오래 생각하게 했다.
+제시어: The problem / made / me / think for a long time
+답: ________________________________________________
+정답 · 해설
+A · 일반 문장과 사역 구조
+A1  ①  —  시제는 made가 나타내며 문장의 핵심 동사입니다.
+A2  ②  —  him은 made의 목적어이면서 clean의 의미상 주체입니다.
+A3  ②  —  뒤 동사원형의 행동은 목적어가 하는 경우가 핵심입니다.
+B · 왜 동사원형인가
+B1  ①  —  문장의 시제·주어 일치는 핵심 동사 makes가 담당합니다.
+B2  ①  —  과거 정보는 made에 표시됩니다.
+B3  ②  —  동사원형은 목적어의 행동 내용이며 독립된 시제 동사가 아닙니다.
+C · 목적격보어
+C1  ①  —  sad가 목적어 me의 상태를 설명합니다.
+C2  ①  —  cry는 목적어 me가 하게 된 행동을 설명합니다.
+C3  ②  —  실제 read의 행동 주체는 us입니다.
+D · make의 구조
+D1  ①  —  a cake는 make의 목적어이고 별도의 행동 보어가 없습니다.
+D2  ①  —  형용사 happy가 me의 상태를 설명합니다.
+D3  ①  —  목적어 me가 하게 된 행동입니다.
+작문
+1. I make him clean the room.  —  현재의 핵심 동사는 make이고, him이 clean합니다.
+2. I made him clean the room.  —  과거는 made가 나타내고 clean은 원형입니다.
+3. She makes him clean the room.  —  3인칭 단수 -s는 makes에 붙습니다.
+4. The teacher made us stay after school.  —  us가 stay의 행동 주체입니다.
+5. The joke made everyone laugh.  —  everyone이 laugh합니다.
+6. The news made me cry.  —  me가 cry의 행동 주체입니다.
+7. My mother made me wash the dishes.  —  wash의 목적어 the dishes가 안쪽에 남아 있습니다.
+8. The teacher made us read the book.  —  us → read → the book 관계입니다.
+9. She made him speak English slowly.  —  speak → English, slowly → speak 관계가 남습니다.
+10. The song made me happy.  —  happy는 행동이 아니라 me의 상태를 설명합니다.
+11. She made a cake.  —  일반적인 make + 목적어 구조입니다.
+12. The movie made me laugh.  —  me가 laugh합니다.
+13. His words made me think again.  —  me가 think의 행동 주체입니다.
+14. The rain made us stay home.  —  us가 stay합니다.
+15. The problem made me think for a long time.  —  for a long time이 think에 시간 정보를 더합니다.
+앱 적용 지침
+표시 제목: 40 사역동사1
+부제: 목적어가 하는 행동을 붙이다 · 왜 동사원형을 쓸까?
+핵심 화면 1: He cleans the room. / I make him clean the room.을 나란히 보여 주어 직접 행동과 사역 관계를 비교합니다.
+핵심 화면 2: I → made → him / him → clean처럼 바깥 구조와 안쪽 행동 관계를 분리해 표시합니다.
+핵심 화면 3: make / made / makes가 시제·주어 일치를 담당하고, 뒤의 clean은 원형을 유지하는 이유를 비교합니다.
+목적격보어라는 용어는 먼저 me → cry, him → clean 같은 관계를 이해한 뒤 붙입니다.
+make + O / make + O + 형용사 / make + O + 동사원형을 비교하여 make라는 단어 자체보다 뒤 구조를 보게 합니다.
+문제는 공식 암기보다 “누가 핵심 동사의 주어인가 / 누가 뒤 행동을 하는가 / 시제는 어디에 표시되는가”를 판단하게 합니다.
+마지막 한 줄
+사역동사는 주어가 목적어의 행동에 영향을 주어 목적어가 어떤 행동을 하게 만드는 관계를 나타냅니다. 문장의 시제와 주어 일치는 앞의 사역동사가 맡고, 목적어가 하게 되는 행동은 동사원형 목적격보어로 나타냅니다.

@@ -1,0 +1,300 @@
+{
+ "figureId": "FG-IHEA-01",
+ "canvas": [
+  1600,
+  987
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "에너지",
+   "x": 0.1344,
+   "y": 0.0659,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응물",
+   "x": 0.225,
+   "y": 0.1145,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생성물",
+   "x": 0.5062,
+   "y": 0.3617,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열을 방출함",
+   "x": 0.4781,
+   "y": 0.2421,
+   "size": 0.03445,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 올라감",
+   "x": 0.8187,
+   "y": 0.0659,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응",
+   "x": 0.1281,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나타내는 식 또는 설명",
+   "x": 0.3987,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "관찰되는 현상",
+   "x": 0.7131,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지의\n이동",
+   "x": 0.9213,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철의 산화(손난로)",
+   "x": 0.1281,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철 + 산소 → 산화 철",
+   "x": 0.3987,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "손난로가 따뜻해짐",
+   "x": 0.7131,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방출",
+   "x": 0.9213,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연소",
+   "x": 0.1281,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+   "x": 0.3987,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "불꽃과 열이 나옴",
+   "x": 0.7131,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방출",
+   "x": 0.9213,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중화 반응",
+   "x": 0.1281,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl + NaOH → NaCl + H₂O",
+   "x": 0.3987,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "혼합 용액의 온도가 올라감",
+   "x": 0.7131,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방출",
+   "x": 0.9213,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생석회와 물의 반응",
+   "x": 0.1281,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CaO + H₂O → Ca(OH)₂",
+   "x": 0.3987,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 온도가 올라감",
+   "x": 0.7131,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방출",
+   "x": 0.9213,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마그네슘과 산의 반응",
+   "x": 0.1281,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg + 2HCl → MgCl₂ + H₂",
+   "x": 0.3987,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "용액이 따뜻해지고 기포가 남",
+   "x": 0.7131,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방출",
+   "x": 0.9213,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

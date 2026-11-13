@@ -1,0 +1,408 @@
+{
+  "id": "E-GR-B-20-T",
+  "familyId": "E-GR-B-20",
+  "titleKo": "35 동명사1",
+  "subtitleKo": "같은 -ing, 다른 자리 · 동사를 명사 자리에 올리기",
+  "goalKo": "현재분사·진행형·동명사가 모두 -ing여도 자리가 다름을 가릅니다. 동명사는 행동을 하나의 것처럼 명사 자리에 올린 형태임을 이해합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "현재분사와 동명사가 모두 -ing 형태라는 점을 확인합니다.",
+        "-ing의 이름은 모양만 보고 정하지 않고, 문장에서 들어간 자리와 역할로 판단합니다.",
+        "동명사는 동작이나 행동을 하나의 ‘것’처럼 다루어 명사 자리에 올리는 형태임을 이해합니다.",
+        "진행형, 현재분사, 동명사의 차이를 같은 동사로 비교합니다.",
+        "이 단원에서는 동명사의 주어 자리를 중심으로 익히고, 목적어·전치사 뒤의 쓰임은 다음 단원에서 확장합니다.",
+        "한 줄 정리 : 동명사는 동사를 -ing로 바꾸어 행동 자체를 하나의 ‘것’처럼 명사 자리에 올린 형태입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "분사1에서 현재분사 -ing는 명사를 설명했고, 현재진행에서는 be + -ing가 문장의 핵심 동사 자리에 있었습니다. 이제 같은 -ing가 ‘행동 자체’를 하나의 대상으로 만들어 명사 자리에 들어갈 수 있다는 점을 봅니다.",
+        "<<Swimming is fun.>>  →  수영하는 것은 재미있다. Swimming 전체가 문장의 주어 자리입니다.",
+        "<<A swimming boy waved at me.>>  →  수영하고 있는 소년이 나에게 손을 흔들었다. swimming은 boy를 설명하는 현재분사입니다.",
+        "<<The boy is swimming.>>  →  그 소년은 수영하고 있다. is swimming은 진행형입니다.",
+        "한 줄 정리 : 같은 -ing라도 역할은 다릅니다. 모양보다 자리를 먼저 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 왜 동사를 명사처럼 만들까요?",
+      "paragraphs": [
+        "동사는 원래 ‘무슨 일을 한다’를 나타냅니다. 그런데 때로는 그 행동 자체를 이야기의 대상으로 삼고 싶습니다.",
+        "<<I swim.>>  →  나는 수영한다. swim은 주어 I의 행동입니다.",
+        "<<Swimming is fun.>>  →  수영하는 것은 재미있다. 수영이라는 행동 자체를 ‘하나의 것’처럼 주어 자리에 올렸습니다.",
+        "이처럼 동사를 -ing 형태로 바꾸어 명사 자리에 사용할 때 이를 동명사라고 합니다.",
+        "한 줄 정리 : 동명사 = 행동을 하나의 ‘것’처럼 만들어 명사 자리에 올린 -ing 형태."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 같은 -ing, 다른 자리",
+      "paragraphs": [
+        "현재분사와 동명사는 형태가 같기 때문에 단어만 떼어 놓고 이름을 정하기 어렵습니다. 문장에서 어디에 들어갔는지를 먼저 확인해야 합니다.",
+        "<<The boy is swimming.>>  →  소년이 수영하고 있다. 진행형. 주어의 행동이 진행 중.",
+        "<<a swimming boy>>  →  수영하고 있는 소년. 현재분사. boy를 설명.",
+        "<<Swimming is fun.>>  →  수영하는 것은 재미있다. 동명사. Swimming 자체가 주어.",
+        "한 줄 정리 : 진행형은 동사 핵심, 현재분사는 명사 설명, 동명사는 명사 자리."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 동명사는 문장에서 명사 자리로 움직입니다",
+      "paragraphs": [
+        "<<Reading is useful.>>  →  읽는 것은 유용하다. Reading이 ‘무엇이 유용한가?’에 답하며 주어 자리에 있습니다.",
+        "<<Walking is good exercise.>>  →  걷는 것은 좋은 운동이다. Walking 전체가 이야기의 주인공입니다.",
+        "<<Cooking can be relaxing.>>  →  요리하는 것은 마음을 편안하게 할 수 있다. Cooking은 행동이지만 바깥에서는 명사처럼 주어 자리에 있습니다.",
+        "이 단원에서는 주어 자리를 먼저 익힙니다. 다음 단원에서는 목적어·보어처럼 다른 명사 자리까지 넓힙니다.",
+        "한 줄 정리 : 동명사는 행동의 뜻을 가지면서도 문장 바깥에서는 명사 자리를 차지할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 판단 순서",
+      "paragraphs": [
+        "① -ing가 문장의 핵심 동사와 함께 쓰였는가? → be + -ing라면 진행형인지 확인합니다.",
+        "② -ing가 바로 옆의 명사를 설명하는가? → 현재분사인지 확인합니다.",
+        "③ -ing 덩어리 자체가 주어·목적어 같은 명사 자리에 들어갔는가? → 동명사인지 확인합니다.",
+        "④ 모양이 아니라 문장에서 하는 역할로 이름을 정합니다.",
+        "한 줄 정리 : -ing를 보면 ‘진행인가? 명사 설명인가? 명사 자리인가?’를 순서대로 묻습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 같은 -ing, 다른 역할",
+      "paragraphs": [
+        "모양보다 자리를 먼저 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b20-a1",
+          "prompt": "Swimming의 역할은?",
+          "sentence": "Swimming is fun.",
+          "options": [
+            "동명사",
+            "진행형",
+            "현재분사",
+            "전치사"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  동명사",
+          "explanation": "Swimming 전체가 주어 자리에 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b20-a2",
+          "prompt": "swimming은?",
+          "sentence": "A swimming boy waved at me.",
+          "options": [
+            "문장의 주어인 동명사",
+            "boy를 설명하는 현재분사",
+            "과거형",
+            "조동사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  boy를 설명하는 현재분사",
+          "explanation": "swimming은 바로 뒤의 boy를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b20-a3",
+          "prompt": "is swimming은?",
+          "sentence": "The boy is swimming.",
+          "options": [
+            "동명사",
+            "명사 수식",
+            "진행형",
+            "전치사구"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  진행형",
+          "explanation": "be + -ing가 문장의 핵심 동사 역할을 합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 자리 판단",
+      "paragraphs": [
+        "동명사는 행동을 하나의 것처럼 다룹니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b20-b1",
+          "prompt": "Reading이 답하는 질문은?",
+          "sentence": "Reading is useful.",
+          "options": [
+            "어떤 reading인가?",
+            "어디서 읽는가?",
+            "누가 읽었나?",
+            "무엇이 유용한가?"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  무엇이 유용한가?",
+          "explanation": "Reading이 문장의 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b20-b2",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "-ing는 모양만 보면 동명사인지 현재분사인지 바로 알 수 있다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "형태는 같으므로 자리와 역할을 봐야 합니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b20-b3",
+          "prompt": "동명사의 핵심 이미지로 가장 알맞은 것은?",
+          "sentence": "Swimming is fun.",
+          "options": [
+            "행동을 하나의 ‘것’처럼 다룸",
+            "과거시간 표시",
+            "수동태 표시",
+            "명사를 꾸미는 것만 가능"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  행동을 하나의 ‘것’처럼 다룸",
+          "explanation": "동작을 명사 자리에서 다룰 수 있게 합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "동명사는 동사를 -ing로 바꾸어 행동 자체를 하나의 ‘것’처럼 명사 자리에 올린 형태입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "동명사",
+      "definition": "동사를 -ing로 바꾸어, 행동 자체를 하나의 ‘것’처럼 명사 자리에 올린 형태입니다. Swimming is fun"
+    },
+    {
+      "term": "현재분사",
+      "definition": "명사를 설명하는 -ing. a swimming boy입니다."
+    },
+    {
+      "term": "진행형",
+      "definition": "be + -ing가 한 덩어리로 주어의 일을 말하는 핵심 동사 자리입니다. The boy is swimming"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b20-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "수영하는 것은 재미있다.",
+      "correctWords": [
+        "Swimming",
+        "is",
+        "fun"
+      ],
+      "distractors": [
+        "swam",
+        "swims",
+        "swim"
+      ],
+      "explanation": "Swimming이 주어 자리인 동명사입니다."
+    },
+    {
+      "id": "b20-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "읽는 것은 유용하다.",
+      "correctWords": [
+        "Reading",
+        "is",
+        "useful"
+      ],
+      "distractors": [
+        "read",
+        "reads",
+        "reader"
+      ],
+      "explanation": "Reading 전체가 주어입니다."
+    },
+    {
+      "id": "b20-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "걷는 것은 좋은 운동이다.",
+      "correctWords": [
+        "Walking",
+        "is",
+        "good",
+        "exercise"
+      ],
+      "distractors": [
+        "walked",
+        "walks",
+        "walk"
+      ],
+      "explanation": "행동 walking을 하나의 대상으로 말합니다."
+    },
+    {
+      "id": "b20-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "요리하는 것은 재미있다.",
+      "correctWords": [
+        "Cooking",
+        "is",
+        "fun"
+      ],
+      "distractors": [
+        "cooked",
+        "cooks",
+        "cook"
+      ],
+      "explanation": "Cooking이 명사처럼 주어 자리에 있습니다."
+    },
+    {
+      "id": "b20-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 소년은 수영하고 있다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "is",
+        "swimming"
+      ],
+      "distractors": [
+        "swam",
+        "swims",
+        "swim"
+      ],
+      "explanation": "이 문장은 동명사가 아니라 진행형입니다."
+    },
+    {
+      "id": "b20-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "수영하고 있는 소년이 웃었다.",
+      "correctWords": [
+        "The",
+        "swimming",
+        "boy",
+        "smiled"
+      ],
+      "distractors": [
+        "swam",
+        "swims",
+        "swim"
+      ],
+      "explanation": "swimming은 boy를 설명하는 현재분사입니다."
+    },
+    {
+      "id": "b20-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "노래하는 것은 즐겁다.",
+      "correctWords": [
+        "Singing",
+        "is",
+        "enjoyable"
+      ],
+      "distractors": [
+        "sang",
+        "sung",
+        "sings"
+      ],
+      "explanation": "Singing은 동명사입니다."
+    },
+    {
+      "id": "b20-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "달리는 것은 힘들다.",
+      "correctWords": [
+        "Running",
+        "is",
+        "hard"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "Running 전체가 주어입니다."
+    },
+    {
+      "id": "b20-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 개는 달리고 있다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "is",
+        "running"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "is running은 진행형입니다."
+    },
+    {
+      "id": "b20-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "달리는 개가 빠르다.",
+      "correctWords": [
+        "The",
+        "running",
+        "dog",
+        "is",
+        "fast"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "running은 dog를 설명하는 현재분사입니다."
+    }
+  ]
+}

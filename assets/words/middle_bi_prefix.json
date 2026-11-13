@@ -1,0 +1,1250 @@
+{
+  "description": "중등 bi- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "bi-",
+    "meaning_ko": "둘, 두 번, 쌍",
+    "note_ko": "bi-는 'two / twice / double'의 뜻으로, cycle→bicycle(두 바퀴), lingual→bilingual(두 언어), annual→biannual(연 2회)처럼 두 개 또는 두 번을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_bi",
+      "grade": "middle",
+      "name_ko": "bi- 접두어",
+      "name_en": "Prefix bi-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "bicycle",
+          "ko": "자전거",
+          "pos": "noun",
+          "example_en": "Many students ride a bicycle to school.",
+          "example_ko": "많은 학생들이 자전거를 타고 학교에 간다.",
+          "priority": 3
+        },
+        {
+          "en": "bilingual",
+          "ko": "두 언어의, 이중 언어의",
+          "pos": "adjective",
+          "example_en": "The bilingual guide explained the museum in Korean and English.",
+          "example_ko": "이중 언어 가이드가 박물관을 한국어와 영어로 설명했다.",
+          "priority": 3
+        },
+        {
+          "en": "biannual",
+          "ko": "연 2회의, 반년마다의",
+          "pos": "adjective",
+          "example_en": "The club holds a biannual science fair in spring and fall.",
+          "example_ko": "그 동아리는 봄과 가을에 연 2회 과학 박람회를 연다.",
+          "priority": 3
+        },
+        {
+          "en": "bilateral",
+          "ko": "양쪽의, 쌍방의",
+          "pos": "adjective",
+          "example_en": "The two nations signed a bilateral trade agreement.",
+          "example_ko": "두 나라는 양자 무역 협정에 서명했다.",
+          "priority": 3
+        },
+        {
+          "en": "bifocal",
+          "ko": "이중 초점의",
+          "pos": "adjective",
+          "example_en": "Grandpa wears bifocal glasses for reading and driving.",
+          "example_ko": "할아버지는 독서와 운전을 위해 이중 초점 안경을 쓴다.",
+          "priority": 2
+        },
+        {
+          "en": "bicolor",
+          "ko": "두 가지 색의",
+          "pos": "adjective",
+          "example_en": "The bicolor flag has blue and white stripes.",
+          "example_ko": "그 두색 깃발에는 파란색과 흰색 줄무늬가 있다.",
+          "priority": 2
+        },
+        {
+          "en": "bipedal",
+          "ko": "두 발로 걷는",
+          "pos": "adjective",
+          "example_en": "Humans are bipedal animals that walk upright.",
+          "example_ko": "인간은 똑바로 걷는 두 발 동물이다.",
+          "priority": 2
+        },
+        {
+          "en": "bisect",
+          "ko": "이등분하다, 가운데서 나누다",
+          "pos": "verb",
+          "example_en": "Draw a line to bisect the triangle into equal parts.",
+          "example_ko": "삼각형을 같은 부분으로 이등분하는 선을 그으세요.",
+          "priority": 2
+        },
+        {
+          "en": "biweekly",
+          "ko": "격주의, 2주마다의",
+          "pos": "adjective",
+          "example_en": "Our team has a biweekly meeting on alternate Mondays.",
+          "example_ko": "우리 팀은 격주 월요일에 회의를 한다.",
+          "priority": 3
+        },
+        {
+          "en": "bimonthly",
+          "ko": "두 달마다의 / 연 6회의",
+          "pos": "adjective",
+          "example_en": "The magazine publishes a bimonthly issue in even months.",
+          "example_ko": "그 잡지는 짝수 달에 두 달마다 한 번씩 발행한다.",
+          "priority": 2
+        },
+        {
+          "en": "binary",
+          "ko": "둘의, 이진의",
+          "pos": "adjective",
+          "example_en": "Computers store data in binary code of zeros and ones.",
+          "example_ko": "컴퓨터는 0과 1의 이진 코드로 데이터를 저장한다.",
+          "priority": 3
+        },
+        {
+          "en": "biplane",
+          "ko": "복엽기(쌍날개 비행기)",
+          "pos": "noun",
+          "example_en": "The museum displays a vintage biplane from the 1920s.",
+          "example_ko": "박물관에는 1920년대의 오래된 복엽기가 전시되어 있다.",
+          "priority": 2
+        },
+        {
+          "en": "binoculars",
+          "ko": "쌍안경",
+          "pos": "noun",
+          "example_en": "She used binoculars to watch birds in the park.",
+          "example_ko": "그녀는 공원에서 새를 관찰하기 위해 쌍안경을 사용했다.",
+          "priority": 3
+        },
+        {
+          "en": "biped",
+          "ko": "두 발 동물",
+          "pos": "noun",
+          "example_en": "A kangaroo is a biped when it hops on its hind legs.",
+          "example_ko": "캥거루는 뒷다리로 뛸 때 두 발 동물이다.",
+          "priority": 2
+        },
+        {
+          "en": "bipartite",
+          "ko": "두 부분의, 양당의",
+          "pos": "adjective",
+          "example_en": "They signed a bipartite agreement between labor and management.",
+          "example_ko": "그들은 노동과 경영 사이의 양당 협정에 서명했다.",
+          "priority": 1
+        },
+        {
+          "en": "bicentennial",
+          "ko": "200주년의",
+          "pos": "noun",
+          "example_en": "The city planned a bicentennial parade for its 200th birthday.",
+          "example_ko": "그 도시는 200주년 생일을 맞아 200주년 퍼레이드를 계획했다.",
+          "priority": 2
+        },
+        {
+          "en": "bilingualism",
+          "ko": "이중 언어 능력",
+          "pos": "noun",
+          "example_en": "Bilingualism helps students understand different cultures.",
+          "example_ko": "이중 언어 능력은 학생들이 다른 문화를 이해하는 데 도움이 된다.",
+          "priority": 2
+        },
+        {
+          "en": "bifurcate",
+          "ko": "두 갈래로 나누다",
+          "pos": "verb",
+          "example_en": "The river will bifurcate into two smaller streams ahead.",
+          "example_ko": "강은 앞에서 두 개의 작은 하천으로 갈라질 것이다.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "bicycle",
+            "ko": "자전거",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + cycle(바퀴) = 두 바퀴 = 자전거",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "cycle",
+                "role": "root",
+                "meaning_ko": "바퀴, 돌다"
+              }
+            ]
+          },
+          "mainExample": "Many students ride a bicycle to school.",
+          "example_ko": "많은 학생들이 자전거를 타고 학교에 간다.",
+          "synonyms": [
+            {
+              "en": "bike",
+              "ko": "자전거"
+            },
+            {
+              "en": "cycle",
+              "ko": "자전거"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "tricycle",
+              "ko": "세발자전거"
+            },
+            {
+              "en": "car",
+              "ko": "자동차"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Many students ride a _____ to school.",
+            "blank_form": "bicycle",
+            "example_ko": "많은 학생들이 자전거를 타고 학교에 간다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bicycle",
+              "past": "bicycle"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bilingual",
+            "ko": "두 언어의, 이중 언어의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + lingual(언어의) = 두 언어의 = 이중 언어의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "lingual",
+                "role": "root",
+                "meaning_ko": "언어의"
+              }
+            ]
+          },
+          "mainExample": "The bilingual guide explained the museum in Korean and English.",
+          "example_ko": "이중 언어 가이드가 박물관을 한국어와 영어로 설명했다.",
+          "synonyms": [
+            {
+              "en": "two-language",
+              "ko": "두 언어"
+            },
+            {
+              "en": "dual-language",
+              "ko": "이중 언어"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monolingual",
+              "ko": "단일 언어의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ guide explained the museum in Korean and English.",
+            "blank_form": "bilingual",
+            "example_ko": "이중 언어 가이드가 박물관을 한국어와 영어로 설명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bilingual",
+              "past": "bilingual"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "biannual",
+            "ko": "연 2회의, 반년마다의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bi(두 번) + annual(매년의) = 일 년에 두 번 = 연 2회의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "두 번"
+              },
+              {
+                "form": "annual",
+                "role": "root",
+                "meaning_ko": "매년의"
+              }
+            ]
+          },
+          "mainExample": "The club holds a biannual science fair in spring and fall.",
+          "example_ko": "그 동아리는 봄과 가을에 연 2회 과학 박람회를 연다.",
+          "synonyms": [
+            {
+              "en": "twice a year",
+              "ko": "연 2회"
+            },
+            {
+              "en": "semiannual",
+              "ko": "반기마다의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "annual",
+              "ko": "연 1회의"
+            },
+            {
+              "en": "monthly",
+              "ko": "매월의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The club holds a _____ science fair in spring and fall.",
+            "blank_form": "biannual",
+            "example_ko": "그 동아리는 봄과 가을에 연 2회 과학 박람회를 연다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "biannual",
+              "past": "biannual"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bilateral",
+            "ko": "양쪽의, 쌍방의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + lateral(옆의) = 양쪽의 = 쌍방의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "lateral",
+                "role": "root",
+                "meaning_ko": "옆의, 측면의"
+              }
+            ]
+          },
+          "mainExample": "The two nations signed a bilateral trade agreement.",
+          "example_ko": "두 나라는 양자 무역 협정에 서명했다.",
+          "synonyms": [
+            {
+              "en": "two-sided",
+              "ko": "양쪽의"
+            },
+            {
+              "en": "mutual",
+              "ko": "상호의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "one-sided",
+              "ko": "일방적인"
+            },
+            {
+              "en": "unilateral",
+              "ko": "일방의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The two nations signed a _____ trade agreement.",
+            "blank_form": "bilateral",
+            "example_ko": "두 나라는 양자 무역 협정에 서명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bilateral",
+              "past": "bilateral"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bifocal",
+            "ko": "이중 초점의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + focal(초점의) = 두 초점의 = 이중 초점의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "focal",
+                "role": "root",
+                "meaning_ko": "초점의"
+              }
+            ]
+          },
+          "mainExample": "Grandpa wears bifocal glasses for reading and driving.",
+          "example_ko": "할아버지는 독서와 운전을 위해 이중 초점 안경을 쓴다.",
+          "synonyms": [
+            {
+              "en": "dual-focus",
+              "ko": "이중 초점"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single-focus",
+              "ko": "단일 초점"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Grandpa wears _____ glasses for reading and driving.",
+            "blank_form": "bifocal",
+            "example_ko": "할아버지는 독서와 운전을 위해 이중 초점 안경을 쓴다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bifocal",
+              "past": "bifocal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bicolor",
+            "ko": "두 가지 색의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + color(색) = 두 가지 색의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "color",
+                "role": "root",
+                "meaning_ko": "색"
+              }
+            ]
+          },
+          "mainExample": "The bicolor flag has blue and white stripes.",
+          "example_ko": "그 두색 깃발에는 파란색과 흰색 줄무늬가 있다.",
+          "synonyms": [
+            {
+              "en": "two-tone",
+              "ko": "투톤의"
+            },
+            {
+              "en": "dual-colored",
+              "ko": "두 색의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monochrome",
+              "ko": "단색의"
+            },
+            {
+              "en": "solid color",
+              "ko": "단색"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ flag has blue and white stripes.",
+            "blank_form": "bicolor",
+            "example_ko": "그 두색 깃발에는 파란색과 흰색 줄무늬가 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bicolor",
+              "past": "bicolor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bipedal",
+            "ko": "두 발로 걷는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + ped(발) + al = 두 발의 = 두 발로 걷는",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "ped",
+                "role": "root",
+                "meaning_ko": "발"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Humans are bipedal animals that walk upright.",
+          "example_ko": "인간은 똑바로 걷는 두 발 동물이다.",
+          "synonyms": [
+            {
+              "en": "two-footed",
+              "ko": "두 발의"
+            },
+            {
+              "en": "upright walking",
+              "ko": "직립 보행"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "quadrupedal",
+              "ko": "네 발의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Humans are _____ animals that walk upright.",
+            "blank_form": "bipedal",
+            "example_ko": "인간은 똑바로 걷는 두 발 동물이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "bipedal",
+              "past": "bipedal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bisect",
+            "ko": "이등분하다, 가운데서 나누다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + sect(자르다) = 둘로 자르다 = 이등분하다",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "sect",
+                "role": "root",
+                "meaning_ko": "자르다"
+              }
+            ]
+          },
+          "mainExample": "Draw a line to bisect the triangle into equal parts.",
+          "example_ko": "삼각형을 같은 부분으로 이등분하는 선을 그으세요.",
+          "synonyms": [
+            {
+              "en": "divide in two",
+              "ko": "둘로 나누다"
+            },
+            {
+              "en": "split",
+              "ko": "가르다"
+            },
+            {
+              "en": "halve",
+              "ko": "반으로 나누다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "join",
+              "ko": "합치다"
+            },
+            {
+              "en": "merge",
+              "ko": "병합하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Draw a line to _____ the triangle into equal parts.",
+            "blank_form": "bisect",
+            "example_ko": "삼각형을 같은 부분으로 이등분하는 선을 그으세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bisect",
+              "third_singular": "bisects",
+              "past": "bisected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "biweekly",
+            "ko": "격주의, 2주마다의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + weekly(매주의) = 2주마다의 = 격주의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "weekly",
+                "role": "root",
+                "meaning_ko": "매주의"
+              }
+            ]
+          },
+          "mainExample": "Our team has a biweekly meeting on alternate Mondays.",
+          "example_ko": "우리 팀은 격주 월요일에 회의를 한다.",
+          "synonyms": [
+            {
+              "en": "every two weeks",
+              "ko": "2주마다"
+            },
+            {
+              "en": "fortnightly",
+              "ko": "격주의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "weekly",
+              "ko": "매주의"
+            },
+            {
+              "en": "daily",
+              "ko": "매일의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our team has a _____ meeting on alternate Mondays.",
+            "blank_form": "biweekly",
+            "example_ko": "우리 팀은 격주 월요일에 회의를 한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "biweekly",
+              "past": "biweekly"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bimonthly",
+            "ko": "두 달마다의 / 연 6회의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + monthly(매달의) = 두 달마다의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "monthly",
+                "role": "root",
+                "meaning_ko": "매달의"
+              }
+            ]
+          },
+          "mainExample": "The magazine publishes a bimonthly issue in even months.",
+          "example_ko": "그 잡지는 짝수 달에 두 달마다 한 번씩 발행한다.",
+          "synonyms": [
+            {
+              "en": "every two months",
+              "ko": "두 달마다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monthly",
+              "ko": "매월의"
+            },
+            {
+              "en": "weekly",
+              "ko": "매주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The magazine publishes a _____ issue in even months.",
+            "blank_form": "bimonthly",
+            "example_ko": "그 잡지는 짝수 달에 두 달마다 한 번씩 발행한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bimonthly",
+              "past": "bimonthly"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "binary",
+            "ko": "둘의, 이진의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + ary(관련된) = 둘과 관련된 = 이진의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, 관련된"
+              }
+            ]
+          },
+          "mainExample": "Computers store data in binary code of zeros and ones.",
+          "example_ko": "컴퓨터는 0과 1의 이진 코드로 데이터를 저장한다.",
+          "synonyms": [
+            {
+              "en": "two-part",
+              "ko": "두 부분의"
+            },
+            {
+              "en": "dual",
+              "ko": "이중의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "decimal",
+              "ko": "십진의"
+            },
+            {
+              "en": "multiple",
+              "ko": "다중의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Computers store data in _____ code of zeros and ones.",
+            "blank_form": "binary",
+            "example_ko": "컴퓨터는 0과 1의 이진 코드로 데이터를 저장한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "binary",
+              "past": "binary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "biplane",
+            "ko": "복엽기(쌍날개 비행기)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + plane(비행기, 날개) = 날개가 둘인 = 복엽기",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "plane",
+                "role": "root",
+                "meaning_ko": "비행기, 날개"
+              }
+            ]
+          },
+          "mainExample": "The museum displays a vintage biplane from the 1920s.",
+          "example_ko": "박물관에는 1920년대의 오래된 복엽기가 전시되어 있다.",
+          "synonyms": [
+            {
+              "en": "double-wing plane",
+              "ko": "쌍날개 비행기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monoplane",
+              "ko": "단엽기"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The museum displays a vintage _____ from the 1920s.",
+            "blank_form": "biplane",
+            "example_ko": "박물관에는 1920년대의 오래된 복엽기가 전시되어 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "biplane",
+              "past": "biplane"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "binoculars",
+            "ko": "쌍안경",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + ocular(눈의) = 두 눈으로 보는 = 쌍안경",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "ocular",
+                "role": "root",
+                "meaning_ko": "눈의"
+              }
+            ]
+          },
+          "mainExample": "She used binoculars to watch birds in the park.",
+          "example_ko": "그녀는 공원에서 새를 관찰하기 위해 쌍안경을 사용했다.",
+          "synonyms": [
+            {
+              "en": "field glasses",
+              "ko": "쌍안경"
+            },
+            {
+              "en": "spyglass pair",
+              "ko": "관측경"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monocular",
+              "ko": "단안경"
+            },
+            {
+              "en": "telescope",
+              "ko": "망원경"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She used _____ to watch birds in the park.",
+            "blank_form": "binoculars",
+            "example_ko": "그녀는 공원에서 새를 관찰하기 위해 쌍안경을 사용했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "binoculars",
+              "past": "binoculars"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "biped",
+            "ko": "두 발 동물",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + ped(발) = 두 발 = 두 발 동물",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "ped",
+                "role": "root",
+                "meaning_ko": "발"
+              }
+            ]
+          },
+          "mainExample": "A kangaroo is a biped when it hops on its hind legs.",
+          "example_ko": "캥거루는 뒷다리로 뛸 때 두 발 동물이다.",
+          "synonyms": [
+            {
+              "en": "two-legged creature",
+              "ko": "두 발 생물"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "quadruped",
+              "ko": "네 발 동물"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A kangaroo is a _____ when it hops on its hind legs.",
+            "blank_form": "biped",
+            "example_ko": "캥거루는 뒷다리로 뛸 때 두 발 동물이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "biped",
+              "past": "biped"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bipartite",
+            "ko": "두 부분의, 양당의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + part(부분) + ite = 두 부분의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "part",
+                "role": "root",
+                "meaning_ko": "부분"
+              },
+              {
+                "form": "ite",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "They signed a bipartite agreement between labor and management.",
+          "example_ko": "그들은 노동과 경영 사이의 양당 협정에 서명했다.",
+          "synonyms": [
+            {
+              "en": "two-part",
+              "ko": "두 부분의"
+            },
+            {
+              "en": "dual",
+              "ko": "이중의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unified",
+              "ko": "통합된"
+            },
+            {
+              "en": "single-part",
+              "ko": "단일 부분"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They signed a _____ agreement between labor and management.",
+            "blank_form": "bipartite",
+            "example_ko": "그들은 노동과 경영 사이의 양당 협정에 서명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bipartite",
+              "past": "bipartite"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bicentennial",
+            "ko": "200주년의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + centennial(100주년) = 200주년의",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "centennial",
+                "role": "root",
+                "meaning_ko": "100주년"
+              }
+            ]
+          },
+          "mainExample": "The city planned a bicentennial parade for its 200th birthday.",
+          "example_ko": "그 도시는 200주년 생일을 맞아 200주년 퍼레이드를 계획했다.",
+          "synonyms": [
+            {
+              "en": "200th anniversary",
+              "ko": "200주년"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "centennial",
+              "ko": "100주년"
+            },
+            {
+              "en": "recent",
+              "ko": "최근의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The city planned a _____ parade for its 200th birthday.",
+            "blank_form": "bicentennial",
+            "example_ko": "그 도시는 200주년 생일을 맞아 200주년 퍼레이드를 계획했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bicentennial",
+              "past": "bicentennial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bilingualism",
+            "ko": "이중 언어 능력",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + lingual(언어) + ism = 두 언어 능력 = 이중 언어",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "lingual",
+                "role": "root",
+                "meaning_ko": "언어의"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "상태, 능력"
+              }
+            ]
+          },
+          "mainExample": "Bilingualism helps students understand different cultures.",
+          "example_ko": "이중 언어 능력은 학생들이 다른 문화를 이해하는 데 도움이 된다.",
+          "synonyms": [
+            {
+              "en": "dual language skill",
+              "ko": "이중 언어 능력"
+            },
+            {
+              "en": "multilingualism",
+              "ko": "다중 언어"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monolingualism",
+              "ko": "단일 언어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ helps students understand different cultures.",
+            "blank_form": "Bilingualism",
+            "example_ko": "이중 언어 능력은 학생들이 다른 문화를 이해하는 데 도움이 된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bilingualism",
+              "past": "bilingualism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bifurcate",
+            "ko": "두 갈래로 나누다",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "bi(둘) + furc(갈래) + ate = 두 갈래로 나누다",
+            "parts": [
+              {
+                "form": "bi",
+                "role": "prefix",
+                "meaning_ko": "둘"
+              },
+              {
+                "form": "furc",
+                "role": "root",
+                "meaning_ko": "갈래"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "하다"
+              }
+            ]
+          },
+          "mainExample": "The river will bifurcate into two smaller streams ahead.",
+          "example_ko": "강은 앞에서 두 개의 작은 하천으로 갈라질 것이다.",
+          "synonyms": [
+            {
+              "en": "split in two",
+              "ko": "둘로 갈라지다"
+            },
+            {
+              "en": "branch",
+              "ko": "갈래지다"
+            },
+            {
+              "en": "divide",
+              "ko": "나누다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "merge",
+              "ko": "합치다"
+            },
+            {
+              "en": "unite",
+              "ko": "통합하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The river will _____ into two smaller streams ahead.",
+            "blank_form": "bifurcate",
+            "example_ko": "강은 앞에서 두 개의 작은 하천으로 갈라질 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bifurcate",
+              "third_singular": "bifurcates",
+              "past": "bifurcated"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

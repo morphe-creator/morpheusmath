@@ -1,0 +1,1296 @@
+{
+  "description": "중등 sym-/syn- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "sym- / syn-",
+    "meaning_ko": "함께, 같이 / 같은",
+    "note_ko": "sym-/syn-는 'together / same'의 뜻으로, onym→synonym(같은 이름), pathy→sympathy(함께 느끼다), thesis→synthesis(함께 놓아 만듦)처럼 같거나 함께 이루는 의미를 나타냅니다. b, m, p 앞에서는 sym-으로, 그 외에는 syn-으로 형태가 바뀝니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_sym",
+      "grade": "middle",
+      "name_ko": "sym-/syn- 접두어",
+      "name_en": "Prefix sym- / syn-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "synonym",
+          "ko": "동의어",
+          "pos": "noun",
+          "example_en": "The word happy has the synonym joyful.",
+          "example_ko": "happy라는 단어에는 동의어 joyful이 있다.",
+          "priority": 3
+        },
+        {
+          "en": "symphony",
+          "ko": "교향곡",
+          "pos": "noun",
+          "example_en": "The orchestra played a Beethoven symphony.",
+          "example_ko": "오케스트라가 베토벤 교향곡을 연주했다.",
+          "priority": 3
+        },
+        {
+          "en": "sympathy",
+          "ko": "동정, 공감",
+          "pos": "noun",
+          "example_en": "She expressed sympathy for the injured player.",
+          "example_ko": "그녀는 부상당한 선수에게 동정을 표했다.",
+          "priority": 3
+        },
+        {
+          "en": "syndrome",
+          "ko": "증후군, 증상군",
+          "pos": "noun",
+          "example_en": "Doctors studied the rare genetic syndrome.",
+          "example_ko": "의사들은 희귀 유전 증후군을 연구했다.",
+          "priority": 3
+        },
+        {
+          "en": "synthesis",
+          "ko": "종합, 합성",
+          "pos": "noun",
+          "example_en": "The essay is a synthesis of several research papers.",
+          "example_ko": "그 에세이는 여러 연구 논문의 종합이다.",
+          "priority": 2
+        },
+        {
+          "en": "symposium",
+          "ko": "심포지엄, 학술 토론회",
+          "pos": "noun",
+          "example_en": "Scientists attended a symposium on climate change.",
+          "example_ko": "과학자들은 기후 변화 심포지엄에 참석했다.",
+          "priority": 2
+        },
+        {
+          "en": "symmetry",
+          "ko": "대칭",
+          "pos": "noun",
+          "example_en": "The butterfly wings show perfect symmetry.",
+          "example_ko": "나비 날개는 완벽한 대칭을 보여 준다.",
+          "priority": 2
+        },
+        {
+          "en": "synergy",
+          "ko": "시너지, 상승 효과",
+          "pos": "noun",
+          "example_en": "Good teamwork creates synergy in a project.",
+          "example_ko": "좋은 팀워크는 프로젝트에서 시너지를 만든다.",
+          "priority": 1
+        },
+        {
+          "en": "synapse",
+          "ko": "시냅스, 신경 접합",
+          "pos": "noun",
+          "example_en": "A synapse passes signals between brain cells.",
+          "example_ko": "시냅스는 뇌 세포 사이에 신호를 전달한다.",
+          "priority": 1
+        },
+        {
+          "en": "synopsis",
+          "ko": "요약, 개요",
+          "pos": "noun",
+          "example_en": "Read the synopsis before watching the movie.",
+          "example_ko": "영화를 보기 전에 줄거리 요약을 읽으세요.",
+          "priority": 2
+        },
+        {
+          "en": "synagogue",
+          "ko": "회당, 유대교 예배당",
+          "pos": "noun",
+          "example_en": "The family visited the historic synagogue downtown.",
+          "example_ko": "그 가족은 시내의 역사적인 회당을 방문했다.",
+          "priority": 1
+        },
+        {
+          "en": "syntax",
+          "ko": "문법, 구문",
+          "pos": "noun",
+          "example_en": "English syntax rules explain word order in sentences.",
+          "example_ko": "영어 문법 규칙은 문장 속 어순을 설명한다.",
+          "priority": 3
+        },
+        {
+          "en": "synchronize",
+          "ko": "동기화하다, 시간을 맞추다",
+          "pos": "verb",
+          "example_en": "Athletes synchronize their watches before the race.",
+          "example_ko": "선수들은 경기 전에 시계를 동기화한다.",
+          "priority": 3
+        },
+        {
+          "en": "synthesize",
+          "ko": "합성하다, 종합하다",
+          "pos": "verb",
+          "example_en": "Chemists synthesize new compounds in the lab.",
+          "example_ko": "화학자들은 실험실에서 새 화합물을 합성한다.",
+          "priority": 2
+        },
+        {
+          "en": "synthetic",
+          "ko": "합성의, 인조의",
+          "pos": "adjective",
+          "example_en": "The jacket is made of synthetic fabric.",
+          "example_ko": "그 재킷은 합성 섬유로 만들어졌다.",
+          "priority": 3
+        },
+        {
+          "en": "symmetrical",
+          "ko": "대칭적인, 균형 잡힌",
+          "pos": "adjective",
+          "example_en": "The garden has a symmetrical design.",
+          "example_ko": "그 정원은 대칭적인 디자인을 갖고 있다.",
+          "priority": 2
+        },
+        {
+          "en": "synonymous",
+          "ko": "동의어의, 같은 뜻의",
+          "pos": "adjective",
+          "example_en": "In this context, cheap is synonymous with low quality.",
+          "example_ko": "이 맥락에서 cheap는 low quality와 같은 뜻이다.",
+          "priority": 2
+        },
+        {
+          "en": "synergistic",
+          "ko": "시너지를 내는, 상승 효과의",
+          "pos": "adjective",
+          "example_en": "The two drugs have a synergistic effect.",
+          "example_ko": "두 약은 시너지 효과를 낸다.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "synonym",
+            "ko": "동의어",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "syn(같이) + onym(이름) = 같은 이름 = 동의어",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "같이, 같은"
+              },
+              {
+                "form": "onym",
+                "role": "root",
+                "meaning_ko": "이름"
+              }
+            ]
+          },
+          "mainExample": "The word happy has the synonym joyful.",
+          "example_ko": "happy라는 단어에는 동의어 joyful이 있다.",
+          "synonyms": [
+            {
+              "en": "equivalent",
+              "ko": "동등어"
+            },
+            {
+              "en": "alternative word",
+              "ko": "대체어"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "antonym",
+              "ko": "반의어"
+            },
+            {
+              "en": "opposite",
+              "ko": "반대어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The word happy has the _____ joyful.",
+            "blank_form": "synonym",
+            "example_ko": "happy라는 단어에는 동의어 joyful이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synonym",
+              "past": "synonym"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "symphony",
+            "ko": "교향곡",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sym(함께) + phony(소리) = 함께 울리는 소리 = 교향곡",
+            "parts": [
+              {
+                "form": "sym",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "phony",
+                "role": "root",
+                "meaning_ko": "소리"
+              }
+            ]
+          },
+          "mainExample": "The orchestra played a Beethoven symphony.",
+          "example_ko": "오케스트라가 베토벤 교향곡을 연주했다.",
+          "synonyms": [
+            {
+              "en": "orchestral work",
+              "ko": "관현악곡"
+            },
+            {
+              "en": "concert piece",
+              "ko": "협주곡"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "solo",
+              "ko": "독주"
+            },
+            {
+              "en": "silence",
+              "ko": "침묵"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The orchestra played a Beethoven _____.",
+            "blank_form": "symphony",
+            "example_ko": "오케스트라가 베토벤 교향곡을 연주했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "symphony",
+              "past": "symphony"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sympathy",
+            "ko": "동정, 공감",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sym(함께) + pathy(느끼다) = 함께 느끼다 = 동정",
+            "parts": [
+              {
+                "form": "sym",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "pathy",
+                "role": "root",
+                "meaning_ko": "느끼다"
+              }
+            ]
+          },
+          "mainExample": "She expressed sympathy for the injured player.",
+          "example_ko": "그녀는 부상당한 선수에게 동정을 표했다.",
+          "synonyms": [
+            {
+              "en": "compassion",
+              "ko": "연민"
+            },
+            {
+              "en": "empathy",
+              "ko": "공감"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "indifference",
+              "ko": "무관심"
+            },
+            {
+              "en": "cruelty",
+              "ko": "잔인함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She expressed _____ for the injured player.",
+            "blank_form": "sympathy",
+            "example_ko": "그녀는 부상당한 선수에게 동정을 표했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sympathy",
+              "past": "sympathy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "syndrome",
+            "ko": "증후군, 증상군",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + drome(달리다) = 함께 나타나는 증상 = 증후군",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "drome",
+                "role": "root",
+                "meaning_ko": "달리다, 나타나다"
+              }
+            ]
+          },
+          "mainExample": "Doctors studied the rare genetic syndrome.",
+          "example_ko": "의사들은 희귀 유전 증후군을 연구했다.",
+          "synonyms": [
+            {
+              "en": "condition",
+              "ko": "질환"
+            },
+            {
+              "en": "disorder",
+              "ko": "장애"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "health",
+              "ko": "건강"
+            },
+            {
+              "en": "wellness",
+              "ko": "웰빙"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Doctors studied the rare genetic _____.",
+            "blank_form": "syndrome",
+            "example_ko": "의사들은 희귀 유전 증후군을 연구했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "syndrome",
+              "past": "syndrome"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synthesis",
+            "ko": "종합, 합성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + thesis(놓다) = 함께 놓아 만듦 = 종합",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "thesis",
+                "role": "root",
+                "meaning_ko": "놓다, 배치하다"
+              }
+            ]
+          },
+          "mainExample": "The essay is a synthesis of several research papers.",
+          "example_ko": "그 에세이는 여러 연구 논문의 종합이다.",
+          "synonyms": [
+            {
+              "en": "combination",
+              "ko": "결합"
+            },
+            {
+              "en": "integration",
+              "ko": "통합"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "analysis",
+              "ko": "분석"
+            },
+            {
+              "en": "breakdown",
+              "ko": "분해"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The essay is a _____ of several research papers.",
+            "blank_form": "synthesis",
+            "example_ko": "그 에세이는 여러 연구 논문의 종합이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synthesis",
+              "past": "synthesis"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "symposium",
+            "ko": "심포지엄, 학술 토론회",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sym(함께) + posium(앉다) = 함께 앉아 토론 = 심포지엄",
+            "parts": [
+              {
+                "form": "sym",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "posium",
+                "role": "root",
+                "meaning_ko": "앉다, 모이다"
+              }
+            ]
+          },
+          "mainExample": "Scientists attended a symposium on climate change.",
+          "example_ko": "과학자들은 기후 변화 심포지엄에 참석했다.",
+          "synonyms": [
+            {
+              "en": "conference",
+              "ko": "학회"
+            },
+            {
+              "en": "forum",
+              "ko": "토론회"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "soliloquy",
+              "ko": "독백"
+            },
+            {
+              "en": "isolation",
+              "ko": "고립"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists attended a _____ on climate change.",
+            "blank_form": "symposium",
+            "example_ko": "과학자들은 기후 변화 심포지엄에 참석했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "symposium",
+              "past": "symposium"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "symmetry",
+            "ko": "대칭",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sym(같이) + metry(측정) = 같이 측정되는 = 대칭",
+            "parts": [
+              {
+                "form": "sym",
+                "role": "prefix",
+                "meaning_ko": "같이, 함께"
+              },
+              {
+                "form": "metry",
+                "role": "root",
+                "meaning_ko": "측정"
+              }
+            ]
+          },
+          "mainExample": "The butterfly wings show perfect symmetry.",
+          "example_ko": "나비 날개는 완벽한 대칭을 보여 준다.",
+          "synonyms": [
+            {
+              "en": "balance",
+              "ko": "균형"
+            },
+            {
+              "en": "proportion",
+              "ko": "비례"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "asymmetry",
+              "ko": "비대칭"
+            },
+            {
+              "en": "imbalance",
+              "ko": "불균형"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The butterfly wings show perfect _____.",
+            "blank_form": "symmetry",
+            "example_ko": "나비 날개는 완벽한 대칭을 보여 준다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "symmetry",
+              "past": "symmetry"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synergy",
+            "ko": "시너지, 상승 효과",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + ergy(일) = 함께 일함 = 시너지",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "ergy",
+                "role": "root",
+                "meaning_ko": "일, 에너지"
+              }
+            ]
+          },
+          "mainExample": "Good teamwork creates synergy in a project.",
+          "example_ko": "좋은 팀워크는 프로젝트에서 시너지를 만든다.",
+          "synonyms": [
+            {
+              "en": "cooperation",
+              "ko": "협력"
+            },
+            {
+              "en": "combined effect",
+              "ko": "결합 효과"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conflict",
+              "ko": "갈등"
+            },
+            {
+              "en": "interference",
+              "ko": "방해"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good teamwork creates _____ in a project.",
+            "blank_form": "synergy",
+            "example_ko": "좋은 팀워크는 프로젝트에서 시너지를 만든다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synergy",
+              "past": "synergy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synapse",
+            "ko": "시냅스, 신경 접합",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + apse(연결) = 함께 연결되는 지점 = 시냅스",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "apse",
+                "role": "root",
+                "meaning_ko": "연결, 접합"
+              }
+            ]
+          },
+          "mainExample": "A synapse passes signals between brain cells.",
+          "example_ko": "시냅스는 뇌 세포 사이에 신호를 전달한다.",
+          "synonyms": [
+            {
+              "en": "junction",
+              "ko": "접합부"
+            },
+            {
+              "en": "connection",
+              "ko": "연결"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "gap",
+              "ko": "간격"
+            },
+            {
+              "en": "disconnection",
+              "ko": "단절"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ passes signals between brain cells.",
+            "blank_form": "synapse",
+            "example_ko": "시냅스는 뇌 세포 사이에 신호를 전달한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synapse",
+              "past": "synapse"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synopsis",
+            "ko": "요약, 개요",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + opsis(보다) = 함께 본 것 = 요약",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "opsis",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "Read the synopsis before watching the movie.",
+          "example_ko": "영화를 보기 전에 줄거리 요약을 읽으세요.",
+          "synonyms": [
+            {
+              "en": "summary",
+              "ko": "요약"
+            },
+            {
+              "en": "outline",
+              "ko": "개요"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "full text",
+              "ko": "전문"
+            },
+            {
+              "en": "detail",
+              "ko": "세부 내용"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Read the _____ before watching the movie.",
+            "blank_form": "synopsis",
+            "example_ko": "영화를 보기 전에 줄거리 요약을 읽으세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synopsis",
+              "past": "synopsis"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synagogue",
+            "ko": "회당, 유대교 예배당",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + agogue(모으다) = 함께 모이는 곳 = 회당",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "agogue",
+                "role": "root",
+                "meaning_ko": "모으다, 이끌다"
+              }
+            ]
+          },
+          "mainExample": "The family visited the historic synagogue downtown.",
+          "example_ko": "그 가족은 시내의 역사적인 회당을 방문했다.",
+          "synonyms": [
+            {
+              "en": "temple",
+              "ko": "예배당"
+            },
+            {
+              "en": "house of worship",
+              "ko": "예배 장소"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "abandonment",
+              "ko": "유기"
+            },
+            {
+              "en": "seclusion",
+              "ko": "고립"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The family visited the historic _____ downtown.",
+            "blank_form": "synagogue",
+            "example_ko": "그 가족은 시내의 역사적인 회당을 방문했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synagogue",
+              "past": "synagogue"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "syntax",
+            "ko": "문법, 구문",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + tax(배열) = 함께 배열 = 문법",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "tax",
+                "role": "root",
+                "meaning_ko": "배열, 질서"
+              }
+            ]
+          },
+          "mainExample": "English syntax rules explain word order in sentences.",
+          "example_ko": "영어 문법 규칙은 문장 속 어순을 설명한다.",
+          "synonyms": [
+            {
+              "en": "grammar",
+              "ko": "문법"
+            },
+            {
+              "en": "sentence structure",
+              "ko": "문장 구조"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "chaos",
+              "ko": "혼란"
+            },
+            {
+              "en": "disorder",
+              "ko": "무질서"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "English _____ rules explain word order in sentences.",
+            "blank_form": "syntax",
+            "example_ko": "영어 문법 규칙은 문장 속 어순을 설명한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "syntax",
+              "past": "syntax"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synchronize",
+            "ko": "동기화하다, 시간을 맞추다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + chron(시간) + ize = 시간을 같게 하다 = 동기화하다",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께, 같이"
+              },
+              {
+                "form": "chron",
+                "role": "root",
+                "meaning_ko": "시간"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Athletes synchronize their watches before the race.",
+          "example_ko": "선수들은 경기 전에 시계를 동기화한다.",
+          "synonyms": [
+            {
+              "en": "coordinate",
+              "ko": "조율하다"
+            },
+            {
+              "en": "align",
+              "ko": "맞추다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "desynchronize",
+              "ko": "비동기화하다"
+            },
+            {
+              "en": "disrupt",
+              "ko": "어긋나게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Athletes _____ their watches before the race.",
+            "blank_form": "synchronize",
+            "example_ko": "선수들은 경기 전에 시계를 동기화한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "synchronize",
+              "third_singular": "synchronizes",
+              "past": "synchronized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synthesize",
+            "ko": "합성하다, 종합하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + thesis(놓다) + ize = 합쳐 만들다 = 합성하다",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "thesis",
+                "role": "root",
+                "meaning_ko": "놓다, 배치하다"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Chemists synthesize new compounds in the lab.",
+          "example_ko": "화학자들은 실험실에서 새 화합물을 합성한다.",
+          "synonyms": [
+            {
+              "en": "combine",
+              "ko": "결합하다"
+            },
+            {
+              "en": "produce",
+              "ko": "생산하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "analyze",
+              "ko": "분석하다"
+            },
+            {
+              "en": "separate",
+              "ko": "분리하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Chemists _____ new compounds in the lab.",
+            "blank_form": "synthesize",
+            "example_ko": "화학자들은 실험실에서 새 화합물을 합성한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "synthesize",
+              "third_singular": "synthesizes",
+              "past": "synthesized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synthetic",
+            "ko": "합성의, 인조의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + thet(놓다) + ic = 합성된 = 합성의",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "thet",
+                "role": "root",
+                "meaning_ko": "놓다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The jacket is made of synthetic fabric.",
+          "example_ko": "그 재킷은 합성 섬유로 만들어졌다.",
+          "synonyms": [
+            {
+              "en": "artificial",
+              "ko": "인공의"
+            },
+            {
+              "en": "man-made",
+              "ko": "인조의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "natural",
+              "ko": "자연의"
+            },
+            {
+              "en": "organic",
+              "ko": "유기농의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The jacket is made of _____ fabric.",
+            "blank_form": "synthetic",
+            "example_ko": "그 재킷은 합성 섬유로 만들어졌다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synthetic",
+              "past": "synthetic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "symmetrical",
+            "ko": "대칭적인, 균형 잡힌",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sym(같이) + metr(측정) + ical = 대칭적인",
+            "parts": [
+              {
+                "form": "sym",
+                "role": "prefix",
+                "meaning_ko": "같이, 함께"
+              },
+              {
+                "form": "metr",
+                "role": "root",
+                "meaning_ko": "측정"
+              },
+              {
+                "form": "ical",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The garden has a symmetrical design.",
+          "example_ko": "그 정원은 대칭적인 디자인을 갖고 있다.",
+          "synonyms": [
+            {
+              "en": "balanced",
+              "ko": "균형 잡힌"
+            },
+            {
+              "en": "even",
+              "ko": "고른"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "asymmetrical",
+              "ko": "비대칭적인"
+            },
+            {
+              "en": "lopsided",
+              "ko": "한쪽으로 치우친"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The garden has a _____ design.",
+            "blank_form": "symmetrical",
+            "example_ko": "그 정원은 대칭적인 디자인을 갖고 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "symmetrical",
+              "past": "symmetrical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synonymous",
+            "ko": "동의어의, 같은 뜻의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "syn(같이) + onym(이름) + ous = 같은 뜻의 = 동의어의",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "같이, 같은"
+              },
+              {
+                "form": "onym",
+                "role": "root",
+                "meaning_ko": "이름"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "In this context, cheap is synonymous with low quality.",
+          "example_ko": "이 맥락에서 cheap는 low quality와 같은 뜻이다.",
+          "synonyms": [
+            {
+              "en": "equivalent",
+              "ko": "동등한"
+            },
+            {
+              "en": "interchangeable",
+              "ko": "바꿔 쓸 수 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "opposite",
+              "ko": "반대의"
+            },
+            {
+              "en": "contradictory",
+              "ko": "모순되는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "In this context, cheap is _____ with low quality.",
+            "blank_form": "synonymous",
+            "example_ko": "이 맥락에서 cheap는 low quality와 같은 뜻이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synonymous",
+              "past": "synonymous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "synergistic",
+            "ko": "시너지를 내는, 상승 효과의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "syn(함께) + erg(일) + istic = 시너지를 내는",
+            "parts": [
+              {
+                "form": "syn",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "erg",
+                "role": "root",
+                "meaning_ko": "일, 에너지"
+              },
+              {
+                "form": "istic",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "The two drugs have a synergistic effect.",
+          "example_ko": "두 약은 시너지 효과를 낸다.",
+          "synonyms": [
+            {
+              "en": "cooperative",
+              "ko": "협력적인"
+            },
+            {
+              "en": "combined",
+              "ko": "결합된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "antagonistic",
+              "ko": "대립하는"
+            },
+            {
+              "en": "conflicting",
+              "ko": "상충하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The two drugs have a _____ effect.",
+            "blank_form": "synergistic",
+            "example_ko": "두 약은 시너지 효과를 낸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "synergistic",
+              "past": "synergistic"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

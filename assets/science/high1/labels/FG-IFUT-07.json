@@ -1,0 +1,230 @@
+{
+ "figureId": "FG-IFUT-07",
+ "canvas": [
+  1600,
+  840
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "고양이",
+   "x": 0.0805,
+   "y": 0.256,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "강아지",
+   "x": 0.1805,
+   "y": 0.256,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "데이터 준비",
+   "x": 0.1305,
+   "y": 0.425,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "학습",
+   "x": 0.3727,
+   "y": 0.425,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고양이",
+   "x": 0.6711,
+   "y": 0.175,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예측",
+   "x": 0.6148,
+   "y": 0.425,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평가·개선",
+   "x": 0.857,
+   "y": 0.425,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단계",
+   "x": 0.1212,
+   "y": 0.5652,
+   "size": 0.0381,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.4031,
+   "y": 0.5652,
+   "size": 0.0381,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.7819,
+   "y": 0.5652,
+   "size": 0.0381,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "데이터 준비",
+   "x": 0.1212,
+   "y": 0.6552,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "정답을 붙인 많은 예시를 모음",
+   "x": 0.4031,
+   "y": 0.6552,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고양이와 강아지 사진 각각 1000장",
+   "x": 0.7819,
+   "y": 0.6552,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "학습",
+   "x": 0.1212,
+   "y": 0.7452,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예시에서 규칙을 찾아 모델을 만듦",
+   "x": 0.4031,
+   "y": 0.7452,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "털 모양, 귀 모양의 특징을 찾음",
+   "x": 0.7819,
+   "y": 0.7452,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예측",
+   "x": 0.1212,
+   "y": 0.8352,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "새 자료에 모델을 적용해 판단",
+   "x": 0.4031,
+   "y": 0.8352,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "새 사진이 고양이인지 판단",
+   "x": 0.7819,
+   "y": 0.8352,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평가·개선",
+   "x": 0.1212,
+   "y": 0.9252,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "틀리면 데이터와 모델을 고침",
+   "x": 0.4031,
+   "y": 0.9252,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "틀린 사진을 더해 다시 학습",
+   "x": 0.7819,
+   "y": 0.9252,
+   "size": 0.0381,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

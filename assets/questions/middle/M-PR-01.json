@@ -1,0 +1,267 @@
+{
+  "id": "M-PR-01",
+  "grade": "middle",
+  "title": "표로 세는 경우의 수",
+  "sGradeSeconds": 5.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [],
+  "problems": [
+    {
+      "question": "상의 3벌과 하의 4벌로 옷차림을 만들 때 전체 경우의 수는?",
+      "answer": "12",
+      "explanation": "상의 하나마다 하의 4벌을 고를 수 있으므로 3 × 4 = 12"
+    },
+    {
+      "question": "음료 2가지와 간식 5가지를 하나씩 고를 때 전체 경우의 수는?",
+      "answer": "10",
+      "explanation": "표로 나타내면 음료 2행, 간식 5열이므로 2 × 5 = 10"
+    },
+    {
+      "question": "모자 4개와 신발 3켤레를 하나씩 고르는 경우의 수는?",
+      "answer": "12",
+      "explanation": "각 모자마다 신발 3가지를 짝지을 수 있어 4 × 3 = 12"
+    },
+    {
+      "question": "색연필 6색 중 하나, 스티커 2종 중 하나를 고르는 경우의 수는?",
+      "answer": "12",
+      "explanation": "6 × 2 = 12"
+    },
+    {
+      "question": "빵 3종류와 우유 3종류를 하나씩 고르는 경우의 수는?",
+      "answer": "9",
+      "explanation": "3 × 3 = 9"
+    },
+    {
+      "question": "티셔츠 5벌과 바지 2벌로 만들 수 있는 옷차림은?",
+      "answer": "10",
+      "explanation": "5 × 2 = 10"
+    },
+    {
+      "question": "필통 2개와 연필 4자루를 하나씩 고르는 경우의 수는?",
+      "answer": "8",
+      "explanation": "2 × 4 = 8"
+    },
+    {
+      "question": "카드 색 3가지와 카드 모양 4가지를 조합하는 경우의 수는?",
+      "answer": "12",
+      "explanation": "색과 모양을 표로 짝지으면 3 × 4 = 12"
+    },
+    {
+      "question": "주사위 눈 1~6과 동전 앞/뒤를 표로 나타낼 때 전체 칸 수는?",
+      "answer": "12",
+      "explanation": "주사위 6가지 × 동전 2가지 = 12"
+    },
+    {
+      "question": "아이스크림 맛 4가지와 토핑 4가지를 하나씩 고르는 경우의 수는?",
+      "answer": "16",
+      "explanation": "4 × 4 = 16"
+    },
+    {
+      "question": "반 3개와 청소구역 5곳을 하나씩 짝짓는 방법의 수는?",
+      "answer": "15",
+      "explanation": "3 × 5 = 15"
+    },
+    {
+      "question": "문자 A, B, C 중 하나와 숫자 1, 2 중 하나를 붙이는 경우의 수는?",
+      "answer": "6",
+      "explanation": "3 × 2 = 6"
+    },
+    {
+      "question": "문자 A, B, C 중 하나와 글자 가, 나, 다 중 하나를 붙이는 경우의 수는?",
+      "answer": "9",
+      "explanation": "A, B, C 3가지와 가, 나, 다 3가지를 표로 짝지으면 3 × 3 = 9"
+    },
+    {
+      "question": "색 5가지와 크기 3가지를 조합해 배지를 만드는 경우의 수는?",
+      "answer": "15",
+      "explanation": "5 × 3 = 15"
+    },
+    {
+      "question": "출발역 2곳과 도착역 6곳을 하나씩 고르는 경우의 수는?",
+      "answer": "12",
+      "explanation": "2 × 6 = 12"
+    },
+    {
+      "question": "공책 색 4가지와 줄 모양 2가지를 고르는 경우의 수는?",
+      "answer": "8",
+      "explanation": "4 × 2 = 8"
+    },
+    {
+      "question": "캐릭터 3명과 배경 5개를 하나씩 고르는 경우의 수는?",
+      "answer": "15",
+      "explanation": "3 × 5 = 15"
+    },
+    {
+      "question": "샌드위치 2종류와 소스 4종류와 음료 3종류를 고르는 경우의 수는?",
+      "answer": "24",
+      "explanation": "2 × 4 × 3 = 24"
+    },
+    {
+      "question": "상의 2벌, 하의 3벌, 신발 2켤레를 고르는 경우의 수는?",
+      "answer": "12",
+      "explanation": "2 × 3 × 2 = 12"
+    },
+    {
+      "question": "문자 4개와 숫자 3개와 색 2가지를 하나씩 고르는 경우의 수는?",
+      "answer": "24",
+      "explanation": "4 × 3 × 2 = 24"
+    },
+    {
+      "question": "도형 3가지, 색 3가지, 크기 3가지를 고르는 경우의 수는?",
+      "answer": "27",
+      "explanation": "3 × 3 × 3 = 27"
+    },
+    {
+      "question": "상의 2벌과 하의 3벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "6",
+      "explanation": "2 × 3 = 6"
+    },
+    {
+      "question": "상의 3벌과 하의 4벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "12",
+      "explanation": "3 × 4 = 12"
+    },
+    {
+      "question": "상의 4벌과 하의 5벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "20",
+      "explanation": "4 × 5 = 20"
+    },
+    {
+      "question": "상의 5벌과 하의 6벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "30",
+      "explanation": "5 × 6 = 30"
+    },
+    {
+      "question": "상의 6벌과 하의 7벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "42",
+      "explanation": "6 × 7 = 42"
+    },
+    {
+      "question": "상의 7벌과 하의 8벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "56",
+      "explanation": "7 × 8 = 56"
+    },
+    {
+      "question": "상의 8벌과 하의 3벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "24",
+      "explanation": "8 × 3 = 24"
+    },
+    {
+      "question": "상의 2벌과 하의 4벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "8",
+      "explanation": "2 × 4 = 8"
+    },
+    {
+      "question": "상의 3벌과 하의 5벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "15",
+      "explanation": "3 × 5 = 15"
+    },
+    {
+      "question": "상의 4벌과 하의 6벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "24",
+      "explanation": "4 × 6 = 24"
+    },
+    {
+      "question": "상의 5벌과 하의 7벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "35",
+      "explanation": "5 × 7 = 35"
+    },
+    {
+      "question": "상의 6벌과 하의 8벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "48",
+      "explanation": "6 × 8 = 48"
+    },
+    {
+      "question": "상의 7벌과 하의 3벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "21",
+      "explanation": "7 × 3 = 21"
+    },
+    {
+      "question": "상의 8벌과 하의 4벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "32",
+      "explanation": "8 × 4 = 32"
+    },
+    {
+      "question": "상의 2벌과 하의 5벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "10",
+      "explanation": "2 × 5 = 10"
+    },
+    {
+      "question": "상의 3벌과 하의 6벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "18",
+      "explanation": "3 × 6 = 18"
+    },
+    {
+      "question": "상의 4벌과 하의 7벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "28",
+      "explanation": "4 × 7 = 28"
+    },
+    {
+      "question": "상의 5벌과 하의 8벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "40",
+      "explanation": "5 × 8 = 40"
+    },
+    {
+      "question": "상의 6벌과 하의 3벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "18",
+      "explanation": "6 × 3 = 18"
+    },
+    {
+      "question": "상의 7벌과 하의 4벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "28",
+      "explanation": "7 × 4 = 28"
+    },
+    {
+      "question": "상의 8벌과 하의 5벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "40",
+      "explanation": "8 × 5 = 40"
+    },
+    {
+      "question": "상의 2벌과 하의 6벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "12",
+      "explanation": "2 × 6 = 12"
+    },
+    {
+      "question": "상의 3벌과 하의 7벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "21",
+      "explanation": "3 × 7 = 21"
+    },
+    {
+      "question": "상의 4벌과 하의 8벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "32",
+      "explanation": "4 × 8 = 32"
+    },
+    {
+      "question": "상의 5벌과 하의 3벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "15",
+      "explanation": "5 × 3 = 15"
+    },
+    {
+      "question": "상의 6벌과 하의 4벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "24",
+      "explanation": "6 × 4 = 24"
+    },
+    {
+      "question": "상의 7벌과 하의 5벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "35",
+      "explanation": "7 × 5 = 35"
+    },
+    {
+      "question": "상의 8벌과 하의 6벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "48",
+      "explanation": "8 × 6 = 48"
+    },
+    {
+      "question": "상의 2벌과 하의 7벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "14",
+      "explanation": "2 × 7 = 14"
+    },
+    {
+      "question": "상의 3벌과 하의 8벌을 하나씩 고를 때 옷차림의 경우의 수는?",
+      "answer": "24",
+      "explanation": "3 × 8 = 24"
+    }
+  ]
+}

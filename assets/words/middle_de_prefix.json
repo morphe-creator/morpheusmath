@@ -1,0 +1,1370 @@
+{
+  "description": "중등 de- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "de-",
+    "meaning_ko": "아래로, 떨어져 / 반대로, 없애다 / 완전히",
+    "note_ko": "de-는 'down / away / off' 또는 'reverse / thoroughly'의 뜻으로, crease→decrease(아래로 줄다), part→depart(떠나다), code→decode(암호를 풀다)처럼 아래로 내려가거나 떨어져 나가거나, 반대 방향·완전한 동작을 나타냅니다. discover(발견하다)는 dis-+cover이므로 dis- 테마에서 학습합니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_de",
+      "grade": "middle",
+      "name_ko": "de- 접두어",
+      "name_en": "Prefix de-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "decrease",
+          "ko": "줄이다, 감소하다",
+          "pos": "verb",
+          "example_en": "Prices decrease during the winter sale.",
+          "example_ko": "겨울 세일 기간에 가격이 줄어든다.",
+          "priority": 3
+        },
+        {
+          "en": "depart",
+          "ko": "출발하다, 떠나다",
+          "pos": "verb",
+          "example_en": "The train departs at nine o'clock.",
+          "example_ko": "기차는 9시에 출발한다.",
+          "priority": 3
+        },
+        {
+          "en": "describe",
+          "ko": "설명하다, 묘사하다",
+          "pos": "verb",
+          "example_en": "Please describe your favorite hobby in three sentences.",
+          "example_ko": "좋아하는 취미를 세 문장으로 설명해 주세요.",
+          "priority": 3
+        },
+        {
+          "en": "destroy",
+          "ko": "파괴하다",
+          "pos": "verb",
+          "example_en": "The fire destroyed several old buildings downtown.",
+          "example_ko": "화재가 시내의 오래된 건물 여러 채를 파괴했다.",
+          "priority": 3
+        },
+        {
+          "en": "develop",
+          "ko": "발전시키다, 개발하다",
+          "pos": "verb",
+          "example_en": "Cities develop new parks for local residents.",
+          "example_ko": "도시들은 지역 주민을 위해 새 공원을 개발한다.",
+          "priority": 3
+        },
+        {
+          "en": "decode",
+          "ko": "해독하다, 암호를 풀다",
+          "pos": "verb",
+          "example_en": "Can you decode this secret message from the club?",
+          "example_ko": "동아리의 이 비밀 메시지를 해독할 수 있니?",
+          "priority": 2
+        },
+        {
+          "en": "defend",
+          "ko": "방어하다, 지키다",
+          "pos": "verb",
+          "example_en": "The goalie defended the goal bravely.",
+          "example_ko": "골키퍼가 용감하게 골대를 방어했다.",
+          "priority": 2
+        },
+        {
+          "en": "demand",
+          "ko": "요구하다",
+          "pos": "verb",
+          "example_en": "Workers demand safer working conditions.",
+          "example_ko": "노동자들은 더 안전한 근로 조건을 요구한다.",
+          "priority": 2
+        },
+        {
+          "en": "deliver",
+          "ko": "배달하다, 전달하다",
+          "pos": "verb",
+          "example_en": "The courier delivers packages every afternoon.",
+          "example_ko": "택배 기사는 매일 오후에 소포를 배달한다.",
+          "priority": 2
+        },
+        {
+          "en": "decline",
+          "ko": "거절하다 / 감소하다",
+          "pos": "verb",
+          "example_en": "He declined the invitation politely.",
+          "example_ko": "그는 초대를 정중하게 거절했다.",
+          "priority": 2
+        },
+        {
+          "en": "detail",
+          "ko": "세부 사항",
+          "pos": "noun",
+          "example_en": "Read every detail in the contract carefully.",
+          "example_ko": "계약서의 모든 세부 사항을 꼼꼼히 읽으세요.",
+          "priority": 2
+        },
+        {
+          "en": "defeat",
+          "ko": "패배 / 패배시키다",
+          "pos": "noun",
+          "example_en": "Our team suffered a narrow defeat yesterday.",
+          "example_ko": "우리 팀은 어제 아슬아슬한 패배를 당했다.",
+          "priority": 3
+        },
+        {
+          "en": "decision",
+          "ko": "결정",
+          "pos": "noun",
+          "example_en": "Her decision surprised the whole class.",
+          "example_ko": "그녀의 결정은 반 전체를 놀라게 했다.",
+          "priority": 3
+        },
+        {
+          "en": "device",
+          "ko": "장치, 기기",
+          "pos": "noun",
+          "example_en": "This device tracks your daily steps.",
+          "example_ko": "이 장치는 하루 걸음 수를 기록한다.",
+          "priority": 3
+        },
+        {
+          "en": "delay",
+          "ko": "지연, 연기",
+          "pos": "noun",
+          "example_en": "Rain caused a long delay at the airport.",
+          "example_ko": "비 때문에 공항에서 긴 지연이 발생했다.",
+          "priority": 3
+        },
+        {
+          "en": "define",
+          "ko": "정의하다, 규정하다",
+          "pos": "verb",
+          "example_en": "Please define the word courage in your own sentence.",
+          "example_ko": "용기라는 단어를 네 문장으로 정의해 보세요.",
+          "priority": 2
+        },
+        {
+          "en": "decompose",
+          "ko": "분해하다, 썩다",
+          "pos": "verb",
+          "example_en": "Fallen leaves decompose into rich soil over time.",
+          "example_ko": "낙엽은 시간이 지나면 비옥한 흙으로 분해된다.",
+          "priority": 2
+        },
+        {
+          "en": "delicious",
+          "ko": "맛있는",
+          "pos": "adjective",
+          "example_en": "The homemade soup was absolutely delicious.",
+          "example_ko": "집에서 만든 수프는 정말 맛있었다.",
+          "priority": 3
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "decrease",
+            "ko": "줄이다, 감소하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(아래로) + crease(자라다) = 아래로 자라게 하다 = 줄이다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "아래로"
+              },
+              {
+                "form": "crease",
+                "role": "root",
+                "meaning_ko": "자라다, 늘다"
+              }
+            ]
+          },
+          "mainExample": "Prices decrease during the winter sale.",
+          "example_ko": "겨울 세일 기간에 가격이 줄어든다.",
+          "synonyms": [
+            {
+              "en": "reduce",
+              "ko": "줄이다"
+            },
+            {
+              "en": "lower",
+              "ko": "낮추다"
+            },
+            {
+              "en": "shrink",
+              "ko": "줄어들다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "increase",
+              "ko": "늘리다"
+            },
+            {
+              "en": "grow",
+              "ko": "자라다"
+            },
+            {
+              "en": "rise",
+              "ko": "오르다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Prices _____ during the winter sale.",
+            "blank_form": "decrease",
+            "example_ko": "겨울 세일 기간에 가격이 줄어든다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "decrease",
+              "third_singular": "decreases",
+              "past": "decreased"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "depart",
+            "ko": "출발하다, 떠나다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(떠나) + part(나누다, 떠나다) = 떠나다 = 출발하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "떠나, 멀리"
+              },
+              {
+                "form": "part",
+                "role": "root",
+                "meaning_ko": "나누다, 떠나다"
+              }
+            ]
+          },
+          "mainExample": "The train departs at nine o'clock.",
+          "example_ko": "기차는 9시에 출발한다.",
+          "synonyms": [
+            {
+              "en": "leave",
+              "ko": "떠나다"
+            },
+            {
+              "en": "set off",
+              "ko": "출발하다"
+            },
+            {
+              "en": "go away",
+              "ko": "가다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "arrive",
+              "ko": "도착하다"
+            },
+            {
+              "en": "stay",
+              "ko": "머무르다"
+            },
+            {
+              "en": "remain",
+              "ko": "남다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The train _____ at nine o'clock.",
+            "blank_form": "departs",
+            "example_ko": "기차는 9시에 출발한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "depart",
+              "third_singular": "departs",
+              "past": "departed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "describe",
+            "ko": "설명하다, 묘사하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(철저히) + scribe(쓰다) = 자세히 쓰다 = 설명하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "철저히, 아래로"
+              },
+              {
+                "form": "scribe",
+                "role": "root",
+                "meaning_ko": "쓰다"
+              }
+            ]
+          },
+          "mainExample": "Please describe your favorite hobby in three sentences.",
+          "example_ko": "좋아하는 취미를 세 문장으로 설명해 주세요.",
+          "synonyms": [
+            {
+              "en": "explain",
+              "ko": "설명하다"
+            },
+            {
+              "en": "portray",
+              "ko": "묘사하다"
+            },
+            {
+              "en": "tell",
+              "ko": "말하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            },
+            {
+              "en": "confuse",
+              "ko": "혼란스럽게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ your favorite hobby in three sentences.",
+            "blank_form": "describe",
+            "example_ko": "좋아하는 취미를 세 문장으로 설명해 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "describe",
+              "third_singular": "describes",
+              "past": "described"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "destroy",
+            "ko": "파괴하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(완전히) + stroy(쌓다) = 완전히 무너뜨리다 = 파괴하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "완전히, 반대로"
+              },
+              {
+                "form": "stroy",
+                "role": "root",
+                "meaning_ko": "쌓다, 건설하다"
+              }
+            ]
+          },
+          "mainExample": "The fire destroyed several old buildings downtown.",
+          "example_ko": "화재가 시내의 오래된 건물 여러 채를 파괴했다.",
+          "synonyms": [
+            {
+              "en": "ruin",
+              "ko": "망치다"
+            },
+            {
+              "en": "demolish",
+              "ko": "철거하다"
+            },
+            {
+              "en": "wreck",
+              "ko": "부수다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "build",
+              "ko": "짓다"
+            },
+            {
+              "en": "create",
+              "ko": "만들다"
+            },
+            {
+              "en": "repair",
+              "ko": "수리하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The fire _____ several old buildings downtown.",
+            "blank_form": "destroyed",
+            "example_ko": "화재가 시내의 오래된 건물 여러 채를 파괴했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "destroy",
+              "third_singular": "destroys",
+              "past": "destroyed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "develop",
+            "ko": "발전시키다, 개발하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(풀어) + velop(감싸다) = 풀어 발전시키다 = 발전시키다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "풀어, 떨어져"
+              },
+              {
+                "form": "velop",
+                "role": "root",
+                "meaning_ko": "감싸다"
+              }
+            ]
+          },
+          "mainExample": "Cities develop new parks for local residents.",
+          "example_ko": "도시들은 지역 주민을 위해 새 공원을 개발한다.",
+          "synonyms": [
+            {
+              "en": "grow",
+              "ko": "성장하다"
+            },
+            {
+              "en": "improve",
+              "ko": "개선하다"
+            },
+            {
+              "en": "advance",
+              "ko": "발전하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "decline",
+              "ko": "쇠퇴하다"
+            },
+            {
+              "en": "stagnate",
+              "ko": "정체되다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Cities _____ new parks for local residents.",
+            "blank_form": "develop",
+            "example_ko": "도시들은 지역 주민을 위해 새 공원을 개발한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "develop",
+              "third_singular": "develops",
+              "past": "developed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "decode",
+            "ko": "해독하다, 암호를 풀다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "de(반대로) + code(암호) = 암호를 거꾸로 풀다 = 해독하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "반대로, 풀다"
+              },
+              {
+                "form": "code",
+                "role": "root",
+                "meaning_ko": "암호, 부호"
+              }
+            ]
+          },
+          "mainExample": "Can you decode this secret message from the club?",
+          "example_ko": "동아리의 이 비밀 메시지를 해독할 수 있니?",
+          "synonyms": [
+            {
+              "en": "decipher",
+              "ko": "해독하다"
+            },
+            {
+              "en": "translate",
+              "ko": "해석하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "encode",
+              "ko": "암호화하다"
+            },
+            {
+              "en": "scramble",
+              "ko": "뒤섞다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Can you _____ this secret message from the club?",
+            "blank_form": "decode",
+            "example_ko": "동아리의 이 비밀 메시지를 해독할 수 있니?",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "decode",
+              "third_singular": "decodes",
+              "past": "decoded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "defend",
+            "ko": "방어하다, 지키다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "de(떨어져) + fend(막다) = 막아서 지키다 = 방어하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "떨어져, 막아"
+              },
+              {
+                "form": "fend",
+                "role": "root",
+                "meaning_ko": "막다, 치다"
+              }
+            ]
+          },
+          "mainExample": "The goalie defended the goal bravely.",
+          "example_ko": "골키퍼가 용감하게 골대를 방어했다.",
+          "synonyms": [
+            {
+              "en": "protect",
+              "ko": "보호하다"
+            },
+            {
+              "en": "guard",
+              "ko": "지키다"
+            },
+            {
+              "en": "shield",
+              "ko": "방어하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "attack",
+              "ko": "공격하다"
+            },
+            {
+              "en": "surrender",
+              "ko": "항복하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The goalie _____ the goal bravely.",
+            "blank_form": "defended",
+            "example_ko": "골키퍼가 용감하게 골대를 방어했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "defend",
+              "third_singular": "defends",
+              "past": "defended"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "demand",
+            "ko": "요구하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "de(완전히) + mand(명령하다) = 강하게 요구하다 = 요구하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "완전히, 강하게"
+              },
+              {
+                "form": "mand",
+                "role": "root",
+                "meaning_ko": "명령하다"
+              }
+            ]
+          },
+          "mainExample": "Workers demand safer working conditions.",
+          "example_ko": "노동자들은 더 안전한 근로 조건을 요구한다.",
+          "synonyms": [
+            {
+              "en": "require",
+              "ko": "요구하다"
+            },
+            {
+              "en": "request",
+              "ko": "요청하다"
+            },
+            {
+              "en": "insist",
+              "ko": "주장하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "offer",
+              "ko": "제공하다"
+            },
+            {
+              "en": "supply",
+              "ko": "공급하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Workers _____ safer working conditions.",
+            "blank_form": "demand",
+            "example_ko": "노동자들은 더 안전한 근로 조건을 요구한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "demand",
+              "third_singular": "demands",
+              "past": "demanded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "deliver",
+            "ko": "배달하다, 전달하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "de(떨어져) + liver(자유롭게 하다) = 풀어 전달하다 = 배달하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "떨어져, 완전히"
+              },
+              {
+                "form": "liver",
+                "role": "root",
+                "meaning_ko": "자유롭게 하다, 전달하다"
+              }
+            ]
+          },
+          "mainExample": "The courier delivers packages every afternoon.",
+          "example_ko": "택배 기사는 매일 오후에 소포를 배달한다.",
+          "synonyms": [
+            {
+              "en": "bring",
+              "ko": "가져오다"
+            },
+            {
+              "en": "carry",
+              "ko": "나르다"
+            },
+            {
+              "en": "hand over",
+              "ko": "건네다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "보관하다"
+            },
+            {
+              "en": "withhold",
+              "ko": "주지 않다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The courier _____ packages every afternoon.",
+            "blank_form": "delivers",
+            "example_ko": "택배 기사는 매일 오후에 소포를 배달한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "deliver",
+              "third_singular": "delivers",
+              "past": "delivered"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "decline",
+            "ko": "거절하다 / 감소하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "de(아래로) + cline(기울다) = 아래로 기울다 = 거절하다, 감소하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "아래로"
+              },
+              {
+                "form": "cline",
+                "role": "root",
+                "meaning_ko": "기울다"
+              }
+            ]
+          },
+          "mainExample": "He declined the invitation politely.",
+          "example_ko": "그는 초대를 정중하게 거절했다.",
+          "synonyms": [
+            {
+              "en": "refuse",
+              "ko": "거절하다"
+            },
+            {
+              "en": "reject",
+              "ko": "거부하다"
+            },
+            {
+              "en": "fall",
+              "ko": "떨어지다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "accept",
+              "ko": "받아들이다"
+            },
+            {
+              "en": "increase",
+              "ko": "늘다"
+            },
+            {
+              "en": "agree",
+              "ko": "동의하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He _____ the invitation politely.",
+            "blank_form": "declined",
+            "example_ko": "그는 초대를 정중하게 거절했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "decline",
+              "third_singular": "declines",
+              "past": "declined"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "detail",
+            "ko": "세부 사항",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "de(떨어져) + tail(자르다) = 잘라낸 조각 = 세부 사항",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "떨어져, 완전히"
+              },
+              {
+                "form": "tail",
+                "role": "root",
+                "meaning_ko": "자르다"
+              }
+            ]
+          },
+          "mainExample": "Read every detail in the contract carefully.",
+          "example_ko": "계약서의 모든 세부 사항을 꼼꼼히 읽으세요.",
+          "synonyms": [
+            {
+              "en": "particular",
+              "ko": "세부"
+            },
+            {
+              "en": "item",
+              "ko": "항목"
+            },
+            {
+              "en": "feature",
+              "ko": "특징"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overview",
+              "ko": "개요"
+            },
+            {
+              "en": "summary",
+              "ko": "요약"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Read every _____ in the contract carefully.",
+            "blank_form": "detail",
+            "example_ko": "계약서의 모든 세부 사항을 꼼꼼히 읽으세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "detail",
+              "past": "detail"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "defeat",
+            "ko": "패배 / 패배시키다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(아래로) + feat(행동, 업적) = 아래로 눌러 = 패배",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "아래로"
+              },
+              {
+                "form": "feat",
+                "role": "root",
+                "meaning_ko": "행동, 업적"
+              }
+            ]
+          },
+          "mainExample": "Our team suffered a narrow defeat yesterday.",
+          "example_ko": "우리 팀은 어제 아슬아슬한 패배를 당했다.",
+          "synonyms": [
+            {
+              "en": "loss",
+              "ko": "패배"
+            },
+            {
+              "en": "failure",
+              "ko": "실패"
+            },
+            {
+              "en": "beat",
+              "ko": "이기다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "victory",
+              "ko": "승리"
+            },
+            {
+              "en": "win",
+              "ko": "이기다"
+            },
+            {
+              "en": "success",
+              "ko": "성공"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our team suffered a narrow _____ yesterday.",
+            "blank_form": "defeat",
+            "example_ko": "우리 팀은 어제 아슬아슬한 패배를 당했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "defeat",
+              "past": "defeat"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "decision",
+            "ko": "결정",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(떨어져) + cis(자르다) + ion = 잘라내 선택 = 결정",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "떨어져, 완전히"
+              },
+              {
+                "form": "cis",
+                "role": "root",
+                "meaning_ko": "자르다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "행위, 결과"
+              }
+            ]
+          },
+          "mainExample": "Her decision surprised the whole class.",
+          "example_ko": "그녀의 결정은 반 전체를 놀라게 했다.",
+          "synonyms": [
+            {
+              "en": "choice",
+              "ko": "선택"
+            },
+            {
+              "en": "judgment",
+              "ko": "판단"
+            },
+            {
+              "en": "resolution",
+              "ko": "결심"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "indecision",
+              "ko": "우유부단"
+            },
+            {
+              "en": "hesitation",
+              "ko": "망설임"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ surprised the whole class.",
+            "blank_form": "decision",
+            "example_ko": "그녀의 결정은 반 전체를 놀라게 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "decision",
+              "past": "decision"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "device",
+            "ko": "장치, 기기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(떨어져) + vice(길, 방식) = 따로 만든 것 = 장치",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "떨어져, 따로"
+              },
+              {
+                "form": "vice",
+                "role": "root",
+                "meaning_ko": "길, 방식"
+              }
+            ]
+          },
+          "mainExample": "This device tracks your daily steps.",
+          "example_ko": "이 장치는 하루 걸음 수를 기록한다.",
+          "synonyms": [
+            {
+              "en": "gadget",
+              "ko": "기기"
+            },
+            {
+              "en": "tool",
+              "ko": "도구"
+            },
+            {
+              "en": "machine",
+              "ko": "기계"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual work",
+              "ko": "수작업"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This _____ tracks your daily steps.",
+            "blank_form": "device",
+            "example_ko": "이 장치는 하루 걸음 수를 기록한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "device",
+              "past": "device"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "delay",
+            "ko": "지연, 연기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(떨어져) + lay(놓다) = 뒤로 놓다 = 지연",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "떨어져, 뒤로"
+              },
+              {
+                "form": "lay",
+                "role": "root",
+                "meaning_ko": "놓다"
+              }
+            ]
+          },
+          "mainExample": "Rain caused a long delay at the airport.",
+          "example_ko": "비 때문에 공항에서 긴 지연이 발생했다.",
+          "synonyms": [
+            {
+              "en": "postpone",
+              "ko": "연기"
+            },
+            {
+              "en": "holdup",
+              "ko": "지체"
+            },
+            {
+              "en": "wait",
+              "ko": "기다림"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "speed",
+              "ko": "속도"
+            },
+            {
+              "en": "haste",
+              "ko": "서두름"
+            },
+            {
+              "en": "punctuality",
+              "ko": "시간 엄수"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rain caused a long _____ at the airport.",
+            "blank_form": "delay",
+            "example_ko": "비 때문에 공항에서 긴 지연이 발생했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "delay",
+              "past": "delay"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "define",
+            "ko": "정의하다, 규정하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "de(완전히) + fine(경계) = 경계를 분명히 하다 = 정의하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "완전히, 아래로"
+              },
+              {
+                "form": "fine",
+                "role": "root",
+                "meaning_ko": "경계, 끝"
+              }
+            ]
+          },
+          "mainExample": "Please define the word courage in your own sentence.",
+          "example_ko": "용기라는 단어를 네 문장으로 정의해 보세요.",
+          "synonyms": [
+            {
+              "en": "explain",
+              "ko": "설명하다"
+            },
+            {
+              "en": "describe",
+              "ko": "묘사하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "confuse",
+              "ko": "혼란스럽게 하다"
+            },
+            {
+              "en": "blur",
+              "ko": "흐리게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ the word courage in your own sentence.",
+            "blank_form": "define",
+            "example_ko": "용기라는 단어를 네 문장으로 정의해 보세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "define",
+              "third_singular": "defines",
+              "past": "defined"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "decompose",
+            "ko": "분해하다, 썩다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "de(반대로) + compose(짓다) = 짓은 것을 거꾸로 = 분해하다",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "반대로, 없애다"
+              },
+              {
+                "form": "compose",
+                "role": "root",
+                "meaning_ko": "짓다, 구성하다"
+              }
+            ]
+          },
+          "mainExample": "Fallen leaves decompose into rich soil over time.",
+          "example_ko": "낙엽은 시간이 지나면 비옥한 흙으로 분해된다.",
+          "synonyms": [
+            {
+              "en": "break down",
+              "ko": "분해하다"
+            },
+            {
+              "en": "decay",
+              "ko": "썩다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "compose",
+              "ko": "구성하다"
+            },
+            {
+              "en": "build",
+              "ko": "짓다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fallen leaves _____ into rich soil over time.",
+            "blank_form": "decompose",
+            "example_ko": "낙엽은 시간이 지나면 비옥한 흙으로 분해된다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "decompose",
+              "third_singular": "decomposes",
+              "past": "decomposed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "delicious",
+            "ko": "맛있는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "de(완전히) + lic(끌다) + ious = 매우 끌리는 = 맛있는",
+            "parts": [
+              {
+                "form": "de",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "lic",
+                "role": "root",
+                "meaning_ko": "끌다, 유혹하다"
+              },
+              {
+                "form": "ious",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "The homemade soup was absolutely delicious.",
+          "example_ko": "집에서 만든 수프는 정말 맛있었다.",
+          "synonyms": [
+            {
+              "en": "tasty",
+              "ko": "맛있는"
+            },
+            {
+              "en": "yummy",
+              "ko": "맛있는"
+            },
+            {
+              "en": "flavorful",
+              "ko": "풍미 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "tasteless",
+              "ko": "맛없는"
+            },
+            {
+              "en": "bland",
+              "ko": "싱거운"
+            },
+            {
+              "en": "awful",
+              "ko": "끔찍한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The homemade soup was absolutely _____.",
+            "blank_form": "delicious",
+            "example_ko": "집에서 만든 수프는 정말 맛있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "delicious",
+              "past": "delicious"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

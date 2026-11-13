@@ -1,0 +1,190 @@
+{
+ "figureId": "FG-IFUT-09",
+ "canvas": [
+  1600,
+  806
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "한계나 주의할 점",
+   "x": 0.1946,
+   "y": 0.3449,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "인공지능",
+   "x": 0.1821,
+   "y": 0.4429,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "한계나 주의할 점",
+   "x": 0.5063,
+   "y": 0.3449,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "로봇",
+   "x": 0.4938,
+   "y": 0.4429,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "한계나 주의할 점",
+   "x": 0.8179,
+   "y": 0.3449,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사물인터넷",
+   "x": 0.8054,
+   "y": 0.4429,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기술",
+   "x": 0.1231,
+   "y": 0.5891,
+   "size": 0.0397,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "활용 사례",
+   "x": 0.4119,
+   "y": 0.5891,
+   "size": 0.0397,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "한계나 주의할 점",
+   "x": 0.7887,
+   "y": 0.5891,
+   "size": 0.0397,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "인공지능",
+   "x": 0.1231,
+   "y": 0.7087,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "의료 영상에서 이상 부위를 찾는 것을 도움",
+   "x": 0.4119,
+   "y": 0.7087,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "학습 자료가 편향되면 오류, 책임 소재가\n불분명",
+   "x": 0.7887,
+   "y": 0.7087,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "로봇",
+   "x": 0.1231,
+   "y": 0.8283,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위험하거나 반복되는 작업, 공장 자동화",
+   "x": 0.4119,
+   "y": 0.8283,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일자리 변화, 고장 시 안전 문제",
+   "x": 0.7887,
+   "y": 0.8283,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사물인터넷",
+   "x": 0.1231,
+   "y": 0.9221,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "집 안 기기를 원격으로 제어",
+   "x": 0.4119,
+   "y": 0.9221,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해킹 위험, 개인정보 수집",
+   "x": 0.7887,
+   "y": 0.9221,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

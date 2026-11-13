@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-CONS-01",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "서식지\n파괴·분할",
+   "x": 0.1187,
+   "y": 0.1,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.1187,
+   "y": 0.3717,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "습지를 메워\n단지를 짓고\n도로가 나눔",
+   "x": 0.1187,
+   "y": 0.4662,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "살 곳이 줄고\n이동이\n어려워짐",
+   "x": 0.1187,
+   "y": 0.7417,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "불법 포획\n·남획",
+   "x": 0.3075,
+   "y": 0.1,
+   "size": 0.0271,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.3075,
+   "y": 0.3717,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "희귀한 야생\n동물을 몰래\n잡거나 너무\n많이 잡음",
+   "x": 0.3075,
+   "y": 0.4833,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체 수가\n급격히\n줄어듦",
+   "x": 0.3075,
+   "y": 0.7417,
+   "size": 0.0271,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "외래종\n유입",
+   "x": 0.4963,
+   "y": 0.1,
+   "size": 0.0271,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.4963,
+   "y": 0.3717,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "큰입배스\n황소개구리",
+   "x": 0.4963,
+   "y": 0.4492,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토종 생물이\n잡아먹히고\n서식지를 뺏김",
+   "x": 0.4963,
+   "y": 0.7417,
+   "size": 0.0271,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환경\n오염",
+   "x": 0.685,
+   "y": 0.1,
+   "size": 0.0271,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.685,
+   "y": 0.3717,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "폐수, 쓰레기,\n플라스틱",
+   "x": 0.685,
+   "y": 0.4492,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서식 환경이\n나빠져\n생물이 피해",
+   "x": 0.685,
+   "y": 0.7417,
+   "size": 0.0271,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기후\n변화",
+   "x": 0.8738,
+   "y": 0.1,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.8738,
+   "y": 0.3717,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구 온난화로\n기온이 오름",
+   "x": 0.8738,
+   "y": 0.4492,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "살던 환경이\n변해 살기\n어려워짐",
+   "x": 0.8738,
+   "y": 0.7417,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대부분 사람의 활동과 관련이 있어요",
+   "x": 0.5,
+   "y": 0.9333,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

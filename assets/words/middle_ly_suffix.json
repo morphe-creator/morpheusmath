@@ -1,0 +1,1256 @@
+{
+  "description": "중등 -ly 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ly",
+    "meaning_ko": "～하게, ~한 방식으로 (부사형)",
+    "note_ko": "-ly는 형용사·명사에 붙어 부사를 만드는 접미어입니다. quick→quickly(빠르게), careful→carefully(조심스럽게)처럼 「어떤 방식으로」 동작·상태를 꾸밉니다. real→really(정말로), final→finally(마침내)처럼 뜻이 조금 달라지는 경우도 있습니다. friendly·lonely처럼 -ly로 끝나지만 접미어가 아닌 형용사는 포함하지 않습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ly",
+      "grade": "middle",
+      "name_ko": "-ly 접미어",
+      "name_en": "Suffix -ly",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adverb",
+      "words": [
+        {
+          "en": "quickly",
+          "ko": "빠르게",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "She quickly finished her homework before dinner.",
+          "example_ko": "그녀는 저녁 전에 숙제를 빠르게 끝냈다."
+        },
+        {
+          "en": "slowly",
+          "ko": "천천히",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "The old man walked slowly across the street.",
+          "example_ko": "그 노인은 길을 천천히 건넜다."
+        },
+        {
+          "en": "carefully",
+          "ko": "조심스럽게, 신중하게",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "Carry the glass vase carefully into the kitchen.",
+          "example_ko": "유리 화병을 조심스럽게 부엌으로 옮겨라."
+        },
+        {
+          "en": "suddenly",
+          "ko": "갑자기",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "The lights went out suddenly during the storm.",
+          "example_ko": "폭풍 중에 불이 갑자기 꺼졌다."
+        },
+        {
+          "en": "really",
+          "ko": "정말로, 진짜로",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "I really enjoyed the school science fair.",
+          "example_ko": "나는 학교 과학 박람회를 정말 즐겼다."
+        },
+        {
+          "en": "finally",
+          "ko": "마침내, 드디어",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "We finally reached the top of the mountain.",
+          "example_ko": "우리는 마침내 산 정상에 도착했다."
+        },
+        {
+          "en": "fortunately",
+          "ko": "다행히",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "Fortunately, no one was hurt in the small fire.",
+          "example_ko": "다행히 작은 화재에서 다친 사람은 없었다."
+        },
+        {
+          "en": "probably",
+          "ko": "아마, ~일 것이다",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "It will probably rain this afternoon.",
+          "example_ko": "오늘 오후에는 아마 비가 올 것이다."
+        },
+        {
+          "en": "immediately",
+          "ko": "즉시, 곧바로",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "Call a doctor immediately if you feel dizzy.",
+          "example_ko": "어지러우면 즉시 의사에게 연락하라."
+        },
+        {
+          "en": "gradually",
+          "ko": "점차, 서서히",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "The sky gradually turned orange at sunset.",
+          "example_ko": "해질녘 하늘이 점차 주황색으로 변했다."
+        },
+        {
+          "en": "extremely",
+          "ko": "극도로, 매우",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "The test was extremely difficult for most students.",
+          "example_ko": "그 시험은 대부분 학생에게 극도로 어려웠다."
+        },
+        {
+          "en": "absolutely",
+          "ko": "절대적으로, 완전히",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "You must absolutely follow the lab safety rules.",
+          "example_ko": "실험실 안전 규칙은 절대적으로 따라야 한다."
+        },
+        {
+          "en": "consequently",
+          "ko": "그 결과, 따라서",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "He missed the bus and consequently arrived late.",
+          "example_ko": "그는 버스를 놓쳐 그 결과 늦게 도착했다."
+        },
+        {
+          "en": "inadvertently",
+          "ko": "무심코, 실수로",
+          "pos": "adverb",
+          "priority": 1,
+          "example_en": "She inadvertently left her notebook in the library.",
+          "example_ko": "그녀는 무심코 공부 노트를 도서관에 두고 왔다."
+        },
+        {
+          "en": "ostensibly",
+          "ko": "겉보기에는, 표면상",
+          "pos": "adverb",
+          "priority": 1,
+          "example_en": "The meeting was ostensibly about budget cuts.",
+          "example_ko": "그 회의는 겉보기에는 예산 삭감에 관한 것이었다."
+        },
+        {
+          "en": "unequivocally",
+          "ko": "명확하게, 분명하게",
+          "pos": "adverb",
+          "priority": 1,
+          "example_en": "The judge spoke unequivocally about the new rule.",
+          "example_ko": "판사는 새 규칙에 대해 명확하게 말했다."
+        },
+        {
+          "en": "sporadically",
+          "ko": "산발적으로, 때때로",
+          "pos": "adverb",
+          "priority": 1,
+          "example_en": "Emails arrived sporadically during the network outage.",
+          "example_ko": "네트워크 장애 동안 이메일이 산발적으로 도착했다."
+        },
+        {
+          "en": "simultaneously",
+          "ko": "동시에",
+          "pos": "adverb",
+          "priority": 1,
+          "example_en": "Two teams worked simultaneously on different experiments.",
+          "example_ko": "두 팀이 서로 다른 실험을 동시에 진행했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "quickly",
+            "ko": "빠르게",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "quick(빠른) + ly(～하게) = 빠르게",
+            "parts": [
+              {
+                "form": "quick",
+                "role": "root",
+                "meaning_ko": "빠른"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "She quickly finished her homework before dinner.",
+          "example_ko": "그녀는 저녁 전에 숙제를 빠르게 끝냈다.",
+          "synonyms": [
+            {
+              "en": "rapidly",
+              "ko": "빠르게"
+            },
+            {
+              "en": "fast",
+              "ko": "빨리"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "slowly",
+              "ko": "천천히"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She _____ finished her homework before dinner.",
+            "blank_form": "quickly",
+            "example_ko": "그녀는 저녁 전에 숙제를 빠르게 끝냈다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "quickly",
+              "past": "quickly"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "slowly",
+            "ko": "천천히",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "slow(느린) + ly(～하게) = 천천히",
+            "parts": [
+              {
+                "form": "slow",
+                "role": "root",
+                "meaning_ko": "느린"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "The old man walked slowly across the street.",
+          "example_ko": "그 노인은 길을 천천히 건넜다.",
+          "synonyms": [
+            {
+              "en": "gradually",
+              "ko": "점차"
+            },
+            {
+              "en": "leisurely",
+              "ko": "여유 있게"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "quickly",
+              "ko": "빠르게"
+            },
+            {
+              "en": "rapidly",
+              "ko": "신속하게"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The old man walked _____ across the street.",
+            "blank_form": "slowly",
+            "example_ko": "그 노인은 길을 천천히 건넜다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "slowly",
+              "past": "slowly"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "carefully",
+            "ko": "조심스럽게, 신중하게",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "careful(조심하는) + ly(～하게) = 조심스럽게",
+            "parts": [
+              {
+                "form": "careful",
+                "role": "root",
+                "meaning_ko": "조심하는"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "Carry the glass vase carefully into the kitchen.",
+          "example_ko": "유리 화병을 조심스럽게 부엌으로 옮겨라.",
+          "synonyms": [
+            {
+              "en": "cautiously",
+              "ko": "신중하게"
+            },
+            {
+              "en": "gingerly",
+              "ko": "조심스럽게"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "carelessly",
+              "ko": "부주의하게"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Carry the glass vase _____ into the kitchen.",
+            "blank_form": "carefully",
+            "example_ko": "유리 화병을 조심스럽게 부엌으로 옮겨라.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "carefully",
+              "past": "carefully"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "suddenly",
+            "ko": "갑자기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sudden(갑작스러운) + ly(～하게) = 갑자기",
+            "parts": [
+              {
+                "form": "sudden",
+                "role": "root",
+                "meaning_ko": "갑작스러운"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "The lights went out suddenly during the storm.",
+          "example_ko": "폭풍 중에 불이 갑자기 꺼졌다.",
+          "synonyms": [
+            {
+              "en": "abruptly",
+              "ko": "갑작스레"
+            },
+            {
+              "en": "instantly",
+              "ko": "즉시"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "gradually",
+              "ko": "점차"
+            },
+            {
+              "en": "slowly",
+              "ko": "천천히"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The lights went out _____ during the storm.",
+            "blank_form": "suddenly",
+            "example_ko": "폭풍 중에 불이 갑자기 꺼졌다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "suddenly",
+              "past": "suddenly"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "really",
+            "ko": "정말로, 진짜로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "real(진짜의) + ly(～하게) = 정말로",
+            "parts": [
+              {
+                "form": "real",
+                "role": "root",
+                "meaning_ko": "진짜의"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "I really enjoyed the school science fair.",
+          "example_ko": "나는 학교 과학 박람회를 정말 즐겼다.",
+          "synonyms": [
+            {
+              "en": "truly",
+              "ko": "진정으로"
+            },
+            {
+              "en": "actually",
+              "ko": "실제로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "falsely",
+              "ko": "거짓으로"
+            },
+            {
+              "en": "supposedly",
+              "ko": "겉으로는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ enjoyed the school science fair.",
+            "blank_form": "really",
+            "example_ko": "나는 학교 과학 박람회를 정말 즐겼다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "really",
+              "past": "really"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "finally",
+            "ko": "마침내, 드디어",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "final(마지막의) + ly(～하게) = 마침내",
+            "parts": [
+              {
+                "form": "final",
+                "role": "root",
+                "meaning_ko": "마지막의"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "We finally reached the top of the mountain.",
+          "example_ko": "우리는 마침내 산 정상에 도착했다.",
+          "synonyms": [
+            {
+              "en": "eventually",
+              "ko": "결국"
+            },
+            {
+              "en": "ultimately",
+              "ko": "궁극적으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "initially",
+              "ko": "처음에"
+            },
+            {
+              "en": "first",
+              "ko": "먼저"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ reached the top of the mountain.",
+            "blank_form": "finally",
+            "example_ko": "우리는 마침내 산 정상에 도착했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "finally",
+              "past": "finally"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fortunately",
+            "ko": "다행히",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fortunate(운이 좋은) + ly(～하게) = 다행히",
+            "parts": [
+              {
+                "form": "fortunate",
+                "role": "root",
+                "meaning_ko": "운이 좋은"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "Fortunately, no one was hurt in the small fire.",
+          "example_ko": "다행히 작은 화재에서 다친 사람은 없었다.",
+          "synonyms": [
+            {
+              "en": "luckily",
+              "ko": "운 좋게"
+            },
+            {
+              "en": "happily",
+              "ko": "다행히"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unfortunately",
+              "ko": "불행히도"
+            },
+            {
+              "en": "sadly",
+              "ko": "슬프게도"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____, no one was hurt in the small fire.",
+            "blank_form": "fortunately",
+            "example_ko": "다행히 작은 화재에서 다친 사람은 없었다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fortunately",
+              "past": "fortunately"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "probably",
+            "ko": "아마, ~일 것이다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "probable(그럴듯한) + ly(～하게) = 아마",
+            "parts": [
+              {
+                "form": "probable",
+                "role": "root",
+                "meaning_ko": "그럴듯한"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "It will probably rain this afternoon.",
+          "example_ko": "오늘 오후에는 아마 비가 올 것이다.",
+          "synonyms": [
+            {
+              "en": "likely",
+              "ko": "아마"
+            },
+            {
+              "en": "perhaps",
+              "ko": "아마도"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "certainly",
+              "ko": "확실히"
+            },
+            {
+              "en": "definitely",
+              "ko": "분명히"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It will _____ rain this afternoon.",
+            "blank_form": "probably",
+            "example_ko": "오늘 오후에는 아마 비가 올 것이다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "probably",
+              "past": "probably"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "immediately",
+            "ko": "즉시, 곧바로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "immediate(즉각적인) + ly(～하게) = 즉시",
+            "parts": [
+              {
+                "form": "immediate",
+                "role": "root",
+                "meaning_ko": "즉각적인"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "Call a doctor immediately if you feel dizzy.",
+          "example_ko": "어지러우면 즉시 의사에게 연락하라.",
+          "synonyms": [
+            {
+              "en": "instantly",
+              "ko": "즉시"
+            },
+            {
+              "en": "promptly",
+              "ko": "즉각"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "later",
+              "ko": "나중에"
+            },
+            {
+              "en": "eventually",
+              "ko": "결국"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Call a doctor _____ if you feel dizzy.",
+            "blank_form": "immediately",
+            "example_ko": "어지러우면 즉시 의사에게 연락하라.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "immediately",
+              "past": "immediately"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "gradually",
+            "ko": "점차, 서서히",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "gradual(점진적인) + ly(～하게) = 점차",
+            "parts": [
+              {
+                "form": "gradual",
+                "role": "root",
+                "meaning_ko": "점진적인"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "The sky gradually turned orange at sunset.",
+          "example_ko": "해질녘 하늘이 점차 주황색으로 변했다.",
+          "synonyms": [
+            {
+              "en": "slowly",
+              "ko": "천천히"
+            },
+            {
+              "en": "steadily",
+              "ko": "차츰"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "suddenly",
+              "ko": "갑자기"
+            },
+            {
+              "en": "abruptly",
+              "ko": "갑작스레"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The sky _____ turned orange at sunset.",
+            "blank_form": "gradually",
+            "example_ko": "해질녘 하늘이 점차 주황색으로 변했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "gradually",
+              "past": "gradually"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extremely",
+            "ko": "극도로, 매우",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "extreme(극단적인) + ly(～하게) = 극도로",
+            "parts": [
+              {
+                "form": "extreme",
+                "role": "root",
+                "meaning_ko": "극단적인"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "The test was extremely difficult for most students.",
+          "example_ko": "그 시험은 대부분 학생에게 극도로 어려웠다.",
+          "synonyms": [
+            {
+              "en": "very",
+              "ko": "매우"
+            },
+            {
+              "en": "highly",
+              "ko": "매우"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "slightly",
+              "ko": "약간"
+            },
+            {
+              "en": "mildly",
+              "ko": "가볍게"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The test was _____ difficult for most students.",
+            "blank_form": "extremely",
+            "example_ko": "그 시험은 대부분 학생에게 극도로 어려웠다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extremely",
+              "past": "extremely"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "absolutely",
+            "ko": "절대적으로, 완전히",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "absolute(절대적인) + ly(～하게) = 절대적으로",
+            "parts": [
+              {
+                "form": "absolute",
+                "role": "root",
+                "meaning_ko": "절대적인"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "You must absolutely follow the lab safety rules.",
+          "example_ko": "실험실 안전 규칙은 절대적으로 따라야 한다.",
+          "synonyms": [
+            {
+              "en": "completely",
+              "ko": "완전히"
+            },
+            {
+              "en": "totally",
+              "ko": "전적으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "partially",
+              "ko": "부분적으로"
+            },
+            {
+              "en": "somewhat",
+              "ko": "다소"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "You must _____ follow the lab safety rules.",
+            "blank_form": "absolutely",
+            "example_ko": "실험실 안전 규칙은 절대적으로 따라야 한다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "absolutely",
+              "past": "absolutely"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "consequently",
+            "ko": "그 결과, 따라서",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "consequent(뒤따르는) + ly(～하게) = 그 결과",
+            "parts": [
+              {
+                "form": "consequent",
+                "role": "root",
+                "meaning_ko": "뒤따르는"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "He missed the bus and consequently arrived late.",
+          "example_ko": "그는 버스를 놓쳐 그 결과 늦게 도착했다.",
+          "synonyms": [
+            {
+              "en": "therefore",
+              "ko": "따라서"
+            },
+            {
+              "en": "thus",
+              "ko": "그래서"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "however",
+              "ko": "그러나"
+            },
+            {
+              "en": "nevertheless",
+              "ko": "그럼에도"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He missed the bus and _____ arrived late.",
+            "blank_form": "consequently",
+            "example_ko": "그는 버스를 놓쳐 그 결과 늦게 도착했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "consequently",
+              "past": "consequently"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inadvertently",
+            "ko": "무심코, 실수로",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "inadvertent(고의가 아닌) + ly(～하게) = 실수로",
+            "parts": [
+              {
+                "form": "inadvertent",
+                "role": "root",
+                "meaning_ko": "고의가 아닌"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "She inadvertently left her notebook in the library.",
+          "example_ko": "그녀는 무심코 공부 노트를 도서관에 두고 왔다.",
+          "synonyms": [
+            {
+              "en": "accidentally",
+              "ko": "우연히"
+            },
+            {
+              "en": "unintentionally",
+              "ko": "의도치 않게"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "deliberately",
+              "ko": "일부러"
+            },
+            {
+              "en": "intentionally",
+              "ko": "의도적으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She _____ left her notebook in the library.",
+            "blank_form": "inadvertently",
+            "example_ko": "그녀는 무심코 공부 노트를 도서관에 두고 왔다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "inadvertently",
+              "past": "inadvertently"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "ostensibly",
+            "ko": "겉보기에는, 표면상",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "ostensible(겉보기의) + ly(～하게) = 겉보기에는",
+            "parts": [
+              {
+                "form": "ostensible",
+                "role": "root",
+                "meaning_ko": "겉보기의"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "The meeting was ostensibly about budget cuts.",
+          "example_ko": "그 회의는 겉보기에는 예산 삭감에 관한 것이었다.",
+          "synonyms": [
+            {
+              "en": "apparently",
+              "ko": "겉보기에"
+            },
+            {
+              "en": "seemingly",
+              "ko": "듯한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "actually",
+              "ko": "실제로"
+            },
+            {
+              "en": "genuinely",
+              "ko": "진심으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The meeting was _____ about budget cuts.",
+            "blank_form": "ostensibly",
+            "example_ko": "그 회의는 겉보기에는 예산 삭감에 관한 것이었다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "ostensibly",
+              "past": "ostensibly"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unequivocally",
+            "ko": "명확하게, 분명하게",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "unequivocal(명확한) + ly(～하게) = 명확하게",
+            "parts": [
+              {
+                "form": "unequivocal",
+                "role": "root",
+                "meaning_ko": "명확한"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "The judge spoke unequivocally about the new rule.",
+          "example_ko": "판사는 새 규칙에 대해 명확하게 말했다.",
+          "synonyms": [
+            {
+              "en": "clearly",
+              "ko": "분명히"
+            },
+            {
+              "en": "unambiguously",
+              "ko": "애매함 없이"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "vaguely",
+              "ko": "모호하게"
+            },
+            {
+              "en": "ambiguously",
+              "ko": "애매하게"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The judge spoke _____ about the new rule.",
+            "blank_form": "unequivocally",
+            "example_ko": "판사는 새 규칙에 대해 명확하게 말했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unequivocally",
+              "past": "unequivocally"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sporadically",
+            "ko": "산발적으로, 때때로",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "sporadic(산발적인) + ly(～하게) = 산발적으로",
+            "parts": [
+              {
+                "form": "sporadic",
+                "role": "root",
+                "meaning_ko": "산발적인"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "Emails arrived sporadically during the network outage.",
+          "example_ko": "네트워크 장애 동안 이메일이 산발적으로 도착했다.",
+          "synonyms": [
+            {
+              "en": "occasionally",
+              "ko": "가끔"
+            },
+            {
+              "en": "irregularly",
+              "ko": "불규칙하게"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "regularly",
+              "ko": "규칙적으로"
+            },
+            {
+              "en": "constantly",
+              "ko": "끊임없이"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Emails arrived _____ during the network outage.",
+            "blank_form": "sporadically",
+            "example_ko": "네트워크 장애 동안 이메일이 산발적으로 도착했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "sporadically",
+              "past": "sporadically"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "simultaneously",
+            "ko": "동시에",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "simultaneous(동시의) + ly(～하게) = 동시에",
+            "parts": [
+              {
+                "form": "simultaneous",
+                "role": "root",
+                "meaning_ko": "동시의"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "～하게"
+              }
+            ]
+          },
+          "mainExample": "Two teams worked simultaneously on different experiments.",
+          "example_ko": "두 팀이 서로 다른 실험을 동시에 진행했다.",
+          "synonyms": [
+            {
+              "en": "concurrently",
+              "ko": "병행하여"
+            },
+            {
+              "en": "together",
+              "ko": "함께"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sequentially",
+              "ko": "차례로"
+            },
+            {
+              "en": "serially",
+              "ko": "순차적으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Two teams worked _____ on different experiments.",
+            "blank_form": "simultaneously",
+            "example_ko": "두 팀이 서로 다른 실험을 동시에 진행했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "simultaneously",
+              "past": "simultaneously"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1292 @@
+{
+  "description": "중등 -ary/-ory 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ary / -ory",
+    "meaning_ko": "~의, ~와 관련된, 장소·명사",
+    "note_ko": "-ary/-ory는 '~의, ~와 관련된(of, relating to)'는 형용사나 '~하는 사람·장소'를 나타내는 명사 접미어입니다. prim→primary(주요한), necess→necessary(필요한), libr→library(도서관)처럼 어근 뒤에 붙어 성질·관계를 나타내거나, dict→dictionary(사전), terr→territory(영토)처럼 장소·모음·직책 등의 명사를 만들기도 합니다. 철자는 어근에 따라 -ary와 -ory로 달라집니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ary",
+      "grade": "middle",
+      "name_ko": "-ary/-ory 접미어",
+      "name_en": "Suffix -ary / -ory",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adjective",
+      "words": [
+        {
+          "en": "primary",
+          "ko": "주요한, 기본의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Red, blue, and yellow are the three primary colors.",
+          "example_ko": "빨강, 파랑, 노랑은 세 가지 원색이다."
+        },
+        {
+          "en": "necessary",
+          "ko": "필요한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Good sleep is necessary for healthy growth.",
+          "example_ko": "충분한 수면은 건강한 성장에 필요하다."
+        },
+        {
+          "en": "dictionary",
+          "ko": "사전",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "I looked up the new word in my English dictionary.",
+          "example_ko": "영어 사전에서 그 새 단어를 찾아보았다."
+        },
+        {
+          "en": "elementary",
+          "ko": "기초의, 초등의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "We reviewed elementary math skills before the midterm exam.",
+          "example_ko": "중간고사 전에 기초 수학 실력을 복습했다."
+        },
+        {
+          "en": "temporary",
+          "ko": "일시적인, 임시의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The school set up a temporary classroom during renovation.",
+          "example_ko": "학교는 리모델링 동안 임시 교실을 마련했다."
+        },
+        {
+          "en": "library",
+          "ko": "도서관",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Students borrowed science books from the school library.",
+          "example_ko": "학생들은 학교 도서관에서 과학 책을 빌렸다."
+        },
+        {
+          "en": "literary",
+          "ko": "문학의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The literary club meets every Wednesday after school.",
+          "example_ko": "문학 동아리는 매주 수요일 방과 후에 모인다."
+        },
+        {
+          "en": "military",
+          "ko": "군사의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Our class visited a military museum on the field trip.",
+          "example_ko": "우리 반은 현장 학습에서 군사 박물관을 방문했다."
+        },
+        {
+          "en": "secondary",
+          "ko": "부차적인, 중등의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Art is a secondary subject in our weekly schedule.",
+          "example_ko": "미술은 우리 주간 시간표에서 부차적 과목이다."
+        },
+        {
+          "en": "vocabulary",
+          "ko": "어휘",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Reading novels helps students expand their vocabulary.",
+          "example_ko": "소설을 읽으면 학생들의 어휘력이 늘어난다."
+        },
+        {
+          "en": "voluntary",
+          "ko": "자발적인, 자원봉사의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Joining the beach cleanup team is completely voluntary.",
+          "example_ko": "해변 청소 팀 가입은 전적으로 자발적이다."
+        },
+        {
+          "en": "territory",
+          "ko": "영토, 지역",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Each team defended its territory in the map quiz game.",
+          "example_ko": "각 팀은 지도 퀴즈 게임에서 자기 영역을 지켰다."
+        },
+        {
+          "en": "customary",
+          "ko": "관습적인, 관례적인",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "It is customary to bow when greeting teachers in Korea.",
+          "example_ko": "한국에서는 선생님께 인사할 때 고개를 숙이는 것이 관습이다."
+        },
+        {
+          "en": "contemporary",
+          "ko": "현대의, 동시대의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The art class studied contemporary Korean painters.",
+          "example_ko": "미술 수업에서 현대 한국 화가들을 공부했다."
+        },
+        {
+          "en": "anniversary",
+          "ko": "기념일",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Our school celebrated its fiftieth anniversary this spring.",
+          "example_ko": "우리 학교는 이번 봄 개교 50주년을 기념했다."
+        },
+        {
+          "en": "inventory",
+          "ko": "재고, 목록",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The club leader checked the supply inventory before the trip.",
+          "example_ko": "동아리장은 여행 전에 비품 재고를 점검했다."
+        },
+        {
+          "en": "secretary",
+          "ko": "비서, 서기",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The class secretary recorded the meeting minutes.",
+          "example_ko": "학급 서기가 회의록을 기록했다."
+        },
+        {
+          "en": "documentary",
+          "ko": "다큐멘터리의, 기록의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "We watched a documentary about ocean pollution in science class.",
+          "example_ko": "과학 수업에서 해양 오염에 관한 다큐멘터리를 봤다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "primary",
+            "ko": "주요한, 기본의",
+            "priority": 3,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "prim(첫째) + -ary(~의) = 주요한",
+            "parts": [
+              {
+                "form": "prim",
+                "role": "root",
+                "meaning_ko": "첫째, 기본"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "Red, blue, and yellow are the three primary colors.",
+          "example_ko": "빨강, 파랑, 노랑은 세 가지 원색이다.",
+          "synonyms": [
+            {
+              "en": "main",
+              "ko": "주요한"
+            },
+            {
+              "en": "chief",
+              "ko": "주된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "secondary",
+              "ko": "부차적인"
+            },
+            {
+              "en": "minor",
+              "ko": "사소한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Red, blue, and yellow are the three _____ colors.",
+            "blank_form": "primary",
+            "example_ko": "빨강, 파랑, 노랑은 세 가지 원색이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "primary",
+              "past": "primary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "necessary",
+            "ko": "필요한",
+            "priority": 3,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "necess(필요) + -ary(~의) = 필요한",
+            "parts": [
+              {
+                "form": "necess",
+                "role": "root",
+                "meaning_ko": "필요"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "Good sleep is necessary for healthy growth.",
+          "example_ko": "충분한 수면은 건강한 성장에 필요하다.",
+          "synonyms": [
+            {
+              "en": "essential",
+              "ko": "필수적인"
+            },
+            {
+              "en": "required",
+              "ko": "필요한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unnecessary",
+              "ko": "불필요한"
+            },
+            {
+              "en": "optional",
+              "ko": "선택적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good sleep is _____ for healthy growth.",
+            "blank_form": "necessary",
+            "example_ko": "충분한 수면은 건강한 성장에 필요하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "necessary",
+              "past": "necessary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dictionary",
+            "ko": "사전",
+            "priority": 3,
+            "pos": "noun"
+          },
+          "morpheme": {
+            "structure_ko": "dict(단어) + -ary(모음·장소) = 사전",
+            "parts": [
+              {
+                "form": "dict",
+                "role": "root",
+                "meaning_ko": "말하다, 단어"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "모음·장소"
+              }
+            ]
+          },
+          "mainExample": "I looked up the new word in my English dictionary.",
+          "example_ko": "영어 사전에서 그 새 단어를 찾아보았다.",
+          "synonyms": [
+            {
+              "en": "wordbook",
+              "ko": "단어장"
+            },
+            {
+              "en": "glossary",
+              "ko": "용어집"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "illiteracy",
+              "ko": "문맹"
+            },
+            {
+              "en": "ignorance",
+              "ko": "무지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I looked up the new word in my English _____.",
+            "blank_form": "dictionary",
+            "example_ko": "영어 사전에서 그 새 단어를 찾아보았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dictionary",
+              "past": "dictionary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "elementary",
+            "ko": "기초의, 초등의",
+            "priority": 3,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "element(기본 요소) + -ary(~의) = 기초의",
+            "parts": [
+              {
+                "form": "element",
+                "role": "root",
+                "meaning_ko": "기본 요소"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "We reviewed elementary math skills before the midterm exam.",
+          "example_ko": "중간고사 전에 기초 수학 실력을 복습했다.",
+          "synonyms": [
+            {
+              "en": "basic",
+              "ko": "기초의"
+            },
+            {
+              "en": "fundamental",
+              "ko": "기본적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "advanced",
+              "ko": "고급의"
+            },
+            {
+              "en": "complex",
+              "ko": "복잡한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We reviewed _____ math skills before the midterm exam.",
+            "blank_form": "elementary",
+            "example_ko": "중간고사 전에 기초 수학 실력을 복습했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "elementary",
+              "past": "elementary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "temporary",
+            "ko": "일시적인, 임시의",
+            "priority": 3,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "tempor(시간) + -ary(~의) = 일시적인",
+            "parts": [
+              {
+                "form": "tempor",
+                "role": "root",
+                "meaning_ko": "시간"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "The school set up a temporary classroom during renovation.",
+          "example_ko": "학교는 리모델링 동안 임시 교실을 마련했다.",
+          "synonyms": [
+            {
+              "en": "brief",
+              "ko": "잠깐의"
+            },
+            {
+              "en": "short",
+              "ko": "짧은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "permanent",
+              "ko": "영구적인"
+            },
+            {
+              "en": "lasting",
+              "ko": "지속적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The school set up a _____ classroom during renovation.",
+            "blank_form": "temporary",
+            "example_ko": "학교는 리모델링 동안 임시 교실을 마련했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "temporary",
+              "past": "temporary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "library",
+            "ko": "도서관",
+            "priority": 3,
+            "pos": "noun"
+          },
+          "morpheme": {
+            "structure_ko": "libr(책) + -ary(장소) = 도서관",
+            "parts": [
+              {
+                "form": "libr",
+                "role": "root",
+                "meaning_ko": "책"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "장소·모음"
+              }
+            ]
+          },
+          "mainExample": "Students borrowed science books from the school library.",
+          "example_ko": "학생들은 학교 도서관에서 과학 책을 빌렸다.",
+          "synonyms": [
+            {
+              "en": "bookroom",
+              "ko": "책방"
+            },
+            {
+              "en": "archive",
+              "ko": "기록 보관소"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "destruction",
+              "ko": "파괴"
+            },
+            {
+              "en": "neglect",
+              "ko": "방치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students borrowed science books from the school _____.",
+            "blank_form": "library",
+            "example_ko": "학생들은 학교 도서관에서 과학 책을 빌렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "library",
+              "past": "library"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "literary",
+            "ko": "문학의",
+            "priority": 2,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "liter(글) + -ary(~의) = 문학의",
+            "parts": [
+              {
+                "form": "liter",
+                "role": "root",
+                "meaning_ko": "글, 문학"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "The literary club meets every Wednesday after school.",
+          "example_ko": "문학 동아리는 매주 수요일 방과 후에 모인다.",
+          "synonyms": [
+            {
+              "en": "written",
+              "ko": "문장의"
+            },
+            {
+              "en": "poetic",
+              "ko": "시적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "scientific",
+              "ko": "과학적인"
+            },
+            {
+              "en": "technical",
+              "ko": "기술적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ club meets every Wednesday after school.",
+            "blank_form": "literary",
+            "example_ko": "문학 동아리는 매주 수요일 방과 후에 모인다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "literary",
+              "past": "literary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "military",
+            "ko": "군사의",
+            "priority": 3,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "milit(군대) + -ary(~의) = 군사의",
+            "parts": [
+              {
+                "form": "milit",
+                "role": "root",
+                "meaning_ko": "군대, 병사"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "Our class visited a military museum on the field trip.",
+          "example_ko": "우리 반은 현장 학습에서 군사 박물관을 방문했다.",
+          "synonyms": [
+            {
+              "en": "armed",
+              "ko": "무장한"
+            },
+            {
+              "en": "defensive",
+              "ko": "방어의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "civilian",
+              "ko": "민간의"
+            },
+            {
+              "en": "peaceful",
+              "ko": "평화로운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class visited a _____ museum on the field trip.",
+            "blank_form": "military",
+            "example_ko": "우리 반은 현장 학습에서 군사 박물관을 방문했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "military",
+              "past": "military"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "secondary",
+            "ko": "부차적인, 중등의",
+            "priority": 3,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "second(둘째) + -ary(~의) = 부차적인",
+            "parts": [
+              {
+                "form": "second",
+                "role": "root",
+                "meaning_ko": "둘째, 다음"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "Art is a secondary subject in our weekly schedule.",
+          "example_ko": "미술은 우리 주간 시간표에서 부차적 과목이다.",
+          "synonyms": [
+            {
+              "en": "minor",
+              "ko": "부수적인"
+            },
+            {
+              "en": "subordinate",
+              "ko": "종속적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "primary",
+              "ko": "주요한"
+            },
+            {
+              "en": "main",
+              "ko": "주된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Art is a _____ subject in our weekly schedule.",
+            "blank_form": "secondary",
+            "example_ko": "미술은 우리 주간 시간표에서 부차적 과목이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "secondary",
+              "past": "secondary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "vocabulary",
+            "ko": "어휘",
+            "priority": 2,
+            "pos": "noun"
+          },
+          "morpheme": {
+            "structure_ko": "voc(말) + -ary(모음) = 어휘",
+            "parts": [
+              {
+                "form": "voc",
+                "role": "root",
+                "meaning_ko": "말, 소리"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "모음·장소"
+              }
+            ]
+          },
+          "mainExample": "Reading novels helps students expand their vocabulary.",
+          "example_ko": "소설을 읽으면 학생들의 어휘력이 늘어난다.",
+          "synonyms": [
+            {
+              "en": "lexicon",
+              "ko": "어휘집"
+            },
+            {
+              "en": "lexis",
+              "ko": "어휘"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "illiteracy",
+              "ko": "문맹"
+            },
+            {
+              "en": "ignorance",
+              "ko": "무지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Reading novels helps students expand their _____.",
+            "blank_form": "vocabulary",
+            "example_ko": "소설을 읽으면 학생들의 어휘력이 늘어난다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "vocabulary",
+              "past": "vocabulary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "voluntary",
+            "ko": "자발적인, 자원봉사의",
+            "priority": 2,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "volunt(자발) + -ary(~의) = 자발적인",
+            "parts": [
+              {
+                "form": "volunt",
+                "role": "root",
+                "meaning_ko": "자발, 의지"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "Joining the beach cleanup team is completely voluntary.",
+          "example_ko": "해변 청소 팀 가입은 전적으로 자발적이다.",
+          "synonyms": [
+            {
+              "en": "optional",
+              "ko": "선택적인"
+            },
+            {
+              "en": "willing",
+              "ko": "자원하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "compulsory",
+              "ko": "의무적인"
+            },
+            {
+              "en": "forced",
+              "ko": "강제된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Joining the beach cleanup team is completely _____.",
+            "blank_form": "voluntary",
+            "example_ko": "해변 청소 팀 가입은 전적으로 자발적이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "voluntary",
+              "past": "voluntary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "territory",
+            "ko": "영토, 지역",
+            "priority": 2,
+            "pos": "noun"
+          },
+          "morpheme": {
+            "structure_ko": "terr(땅) + -ory(장소) = 영토",
+            "parts": [
+              {
+                "form": "terr",
+                "role": "root",
+                "meaning_ko": "땅, 토지"
+              },
+              {
+                "form": "ory",
+                "role": "suffix",
+                "meaning_ko": "장소·모음"
+              }
+            ]
+          },
+          "mainExample": "Each team defended its territory in the map quiz game.",
+          "example_ko": "각 팀은 지도 퀴즈 게임에서 자기 영역을 지켰다.",
+          "synonyms": [
+            {
+              "en": "region",
+              "ko": "지역"
+            },
+            {
+              "en": "area",
+              "ko": "구역"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "wilderness",
+              "ko": "황야"
+            },
+            {
+              "en": "void",
+              "ko": "공허"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each team defended its _____ in the map quiz game.",
+            "blank_form": "territory",
+            "example_ko": "각 팀은 지도 퀴즈 게임에서 자기 영역을 지켰다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "territory",
+              "past": "territory"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "customary",
+            "ko": "관습적인, 관례적인",
+            "priority": 1,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "custom(관습) + -ary(~의) = 관습적인",
+            "parts": [
+              {
+                "form": "custom",
+                "role": "root",
+                "meaning_ko": "관습, 풍습"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "It is customary to bow when greeting teachers in Korea.",
+          "example_ko": "한국에서는 선생님께 인사할 때 고개를 숙이는 것이 관습이다.",
+          "synonyms": [
+            {
+              "en": "traditional",
+              "ko": "전통적인"
+            },
+            {
+              "en": "usual",
+              "ko": "통상적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unusual",
+              "ko": "특이한"
+            },
+            {
+              "en": "rare",
+              "ko": "드문"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is _____ to bow when greeting teachers in Korea.",
+            "blank_form": "customary",
+            "example_ko": "한국에서는 선생님께 인사할 때 고개를 숙이는 것이 관습이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "customary",
+              "past": "customary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "contemporary",
+            "ko": "현대의, 동시대의",
+            "priority": 2,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + tempor(시간) + -ary(~의) = 현대의",
+            "parts": [
+              {
+                "form": "con",
+                "role": "root",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "tempor",
+                "role": "root",
+                "meaning_ko": "시간"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "The art class studied contemporary Korean painters.",
+          "example_ko": "미술 수업에서 현대 한국 화가들을 공부했다.",
+          "synonyms": [
+            {
+              "en": "modern",
+              "ko": "현대의"
+            },
+            {
+              "en": "current",
+              "ko": "현재의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ancient",
+              "ko": "고대의"
+            },
+            {
+              "en": "historical",
+              "ko": "역사적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The art class studied _____ Korean painters.",
+            "blank_form": "contemporary",
+            "example_ko": "미술 수업에서 현대 한국 화가들을 공부했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "contemporary",
+              "past": "contemporary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "anniversary",
+            "ko": "기념일",
+            "priority": 2,
+            "pos": "noun"
+          },
+          "morpheme": {
+            "structure_ko": "ann(년) + vers(돌다) + -ary(기념) = 기념일",
+            "parts": [
+              {
+                "form": "ann",
+                "role": "root",
+                "meaning_ko": "년, 해"
+              },
+              {
+                "form": "vers",
+                "role": "root",
+                "meaning_ko": "돌다"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "기념·모음"
+              }
+            ]
+          },
+          "mainExample": "Our school celebrated its fiftieth anniversary this spring.",
+          "example_ko": "우리 학교는 이번 봄 개교 50주년을 기념했다.",
+          "synonyms": [
+            {
+              "en": "celebration",
+              "ko": "축하"
+            },
+            {
+              "en": "milestone",
+              "ko": "이정표"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "oblivion",
+              "ko": "망각"
+            },
+            {
+              "en": "forgetfulness",
+              "ko": "잊음"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our school celebrated its fiftieth _____ this spring.",
+            "blank_form": "anniversary",
+            "example_ko": "우리 학교는 이번 봄 개교 50주년을 기념했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "anniversary",
+              "past": "anniversary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inventory",
+            "ko": "재고, 목록",
+            "priority": 2,
+            "pos": "noun"
+          },
+          "morpheme": {
+            "structure_ko": "invent(오다, 찾다) + -ory(모음) = 재고 목록",
+            "parts": [
+              {
+                "form": "invent",
+                "role": "root",
+                "meaning_ko": "오다, 찾다"
+              },
+              {
+                "form": "ory",
+                "role": "suffix",
+                "meaning_ko": "모음·장소"
+              }
+            ]
+          },
+          "mainExample": "The club leader checked the supply inventory before the trip.",
+          "example_ko": "동아리장은 여행 전에 비품 재고를 점검했다.",
+          "synonyms": [
+            {
+              "en": "stock",
+              "ko": "재고"
+            },
+            {
+              "en": "list",
+              "ko": "목록"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shortage",
+              "ko": "부족"
+            },
+            {
+              "en": "deficit",
+              "ko": "결핍"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The club leader checked the supply _____ before the trip.",
+            "blank_form": "inventory",
+            "example_ko": "동아리장은 여행 전에 비품 재고를 점검했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "inventory",
+              "past": "inventory"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "secretary",
+            "ko": "비서, 서기",
+            "priority": 2,
+            "pos": "noun"
+          },
+          "morpheme": {
+            "structure_ko": "secret(비밀) + -ary(담당자) = 비서",
+            "parts": [
+              {
+                "form": "secret",
+                "role": "root",
+                "meaning_ko": "비밀"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "담당자·장소"
+              }
+            ]
+          },
+          "mainExample": "The class secretary recorded the meeting minutes.",
+          "example_ko": "학급 서기가 회의록을 기록했다.",
+          "synonyms": [
+            {
+              "en": "clerk",
+              "ko": "서기"
+            },
+            {
+              "en": "assistant",
+              "ko": "보조"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disorganization",
+              "ko": "무질서"
+            },
+            {
+              "en": "neglect",
+              "ko": "소홀"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The class _____ recorded the meeting minutes.",
+            "blank_form": "secretary",
+            "example_ko": "학급 서기가 회의록을 기록했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "secretary",
+              "past": "secretary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "documentary",
+            "ko": "다큐멘터리의, 기록의",
+            "priority": 2,
+            "pos": "adjective"
+          },
+          "morpheme": {
+            "structure_ko": "document(기록) + -ary(~의) = 기록의",
+            "parts": [
+              {
+                "form": "document",
+                "role": "root",
+                "meaning_ko": "기록, 문서"
+              },
+              {
+                "form": "ary",
+                "role": "suffix",
+                "meaning_ko": "~의, ~와 관련된"
+              }
+            ]
+          },
+          "mainExample": "We watched a documentary about ocean pollution in science class.",
+          "example_ko": "과학 수업에서 해양 오염에 관한 다큐멘터리를 봤다.",
+          "synonyms": [
+            {
+              "en": "factual",
+              "ko": "사실적인"
+            },
+            {
+              "en": "recorded",
+              "ko": "기록된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fictional",
+              "ko": "허구의"
+            },
+            {
+              "en": "imaginary",
+              "ko": "상상의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We watched a _____ about ocean pollution in science class.",
+            "blank_form": "documentary",
+            "example_ko": "과학 수업에서 해양 오염에 관한 다큐멘터리를 봤다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "documentary",
+              "past": "documentary"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

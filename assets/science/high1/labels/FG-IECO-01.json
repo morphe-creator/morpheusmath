@@ -1,0 +1,200 @@
+{
+ "figureId": "FG-IECO-01",
+ "canvas": [
+  1600,
+  901
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "생태계",
+   "x": 0.0969,
+   "y": 0.0721,
+   "size": 0.03774,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "군집",
+   "x": 0.2281,
+   "y": 0.2075,
+   "size": 0.03774,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체군",
+   "x": 0.4219,
+   "y": 0.2941,
+   "size": 0.03774,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체",
+   "x": 0.2437,
+   "y": 0.3008,
+   "size": 0.03774,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단계",
+   "x": 0.1125,
+   "y": 0.5492,
+   "size": 0.03552,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜻",
+   "x": 0.38,
+   "y": 0.5492,
+   "size": 0.03552,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하천에서의 예",
+   "x": 0.7675,
+   "y": 0.5492,
+   "size": 0.03552,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체",
+   "x": 0.1125,
+   "y": 0.6331,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "독립하여 살아가는 하나의 생물",
+   "x": 0.38,
+   "y": 0.6331,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붕어 한 마리",
+   "x": 0.7675,
+   "y": 0.6331,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체군",
+   "x": 0.1125,
+   "y": 0.7401,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 종의 개체가 같은 장소에서 이루는\n무리",
+   "x": 0.38,
+   "y": 0.7401,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하천의 붕어 전체",
+   "x": 0.7675,
+   "y": 0.7401,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "군집",
+   "x": 0.1125,
+   "y": 0.8471,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "여러 종의 개체군이 모인 생물 전체",
+   "x": 0.38,
+   "y": 0.8471,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붕어, 개구리, 갈대, 세균 등 하천의 모든 생물",
+   "x": 0.7675,
+   "y": 0.8471,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생태계",
+   "x": 0.1125,
+   "y": 0.931,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물 군집과 비생물 환경을 합친 것",
+   "x": 0.38,
+   "y": 0.931,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하천의 모든 생물과 물, 햇빛, 온도, 바위",
+   "x": 0.7675,
+   "y": 0.931,
+   "size": 0.03552,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

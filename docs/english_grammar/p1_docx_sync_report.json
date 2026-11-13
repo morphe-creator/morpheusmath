@@ -1,0 +1,1099 @@
+[
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\catalog.json",
+    "beforeSha256": "22B5BDCD89B8200B4003DFB44329CAB7BDFC1A1221A3C9F384F37541B15E1963",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\catalog.json.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-00.docx",
+    "beforeSha256": "79CDECE3FCD799C18DDB7D5A5D1232A63DF44AB5DEACADD2EDA53438235243BA",
+    "afterSha256": "97A8439DA5D9FC1226F14785E83CB47370D1149AA9543D1E004F95DF0D8A1364",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-00.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-00.docx",
+    "beforeSha256": "66F6407F2078577CA3C7AAD8082AD77B86687391D96368E2B8D1471F64DFBD94",
+    "afterSha256": "97A8439DA5D9FC1226F14785E83CB47370D1149AA9543D1E004F95DF0D8A1364",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-00.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-01.docx",
+    "beforeSha256": "7970008FDAE89B408FCF2F080BBA0781DE10D5361B124F815000D713EABC5B69",
+    "afterSha256": "A9A91A4668EC670AD9B77FA25928270DB87507931C0C17B5EFFDA985E778D78D",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-01.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-01.docx",
+    "beforeSha256": "71505FDC749973E8F6A66DAD1261045AB3E00D138CE517026A9A16A46C77821C",
+    "afterSha256": "A9A91A4668EC670AD9B77FA25928270DB87507931C0C17B5EFFDA985E778D78D",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-01.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-01B.docx",
+    "beforeSha256": "DCC79284CB60241A364F7B8D8F5D8ACAB94A6D25256396B8EC23045F0747526C",
+    "afterSha256": "B3BC988D9D9DAFDD8B2E79B758E2848BD9D79A1C5CBBE0BEE78A7DA93AFB49F9",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-01B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-01B.docx",
+    "beforeSha256": "F1A25A4B42BD130D0D87D1CA920E6FEADDF6A042F8E6698F112E27E454D37A6A",
+    "afterSha256": "B3BC988D9D9DAFDD8B2E79B758E2848BD9D79A1C5CBBE0BEE78A7DA93AFB49F9",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-01B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-ART.docx",
+    "beforeSha256": "688CAAFB61CD1AECB605E2D6368650C91901E491F2A19D66F7C76964B511A9F7",
+    "afterSha256": "CCD285603520322E20C29547BE8DCA85108E46EC77F614E73A6CA0104E86B15C",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-ART.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-ART.docx",
+    "beforeSha256": "DDB2DD32951F85C23F69EB3A3F089BFA5AFDE711E581EC4B892DAB1E0F20B63C",
+    "afterSha256": "CCD285603520322E20C29547BE8DCA85108E46EC77F614E73A6CA0104E86B15C",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-ART.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-ARTB.docx",
+    "beforeSha256": "8F4BAF86EAE0EC2119522160A989B0CF9AFF5B966CB997DE4EA3BEA71D84684A",
+    "afterSha256": "F699F326FEE327D754AC897BF520E52AC1B4CA55B8E0C805E5BFBE119135375D",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-ARTB.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-ARTB.docx",
+    "beforeSha256": "395DA484C9BF1C10B3C817AC23775B5FB7578BF5F6899D82B64360BCE91364F3",
+    "afterSha256": "F699F326FEE327D754AC897BF520E52AC1B4CA55B8E0C805E5BFBE119135375D",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-ARTB.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-NOUN.docx",
+    "beforeSha256": "19192B484D107F4328AFE20BBB35F043E261A9E443AE66489F878ED33A80A4C3",
+    "afterSha256": "2F987A7F3E23DBAD2C6B38F5486714A53AA6C9B9DB32CEB0914E9657B6F8C11B",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-NOUN.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-NOUN.docx",
+    "beforeSha256": "D62CD7D42861226EE5F628EF726A81FF049494A8B2E033390A71B4E5376751C5",
+    "afterSha256": "2F987A7F3E23DBAD2C6B38F5486714A53AA6C9B9DB32CEB0914E9657B6F8C11B",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-NOUN.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-FIVE.docx",
+    "beforeSha256": "B62E58A8BF9B09EC6852897BBC5C39AAA1D13FCFE4270EC3708A622FAE2A753A",
+    "afterSha256": "A855F783A12784BFA1EA50D602DF1DE6F9942B40DA900296883FED6134FB5EB9",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-FIVE.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-FIVE.docx",
+    "beforeSha256": "689B0D40EA8D8DF83B07C046D75B824BE37235FB754F562E1C2FBDD02457F92C",
+    "afterSha256": "A855F783A12784BFA1EA50D602DF1DE6F9942B40DA900296883FED6134FB5EB9",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-FIVE.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-PREP.docx",
+    "beforeSha256": "5D8212FFC38DFD76330373C850D0F619805AE58ED1F812BCCFBAF63581142F3D",
+    "afterSha256": "1E7BC7FA75AF4EAC128690E3380346160BE41031CFFCC7D9BCB4DB5EA1F2B10C",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-PREP.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-PREP.docx",
+    "beforeSha256": "4365FF2E41ACA6FE85C5E2D666B49B4B6922E73B554AF97FACA6EF6408C900C0",
+    "afterSha256": "1E7BC7FA75AF4EAC128690E3380346160BE41031CFFCC7D9BCB4DB5EA1F2B10C",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-PREP.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-QTY.docx",
+    "beforeSha256": "05043D0A87508BA12A1D6CC18914A0E15354EB859A4C93C833C756AF3DC471E7",
+    "afterSha256": "17103C453F17A9D54F5FD45ABDF8C4C012FDDFADB5827CFC6E59C427832A1360",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-QTY.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-QTY.docx",
+    "beforeSha256": "F50C996DC936F20531A0649A7A2731AB000C0C1993B3C2A3F72F343CB75E58C2",
+    "afterSha256": "17103C453F17A9D54F5FD45ABDF8C4C012FDDFADB5827CFC6E59C427832A1360",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-QTY.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-02.docx",
+    "beforeSha256": "396AD3E67EA462DF73441F87D45EB9267F5BFCAD4954BC177469FFEC90916D8D",
+    "afterSha256": "64F1206117B448A6995C1DD65AAC304C3A482DC8ED8AF790FE63CDDC881057A1",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-02.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-02.docx",
+    "beforeSha256": "1DFCB0A34B8F9EE5588BB8ED38C96F6E89772650CAA7D666B9796E4FDB86F40E",
+    "afterSha256": "64F1206117B448A6995C1DD65AAC304C3A482DC8ED8AF790FE63CDDC881057A1",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-02.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-03.docx",
+    "beforeSha256": "A24254E81A08EAB9A6C532F1154FE38B73E46BD8A0D9FAB91BBF0E49F0F14A3C",
+    "afterSha256": "5E1B9C56E2B8CFBCEF8D91C15297601FA37FCCC1E7EC16EBB0910D15A91AAC0C",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-03.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-03.docx",
+    "beforeSha256": "38451330CB2A2BA0FECB9DBDEDBFEF22293B3AA42DB61A5496FDA281F29B7B19",
+    "afterSha256": "5E1B9C56E2B8CFBCEF8D91C15297601FA37FCCC1E7EC16EBB0910D15A91AAC0C",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-03.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-04.docx",
+    "beforeSha256": "3E971FF2742562A51947EEB9EE42DF4EC3529540C68A8A1F3CA7EFBB12BB5490",
+    "afterSha256": "9439F3BF38C4B855F4CA02C9E75A132DF7CDF6577B816FED8D067DF4447B0435",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-04.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-04.docx",
+    "beforeSha256": "76910A77E050B72AC4597B5B2C492A8359EEC7F17EB3C586B2B50D880F9729BE",
+    "afterSha256": "9439F3BF38C4B855F4CA02C9E75A132DF7CDF6577B816FED8D067DF4447B0435",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-04.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-05.docx",
+    "beforeSha256": "1997A251822A561D30E14B7F525F8DEFC0CF5DBA14C80179F2B2DE300D184993",
+    "afterSha256": "3A243BEABE26B463F8C6498F490CCB3531AF5EA4A23E032A5BF3EC3E0230010F",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-05.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-05.docx",
+    "beforeSha256": "D0559496E64F6CA3C66E4CCA552EAC658F01AE562EE9397CF4649C3C239231B9",
+    "afterSha256": "3A243BEABE26B463F8C6498F490CCB3531AF5EA4A23E032A5BF3EC3E0230010F",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-05.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-06.docx",
+    "beforeSha256": "11881637A56661BDCDC001D937C29C958ABD0BCF25960D91A039C15E6E54D51C",
+    "afterSha256": "185D83589A265FF8149381685F093387276E9E3851F48BD5C8A0C8E221B7110C",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-06.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-06.docx",
+    "beforeSha256": "5844054BC79D03F9A49C41AA5C9A80FC9C51A7ED2AE3DE8BD822FFF9F54FB4D0",
+    "afterSha256": "185D83589A265FF8149381685F093387276E9E3851F48BD5C8A0C8E221B7110C",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-06.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-07.docx",
+    "beforeSha256": "D985CEEA5FC68CCCB5233BC91D1580F1C8504CFAEC3E5BB9E433FAB6A313203E",
+    "afterSha256": "D435BA0EDCC02E8E150CA66D647DB38CA6F71142E7ABB4E2A24FBFC668E883EF",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-07.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-07.docx",
+    "beforeSha256": "4C22A26FD065080AB14F72DDDC57A5FE09E08659DBEACF8307C0409874E8C7B3",
+    "afterSha256": "D435BA0EDCC02E8E150CA66D647DB38CA6F71142E7ABB4E2A24FBFC668E883EF",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-07.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-08.docx",
+    "beforeSha256": "CAE7ED5BA315E99BDB098F488F2134C7A27E583BA7990BC9D70FFA0E6D15CCEB",
+    "afterSha256": "D8479092B86B8814A831A39340A91C9CF61D64369002656F8D4A1C27C19F7F91",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-08.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-08.docx",
+    "beforeSha256": "851E03C43190C6CFAE8C352AA9E933E660CE813F83DC31302110F89F4C6C9DE0",
+    "afterSha256": "D8479092B86B8814A831A39340A91C9CF61D64369002656F8D4A1C27C19F7F91",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-08.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-08B.docx",
+    "beforeSha256": "8E02B47070206FDA25B528311C1AA217F1EEE85A46DCD7D08D11584D8D1CE937",
+    "afterSha256": "261FC51E9C56A73D503D6A8D2B734887AA5BDEC83A83E5EB56F00F866F846F12",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-08B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-08B.docx",
+    "beforeSha256": "CF6A6B0FD4E88290D9551B2448B87D12E9CA3D3E25CD83A6110A5AC5FBE656C2",
+    "afterSha256": "261FC51E9C56A73D503D6A8D2B734887AA5BDEC83A83E5EB56F00F866F846F12",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-08B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-09.docx",
+    "beforeSha256": "979F1D29770E5D09F112BF1F1DA18A4CFCF21EA394DDF1DAFED7FFABC97DA5E2",
+    "afterSha256": "64FEAF868AD0585047DBECE4E9C2A3A7AE9FFE3989F0F26EC8A8F1AD5268B4B3",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-09.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-09.docx",
+    "beforeSha256": "D5C624E2F77CD8B7925D5C9D87DBCF4DC5782E76689F88F27291BE95EADAAEC3",
+    "afterSha256": "64FEAF868AD0585047DBECE4E9C2A3A7AE9FFE3989F0F26EC8A8F1AD5268B4B3",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-09.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-10.docx",
+    "beforeSha256": "4FAEF364CA006AEFD7153AF00ACC7EA51227E18AE403B0C08DB718D24024A7D4",
+    "afterSha256": "568037FFFF0FFCA821910C8234F83862A5FCE83035491DEF3F80AEF8501A8CA6",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-10.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-10.docx",
+    "beforeSha256": "3358A36D35F57624B16BE26ED2A4EF671F90EE7623627A28EFF5BA7DDA3E7F61",
+    "afterSha256": "568037FFFF0FFCA821910C8234F83862A5FCE83035491DEF3F80AEF8501A8CA6",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-10.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-10B.docx",
+    "beforeSha256": "16B1DB713A8F02BCE34EA3FA62B3255007DE6AD372B62AD6189E47EE46FCA4D0",
+    "afterSha256": "B4BC3E81E45C17A66F5A65E148DA07C83BDFF752323E5FC23BD4575331EF89D4",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-10B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-10B.docx",
+    "beforeSha256": "9C801001259A712284A341A571A4F8D463B5C5A9199517EF6D8456D72348629E",
+    "afterSha256": "B4BC3E81E45C17A66F5A65E148DA07C83BDFF752323E5FC23BD4575331EF89D4",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-10B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11.docx",
+    "beforeSha256": "6A4462CC3F0882F7EAA55D56BC7EA91E810C16CABE8D1D953791B475323C24EF",
+    "afterSha256": "1EA80596A907AB2FB2A0F0D19B2F8B48A878E19FED8B0C1DBBC69FE2FB47002E",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11.docx",
+    "beforeSha256": "55752D26AC7A3A357AD93A05E9213E600ABB17CE5F167147950E3C1D0F4C14D4",
+    "afterSha256": "1EA80596A907AB2FB2A0F0D19B2F8B48A878E19FED8B0C1DBBC69FE2FB47002E",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11B.docx",
+    "beforeSha256": "4AC70448299FEA2E6D03D87795F6689848E3E2B6BDC9881B95D435CEBC6CAFAA",
+    "afterSha256": "D4B32E186DD44927C554337EF232CCF70DB5673C209536C1AC502BC3C4FC1ABC",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11B.docx",
+    "beforeSha256": "F346921A1C5E7E270FDF178EC0AFD6B640E05989CDB69611092786B4148815E5",
+    "afterSha256": "D4B32E186DD44927C554337EF232CCF70DB5673C209536C1AC502BC3C4FC1ABC",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11C.docx",
+    "beforeSha256": "BAA76A03D813B299245997DB0D8C7F2CD5D0361CF0CB17B255DDD3A021132EC5",
+    "afterSha256": "291D6B511E2742DC525DB624CAF9929660989DBCBE1A49E7DF35FD98EF8BB02F",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11C.docx",
+    "beforeSha256": "5B70AD6943DE9D7AA28E9A84A4A433A3FBB5A09C63AD59473BE3E9966CE787BB",
+    "afterSha256": "291D6B511E2742DC525DB624CAF9929660989DBCBE1A49E7DF35FD98EF8BB02F",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11D.docx",
+    "beforeSha256": "3AFD4C1D6DA791725A3BE98014CEED90F17AA5362328A0BF0894BB9DAE450E49",
+    "afterSha256": "A5F7568D70C3D2FA503268D683EF9338521684EA7F9D87DFFE2EB9F7F2B8CDE5",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11D.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11D.docx",
+    "beforeSha256": "8103C95A5458FC5C97A5667D5A3E78417D9E1484C2E1D7F0E767D1BBA28AC1DA",
+    "afterSha256": "A5F7568D70C3D2FA503268D683EF9338521684EA7F9D87DFFE2EB9F7F2B8CDE5",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11D.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11E.docx",
+    "beforeSha256": "AAE1E3D091AF455F37A281016B09AFBAB52B2B8FBB22772461B1A5F95704BBD6",
+    "afterSha256": "C1D6B53C107E8741975EB6FF98F409776B46DF6946BCFE381DA7A35FC9055841",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-11E.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11E.docx",
+    "beforeSha256": "EC34A5F8CADD466920CC360C06C3285E6E91C48BE7A4A5986DCAEF0643FE85CA",
+    "afterSha256": "C1D6B53C107E8741975EB6FF98F409776B46DF6946BCFE381DA7A35FC9055841",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-11E.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-12.docx",
+    "beforeSha256": "13339AB8BD9F0EE3512A2217A4C022DDC322F6B336E4EDFA363E7614E699D23C",
+    "afterSha256": "F0F0D2D0D9618406B17290E85055C1E8934815038CF022088081C408BC2D6922",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-12.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-12.docx",
+    "beforeSha256": "E3B9B177B335CBA7B5D4AAA65CF3972192AD95480481C240AC5F6D085CAE101B",
+    "afterSha256": "F0F0D2D0D9618406B17290E85055C1E8934815038CF022088081C408BC2D6922",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-12.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-13.docx",
+    "beforeSha256": "96778E420BC11B5D6225D52761E713A5463B6DF687D527F407D3D0D7D2B2CA70",
+    "afterSha256": "FBDD9E9AA9D545A2DD4D23CEF7FA84618D2C6E89671AEEC624DFEB3DC428F863",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-13.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-13.docx",
+    "beforeSha256": "78F1DE9FA8A814BFB4CA87143D9DDD390D4FE174ADD29423FCAF688E800810DF",
+    "afterSha256": "FBDD9E9AA9D545A2DD4D23CEF7FA84618D2C6E89671AEEC624DFEB3DC428F863",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-13.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14.docx",
+    "beforeSha256": "5BE54E887762D16716865EBCAAFCD9D8BE92D776810A86D90F3B90BEBE85E974",
+    "afterSha256": "C7EE28755AE32CF49EA96538D76AC694EF8B1B14389855E7A6F5DC5033700BED",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14.docx",
+    "beforeSha256": "B9A8E3C4B4637C0ABBB116E3A10D0C8C0E7ABC2D8E64337E9E96261C0A49DCEF",
+    "afterSha256": "C7EE28755AE32CF49EA96538D76AC694EF8B1B14389855E7A6F5DC5033700BED",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14B.docx",
+    "beforeSha256": "D7825876034FF73E6B52645BB908A631AC5070B8B81E7D777E2CDFB3AACC4A79",
+    "afterSha256": "F37F7D7464356A1541A71F8FDF4E31E3B8CFCCCF56856B9B72AEB2CF39384CFC",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14B.docx",
+    "beforeSha256": "DDADE1AAFDCA43DF6F0E1FABF778A32D0D94FF5A904DC2A38D63A804FF89D5CC",
+    "afterSha256": "F37F7D7464356A1541A71F8FDF4E31E3B8CFCCCF56856B9B72AEB2CF39384CFC",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14C.docx",
+    "beforeSha256": "9291ECA357EA0B598C1B8131572035557F07665500F731E84D4BED73945D0492",
+    "afterSha256": "87C1D72D3312245F67D9BD70732AF2BB95D7D4B24BA897477E36D878B5139081",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14C.docx",
+    "beforeSha256": "910203BBFC51F3C1F97BC2FF8B771BD620F74E2CF8C0E12A4272BD301E8C4DF9",
+    "afterSha256": "87C1D72D3312245F67D9BD70732AF2BB95D7D4B24BA897477E36D878B5139081",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14D.docx",
+    "beforeSha256": "C988F8C8517C0F3D73B8708E5043E26F307705EEF007907130CE145C10F95D8B",
+    "afterSha256": "27B7DF38DD669090242DB899FCC548B4D7796F05B35018C4A87623901428C3AE",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14D.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14D.docx",
+    "beforeSha256": "7162B388346E1265C8FAECB5933291CD9C3D723E8E5803C47CE401BF43E11973",
+    "afterSha256": "27B7DF38DD669090242DB899FCC548B4D7796F05B35018C4A87623901428C3AE",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14D.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14E.docx",
+    "beforeSha256": "19B96DF3704011F665A882D3C139D7964FB9801AFC83A41C73EFA4D46447A9BA",
+    "afterSha256": "53A1CE68EF001E77BC969142D22FED0D13CE727D3DFCC50673C360C28EC01AFF",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-14E.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14E.docx",
+    "beforeSha256": "DD31DFDAF15D2412CE45E673F90921C4271A4CFEA521C898791E1E4E0D148F8F",
+    "afterSha256": "53A1CE68EF001E77BC969142D22FED0D13CE727D3DFCC50673C360C28EC01AFF",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-14E.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-15.docx",
+    "beforeSha256": "B0905AD56967454665479FBCFAB2242B20775914133E7170C49AFB685D148B81",
+    "afterSha256": "1D2CBA2FE33F25E3143ABDF24729A7B2F5083E4CAF6BAED0A4F0BB018BEF7E4A",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-15.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-15.docx",
+    "beforeSha256": "0163782ADDDC31437B15F43E445C563D7E4EA19E282976C3F08D7EFCE5484CEA",
+    "afterSha256": "1D2CBA2FE33F25E3143ABDF24729A7B2F5083E4CAF6BAED0A4F0BB018BEF7E4A",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-15.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-17.docx",
+    "beforeSha256": "E64113A9478C5FA6A842F031A6B9682CC9143BBF0255B102DDD14D939A655E2C",
+    "afterSha256": "BCD7327DBD52E03232ECAFEA2B6490BFA367D3C43C5827197F59C249E22906EE",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-17.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-17.docx",
+    "beforeSha256": "5596A76BBB25CE441BAB5DAEE04996334CDE2345329E9A4BE7535E598DD4B65B",
+    "afterSha256": "BCD7327DBD52E03232ECAFEA2B6490BFA367D3C43C5827197F59C249E22906EE",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-17.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-18.docx",
+    "beforeSha256": "9C31C544A44CC5D62C5001D858DC4F8C5BDD173798E366ED6F5F487185670009",
+    "afterSha256": "13E0AFDE9B2A38F059561451A3A8CB037DB96DFDF6A638C31DB4D5A43A6E4518",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-18.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-18.docx",
+    "beforeSha256": "B2EF0B5F0E3955A000BFD3D34EFD4D555540D94D4C32C995A5066DC283694D57",
+    "afterSha256": "13E0AFDE9B2A38F059561451A3A8CB037DB96DFDF6A638C31DB4D5A43A6E4518",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-18.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-19.docx",
+    "beforeSha256": "273BD799B9BBDB7E4F84823494026EA2AEDCC5216CBA5087F4607EA9F1AA5AF9",
+    "afterSha256": "E43C2C56E94CAF00AEC4281135FFEF587C7EBCACB916C5451FA307E5ED4F254F",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-19.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-19.docx",
+    "beforeSha256": "660C6C1228187A566A6EEFDFA58161FBE7434CB11F352D33F91F5E5F79DA0F49",
+    "afterSha256": "E43C2C56E94CAF00AEC4281135FFEF587C7EBCACB916C5451FA307E5ED4F254F",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-19.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-20.docx",
+    "beforeSha256": "82B3ED92307E9F1876A437DE880D33E923A6071DBF2F65D8149DCF4C9B51C0E5",
+    "afterSha256": "8DAE486E6EDC6D76DC82A227828DBADE1360769460B7341A1E4FBDE897C097C8",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-20.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-20.docx",
+    "beforeSha256": "302C1E28BDBF5980DBD4596C2B56C481B7D49DA28A0030E9EC8B7B231F5A7D97",
+    "afterSha256": "8DAE486E6EDC6D76DC82A227828DBADE1360769460B7341A1E4FBDE897C097C8",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-20.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-20B.docx",
+    "beforeSha256": "34861A5D03D72360F49C90D923C1D1B5BD9B4AEF02CB3FBB9738DD0000B109F1",
+    "afterSha256": "F8AC872E41E4DA79F40C40AF7F486B255EB95EF036887BAD246130FE72C6B923",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-20B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-20B.docx",
+    "beforeSha256": "B0BE6B60725E9D9F3A452342FB21E4F92EA7C8EB76D9731FB31880D89D61C2A1",
+    "afterSha256": "F8AC872E41E4DA79F40C40AF7F486B255EB95EF036887BAD246130FE72C6B923",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-20B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-20C.docx",
+    "beforeSha256": "7FCD2790E8C1CF73C0E596CBBA08889C04AA3AB4954026C2A5F21911A01F2382",
+    "afterSha256": "D6079D1F4F46E2D396381C9C177254A50BFB8A9AF85BCC2AFD89EAB680928DBC",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-20C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-20C.docx",
+    "beforeSha256": "88F6057B543FB9FC254125A359102C3E2FED98B469279F4FEB25786C9B7A88CB",
+    "afterSha256": "D6079D1F4F46E2D396381C9C177254A50BFB8A9AF85BCC2AFD89EAB680928DBC",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-20C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21.docx",
+    "beforeSha256": "6FB9711A2CE1A8A0FFE3C12CF1CCF37572B19522340A0DEE4F2CDD798C13218F",
+    "afterSha256": "A0C594AFAE34BEADB213B1743F9E9FDF22E438938C87B00BAE4034C5B8495C42",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21.docx",
+    "beforeSha256": "2753C3E9C3B7CF5C999EB0BD44FD73640511B41CE22F0A8948FD0B96CAA145DE",
+    "afterSha256": "A0C594AFAE34BEADB213B1743F9E9FDF22E438938C87B00BAE4034C5B8495C42",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21B.docx",
+    "beforeSha256": "5C9D3D3BF3900603E53B17615712FB991F1912CE00C6B1759E4E4F4C76B0A0D7",
+    "afterSha256": "1C47938C7E1FBFE7363BEFE7763511E40699208027CB7129F6E13322DC515425",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21B.docx",
+    "beforeSha256": "D352AE22CCEEA6571C8FCBE53761CD02E8BB261266B5002C51010E5FE9C7950B",
+    "afterSha256": "1C47938C7E1FBFE7363BEFE7763511E40699208027CB7129F6E13322DC515425",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21C.docx",
+    "beforeSha256": "99AD9671719A5200C5121256F2A0596BF0109786BA9942BA03540E345167C864",
+    "afterSha256": "E851AFF85118E0875DB0FA679B13FA121E780AB2CD28AD04D4B25542D97B1A04",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21C.docx",
+    "beforeSha256": "74FB186CEA0311644E69D58DBC3105E52EA59141434F5C2DE5B7D19975B6148F",
+    "afterSha256": "E851AFF85118E0875DB0FA679B13FA121E780AB2CD28AD04D4B25542D97B1A04",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21D.docx",
+    "beforeSha256": "1B86A50B12115F4F8D040942137B8E518DE5F00CA5D42027CC3F1E68A65279E2",
+    "afterSha256": "004314512426E51C48DE9F63DF9C3FBCB0B8073650F0DAC5E0658E529850D915",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21D.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21D.docx",
+    "beforeSha256": "998C7B3325BB03DCF711DC73695205074A163D8881582BCB2C6C126C36E9F480",
+    "afterSha256": "004314512426E51C48DE9F63DF9C3FBCB0B8073650F0DAC5E0658E529850D915",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21D.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21E.docx",
+    "beforeSha256": "07A389AF8E46E3DB4D5E36A23DAE06B2C7720DA15A5C1A7C0F74EE8EF06ECA20",
+    "afterSha256": "5F01630068096BA088E80BEA720CFE38EC8D8116352F77B9FD1ABB424E7FC57A",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-B-21E.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21E.docx",
+    "beforeSha256": "7AC9DAD45167192313E04756DFAA7877F23274A85FA1E2D609AC4025E2FCA39D",
+    "afterSha256": "5F01630068096BA088E80BEA720CFE38EC8D8116352F77B9FD1ABB424E7FC57A",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-B-21E.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-46.docx",
+    "beforeSha256": "4553C6E14A807BB7E57926495AED95487148502AC27BFC8DC7E98F1939FAC88B",
+    "afterSha256": "ED97405B8129A12C5D925AA17ABC50C72F2E482F0946E828BFAB0EA2CDF76E22",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-46.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-46.docx",
+    "beforeSha256": "8A4E6064CBC61A71BE994CD145C0DE79013B5EBF18FD9A011199FE89F51E622A",
+    "afterSha256": "ED97405B8129A12C5D925AA17ABC50C72F2E482F0946E828BFAB0EA2CDF76E22",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-46.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-47.docx",
+    "beforeSha256": "109D1AAC0B508CAE5C4E436B314E2166CDCCA98FCDDBFDEECF6F875AF10DD58E",
+    "afterSha256": "B00F111C4BB1598AB236992BDFD625F482D65A86841DA01562B8761A312C54A2",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-47.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-47.docx",
+    "beforeSha256": "9B71CB6CA6F589BDF3AE88CAE971BC63506563A3EDBB7D124B1764C8265A7F9E",
+    "afterSha256": "B00F111C4BB1598AB236992BDFD625F482D65A86841DA01562B8761A312C54A2",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-47.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-48.docx",
+    "beforeSha256": "8708B08B71A598FE942B666497E73195960314466BFA51FBBE6E271EF2B082A9",
+    "afterSha256": "24F0E7998C396632E32D807427DAE6EE6CB7B8F6B8FB4B1EDAD4C5273BFFACA5",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-48.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-48.docx",
+    "beforeSha256": "00275FAC5C9DBED46127741668DD7A2FCA9ACCCF22CD8EE19C92CCD1F7850439",
+    "afterSha256": "24F0E7998C396632E32D807427DAE6EE6CB7B8F6B8FB4B1EDAD4C5273BFFACA5",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-48.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-48B.docx",
+    "beforeSha256": "A6334BB949ACC1F8DF2780E81044DBD95FCF30404D3D9A3CBAEF40DFB4DA1625",
+    "afterSha256": "883E8F564D73FCD9DF2A3BD0E3D2ECF1B60760A03B9360381AB82610FB97A37B",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-48B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-48B.docx",
+    "beforeSha256": "2656AC8C777FCD893261FC146F1CBDDF19F4AA060C7B40C295F367B4A8725E72",
+    "afterSha256": "883E8F564D73FCD9DF2A3BD0E3D2ECF1B60760A03B9360381AB82610FB97A37B",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-48B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-49.docx",
+    "beforeSha256": "FB7FDF5276EE991EAC45E0D6627D8685C1DB83EFC7741577B42AFB0FBC6459DB",
+    "afterSha256": "7674ADC28842B17403987F453C9F708CB9A155700BFFF4FBB6C20C5338A5EE09",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-49.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-49.docx",
+    "beforeSha256": "AFD988AF3DF95705AF7D8787DBA3E6449BA17F0F907CA5DD32B06717A9955AC9",
+    "afterSha256": "7674ADC28842B17403987F453C9F708CB9A155700BFFF4FBB6C20C5338A5EE09",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-49.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-49B.docx",
+    "beforeSha256": "5D3760365107751D623B0707D948B106E4060C671767E2BFED7A942D31B0F362",
+    "afterSha256": "5F15C159CB4344FFDCF3B20F75D3E00C3BD665A5A66F961FE616EAEA89D376BF",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-49B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-49B.docx",
+    "beforeSha256": "45602E57062E350A076E336535458E5FC59A312CA7E8D472C0E30AE68710E5C5",
+    "afterSha256": "5F15C159CB4344FFDCF3B20F75D3E00C3BD665A5A66F961FE616EAEA89D376BF",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-49B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-49C.docx",
+    "beforeSha256": "FA198CDC3265D9B8644B50CADB2CFD52AD6C5A108FEA97EC0340BDBBDC0BA619",
+    "afterSha256": "4C4969808C117DC8E7B351D28A7C02EB4F40955BC53F643281CBE6FDF2EA3689",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-49C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-49C.docx",
+    "beforeSha256": "47609B181558F92D2488CA845D8106DA4FC1476D3B4A914B941E6BAA618ACA14",
+    "afterSha256": "4C4969808C117DC8E7B351D28A7C02EB4F40955BC53F643281CBE6FDF2EA3689",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-49C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-50.docx",
+    "beforeSha256": "791674C5F76836B2CBD054346B7A3D7E77BD4B076F82D9DD45F201A46C0EAC22",
+    "afterSha256": "0E502F71CA9C448B604A5297474B3EC503DFB6F7F573A51D55F39934F876A4DA",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-50.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-50.docx",
+    "beforeSha256": "8584163E4E664FC48FF88DCA8032233E11792711B702FF8A8695CB5EEBA8747C",
+    "afterSha256": "0E502F71CA9C448B604A5297474B3EC503DFB6F7F573A51D55F39934F876A4DA",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-50.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-51.docx",
+    "beforeSha256": "495A475DC75DC3CD95DC8F1DF1208EDEF78129EF5788F333E013C931F80A5510",
+    "afterSha256": "6488063C75AA95C063A51270059FFC494E879B154612445585FF5485AC96E910",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-51.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-51.docx",
+    "beforeSha256": "4686D4239126ED085CBEEF59679D0D4C7509F83B51430AD38D727F8941780C3F",
+    "afterSha256": "6488063C75AA95C063A51270059FFC494E879B154612445585FF5485AC96E910",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-51.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52.docx",
+    "beforeSha256": "190AC6EF9E10EA3C2AA71DF6E02CD071A52129F1D15F2DF976C5CECA2554797F",
+    "afterSha256": "894A4906ED3F78D07244BEDE03F090D67382952061C61DB5C22ABB9334E6BEAA",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52.docx",
+    "beforeSha256": "9CB66998565B9221E8C01F36D2CAE102C6D17F32F23ECC56DC7CA5D9B78FF27F",
+    "afterSha256": "894A4906ED3F78D07244BEDE03F090D67382952061C61DB5C22ABB9334E6BEAA",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52B.docx",
+    "beforeSha256": "23EDD2B743423D81E706B68780ED40624DE6163E9E59A95D289B157F451164E5",
+    "afterSha256": "DD8B20D11C4CDCE1D950769F9B6C81B5395C65C1ED6B7DE159A3F64C11C916D2",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52B.docx",
+    "beforeSha256": "283346CBEEB90F009B4E1ED2C195E1751509D8E469072A8C14CB468D36075729",
+    "afterSha256": "DD8B20D11C4CDCE1D950769F9B6C81B5395C65C1ED6B7DE159A3F64C11C916D2",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52C.docx",
+    "beforeSha256": "0668BDF891F41E7A428E603348DA7DD91DE151E94CD6BFCEE7EAA83FCBFD71DC",
+    "afterSha256": "CBCCE9659B4BBA39D6E31C94EFE415E3D12CB4EA6122D66004229318EDCC3274",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52C.docx",
+    "beforeSha256": "D600E2E32523D63C815F6E488BEEB883057DBC4162C94DC8EC1FE64169ED976A",
+    "afterSha256": "CBCCE9659B4BBA39D6E31C94EFE415E3D12CB4EA6122D66004229318EDCC3274",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52D.docx",
+    "beforeSha256": "778D2F2F560E5E5CCF3D33D51FB67CBCA1B0FEB7B555B0E30F0E9491DC2481F4",
+    "afterSha256": "2567910B3232D259BB078BF95D80AED3289E88D2F5594444F58242829CB560DF",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52D.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52D.docx",
+    "beforeSha256": "BE4208555584BA2E0F3780BFF75636C6BA367C3C070C9FB8C9D81A030C918B29",
+    "afterSha256": "2567910B3232D259BB078BF95D80AED3289E88D2F5594444F58242829CB560DF",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52D.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52E.docx",
+    "beforeSha256": "EB249AB624BA006AC2291700B6A54EDAFC28759347907ED05F00413FE90A577A",
+    "afterSha256": "3014E2C4CF0BE7C287B0E36A47EC1508F10BEADC1476DD9A3FEE42E98B3CE3E8",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52E.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52E.docx",
+    "beforeSha256": "D364E0698577573090E8ED59933BEA513B27BC7F0DD82B7297B085F899D9BB1B",
+    "afterSha256": "3014E2C4CF0BE7C287B0E36A47EC1508F10BEADC1476DD9A3FEE42E98B3CE3E8",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52E.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52F.docx",
+    "beforeSha256": "3EC79DD633E311B7508ED1688C1121D0E2331507B8B99FE9C84F6227397677FA",
+    "afterSha256": "BCF43761DFB4400378429DE5E057CCB6FA4C27172AC1DC6490AF375097BC29E0",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52F.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52F.docx",
+    "beforeSha256": "972346C942059C4D7C4FAF46484FDD850C306D312AE38EBFB266F3AF73BE8554",
+    "afterSha256": "BCF43761DFB4400378429DE5E057CCB6FA4C27172AC1DC6490AF375097BC29E0",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52F.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52G.docx",
+    "beforeSha256": "8CA6C6BFE04B57AFA7EEAD2A3EC962F84FF4B1BC81395436C8AE34D702C1D0F8",
+    "afterSha256": "2CCEBCF2355C610C25DCC1D40EC70B2DFFDD2296D3A0EFC5B82330D211C94336",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52G.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52G.docx",
+    "beforeSha256": "49F5BED3001C0EF815DA2166FD852AAEA4F7A5DEBCF8B40D25A36A7D418C8F16",
+    "afterSha256": "2CCEBCF2355C610C25DCC1D40EC70B2DFFDD2296D3A0EFC5B82330D211C94336",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52G.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52H.docx",
+    "beforeSha256": "40968386197BD1B46311F267D021FB70EA27C8C1B1919BD554502A3303270F0B",
+    "afterSha256": "64BA144D4D7EABAB4F4006B80865E488598F292949BDD7C865EAF377E09A5C3C",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52H.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52H.docx",
+    "beforeSha256": "CFB2FD09A9F878F2A7596685A6B39A3B16F554D4A52A226702E83A17F9548115",
+    "afterSha256": "64BA144D4D7EABAB4F4006B80865E488598F292949BDD7C865EAF377E09A5C3C",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52H.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52I.docx",
+    "beforeSha256": "FE716D9B344AACDF46EDD4FA36F902AEC3427790B3EB4C0708D16E7471BDCBEF",
+    "afterSha256": "6190F3BE704A0043104D66890944AEE56A9CCAF6BC685F783B33F09D232DBBB2",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52I.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52I.docx",
+    "beforeSha256": "3F56863880120A0D07DE76416A48DEDAA2DBF9FCA35A07677C3B16AF6B04E67F",
+    "afterSha256": "6190F3BE704A0043104D66890944AEE56A9CCAF6BC685F783B33F09D232DBBB2",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52I.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52J.docx",
+    "beforeSha256": "29E55383BB1428BDA3EFF4AE46B5FE8CF427FFD27A9A3565E31EB999DBEDB2D2",
+    "afterSha256": "C7719A400A04ACC223F9AB487F6D5406E8833F1E9E6390B574865D2A13DC2B70",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52J.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52J.docx",
+    "beforeSha256": "F9586640846495F868AC9807CD9B316C65B0D729CEAC0FEC74AD4458E98C4EB5",
+    "afterSha256": "C7719A400A04ACC223F9AB487F6D5406E8833F1E9E6390B574865D2A13DC2B70",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52J.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52K.docx",
+    "beforeSha256": "537B97508771F9FD7E7FF4A801C2FCA4248B1B665F4054F8CF6EAA1C3769F266",
+    "afterSha256": "312F3D2DEC6BB6F3540F6EBF8B2B80DD396D2B8B5A8A650E08C2D62A8B9860E7",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52K.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52K.docx",
+    "beforeSha256": "2418BCB0E7960C564F0CE909F6877C2EB338F16F7D980668342B6BC5DA917BA6",
+    "afterSha256": "312F3D2DEC6BB6F3540F6EBF8B2B80DD396D2B8B5A8A650E08C2D62A8B9860E7",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52K.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52L.docx",
+    "beforeSha256": "3F98CC71B922997A5436811F68F5F3DB2A158D698DED5E3C8BD06E20D9935D97",
+    "afterSha256": "AD0F6D1B054173497364A9EB8C94B1A63124F9F7FED1D10FC6AF646FB9EA3BB1",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52L.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52L.docx",
+    "beforeSha256": "3E113275FDB4B9590BEB728645D11D922955DE1043A58B6376057734AF22A540",
+    "afterSha256": "AD0F6D1B054173497364A9EB8C94B1A63124F9F7FED1D10FC6AF646FB9EA3BB1",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52L.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52M.docx",
+    "beforeSha256": "A8D1E50A69D43CC60EF5CCA1B2415A2074F204B6DC8E0B93F02D3AF42E777F60",
+    "afterSha256": "F1A45A82B7F2CD6464EB12A95A5BA51954807600DBDE175DC65D73F258C7C0D3",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52M.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52M.docx",
+    "beforeSha256": "60891EBF202B3176E5D2626E91A804BB489B8E39923548FADD156DFD7BAA7382",
+    "afterSha256": "F1A45A82B7F2CD6464EB12A95A5BA51954807600DBDE175DC65D73F258C7C0D3",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52M.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52N.docx",
+    "beforeSha256": "138099D9A99E43D897E8B4D4832A9EBB48C6DC4508FE4ACBE720F758ACC62B06",
+    "afterSha256": "90D5F889F4821FD19B3164FD615569B55EA162A69B25D7233FDE42784217D560",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52N.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52N.docx",
+    "beforeSha256": "7B429C1EFD53E0A3B418B7166BBA8F6C8E1F536266FA5CD00A0D1BE20992463D",
+    "afterSha256": "90D5F889F4821FD19B3164FD615569B55EA162A69B25D7233FDE42784217D560",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52N.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52O.docx",
+    "beforeSha256": "FBEA909F6B7D2C916F65A6E59CC89062547F2EE4551EBFB0E3E49ABD2A8B9DE5",
+    "afterSha256": "3FD1CF15715AD51D0977CF008074D8C8A831925C6574F84D123D2FF1A2BE306E",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52O.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52O.docx",
+    "beforeSha256": "BE20EBE0AF2D375D851AB2BB64806708BB73A0A0AC448C12C4349E14191E94E7",
+    "afterSha256": "3FD1CF15715AD51D0977CF008074D8C8A831925C6574F84D123D2FF1A2BE306E",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52O.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52P.docx",
+    "beforeSha256": "1694FC498E2759ED754CFB140B4D7BBCB67A41F4DBE25810423A0826BA704198",
+    "afterSha256": "E6B4A6F4F5FF648B4866FD9FB15BE67B833C369EB63244DDD7CB846F2774E49E",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52P.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52P.docx",
+    "beforeSha256": "AA596231BF7F87A3B23A13112BE9AE87A049555D57A0128868CFAEFFE6C03921",
+    "afterSha256": "E6B4A6F4F5FF648B4866FD9FB15BE67B833C369EB63244DDD7CB846F2774E49E",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52P.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52Q.docx",
+    "beforeSha256": "1759513891E6ECECC4E450557FBA0C5B5082AEED90B2B47A2E1AFEBBF9E0E8CF",
+    "afterSha256": "7FF3EE5371034D07AA6D79C219ECB61ABB98FD7F04437AF5F5F306F083F33E7F",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52Q.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52Q.docx",
+    "beforeSha256": "2D515F56CF8740A7F9E3F9B2FCFD177AB122F61547B7BF03B19E1F4A4DF3D2CB",
+    "afterSha256": "7FF3EE5371034D07AA6D79C219ECB61ABB98FD7F04437AF5F5F306F083F33E7F",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52Q.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52R.docx",
+    "beforeSha256": "5DE635BA96CE6CCCD63D13861396257909D182C3E35583FE22FFDFAD8DC5B4F2",
+    "afterSha256": "EAB13A0AC09368830BA858F467D47585886F66C30D1FECEC36799C9817A376DB",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52R.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52R.docx",
+    "beforeSha256": "9963C7C0B4599A6F3EBD55CE070A4ED15B00F82A87D170F7F51FB652A8F95348",
+    "afterSha256": "EAB13A0AC09368830BA858F467D47585886F66C30D1FECEC36799C9817A376DB",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52R.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52S.docx",
+    "beforeSha256": "0BFA6BD6097616AC13EB80453F6F9D94B11E19F8C6DEE6DBE53457EECA92BAE3",
+    "afterSha256": "108160FCC3907DC41378BD08AEF0A4B4F7C8BAA4D8ACB0F18CDBAC1D5AEFEABD",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52S.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52S.docx",
+    "beforeSha256": "E97867530A7D76A5126F7DACBC6FF08CF63530638F70C79E56ECA81618CFEF25",
+    "afterSha256": "108160FCC3907DC41378BD08AEF0A4B4F7C8BAA4D8ACB0F18CDBAC1D5AEFEABD",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52S.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52T.docx",
+    "beforeSha256": "8B2E824F1C6BAD7634FD5CC0861CF206C00C33C18379D3F2B2BDF68FCE4796EE",
+    "afterSha256": "B25794BDEFA7A6F14C6E340076697F8D6A3A2C910F90BBCE07CCEEAB7CAAA8E1",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52T.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52T.docx",
+    "beforeSha256": "A466C14A3D8B3C557756E5C9CFB9531863216232C9FE5D03D2D60A09499D55A5",
+    "afterSha256": "B25794BDEFA7A6F14C6E340076697F8D6A3A2C910F90BBCE07CCEEAB7CAAA8E1",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52T.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52U.docx",
+    "beforeSha256": "4B0B1573FA53B9BFAE0EE8B335EA75A3C862A61618383AA474A15870FA8F8AEA",
+    "afterSha256": "498FD5F3349C10EF6C17CB6470FB968BFDADE5BBBB47ACA084F6AFC7F9393A2C",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52U.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52U.docx",
+    "beforeSha256": "4FF35A553F060080A1A731E3BD32CA3D89AFC3395424068120F1C47609488CB7",
+    "afterSha256": "498FD5F3349C10EF6C17CB6470FB968BFDADE5BBBB47ACA084F6AFC7F9393A2C",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52U.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52V.docx",
+    "beforeSha256": "45097117D126D4C1935E83B207BB46EDD2545F2E5EE8B8B0020527EAEF69A695",
+    "afterSha256": "C46AEC19E3D7EE42314D8ACE8D3BDC3BEE8BF866E43EA17702D27DA24F7C7B74",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52V.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52V.docx",
+    "beforeSha256": "FB9433174012955C59489D6F59AF7DA4649E19BD1FCB694C5FC7967977FC0738",
+    "afterSha256": "C46AEC19E3D7EE42314D8ACE8D3BDC3BEE8BF866E43EA17702D27DA24F7C7B74",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52V.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52W.docx",
+    "beforeSha256": "3374C13D336FF41A895A65C0A7E7A5C95BE941FED7861E5C0EE565D3E3B1E446",
+    "afterSha256": "9D0F76B309460D01D36994FB10C43E82EC3A57DBF9E0A668BB1EBD618D032873",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52W.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52W.docx",
+    "beforeSha256": "E86064FDEE3A38C4CD9CCC0EE9ACB4232FDABA4885014CA24448F72E4C581204",
+    "afterSha256": "9D0F76B309460D01D36994FB10C43E82EC3A57DBF9E0A668BB1EBD618D032873",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52W.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52X.docx",
+    "beforeSha256": "C08430C601E8E5158F1F21964FCCB866BD653073B5C73E2431CDD5E4774DFA8B",
+    "afterSha256": "87DF613D5D46CF59909DF503F9D2D736207E5234B5F7FFCC5BA3D0E291AFECF7",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52X.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52X.docx",
+    "beforeSha256": "997705FF3CE546F0D4A2E7E54ACBFE4A6B26B74040EAA012E8845D2B124071DB",
+    "afterSha256": "87DF613D5D46CF59909DF503F9D2D736207E5234B5F7FFCC5BA3D0E291AFECF7",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52X.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52Y.docx",
+    "beforeSha256": "868AF0640BE7BB38C59103C3EBF0B1CC708E76BB52885A68244D39365514441B",
+    "afterSha256": "9BD0B64870D85B48F3781CE6479A7A2F4AFE4EBEDFBC3BA0482C09399FB34F2F",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52Y.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52Y.docx",
+    "beforeSha256": "3F4B0672365DDC3116B90DD2C1834183ED9C86E76FFB8F7E15319ED3A9B87249",
+    "afterSha256": "9BD0B64870D85B48F3781CE6479A7A2F4AFE4EBEDFBC3BA0482C09399FB34F2F",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52Y.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52Z.docx",
+    "beforeSha256": "5E503A145A9CD05A0782A9AB6E6BC46C69D53C16A28334F90EA2469D5F454193",
+    "afterSha256": "FDCD4B49BE8E70FFF71834C5CDED6B5919A168E8EF994B23C8CF183E0A0A7A15",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-52Z.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52Z.docx",
+    "beforeSha256": "8FCFCDE5599B7C849292E7566EB108BFD8A17ED04DC45B709D9DB49C88360BD5",
+    "afterSha256": "FDCD4B49BE8E70FFF71834C5CDED6B5919A168E8EF994B23C8CF183E0A0A7A15",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-52Z.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-53.docx",
+    "beforeSha256": "161C7C17BFBF7D0ABD13E28D43375BA9CDF93DF7945C5F63D562D474F21BA1FC",
+    "afterSha256": "3A697D8EBAB9C1751DB6A71C2A51038660B71BB4658D690B74E3DAF2B2D0C4AD",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-53.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-53.docx",
+    "beforeSha256": "60501F1DD34B6553B840004FA04E5FFCE9E565F055BEBBB8252711AE8037291C",
+    "afterSha256": "3A697D8EBAB9C1751DB6A71C2A51038660B71BB4658D690B74E3DAF2B2D0C4AD",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-53.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-53B.docx",
+    "beforeSha256": "5CE0E10FD6E6CAE60B3358795A037B5ADD5ACB3C08E63368BB2B7B708A02B317",
+    "afterSha256": "C71A98C610AABA9D02CF5F3847B848A49AAA9B5B9C6470B916CAF45196CEB883",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-53B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-53B.docx",
+    "beforeSha256": "B82C95CD91474C55DCF548CB71ED2F50B543D1EB570EF20E513D20BA22A17D15",
+    "afterSha256": "C71A98C610AABA9D02CF5F3847B848A49AAA9B5B9C6470B916CAF45196CEB883",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-53B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-53C.docx",
+    "beforeSha256": "E5C35BECEBF71AA89712DB5D0FA2C2BF0B865C0CB8CF8554F81B98ACD9B6CE2C",
+    "afterSha256": "053A3A1A94A90DFE813F782387E8D41E9EA39E1D39B74D758E3F196182169563",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-53C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-53C.docx",
+    "beforeSha256": "8A513A5390B6C26FD19733E23FB8ECA314B6B30F50A4237BD494FBF18F1C8E35",
+    "afterSha256": "053A3A1A94A90DFE813F782387E8D41E9EA39E1D39B74D758E3F196182169563",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-53C.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-54.docx",
+    "beforeSha256": "EC9ED78D245E2F9DE38A65F8A1037BBFA750BA9B50FA39C9240CE14608C6D6A9",
+    "afterSha256": "FBB4EC4805DAADB63395AC27CDB3C9CF94CF19B918F147BA85CF360605B68494",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-54.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-54.docx",
+    "beforeSha256": "E3B3CF5BDB6FC63CF5072749ABBBA25C159548D59BA0850C5C5B0E725EE4AC5B",
+    "afterSha256": "FBB4EC4805DAADB63395AC27CDB3C9CF94CF19B918F147BA85CF360605B68494",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-54.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-54B.docx",
+    "beforeSha256": "721E75FF4C88FE2029E84EE3E32F6E338541AC680B4638146705F6334FA28B69",
+    "afterSha256": "6D44C4E1F8D48C782A43AEF0FC3D511C979D695DB2D5B7C9577464669164A156",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-54B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-54B.docx",
+    "beforeSha256": "9793729200394C6C19EE00313AA4E9ACFA41F713B1684D8892CBEDBD15A5999A",
+    "afterSha256": "6D44C4E1F8D48C782A43AEF0FC3D511C979D695DB2D5B7C9577464669164A156",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-54B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-55.docx",
+    "beforeSha256": "1329462B976E0FC491112EE4EA734DC621D5192A736E76C16E9900005D6E3FC3",
+    "afterSha256": "EE95A1C90D64CFECE291DEFB1155C3B2355EFF570D1A3CC0F256CC588AA9EAE4",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-55.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-55.docx",
+    "beforeSha256": "5D4FDB2F6ABECEAE75D261736613C4F960646AFD37E6335F1896BFB0DA437DC8",
+    "afterSha256": "EE95A1C90D64CFECE291DEFB1155C3B2355EFF570D1A3CC0F256CC588AA9EAE4",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-55.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-56.docx",
+    "beforeSha256": "9A2D3046D94EE6E5C30DEAAD3087E15D96B257B72B2FD1429420B12426ACC3BC",
+    "afterSha256": "BB2AB21C5937221EC4FACA430CBF302A32B08483AEA215832DF480FC5AC7E438",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-56.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-56.docx",
+    "beforeSha256": "5EF62BF9028CBBFBEA1FC34DE5BEED631A6FB2B5BAFBC9817FD8C84F196482F6",
+    "afterSha256": "BB2AB21C5937221EC4FACA430CBF302A32B08483AEA215832DF480FC5AC7E438",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-56.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-57.docx",
+    "beforeSha256": "26BF9B7D429B7400913E489CC711B1ADC483BD11DBBDE9B261B111B351F187A4",
+    "afterSha256": "61F6BFC20BB2904466F7E92EC734C6A3FA451C31201366EC4A943A45DB15898E",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-57.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-57.docx",
+    "beforeSha256": "A914936A5439D93F14044D3F86ACFC351C729E8F3F360E6CC9E609000D9A01D7",
+    "afterSha256": "61F6BFC20BB2904466F7E92EC734C6A3FA451C31201366EC4A943A45DB15898E",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-57.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-58.docx",
+    "beforeSha256": "1521EFFF913684FA66F08C65672BCA0C7D43958489D6D295744852D5AD2DBEE3",
+    "afterSha256": "3CF58E08739C27E50E6A63BC0D785FACE945DE9F4C5D5A37266F3B4F600F2EA2",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-58.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-58.docx",
+    "beforeSha256": "D9B3631139965F96451526182781CB4E85C3E1BB081EB01BD2022B5C255D26C4",
+    "afterSha256": "3CF58E08739C27E50E6A63BC0D785FACE945DE9F4C5D5A37266F3B4F600F2EA2",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-58.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-58B.docx",
+    "beforeSha256": "6D74C081A841D41C3016D3CD337613B446E9B958E67F66C60FC1B17F444A6AE2",
+    "afterSha256": "7A5C48A913F733DC582E3417556622FD498047F6E357C33101F1DD0198389F4E",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-58B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-58B.docx",
+    "beforeSha256": "9C360D83490E3E872BC46CCA77E9BB3231C27A702D492B31BC586DB82D5F5759",
+    "afterSha256": "7A5C48A913F733DC582E3417556622FD498047F6E357C33101F1DD0198389F4E",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-58B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-59.docx",
+    "beforeSha256": "2E1DBE6AD793DC118C4F7B4E7BB3F9178A60E9871EB3B1052169DC0109330773",
+    "afterSha256": "70A0D753B5CEE4731D8C409791BA7D7A1CD65E6C08E06069B06B0F52012FEC20",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-59.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-59.docx",
+    "beforeSha256": "55F8E71B5F6DFC8B59BB3A6940F0AF1C447C6942B8E7BD6AE8E1C4163EFE1935",
+    "afterSha256": "70A0D753B5CEE4731D8C409791BA7D7A1CD65E6C08E06069B06B0F52012FEC20",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-59.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-59B.docx",
+    "beforeSha256": "13926ED5D9F9A3A282753083F93EBA37B60914364AF0F5FF652F57D6DCF4CE0D",
+    "afterSha256": "7F82173A037EEAF416C19C5AF252B2062F263186A5AEEC2E64876D53F9752D73",
+    "backup": "docs\\english_grammar\\applied_manuscripts\\E-GR-D-59B.docx.bak_20261101a"
+  },
+  {
+    "path": "docs\\english_grammar\\server_content\\docx\\E-GR-D-59B.docx",
+    "beforeSha256": "AF4CD84AC4FF955663217E86081027AB4ED7C96D7D7DDB3CE080042EF0FE12BF",
+    "afterSha256": "7F82173A037EEAF416C19C5AF252B2062F263186A5AEEC2E64876D53F9752D73",
+    "backup": "docs\\english_grammar\\server_content\\docx\\E-GR-D-59B.docx.bak_20261101a"
+  }
+]

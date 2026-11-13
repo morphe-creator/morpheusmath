@@ -1,0 +1,280 @@
+{
+ "figureId": "FG-IENR-03",
+ "canvas": [
+  1600,
+  1251
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "선풍기",
+   "x": 0.18,
+   "y": 0.2422,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양 전지",
+   "x": 0.5,
+   "y": 0.2422,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "휴대전화 충전",
+   "x": 0.82,
+   "y": 0.2422,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "손전등",
+   "x": 0.18,
+   "y": 0.4948,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "스피커",
+   "x": 0.5,
+   "y": 0.4948,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수력 발전소",
+   "x": 0.82,
+   "y": 0.4948,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사례",
+   "x": 0.1422,
+   "y": 0.5874,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전환 전",
+   "x": 0.46,
+   "y": 0.5874,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전환 후",
+   "x": 0.8178,
+   "y": 0.5874,
+   "size": 0.02558,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "선풍기",
+   "x": 0.1422,
+   "y": 0.6478,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.46,
+   "y": 0.6478,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동 에너지",
+   "x": 0.8178,
+   "y": 0.6478,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양 전지",
+   "x": 0.1422,
+   "y": 0.7082,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지",
+   "x": 0.46,
+   "y": 0.7082,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.8178,
+   "y": 0.7082,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "휴대전화 충전",
+   "x": 0.1422,
+   "y": 0.7687,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.46,
+   "y": 0.7687,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화학 에너지",
+   "x": 0.8178,
+   "y": 0.7687,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "손전등",
+   "x": 0.1422,
+   "y": 0.8291,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화학 에너지 → 전기 에너지",
+   "x": 0.46,
+   "y": 0.8291,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지",
+   "x": 0.8178,
+   "y": 0.8291,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "스피커",
+   "x": 0.1422,
+   "y": 0.8895,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.46,
+   "y": 0.8895,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소리 에너지",
+   "x": 0.8178,
+   "y": 0.8895,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수력 발전소",
+   "x": 0.1422,
+   "y": 0.95,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흐르는 물의 운동 에너지",
+   "x": 0.46,
+   "y": 0.95,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.8178,
+   "y": 0.95,
+   "size": 0.02558,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

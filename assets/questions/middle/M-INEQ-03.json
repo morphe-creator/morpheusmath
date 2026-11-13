@@ -1,0 +1,264 @@
+{
+  "id": "M-INEQ-03",
+  "grade": "middle",
+  "title": "양변에 더하기·빼기",
+  "sGradeSeconds": 6.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "x + 1 > −9의 해는?\n1. x > −10\n2. x < −10\n3. x > −8\n4. x ≤ −10",
+      "answer": "1",
+      "explanation": "정답: x > −10\n양변에서 1을 빼면 x > −10이야."
+    },
+    {
+      "question": "x + 2 > −7의 해는?\n1. x > −9\n2. x < −9\n3. x > −5\n4. x ≤ −9",
+      "answer": "1",
+      "explanation": "정답: x > −9\n양변에서 2를 빼면 x > −9야."
+    },
+    {
+      "question": "x + 3 > −5의 해는?\n1. x > −8\n2. x < −8\n3. x > −2\n4. x ≤ −8",
+      "answer": "1",
+      "explanation": "정답: x > −8\n양변에서 3을 빼면 x > −8이야."
+    },
+    {
+      "question": "x + 4 > −3의 해는?\n1. x > −7\n2. x < −7\n3. x > 1\n4. x ≤ −7",
+      "answer": "1",
+      "explanation": "정답: x > −7\n양변에서 4를 빼면 x > −7이야."
+    },
+    {
+      "question": "x + 5 > −1의 해는?\n1. x > −6\n2. x < −6\n3. x > 4\n4. x ≤ −6",
+      "answer": "1",
+      "explanation": "정답: x > −6\n양변에서 5를 빼면 x > −6이야."
+    },
+    {
+      "question": "x + 6 > 1의 해는?\n1. x > −5\n2. x < −5\n3. x > 7\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\n양변에서 6을 빼면 x > −5야."
+    },
+    {
+      "question": "x + 7 > 3의 해는?\n1. x > −4\n2. x < −4\n3. x > 10\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\n양변에서 7을 빼면 x > −4야."
+    },
+    {
+      "question": "x + 8 > 5의 해는?\n1. x > −3\n2. x < −3\n3. x > 13\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\n양변에서 8을 빼면 x > −3이야."
+    },
+    {
+      "question": "x + 9 > 7의 해는?\n1. x > −2\n2. x < −2\n3. x > 16\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\n양변에서 9를 빼면 x > −2야."
+    },
+    {
+      "question": "x + 1 > 0의 해는?\n1. x > −1\n2. x < −1\n3. x > 1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\n양변에서 1을 빼면 x > −1이야."
+    },
+    {
+      "question": "x + 2 > 2의 해는?\n1. x > 0\n2. x < 0\n3. x > 4\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\n양변에서 2를 빼면 x > 0이야."
+    },
+    {
+      "question": "x + 3 > 4의 해는?\n1. x > 1\n2. x < 1\n3. x > 7\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\n양변에서 3을 빼면 x > 1이야."
+    },
+    {
+      "question": "x + 4 > 6의 해는?\n1. x > 2\n2. x < 2\n3. x > 10\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\n양변에서 4를 빼면 x > 2야."
+    },
+    {
+      "question": "x + 5 > 8의 해는?\n1. x > 3\n2. x < 3\n3. x > 13\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\n양변에서 5를 빼면 x > 3이야."
+    },
+    {
+      "question": "x + 6 > 10의 해는?\n1. x > 4\n2. x < 4\n3. x > 16\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\n양변에서 6을 빼면 x > 4야."
+    },
+    {
+      "question": "x + 7 > 12의 해는?\n1. x > 5\n2. x < 5\n3. x > 19\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\n양변에서 7을 빼면 x > 5야."
+    },
+    {
+      "question": "x + 8 > 14의 해는?\n1. x > 6\n2. x < 6\n3. x > 22\n4. x ≤ 6",
+      "answer": "1",
+      "explanation": "정답: x > 6\n양변에서 8을 빼면 x > 6이야."
+    },
+    {
+      "question": "x + 9 > 16의 해는?\n1. x > 7\n2. x < 7\n3. x > 25\n4. x ≤ 7",
+      "answer": "1",
+      "explanation": "정답: x > 7\n양변에서 9를 빼면 x > 7이야."
+    },
+    {
+      "question": "x + 1 > 9의 해는?\n1. x > 8\n2. x < 8\n3. x > 10\n4. x ≤ 8",
+      "answer": "1",
+      "explanation": "정답: x > 8\n양변에서 1을 빼면 x > 8이야."
+    },
+    {
+      "question": "x + 2 > 11의 해는?\n1. x > 9\n2. x < 9\n3. x > 13\n4. x ≤ 9",
+      "answer": "1",
+      "explanation": "정답: x > 9\n양변에서 2를 빼면 x > 9야."
+    },
+    {
+      "question": "x + 3 > 13의 해는?\n1. x > 10\n2. x < 10\n3. x > 16\n4. x ≤ 10",
+      "answer": "1",
+      "explanation": "정답: x > 10\n양변에서 3을 빼면 x > 10이야."
+    },
+    {
+      "question": "x + 4 > 15의 해는?\n1. x > 11\n2. x < 11\n3. x > 19\n4. x ≤ 11",
+      "answer": "1",
+      "explanation": "정답: x > 11\n양변에서 4를 빼면 x > 11이야."
+    },
+    {
+      "question": "x + 5 > 17의 해는?\n1. x > 12\n2. x < 12\n3. x > 22\n4. x ≤ 12",
+      "answer": "1",
+      "explanation": "정답: x > 12\n양변에서 5를 빼면 x > 12야."
+    },
+    {
+      "question": "x + 6 > 19의 해는?\n1. x > 13\n2. x < 13\n3. x > 25\n4. x ≤ 13",
+      "answer": "1",
+      "explanation": "정답: x > 13\n양변에서 6을 빼면 x > 13이야."
+    },
+    {
+      "question": "x + 7 > 21의 해는?\n1. x > 14\n2. x < 14\n3. x > 28\n4. x ≤ 14",
+      "answer": "1",
+      "explanation": "정답: x > 14\n양변에서 7을 빼면 x > 14야."
+    },
+    {
+      "question": "x + 8 > 23의 해는?\n1. x > 15\n2. x < 15\n3. x > 31\n4. x ≤ 15",
+      "answer": "1",
+      "explanation": "정답: x > 15\n양변에서 8을 빼면 x > 15야."
+    },
+    {
+      "question": "x + 9 > 25의 해는?\n1. x > 16\n2. x < 16\n3. x > 34\n4. x ≤ 16",
+      "answer": "1",
+      "explanation": "정답: x > 16\n양변에서 9를 빼면 x > 16이야."
+    },
+    {
+      "question": "x + 1 > 18의 해는?\n1. x > 17\n2. x < 17\n3. x > 19\n4. x ≤ 17",
+      "answer": "1",
+      "explanation": "정답: x > 17\n양변에서 1을 빼면 x > 17이야."
+    },
+    {
+      "question": "x + 2 > 20의 해는?\n1. x > 18\n2. x < 18\n3. x > 22\n4. x ≤ 18",
+      "answer": "1",
+      "explanation": "정답: x > 18\n양변에서 2를 빼면 x > 18이야."
+    },
+    {
+      "question": "x + 3 > 22의 해는?\n1. x > 19\n2. x < 19\n3. x > 25\n4. x ≤ 19",
+      "answer": "1",
+      "explanation": "정답: x > 19\n양변에서 3을 빼면 x > 19야."
+    },
+    {
+      "question": "x + 4 > 24의 해는?\n1. x > 20\n2. x < 20\n3. x > 28\n4. x ≤ 20",
+      "answer": "1",
+      "explanation": "정답: x > 20\n양변에서 4를 빼면 x > 20이야."
+    },
+    {
+      "question": "x + 5 > 26의 해는?\n1. x > 21\n2. x < 21\n3. x > 31\n4. x ≤ 21",
+      "answer": "1",
+      "explanation": "정답: x > 21\n양변에서 5를 빼면 x > 21이야."
+    },
+    {
+      "question": "x + 6 > 28의 해는?\n1. x > 22\n2. x < 22\n3. x > 34\n4. x ≤ 22",
+      "answer": "1",
+      "explanation": "정답: x > 22\n양변에서 6을 빼면 x > 22야."
+    },
+    {
+      "question": "x + 7 > 30의 해는?\n1. x > 23\n2. x < 23\n3. x > 37\n4. x ≤ 23",
+      "answer": "1",
+      "explanation": "정답: x > 23\n양변에서 7을 빼면 x > 23이야."
+    },
+    {
+      "question": "x + 8 > 32의 해는?\n1. x > 24\n2. x < 24\n3. x > 40\n4. x ≤ 24",
+      "answer": "1",
+      "explanation": "정답: x > 24\n양변에서 8을 빼면 x > 24야."
+    },
+    {
+      "question": "x + 9 > 34의 해는?\n1. x > 25\n2. x < 25\n3. x > 43\n4. x ≤ 25",
+      "answer": "1",
+      "explanation": "정답: x > 25\n양변에서 9를 빼면 x > 25야."
+    },
+    {
+      "question": "x + 1 > 27의 해는?\n1. x > 26\n2. x < 26\n3. x > 28\n4. x ≤ 26",
+      "answer": "1",
+      "explanation": "정답: x > 26\n양변에서 1을 빼면 x > 26이야."
+    },
+    {
+      "question": "x + 2 > 29의 해는?\n1. x > 27\n2. x < 27\n3. x > 31\n4. x ≤ 27",
+      "answer": "1",
+      "explanation": "정답: x > 27\n양변에서 2를 빼면 x > 27이야."
+    },
+    {
+      "question": "x + 3 > 31의 해는?\n1. x > 28\n2. x < 28\n3. x > 34\n4. x ≤ 28",
+      "answer": "1",
+      "explanation": "정답: x > 28\n양변에서 3을 빼면 x > 28이야."
+    },
+    {
+      "question": "x + 4 > 33의 해는?\n1. x > 29\n2. x < 29\n3. x > 37\n4. x ≤ 29",
+      "answer": "1",
+      "explanation": "정답: x > 29\n양변에서 4를 빼면 x > 29야."
+    },
+    {
+      "question": "x + 5 > 35의 해는?\n1. x > 30\n2. x < 30\n3. x > 40\n4. x ≤ 30",
+      "answer": "1",
+      "explanation": "정답: x > 30\n양변에서 5를 빼면 x > 30이야."
+    },
+    {
+      "question": "x + 6 > 37의 해는?\n1. x > 31\n2. x < 31\n3. x > 43\n4. x ≤ 31",
+      "answer": "1",
+      "explanation": "정답: x > 31\n양변에서 6을 빼면 x > 31이야."
+    },
+    {
+      "question": "x + 7 > 39의 해는?\n1. x > 32\n2. x < 32\n3. x > 46\n4. x ≤ 32",
+      "answer": "1",
+      "explanation": "정답: x > 32\n양변에서 7을 빼면 x > 32야."
+    },
+    {
+      "question": "x + 8 > 41의 해는?\n1. x > 33\n2. x < 33\n3. x > 49\n4. x ≤ 33",
+      "answer": "1",
+      "explanation": "정답: x > 33\n양변에서 8을 빼면 x > 33이야."
+    },
+    {
+      "question": "x + 9 > 43의 해는?\n1. x > 34\n2. x < 34\n3. x > 52\n4. x ≤ 34",
+      "answer": "1",
+      "explanation": "정답: x > 34\n양변에서 9를 빼면 x > 34야."
+    },
+    {
+      "question": "x + 1 > 36의 해는?\n1. x > 35\n2. x < 35\n3. x > 37\n4. x ≤ 35",
+      "answer": "1",
+      "explanation": "정답: x > 35\n양변에서 1을 빼면 x > 35야."
+    },
+    {
+      "question": "x + 2 > 38의 해는?\n1. x > 36\n2. x < 36\n3. x > 40\n4. x ≤ 36",
+      "answer": "1",
+      "explanation": "정답: x > 36\n양변에서 2를 빼면 x > 36이야."
+    },
+    {
+      "question": "x + 3 > 40의 해는?\n1. x > 37\n2. x < 37\n3. x > 43\n4. x ≤ 37",
+      "answer": "1",
+      "explanation": "정답: x > 37\n양변에서 3을 빼면 x > 37이야."
+    },
+    {
+      "question": "x + 4 > 42의 해는?\n1. x > 38\n2. x < 38\n3. x > 46\n4. x ≤ 38",
+      "answer": "1",
+      "explanation": "정답: x > 38\n양변에서 4를 빼면 x > 38이야."
+    },
+    {
+      "question": "x + 5 > 44의 해는?\n1. x > 39\n2. x < 39\n3. x > 49\n4. x ≤ 39",
+      "answer": "1",
+      "explanation": "정답: x > 39\n양변에서 5를 빼면 x > 39야."
+    }
+  ]
+}

@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -ure 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ure",
+    "meaning_ko": "행위·결과·상태",
+    "note_ko": "-ure는 라틴어 어근 뒤에 붙어 행위·결과·상태를 나타내는 명사를 만듭니다. press→pressure(압력), cult→culture(문화), struct→structure(구조)처럼 동사·형용사 어근에서 추상적 결과나 상태를 나타내는 명사를 만들 때 씁니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ure",
+      "grade": "middle",
+      "name_ko": "-ure 접미어",
+      "name_en": "Suffix -ure",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "nature",
+          "ko": "자연",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Nature walks help students learn names of local plants.",
+          "example_ko": "자연 산책은 학생들이 지역 식물 이름을 배우는 데 도움이 된다."
+        },
+        {
+          "en": "culture",
+          "ko": "문화",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "School culture values kindness, teamwork, and honest effort.",
+          "example_ko": "학교 문화는 친절, 팀워크, 성실한 노력을 중시한다."
+        },
+        {
+          "en": "picture",
+          "ko": "그림",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "She drew a picture of the mountain behind our town.",
+          "example_ko": "그녀는 우리 마을 뒤 산의 그림을 그렸다."
+        },
+        {
+          "en": "future",
+          "ko": "미래",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Planning for the future starts with setting clear goals.",
+          "example_ko": "미래를 계획하는 것은 명확한 목표를 세우는 것에서 시작한다."
+        },
+        {
+          "en": "structure",
+          "ko": "구조",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The bridge structure was tested before it opened to traffic.",
+          "example_ko": "교량 구조는 교통이 개통되기 전에 시험되었다."
+        },
+        {
+          "en": "pressure",
+          "ko": "압력",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Peer pressure can make it hard to say no sometimes.",
+          "example_ko": "또래 압력은 때로 거절하기 어렵게 만들 수 있다."
+        },
+        {
+          "en": "pleasure",
+          "ko": "기쁨",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "It is a pleasure to welcome new students to our club.",
+          "example_ko": "새 학생들을 우리 동아리에 환영하는 것은 기쁜 일이다."
+        },
+        {
+          "en": "measure",
+          "ko": "측정",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Nurses measure temperature before giving basic first aid.",
+          "example_ko": "간호사는 기본 응급처치를 하기 전에 체온을 측정한다."
+        },
+        {
+          "en": "mixture",
+          "ko": "혼합물",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A mixture of sand and soil filled the classroom plant pots.",
+          "example_ko": "모래와 흙의 혼합물이 교실 화분을 채웠다."
+        },
+        {
+          "en": "failure",
+          "ko": "실패",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Failure in one test does not define your whole ability.",
+          "example_ko": "한 번의 시험 실패가 당신의 전체 능력을 규정하지 않는다."
+        },
+        {
+          "en": "exposure",
+          "ko": "노출",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Sun exposure increased after the long outdoor field trip.",
+          "example_ko": "긴 야외 현장 학습 후 햇빛 노출이 늘었다."
+        },
+        {
+          "en": "closure",
+          "ko": "폐쇄",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Road closure diverted buses around the construction zone.",
+          "example_ko": "도로 폐쇄로 버스가 공사 구역을 우회했다."
+        },
+        {
+          "en": "sculpture",
+          "ko": "조각",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The sculpture garden displays works by young local artists.",
+          "example_ko": "조각 정원은 지역 젊은 예술가들의 작품을 전시한다."
+        },
+        {
+          "en": "texture",
+          "ko": "질감",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The fabric texture felt rough compared with soft cotton.",
+          "example_ko": "그 천의 질감은 부드러운 면과 비교해 거칠게 느껴졌다."
+        },
+        {
+          "en": "fracture",
+          "ko": "골절",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The doctor checked the wrist fracture with a small X-ray.",
+          "example_ko": "의사는 작은 X-ray로 손목 골절을 확인했다."
+        },
+        {
+          "en": "moisture",
+          "ko": "습기",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Moisture in the soil helps seeds sprout during spring rains.",
+          "example_ko": "흙 속 습기는 봄비 동안 씨앗이 싹트는 데 도움이 된다."
+        },
+        {
+          "en": "departure",
+          "ko": "출발",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The departure gate filled with families saying quick goodbyes.",
+          "example_ko": "출발 게이트는 짧은 작별 인사를 나누는 가족들로 가득했다."
+        },
+        {
+          "en": "adventure",
+          "ko": "모험",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The camping trip became an adventure none of us will forget.",
+          "example_ko": "캠핑 여행은 우리 누구도 잊지 못할 모험이 되었다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "nature",
+            "ko": "자연",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "nat(태어나다) + ure(결과·상태) = 자연",
+            "parts": [
+              {
+                "form": "nat",
+                "role": "root",
+                "meaning_ko": "태어나다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과·상태"
+              }
+            ]
+          },
+          "mainExample": "Nature walks help students learn names of local plants.",
+          "example_ko": "자연 산책은 학생들이 지역 식물 이름을 배우는 데 도움이 된다.",
+          "synonyms": [
+            {
+              "en": "world",
+              "ko": "세계"
+            },
+            {
+              "en": "environment",
+              "ko": "환경"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "artifice",
+              "ko": "인공"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ walks help students learn names of local plants.",
+            "blank_form": "nature",
+            "example_ko": "자연 산책은 학생들이 지역 식물 이름을 배우는 데 도움이 된다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "nature",
+              "past": "nature"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "culture",
+            "ko": "문화",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "cult(재배하다) + ure(행위·결과) = 문화",
+            "parts": [
+              {
+                "form": "cult",
+                "role": "root",
+                "meaning_ko": "재배하다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "School culture values kindness, teamwork, and honest effort.",
+          "example_ko": "학교 문화는 친절, 팀워크, 성실한 노력을 중시한다.",
+          "synonyms": [
+            {
+              "en": "society",
+              "ko": "사회"
+            },
+            {
+              "en": "tradition",
+              "ko": "전통"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "barbarism",
+              "ko": "미개"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "School _____ values kindness, teamwork, and honest effort.",
+            "blank_form": "culture",
+            "example_ko": "학교 문화는 친절, 팀워크, 성실한 노력을 중시한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "culture",
+              "past": "culture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "picture",
+            "ko": "그림",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pict(그리다) + ure(결과) = 그림",
+            "parts": [
+              {
+                "form": "pict",
+                "role": "root",
+                "meaning_ko": "그리다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "She drew a picture of the mountain behind our town.",
+          "example_ko": "그녀는 우리 마을 뒤 산의 그림을 그렸다.",
+          "synonyms": [
+            {
+              "en": "image",
+              "ko": "이미지"
+            },
+            {
+              "en": "photo",
+              "ko": "사진"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reality",
+              "ko": "현실"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She drew a _____ of the mountain behind our town.",
+            "blank_form": "picture",
+            "example_ko": "그녀는 우리 마을 뒤 산의 그림을 그렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "picture",
+              "past": "picture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "future",
+            "ko": "미래",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "futur(앞으로) + ure(상태) = 미래",
+            "parts": [
+              {
+                "form": "futur",
+                "role": "root",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "상태"
+              }
+            ]
+          },
+          "mainExample": "Planning for the future starts with setting clear goals.",
+          "example_ko": "미래를 계획하는 것은 명확한 목표를 세우는 것에서 시작한다.",
+          "synonyms": [
+            {
+              "en": "tomorrow",
+              "ko": "내일"
+            },
+            {
+              "en": "prospect",
+              "ko": "전망"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "past",
+              "ko": "과거"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Planning for the _____ starts with setting clear goals.",
+            "blank_form": "future",
+            "example_ko": "미래를 계획하는 것은 명확한 목표를 세우는 것에서 시작한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "future",
+              "past": "future"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "structure",
+            "ko": "구조",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "struct(쌓다) + ure(결과) = 구조",
+            "parts": [
+              {
+                "form": "struct",
+                "role": "root",
+                "meaning_ko": "쌓다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "The bridge structure was tested before it opened to traffic.",
+          "example_ko": "교량 구조는 교통이 개통되기 전에 시험되었다.",
+          "synonyms": [
+            {
+              "en": "framework",
+              "ko": "골격"
+            },
+            {
+              "en": "form",
+              "ko": "형태"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "chaos",
+              "ko": "혼란"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The bridge _____ was tested before it opened to traffic.",
+            "blank_form": "structure",
+            "example_ko": "교량 구조는 교통이 개통되기 전에 시험되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "structure",
+              "past": "structure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pressure",
+            "ko": "압력",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "press(누르다) + ure(결과) = 압력",
+            "parts": [
+              {
+                "form": "press",
+                "role": "root",
+                "meaning_ko": "누르다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "Peer pressure can make it hard to say no sometimes.",
+          "example_ko": "또래 압력은 때로 거절하기 어렵게 만들 수 있다.",
+          "synonyms": [
+            {
+              "en": "stress",
+              "ko": "스트레스"
+            },
+            {
+              "en": "force",
+              "ko": "힘"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ease",
+              "ko": "안락"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Peer _____ can make it hard to say no sometimes.",
+            "blank_form": "pressure",
+            "example_ko": "또래 압력은 때로 거절하기 어렵게 만들 수 있다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pressure",
+              "past": "pressure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pleasure",
+            "ko": "기쁨",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pleas(기쁘게 하다) + ure(결과) = 기쁨",
+            "parts": [
+              {
+                "form": "pleas",
+                "role": "root",
+                "meaning_ko": "기쁘게 하다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "It is a pleasure to welcome new students to our club.",
+          "example_ko": "새 학생들을 우리 동아리에 환영하는 것은 기쁜 일이다.",
+          "synonyms": [
+            {
+              "en": "joy",
+              "ko": "기쁨"
+            },
+            {
+              "en": "delight",
+              "ko": "즐거움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pain",
+              "ko": "고통"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is a _____ to welcome new students to our club.",
+            "blank_form": "pleasure",
+            "example_ko": "새 학생들을 우리 동아리에 환영하는 것은 기쁜 일이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pleasure",
+              "past": "pleasure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "measure",
+            "ko": "측정",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "meas(재다) + ure(행위·결과) = 측정",
+            "parts": [
+              {
+                "form": "meas",
+                "role": "root",
+                "meaning_ko": "재다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "Nurses measure temperature before giving basic first aid.",
+          "example_ko": "간호사는 기본 응급처치를 하기 전에 체온을 측정한다.",
+          "synonyms": [
+            {
+              "en": "amount",
+              "ko": "양"
+            },
+            {
+              "en": "step",
+              "ko": "조치"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "guess",
+              "ko": "추측"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Nurses _____ temperature before giving basic first aid.",
+            "blank_form": "measure",
+            "example_ko": "간호사는 기본 응급처치를 하기 전에 체온을 측정한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "measure",
+              "past": "measure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mixture",
+            "ko": "혼합물",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mix(섞다) + ure(결과) = 혼합물",
+            "parts": [
+              {
+                "form": "mix",
+                "role": "root",
+                "meaning_ko": "섞다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "A mixture of sand and soil filled the classroom plant pots.",
+          "example_ko": "모래와 흙의 혼합물이 교실 화분을 채웠다.",
+          "synonyms": [
+            {
+              "en": "blend",
+              "ko": "혼합"
+            },
+            {
+              "en": "compound",
+              "ko": "화합물"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "purity",
+              "ko": "순수"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ of sand and soil filled the classroom plant pots.",
+            "blank_form": "mixture",
+            "example_ko": "모래와 흙의 혼합물이 교실 화분을 채웠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mixture",
+              "past": "mixture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "failure",
+            "ko": "실패",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fail(실패하다) + ure(결과) = 실패",
+            "parts": [
+              {
+                "form": "fail",
+                "role": "root",
+                "meaning_ko": "실패하다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "Failure in one test does not define your whole ability.",
+          "example_ko": "한 번의 시험 실패가 당신의 전체 능력을 규정하지 않는다.",
+          "synonyms": [
+            {
+              "en": "defeat",
+              "ko": "패배"
+            },
+            {
+              "en": "collapse",
+              "ko": "붕괴"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "success",
+              "ko": "성공"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ in one test does not define your whole ability.",
+            "blank_form": "failure",
+            "example_ko": "한 번의 시험 실패가 당신의 전체 능력을 규정하지 않는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "failure",
+              "past": "failure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "exposure",
+            "ko": "노출",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "expos(드러내다) + ure(행위·결과) = 노출",
+            "parts": [
+              {
+                "form": "expos",
+                "role": "root",
+                "meaning_ko": "드러내다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "Sun exposure increased after the long outdoor field trip.",
+          "example_ko": "긴 야외 현장 학습 후 햇빛 노출이 늘었다.",
+          "synonyms": [
+            {
+              "en": "disclosure",
+              "ko": "공개"
+            },
+            {
+              "en": "contact",
+              "ko": "접촉"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shelter",
+              "ko": "피난"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Sun _____ increased after the long outdoor field trip.",
+            "blank_form": "exposure",
+            "example_ko": "긴 야외 현장 학습 후 햇빛 노출이 늘었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "exposure",
+              "past": "exposure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "closure",
+            "ko": "폐쇄",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "clos(닫다) + ure(행위·결과) = 폐쇄",
+            "parts": [
+              {
+                "form": "clos",
+                "role": "root",
+                "meaning_ko": "닫다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "Road closure diverted buses around the construction zone.",
+          "example_ko": "도로 폐쇄로 버스가 공사 구역을 우회했다.",
+          "synonyms": [
+            {
+              "en": "shutdown",
+              "ko": "중단"
+            },
+            {
+              "en": "ending",
+              "ko": "종료"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "opening",
+              "ko": "개방"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Road _____ diverted buses around the construction zone.",
+            "blank_form": "closure",
+            "example_ko": "도로 폐쇄로 버스가 공사 구역을 우회했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "closure",
+              "past": "closure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sculpture",
+            "ko": "조각",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sculpt(조각하다) + ure(결과) = 조각",
+            "parts": [
+              {
+                "form": "sculpt",
+                "role": "root",
+                "meaning_ko": "조각하다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "The sculpture garden displays works by young local artists.",
+          "example_ko": "조각 정원은 지역 젊은 예술가들의 작품을 전시한다.",
+          "synonyms": [
+            {
+              "en": "statue",
+              "ko": "조상"
+            },
+            {
+              "en": "carving",
+              "ko": "조각품"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "painting",
+              "ko": "그림"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ garden displays works by young local artists.",
+            "blank_form": "sculpture",
+            "example_ko": "조각 정원은 지역 젊은 예술가들의 작품을 전시한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sculpture",
+              "past": "sculpture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "texture",
+            "ko": "질감",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "text(짜다) + ure(결과) = 질감",
+            "parts": [
+              {
+                "form": "text",
+                "role": "root",
+                "meaning_ko": "짜다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "The fabric texture felt rough compared with soft cotton.",
+          "example_ko": "그 천의 질감은 부드러운 면과 비교해 거칠게 느껴졌다.",
+          "synonyms": [
+            {
+              "en": "feel",
+              "ko": "느낌"
+            },
+            {
+              "en": "surface",
+              "ko": "표면"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "smoothness",
+              "ko": "매끄러움"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The fabric _____ felt rough compared with soft cotton.",
+            "blank_form": "texture",
+            "example_ko": "그 천의 질감은 부드러운 면과 비교해 거칠게 느껴졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "texture",
+              "past": "texture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fracture",
+            "ko": "골절",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "fract(부수다) + ure(결과) = 골절",
+            "parts": [
+              {
+                "form": "fract",
+                "role": "root",
+                "meaning_ko": "부수다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "결과"
+              }
+            ]
+          },
+          "mainExample": "The doctor checked the wrist fracture with a small X-ray.",
+          "example_ko": "의사는 작은 X-ray로 손목 골절을 확인했다.",
+          "synonyms": [
+            {
+              "en": "break",
+              "ko": "파손"
+            },
+            {
+              "en": "crack",
+              "ko": "균열"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "wholeness",
+              "ko": "온전함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The doctor checked the wrist _____ with a small X-ray.",
+            "blank_form": "fracture",
+            "example_ko": "의사는 작은 X-ray로 손목 골절을 확인했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fracture",
+              "past": "fracture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "moisture",
+            "ko": "습기",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "moist(촉촉한) + ure(상태) = 습기",
+            "parts": [
+              {
+                "form": "moist",
+                "role": "root",
+                "meaning_ko": "촉촉한"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "상태"
+              }
+            ]
+          },
+          "mainExample": "Moisture in the soil helps seeds sprout during spring rains.",
+          "example_ko": "흙 속 습기는 봄비 동안 씨앗이 싹트는 데 도움이 된다.",
+          "synonyms": [
+            {
+              "en": "dampness",
+              "ko": "눅눅함"
+            },
+            {
+              "en": "humidity",
+              "ko": "습도"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dryness",
+              "ko": "건조"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ in the soil helps seeds sprout during spring rains.",
+            "blank_form": "moisture",
+            "example_ko": "흙 속 습기는 봄비 동안 씨앗이 싹트는 데 도움이 된다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "moisture",
+              "past": "moisture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "departure",
+            "ko": "출발",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "depart(떠나다) + ure(행위·결과) = 출발",
+            "parts": [
+              {
+                "form": "depart",
+                "role": "root",
+                "meaning_ko": "떠나다"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "The departure gate filled with families saying quick goodbyes.",
+          "example_ko": "출발 게이트는 짧은 작별 인사를 나누는 가족들로 가득했다.",
+          "synonyms": [
+            {
+              "en": "leaving",
+              "ko": "떠남"
+            },
+            {
+              "en": "exit",
+              "ko": "퇴장"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "arrival",
+              "ko": "도착"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ gate filled with families saying quick goodbyes.",
+            "blank_form": "departure",
+            "example_ko": "출발 게이트는 짧은 작별 인사를 나누는 가족들로 가득했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "departure",
+              "past": "departure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "adventure",
+            "ko": "모험",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "advent(도래) + ure(행위·결과) = 모험",
+            "parts": [
+              {
+                "form": "advent",
+                "role": "root",
+                "meaning_ko": "도래, 도착"
+              },
+              {
+                "form": "ure",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "The camping trip became an adventure none of us will forget.",
+          "example_ko": "캠핑 여행은 우리 누구도 잊지 못할 모험이 되었다.",
+          "synonyms": [
+            {
+              "en": "journey",
+              "ko": "여정"
+            },
+            {
+              "en": "quest",
+              "ko": "탐험"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "routine",
+              "ko": "일상"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The camping trip became an _____ none of us will forget.",
+            "blank_form": "adventure",
+            "example_ko": "캠핑 여행은 우리 누구도 잊지 못할 모험이 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "adventure",
+              "past": "adventure"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

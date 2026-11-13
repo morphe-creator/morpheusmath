@@ -1,0 +1,518 @@
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:google_sign_in/google_sign_in.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:morpheusmath/core/constants/google_oauth_config.dart';
+import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/account_entitlement_guard.dart';
+import 'package:morpheusmath/features/social/data/progress_ownership.dart';
+import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
+import 'package:morpheusmath/core/services/google_sign_in_diagnosis.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+final googleAuthServiceProvider = Provider<GoogleAuthService>(
+  (ref) => GoogleAuthService(ref.watch(sharedPreferencesProvider)),
+);
+
+/// 현재 로그인된 Google 계정 스냅샷 (UI 갱신용).
+final googleAccountProvider = Provider<GoogleAccountSnapshot?>((ref) {
+  return ref.watch(googleAuthServiceProvider).currentAccount;
+});
+
+/// Google 계정 연동.
+///
+/// Firebase 설정 시 [FirebaseAuth] 에도 로그인하여 Firestore 동기화·친구 기능을 켭니다.
+/// 미설정 시 로컬 prefs 표시만 (기존 동작).
+class GoogleAuthService {
+  GoogleAuthService(this._prefs);
+
+  final SharedPreferences _prefs;
+
+  /// Play 서명·GMS 실패가 생성자에서 앱을 죽이지 않도록 지연 생성.
+  GoogleSignIn? _googleSignIn;
+
+  GoogleSignIn? _client() {
+    final existing = _googleSignIn;
+    if (existing != null) return existing;
+    try {
+      final created = GoogleSignIn(
+        scopes: const ['email', 'profile'],
+        serverClientId: GoogleOAuthConfig.serverClientId,
+      );
+      _googleSignIn = created;
+      return created;
+    } catch (e, st) {
+      debugPrint('GoogleAuthService._client failed: $e\n$st');
+      return null;
+    }
+  }
+
+  GoogleAccountSnapshot? get currentAccount {
+    // Firebase uid 우선
+    if (FirebaseBootstrap.isReady) {
+      final u = FirebaseAuth.instance.currentUser;
+      if (u != null) {
+        return GoogleAccountSnapshot(
+          id: u.uid,
+          email: u.email ?? _prefs.getString(StorageKeys.googleUserEmail) ?? '',
+          displayName:
+              u.displayName ??
+              _prefs.getString(StorageKeys.googleUserDisplayName) ??
+              u.email ??
+              '',
+          photoUrl:
+              u.photoURL ?? _prefs.getString(StorageKeys.googleUserPhotoUrl),
+        );
+      }
+    }
+    final id = _prefs.getString(StorageKeys.googleUserId);
+    if (id == null || id.isEmpty) return null;
+    return GoogleAccountSnapshot(
+      id: id,
+      email: _prefs.getString(StorageKeys.googleUserEmail) ?? '',
+      displayName: _prefs.getString(StorageKeys.googleUserDisplayName) ?? '',
+      photoUrl: _prefs.getString(StorageKeys.googleUserPhotoUrl),
+    );
+  }
+
+  bool get isSignedIn => currentAccount != null;
+
+  /// 앱 기동 시 silent 복원 시도.
+  Future<GoogleAccountSnapshot?> restoreSession() async {
+    try {
+      if (FirebaseBootstrap.isReady) {
+        final existing = FirebaseAuth.instance.currentUser;
+        if (existing != null) {
+          await _persistFirebase(existing);
+          return currentAccount;
+        }
+      }
+      final googleUser = await _client()?.signInSilently();
+      if (googleUser != null) {
+        await _linkFirebaseIfReady(googleUser);
+        await _persistGoogle(googleUser);
+        return currentAccount;
+      }
+      return currentAccount;
+    } catch (e, st) {
+      debugPrint('GoogleAuthService.restoreSession: $e\n$st');
+      return currentAccount;
+    }
+  }
+
+  Future<GoogleSignInResult> signIn() async {
+    try {
+      debugPrint('GoogleAuthService.signIn: starting Google Sign-In UI…');
+      final google = _client();
+      if (google == null) {
+        return GoogleSignInResult.failed(
+          failureStage: 'Google 계정 인증 / Android OAuth',
+          errorCode: 'CLIENT_INIT',
+          errorMessage: 'Google 로그인 클라이언트를 시작하지 못했습니다. Play 서비스와 네트워크를 확인하세요.',
+        );
+      }
+      final account = await google.signIn();
+      if (account == null) {
+        debugPrint('GoogleAuthService.signIn: canceled by user (account=null)');
+        return const GoogleSignInResult(success: false, canceled: true);
+      }
+      debugPrint(
+        'GoogleAuthService.signIn: google ok id=${account.id} email=${account.email}',
+      );
+      final linkError = await _linkFirebaseIfReady(account);
+      if (FirebaseBootstrap.isReady &&
+          FirebaseAuth.instance.currentUser == null) {
+        debugPrint(
+          'GoogleAuthService.signIn: Firebase ready but currentUser null after link'
+          ' detail=$linkError',
+        );
+        try {
+          await _client()?.signOut();
+        } catch (_) {}
+        await _clearPrefs();
+        return GoogleSignInResult.failed(
+          failureStage: 'Firebase 인증 연동',
+          errorCode: 'FIREBASE_AUTH',
+          errorMessage: linkError == null || linkError.isEmpty
+              ? 'Firebase 연동에 실패했습니다. 네트워크·google-services 설정을 확인한 뒤 다시 로그인해 주세요.'
+              : 'Firebase 연동 실패: $linkError',
+        );
+      }
+      await _persistGoogle(account);
+      final snap = currentAccount;
+      debugPrint(
+        'GoogleAuthService.signIn: SUCCESS display=${snap?.displayName} '
+        'uid=${snap?.id} firebaseReady=${FirebaseBootstrap.isReady}',
+      );
+      return GoogleSignInResult(success: true, account: snap);
+    } catch (e, st) {
+      debugPrint('GoogleAuthService.signIn: FAILED $e\n$st');
+      return GoogleSignInResult.fromCaught(
+        e,
+        st,
+        failureStage: 'Google 계정 인증 / Android OAuth',
+      );
+    }
+  }
+
+  Future<void> signOut() async {
+    // 이용권·진도·별을 계정 몫으로 보관한 뒤 게스트 진도를 되살린다.
+    await _releaseEntitlements();
+    await _releaseProgressToGuest();
+    try {
+      await _client()?.signOut();
+    } catch (e, st) {
+      debugPrint('GoogleAuthService.signOut google: $e\n$st');
+    }
+    if (FirebaseBootstrap.isReady) {
+      try {
+        await FirebaseAuth.instance.signOut();
+      } catch (e, st) {
+        debugPrint('GoogleAuthService.signOut firebase: $e\n$st');
+      }
+    }
+    await _clearPrefs();
+  }
+
+  Future<String?> _linkFirebaseIfReady(GoogleSignInAccount account) async {
+    if (!FirebaseBootstrap.isReady) {
+      debugPrint(
+        'GoogleAuthService._linkFirebaseIfReady: Firebase not ready — local only',
+      );
+      return 'Firebase가 아직 준비되지 않았습니다.';
+    }
+    try {
+      final auth = await account.authentication;
+      debugPrint(
+        'GoogleAuthService._linkFirebaseIfReady: idToken=${auth.idToken != null} '
+        'accessToken=${auth.accessToken != null}',
+      );
+      if (auth.idToken == null || auth.idToken!.trim().isEmpty) {
+        return 'Google idToken이 비어 있습니다. OAuth 웹 클라이언트(serverClientId)와 '
+            'SHA-1(google-services) 설정을 확인하세요.';
+      }
+      final credential = GoogleAuthProvider.credential(
+        accessToken: auth.accessToken,
+        idToken: auth.idToken,
+      );
+      final cred = await FirebaseAuth.instance.signInWithCredential(credential);
+      if (cred.user != null) {
+        debugPrint(
+          'GoogleAuthService._linkFirebaseIfReady: Firebase uid=${cred.user!.uid}',
+        );
+        await _persistFirebase(cred.user!);
+        return null;
+      }
+      return 'Firebase 사용자 생성이 비어 있습니다.';
+    } on FirebaseAuthException catch (e, st) {
+      debugPrint(
+        'GoogleAuthService._linkFirebaseIfReady: ${e.code} ${e.message}\n$st',
+      );
+      return 'Firebase Auth(${e.code}): ${e.message ?? e.code}';
+    } catch (e, st) {
+      debugPrint('GoogleAuthService._linkFirebaseIfReady: $e\n$st');
+      return e.toString();
+    }
+  }
+
+  Future<void> _persistGoogle(GoogleSignInAccount account) async {
+    // Firebase uid 가 있으면 그걸 id 로 저장
+    final uid = FirebaseBootstrap.isReady
+        ? FirebaseAuth.instance.currentUser?.uid
+        : null;
+    await _prefs.setString(StorageKeys.googleUserId, uid ?? account.id);
+    await _prefs.setString(StorageKeys.googleUserEmail, account.email);
+    await _prefs.setString(
+      StorageKeys.googleUserDisplayName,
+      account.displayName ?? account.email,
+    );
+    final photo = account.photoUrl;
+    if (photo != null && photo.isNotEmpty) {
+      await _prefs.setString(StorageKeys.googleUserPhotoUrl, photo);
+    } else {
+      await _prefs.remove(StorageKeys.googleUserPhotoUrl);
+    }
+  }
+
+  Future<void> _persistFirebase(User user) async {
+    await _prefs.setString(StorageKeys.googleUserId, user.uid);
+    await _prefs.setString(StorageKeys.googleUserEmail, user.email ?? '');
+    await _prefs.setString(
+      StorageKeys.googleUserDisplayName,
+      user.displayName ?? user.email ?? '학습자',
+    );
+    final photo = user.photoURL;
+    if (photo != null && photo.isNotEmpty) {
+      await _prefs.setString(StorageKeys.googleUserPhotoUrl, photo);
+    }
+  }
+
+  Future<void> _releaseProgressToGuest() async {
+    try {
+      await ProgressOwnership(_prefs).releaseToGuest();
+    } catch (e, st) {
+      debugPrint('GoogleAuthService._releaseProgressToGuest: $e\n$st');
+    }
+  }
+
+  /// 현재 계정의 이용권을 uid 몫으로 따로 보관하고 기기 전역 플래그를 비운다.
+  /// 보관분은 같은 계정으로 다시 로그인할 때 되살아나 미전송 구매 업로드도 이어진다.
+  Future<void> _releaseEntitlements({bool discard = false, String? uid}) async {
+    try {
+      final id =
+          uid ??
+          (FirebaseBootstrap.isReady
+              ? FirebaseAuth.instance.currentUser?.uid
+              : null) ??
+          _prefs.getString(StorageKeys.googleUserId);
+      await AccountEntitlementGuard.releaseOnSignOut(_prefs, id, discard: discard);
+    } catch (e, st) {
+      debugPrint('GoogleAuthService._releaseEntitlements: $e\n$st');
+    }
+  }
+
+  Future<void> _clearPrefs() async {
+    await _prefs.remove(StorageKeys.googleUserId);
+    await _prefs.remove(StorageKeys.googleUserEmail);
+    await _prefs.remove(StorageKeys.googleUserDisplayName);
+    await _prefs.remove(StorageKeys.googleUserPhotoUrl);
+  }
+
+  /// 계정 삭제용 로컬 캐시 (학습 점수·오답·지문은 유지).
+  Future<void> _clearAccountLocalCaches() async {
+    await _prefs.remove(StorageKeys.userInviteCodeCache);
+    await _prefs.remove(StorageKeys.claimedGiftMailIds);
+    await _prefs.remove(StorageKeys.progressLocalSnapshot);
+    await _prefs.remove(StorageKeys.progressLocalSnapshotAt);
+    await _prefs.remove(StorageKeys.starLedgerV1);
+    await _prefs.remove(StorageKeys.starSpendTotalsV1);
+    await _prefs.remove(StorageKeys.starSpendPendingV1);
+    await _prefs.remove(StorageKeys.starSpendEventsV1);
+    await _prefs.remove('star_grant_events_v1');
+    await _prefs.remove('star_spend_recent_v1');
+    await _prefs.remove(StorageKeys.lastStarSpendUploadAt);
+    await _prefs.remove(StorageKeys.starSpendCloudCacheV1);
+    await _prefs.remove(StorageKeys.starSpendCloudCacheAt);
+    await _prefs.remove(StorageKeys.customDisplayName);
+  }
+
+  /// 최근 로그인 재확인 — Google 로그인 UI + Firebase reauthenticate.
+  Future<GoogleSignInResult> reauthenticateWithGoogle() async {
+    try {
+      if (!FirebaseBootstrap.isReady) {
+        return const GoogleSignInResult(
+          success: false,
+          errorMessage: 'Firebase가 준비되지 않았습니다.',
+        );
+      }
+      // 신선한 자격 증명을 위해 Google 세션만 해제 후 다시 로그인
+      try {
+        await _client()?.signOut();
+      } catch (_) {}
+      final google = _client();
+      if (google == null) {
+        return const GoogleSignInResult(
+          success: false,
+          errorMessage: 'Google 로그인 클라이언트를 시작하지 못했습니다.',
+        );
+      }
+      final account = await google.signIn();
+      if (account == null) {
+        return const GoogleSignInResult(success: false, canceled: true);
+      }
+      final auth = await account.authentication;
+      final credential = GoogleAuthProvider.credential(
+        accessToken: auth.accessToken,
+        idToken: auth.idToken,
+      );
+      final user = FirebaseAuth.instance.currentUser;
+      if (user != null) {
+        await user.reauthenticateWithCredential(credential);
+        await _persistFirebase(user);
+      } else {
+        final cred = await FirebaseAuth.instance.signInWithCredential(
+          credential,
+        );
+        if (cred.user != null) {
+          await _persistFirebase(cred.user!);
+        }
+      }
+      await _persistGoogle(account);
+      return GoogleSignInResult(success: true, account: currentAccount);
+    } catch (e, st) {
+      debugPrint('GoogleAuthService.reauthenticateWithGoogle: $e\n$st');
+      return GoogleSignInResult.fromCaught(
+        e,
+        st,
+        failureStage: 'Google 계정 인증 / Android OAuth',
+      );
+    }
+  }
+
+  /// Firebase Auth 사용자 삭제. requires-recent-login 시 예외 전파.
+  Future<void> deleteFirebaseUser() async {
+    if (!FirebaseBootstrap.isReady) {
+      throw StateError('Firebase가 준비되지 않았습니다.');
+    }
+    final user = FirebaseAuth.instance.currentUser;
+    if (user == null) {
+      throw StateError('로그인된 사용자가 없습니다.');
+    }
+    await user.delete();
+  }
+
+  /// Play 준수 계정 삭제 오케스트레이션.
+  ///
+  /// [wipeCloud]에서 친구·우편·users/inviteIndex 등 Firestore 정리를 수행한 뒤
+  /// Auth 사용자를 삭제하고 로컬 Google/초대/선물/진도스냅샷 prefs만 지웁니다.
+  Future<AccountDeleteResult> deleteMyAccount({
+    required Future<void> Function() wipeCloud,
+  }) async {
+    if (!FirebaseBootstrap.isReady) {
+      return const AccountDeleteResult.failed('Firebase가 준비되지 않았습니다.');
+    }
+    var user = FirebaseAuth.instance.currentUser;
+    if (user == null) {
+      return const AccountDeleteResult.needsReauth();
+    }
+
+    final deletedUid = user.uid;
+    try {
+      await wipeCloud();
+    } catch (e, st) {
+      debugPrint('GoogleAuthService.deleteMyAccount wipeCloud: $e\n$st');
+      return AccountDeleteResult.failed('클라우드 데이터 삭제 실패: $e');
+    }
+
+    try {
+      await user.delete();
+    } on FirebaseAuthException catch (e) {
+      debugPrint(
+        'GoogleAuthService.deleteMyAccount delete: ${e.code} ${e.message}',
+      );
+      if (e.code == 'requires-recent-login') {
+        return const AccountDeleteResult.needsReauth();
+      }
+      return AccountDeleteResult.failed(e.message ?? e.code);
+    } catch (e, st) {
+      debugPrint('GoogleAuthService.deleteMyAccount delete: $e\n$st');
+      return AccountDeleteResult.failed(e.toString());
+    }
+
+    try {
+      await _client()?.signOut();
+    } catch (_) {}
+    try {
+      await FirebaseAuth.instance.signOut();
+    } catch (_) {}
+    await _clearPrefs();
+    await _clearAccountLocalCaches();
+    // 삭제된 계정의 이용권은 보관하지 않고 버린다.
+    await _releaseEntitlements(discard: true, uid: deletedUid);
+    return const AccountDeleteResult.success();
+  }
+}
+
+class GoogleAccountSnapshot {
+  const GoogleAccountSnapshot({
+    required this.id,
+    required this.email,
+    required this.displayName,
+    this.photoUrl,
+  });
+
+  final String id;
+  final String email;
+  final String displayName;
+  final String? photoUrl;
+
+  bool get isAdmin => AdminConfig.isAdminEmail(email);
+}
+
+class GoogleSignInResult {
+  const GoogleSignInResult({
+    required this.success,
+    this.account,
+    this.canceled = false,
+    this.errorMessage,
+    this.failureStage,
+    this.errorCode,
+    this.diagnosis,
+  });
+
+  factory GoogleSignInResult.failed({
+    required String failureStage,
+    required String errorCode,
+    required String errorMessage,
+  }) {
+    return GoogleSignInResult(
+      success: false,
+      failureStage: failureStage,
+      errorCode: errorCode,
+      errorMessage: errorMessage,
+      diagnosis: GoogleSignInDiagnosis.fromCodes(
+        errorCode: errorCode,
+        errorMessage: errorMessage,
+      ),
+    );
+  }
+
+  factory GoogleSignInResult.fromCaught(
+    Object error,
+    StackTrace stack, {
+    required String failureStage,
+  }) {
+    final diagnosis = GoogleSignInDiagnosis.fromError(error, stack);
+    final api = diagnosis.apiCode;
+    return GoogleSignInResult(
+      success: false,
+      failureStage: failureStage,
+      errorCode: api == null
+          ? (diagnosis.platformCode ?? 'GOOGLE_SIGN_IN_FAILED')
+          : 'ApiException: $api',
+      errorMessage: diagnosis.raw,
+      diagnosis: diagnosis,
+    );
+  }
+
+  final bool success;
+  final GoogleAccountSnapshot? account;
+  final bool canceled;
+  final String? errorMessage;
+  final String? failureStage;
+  final String? errorCode;
+  final GoogleSignInDiagnosis? diagnosis;
+
+  GoogleSignInDiagnosis get resolvedDiagnosis =>
+      diagnosis ??
+      GoogleSignInDiagnosis.fromCodes(
+        errorCode: errorCode,
+        errorMessage: errorMessage,
+        canceled: canceled,
+        success: success,
+      );
+}
+
+/// 계정 삭제 결과.
+class AccountDeleteResult {
+  const AccountDeleteResult._(this.status, [this.message]);
+
+  const AccountDeleteResult.success() : this._(AccountDeleteStatus.success);
+
+  const AccountDeleteResult.needsReauth()
+    : this._(AccountDeleteStatus.needsReauth);
+
+  const AccountDeleteResult.failed(String message)
+    : this._(AccountDeleteStatus.failed, message);
+
+  final AccountDeleteStatus status;
+  final String? message;
+
+  bool get isSuccess => status == AccountDeleteStatus.success;
+  bool get needsReauth => status == AccountDeleteStatus.needsReauth;
+  bool get isFailed => status == AccountDeleteStatus.failed;
+}
+
+enum AccountDeleteStatus { success, needsReauth, failed }

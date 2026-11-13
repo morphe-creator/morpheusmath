@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-CELL-04",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "적혈구",
+   "x": 0.3656,
+   "y": 0.085,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양",
+   "x": 0.3006,
+   "y": 0.1458,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가운데가 오목한\n납작한 원반",
+   "x": 0.2656,
+   "y": 0.2125,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.3119,
+   "y": 0.2958,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를\n운반해요",
+   "x": 0.2656,
+   "y": 0.3625,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신경 세포",
+   "x": 0.8531,
+   "y": 0.085,
+   "size": 0.0411,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양",
+   "x": 0.7881,
+   "y": 0.1458,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가늘고 긴\n돌기가 있어요",
+   "x": 0.7531,
+   "y": 0.2125,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.7994,
+   "y": 0.2958,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신호를\n전달해요",
+   "x": 0.7531,
+   "y": 0.3625,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "근육 세포",
+   "x": 0.3656,
+   "y": 0.5183,
+   "size": 0.0411,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양",
+   "x": 0.3006,
+   "y": 0.5792,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가늘고 길쭉한\n섬유 모양",
+   "x": 0.2656,
+   "y": 0.6458,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.3119,
+   "y": 0.7292,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수축·이완으로\n몸을 움직여요",
+   "x": 0.2656,
+   "y": 0.7958,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상피 세포",
+   "x": 0.8531,
+   "y": 0.5183,
+   "size": 0.0411,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양",
+   "x": 0.7881,
+   "y": 0.5792,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "납작하고 빈틈\n없이 붙어 있어요",
+   "x": 0.7531,
+   "y": 0.6458,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.7994,
+   "y": 0.7292,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "몸의 표면을\n덮어 보호해요",
+   "x": 0.7531,
+   "y": 0.7958,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양은 하는 일에 알맞아요",
+   "x": 0.5,
+   "y": 0.9375,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "H-MAT-10",
+  "grade": "high",
+  "title": "Lv10. 역행렬",
+  "sGradeSeconds": 10.0,
+  "defaultCount": 10,
+  "answerPrefix": "",
+  "symbols": [
+    "-"
+  ],
+  "multipleChoiceGridLayout": false,
+  "problems": [
+    {
+      "question": "A=( 3  2 )\n( -2  1 ) (det≠0) 일 때\n(AA⁻¹)의 네 수를 모두 더한 값은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nAA⁻¹ = I\nI=( 1  0 )\n( 0  1 )\n합 = 1+0+0+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  0 )\n( -2  4 ) (det≠0) 일 때\n(A⁻¹A)의 오른쪽 아래 수(2,2)는?",
+      "answer": "1",
+      "explanation": "【역행렬】\nA⁻¹A = I\nI의 오른쪽 아래 = 1\n(왼쪽 위·오른쪽 아래=1, 나머지=0)",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 0  -2 )\n( -3  4 ) (det≠0) 일 때\n(A⁻¹A)의 왼쪽 위+오른쪽 아래 합은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I → 1+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  2 )\n( 2  -3 ) (det≠0) 일 때\n(A⁻¹A)의 1행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 1행 (1, 0) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  0 )\n( 4  -1 ) (det≠0) 일 때\n(AA⁻¹)의 2행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 2행 (0, 1) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  1 )\n( -2  2 ) (det≠0) 일 때\n(AA⁻¹)의 오른쪽 위+왼쪽 아래 합은?",
+      "answer": "0",
+      "explanation": "【역행렬】\nI에서 그 두 칸은 0+0 = 0",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  1 )\n( 2  -1 ) (역행렬 존재) 에 대해\nA A⁻¹ 의 네 수 합은?",
+      "answer": "2",
+      "explanation": "A A⁻¹ = I → 합 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  3 )\n( -3  0 ) (det≠0) 일 때\n(AA⁻¹)의 네 수를 모두 더한 값은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nAA⁻¹ = I\nI=( 1  0 )\n( 0  1 )\n합 = 1+0+0+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 4  -2 )\n( -1  1 ) (det≠0) 일 때\n(AA⁻¹)의 오른쪽 아래 수(2,2)는?",
+      "answer": "1",
+      "explanation": "【역행렬】\nAA⁻¹ = I\nI의 오른쪽 아래 = 1\n(왼쪽 위·오른쪽 아래=1, 나머지=0)",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 4  -3 )\n( -4  4 ) (det≠0) 일 때\n(AA⁻¹)의 왼쪽 위+오른쪽 아래 합은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nAA⁻¹ = I → 1+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  0 )\n( 0  4 ) (det≠0) 일 때\n(A⁻¹A)의 1행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 1행 (1, 0) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 0  1 )\n( -1  -4 ) (det≠0) 일 때\n(AA⁻¹)의 2행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 2행 (0, 1) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -4  4 )\n( 2  3 ) (det≠0) 일 때\n(AA⁻¹)의 오른쪽 위+왼쪽 아래 합은?",
+      "answer": "0",
+      "explanation": "【역행렬】\nI에서 그 두 칸은 0+0 = 0",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  -4 )\n( 0  4 ) (역행렬 존재) 에 대해\nA A⁻¹ 의 네 수 합은?",
+      "answer": "2",
+      "explanation": "A A⁻¹ = I → 합 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 1  -3 )\n( -3  -4 ) (det≠0) 일 때\n(A⁻¹A)의 네 수를 모두 더한 값은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I\nI=( 1  0 )\n( 0  1 )\n합 = 1+0+0+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  -3 )\n( -3  -4 ) (det≠0) 일 때\n(A⁻¹A)의 왼쪽 위 수(1,1)는?",
+      "answer": "1",
+      "explanation": "【역행렬】\nA⁻¹A = I\nI의 왼쪽 위 = 1\n(왼쪽 위·오른쪽 아래=1, 나머지=0)",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 0  2 )\n( -4  -2 ) (det≠0) 일 때\n(A⁻¹A)의 왼쪽 위+오른쪽 아래 합은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I → 1+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  2 )\n( 4  2 ) (det≠0) 일 때\n(AA⁻¹)의 1행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 1행 (1, 0) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 3  4 )\n( 3  -4 ) (det≠0) 일 때\n(AA⁻¹)의 2행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 2행 (0, 1) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  -2 )\n( 0  -1 ) (det≠0) 일 때\n(A⁻¹A)의 오른쪽 위+왼쪽 아래 합은?",
+      "answer": "0",
+      "explanation": "【역행렬】\nI에서 그 두 칸은 0+0 = 0",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  4 )\n( 2  3 ) (역행렬 존재) 에 대해\nA A⁻¹ 의 네 수 합은?",
+      "answer": "2",
+      "explanation": "A A⁻¹ = I → 합 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 3  -2 )\n( 2  3 ) (det≠0) 일 때\n(A⁻¹A)의 네 수를 모두 더한 값은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I\nI=( 1  0 )\n( 0  1 )\n합 = 1+0+0+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 1  -3 )\n( 2  4 ) (det≠0) 일 때\n(A⁻¹A)의 왼쪽 위 수(1,1)는?",
+      "answer": "1",
+      "explanation": "【역행렬】\nA⁻¹A = I\nI의 왼쪽 위 = 1\n(왼쪽 위·오른쪽 아래=1, 나머지=0)",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -3  -1 )\n( -3  -2 ) (det≠0) 일 때\n(A⁻¹A)의 왼쪽 위+오른쪽 아래 합은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I → 1+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -3  -4 )\n( -2  -2 ) (det≠0) 일 때\n(AA⁻¹)의 1행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 1행 (1, 0) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -3  2 )\n( 3  4 ) (det≠0) 일 때\n(AA⁻¹)의 2행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 2행 (0, 1) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 3  -2 )\n( 3  4 ) (det≠0) 일 때\n(AA⁻¹)의 오른쪽 위+왼쪽 아래 합은?",
+      "answer": "0",
+      "explanation": "【역행렬】\nI에서 그 두 칸은 0+0 = 0",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -3  -4 )\n( 4  -2 ) (역행렬 존재) 에 대해\nA A⁻¹ 의 네 수 합은?",
+      "answer": "2",
+      "explanation": "A A⁻¹ = I → 합 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 0  -1 )\n( 2  -4 ) (det≠0) 일 때\n(AA⁻¹)의 네 수를 모두 더한 값은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nAA⁻¹ = I\nI=( 1  0 )\n( 0  1 )\n합 = 1+0+0+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  -3 )\n( -4  -4 ) (det≠0) 일 때\n(AA⁻¹)의 왼쪽 아래 수(2,1)는?",
+      "answer": "0",
+      "explanation": "【역행렬】\nAA⁻¹ = I\nI의 왼쪽 아래 = 0\n(왼쪽 위·오른쪽 아래=1, 나머지=0)",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 1  2 )\n( -1  -1 ) (det≠0) 일 때\n(A⁻¹A)의 왼쪽 위+오른쪽 아래 합은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I → 1+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -4  3 )\n( 0  2 ) (det≠0) 일 때\n(AA⁻¹)의 1행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 1행 (1, 0) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -3  -4 )\n( -1  -2 ) (det≠0) 일 때\n(A⁻¹A)의 2행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 2행 (0, 1) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -4  4 )\n( -4  1 ) (det≠0) 일 때\n(A⁻¹A)의 오른쪽 위+왼쪽 아래 합은?",
+      "answer": "0",
+      "explanation": "【역행렬】\nI에서 그 두 칸은 0+0 = 0",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -4  -1 )\n( 4  3 ) (역행렬 존재) 에 대해\nA A⁻¹ 의 네 수 합은?",
+      "answer": "2",
+      "explanation": "A A⁻¹ = I → 합 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  0 )\n( -3  4 ) (det≠0) 일 때\n(AA⁻¹)의 네 수를 모두 더한 값은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nAA⁻¹ = I\nI=( 1  0 )\n( 0  1 )\n합 = 1+0+0+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  -3 )\n( 1  2 ) (det≠0) 일 때\n(AA⁻¹)의 오른쪽 위 수(1,2)는?",
+      "answer": "0",
+      "explanation": "【역행렬】\nAA⁻¹ = I\nI의 오른쪽 위 = 0\n(왼쪽 위·오른쪽 아래=1, 나머지=0)",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 0  3 )\n( -4  4 ) (det≠0) 일 때\n(A⁻¹A)의 왼쪽 위+오른쪽 아래 합은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I → 1+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -3  -2 )\n( 3  3 ) (det≠0) 일 때\n(A⁻¹A)의 1행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 1행 (1, 0) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  1 )\n( 3  -1 ) (det≠0) 일 때\n(AA⁻¹)의 2행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 2행 (0, 1) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -3  4 )\n( 2  -4 ) (det≠0) 일 때\n(A⁻¹A)의 오른쪽 위+왼쪽 아래 합은?",
+      "answer": "0",
+      "explanation": "【역행렬】\nI에서 그 두 칸은 0+0 = 0",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 1  1 )\n( 2  -4 ) (역행렬 존재) 에 대해\nA A⁻¹ 의 네 수 합은?",
+      "answer": "2",
+      "explanation": "A A⁻¹ = I → 합 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -2  -2 )\n( -1  0 ) (det≠0) 일 때\n(AA⁻¹)의 네 수를 모두 더한 값은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nAA⁻¹ = I\nI=( 1  0 )\n( 0  1 )\n합 = 1+0+0+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -1  2 )\n( -4  4 ) (det≠0) 일 때\n(A⁻¹A)의 오른쪽 위 수(1,2)는?",
+      "answer": "0",
+      "explanation": "【역행렬】\nA⁻¹A = I\nI의 오른쪽 위 = 0\n(왼쪽 위·오른쪽 아래=1, 나머지=0)",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 0  -2 )\n( 1  -4 ) (det≠0) 일 때\n(A⁻¹A)의 왼쪽 위+오른쪽 아래 합은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I → 1+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  4 )\n( -3  4 ) (det≠0) 일 때\n(AA⁻¹)의 1행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 1행 (1, 0) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 3  -4 )\n( 1  -2 ) (det≠0) 일 때\n(AA⁻¹)의 2행 두 수의 합은?",
+      "answer": "1",
+      "explanation": "【역행렬】\nI의 2행 (0, 1) 합 = 1",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 2  -2 )\n( 0  -2 ) (det≠0) 일 때\n(A⁻¹A)의 오른쪽 위+왼쪽 아래 합은?",
+      "answer": "0",
+      "explanation": "【역행렬】\nI에서 그 두 칸은 0+0 = 0",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( -4  -1 )\n( 2  2 ) (역행렬 존재) 에 대해\nA A⁻¹ 의 네 수 합은?",
+      "answer": "2",
+      "explanation": "A A⁻¹ = I → 합 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    },
+    {
+      "question": "A=( 3  3 )\n( -3  0 ) (det≠0) 일 때\n(A⁻¹A)의 네 수를 모두 더한 값은?",
+      "answer": "2",
+      "explanation": "【역행렬】\nA⁻¹A = I\nI=( 1  0 )\n( 0  1 )\n합 = 1+0+0+1 = 2",
+      "hint": "A A⁻¹ = A⁻¹ A = I. 결과는 단위행렬 I의 수를 읽으면 됩니다."
+    }
+  ],
+  "note": "주관식(필기·키패드). 숫자 답 입력."
+}

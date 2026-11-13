@@ -1,0 +1,569 @@
+{
+  "id": "E-GR-B-21E-T",
+  "familyId": "E-GR-B-21E",
+  "titleKo": "42 to부정사5",
+  "subtitleKo": "숙어적 표현 · 자주 함께 쓰이는 to부정사 구조",
+  "goalKo": "too … to, enough to, in order to/so as to, be ready/willing/likely/sure to, be about to를 앞 의미와 to V의 관계로 읽습니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "to부정사가 형용사·부사·상태 표현과 자주 결합해 익숙한 의미 구조를 만든다는 점을 이해합니다.",
+        "too … to V와 enough to V가 정도와 가능·불가능을 어떻게 연결하는지 이해합니다.",
+        "in order to V와 so as to V가 목적을 더 분명하게 나타내는 표현임을 이해합니다.",
+        "be ready to / be willing to / be likely to / be sure to에서 앞의 상태·판단과 to V의 관계를 이해합니다.",
+        "be about to V가 어떤 행동이 막 일어나려는 가까운 시점을 나타냄을 이해합니다.",
+        "한 줄 정리 : 숙어적 표현도 결국 앞의 형용사·부사·상태 표현과 to V가 자주 결합해 굳어진 관계입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "to부정사는 특정 형용사·부사·상태 표현과 자주 함께 쓰입니다. 학교 문법에서는 이런 구조를 숙어적 표현으로 묶어 배우기도 합니다. 하지만 뜻을 통째로 암기하기보다 앞부분이 어떤 의미를 만들고, to V가 어떤 행동을 연결하는지 보면 훨씬 이해하기 쉽습니다.",
+        "<<He is too tired to walk.>>  →  그는 너무 피곤해서 걸을 수 없다. too tired라는 지나친 정도가 walk를 어렵게 만듭니다.",
+        "<<She is old enough to drive.>>  →  그녀는 운전할 수 있을 만큼 충분히 나이가 들었다.",
+        "<<She is ready to leave.>>  →  그녀는 떠날 준비가 되어 있다. ready라는 상태가 to leave라는 행동과 연결됩니다.",
+        "한 줄 정리 : 숙어적 표현 = 앞의 의미 + to V의 행동 관계."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. too … to V · 너무 ~해서 V할 수 없다",
+      "paragraphs": [
+        "too는 필요한 정도를 넘어서거나 지나친 상태를 나타냅니다. 뒤의 to V는 그 결과 하기 어려워지거나 불가능해지는 행동을 보여 줍니다.",
+        "<<He is too tired to walk.>>  →  피곤한 정도가 너무 커서 걷기 어렵습니다.",
+        "<<The box is too heavy to carry.>>  →  무게가 지나쳐 carry가 어렵습니다.",
+        "<<The water is too hot to drink.>>  →  뜨거운 정도가 drink를 어렵게 만듭니다.",
+        "too 자체가 ‘할 수 없다’라는 뜻은 아닙니다. ‘정도가 지나치다’는 의미가 to V와 연결되면서 자연스럽게 불가능·곤란의 의미가 만들어집니다.",
+        "한 줄 정리 : too … to V = 정도가 지나쳐 V의 실현을 어렵게 만드는 관계."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 형용사/부사 + enough to V",
+      "paragraphs": [
+        "enough는 어떤 행동이 가능해지는 데 필요한 정도에 도달했음을 나타냅니다. 그래서 too … to V와 반대 방향의 이미지를 만들 수 있습니다.",
+        "<<She is old enough to drive.>>  →  나이의 정도가 운전 가능한 기준에 도달했습니다.",
+        "<<He is strong enough to lift the box.>>  →  힘의 정도가 lift를 가능하게 합니다.",
+        "<<She spoke slowly enough to be understood.>>  →  말하는 속도가 이해될 수 있는 정도에 맞았습니다.",
+        "too tired to walk는 정도가 지나쳐 행동이 어렵고, strong enough to lift it은 필요한 정도에 도달해 행동이 가능합니다.",
+        "한 줄 정리 : too는 기준을 지나쳐 행동이 어려워지고, enough는 필요한 기준에 도달해 행동이 가능해집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. in order to V / so as to V · 목적을 더 분명하게",
+      "paragraphs": [
+        "기본 to부정사만으로도 목적을 나타낼 수 있지만, in order to V와 so as to V는 ‘~하기 위해’라는 목적을 더 분명하게 표현합니다.",
+        "<<I left early to catch the bus.>>  →  기본 목적의 to부정사입니다.",
+        "<<I left early in order to catch the bus.>>  →  목적 관계를 더 분명하게 드러냅니다.",
+        "<<She spoke quietly so as not to wake the baby.>>  →  so as not to V는 부정 목적입니다.",
+        "부정 목적은 in order not to V, so as not to V처럼 not을 to V 앞에 두는 형태가 일반적입니다.",
+        "한 줄 정리 : in order to / so as to는 목적의 to부정사를 더 분명하게 나타냅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. be + 형용사 + to V · 상태·의지·가능성과 연결",
+      "paragraphs": [
+        "일부 형용사는 be동사와 함께 상태나 판단을 나타내고, 뒤의 to V가 그 상태가 향하는 행동을 구체적으로 보여 줍니다.",
+        "be ready to V: <<We are ready to start.>>  →  시작할 준비가 되어 있다.",
+        "be willing to V: <<She is willing to help.>>  →  기꺼이 도우려고 한다.",
+        "be likely to V: <<It is likely to rain tonight.>>  →  오늘 밤 비가 올 가능성이 높다.",
+        "be sure to V: <<He is sure to come.>> 틀림없이 올 것이다. / <<Be sure to lock the door.>> 반드시 문을 잠가라.",
+        "한 줄 정리 : be + 형용사 + to V에서는 형용사의 상태·판단이 to V의 행동과 연결됩니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. be about to V · 막 V하려고 하다",
+      "paragraphs": [
+        "be about to V는 어떤 행동이 아주 가까운 시점에 일어나려는 상태를 나타냅니다. 일반적인 미래보다 ‘막 ~하려는 참’이라는 임박한 이미지가 강합니다.",
+        "<<The train is about to leave.>>  →  기차가 막 출발하려고 한다. 출발 직전의 상태입니다.",
+        "<<I was about to call you.>>  →  나는 막 너에게 전화하려던 참이었다.",
+        "<<The game is about to begin.>>  →  경기가 막 시작하려고 한다.",
+        "한 줄 정리 : be about to V = V가 바로 일어나기 직전의 상태."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "판단 순서",
+      "paragraphs": [
+        "① to V 앞에 too / enough / in order / so as / be + 형용사 / be about 같은 표현이 있는지 확인합니다.",
+        "② 앞부분이 정도, 목적, 준비, 의지, 가능성, 확신, 임박 중 무엇을 나타내는지 봅니다.",
+        "③ to V가 그 앞의 의미와 어떤 행동 관계를 만드는지 확인합니다.",
+        "④ 부정 목적이라면 in order not to / so as not to의 형태를 확인합니다.",
+        "⑤ 문장 전체를 자연스러운 한국어로 연결합니다.",
+        "한 줄 정리 : 앞 표현의 의미 → to V와의 관계 → 전체 문장의 자연스러운 의미 순서로 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · too / enough",
+      "paragraphs": [
+        "지나친 정도와 필요한 정도를 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21e-a1",
+          "prompt": "의미로 가장 알맞은 것은?",
+          "sentence": "He is too tired to walk.",
+          "options": [
+            "그는 너무 피곤해서 걸을 수 없다",
+            "그는 걸을 만큼 충분히 피곤하다",
+            "그는 걸으려고 피곤하다",
+            "그는 걸 준비가 되어 있다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  그는 너무 피곤해서 걸을 수 없다",
+          "explanation": "too tired라는 지나친 정도가 walk를 어렵게 만듭니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21e-a2",
+          "prompt": "enough가 나타내는 것은?",
+          "sentence": "She is old enough to drive.",
+          "options": [
+            "정도가 지나침",
+            "필요한 정도에 도달함",
+            "미래시제",
+            "수동태"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  필요한 정도에 도달함",
+          "explanation": "운전이 가능한 기준에 나이가 도달했음을 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21e-a3",
+          "prompt": "too … to V와 enough to V의 대표 차이로 알맞은 것은?",
+          "sentence": "too tired to walk / old enough to drive",
+          "options": [
+            "too와 enough는 정도를 나타내도 뜻은 언제나 같다",
+            "enough는 문장의 과거 시제를 표시하는 말이다",
+            "too는 지나친 정도, enough는 필요한 정도",
+            "too는 명사 자리에서만 쓰이는 용법으로 한정된다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  too는 지나친 정도, enough는 필요한 정도",
+          "explanation": "정도와 가능 여부의 방향이 다릅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 목적 표현",
+      "paragraphs": [
+        "목적을 더 분명하게 나타내는 표현입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21e-b1",
+          "prompt": "in order to V의 의미로 가장 가까운 것은?",
+          "sentence": "I left early in order to catch the bus.",
+          "options": [
+            "V했기 때문에",
+            "V하고 있는 중",
+            "V당해서",
+            "V하기 위해"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  V하기 위해",
+          "explanation": "목적을 분명하게 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21e-b2",
+          "prompt": "의미는?",
+          "sentence": "She spoke quietly so as not to wake the baby.",
+          "options": [
+            "아기를 깨우지 않기 위해 조용히 말했다",
+            "아기를 깨웠기 때문에 조용히 말했다",
+            "아기가 조용히 말하게 했다",
+            "아기를 깨울 준비를 했다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  아기를 깨우지 않기 위해 조용히 말했다",
+          "explanation": "so as not to V는 부정 목적입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 C · 상태·판단",
+      "paragraphs": [
+        "형용사의 의미를 먼저 읽고 to V를 붙입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21e-c1",
+          "prompt": "ready가 나타내는 것은?",
+          "sentence": "We are ready to start.",
+          "options": [
+            "과거 경험",
+            "준비 상태",
+            "수동태",
+            "장소"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  준비 상태",
+          "explanation": "to start가 준비된 행동입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21e-c2",
+          "prompt": "willing의 의미는?",
+          "sentence": "She is willing to help.",
+          "options": [
+            "너무 어려움",
+            "가능성이 낮음",
+            "기꺼이 하려는 의지",
+            "막 일어나려는 상태"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  기꺼이 하려는 의지",
+          "explanation": "도우려는 의지·태도를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21e-c3",
+          "prompt": "likely는?",
+          "sentence": "It is likely to rain tonight.",
+          "options": [
+            "준비 상태",
+            "목적",
+            "과거시제",
+            "가능성 판단"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  가능성 판단",
+          "explanation": "비가 올 가능성이 높다는 판단입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21e-c4",
+          "prompt": "의미로 가장 자연스러운 것은?",
+          "sentence": "Be sure to lock the door.",
+          "options": [
+            "반드시 문을 잠가라",
+            "문이 잠길 가능성이 높다",
+            "문을 잠글 만큼 충분하다",
+            "문을 잠그지 않기 위해"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  반드시 문을 잠가라",
+          "explanation": "명령문에서 반드시 하라는 뜻입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 D · be about to",
+      "paragraphs": [
+        "막 일어나려는 임박한 행동을 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b21e-d1",
+          "prompt": "의미는?",
+          "sentence": "The train is about to leave.",
+          "options": [
+            "기차가 출발하기에는 너무 늦었다",
+            "기차가 막 출발하려고 한다",
+            "기차가 출발할 만큼 충분히 빠르다",
+            "기차가 출발한 적이 있다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  기차가 막 출발하려고 한다",
+          "explanation": "출발 직전의 임박한 상태입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b21e-d2",
+          "prompt": "be about to V가 가장 잘 나타내는 것은?",
+          "sentence": "The train is about to leave.",
+          "options": [
+            "오래전부터 반복해 온 습관을 나타낸다",
+            "이미 끝나 버린 완료된 과거의 일",
+            "아주 가까운 시점의 행동",
+            "leave가 당하는 수동태 구조"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  아주 가까운 시점의 행동",
+          "explanation": "곧, 막 일어나려는 행동을 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "to부정사의 숙어적 표현은 새로운 문법이 아니라, 정도·목적·준비·의지·가능성·확신·임박 같은 앞의 의미와 to V의 행동이 자주 결합해 굳어진 구조입니다. 앞부분의 의미를 먼저 읽으면 표현 전체도 자연스럽게 이해할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "too … to V",
+      "definition": "정도가 지나쳐 V의 실현을 어렵게 만듦. too tired to walk"
+    },
+    {
+      "term": "enough to V",
+      "definition": "필요한 정도에 도달해 행동이 가능해짐. old enough to drive"
+    },
+    {
+      "term": "in order to / so as to",
+      "definition": "목적의 to부정사를 더 분명하게 나타냄. in order to catch the bus"
+    },
+    {
+      "term": "be about to V",
+      "definition": "V가 바로 일어나기 직전의 상태. The train is about to leave"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b21e-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 너무 피곤해서 걸을 수 없다.",
+      "correctWords": [
+        "He",
+        "is",
+        "too",
+        "tired",
+        "to",
+        "walk"
+      ],
+      "distractors": [
+        "enough",
+        "walking",
+        "walked"
+      ],
+      "explanation": "too tired와 to walk의 관계입니다. 지나친 정도가 walk를 어렵게 만듭니다. too 자체가 할 수 없다라는 뜻은 아닙니다."
+    },
+    {
+      "id": "b21e-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 운전할 수 있을 만큼 충분히 나이가 들었다.",
+      "correctWords": [
+        "She",
+        "is",
+        "old",
+        "enough",
+        "to",
+        "drive"
+      ],
+      "distractors": [
+        "too",
+        "driving",
+        "drove"
+      ],
+      "explanation": "필요한 정도에 도달했습니다. enough는 행동이 가능한 기준입니다. too old to drive와 방향이 반대입니다."
+    },
+    {
+      "id": "b21e-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 버스를 타기 위해 일찍 떠났다.",
+      "correctWords": [
+        "I",
+        "left",
+        "early",
+        "in",
+        "order",
+        "to",
+        "catch",
+        "the",
+        "bus"
+      ],
+      "distractors": [
+        "catching",
+        "caught",
+        "catches"
+      ],
+      "explanation": "목적을 분명하게 나타냅니다. in order to는 목적의 to부정사를 강조합니다. 기본 to catch도 목적은 같지만 더 분명합니다."
+    },
+    {
+      "id": "b21e-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 아기를 깨우지 않기 위해 조용히 말했다.",
+      "correctWords": [
+        "She",
+        "spoke",
+        "quietly",
+        "so",
+        "as",
+        "not",
+        "to",
+        "wake",
+        "the",
+        "baby"
+      ],
+      "distractors": [
+        "waking",
+        "woke",
+        "wakes"
+      ],
+      "explanation": "부정 목적입니다. so as not to V처럼 not을 to 앞에 둡니다. 아기를 깨우지 않기 위한 목적입니다."
+    },
+    {
+      "id": "b21e-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 시작할 준비가 되어 있다.",
+      "correctWords": [
+        "We",
+        "are",
+        "ready",
+        "to",
+        "start"
+      ],
+      "distractors": [
+        "starting",
+        "started",
+        "starts"
+      ],
+      "explanation": "ready와 to start가 연결됩니다. 준비 상태가 향하는 행동입니다. be + 형용사 + to V입니다."
+    },
+    {
+      "id": "b21e-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 기꺼이 도우려고 한다.",
+      "correctWords": [
+        "She",
+        "is",
+        "willing",
+        "to",
+        "help"
+      ],
+      "distractors": [
+        "helping",
+        "helped",
+        "helps"
+      ],
+      "explanation": "willing은 의지를 나타냅니다. 기꺼이 하려는 태도가 to help와 연결됩니다. 가능성과 임박과는 다릅니다."
+    },
+    {
+      "id": "b21e-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "오늘 밤 비가 올 가능성이 높다.",
+      "correctWords": [
+        "It",
+        "is",
+        "likely",
+        "to",
+        "rain",
+        "tonight"
+      ],
+      "distractors": [
+        "raining",
+        "rained",
+        "rains"
+      ],
+      "explanation": "likely가 가능성을 판단합니다. to rain이 그 판단의 대상 행동입니다. 준비나 목적과는 다릅니다."
+    },
+    {
+      "id": "b21e-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "반드시 문을 잠가라.",
+      "correctWords": [
+        "Be",
+        "sure",
+        "to",
+        "lock",
+        "the",
+        "door"
+      ],
+      "distractors": [
+        "locking",
+        "locked",
+        "locks"
+      ],
+      "explanation": "반드시 하라는 뜻입니다. 명령문에서 be sure to는 잊지 말고 하라는 관계입니다. 가능성이 높다는 뜻과는 다릅니다."
+    },
+    {
+      "id": "b21e-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기차가 막 출발하려고 한다.",
+      "correctWords": [
+        "The",
+        "train",
+        "is",
+        "about",
+        "to",
+        "leave"
+      ],
+      "distractors": [
+        "leaving",
+        "left",
+        "leaves"
+      ],
+      "explanation": "출발 직전의 상태입니다. be about to V는 막 일어나려는 임박입니다. 단순 미래보다 가까운 시점입니다."
+    },
+    {
+      "id": "b21e-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 막 너에게 전화하려던 참이었다.",
+      "correctWords": [
+        "I",
+        "was",
+        "about",
+        "to",
+        "call",
+        "you"
+      ],
+      "distractors": [
+        "calling",
+        "called",
+        "calls"
+      ],
+      "explanation": "전화 직전의 상태였습니다. was about to는 그때 막 하려던 참입니다. too/enough나 목적 표현과는 다릅니다."
+    }
+  ]
+}

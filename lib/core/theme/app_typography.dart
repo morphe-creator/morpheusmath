@@ -96,7 +96,7 @@ abstract final class AppTypography {
 
   static TextStyle hubButtonLabel(BuildContext context) {
     return TextStyle(
-      fontSize: responsiveScaled(context, phone: 14, tablet: 16),
+      fontSize: responsiveScaled(context, phone: 14, tablet: 20),
       fontWeight: FontWeight.w600,
       height: 1.25,
     );
@@ -104,11 +104,23 @@ abstract final class AppTypography {
 
   static TextStyle introTitle(BuildContext context) {
     return TextStyle(
-      fontSize: responsiveScaled(context, phone: 33, tablet: 42),
-      fontWeight: FontWeight.w800,
+      fontSize: responsiveScaled(context, phone: 35, tablet: 46),
+      fontWeight: FontWeight.w900,
       color: Colors.white,
-      letterSpacing: -0.5,
-      height: 1.2,
+      letterSpacing: -0.2,
+      height: 1.12,
+      shadows: [
+        Shadow(
+          color: const Color(0xFFFFB347).withValues(alpha: 0.75),
+          blurRadius: 12,
+          offset: const Offset(0, 2),
+        ),
+        Shadow(
+          color: Colors.black.withValues(alpha: 0.35),
+          blurRadius: 4,
+          offset: const Offset(0, 2),
+        ),
+      ],
     );
   }
 
@@ -173,19 +185,15 @@ abstract final class AppTypography {
     final phoneSize = switch (scale) {
       ButtonScale.small => 12.0,
       ButtonScale.medium => 13.0,
-      ButtonScale.large => 15.0,
+      ButtonScale.large => 17.0,
     };
     final tabletSize = switch (scale) {
       ButtonScale.small => 13.0,
       ButtonScale.medium => 14.0,
-      ButtonScale.large => 16.0,
+      ButtonScale.large => 19.0,
     };
     return TextStyle(
-      fontSize: responsiveScaled(
-        context,
-        phone: phoneSize,
-        tablet: tabletSize,
-      ),
+      fontSize: responsiveScaled(context, phone: phoneSize, tablet: tabletSize),
       fontWeight: FontWeight.w600,
       height: 1.15,
     );
@@ -205,8 +213,8 @@ abstract final class AppTypography {
         vertical: responsiveScaled(context, phone: 8, tablet: 9),
       ),
       ButtonScale.large => EdgeInsets.symmetric(
-        horizontal: responsiveScaled(context, phone: 22, tablet: 28),
-        vertical: responsiveScaled(context, phone: 10, tablet: 12),
+        horizontal: responsiveScaled(context, phone: 30, tablet: 38),
+        vertical: responsiveScaled(context, phone: 14, tablet: 17),
       ),
     };
   }
@@ -214,6 +222,6 @@ abstract final class AppTypography {
   static double buttonRadius(ButtonScale scale) => switch (scale) {
     ButtonScale.small => 10,
     ButtonScale.medium => 12,
-    ButtonScale.large => 14,
+    ButtonScale.large => 18,
   };
 }

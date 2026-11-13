@@ -2,14 +2,21 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/features/science/data/physics_curriculum_pages.dart';
 import 'package:morpheusmath/features/science/data/physics_curriculum_practice.dart';
 import 'package:morpheusmath/features/science/data/physics_forest.dart';
-import 'package:morpheusmath/features/science/data/physics_topic_pages.dart';
 import 'package:morpheusmath/features/science/data/force_kinds_pages.dart';
 import 'package:morpheusmath/features/science/data/force_kinds_practice.dart';
 import 'package:morpheusmath/features/science/data/science_memory_packs.dart';
 import 'package:morpheusmath/features/science/data/science_subject_pages.dart';
+import 'package:morpheusmath/features/science/data/science_high1_json.dart';
+import 'package:morpheusmath/features/science/data/science_middle1_json.dart';
 
 void main() {
-  test('과학 맵 노드는 고유하고 모든 학습 노드가 콘텐츠에 연결된다', () {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(() async {
+    await ScienceHigh1Json.loadAll();
+    await ScienceMiddle1Json.loadAll();
+  });
+
+  test('과학 맵 노드는 고유하고 모든 학습 노드가 콘텐츠에 연결된다', () async {
     final levels = PhysicsForest.allLevels;
     final ids = levels.map((level) => level.id).toList();
     expect(ids.toSet().length, ids.length);

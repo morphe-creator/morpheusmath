@@ -1,0 +1,1028 @@
+{
+  "id": "E-GR-B-07-T",
+  "familyId": "E-GR-B-07",
+  "titleKo": "13 여러형식인 동사",
+  "subtitleKo": "동사보다 문장의 구조를 먼저 봐요",
+  "goalKo": "하나의 동사가 항상 하나의 형식으로만 쓰이는 것은 아니라는 점을 이해합니다. 동사 이름만 보고 형식을 정하지 않고, 문장의 구조를 먼저 확인합니다. 같은 동사가 구조에 따라 의미와 쓰임이 달라지는 모습을 비교하고, 1~5형식에서 배운 핵심 관계를 한 번에 다시 연결합니다. 마지막에는 제시어를 이용해 여러 형식의 문장을 직접 만듭니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "형식은 동사에 붙어 있는 번호가 아닙니다. 그 문장에서 동사가 어떤 자리를 만들고, 그 자리들이 어떤 관계를 이루는지를 확인합니다.",
+        "하나의 동사가 항상 하나의 형식으로만 쓰이는 것은 아닙니다. 동사 이름만 보고 형식을 정하지 않고, 문장의 구조를 먼저 확인합니다.",
+        "같은 동사가 구조에 따라 의미와 쓰임이 달라지는 모습을 비교합니다. 1~5형식에서 배운 핵심 관계를 한 번에 다시 연결합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 같은 open인데 왜 형식이 다를까?",
+      "paragraphs": [
+        "먼저 같은 동사가 들어간 두 문장을 비교해 봅시다.",
+        "<<The door opened.>>  →  문이 열렸다.\n구조  The door / opened  ·  S / V  →  1형식",
+        "<<She opened the door.>>  →  그녀는 문을 열었다.\n구조  She / opened / the door  ·  S / V / O  →  3형식",
+        "첫 문장에서는 opened 뒤에 꼭 필요한 대상이 없습니다. 두 번째 문장에서는 무엇을 열었는지 나타내는 the door가 목적어로 필요합니다.",
+        "한 줄 정리  open이라는 단어만 보고 형식을 정하지 않습니다. 실제 문장에서 open 뒤에 어떤 자리가 만들어졌는지를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b07-a1",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "하나의 동사는 언제나 하나의 형식으로만 사용된다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "같은 동사도 문장에서 어떤 구조로 쓰이느냐에 따라 형식이 달라질 수 있습니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b07-a3",
+          "prompt": "The door opened.와 She opened the door.의 형식이 다른 가장 큰 이유는?",
+          "sentence": "",
+          "options": [
+            "둘째 문장에만 목적어가 있어서",
+            "open의 철자가 달라서",
+            "주어의 인칭이 달라서",
+            "첫 문장이 더 짧아서"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  둘째 문장에만 목적어가 있어서",
+          "explanation": "둘째 문장에만 목적어 the door가 있어 3형식이 됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. grow도 다른 형식으로 쓰일 수 있습니다",
+      "paragraphs": [
+        "<<The child grew.>>  →  아이가 자랐다.\n핵심 관계  S + V로 완성  →  1형식",
+        "<<The child grew tall.>>  →  아이는 자라서 키가 커졌다.\n핵심 관계  the child → tall  ·  주어를 설명  →  2형식",
+        "첫 번째 grow는 “자라다”라는 뜻으로 S+V만으로 핵심문장이 완성됩니다. 두 번째 grow는 “어떤 상태가 되어 가다”라는 뜻으로 tall이라는 주격보어가 필요합니다.",
+        "한 줄 정리  형식이 달라지면 동사의 쓰임이나 의미도 달라질 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. make는 세 가지 형식으로도 쓰여요",
+      "paragraphs": [
+        "<<She made a cake.>>  →  그녀는 케이크를 만들었다.\n구조와 관계  S + V + O  ·  a cake = 만든 대상  →  3형식",
+        "<<She made me a cake.>>  →  그녀는 나에게 케이크를 만들어 주었다.\n구조와 관계  S + V + IO + DO  ·  me = 누구에게 / a cake = 무엇을  →  4형식",
+        "<<She made me happy.>>  →  그녀는 나를 행복하게 만들었다.\n구조와 관계  S + V + O + OC  ·  me → happy  →  5형식",
+        "중요한 것은 make = 몇 형식이라고 외우는 것이 아닙니다. make 뒤에 어떤 구조가 만들어졌는지 확인해야 합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b07-a2",
+          "prompt": "형식을 판단할 때 가장 좋은 방법은?",
+          "sentence": "",
+          "options": [
+            "동사의 형식 번호를 외운다.",
+            "문장의 구조와 의미를 함께 확인한다.",
+            "문장의 길이를 확인한다.",
+            "단어 수를 센다."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  문장의 구조와 의미를 함께 확인한다.",
+          "explanation": "문장의 구조와 의미를 함께 확인합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 특히 4형식과 5형식을 비교해 봅시다",
+      "paragraphs": [
+        "<<She made me a cake.>>  →  그녀는 나에게 케이크를 만들어 주었다.\n두 자리의 관계  me ≠ a cake  ·  누구에게? me / 무엇을? a cake  →  4형식",
+        "<<She made me happy.>>  →  그녀는 나를 행복하게 만들었다.\n두 자리의 관계  me → happy  ·  happy가 me의 상태를 설명  →  5형식",
+        "기억하기  누구에게 + 무엇을 → 4형식  ·  목적어 + 목적어의 설명 → 5형식"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b07-a4",
+          "prompt": "4형식과 5형식을 구분할 때 가장 중요한 것은?",
+          "sentence": "",
+          "options": [
+            "마지막 단어의 길이",
+            "주어의 수",
+            "동사 뒤 두 자리의 관계",
+            "동사의 시제"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  동사 뒤 두 자리의 관계",
+          "explanation": "동사 뒤 두 자리의 관계를 확인합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-a5",
+          "prompt": "She made me happy.에서 me와 happy의 관계로 알맞은 것은?",
+          "sentence": "She made me happy.",
+          "options": [
+            "me ≠ happy, 서로 다른 두 목적어",
+            "me가 happy를 설명한다",
+            "아무 관계가 없다",
+            "happy가 me의 상태를 설명한다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  happy가 me의 상태를 설명한다",
+          "explanation": "happy가 me의 상태를 설명합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. call도 구조에 따라 달라집니다",
+      "paragraphs": [
+        "<<I called Tom.>>  →  나는 Tom에게 전화했다.\n관계  Tom = 동사의 대상  →  3형식",
+        "<<They called him Tom.>>  →  그들은 그를 Tom이라고 불렀다.\n관계  him = Tom  ·  Tom이 him의 이름을 설명  →  5형식",
+        "같은 call이지만 첫 문장에서는 “전화하다”, 두 번째 문장에서는 “~라고 부르다”라는 뜻으로 사용됩니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. leave도 여러 모습으로 나타납니다",
+      "paragraphs": [
+        "<<The train left.>>  →  기차가 떠났다.\n구조  S + V  →  1형식",
+        "<<She left the room.>>  →  그녀는 방을 떠났다.\n구조  S + V + O  →  3형식",
+        "<<She left the door open.>>  →  그녀는 문을 열린 채로 두었다.\n구조  S + V + O + OC  ·  the door → open  →  5형식",
+        "같은 leave라도 “떠나다”, “~을 떠나다”, “~을 어떤 상태로 두다”처럼 구조와 의미가 함께 달라질 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 형식을 판단하는 순서 · 네 단계",
+      "paragraphs": [
+        "① 주어와 동사를 찾습니다.  <<She / made ...>>  →  그녀는 / 만들었다 ...",
+        "② 동사 뒤에 어떤 자리가 있는지 봅니다.  <<She made / me / a cake.>>  →  그녀는 만들었다 / 나에게 / 케이크를",
+        "③ 뒤의 말들이 어떤 관계인지 확인합니다.\nme ≠ a cake → 누구에게 + 무엇을 → 4형식",
+        "④ 마지막으로 문장의 의미를 확인합니다.\n구조와 뜻이 서로 맞는지 확인합니다.",
+        "동사를 보자마자 형식을 떠올릴 필요는 없습니다. 구조를 먼저 보고, 각 자리의 관계를 확인한 뒤 의미를 확인하면 됩니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 지금까지 배운 다섯 가지 구조로 다시 보기",
+      "paragraphs": [
+        "1형식  S + V  ·  동사만으로 핵심문장이 완성되는가?",
+        "2형식  S + V + SC  ·  SC가 주어를 설명하는가?",
+        "3형식  S + V + O  ·  동사가 대상 하나를 필요로 하는가?",
+        "4형식  S + V + IO + DO  ·  누구에게 + 무엇을의 관계인가?",
+        "5형식  S + V + O + OC  ·  OC가 목적어를 설명하는가?",
+        "한 줄 정리  형식을 찾습니다는 것은 결국 동사 뒤에 어떤 자리가 있고, 그 자리들이 어떤 관계를 가지는지 확인하는 것입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b07-b1",
+          "prompt": "The baby grew. — 아기가 자랐다. 형식은?",
+          "sentence": "The baby grew.",
+          "options": [
+            "1형식",
+            "2형식",
+            "3형식",
+            "5형식"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  1형식",
+          "explanation": "S + V로 핵심문장이 완성됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-b2",
+          "prompt": "The baby grew sleepy. — 아기가 졸리게 되었다. 형식은?",
+          "sentence": "The baby grew sleepy.",
+          "options": [
+            "1형식",
+            "2형식",
+            "3형식",
+            "4형식"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  2형식",
+          "explanation": "sleepy가 the baby의 상태를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-b3",
+          "prompt": "She made dinner. — 그녀는 저녁을 만들었다. 형식은?",
+          "sentence": "She made dinner.",
+          "options": [
+            "1형식",
+            "2형식",
+            "3형식",
+            "4형식"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  3형식",
+          "explanation": "dinner가 made의 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-b4",
+          "prompt": "She made me dinner. — 그녀는 나에게 저녁을 만들어 주었다. 형식은?",
+          "sentence": "She made me dinner.",
+          "options": [
+            "2형식",
+            "3형식",
+            "5형식",
+            "4형식"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  4형식",
+          "explanation": "me = 누구에게, dinner = 무엇을의 관계입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-b5",
+          "prompt": "She made me angry. — 그녀는 나를 화나게 만들었다. 형식은?",
+          "sentence": "She made me angry.",
+          "options": [
+            "5형식",
+            "2형식",
+            "3형식",
+            "4형식"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  5형식",
+          "explanation": "angry가 me의 상태를 설명합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 · 문장에서 확인하기",
+      "paragraphs": [
+        "다음 문장의 형식을 판단해 봅시다. 정답을 맞히는 것보다 왜 그런 구조인지 확인하는 것이 더 중요합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b07-b6",
+          "prompt": "I called Mina. — 나는 Mina에게 전화했다. 형식은?",
+          "sentence": "I called Mina.",
+          "options": [
+            "1형식",
+            "3형식",
+            "2형식",
+            "5형식"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  3형식",
+          "explanation": "Mina가 called의 대상입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-b7",
+          "prompt": "They called her Mina. — 그들은 그녀를 Mina라고 불렀다. 형식은?",
+          "sentence": "They called her Mina.",
+          "options": [
+            "2형식",
+            "3형식",
+            "5형식",
+            "4형식"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  5형식",
+          "explanation": "her = Mina의 관계입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-b8",
+          "prompt": "The train left. — 기차가 떠났다. 형식은?",
+          "sentence": "The train left.",
+          "options": [
+            "2형식",
+            "3형식",
+            "5형식",
+            "1형식"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  1형식",
+          "explanation": "S + V로 완성됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-b9",
+          "prompt": "He left the house. — 그는 집을 떠났다. 형식은?",
+          "sentence": "He left the house.",
+          "options": [
+            "3형식",
+            "1형식",
+            "2형식",
+            "5형식"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  3형식",
+          "explanation": "the house가 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-b10",
+          "prompt": "He left the door open. — 그는 문을 열린 채로 두었다. 형식은?",
+          "sentence": "He left the door open.",
+          "options": [
+            "1형식",
+            "5형식",
+            "3형식",
+            "4형식"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  5형식",
+          "explanation": "open이 the door의 상태를 설명합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "9. 여러 형식으로 자주 만나는 동사 (1)",
+      "paragraphs": [
+        "모든 경우를 한꺼번에 외울 필요는 없습니다. 지금은 대표적인 모습을 비교하면서 눈에 익히면 충분합니다.",
+        "<<open>>  1 · 3형식\n<<The door opened.>> — 문이 열렸다.  /  <<She opened the door.>> — 그녀는 문을 열었다.",
+        "<<grow>>  1 · 2 · 3형식\n<<Plants grow.>> — 식물이 자란다.  /  <<He grew tall.>> — 그는 키가 커졌다.  /  <<They grow tomatoes.>> — 그들은 토마토를 재배한다.",
+        "<<make>>  3 · 4 · 5형식\n<<She made a cake.>> — 그녀는 케이크를 만들었다.  /  <<She made me a cake.>> — 그녀는 나에게 케이크를 만들어 주었다.  /  <<She made me happy.>> — 그녀는 나를 행복하게 만들었다.",
+        "<<call>>  3 · 5형식\n<<I called Tom.>> — 나는 Tom에게 전화했다.  /  <<They called him Tom.>> — 그들은 그를 Tom이라고 불렀다.",
+        "<<leave>>  1 · 3 · 5형식\n<<The train left.>> — 기차가 떠났다.  /  <<She left the room.>> — 그녀는 방을 떠났다.  /  <<She left the door open.>> — 그녀는 문을 열린 채로 두었다.",
+        "<<keep>>  3 · 5형식\n<<I kept the book.>> — 나는 그 책을 가지고 있었다.  /  <<I kept the room clean.>> — 나는 방을 깨끗하게 유지했다.",
+        "<<find>>  3 · 5형식\n<<I found the key.>> — 나는 열쇠를 찾았다.  /  <<I found the room empty.>> — 나는 방이 비어 있는 것을 알게 되었다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "9. 여러 형식으로 자주 만나는 동사 (2)",
+      "paragraphs": [
+        "<<show>>  3 · 4형식\n<<She showed the picture.>> — 그녀는 그 그림을 보여 주었다.  /  <<She showed me the picture.>> — 그녀는 나에게 그 그림을 보여 주었다.",
+        "<<teach>>  3 · 4형식\n<<He teaches English.>> — 그는 영어를 가르친다.  /  <<He teaches me English.>> — 그는 나에게 영어를 가르친다.",
+        "<<count>>  1 · 3 · 5형식\n<<Every point counts.>> — 모든 점수가 중요하다.  /  <<She counted the books.>> — 그녀는 책의 수를 셌다.  /  <<I count myself lucky.>> — 나는 내가 운이 좋다고 여긴다.",
+        "<<turn>>  1 · 2 · 3형식\n<<The wheel turned.>> — 바퀴가 돌았다.  /  <<The leaves turned red.>> — 나뭇잎이 빨갛게 변했다.  /  <<She turned the handle.>> — 그녀는 손잡이를 돌렸다.",
+        "<<get>>  2 · 3 · 4 · 5형식\n<<He got angry.>> — 그는 화가 났다.  /  <<He got a gift.>> — 그는 선물을 받았다.  /  <<He got me a ticket.>> — 그는 나에게 표를 구해 주었다.  /  <<He got the room ready.>> — 그는 방을 준비된 상태로 만들었다.",
+        "<<run>>  1 · 3형식\n<<He runs every morning.>> — 그는 매일 아침 달린다.  /  <<She runs a company.>> — 그녀는 회사를 운영한다.",
+        "<<feel>>  2 · 3형식\n<<I feel tired.>> — 나는 피곤하게 느낀다.  /  <<I felt the wall.>> — 나는 벽을 만져 보았다.",
+        "<<smell>>  2 · 3형식\n<<The soup smells good.>> — 수프에서 좋은 냄새가 난다.  /  <<She smelled the flower.>> — 그녀는 꽃의 냄새를 맡았다.",
+        "<<write>>  1 · 3 · 4형식\n<<He writes every day.>> — 그는 매일 글을 쓴다.  /  <<He wrote a letter.>> — 그는 편지를 썼다.  /  <<He wrote me a letter.>> — 그는 나에게 편지를 써 주었다.",
+        "중요한 점  이 표를 통째로 외우는 것이 목표는 아닙니다. 먼저 각 동사의 대표적인 쓰임을 익히고, 실제 문장에서 다른 구조를 만나면 새 쓰임을 하나씩 추가합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "10. 형식이 바뀌면 의미도 달라질 수 있습니다",
+      "paragraphs": [
+        "<<The child grew.>>  →  아이가 자랐다.",
+        "<<The child grew tired.>>  →  아이가 점점 피곤해졌다.",
+        "첫 번째 grow는 “자라다”라는 의미가 강하고, 두 번째 grow는 “어떤 상태가 되어 가다”라는 의미로 사용됩니다. 따라서 구조만 보거나 의미만 보는 것이 아니라 둘을 함께 확인합니다.",
+        "이번 단원의 판단 공식  문장 구조 확인 → 각 자리의 관계 확인 → 의미 확인 → 형식 판단"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "11. 같은 동사, 여러 문장으로 한눈에 보기 (1)",
+      "paragraphs": [
+        "아래 표는 암기표가 아닙니다. 같은 동사가 문장의 구조에 따라 어떤 형식으로 쓰이고, 뜻이 어떻게 달라지는지를 한 묶음씩 비교하는 표입니다.",
+        "읽는 순서  같은 동사 찾기 → 뒤에 필요한 자리 확인하기 → 자리의 관계 확인하기 → 뜻 비교하기",
+        "<<count>>\n<<Every point counts.>> — 모든 점수가 중요하다.  →  1형식 — 중요하다\n<<She counted the books.>> — 그녀는 책의 수를 셌다.  →  3형식 — 세다\n<<I count myself lucky.>> — 나는 내가 운이 좋다고 여긴다.  →  5형식 — ~라고 여기다 (조금 격식 있는 표현)",
+        "<<turn>>\n<<The wheel turned.>> — 바퀴가 돌았다.  →  1형식 — 돌다\n<<The leaves turned red.>> — 나뭇잎이 빨갛게 변했다.  →  2형식 — ~한 상태로 변하다\n<<She turned the handle.>> — 그녀는 손잡이를 돌렸다.  →  3형식 — ~을 돌리다",
+        "<<grow>>\n<<Plants grow.>> — 식물이 자란다.  →  1형식 — 자라다\n<<He grew tall.>> — 그는 키가 커졌다.  →  2형식 — ~한 상태가 되어 가다\n<<They grow tomatoes.>> — 그들은 토마토를 재배한다.  →  3형식 — ~을 기르다·재배하다",
+        "<<get>>\n<<He got angry.>> — 그는 화가 났다.  →  2형식 — ~한 상태가 되다\n<<He got a gift.>> — 그는 선물을 받았다.  →  3형식 — ~을 얻다·받다\n<<He got me a ticket.>> — 그는 나에게 표를 구해 주었다.  →  4형식 — 누구에게 무엇을 구해 주다\n<<He got the room ready.>> — 그는 방을 준비된 상태로 만들었다.  →  5형식 — 목적어를 ~한 상태가 되게 하다"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b07-c1",
+          "prompt": "Every point counts.에서 count의 형식과 뜻은?",
+          "sentence": "Every point counts.",
+          "options": [
+            "2형식 — 변하다",
+            "3형식 — 세다",
+            "1형식 — 중요하다",
+            "5형식 — 여기다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  1형식 — 중요하다",
+          "explanation": "counts 뒤에 목적어나 보어가 필요하지 않으며, 여기서는 “중요하다”라는 뜻입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-c2",
+          "prompt": "She counted the books.에서 the books의 역할은?",
+          "sentence": "She counted the books.",
+          "options": [
+            "주격보어",
+            "목적격보어",
+            "수식어구",
+            "목적어"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  목적어",
+          "explanation": "무엇을 세었는지 나타내는 대상이므로 목적어입니다. 따라서 3형식입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-c3",
+          "prompt": "I count myself lucky.에서 myself와 lucky의 관계는?",
+          "sentence": "I count myself lucky.",
+          "options": [
+            "lucky가 myself의 상태를 설명한다",
+            "myself ≠ lucky, 두 목적어이다",
+            "myself가 lucky를 수식한다",
+            "아무 관계가 없다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  lucky가 myself의 상태를 설명한다",
+          "explanation": "myself → lucky의 관계이므로 S + V + O + OC, 5형식입니다. count는 “~라고 여기다”의 뜻입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-c4",
+          "prompt": "The leaves turned red.의 형식은?",
+          "sentence": "The leaves turned red.",
+          "options": [
+            "1형식",
+            "2형식",
+            "3형식",
+            "4형식"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  2형식",
+          "explanation": "red가 the leaves의 상태를 설명합니다. turn은 “~한 상태로 변하다”의 뜻입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "11. 같은 동사, 여러 문장으로 한눈에 보기 (2)",
+      "paragraphs": [
+        "<<run>>\n<<He runs every morning.>> — 그는 매일 아침 달린다.  →  1형식 — 달리다\n<<She runs a company.>> — 그녀는 회사를 운영한다.  →  3형식 — ~을 운영하다",
+        "<<feel>>\n<<I feel tired.>> — 나는 피곤하게 느낀다.  →  2형식 — ~하게 느껴지다·상태를 느끼다\n<<I felt the wall.>> — 나는 벽을 만져 보았다.  →  3형식 — ~을 만져 보다",
+        "<<smell>>\n<<The soup smells good.>> — 수프에서 좋은 냄새가 난다.  →  2형식 — ~한 냄새가 나다\n<<She smelled the flower.>> — 그녀는 꽃의 냄새를 맡았다.  →  3형식 — ~의 냄새를 맡다",
+        "<<write>>\n<<He writes every day.>> — 그는 매일 글을 쓴다.  →  1형식 — 글을 쓰다\n<<He wrote a letter.>> — 그는 편지를 썼다.  →  3형식 — 무엇을 쓰다\n<<He wrote me a letter.>> — 그는 나에게 편지를 써 주었다.  →  4형식 — 누구에게 무엇을 써 주다",
+        "특히 count를 비교해 보세요. “중요하다 → 세다 → ~라고 여기다”처럼 형식이 달라지면서 뜻도 크게 달라집니다. 그래서 아는 동사라도 문장 안에서 구조와 의미를 다시 확인해야 합니다.",
+        "한 줄 정리  같은 동사를 만나도 먼저 형식을 단정하지 않습니다. 문장의 구조를 확인한 뒤, 그 구조에서 어떤 뜻으로 쓰였는지를 연결합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b07-c5",
+          "prompt": "She turned the handle.의 형식은?",
+          "sentence": "She turned the handle.",
+          "options": [
+            "1형식",
+            "2형식",
+            "3형식",
+            "5형식"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  3형식",
+          "explanation": "the handle은 turned의 대상입니다. turn은 여기서 “~을 돌리다”의 뜻입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-c6",
+          "prompt": "He got me a ticket.에서 me와 a ticket의 관계로 알맞은 것은?",
+          "sentence": "He got me a ticket.",
+          "options": [
+            "me = a ticket",
+            "me → a ticket",
+            "a ticket이 me의 상태를 설명한다",
+            "누구에게? me / 무엇을? a ticket"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  누구에게? me / 무엇을? a ticket",
+          "explanation": "누구에게 + 무엇을의 관계이므로 4형식입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-c7",
+          "prompt": "He got the room ready.의 형식은?",
+          "sentence": "He got the room ready.",
+          "options": [
+            "5형식",
+            "2형식",
+            "3형식",
+            "4형식"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  5형식",
+          "explanation": "the room → ready의 관계입니다. ready가 the room의 상태를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b07-c8",
+          "prompt": "He runs every morning.과 She runs a company.의 차이로 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "둘 다 1형식 “달리다”이고 두 문장의 뜻도 서로 같다고 본다",
+            "첫 문장은 1형식 “달리다”, 두 번째는 3형식 “운영하다”",
+            "첫 문장은 2형식의 보어 문장이고 두 번째는 4형식이다",
+            "company는 주어 She를 설명하는 주격보어로 쓰인 말이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  첫 문장은 1형식 “달리다”, 두 번째는 3형식 “운영하다”",
+          "explanation": "같은 run이라도 구조에 따라 “달리다”와 “운영하다”로 뜻이 달라집니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄 정리",
+      "paragraphs": [
+        "가장 중요한 생각  하나의 동사가 하나의 형식으로만 쓰이는 것은 아닙니다. 동사 이름만 보고 형식을 정하지 않고, 문장의 구조를 먼저 확인한 뒤 그 구조에서 동사가 어떤 의미로 쓰였는지 살펴봅니다.",
+        "판단 순서  문장 구조 확인 → 각 자리의 관계 확인 → 의미 확인 → 형식 판단",
+        "형식은 동사에 붙어 있는 번호가 아니라, 그 문장에서 동사가 만들어 낸 구조입니다.",
+        "확인 포인트  count, turn, get, run처럼 익숙한 동사도 문장 구조가 달라지면 의미가 크게 달라질 수 있습니다. 형식을 먼저 단정하지 말고 구조 → 관계 → 의미의 순서로 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "문장의 형식",
+      "definition": "동사가 필요로 하는 자리들이 채워져 만들어진 핵심문장의 구조입니다."
+    },
+    {
+      "term": "동사의 쓰임",
+      "definition": "같은 동사가 실제 문장에서 어떤 구조와 의미로 사용되는지 나타내는 것입니다."
+    },
+    {
+      "term": "문장 구조",
+      "definition": "주어·동사·목적어·보어 등이 문장에서 이루는 관계입니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b07-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "문이 열렸다.",
+      "correctWords": [
+        "The",
+        "door",
+        "opened"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The door–opened입니다. opened 뒤에 목적어가 없어 1형식입니다. open만 보고 형식을 정하지 않습니다."
+    },
+    {
+      "id": "b07-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 문을 열었다.",
+      "correctWords": [
+        "I",
+        "opened",
+        "the",
+        "door"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–opened–the door입니다. the door가 목적어라 3형식입니다. 같은 open이라도 구조가 다릅니다."
+    },
+    {
+      "id": "b07-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 아이가 자랐다.",
+      "correctWords": [
+        "The",
+        "child",
+        "grew"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The child–grew입니다. S + V만으로 완성되는 1형식입니다. grow는 “자라다”의 뜻입니다."
+    },
+    {
+      "id": "b07-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 아이는 키가 커졌다.",
+      "correctWords": [
+        "The",
+        "child",
+        "grew",
+        "tall"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The child–grew–tall입니다. tall이 주어를 설명하는 SC라 2형식입니다. grow는 “어떤 상태가 되어 가다”입니다."
+    },
+    {
+      "id": "b07-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 케이크를 만들었다.",
+      "correctWords": [
+        "She",
+        "made",
+        "a",
+        "cake"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–made–a cake입니다. a cake가 만든 대상(O)이라 3형식입니다."
+    },
+    {
+      "id": "b07-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나에게 케이크를 만들어 주었다.",
+      "correctWords": [
+        "She",
+        "made",
+        "me",
+        "a",
+        "cake"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–made–me–a cake입니다. me = 누구에게, a cake = 무엇을 → 4형식입니다."
+    },
+    {
+      "id": "b07-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 소식은 나를 행복하게 만들었다.",
+      "correctWords": [
+        "The",
+        "news",
+        "made",
+        "me",
+        "happy"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The news–made–me–happy입니다. me → happy 설명 관계라 5형식입니다."
+    },
+    {
+      "id": "b07-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 Tom에게 전화했다.",
+      "correctWords": [
+        "I",
+        "called",
+        "Tom"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–called–Tom입니다. Tom이 동사의 대상이라 3형식입니다. call은 “전화하다”입니다."
+    },
+    {
+      "id": "b07-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그를 Tom이라고 불렀다.",
+      "correctWords": [
+        "We",
+        "called",
+        "him",
+        "Tom"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–called–him–Tom입니다. him = Tom 설명 관계라 5형식입니다. call은 “~라고 부르다”입니다."
+    },
+    {
+      "id": "b07-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 문을 열린 채로 두었다.",
+      "correctWords": [
+        "She",
+        "left",
+        "the",
+        "door",
+        "open"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–left–the door–open입니다. the door → open이라 5형식입니다. leave는 “~을 어떤 상태로 두다”입니다."
+    },
+    {
+      "id": "b07-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기차가 떠났다.",
+      "correctWords": [
+        "The",
+        "train",
+        "left"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The train–left입니다. S + V만으로 완성되는 1형식입니다. leave는 “떠나다”입니다."
+    },
+    {
+      "id": "b07-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 방을 떠났다.",
+      "correctWords": [
+        "She",
+        "left",
+        "the",
+        "room"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–left–the room입니다. the room이 목적어라 3형식입니다. leave는 “~을 떠나다”입니다."
+    },
+    {
+      "id": "b07-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "모든 점수가 중요하다.",
+      "correctWords": [
+        "Every",
+        "point",
+        "counts"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 Every point–counts입니다. 뒤에 목적어·보어가 없어 1형식입니다. count는 “중요하다”입니다."
+    },
+    {
+      "id": "b07-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 책의 수를 셌다.",
+      "correctWords": [
+        "She",
+        "counted",
+        "the",
+        "books"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–counted–the books입니다. the books가 목적어라 3형식입니다. count는 “세다”입니다."
+    },
+    {
+      "id": "b07-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내가 운이 좋다고 여긴다.",
+      "correctWords": [
+        "I",
+        "count",
+        "myself",
+        "lucky"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–count–myself–lucky입니다. myself → lucky라 5형식입니다. count는 “~라고 여기다”입니다."
+    },
+    {
+      "id": "b07-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "바퀴가 돌았다.",
+      "correctWords": [
+        "The",
+        "wheel",
+        "turned"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The wheel–turned입니다. S + V 1형식입니다. turn은 “돌다”입니다."
+    },
+    {
+      "id": "b07-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나뭇잎이 빨갛게 변했다.",
+      "correctWords": [
+        "The",
+        "leaves",
+        "turned",
+        "red"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The leaves–turned–red입니다. red가 주어를 설명하는 SC라 2형식입니다. turn은 “~한 상태로 변하다”입니다."
+    },
+    {
+      "id": "b07-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 손잡이를 돌렸다.",
+      "correctWords": [
+        "She",
+        "turned",
+        "the",
+        "handle"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–turned–the handle입니다. the handle이 목적어라 3형식입니다. turn은 “~을 돌리다”입니다."
+    },
+    {
+      "id": "b07-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 화가 났다.",
+      "correctWords": [
+        "He",
+        "got",
+        "angry"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–got–angry입니다. angry가 주어를 설명하는 SC라 2형식입니다. get은 “~한 상태가 되다”입니다."
+    },
+    {
+      "id": "b07-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 선물을 받았다.",
+      "correctWords": [
+        "He",
+        "got",
+        "a",
+        "gift"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–got–a gift입니다. a gift가 목적어라 3형식입니다. get은 “~을 얻다·받다”입니다."
+    },
+    {
+      "id": "b07-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 나에게 표를 구해 주었다.",
+      "correctWords": [
+        "He",
+        "got",
+        "me",
+        "a",
+        "ticket"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–got–me–a ticket입니다. 누구에게 me / 무엇을 a ticket → 4형식입니다."
+    },
+    {
+      "id": "b07-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 방을 준비된 상태로 만들었다.",
+      "correctWords": [
+        "He",
+        "got",
+        "the",
+        "room",
+        "ready"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–got–the room–ready입니다. the room → ready라 5형식입니다."
+    },
+    {
+      "id": "b07-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 매일 아침 달린다.",
+      "correctWords": [
+        "He",
+        "runs",
+        "every",
+        "morning"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–runs입니다. every morning은 시간 수식어구입니다. run은 “달리다” 1형식입니다."
+    },
+    {
+      "id": "b07-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 회사를 운영한다.",
+      "correctWords": [
+        "She",
+        "runs",
+        "a",
+        "company"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–runs–a company입니다. a company가 목적어라 3형식입니다. run은 “운영하다”입니다."
+    },
+    {
+      "id": "b07-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 피곤하게 느낀다.",
+      "correctWords": [
+        "I",
+        "feel",
+        "tired"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–feel–tired입니다. tired가 주어를 설명하는 SC라 2형식입니다."
+    },
+    {
+      "id": "b07-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 벽을 만져 보았다.",
+      "correctWords": [
+        "I",
+        "felt",
+        "the",
+        "wall"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–felt–the wall입니다. the wall이 목적어라 3형식입니다. feel은 “만져 보다”입니다."
+    },
+    {
+      "id": "b07-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "수프에서 좋은 냄새가 난다.",
+      "correctWords": [
+        "The",
+        "soup",
+        "smells",
+        "good"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The soup–smells–good입니다. good이 주어를 설명하는 SC라 2형식입니다."
+    },
+    {
+      "id": "b07-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 꽃의 냄새를 맡았다.",
+      "correctWords": [
+        "She",
+        "smelled",
+        "the",
+        "flower"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–smelled–the flower입니다. the flower가 목적어라 3형식입니다."
+    },
+    {
+      "id": "b07-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 편지를 썼다.",
+      "correctWords": [
+        "He",
+        "wrote",
+        "a",
+        "letter"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–wrote–a letter입니다. a letter가 목적어라 3형식입니다. write는 “무엇을 쓰다”입니다."
+    },
+    {
+      "id": "b07-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 나에게 편지를 써 주었다.",
+      "correctWords": [
+        "He",
+        "wrote",
+        "me",
+        "a",
+        "letter"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–wrote–me–a letter입니다. 누구에게 me / 무엇을 a letter → 4형식입니다."
+    }
+  ]
+}

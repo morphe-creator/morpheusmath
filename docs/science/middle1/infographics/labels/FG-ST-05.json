@@ -1,0 +1,129 @@
+{
+ "figureId": "FG-ST-05",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "얼음",
+   "x": 0.175,
+   "y": 0.08,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90 g",
+   "x": 0.175,
+   "y": 0.4717,
+   "size": 0.0317,
+   "color": "#7CF2A2",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 90 g",
+   "x": 0.175,
+   "y": 0.5333,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피 100 mL",
+   "x": 0.175,
+   "y": 0.68,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물(녹은 뒤)",
+   "x": 0.5,
+   "y": 0.08,
+   "size": 0.0373,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90 g",
+   "x": 0.5,
+   "y": 0.4717,
+   "size": 0.0317,
+   "color": "#7CF2A2",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 90 g",
+   "x": 0.5,
+   "y": 0.5333,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피 90 mL",
+   "x": 0.5,
+   "y": 0.7008,
+   "size": 0.0355,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수증기(끓인 뒤)",
+   "x": 0.825,
+   "y": 0.08,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90 g",
+   "x": 0.825,
+   "y": 0.4717,
+   "size": 0.0317,
+   "color": "#7CF2A2",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 90 g",
+   "x": 0.825,
+   "y": 0.5333,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피가 크게\n늘어난다",
+   "x": 0.825,
+   "y": 0.6317,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

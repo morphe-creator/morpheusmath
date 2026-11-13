@@ -1,0 +1,280 @@
+{
+ "figureId": "FG-ICLM-01",
+ "canvas": [
+  1600,
+  1000
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "100",
+   "x": 0.0688,
+   "y": 0.212,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우주로 반사",
+   "x": 0.5906,
+   "y": 0.087,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.5437,
+   "y": 0.152,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.5813,
+   "y": 0.367,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기가 흡수",
+   "x": 0.7031,
+   "y": 0.367,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.6813,
+   "y": 0.497,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지표가 흡수",
+   "x": 0.8031,
+   "y": 0.497,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우주로 내보내는",
+   "x": 0.7656,
+   "y": 0.1,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구 복사",
+   "x": 0.7656,
+   "y": 0.148,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "70",
+   "x": 0.8625,
+   "y": 0.227,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기",
+   "x": 0.0688,
+   "y": 0.372,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지표",
+   "x": 0.0688,
+   "y": 0.507,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1766,
+   "y": 0.6348,
+   "size": 0.032,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지",
+   "x": 0.3937,
+   "y": 0.6348,
+   "size": 0.032,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "설명",
+   "x": 0.7172,
+   "y": 0.6348,
+   "size": 0.032,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우주로 반사",
+   "x": 0.1766,
+   "y": 0.7104,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.3937,
+   "y": 0.7104,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구름, 대기 입자, 지표가 반사하여 우주로 돌아간다",
+   "x": 0.7172,
+   "y": 0.7104,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기가 흡수",
+   "x": 0.1766,
+   "y": 0.786,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.3937,
+   "y": 0.786,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기와 구름이 흡수한다",
+   "x": 0.7172,
+   "y": 0.786,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지표가 흡수",
+   "x": 0.1766,
+   "y": 0.8616,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.3937,
+   "y": 0.8616,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "육지와 바다가 흡수한다",
+   "x": 0.7172,
+   "y": 0.8616,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우주로 내보내는 지구 복사",
+   "x": 0.1766,
+   "y": 0.9372,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "70",
+   "x": 0.3937,
+   "y": 0.9372,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡수한 에너지 20 + 50과 같다(복사 평형)",
+   "x": 0.7172,
+   "y": 0.9372,
+   "size": 0.032,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

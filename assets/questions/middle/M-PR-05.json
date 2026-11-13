@@ -1,0 +1,262 @@
+{
+  "id": "M-PR-05",
+  "grade": "middle",
+  "title": "순서 있게 뽑기",
+  "sGradeSeconds": 6.5,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [],
+  "problems": [
+    {
+      "question": "5명 중 회장 1명, 부회장 1명을 뽑습니다. 한 사람이 두 역할을 맡을 수 없을 때 경우의 수는?",
+      "answer": "20",
+      "explanation": "회장 5가지, 부회장 4가지 → 5 × 4 = 20"
+    },
+    {
+      "question": "4장의 카드 A,B,C,D 중 2장을 차례로 뽑아 나열하는 경우의 수는?",
+      "answer": "12",
+      "explanation": "첫째 4가지, 둘째 3가지 → 4 × 3 = 12"
+    },
+    {
+      "question": "6명 중 1등과 2등을 정하는 경우의 수는?",
+      "answer": "30",
+      "explanation": "6 × 5 = 30"
+    },
+    {
+      "question": "숫자 1,2,3,4 중 서로 다른 두 숫자로 두 자리 수를 만드는 경우의 수는?",
+      "answer": "12",
+      "explanation": "십의 자리 4가지, 일의 자리 3가지 → 12"
+    },
+    {
+      "question": "7명 중 발표 순서 1번, 2번을 정하는 경우의 수는?",
+      "answer": "42",
+      "explanation": "7 × 6 = 42"
+    },
+    {
+      "question": "3개의 문자 A,B,C를 모두 한 줄로 나열하는 경우의 수는?",
+      "answer": "6",
+      "explanation": "3 × 2 × 1 = 6"
+    },
+    {
+      "question": "4명의 학생을 한 줄로 세우는 경우의 수는?",
+      "answer": "24",
+      "explanation": "4 × 3 × 2 × 1 = 24"
+    },
+    {
+      "question": "5권의 책 중 서로 다른 3권을 순서 있게 꽂는 경우의 수는?",
+      "answer": "60",
+      "explanation": "5 × 4 × 3 = 60"
+    },
+    {
+      "question": "숫자 0,1,2,3 중 십의 자리에 0을 쓸 수 없고 서로 다른 두 숫자로 두 자리 수를 만드는 경우의 수는?",
+      "answer": "9",
+      "explanation": "십의 자리 1,2,3 → 3가지, 일의 자리 남은 3가지 → 9"
+    },
+    {
+      "question": "8명 중 대표, 기록자, 발표자를 서로 다르게 정하는 경우의 수는?",
+      "answer": "336",
+      "explanation": "8 × 7 × 6 = 336"
+    },
+    {
+      "question": "6개 좌석 중 2명에게 서로 다른 좌석을 배정하는 경우의 수는?",
+      "answer": "30",
+      "explanation": "6 × 5 = 30"
+    },
+    {
+      "question": "A,B,C,D,E 중 3개를 골라 순서대로 쓰는 경우의 수는?",
+      "answer": "60",
+      "explanation": "5 × 4 × 3 = 60"
+    },
+    {
+      "question": "5명 중 줄의 맨 앞과 맨 뒤에 설 사람을 정하는 경우의 수는?",
+      "answer": "20",
+      "explanation": "5 × 4 = 20"
+    },
+    {
+      "question": "4개의 서로 다른 깃발 중 2개를 위아래 순서로 거는 경우의 수는?",
+      "answer": "12",
+      "explanation": "4 × 3 = 12"
+    },
+    {
+      "question": "1~5 중 서로 다른 세 숫자를 차례로 쓰는 경우의 수는?",
+      "answer": "60",
+      "explanation": "5 × 4 × 3 = 60"
+    },
+    {
+      "question": "3명의 학생이 3개의 서로 다른 역할을 하나씩 맡는 경우의 수는?",
+      "answer": "6",
+      "explanation": "3 × 2 × 1 = 6"
+    },
+    {
+      "question": "서로 다른 색 6가지 중 2가지를 순서 있게 칠하는 경우의 수는?",
+      "answer": "30",
+      "explanation": "6 × 5 = 30"
+    },
+    {
+      "question": "7권 중 2권을 순서 있게 책상 위에 놓는 경우의 수는?",
+      "answer": "42",
+      "explanation": "7 × 6 = 42"
+    },
+    {
+      "question": "4팀 중 우승팀과 준우승팀을 정하는 경우의 수는?",
+      "answer": "12",
+      "explanation": "4 × 3 = 12"
+    },
+    {
+      "question": "5개의 서로 다른 숫자 중 4개를 차례로 배열하는 경우의 수는?",
+      "answer": "120",
+      "explanation": "5 × 4 × 3 × 2 = 120"
+    },
+    {
+      "question": "5명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "20",
+      "explanation": "순서가 있으므로 5P2 = 20"
+    },
+    {
+      "question": "6명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "120",
+      "explanation": "순서가 있으므로 6P3 = 120"
+    },
+    {
+      "question": "7명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "42",
+      "explanation": "순서가 있으므로 7P2 = 42"
+    },
+    {
+      "question": "8명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "336",
+      "explanation": "순서가 있으므로 8P3 = 336"
+    },
+    {
+      "question": "9명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "72",
+      "explanation": "순서가 있으므로 9P2 = 72"
+    },
+    {
+      "question": "10명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "720",
+      "explanation": "순서가 있으므로 10P3 = 720"
+    },
+    {
+      "question": "11명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "110",
+      "explanation": "순서가 있으므로 11P2 = 110"
+    },
+    {
+      "question": "5명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "60",
+      "explanation": "순서가 있으므로 5P3 = 60"
+    },
+    {
+      "question": "6명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "30",
+      "explanation": "순서가 있으므로 6P2 = 30"
+    },
+    {
+      "question": "7명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "210",
+      "explanation": "순서가 있으므로 7P3 = 210"
+    },
+    {
+      "question": "8명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "56",
+      "explanation": "순서가 있으므로 8P2 = 56"
+    },
+    {
+      "question": "9명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "504",
+      "explanation": "순서가 있으므로 9P3 = 504"
+    },
+    {
+      "question": "10명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "90",
+      "explanation": "순서가 있으므로 10P2 = 90"
+    },
+    {
+      "question": "11명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "990",
+      "explanation": "순서가 있으므로 11P3 = 990"
+    },
+    {
+      "question": "5명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "20",
+      "explanation": "순서가 있으므로 5P2 = 20"
+    },
+    {
+      "question": "6명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "120",
+      "explanation": "순서가 있으므로 6P3 = 120"
+    },
+    {
+      "question": "7명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "42",
+      "explanation": "순서가 있으므로 7P2 = 42"
+    },
+    {
+      "question": "8명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "336",
+      "explanation": "순서가 있으므로 8P3 = 336"
+    },
+    {
+      "question": "9명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "72",
+      "explanation": "순서가 있으므로 9P2 = 72"
+    },
+    {
+      "question": "10명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "720",
+      "explanation": "순서가 있으므로 10P3 = 720"
+    },
+    {
+      "question": "11명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "110",
+      "explanation": "순서가 있으므로 11P2 = 110"
+    },
+    {
+      "question": "5명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "60",
+      "explanation": "순서가 있으므로 5P3 = 60"
+    },
+    {
+      "question": "6명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "30",
+      "explanation": "순서가 있으므로 6P2 = 30"
+    },
+    {
+      "question": "7명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "210",
+      "explanation": "순서가 있으므로 7P3 = 210"
+    },
+    {
+      "question": "8명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "56",
+      "explanation": "순서가 있으므로 8P2 = 56"
+    },
+    {
+      "question": "9명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "504",
+      "explanation": "순서가 있으므로 9P3 = 504"
+    },
+    {
+      "question": "10명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "90",
+      "explanation": "순서가 있으므로 10P2 = 90"
+    },
+    {
+      "question": "11명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "990",
+      "explanation": "순서가 있으므로 11P3 = 990"
+    },
+    {
+      "question": "5명 중 2명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "20",
+      "explanation": "순서가 있으므로 5P2 = 20"
+    },
+    {
+      "question": "6명 중 3명을 순서 있게 뽑는 경우의 수는?",
+      "answer": "120",
+      "explanation": "순서가 있으므로 6P3 = 120"
+    }
+  ]
+}

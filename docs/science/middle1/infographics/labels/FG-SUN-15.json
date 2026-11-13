@@ -1,0 +1,229 @@
+{
+ "figureId": "FG-SUN-15",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "일식",
+   "x": 0.8094,
+   "y": 0.0792,
+   "size": 0.0429,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양",
+   "x": 0.1,
+   "y": 0.35,
+   "size": 0.0317,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달",
+   "x": 0.35,
+   "y": 0.1917,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구",
+   "x": 0.5312,
+   "y": 0.3292,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달의 그림자가 지구에 닿는다",
+   "x": 0.4375,
+   "y": 0.3917,
+   "size": 0.0317,
+   "color": "#3C4658",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달의 위상",
+   "x": 0.6625,
+   "y": 0.1583,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "삭",
+   "x": 0.9563,
+   "y": 0.2017,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가려지는 천체",
+   "x": 0.6625,
+   "y": 0.2625,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양",
+   "x": 0.9563,
+   "y": 0.3058,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "볼 수 있는 곳",
+   "x": 0.6625,
+   "y": 0.3667,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일부 지역(좁다)",
+   "x": 0.9563,
+   "y": 0.41,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "월식",
+   "x": 0.8094,
+   "y": 0.5542,
+   "size": 0.0429,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양",
+   "x": 0.1,
+   "y": 0.825,
+   "size": 0.0317,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구",
+   "x": 0.35,
+   "y": 0.8042,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달",
+   "x": 0.5312,
+   "y": 0.65,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구의 그림자가 달에 닿는다",
+   "x": 0.4375,
+   "y": 0.8667,
+   "size": 0.0317,
+   "color": "#3C4658",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달의 위상",
+   "x": 0.6625,
+   "y": 0.6333,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "보름달",
+   "x": 0.9563,
+   "y": 0.6767,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가려지는 천체",
+   "x": 0.6625,
+   "y": 0.7375,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달",
+   "x": 0.9563,
+   "y": 0.7808,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "볼 수 있는 곳",
+   "x": 0.6625,
+   "y": 0.8417,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "밤인 지역 어디서나(넓다)",
+   "x": 0.9563,
+   "y": 0.885,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

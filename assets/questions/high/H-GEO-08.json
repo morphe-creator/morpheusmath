@@ -1,0 +1,308 @@
+{
+  "id": "H-GEO-08",
+  "grade": "high",
+  "sGradeSeconds": 9.0,
+  "defaultCount": 10,
+  "problems": [
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 2\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. 1\n3. -1\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최댓값은?\n1. 3\n2. 1\n3. 4\n4. 2",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=3. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최솟값은?\n1. -1\n2. 0\n3. 1\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최댓값은?\n1. 2\n2. 1\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=2. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최솟값은?\n1. -3\n2. -2\n3. 1\n4. -1",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. 1\n3. -1\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최댓값은?\n1. 3\n2. 4\n3. 1\n4. 2",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=3. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최솟값은?\n1. -1\n2. 0\n3. 1\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최댓값은?\n1. 2\n2. 0\n3. 1\n4. 3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=2. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최솟값은?\n1. -3\n2. 0\n3. -2\n4. 1",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 2\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. 1\n3. 0\n4. -1",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최댓값은?\n1. 3\n2. 2\n3. 1\n4. 4",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=3. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최솟값은?\n1. -1\n2. 0\n3. 1\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최댓값은?\n1. 2\n2. 1\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=2. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최솟값은?\n1. -3\n2. 1\n3. -2\n4. -1",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. -1\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최댓값은?\n1. 3\n2. 2\n3. 4\n4. 1",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=3. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최솟값은?\n1. -1\n2. 1\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최댓값은?\n1. 2\n2. 0\n3. 3\n4. 1",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=2. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최솟값은?\n1. -3\n2. 0\n3. -2\n4. -1",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 2\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. -1\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최댓값은?\n1. 3\n2. 0\n3. 2\n4. 1",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=3. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최솟값은?\n1. -1\n2. 0\n3. 1\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최댓값은?\n1. 2\n2. 1\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=2. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최솟값은?\n1. -3\n2. 0\n3. 1\n4. -2",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. -1\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최댓값은?\n1. 3\n2. 1\n3. 2\n4. 4",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=3. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최솟값은?\n1. -1\n2. 0\n3. 1\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최댓값은?\n1. 2\n2. 0\n3. 3\n4. 1",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=2. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최솟값은?\n1. -3\n2. 1\n3. 0\n4. -2",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. -1\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최댓값은?\n1. 3\n2. 2\n3. 4\n4. 1",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=3. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최솟값은?\n1. -1\n2. 0\n3. 1\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최댓값은?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=2. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최솟값은?\n1. -3\n2. -1\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. -1\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최댓값은?\n1. 3\n2. 4\n3. 0\n4. 1",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=3. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최솟값은?\n1. -1\n2. 1\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최댓값은?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=2. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 3 sin x 의 최솟값은?\n1. -3\n2. 1\n3. -2\n4. 0",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = sin x 의 최댓값은?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "a sin x 의 진폭은 |a|=1. 최댓값 = |a|. (a>0 가정)",
+      "hint": "a는 진폭을 결정합니다."
+    },
+    {
+      "question": "y = 2 sin x 의 최솟값은?\n1. -2\n2. -1\n3. 0\n4. 1",
+      "answer": "1",
+      "explanation": "a sin x 의 범위 [-|a|, |a|]. 최솟값 = -|a|. (대칭)",
+      "hint": "a는 진폭을 결정합니다."
+    }
+  ]
+}

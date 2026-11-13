@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/digital_ink_service.dart';
 import 'package:morpheusmath/features/math_training/domain/sequence_a1d_answer.dart';
-import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_pad.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/handwriting_answer_surface.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_keypad.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/practice_mode_tab_bar.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/scratch_pad.dart';
@@ -93,11 +93,10 @@ class _Seq03PracticeTabPanelState extends State<Seq03PracticeTabPanel>
               sizing: StackFit.expand,
               children: [
               inkOk
-                  ? AnswerInkPad(
+                  ? HandwritingAnswerSurface(
                       key: ValueKey('seq03-ink-${widget.problemIndex}'),
+                      problemKey: widget.problemIndex,
                       enabled: widget.enabled,
-                      expand: true,
-                      hideHeaderBar: true,
                       onRecognized: _onInkRecognized,
                     )
                   : Center(

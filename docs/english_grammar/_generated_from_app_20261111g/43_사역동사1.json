@@ -1,0 +1,960 @@
+{
+  "id": "E-GR-D-46-T",
+  "familyId": "E-GR-D-46",
+  "titleKo": "43 사역동사1",
+  "subtitleKo": "목적어가 하는 행동을 붙이다 · 왜 동사원형을 쓸까?",
+  "goalKo": "사역동사는 주어가 목적어의 행동에 영향을 주어 목적어가 어떤 행동을 하게 만드는 관계임을 이해합니다. 시제는 앞의 사역동사가 맡고, 목적어의 행동은 동사원형 목적격보어로 나타냅니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "사역동사가 주어의 행동만 말하는 것이 아니라, 목적어가 어떤 행동을 하도록 만드는 관계를 나타냄을 이해합니다.",
+        "일반 문장과 사역 구조를 비교하여 목적어 뒤에 또 하나의 동사가 필요한 이유를 이해합니다.",
+        "사역동사 뒤의 동사원형이 독립된 핵심 동사가 아니라, 목적어가 하는 행동을 나타내는 목적격보어임을 이해합니다.",
+        "문장의 시제와 주어 일치는 앞의 사역동사가 담당하고, 뒤의 동사원형은 시제가 없는 형태로 행동 내용만 나타냄을 이해합니다.",
+        "목적어가 바깥에서는 사역동사의 목적어이면서, 안쪽에서는 뒤 행동의 의미상 주체가 되는 관계를 읽고, make의 일반 쓰임과 사역 구조를 구분합니다.",
+        "한 줄 정리 : 사역 구조는 “누가 → 누구에게 → 무엇을 하게 하는가”를 한 문장 안에 나타냅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "보통 한 문장에서는 주어가 핵심 동사의 행동을 합니다. <<He cleans the room.>>  →  He가 직접 clean합니다.",
+        "다른 사람이 어떤 행동을 하도록 만들고 싶다면, 한 문장 안에 두 사람의 관계와 두 행동의 관계를 함께 넣어야 합니다.",
+        "<<I made him clean the room.>>  →  나는 그에게 방을 청소하게 했다. I가 made의 주어이고, 실제 clean의 행동은 him이 합니다.",
+        "이 문장의 핵심 동사는 made입니다. clean은 새로운 독립 문장의 핵심 동사가 아니라, 목적어 him이 어떤 행동을 하게 되었는지를 보여 줍니다.",
+        "한 줄 정리 : 사역동사 = 주어가 목적어의 행동에 영향을 주어, 목적어가 어떤 행동을 하게 만드는 동사."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 일반 문장과 사역 문장은 무엇이 다를까?",
+      "paragraphs": [
+        "일반 문장: <<He cleans the room.>>  →  He → cleans → the room. He가 직접 행동합니다.",
+        "사역 문장: <<I make him clean the room.>>  →  I → make → him → clean → the room. I가 원인이 되고 him이 clean합니다.",
+        "사역 문장에서는 I가 주어이고 make가 핵심 동사입니다. him은 make의 목적어지만, 동시에 clean이라는 행동을 실제로 하는 대상입니다.",
+        "<<The teacher made us stay after school.>>  →  us는 made의 목적어이면서 stay의 행동 주체입니다.",
+        "<<The joke made everyone laugh.>>  →  everyone이 실제로 laugh합니다.",
+        "한 줄 정리 : 일반 문장에서는 주어가 직접 행동하고, 사역 문장에서는 목적어가 뒤의 행동을 하게 됩니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d46-a1",
+          "prompt": "문장의 핵심 동사는?",
+          "sentence": "I made him clean the room.",
+          "options": [
+            "made",
+            "him",
+            "clean",
+            "room"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  made",
+          "explanation": "시제는 made가 나타내며 문장의 핵심 동사입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d46-a2",
+          "prompt": "실제로 clean하는 사람은?",
+          "sentence": "I made him clean the room.",
+          "options": [
+            "I",
+            "him",
+            "the room",
+            "made"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  him",
+          "explanation": "him은 made의 목적어이면서 clean의 의미상 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d46-a3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "사역 문장에서는 주어가 뒤의 모든 행동을 직접 한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "뒤 동사원형의 행동은 목적어가 하는 경우가 핵심입니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "2. 왜 목적어 뒤에 또 동사가 올까?",
+      "paragraphs": [
+        "사역동사는 “누구에게 영향을 주었는가?”만 말하면 의미가 충분하지 않은 경우가 많습니다. 그 목적어가 결국 무엇을 하게 되었는지까지 이어야 사건이 완성됩니다.",
+        "<<I made him wait.>>  →  wait가 him이 하게 된 행동을 구체적으로 보여 줍니다.",
+        "바깥 관계 I → made → him / 안쪽 행동 him → wait. She → made → me / me → apologize.",
+        "목적어 him, me는 바깥에서는 made의 목적어이지만, 안쪽에서는 wait, apologize를 하는 주체입니다.",
+        "한 줄 정리 : 목적어 뒤의 동사는 “그 목적어가 무엇을 하는가”를 보여 줍니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 왜 동사원형을 사용할까?",
+      "paragraphs": [
+        "독립된 문장의 핵심 동사는 시제와 주어에 따라 형태가 바뀝니다. <<He cleans the room.>> / <<He cleaned the room.>>",
+        "사역 문장에서는 문장의 시제와 주어 일치를 앞의 사역동사가 담당합니다.",
+        "<<I make him clean the room.>>  →  현재의 핵심 동사는 make. <<I made him clean the room.>>  →  과거는 made. clean은 그대로입니다.",
+        "<<She makes him clean the room.>>  →  3인칭 단수 표지는 makes에 붙고, clean에는 붙지 않습니다.",
+        "학교 문법에서는 to 없이 동사원형만 쓰인 형태를 원형부정사라고 부릅니다. 먼저 “목적어가 하는 행동을 동사원형으로 붙인다”는 관계를 이해한 뒤 용어를 붙이면 됩니다.",
+        "한 줄 정리 : 문장의 시제는 사역동사가 담당하고, 목적어의 행동은 시제가 없는 동사원형으로 나타냅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d46-b1",
+          "prompt": "3인칭 단수 -s가 붙는 곳은?",
+          "sentence": "She makes him clean the room.",
+          "options": [
+            "him",
+            "clean",
+            "makes",
+            "room"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  makes",
+          "explanation": "문장의 시제·주어 일치는 핵심 동사 makes가 담당합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d46-b2",
+          "prompt": "과거를 나타내는 말은?",
+          "sentence": "I made him clean the room.",
+          "options": [
+            "clean",
+            "him",
+            "room",
+            "made"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  made",
+          "explanation": "과거 정보는 made에 표시됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d46-b3",
+          "prompt": "사역동사 뒤의 동사원형에 대한 설명으로 알맞은 것은?",
+          "sentence": "I make him clean the room.",
+          "options": [
+            "목적어가 하는 행동 내용을 나타내는 시제 없는 형태이다",
+            "사역동사 뒤라도 독립된 핵심 동사라서 자체 시제를 가진다",
+            "clean이 him 앞의 명사를 항상 꾸미는 말이다",
+            "clean이 이미 받은 일을 나타내는 과거분사이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  목적어가 하는 행동 내용을 나타내는 시제 없는 형태이다",
+          "explanation": "동사원형은 목적어의 행동 내용이며 독립된 시제 동사가 아닙니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 목적격보어 · 목적어가 어떤 행동을 하는지 설명",
+      "paragraphs": [
+        "5형식은 목적어 뒤에 목적어를 설명하는 말이 오는 구조입니다. 사역동사의 동사원형도 같은 목적격보어 자리에서 목적어의 행동을 설명합니다.",
+        "<<The news made me sad.>>  →  sad가 목적어 me의 상태를 설명합니다.",
+        "<<The news made me cry.>>  →  cry가 목적어 me가 하게 된 행동을 설명합니다.",
+        "<<She made him clean the room.>>  →  clean the room이 him이 하는 행동입니다.",
+        "형용사가 오면 목적어의 상태를, 동사원형이 오면 목적어가 하는 행동을 보여 줍니다. 중요한 공통점은 둘 다 목적어에 대한 정보를 보충한다는 것입니다.",
+        "한 줄 정리 : 목적격보어는 목적어를 보충 설명하고, 동사원형 목적보어는 목적어가 하는 행동을 나타냅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d46-c1",
+          "prompt": "sad의 역할은?",
+          "sentence": "The news made me sad.",
+          "options": [
+            "문장 주어",
+            "목적격보어",
+            "목적어",
+            "핵심 동사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  목적격보어",
+          "explanation": "sad가 목적어 me의 상태를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d46-c2",
+          "prompt": "cry의 역할은?",
+          "sentence": "The news made me cry.",
+          "options": [
+            "문장 주어",
+            "동사 과거형",
+            "목적격보어",
+            "장소 전치사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  목적격보어",
+          "explanation": "cry는 목적어 me가 하게 된 행동을 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d46-c3",
+          "prompt": "목적어와 동사원형의 안쪽 관계로 알맞은 것은?",
+          "sentence": "The teacher made us read the book.",
+          "options": [
+            "teacher → read",
+            "book → read",
+            "made → book",
+            "us → read"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  us → read",
+          "explanation": "실제 read의 행동 주체는 us입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. make의 일반적인 쓰임과 사역 구조",
+      "paragraphs": [
+        "make를 보면 무조건 사역동사라고 판단하면 안 됩니다. 같은 make라도 뒤에 어떤 구조가 이어지는지에 따라 의미와 문장형식이 달라집니다.",
+        "make + 명사: <<She made a cake.>>  →  무언가를 만들다. 목적어 뒤에 별도의 보어가 없습니다.",
+        "make + 목적어 + 형용사: <<The song made me happy.>>  →  O가 어떤 상태가 되게 함.",
+        "make + 목적어 + 동사원형: <<She made me clean the room.>>  →  O가 어떤 행동을 하게 함.",
+        "한 줄 정리 : 같은 make라도 뒤 구조가 달라지면 “만들다 / 상태가 되게 하다 / 행동하게 하다”의 관계가 달라집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 목적어가 바깥에서는 목적어, 안쪽에서는 행동의 주체",
+      "paragraphs": [
+        "<<The teacher made us read the book.>>  →  바깥: teacher → made → us / 안쪽: us → read → the book",
+        "<<My mother made me wash the dishes.>>  →  바깥: mother → made → me / 안쪽: me → wash → the dishes",
+        "us와 me는 문장 전체에서 사역동사의 목적어입니다. 동시에 read와 wash라는 뒤 행동의 의미상 주체입니다.",
+        "뒤의 동사도 원래 동사의 성질을 유지합니다. <<She made him speak English slowly.>>  →  speak → English, slowly → speak",
+        "한 줄 정리 : 사역 구조 안에서도 뒤 동사는 원래의 목적어·부사 관계를 그대로 유지합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "판단 순서",
+      "paragraphs": [
+        "① 문장의 핵심 동사를 찾습니다. → make / made / makes처럼 시제를 가진 동사가 무엇인지 봅니다.",
+        "② 그 핵심 동사의 목적어를 찾습니다. → 누가 영향을 받는 대상인지 확인합니다.",
+        "③ 목적어 뒤에 동사원형이 있는지 봅니다. → 목적어가 하게 되는 행동인지 확인합니다.",
+        "④ 목적어와 동사원형 사이에 “O가 V한다”는 안쪽 행동 관계가 성립하는지 확인합니다.",
+        "⑤ 뒤 동사 안에 목적어·부사·전치사구가 더 있다면 원래 동사의 관계대로 묶고, 주어가 직접 행동한 문장인지 사역 구조인지 정리합니다.",
+        "한 줄 정리 : 핵심 동사 → 목적어 → 목적어가 하는 행동 → 안쪽 동사 관계 순서로 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 B · make의 구조",
+      "paragraphs": [
+        "앞에서 본 자리를 한 번에 확인해 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d46-d1",
+          "prompt": "make는?",
+          "sentence": "She made a cake.",
+          "options": [
+            "케이크를 만들었다",
+            "케이크가 행동하게 했다",
+            "a cake가 목적격보어이다",
+            "동사원형 목적보어를 가진다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  케이크를 만들었다",
+          "explanation": "a cake는 make의 목적어이고 별도의 행동 보어가 없습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d46-d2",
+          "prompt": "happy는?",
+          "sentence": "The song made me happy.",
+          "options": [
+            "me가 하는 행동",
+            "me의 상태",
+            "핵심 동사",
+            "주어"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  me의 상태",
+          "explanation": "형용사 happy가 me의 상태를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d46-d3",
+          "prompt": "clean the room은?",
+          "sentence": "She made me clean the room.",
+          "options": [
+            "She의 상태",
+            "room의 상태",
+            "me가 하는 행동",
+            "과거시제"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  me가 하는 행동",
+          "explanation": "목적어 me가 하게 된 행동입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "사역동사는 주어가 목적어의 행동에 영향을 주어 목적어가 어떤 행동을 하게 만드는 관계를 나타냅니다. 문장의 시제와 주어 일치는 앞의 사역동사가 맡고, 목적어가 하게 되는 행동은 동사원형 목적격보어로 나타냅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "사역동사",
+      "definition": "주어가 목적어의 행동에 영향을 주어, 목적어가 어떤 행동을 하게 만드는 동사입니다. I made him clean the room"
+    },
+    {
+      "term": "원형부정사",
+      "definition": "to 없이 동사원형만 쓴 형태. 사역 구조에서 목적어가 하는 행동입니다. make him clean"
+    },
+    {
+      "term": "목적격보어",
+      "definition": "목적어를 보충 설명하는 말. 형용사는 상태, 동사원형은 행동입니다. made me sad / made me cry"
+    }
+  ],
+  "practice": [
+    {
+      "id": "d46-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그에게 방을 청소하게 한다.",
+      "correctWords": [
+        "I",
+        "make",
+        "him",
+        "clean",
+        "the",
+        "room"
+      ],
+      "distractors": [
+        "cleans",
+        "cleaned",
+        "cleaning"
+      ],
+      "explanation": "현재의 핵심 동사는 make입니다. him이 clean의 의미상 주체입니다. clean은 시제가 없는 동사원형입니다."
+    },
+    {
+      "id": "d46-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그에게 방을 청소하게 했다.",
+      "correctWords": [
+        "I",
+        "made",
+        "him",
+        "clean",
+        "the",
+        "room"
+      ],
+      "distractors": [
+        "cleans",
+        "cleaned",
+        "to"
+      ],
+      "explanation": "과거는 made가 나타냅니다. clean은 원형으로 둡니다. him이 실제로 청소하는 사람입니다."
+    },
+    {
+      "id": "d46-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 그에게 방을 청소하게 한다.",
+      "correctWords": [
+        "She",
+        "makes",
+        "him",
+        "clean",
+        "the",
+        "room"
+      ],
+      "distractors": [
+        "make",
+        "cleans",
+        "cleaned"
+      ],
+      "explanation": "3인칭 단수 -s는 makes에 붙습니다. clean에는 -s가 붙지 않습니다. 시제·주어 일치는 앞의 사역동사가 담당합니다."
+    },
+    {
+      "id": "d46-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님은 우리를 방과 후에 남게 했다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "made",
+        "us",
+        "stay",
+        "after",
+        "school"
+      ],
+      "distractors": [
+        "stayed",
+        "stays",
+        "to"
+      ],
+      "explanation": "us가 stay의 행동 주체입니다. 핵심 동사는 made입니다. after school은 stay의 시간을 더합니다."
+    },
+    {
+      "id": "d46-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 농담은 모두를 웃게 했다.",
+      "correctWords": [
+        "The",
+        "joke",
+        "made",
+        "everyone",
+        "laugh"
+      ],
+      "distractors": [
+        "laughed",
+        "laughs",
+        "laughing"
+      ],
+      "explanation": "everyone이 laugh합니다. 농담이 원인이 됩니다. 사람이 명령한 상황이 아니어도 make를 씁니다."
+    },
+    {
+      "id": "d46-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 소식은 나를 울게 했다.",
+      "correctWords": [
+        "The",
+        "news",
+        "made",
+        "me",
+        "cry"
+      ],
+      "distractors": [
+        "cried",
+        "cries",
+        "crying"
+      ],
+      "explanation": "me가 cry의 행동 주체입니다. cry는 목적격보어입니다. sad처럼 상태가 아니라 행동입니다."
+    },
+    {
+      "id": "d46-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "어머니는 나에게 설거지를 하게 했다.",
+      "correctWords": [
+        "My",
+        "mother",
+        "made",
+        "me",
+        "wash",
+        "the",
+        "dishes"
+      ],
+      "distractors": [
+        "washed",
+        "washes",
+        "washing"
+      ],
+      "explanation": "me가 wash합니다. the dishes는 wash의 목적어로 안쪽에 남아 있습니다. 바깥은 mother → made → me입니다."
+    },
+    {
+      "id": "d46-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님은 우리에게 그 책을 읽게 했다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "made",
+        "us",
+        "read",
+        "the",
+        "book"
+      ],
+      "distractors": [
+        "reads",
+        "readed",
+        "reading"
+      ],
+      "explanation": "us → read → the book 관계입니다. us는 made의 목적어이면서 read의 주체입니다. read는 원형입니다."
+    },
+    {
+      "id": "d46-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 그에게 영어를 천천히 말하게 했다.",
+      "correctWords": [
+        "She",
+        "made",
+        "him",
+        "speak",
+        "English",
+        "slowly"
+      ],
+      "distractors": [
+        "speaks",
+        "spoke",
+        "speaking"
+      ],
+      "explanation": "speak → English, slowly → speak 관계가 남습니다. him이 speak의 주체입니다. 뒤 동사는 원래 목적어·부사를 유지합니다."
+    },
+    {
+      "id": "d46-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 노래는 나를 행복하게 만들었다.",
+      "correctWords": [
+        "The",
+        "song",
+        "made",
+        "me",
+        "happy"
+      ],
+      "distractors": [
+        "happily",
+        "happiness",
+        "cry"
+      ],
+      "explanation": "happy는 행동이 아니라 me의 상태를 설명합니다. 목적격보어가 형용사입니다. made me cry와 자리가 같습니다."
+    },
+    {
+      "id": "d46-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 케이크를 만들었다.",
+      "correctWords": [
+        "She",
+        "made",
+        "a",
+        "cake"
+      ],
+      "distractors": [
+        "make",
+        "makes",
+        "making"
+      ],
+      "explanation": "일반적인 make + 목적어 구조입니다. 목적어 뒤에 행동 보어가 없습니다. 사역 구조가 아닙니다."
+    },
+    {
+      "id": "d46-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 영화는 나를 웃게 했다.",
+      "correctWords": [
+        "The",
+        "movie",
+        "made",
+        "me",
+        "laugh"
+      ],
+      "distractors": [
+        "laughed",
+        "laughs",
+        "laughing"
+      ],
+      "explanation": "me가 laugh합니다. 영화가 원인이 됩니다. laugh는 동사원형 목적격보어입니다."
+    },
+    {
+      "id": "d46-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그의 말은 나를 다시 생각하게 했다.",
+      "correctWords": [
+        "His",
+        "words",
+        "made",
+        "me",
+        "think",
+        "again"
+      ],
+      "distractors": [
+        "thinks",
+        "thought",
+        "thinking"
+      ],
+      "explanation": "me가 think의 행동 주체입니다. again은 think를 수식합니다. 핵심 동사는 made입니다."
+    },
+    {
+      "id": "d46-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비는 우리를 집에 머물게 했다.",
+      "correctWords": [
+        "The",
+        "rain",
+        "made",
+        "us",
+        "stay",
+        "home"
+      ],
+      "distractors": [
+        "stayed",
+        "stays",
+        "to"
+      ],
+      "explanation": "us가 stay합니다. 비가 원인이 됩니다. 사람이 명령하지 않아도 make를 씁니다."
+    },
+    {
+      "id": "d46-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 문제는 나를 오래 생각하게 했다.",
+      "correctWords": [
+        "The",
+        "problem",
+        "made",
+        "me",
+        "think",
+        "for",
+        "a",
+        "long",
+        "time"
+      ],
+      "distractors": [
+        "thinks",
+        "thought",
+        "thinking"
+      ],
+      "explanation": "me가 think합니다. for a long time이 think에 시간 정보를 더합니다. think는 원형입니다."
+    },
+    {
+      "id": "d46-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그를 기다리게 한다.",
+      "correctWords": [
+        "I",
+        "make",
+        "him",
+        "wait"
+      ],
+      "distractors": [
+        "waits",
+        "waited",
+        "waiting"
+      ],
+      "explanation": "현재의 핵심 동사는 make입니다. him이 wait합니다. wait는 원형입니다."
+    },
+    {
+      "id": "d46-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나를 기다리게 했다.",
+      "correctWords": [
+        "She",
+        "made",
+        "me",
+        "wait"
+      ],
+      "distractors": [
+        "waits",
+        "waited",
+        "to"
+      ],
+      "explanation": "과거는 made가 나타냅니다. me가 wait합니다. wait는 원형입니다."
+    },
+    {
+      "id": "d46-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 우리를 달리게 한다.",
+      "correctWords": [
+        "He",
+        "makes",
+        "us",
+        "run"
+      ],
+      "distractors": [
+        "make",
+        "runs",
+        "ran"
+      ],
+      "explanation": "3인칭 단수 -s는 makes에 붙습니다. us가 run합니다. run에는 -s가 붙지 않습니다."
+    },
+    {
+      "id": "d46-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님은 학생들을 앉게 했다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "made",
+        "the",
+        "students",
+        "sit",
+        "down"
+      ],
+      "distractors": [
+        "sits",
+        "sat",
+        "sitting"
+      ],
+      "explanation": "students가 sit합니다. 핵심 동사는 made입니다. sit은 원형입니다."
+    },
+    {
+      "id": "d46-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 소식은 그녀를 울게 했다.",
+      "correctWords": [
+        "The",
+        "news",
+        "made",
+        "her",
+        "cry"
+      ],
+      "distractors": [
+        "cried",
+        "cries",
+        "crying"
+      ],
+      "explanation": "her가 cry합니다. 소식이 원인입니다. cry는 원형입니다."
+    },
+    {
+      "id": "d46-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 영화는 우리를 울게 했다.",
+      "correctWords": [
+        "The",
+        "movie",
+        "made",
+        "us",
+        "cry"
+      ],
+      "distractors": [
+        "cried",
+        "cries",
+        "crying"
+      ],
+      "explanation": "us가 cry합니다. 영화가 원인입니다. 사람이 명령하지 않아도 make를 씁니다."
+    },
+    {
+      "id": "d46-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "더위는 나를 지치게 했다.",
+      "correctWords": [
+        "The",
+        "heat",
+        "made",
+        "me",
+        "tired"
+      ],
+      "distractors": [
+        "tire",
+        "tiring",
+        "to"
+      ],
+      "explanation": "tired가 me의 상태를 설명합니다. 행동이 아니라 상태입니다. make + O + 형용사입니다."
+    },
+    {
+      "id": "d46-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 이야기는 나를 슬프게 했다.",
+      "correctWords": [
+        "The",
+        "story",
+        "made",
+        "me",
+        "sad"
+      ],
+      "distractors": [
+        "sadly",
+        "sadden",
+        "to"
+      ],
+      "explanation": "sad가 me의 상태입니다. cry처럼 행동이 아닙니다. 형용사 목적격보어입니다."
+    },
+    {
+      "id": "d46-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 저녁을 만들었다.",
+      "correctWords": [
+        "She",
+        "made",
+        "dinner"
+      ],
+      "distractors": [
+        "me",
+        "cook",
+        "to"
+      ],
+      "explanation": "dinner는 make의 목적어입니다. 별도의 행동 보어가 없습니다. 사역 구조가 아닙니다."
+    },
+    {
+      "id": "d46-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 실수를 했다.",
+      "correctWords": [
+        "I",
+        "made",
+        "a",
+        "mistake"
+      ],
+      "distractors": [
+        "me",
+        "do",
+        "to"
+      ],
+      "explanation": "a mistake는 만든 대상입니다. 목적어만 있습니다. 사역 구조가 아닙니다."
+    },
+    {
+      "id": "d46-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 나를 다시 읽게 했다.",
+      "correctWords": [
+        "He",
+        "made",
+        "me",
+        "read",
+        "it",
+        "again"
+      ],
+      "distractors": [
+        "reads",
+        "readed",
+        "reading"
+      ],
+      "explanation": "me가 read합니다. it은 안쪽 목적어입니다. again은 read를 수식합니다."
+    },
+    {
+      "id": "d46-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "엄마는 나에게 내 방을 청소하게 한다.",
+      "correctWords": [
+        "Mom",
+        "makes",
+        "me",
+        "clean",
+        "my",
+        "room"
+      ],
+      "distractors": [
+        "make",
+        "cleans",
+        "cleaned"
+      ],
+      "explanation": "makes가 시제·주어 일치를 담당합니다. me가 clean합니다. clean은 원형입니다."
+    },
+    {
+      "id": "d46-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "코치는 우리를 뛰게 했다.",
+      "correctWords": [
+        "The",
+        "coach",
+        "made",
+        "us",
+        "run"
+      ],
+      "distractors": [
+        "runs",
+        "ran",
+        "running"
+      ],
+      "explanation": "us가 run합니다. 원인·압력의 make입니다. run은 원형입니다."
+    },
+    {
+      "id": "d46-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 농담은 나를 웃게 한다.",
+      "correctWords": [
+        "The",
+        "joke",
+        "makes",
+        "me",
+        "laugh"
+      ],
+      "distractors": [
+        "make",
+        "laughs",
+        "laughed"
+      ],
+      "explanation": "makes가 현재 3인칭입니다. me가 laugh합니다. laugh는 원형입니다."
+    },
+    {
+      "id": "d46-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나를 화나게 했다.",
+      "correctWords": [
+        "She",
+        "made",
+        "me",
+        "angry"
+      ],
+      "distractors": [
+        "anger",
+        "angrily",
+        "to"
+      ],
+      "explanation": "angry가 me의 상태입니다. 행동이 아닙니다. make + O + 형용사입니다."
+    }
+  ]
+}

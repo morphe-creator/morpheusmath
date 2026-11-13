@@ -1,0 +1,264 @@
+{
+ "id": "M-QUAD-04",
+ "grade": "middle",
+ "title": "공통인수",
+ "sGradeSeconds": 8.0,
+ "gradeStepSeconds": 0.7,
+ "defaultCount": 20,
+ "answerPrefix": "",
+ "symbols": [
+ "x"
+ ],
+ "problems": [
+ {
+ "question": "x² + 4x = 0의 해는?\n1. x=0 또는 x=−4\n2. x=0 또는 x=4\n3. x=−4만\n4. x=4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−4\nx(x + 4)=0이므로 x=0 또는 x=−4야."
+ },
+ {
+ "question": "2x² + 6x = 0의 해는?\n1. x=0 또는 x=−3\n2. x=0 또는 x=3\n3. x=−3만\n4. x=3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−3\n2x(x + 3)=0이므로 x=0 또는 x=−3이야."
+ },
+ {
+ "question": "3x² + 6x = 0의 해는?\n1. x=0 또는 x=−2\n2. x=0 또는 x=2\n3. x=−2만\n4. x=2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−2\n3x(x + 2)=0이므로 x=0 또는 x=−2야."
+ },
+ {
+ "question": "4x² + 4x = 0의 해는?\n1. x=0 또는 x=−1\n2. x=0 또는 x=1\n3. x=−1만\n4. x=1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−1\n4x(x + 1)=0이므로 x=0 또는 x=−1이야."
+ },
+ {
+ "question": "5x² = 0의 해는?\n1. x=0 (중근)\n2. x=0 또는 x=1\n3. x=1 (중근)\n4. 해 없음",
+ "answer": "1",
+ "explanation": "정답: x=0 (중근)\n5x(x)=0이므로 x=0 또는 x=0이야."
+ },
+ {
+ "question": "x² − x = 0의 해는?\n1. x=0 또는 x=1\n2. x=0 또는 x=−1\n3. x=1만\n4. x=−1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=1\nx(x − 1)=0이므로 x=0 또는 x=1이야."
+ },
+ {
+ "question": "2x² − 4x = 0의 해는?\n1. x=0 또는 x=2\n2. x=0 또는 x=−2\n3. x=2만\n4. x=−2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=2\n2x(x − 2)=0이므로 x=0 또는 x=2야."
+ },
+ {
+ "question": "3x² − 9x = 0의 해는?\n1. x=0 또는 x=3\n2. x=0 또는 x=−3\n3. x=3만\n4. x=−3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=3\n3x(x − 3)=0이므로 x=0 또는 x=3이야."
+ },
+ {
+ "question": "4x² − 16x = 0의 해는?\n1. x=0 또는 x=4\n2. x=0 또는 x=−4\n3. x=4만\n4. x=−4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=4\n4x(x − 4)=0이므로 x=0 또는 x=4야."
+ },
+ {
+ "question": "5x² + 20x = 0의 해는?\n1. x=0 또는 x=−4\n2. x=0 또는 x=4\n3. x=−4만\n4. x=4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−4\n5x(x + 4)=0이므로 x=0 또는 x=−4야."
+ },
+ {
+ "question": "x² + 3x = 0의 해는?\n1. x=0 또는 x=−3\n2. x=0 또는 x=3\n3. x=−3만\n4. x=3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−3\nx(x + 3)=0이므로 x=0 또는 x=−3이야."
+ },
+ {
+ "question": "2x² + 4x = 0의 해는?\n1. x=0 또는 x=−2\n2. x=0 또는 x=2\n3. x=−2만\n4. x=2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−2\n2x(x + 2)=0이므로 x=0 또는 x=−2야."
+ },
+ {
+ "question": "3x² + 3x = 0의 해는?\n1. x=0 또는 x=−1\n2. x=0 또는 x=1\n3. x=−1만\n4. x=1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−1\n3x(x + 1)=0이므로 x=0 또는 x=−1이야."
+ },
+ {
+ "question": "4x² = 0의 해는?\n1. x=0 (중근)\n2. x=0 또는 x=1\n3. x=1 (중근)\n4. 해 없음",
+ "answer": "1",
+ "explanation": "정답: x=0 (중근)\n4x(x)=0이므로 x=0 또는 x=0이야."
+ },
+ {
+ "question": "5x² − 5x = 0의 해는?\n1. x=0 또는 x=1\n2. x=0 또는 x=−1\n3. x=1만\n4. x=−1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=1\n5x(x − 1)=0이므로 x=0 또는 x=1이야."
+ },
+ {
+ "question": "x² − 2x = 0의 해는?\n1. x=0 또는 x=2\n2. x=0 또는 x=−2\n3. x=2만\n4. x=−2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=2\nx(x − 2)=0이므로 x=0 또는 x=2야."
+ },
+ {
+ "question": "2x² − 6x = 0의 해는?\n1. x=0 또는 x=3\n2. x=0 또는 x=−3\n3. x=3만\n4. x=−3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=3\n2x(x − 3)=0이므로 x=0 또는 x=3이야."
+ },
+ {
+ "question": "3x² − 12x = 0의 해는?\n1. x=0 또는 x=4\n2. x=0 또는 x=−4\n3. x=4만\n4. x=−4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=4\n3x(x − 4)=0이므로 x=0 또는 x=4야."
+ },
+ {
+ "question": "4x² + 16x = 0의 해는?\n1. x=0 또는 x=−4\n2. x=0 또는 x=4\n3. x=−4만\n4. x=4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−4\n4x(x + 4)=0이므로 x=0 또는 x=−4야."
+ },
+ {
+ "question": "5x² + 15x = 0의 해는?\n1. x=0 또는 x=−3\n2. x=0 또는 x=3\n3. x=−3만\n4. x=3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−3\n5x(x + 3)=0이므로 x=0 또는 x=−3이야."
+ },
+ {
+ "question": "x² + 2x = 0의 해는?\n1. x=0 또는 x=−2\n2. x=0 또는 x=2\n3. x=−2만\n4. x=2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−2\nx(x + 2)=0이므로 x=0 또는 x=−2야."
+ },
+ {
+ "question": "2x² + 2x = 0의 해는?\n1. x=0 또는 x=−1\n2. x=0 또는 x=1\n3. x=−1만\n4. x=1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−1\n2x(x + 1)=0이므로 x=0 또는 x=−1이야."
+ },
+ {
+ "question": "3x² = 0의 해는?\n1. x=0 (중근)\n2. x=0 또는 x=1\n3. x=1 (중근)\n4. 해 없음",
+ "answer": "1",
+ "explanation": "정답: x=0 (중근)\n3x(x)=0이므로 x=0 또는 x=0이야."
+ },
+ {
+ "question": "4x² − 4x = 0의 해는?\n1. x=0 또는 x=1\n2. x=0 또는 x=−1\n3. x=1만\n4. x=−1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=1\n4x(x − 1)=0이므로 x=0 또는 x=1이야."
+ },
+ {
+ "question": "5x² − 10x = 0의 해는?\n1. x=0 또는 x=2\n2. x=0 또는 x=−2\n3. x=2만\n4. x=−2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=2\n5x(x − 2)=0이므로 x=0 또는 x=2야."
+ },
+ {
+ "question": "x² − 3x = 0의 해는?\n1. x=0 또는 x=3\n2. x=0 또는 x=−3\n3. x=3만\n4. x=−3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=3\nx(x − 3)=0이므로 x=0 또는 x=3이야."
+ },
+ {
+ "question": "2x² − 8x = 0의 해는?\n1. x=0 또는 x=4\n2. x=0 또는 x=−4\n3. x=4만\n4. x=−4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=4\n2x(x − 4)=0이므로 x=0 또는 x=4야."
+ },
+ {
+ "question": "3x² + 12x = 0의 해는?\n1. x=0 또는 x=−4\n2. x=0 또는 x=4\n3. x=−4만\n4. x=4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−4\n3x(x + 4)=0이므로 x=0 또는 x=−4야."
+ },
+ {
+ "question": "4x² + 12x = 0의 해는?\n1. x=0 또는 x=−3\n2. x=0 또는 x=3\n3. x=−3만\n4. x=3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−3\n4x(x + 3)=0이므로 x=0 또는 x=−3이야."
+ },
+ {
+ "question": "5x² + 10x = 0의 해는?\n1. x=0 또는 x=−2\n2. x=0 또는 x=2\n3. x=−2만\n4. x=2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−2\n5x(x + 2)=0이므로 x=0 또는 x=−2야."
+ },
+ {
+ "question": "x² + x = 0의 해는?\n1. x=0 또는 x=−1\n2. x=0 또는 x=1\n3. x=−1만\n4. x=1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−1\nx(x + 1)=0이므로 x=0 또는 x=−1이야."
+ },
+ {
+ "question": "2x² = 0의 해는?\n1. x=0 (중근)\n2. x=0 또는 x=1\n3. x=1 (중근)\n4. 해 없음",
+ "answer": "1",
+ "explanation": "정답: x=0 (중근)\n2x(x)=0이므로 x=0 또는 x=0이야."
+ },
+ {
+ "question": "3x² − 3x = 0의 해는?\n1. x=0 또는 x=1\n2. x=0 또는 x=−1\n3. x=1만\n4. x=−1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=1\n3x(x − 1)=0이므로 x=0 또는 x=1이야."
+ },
+ {
+ "question": "4x² − 8x = 0의 해는?\n1. x=0 또는 x=2\n2. x=0 또는 x=−2\n3. x=2만\n4. x=−2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=2\n4x(x − 2)=0이므로 x=0 또는 x=2야."
+ },
+ {
+ "question": "5x² − 15x = 0의 해는?\n1. x=0 또는 x=3\n2. x=0 또는 x=−3\n3. x=3만\n4. x=−3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=3\n5x(x − 3)=0이므로 x=0 또는 x=3이야."
+ },
+ {
+ "question": "x² − 4x = 0의 해는?\n1. x=0 또는 x=4\n2. x=0 또는 x=−4\n3. x=4만\n4. x=−4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=4\nx(x − 4)=0이므로 x=0 또는 x=4야."
+ },
+ {
+ "question": "2x² + 8x = 0의 해는?\n1. x=0 또는 x=−4\n2. x=0 또는 x=4\n3. x=−4만\n4. x=4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−4\n2x(x + 4)=0이므로 x=0 또는 x=−4야."
+ },
+ {
+ "question": "3x² + 9x = 0의 해는?\n1. x=0 또는 x=−3\n2. x=0 또는 x=3\n3. x=−3만\n4. x=3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−3\n3x(x + 3)=0이므로 x=0 또는 x=−3이야."
+ },
+ {
+ "question": "4x² + 8x = 0의 해는?\n1. x=0 또는 x=−2\n2. x=0 또는 x=2\n3. x=−2만\n4. x=2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−2\n4x(x + 2)=0이므로 x=0 또는 x=−2야."
+ },
+ {
+ "question": "5x² + 5x = 0의 해는?\n1. x=0 또는 x=−1\n2. x=0 또는 x=1\n3. x=−1만\n4. x=1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−1\n5x(x + 1)=0이므로 x=0 또는 x=−1이야."
+ },
+ {
+ "question": "x² = 0의 해는?\n1. x=0 (중근)\n2. x=0 또는 x=1\n3. x=1 (중근)\n4. 해 없음",
+ "answer": "1",
+ "explanation": "정답: x=0 (중근)\nx(x)=0이므로 x=0 또는 x=0이야."
+ },
+ {
+ "question": "2x² − 2x = 0의 해는?\n1. x=0 또는 x=1\n2. x=0 또는 x=−1\n3. x=1만\n4. x=−1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=1\n2x(x − 1)=0이므로 x=0 또는 x=1이야."
+ },
+ {
+ "question": "3x² − 6x = 0의 해는?\n1. x=0 또는 x=2\n2. x=0 또는 x=−2\n3. x=2만\n4. x=−2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=2\n3x(x − 2)=0이므로 x=0 또는 x=2야."
+ },
+ {
+ "question": "4x² − 12x = 0의 해는?\n1. x=0 또는 x=3\n2. x=0 또는 x=−3\n3. x=3만\n4. x=−3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=3\n4x(x − 3)=0이므로 x=0 또는 x=3이야."
+ },
+ {
+ "question": "5x² − 20x = 0의 해는?\n1. x=0 또는 x=4\n2. x=0 또는 x=−4\n3. x=4만\n4. x=−4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=4\n5x(x − 4)=0이므로 x=0 또는 x=4야."
+ },
+ {
+ "question": "x² + 4x = 0의 해는?\n1. x=0 또는 x=−4\n2. x=0 또는 x=4\n3. x=−4만\n4. x=4만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−4\nx(x + 4)=0이므로 x=0 또는 x=−4야."
+ },
+ {
+ "question": "2x² + 6x = 0의 해는?\n1. x=0 또는 x=−3\n2. x=0 또는 x=3\n3. x=−3만\n4. x=3만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−3\n2x(x + 3)=0이므로 x=0 또는 x=−3이야."
+ },
+ {
+ "question": "3x² + 6x = 0의 해는?\n1. x=0 또는 x=−2\n2. x=0 또는 x=2\n3. x=−2만\n4. x=2만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−2\n3x(x + 2)=0이므로 x=0 또는 x=−2야."
+ },
+ {
+ "question": "4x² + 4x = 0의 해는?\n1. x=0 또는 x=−1\n2. x=0 또는 x=1\n3. x=−1만\n4. x=1만",
+ "answer": "1",
+ "explanation": "정답: x=0 또는 x=−1\n4x(x + 1)=0이므로 x=0 또는 x=−1이야."
+ },
+ {
+ "question": "5x² = 0의 해는?\n1. x=0 (중근)\n2. x=0 또는 x=1\n3. x=1 (중근)\n4. 해 없음",
+ "answer": "1",
+ "explanation": "정답: x=0 (중근)\n5x(x)=0이므로 x=0 또는 x=0이야."
+ }
+ ]
+}

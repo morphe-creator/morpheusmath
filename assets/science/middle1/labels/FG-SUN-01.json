@@ -1,0 +1,59 @@
+{
+ "figureId": "FG-SUN-01",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "태양",
+   "x": 0.0813,
+   "y": 0.5,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "혜성",
+   "x": 0.875,
+   "y": 0.1667,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달(위성)",
+   "x": 0.1187,
+   "y": 0.7333,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소행성대",
+   "x": 0.1062,
+   "y": 0.2333,
+   "size": 0.0336,
+   "color": "#8A5A2B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "행성",
+   "x": 0.875,
+   "y": 0.75,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

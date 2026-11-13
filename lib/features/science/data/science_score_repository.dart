@@ -72,6 +72,26 @@ class ScienceScoreRepository {
 
   Map<String, ScienceBestRecord> getAllBestRecords() => _readAll();
 
+  /// 클라우드에서 복원한 기록을 로컬 최고 기록과 병합한다.
+  Future<void> mergeStoredRecords(Map<String, dynamic> stored) async {
+    final all = _readAll();
+    var changed = false;
+    for (final entry in stored.entries) {
+      final remote = ScienceBestRecord.fromStored(entry.value);
+      final local = all[entry.key];
+      if (remote == null ||
+          (local != null &&
+              (local.percent > remote.percent ||
+                  (local.percent == remote.percent &&
+                      local.correct >= remote.correct)))) {
+        continue;
+      }
+      all[entry.key] = remote;
+      changed = true;
+    }
+    if (changed) await _writeAll(all);
+  }
+
   ScienceBestRecord? bestFor(String levelId) => _readAll()[levelId];
 
   /// 개념: 암기 퀴즈 맞춘 개수 최고 기록만 올린다.
@@ -117,7 +137,7 @@ class ScienceScoreRepository {
     if (level.isTheory) {
       return ScienceAccuracyGrading.starsFromQuizCorrect(record.correct);
     }
-    if (level.isPractice || level.isAdvanced) {
+    if (level.isPractice || level.isExam || level.isAdvanced) {
       return ScienceAccuracyGrading.starsFromPercent(record.percent);
     }
     return 0;
@@ -125,7 +145,7 @@ class ScienceScoreRepository {
 
   /// 연습·심화만 글자 등급. 기록이 없으면 null.
   String? letterGradeForLevel(ScienceLevel level) {
-    if (!level.isPractice && !level.isAdvanced) return null;
+    if (!level.isPractice && !level.isExam && !level.isAdvanced) return null;
     final record = _readAll()[level.id];
     if (record == null || record.total <= 0) return null;
     return ScienceAccuracyGrading.gradeFromPercent(record.percent);

@@ -1,0 +1,109 @@
+{
+ "figureId": "FG-TH-10",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "햇볕",
+   "x": 0.625,
+   "y": 0.1083,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "검은 종이",
+   "x": 0.1875,
+   "y": 0.8,
+   "size": 0.0411,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "28 °C",
+   "x": 0.1875,
+   "y": 0.8667,
+   "size": 0.056,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "많이 흡수한다",
+   "x": 0.1875,
+   "y": 0.925,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흰 종이",
+   "x": 0.5,
+   "y": 0.8,
+   "size": 0.0411,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "24 °C",
+   "x": 0.5,
+   "y": 0.8667,
+   "size": 0.056,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "조금 흡수한다",
+   "x": 0.5,
+   "y": 0.925,
+   "size": 0.0289,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "은박지",
+   "x": 0.8125,
+   "y": 0.8,
+   "size": 0.0411,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "22 °C",
+   "x": 0.8125,
+   "y": 0.8667,
+   "size": 0.056,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대부분 반사한다",
+   "x": 0.8125,
+   "y": 0.925,
+   "size": 0.0289,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

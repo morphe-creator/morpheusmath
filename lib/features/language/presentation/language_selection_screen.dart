@@ -18,7 +18,7 @@ class LanguageSelectionScreen extends ConsumerStatefulWidget {
 
 class _LanguageSelectionScreenState
     extends ConsumerState<LanguageSelectionScreen> {
-  String _selected = 'en';
+  String _selected = 'ko';
 
   static const _options = [
     ('ko', '🇰🇷'),

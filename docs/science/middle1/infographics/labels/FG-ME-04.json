@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-ME-04",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "지구",
+   "x": 0.1437,
+   "y": 0.0833,
+   "size": 0.0448,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공",
+   "x": 0.05,
+   "y": 0.2,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 6 kg",
+   "x": 0.05,
+   "y": 0.2583,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 N",
+   "x": 0.3969,
+   "y": 0.2692,
+   "size": 0.0523,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가방",
+   "x": 0.05,
+   "y": 0.4667,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 12 kg",
+   "x": 0.05,
+   "y": 0.525,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "120 N",
+   "x": 0.3969,
+   "y": 0.5358,
+   "size": 0.0523,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우주복 입은 사람",
+   "x": 0.05,
+   "y": 0.7333,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 60 kg",
+   "x": 0.05,
+   "y": 0.7917,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600 N",
+   "x": 0.3969,
+   "y": 0.8025,
+   "size": 0.0523,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달",
+   "x": 0.6312,
+   "y": 0.0833,
+   "size": 0.0448,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.7438,
+   "y": 0.0833,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공",
+   "x": 0.5375,
+   "y": 0.2,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 6 kg",
+   "x": 0.5375,
+   "y": 0.2583,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 N",
+   "x": 0.8844,
+   "y": 0.2692,
+   "size": 0.0523,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가방",
+   "x": 0.5375,
+   "y": 0.4667,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 12 kg",
+   "x": 0.5375,
+   "y": 0.525,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 N",
+   "x": 0.8844,
+   "y": 0.5358,
+   "size": 0.0523,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우주복 입은 사람",
+   "x": 0.5375,
+   "y": 0.7333,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량 60 kg",
+   "x": 0.5375,
+   "y": 0.7917,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100 N",
+   "x": 0.8844,
+   "y": 0.8025,
+   "size": 0.0523,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

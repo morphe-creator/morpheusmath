@@ -1,0 +1,200 @@
+{
+ "figureId": "FG-IENR-02",
+ "canvas": [
+  1600,
+  940
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "광합성",
+   "x": 0.5938,
+   "y": 0.1011,
+   "size": 0.03617,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바람",
+   "x": 0.5938,
+   "y": 0.2287,
+   "size": 0.03617,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 순환",
+   "x": 0.5938,
+   "y": 0.3564,
+   "size": 0.03617,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화석 연료",
+   "x": 0.5938,
+   "y": 0.484,
+   "size": 0.03617,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "현상",
+   "x": 0.1156,
+   "y": 0.6115,
+   "size": 0.03404,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지 전환",
+   "x": 0.4584,
+   "y": 0.6115,
+   "size": 0.03404,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이용 사례",
+   "x": 0.8428,
+   "y": 0.6115,
+   "size": 0.03404,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성",
+   "x": 0.1156,
+   "y": 0.6919,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지 → 화학 에너지",
+   "x": 0.4584,
+   "y": 0.6919,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식량, 바이오 연료",
+   "x": 0.8428,
+   "y": 0.6919,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바람",
+   "x": 0.1156,
+   "y": 0.7723,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양의 열에너지 → 공기의 운동 에너지",
+   "x": 0.4584,
+   "y": 0.7723,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍력 발전",
+   "x": 0.8428,
+   "y": 0.7723,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 순환",
+   "x": 0.1156,
+   "y": 0.8528,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양의 열에너지 → 높은 곳 물의 위치 에너지",
+   "x": 0.4584,
+   "y": 0.8528,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수력 발전",
+   "x": 0.8428,
+   "y": 0.8528,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화석 연료",
+   "x": 0.1156,
+   "y": 0.9332,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "옛 생물이 저장한 화학 에너지가 땅속에 남음",
+   "x": 0.4584,
+   "y": 0.9332,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화력 발전",
+   "x": 0.8428,
+   "y": 0.9332,
+   "size": 0.03404,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+  "bart": {
+    "code": "관사1",
+    "fileTag": "02_관사1",
+    "title": "관사1 · 정해진 것 · 정해지지 않은 것",
+    "goal": "부정관사 a/an과 정관사 the를 정해지지 않은 것 / 정해진 것으로 가른다. a pen과 the pen의 의미 차이를 읽는다.",
+    "focus": "a/an = 정해지지 않은 하나 · the = 정해진 그것 · a pen ≠ the pen",
+    "theory": [
+      {
+        "title": "1. 정해진 것, 정해지지 않은 것",
+        "paragraphs": [
+          "관사는 명사 앞에 붙는 작은 말입니다. 그 명사가 정해진 것인지, 아직 정해지지 않은 것인지를 알려 줍니다.",
+          "부정관사 <<a>> / <<an>> 은 정해지지 않은 것을 가리킵니다. ‘어떤 하나’, ‘아직 어느 것인지 정하지 않은 하나’입니다.",
+          "정관사 <<the>> 는 정해진 것을 가리킵니다. ‘그’, ‘바로 그’, ‘말하는 사람과 듣는 사람이 아는 그것’입니다.",
+          "예) I have <<a>> dog. → 나는 개가 한 마리 있다. (어떤 개인지 아직 정하지 않음)",
+          "예) I have <<the>> dog. → 나는 그 개를 데리고 있다. (우리가 아는 그 개)",
+          "한 줄: a/an = 정해지지 않은 하나. the = 정해진 그것."
+        ],
+        "miniChecks": [
+          {
+            "id": "bart-t1",
+            "prompt": "부정관사 a/an이 가리키는 것은?",
+            "sentence": "I have a dog.",
+            "options": [
+              "이미 정해진 바로 그 개",
+              "아직 어느 것인지 정하지 않은 하나",
+              "개 전부",
+              "개라는 말 자체만"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: a는 정해지지 않은 하나를 가리킵니다.\n해석: 나는 개가 한 마리 있습니다."
+          },
+          {
+            "id": "bart-t2",
+            "prompt": "정관사 the가 가리키는 것은?",
+            "sentence": "I have the dog.",
+            "options": [
+              "아무 개나 한 마리",
+              "말하는 사람과 듣는 사람이 아는 그 개",
+              "개가 하나도 없다",
+              "개라는 종류 전체만"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: the는 정해진 것을 가리킵니다.\n해석: 나는 그 개를 데리고 있습니다."
+          }
+        ]
+      },
+      {
+        "title": "2. a pen 과 the pen",
+        "paragraphs": [
+          "같은 명사 pen이라도, 앞의 관사에 따라 이야기가 달라집니다.",
+          "① I need <<a pen>>. → 나는 펜이 하나 필요하다. 아무 펜이나 하나면 됩니다. 아직 어느 펜인지 정하지 않았습니다.",
+          "② I need <<the pen>>. → 나는 그 펜이 필요하다. 책상 위의 그 펜, 네가 어제 빌려 간 그 펜처럼, 이미 정해진 펜입니다.",
+          "책상에 펜이 여러 자루 있다고 생각해 보세요. Give me <<a pen>>. → 아무거나 하나 주세요. Give me <<the pen>>. → 그거, 그 펜 주세요.",
+          "처음 꺼낼 때는 정해지지 않았고, 한 번 꺼낸 뒤에는 정해집니다. I bought <<a pen>>. <<The pen>> is blue. → 펜을 하나 샀다. 그 펜은 파란색이다.",
+          "한 줄: a pen은 ‘펜 하나’. the pen은 ‘그 펜’."
+        ],
+        "miniChecks": [
+          {
+            "id": "bart-t3",
+            "prompt": "I need a pen.의 의미에 가장 가까운 것은?",
+            "sentence": "I need a pen.",
+            "options": [
+              "그 펜이 필요하다 (이미 정해진 펜)",
+              "펜이 하나 필요하다 (아직 어느 펜인지 정하지 않음)",
+              "그 펜은 필요 없다",
+              "펜이 여러 자루 다 필요하다"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: a pen은 정해지지 않은 하나입니다.\n해석: 나는 펜이 하나 필요합니다."
+          },
+          {
+            "id": "bart-t4",
+            "prompt": "I need the pen.의 의미에 가장 가까운 것은?",
+            "sentence": "I need the pen.",
+            "options": [
+              "아무 펜이나 하나 필요하다",
+              "그 펜이 필요하다 (이미 정해진 펜)",
+              "펜이 하나도 필요 없다",
+              "펜이라는 말만 있다"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: the pen은 정해진 그것입니다.\n해석: 나는 그 펜이 필요합니다."
+          },
+          {
+            "id": "bart-t5",
+            "prompt": "I bought a pen. The pen is blue.에서 the pen은?",
+            "sentence": "I bought a pen. The pen is blue.",
+            "options": [
+              "또 다른 아무 펜 하나",
+              "앞에서 꺼낸 바로 그 펜",
+              "파란색 펜 전부",
+              "펜이 아직 정해지지 않았다"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: 처음 a pen으로 꺼낸 뒤, 그 펜은 이미 정해졌으므로 the pen입니다.\n해석: 나는 펜을 하나 샀다. 그 펜은 파란색이다."
+          }
+        ]
+      },
+      {
+        "title": "3. a 와 an, 그리고 한 줄",
+        "paragraphs": [
+          "정해지지 않은 하나를 말할 때, 뒤 명사의 소리에 따라 a와 an을 가릅니다.",
+          "자음 소리 앞: <<a pen>>, <<a book>>, <<a student>>",
+          "모음 소리 앞: <<an apple>>, <<an hour>> (글자가 아니라 소리입니다. hour는 h가 안 들립니다.)",
+          "지금은 셀 수 있는 하나(pen, book, boy)를 기준으로 익힙니다. 복수나 셀 수 없는 말은 다음에 넓힙니다.",
+          "한 줄: 정해지지 않으면 a/an, 정해지면 the. a pen ≠ the pen."
+        ],
+        "miniChecks": [
+          {
+            "id": "bart-m1",
+            "prompt": "이 설명이 맞으면 O, 틀리면 X",
+            "sentence": "a pen과 the pen은 같은 뜻이다.",
+            "options": [
+              "O",
+              "X"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: a pen은 정해지지 않은 하나, the pen은 정해진 그 펜입니다.\n해석: (대비) 펜 하나 / 그 펜"
+          },
+          {
+            "id": "bart-m2",
+            "prompt": "이 설명이 맞으면 O, 틀리면 X",
+            "sentence": "a/an은 정해지지 않은 하나를 가리킨다.",
+            "options": [
+              "O",
+              "X"
+            ],
+            "correctIndex": 0,
+            "explanation": "해설: 부정관사 a/an = 아직 어느 것인지 정하지 않은 하나."
+          },
+          {
+            "id": "bart-m3",
+            "prompt": "이 설명이 맞으면 O, 틀리면 X",
+            "sentence": "the는 말하는 사람과 듣는 사람이 아는 정해진 것을 가리킨다.",
+            "options": [
+              "O",
+              "X"
+            ],
+            "correctIndex": 0,
+            "explanation": "해설: 정관사 the = 정해진 그것."
+          },
+          {
+            "id": "bart-m4",
+            "prompt": "이 설명이 맞으면 O, 틀리면 X",
+            "sentence": "an은 뒤에 오는 단어의 첫 글자가 a, e, i, o, u일 때만 쓴다.",
+            "options": [
+              "O",
+              "X"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: 글자가 아니라 소리입니다. an hour처럼 h가 안 들리면 an을 씁니다."
+          }
+        ]
+      }
+    ],
+    "practiceTypes": [
+      {
+        "typeId": "A",
+        "typeTitle": "개념 · 해석 (뱅크에서 5문항 추출)",
+        "typeGoal": "a/an vs the · a pen ≠ the pen 의미",
+        "items": [
+          {
+            "id": "bart-i1",
+            "prompt": "이 문장의 의미에 가장 가까운 것은?",
+            "sentence": "I need a pen.",
+            "options": [
+              "그 펜이 필요하다",
+              "펜이 하나 필요하다 (아직 정하지 않음)",
+              "펜이 하나도 필요 없다",
+              "그 펜들 전부가 필요하다"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: a pen은 정해지지 않은 하나입니다.\n해석: 나는 펜이 하나 필요합니다."
+          },
+          {
+            "id": "bart-i2",
+            "prompt": "이 문장의 의미에 가장 가까운 것은?",
+            "sentence": "I need the pen.",
+            "options": [
+              "아무 펜이나 하나 필요하다",
+              "그 펜이 필요하다 (이미 정해진 펜)",
+              "펜이 하나도 필요 없다",
+              "펜이라는 종류 전체가 필요하다"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: the pen은 정해진 그것입니다.\n해석: 나는 그 펜이 필요합니다."
+          },
+          {
+            "id": "bart-i5",
+            "prompt": "두 문장의 의미 차이는?",
+            "sentence": "Give me a pen. / Give me the pen.",
+            "options": [
+              "두 문장 모두 ‘그 펜’이다",
+              "앞은 아무 펜 하나, 뒤는 그 펜이다",
+              "두 문장 모두 ‘아무 펜 하나’이다",
+              "관사가 바뀌어도 뜻이 같다"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: a pen은 정해지지 않은 하나, the pen은 정해진 그 펜입니다.\n해석: 아무 펜이나 하나 주세요. / 그 펜 주세요."
+          },
+          {
+            "id": "bart-i6",
+            "prompt": "두 번째 문장의 the pen은?",
+            "sentence": "I bought a pen. The pen is blue.",
+            "options": [
+              "또 다른 아무 펜 하나",
+              "앞에서 꺼낸 바로 그 펜",
+              "서로 다른 두 자루",
+              "아직 정하지 않았다"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: 처음 a pen으로 꺼낸 뒤 the pen입니다.\n해석: 나는 펜을 하나 샀다. 그 펜은 파란색이다."
+          },
+          {
+            "id": "bart-i13",
+            "prompt": "관사에 대한 올바른 설명은?",
+            "sentence": "a / an / the",
+            "options": [
+              "a/an은 정해진 것, the는 정해지지 않은 것",
+              "a/an은 정해지지 않은 하나, the는 정해진 것",
+              "셋 다 같은 뜻이다",
+              "the만 명사 앞에 온다"
+            ],
+            "correctIndex": 1,
+            "explanation": "해설: 부정관사 a/an은 정해지지 않은 하나, 정관사 the는 정해진 그것입니다.\n해석: (대비) 펜 하나 / 그 펜"
+          }
+        ]
+      },
+      {
+        "typeId": "B",
+        "typeTitle": "작문 (뱅크에서 10문항 추출)",
+        "typeGoal": "한글 → 단어 탭 · 하나/그 를 관사로",
+        "items": [
+          {
+            "id": "bart-c1",
+            "prompt": "작문",
+            "sentence": "나는 펜이 하나 필요하다. → I need a pen.",
+            "options": [],
+            "correctIndex": 0,
+            "explanation": "해설: a pen은 정해지지 않은 하나.\n해석: 나는 펜이 하나 필요합니다."
+          },
+          {
+            "id": "bart-c2",
+            "prompt": "작문",
+            "sentence": "나는 그 펜이 필요하다. → I need the pen.",
+            "options": [],
+            "correctIndex": 0,
+            "explanation": "해설: the pen은 정해진 그 펜.\n해석: 나는 그 펜이 필요합니다."
+          },
+          {
+            "id": "bart-c3",
+            "prompt": "작문",
+            "sentence": "한 소년이 달린다. → A boy runs.",
+            "options": [],
+            "correctIndex": 0,
+            "explanation": "해설: A boy는 정해지지 않은 소년 하나.\n해석: 한 소년이 달립니다."
+          },
+          {
+            "id": "bart-c4",
+            "prompt": "작문",
+            "sentence": "그 소년이 달린다. → The boy runs.",
+            "options": [],
+            "correctIndex": 0,
+            "explanation": "해설: The boy는 정해진 그 소년.\n해석: 그 소년이 달립니다."
+          },
+          {
+            "id": "bart-c9",
+            "prompt": "작문",
+            "sentence": "나는 사과를 하나 원한다. → I want an apple.",
+            "options": [],
+            "correctIndex": 0,
+            "explanation": "해설: an apple은 정해지지 않은 하나. 모음 소리라 an.\n해석: 나는 사과를 하나 원합니다."
+          }
+        ]
+      }
+    ]
+  }
+}

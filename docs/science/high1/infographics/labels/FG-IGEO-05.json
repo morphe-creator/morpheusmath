@@ -1,0 +1,100 @@
+{
+ "figureId": "FG-IGEO-05",
+ "canvas": [
+  1600,
+  960
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "약 5억 4000만 년 전",
+   "x": 0.075,
+   "y": 0.7125,
+   "size": 0.03333,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "현재",
+   "x": 0.95,
+   "y": 0.7125,
+   "size": 0.03333,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물의 종류 수",
+   "x": 0.1281,
+   "y": 0.0969,
+   "size": 0.03333,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해양 생물 종의 감소(추정)",
+   "x": 0.0688,
+   "y": 0.9479,
+   "size": 0.03333,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오르도비스기 말\n85 %",
+   "x": 0.3438,
+   "y": 0.126,
+   "size": 0.03333,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "데본기 후기\n75 %",
+   "x": 0.3505,
+   "y": 0.8552,
+   "size": 0.03333,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "페름기 말\n90 % 이상",
+   "x": 0.5449,
+   "y": 0.126,
+   "size": 0.03333,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "트라이아스기 말\n80 %",
+   "x": 0.6259,
+   "y": 0.8552,
+   "size": 0.03333,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "백악기 말\n75 %",
+   "x": 0.8431,
+   "y": 0.126,
+   "size": 0.03333,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

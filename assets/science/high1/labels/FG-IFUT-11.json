@@ -1,0 +1,180 @@
+{
+ "figureId": "FG-IFUT-11",
+ "canvas": [
+  1600,
+  806
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "찬성",
+   "x": 0.2062,
+   "y": 0.1365,
+   "size": 0.07196,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반대",
+   "x": 0.775,
+   "y": 0.1365,
+   "size": 0.07196,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소 배출이 적다",
+   "x": 0.2188,
+   "y": 0.4218,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소음 때문에 주민이 불편하다",
+   "x": 0.775,
+   "y": 0.4218,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "증거의 질",
+   "x": 0.4969,
+   "y": 0.4467,
+   "size": 0.04218,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입장",
+   "x": 0.1303,
+   "y": 0.5891,
+   "size": 0.0397,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "근거",
+   "x": 0.3941,
+   "y": 0.5891,
+   "size": 0.0397,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "증거의 질",
+   "x": 0.7638,
+   "y": 0.5891,
+   "size": 0.0397,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "찬성",
+   "x": 0.1303,
+   "y": 0.6829,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소 배출이 적다",
+   "x": 0.3941,
+   "y": 0.6829,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 기준으로 측정한 자료이고 출처가 분명하다",
+   "x": 0.7638,
+   "y": 0.6829,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반대",
+   "x": 0.1303,
+   "y": 0.7767,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소음 때문에 주민이 불편하다",
+   "x": 0.3941,
+   "y": 0.7767,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주민 3명의 의견이어서 표본이 작다",
+   "x": 0.7638,
+   "y": 0.7767,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "결정에 더 필요한 것",
+   "x": 0.1303,
+   "y": 0.8963,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소음 측정값, 더 많은 주민의 의견\n조사",
+   "x": 0.3941,
+   "y": 0.8963,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "근거가 약한 쪽을 보완하는 자료",
+   "x": 0.7638,
+   "y": 0.8963,
+   "size": 0.0397,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

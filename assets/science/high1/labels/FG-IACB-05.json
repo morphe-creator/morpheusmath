@@ -1,0 +1,430 @@
+{
+ "figureId": "FG-IACB-05",
+ "canvas": [
+  1600,
+  987
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "HCl 수용액",
+   "x": 0.1406,
+   "y": 0.0871,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH 수용액",
+   "x": 0.3719,
+   "y": 0.0871,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺",
+   "x": 0.0875,
+   "y": 0.2705,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cl⁻",
+   "x": 0.1781,
+   "y": 0.2705,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Na⁺",
+   "x": 0.3187,
+   "y": 0.2705,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "OH⁻",
+   "x": 0.4094,
+   "y": 0.2705,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "짝을 지어 물",
+   "x": 0.6469,
+   "y": 0.0871,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂O",
+   "x": 0.7044,
+   "y": 0.1935,
+   "size": 0.03445,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응에 참여하지\n않는 이온",
+   "x": 0.8656,
+   "y": 0.0993,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Na⁺",
+   "x": 0.8187,
+   "y": 0.2705,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cl⁻",
+   "x": 0.9062,
+   "y": 0.2705,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺ + OH⁻ → H₂O",
+   "x": 0.5,
+   "y": 0.386,
+   "size": 0.04053,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산",
+   "x": 0.0766,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기",
+   "x": 0.1909,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물이 되는 이온",
+   "x": 0.3334,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응에 참여하지 않는\n이온",
+   "x": 0.5291,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생성되는 염",
+   "x": 0.8075,
+   "y": 0.5325,
+   "size": 0.03242,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl",
+   "x": 0.0766,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH",
+   "x": 0.1909,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺, OH⁻",
+   "x": 0.3334,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Na⁺, Cl⁻",
+   "x": 0.5291,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염화 나트륨(NaCl)",
+   "x": 0.8075,
+   "y": 0.6302,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl",
+   "x": 0.0766,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "KOH",
+   "x": 0.1909,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺, OH⁻",
+   "x": 0.3334,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "K⁺, Cl⁻",
+   "x": 0.5291,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염화 칼륨(KCl)",
+   "x": 0.8075,
+   "y": 0.7068,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂SO₄",
+   "x": 0.0766,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH",
+   "x": 0.1909,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺, OH⁻",
+   "x": 0.3334,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Na⁺, SO₄²⁻",
+   "x": 0.5291,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "황산 나트륨(Na₂SO₄)",
+   "x": 0.8075,
+   "y": 0.7834,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HNO₃",
+   "x": 0.0766,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "KOH",
+   "x": 0.1909,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺, OH⁻",
+   "x": 0.3334,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "K⁺, NO₃⁻",
+   "x": 0.5291,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질산 칼륨(KNO₃)",
+   "x": 0.8075,
+   "y": 0.86,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl",
+   "x": 0.0766,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Ca(OH)₂",
+   "x": 0.1909,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺, OH⁻",
+   "x": 0.3334,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Ca²⁺, Cl⁻",
+   "x": 0.5291,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염화 칼슘(CaCl₂)",
+   "x": 0.8075,
+   "y": 0.9366,
+   "size": 0.03242,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

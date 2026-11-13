@@ -1,0 +1,144 @@
+class _AssignHomeworkSheetState extends ConsumerState<_AssignHomeworkSheet> {
+  HomeworkSubject _subject = HomeworkSubject.math;
+  String? _stageId;
+  bool _linkStage = false;
+  bool _busy = false;
+  String? _error;
+  List<({String id, String title})> _stages = const [];
+  bool _loadingStages = false;
+  int _loadVersion = 0;
+  final _titleCtrl = TextEditingController();
+  final _minScoreCtrl = TextEditingController();
+
+  @override
+  void initState() { super.initState(); _loadStages(); }
+  @override
+  void dispose() { _titleCtrl.dispose(); _minScoreCtrl.dispose(); super.dispose(); }
+
+  Future<void> _loadStages() async {
+    final version = ++_loadVersion;
+    final subject = _subject;
+    setState(() { _loadingStages = true; _stageId = null; _error = null; });
+    try {
+      final stages = <({String id, String title})>[];
+      switch (subject) {
+        case HomeworkSubject.math:
+          stages.addAll(allSkillLevels.where((l) => l.implemented).map((l) => (id: l.id, title: l.titleKo)));
+        case HomeworkSubject.word:
+          final themes = await wordRepository.loadThemes();
+          stages.addAll(themes.where((t) => t.words.isNotEmpty).map((t) => (id: t.id, title: t.nameKo)));
+        case HomeworkSubject.grammar:
+          stages.addAll(grammarBasicUnit1Levels.map((l) => (id: l.id, title: l.titleKo)));
+        case HomeworkSubject.science:
+          stages.addAll(PhysicsForest.allLevels.where((l) => l.playable && (l.isTheory || l.isQuiz))
+              .map((l) => (id: l.id, title: l.kindLabelKo + ' · ' + l.titleKo)));
+        case HomeworkSubject.korean:
+          stages.addAll(KoreanGrammarForest.allLevels.where((l) => l.playable)
+              .map((l) => (id: l.id, title: l.kindLabelKo + ' · ' + l.titleKo)));
+        case HomeworkSubject.history:
+          stages.addAll(HistoryForest.allLevels.where((l) => l.playable)
+              .map((l) => (id: l.id, title: l.kindLabelKo + ' · ' + l.titleKo)));
+      }
+      if (!mounted || version != _loadVersion) return;
+      setState(() { _stages = stages; _loadingStages = false; });
+    } catch (_) {
+      if (mounted && version == _loadVersion) setState(() { _loadingStages = false; _error = '단원 목록을 불러오지 못했습니다. 과목을 다시 선택해 주세요.'; });
+    }
+  }
+
+  Future<void> _chooseStage() async {
+    var query = '';
+    final selected = await showDialog<({String id, String title})>(
+      context: context,
+      builder: (ctx) => StatefulBuilder(builder: (ctx, setDialogState) {
+        final filtered = _stages.where((s) => s.title.contains(query) || s.id.toLowerCase().contains(query.toLowerCase())).toList();
+        return AlertDialog(
+          title: Text(_subject.labelKo + ' 학습 단원'),
+          content: SizedBox(width: 600, height: 400, child: Column(children: [
+            TextField(autofocus: false, decoration: const InputDecoration(labelText: '제목 검색'),
+                onChanged: (text) => setDialogState(() => query = text.trim())),
+            const SizedBox(height: 10),
+            Expanded(child: ListView.builder(itemCount: filtered.length, itemBuilder: (ctx, index) {
+              final stage = filtered[index];
+              return ListTile(title: Text(stage.title), subtitle: Text(stage.id),
+                onTap: () => Navigator.pop(ctx, stage));
+            })),
+          ])),
+          actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('닫기'))],
+        );
+      }),
+    );
+    if (selected != null && mounted) setState(() {
+      _stageId = selected.id;
+      if (_titleCtrl.text.trim().isEmpty) _titleCtrl.text = selected.title;
+    });
+  }
+
+  Future<void> _submit() async {
+    if (_busy) return;
+    if (_titleCtrl.text.trim().isEmpty) { setState(() => _error = '숙제 제목을 입력하세요'); return; }
+    if (_linkStage && _stageId == null) { setState(() => _error = '연결할 학습 단원을 선택하세요'); return; }
+    int? score;
+    if (_linkStage && _minScoreCtrl.text.trim().isNotEmpty) {
+      score = int.tryParse(_minScoreCtrl.text.trim());
+      if (score == null || score < 0 || score > 200) { setState(() => _error = '목표 점수는 0~200으로 입력하세요'); return; }
+    }
+    setState(() { _busy = true; _error = null; });
+    try {
+      final error = await ref.read(assignmentRepositoryProvider).assignHomework(
+        studentUid: widget.student.uid, subject: _subject,
+        stageId: _linkStage ? _stageId! : '', titleKo: _titleCtrl.text.trim(), minScore: score);
+      if (!mounted) return;
+      if (error != null) { setState(() => _error = error); return; }
+      Navigator.of(context).pop();
+      await widget.onAssigned();
+    } catch (_) {
+      if (mounted) setState(() => _error = '숙제를 보내지 못했습니다. 다시 시도해 주세요.');
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final selected = _stages.where((s) => s.id == _stageId).firstOrNull;
+    return Theme(
+      data: ThemeData(useMaterial3: true, colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF214D46))),
+      child: Container(
+        height: MediaQuery.sizeOf(context).height * .9,
+        decoration: const BoxDecoration(color: Color(0xFFF4F0E6), borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
+        child: SingleChildScrollView(
+          padding: EdgeInsets.fromLTRB(24, 24, 24, 24 + MediaQuery.viewInsetsOf(context).bottom),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Text('숙제 전송 · ' + widget.student.displayName, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold, color: Color(0xFF214D46))),
+            const SizedBox(height: 20),
+            const Text('과목', style: TextStyle(fontWeight: FontWeight.bold)),
+            const SizedBox(height: 8),
+            Wrap(spacing: 8, runSpacing: 6, children: [
+              for (final subject in HomeworkSubject.values)
+                ChoiceChip(label: Text(subject.labelKo), selected: _subject == subject,
+                  onSelected: _busy ? null : (_) { setState(() => _subject = subject); _loadStages(); }),
+            ]),
+            const SizedBox(height: 16),
+            TextField(controller: _titleCtrl, enabled: !_busy, maxLength: 120,
+              decoration: const InputDecoration(labelText: '숙제 제목', hintText: '예: 오늘 배운 내용을 노트에 정리하기', border: OutlineInputBorder())),
+            SwitchListTile(contentPadding: EdgeInsets.zero, title: const Text('앱 학습 단원 연결'),
+              subtitle: const Text('끄면 과목과 제목만으로 보냅니다. 켜면 학습 완료가 자동 반영됩니다.'),
+              value: _linkStage, onChanged: _busy ? null : (value) => setState(() => _linkStage = value)),
+            if (_linkStage) ...[
+              OutlinedButton.icon(onPressed: _busy || _loadingStages ? null : _chooseStage,
+                  icon: const Icon(Icons.search), label: Text(_loadingStages ? '단원 불러오는 중' : selected?.title ?? '학습 단원 선택')),
+              const SizedBox(height: 12),
+              TextField(controller: _minScoreCtrl, enabled: !_busy, keyboardType: TextInputType.number,
+                decoration: const InputDecoration(labelText: '목표 점수 (선택)', border: OutlineInputBorder())),
+            ],
+            if (_error != null) Padding(padding: const EdgeInsets.symmetric(vertical: 12), child: Text(_error!, style: const TextStyle(color: Colors.red))),
+            const SizedBox(height: 20),
+            FilledButton.icon(onPressed: _busy ? null : _submit, icon: const Icon(Icons.send), label: Text(_busy ? '전송 중…' : '숙제 보내기')),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+

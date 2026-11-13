@@ -1,0 +1,259 @@
+{
+ "figureId": "FG-ME-06",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "0",
+   "x": 0.0625,
+   "y": 0.2583,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.0625,
+   "y": 0.3042,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.0625,
+   "y": 0.35,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.0625,
+   "y": 0.3958,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.0625,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.0625,
+   "y": 0.4875,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6",
+   "x": 0.0625,
+   "y": 0.5333,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "7",
+   "x": 0.0625,
+   "y": 0.5792,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "8",
+   "x": 0.0625,
+   "y": 0.625,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "cm",
+   "x": 0.0688,
+   "y": 0.2033,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추 없음",
+   "x": 0.25,
+   "y": 0.815,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0 cm",
+   "x": 0.25,
+   "y": 0.86,
+   "size": 0.0392,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1 N",
+   "x": 0.4062,
+   "y": 0.4083,
+   "size": 0.0355,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추 1 N",
+   "x": 0.4062,
+   "y": 0.815,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2 cm",
+   "x": 0.4062,
+   "y": 0.86,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2 N",
+   "x": 0.5625,
+   "y": 0.5,
+   "size": 0.0355,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추 2 N",
+   "x": 0.5625,
+   "y": 0.815,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4 cm",
+   "x": 0.5625,
+   "y": 0.86,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3 N",
+   "x": 0.7188,
+   "y": 0.5917,
+   "size": 0.0355,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추 3 N",
+   "x": 0.7188,
+   "y": 0.815,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6 cm",
+   "x": 0.7188,
+   "y": 0.86,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4 N",
+   "x": 0.875,
+   "y": 0.6833,
+   "size": 0.0355,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추 4 N",
+   "x": 0.875,
+   "y": 0.815,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "8 cm",
+   "x": 0.875,
+   "y": 0.86,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.075,
+   "y": 0.925,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

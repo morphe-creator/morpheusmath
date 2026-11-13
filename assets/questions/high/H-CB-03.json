@@ -1,0 +1,313 @@
+﻿{
+    "id":  "H-CB-03",
+    "grade":  "high",
+    "sGradeSeconds":  9.5,
+    "gradeStepSeconds":  0.5,
+    "defaultCount":  20,
+    "answerPrefix":  "",
+    "symbols":  [
+
+                ],
+    "problems":  [
+                     {
+                         "question":  "8C3 = 8Cr, r≠3일 때 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n8C3 = 8C5\n시각화: [고른 3] \u003c-\u003e [남긴 5]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "10C4 = 10Cr, r≠4일 때 r = ?",
+                         "answer":  "6",
+                         "explanation":  "성질: nCr = nC(n-r)\n10C4 = 10C6\n시각화: [고른 4] \u003c-\u003e [남긴 6]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "12C5 = 12Cr, r≠5일 때 r = ?",
+                         "answer":  "7",
+                         "explanation":  "성질: nCr = nC(n-r)\n12C5 = 12C7\n시각화: [고른 5] \u003c-\u003e [남긴 7]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "9C2 = 9Cr, r≠2일 때 r = ?",
+                         "answer":  "7",
+                         "explanation":  "성질: nCr = nC(n-r)\n9C2 = 9C7\n시각화: [고른 2] \u003c-\u003e [남긴 7]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "11C3 = 11Cr, r≠3일 때 r = ?",
+                         "answer":  "8",
+                         "explanation":  "성질: nCr = nC(n-r)\n11C3 = 11C8\n시각화: [고른 3] \u003c-\u003e [남긴 8]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC2 = nC6일 때 n = ?",
+                         "answer":  "8",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 2≠6이므로 n=2+6=8 입니다.\n시각화: [고른 2] [남긴 6] -\u003e 전체 8",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC3 = nC7일 때 n = ?",
+                         "answer":  "10",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 3≠7이므로 n=3+7=10 입니다.\n시각화: [고른 3] [남긴 7] -\u003e 전체 10",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC4 = nC5일 때 n = ?",
+                         "answer":  "9",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 4≠5이므로 n=4+5=9 입니다.\n시각화: [고른 4] [남긴 5] -\u003e 전체 9",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC1 = nC8일 때 n = ?",
+                         "answer":  "9",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 1≠8이므로 n=1+8=9 입니다.\n시각화: [고른 1] [남긴 8] -\u003e 전체 9",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC5 = nC7일 때 n = ?",
+                         "answer":  "12",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 5≠7이므로 n=5+7=12 입니다.\n시각화: [고른 5] [남긴 7] -\u003e 전체 12",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "7Cr = 7C2 또는 7C5이다. r\u003e3이면 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n7C2 = 7C5\n시각화: [고른 2] \u003c-\u003e [남긴 5]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "12Cr = 12C4 또는 12C8이다. r\u003c6이면 r = ?",
+                         "answer":  "4",
+                         "explanation":  "성질: nCr = nC(n-r)\n12C4 = 12C8\n시각화: [고른 4] \u003c-\u003e [남긴 8]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "10Cr = 10C3 또는 10C7이다. r\u003e5이면 r = ?",
+                         "answer":  "7",
+                         "explanation":  "성질: nCr = nC(n-r)\n10C3 = 10C7\n시각화: [고른 3] \u003c-\u003e [남긴 7]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "11Cr = 11C5 또는 11C6이다. r\u003c6이면 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n11C5 = 11C6\n시각화: [고른 5] \u003c-\u003e [남긴 6]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "9Cr = 9C1 또는 9C8이다. r\u003e4이면 r = ?",
+                         "answer":  "8",
+                         "explanation":  "성질: nCr = nC(n-r)\n9C1 = 9C8\n시각화: [고른 1] \u003c-\u003e [남긴 8]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC4 = nC8일 때 n = ?",
+                         "answer":  "12",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 4≠8이므로 n=4+8=12 입니다.\n시각화: [고른 4] [남긴 8] -\u003e 전체 12",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC2 = nC9일 때 n = ?",
+                         "answer":  "11",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 2≠9이므로 n=2+9=11 입니다.\n시각화: [고른 2] [남긴 9] -\u003e 전체 11",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "6C1 = 6Cr, r≠1일 때 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n6C1 = 6C5\n시각화: [고른 1] \u003c-\u003e [남긴 5]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "8C3 = 8C5처럼 같은 이유는 r과 5의 합이 얼마이기 때문인가?",
+                         "answer":  "8",
+                         "explanation":  "8C3=8C5는 고른 3개와 남긴 5개가 서로 대응하기 때문입니다.\n3+5=8, 즉 두 아래첨자의 합이 n입니다.",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "8C3 = 8Cr, r≠3일 때 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n8C3 = 8C5\n시각화: [고른 3] \u003c-\u003e [남긴 5]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "10C4 = 10Cr, r≠4일 때 r = ?",
+                         "answer":  "6",
+                         "explanation":  "성질: nCr = nC(n-r)\n10C4 = 10C6\n시각화: [고른 4] \u003c-\u003e [남긴 6]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "12C5 = 12Cr, r≠5일 때 r = ?",
+                         "answer":  "7",
+                         "explanation":  "성질: nCr = nC(n-r)\n12C5 = 12C7\n시각화: [고른 5] \u003c-\u003e [남긴 7]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "9C2 = 9Cr, r≠2일 때 r = ?",
+                         "answer":  "7",
+                         "explanation":  "성질: nCr = nC(n-r)\n9C2 = 9C7\n시각화: [고른 2] \u003c-\u003e [남긴 7]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "11C3 = 11Cr, r≠3일 때 r = ?",
+                         "answer":  "8",
+                         "explanation":  "성질: nCr = nC(n-r)\n11C3 = 11C8\n시각화: [고른 3] \u003c-\u003e [남긴 8]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC2 = nC6일 때 n = ?",
+                         "answer":  "8",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 2≠6이므로 n=2+6=8 입니다.\n시각화: [고른 2] [남긴 6] -\u003e 전체 8",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC3 = nC7일 때 n = ?",
+                         "answer":  "10",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 3≠7이므로 n=3+7=10 입니다.\n시각화: [고른 3] [남긴 7] -\u003e 전체 10",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC4 = nC5일 때 n = ?",
+                         "answer":  "9",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 4≠5이므로 n=4+5=9 입니다.\n시각화: [고른 4] [남긴 5] -\u003e 전체 9",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC1 = nC8일 때 n = ?",
+                         "answer":  "9",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 1≠8이므로 n=1+8=9 입니다.\n시각화: [고른 1] [남긴 8] -\u003e 전체 9",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC5 = nC7일 때 n = ?",
+                         "answer":  "12",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 5≠7이므로 n=5+7=12 입니다.\n시각화: [고른 5] [남긴 7] -\u003e 전체 12",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "7Cr = 7C2 또는 7C5이다. r\u003e3이면 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n7C2 = 7C5\n시각화: [고른 2] \u003c-\u003e [남긴 5]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "12Cr = 12C4 또는 12C8이다. r\u003c6이면 r = ?",
+                         "answer":  "4",
+                         "explanation":  "성질: nCr = nC(n-r)\n12C4 = 12C8\n시각화: [고른 4] \u003c-\u003e [남긴 8]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "10Cr = 10C3 또는 10C7이다. r\u003e5이면 r = ?",
+                         "answer":  "7",
+                         "explanation":  "성질: nCr = nC(n-r)\n10C3 = 10C7\n시각화: [고른 3] \u003c-\u003e [남긴 7]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "11Cr = 11C5 또는 11C6이다. r\u003c6이면 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n11C5 = 11C6\n시각화: [고른 5] \u003c-\u003e [남긴 6]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "9Cr = 9C1 또는 9C8이다. r\u003e4이면 r = ?",
+                         "answer":  "8",
+                         "explanation":  "성질: nCr = nC(n-r)\n9C1 = 9C8\n시각화: [고른 1] \u003c-\u003e [남긴 8]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC4 = nC8일 때 n = ?",
+                         "answer":  "12",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 4≠8이므로 n=4+8=12 입니다.\n시각화: [고른 4] [남긴 8] -\u003e 전체 12",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC2 = nC9일 때 n = ?",
+                         "answer":  "11",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 2≠9이므로 n=2+9=11 입니다.\n시각화: [고른 2] [남긴 9] -\u003e 전체 11",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "6C1 = 6Cr, r≠1일 때 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n6C1 = 6C5\n시각화: [고른 1] \u003c-\u003e [남긴 5]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "8C3 = 8C5처럼 같은 이유는 r과 5의 합이 얼마이기 때문인가?",
+                         "answer":  "8",
+                         "explanation":  "8C3=8C5는 고른 3개와 남긴 5개가 서로 대응하기 때문입니다.\n3+5=8, 즉 두 아래첨자의 합이 n입니다.",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "8C3 = 8Cr, r≠3일 때 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n8C3 = 8C5\n시각화: [고른 3] \u003c-\u003e [남긴 5]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "10C4 = 10Cr, r≠4일 때 r = ?",
+                         "answer":  "6",
+                         "explanation":  "성질: nCr = nC(n-r)\n10C4 = 10C6\n시각화: [고른 4] \u003c-\u003e [남긴 6]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "12C5 = 12Cr, r≠5일 때 r = ?",
+                         "answer":  "7",
+                         "explanation":  "성질: nCr = nC(n-r)\n12C5 = 12C7\n시각화: [고른 5] \u003c-\u003e [남긴 7]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "9C2 = 9Cr, r≠2일 때 r = ?",
+                         "answer":  "7",
+                         "explanation":  "성질: nCr = nC(n-r)\n9C2 = 9C7\n시각화: [고른 2] \u003c-\u003e [남긴 7]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "11C3 = 11Cr, r≠3일 때 r = ?",
+                         "answer":  "8",
+                         "explanation":  "성질: nCr = nC(n-r)\n11C3 = 11C8\n시각화: [고른 3] \u003c-\u003e [남긴 8]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC2 = nC6일 때 n = ?",
+                         "answer":  "8",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 2≠6이므로 n=2+6=8 입니다.\n시각화: [고른 2] [남긴 6] -\u003e 전체 8",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC3 = nC7일 때 n = ?",
+                         "answer":  "10",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 3≠7이므로 n=3+7=10 입니다.\n시각화: [고른 3] [남긴 7] -\u003e 전체 10",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC4 = nC5일 때 n = ?",
+                         "answer":  "9",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 4≠5이므로 n=4+5=9 입니다.\n시각화: [고른 4] [남긴 5] -\u003e 전체 9",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC1 = nC8일 때 n = ?",
+                         "answer":  "9",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 1≠8이므로 n=1+8=9 입니다.\n시각화: [고른 1] [남긴 8] -\u003e 전체 9",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "nC5 = nC7일 때 n = ?",
+                         "answer":  "12",
+                         "explanation":  "성질: nCr = nCs이면 r=s 또는 r+s=n입니다.\n여기서는 5≠7이므로 n=5+7=12 입니다.\n시각화: [고른 5] [남긴 7] -\u003e 전체 12",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "7Cr = 7C2 또는 7C5이다. r\u003e3이면 r = ?",
+                         "answer":  "5",
+                         "explanation":  "성질: nCr = nC(n-r)\n7C2 = 7C5\n시각화: [고른 2] \u003c-\u003e [남긴 5]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     },
+                     {
+                         "question":  "12Cr = 12C4 또는 12C8이다. r\u003c6이면 r = ?",
+                         "answer":  "4",
+                         "explanation":  "성질: nCr = nC(n-r)\n12C4 = 12C8\n시각화: [고른 4] \u003c-\u003e [남긴 8]",
+                         "hint":  "nCr = nC(n-r). 같은 조합값은 보통 아래첨자 둘의 합이 n입니다."
+                     }
+                 ]
+}

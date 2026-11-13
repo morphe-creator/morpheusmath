@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-CELL-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "식물 세포",
+   "x": 0.3375,
+   "y": 0.0708,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동물 세포",
+   "x": 0.825,
+   "y": 0.0708,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "잎 세포",
+   "x": 0.175,
+   "y": 0.1583,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포벽",
+   "x": 0.1437,
+   "y": 0.615,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "○",
+   "x": 0.225,
+   "y": 0.615,
+   "size": 0.056,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엽록체",
+   "x": 0.1437,
+   "y": 0.7108,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "○",
+   "x": 0.225,
+   "y": 0.7108,
+   "size": 0.056,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공통: 핵 · 세포막\n마이토콘드리아",
+   "x": 0.175,
+   "y": 0.8167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "양파 표피 세포",
+   "x": 0.5,
+   "y": 0.1583,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포벽",
+   "x": 0.4688,
+   "y": 0.615,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "○",
+   "x": 0.55,
+   "y": 0.615,
+   "size": 0.056,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엽록체",
+   "x": 0.4688,
+   "y": 0.7108,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "×",
+   "x": 0.55,
+   "y": 0.7108,
+   "size": 0.056,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공통: 핵 · 세포막\n마이토콘드리아",
+   "x": 0.5,
+   "y": 0.8167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "볼 안쪽 상피 세포",
+   "x": 0.825,
+   "y": 0.1583,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포벽",
+   "x": 0.7937,
+   "y": 0.615,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "×",
+   "x": 0.875,
+   "y": 0.615,
+   "size": 0.056,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엽록체",
+   "x": 0.7937,
+   "y": 0.7108,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "×",
+   "x": 0.875,
+   "y": 0.7108,
+   "size": 0.056,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공통: 핵 · 세포막\n마이토콘드리아",
+   "x": 0.825,
+   "y": 0.8167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포벽이 있는지로 식물 세포와 동물 세포를 구별해요",
+   "x": 0.5,
+   "y": 0.9333,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

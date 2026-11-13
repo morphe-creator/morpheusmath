@@ -1,0 +1,289 @@
+{
+ "figureId": "FG-FL-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "가  1개를 눕힘",
+   "x": 0.1391,
+   "y": 0.08,
+   "size": 0.0299,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누르는 힘",
+   "x": 0.0413,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 N",
+   "x": 0.2362,
+   "y": 0.5833,
+   "size": 0.0392,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "닿는 넓이",
+   "x": 0.0413,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 cm²",
+   "x": 0.2362,
+   "y": 0.6583,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력",
+   "x": 0.1388,
+   "y": 0.75,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2 N/cm²",
+   "x": 0.1388,
+   "y": 0.8625,
+   "size": 0.0485,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나  세움",
+   "x": 0.3828,
+   "y": 0.08,
+   "size": 0.0299,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누르는 힘",
+   "x": 0.285,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 N",
+   "x": 0.48,
+   "y": 0.5833,
+   "size": 0.0392,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "닿는 넓이",
+   "x": 0.285,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 cm²",
+   "x": 0.48,
+   "y": 0.6583,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력",
+   "x": 0.3825,
+   "y": 0.75,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4 N/cm²",
+   "x": 0.3825,
+   "y": 0.8625,
+   "size": 0.0485,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다  가장 좁은 면",
+   "x": 0.6266,
+   "y": 0.08,
+   "size": 0.0299,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누르는 힘",
+   "x": 0.5288,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 N",
+   "x": 0.7238,
+   "y": 0.5833,
+   "size": 0.0392,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "닿는 넓이",
+   "x": 0.5288,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5 cm²",
+   "x": 0.7238,
+   "y": 0.6583,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력",
+   "x": 0.6262,
+   "y": 0.75,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "8 N/cm²",
+   "x": 0.6262,
+   "y": 0.8625,
+   "size": 0.0485,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "라  2개를 쌓아 눕힘",
+   "x": 0.8703,
+   "y": 0.08,
+   "size": 0.0299,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누르는 힘",
+   "x": 0.7725,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80 N",
+   "x": 0.9675,
+   "y": 0.5833,
+   "size": 0.0392,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "닿는 넓이",
+   "x": 0.7725,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 cm²",
+   "x": 0.9675,
+   "y": 0.6583,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력",
+   "x": 0.87,
+   "y": 0.75,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4 N/cm²",
+   "x": 0.87,
+   "y": 0.8625,
+   "size": 0.0485,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

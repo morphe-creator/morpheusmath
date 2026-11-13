@@ -1,0 +1,189 @@
+{
+ "figureId": "FG-ST-09",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "0",
+   "x": 0.1187,
+   "y": 0.7817,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.2542,
+   "y": 0.7817,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.3896,
+   "y": 0.7817,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "15",
+   "x": 0.525,
+   "y": 0.7817,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.6604,
+   "y": 0.7817,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.7958,
+   "y": 0.7817,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.9313,
+   "y": 0.7817,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "-20",
+   "x": 0.1075,
+   "y": 0.75,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "-10",
+   "x": 0.1075,
+   "y": 0.5917,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0",
+   "x": 0.1075,
+   "y": 0.4333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.1075,
+   "y": 0.275,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.1075,
+   "y": 0.1167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시간(분)",
+   "x": 0.9313,
+   "y": 0.8267,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도(°C)",
+   "x": 0.115,
+   "y": 0.085,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "어는 중",
+   "x": 0.525,
+   "y": 0.3867,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물",
+   "x": 0.199,
+   "y": 0.1667,
+   "size": 0.0373,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "얼음",
+   "x": 0.8573,
+   "y": 0.54,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "어는 동안(10~20분) 0 °C로 일정",
+   "x": 0.5,
+   "y": 0.925,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

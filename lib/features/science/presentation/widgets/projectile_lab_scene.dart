@@ -12,11 +12,11 @@ class ProjectileLabScene extends StatelessWidget {
 
   final ProjectileRun run;
 
-  static const throwAsset = 'assets/science/eunseol_sd_throw.png';
-  static const wowAsset = 'assets/science/eunseol_sd_wow.png';
-  static const standAsset = 'assets/science/eunseol_sd_stand_keyed.png';
-  static const schoolAsset = 'assets/science/projectile_school.png';
-  static const schoolBrokenAsset = 'assets/science/projectile_school_broken.png';
+  static const throwAsset = 'assets/science/eunseol_sd_throw.webp';
+  static const wowAsset = 'assets/science/eunseol_sd_wow.webp';
+  static const standAsset = 'assets/science/eunseol_sd_stand_keyed.webp';
+  static const schoolAsset = 'assets/science/projectile_school.webp';
+  static const schoolBrokenAsset = 'assets/science/projectile_school_broken.webp';
   static const skyAsset = 'assets/science/projectile_sky.jpg';
 
   @override

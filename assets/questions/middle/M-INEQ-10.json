@@ -1,0 +1,264 @@
+{
+  "id": "M-INEQ-10",
+  "grade": "middle",
+  "title": "괄호가 있는 부등식",
+  "sGradeSeconds": 9.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "2(x − 3) < −16의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n괄호를 풀고 양수 2로 나누면 x < −5야."
+    },
+    {
+      "question": "3(x − 2) < −18의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n괄호를 풀고 양수 3으로 나누면 x < −4야."
+    },
+    {
+      "question": "4(x − 1) < −16의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n괄호를 풀고 양수 4로 나누면 x < −3이야."
+    },
+    {
+      "question": "5x < −10의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n괄호를 풀고 양수 5로 나누면 x < −2야."
+    },
+    {
+      "question": "2(x + 1) < 0의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n괄호를 풀고 양수 2로 나누면 x < −1이야."
+    },
+    {
+      "question": "3(x + 2) < 6의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n괄호를 풀고 양수 3으로 나누면 x < 0이야."
+    },
+    {
+      "question": "4(x + 3) < 16의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "2",
+      "explanation": "정답: x < 1\n괄호를 풀고 양수 4로 나누면 x < 1이야."
+    },
+    {
+      "question": "5(x − 3) < −5의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "2",
+      "explanation": "정답: x < 2\n괄호를 풀고 양수 5로 나누면 x < 2야."
+    },
+    {
+      "question": "2(x − 2) < 2의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "2",
+      "explanation": "정답: x < 3\n괄호를 풀고 양수 2로 나누면 x < 3이야."
+    },
+    {
+      "question": "3(x − 1) < 9의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "2",
+      "explanation": "정답: x < 4\n괄호를 풀고 양수 3으로 나누면 x < 4야."
+    },
+    {
+      "question": "4x < 20의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "2",
+      "explanation": "정답: x < 5\n괄호를 풀고 양수 4로 나누면 x < 5야."
+    },
+    {
+      "question": "5(x + 1) < −20의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n괄호를 풀고 양수 5로 나누면 x < −5야."
+    },
+    {
+      "question": "2(x + 2) < −4의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n괄호를 풀고 양수 2로 나누면 x < −4야."
+    },
+    {
+      "question": "3(x + 3) < 0의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n괄호를 풀고 양수 3으로 나누면 x < −3이야."
+    },
+    {
+      "question": "4(x − 3) < −20의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n괄호를 풀고 양수 4로 나누면 x < −2야."
+    },
+    {
+      "question": "5(x − 2) < −15의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n괄호를 풀고 양수 5로 나누면 x < −1이야."
+    },
+    {
+      "question": "2(x − 1) < −2의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n괄호를 풀고 양수 2로 나누면 x < 0이야."
+    },
+    {
+      "question": "3x < 3의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "2",
+      "explanation": "정답: x < 1\n괄호를 풀고 양수 3으로 나누면 x < 1이야."
+    },
+    {
+      "question": "4(x + 1) < 12의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "2",
+      "explanation": "정답: x < 2\n괄호를 풀고 양수 4로 나누면 x < 2야."
+    },
+    {
+      "question": "5(x + 2) < 25의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "2",
+      "explanation": "정답: x < 3\n괄호를 풀고 양수 5로 나누면 x < 3이야."
+    },
+    {
+      "question": "2(x + 3) < 14의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "2",
+      "explanation": "정답: x < 4\n괄호를 풀고 양수 2로 나누면 x < 4야."
+    },
+    {
+      "question": "3(x − 3) < 6의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "2",
+      "explanation": "정답: x < 5\n괄호를 풀고 양수 3으로 나누면 x < 5야."
+    },
+    {
+      "question": "4(x − 2) < −28의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n괄호를 풀고 양수 4로 나누면 x < −5야."
+    },
+    {
+      "question": "5(x − 1) < −25의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n괄호를 풀고 양수 5로 나누면 x < −4야."
+    },
+    {
+      "question": "2x < −6의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n괄호를 풀고 양수 2로 나누면 x < −3이야."
+    },
+    {
+      "question": "3(x + 1) < −3의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n괄호를 풀고 양수 3으로 나누면 x < −2야."
+    },
+    {
+      "question": "4(x + 2) < 4의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n괄호를 풀고 양수 4로 나누면 x < −1이야."
+    },
+    {
+      "question": "5(x + 3) < 15의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n괄호를 풀고 양수 5로 나누면 x < 0이야."
+    },
+    {
+      "question": "2(x − 3) < −4의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "2",
+      "explanation": "정답: x < 1\n괄호를 풀고 양수 2로 나누면 x < 1이야."
+    },
+    {
+      "question": "3(x − 2) < 0의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "2",
+      "explanation": "정답: x < 2\n괄호를 풀고 양수 3으로 나누면 x < 2야."
+    },
+    {
+      "question": "4(x − 1) < 8의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "2",
+      "explanation": "정답: x < 3\n괄호를 풀고 양수 4로 나누면 x < 3이야."
+    },
+    {
+      "question": "5x < 20의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "2",
+      "explanation": "정답: x < 4\n괄호를 풀고 양수 5로 나누면 x < 4야."
+    },
+    {
+      "question": "2(x + 1) < 12의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "2",
+      "explanation": "정답: x < 5\n괄호를 풀고 양수 2로 나누면 x < 5야."
+    },
+    {
+      "question": "3(x + 2) < −9의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n괄호를 풀고 양수 3으로 나누면 x < −5야."
+    },
+    {
+      "question": "4(x + 3) < −4의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n괄호를 풀고 양수 4로 나누면 x < −4야."
+    },
+    {
+      "question": "5(x − 3) < −30의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n괄호를 풀고 양수 5로 나누면 x < −3이야."
+    },
+    {
+      "question": "2(x − 2) < −8의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n괄호를 풀고 양수 2로 나누면 x < −2야."
+    },
+    {
+      "question": "3(x − 1) < −6의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n괄호를 풀고 양수 3으로 나누면 x < −1이야."
+    },
+    {
+      "question": "4x < 0의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n괄호를 풀고 양수 4로 나누면 x < 0이야."
+    },
+    {
+      "question": "5(x + 1) < 10의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "2",
+      "explanation": "정답: x < 1\n괄호를 풀고 양수 5로 나누면 x < 1이야."
+    },
+    {
+      "question": "2(x + 2) < 8의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "2",
+      "explanation": "정답: x < 2\n괄호를 풀고 양수 2로 나누면 x < 2야."
+    },
+    {
+      "question": "3(x + 3) < 18의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "2",
+      "explanation": "정답: x < 3\n괄호를 풀고 양수 3으로 나누면 x < 3이야."
+    },
+    {
+      "question": "4(x − 3) < 4의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "2",
+      "explanation": "정답: x < 4\n괄호를 풀고 양수 4로 나누면 x < 4야."
+    },
+    {
+      "question": "5(x − 2) < 15의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "2",
+      "explanation": "정답: x < 5\n괄호를 풀고 양수 5로 나누면 x < 5야."
+    },
+    {
+      "question": "2(x − 1) < −12의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n괄호를 풀고 양수 2로 나누면 x < −5야."
+    },
+    {
+      "question": "3x < −12의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n괄호를 풀고 양수 3으로 나누면 x < −4야."
+    },
+    {
+      "question": "4(x + 1) < −8의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n괄호를 풀고 양수 4로 나누면 x < −3이야."
+    },
+    {
+      "question": "5(x + 2) < 0의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n괄호를 풀고 양수 5로 나누면 x < −2야."
+    },
+    {
+      "question": "2(x + 3) < 4의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n괄호를 풀고 양수 2로 나누면 x < −1이야."
+    },
+    {
+      "question": "3(x − 3) < −9의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n괄호를 풀고 양수 3으로 나누면 x < 0이야."
+    }
+  ]
+}

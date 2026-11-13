@@ -1,0 +1,54 @@
+{
+  "description": "고등 어휘 1차 검수 메타데이터. 원문 뜻과 중복 출현은 유지하며, 명확하게 확인된 품사·대표 예문만 보완한다.",
+  "words": {
+    "director": {
+      "pos": "noun",
+      "example_en": "The director welcomed the students to the community center.",
+      "example_ko": "이사장은 학생들을 지역 센터에 맞이했다."
+    },
+    "community": {"pos": "noun"},
+    "invite": {
+      "pos": "verb",
+      "example_en": "We invited local families to the reading program.",
+      "example_ko": "우리는 지역 가족들을 독서 프로그램에 초대했다."
+    },
+    "donation": {"pos": "noun"},
+    "grateful": {
+      "pos": "adjective",
+      "example_en": "We are grateful for your continued support.",
+      "example_ko": "우리는 변함없는 여러분의 지원에 감사하다."
+    },
+    "meaningful": {
+      "pos": "adjective",
+      "example_en": "The students planned a meaningful event for their town.",
+      "example_ko": "학생들은 마을을 위해 의미 있는 행사를 계획했다."
+    },
+    "collect": {
+      "pos": "verb",
+      "example_en": "Volunteers collect books for children every spring.",
+      "example_ko": "자원봉사자들은 매년 봄 아이들을 위해 책을 모은다."
+    },
+    "accept": {"pos": "verb"},
+    "nervous": {"pos": "adjective"},
+    "relief": {"pos": "noun"},
+    "evaluate": {"pos": "verb"},
+    "justify": {"pos": "verb"},
+    "creative": {"pos": "adjective"},
+    "breadth": {"pos": "noun"},
+    "guilt": {"pos": "noun"},
+    "destructive": {"pos": "adjective"},
+    "homeostasis": {"pos": "noun"},
+    "reinforce": {"pos": "verb"},
+    "golden": {"pos": "adjective"},
+    "explosive": {"pos": "adjective"},
+    "artificial": {"pos": "adjective"},
+    "intelligence": {"pos": "noun"},
+    "identity": {"pos": "noun"},
+    "ethical": {"pos": "adjective"},
+    "consciousness": {"pos": "noun"},
+    "flexible": {"pos": "adjective"},
+    "clever": {"pos": "adjective"},
+    "unique": {"pos": "adjective"},
+    "hallowed": {"pos": "adjective"}
+  }
+}

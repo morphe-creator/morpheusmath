@@ -34,7 +34,6 @@ class ForceKindsPractice {
       why: '상자를 미는 장면이 힘이다. '
           '힘은 밀거나 당기는 이야기다. '
           '얼마나 있는지는 질량이고, 시각은 힘과 다른 말이다.',
-      sceneAsset: 'assets/science/concept/eun_push.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-01-P-2',
@@ -74,7 +73,6 @@ class ForceKindsPractice {
       correctIndex: 0,
       why: '밀면 상대도 민다. 상자가 손을 밀어서 손바닥이 아프다. '
           '한 쪽만 있는 손은 없다.',
-      sceneAsset: 'assets/science/concept/eun_push.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-01-P-5',
@@ -82,7 +80,6 @@ class ForceKindsPractice {
       choices: ['당기기', '밀기만 해당', '온도', '그림자'],
       correctIndex: 0,
       why: '힘에는 밀기와 당기기가 있다. 줄은 당기는 힘이다.',
-      sceneAsset: 'assets/science/concept/eun_pull.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-01-P-6',
@@ -102,7 +99,6 @@ class ForceKindsPractice {
       ],
       correctIndex: 0,
       why: '이야기를 더 바꾸는 손이 없으면, 이미 가던 이야기가 한동안 남는다.',
-      sceneAsset: 'assets/science/concept/eun_coast.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-01-P-8',
@@ -170,7 +166,6 @@ class ForceKindsPractice {
       correctIndex: 1,
       why: '벽을 밀면 벽도 손을 민다. 그 손이 손바닥을 눌러 아프다. '
           '한 쪽만 있는 손은 없다.',
-      sceneAsset: 'assets/science/concept/eun_push.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-01-P-14',
@@ -184,7 +179,6 @@ class ForceKindsPractice {
       correctIndex: 2,
       why: '손을 뗀 뒤에도 공이 한동안 간다. '
           '이야기를 더 바꾸는 손이 없으면, 이미 가던 이야기가 남는다.',
-      sceneAsset: 'assets/science/concept/eun_coast.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-01-P-15',
@@ -206,7 +200,6 @@ class ForceKindsPractice {
       correctIndex: 0,
       why: '줄을 잡아당기는 장면이다. '
           '힘에는 밀기와 당기기가 있다.',
-      sceneAsset: 'assets/science/concept/eun_pull.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-01-P-17',
@@ -254,7 +247,6 @@ class ForceKindsPractice {
       correctIndex: 0,
       why: '끈을 잡아 끌어오는 장면이다. '
           '당기기도 힘이다.',
-      sceneAsset: 'assets/science/concept/eun_pull.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-01-P-21',
@@ -350,7 +342,6 @@ class ForceKindsPractice {
       choices: ['중력', '탄성력', '부력만', '마찰만'],
       correctIndex: 0,
       why: '지구가 아래로 당긴다. 그 손이 중력이다.',
-      sceneAsset: 'assets/science/concept/gravity_drop_sd.jpg',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-5',
@@ -411,7 +402,6 @@ class ForceKindsPractice {
       correctIndex: 1,
       why: '점프해도 다시 내려오는 장면이다. '
           '지구가 아래로 당긴다. 그 손이 중력이다.',
-      sceneAsset: 'assets/science/concept/gravity_drop_sd.jpg',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-12',
@@ -536,24 +526,22 @@ class ForceKindsPractice {
       correctIndex: 2,
       why: '놓는 순간 둘 다 아래인 장면이다. '
           '지구가 자기 쪽으로 당긴다.',
-      sceneAsset: 'assets/science/concept/gravity_drop_sd.jpg',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-25',
-      question: '그림에서 지구와 달의 돌이 같은 점은?',
+      question: '질량 2 kg인 같은 돌을 지구와 달에 각각 두었다. 두 곳에서 같은 점은?',
       choices: [
         '질량 2 kg은 그대로다',
-        '무게 화살표 길이가 같다',
+        '무게가 두 곳에서 똑같다',
         '무게가 둘 다 20 N이다',
         '달이 더 세게 당긴다',
       ],
       correctIndex: 0,
       why: '얼마나 있는지는 자리를 옮겨도 같다. 당김만 약해진다.',
-      imageAsset: 'assets/science/practice/gravity_mass_weight.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-26',
-      question: '그림에서 달 쪽 화살표가 짧은 까닭은?',
+      question: '같은 돌의 무게를 달에서 재면 지구에서보다 작게 나온다. 그 까닭은?',
       choices: [
         '질량이 줄어서',
         '달이 당기는 힘이 약해 무게가 작아져서',
@@ -562,7 +550,6 @@ class ForceKindsPractice {
       ],
       correctIndex: 1,
       why: '무게는 당기는 힘이다. 질량 2 kg은 그대로, W=mg의 g가 작아진 셈이다.',
-      imageAsset: 'assets/science/practice/gravity_mass_weight.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-27',
@@ -576,7 +563,6 @@ class ForceKindsPractice {
       correctIndex: 1,
       why: '질량이 있으면 서로 당긴다. '
           '그 힘이 너무 작아서 지구나 달 정도 돼야 느껴진다.',
-      sceneAsset: 'assets/science/concept/gravity_friends_sd.jpg',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-28',
@@ -590,16 +576,14 @@ class ForceKindsPractice {
       correctIndex: 0,
       why: '주변 천체의 중력이 거의 없어 중력에 의한 힘을 거의 받지 않는다. '
           '질량은 그대로이고 무게는 거의 0에 가깝다.',
-      sceneAsset: 'assets/science/concept/gravity_space_sd.jpg',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-29',
-      question: '질량 3 kg인 돌을 달에 가져갔다. 달에서 무게는? (달의 g는 약 10/6)',
+      question: '질량 3 kg인 돌을 달에 가져갔다. 달에서 무게는? (달의 중력은 지구의 6분의 1)',
       choices: ['30 N', '3 N', '5 N', '10 N'],
       correctIndex: 2,
       why: '질량 3 kg은 그대로다. '
-          '달에서는 3 × 10/6 = 5 N. 지구 30 N보다 훨씬 가볍게 느껴진다.',
-      sceneAsset: 'assets/science/concept/gravity_moon_sd.jpg',
+          '달에서는 30 N ÷ 6 = 5 N. 지구 30 N보다 훨씬 가볍게 느껴진다.',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-30',
@@ -627,7 +611,6 @@ class ForceKindsPractice {
       correctIndex: 0,
       why: '속도는 시간당 얼마나 가나. 가속도는 시간당 얼마나 빨라지나. '
           '손을 놓은 지우개는 속도가 점점 커진다.',
-      sceneAsset: 'assets/science/concept/gravity_accel_sd.jpg',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-02-P-33',
@@ -647,7 +630,6 @@ class ForceKindsPractice {
       choices: ['0', '지구와 같은 N', '질량과 같은 kg', '무한대'],
       correctIndex: 0,
       why: '중력에 의한 힘이 거의 없으므로 무게는 거의 0에 가깝다. 질량은 그대로다.',
-      sceneAsset: 'assets/science/concept/gravity_space_sd.jpg',
     ),
   ];
 
@@ -695,7 +677,6 @@ class ForceKindsPractice {
       choices: ['줄어드는 쪽(가운데)', '더 바깥', '아래만', '질량 쪽'],
       correctIndex: 0,
       why: '변형을 취소하는 쪽이다.',
-      sceneAsset: 'assets/science/concept/eun_elastic.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-03-P-5',
@@ -740,7 +721,6 @@ class ForceKindsPractice {
       correctIndex: 2,
       why: '왼쪽으로 늘인 장면이다. '
           '탄성력은 바꾼 모양을 취소하는 쪽, 줄어드는 쪽이다.',
-      sceneAsset: 'assets/science/concept/eun_elastic.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-03-P-11',
@@ -791,7 +771,6 @@ class ForceKindsPractice {
       correctIndex: 3,
       why: '늘인 채로 잡고 있는 장면이다. '
           '손은 계속 반대로 당겨진다.',
-      sceneAsset: 'assets/science/concept/eun_elastic.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-03-P-16',
@@ -889,14 +868,13 @@ class ForceKindsPractice {
       correctIndex: 0,
       why: '위로 잡아 늘인 장면이다. '
           '변형을 취소하는 쪽은 아래, 줄어드는 쪽이다.',
-      sceneAsset: 'assets/science/concept/eun_elastic.png',
     ),
   ];
 
   static const List<SciencePredictItem> friction = [
     SciencePredictItem(
       id: 'P-ME-C1-04-P-1',
-      question: '그림처럼 은설이 낡은 바닥에서 상자를 앞으로 밀고 있다. 바닥 마찰력의 방향은?',
+      question: '은설이 낡은 바닥에서 상자를 앞으로 밀고 있다. 바닥 마찰력의 방향은?',
       choices: [
         '앞쪽, 밀어 주는 쪽',
         '뒤쪽, 미끄러움의 반대',
@@ -906,7 +884,6 @@ class ForceKindsPractice {
       correctIndex: 1,
       why: '마찰력은 미끄러지려는 쪽의 반대로 붙잡는다. '
           '앞으로 밀면 바닥은 뒤로 잡아챈다.',
-      sceneAsset: 'assets/science/concept/eun_friction.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-04-P-2',
@@ -940,7 +917,6 @@ class ForceKindsPractice {
       choices: ['뒤', '앞', '위', '질량 방향'],
       correctIndex: 0,
       why: '미끄러움의 반대다.',
-      sceneAsset: 'assets/science/concept/eun_friction.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-04-P-5',
@@ -982,7 +958,6 @@ class ForceKindsPractice {
       correctIndex: 1,
       why: '같은 바닥인데 책 가득 상자가 더 안 가는 장면이다. '
           '무거울수록 눌러 붙는 손이 세져 마찰이 크다.',
-      sceneAsset: 'assets/science/concept/eun_friction.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-04-P-10',
@@ -1140,7 +1115,6 @@ class ForceKindsPractice {
       correctIndex: 3,
       why: '앞으로 가던 상자가 느려지는 장면이다. '
           '바닥은 뒤쪽으로 붙잡는다.',
-      sceneAsset: 'assets/science/concept/eun_friction.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-04-P-24',
@@ -1421,7 +1395,6 @@ class ForceKindsPractice {
       correctIndex: 1,
       why: '중력은 아래(지구 중심)로 당긴다. '
           '지면이 그 반대 방향으로 밀어서 움직이지 않는다.',
-      imageAsset: 'assets/science/practice/arrow_gravity_ground.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-05-P-27',
@@ -1435,7 +1408,6 @@ class ForceKindsPractice {
       correctIndex: 2,
       why: '바닥이 없으면 지면이 미는 힘이 사라진다. '
           '중력만 남아서 떨어지게 된다.',
-      imageAsset: 'assets/science/practice/arrow_gravity_ground.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-05-P-28',

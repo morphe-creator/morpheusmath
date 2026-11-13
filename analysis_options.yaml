@@ -1,1 +1,19 @@
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - app/**
+    - gradle/**
+    - docs/**
+    - tool/**
+    - tools/**
+    - functions/**
+    - tmp_*/**
+    - tmp_*.dart
+    - _*/**
+    - "**/*.bak"
+    - "**/*.bak_*"
 include: package:flutter_lints/flutter.yaml

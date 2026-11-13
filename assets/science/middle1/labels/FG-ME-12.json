@@ -1,0 +1,209 @@
+{
+ "figureId": "FG-ME-12",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "가",
+   "x": 0.0594,
+   "y": 0.08,
+   "size": 0.0349,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽 40 N",
+   "x": 0.375,
+   "y": 0.175,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "왼쪽 40 N",
+   "x": 0.1375,
+   "y": 0.175,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작용선: 한 직선 위",
+   "x": 0.2562,
+   "y": 0.3208,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형이다",
+   "x": 0.2562,
+   "y": 0.4067,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나",
+   "x": 0.5469,
+   "y": 0.08,
+   "size": 0.0349,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽 40 N",
+   "x": 0.8625,
+   "y": 0.175,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "왼쪽 30 N",
+   "x": 0.6438,
+   "y": 0.175,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작용선: 한 직선 위",
+   "x": 0.7438,
+   "y": 0.3208,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형이 아니다\n(합력 10 N)",
+   "x": 0.7438,
+   "y": 0.4067,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다",
+   "x": 0.0594,
+   "y": 0.5633,
+   "size": 0.0349,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽 40 N",
+   "x": 0.375,
+   "y": 0.6583,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽 40 N",
+   "x": 0.1938,
+   "y": 0.6458,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작용선: 한 직선 위",
+   "x": 0.2562,
+   "y": 0.8042,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형이 아니다\n(합력 80 N)",
+   "x": 0.2562,
+   "y": 0.89,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "라",
+   "x": 0.5469,
+   "y": 0.5633,
+   "size": 0.0349,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽 40 N",
+   "x": 0.8625,
+   "y": 0.6125,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "왼쪽 40 N",
+   "x": 0.625,
+   "y": 0.7583,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작용선: 서로 어긋난 직선",
+   "x": 0.7438,
+   "y": 0.8042,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형이 아니다\n(물체가 돌아간다)",
+   "x": 0.7438,
+   "y": 0.89,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

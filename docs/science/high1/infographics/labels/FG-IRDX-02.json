@@ -1,0 +1,130 @@
+{
+ "figureId": "FG-IRDX-02",
+ "canvas": [
+  1600,
+  892
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "(가) 구리 가열",
+   "x": 0.1406,
+   "y": 0.0774,
+   "size": 0.03812,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(나) 산화 구리 + 탄소",
+   "x": 0.6375,
+   "y": 0.0774,
+   "size": 0.03812,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "석회수",
+   "x": 0.9156,
+   "y": 0.2926,
+   "size": 0.03812,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "실험",
+   "x": 0.1281,
+   "y": 0.6668,
+   "size": 0.03587,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "관찰 결과",
+   "x": 0.4113,
+   "y": 0.6668,
+   "size": 0.03587,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해석",
+   "x": 0.7819,
+   "y": 0.6668,
+   "size": 0.03587,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(가) 구리 가열",
+   "x": 0.1281,
+   "y": 0.7749,
+   "size": 0.03587,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉은 갈색 가루가 검게 변하고 질량이\n늘어난다.",
+   "x": 0.4113,
+   "y": 0.7749,
+   "size": 0.03587,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구리가 산소를 얻어 산화 구리가\n되었다(산화).",
+   "x": 0.7819,
+   "y": 0.7749,
+   "size": 0.03587,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(나) 산화 구리 + 탄소",
+   "x": 0.1281,
+   "y": 0.9063,
+   "size": 0.03587,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "검은 가루가 붉은 갈색으로 변하고\n석회수가 뿌옇게 흐려진다.",
+   "x": 0.4113,
+   "y": 0.9063,
+   "size": 0.03587,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화 구리는 산소를 잃고(환원) 탄소는\n산소를 얻어 이산화 탄소가 되었다(산화).",
+   "x": 0.7819,
+   "y": 0.9063,
+   "size": 0.03587,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

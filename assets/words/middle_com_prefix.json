@@ -1,0 +1,1378 @@
+{
+  "description": "중등 com- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "com-",
+    "meaning_ko": "함께, 같이 / 완전히",
+    "note_ko": "com-는 'together / with' 또는 'completely'의 뜻으로, bine→combine(함께 묶다), munic→communicate(함께 나누다), pare→compare(나란히 비교하다)처럼 여럿이 함께 하거나 하나로 모이는 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_com",
+      "grade": "middle",
+      "name_ko": "com- 접두어",
+      "name_en": "Prefix com-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "combine",
+          "ko": "결합하다, 합치다",
+          "pos": "verb",
+          "example_en": "Farmers combine milk and fruit to make smoothies.",
+          "example_ko": "농부들은 우유와 과일을 결합해 스무디를 만든다.",
+          "priority": 3
+        },
+        {
+          "en": "communicate",
+          "ko": "의사소통하다, 전달하다",
+          "pos": "verb",
+          "example_en": "Good teams communicate clearly during group projects.",
+          "example_ko": "좋은 팀은 모둠 과제 중에 분명하게 의사소통한다.",
+          "priority": 3
+        },
+        {
+          "en": "compare",
+          "ko": "비교하다",
+          "pos": "verb",
+          "example_en": "Compare the two charts before you answer.",
+          "example_ko": "답하기 전에 두 도표를 비교하세요.",
+          "priority": 3
+        },
+        {
+          "en": "compete",
+          "ko": "경쟁하다",
+          "pos": "verb",
+          "example_en": "Athletes compete for medals at the summer games.",
+          "example_ko": "선수들은 하계 대회에서 메달을 놓고 경쟁한다.",
+          "priority": 3
+        },
+        {
+          "en": "complete",
+          "ko": "완성하다, 완료하다",
+          "pos": "verb",
+          "example_en": "Please complete the form by Friday.",
+          "example_ko": "금요일까지 양식을 완성해 주세요.",
+          "priority": 3
+        },
+        {
+          "en": "compose",
+          "ko": "구성하다, 작곡하다, 작성하다",
+          "pos": "verb",
+          "example_en": "She will compose a short song for the school concert.",
+          "example_ko": "그녀는 학교 콘서트를 위해 짧은 노래를 작곡할 것이다.",
+          "priority": 2
+        },
+        {
+          "en": "compress",
+          "ko": "압축하다, 눌러 넣다",
+          "pos": "verb",
+          "example_en": "You can compress large files to save storage space.",
+          "example_ko": "저장 공간을 아끼려면 큰 파일을 압축할 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "connect",
+          "ko": "연결하다",
+          "pos": "verb",
+          "example_en": "This cable connects the printer to the laptop.",
+          "example_ko": "이 케이블은 프린터와 노트북을 연결한다.",
+          "priority": 2
+        },
+        {
+          "en": "contain",
+          "ko": "포함하다, 담다",
+          "pos": "verb",
+          "example_en": "The box contains old photos and letters.",
+          "example_ko": "그 상자에는 오래된 사진과 편지가 들어 있다.",
+          "priority": 2
+        },
+        {
+          "en": "contribute",
+          "ko": "기여하다, 공헌하다",
+          "pos": "verb",
+          "example_en": "Many students contribute ideas to the school festival.",
+          "example_ko": "많은 학생들이 학교 축제에 아이디어를 기여한다.",
+          "priority": 2
+        },
+        {
+          "en": "comfort",
+          "ko": "편안함, 위로",
+          "pos": "noun",
+          "example_en": "Warm tea brings comfort on cold winter days.",
+          "example_ko": "따뜻한 차는 추운 겨울날 편안함을 준다.",
+          "priority": 2
+        },
+        {
+          "en": "command",
+          "ko": "명령, 지휘",
+          "pos": "noun",
+          "example_en": "The captain gave a clear command to the crew.",
+          "example_ko": "선장은 승무원에게 분명한 명령을 내렸다.",
+          "priority": 3
+        },
+        {
+          "en": "community",
+          "ko": "공동체, 지역 사회",
+          "pos": "noun",
+          "example_en": "Our community cleaned the park on Saturday morning.",
+          "example_ko": "우리 공동체는 토요일 아침에 공원을 청소했다.",
+          "priority": 3
+        },
+        {
+          "en": "company",
+          "ko": "회사 / 함께하는 사람",
+          "pos": "noun",
+          "example_en": "She started a small tech company last year.",
+          "example_ko": "그녀는 작년에 작은 기술 회사를 시작했다.",
+          "priority": 3
+        },
+        {
+          "en": "comment",
+          "ko": "의견, 논평",
+          "pos": "noun",
+          "example_en": "Leave a kind comment on her blog post.",
+          "example_ko": "그녀의 블로그 글에 친절한 댓글을 남기세요.",
+          "priority": 3
+        },
+        {
+          "en": "common",
+          "ko": "공통의, 흔한",
+          "pos": "adjective",
+          "example_en": "Rain is common in this region during July.",
+          "example_ko": "이 지역에서는 7월에 비가 흔하다.",
+          "priority": 3
+        },
+        {
+          "en": "comfortable",
+          "ko": "편안한",
+          "pos": "adjective",
+          "example_en": "These chairs are very comfortable for long study sessions.",
+          "example_ko": "이 의자들은 오래 공부할 때 매우 편안하다.",
+          "priority": 2
+        },
+        {
+          "en": "complex",
+          "ko": "복잡한",
+          "pos": "adjective",
+          "example_en": "The puzzle has a complex design with many layers.",
+          "example_ko": "그 퍼즐은 여러 겹이 있는 복잡한 디자인을 갖고 있다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "combine",
+            "ko": "결합하다, 합치다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + bine(묶다) = 함께 묶다 = 결합하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "bine",
+                "role": "root",
+                "meaning_ko": "묶다"
+              }
+            ]
+          },
+          "mainExample": "Farmers combine milk and fruit to make smoothies.",
+          "example_ko": "농부들은 우유와 과일을 결합해 스무디를 만든다.",
+          "synonyms": [
+            {
+              "en": "mix",
+              "ko": "섞다"
+            },
+            {
+              "en": "join",
+              "ko": "합치다"
+            },
+            {
+              "en": "merge",
+              "ko": "병합하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "separate",
+              "ko": "분리하다"
+            },
+            {
+              "en": "split",
+              "ko": "나누다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Farmers _____ milk and fruit to make smoothies.",
+            "blank_form": "combine",
+            "example_ko": "농부들은 우유와 과일을 결합해 스무디를 만든다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "combine",
+              "third_singular": "combines",
+              "past": "combined"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "communicate",
+            "ko": "의사소통하다, 전달하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + munic(나누다) + ate = 함께 나누다 = 의사소통하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "munic",
+                "role": "root",
+                "meaning_ko": "나누다, 공유하다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "하다"
+              }
+            ]
+          },
+          "mainExample": "Good teams communicate clearly during group projects.",
+          "example_ko": "좋은 팀은 모둠 과제 중에 분명하게 의사소통한다.",
+          "synonyms": [
+            {
+              "en": "talk",
+              "ko": "이야기하다"
+            },
+            {
+              "en": "share",
+              "ko": "나누다"
+            },
+            {
+              "en": "express",
+              "ko": "표현하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good teams _____ clearly during group projects.",
+            "blank_form": "communicate",
+            "example_ko": "좋은 팀은 모둠 과제 중에 분명하게 의사소통한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "communicate",
+              "third_singular": "communicates",
+              "past": "communicated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "compare",
+            "ko": "비교하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + pare(나란히) = 나란히 놓다 = 비교하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께, 나란히"
+              },
+              {
+                "form": "pare",
+                "role": "root",
+                "meaning_ko": "나란히 놓다"
+              }
+            ]
+          },
+          "mainExample": "Compare the two charts before you answer.",
+          "example_ko": "답하기 전에 두 도표를 비교하세요.",
+          "synonyms": [
+            {
+              "en": "contrast",
+              "ko": "대조하다"
+            },
+            {
+              "en": "match",
+              "ko": "맞추어 보다"
+            },
+            {
+              "en": "weigh",
+              "ko": "저울질하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore differences",
+              "ko": "차이 무시"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ the two charts before you answer.",
+            "blank_form": "Compare",
+            "example_ko": "답하기 전에 두 도표를 비교하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "compare",
+              "third_singular": "compares",
+              "past": "compared"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "compete",
+            "ko": "경쟁하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + pete(달려가다) = 함께 달리다 = 경쟁하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "pete",
+                "role": "root",
+                "meaning_ko": "달려가다, 추구하다"
+              }
+            ]
+          },
+          "mainExample": "Athletes compete for medals at the summer games.",
+          "example_ko": "선수들은 하계 대회에서 메달을 놓고 경쟁한다.",
+          "synonyms": [
+            {
+              "en": "rival",
+              "ko": "경쟁하다"
+            },
+            {
+              "en": "contest",
+              "ko": "겨루다"
+            },
+            {
+              "en": "race",
+              "ko": "달리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cooperate",
+              "ko": "협력하다"
+            },
+            {
+              "en": "share",
+              "ko": "나누다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Athletes _____ for medals at the summer games.",
+            "blank_form": "compete",
+            "example_ko": "선수들은 하계 대회에서 메달을 놓고 경쟁한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "compete",
+              "third_singular": "competes",
+              "past": "competed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "complete",
+            "ko": "완성하다, 완료하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(완전히) + plete(채우다) = 완전히 채우다 = 완성하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "plete",
+                "role": "root",
+                "meaning_ko": "채우다"
+              }
+            ]
+          },
+          "mainExample": "Please complete the form by Friday.",
+          "example_ko": "금요일까지 양식을 완성해 주세요.",
+          "synonyms": [
+            {
+              "en": "finish",
+              "ko": "끝내다"
+            },
+            {
+              "en": "accomplish",
+              "ko": "완수하다"
+            },
+            {
+              "en": "fulfill",
+              "ko": "이행하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "start",
+              "ko": "시작하다"
+            },
+            {
+              "en": "leave unfinished",
+              "ko": "미완성으로 두다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ the form by Friday.",
+            "blank_form": "complete",
+            "example_ko": "금요일까지 양식을 완성해 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "complete",
+              "third_singular": "completes",
+              "past": "completed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "compose",
+            "ko": "구성하다, 작곡하다, 작성하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + pose(놓다) = 함께 놓아 짜다 = 구성하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "pose",
+                "role": "root",
+                "meaning_ko": "놓다"
+              }
+            ]
+          },
+          "mainExample": "She will compose a short song for the school concert.",
+          "example_ko": "그녀는 학교 콘서트를 위해 짧은 노래를 작곡할 것이다.",
+          "synonyms": [
+            {
+              "en": "create",
+              "ko": "만들다"
+            },
+            {
+              "en": "write",
+              "ko": "쓰다"
+            },
+            {
+              "en": "arrange",
+              "ko": "배열하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "destroy",
+              "ko": "파괴하다"
+            },
+            {
+              "en": "scatter",
+              "ko": "흩뜨리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She will _____ a short song for the school concert.",
+            "blank_form": "compose",
+            "example_ko": "그녀는 학교 콘서트를 위해 짧은 노래를 작곡할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "compose",
+              "third_singular": "composes",
+              "past": "composed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "compress",
+            "ko": "압축하다, 눌러 넣다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "com(세게, 함께) + press(누르다) = 세게 눌러 = 압축하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "세게, 함께"
+              },
+              {
+                "form": "press",
+                "role": "root",
+                "meaning_ko": "누르다"
+              }
+            ]
+          },
+          "mainExample": "You can compress large files to save storage space.",
+          "example_ko": "저장 공간을 아끼려면 큰 파일을 압축할 수 있다.",
+          "synonyms": [
+            {
+              "en": "squeeze",
+              "ko": "짜다"
+            },
+            {
+              "en": "compact",
+              "ko": "압축하다"
+            },
+            {
+              "en": "shrink",
+              "ko": "줄이다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expand",
+              "ko": "확장하다"
+            },
+            {
+              "en": "stretch",
+              "ko": "늘리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "You can _____ large files to save storage space.",
+            "blank_form": "compress",
+            "example_ko": "저장 공간을 아끼려면 큰 파일을 압축할 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "compress",
+              "third_singular": "compresses",
+              "past": "compressed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "connect",
+            "ko": "연결하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + nect(묶다) = 함께 묶다 = 연결하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "nect",
+                "role": "root",
+                "meaning_ko": "묶다"
+              }
+            ]
+          },
+          "mainExample": "This cable connects the printer to the laptop.",
+          "example_ko": "이 케이블은 프린터와 노트북을 연결한다.",
+          "synonyms": [
+            {
+              "en": "link",
+              "ko": "연결하다"
+            },
+            {
+              "en": "join",
+              "ko": "잇다"
+            },
+            {
+              "en": "attach",
+              "ko": "붙이다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disconnect",
+              "ko": "연결 끊다"
+            },
+            {
+              "en": "separate",
+              "ko": "분리하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This cable _____ the printer to the laptop.",
+            "blank_form": "connects",
+            "example_ko": "이 케이블은 프린터와 노트북을 연결한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "connect",
+              "third_singular": "connects",
+              "past": "connected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "contain",
+            "ko": "포함하다, 담다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "com(안에) + tain(잡다) = 안에 잡아 담다 = 포함하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "안에, 함께"
+              },
+              {
+                "form": "tain",
+                "role": "root",
+                "meaning_ko": "잡다, 유지하다"
+              }
+            ]
+          },
+          "mainExample": "The box contains old photos and letters.",
+          "example_ko": "그 상자에는 오래된 사진과 편지가 들어 있다.",
+          "synonyms": [
+            {
+              "en": "hold",
+              "ko": "담다"
+            },
+            {
+              "en": "include",
+              "ko": "포함하다"
+            },
+            {
+              "en": "store",
+              "ko": "보관하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "exclude",
+              "ko": "제외하다"
+            },
+            {
+              "en": "release",
+              "ko": "내놓다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The box _____ old photos and letters.",
+            "blank_form": "contains",
+            "example_ko": "그 상자에는 오래된 사진과 편지가 들어 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "contain",
+              "third_singular": "contains",
+              "past": "contained"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "contribute",
+            "ko": "기여하다, 공헌하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + tribute(바치다) = 함께 바치다 = 기여하다",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "tribute",
+                "role": "root",
+                "meaning_ko": "바치다, 기여하다"
+              }
+            ]
+          },
+          "mainExample": "Many students contribute ideas to the school festival.",
+          "example_ko": "많은 학생들이 학교 축제에 아이디어를 기여한다.",
+          "synonyms": [
+            {
+              "en": "donate",
+              "ko": "기부하다"
+            },
+            {
+              "en": "give",
+              "ko": "주다"
+            },
+            {
+              "en": "add",
+              "ko": "더하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "withhold",
+              "ko": "주지 않다"
+            },
+            {
+              "en": "take",
+              "ko": "가져가다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Many students _____ ideas to the school festival.",
+            "blank_form": "contribute",
+            "example_ko": "많은 학생들이 학교 축제에 아이디어를 기여한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "contribute",
+              "third_singular": "contributes",
+              "past": "contributed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "comfort",
+            "ko": "편안함, 위로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "com(강하게) + fort(강하다) = 힘을 주다 = 편안함, 위로",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "강하게, 함께"
+              },
+              {
+                "form": "fort",
+                "role": "root",
+                "meaning_ko": "강하다"
+              }
+            ]
+          },
+          "mainExample": "Warm tea brings comfort on cold winter days.",
+          "example_ko": "따뜻한 차는 추운 겨울날 편안함을 준다.",
+          "synonyms": [
+            {
+              "en": "ease",
+              "ko": "편안"
+            },
+            {
+              "en": "relief",
+              "ko": "안도"
+            },
+            {
+              "en": "coziness",
+              "ko": "아늑함"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "discomfort",
+              "ko": "불편"
+            },
+            {
+              "en": "pain",
+              "ko": "고통"
+            },
+            {
+              "en": "distress",
+              "ko": "괴로움"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Warm tea brings _____ on cold winter days.",
+            "blank_form": "comfort",
+            "example_ko": "따뜻한 차는 추운 겨울날 편안함을 준다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "comfort",
+              "past": "comfort"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "command",
+            "ko": "명령, 지휘",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(완전히) + mand(명령하다) = 명령",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "완전히, 강하게"
+              },
+              {
+                "form": "mand",
+                "role": "root",
+                "meaning_ko": "명령하다"
+              }
+            ]
+          },
+          "mainExample": "The captain gave a clear command to the crew.",
+          "example_ko": "선장은 승무원에게 분명한 명령을 내렸다.",
+          "synonyms": [
+            {
+              "en": "order",
+              "ko": "명령"
+            },
+            {
+              "en": "instruction",
+              "ko": "지시"
+            },
+            {
+              "en": "direction",
+              "ko": "지휘"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "request",
+              "ko": "요청"
+            },
+            {
+              "en": "suggestion",
+              "ko": "제안"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The captain gave a clear _____ to the crew.",
+            "blank_form": "command",
+            "example_ko": "선장은 승무원에게 분명한 명령을 내렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "command",
+              "past": "command"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "community",
+            "ko": "공동체, 지역 사회",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + muni(공공의) + ty = 함께 사는 곳 = 공동체",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "muni",
+                "role": "root",
+                "meaning_ko": "공공의, 함께하는"
+              },
+              {
+                "form": "ty",
+                "role": "suffix",
+                "meaning_ko": "집단, 상태"
+              }
+            ]
+          },
+          "mainExample": "Our community cleaned the park on Saturday morning.",
+          "example_ko": "우리 공동체는 토요일 아침에 공원을 청소했다.",
+          "synonyms": [
+            {
+              "en": "society",
+              "ko": "사회"
+            },
+            {
+              "en": "neighborhood",
+              "ko": "동네"
+            },
+            {
+              "en": "group",
+              "ko": "집단"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "individual",
+              "ko": "개인"
+            },
+            {
+              "en": "isolation",
+              "ko": "고립"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our _____ cleaned the park on Saturday morning.",
+            "blank_form": "community",
+            "example_ko": "우리 공동체는 토요일 아침에 공원을 청소했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "community",
+              "past": "community"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "company",
+            "ko": "회사 / 함께하는 사람",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + pan(빵) + y = 함께 빵 먹는 사람 = 동료, 회사",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "pan",
+                "role": "root",
+                "meaning_ko": "빵(함께 먹다)"
+              },
+              {
+                "form": "y",
+                "role": "suffix",
+                "meaning_ko": "집단"
+              }
+            ]
+          },
+          "mainExample": "She started a small tech company last year.",
+          "example_ko": "그녀는 작년에 작은 기술 회사를 시작했다.",
+          "synonyms": [
+            {
+              "en": "firm",
+              "ko": "회사"
+            },
+            {
+              "en": "business",
+              "ko": "사업체"
+            },
+            {
+              "en": "companion",
+              "ko": "동료"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rival",
+              "ko": "경쟁자"
+            },
+            {
+              "en": "stranger",
+              "ko": "낯선 사람"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She started a small tech _____ last year.",
+            "blank_form": "company",
+            "example_ko": "그녀는 작년에 작은 기술 회사를 시작했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "company",
+              "past": "company"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "comment",
+            "ko": "의견, 논평",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + ment(생각) = 함께 생각하다 = 의견, 논평",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "ment",
+                "role": "root",
+                "meaning_ko": "생각, 마음"
+              }
+            ]
+          },
+          "mainExample": "Leave a kind comment on her blog post.",
+          "example_ko": "그녀의 블로그 글에 친절한 댓글을 남기세요.",
+          "synonyms": [
+            {
+              "en": "remark",
+              "ko": "발언"
+            },
+            {
+              "en": "note",
+              "ko": "메모"
+            },
+            {
+              "en": "opinion",
+              "ko": "의견"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "silence",
+              "ko": "침묵"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Leave a kind _____ on her blog post.",
+            "blank_form": "comment",
+            "example_ko": "그녀의 블로그 글에 친절한 댓글을 남기세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "comment",
+              "past": "comment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "common",
+            "ko": "공통의, 흔한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + mon(공유하다) = 함께 쓰는 = 공통의, 흔한",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "mon",
+                "role": "root",
+                "meaning_ko": "공유하다, 경고하다"
+              }
+            ]
+          },
+          "mainExample": "Rain is common in this region during July.",
+          "example_ko": "이 지역에서는 7월에 비가 흔하다.",
+          "synonyms": [
+            {
+              "en": "usual",
+              "ko": "흔한"
+            },
+            {
+              "en": "ordinary",
+              "ko": "보통의"
+            },
+            {
+              "en": "shared",
+              "ko": "공유된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rare",
+              "ko": "드문"
+            },
+            {
+              "en": "unusual",
+              "ko": "특이한"
+            },
+            {
+              "en": "unique",
+              "ko": "독특한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rain is _____ in this region during July.",
+            "blank_form": "common",
+            "example_ko": "이 지역에서는 7월에 비가 흔하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "common",
+              "past": "common"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "comfortable",
+            "ko": "편안한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "com(강하게) + fort(강하다) + able = 편안한",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "강하게"
+              },
+              {
+                "form": "fort",
+                "role": "root",
+                "meaning_ko": "강하다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "~할 수 있는, ~한"
+              }
+            ]
+          },
+          "mainExample": "These chairs are very comfortable for long study sessions.",
+          "example_ko": "이 의자들은 오래 공부할 때 매우 편안하다.",
+          "synonyms": [
+            {
+              "en": "cozy",
+              "ko": "아늑한"
+            },
+            {
+              "en": "relaxed",
+              "ko": "편안한"
+            },
+            {
+              "en": "easy",
+              "ko": "쉬운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uncomfortable",
+              "ko": "불편한"
+            },
+            {
+              "en": "painful",
+              "ko": "아픈"
+            },
+            {
+              "en": "harsh",
+              "ko": "거친"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "These chairs are very _____ for long study sessions.",
+            "blank_form": "comfortable",
+            "example_ko": "이 의자들은 오래 공부할 때 매우 편안하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "comfortable",
+              "past": "comfortable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "complex",
+            "ko": "복잡한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "com(함께) + plex(접다) = 함께 접힌 = 복잡한",
+            "parts": [
+              {
+                "form": "com",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "plex",
+                "role": "root",
+                "meaning_ko": "접다, 엮다"
+              }
+            ]
+          },
+          "mainExample": "The puzzle has a complex design with many layers.",
+          "example_ko": "그 퍼즐은 여러 겹이 있는 복잡한 디자인을 갖고 있다.",
+          "synonyms": [
+            {
+              "en": "complicated",
+              "ko": "복잡한"
+            },
+            {
+              "en": "intricate",
+              "ko": "얽힌"
+            },
+            {
+              "en": "difficult",
+              "ko": "어려운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "simple",
+              "ko": "단순한"
+            },
+            {
+              "en": "easy",
+              "ko": "쉬운"
+            },
+            {
+              "en": "plain",
+              "ko": "단순한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The puzzle has a _____ design with many layers.",
+            "blank_form": "complex",
+            "example_ko": "그 퍼즐은 여러 겹이 있는 복잡한 디자인을 갖고 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "complex",
+              "past": "complex"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

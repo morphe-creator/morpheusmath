@@ -1,0 +1,1422 @@
+{
+  "description": "중등 dis- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "dis-",
+    "meaning_ko": "아니다, 부정, 반대 / 떨어짐, 벗김, 해체",
+    "note_ko": "dis-는 'not'으로 부정·반대를 나타내거나, cover→discover처럼 덮인 것을 벗기거나, connect→disconnect처럼 연결을 끊는 뜻이 됩니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_dis",
+      "grade": "middle",
+      "name_ko": "dis- 접두어",
+      "name_en": "Prefix dis-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "disagree",
+          "ko": "동의하지 않다, 의견이 다르다",
+          "pos": "verb",
+          "example_en": "My friends and I disagree about the best movie of the year.",
+          "example_ko": "나는 친구들과 올해 최고의 영화에 대해 의견이 다르다.",
+          "priority": 3
+        },
+        {
+          "en": "dishonest",
+          "ko": "부정직한, 정직하지 않은",
+          "pos": "adjective",
+          "example_en": "The dishonest student copied answers during the test.",
+          "example_ko": "그 부정직한 학생은 시험 중에 답을 베꼈다.",
+          "priority": 3
+        },
+        {
+          "en": "disappear",
+          "ko": "사라지다",
+          "pos": "verb",
+          "example_en": "The rabbit disappeared behind the bushes.",
+          "example_ko": "그 토끼는 덤불 뒤로 사라졌다.",
+          "priority": 3
+        },
+        {
+          "en": "dislike",
+          "ko": "싫어하다, 미워하다",
+          "pos": "verb",
+          "example_en": "Many students dislike getting up early on Mondays.",
+          "example_ko": "많은 학생들은 월요일에 일찍 일어나는 것을 싫어한다.",
+          "priority": 3
+        },
+        {
+          "en": "disappoint",
+          "ko": "실망시키다",
+          "pos": "verb",
+          "example_en": "The movie disappointed many fans.",
+          "example_ko": "그 영화는 많은 팬들을 실망시켰다.",
+          "priority": 3
+        },
+        {
+          "en": "discover",
+          "ko": "발견하다",
+          "pos": "verb",
+          "example_en": "Scientists discovered a new planet last year.",
+          "example_ko": "과학자들은 작년에 새로운 행성을 발견했다.",
+          "priority": 2
+        },
+        {
+          "en": "discuss",
+          "ko": "토론하다, 논의하다",
+          "pos": "verb",
+          "example_en": "We will discuss the project after lunch.",
+          "example_ko": "우리는 점심 후에 그 프로젝트를 논의할 것이다.",
+          "priority": 3
+        },
+        {
+          "en": "discount",
+          "ko": "할인하다, 깎다",
+          "pos": "verb",
+          "example_en": "The store discounted winter coats by thirty percent.",
+          "example_ko": "그 가게는 겨울 코트를 30퍼센트 할인했다.",
+          "priority": 2
+        },
+        {
+          "en": "dismiss",
+          "ko": "묵살하다, 해고하다, 떠나보내다",
+          "pos": "verb",
+          "example_en": "The coach dismissed the team early after practice.",
+          "example_ko": "코치는 연습 후에 팀을 일찍 해산시켰다.",
+          "priority": 2
+        },
+        {
+          "en": "disorder",
+          "ko": "무질서, 혼란",
+          "pos": "noun",
+          "example_en": "The classroom was in disorder after the break.",
+          "example_ko": "쉬는 시간 후에 교실은 무질서했다.",
+          "priority": 2
+        },
+        {
+          "en": "disconnect",
+          "ko": "연결을 끊다",
+          "pos": "verb",
+          "example_en": "Please disconnect the charger when the battery is full.",
+          "example_ko": "배터리가 가득 차면 충전기를 분리해 주세요.",
+          "priority": 2
+        },
+        {
+          "en": "discourage",
+          "ko": "낙담시키다, 의욕을 꺾다",
+          "pos": "verb",
+          "example_en": "One failure should not discourage you from trying again.",
+          "example_ko": "한 번의 실패가 다시 도전하지 못하게 해서는 안 된다.",
+          "priority": 3
+        },
+        {
+          "en": "disobey",
+          "ko": "복종하지 않다, 따르지 않다",
+          "pos": "verb",
+          "example_en": "The puppy disobeyed and ran into the street.",
+          "example_ko": "그 강아지는 말을 듣지 않고 거리로 뛰어들었다.",
+          "priority": 3
+        },
+        {
+          "en": "disapprove",
+          "ko": "찬성하지 않다, 반대하다",
+          "pos": "verb",
+          "example_en": "My parents disapprove of staying up too late.",
+          "example_ko": "부모님은 너무 늦게까지 깨어 있는 것을 좋지 않게 생각하신다.",
+          "priority": 2
+        },
+        {
+          "en": "disadvantage",
+          "ko": "불리, 약점",
+          "pos": "noun",
+          "example_en": "Being short can be a disadvantage in basketball.",
+          "example_ko": "키가 작은 것은 농구에서 불리할 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "discomfort",
+          "ko": "불편함",
+          "pos": "noun",
+          "example_en": "He felt some discomfort after eating too quickly.",
+          "example_ko": "그는 너무 빨리 먹은 뒤 약간의 불편함을 느꼈다.",
+          "priority": 2
+        },
+        {
+          "en": "displace",
+          "ko": "(자리를) 옮기다, 대체하다",
+          "pos": "verb",
+          "example_en": "The flood displaced many families from their homes.",
+          "example_ko": "홍수는 많은 가족들을 집에서 쫓아냈다.",
+          "priority": 2
+        },
+        {
+          "en": "disorganize",
+          "ko": "체계를 무너뜨리다, 어지럽히다",
+          "pos": "verb",
+          "example_en": "The sudden change disorganized our study plan.",
+          "example_ko": "갑작스러운 변화가 우리 학습 계획을 어지럽혔다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "disagree",
+            "ko": "동의하지 않다, 의견이 다르다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + agree(동의하다) = 동의하지 않다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정, 아니다"
+              },
+              {
+                "form": "agree",
+                "role": "root",
+                "meaning_ko": "동의하다"
+              }
+            ]
+          },
+          "mainExample": "My friends and I disagree about the best movie of the year.",
+          "example_ko": "나는 친구들과 올해 최고의 영화에 대해 의견이 다르다.",
+          "synonyms": [
+            {
+              "en": "differ",
+              "ko": "의견이 다르다"
+            },
+            {
+              "en": "object",
+              "ko": "반대하다"
+            },
+            {
+              "en": "dispute",
+              "ko": "논쟁하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "agree",
+              "ko": "동의하다"
+            },
+            {
+              "en": "accept",
+              "ko": "받아들이다"
+            },
+            {
+              "en": "approve",
+              "ko": "찬성하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My friends and I _____ about the best movie of the year.",
+            "blank_form": "disagree",
+            "example_ko": "나는 친구들과 올해 최고의 영화에 대해 의견이 다르다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disagree",
+              "third_singular": "disagrees",
+              "past": "disagreed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dishonest",
+            "ko": "부정직한, 정직하지 않은",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + honest(정직한) = 정직하지 않은 = 부정직한",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "honest",
+                "role": "root",
+                "meaning_ko": "정직한"
+              }
+            ]
+          },
+          "mainExample": "The dishonest student copied answers during the test.",
+          "example_ko": "그 부정직한 학생은 시험 중에 답을 베꼈다.",
+          "synonyms": [
+            {
+              "en": "deceitful",
+              "ko": "속이는"
+            },
+            {
+              "en": "lying",
+              "ko": "거짓말하는"
+            },
+            {
+              "en": "corrupt",
+              "ko": "부패한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "honest",
+              "ko": "정직한"
+            },
+            {
+              "en": "truthful",
+              "ko": "진실한"
+            },
+            {
+              "en": "sincere",
+              "ko": "성실한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ student copied answers during the test.",
+            "blank_form": "dishonest",
+            "example_ko": "그 부정직한 학생은 시험 중에 답을 베꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dishonest",
+              "past": "dishonest"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disappear",
+            "ko": "사라지다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dis(없어짐) + appear(나타나다) = 나타나지 않게 되다 = 사라지다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "없어짐, 반대"
+              },
+              {
+                "form": "appear",
+                "role": "root",
+                "meaning_ko": "나타나다"
+              }
+            ]
+          },
+          "mainExample": "The rabbit disappeared behind the bushes.",
+          "example_ko": "그 토끼는 덤불 뒤로 사라졌다.",
+          "synonyms": [
+            {
+              "en": "vanish",
+              "ko": "사라지다"
+            },
+            {
+              "en": "fade",
+              "ko": "사라지다"
+            },
+            {
+              "en": "go away",
+              "ko": "없어지다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "appear",
+              "ko": "나타나다"
+            },
+            {
+              "en": "emerge",
+              "ko": "나타나다"
+            },
+            {
+              "en": "arrive",
+              "ko": "도착하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The rabbit _____ behind the bushes.",
+            "blank_form": "disappeared",
+            "example_ko": "그 토끼는 덤불 뒤로 사라졌다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disappear",
+              "third_singular": "disappears",
+              "past": "disappeared"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dislike",
+            "ko": "싫어하다, 미워하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + like(좋아하다) = 좋아하지 않다 = 싫어하다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "like",
+                "role": "root",
+                "meaning_ko": "좋아하다"
+              }
+            ]
+          },
+          "mainExample": "Many students dislike getting up early on Mondays.",
+          "example_ko": "많은 학생들은 월요일에 일찍 일어나는 것을 싫어한다.",
+          "synonyms": [
+            {
+              "en": "hate",
+              "ko": "미워하다"
+            },
+            {
+              "en": "detest",
+              "ko": "혐오하다"
+            },
+            {
+              "en": "mind",
+              "ko": "꺼리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "like",
+              "ko": "좋아하다"
+            },
+            {
+              "en": "love",
+              "ko": "사랑하다"
+            },
+            {
+              "en": "enjoy",
+              "ko": "즐기다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Many students _____ getting up early on Mondays.",
+            "blank_form": "dislike",
+            "example_ko": "많은 학생들은 월요일에 일찍 일어나는 것을 싫어한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "dislike",
+              "third_singular": "dislikes",
+              "past": "disliked"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disappoint",
+            "ko": "실망시키다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + appoint(정하다, 기대하게 하다) = 기대를 저버리다 = 실망시키다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "appoint",
+                "role": "root",
+                "meaning_ko": "정하다, 기대하게 하다"
+              }
+            ]
+          },
+          "mainExample": "The movie disappointed many fans.",
+          "example_ko": "그 영화는 많은 팬들을 실망시켰다.",
+          "synonyms": [
+            {
+              "en": "let down",
+              "ko": "실망시키다"
+            },
+            {
+              "en": "discourage",
+              "ko": "낙담시키다"
+            },
+            {
+              "en": "fail",
+              "ko": "실패시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "please",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "satisfy",
+              "ko": "만족시키다"
+            },
+            {
+              "en": "delight",
+              "ko": "기쁘게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The movie _____ many fans.",
+            "blank_form": "disappointed",
+            "example_ko": "그 영화는 많은 팬들을 실망시켰다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disappoint",
+              "third_singular": "disappoints",
+              "past": "disappointed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "discover",
+            "ko": "발견하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(벗김) + cover(덮다) = 덮인 것을 벗겨 내다 = 발견하다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "벗김, 드러냄"
+              },
+              {
+                "form": "cover",
+                "role": "root",
+                "meaning_ko": "덮다"
+              }
+            ]
+          },
+          "mainExample": "Scientists discovered a new planet last year.",
+          "example_ko": "과학자들은 작년에 새로운 행성을 발견했다.",
+          "synonyms": [
+            {
+              "en": "find",
+              "ko": "찾다"
+            },
+            {
+              "en": "uncover",
+              "ko": "발견하다"
+            },
+            {
+              "en": "detect",
+              "ko": "발견하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            },
+            {
+              "en": "lose",
+              "ko": "잃다"
+            },
+            {
+              "en": "conceal",
+              "ko": "감추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists _____ a new planet last year.",
+            "blank_form": "discovered",
+            "example_ko": "과학자들은 작년에 새로운 행성을 발견했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "discover",
+              "third_singular": "discovers",
+              "past": "discovered"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "discuss",
+            "ko": "토론하다, 논의하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dis(따로, 나누어) + cuss(이야기하다) = 나누어 이야기하다 = 토론하다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "따로, 나누어"
+              },
+              {
+                "form": "cuss",
+                "role": "root",
+                "meaning_ko": "이야기하다"
+              }
+            ]
+          },
+          "mainExample": "We will discuss the project after lunch.",
+          "example_ko": "우리는 점심 후에 그 프로젝트를 논의할 것이다.",
+          "synonyms": [
+            {
+              "en": "talk about",
+              "ko": "이야기하다"
+            },
+            {
+              "en": "debate",
+              "ko": "토론하다"
+            },
+            {
+              "en": "review",
+              "ko": "검토하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "avoid",
+              "ko": "피하다"
+            },
+            {
+              "en": "skip",
+              "ko": "건너뛰다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We will _____ the project after lunch.",
+            "blank_form": "discuss",
+            "example_ko": "우리는 점심 후에 그 프로젝트를 논의할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "discuss",
+              "third_singular": "discusses",
+              "past": "discussed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "discount",
+            "ko": "할인하다, 깎다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(빼다) + count(세다, 가치를 매기다) = 가격을 깎다 = 할인하다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "빼다, 깎다"
+              },
+              {
+                "form": "count",
+                "role": "root",
+                "meaning_ko": "세다, 계산하다"
+              }
+            ]
+          },
+          "mainExample": "The store discounted winter coats by thirty percent.",
+          "example_ko": "그 가게는 겨울 코트를 30퍼센트 할인했다.",
+          "synonyms": [
+            {
+              "en": "reduce",
+              "ko": "줄이다"
+            },
+            {
+              "en": "mark down",
+              "ko": "값을 깎다"
+            },
+            {
+              "en": "lower",
+              "ko": "낮추다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "raise",
+              "ko": "올리다"
+            },
+            {
+              "en": "increase",
+              "ko": "늘리다"
+            },
+            {
+              "en": "charge",
+              "ko": "청구하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The store _____ winter coats by thirty percent.",
+            "blank_form": "discounted",
+            "example_ko": "그 가게는 겨울 코트를 30퍼센트 할인했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "discount",
+              "third_singular": "discounts",
+              "past": "discounted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dismiss",
+            "ko": "묵살하다, 해고하다, 떠나보내다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(떠나보냄) + miss(보내다) = 보내 버리다 = 해고하다, 묵살하다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "떠나보냄"
+              },
+              {
+                "form": "miss",
+                "role": "root",
+                "meaning_ko": "보내다"
+              }
+            ]
+          },
+          "mainExample": "The coach dismissed the team early after practice.",
+          "example_ko": "코치는 연습 후에 팀을 일찍 해산시켰다.",
+          "synonyms": [
+            {
+              "en": "fire",
+              "ko": "해고하다"
+            },
+            {
+              "en": "reject",
+              "ko": "거절하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hire",
+              "ko": "고용하다"
+            },
+            {
+              "en": "accept",
+              "ko": "받아들이다"
+            },
+            {
+              "en": "welcome",
+              "ko": "환영하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The coach _____ the team early after practice.",
+            "blank_form": "dismissed",
+            "example_ko": "코치는 연습 후에 팀을 일찍 해산시켰다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dismiss",
+              "third_singular": "dismisses",
+              "past": "dismissed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disorder",
+            "ko": "무질서, 혼란",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + order(질서) = 질서가 없음 = 무질서, 혼란",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "order",
+                "role": "root",
+                "meaning_ko": "질서"
+              }
+            ]
+          },
+          "mainExample": "The classroom was in disorder after the break.",
+          "example_ko": "쉬는 시간 후에 교실은 무질서했다.",
+          "synonyms": [
+            {
+              "en": "chaos",
+              "ko": "혼란"
+            },
+            {
+              "en": "mess",
+              "ko": "어질러짐"
+            },
+            {
+              "en": "confusion",
+              "ko": "혼란"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "order",
+              "ko": "질서"
+            },
+            {
+              "en": "arrangement",
+              "ko": "정리"
+            },
+            {
+              "en": "organization",
+              "ko": "조직"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The classroom was in _____ after the break.",
+            "blank_form": "disorder",
+            "example_ko": "쉬는 시간 후에 교실은 무질서했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disorder",
+              "past": "disorder"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disconnect",
+            "ko": "연결을 끊다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(끊음) + connect(연결하다) = 연결을 끊다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "끊음, 반대"
+              },
+              {
+                "form": "connect",
+                "role": "root",
+                "meaning_ko": "연결하다"
+              }
+            ]
+          },
+          "mainExample": "Please disconnect the charger when the battery is full.",
+          "example_ko": "배터리가 가득 차면 충전기를 분리해 주세요.",
+          "synonyms": [
+            {
+              "en": "unplug",
+              "ko": "플러그를 뽑다"
+            },
+            {
+              "en": "separate",
+              "ko": "분리하다"
+            },
+            {
+              "en": "cut off",
+              "ko": "끊다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "connect",
+              "ko": "연결하다"
+            },
+            {
+              "en": "link",
+              "ko": "연결하다"
+            },
+            {
+              "en": "attach",
+              "ko": "붙이다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ the charger when the battery is full.",
+            "blank_form": "disconnect",
+            "example_ko": "배터리가 가득 차면 충전기를 분리해 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disconnect",
+              "third_singular": "disconnects",
+              "past": "disconnected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "discourage",
+            "ko": "낙담시키다, 의욕을 꺾다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + courage(용기) = 용기를 빼다 = 낙담시키다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정, 빼다"
+              },
+              {
+                "form": "courage",
+                "role": "root",
+                "meaning_ko": "용기"
+              }
+            ]
+          },
+          "mainExample": "One failure should not discourage you from trying again.",
+          "example_ko": "한 번의 실패가 다시 도전하지 못하게 해서는 안 된다.",
+          "synonyms": [
+            {
+              "en": "dishearten",
+              "ko": "의기소침하게 하다"
+            },
+            {
+              "en": "deter",
+              "ko": "단념시키다"
+            },
+            {
+              "en": "dissuade",
+              "ko": "설득하여 그만두게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "encourage",
+              "ko": "격려하다"
+            },
+            {
+              "en": "inspire",
+              "ko": "고무하다"
+            },
+            {
+              "en": "motivate",
+              "ko": "동기를 부여하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "One failure should not _____ you from trying again.",
+            "blank_form": "discourage",
+            "example_ko": "한 번의 실패가 다시 도전하지 못하게 해서는 안 된다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "discourage",
+              "third_singular": "discourages",
+              "past": "discouraged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disobey",
+            "ko": "복종하지 않다, 따르지 않다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + obey(복종하다) = 복종하지 않다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "obey",
+                "role": "root",
+                "meaning_ko": "복종하다"
+              }
+            ]
+          },
+          "mainExample": "The puppy disobeyed and ran into the street.",
+          "example_ko": "그 강아지는 말을 듣지 않고 거리로 뛰어들었다.",
+          "synonyms": [
+            {
+              "en": "defy",
+              "ko": "거역하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "break",
+              "ko": "어기다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "obey",
+              "ko": "복종하다"
+            },
+            {
+              "en": "follow",
+              "ko": "따르다"
+            },
+            {
+              "en": "comply",
+              "ko": "준수하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The puppy _____ and ran into the street.",
+            "blank_form": "disobeyed",
+            "example_ko": "그 강아지는 말을 듣지 않고 거리로 뛰어들었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disobey",
+              "third_singular": "disobeys",
+              "past": "disobeyed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disapprove",
+            "ko": "찬성하지 않다, 반대하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + approve(승인하다) = 승인하지 않다 = 반대하다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "approve",
+                "role": "root",
+                "meaning_ko": "승인하다"
+              }
+            ]
+          },
+          "mainExample": "My parents disapprove of staying up too late.",
+          "example_ko": "부모님은 너무 늦게까지 깨어 있는 것을 좋지 않게 생각하신다.",
+          "synonyms": [
+            {
+              "en": "oppose",
+              "ko": "반대하다"
+            },
+            {
+              "en": "object",
+              "ko": "반대하다"
+            },
+            {
+              "en": "reject",
+              "ko": "거부하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "approve",
+              "ko": "승인하다"
+            },
+            {
+              "en": "support",
+              "ko": "지지하다"
+            },
+            {
+              "en": "accept",
+              "ko": "받아들이다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My parents _____ of staying up too late.",
+            "blank_form": "disapprove",
+            "example_ko": "부모님은 너무 늦게까지 깨어 있는 것을 좋지 않게 생각하신다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "disapprove",
+              "third_singular": "disapproves",
+              "past": "disapproved"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disadvantage",
+            "ko": "불리, 약점",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + advantage(이점) = 이점이 없음 = 불리, 약점",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "advantage",
+                "role": "root",
+                "meaning_ko": "이점"
+              }
+            ]
+          },
+          "mainExample": "Being short can be a disadvantage in basketball.",
+          "example_ko": "키가 작은 것은 농구에서 불리할 수 있다.",
+          "synonyms": [
+            {
+              "en": "drawback",
+              "ko": "단점"
+            },
+            {
+              "en": "weakness",
+              "ko": "약점"
+            },
+            {
+              "en": "handicap",
+              "ko": "불리함"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "advantage",
+              "ko": "이점"
+            },
+            {
+              "en": "benefit",
+              "ko": "이익"
+            },
+            {
+              "en": "strength",
+              "ko": "강점"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Being short can be a _____ in basketball.",
+            "blank_form": "disadvantage",
+            "example_ko": "키가 작은 것은 농구에서 불리할 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disadvantage",
+              "past": "disadvantage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "discomfort",
+            "ko": "불편함",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + comfort(편안함) = 편안하지 않음 = 불편함",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "comfort",
+                "role": "root",
+                "meaning_ko": "편안함"
+              }
+            ]
+          },
+          "mainExample": "He felt some discomfort after eating too quickly.",
+          "example_ko": "그는 너무 빨리 먹은 뒤 약간의 불편함을 느꼈다.",
+          "synonyms": [
+            {
+              "en": "pain",
+              "ko": "통증"
+            },
+            {
+              "en": "unease",
+              "ko": "불안"
+            },
+            {
+              "en": "soreness",
+              "ko": "쑤심"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "comfort",
+              "ko": "편안함"
+            },
+            {
+              "en": "ease",
+              "ko": "편안"
+            },
+            {
+              "en": "relief",
+              "ko": "안도"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He felt some _____ after eating too quickly.",
+            "blank_form": "discomfort",
+            "example_ko": "그는 너무 빨리 먹은 뒤 약간의 불편함을 느꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "discomfort",
+              "past": "discomfort"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "displace",
+            "ko": "(자리를) 옮기다, 대체하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(떨어져) + place(놓다, 자리) = 자리에서 떠나게 하다 = 대체하다, 옮기다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "떨어져, 옮김"
+              },
+              {
+                "form": "place",
+                "role": "root",
+                "meaning_ko": "놓다, 자리"
+              }
+            ]
+          },
+          "mainExample": "The flood displaced many families from their homes.",
+          "example_ko": "홍수는 많은 가족들을 집에서 쫓아냈다.",
+          "synonyms": [
+            {
+              "en": "replace",
+              "ko": "대체하다"
+            },
+            {
+              "en": "remove",
+              "ko": "제거하다"
+            },
+            {
+              "en": "shift",
+              "ko": "옮기다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            },
+            {
+              "en": "retain",
+              "ko": "보유하다"
+            },
+            {
+              "en": "install",
+              "ko": "설치하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The flood _____ many families from their homes.",
+            "blank_form": "displaced",
+            "example_ko": "홍수는 많은 가족들을 집에서 쫓아냈다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "displace",
+              "third_singular": "displaces",
+              "past": "displaced"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "disorganize",
+            "ko": "체계를 무너뜨리다, 어지럽히다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "dis(부정) + organize(조직하다) = 조직을 무너뜨리다 = 어지럽히다",
+            "parts": [
+              {
+                "form": "dis",
+                "role": "prefix",
+                "meaning_ko": "부정, 해체"
+              },
+              {
+                "form": "organize",
+                "role": "root",
+                "meaning_ko": "조직하다"
+              }
+            ]
+          },
+          "mainExample": "The sudden change disorganized our study plan.",
+          "example_ko": "갑작스러운 변화가 우리 학습 계획을 어지럽혔다.",
+          "synonyms": [
+            {
+              "en": "mess up",
+              "ko": "엉망으로 만들다"
+            },
+            {
+              "en": "upset",
+              "ko": "뒤흔들다"
+            },
+            {
+              "en": "confuse",
+              "ko": "혼란스럽게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "organize",
+              "ko": "정리하다"
+            },
+            {
+              "en": "arrange",
+              "ko": "배열하다"
+            },
+            {
+              "en": "order",
+              "ko": "정돈하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The sudden change _____ our study plan.",
+            "blank_form": "disorganized",
+            "example_ko": "갑작스러운 변화가 우리 학습 계획을 어지럽혔다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "disorganize",
+              "third_singular": "disorganizes",
+              "past": "disorganized"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

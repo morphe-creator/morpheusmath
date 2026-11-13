@@ -1,0 +1,269 @@
+{
+  "id": "H-GEO-04",
+  "grade": "high",
+  "title": "사인법칙",
+  "sGradeSeconds": 10.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "a",
+    "b",
+    "c",
+    "A",
+    "B",
+    "C"
+  ],
+  "problems": [
+    {
+      "question": "삼각형에서 a=9 , A=60° 일 때 a / sin A 는? (근사)\n1. 18\n2. 11.0\n3. 9.6\n4. 10.4",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=60° → a/sinA ≈ 10.4\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=5 , A=79° 일 때 a / sin A 는? (근사)\n1. 10\n2. 5.2\n3. 5.1\n4. 5.0",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=5 A=79° → a/sinA ≈ 5.1\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=5 , A=49° 일 때 a / sin A 는? (근사)\n1. 7.2\n2. 6.6\n3. 5.8\n4. 10",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=5 A=49° → a/sinA ≈ 6.6\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=5 , A=60° 일 때 a / sin A 는? (근사)\n1. 5.3\n2. 5.8\n3. 6.1\n4. 10",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=5 A=60° → a/sinA ≈ 5.8\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=50° 일 때 a / sin A 는? (근사)\n1. 6.9\n2. 12\n3. 8.5\n4. 7.8",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=50° → a/sinA ≈ 7.8\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=75° 일 때 a / sin A 는? (근사)\n1. 18\n2. 9.3\n3. 9.6\n4. 9.0",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=75° → a/sinA ≈ 9.3\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=43° 일 때 a / sin A 는? (근사)\n1. 11.3\n2. 18\n3. 14.6\n4. 13.2",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=43° → a/sinA ≈ 13.2\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=3 , A=50° 일 때 a / sin A 는? (근사)\n1. 6\n2. 3.9\n3. 3.5\n4. 4.2",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=3 A=50° → a/sinA ≈ 3.9\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=8 , A=62° 일 때 a / sin A 는? (근사)\n1. 9.1\n2. 9.5\n3. 8.4\n4. 16",
+      "answer": "1",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=8 A=62° → a/sinA ≈ 9.1\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=50° 일 때 a / sin A 는? (근사)\n1. 18\n2. 11.7\n3. 12.7\n4. 10.4",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=50° → a/sinA ≈ 11.7\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=3 , A=74° 일 때 a / sin A 는? (근사)\n1. 3.0\n2. 3.2\n3. 3.1\n4. 6",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=3 A=74° → a/sinA ≈ 3.1\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=41° 일 때 a / sin A 는? (근사)\n1. 7.7\n2. 12\n3. 10.2\n4. 9.1",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=41° → a/sinA ≈ 9.1\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=50° 일 때 a / sin A 는? (근사)\n1. 14\n2. 9.1\n3. 8.1\n4. 9.9",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=50° → a/sinA ≈ 9.1\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=4 , A=78° 일 때 a / sin A 는? (근사)\n1. 4.0\n2. 4.2\n3. 8\n4. 4.1",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=4 A=78° → a/sinA ≈ 4.1\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=63° 일 때 a / sin A 는? (근사)\n1. 6.3\n2. 12\n3. 6.7\n4. 7.1",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=63° → a/sinA ≈ 6.7\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=4 , A=71° 일 때 a / sin A 는? (근사)\n1. 4.2\n2. 4.4\n3. 4.0\n4. 8",
+      "answer": "1",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=4 A=71° → a/sinA ≈ 4.2\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=5 , A=37° 일 때 a / sin A 는? (근사)\n1. 8.3\n2. 10\n3. 6.8\n4. 9.4",
+      "answer": "1",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=5 A=37° → a/sinA ≈ 8.3\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=45° 일 때 a / sin A 는? (근사)\n1. 14\n2. 10.9\n3. 9.9\n4. 8.5",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=45° → a/sinA ≈ 9.9\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=3 , A=59° 일 때 a / sin A 는? (근사)\n1. 3.7\n2. 3.5\n3. 3.2\n4. 6",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=3 A=59° → a/sinA ≈ 3.5\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=76° 일 때 a / sin A 는? (근사)\n1. 7.4\n2. 14\n3. 7.2\n4. 7.0",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=76° → a/sinA ≈ 7.2\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=56° 일 때 a / sin A 는? (근사)\n1. 7.7\n2. 14\n3. 8.4\n4. 9.0",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=56° → a/sinA ≈ 8.4\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=36° 일 때 a / sin A 는? (근사)\n1. 11.6\n2. 8.3\n3. 12\n4. 10.2",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=36° → a/sinA ≈ 10.2\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=73° 일 때 a / sin A 는? (근사)\n1. 9.7\n2. 9.1\n3. 9.4\n4. 18",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=73° → a/sinA ≈ 9.4\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=58° 일 때 a / sin A 는? (근사)\n1. 18\n2. 10.6\n3. 11.3\n4. 9.7",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=58° → a/sinA ≈ 10.6\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=60° 일 때 a / sin A 는? (근사)\n1. 6.4\n2. 6.9\n3. 12\n4. 7.3",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=60° → a/sinA ≈ 6.9\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=8 , A=69° 일 때 a / sin A 는? (근사)\n1. 16\n2. 8.1\n3. 8.9\n4. 8.6",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=8 A=69° → a/sinA ≈ 8.6\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=77° 일 때 a / sin A 는? (근사)\n1. 7.4\n2. 14\n3. 7.0\n4. 7.2",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=77° → a/sinA ≈ 7.2\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=68° 일 때 a / sin A 는? (근사)\n1. 10.1\n2. 9.2\n3. 18\n4. 9.7",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=68° → a/sinA ≈ 9.7\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=5 , A=53° 일 때 a / sin A 는? (근사)\n1. 10\n2. 5.6\n3. 6.7\n4. 6.3",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=5 A=53° → a/sinA ≈ 6.3\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=3 , A=64° 일 때 a / sin A 는? (근사)\n1. 3.3\n2. 3.1\n3. 6\n4. 3.5",
+      "answer": "1",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=3 A=64° → a/sinA ≈ 3.3\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=5 , A=63° 일 때 a / sin A 는? (근사)\n1. 10\n2. 5.2\n3. 5.6\n4. 5.9",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=5 A=63° → a/sinA ≈ 5.6\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=67° 일 때 a / sin A 는? (근사)\n1. 6.8\n2. 6.2\n3. 12\n4. 6.5",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=67° → a/sinA ≈ 6.5\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=43° 일 때 a / sin A 는? (근사)\n1. 12\n2. 9.7\n3. 7.5\n4. 8.8",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=43° → a/sinA ≈ 8.8\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=4 , A=40° 일 때 a / sin A 는? (근사)\n1. 5.2\n2. 6.2\n3. 7.0\n4. 8",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=4 A=40° → a/sinA ≈ 6.2\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=35° 일 때 a / sin A 는? (근사)\n1. 12.0\n2. 8.5\n3. 10.5\n4. 12",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=35° → a/sinA ≈ 10.5\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=6 , A=56° 일 때 a / sin A 는? (근사)\n1. 7.2\n2. 6.6\n3. 7.7\n4. 12",
+      "answer": "1",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=6 A=56° → a/sinA ≈ 7.2\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=49° 일 때 a / sin A 는? (근사)\n1. 11.9\n2. 10.5\n3. 13.0\n4. 18",
+      "answer": "1",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=49° → a/sinA ≈ 11.9\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=45° 일 때 a / sin A 는? (근사)\n1. 10.9\n2. 8.5\n3. 9.9\n4. 14",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=45° → a/sinA ≈ 9.9\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=31° 일 때 a / sin A 는? (근사)\n1. 10.7\n2. 13.6\n3. 14\n4. 16.0",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=31° → a/sinA ≈ 13.6\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=3 , A=60° 일 때 a / sin A 는? (근사)\n1. 6\n2. 3.2\n3. 3.5\n4. 3.7",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=3 A=60° → a/sinA ≈ 3.5\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=5 , A=62° 일 때 a / sin A 는? (근사)\n1. 10\n2. 5.3\n3. 6.0\n4. 5.7",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=5 A=62° → a/sinA ≈ 5.7\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=4 , A=35° 일 때 a / sin A 는? (근사)\n1. 8.0\n2. 5.7\n3. 7.0\n4. 8",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=4 A=35° → a/sinA ≈ 7.0\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=8 , A=47° 일 때 a / sin A 는? (근사)\n1. 16\n2. 10.9\n3. 12.0\n4. 9.5",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=8 A=47° → a/sinA ≈ 10.9\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=8 , A=48° 일 때 a / sin A 는? (근사)\n1. 16\n2. 10.8\n3. 11.7\n4. 9.4",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=8 A=48° → a/sinA ≈ 10.8\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=3 , A=55° 일 때 a / sin A 는? (근사)\n1. 3.7\n2. 3.3\n3. 6\n4. 3.9",
+      "answer": "1",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=3 A=55° → a/sinA ≈ 3.7\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=32° 일 때 a / sin A 는? (근사)\n1. 15.4\n2. 14\n3. 13.2\n4. 10.5",
+      "answer": "3",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=32° → a/sinA ≈ 13.2\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=41° 일 때 a / sin A 는? (근사)\n1. 11.6\n2. 13.7\n3. 18\n4. 15.3",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=41° → a/sinA ≈ 13.7\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=8 , A=32° 일 때 a / sin A 는? (근사)\n1. 12.0\n2. 17.6\n3. 16\n4. 15.1",
+      "answer": "4",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=8 A=32° → a/sinA ≈ 15.1\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=9 , A=63° 일 때 a / sin A 는? (근사)\n1. 9.4\n2. 10.1\n3. 10.6\n4. 18",
+      "answer": "2",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=9 A=63° → a/sinA ≈ 10.1\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    },
+    {
+      "question": "삼각형에서 a=7 , A=53° 일 때 a / sin A 는? (근사)\n1. 8.8\n2. 14\n3. 9.4\n4. 7.9",
+      "answer": "1",
+      "explanation": "【기본 원리】 사인법칙 a/sinA = b/sinB = c/sinC = 2R (외접원 반지름).\n증명: 넓이 S=½bc sinA =½ac sinB ... → a / sinA = 2S / (sinA sinB? wait) or drop altitude, or unit circle 확장.\n과정: a=7 A=53° → a/sinA ≈ 8.8\n의미: 한 각과 대변 비율 일정. 검증: 다른 변 각으로 확인."
+    }
+  ]
+}

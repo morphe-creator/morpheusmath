@@ -1,0 +1,264 @@
+{
+  "id": "M-INEQ-04",
+  "grade": "middle",
+  "title": "양수 곱하기·나누기",
+  "sGradeSeconds": 7.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "2x < −10의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < −12의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < −12의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < −10의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < −6의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < 0의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < 3의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "2",
+      "explanation": "정답: x < 1\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < 8의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "2",
+      "explanation": "정답: x < 2\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < 15의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "2",
+      "explanation": "정답: x < 3\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < 24의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "2",
+      "explanation": "정답: x < 4\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < 10의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "2",
+      "explanation": "정답: x < 5\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < −15의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < −16의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < −15의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < −12의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < −2의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < 0의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < 4의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "2",
+      "explanation": "정답: x < 1\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < 10의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "2",
+      "explanation": "정답: x < 2\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < 18의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "2",
+      "explanation": "정답: x < 3\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < 8의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "2",
+      "explanation": "정답: x < 4\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < 15의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "2",
+      "explanation": "정답: x < 5\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < −20의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < −20의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < −18의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < −4의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < −3의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < 0의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < 5의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "2",
+      "explanation": "정답: x < 1\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < 12의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "2",
+      "explanation": "정답: x < 2\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < 6의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "2",
+      "explanation": "정답: x < 3\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < 12의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "2",
+      "explanation": "정답: x < 4\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < 20의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "2",
+      "explanation": "정답: x < 5\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < −25의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < −24의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < −6의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < −6의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < −4의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < 0의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < 6의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "2",
+      "explanation": "정답: x < 1\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < 4의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "2",
+      "explanation": "정답: x < 2\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < 9의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "2",
+      "explanation": "정답: x < 3\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < 16의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "2",
+      "explanation": "정답: x < 4\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < 25의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "2",
+      "explanation": "정답: x < 5\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < −30의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "2",
+      "explanation": "정답: x < −5\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "2x < −8의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "2",
+      "explanation": "정답: x < −4\n양변을 양수 2로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "3x < −9의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "2",
+      "explanation": "정답: x < −3\n양변을 양수 3으로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "4x < −8의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "2",
+      "explanation": "정답: x < −2\n양변을 양수 4로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "5x < −5의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "2",
+      "explanation": "정답: x < −1\n양변을 양수 5로 나누면 부등호 방향은 그대로야."
+    },
+    {
+      "question": "6x < 0의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "2",
+      "explanation": "정답: x < 0\n양변을 양수 6으로 나누면 부등호 방향은 그대로야."
+    }
+  ]
+}

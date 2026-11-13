@@ -1,0 +1,160 @@
+{
+ "figureId": "FG-IEVO-04",
+ "canvas": [
+  1600,
+  1010
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "산업화 이전",
+   "x": 0.2531,
+   "y": 0.0891,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공장 그을음이 심할 때",
+   "x": 0.7469,
+   "y": 0.0891,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시기",
+   "x": 0.1594,
+   "y": 0.5436,
+   "size": 0.03168,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "밝은색 나방의\n비율",
+   "x": 0.38,
+   "y": 0.5436,
+   "size": 0.03168,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "어두운색 나방의\n비율",
+   "x": 0.5475,
+   "y": 0.5436,
+   "size": 0.03168,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나방 100마리 중 비율",
+   "x": 0.8063,
+   "y": 0.5436,
+   "size": 0.03168,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산업화 이전",
+   "x": 0.1594,
+   "y": 0.6624,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90 %",
+   "x": 0.38,
+   "y": 0.6624,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 %",
+   "x": 0.5475,
+   "y": 0.6624,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공장 그을음이 심할 때",
+   "x": 0.1594,
+   "y": 0.7911,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 %",
+   "x": 0.38,
+   "y": 0.7911,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80 %",
+   "x": 0.5475,
+   "y": 0.7911,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기오염을 줄인 뒤",
+   "x": 0.1594,
+   "y": 0.9198,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "70 %",
+   "x": 0.38,
+   "y": 0.9198,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30 %",
+   "x": 0.5475,
+   "y": 0.9198,
+   "size": 0.03366,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

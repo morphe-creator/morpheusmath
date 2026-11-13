@@ -1,0 +1,1306 @@
+{
+  "description": "중등 en-/em- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "en- / em-",
+    "meaning_ko": "안에 넣다, ~하게 만들다",
+    "note_ko": "en-/em-는 'in / into / make' 뜻입니다. able→enable(가능하게 하다), rich→enrich(풍부하게 하다), power→empower(권한을 주다)처럼 어근 앞에 붙어 “~한 상태가 되게 하다 / 안으로 넣다”를 만듭니다. b·m·p 앞에서는 em-으로 바뀝니다 (empower, emphasize)."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_en",
+      "grade": "middle",
+      "name_ko": "en-/em- 접두어",
+      "name_en": "Prefix en- / em-",
+      "subtitle_ko": "en- / em- · 안에 넣다·~하게 하다",
+      "subtitle_en": "en- / em- · in / make",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "enable",
+          "ko": "가능하게 하다",
+          "pos": "verb",
+          "example_en": "Good lighting enables students to read more comfortably.",
+          "example_ko": "좋은 조명은 학생들이 더 편하게 읽도록 돕는다.",
+          "priority": 3
+        },
+        {
+          "en": "enrich",
+          "ko": "풍부하게 하다, 향상시키다",
+          "pos": "verb",
+          "example_en": "Travel can enrich your understanding of other cultures.",
+          "example_ko": "여행은 다른 문화에 대한 이해를 풍부하게 할 수 있다.",
+          "priority": 3
+        },
+        {
+          "en": "enlarge",
+          "ko": "확대하다, 넓히다",
+          "pos": "verb",
+          "example_en": "Click the icon to enlarge the map on the screen.",
+          "example_ko": "아이콘을 클릭하면 화면에서 지도가 확대된다.",
+          "priority": 3
+        },
+        {
+          "en": "encourage",
+          "ko": "격려하다, 용기를 북돋우다",
+          "pos": "verb",
+          "example_en": "Teachers encourage shy students to share their ideas.",
+          "example_ko": "선생님들은 수줍은 학생들이 생각을 나누도록 격려한다.",
+          "priority": 3
+        },
+        {
+          "en": "engage",
+          "ko": "참여시키다, 관여하다 / 약혼하다",
+          "pos": "verb",
+          "example_en": "The speaker used questions to engage the audience.",
+          "example_ko": "연사는 질문으로 청중의 참여를 이끌었다.",
+          "priority": 3
+        },
+        {
+          "en": "enroll",
+          "ko": "등록하다, 입학·가입시키다",
+          "pos": "verb",
+          "example_en": "Students enroll in clubs during the first week of school.",
+          "example_ko": "학생들은 개학 첫주에 동아리에 등록한다.",
+          "priority": 3
+        },
+        {
+          "en": "enlighten",
+          "ko": "계몽하다, 깨우치다",
+          "pos": "verb",
+          "example_en": "The documentary enlightened viewers about ocean pollution.",
+          "example_ko": "그 다큐멘터리는 바다 오염에 대해 시청자를 깨우쳤다.",
+          "priority": 2
+        },
+        {
+          "en": "emphasize",
+          "ko": "강조하다",
+          "pos": "verb",
+          "example_en": "The coach will emphasize teamwork during practice.",
+          "example_ko": "코치는 연습 중 팀워크를 강조할 것이다.",
+          "priority": 2
+        },
+        {
+          "en": "embrace",
+          "ko": "껴안다, 받아들이다",
+          "pos": "verb",
+          "example_en": "She embraced the new challenge with confidence.",
+          "example_ko": "그녀는 새 도전을 자신 있게 받아들였다.",
+          "priority": 2
+        },
+        {
+          "en": "empower",
+          "ko": "권한을 주다, 힘을 실어 주다",
+          "pos": "verb",
+          "example_en": "Education can empower young people to lead change.",
+          "example_ko": "교육은 젊은이들이 변화를 이끌 힘을 줄 수 있다.",
+          "priority": 3
+        },
+        {
+          "en": "encounter",
+          "ko": "만남, 조우 / 마주치다",
+          "pos": "noun",
+          "example_en": "Our first encounter with the new neighbors was friendly.",
+          "example_ko": "새 이웃과의 첫 만남은 친근했다.",
+          "priority": 2
+        },
+        {
+          "en": "enclosure",
+          "ko": "울타리, 둘러싼 공간 / 첨부물",
+          "pos": "noun",
+          "example_en": "The zoo built a safer enclosure for the lions.",
+          "example_ko": "동물원은 사자를 위한 더 안전한 울타리를 지었다.",
+          "priority": 1
+        },
+        {
+          "en": "encouragement",
+          "ko": "격려, 부추김",
+          "pos": "noun",
+          "example_en": "A few words of encouragement helped him try again.",
+          "example_ko": "몇 마디 격려가 그가 다시 시도하도록 도왔다.",
+          "priority": 2
+        },
+        {
+          "en": "employment",
+          "ko": "고용, 일자리",
+          "pos": "noun",
+          "example_en": "The report shows rising employment in the tech sector.",
+          "example_ko": "그 보고서는 기술 분야 고용 증가를 보여 준다.",
+          "priority": 2
+        },
+        {
+          "en": "enforcement",
+          "ko": "시행, 집행, 강행",
+          "pos": "noun",
+          "example_en": "Strict enforcement of the rules keeps the lab safe.",
+          "example_ko": "규칙의 엄격한 시행이 실험실을 안전하게 유지한다.",
+          "priority": 1
+        },
+        {
+          "en": "enclosed",
+          "ko": "둘러싸인, 동봉된",
+          "pos": "adjective",
+          "example_en": "Please read the enclosed instructions before assembly.",
+          "example_ko": "조립 전에 동봉된 설명서를 읽으세요.",
+          "priority": 2
+        },
+        {
+          "en": "enlightened",
+          "ko": "계몽된, 깨우친",
+          "pos": "adjective",
+          "example_en": "Enlightened citizens discuss issues with respect.",
+          "example_ko": "깨우친 시민들은 서로 존중하며 문제를 논의한다.",
+          "priority": 1
+        },
+        {
+          "en": "engaging",
+          "ko": "매력적인, 참여를 이끄는",
+          "pos": "adjective",
+          "example_en": "The teacher gave an engaging lesson on climate change.",
+          "example_ko": "선생님은 기후 변화에 대해 참여를 이끄는 수업을 했다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "enable",
+            "ko": "가능하게 하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + able(할 수 있는) = 할 수 있게 하다",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에, ~하게"
+              },
+              {
+                "form": "able",
+                "role": "root",
+                "meaning_ko": "할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "Good lighting enables students to read more comfortably.",
+          "example_ko": "좋은 조명은 학생들이 더 편하게 읽도록 돕는다.",
+          "synonyms": [
+            {
+              "en": "allow",
+              "ko": "허용하다"
+            },
+            {
+              "en": "make possible",
+              "ko": "가능하게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disable",
+              "ko": "불가능하게 하다"
+            },
+            {
+              "en": "block",
+              "ko": "막다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good lighting _____ students to read more comfortably.",
+            "blank_form": "enables",
+            "example_ko": "좋은 조명은 학생들이 더 편하게 읽도록 돕는다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enable",
+              "third_singular": "enables",
+              "past": "enabled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enrich",
+            "ko": "풍부하게 하다, 향상시키다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + rich(부유한) = 풍부하게 하다",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에, ~하게"
+              },
+              {
+                "form": "rich",
+                "role": "root",
+                "meaning_ko": "부유한, 풍부한"
+              }
+            ]
+          },
+          "mainExample": "Travel can enrich your understanding of other cultures.",
+          "example_ko": "여행은 다른 문화에 대한 이해를 풍부하게 할 수 있다.",
+          "synonyms": [
+            {
+              "en": "improve",
+              "ko": "향상시키다"
+            },
+            {
+              "en": "enhance",
+              "ko": "강화하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "impoverish",
+              "ko": "가난하게 하다"
+            },
+            {
+              "en": "weaken",
+              "ko": "약화시키다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Travel can _____ your understanding of other cultures.",
+            "blank_form": "enrich",
+            "example_ko": "여행은 다른 문화에 대한 이해를 풍부하게 할 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enrich",
+              "third_singular": "enriches",
+              "past": "enriched"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enlarge",
+            "ko": "확대하다, 넓히다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "en(안에/더) + large(큰) = 더 크게 하다 = 확대하다",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "더, ~하게"
+              },
+              {
+                "form": "large",
+                "role": "root",
+                "meaning_ko": "큰"
+              }
+            ]
+          },
+          "mainExample": "Click the icon to enlarge the map on the screen.",
+          "example_ko": "아이콘을 클릭하면 화면에서 지도가 확대된다.",
+          "synonyms": [
+            {
+              "en": "expand",
+              "ko": "확장하다"
+            },
+            {
+              "en": "widen",
+              "ko": "넓히다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shrink",
+              "ko": "줄이다"
+            },
+            {
+              "en": "reduce",
+              "ko": "축소하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Click the icon to _____ the map on the screen.",
+            "blank_form": "enlarge",
+            "example_ko": "아이콘을 클릭하면 화면에서 지도가 확대된다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enlarge",
+              "third_singular": "enlarges",
+              "past": "enlarged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "encourage",
+            "ko": "격려하다, 용기를 북돋우다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + courage(용기) = 용기를 안에 넣다 = 격려하다",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에, ~하게"
+              },
+              {
+                "form": "courage",
+                "role": "root",
+                "meaning_ko": "용기"
+              }
+            ]
+          },
+          "mainExample": "Teachers encourage shy students to share their ideas.",
+          "example_ko": "선생님들은 수줍은 학생들이 생각을 나누도록 격려한다.",
+          "synonyms": [
+            {
+              "en": "support",
+              "ko": "지지하다"
+            },
+            {
+              "en": "inspire",
+              "ko": "고무하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "discourage",
+              "ko": "낙담시키다"
+            },
+            {
+              "en": "deter",
+              "ko": "막다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Teachers _____ shy students to share their ideas.",
+            "blank_form": "encourage",
+            "example_ko": "선생님들은 수줍은 학생들이 생각을 나누도록 격려한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "encourage",
+              "third_singular": "encourages",
+              "past": "encouraged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "engage",
+            "ko": "참여시키다, 관여하다 / 약혼하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + gage(맺다) = 마음을 끌어들이다 = 참여시키다",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "gage",
+                "role": "root",
+                "meaning_ko": "맺다, 관여하다"
+              }
+            ]
+          },
+          "mainExample": "The speaker used questions to engage the audience.",
+          "example_ko": "연사는 질문으로 청중의 참여를 이끌었다.",
+          "synonyms": [
+            {
+              "en": "involve",
+              "ko": "참여시키다"
+            },
+            {
+              "en": "attract",
+              "ko": "끌다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bore",
+              "ko": "지루하게 하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The speaker used questions to _____ the audience.",
+            "blank_form": "engage",
+            "example_ko": "연사는 질문으로 청중의 참여를 이끌었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "engage",
+              "third_singular": "engages",
+              "past": "engaged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enroll",
+            "ko": "등록하다, 입학·가입시키다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + roll(명부) = 명부에 넣다 = 등록하다",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "roll",
+                "role": "root",
+                "meaning_ko": "명부, 리스트"
+              }
+            ]
+          },
+          "mainExample": "Students enroll in clubs during the first week of school.",
+          "example_ko": "학생들은 개학 첫주에 동아리에 등록한다.",
+          "synonyms": [
+            {
+              "en": "register",
+              "ko": "등록하다"
+            },
+            {
+              "en": "sign up",
+              "ko": "가입하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "withdraw",
+              "ko": "철회하다"
+            },
+            {
+              "en": "drop out",
+              "ko": "그만두다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students _____ in clubs during the first week of school.",
+            "blank_form": "enroll",
+            "example_ko": "학생들은 개학 첫주에 동아리에 등록한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "enroll",
+              "third_singular": "enrolls",
+              "past": "enrolled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enlighten",
+            "ko": "계몽하다, 깨우치다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + light(빛) + en = 빛을 안에 넣다 = 깨우치다",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에, ~하게"
+              },
+              {
+                "form": "light",
+                "role": "root",
+                "meaning_ko": "빛"
+              }
+            ]
+          },
+          "mainExample": "The documentary enlightened viewers about ocean pollution.",
+          "example_ko": "그 다큐멘터리는 바다 오염에 대해 시청자를 깨우쳤다.",
+          "synonyms": [
+            {
+              "en": "inform",
+              "ko": "알리다"
+            },
+            {
+              "en": "educate",
+              "ko": "교육하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "confuse",
+              "ko": "혼란스럽게 하다"
+            },
+            {
+              "en": "mislead",
+              "ko": "오도하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The documentary _____ viewers about ocean pollution.",
+            "blank_form": "enlightened",
+            "example_ko": "그 다큐멘터리는 바다 오염에 대해 시청자를 깨우쳤다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enlighten",
+              "third_singular": "enlightens",
+              "past": "enlightened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "emphasize",
+            "ko": "강조하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "em(안에) + phas(보이다) + ize = 안에 두어 드러내다 = 강조하다",
+            "parts": [
+              {
+                "form": "em",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "phas",
+                "role": "root",
+                "meaning_ko": "보이다, 드러내다"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "The coach will emphasize teamwork during practice.",
+          "example_ko": "코치는 연습 중 팀워크를 강조할 것이다.",
+          "synonyms": [
+            {
+              "en": "stress",
+              "ko": "강조하다"
+            },
+            {
+              "en": "highlight",
+              "ko": "부각하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "downplay",
+              "ko": "경시하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The coach will _____ teamwork during practice.",
+            "blank_form": "emphasize",
+            "example_ko": "코치는 연습 중 팀워크를 강조할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "emphasize",
+              "third_singular": "emphasizes",
+              "past": "emphasized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "embrace",
+            "ko": "껴안다, 받아들이다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "em(안에) + brace(팔) = 팔 안에 넣다 = 껴안다",
+            "parts": [
+              {
+                "form": "em",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "brace",
+                "role": "root",
+                "meaning_ko": "팔, 끌어안다"
+              }
+            ]
+          },
+          "mainExample": "She embraced the new challenge with confidence.",
+          "example_ko": "그녀는 새 도전을 자신 있게 받아들였다.",
+          "synonyms": [
+            {
+              "en": "hug",
+              "ko": "안기다"
+            },
+            {
+              "en": "accept",
+              "ko": "받아들이다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reject",
+              "ko": "거부하다"
+            },
+            {
+              "en": "push away",
+              "ko": "밀어내다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She _____ the new challenge with confidence.",
+            "blank_form": "embraced",
+            "example_ko": "그녀는 새 도전을 자신 있게 받아들였다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "embrace",
+              "third_singular": "embraces",
+              "past": "embraced"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "empower",
+            "ko": "권한을 주다, 힘을 실어 주다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "em(안에) + power(힘) = 힘을 안에 넣다 = 권한을 주다",
+            "parts": [
+              {
+                "form": "em",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "power",
+                "role": "root",
+                "meaning_ko": "힘, 권한"
+              }
+            ]
+          },
+          "mainExample": "Education can empower young people to lead change.",
+          "example_ko": "교육은 젊은이들이 변화를 이끌 힘을 줄 수 있다.",
+          "synonyms": [
+            {
+              "en": "authorize",
+              "ko": "권한을 주다"
+            },
+            {
+              "en": "strengthen",
+              "ko": "강화하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "weaken",
+              "ko": "약화시키다"
+            },
+            {
+              "en": "restrict",
+              "ko": "제한하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Education can _____ young people to lead change.",
+            "blank_form": "empower",
+            "example_ko": "교육은 젊은이들이 변화를 이끌 힘을 줄 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "empower",
+              "third_singular": "empowers",
+              "past": "empowered"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "encounter",
+            "ko": "만남, 조우 / 마주치다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + counter(맞서다) = 맞닥뜨림 = 조우",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에, 가까이"
+              },
+              {
+                "form": "counter",
+                "role": "root",
+                "meaning_ko": "맞서다, 마주하다"
+              }
+            ]
+          },
+          "mainExample": "Our first encounter with the new neighbors was friendly.",
+          "example_ko": "새 이웃과의 첫 만남은 친근했다.",
+          "synonyms": [
+            {
+              "en": "meeting",
+              "ko": "만남"
+            },
+            {
+              "en": "run into",
+              "ko": "우연히 만남"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "avoidance",
+              "ko": "회피"
+            },
+            {
+              "en": "miss",
+              "ko": "놓침"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our first _____ with the new neighbors was friendly.",
+            "blank_form": "encounter",
+            "example_ko": "새 이웃과의 첫 만남은 친근했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "encounter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enclosure",
+            "ko": "울타리, 둘러싼 공간 / 첨부물",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + closure(닫음) = 안을 둘러싼 것 = 울타리",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "closure",
+                "role": "root",
+                "meaning_ko": "닫음, 둘러쌈"
+              }
+            ]
+          },
+          "mainExample": "The zoo built a safer enclosure for the lions.",
+          "example_ko": "동물원은 사자를 위한 더 안전한 울타리를 지었다.",
+          "synonyms": [
+            {
+              "en": "fence",
+              "ko": "울타리"
+            },
+            {
+              "en": "pen",
+              "ko": "축사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "open field",
+              "ko": "열린 들"
+            },
+            {
+              "en": "gap",
+              "ko": "틈"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The zoo built a safer _____ for the lions.",
+            "blank_form": "enclosure",
+            "example_ko": "동물원은 사자를 위한 더 안전한 울타리를 지었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enclosure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "encouragement",
+            "ko": "격려, 부추김",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + courage(용기) + ment = 용기를 주는 것 = 격려",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "courage",
+                "role": "root",
+                "meaning_ko": "용기"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "~하는 것"
+              }
+            ]
+          },
+          "mainExample": "A few words of encouragement helped him try again.",
+          "example_ko": "몇 마디 격려가 그가 다시 시도하도록 도왔다.",
+          "synonyms": [
+            {
+              "en": "support",
+              "ko": "지지"
+            },
+            {
+              "en": "motivation",
+              "ko": "동기 부여"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "discouragement",
+              "ko": "낙담"
+            },
+            {
+              "en": "criticism",
+              "ko": "비판"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A few words of _____ helped him try again.",
+            "blank_form": "encouragement",
+            "example_ko": "몇 마디 격려가 그가 다시 시도하도록 도왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "encouragement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "employment",
+            "ko": "고용, 일자리",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "em(안에) + ploy(접다, 쓰다) + ment = 사람을 쓰는 것 = 고용",
+            "parts": [
+              {
+                "form": "em",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "ploy",
+                "role": "root",
+                "meaning_ko": "쓰다, 활용하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "~하는 것"
+              }
+            ]
+          },
+          "mainExample": "The report shows rising employment in the tech sector.",
+          "example_ko": "그 보고서는 기술 분야 고용 증가를 보여 준다.",
+          "synonyms": [
+            {
+              "en": "job",
+              "ko": "일자리"
+            },
+            {
+              "en": "work",
+              "ko": "직업"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unemployment",
+              "ko": "실업"
+            },
+            {
+              "en": "idleness",
+              "ko": "무직"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The report shows rising _____ in the tech sector.",
+            "blank_form": "employment",
+            "example_ko": "그 보고서는 기술 분야 고용 증가를 보여 준다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "employment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enforcement",
+            "ko": "시행, 집행, 강행",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "en(하게) + force(힘) + ment = 힘을 쓰게 함 = 집행",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "~하게 하다"
+              },
+              {
+                "form": "force",
+                "role": "root",
+                "meaning_ko": "힘, 강제"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "~하는 것"
+              }
+            ]
+          },
+          "mainExample": "Strict enforcement of the rules keeps the lab safe.",
+          "example_ko": "규칙의 엄격한 시행이 실험실을 안전하게 유지한다.",
+          "synonyms": [
+            {
+              "en": "implementation",
+              "ko": "시행"
+            },
+            {
+              "en": "application",
+              "ko": "적용"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "neglect",
+              "ko": "방치"
+            },
+            {
+              "en": "waiver",
+              "ko": "유예"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Strict _____ of the rules keeps the lab safe.",
+            "blank_form": "enforcement",
+            "example_ko": "규칙의 엄격한 시행이 실험실을 안전하게 유지한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enforcement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enclosed",
+            "ko": "둘러싸인, 동봉된",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + close(닫다) + d = 안에 닫힌 = 둘러싸인",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "close",
+                "role": "root",
+                "meaning_ko": "닫다"
+              },
+              {
+                "form": "d",
+                "role": "suffix",
+                "meaning_ko": "~된"
+              }
+            ]
+          },
+          "mainExample": "Please read the enclosed instructions before assembly.",
+          "example_ko": "조립 전에 동봉된 설명서를 읽으세요.",
+          "synonyms": [
+            {
+              "en": "surrounded",
+              "ko": "둘러싸인"
+            },
+            {
+              "en": "attached",
+              "ko": "동봉된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "open",
+              "ko": "열린"
+            },
+            {
+              "en": "exposed",
+              "ko": "노출된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please read the _____ instructions before assembly.",
+            "blank_form": "enclosed",
+            "example_ko": "조립 전에 동봉된 설명서를 읽으세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enclosed",
+              "past": "enclosed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enlightened",
+            "ko": "계몽된, 깨우친",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + light(빛) + ened = 빛을 받은 = 계몽된",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "light",
+                "role": "root",
+                "meaning_ko": "빛"
+              },
+              {
+                "form": "ened",
+                "role": "suffix",
+                "meaning_ko": "~된"
+              }
+            ]
+          },
+          "mainExample": "Enlightened citizens discuss issues with respect.",
+          "example_ko": "깨우친 시민들은 서로 존중하며 문제를 논의한다.",
+          "synonyms": [
+            {
+              "en": "informed",
+              "ko": "밝은"
+            },
+            {
+              "en": "aware",
+              "ko": "알고 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignorant",
+              "ko": "무지한"
+            },
+            {
+              "en": "uninformed",
+              "ko": "모르는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ citizens discuss issues with respect.",
+            "blank_form": "Enlightened",
+            "example_ko": "깨우친 시민들은 서로 존중하며 문제를 논의한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "enlightened",
+              "past": "enlightened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "engaging",
+            "ko": "매력적인, 참여를 이끄는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "en(안에) + gage(맺다) + ing = 마음을 끄는 = 매력적인",
+            "parts": [
+              {
+                "form": "en",
+                "role": "prefix",
+                "meaning_ko": "안에"
+              },
+              {
+                "form": "gage",
+                "role": "root",
+                "meaning_ko": "맺다, 끌다"
+              },
+              {
+                "form": "ing",
+                "role": "suffix",
+                "meaning_ko": "~하는"
+              }
+            ]
+          },
+          "mainExample": "The teacher gave an engaging lesson on climate change.",
+          "example_ko": "선생님은 기후 변화에 대해 참여를 이끄는 수업을 했다.",
+          "synonyms": [
+            {
+              "en": "interesting",
+              "ko": "흥미로운"
+            },
+            {
+              "en": "captivating",
+              "ko": "사로잡는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "boring",
+              "ko": "지루한"
+            },
+            {
+              "en": "dull",
+              "ko": "재미없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher gave an _____ lesson on climate change.",
+            "blank_form": "engaging",
+            "example_ko": "선생님은 기후 변화에 대해 참여를 이끄는 수업을 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "engaging",
+              "past": "engaging"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

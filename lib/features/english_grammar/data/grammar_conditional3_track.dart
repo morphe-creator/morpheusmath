@@ -1,0 +1,723 @@
+import 'package:morpheusmath/features/english_grammar/domain/grammar_models.dart';
+
+/// 가정법3 · if절 밖에서도 현실과의 거리는 남는다
+/// 원고: Downloads/앱맵79__77_가정법3_내용정리_최종개선본_v4.docx
+/// 맵 unitIndex 79 · IDs: E-GR-D-53B-T/P
+/// Word 헤더 앱 맵 77 · E-GR-B-60 는 쓰지 않음.
+
+const grammarConditional3Levels = <GrammarLevel>[
+  GrammarLevel(
+    id: 'E-GR-D-53B-T',
+    unitIndex: 79,
+    kind: GrammarNodeKind.theory,
+    titleKo: '79 가정법3',
+    subtitleKo: 'if절 밖에서도 현실과의 거리는 남는다 · wish, as if, 숨은 조건, 미래 가정, if 생략',
+    goalKo:
+        'wish / if only 뒤의 형태로 현재의 아쉬움, 지나간 과거의 후회, 앞으로 달라지기를 바라는 상황을 구별합니다. '
+        'I hope와 I wish의 느낌 차이, It\'s time + 과거형의 재촉, would rather의 선호를 같은 거리의 원리로 읽습니다. '
+        'as if / as though, without / but for / otherwise, if + should / were to, Were / Had / Should 도치에서 '
+        '시간과 현실성의 거리를 문장 관계로 읽습니다.',
+  ),
+  GrammarLevel(
+    id: 'E-GR-D-53B-P',
+    unitIndex: 79,
+    kind: GrammarNodeKind.practice,
+    titleKo: '79 연습문제',
+    subtitleKo: 'wish · I hope · It\'s time · would rather · 숨은 조건 · 도치 작문',
+    goalKo: 'if가 없어도 실제와 다른 상황이나 숨은 조건을 먼저 찾고 문장을 세웁니다.',
+  ),
+];
+
+const d53bGlossary = <GrammarGlossaryEntry>[
+  GrammarGlossaryEntry(
+    term: 'wish',
+    definition: '지금과 다른 상태를 바라거나, 지나간 일을 아쉬워하거나, 어떤 상황이 앞으로 달라지기를 바랄 때 쓰는 동사입니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: 'if only',
+    definition: '“~라면 좋을 텐데 / ~했더라면 좋았을 텐데”처럼 wish보다 강한 바람·아쉬움을 나타낼 수 있는 표현입니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: 'as if / as though',
+    definition: '“마치 ~인 것처럼”이라는 비교·판단의 관계를 만드는 접속 표현. 사실 여부를 확정하는 공식이 아니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: '숨은 조건',
+    definition: 'if절이 직접 쓰이지 않았지만 without, but for, otherwise 등의 표현 속에서 조건을 복원할 수 있는 관계입니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: '도치',
+    definition: 'were / had / should를 주어 앞으로 보내 if를 생략할 수 있는 격식적인 조건 구조. 일반 의문문이 아니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: 'if + should / were to',
+    definition: '미래 조건을 조심스럽게(should) 또는 현실에서 한 걸음 떨어뜨려(were to) 가정하는 표현입니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: 'I hope',
+    definition: '실현 가능한 기대를 현재형이나 미래형으로 나타내는 표현. I wish처럼 현실과 거리를 둔 가정법 과거를 기본형으로 두지 않습니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: "It's time",
+    definition: 'It’s time to + 동사원형은 할 때가 되었다는 일반 표현이고, It’s time + 주어 + 과거형은 이미 할 때인데 아직 하지 않았다는 재촉·늦은 느낌입니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: 'would rather',
+    definition: '자신의 선호는 would rather + 동사원형, 상대의 행동에 대한 선호는 would rather + 주어 + 과거형(또는 과거 일에 had + p.p.)으로 나타냅니다.',
+  ),
+];
+
+final d53bTheory = <GrammarTheoryPage>[
+  GrammarTheoryPage(
+    title: '이 단원의 목표',
+    paragraphs: [
+      'wish / if only 뒤의 형태를 보고 현재의 아쉬움, 지나간 과거의 후회, 앞으로 달라지기를 바라는 상황을 구별합니다.',
+      'as if / as though 뒤의 형태가 사실 여부를 확정하는 공식이 아니라, 화자가 상황을 얼마나 현실적으로 보는지 나타낼 수 있음을 이해합니다.',
+      'without / but for / otherwise에 숨어 있는 조건을 복원하고, if it were not for / if it had not been for와 연결합니다.',
+      'if + should / were to의 미래 가정을 이해하고, Were / Had / Should 도치에서 원래 조건절과 시간 관계를 복원합니다.',
+      'I hope와 I wish의 느낌 차이, It\'s time + 과거형의 재촉, would rather의 선호를 같은 거리의 원리로 구별합니다.',
+      '한 줄 정리 : 가정법의 핵심은 if라는 단어가 아니라 “실제와 다른 상황을 어떻게 바라보고 있는가”입니다. 그래서 if가 없어도 같은 현실의 거리가 다른 표현 속에 나타날 수 있습니다.',
+    ],
+    steps: [
+      GrammarTheorySteps(
+        steps: ['표현', '시간', '현실과의 거리'],
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '이전 단원의 핵심 · if절 밖으로',
+    paragraphs: [
+      '가정법1에서는 현재·미래의 현실과 거리를 둔 가정을, 가정법2에서는 이미 지나간 과거를 실제와 다르게 상상하는 가정을 배웠습니다.',
+      '<<If I knew the answer, I would tell you.>>  →  현재의 현실과 거리를 둔 가정입니다.',
+      '<<If I had known the answer, I would have told you.>>  →  지나간 과거를 실제와 다르게 상상한 가정입니다.',
+      '이번 단원에서는 같은 시간·현실성의 원리가 if절 밖의 표현에서도 어떻게 나타나는지 확인합니다.',
+      '한 줄 정리 : 새 표현의 이름을 먼저 외우기보다, 그 표현이 현재·과거의 어떤 현실과 거리를 만들고 있는지 확인합니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '1–2. wish · 현재의 바람과 과거의 아쉬움',
+    paragraphs: [
+      '<<I wish I knew the answer.>>  →  지금은 답을 모르는 상황과 거리를 둡니다. wish 뒤의 과거형은 “과거에 바랐다”는 뜻이 아닙니다.',
+      '<<I wish I could speak French.>>  →  현재의 능력·가능성이 지금과 달라지기를 바랍니다.',
+      '<<I wish I had studied harder.>>  →  실제로는 충분히 공부하지 못한 지나간 과거를 아쉬워합니다.',
+      '<<Mina wishes she had not sent the message.>>  →  이미 보낸 과거를 되돌릴 수 없지만, 그와 다른 과거를 바랍니다.',
+      '가정법2의 had + p.p.와 마찬가지로 시간 관계가 중요합니다. wish가 있다고 무조건 had + p.p.를 쓰는 것이 아니라, 바라는 내용이 현재인지 이미 끝난 과거인지 먼저 봅니다.',
+      '한 줄 정리 : wish + 과거형 / could는 현재 현실과 다른 상태·능력을 바라는 데 쓰일 수 있고, wish + had + p.p.는 이미 지나간 일을 아쉬워하는 데 쓰일 수 있습니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd53b-a1',
+        prompt: 'knew가 나타내는 관계로 가장 알맞은 것은?',
+        sentence: 'I wish I knew the answer.',
+        options: [
+          '과거에 답을 이미 알고 있던 때이다',
+          '현재 답을 모르는 현실과 다른 바람',
+          '이미 정해 둔 미래의 확정 계획',
+          '이 knew를 과거완료로 보는 해석',
+        ],
+        correctIndex: 1,
+        explanation: '현재 답을 모르는 현실과 다른 상태를 바랍니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a2',
+        prompt: '이 문장에 대한 설명으로 가장 알맞은 것은?',
+        sentence: 'I wish I had studied harder.',
+        options: [
+          '현재 능력을 바란다.',
+          '미래 계획을 말한다.',
+          '실제로 더 열심히 공부했다.',
+          '이미 지나간 공부를 아쉬워한다.',
+        ],
+        correctIndex: 3,
+        explanation: 'had studied는 이미 지나간 공부에 대한 후회·아쉬움을 나타냅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a3',
+        prompt: '현재의 능력과 다른 바람을 나타내는 문장은?',
+        sentence: '현재 능력',
+        options: [
+          'I wish I could swim better.',
+          'I wish I had called her yesterday.',
+          'I studied harder.',
+          'If it rains, I will stay home.',
+        ],
+        correctIndex: 0,
+        explanation: 'could swim better는 현재 능력이 지금과 다르기를 바라는 뜻입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '3–4. wish + would · if only',
+    paragraphs: [
+      '<<I wish it would stop raining.>>  →  지금의 상태가 앞으로 달라지기를 바랍니다.',
+      '<<I wish Joon would listen more carefully.>>  →  다른 사람의 행동이 앞으로 달라지기를 바랍니다.',
+      'wish + would를 단순히 “미래의 wish 공식”으로 외우면 안 됩니다. 보통 지금 계속되는 상황이나 다른 사람의 행동이 앞으로 달라지기를 바라는 데 잘 어울립니다. 현재의 상태 자체를 다르게 바라는 경우에는 <<I wish I were taller.>>처럼 과거형을 쓰는 것이 자연스럽습니다. I wish I would be taller.를 기본형으로 만들지 않습니다.',
+      '<<I wish I could swim better.>> 는 현재의 능력이 다르기를 바라는 말이고, <<I wish Joon would listen more carefully.>> 는 준의 행동이 앞으로 달라지기를 바라는 말입니다. could와 would를 모두 “바람”이라는 이유로 같은 자리에 바꾸어 넣지 않습니다.',
+      '<<If only I knew the answer!>>  →  내가 답을 알기만 한다면 좋을 텐데!',
+      '<<If only I had listened to your advice!>>  →  내가 네 조언을 들었더라면 좋았을 텐데!',
+      'if only는 wish와 비슷한 시간 관계를 나타낼 수 있지만 감정이 더 강하게 드러나는 경우가 많습니다.',
+      '한 줄 정리 : wish + would는 앞으로 달라지기를 바라는 변화·행동에 자주 쓰입니다. if only도 현재의 아쉬움과 과거의 후회를 시간 관계에 따라 구별합니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '5. I hope, It\'s time, would rather · 같은 거리에서 다른 느낌',
+    paragraphs: [
+      'wish로 현재의 아쉬움과 과거의 후회, 앞으로의 변화를 구별하는 법을 보았습니다. 같은 현실과의 거리가 다른 표현에서는 기대, 재촉, 선호처럼 느낌이 달라지기도 합니다.',
+      '<<I hope she will come tomorrow.>>  →  내일이 오기를 기대하는 말로, 실현 가능한 바람을 현재·미래형으로 말합니다.',
+      '<<I wish she came tomorrow.>>  →  같은 상황이어도, 화자는 그것이 현실과 거리가 있다고 봅니다.',
+      'I hope는 “그랬으면 좋겠다”는 기대이고, I wish는 “현실은 그렇지 않은데” 하는 아쉬움에 가깝습니다. I hope I knew the answer처럼 hope 뒤에 가정법 과거를 기본형으로 두지 않습니다.',
+      '<<It\'s time to go to bed.>>  →  잠을 잘 때가 되었다는 일반 표현입니다.',
+      '<<It\'s time you went to bed.>>  →  여기서 went는 실제 과거가 아닙니다. “이미 할 때가 되었는데 아직 하지 않았다”는 재촉·늦은 느낌이 있습니다. It\'s time + 주어 + 과거형은 상대를 한 걸음 밀어 주는 거리에 가깝습니다.',
+      '<<I would rather stay home.>>  →  주어 자신이 집에 있고 싶다는 선호입니다. would rather 뒤에는 동사원형이 옵니다.',
+      '<<I would rather you didn\'t tell anyone.>>  →  상대의 행동에 대한 선호이고, didn\'t는 실제 과거가 아니라 지금 그 일을 원하지 않는다는 거리 표시입니다. I hope you won\'t tell anyone보다 “그러지 말았으면” 하는 느낌이 더 직접적입니다.',
+      '<<I would rather you hadn\'t told anyone.>>  →  이미 지나간 일에 대한 불만·아쉬움에는 had + p.p.를 씁니다.',
+      '한 줄 정리 : hope는 가능한 기대를 현재·미래형으로, wish · It\'s time + 과거형 · would rather + 과거형은 현실과 거리를 둔 아쉬움·재촉·선호를 나타냅니다. 과거형이 보인다고 시간을 과거로 단정하지 않습니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd53b-a13',
+        prompt: 'I hope와 I wish의 차이로 가장 알맞은 것은?',
+        sentence: 'I hope she will come tomorrow. / I wish she came tomorrow.',
+        options: [
+          'I hope는 가능한 기대를, I wish는 현실과 거리 있는 아쉬움을 나타낸다.',
+          '두 문장은 느낌이 완전히 같아서 바꿔 써도 된다.',
+          'I hope 뒤에는 반드시 가정법 과거만 온다.',
+          'I wish는 실현 가능한 계획만 말한다.',
+        ],
+        correctIndex: 0,
+        explanation: 'I hope는 가능한 기대를 현재·미래형으로 말하고, I wish는 현실과 거리를 둔 아쉬움에 가깝습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a14',
+        prompt: 'went에 대한 설명으로 가장 알맞은 것은?',
+        sentence: 'It\'s time you went to bed.',
+        options: [
+          '이미 잘 때가 되었는데 아직이라는 재촉·늦은 느낌이다.',
+          '어제 실제로 잠자리에 들었다는 과거 사실이다.',
+          'It\'s time to go to bed과 완전히 같은 느낌이다.',
+          '미래에 잠들 것을 확정하는 약속이다.',
+        ],
+        correctIndex: 0,
+        explanation: 'It\'s time + 주어 + 과거형의 went는 실제 과거가 아니라, 이미 할 때인데 아직이라는 재촉·늦은 느낌입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a15',
+        prompt: 'didn\'t의 역할로 가장 알맞은 것은?',
+        sentence: 'I would rather you didn\'t tell anyone.',
+        options: [
+          '상대의 행동에 대한 선호이며, 실제 과거가 아니다.',
+          '어제 이미 말한 과거 사실을 보고한다.',
+          'would rather 뒤에는 항상 동사원형만 온다.',
+          'I hope와 완전히 같은 기대의 표현이다.',
+        ],
+        correctIndex: 0,
+        explanation: 'would rather + 주어 + 과거형은 상대의 행동에 대한 선호이고, didn\'t는 실제 과거가 아니라 거리 표시입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '6. as if / as though · 현실성을 읽기',
+    paragraphs: [
+      '<<It looks as if it is going to rain.>>  →  화자는 비가 올 가능성을 현실적인 판단으로 열어 둡니다.',
+      '<<Joon talks as if he knew everything.>>  →  화자는 준이 실제로 모든 것을 안다고 보지 않는 쪽의 거리를 드러냅니다.',
+      '<<Joon looked as if he had seen a ghost.>>  →  “보았다”는 일이 looked보다 앞선 것으로 상상됩니다. 실제로 유령을 보았다는 사실을 확정하는 문장은 아닙니다.',
+      'as if / as though 뒤에 현재형이 오면 무조건 사실이고 과거형이 오면 무조건 거짓이라고 단정하지 않습니다. 형태는 화자의 판단과 시간 관계를 드러내는 단서입니다.',
+      '한 줄 정리 : as if / as though는 “사실인가 아닌가”를 기계적으로 판정하는 공식이 아니라, 화자가 보는 현실성의 거리와 사건의 시간을 함께 읽습니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd53b-a4',
+        prompt: '이 문장에 대한 설명으로 가장 알맞은 것은?',
+        sentence: 'It looks as if it is going to rain.',
+        options: [
+          '이 문장은 if가 생략된 도치 구문이다.',
+          '이 문장은 이미 비가 왔다는 뜻이다.',
+          '이 말은 현실과 반대되는 과거 후회를 나타낸다.',
+          '비가 올 가능성을 현실적인 판단으로 열어 둔다.',
+        ],
+        correctIndex: 3,
+        explanation: '현재형 계열은 비가 올 가능성을 현실적인 판단으로 열어 둡니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a5',
+        prompt: 'knew가 나타내는 의미로 가장 알맞은 것은?',
+        sentence: 'Joon talks as if he knew everything.',
+        options: [
+          '반드시 어제의 지식을 말한다.',
+          '현재형보다 현실과 거리를 둔 태도를 나타낼 수 있다.',
+          '미래 완료다.',
+          '실제로 모든 것을 안다는 사실을 확정한다.',
+        ],
+        correctIndex: 1,
+        explanation: 'knew는 현재의 말하기와 동시에 현실과의 거리를 나타낼 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a6',
+        prompt: 'had seen의 시간 관계는?',
+        sentence: 'Joon looked as if he had seen a ghost.',
+        options: [
+          'looked보다 앞선 사건을 상상한다.',
+          'looked 이후에 일어날 일을 말한다.',
+          'had seen은 현재의 반복되는 습관이다.',
+          '두 동사 사이에 시간 순서는 없다.',
+        ],
+        correctIndex: 0,
+        explanation: 'had seen은 looked보다 앞선 일을 상상합니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '7–8. without / but for / otherwise · 숨은 조건',
+    paragraphs: [
+      '<<Without your help, I could not do this.>>  →  If it were not for your help, I could not do this. 현재의 가정입니다.',
+      '<<Without your help, I could not have finished the work.>>  →  If it had not been for your help, I could not have finished the work. 과거의 가정입니다.',
+      'But for your help, I could not have finished the work.도 같은 과거 조건을 나타낼 수 있습니다. without / but for 자체가 현재 가정인지 과거 가정인지 결정하는 것은 아닙니다. 주절의 시간과 문맥을 보고 조건 관계를 확인합니다.',
+      '<<Leave now; otherwise, you will miss the bus.>>  →  실제 가능한 미래 조건입니다. otherwise 자체가 가정법은 아닙니다.',
+      '<<I took a taxi; otherwise, I would have been late.>>  →  실제로 택시를 탔고, “택시를 타지 않았더라면”이라는 반대 과거 조건이 숨어 있습니다.',
+      '한 줄 정리 : without / but for / otherwise를 보면 의미상의 조건을 복원합니다. 현실 조건인지 반대 사실 가정인지는 주절의 형태와 문맥으로 결정합니다.',
+    ],
+    tables: [
+      GrammarTheoryTable(
+        caption: '숨은 조건 복원',
+        afterParagraphIndex: 2,
+        headers: ['표현', '복원한 조건', '시간 관계'],
+        rows: [
+          [
+            'Without your help, I could not do this.',
+            'If I did not have your help, ...',
+            '현재의 가정',
+          ],
+          [
+            'Without your help, I could not have finished it.',
+            'If I had not had your help, ...',
+            '과거의 가정',
+          ],
+          [
+            'But for your help, I could not have finished it.',
+            'If it had not been for your help, ...',
+            '과거의 가정',
+          ],
+        ],
+      ),
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd53b-a7',
+        prompt: '가장 자연스럽게 복원한 것은?',
+        sentence: 'Without your help, I could not have finished the work.',
+        options: [
+          'If I will not have your help tomorrow, I could finish the work.',
+          'If I do not have your help now, I will finish the work soon.',
+          'If I had your help at that time, I did not finish the work.',
+          'If I had not had your help, I could not have finished the work.',
+        ],
+        correctIndex: 3,
+        explanation: '과거의 도움 부재를 If I had not had your help로 복원할 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a8',
+        prompt: '숨어 있는 조건은?',
+        sentence: 'I took a taxi; otherwise, I would have been late.',
+        options: ['택시를 탔더라면', '택시를 타지 않았더라면', '내일 택시를 타면', '택시가 늦으면'],
+        correctIndex: 1,
+        explanation: '실제로는 택시를 탔으며, 타지 않았더라면이라는 조건이 숨어 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a9',
+        prompt: '이 문장에 대한 설명으로 가장 알맞은 것은?',
+        sentence: 'Leave now; otherwise, you will miss the bus.',
+        options: [
+          'otherwise가 있으므로 반드시 반대 사실 가정이다.',
+          '이미 놓친 버스를 후회한다.',
+          '실제 가능한 미래의 결과를 경고한다.',
+          'had p.p.가 생략되었다.',
+        ],
+        correctIndex: 2,
+        explanation: 'otherwise가 있어도 이 문장은 실제 가능한 미래 결과를 경고합니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '9. if + should / if + were to',
+    paragraphs: [
+      '<<If you should need help, call me.>>  →  should는 미래 조건을 조심스럽고 다소 격식 있게 제시할 수 있습니다. 반드시 반대 사실을 뜻하는 것은 아닙니다.',
+      '<<If the plan were to fail, we would need another option.>>  →  were to는 미래의 상황을 현실에서 한 걸음 더 떨어뜨려 가정하는 데 쓰일 수 있습니다.',
+      'should와 were to를 모두 “절대 일어나지 않을 미래”라고 외우지 않습니다. should는 조심스러운 조건으로도 쓰이고, were to는 상상적·원격적인 미래 가정을 만드는 데 자주 쓰입니다.',
+      '한 줄 정리 : 미래 조건도 하나의 공식으로 묶지 말고, should는 조심스러운 조건, were to는 더 원격적인 미래 가정으로 읽되 문맥의 현실성을 함께 봅니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd53b-a10',
+        prompt: '이 문장에 대한 설명으로 가장 알맞은 것은?',
+        sentence: 'If you should need help, call me.',
+        options: [
+          '반드시 이미 일어나지 않은 반대 사실이다.',
+          '현재완료다.',
+          '과거 후회다.',
+          '조심스럽고 격식적인 미래 조건으로 쓰일 수 있다.',
+        ],
+        correctIndex: 3,
+        explanation: 'should는 조심스럽고 격식적인 미래 조건으로 쓰일 수 있으며, 반드시 반대 사실을 뜻하지 않습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a11',
+        prompt: 'were to의 역할로 가장 알맞은 것은?',
+        sentence: 'If the plan were to fail, we would need another option.',
+        options: [
+          'were to는 이미 실패한 과거를 보고한다.',
+          '바뀔 수 없는 확정 계획을 말한다.',
+          '미래 상황을 현실에서 거리를 두어 가정한다.',
+          '이 형태는 과거완료를 만드는 표지이다.',
+        ],
+        correctIndex: 2,
+        explanation: 'were to는 미래 상황을 현실에서 거리를 두어 가정하는 데 쓰일 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-a12',
+        prompt: 'if 생략 도치로 바꾼 것은?',
+        sentence: 'If the plan were to fail, we would need another option.',
+        options: [
+          'Had the plan failed, ...',
+          'Should the plan fail, ...',
+          'Were the plan to fail, ...',
+          'Did the plan fail, ...',
+        ],
+        correctIndex: 2,
+        explanation: 'If the plan were to fail = Were the plan to fail입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '10. if를 생략해도 조건은 남는다 · Were / Had / Should',
+    paragraphs: [
+      '<<If I were you, I would wait.>>  =  <<Were I you, I would wait.>>',
+      '<<If I had known the truth, I would have told you.>>  =  <<Had I known the truth, I would have told you.>>',
+      '<<If you should need help, call me.>>  =  <<Should you need help, call me.>>',
+      'if를 아무 조건문에서나 지우는 것은 아닙니다. 이런 격식적인 도치에서는 were / had / should가 주어 앞으로 이동합니다. 이 세 형태가 절 맨 앞에 오면 그 자체로 조건절의 표지가 되어 if를 생략할 수 있습니다. Had I known...은 일반 의문문처럼 답을 기다리는 문이 아니라, 뒤에 주절이 와야 조건과 결과의 관계가 완성되는 조건절입니다.',
+      'Should you need...는 가정법 과거완료와 같은 반대 사실 가정이 아니라, 가능성을 조심스럽게 열어 둔 격식적인 미래 조건으로도 쓰입니다.',
+      '한 줄 정리 : Were / Had / Should + 주어를 보면 원래의 if절을 복원한 뒤, 현재·과거·미래 중 어느 시간의 조건인지 판단합니다.',
+    ],
+    tables: [
+      GrammarTheoryTable(
+        caption: 'if 생략 도치',
+        afterParagraphIndex: 2,
+        headers: ['원래 조건절', '도치', '시간'],
+        rows: [
+          ['If I were you, ...', 'Were I you, ...', '현재'],
+          ['If I had known the truth, ...', 'Had I known the truth, ...', '과거'],
+          ['If you should need help, ...', 'Should you need help, ...', '미래 조건'],
+        ],
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '11. 최종 판단 순서',
+    paragraphs: [
+      '먼저 표현이 wish / if only / I hope / It\'s time / would rather / as if / without / otherwise / should·were to / 도치 중 무엇인지 확인합니다. 그 표현이 가리키는 실제 시간이 현재·미래인지, 이미 끝난 과거인지 확인합니다.',
+      'wish에서는 현재의 다른 바람, 과거의 후회, 앞으로의 변화 중 무엇을 바라는지 구별하고, I hope의 기대, It\'s time의 재촉, would rather의 선호인지도 느낌으로 읽습니다. as if / as though에서는 실제 가능성을 열어 둔 판단인지 현실과 거리를 둔 비교인지 보고, 사건의 선후관계도 확인합니다.',
+      'without / but for / otherwise에서는 의미상의 조건을 if절 형태로 바꾸어 보고, 현재·과거 중 어느 시간 관계인지 확인합니다.',
+      'should / were to가 쓰인 미래 조건은 화자가 얼마나 조심스럽거나 원격적으로 가정하는지 확인한 뒤, Were / Had / Should 도치에서는 if를 복원해 원래 조건문의 시간과 현실성을 읽습니다.',
+      '한 줄 정리 : 표현 찾기 → 시간 확인 → 현실과의 거리 → 미래 조건의 태도 → 숨은 조건 복원 → 실제 상황 추론의 순서로 읽으면 if가 없어도 가정 관계를 찾을 수 있습니다.',
+    ],
+    steps: [
+      GrammarTheorySteps(
+        steps: ['표현', '시간', '현실과의 거리', '숨은 조건', '실제 상황'],
+      ),
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd53b-b1',
+        prompt: '핵심 의미는?',
+        sentence: 'I wish I knew the answer.',
+        options: [
+          '과거에 답을 알았다',
+          '현재 답을 모르는 현실과 다른 바람',
+          '미래에 반드시 알게 된다',
+          '이미 답을 잊었다',
+        ],
+        correctIndex: 1,
+        explanation: '현재 현실과 다른 바람입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b2',
+        prompt: '이 문장이 나타내는 것은?',
+        sentence: 'I wish I had studied harder.',
+        options: ['명령', '현재 능력', '현실적인 미래 조건', '지나간 공부에 대한 아쉬움'],
+        correctIndex: 3,
+        explanation: '이미 지나간 공부를 아쉬워합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b3',
+        prompt: '가장 가까운 설명은?',
+        sentence: 'I wish it would stop raining.',
+        options: [
+          '과거에 비가 그쳤다',
+          '현재 키가 더 크기를 바란다',
+          '앞으로 상황이 달라지기를 바란다',
+          '실제 과거를 보고한다',
+        ],
+        correctIndex: 2,
+        explanation: '앞으로 상황이 달라지기를 바랍니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b4',
+        prompt: '과거형의 역할은?',
+        sentence: 'Joon talks as if he knew everything.',
+        options: [
+          '반드시 과거 시간을 나타낸다',
+          '현재 현실과의 거리를 나타낼 수 있다',
+          '과거완료를 만든다',
+          '미래를 확정한다',
+        ],
+        correctIndex: 1,
+        explanation: '과거형이 현재 현실과의 거리를 나타낼 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b5',
+        prompt: '숨은 조건은?',
+        sentence: 'Without your help, I could not have finished it.',
+        options: [
+          'If I had helped you, ...',
+          'If I have your help, ...',
+          'If I will have your help, ...',
+          'If I had not had your help, ...',
+        ],
+        correctIndex: 3,
+        explanation: 'without의 숨은 과거 조건을 복원합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b6',
+        prompt: '실제로 일어난 일은?',
+        sentence: 'I took a taxi; otherwise, I would have been late.',
+        options: ['택시를 타지 않았다', '늦었다', '택시를 탔다', '미래에 택시를 탄다'],
+        correctIndex: 2,
+        explanation: '실제로는 택시를 탔습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b7',
+        prompt: '원래 조건절은?',
+        sentence: 'Had I known the truth, I would have told you.',
+        options: [
+          'If I know the truth',
+          'If I had known the truth',
+          'If I would know the truth',
+          'If I should know the truth',
+        ],
+        correctIndex: 1,
+        explanation: 'Had I known = If I had known입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b8',
+        prompt: '이 문장에 대한 설명으로 가장 알맞은 것은?',
+        sentence: 'Should you need help, call me.',
+        options: [
+          '반드시 지나간 과거의 반대 사실이다',
+          '일반 의문문이다',
+          '현재 완료이다',
+          'if가 생략된 격식적인 조건으로 볼 수 있다',
+        ],
+        correctIndex: 3,
+        explanation: 'Should 도치는 if가 생략된 격식적인 조건으로 쓰일 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b9',
+        prompt: 'as if / as though 뒤의 형태를 판단하는 가장 좋은 방법은?',
+        sentence: 'as if',
+        options: [
+          '과거형이면 무조건 거짓이라고 외운다',
+          '화자의 현실성 판단과 사건 시간을 함께 본다',
+          '주어의 수만 본다',
+          'if가 있는지만 본다',
+        ],
+        correctIndex: 1,
+        explanation: '사실 여부를 공식으로 단정하지 않고 현실성과 시간을 함께 봅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-b10',
+        prompt: '이 단원 표현들의 공통된 핵심은?',
+        sentence: '공통점',
+        options: [
+          '이 단원에서 만나는 표현은 모두 if라는 단어를 반드시 포함한다',
+          '이 단원의 표현은 모두 지나간 과거 시제만 말한다',
+          'if가 없어도 실제와 다른 상황이나 숨은 조건을 나타낼 수 있다',
+          '이 단원에서 배우는 표현은 모두 명령문으로만 쓰인다',
+        ],
+        correctIndex: 2,
+        explanation: 'if가 직접 없어도 가정·조건 관계가 남을 수 있습니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '문법 종합 · if절 밖의 가정 관계 판단하기',
+    paragraphs: [
+      '가정법을 if절의 공식으로만 외우지 않습니다. wish · I hope · It\'s time · would rather · as if · without · otherwise · 도치 속에서도, 먼저 시간과 현실의 거리를 찾은 뒤 숨은 조건과 실제 상황을 찾습니다.',
+      'Should you need...를 과거 반대 사실로 잘못 분류하지 않습니다. otherwise가 있어도 Leave now; otherwise, you will miss the bus.처럼 현실적인 조건일 수 있습니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd53b-g1',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'I wish I ___ the answer now.',
+        options: ['know', 'knew', 'had known', 'will know'],
+        correctIndex: 1,
+        explanation: '현재와 다른 바람이므로 knew가 알맞습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g2',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'I wish I ___ harder last year.',
+        options: ['study', 'studied', 'had studied', 'would study'],
+        correctIndex: 2,
+        explanation: 'last year의 지나간 일을 아쉬워하므로 had studied가 알맞습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g3',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'I wish it ___ raining soon.',
+        options: ['knew', 'had stopped', 'stops yesterday', 'would stop'],
+        correctIndex: 3,
+        explanation: '앞으로 비가 그치기를 바라는 변화에는 would stop이 자연스럽습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g4',
+        prompt: '현재 능력과 다른 바람을 나타내는 문장은?',
+        sentence: '현재 능력',
+        options: [
+          'I wish I could swim.',
+          'I wish I had called her yesterday.',
+          'I called her.',
+          'If I swim, I am happy.',
+        ],
+        correctIndex: 0,
+        explanation: 'could swim은 현재 능력이 다르기를 바라는 표현입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g5',
+        prompt: '실제 가능성을 열어 둔 판단으로 가장 자연스러운 것은?',
+        sentence: 'It looks as if it ___ rain.',
+        options: ['had', 'were', 'is going to', 'would have'],
+        correctIndex: 2,
+        explanation: '비가 올 현실적인 가능성을 열어 둔 판단입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g6',
+        prompt: '화자가 현실과 거리를 둔 태도를 나타내려면?',
+        sentence: 'Joon talks as if he ___ everything.',
+        options: ['knows', 'will know', 'had known yesterday', 'knew'],
+        correctIndex: 3,
+        explanation: 'knew는 현재 현실과 거리를 둔 태도를 나타낼 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g7',
+        prompt: 'looked보다 앞선 일을 나타내려면?',
+        sentence: 'Joon looked as if he ___ a ghost.',
+        options: ['sees', 'would see', 'had seen', 'will see'],
+        correctIndex: 2,
+        explanation: 'had seen은 looked보다 먼저 일어난 것으로 상상되는 사건입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g8',
+        prompt: '“끝내지 못했을 것이다”에 알맞은 것은?',
+        sentence: 'Without your help, I ___ the work yesterday.',
+        options: [
+          'could not really finish',
+          'could not have finished',
+          'will not really finish',
+          'did not actually finish',
+        ],
+        correctIndex: 1,
+        explanation: '과거의 숨은 조건 결과이므로 could not have finished가 알맞습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g9',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'I took a taxi; otherwise, I ___ late.',
+        options: ['am certainly', 'will certainly be', 'had already been', 'would have been'],
+        correctIndex: 3,
+        explanation: '실제로 택시를 탔고, 그렇지 않았더라면의 과거 결과입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g10',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: '___ I you, I would wait.',
+        options: ['Had', 'Should', 'Were', 'Did'],
+        correctIndex: 2,
+        explanation: 'Were I you = If I were you입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g11',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: '___ I known the truth, I would have told you.',
+        options: ['Were', 'Had', 'Should', 'Did'],
+        correctIndex: 1,
+        explanation: 'Had I known = If I had known입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g12',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: '___ you need help, call me.',
+        options: ['Had', 'Were', 'Would', 'Should'],
+        correctIndex: 3,
+        explanation: 'Should you need = If you should need입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g13',
+        prompt: 'if가 생략된 과거 반대 사실 조건은?',
+        sentence: '도치',
+        options: [
+          'Were I taller right now, I could reach the top shelf.',
+          'Had I left earlier, I would have caught the bus.',
+          'Should you need help later, please call me right away.',
+          'Leave now, otherwise you will be late for class today.',
+        ],
+        correctIndex: 1,
+        explanation: 'Had I left earlier는 지나간 과거의 반대 사실 조건입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g14',
+        prompt: '다음 설명에 대한 판단은?',
+        sentence: 'without이 있으면 항상 가정법 과거완료이다.',
+        options: [
+          '맞다',
+          '과거에서만 맞다',
+          '틀리다. 현재 가정과 과거 가정 모두 가능하다',
+          'without은 조건을 만들 수 없다',
+        ],
+        correctIndex: 2,
+        explanation: 'without은 현재·과거 어느 조건에서도 쓰일 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g15',
+        prompt: '다음 설명에 대한 판단은?',
+        sentence: 'as if 뒤의 과거형은 항상 실제 과거를 뜻한다.',
+        options: [
+          '맞다. 그 과거형은 항상 실제 과거 사실만 뜻한다',
+          '그 설명은 주어가 I일 때에만 맞다고 본다',
+          'had p.p.가 쓰인 경우에만 그 설명이 맞다',
+          '틀리다. 현재 현실과의 거리를 나타낼 수도 있다',
+        ],
+        correctIndex: 3,
+        explanation: 'as if 뒤의 과거형은 현재 현실과의 거리를 나타낼 수도 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd53b-g16',
+        prompt: 'But for your help를 가장 알맞게 바꾼 것은?',
+        sentence: 'But for your help, I could not have finished the work.',
+        options: [
+          'If it had not been for your help, I could not have finished the work.',
+          'If I have your help, I could not finish the work.',
+          'If you help me tomorrow, I will finish the work.',
+          'If I had your help now, I will finish the work.',
+        ],
+        correctIndex: 0,
+        explanation: 'But for your help는 If it had not been for your help와 같은 과거의 숨은 조건입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '마지막 한 줄',
+    paragraphs: [
+      '가정법을 if절의 공식으로만 외우지 않습니다. wish · I hope · It\'s time · would rather · as if · without · otherwise · 도치 속에서도, 먼저 시간과 현실의 거리를 찾은 뒤 숨은 조건과 실제 상황을 찾습니다.',
+    ],
+  ),
+];

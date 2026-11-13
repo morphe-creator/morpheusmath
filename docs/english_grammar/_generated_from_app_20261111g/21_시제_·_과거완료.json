@@ -1,0 +1,1101 @@
+{
+  "id": "E-GR-B-11C-T",
+  "familyId": "E-GR-B-11C",
+  "titleKo": "21 시제 · 과거완료",
+  "subtitleKo": "과거의 기준점보다 먼저 있었던 일",
+  "goalKo": "현재완료에서 배운 “기준점까지의 시간 연결”을 과거의 기준점으로 옮겨 과거완료를 이해합니다. 과거의 기준점이 있을 때 그보다 먼저 있었던 일이 무엇인지 시간 순서로 판단합니다. 단순과거와 과거완료를 “더 옛날 과거”라는 암기보다 과거 기준점에서 뒤를 돌아보는 이미지로 구분합니다. had + p.p.의 기본 형태를 익히고, 주어와 관계없이 had를 쓴다는 점을 확인합니다. before / after / already / by the time 같은 표현은 시간 순서를 읽는 힌트로 활용하되 자동 정답 규칙으로 외우지 않습니다. 제시어와 상황을 보고 단순과거 또는 과거완료를 선택해 문장을 만듭니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 현재완료의 기준점을 과거로 옮겨 봅니다",
+      "paragraphs": [
+        "현재완료에서는 “지금”을 기준으로 과거에서 현재까지의 연결을 보았습니다. 과거완료도 기본 생각은 같습니다. 다만 바라보는 기준점이 지금이 아니라 과거의 한 시점으로 이동합니다.",
+        "현재완료 : 과거 ─────────▶ 지금\n→ 지금을 기준으로 그 이전을 봅니다.",
+        "과거완료 : 더 이전 ─────▶ 과거 기준점 ─────▶ 지금\n→ 과거의 한 시점을 기준으로 그보다 앞선 일을 봅니다.",
+        "<<I have finished my homework.>>  →  나는 숙제를 다 했다.\n→ 지금을 기준으로 보니 숙제가 끝나 있습니다.",
+        "<<I had finished my homework before Mom came home.>>  →  엄마가 집에 오기 전에 나는 숙제를 다 끝낸 상태였다.\n→ 엄마가 집에 온 과거 시점을 기준으로 보니 숙제는 그보다 먼저 끝나 있었습니다.",
+        "한 줄 정리  현재완료는 “지금까지”, 과거완료는 “그 과거 시점까지”를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 별도의 과거 기준점이 없다면 단순과거를 먼저 생각합니다",
+      "paragraphs": [
+        "과거완료는 과거 문장이라고 해서 무조건 쓰는 형태가 아닙니다. 문장이나 앞뒤 문맥에 기준이 되는 과거 시점이 따로 없다면, 지나간 사건은 먼저 단순과거로 말하는 것이 자연스럽습니다.",
+        "<<I arrived at the station at nine.>>  →  나는 아홉 시에 역에 도착했다.\n→ 지나간 사건 하나를 말하므로 단순과거입니다.",
+        "<<The train left at eight fifty.>>  →  기차는 8시 50분에 떠났다.\n→ 이것도 혼자 놓고 보면 단순과거면 충분합니다.",
+        "과거완료가 필요한 이유는 “과거이기 때문”이 아니라, 과거의 기준점을 잡고 그보다 앞선 일을 따로 연결해서 보여 주고 싶기 때문입니다. 그 기준점은 같은 문장에 나타날 수도 있고, 앞 문맥에서 이미 제시될 수도 있습니다.",
+        "한 줄 정리  별도의 과거 기준점이 보이지 않으면 먼저 단순과거를 생각합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 과거의 기준점과 더 이른 일이 있으면 시간 순서를 봅니다",
+      "paragraphs": [
+        "이제 과거의 기준점과 그보다 먼저 있었던 일을 한 문장 안에 놓아 봅니다.",
+        "<<When I arrived at the station, the train had already left.>>  →  내가 역에 도착했을 때 기차는 이미 떠난 뒤였다.",
+        "시간 순서는 다음과 같습니다.\n① 기차가 떠남 → ② 내가 역에 도착함 → ③ 지금",
+        "내가 역에 도착한 일이 과거의 기준점이고, 기차가 떠난 일은 그보다 먼저입니다. 영어는 이 “더 먼저 있었던 과거”를 had left로 한 단계 더 뒤에 놓을 수 있습니다.",
+        "had left → arrived → 지금",
+        "한 줄 정리  과거 기준점이 보이면 “그보다 먼저 있었던 일이 있는가?”를 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 과거완료의 모양 — had + 과거분사(p.p.)",
+      "paragraphs": [
+        "과거완료의 기본 형태는 had + 과거분사(p.p.)입니다.",
+        "<<I had finished.>>  →  나는 끝낸 상태였다.",
+        "<<She had left.>>  →  그녀는 이미 떠난 상태였다.",
+        "<<They had eaten dinner.>>  →  그들은 저녁을 먹은 뒤였다.",
+        "현재완료에서는 주어에 따라 have / has를 골랐지만, 과거완료에서는 주어가 누구든 had를 그대로 사용합니다.",
+        "<<I had seen it.>> / <<She had seen it.>> / <<They had seen it.>>  →  나는 / 그녀는 / 그들은 그것을 이미 본 상태였다.",
+        "대표 형태\nfinish → had finished\nleave → had left\neat → had eaten\nsee → had seen\ngo → had gone\nwrite → had written",
+        "한 줄 정리  과거완료의 형태는 주어와 관계없이 had + p.p.입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 단순과거와 과거완료의 차이 — 같은 과거라도 이미지가 다릅니다",
+      "paragraphs": [
+        "두 문장을 비교해 봅니다.",
+        "<<When I arrived, Tom left.>>  →  내가 도착했을 때 Tom이 떠났다.\n→ 내가 도착한 때와 이어져 Tom이 떠난 일을 말합니다. “내가 도착했을 때/도착하자 Tom이 떠났다”에 가까운 이미지입니다.",
+        "<<When I arrived, Tom had left.>>  →  내가 도착했을 때 Tom은 이미 떠난 뒤였다.\n→ 내가 도착하기 전에 Tom이 먼저 떠났다는 시간 순서를 분명히 보여 줍니다.",
+        "과거완료의 핵심은 “더 오래된 과거”라는 날짜 자체가 아닙니다. 과거의 한 기준점을 잡고, 그 기준점보다 앞선 일을 바라본다는 데 있습니다.",
+        "한 줄 정리  단순과거는 과거 사건을 말하고, 과거완료는 과거 기준점보다 앞선 일을 따로 보여 줍니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 한국어에서는 과거완료가 어떻게 보일까요?",
+      "paragraphs": [
+        "한국어에는 영어의 had + p.p.와 정확히 일대일로 대응하는 하나의 형태가 없습니다. 한국어에서는 시간 순서와 문맥으로 “이미 ~했다”, “~한 뒤였다”, “~해 둔 상태였다”처럼 자연스럽게 표현하는 경우가 많습니다.",
+        "<<When I got home, my family had already eaten dinner.>>  →  내가 집에 왔을 때 가족은 이미 저녁을 먹은 뒤였다.",
+        "<<By the time we arrived, the movie had started.>>  →  우리가 도착했을 무렵 영화는 이미 시작한 뒤였다.",
+        "한국어 해석에서 “이미”라는 말이 없더라도 영어 문장이 과거 기준점보다 앞선 일을 분명히 보여 주면 과거완료를 사용할 수 있습니다.",
+        "한 줄 정리  한국어 뜻 하나를 외우기보다 “과거 기준점보다 먼저”라는 시간 이미지를 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. already · by the time — 먼저 끝난 일을 알아보게 하는 힌트",
+      "paragraphs": [
+        "과거완료는 이미 일어난 일을 과거 기준점에서 바라볼 때 자주 쓰이므로 already, by the time 같은 표현과 잘 어울립니다.",
+        "<<When I called her, she had already left.>>  →  내가 그녀에게 전화했을 때 그녀는 이미 떠난 뒤였다.",
+        "<<By the time the teacher came in, the students had finished the test.>>  →  선생님이 들어왔을 무렵 학생들은 시험을 이미 끝낸 뒤였다.",
+        "하지만 already나 by the time이 있다고 해서 형태를 자동으로 결정하지 않습니다. 먼저 문장의 시간 순서를 확인합니다.",
+        "한 줄 정리  시간 표현은 “먼저 있었던 일”을 찾게 해 주는 힌트이고, 최종 판단은 시간 순서로 합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. before / after가 있으면 무조건 과거완료일까요?",
+      "paragraphs": [
+        "아닙니다. before와 after 자체가 어느 일이 먼저인지 분명하게 알려 주는 경우에는 두 사건을 모두 단순과거로 말해도 자연스럽습니다.",
+        "<<After I finished dinner, I went for a walk.>>  →  나는 저녁을 다 먹은 뒤 산책하러 나갔다.\n→ after가 순서를 이미 분명하게 보여 줍니다.",
+        "<<After I had finished dinner, I went for a walk.>>  →  나는 저녁을 다 먹은 뒤 산책하러 나갔다.\n→ had finished를 사용해 먼저 끝난 일을 더 분명하게 바라볼 수도 있습니다.",
+        "<<Before she went to bed, she checked the door.>>  →  그녀는 잠자리에 들기 전에 문을 확인했다.\n→ before가 시간 순서를 충분히 보여 줍니다.",
+        "따라서 “먼저 일어난 일에는 무조건 had + p.p.”라는 규칙으로 외우지 않습니다. 문맥에서 순서가 이미 분명한지, 과거 기준점보다 앞선 일을 따로 강조할 필요가 있는지 봅니다.",
+        "한 줄 정리  before / after는 순서를 알려 주는 강한 힌트지만 과거완료를 강제하지는 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "9. 앞선 일이 뒤의 과거 상태의 이유가 되기도 합니다",
+      "paragraphs": [
+        "과거완료는 두 사건을 시간 순서대로 나열할 때뿐 아니라, 과거의 상태나 결과가 왜 생겼는지 앞선 일을 설명할 때도 자연스럽게 사용됩니다.",
+        "<<Tom was tired because he had slept only three hours.>>  →  Tom은 세 시간밖에 자지 못했기 때문에 피곤했다.\n→ 세 시간만 잔 일이 먼저, 피곤했던 상태가 그 뒤입니다.",
+        "<<She was nervous because she had never flown before.>>  →  그녀는 이전에 비행기를 타 본 적이 없어서 긴장했다.\n→ 비행 경험이 없었던 시간이 먼저 있고, 그 결과 과거의 어느 순간 긴장했습니다.",
+        "이것을 별도의 용법으로 외우기보다 “과거 상태보다 먼저 있었던 일이 무엇인가?”를 찾으면 됩니다.",
+        "한 줄 정리  과거의 결과·상태보다 먼저 있었던 원인을 보여 줄 때도 같은 시간 순서를 사용합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "10. 과거완료를 고르는 순서",
+      "paragraphs": [
+        "1. 문장이나 앞뒤 문맥에 기준이 되는 과거 시점이 있는지 봅니다.",
+        "2. 그 과거 시점이 무엇을 기준으로 삼는지 확인합니다.",
+        "3. 그 기준점보다 먼저 있었던 일이 있는지 확인합니다.",
+        "4. before / after처럼 순서를 이미 분명하게 보여 주는 표현이 있는지도 봅니다.",
+        "5. 먼저 있었던 일을 과거 기준점에서 따로 보여 줄 필요가 있으면 had + p.p.를 검토합니다.",
+        "6. 완성한 문장을 읽고 실제 시간 순서와 의미가 맞는지 확인합니다.",
+        "판단 순서  과거 기준점 찾기 → 먼저 있었던 일 찾기 → 순서가 이미 분명한지 확인 → had + p.p. 검토 → 의미 확인"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 어느 일이 먼저인지 시간 순서를 읽습니다",
+      "paragraphs": [
+        "짧게 판단해 봅시다. 정답은 선택 후 해설에서 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11c-a1",
+          "prompt": "시간 순서로 가장 알맞은 것은?",
+          "sentence": "When I arrived home, my brother had already eaten dinner. / 내가 집에 도착했을 때 남동생은 이미 저녁을 먹은 뒤였다.",
+          "options": [
+            "남동생이 먹음 → 내가 도착함",
+            "내가 도착함 → 남동생이 먹음",
+            "두 일이 지금 일어남",
+            "순서를 알 수 없음"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  남동생이 먹음 → 내가 도착함",
+          "explanation": "남동생이 저녁을 먹은 일이 먼저이고, 내가 집에 도착한 일이 과거의 기준점입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-a2",
+          "prompt": "과거완료가 표현하는 이미지로 가장 알맞은 것은?",
+          "sentence": "When she entered the classroom, the class had started. / 그녀가 교실에 들어갔을 때 수업은 이미 시작한 뒤였다.",
+          "options": [
+            "그녀가 교실에 들어온 뒤에야 수업이 시작됨",
+            "그녀가 들어왔을 때 이미 수업이 시작된 상태",
+            "지금 이 순간에 수업이 막 시작되는 중이다",
+            "앞으로 수업이 시작될 예정으로 바라보는 상태"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  그녀가 들어왔을 때 이미 수업이 시작된 상태",
+          "explanation": "교실에 들어온 시점에서 보니 수업은 이미 시작된 상태였습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-a3",
+          "prompt": "과거의 기준점은 무엇인가?",
+          "sentence": "By the time we arrived, the movie had started. / 우리가 도착했을 무렵 영화는 이미 시작한 뒤였다.",
+          "options": [
+            "영화가 시작한 일",
+            "지금",
+            "우리가 도착한 일",
+            "내일"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  우리가 도착한 일",
+          "explanation": "“우리가 도착한 때”가 과거의 기준점이고, 영화 시작은 그보다 앞섭니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-a4",
+          "prompt": "먼저 있었던 일은?",
+          "sentence": "Tom was tired because he had slept only three hours. / Tom은 세 시간밖에 자지 못했기 때문에 피곤했다.",
+          "options": [
+            "Tom이 피곤함",
+            "둘이 동시에 일어남",
+            "알 수 없음",
+            "Tom이 세 시간만 잠"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Tom이 세 시간만 잠",
+          "explanation": "세 시간만 잔 일이 먼저 있었고, 그 결과 과거의 어느 시점에 Tom이 피곤했습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-a5",
+          "prompt": "문장에서 had finished가 나타내는 것은?",
+          "sentence": "I had finished the work before the meeting started. / 회의가 시작되기 전에 나는 일을 끝낸 상태였다.",
+          "options": [
+            "회의 시작보다 먼저 끝난 일",
+            "회의가 끝난 뒤의 일",
+            "지금 진행 중인 일",
+            "미래에 할 일"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  회의 시작보다 먼저 끝난 일",
+          "explanation": "had finished는 회의가 시작된 과거 시점보다 먼저 일이 끝났음을 보여 줍니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 단순과거와 과거완료를 가릅니다",
+      "paragraphs": [
+        "다음 상황에서 가장 자연스러운 문장을 골라 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11c-b1",
+          "prompt": "친구 집에 도착했지만 Tom은 이미 밖으로 나간 뒤였습니다. 가장 자연스러운 문장은?",
+          "sentence": "도착 시점보다 Tom이 먼저 나간 상황입니다.",
+          "options": [
+            "When I arrived, Tom left.",
+            "When I arrived, Tom had left.",
+            "When I arrived, Tom leaves.",
+            "When I arrived, Tom will leave."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  When I arrived, Tom had left.",
+          "explanation": "When I arrived, Tom had left. 도착한 시점보다 Tom이 떠난 일이 먼저입니다. When I arrived, Tom left.는 도착 시점과 이어져 떠나는 다른 이미지를 만들 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-b2",
+          "prompt": "내가 전화를 걸었을 때 그녀는 이미 잠든 뒤였습니다. 가장 자연스러운 문장은?",
+          "sentence": "전화 시점보다 잠든 일이 먼저입니다.",
+          "options": [
+            "When I called, she fell asleep.",
+            "When I call, she had slept.",
+            "When I called, she had fallen asleep.",
+            "When I called, she will sleep."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  When I called, she had fallen asleep.",
+          "explanation": "When I called, she had fallen asleep. 전화를 건 시점보다 잠든 일이 먼저입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-b3",
+          "prompt": "어제 나는 아홉 시에 역에 도착했습니다. 사건 하나만 말하고 있습니다. 가장 자연스러운 문장은?",
+          "sentence": "과거 사건 하나를 명확한 과거 시점과 함께 말합니다.",
+          "options": [
+            "I had arrived at the station at nine yesterday.",
+            "I have arrived at the station yesterday.",
+            "I arrive at the station yesterday.",
+            "I arrived at the station at nine yesterday."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  I arrived at the station at nine yesterday.",
+          "explanation": "I arrived at the station at nine yesterday. 과거 사건 하나를 명확한 과거 시점과 함께 말하므로 단순과거가 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-b4",
+          "prompt": "When I arrived, Tom left.가 가장 자연스럽게 전달하는 의미는?",
+          "sentence": "When I arrived, Tom left.",
+          "options": [
+            "내가 도착한 때와 이어져 Tom이 떠났다.",
+            "내가 도착하기 전에 Tom은 이미 떠나 있었다.",
+            "Tom은 앞으로 떠날 것이다.",
+            "Tom이 지금 떠나는 중이다."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  내가 도착한 때와 이어져 Tom이 떠났다.",
+          "explanation": "내가 도착한 때와 이어져 Tom이 떠난 일을 말합니다. 이미 도착 전에 떠난 상태를 나타내려면 had left가 필요합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-b5",
+          "prompt": "When I arrived, Tom had left.가 가장 자연스럽게 전달하는 의미는?",
+          "sentence": "When I arrived, Tom had left.",
+          "options": [
+            "내가 도착하고 난 뒤에 Tom이 그때 떠났다는 뜻이다.",
+            "내가 도착했을 때 Tom은 이미 떠난 뒤였다.",
+            "Tom이 지금 이 순간에 막 떠나는 중이라는 뜻이다.",
+            "두 일 중 어느 쪽이 먼저였는지 알 수 없다는 뜻이다."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  내가 도착했을 때 Tom은 이미 떠난 뒤였다.",
+          "explanation": "had left는 내가 도착한 과거 시점보다 Tom이 먼저 떠났음을 보여 줍니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 C · 시간 표현까지 함께 판단합니다",
+      "paragraphs": [
+        "before / after / already와 시간 순서를 함께 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11c-c1",
+          "prompt": "다음 두 문장에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "A. After I finished dinner, I went for a walk.\nB. After I had finished dinner, I went for a walk.",
+          "options": [
+            "A만 자연스럽다.",
+            "B만 자연스럽다.",
+            "둘 다 자연스러울 수 있다.",
+            "둘 다 틀리다."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  둘 다 자연스러울 수 있다.",
+          "explanation": "after가 시간 순서를 이미 분명히 보여 주므로 단순과거도 자연스럽고, had finished로 먼저 끝난 일을 더 분명하게 나타낼 수도 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-c2",
+          "prompt": "1번에서 두 문장이 모두 가능할 수 있는 이유는?",
+          "sentence": "After + finished / had finished",
+          "options": [
+            "finish라는 동사는 과거완료 형태를 결코 만들 수 없기 때문",
+            "went라는 형태가 어떤 문장에서나 과거완료이기 때문",
+            "after라는 말 자체가 오직 미래 시점만 가리키기 때문",
+            "after가 이미 시간 순서를 분명하게 보여 줄 수 있기 때문"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  after가 이미 시간 순서를 분명하게 보여 줄 수 있기 때문",
+          "explanation": "after 자체가 “먼저 끝난 일 → 그 뒤의 일”이라는 순서를 보여 줍니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-c3",
+          "prompt": "다음 중 “내가 도착했을 때 기차는 이미 떠난 뒤였다.”에 가장 알맞은 문장은?",
+          "sentence": "도착하기 전에 기차가 떠난 시간 순서입니다.",
+          "options": [
+            "When I arrived, the train had left.",
+            "When I had arrived, the train left tomorrow.",
+            "When I arrive, the train had left.",
+            "When I arrived, the train will leave."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  When I arrived, the train had left.",
+          "explanation": "When I arrived, the train had left. 도착하기 전에 기차가 떠난 시간 순서를 정확하게 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-c4",
+          "prompt": "다음 문장에서 already의 역할에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "When I called her, she had already left.",
+          "options": [
+            "already만 있으면 과거완료로 무조건 정해지는 규칙",
+            "기준 시점보다 먼저 일이 끝났음을 알아보게 하는 힌트",
+            "already가 앞으로 올 미래 시점을 가리켜 주는 말",
+            "already가 현재진행형을 만들어 주는 문법 표지"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  기준 시점보다 먼저 일이 끝났음을 알아보게 하는 힌트",
+          "explanation": "already는 기준점보다 앞서 일이 끝났음을 알아보게 하는 힌트입니다. 형태를 자동으로 결정하는 규칙은 아닙니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11c-c5",
+          "prompt": "“먼저 일어난 일에는 언제나 had + p.p.를 쓴다.”라는 설명이 적절하지 않은 가장 큰 이유는?",
+          "sentence": "before / after와 과거완료",
+          "options": [
+            "과거완료라는 시제 자체가 영어에 존재하지 않기 때문",
+            "had는 현재 장면에서만 쓰는 조동사이기 때문",
+            "순서를 보여 주는 말 옆에서는 단순과거도 되기 때문",
+            "p.p.는 미래 문장 안에서만 쓸 수 있기 때문"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  순서를 보여 주는 말 옆에서는 단순과거도 되기 때문",
+          "explanation": "시간 순서가 before / after 등으로 충분히 분명하면 두 사건을 단순과거로 표현하는 것도 자연스러울 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄 정리",
+      "paragraphs": [
+        "과거완료 = 과거의 한 시점을 기준으로 보았을 때, 그보다 먼저 있었던 일을 연결해서 바라보는 표현.",
+        "판단 질문  “기준이 되는 과거 시점은 어디인가?” → “그 시점보다 먼저 있었던 일이 있는가?”"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "과거완료",
+      "definition": "과거의 한 시점을 기준으로 보았을 때, 그보다 먼저 있었던 일을 연결해서 바라보는 표현(had + p.p.)입니다. 예: Mina had left before I arrived. → 내가 도착하기 전에 미나는 떠났었다."
+    },
+    {
+      "term": "had + p.p.",
+      "definition": "과거완료의 기본 형태. 주어와 관계없이 had를 쓰고, 뒤의 과거분사가 기준점보다 앞선 일을 나타냅니다. 예: They had eaten dinner when I called. → 내가 전화했을 때 그들은 저녁을 먹은 뒤였다."
+    },
+    {
+      "term": "과거 기준점",
+      "definition": "과거완료가 바라보는 과거의 한 시점. 같은 문장에 나타날 수도 있고 앞 문맥에서 제시될 수도 있습니다. 예: When I arrived, the movie had started. → 내가 도착했을 때가 과거 기준점이다."
+    },
+    {
+      "term": "단순과거",
+      "definition": "지나간 사건·상태를 말하는 표현. 별도의 과거 기준점이 없으면 먼저 단순과거를 생각합니다. 예: I visited Busan last summer. → 나는 지난여름 부산을 방문했다."
+    },
+    {
+      "term": "before / after / already / by the time",
+      "definition": "시간 순서를 읽는 힌트. 과거완료를 자동으로 결정하는 정답 규칙은 아니다. 예: By the time I arrived, the class had started. → 내가 도착했을 때 수업은 이미 시작한 뒤였다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b11c-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 집에 도착했을 때 그는 이미 떠난 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "I",
+        "arrived",
+        "home",
+        "he",
+        "had",
+        "already",
+        "left"
+      ],
+      "distractors": [
+        "has left"
+      ],
+      "explanation": "집에 도착한 과거 기준점보다 먼저 떠난 일이므로 had already left를 씁니다."
+    },
+    {
+      "id": "b11c-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 도착했을 때 영화는 이미 시작한 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "we",
+        "arrived",
+        "the",
+        "movie",
+        "had",
+        "started"
+      ],
+      "distractors": [
+        "has started"
+      ],
+      "explanation": "우리가 도착한 시점보다 영화가 먼저 시작했으므로 had started를 씁니다."
+    },
+    {
+      "id": "b11c-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님이 들어왔을 때 학생들은 시험을 끝낸 상태였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "the",
+        "teacher",
+        "came",
+        "in",
+        "the",
+        "students",
+        "had",
+        "finished",
+        "the",
+        "test"
+      ],
+      "distractors": [
+        "have finished"
+      ],
+      "explanation": "선생님이 들어온 과거 시점보다 시험을 끝낸 일이 먼저이므로 had finished를 씁니다."
+    },
+    {
+      "id": "b11c-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "Tom은 세 시간밖에 자지 못해서 피곤했다.  〔과거완료〕",
+      "correctWords": [
+        "Tom",
+        "was",
+        "tired",
+        "because",
+        "he",
+        "had",
+        "slept",
+        "only",
+        "three",
+        "hours"
+      ],
+      "distractors": [
+        "has slept"
+      ],
+      "explanation": "피곤했던 과거 상태의 원인이 그보다 앞서 잠을 적게 잔 일이므로 had slept를 씁니다."
+    },
+    {
+      "id": "b11c-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀가 역에 도착했을 때 기차는 이미 떠난 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "she",
+        "arrived",
+        "the",
+        "train",
+        "had",
+        "left"
+      ],
+      "distractors": [
+        "has left"
+      ],
+      "explanation": "그녀가 역에 도착했을 때를 기준으로 기차가 먼저 떠났으므로 had left를 씁니다."
+    },
+    {
+      "id": "b11c-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 그녀에게 전화했을 때 그녀는 이미 잠든 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "I",
+        "called",
+        "her",
+        "she",
+        "had",
+        "fallen",
+        "asleep"
+      ],
+      "distractors": [
+        "fell asleep",
+        "has fallen"
+      ],
+      "explanation": "전화한 과거 시점보다 잠든 일이 먼저 일어났으므로 had fallen asleep를 씁니다."
+    },
+    {
+      "id": "b11c-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 아홉 시에 역에 도착했다.  〔단순과거〕",
+      "correctWords": [
+        "I",
+        "arrived",
+        "at",
+        "the",
+        "station",
+        "at",
+        "nine",
+        "yesterday"
+      ],
+      "distractors": [
+        "had arrived",
+        "have arrived"
+      ],
+      "explanation": "어제 아홉 시의 한 과거 사건을 말하므로 단순과거 arrived를 씁니다. 더 앞선 기준점이 없습니다."
+    },
+    {
+      "id": "b11c-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 저녁을 다 먹은 뒤 산책하러 나갔다.  〔단순과거〕",
+      "correctWords": [
+        "After",
+        "we",
+        "finished",
+        "dinner",
+        "we",
+        "went",
+        "for",
+        "a",
+        "walk"
+      ],
+      "distractors": [
+        "had finished",
+        "finish"
+      ],
+      "explanation": "after가 두 사건의 순서를 이미 보여 주므로 단순과거 finished와 went가 자연스럽습니다. 과거완료도 순서를 강조할 때는 가능하지만 필수는 아닙니다."
+    },
+    {
+      "id": "b11c-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 집에 왔을 때 가족은 이미 저녁을 먹은 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "I",
+        "got",
+        "home",
+        "my",
+        "family",
+        "had",
+        "already",
+        "eaten",
+        "dinner"
+      ],
+      "distractors": [
+        "ate",
+        "have eaten"
+      ],
+      "explanation": "내가 집에 온 과거 기준점보다 가족이 저녁을 먹은 일이 먼저이므로 had already eaten을 씁니다."
+    },
+    {
+      "id": "b11c-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 이전에 비행기를 타 본 적이 없어서 긴장했다.  〔과거완료〕",
+      "correctWords": [
+        "She",
+        "was",
+        "nervous",
+        "because",
+        "she",
+        "had",
+        "never",
+        "flown",
+        "before"
+      ],
+      "distractors": [
+        "never flew",
+        "has never flown"
+      ],
+      "explanation": "긴장한 과거 시점보다 비행기를 타 본 경험이 앞서 없었으므로 had never flown을 씁니다."
+    },
+    {
+      "id": "b11c-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 역에 도착했을 때 기차는 이미 떠난 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "I",
+        "arrived",
+        "at",
+        "the",
+        "station",
+        "the",
+        "train",
+        "had",
+        "already",
+        "left"
+      ],
+      "distractors": [
+        "has left"
+      ],
+      "explanation": "역에 도착한 시점보다 기차가 먼저 떠났으므로 had already left를 씁니다."
+    },
+    {
+      "id": "b11c-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 도착했을 때 Tom은 이미 떠난 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "I",
+        "arrived",
+        "Tom",
+        "had",
+        "left"
+      ],
+      "distractors": [
+        "leaves"
+      ],
+      "explanation": "내가 도착했을 때를 기준으로 Tom이 먼저 떠난 상태였으므로 had left를 씁니다."
+    },
+    {
+      "id": "b11c-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 도착했을 때 Tom이 떠났다.  〔단순과거〕",
+      "correctWords": [
+        "When",
+        "I",
+        "arrived",
+        "Tom",
+        "left"
+      ],
+      "distractors": [
+        "had left",
+        "has left"
+      ],
+      "explanation": "도착과 떠남이 이어진 한 장면으로 제시되어 두 동작을 단순과거 arrived와 left로 표현합니다."
+    },
+    {
+      "id": "b11c-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 도착했을 무렵 영화는 이미 시작한 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "By",
+        "the",
+        "time",
+        "we",
+        "arrived",
+        "the",
+        "movie",
+        "had",
+        "started"
+      ],
+      "distractors": [
+        "has started"
+      ],
+      "explanation": "우리가 도착한 시점보다 영화가 먼저 시작했으므로 had started를 씁니다. By the time이 기준점을 분명히 합니다."
+    },
+    {
+      "id": "b11c-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 아홉 시에 역에 도착했다.  〔단순과거〕",
+      "correctWords": [
+        "I",
+        "arrived",
+        "at",
+        "the",
+        "station",
+        "at",
+        "nine"
+      ],
+      "distractors": [
+        "had arrived",
+        "have arrived"
+      ],
+      "explanation": "아홉 시에 일어난 하나의 과거 사건을 말하므로 단순과거 arrived를 씁니다."
+    },
+    {
+      "id": "b11c-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기차는 8시 50분에 떠났다.  〔단순과거〕",
+      "correctWords": [
+        "The",
+        "train",
+        "left",
+        "at",
+        "eight",
+        "fifty"
+      ],
+      "distractors": [
+        "had left",
+        "has left"
+      ],
+      "explanation": "기차가 8시 50분에 떠난 한 과거 사건이며 비교할 기준점이 없으므로 단순과거 left를 씁니다."
+    },
+    {
+      "id": "b11c-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 그녀에게 전화했을 때 그녀는 이미 떠난 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "I",
+        "called",
+        "her",
+        "she",
+        "had",
+        "already",
+        "left"
+      ],
+      "distractors": [
+        "has left"
+      ],
+      "explanation": "전화한 시점보다 그녀가 먼저 떠난 상태였으므로 had already left를 씁니다."
+    },
+    {
+      "id": "b11c-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님이 들어왔을 무렵 학생들은 시험을 이미 끝낸 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "By",
+        "the",
+        "time",
+        "the",
+        "teacher",
+        "came",
+        "in",
+        "the",
+        "students",
+        "had",
+        "finished",
+        "the",
+        "test"
+      ],
+      "distractors": [
+        "have finished"
+      ],
+      "explanation": "선생님이 들어온 시점보다 학생들이 시험을 먼저 끝냈으므로 had finished를 씁니다."
+    },
+    {
+      "id": "b11c-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 저녁을 다 먹은 뒤 산책하러 나갔다.  〔단순과거〕",
+      "correctWords": [
+        "After",
+        "I",
+        "finished",
+        "dinner",
+        "I",
+        "went",
+        "for",
+        "a",
+        "walk"
+      ],
+      "distractors": [
+        "had finished",
+        "finish"
+      ],
+      "explanation": "after가 저녁 식사와 산책의 순서를 밝혀 주므로 단순과거 finished와 went를 사용합니다."
+    },
+    {
+      "id": "b11c-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 잠자리에 들기 전에 문을 확인했다.  〔단순과거〕",
+      "correctWords": [
+        "Before",
+        "she",
+        "went",
+        "to",
+        "bed",
+        "she",
+        "checked",
+        "the",
+        "door"
+      ],
+      "distractors": [
+        "had checked",
+        "has checked"
+      ],
+      "explanation": "before가 잠자리에 들기 전 문을 확인했다는 순서를 밝혀 주므로 단순과거 checked를 씁니다."
+    },
+    {
+      "id": "b11c-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "엄마가 집에 오기 전에 나는 숙제를 다 끝낸 상태였다.  〔과거완료〕",
+      "correctWords": [
+        "I",
+        "had",
+        "finished",
+        "my",
+        "homework",
+        "before",
+        "Mom",
+        "came",
+        "home"
+      ],
+      "distractors": [
+        "have finished"
+      ],
+      "explanation": "엄마가 온 과거 기준점보다 숙제를 끝낸 일이 먼저이므로 had finished를 씁니다."
+    },
+    {
+      "id": "b11c-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "회의가 시작되기 전에 나는 일을 끝낸 상태였다.  〔과거완료〕",
+      "correctWords": [
+        "I",
+        "had",
+        "finished",
+        "the",
+        "work",
+        "before",
+        "the",
+        "meeting",
+        "started"
+      ],
+      "distractors": [
+        "have finished"
+      ],
+      "explanation": "회의가 시작된 시점보다 일을 끝낸 일이 먼저이므로 had finished를 씁니다."
+    },
+    {
+      "id": "b11c-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀가 교실에 들어갔을 때 수업은 이미 시작한 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "she",
+        "entered",
+        "the",
+        "classroom",
+        "the",
+        "class",
+        "had",
+        "started"
+      ],
+      "distractors": [
+        "has started"
+      ],
+      "explanation": "그녀가 교실에 들어온 시점에 수업은 이미 시작된 상태였으므로 had started를 씁니다."
+    },
+    {
+      "id": "b11c-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 집에 도착했을 때 남동생은 이미 저녁을 먹은 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "I",
+        "arrived",
+        "home",
+        "my",
+        "brother",
+        "had",
+        "already",
+        "eaten",
+        "dinner"
+      ],
+      "distractors": [
+        "ate",
+        "has eaten"
+      ],
+      "explanation": "내가 집에 도착했을 때를 기준으로 남동생이 저녁을 먼저 먹었으므로 had already eaten을 씁니다."
+    },
+    {
+      "id": "b11c-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 저녁을 다 먹은 뒤 산책하러 나갔다.  〔과거완료〕",
+      "correctWords": [
+        "After",
+        "I",
+        "had",
+        "finished",
+        "dinner",
+        "I",
+        "went",
+        "for",
+        "a",
+        "walk"
+      ],
+      "distractors": [
+        "finish",
+        "have finished"
+      ],
+      "explanation": "after절이 순서를 보여 주지만, 먼저 끝난 일을 강조하려고 had finished를 사용한 문장입니다. 단순과거 finished도 가능합니다."
+    },
+    {
+      "id": "b11c-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "Tom은 세 시간밖에 자지 못했기 때문에 피곤했다.  〔과거완료〕",
+      "correctWords": [
+        "Tom",
+        "was",
+        "tired",
+        "because",
+        "he",
+        "had",
+        "slept",
+        "only",
+        "three",
+        "hours"
+      ],
+      "distractors": [
+        "has slept"
+      ],
+      "explanation": "피곤했던 과거 상태보다 세 시간밖에 자지 못한 일이 앞서 있었으므로 had slept를 씁니다."
+    },
+    {
+      "id": "b11c-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 이전에 비행기를 타 본 적이 없어서 긴장했다.  〔과거완료〕",
+      "correctWords": [
+        "She",
+        "was",
+        "nervous",
+        "because",
+        "she",
+        "had",
+        "never",
+        "flown",
+        "before"
+      ],
+      "distractors": [
+        "never flew",
+        "never flown"
+      ],
+      "explanation": "긴장한 시점보다 비행기를 타 본 적이 없었던 경험이 앞서므로 had never flown을 씁니다."
+    },
+    {
+      "id": "b11c-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 도착했을 때 영화는 이미 시작한 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "we",
+        "arrived",
+        "the",
+        "movie",
+        "had",
+        "started"
+      ],
+      "distractors": [
+        "starts"
+      ],
+      "explanation": "우리가 도착한 과거 기준점보다 영화가 먼저 시작했으므로 had started를 씁니다."
+    },
+    {
+      "id": "b11c-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 아홉 시에 역에 도착했다.  〔단순과거〕",
+      "correctWords": [
+        "I",
+        "arrived",
+        "at",
+        "the",
+        "station",
+        "at",
+        "nine",
+        "yesterday"
+      ],
+      "distractors": [
+        "had arrived",
+        "arrive"
+      ],
+      "explanation": "어제 아홉 시에 일어난 한 과거 사건이므로 단순과거 arrived를 씁니다."
+    },
+    {
+      "id": "b11c-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 그녀에게 전화했을 때 그녀는 이미 잠든 뒤였다.  〔과거완료〕",
+      "correctWords": [
+        "When",
+        "I",
+        "called",
+        "her",
+        "she",
+        "had",
+        "fallen",
+        "asleep"
+      ],
+      "distractors": [
+        "fell asleep",
+        "falls asleep"
+      ],
+      "explanation": "전화한 시점보다 그녀가 먼저 잠들었으므로 had fallen asleep를 씁니다."
+    }
+  ]
+}

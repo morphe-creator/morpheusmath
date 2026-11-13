@@ -1,0 +1,114 @@
+{
+  "id": "H-POLY-06",
+  "grade": "high",
+  "title": "곱셈공식 기본",
+  "sGradeSeconds": 8.5,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "(x - 10)²을 전개하면?\n1. x² - 10x + 100\n2. x² - 20x + 100\n3. x² + 100\n4. x² - 20x - 10",
+      "answer": "2",
+      "explanation": "정답: x² - 20x + 100\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 9)²을 전개하면?\n1. x² - 9x + 81\n2. x² - 18x + 81\n3. x² + 81\n4. x² - 18x - 9",
+      "answer": "2",
+      "explanation": "정답: x² - 18x + 81\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 8)²을 전개하면?\n1. x² - 8x + 64\n2. x² - 16x + 64\n3. x² + 64\n4. x² - 16x - 8",
+      "answer": "2",
+      "explanation": "정답: x² - 16x + 64\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 7)²을 전개하면?\n1. x² - 7x + 49\n2. x² - 14x + 49\n3. x² + 49\n4. x² - 14x - 7",
+      "answer": "2",
+      "explanation": "정답: x² - 14x + 49\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 6)²을 전개하면?\n1. x² - 6x + 36\n2. x² - 12x + 36\n3. x² + 36\n4. x² - 12x - 6",
+      "answer": "2",
+      "explanation": "정답: x² - 12x + 36\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 5)²을 전개하면?\n1. x² - 5x + 25\n2. x² - 10x + 25\n3. x² + 25\n4. x² - 10x - 5",
+      "answer": "2",
+      "explanation": "정답: x² - 10x + 25\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 4)²을 전개하면?\n1. x² - 4x + 16\n2. x² - 8x + 16\n3. x² + 16\n4. x² - 8x - 4",
+      "answer": "2",
+      "explanation": "정답: x² - 8x + 16\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 3)²을 전개하면?\n1. x² - 3x + 9\n2. x² - 6x + 9\n3. x² + 9\n4. x² - 6x - 3",
+      "answer": "2",
+      "explanation": "정답: x² - 6x + 9\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 2)²을 전개하면?\n1. x² - 2x + 4\n2. x² - 4x + 4\n3. x² + 4\n4. x² - 4x - 2",
+      "answer": "2",
+      "explanation": "정답: x² - 4x + 4\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x - 1)²을 전개하면?\n1. x² - x + 1\n2. x² - 2x + 1\n3. x² + 1\n4. x² - 2x - 1",
+      "answer": "2",
+      "explanation": "정답: x² - 2x + 1\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 0)²을 전개하면?\n1. x² + 0x + 0\n2. x² + 0x + 0\n3. x² + 0\n4. x² + 0x + 0",
+      "answer": "2",
+      "explanation": "정답: x² + 0x + 0\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 1)²을 전개하면?\n1. x² + x + 1\n2. x² + 2x + 1\n3. x² + 1\n4. x² + 2x + 1",
+      "answer": "2",
+      "explanation": "정답: x² + 2x + 1\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 2)²을 전개하면?\n1. x² + 2x + 4\n2. x² + 4x + 4\n3. x² + 4\n4. x² + 4x + 2",
+      "answer": "2",
+      "explanation": "정답: x² + 4x + 4\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 3)²을 전개하면?\n1. x² + 3x + 9\n2. x² + 6x + 9\n3. x² + 9\n4. x² + 6x + 3",
+      "answer": "2",
+      "explanation": "정답: x² + 6x + 9\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 4)²을 전개하면?\n1. x² + 4x + 16\n2. x² + 8x + 16\n3. x² + 16\n4. x² + 8x + 4",
+      "answer": "2",
+      "explanation": "정답: x² + 8x + 16\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 5)²을 전개하면?\n1. x² + 5x + 25\n2. x² + 10x + 25\n3. x² + 25\n4. x² + 10x + 5",
+      "answer": "2",
+      "explanation": "정답: x² + 10x + 25\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 6)²을 전개하면?\n1. x² + 6x + 36\n2. x² + 12x + 36\n3. x² + 36\n4. x² + 12x + 6",
+      "answer": "2",
+      "explanation": "정답: x² + 12x + 36\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 7)²을 전개하면?\n1. x² + 7x + 49\n2. x² + 14x + 49\n3. x² + 49\n4. x² + 14x + 7",
+      "answer": "2",
+      "explanation": "정답: x² + 14x + 49\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 8)²을 전개하면?\n1. x² + 8x + 64\n2. x² + 16x + 64\n3. x² + 64\n4. x² + 16x + 8",
+      "answer": "2",
+      "explanation": "정답: x² + 16x + 64\n(x+a)²=x²+2ax+a²입니다."
+    },
+    {
+      "question": "(x + 9)²을 전개하면?\n1. x² + 9x + 81\n2. x² + 18x + 81\n3. x² + 81\n4. x² + 18x + 9",
+      "answer": "2",
+      "explanation": "정답: x² + 18x + 81\n(x+a)²=x²+2ax+a²입니다."
+    }
+  ]
+}

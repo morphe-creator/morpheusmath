@@ -2,6 +2,7 @@ import 'package:morpheusmath/features/science/data/force_kinds_cycle1.dart';
 import 'package:morpheusmath/features/science/data/force_mechanics_cycle2.dart';
 import 'package:morpheusmath/features/science/data/science_subject_forest.dart';
 import 'package:morpheusmath/features/science/data/science_integrated2.dart';
+import 'package:morpheusmath/features/science/data/science_middle1_curriculum.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
 
 /// 중등→물리2 실전서 숲. 영역마다 나무가 바뀐다.
@@ -24,7 +25,7 @@ class PhysicsForest {
   static const projectileLabId = 'P-ME-C2-07-L';
   static const modernId = 'P-MD-01-T';
 
-  static List<ScienceMapZone> get zones => [
+  static List<ScienceMapZone> get zones => _mergeMiddle1Zones([
     ScienceMapZone(
       id: 'force-kinds',
       titleKo: '힘의 종류',
@@ -63,7 +64,7 @@ class PhysicsForest {
     ScienceMapZone(
       id: 'fluid',
       titleKo: '압력·기체·부력',
-      subtitleKo: '중1 압력·보일·샤를·뜨고 가라앉음',
+      subtitleKo: '중1 밀도·압력·보일·샤를·뜨고 가라앉음',
       accentValue: 0xFF4DB6AC,
       levels: _withAdvanced(_fluidMiddle1),
     ),
@@ -138,30 +139,59 @@ class PhysicsForest {
       accentValue: 0xFF90CAF9,
       levels: ScienceSubjectForest.earth,
     ),
-  ];
+  ]);
+
+  /// 중1 JSON 레벨은 단원 순서로 한 번만 보여 주고, 같은 id의 기존 별만
+  /// 숨긴다. JSON에 대체 레벨이 없는 기존 심화·실험 별은 그대로 유지한다.
+  static List<ScienceMapZone> _mergeMiddle1Zones(
+    List<ScienceMapZone> legacy,
+  ) {
+    final replacementIds = {
+      for (final zone in ScienceMiddle1Curriculum.zones)
+        for (final level in zone.levels) level.id,
+    };
+    return [
+      ...ScienceMiddle1Curriculum.zones,
+      for (final zone in legacy)
+        if (zone.levels.any((level) => !replacementIds.contains(level.id)))
+          ScienceMapZone(
+            id: zone.id,
+            titleKo: zone.titleKo,
+            subtitleKo: zone.subtitleKo,
+            accentValue: zone.accentValue,
+            levels: [
+              for (final level in zone.levels)
+                if (!replacementIds.contains(level.id)) level,
+            ],
+          ),
+    ];
+  }
 
   static List<ScienceLevel> get allLevels => [
-        for (final zone in zones) ...zone.levels,
-      ];
+    for (final zone in zones) ...zone.levels,
+  ];
 
   /// 과학학습소 맵. 실험 별은 빼 둔다.
   static List<ScienceMapZone> get learningZones => [
-        for (final zone in zones)
-          if (zone.levels.any((l) => !l.isLab))
-            ScienceMapZone(
-              id: zone.id,
-              titleKo: zone.titleKo,
-              subtitleKo: zone.subtitleKo,
-              accentValue: zone.accentValue,
-              levels: [for (final l in zone.levels) if (!l.isLab) l],
-            ),
-      ];
+    for (final zone in zones)
+      if (zone.levels.any((l) => !l.isLab))
+        ScienceMapZone(
+          id: zone.id,
+          titleKo: zone.titleKo,
+          subtitleKo: zone.subtitleKo,
+          accentValue: zone.accentValue,
+          levels: [
+            for (final l in zone.levels)
+              if (!l.isLab) l,
+          ],
+        ),
+  ];
 
   static List<ScienceLevel> get labLevels => [
-        for (final zone in zones)
-          for (final l in zone.levels)
-            if (l.isLab) l,
-      ];
+    for (final zone in zones)
+      for (final l in zone.levels)
+        if (l.isLab) l,
+  ];
 
   static ScienceLevel? byId(String id) {
     for (final level in allLevels) {
@@ -173,6 +203,7 @@ class PhysicsForest {
   static String topicIdOf(String levelId) {
     if (levelId.endsWith('-T') ||
         levelId.endsWith('-P') ||
+        levelId.endsWith('-X') ||
         levelId.endsWith('-L') ||
         levelId.endsWith('-A')) {
       return levelId.substring(0, levelId.length - 2);
@@ -196,6 +227,7 @@ class PhysicsForest {
     if (next == null) return '다음 별';
     return switch (next.kind) {
       ScienceNodeKind.practice => '연습하기',
+      ScienceNodeKind.exam => '실전 풀기',
       ScienceNodeKind.advanced => '심화하기',
       ScienceNodeKind.lab => '실험하기',
       ScienceNodeKind.theory => '다음 개념',
@@ -227,29 +259,42 @@ class PhysicsForest {
   }
 
   static const _m1HeatTopics = {'P-TH-01', 'P-TH-02', 'P-TH-03'};
-  static const _m1FluidTopics = {'P-FL-02', 'P-FL-03', 'P-FL-04', 'P-FL-05'};
-  static const _m1FluidOrder = ['P-FL-02', 'P-FL-03', 'P-FL-04', 'P-FL-05'];
+  // 밀도(P-FL-01)는 부력 앞에 둔다. 「밀도」 구역(id 'density')은 비어 맵에서 보이지 않는다(id 유지).
+  static const _m1FluidTopics = {
+    'P-FL-01',
+    'P-FL-02',
+    'P-FL-03',
+    'P-FL-04',
+    'P-FL-05',
+  };
+  static const _m1FluidOrder = [
+    'P-FL-01',
+    'P-FL-02',
+    'P-FL-03',
+    'P-FL-04',
+    'P-FL-05',
+  ];
 
   static List<ScienceLevel> get _heatMiddle1 => [
-        for (final l in _heat)
-          if (_m1HeatTopics.contains(topicIdOf(l.id))) l,
-      ];
+    for (final l in _heat)
+      if (_m1HeatTopics.contains(topicIdOf(l.id))) l,
+  ];
 
   static List<ScienceLevel> get _heatLater => [
-        for (final l in _heat)
-          if (!_m1HeatTopics.contains(topicIdOf(l.id))) l,
-      ];
+    for (final l in _heat)
+      if (!_m1HeatTopics.contains(topicIdOf(l.id))) l,
+  ];
 
   static List<ScienceLevel> get _fluidMiddle1 => [
-        for (final topic in _m1FluidOrder)
-          for (final l in _fluid)
-            if (topicIdOf(l.id) == topic) l,
-      ];
+    for (final topic in _m1FluidOrder)
+      for (final l in _fluid)
+        if (topicIdOf(l.id) == topic) l,
+  ];
 
   static List<ScienceLevel> get _fluidLater => [
-        for (final l in _fluid)
-          if (!_m1FluidTopics.contains(topicIdOf(l.id))) l,
-      ];
+    for (final l in _fluid)
+      if (!_m1FluidTopics.contains(topicIdOf(l.id))) l,
+  ];
 
   static const List<ScienceLevel> _motion = [
     ScienceLevel(

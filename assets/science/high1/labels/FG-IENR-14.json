@@ -1,0 +1,360 @@
+{
+ "figureId": "FG-IENR-14",
+ "canvas": [
+  1600,
+  1472
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "운동 에너지",
+   "x": 0.14,
+   "y": 0.2289,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위치 에너지",
+   "x": 0.38,
+   "y": 0.2289,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열에너지",
+   "x": 0.62,
+   "y": 0.2289,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지",
+   "x": 0.86,
+   "y": 0.2289,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.14,
+   "y": 0.4667,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화학 에너지",
+   "x": 0.38,
+   "y": 0.4667,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵에너지",
+   "x": 0.62,
+   "y": 0.4667,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소리 에너지",
+   "x": 0.86,
+   "y": 0.4667,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지 형태",
+   "x": 0.1369,
+   "y": 0.5467,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "어떤 에너지인가",
+   "x": 0.4103,
+   "y": 0.5467,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.7734,
+   "y": 0.5467,
+   "size": 0.02174,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동 에너지",
+   "x": 0.1369,
+   "y": 0.5981,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "움직이는 물체가 가진 에너지",
+   "x": 0.4103,
+   "y": 0.5981,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달리는 자전거",
+   "x": 0.7734,
+   "y": 0.5981,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위치 에너지",
+   "x": 0.1369,
+   "y": 0.6495,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높은 곳에 있는 물체가 가진 에너지",
+   "x": 0.4103,
+   "y": 0.6495,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "댐 위에 모인 물",
+   "x": 0.7734,
+   "y": 0.6495,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열에너지",
+   "x": 0.1369,
+   "y": 0.7008,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물체의 온도와 관련된 에너지",
+   "x": 0.4103,
+   "y": 0.7008,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "끓는 물",
+   "x": 0.7734,
+   "y": 0.7008,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지",
+   "x": 0.1369,
+   "y": 0.7522,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛이 가진 에너지",
+   "x": 0.4103,
+   "y": 0.7522,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "햇빛",
+   "x": 0.7734,
+   "y": 0.7522,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.1369,
+   "y": 0.8035,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전류가 가진 에너지",
+   "x": 0.4103,
+   "y": 0.8035,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전등에 흐르는 전류",
+   "x": 0.7734,
+   "y": 0.8035,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화학 에너지",
+   "x": 0.1369,
+   "y": 0.8549,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물질 안에 저장된 에너지",
+   "x": 0.4103,
+   "y": 0.8549,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음식, 석유, 건전지",
+   "x": 0.7734,
+   "y": 0.8549,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵에너지",
+   "x": 0.1369,
+   "y": 0.9062,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원자핵에서 나오는 에너지",
+   "x": 0.4103,
+   "y": 0.9062,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우라늄, 태양 중심부",
+   "x": 0.7734,
+   "y": 0.9062,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소리 에너지",
+   "x": 0.1369,
+   "y": 0.9576,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소리가 가진 에너지",
+   "x": 0.4103,
+   "y": 0.9576,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "스피커에서 나오는 소리",
+   "x": 0.7734,
+   "y": 0.9576,
+   "size": 0.02174,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "figureId": "FG-IFUT-13",
+ "canvas": [
+  1600,
+  923
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "감염병·보건",
+   "x": 0.1431,
+   "y": 0.3218,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기후·에너지",
+   "x": 0.3769,
+   "y": 0.3218,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식량·자원",
+   "x": 0.6106,
+   "y": 0.3218,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "정보·데이터",
+   "x": 0.8444,
+   "y": 0.3218,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과학 기술의 역할",
+   "x": 0.2625,
+   "y": 0.4225,
+   "size": 0.03684,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "+",
+   "x": 0.5,
+   "y": 0.4215,
+   "size": 0.052,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "함께 필요한 것",
+   "x": 0.7375,
+   "y": 0.4225,
+   "size": 0.03684,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "문제 유형",
+   "x": 0.1266,
+   "y": 0.5144,
+   "size": 0.03467,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모습",
+   "x": 0.3347,
+   "y": 0.5144,
+   "size": 0.03467,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과학 기술의 역할",
+   "x": 0.5834,
+   "y": 0.5144,
+   "size": 0.03467,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "함께 필요한 것",
+   "x": 0.8528,
+   "y": 0.5144,
+   "size": 0.03467,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "감염병·보건",
+   "x": 0.1266,
+   "y": 0.5963,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "병원체의 확산",
+   "x": 0.3347,
+   "y": 0.5963,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "진단, 추적, 백신 개발",
+   "x": 0.5834,
+   "y": 0.5963,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "의료 체계, 시민의 협조",
+   "x": 0.8528,
+   "y": 0.5963,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기후·에너지",
+   "x": 0.1266,
+   "y": 0.7008,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온실 기체 증가,\n에너지 수요 증가",
+   "x": 0.3347,
+   "y": 0.7008,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신재생에너지, 에너지 효율\n향상",
+   "x": 0.5834,
+   "y": 0.7008,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "제도, 국제 협력",
+   "x": 0.8528,
+   "y": 0.7008,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식량·자원",
+   "x": 0.1266,
+   "y": 0.8052,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식량과 물 부족",
+   "x": 0.3347,
+   "y": 0.8052,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작물 품종 개량, 물 관리 기술",
+   "x": 0.5834,
+   "y": 0.8052,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공정한 분배",
+   "x": 0.8528,
+   "y": 0.8052,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "정보·데이터",
+   "x": 0.1266,
+   "y": 0.9096,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개인정보 유출,\n자료의 편향",
+   "x": 0.3347,
+   "y": 0.9096,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "보안 기술, 공정한 인공지능",
+   "x": 0.5834,
+   "y": 0.9096,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "법과 윤리",
+   "x": 0.8528,
+   "y": 0.9096,
+   "size": 0.03467,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

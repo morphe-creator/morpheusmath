@@ -1,0 +1,199 @@
+{
+ "figureId": "FG-SUN-04",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "1일째",
+   "x": 0.1875,
+   "y": 0.1083,
+   "size": 0.0373,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3일째",
+   "x": 0.5,
+   "y": 0.1083,
+   "size": 0.0373,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5일째",
+   "x": 0.8125,
+   "y": 0.1083,
+   "size": 0.0373,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.0719,
+   "y": 0.4967,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.15,
+   "y": 0.2508,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.2562,
+   "y": 0.2758,
+   "size": 0.0271,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.0594,
+   "y": 0.6758,
+   "size": 0.0287,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광구",
+   "x": 0.0906,
+   "y": 0.675,
+   "size": 0.0448,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "밝게 빛나는 표면",
+   "x": 0.175,
+   "y": 0.8,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "약 6000 °C",
+   "x": 0.175,
+   "y": 0.875,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.3844,
+   "y": 0.6758,
+   "size": 0.0287,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흑점",
+   "x": 0.4156,
+   "y": 0.675,
+   "size": 0.0448,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주변보다 온도가 낮아",
+   "x": 0.5,
+   "y": 0.8,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "어둡게 보인다",
+   "x": 0.5,
+   "y": 0.8417,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "약 4000 °C",
+   "x": 0.5,
+   "y": 0.8958,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.7094,
+   "y": 0.6758,
+   "size": 0.0287,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쌀알무늬",
+   "x": 0.7406,
+   "y": 0.675,
+   "size": 0.0448,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광구 아래의 대류로 생긴다",
+   "x": 0.825,
+   "y": 0.8,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대류 때문에",
+   "x": 0.825,
+   "y": 0.875,
+   "size": 0.0317,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

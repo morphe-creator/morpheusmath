@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -dom 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-dom",
+    "meaning_ko": "상태, 영역, 신분",
+    "note_ko": "-dom은 명사·형용사 어근 뒤에 붙어 '상태·영역·신분'을 나타내는 명사를 만듭니다. king→kingdom(왕국), free→freedom(자유), wise→wisdom(지혜)처럼 지위·통치 영역·추상적 상태를 구체적인 명사로 바꿀 때 씁니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_dom",
+      "grade": "middle",
+      "name_ko": "-dom 접미어",
+      "name_en": "Suffix -dom",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "kingdom",
+          "ko": "왕국",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The ancient kingdom built temples near the wide river.",
+          "example_ko": "고대 왕국은 넓은 강 근처에 사원을 지었다."
+        },
+        {
+          "en": "freedom",
+          "ko": "자유",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Students discussed freedom and responsibility in civics class.",
+          "example_ko": "학생들은 시민 교육 시간에 자유와 책임에 대해 토론했다."
+        },
+        {
+          "en": "wisdom",
+          "ko": "지혜",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Grandparents often share wisdom through stories at family dinners.",
+          "example_ko": "조부모는 가족 저녁 식사 때 이야기로 지혜를 나누는 경우가 많다."
+        },
+        {
+          "en": "boredom",
+          "ko": "지루함",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Rainy boredom faded when friends started a board game.",
+          "example_ko": "친구들이 보드게임을 시작하자 비 오는 날의 지루함이 사라졌다."
+        },
+        {
+          "en": "stardom",
+          "ko": "스타 신분, 유명세",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The singer handled stardom without forgetting old neighborhood friends.",
+          "example_ko": "그 가수는 옛 이웃 친구들을 잊지 않으며 스타 신분을 잘 견뎌냈다."
+        },
+        {
+          "en": "officialdom",
+          "ko": "관료층",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Local officialdom reviewed plans for the new community center.",
+          "example_ko": "지역 관료층이 새 커뮤니티 센터 계획을 검토했다."
+        },
+        {
+          "en": "fandom",
+          "ko": "팬덤",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The band thanked its fandom for support during the tour.",
+          "example_ko": "그 밴드는 투어 기간 동안의 지원에 팬덤에게 감사했다."
+        },
+        {
+          "en": "serfdom",
+          "ko": "농노 제도",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "History class compared serfdom with later labor reforms in Europe.",
+          "example_ko": "역사 수업에서 유럽의 농노 제도를 이후 노동 개혁과 비교했다."
+        },
+        {
+          "en": "martyrdom",
+          "ko": "순교",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The novel describes martyrdom as courage under political pressure.",
+          "example_ko": "그 소설은 순교를 정치적 압력 속 용기로 묘사한다."
+        },
+        {
+          "en": "dukedom",
+          "ko": "공작령",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The dukedom controlled trade routes along the northern coast.",
+          "example_ko": "공작령은 북부 해안 무역로를 통제했다."
+        },
+        {
+          "en": "chiefdom",
+          "ko": "족장 정치",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The chiefdom governed several villages before national unification.",
+          "example_ko": "족장 정치는 국가 통일 전에 여러 마을을 다스렸다."
+        },
+        {
+          "en": "princedom",
+          "ko": "왕자령",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The princedom lasted until the kingdom united the region.",
+          "example_ko": "왕자령은 왕국이 그 지역을 통일할 때까지 지속되었다."
+        },
+        {
+          "en": "earldom",
+          "ko": "백작령",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The earldom collected taxes from farms across the valley.",
+          "example_ko": "백작령은 계곡 전역의 농장에서 세금을 거두었다."
+        },
+        {
+          "en": "popedom",
+          "ko": "교황권",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Medieval writers described the popedom as a spiritual authority.",
+          "example_ko": "중세 작가들은 교황권을 영적 권위로 묘사했다."
+        },
+        {
+          "en": "Christendom",
+          "ko": "기독교 세계",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Maps showed Christendom expanding through trade and learning.",
+          "example_ko": "지도는 무역과 학문을 통해 기독교 세계가 확장되는 모습을 보여 주었다."
+        },
+        {
+          "en": "fiefdom",
+          "ko": "봉토 영지",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The lord ruled his fiefdom from a stone castle on the hill.",
+          "example_ko": "영주는 언덕 위 돌 성에서 자신의 봉토 영지를 다스렸다."
+        },
+        {
+          "en": "queendom",
+          "ko": "여왕국",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The story imagines a peaceful queendom led by a wise ruler.",
+          "example_ko": "그 이야기는 현명한 통치자가 이끄는 평화로운 여왕국을 상상한다."
+        },
+        {
+          "en": "tsardom",
+          "ko": "차르 정권",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Textbooks explain how the tsardom changed Russian society over centuries.",
+          "example_ko": "교과서는 차르 정권이 수세기에 걸쳐 러시아 사회를 어떻게 바꾸었는지 설명한다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "kingdom",
+            "ko": "왕국",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "king(왕) + dom(영역) = 왕국",
+            "parts": [
+              {
+                "form": "king",
+                "role": "root",
+                "meaning_ko": "왕"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·신분"
+              }
+            ]
+          },
+          "mainExample": "The ancient kingdom built temples near the wide river.",
+          "example_ko": "고대 왕국은 넓은 강 근처에 사원을 지었다.",
+          "synonyms": [
+            {
+              "en": "realm",
+              "ko": "왕국"
+            },
+            {
+              "en": "monarchy",
+              "ko": "군주국"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "anarchy",
+              "ko": "무정부"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The ancient _____ built temples near the wide river.",
+            "blank_form": "kingdom",
+            "example_ko": "고대 왕국은 넓은 강 근처에 사원을 지었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "kingdom",
+              "past": "kingdom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "freedom",
+            "ko": "자유",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "free(자유로운) + dom(상태) = 자유",
+            "parts": [
+              {
+                "form": "free",
+                "role": "root",
+                "meaning_ko": "자유로운"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "상태·영역"
+              }
+            ]
+          },
+          "mainExample": "Students discussed freedom and responsibility in civics class.",
+          "example_ko": "학생들은 시민 교육 시간에 자유와 책임에 대해 토론했다.",
+          "synonyms": [
+            {
+              "en": "liberty",
+              "ko": "자유"
+            },
+            {
+              "en": "independence",
+              "ko": "독립"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "slavery",
+              "ko": "노예제"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students discussed _____ and responsibility in civics class.",
+            "blank_form": "freedom",
+            "example_ko": "학생들은 시민 교육 시간에 자유와 책임에 대해 토론했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "freedom",
+              "past": "freedom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "wisdom",
+            "ko": "지혜",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "wise(지혜로운) + dom(상태) = 지혜",
+            "parts": [
+              {
+                "form": "wise",
+                "role": "root",
+                "meaning_ko": "지혜로운"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "상태·신분"
+              }
+            ]
+          },
+          "mainExample": "Grandparents often share wisdom through stories at family dinners.",
+          "example_ko": "조부모는 가족 저녁 식사 때 이야기로 지혜를 나누는 경우가 많다.",
+          "synonyms": [
+            {
+              "en": "insight",
+              "ko": "통찰"
+            },
+            {
+              "en": "knowledge",
+              "ko": "지식"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "folly",
+              "ko": "어리석음"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Grandparents often share _____ through stories at family dinners.",
+            "blank_form": "wisdom",
+            "example_ko": "조부모는 가족 저녁 식사 때 이야기로 지혜를 나누는 경우가 많다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "wisdom",
+              "past": "wisdom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "boredom",
+            "ko": "지루함",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "bore(지루하게 하다) + dom(상태) = 지루함",
+            "parts": [
+              {
+                "form": "bore",
+                "role": "root",
+                "meaning_ko": "지루하게 하다"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "상태"
+              }
+            ]
+          },
+          "mainExample": "Rainy boredom faded when friends started a board game.",
+          "example_ko": "친구들이 보드게임을 시작하자 비 오는 날의 지루함이 사라졌다.",
+          "synonyms": [
+            {
+              "en": "tedium",
+              "ko": "지루함"
+            },
+            {
+              "en": "monotony",
+              "ko": "단조로움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "excitement",
+              "ko": "흥분"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rainy _____ faded when friends started a board game.",
+            "blank_form": "boredom",
+            "example_ko": "친구들이 보드게임을 시작하자 비 오는 날의 지루함이 사라졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "boredom",
+              "past": "boredom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "stardom",
+            "ko": "스타 신분, 유명세",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "star(스타) + dom(신분) = 스타 신분",
+            "parts": [
+              {
+                "form": "star",
+                "role": "root",
+                "meaning_ko": "스타"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "신분·상태"
+              }
+            ]
+          },
+          "mainExample": "The singer handled stardom without forgetting old neighborhood friends.",
+          "example_ko": "그 가수는 옛 이웃 친구들을 잊지 않으며 스타 신분을 잘 견뎌냈다.",
+          "synonyms": [
+            {
+              "en": "fame",
+              "ko": "명성"
+            },
+            {
+              "en": "celebrity",
+              "ko": "유명세"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "obscurity",
+              "ko": "무명"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The singer handled _____ without forgetting old neighborhood friends.",
+            "blank_form": "stardom",
+            "example_ko": "그 가수는 옛 이웃 친구들을 잊지 않으며 스타 신분을 잘 견뎌냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "stardom",
+              "past": "stardom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "officialdom",
+            "ko": "관료층",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "official(관료) + dom(집단) = 관료층",
+            "parts": [
+              {
+                "form": "official",
+                "role": "root",
+                "meaning_ko": "관료"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "집단·신분"
+              }
+            ]
+          },
+          "mainExample": "Local officialdom reviewed plans for the new community center.",
+          "example_ko": "지역 관료층이 새 커뮤니티 센터 계획을 검토했다.",
+          "synonyms": [
+            {
+              "en": "bureaucracy",
+              "ko": "관료제"
+            },
+            {
+              "en": "administration",
+              "ko": "행정"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "populace",
+              "ko": "대중"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Local _____ reviewed plans for the new community center.",
+            "blank_form": "officialdom",
+            "example_ko": "지역 관료층이 새 커뮤니티 센터 계획을 검토했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "officialdom",
+              "past": "officialdom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fandom",
+            "ko": "팬덤",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fan(팬) + dom(집단) = 팬덤",
+            "parts": [
+              {
+                "form": "fan",
+                "role": "root",
+                "meaning_ko": "팬"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "집단·영역"
+              }
+            ]
+          },
+          "mainExample": "The band thanked its fandom for support during the tour.",
+          "example_ko": "그 밴드는 투어 기간 동안의 지원에 팬덤에게 감사했다.",
+          "synonyms": [
+            {
+              "en": "following",
+              "ko": "추종자"
+            },
+            {
+              "en": "supporters",
+              "ko": "지지자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "critic",
+              "ko": "비평가"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The band thanked its _____ for support during the tour.",
+            "blank_form": "fandom",
+            "example_ko": "그 밴드는 투어 기간 동안의 지원에 팬덤에게 감사했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fandom",
+              "past": "fandom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "serfdom",
+            "ko": "농노 제도",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "serf(농노) + dom(신분) = 농노 제도",
+            "parts": [
+              {
+                "form": "serf",
+                "role": "root",
+                "meaning_ko": "농노"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "신분·상태"
+              }
+            ]
+          },
+          "mainExample": "History class compared serfdom with later labor reforms in Europe.",
+          "example_ko": "역사 수업에서 유럽의 농노 제도를 이후 노동 개혁과 비교했다.",
+          "synonyms": [
+            {
+              "en": "bondage",
+              "ko": "속박"
+            },
+            {
+              "en": "servitude",
+              "ko": "예속"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "freedom",
+              "ko": "자유"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "History class compared _____ with later labor reforms in Europe.",
+            "blank_form": "serfdom",
+            "example_ko": "역사 수업에서 유럽의 농노 제도를 이후 노동 개혁과 비교했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "serfdom",
+              "past": "serfdom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "martyrdom",
+            "ko": "순교",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "martyr(순교자) + dom(상태) = 순교",
+            "parts": [
+              {
+                "form": "martyr",
+                "role": "root",
+                "meaning_ko": "순교자"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "상태·신분"
+              }
+            ]
+          },
+          "mainExample": "The novel describes martyrdom as courage under political pressure.",
+          "example_ko": "그 소설은 순교를 정치적 압력 속 용기로 묘사한다.",
+          "synonyms": [
+            {
+              "en": "sacrifice",
+              "ko": "희생"
+            },
+            {
+              "en": "death",
+              "ko": "죽음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "survival",
+              "ko": "생존"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The novel describes _____ as courage under political pressure.",
+            "blank_form": "martyrdom",
+            "example_ko": "그 소설은 순교를 정치적 압력 속 용기로 묘사한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "martyrdom",
+              "past": "martyrdom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dukedom",
+            "ko": "공작령",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "duke(공작) + dom(영역) = 공작령",
+            "parts": [
+              {
+                "form": "duke",
+                "role": "root",
+                "meaning_ko": "공작"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·신분"
+              }
+            ]
+          },
+          "mainExample": "The dukedom controlled trade routes along the northern coast.",
+          "example_ko": "공작령은 북부 해안 무역로를 통제했다.",
+          "synonyms": [
+            {
+              "en": "duchy",
+              "ko": "공작령"
+            },
+            {
+              "en": "territory",
+              "ko": "영토"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "republic",
+              "ko": "공화국"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ controlled trade routes along the northern coast.",
+            "blank_form": "dukedom",
+            "example_ko": "공작령은 북부 해안 무역로를 통제했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dukedom",
+              "past": "dukedom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "chiefdom",
+            "ko": "족장 정치",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "chief(족장) + dom(영역) = 족장 정치",
+            "parts": [
+              {
+                "form": "chief",
+                "role": "root",
+                "meaning_ko": "족장"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·신분"
+              }
+            ]
+          },
+          "mainExample": "The chiefdom governed several villages before national unification.",
+          "example_ko": "족장 정치는 국가 통일 전에 여러 마을을 다스렸다.",
+          "synonyms": [
+            {
+              "en": "tribe",
+              "ko": "부족"
+            },
+            {
+              "en": "clan",
+              "ko": "씨족"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "nation",
+              "ko": "국가"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ governed several villages before national unification.",
+            "blank_form": "chiefdom",
+            "example_ko": "족장 정치는 국가 통일 전에 여러 마을을 다스렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "chiefdom",
+              "past": "chiefdom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "princedom",
+            "ko": "왕자령",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "prince(왕자) + dom(영역) = 왕자령",
+            "parts": [
+              {
+                "form": "prince",
+                "role": "root",
+                "meaning_ko": "왕자"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·신분"
+              }
+            ]
+          },
+          "mainExample": "The princedom lasted until the kingdom united the region.",
+          "example_ko": "왕자령은 왕국이 그 지역을 통일할 때까지 지속되었다.",
+          "synonyms": [
+            {
+              "en": "principality",
+              "ko": "왕자령"
+            },
+            {
+              "en": "realm",
+              "ko": "영역"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "republic",
+              "ko": "공화국"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ lasted until the kingdom united the region.",
+            "blank_form": "princedom",
+            "example_ko": "왕자령은 왕국이 그 지역을 통일할 때까지 지속되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "princedom",
+              "past": "princedom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "earldom",
+            "ko": "백작령",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "earl(백작) + dom(영역) = 백작령",
+            "parts": [
+              {
+                "form": "earl",
+                "role": "root",
+                "meaning_ko": "백작"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·신분"
+              }
+            ]
+          },
+          "mainExample": "The earldom collected taxes from farms across the valley.",
+          "example_ko": "백작령은 계곡 전역의 농장에서 세금을 거두었다.",
+          "synonyms": [
+            {
+              "en": "county",
+              "ko": "백작령"
+            },
+            {
+              "en": "shire",
+              "ko": "주"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "republic",
+              "ko": "공화국"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ collected taxes from farms across the valley.",
+            "blank_form": "earldom",
+            "example_ko": "백작령은 계곡 전역의 농장에서 세금을 거두었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "earldom",
+              "past": "earldom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "popedom",
+            "ko": "교황권",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "pope(교황) + dom(신분) = 교황권",
+            "parts": [
+              {
+                "form": "pope",
+                "role": "root",
+                "meaning_ko": "교황"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "신분·영역"
+              }
+            ]
+          },
+          "mainExample": "Medieval writers described the popedom as a spiritual authority.",
+          "example_ko": "중세 작가들은 교황권을 영적 권위로 묘사했다.",
+          "synonyms": [
+            {
+              "en": "papacy",
+              "ko": "교황직"
+            },
+            {
+              "en": "clergy",
+              "ko": "성직"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "laity",
+              "ko": "평신도"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Medieval writers described the _____ as a spiritual authority.",
+            "blank_form": "popedom",
+            "example_ko": "중세 작가들은 교황권을 영적 권위로 묘사했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "popedom",
+              "past": "popedom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Christendom",
+            "ko": "기독교 세계",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "Christ(그리스도) + dom(영역) = 기독교 세계",
+            "parts": [
+              {
+                "form": "Christ",
+                "role": "root",
+                "meaning_ko": "그리스도"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·집단"
+              }
+            ]
+          },
+          "mainExample": "Maps showed Christendom expanding through trade and learning.",
+          "example_ko": "지도는 무역과 학문을 통해 기독교 세계가 확장되는 모습을 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "Christianity",
+              "ko": "기독교"
+            },
+            {
+              "en": "church",
+              "ko": "교회"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "paganism",
+              "ko": "이교"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Maps showed _____ expanding through trade and learning.",
+            "blank_form": "Christendom",
+            "example_ko": "지도는 무역과 학문을 통해 기독교 세계가 확장되는 모습을 보여 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Christendom",
+              "past": "Christendom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fiefdom",
+            "ko": "봉토 영지",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "fief(봉토) + dom(영역) = 봉토 영지",
+            "parts": [
+              {
+                "form": "fief",
+                "role": "root",
+                "meaning_ko": "봉토"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·신분"
+              }
+            ]
+          },
+          "mainExample": "The lord ruled his fiefdom from a stone castle on the hill.",
+          "example_ko": "영주는 언덕 위 돌 성에서 자신의 봉토 영지를 다스렸다.",
+          "synonyms": [
+            {
+              "en": "estate",
+              "ko": "영지"
+            },
+            {
+              "en": "domain",
+              "ko": "영역"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "republic",
+              "ko": "공화국"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The lord ruled his _____ from a stone castle on the hill.",
+            "blank_form": "fiefdom",
+            "example_ko": "영주는 언덕 위 돌 성에서 자신의 봉토 영지를 다스렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fiefdom",
+              "past": "fiefdom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "queendom",
+            "ko": "여왕국",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "queen(여왕) + dom(영역) = 여왕국",
+            "parts": [
+              {
+                "form": "queen",
+                "role": "root",
+                "meaning_ko": "여왕"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·신분"
+              }
+            ]
+          },
+          "mainExample": "The story imagines a peaceful queendom led by a wise ruler.",
+          "example_ko": "그 이야기는 현명한 통치자가 이끄는 평화로운 여왕국을 상상한다.",
+          "synonyms": [
+            {
+              "en": "kingdom",
+              "ko": "왕국"
+            },
+            {
+              "en": "realm",
+              "ko": "영역"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "patriarchy",
+              "ko": "가부장제"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The story imagines a peaceful _____ led by a wise ruler.",
+            "blank_form": "queendom",
+            "example_ko": "그 이야기는 현명한 통치자가 이끄는 평화로운 여왕국을 상상한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "queendom",
+              "past": "queendom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tsardom",
+            "ko": "차르 정권",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "tsar(차르) + dom(영역) = 차르 정권",
+            "parts": [
+              {
+                "form": "tsar",
+                "role": "root",
+                "meaning_ko": "차르"
+              },
+              {
+                "form": "dom",
+                "role": "suffix",
+                "meaning_ko": "영역·신분"
+              }
+            ]
+          },
+          "mainExample": "Textbooks explain how the tsardom changed Russian society over centuries.",
+          "example_ko": "교과서는 차르 정권이 수세기에 걸쳐 러시아 사회를 어떻게 바꾸었는지 설명한다.",
+          "synonyms": [
+            {
+              "en": "empire",
+              "ko": "제국"
+            },
+            {
+              "en": "monarchy",
+              "ko": "군주국"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "republic",
+              "ko": "공화국"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Textbooks explain how the _____ changed Russian society over centuries.",
+            "blank_form": "tsardom",
+            "example_ko": "교과서는 차르 정권이 수세기에 걸쳐 러시아 사회를 어떻게 바꾸었는지 설명한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "tsardom",
+              "past": "tsardom"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

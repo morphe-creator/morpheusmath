@@ -15,19 +15,26 @@ class WordDistractorGenerator {
   }
 
   List<String> englishChoices(String correct) {
-    return _buildChoices(correct, _corruptEnglish);
+    return _buildChoices(
+      correct,
+      _corruptEnglish,
+      isAcceptable: (c, cand) => !_isOnlyFirstLetterCapitalizedDistractor(c, cand),
+    );
   }
 
   List<String> _buildChoices(
     String correct,
-    String Function(String) corrupt,
-  ) {
+    String Function(String) corrupt, {
+    bool Function(String correct, String candidate)? isAcceptable,
+  }) {
     final out = <String>{correct};
     var attempts = 0;
     while (out.length < 5 && attempts < 80) {
       attempts++;
       final candidate = corrupt(correct);
-      if (candidate != correct && candidate.trim().isNotEmpty) {
+      if (candidate != correct &&
+          candidate.trim().isNotEmpty &&
+          (isAcceptable == null || isAcceptable(correct, candidate))) {
         out.add(candidate);
       }
     }
@@ -103,11 +110,31 @@ class WordDistractorGenerator {
       chars.removeAt(letterIdx[_random.nextInt(letterIdx.length)]);
       return chars.join();
     }
-    final i = letterIdx[_random.nextInt(letterIdx.length)];
+    var i = letterIdx[_random.nextInt(letterIdx.length)];
+    // 전부 소문자인 정답에서 첫 글자만 대문자로 바꾸면 오해 유발 → 다른 위치 우선
+    if (i == 0 && text == text.toLowerCase() && letterIdx.length > 1) {
+      final nonFirst = letterIdx.where((idx) => idx != 0).toList();
+      if (nonFirst.isNotEmpty) {
+        i = nonFirst[_random.nextInt(nonFirst.length)];
+      }
+    }
     chars[i] = chars[i] == chars[i].toUpperCase()
         ? chars[i].toLowerCase()
         : chars[i].toUpperCase();
     return chars.join();
+  }
+
+  /// 정답이 모두 소문자일 때, 첫 글자만 대문자로 바꾼 보기(예: teacher → Teacher)
+  bool _isOnlyFirstLetterCapitalizedDistractor(
+    String correct,
+    String candidate,
+  ) {
+    if (correct.isEmpty || candidate.length != correct.length) return false;
+    if (correct != correct.toLowerCase()) return false;
+    final first = candidate[0];
+    if (first.toUpperCase() != first) return false;
+    if (first.toLowerCase() != correct[0]) return false;
+    return candidate.substring(1) == correct.substring(1);
   }
 
   String _swapChars(String text) {

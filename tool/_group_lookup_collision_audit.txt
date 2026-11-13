@@ -1,0 +1,97 @@
+=== 그룹 조회 충돌 감사 ===
+essential-shadowed (comfort 유형): 81
+전역 essential 중복 테마: 9
+
+-- essential-shadowed --
+  - [-ance/-ence 접미어] absence — essential 그룹보다 앞선 attendance 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ary/-ory 접미어] secondary — essential 그룹보다 앞선 primary 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [de- 접두어] decline — essential 그룹보다 앞선 develop 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [dis- 접두어] discourage — essential 그룹보다 앞선 disappoint 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ee 접미어] attendee — essential 그룹보다 앞선 absentee 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-en 접미어 (동사)] strengthen — essential 그룹보다 앞선 deepen 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-en 접미어 (동사)] darken — essential 그룹보다 앞선 brighten 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-en 접미어 (동사)] lighten — essential 그룹보다 앞선 brighten 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-en 접미어 (동사)] tighten — essential 그룹보다 앞선 loosen 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-en 접미어 (동사)] weaken — essential 그룹보다 앞선 strengthen 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-en 접미어 (동사)] broaden — essential 그룹보다 앞선 widen 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-en 접미어 (동사)] lengthen — essential 그룹보다 앞선 shorten 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-er / -or 접미어] spectator — essential 그룹보다 앞선 player 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-er / -or 접미어] performer — essential 그룹보다 앞선 singer 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [ex- 접두어] exception — essential 그룹보다 앞선 example 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-hood 접미어] adulthood — essential 그룹보다 앞선 childhood 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-hood 접미어] parenthood — essential 그룹보다 앞선 motherhood 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-hood 접미어] manhood — essential 그룹보다 앞선 boyhood 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-hood 접미어] womanhood — essential 그룹보다 앞선 girlhood 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [in- 접두어 (부정)] inaccurate — essential 그룹보다 앞선 incorrect 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ist 접미어] idealist — essential 그룹보다 앞선 realist 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ive 접미어] inclusive — essential 그룹보다 앞선 exclusive 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ize/-ise 접미어] recognize — essential 그룹보다 앞선 realize 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-less 접미어] reckless — essential 그룹보다 앞선 careless 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ly 접미어] slowly — essential 그룹보다 앞선 quickly 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ly 접미어] gradually — essential 그룹보다 앞선 slowly 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ment 접미어] accomplishment — essential 그룹보다 앞선 achievement 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [micro- 접두어] microbe — essential 그룹보다 앞선 microorganism 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ness 접미어] sadness — essential 그룹보다 앞선 happiness 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [re- 접두어] respond — essential 그룹보다 앞선 react 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [re- 접두어] recycle — essential 그룹보다 앞선 reuse 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ship 접미어] fellowship — essential 그룹보다 앞선 scholarship 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ship 접미어] companionship — essential 그룹보다 앞선 friendship 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [un- 접두어] unload — essential 그룹보다 앞선 unpack 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [un- 접두어] uncover — essential 그룹보다 앞선 unwrap 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ward 접미어] backward — essential 그룹보다 앞선 forward 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ward 접미어] downward — essential 그룹보다 앞선 upward 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ward 접미어] onward — essential 그룹보다 앞선 forward 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [-ward 접미어] inward — essential 그룹보다 앞선 outward 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ward 접미어] westward — essential 그룹보다 앞선 eastward 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ward 접미어] southward — essential 그룹보다 앞선 northward 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [-ward 접미어] windward — essential 그룹보다 앞선 leeward 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] comfort — middle_prefix_com vs middle_emotion_verbs
+  - [감정동사] comfort — essential 그룹보다 앞선 frighten 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정동사] fascinate — essential 그룹보다 앞선 interest 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [감정동사] disgust — essential 그룹보다 앞선 fascinate 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정동사] annoy — essential 그룹보다 앞선 comfort 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정동사] surprise — essential 그룹보다 앞선 shock 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [감정동사] amaze — essential 그룹보다 앞선 surprise 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [감정동사] astonish — essential 그룹보다 앞선 surprise 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] disappoint — middle_prefix_dis vs middle_emotion_verbs
+  - [감정동사] disappoint — essential 그룹보다 앞선 amaze 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정동사] satisfy — essential 그룹보다 앞선 annoy 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정동사] upset — essential 그룹보다 앞선 comfort 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] encourage — middle_prefix_en vs middle_emotion_verbs
+  - [감정동사] encourage — essential 그룹보다 앞선 upset 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] discourage — middle_prefix_dis vs middle_emotion_verbs
+  - [감정동사] discourage — essential 그룹보다 앞선 disappoint 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [감정동사] worry — essential 그룹보다 앞선 comfort 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정동사] please — essential 그룹보다 앞선 disgust 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정동사] delight — essential 그룹보다 앞선 disgust 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] excite — middle_prefix_ex vs middle_emotion_verbs
+  - [감정동사] excite — essential 그룹보다 앞선 interest 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [감정동사] tire — essential 그룹보다 앞선 interest 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정동사] bore — essential 그룹보다 앞선 interest 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정형용사] sad — essential 그룹보다 앞선 happy 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정형용사] bored — essential 그룹보다 앞선 excited 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정형용사] tired — essential 그룹보다 앞선 excited 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정형용사] brave — essential 그룹보다 앞선 afraid 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] nervous — middle_suffix_ous vs middle_emotion_adjectives
+  - [감정형용사] calm — essential 그룹보다 앞선 angry 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정형용사] worried — essential 그룹보다 앞선 nervous 그룹 유의어에 먼저 등장 (comfort 유형)
+  - [감정형용사] embarrassed — essential 그룹보다 앞선 proud 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] grateful — middle_suffix_ful vs middle_emotion_adjectives
+  - [감정형용사] grateful — essential 그룹보다 앞선 jealous 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] curious — middle_suffix_ous vs middle_emotion_adjectives
+  - [감정형용사] interested — essential 그룹보다 앞선 bored 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정형용사] miserable — essential 그룹보다 앞선 happy 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [감정형용사] relieved — essential 그룹보다 앞선 worried 그룹 반의어에 먼저 등장 (comfort 유형)
+  - [전역 essential 중복] confident — middle_prefix_con vs middle_emotion_adjectives
+  - [감정형용사] confident — essential 그룹보다 앞선 afraid 그룹 반의어에 먼저 등장 (comfort 유형)
+
+-- 전역 essential 중복 (테마별 groupFor 사용 권장) --
+  - comfort: middle_prefix_com, middle_emotion_verbs
+  - confident: middle_prefix_con, middle_emotion_adjectives
+  - disappoint: middle_prefix_dis, middle_emotion_verbs
+  - discourage: middle_prefix_dis, middle_emotion_verbs
+  - encourage: middle_prefix_en, middle_emotion_verbs
+  - excite: middle_prefix_ex, middle_emotion_verbs
+  - grateful: middle_suffix_ful, middle_emotion_adjectives
+  - nervous: middle_suffix_ous, middle_emotion_adjectives
+  - curious: middle_suffix_ous, middle_emotion_adjectives

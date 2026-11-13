@@ -2,7 +2,7 @@
 
 앱 패키지: `com.morpheus_academy.app`  
 앱 표기명: 모패스쿨 / Morpheschool  
-버전 참고: `pubspec.yaml` · `AppLaunchConfig` (`0.1.4+23`)
+버전 참고: `pubspec.yaml` · `AppLaunchConfig` (`0.1.4+27`)
 
 > 아래는 **현재 코드·매니페스트 기준** 작성용 초안입니다. Console에 넣을 때 실제 출시 빌드와 한 번 더 대조하세요.
 

@@ -1,0 +1,180 @@
+{
+ "figureId": "FG-IEVO-02",
+ "canvas": [
+  1600,
+  780
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "내용",
+   "x": 0.0781,
+   "y": 0.1718,
+   "size": 0.04103,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항생제 상황",
+   "x": 0.1094,
+   "y": 0.5821,
+   "size": 0.04103,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변이",
+   "x": 0.1109,
+   "y": 0.091,
+   "size": 0.04359,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체마다 형질이\n조금씩 다름",
+   "x": 0.1109,
+   "y": 0.3763,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항생제에\n견디는 정도가\n다른 세균이\n섞여 있음",
+   "x": 0.1109,
+   "y": 0.7865,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과잉 생산·경쟁",
+   "x": 0.3053,
+   "y": 0.091,
+   "size": 0.04359,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "살 수 있는 수보다\n많이 태어나\n경쟁함",
+   "x": 0.3053,
+   "y": 0.3763,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세균이\n빠르게 불어남",
+   "x": 0.3053,
+   "y": 0.7865,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "선택",
+   "x": 0.4997,
+   "y": 0.091,
+   "size": 0.04359,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환경에 알맞은\n개체가 더 많이\n살아남아 번식함",
+   "x": 0.4997,
+   "y": 0.3763,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "견디는 세균만\n살아남음",
+   "x": 0.4997,
+   "y": 0.7865,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유전",
+   "x": 0.6941,
+   "y": 0.091,
+   "size": 0.04359,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "살아남은 개체의\n형질이 자손에게\n전해짐",
+   "x": 0.6941,
+   "y": 0.3763,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "내성이\n후손에게 전해짐",
+   "x": 0.6941,
+   "y": 0.7865,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "집단의 변화",
+   "x": 0.8884,
+   "y": 0.091,
+   "size": 0.04359,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세대가 지나며\n유리한 형질의\n비율이 늘어남",
+   "x": 0.8884,
+   "y": 0.3763,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "내성 세균의\n비율이 높아짐",
+   "x": 0.8884,
+   "y": 0.7865,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

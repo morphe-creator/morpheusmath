@@ -1,0 +1,240 @@
+{
+ "figureId": "FG-IENR-05",
+ "canvas": [
+  1600,
+  990
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "고온 고압 증기",
+   "x": 0.1219,
+   "y": 0.0879,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "떨어지는 물",
+   "x": 0.1219,
+   "y": 0.2394,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바람",
+   "x": 0.1219,
+   "y": 0.3909,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "터빈",
+   "x": 0.35,
+   "y": 0.4111,
+   "size": 0.03232,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발전기",
+   "x": 0.7125,
+   "y": 0.4616,
+   "size": 0.03232,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자석",
+   "x": 0.5969,
+   "y": 0.1687,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "코일",
+   "x": 0.7688,
+   "y": 0.1687,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전류",
+   "x": 0.9187,
+   "y": 0.3606,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발전 방식",
+   "x": 0.1559,
+   "y": 0.6311,
+   "size": 0.03232,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "터빈을 돌리는 것",
+   "x": 0.4666,
+   "y": 0.6311,
+   "size": 0.03232,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음 쓰는 에너지",
+   "x": 0.8106,
+   "y": 0.6311,
+   "size": 0.03232,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화력 발전",
+   "x": 0.1559,
+   "y": 0.7075,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고온 고압 증기",
+   "x": 0.4666,
+   "y": 0.7075,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화석 연료의 화학 에너지",
+   "x": 0.8106,
+   "y": 0.7075,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원자력 발전",
+   "x": 0.1559,
+   "y": 0.7838,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고온 고압 증기",
+   "x": 0.4666,
+   "y": 0.7838,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우라늄의 핵에너지",
+   "x": 0.8106,
+   "y": 0.7838,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수력 발전",
+   "x": 0.1559,
+   "y": 0.8602,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "떨어지는 물",
+   "x": 0.4666,
+   "y": 0.8602,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 위치 에너지",
+   "x": 0.8106,
+   "y": 0.8602,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍력 발전",
+   "x": 0.1559,
+   "y": 0.9366,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바람",
+   "x": 0.4666,
+   "y": 0.9366,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공기의 운동 에너지",
+   "x": 0.8106,
+   "y": 0.9366,
+   "size": 0.03232,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

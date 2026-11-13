@@ -1,0 +1,868 @@
+{
+  "id": "E-GR-B-02-T",
+  "familyId": "E-GR-B-02",
+  "titleKo": "08 1형식",
+  "subtitleKo": "주어와 동사만으로 완성되는 핵심문장",
+  "goalKo": "1형식의 핵심 구조가 주어(S) + 동사(V)임을 이해합니다. 동사 뒤에 목적어나 보어가 없어도 핵심문장이 완성되는 모습을 익힙니다. 장소·시간·방법 같은 수식어구가 붙어도 핵심 형식은 그대로임을 구분합니다. 1형식으로 자주 쓰이는 동사를 뜻의 무리로 가볍게 익힙니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 가장 작은 핵심문장",
+      "paragraphs": [
+        "앞에서 핵심문장은 “그 문장에서 동사가 요구하는 필수 자리가 모두 채워진 문장”이라고 배웠습니다. 1형식은 그중 가장 단순한 모습입니다.",
+        "<<Birds fly.>>  →  새들이 난다.",
+        "누가?  <<Birds>> / 무엇을 하는가?  <<fly>>",
+        "여기까지 말하고 끝내도 문장이 자연스럽습니다. <<fly>>는 이 문장에서 뒤에 목적어나 보어를 반드시 요구하지 않습니다.",
+        "이 단원의 약속  S+V를 외우는 것보다 “동사가 더 이상 필수 자리를 요구하지 않아 핵심문장이 완성되는가?”를 먼저 느낍니다. 동사 목록은 마지막에 한 번만 정리하고, 문제에서는 짧은 문장을 반복해서 읽습니다.",
+        "한 줄 정리  1형식 = 주어(S) + 동사(V)만으로 핵심문장이 완성되는 구조."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b02-a1",
+          "prompt": "1형식의 핵심 구조로 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "S + V",
+            "S + V + O",
+            "S + V + C",
+            "S + V + O + C"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  S + V",
+          "explanation": "1형식은 주어와 동사만으로 핵심문장이 완성됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. “뒤에 더 필요한가?”를 느껴 보기",
+      "paragraphs": [
+        "형식 이름을 먼저 외우기보다 두 문장을 비교해 봅니다.",
+        "<<The baby cried.>>  →  아기가 울었다.\n↳ <<cried>> 뒤에 반드시 “무엇을?”이 없어도 문장이 끝납니다. → S + V로 완성",
+        "<<I like ...>>  →  나는 좋아한다 ...\n↳ 무엇을 좋아하는지 더 필요합니다. → <<I like music.>>처럼 대상이 있어야 자연스럽습니다.",
+        "지금은 첫 번째 그림만 익힙니다. 동사 뒤에 필수적인 대상이나 설명이 더 필요하지 않으면 1형식의 핵심문장이 될 수 있습니다.",
+        "한 줄 정리  1형식에서는 동사가 목적어나 보어를 더 요구하지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b02-a2",
+          "prompt": "Birds fly.가 핵심문장으로 완성되는 이유는?",
+          "sentence": "Birds fly.",
+          "options": [
+            "fly 뒤에 목적어가 반드시 더 있어야 문장이 완성돼서",
+            "fly가 이 문장에서 목적어나 보어를 더 요구하지 않아서",
+            "Birds가 복수 명사라서 그 사실만으로 문장이 완성돼서",
+            "문장 자체가 짧기만 하면 핵심문장으로 완성돼서"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  fly가 이 문장에서 목적어나 보어를 더 요구하지 않아서",
+          "explanation": "fly는 이 문장에서 목적어나 보어를 더 요구하지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-a5",
+          "prompt": "다음 중 1형식의 핵심문장으로 가장 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "I like music.",
+            "She is happy.",
+            "The baby cried.",
+            "He gave me a book."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  The baby cried.",
+          "explanation": "cried는 목적어 없이도 이 문장에서 핵심 의미가 완성됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 자동사라는 이름",
+      "paragraphs": [
+        "<<fly>>, <<cry>>, <<arrive>>, <<sleep>>처럼 목적어 없이도 사용할 수 있는 동사 또는 그런 쓰임을 자동사라고 합니다.",
+        "<<Birds fly.>>  /  <<The baby cried.>>  /  <<We arrived.>>",
+        "학교 문법에서는 1형식에 쓰이는 자동사를 “완전자동사”라고 부르기도 합니다. 지금은 이 이름을 외우기보다 “목적어 없이도 핵심문장이 완성된다”는 감각을 먼저 익히면 됩니다.",
+        "용어보다 먼저  자동사 = 목적어 없이도 사용할 수 있는 동사 또는 그런 쓰임. 자세한 동사 분류는 단원 마지막에서 가볍게 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 문장이 길어져도 핵심은 그대로",
+      "paragraphs": [
+        "앞 단원에서 전치사구를 배웠습니다. 1형식 문장에도 시간·장소 같은 수식어구가 자연스럽게 붙습니다.",
+        "<<We arrived.>>  →  We + arrived → S + V",
+        "<<We arrived at noon.>>  →  핵심은 <<We arrived>> / <<at noon>> = 언제?",
+        "<<We arrived at the station.>>  →  핵심은 <<We arrived>> / <<at the station>> = 어디에?",
+        "<<at noon>>, <<at the station>>을 붙였다고 새로운 형식이 생기는 것은 아닙니다. 핵심문장은 이미 <<We arrived>>에서 완성되었습니다.",
+        "한 줄 정리  수식어구가 붙어 문장이 길어져도 S + V라는 핵심 구조는 바뀌지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b02-a3",
+          "prompt": "We arrived at noon.에서 핵심문장은?",
+          "sentence": "We arrived at noon.",
+          "options": [
+            "at noon",
+            "arrived at",
+            "noon",
+            "We arrived"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  We arrived",
+          "explanation": "at noon은 “언제?”를 더하는 수식어구입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-a4",
+          "prompt": "We arrived at noon.에서 at noon의 역할은?",
+          "sentence": "We arrived at noon.",
+          "options": [
+            "시간 수식어",
+            "목적어",
+            "주격보어",
+            "주어"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  시간 수식어",
+          "explanation": "핵심은 We arrived이고 at noon이 시간을 덧붙입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 장소·시간·방법을 붙여 보기",
+      "paragraphs": [
+        "핵심문장 <<She laughed.>>에 장면을 하나씩 붙여 봅니다.",
+        "방법  <<She laughed loudly.>>  →  <<loudly>> = 어떻게?",
+        "장소  <<She laughed in the kitchen.>>  →  <<in the kitchen>> = 어디서?",
+        "시간  <<She laughed after dinner.>>  →  <<after dinner>> = 언제?",
+        "<<She laughed loudly in the kitchen after dinner.>>처럼 문장이 길어져도, 수식어를 잠시 걷어내면 핵심은 <<She laughed>>입니다.",
+        "읽는 습관  문장이 길어지면 먼저 시간·장소·방법 같은 수식어구를 잠시 걷어내고, 동사가 요구하는 핵심 자리를 찾습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b02-a7",
+          "prompt": "She laughed loudly in the kitchen.에서 수식어를 걷어낸 핵심은?",
+          "sentence": "She laughed loudly in the kitchen.",
+          "options": [
+            "loudly",
+            "She laughed",
+            "in the kitchen",
+            "laughed in"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  She laughed",
+          "explanation": "loudly와 in the kitchen은 방법·장소를 더하는 말입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 1형식은 “사람이 하는 행동”만 있는 것이 아니다",
+      "paragraphs": [
+        "1형식을 “주어가 행동하는 문장”으로만 외우면 범위가 너무 좁아집니다. 목적어나 보어 없이 사건·변화·자연현상이 일어나는 문장도 1형식이 될 수 있습니다.",
+        "<<An accident happened.>>  →  사고가 일어났다. → 어떤 일이 발생함",
+        "<<The sun appeared.>>  →  해가 나타났다. → 나타남",
+        "<<It rained.>>  →  비가 왔다. → 자연현상",
+        "즉 1형식의 핵심은 “주어가 무엇을 한다”보다 더 넓게, S + V만으로 필요한 핵심 내용이 완성되는지 보는 것입니다.",
+        "한 줄 정리  1형식은 움직임·반응뿐 아니라 발생·나타남·자연현상도 S + V만으로 완성될 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b02-a6",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "1형식은 사람이 행동하는 문장만을 말한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "1형식에는 행동뿐 아니라 사건의 발생, 나타남, 자연현상도 포함될 수 있습니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "7. 1형식 읽는 순서 · 세 단계만",
+      "paragraphs": [
+        "예문  <<The children played outside.>>",
+        "1단계  동사는 무엇인가?  →  <<played>>",
+        "2단계  동사가 목적어나 보어를 더 요구하는가?  →  <<The children played.>>만으로 핵심문장 완성",
+        "3단계  남은 말은 추가 정보인가?  →  <<outside>> = 어디서? → 수식어",
+        "한 줄 정리  동사를 찾습니다 → 필수 자리가 더 필요한지 봅니다 → 남은 수식어를 구분합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 마지막 정리 · 1형식으로 자주 쓰이는 동사",
+      "paragraphs": [
+        "아래 표는 외우기 위한 목록이라기보다, 1형식에서 자주 만나는 동사의 뜻을 눈에 익히기 위한 지도입니다. 지금은 “이런 동사들이 S + V로 자주 쓰이는구나” 정도로 기억하면 충분합니다.",
+        "이동·도착  go, come, arrive, run, walk, swim  ·  예: arrive / run",
+        "몸의 반응·소리  smile, laugh, cry, sleep, cough, bark  ·  예: smile / bark",
+        "발생·나타남·사라짐  happen, appear, disappear  ·  예: happen / appear",
+        "자연현상  rain, snow  ·  예: rain / snow",
+        "다음에 확장할 내용  지금은 대표적인 1형식 쓰임으로 기억하고, 여러 형식으로 쓰이는 동사는 1~5형식을 모두 배운 뒤 별도 단원에서 비교합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b02-b1",
+          "prompt": "The dog barked loudly.에서 핵심문장은?",
+          "sentence": "The dog barked loudly.",
+          "options": [
+            "loudly",
+            "barked loudly",
+            "The dog barked",
+            "The dog"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  The dog barked",
+          "explanation": "loudly는 “어떻게?”를 더하는 수식어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b2",
+          "prompt": "We swam at the beach.에서 at the beach는?",
+          "sentence": "We swam at the beach.",
+          "options": [
+            "목적어",
+            "주격보어",
+            "동사",
+            "장소 수식어구"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  장소 수식어구",
+          "explanation": "We swam이 핵심이고 at the beach가 장소를 더합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b3",
+          "prompt": "다음 중 S + V만으로 핵심문장이 완성되는 것은?",
+          "sentence": "",
+          "options": [
+            "The children slept.",
+            "I opened the box.",
+            "She became tired.",
+            "He gave me water."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  The children slept.",
+          "explanation": "slept는 목적어나 보어 없이 핵심문장이 완성됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b4",
+          "prompt": "An accident happened yesterday.에서 yesterday를 빼면 핵심문장이 완성되는가?",
+          "sentence": "An accident happened yesterday.",
+          "options": [
+            "완성된다",
+            "완성되지 않는다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  완성된다",
+          "explanation": "An accident happened.만으로도 핵심문장이 완성됩니다. yesterday는 시간을 더합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b5",
+          "prompt": "다음 중 자동사적으로 쓰인 동사를 고르세요.",
+          "sentence": "",
+          "options": [
+            "liked - I liked music.",
+            "arrived - We arrived.",
+            "made - She made a cake.",
+            "gave - He gave me a book."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  arrived - We arrived.",
+          "explanation": "We arrived.에서 arrive는 목적어 없이 쓰였습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b6",
+          "prompt": "It rained in the morning.의 핵심 구조는?",
+          "sentence": "It rained in the morning.",
+          "options": [
+            "rained + in",
+            "in + the morning",
+            "It + rained",
+            "It + morning"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  It + rained",
+          "explanation": "in the morning은 시간을 더하는 전치사구입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b7",
+          "prompt": "She smiled after class.에서 after class는 무엇을 더하는가?",
+          "sentence": "She smiled after class.",
+          "options": [
+            "목적 대상",
+            "주어 설명",
+            "목적어 설명",
+            "시간"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  시간",
+          "explanation": "after class는 “언제?”를 더합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b8",
+          "prompt": "다음 중 수식어가 붙어 있지만 핵심은 1형식인 문장은?",
+          "sentence": "",
+          "options": [
+            "They ran in the park.",
+            "I need a pen.",
+            "She is a student.",
+            "They made me happy."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  They ran in the park.",
+          "explanation": "핵심은 They ran이고 in the park가 장소를 더합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b9",
+          "prompt": "The students arrived at school early.에서 핵심문장은?",
+          "sentence": "The students arrived at school early.",
+          "options": [
+            "at school",
+            "The students arrived",
+            "early",
+            "at school early"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  The students arrived",
+          "explanation": "at school과 early를 걷어내면 S + V 핵심이 남습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b02-b10",
+          "prompt": "1형식을 판단할 때 가장 중요한 질문은?",
+          "sentence": "",
+          "options": [
+            "이 문장은 단어가 몇 개인가?",
+            "이 문장에 전치사가 있나?",
+            "동사 뒤에 필수 자리가 더 있나?",
+            "이 문장의 주어가 사람인가?"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  동사 뒤에 필수 자리가 더 있나?",
+          "explanation": "형식은 문장 길이가 아니라 동사가 요구하는 필수 자리를 보고 판단합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "1형식",
+      "definition": "주어(S)와 동사(V)만으로 핵심문장이 완성되는 형식입니다."
+    },
+    {
+      "term": "자동사",
+      "definition": "목적어 없이도 사용할 수 있는 동사 또는 그런 쓰임입니다."
+    },
+    {
+      "term": "목적어",
+      "definition": "동사가 필요로 하는 대상. 자세한 내용은 3형식에서 배웁니다."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심문장에 시간·장소·방법 등의 추가 정보를 더하는 말입니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b02-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "새들이 하늘에서 난다.",
+      "correctWords": [
+        "Birds",
+        "fly",
+        "in",
+        "the",
+        "sky"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 Birds–fly입니다. in the sky는 어디서 나는지를 더하는 전치사구입니다. 장소는 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 정오에 도착했다.",
+      "correctWords": [
+        "We",
+        "arrived",
+        "at",
+        "noon"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–arrived입니다. at noon은 언제인지를 더하는 전치사구입니다. 시간은 장면이라 동사 뒤에 둡니다."
+    },
+    {
+      "id": "b02-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 공원에서 달렸다.",
+      "correctWords": [
+        "They",
+        "ran",
+        "in",
+        "the",
+        "park"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–ran입니다. in the park는 어디서 달렸는지를 더합니다. 수식어구는 핵심이 아닙니다."
+    },
+    {
+      "id": "b02-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "고양이들이 소파 위에서 잔다.",
+      "correctWords": [
+        "Cats",
+        "sleep",
+        "on",
+        "the",
+        "sofa"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 Cats–sleep입니다. on the sofa는 어디서 자는지를 더하는 전치사구입니다. 장소는 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 학교에서 공부한다.",
+      "correctWords": [
+        "I",
+        "study",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–study입니다. at school은 어디서 공부하는지를 더합니다. 전치사구는 장면을 보탭니다."
+    },
+    {
+      "id": "b02-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 수업 후에 미소 지었다.",
+      "correctWords": [
+        "She",
+        "smiled",
+        "after",
+        "class"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–smiled입니다. after class는 언제인지를 더하는 전치사구입니다. 시간은 핵심 뒤에 옵니다."
+    },
+    {
+      "id": "b02-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "개가 테이블 아래에서 잔다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "sleeps",
+        "under",
+        "the",
+        "table"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The dog–sleeps입니다. under the table은 어디서인지를 더합니다. 장소 전치사구는 동사 뒤에 둡니다."
+    },
+    {
+      "id": "b02-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 버스로 갔다.",
+      "correctWords": [
+        "We",
+        "went",
+        "by",
+        "bus"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–went입니다. by bus는 무엇으로 갔는지를 더하는 전치사구입니다. 수단도 장면이라 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 해변에서 수영했다.",
+      "correctWords": [
+        "They",
+        "swam",
+        "at",
+        "the",
+        "beach"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–swam입니다. at the beach는 어디서 수영했는지를 더합니다. 수식어구는 핵심이 아닙니다."
+    },
+    {
+      "id": "b02-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아기가 아침에 운다.",
+      "correctWords": [
+        "The",
+        "baby",
+        "cries",
+        "in",
+        "the",
+        "morning"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The baby–cries입니다. in the morning은 언제인지를 더하는 전치사구입니다. 시간은 동사 뒤에 둡니다."
+    },
+    {
+      "id": "b02-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 친구와 걸었다.",
+      "correctWords": [
+        "I",
+        "walked",
+        "with",
+        "my",
+        "friend"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–walked입니다. with my friend는 누구와인지를 더합니다. 함께하는 장면도 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비가 어제 왔다.",
+      "correctWords": [
+        "It",
+        "rained",
+        "yesterday"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 It–rained입니다. yesterday는 언제 왔는지를 더하는 말입니다. 시간을 빼도 S + V 핵심은 섭니다."
+    },
+    {
+      "id": "b02-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학생들이 도서관에서 공부한다.",
+      "correctWords": [
+        "The",
+        "students",
+        "study",
+        "in",
+        "the",
+        "library"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The students–study입니다. in the library는 어디서인지를 더하는 전치사구입니다. 장소는 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 저녁 후에 앉았다.",
+      "correctWords": [
+        "He",
+        "sat",
+        "after",
+        "dinner"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–sat입니다. after dinner는 언제인지를 더합니다. 전치사구는 장면을 보탭니다."
+    },
+    {
+      "id": "b02-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 공원으로 간다.",
+      "correctWords": [
+        "We",
+        "go",
+        "to",
+        "the",
+        "park"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–go입니다. to the park는 어디로 가는지를 더하는 전치사구입니다. 방향도 장면이라 동사 뒤에 둡니다."
+    },
+    {
+      "id": "b02-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 톰과 춤춘다.",
+      "correctWords": [
+        "She",
+        "dances",
+        "with",
+        "Tom"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–dances입니다. with Tom은 누구와인지를 더합니다. 함께하는 정보는 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아이들이 학교에서 논다.",
+      "correctWords": [
+        "The",
+        "children",
+        "play",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The children–play입니다. at school은 어디서 노는지를 더하는 전치사구입니다. 수식어구는 핵심이 아닙니다."
+    },
+    {
+      "id": "b02-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "사고가 학교에서 일어났다.",
+      "correctWords": [
+        "An",
+        "accident",
+        "happened",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 An accident–happened입니다. at school은 어디서 일어났는지를 더합니다. 발생 동사도 S + V만으로 핵심이 섭니다."
+    },
+    {
+      "id": "b02-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "해가 아침에 나타났다.",
+      "correctWords": [
+        "The",
+        "sun",
+        "appeared",
+        "in",
+        "the",
+        "morning"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The sun–appeared입니다. in the morning은 언제인지를 더하는 전치사구입니다. 시간은 장면이라 핵심 뒤에 옵니다."
+    },
+    {
+      "id": "b02-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 저녁 전에 기다렸다.",
+      "correctWords": [
+        "We",
+        "waited",
+        "before",
+        "dinner"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–waited입니다. before dinner는 언제인지를 더합니다. 전치사구는 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 방과 후에 달린다.",
+      "correctWords": [
+        "I",
+        "run",
+        "after",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–run입니다. after school은 언제인지를 더하는 전치사구입니다. 시간은 동사 뒤에 둡니다."
+    },
+    {
+      "id": "b02-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 친구와 왔다.",
+      "correctWords": [
+        "They",
+        "came",
+        "with",
+        "my",
+        "friend"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–came입니다. with my friend는 누구와인지를 더합니다. 함께하는 장면도 핵심이 아닙니다."
+    },
+    {
+      "id": "b02-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 해변에서 걸었다.",
+      "correctWords": [
+        "We",
+        "walked",
+        "at",
+        "the",
+        "beach"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–walked입니다. at the beach는 어디서 걸었는지를 더하는 전치사구입니다. 장소는 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아기가 저녁 후에 웃는다.",
+      "correctWords": [
+        "The",
+        "baby",
+        "laughs",
+        "after",
+        "dinner"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The baby–laughs입니다. after dinner는 언제인지를 더합니다. 시간은 장면이라 동사 뒤에 둡니다."
+    },
+    {
+      "id": "b02-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "새들이 공원에서 난다.",
+      "correctWords": [
+        "Birds",
+        "fly",
+        "in",
+        "the",
+        "park"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 Birds–fly입니다. in the park는 어디서 나는지를 더하는 전치사구입니다. 수식어구는 핵심이 아닙니다."
+    },
+    {
+      "id": "b02-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 정오에 온다.",
+      "correctWords": [
+        "He",
+        "comes",
+        "at",
+        "noon"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–comes입니다. at noon은 언제인지를 더합니다. 전치사구는 핵심 뒤에 붙습니다."
+    },
+    {
+      "id": "b02-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학생들이 수업 후에 온다.",
+      "correctWords": [
+        "The",
+        "students",
+        "come",
+        "after",
+        "class"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The students–come입니다. after class는 언제인지를 더하는 전치사구입니다. 시간은 동사 뒤에 둡니다."
+    },
+    {
+      "id": "b02-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 소파에서 기다렸다.",
+      "correctWords": [
+        "We",
+        "waited",
+        "on",
+        "the",
+        "sofa"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–waited입니다. on the sofa는 어디서 기다렸는지를 더합니다. 장소는 장면이라 핵심 뒤에 옵니다."
+    },
+    {
+      "id": "b02-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "개가 공원에서 짖는다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "barks",
+        "in",
+        "the",
+        "park"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The dog–barks입니다. in the park는 어디서 짖는지를 더하는 전치사구입니다. 수식어구는 핵심이 아닙니다."
+    },
+    {
+      "id": "b02-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 버스로 도착했다.",
+      "correctWords": [
+        "They",
+        "arrived",
+        "by",
+        "bus"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–arrived입니다. by bus는 무엇으로 도착했는지를 더합니다. 수단 전치사구도 핵심 뒤에 붙습니다."
+    }
+  ]
+}

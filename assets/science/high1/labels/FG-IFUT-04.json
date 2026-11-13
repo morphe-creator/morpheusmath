@@ -1,0 +1,190 @@
+{
+ "figureId": "FG-IFUT-04",
+ "canvas": [
+  1600,
+  886
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "교통 카드",
+   "x": 0.1187,
+   "y": 0.263,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "글",
+   "x": 0.3063,
+   "y": 0.263,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사진",
+   "x": 0.4938,
+   "y": 0.263,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소리",
+   "x": 0.6813,
+   "y": 0.263,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위치",
+   "x": 0.8688,
+   "y": 0.263,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빅데이터",
+   "x": 0.6469,
+   "y": 0.4628,
+   "size": 0.03837,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "특성",
+   "x": 0.1231,
+   "y": 0.6262,
+   "size": 0.03612,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜻",
+   "x": 0.4119,
+   "y": 0.6262,
+   "size": 0.03612,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.7887,
+   "y": 0.6262,
+   "size": 0.03612,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "많은 양",
+   "x": 0.1231,
+   "y": 0.7115,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료의 규모가 매우 크다",
+   "x": 0.4119,
+   "y": 0.7115,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "도시 전체 사람들의 교통 카드 이용 기록",
+   "x": 0.7887,
+   "y": 0.7115,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빠른 속도",
+   "x": 0.1231,
+   "y": 0.7968,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료가 계속 빠르게 만들어지고 처리된다",
+   "x": 0.4119,
+   "y": 0.7968,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "실시간 도로 교통 정보",
+   "x": 0.7887,
+   "y": 0.7968,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다양한 형태",
+   "x": 0.1231,
+   "y": 0.9056,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "숫자뿐 아니라 글, 사진, 소리, 위치 등이\n있다",
+   "x": 0.4119,
+   "y": 0.9056,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누리 소통망의 글과 사진",
+   "x": 0.7887,
+   "y": 0.9056,
+   "size": 0.03612,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

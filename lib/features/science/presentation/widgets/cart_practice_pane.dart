@@ -8,7 +8,7 @@ import 'package:morpheusmath/features/science/domain/science_models.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/correct_answer_circle_overlay.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_answer_tutor.dart';
 
-/// 예측 객관식 — 질문·보기는 왼쪽, 은설/흑설 해설은 오른쪽 말풍선.
+/// 예측 객관식 — 질문·보기는 왼쪽, 해설은 오른쪽.
 class CartPracticePane extends StatelessWidget {
   const CartPracticePane({
     super.key,

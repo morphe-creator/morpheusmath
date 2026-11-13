@@ -1,0 +1,420 @@
+{
+  "id": "E-GR-B-20B-T",
+  "familyId": "E-GR-B-20B",
+  "titleKo": "36 동명사2",
+  "subtitleKo": "명사 자리인데 동사의 성질이 남아 있습니다",
+  "goalKo": "동명사는 바깥에서 명사 자리이지만 안쪽에는 동사의 성질이 남아, 목적어·부사·전치사구를 데리고 올 수 있음을 이해합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "동명사가 바깥에서는 명사 자리에 들어가지만, 안쪽에는 동사의 성질이 남아 있음을 이해합니다.",
+        "원래 동사가 목적어를 요구하면 동명사 뒤에도 목적어가 올 수 있음을 이해합니다.",
+        "동명사 뒤에 부사와 전치사구가 붙어 행동의 방법·장소 같은 이미지를 더할 수 있음을 확인합니다.",
+        "동명사 덩어리 전체가 주어·목적어·보어 자리에 들어갈 수 있음을 익힙니다.",
+        "긴 동명사구도 ‘문장에서의 역할’과 ‘안쪽 동사 관계’를 나누어 읽습니다.",
+        "한 줄 정리 : 동명사는 바깥에서는 명사처럼 자리를 차지하지만, 안쪽에는 원래 동사의 목적어·수식 관계가 남아 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "동명사는 명사 자리에 들어가지만 완전히 평범한 명사로 바뀌는 것은 아닙니다. 안쪽에는 원래 동사의 성질이 남아 있어서 목적어를 데리고 오거나, 부사·전치사구의 설명을 받을 수 있습니다.",
+        "<<Reading books is fun.>>  →  책을 읽는 것은 재미있다. [Reading books] 전체는 주어지만, 안에서는 read → books 관계가 남아 있습니다.",
+        "<<Reading books quietly is relaxing.>>  →  조용히 책을 읽는 것은 마음을 편안하게 한다. quietly는 reading을 꾸밉니다.",
+        "한 줄 정리 : 바깥에서는 명사 자리, 안쪽에서는 동사 성질."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 목적어를 데리고 올 수 있습니다",
+      "paragraphs": [
+        "<<I read books.>>  →  나는 책을 읽는다. read는 books라는 대상을 가집니다.",
+        "<<Reading books is fun.>>  →  책을 읽는 것은 재미있다. read가 동명사가 되어도 books는 여전히 읽는 대상입니다.",
+        "<<Solving problems is interesting.>>  →  문제를 푸는 것은 흥미롭다. solve가 원래 문제를 대상으로 가지므로 solving problems가 자연스럽습니다.",
+        "즉 동명사로 바뀌었다고 해서 원래 동사가 요구하던 핵심 관계까지 사라지는 것은 아닙니다.",
+        "한 줄 정리 : 동명사는 명사 자리로 가도 원래 동사의 목적어 관계를 유지할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 부사와 전치사구도 함께 올 수 있습니다",
+      "paragraphs": [
+        "<<Reading slowly helps me understand.>>  →  천천히 읽는 것은 내가 이해하는 데 도움이 된다. slowly가 reading의 방법을 설명합니다.",
+        "<<Swimming in the river can be dangerous.>>  →  강에서 수영하는 것은 위험할 수 있다. in the river가 수영하는 장소 이미지를 더합니다.",
+        "<<Studying with friends is enjoyable.>>  →  친구들과 공부하는 것은 즐겁다. with friends가 누구와 공부하는지 더합니다.",
+        "동명사구가 길어져도 전체는 하나의 명사 자리로 움직일 수 있습니다.",
+        "한 줄 정리 : 동명사 안쪽에는 목적어·부사·전치사구가 붙어 작은 동사 구조를 만들 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 동명사 덩어리는 여러 명사 자리에 들어갑니다",
+      "paragraphs": [
+        "주어 자리: <<Reading English books is useful.>>  →  영어책을 읽는 것은 유용하다. [Reading English books] 전체가 주어입니다.",
+        "목적어 자리: <<I enjoy reading English books.>>  →  나는 영어책 읽는 것을 즐긴다. enjoy가 무엇을 즐기는지 묻고, [reading English books]가 목적어입니다.",
+        "보어 자리: <<My hobby is reading English books.>>  →  내 취미는 영어책 읽기이다. reading English books가 hobby가 무엇인지 설명합니다.",
+        "세 문장에서 안쪽 구조 read → English books는 그대로지만, 바깥에서 차지하는 자리가 달라집니다.",
+        "한 줄 정리 : 동명사구 전체는 명사 자리로 움직이고, 안쪽 동사 관계는 유지됩니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 바깥 구조와 안쪽 구조를 나누어 읽기",
+      "paragraphs": [
+        "<<I enjoy reading English books quietly.>>  →  나는 영어책을 조용히 읽는 것을 즐긴다.",
+        "바깥: I → enjoy → [reading English books quietly] / 안쪽: reading → books, quietly → reading",
+        "긴 문장을 볼 때는 동명사구 전체를 먼저 하나의 덩어리로 묶고, 그 안에서 동사가 무엇을 대상으로 가지는지 다시 확인합니다.",
+        "바깥 질문: 이 동명사구 전체가 주어인가, 목적어인가, 보어인가?",
+        "안쪽 질문: 원래 동사는 무엇을 요구하는가? 목적어·부사·전치사구가 붙었는가?",
+        "한 줄 정리 : 먼저 큰 자리, 그다음 동명사 안쪽의 작은 동사 구조를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 동사의 성질이 남아 있습니다",
+      "paragraphs": [
+        "안쪽 관계를 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b20b-a1",
+          "prompt": "books의 역할로 가장 알맞은 것은?",
+          "sentence": "Reading books is fun.",
+          "options": [
+            "reading의 대상",
+            "문장의 주어",
+            "전치사",
+            "조동사"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  reading의 대상",
+          "explanation": "동명사 안쪽에서 read → books 관계가 남습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b20b-a2",
+          "prompt": "in the river는?",
+          "sentence": "Swimming in the river can be dangerous.",
+          "options": [
+            "문장 전체의 주어 역할을 맡는다",
+            "수영의 장소 이미지를 더함",
+            "수영을 수식하는 과거분사구이다",
+            "동명사의 목적어로만 쓰일 수 있다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  수영의 장소 이미지를 더함",
+          "explanation": "전치사구가 동명사의 행동을 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b20b-a3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "동명사가 되면 원래 동사의 목적어 관계는 모두 사라진다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "원래 동사의 성질이 남아 목적어를 데리고 올 수 있습니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 문장에서의 역할",
+      "paragraphs": [
+        "덩어리 전체가 어느 자리인지 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b20b-b1",
+          "prompt": "[reading English books] 전체의 역할은?",
+          "sentence": "I enjoy reading English books.",
+          "options": [
+            "문장의 주어",
+            "현재분사 수식",
+            "enjoy의 목적어",
+            "전치사구"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  enjoy의 목적어",
+          "explanation": "무엇을 즐기는지 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b20b-b2",
+          "prompt": "reading books는?",
+          "sentence": "My hobby is reading books.",
+          "options": [
+            "과거형",
+            "진행형",
+            "전치사",
+            "주격보어"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  주격보어",
+          "explanation": "취미가 무엇인지 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b20b-b3",
+          "prompt": "quietly는?",
+          "sentence": "Reading books quietly is relaxing.",
+          "options": [
+            "reading의 방법을 설명",
+            "books의 복수표시",
+            "수동태",
+            "주어"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  reading의 방법을 설명",
+          "explanation": "동명사 안쪽에서 부사가 동작을 꾸밉니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "동명사는 바깥에서는 명사처럼 자리를 차지하지만, 안쪽에는 원래 동사의 목적어·수식 관계가 남아 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "동명사구",
+      "definition": "동명사에 목적어·부사·전치사구가 붙은 덩어리. 바깥에서는 하나의 명사 자리입니다. reading English books quietly"
+    },
+    {
+      "term": "문장에서의 역할",
+      "definition": "동명사구 전체가 주어·목적어·보어처럼 문장에서 차지하는 자리입니다."
+    },
+    {
+      "term": "안쪽 동사 관계",
+      "definition": "원래 동사가 목적어·부사·전치사구를 유지하는 관계입니다. reading → books"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b20b-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "책을 읽는 것은 재미있다.",
+      "correctWords": [
+        "Reading",
+        "books",
+        "is",
+        "fun"
+      ],
+      "distractors": [
+        "read",
+        "reads",
+        "reader"
+      ],
+      "explanation": "Reading이 동명사이고 books는 읽는 대상입니다."
+    },
+    {
+      "id": "b20b-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "문제를 푸는 것은 흥미롭다.",
+      "correctWords": [
+        "Solving",
+        "problems",
+        "is",
+        "interesting"
+      ],
+      "distractors": [
+        "solved",
+        "solves",
+        "solve"
+      ],
+      "explanation": "solve의 목적어 관계가 남습니다."
+    },
+    {
+      "id": "b20b-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "천천히 읽는 것은 도움이 된다.",
+      "correctWords": [
+        "Reading",
+        "slowly",
+        "helps"
+      ],
+      "distractors": [
+        "slow",
+        "slower",
+        "slowest"
+      ],
+      "explanation": "slowly가 reading을 꾸밉니다."
+    },
+    {
+      "id": "b20b-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "강에서 수영하는 것은 위험할 수 있다.",
+      "correctWords": [
+        "Swimming",
+        "in",
+        "the",
+        "river",
+        "can",
+        "be",
+        "dangerous"
+      ],
+      "distractors": [
+        "swam",
+        "swims",
+        "swim"
+      ],
+      "explanation": "in the river는 장소를 더합니다."
+    },
+    {
+      "id": "b20b-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 영어책 읽는 것을 즐긴다.",
+      "correctWords": [
+        "I",
+        "enjoy",
+        "reading",
+        "English",
+        "books"
+      ],
+      "distractors": [
+        "read",
+        "reads",
+        "to"
+      ],
+      "explanation": "동명사구 전체가 enjoy의 목적어입니다."
+    },
+    {
+      "id": "b20b-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내 취미는 책 읽기이다.",
+      "correctWords": [
+        "My",
+        "hobby",
+        "is",
+        "reading",
+        "books"
+      ],
+      "distractors": [
+        "read",
+        "reads",
+        "reader"
+      ],
+      "explanation": "reading books가 보어 자리입니다."
+    },
+    {
+      "id": "b20b-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "친구들과 공부하는 것은 즐겁다.",
+      "correctWords": [
+        "Studying",
+        "with",
+        "friends",
+        "is",
+        "enjoyable"
+      ],
+      "distractors": [
+        "studied",
+        "studies",
+        "study"
+      ],
+      "explanation": "with friends가 동명사에 추가 이미지를 붙입니다."
+    },
+    {
+      "id": "b20b-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 영어책을 조용히 읽는 것을 즐긴다.",
+      "correctWords": [
+        "I",
+        "enjoy",
+        "reading",
+        "English",
+        "books",
+        "quietly"
+      ],
+      "distractors": [
+        "quiet",
+        "silent",
+        "to"
+      ],
+      "explanation": "바깥에서는 목적어, 안쪽에서는 reading→books와 quietly 수식 관계입니다."
+    },
+    {
+      "id": "b20b-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "운동하는 것은 건강에 좋다.",
+      "correctWords": [
+        "Exercising",
+        "is",
+        "good",
+        "for",
+        "health"
+      ],
+      "distractors": [
+        "exercised",
+        "exercises",
+        "exercise"
+      ],
+      "explanation": "Exercising 전체가 주어입니다."
+    },
+    {
+      "id": "b20b-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 사진 찍는 것을 즐긴다.",
+      "correctWords": [
+        "I",
+        "enjoy",
+        "taking",
+        "pictures"
+      ],
+      "distractors": [
+        "took",
+        "taken",
+        "takes"
+      ],
+      "explanation": "taking은 pictures를 대상으로 가집니다."
+    }
+  ]
+}

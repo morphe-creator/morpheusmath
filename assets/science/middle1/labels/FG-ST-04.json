@@ -1,0 +1,199 @@
+{
+ "figureId": "FG-ST-04",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "고체",
+   "x": 0.1437,
+   "y": 0.285,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액체",
+   "x": 0.5,
+   "y": 0.285,
+   "size": 0.0392,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체",
+   "x": 0.8562,
+   "y": 0.285,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "융해",
+   "x": 0.3219,
+   "y": 0.3233,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "응고",
+   "x": 0.3219,
+   "y": 0.4683,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기화",
+   "x": 0.6781,
+   "y": 0.3233,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액화",
+   "x": 0.6781,
+   "y": 0.4683,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "승화",
+   "x": 0.5,
+   "y": 0.1458,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "승화",
+   "x": 0.5,
+   "y": 0.6417,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "융해",
+   "x": 0.0437,
+   "y": 0.7458,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "얼음이 녹는다",
+   "x": 0.1313,
+   "y": 0.7458,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기화",
+   "x": 0.0437,
+   "y": 0.8417,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "젖은 빨래가 마른다",
+   "x": 0.1313,
+   "y": 0.8417,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "승화",
+   "x": 0.0437,
+   "y": 0.9375,
+   "size": 0.0355,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "드라이아이스가 작아진다",
+   "x": 0.1313,
+   "y": 0.9375,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "응고",
+   "x": 0.5312,
+   "y": 0.7458,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물이 얼어 얼음이 된다",
+   "x": 0.6188,
+   "y": 0.7458,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액화",
+   "x": 0.5312,
+   "y": 0.8417,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "차가운 컵에 물방울이 맺힌다",
+   "x": 0.6188,
+   "y": 0.8417,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

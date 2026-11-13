@@ -1,0 +1,547 @@
+import 'package:morpheusmath/features/english_grammar/domain/grammar_models.dart';
+
+/// 문장구조-심화1 · that의 다양한 역할
+/// 원고: Downloads/앱맵86__84_문장구조-심화1_that의다양한역할_내용정리_검토개선본_v2.docx
+/// 맵 unitIndex 86 · IDs: E-GR-D-58-T/P
+/// Word 헤더 앱 맵 86 · E-GR-S-02 는 쓰지 않음.
+
+const grammarThatRolesLevels = <GrammarLevel>[
+  GrammarLevel(
+    id: 'E-GR-D-58-T',
+    unitIndex: 86,
+    kind: GrammarNodeKind.theory,
+    titleKo: '86 문장구조-심화1 · that의 다양한 역할',
+    subtitleKo: '같은 that인데 문장 속에서는 왜 서로 다른 일을 할까?',
+    goalKo:
+        '같은 that이라도 문장에서 하는 일이 다를 수 있습니다. 모양만 보고 역할을 정하지 않습니다. '
+        '지시대명사·지시한정사, 명사절 접속사, 관계대명사, 동격의 that절을 구별합니다. '
+        '이미 배운 It ... that, so that, so ... that 속의 that도 같은 기준으로 다시 읽습니다.',
+  ),
+  GrammarLevel(
+    id: 'E-GR-D-58-P',
+    unitIndex: 86,
+    kind: GrammarNodeKind.practice,
+    titleKo: '86 연습문제',
+    subtitleKo: 'that의 자리 · 절의 완전성 · 바깥 관계 작문',
+    goalKo: 'that 자체가 문장 성분인지, 뒤 절은 완전한지, 앞뒤가 어떤 관계인지 먼저 보고 문장을 세웁니다.',
+  ),
+];
+
+const d58Glossary = <GrammarGlossaryEntry>[
+  GrammarGlossaryEntry(
+    term: '문장 성분',
+    definition: '주어·목적어·보어처럼 문장 안에서 실제 자리를 차지하는 요소.',
+  ),
+  GrammarGlossaryEntry(
+    term: '완전한 절',
+    definition: '그 절 안에서 필요한 주어·동사·목적어·보어가 갖추어진 절.',
+  ),
+  GrammarGlossaryEntry(term: '선행사', definition: '관계대명사가 다시 연결하는 앞의 명사.'),
+  GrammarGlossaryEntry(
+    term: '내용절',
+    definition: '어떤 생각·사실·소식·주장 등의 “내용”을 문장으로 풀어 보여 주는 절.',
+  ),
+  GrammarGlossaryEntry(
+    term: '동격',
+    definition: '앞의 명사와 뒤의 표현이 같은 내용을 가리키며, 뒤 표현이 앞 명사의 내용을 구체적으로 설명하는 관계.',
+  ),
+  GrammarGlossaryEntry(
+    term: '의문사',
+    definition:
+        'what, who, which, where, when, why, how처럼 의문 의미를 나타내는 말. that 자체는 의문사로 쓰이지 않는다.',
+  ),
+];
+
+final d58Theory = <GrammarTheoryPage>[
+  GrammarTheoryPage(
+    title: '이 단원의 목표',
+    paragraphs: [
+      '같은 that이라도 문장에서 하는 일이 다를 수 있습니다. 모양만 보고 역할을 정하지 않습니다.',
+      '지시대명사·지시한정사, 명사절 접속사, 관계대명사, 동격의 that절을 구별합니다.',
+      '이미 배운 It ... that, so that, so ... that 속의 that도 같은 기준으로 다시 읽습니다.',
+      '한 문장 안에서 서로 다른 역할의 that이 함께 나와도 기본문장을 복원하여 판단하고, 여러 문법을 결합한 긴 문장을 설계합니다.',
+      '한 줄 정리 : that의 역할은 모양으로 정하지 않습니다. “that 자체가 문장 성분인가, 뒤 절은 완전한가, 앞뒤가 어떤 관계인가?”를 함께 확인합니다.',
+    ],
+    steps: [
+      GrammarTheorySteps(steps: ['that의 자리', '절의 완전성', '바깥 관계']),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '이전 단원의 핵심 · 흩어져 배운 구조를 다시 연결하기',
+    paragraphs: [
+      '바로 앞 85-1 화법에서는 He said that ...처럼 전달동사 뒤에 that절이 자주 왔습니다. 그런데 이 that이 늘 같은 일을 하는 것은 아닙니다. 이 단원에서는 that이 문장에서 어떤 역할들을 하는지 하나씩 정리합니다.',
+      '우리는 이미 명사절 접속사 that, 관계대명사 that, 관계대명사 what, 부사절의 so that / so ... that, 가주어 it, 강조구문 It is/was ... that, 그리고 too ... to V와 목적의 to V를 각각 배웠습니다.',
+      '기본 과정에서는 각 구조를 따로 이해했다면, 심화 과정에서는 같은 that 또는 비슷한 의미의 구조가 한 문장 안에서 만났을 때 “어느 문법을 써야 하는가?”를 판단해야 합니다.',
+      'that 뒤가 완전한지 여부만 보는 것으로는 부족합니다. 절 안의 자리와 함께, that절이 바깥 문장에서 무슨 일을 하는지까지 확인합니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '1. 먼저 가장 단순한 that · 직접 가리키는 말',
+    paragraphs: [
+      '먼저 가장 쉬운 예를 봅시다. <<That is my bag.>>  →  that 자체가 주어로서 “저것”을 가리킵니다. 이때 that은 지시대명사입니다.',
+      '<<I do not want that.>>  →  that 자체가 want의 목적어 자리를 차지합니다.',
+      '<<That bag is mine.>>  →  that 혼자 주어가 되는 것이 아니라 뒤의 명사 bag을 가리킵니다. 이때는 지시한정사로 보는 것이 정확합니다.',
+      '즉, That is mine.의 that과 That book is mine.의 that은 모양은 같아도, 문장에서 하는 일이 다릅니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd58-a1',
+        prompt: '첫 번째 that의 역할은?',
+        sentence: 'That is the book that Mina recommended.',
+        options: ['관계대명사', '명사절 접속사', '지시대명사', '의문사'],
+        correctIndex: 2,
+        explanation: '첫 that은 주어 자리를 차지하는 지시대명사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-a2',
+        prompt: 'that의 역할은?',
+        sentence: 'That idea sounds interesting.',
+        options: ['지시한정사', '관계대명사', '동격 접속사', '결과 접속사'],
+        correctIndex: 0,
+        explanation: 'that이 뒤의 명사 idea를 가리키므로 지시한정사입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '2. 명사절 접속사 that · 완전한 절을 명사 자리와 연결한다',
+    paragraphs: [
+      '<<I know that Mina is honest.>>  →  Mina is honest.는 그 자체로 완전한 절입니다. that은 honest의 주어나 보어 자리를 대신하지 않고, that Mina is honest 전체가 know의 목적어 역할을 합니다.',
+      '명사절 접속사 that은 절 안의 빈자리를 채우지 않습니다. 완전한 절을 바깥 문장의 명사 자리와 연결합니다.',
+      '<<That Mina refused the offer surprised me.>>  →  that절 전체가 문장의 주어입니다. 실제 문장에서는 <<It surprised me that Mina refused the offer.>> 처럼 가주어 it을 쓰는 구조도 자주 사용합니다.',
+      '<<The problem is that we do not have enough time.>>  →  that절 전체가 보어입니다.',
+      '<<I think (that) Joon is right.>>  →  목적어 역할의 that절에서는 that이 흔히 생략되기도 합니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd58-a3',
+        prompt: 'that절 내부에 빠진 명사 자리가 있는가?',
+        sentence: 'I believe that Mina can solve the problem.',
+        options: ['있다', '없다'],
+        correctIndex: 1,
+        explanation: 'Mina can solve the problem은 완전한 절입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-a4',
+        prompt: 'that Mina can solve the problem 전체의 역할은?',
+        sentence: 'I believe that Mina can solve the problem.',
+        options: ['believe의 목적어', 'Mina의 수식어', 'problem의 동격', 'can의 목적어'],
+        correctIndex: 0,
+        explanation: 'that절 전체가 believe의 목적어입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '3–5. 관계대명사 that인가, 동격의 that절인가',
+    paragraphs: [
+      '<<The book that Mina bought was expensive.>>  →  기본 관계: Mina bought the book. 관계절 안에서는 Mina bought ___. 선행사 the book이 들어갈 목적어 자리가 비어 있습니다.',
+      '<<The boy that called me is Joon.>>  →  관계절 안에서는 ___ called me. 선행사 the boy가 들어갈 주어 자리가 비어 있습니다.',
+      '관계대명사 that은 앞의 선행사를 관계절 안의 명사 자리와 연결합니다. 목적격 관계대명사 that은 The book (that) I bought ...처럼 생략될 수 있지만, 주격 관계대명사 that은 The boy that called me ...처럼 기본적으로 생략하지 않습니다.',
+      '<<The fact that Mina left surprised me.>>  →  Mina left.는 완전한 절입니다. that은 fact를 대신하여 left의 주어나 목적어가 되지 않고, that Mina left는 “어떤 사실인가?”라는 fact의 내용을 설명합니다.',
+      '“동격의 that”이라는 새로운 품사가 있는 것이 아닙니다. 접속사 that이 이끄는 내용절이 앞 명사의 구체적인 내용을 설명하는 관계입니다. fact, news, idea, belief, claim, hope, possibility처럼 내용을 담을 수 있는 명사 뒤에서 자주 나타납니다.',
+      '<<The idea that changed my life was simple.>>  →  ___ changed my life. 주어 자리가 비어 있으므로 that은 관계대명사입니다.',
+      '<<The idea that we should leave early was reasonable.>>  →  we should leave early.는 완전하고, that절은 idea의 내용을 설명합니다.',
+      '한 줄 정리 : fact / news / idea가 앞에 있다는 사실만으로 동격절이라고 결정하지 않습니다. 뒤 절에 선행사가 들어갈 빈자리가 있는지 먼저 확인합니다.',
+    ],
+    tables: [
+      GrammarTheoryTable(
+        caption: '같은 앞 명사, 다른 절',
+        afterParagraphIndex: 5,
+        headers: ['문장', '절 안', 'that'],
+        rows: [
+          ['The idea that changed my life was simple.', '주어 빈자리', '관계대명사'],
+          [
+            'The idea that we should leave early was reasonable.',
+            '완전한 절',
+            '동격의 내용절',
+          ],
+        ],
+      ),
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd58-a5',
+        prompt: 'that의 역할은?',
+        sentence: 'The news that surprised me was true.',
+        options: ['관계대명사', '명사절 접속사', '지시대명사', '의문사'],
+        correctIndex: 0,
+        explanation: '___ surprised me에서 주어 자리가 비어 있으므로 관계대명사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-a6',
+        prompt: 'that Mina won the contest의 관계는?',
+        sentence: 'The news that Mina won the contest surprised me.',
+        options: ['관계절', '동격의 내용절', '조건절', '의문절'],
+        correctIndex: 1,
+        explanation: 'Mina won the contest는 완전하고 news의 내용을 설명합니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '6–7. 바깥 자리와 의문사',
+    paragraphs: [
+      '<<I heard that Mina won.>>  →  that Mina won 전체가 heard의 목적어입니다.',
+      '<<I heard the news that Mina won.>>  →  heard의 목적어는 the news이고, that Mina won은 news의 내용을 설명합니다.',
+      '두 문장 모두 that 뒤의 절은 완전합니다. 따라서 “완전하면 접속사 that”만으로는 두 구조를 구별할 수 없습니다. that절 전체가 바깥 문장에서 직접 명사 자리를 차지하는지, 앞 명사의 내용을 설명하는지까지 봐야 합니다.',
+      '<<I know that Mina left.>>  →  “미나가 떠났다는 사실/내용”을 안다는 뜻입니다. 의문 의미가 없습니다.',
+      '<<I know why Mina left.>>  →  “미나가 왜 떠났는지”를 안다는 뜻으로, why가 이유라는 의문 관계를 나타냅니다.',
+      '<<I know what Mina wants.>>  →  Mina wants ___.에서 목적어 자리가 비어 있고, what이 “무엇을/원하는 것”이라는 의미와 문장 자리를 함께 담당합니다.',
+      '한 줄 정리 : that은 의문사가 아닙니다. 의문 의미가 필요하면 what / who / which / where / when / why / how의 역할을 따로 봅니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd58-a7',
+        prompt: 'that절의 바깥 역할은?',
+        sentence: 'I know that Joon left early.',
+        options: ['know의 목적어', 'Joon의 수식어', 'early의 보어', 'left의 주어'],
+        correctIndex: 0,
+        explanation: 'that절 전체가 know의 목적어입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-a8',
+        prompt: 'that절은 무엇을 설명하는가?',
+        sentence: 'The claim that Joon left early was false.',
+        options: ['left', 'early', 'claim의 내용', 'was의 보어'],
+        correctIndex: 2,
+        explanation: 'that절은 claim의 내용을 설명합니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '8. It ... that이라고 모두 같은 구조일까',
+    paragraphs: [
+      '<<It is clear that Mina needs more time.>>  →  실제 내용은 that Mina needs more time입니다. 긴 that절을 뒤로 보내고 it을 앞의 주어 자리에 둔 가주어 구조입니다.',
+      '<<It is important to exercise regularly.>>  →  to exercise regularly라는 행동 덩어리를 뒤에 두고 it을 앞에 둡니다.',
+      '<<It is important that you exercise regularly.>>  →  you exercise regularly라는 완전한 절을 뒤에 둡니다.',
+      '<<It was Mina that solved the problem.>>  →  “문제를 푼 사람은 바로 Mina였다”처럼 문장 성분 Mina를 강조합니다. 가주어 it + 진주어 that절이 아니라 강조구문입니다.',
+      '<<It is clear that Mina solved the problem.>> 는 clear의 내용이 되는 that절이고, <<It was Mina that solved the problem.>> 은 Mina라는 성분을 강조하는 구조입니다.',
+      '한 줄 정리 : 겉모양이 It ... that이라고 해서 모두 가주어·진주어 구조도 아니고, 모두 강조구문도 아닙니다. 강조할 성분을 빼고 기본문장이 복원되는지, that절이 실제 내용 자체인지 확인합니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd58-a9',
+        prompt: 'it의 역할은?',
+        sentence: 'It is obvious that Joon needs help.',
+        options: ['가주어', '지시대명사', '관계대명사', '의문사'],
+        correctIndex: 0,
+        explanation: 'that절이 실제 내용이고 it은 가주어입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-a10',
+        prompt: '핵심 기능은?',
+        sentence: 'It was Joon that opened the door.',
+        options: ['Joon을 강조한다', 'that절을 주어로 뒤로 보낸다', '결과를 나타낸다', '의문을 나타낸다'],
+        correctIndex: 0,
+        explanation: 'It was Joon that은 강조구문입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '9–10. 이미 배운 구조로 that의 역할 판별하기',
+    paragraphs: [
+      'so that, so ... that, too ... to의 뜻과 형태는 앞 단원에서 배웠습니다. 여기서는 that이 보일 때 역할을 잘못 붙이지 않는 데 집중합니다.',
+      '<<I spoke slowly so that everyone could understand.>>의 that절은 spoke의 목적어가 아니라, 천천히 말한 목적을 덧붙이는 부사절입니다.',
+      '<<He was so tired that he could not walk.>>와 <<It was such a difficult question that few students answered it.>>에서는 정도가 결과로 이어집니다.',
+      'that 뒤가 완전한 절이라는 사실만으로 명사절이라고 단정하면 안 됩니다. 앞의 so/such와 묶여 목적·결과 관계를 만드는지 먼저 확인합니다.',
+      '<<He is too tired to walk.>>와 <<He is so tired that he cannot walk.>>를 바꿔 쓸 때는 주어와 부정 의미가 그대로 유지되는지도 검산해야 합니다.',
+      '한 줄 정리 : that 하나만 보지 말고, 앞의 so / such와 문장 전체의 목적·결과 관계를 함께 읽습니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd58-a11',
+        prompt: 'that절의 역할은?',
+        sentence: 'He was so nervous that he could not speak.',
+        options: ['결과를 나타내는 부사절', '명사절 목적어', '관계절', '동격절'],
+        correctIndex: 0,
+        explanation: 'so ... that의 that절은 결과를 나타내는 부사절입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-a12',
+        prompt: '의미상 가장 가까운 기본 목적 표현은?',
+        sentence: 'I left early so that I could meet Mina.',
+        options: [
+          'I left early meeting Mina.',
+          'I left early to meet Mina.',
+          'I left early that Mina.',
+          'I left early met Mina.',
+        ],
+        correctIndex: 1,
+        explanation: '목적의 so that절은 to V로 압축해 표현할 수 있습니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '11–12. 생략과 최종 판단 순서',
+    paragraphs: [
+      '<<I think (that) Mina is right.>>  →  목적어 명사절의 that은 흔히 생략될 수 있습니다.',
+      '<<The book (that) I bought was expensive.>>  →  목적격 관계대명사 that은 생략될 수 있습니다.',
+      '<<The boy that called me is Joon.>>  →  주격 관계대명사 that은 기본적으로 생략하지 않습니다.',
+      '<<The fact that Mina left surprised me.>>  →  내용 관계를 분명하게 보여 주기 위해 기본 학습에서는 that을 유지하는 형태를 중심으로 익힙니다.',
+      '“that이니까 생략 가능하다/불가능하다”가 아니라 먼저 that의 역할을 판별한 뒤 그 구조의 생략 가능성을 확인합니다.',
+      'that 뒤에 명사가 바로 오면 That book처럼 지시한정사인지 확인합니다. that 자체가 주어·목적어·보어 자리를 차지하면 지시대명사인지 확인합니다.',
+      'that 뒤에 절이 오면 절 안의 주어·동사·목적어·보어를 확인합니다. 절 안에 선행사가 들어갈 명사 자리가 비어 있으면 관계대명사 that을 검토합니다.',
+      '절이 완전하면 바깥 문장에서 that절이 무엇을 하는지 다시 확인합니다. that절 전체가 주어·목적어·보어처럼 명사 자리를 차지하면 명사절 접속사 that을 검토합니다.',
+      '앞의 fact / news / idea 등의 “내용”을 설명하면 동격의 that절을 검토합니다. so / such / so that과 연결되어 목적·결과를 나타내면 부사절 관계를 확인합니다.',
+      'It ... that이면 가주어·진주어인지 강조구문인지 기본문장을 복원해 구별합니다. 의문 의미와 절 안의 빈자리를 함께 담당하면 that이 아니라 의문사를 검토합니다.',
+      '한 줄 정리 : “that 뒤 완전 / 불완전”은 중요한 단서이지만 마지막 답이 아닙니다. 절 안의 자리, 앞의 명사, 바깥 문장의 역할, 그리고 so ... that / It ... that 같은 전체 구조를 함께 읽어야 합니다.',
+    ],
+    steps: [
+      GrammarTheorySteps(
+        steps: ['that의 자리', '절의 완전성', '빈자리', '바깥 역할', '동격·부사·강조'],
+      ),
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd58-b1',
+        prompt: 'that의 역할은?',
+        sentence: 'That is exactly what I wanted.',
+        options: ['관계대명사', '명사절 접속사', '지시대명사', '결과 접속사'],
+        correctIndex: 2,
+        explanation: 'That이 주어 자리를 차지하는 지시대명사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b2',
+        prompt: 'that 뒤 절의 특징은?',
+        sentence: 'The book that Joon recommended was useful.',
+        options: [
+          '선행사가 들어갈 목적어 자리가 비어 있다',
+          'that 뒤는 빈자리 없이 완성된 명사절이다',
+          'why처럼 이유를 묻는 의문 의미가 남아 있다',
+          'so that처럼 결과를 나타내는 부사절이다',
+        ],
+        correctIndex: 0,
+        explanation: 'Joon recommended ___에서 목적어 자리가 비어 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b3',
+        prompt: 'that의 역할은?',
+        sentence: 'I believe that Joon is honest.',
+        options: ['지시대명사', '관계대명사', '의문사', '명사절 접속사'],
+        correctIndex: 3,
+        explanation: '완전한 절이 believe의 목적어가 됩니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b4',
+        prompt: 'that절은?',
+        sentence: 'The belief that honesty matters influenced her decision.',
+        options: ['belief를 대신하는 관계절', 'belief의 내용을 설명하는 절', '결과절', '의문절'],
+        correctIndex: 1,
+        explanation: 'honesty matters는 완전하고 belief의 내용입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b5',
+        prompt: 'that의 역할은?',
+        sentence: 'The belief that influenced her decision was strong.',
+        options: ['지시한정사', '관계대명사', '명사절 접속사', '결과 접속사'],
+        correctIndex: 1,
+        explanation: '___ influenced her decision에서 주어 자리가 비어 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b6',
+        prompt: '어떤 구조인가?',
+        sentence: 'It was Mina that solved the puzzle.',
+        options: ['가주어·진주어', '결과절', '의문절', '강조구문'],
+        correctIndex: 3,
+        explanation: 'Mina를 강조하는 강조구문입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b7',
+        prompt: 'that절은?',
+        sentence: 'He was so tired that he fell asleep.',
+        options: ['결과의 부사절', '명사 뒤의 관계절', '같은 말의 동격절', '문장 앞의 주어절'],
+        correctIndex: 0,
+        explanation: 'so ... that의 that절은 결과 부사절입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b8',
+        prompt: 'why와 that의 가장 중요한 차이는?',
+        sentence: 'I know why Mina left.',
+        options: [
+          'why는 이유만 분명하면 항상 빠져도 된다',
+          'that은 여기서 이유를 맡는 관계대명사로 쓰인다',
+          'why는 이유라는 의문 관계를 나타낸다',
+          'that은 과거의 사실만 가리키고 현재는 못 쓴다',
+        ],
+        correctIndex: 2,
+        explanation: 'why는 의문 관계를 나타내고 that은 의문사가 아닙니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b9',
+        prompt: 'that은?',
+        sentence: 'The fact that surprised me was true.',
+        options: ['동격 접속사', '결과 접속사', '지시대명사', '관계대명사'],
+        correctIndex: 3,
+        explanation: '___ surprised me에서 주어 자리가 비어 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-b10',
+        prompt: 'that절의 가장 적절한 설명은?',
+        sentence: 'I heard the news that Mina had won.',
+        options: [
+          'news의 내용을 설명한다',
+          'heard의 직접 목적어 자체이다',
+          '의문을 나타낸다',
+          'news를 관계절 안의 빈자리와 연결한다',
+        ],
+        correctIndex: 0,
+        explanation: 'heard의 목적어는 the news이고 that절은 그 내용입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '문법 종합 · 자리와 관계로 that의 역할을 고르기',
+    paragraphs: ['that의 모양만 보고 고르는 문제가 아닙니다. 뒤 절이 완전한지, that이 문장에서 어떤 일을 하는지, 앞뒤가 어떤 관계인지를 함께 읽고 역할을 정합니다.'],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd58-g1',
+        prompt: 'that의 역할은?',
+        sentence: 'That student is my brother.',
+        options: ['관계대명사', '지시한정사', '접속사', '의문사'],
+        correctIndex: 1,
+        explanation: 'that이 student를 가리키는 지시한정사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g2',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'I am sure ___ Mina can finish the work.',
+        options: ['what', 'who', 'which', 'that'],
+        correctIndex: 3,
+        explanation: '완전한 절을 연결하는 명사절 접속사 that입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g3',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The car ___ Joon bought last year is already broken.',
+        options: ['that', 'that it', 'what', 'where'],
+        correctIndex: 0,
+        explanation: 'Joon bought ___에서 목적어 자리가 비어 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g4',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The possibility ___ the plan may fail worries us.',
+        options: ['which', 'what', 'that', 'where'],
+        correctIndex: 2,
+        explanation: '완전한 절이 possibility의 내용을 설명합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g5',
+        prompt: '관계대명사 that이 있는 문장은?',
+        sentence: '관계대명사 that',
+        options: [
+          'The news that shocked me was false.',
+          'I know that she left.',
+          'The fact that she left was sad.',
+          'He was so tired that he slept.',
+        ],
+        correctIndex: 0,
+        explanation: '___ shocked me에서 주어 자리가 비어 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g6',
+        prompt: '동격의 내용절이 있는 문장은?',
+        sentence: '동격 내용절',
+        options: [
+          'That little notebook on the desk is mine now.',
+          'The old book that I bought yesterday is new.',
+          'I really think that he is right about this.',
+          'The idea that we should wait makes sense.',
+        ],
+        correctIndex: 3,
+        explanation: 'we should wait가 idea의 내용입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g7',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'It is important ___ students get enough sleep.',
+        options: ['what', 'that', 'which', 'where'],
+        correctIndex: 1,
+        explanation: '가주어 it 뒤의 진주어 that절입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g8',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'It was Joon ___ broke the window.',
+        options: ['what', 'where', 'that', 'because'],
+        correctIndex: 2,
+        explanation: '강조구문의 that입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g9',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'He spoke slowly ___ everyone could understand him.',
+        options: ['because', 'what', 'which', 'so that'],
+        correctIndex: 3,
+        explanation: '목적의 so that입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g10',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'He was ___ tired that he could not continue.',
+        options: ['too', 'so', 'such', 'enough'],
+        correctIndex: 1,
+        explanation: 'so ... that의 so입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g11',
+        prompt: 'He is too tired to walk와 가장 가까운 문장은?',
+        sentence: 'too ... to V',
+        options: [
+          'He is so tired that he cannot walk.',
+          'He is tired because he walks.',
+          'He is tired that he walks.',
+          'He is enough tired to walk.',
+        ],
+        correctIndex: 0,
+        explanation: '정도·결과 관계를 so ... that절로 풀어 쓸 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g12',
+        prompt: '기본적으로 생략할 수 있는 that은?',
+        sentence: '생략',
+        options: [
+          'The boy that called me is Joon.',
+          'That book is mine.',
+          'I think that Mina is right.',
+          'That is my bag.',
+        ],
+        correctIndex: 2,
+        explanation: '목적어 명사절의 that은 흔히 생략될 수 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g13',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The news ___ surprised me was not true.',
+        options: ['what', 'that', 'that Mina', 'so that'],
+        correctIndex: 1,
+        explanation: '___ surprised me에서 주어 자리가 비어 있으므로 관계대명사 that입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g14',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The news ___ Mina had passed the exam made everyone happy.',
+        options: ['which', 'what', 'where', 'that'],
+        correctIndex: 3,
+        explanation: '완전한 절이 news의 내용을 설명합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd58-g15',
+        prompt: '명사절 접속사 that으로 보는 것이 가장 알맞은 문장은?',
+        sentence: '명사절 접속사',
+        options: [
+          'I know that Mina is busy.',
+          'The student that called me left.',
+          'The book that I read was long.',
+          'The news that shocked us spread quickly.',
+        ],
+        correctIndex: 0,
+        explanation: 'that Mina is busy 전체가 know의 목적어입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '마지막 한 줄',
+    paragraphs: [
+      'that의 모양만 보고 역할을 정하지 않습니다. 뒤 절이 완전한지, that이 문장에서 어떤 일을 하는지, 앞뒤가 어떤 관계인지를 함께 읽고 판단합니다.',
+    ],
+  ),
+];

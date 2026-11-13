@@ -1,0 +1,160 @@
+{
+ "figureId": "FG-IGEO-04",
+ "canvas": [
+  1600,
+  1100
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "환경 변화",
+   "x": 0.2562,
+   "y": 0.0755,
+   "size": 0.03091,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물에 나타난 변화",
+   "x": 0.6219,
+   "y": 0.0755,
+   "size": 0.03091,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시대의 예",
+   "x": 0.8812,
+   "y": 0.0755,
+   "size": 0.03091,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소 증가\n오존층 형성",
+   "x": 0.2562,
+   "y": 0.2282,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "육지로 진출",
+   "x": 0.6219,
+   "y": 0.2282,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고생대",
+   "x": 0.875,
+   "y": 0.2282,
+   "size": 0.02909,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "따뜻하고 습한 기후",
+   "x": 0.2562,
+   "y": 0.4418,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "양치식물이 울창한 숲\n(석탄이 됨)",
+   "x": 0.6219,
+   "y": 0.4418,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고생대 석탄기",
+   "x": 0.875,
+   "y": 0.4418,
+   "size": 0.02909,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대륙의 분리",
+   "x": 0.2562,
+   "y": 0.6555,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물 집단이 격리되어\n독자적으로 변함",
+   "x": 0.6219,
+   "y": 0.6555,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중생대 이후",
+   "x": 0.875,
+   "y": 0.6555,
+   "size": 0.02909,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기후 한랭화(빙하기)",
+   "x": 0.2562,
+   "y": 0.8691,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추위에 알맞은\n포유류가 번성함",
+   "x": 0.6219,
+   "y": 0.8691,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신생대",
+   "x": 0.875,
+   "y": 0.8691,
+   "size": 0.02909,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "figureId": "FG-TH-13",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "고체(철 막대)",
+   "x": 0.175,
+   "y": 0.0675,
+   "size": 0.0373,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음 부피 100 mL",
+   "x": 0.175,
+   "y": 0.1083,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C → 60 °C",
+   "x": 0.175,
+   "y": 0.15,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.0875,
+   "y": 0.3292,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C",
+   "x": 0.1688,
+   "y": 0.2567,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 °C",
+   "x": 0.1688,
+   "y": 0.34,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "늘어난 부피",
+   "x": 0.175,
+   "y": 0.5,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.1 mL",
+   "x": 0.175,
+   "y": 0.833,
+   "size": 0.0373,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "거의 안 늘어난다",
+   "x": 0.175,
+   "y": 0.9208,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액체(물)",
+   "x": 0.5,
+   "y": 0.0675,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음 부피 100 mL",
+   "x": 0.5,
+   "y": 0.1083,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C → 60 °C",
+   "x": 0.5,
+   "y": 0.15,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.4125,
+   "y": 0.3292,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C",
+   "x": 0.45,
+   "y": 0.4542,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 °C",
+   "x": 0.55,
+   "y": 0.4542,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "늘어난 부피",
+   "x": 0.5,
+   "y": 0.5,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1.0 mL",
+   "x": 0.5,
+   "y": 0.8154,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "조금 늘어난다",
+   "x": 0.5,
+   "y": 0.9208,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체(공기)",
+   "x": 0.825,
+   "y": 0.0675,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음 부피 100 mL",
+   "x": 0.825,
+   "y": 0.1083,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C → 60 °C",
+   "x": 0.825,
+   "y": 0.15,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.7375,
+   "y": 0.3292,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 °C",
+   "x": 0.7719,
+   "y": 0.4542,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 °C",
+   "x": 0.8844,
+   "y": 0.4542,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "늘어난 부피",
+   "x": 0.825,
+   "y": 0.5,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "14 mL",
+   "x": 0.825,
+   "y": 0.56,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가장 많이 늘어난다",
+   "x": 0.825,
+   "y": 0.9208,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

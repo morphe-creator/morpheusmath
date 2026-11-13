@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -ism 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ism",
+    "meaning_ko": "~주의, ~학, 상태",
+    "note_ko": "-ism은 명사(또는 형용사) 뒤에 붙어 '~주의', '~학', '상태·행위' 등을 나타내는 명사를 만듭니다. tour→tourism(관광), optim→optimism(낙관주의), real→realism(사실주의)처럼 사상·학문·상태를 구체적인 명사로 바꿀 때 씁니다. capitalist(자본가)처럼 -ist(～하는 사람)와 짝을 이루기도 합니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ism",
+      "grade": "middle",
+      "name_ko": "-ism 접미어",
+      "name_en": "Suffix -ism",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "tourism",
+          "ko": "관광, 관광업",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Coastal tourism brings jobs to small towns every summer.",
+          "example_ko": "해안 관광은 매년 여름 소도시에 일자리를 가져다 준다."
+        },
+        {
+          "en": "optimism",
+          "ko": "낙관주의, 긍정적 태도",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Her optimism helped the team finish the difficult project.",
+          "example_ko": "그녀의 낙관주의가 팀이 어려운 프로젝트를 끝내는 데 도움이 되었다."
+        },
+        {
+          "en": "realism",
+          "ko": "사실주의, 현실성",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The film is praised for its realism about school life.",
+          "example_ko": "그 영화는 학교 생활에 대한 사실주의로 칭찬받는다."
+        },
+        {
+          "en": "heroism",
+          "ko": "영웅적 행동, 용기",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Firefighters showed heroism during the downtown rescue.",
+          "example_ko": "소방관들은 시내 구조 작업 중 영웅적 행동을 보였다."
+        },
+        {
+          "en": "journalism",
+          "ko": "저널리즘, 언론",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Students studied journalism by writing short news reports.",
+          "example_ko": "학생들은 짧은 뉴스 기사를 써 보며 저널리즘을 공부했다."
+        },
+        {
+          "en": "mechanism",
+          "ko": "기계 장치, 작동 원리",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The clock mechanism stopped when the spring broke.",
+          "example_ko": "스프링이 부러지자 시계 기계 장치가 멈췄다."
+        },
+        {
+          "en": "organism",
+          "ko": "생물, 유기체",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Each organism in the pond depends on clean water.",
+          "example_ko": "연못의 각 생물은 깨끗한 물에 의존한다."
+        },
+        {
+          "en": "patriotism",
+          "ko": "애국심",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The parade expressed quiet patriotism after the storm.",
+          "example_ko": "퍼레이드는 폭풍 이후 조용한 애국심을 표현했다."
+        },
+        {
+          "en": "criticism",
+          "ko": "비평, 비판",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Constructive criticism improved her essay before submission.",
+          "example_ko": "건설적인 비평이 제출 전 그녀의 에세이를 개선했다."
+        },
+        {
+          "en": "vandalism",
+          "ko": "기물 파손, 반사회적 행위",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Graffiti vandalism damaged the walls of the subway station.",
+          "example_ko": "그래피티 기물 파손이 지하철역 벽을 손상시켰다."
+        },
+        {
+          "en": "romanticism",
+          "ko": "낭만주의",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The poem reflects romanticism with images of moonlight.",
+          "example_ko": "그 시는 달빛 이미지로 낭만주의를 반영한다."
+        },
+        {
+          "en": "athleticism",
+          "ko": "운동 능력, 체육적 재능",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "His athleticism impressed coaches during spring tryouts.",
+          "example_ko": "그의 운동 능력은 봄 선발 시험에서 코치들을 감동시켰다."
+        },
+        {
+          "en": "magnetism",
+          "ko": "매력, 자석력",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The speaker's magnetism kept the audience listening closely.",
+          "example_ko": "연사의 매력이 청중이 집중해서 듣게 했다."
+        },
+        {
+          "en": "capitalism",
+          "ko": "자본주의",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The class debated how capitalism affects local shop owners.",
+          "example_ko": "학급은 자본주의가 지역 상점 주인에게 어떤 영향을 미치는지 토론했다."
+        },
+        {
+          "en": "modernism",
+          "ko": "모더니즘, 현대주의",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The gallery exhibit explained modernism in twentieth-century art.",
+          "example_ko": "갤러리 전시는 20세기 예술의 현대주의를 설명했다."
+        },
+        {
+          "en": "antagonism",
+          "ko": "적대감, 대립",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Long antagonism between clubs ended with a shared fundraiser.",
+          "example_ko": "동아리 간 오랜 적대감은 함께하는 모금 행사로 끝났다."
+        },
+        {
+          "en": "individualism",
+          "ko": "개인주의",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The essay explores individualism in a connected digital age.",
+          "example_ko": "그 에세이는 연결된 디지털 시대의 개인주의를 탐구한다."
+        },
+        {
+          "en": "altruism",
+          "ko": "이타주의, 남을 위한 행동",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Her altruism showed when she tutored younger students for free.",
+          "example_ko": "그녀는 어린 학생들을 무료로 가르쳐 줄 때 이타주의를 보였다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "tourism",
+            "ko": "관광, 관광업",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tour(여행) + ism(활동·상태) = 관광",
+            "parts": [
+              {
+                "form": "tour",
+                "role": "root",
+                "meaning_ko": "여행"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의, 상태"
+              }
+            ]
+          },
+          "mainExample": "Coastal tourism brings jobs to small towns every summer.",
+          "example_ko": "해안 관광은 매년 여름 소도시에 일자리를 가져다 준다.",
+          "synonyms": [
+            {
+              "en": "travel",
+              "ko": "여행"
+            },
+            {
+              "en": "sightseeing",
+              "ko": "관광"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "isolation",
+              "ko": "고립"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Coastal _____ brings jobs to small towns every summer.",
+            "blank_form": "tourism",
+            "example_ko": "해안 관광은 매년 여름 소도시에 일자리를 가져다 준다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "tourism",
+              "past": "tourism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "optimism",
+            "ko": "낙관주의, 긍정적 태도",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "optim(최선) + ism(~주의) = 낙관주의",
+            "parts": [
+              {
+                "form": "optim",
+                "role": "root",
+                "meaning_ko": "최선, 좋음"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "Her optimism helped the team finish the difficult project.",
+          "example_ko": "그녀의 낙관주의가 팀이 어려운 프로젝트를 끝내는 데 도움이 되었다.",
+          "synonyms": [
+            {
+              "en": "hopefulness",
+              "ko": "희망"
+            },
+            {
+              "en": "confidence",
+              "ko": "자신감"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pessimism",
+              "ko": "비관주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ helped the team finish the difficult project.",
+            "blank_form": "optimism",
+            "example_ko": "그녀의 낙관주의가 팀이 어려운 프로젝트를 끝내는 데 도움이 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "optimism",
+              "past": "optimism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "realism",
+            "ko": "사실주의, 현실성",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "real(현실) + ism(~주의) = 사실주의",
+            "parts": [
+              {
+                "form": "real",
+                "role": "root",
+                "meaning_ko": "현실"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "The film is praised for its realism about school life.",
+          "example_ko": "그 영화는 학교 생활에 대한 사실주의로 칭찬받는다.",
+          "synonyms": [
+            {
+              "en": "authenticity",
+              "ko": "진실성"
+            },
+            {
+              "en": "truthfulness",
+              "ko": "진실함"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "idealism",
+              "ko": "이상주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The film is praised for its _____ about school life.",
+            "blank_form": "realism",
+            "example_ko": "그 영화는 학교 생활에 대한 사실주의로 칭찬받는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "realism",
+              "past": "realism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "heroism",
+            "ko": "영웅적 행동, 용기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "hero(영웅) + ism(상태) = 영웅적 행동",
+            "parts": [
+              {
+                "form": "hero",
+                "role": "root",
+                "meaning_ko": "영웅"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "상태·행위"
+              }
+            ]
+          },
+          "mainExample": "Firefighters showed heroism during the downtown rescue.",
+          "example_ko": "소방관들은 시내 구조 작업 중 영웅적 행동을 보였다.",
+          "synonyms": [
+            {
+              "en": "bravery",
+              "ko": "용기"
+            },
+            {
+              "en": "courage",
+              "ko": "용맹"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cowardice",
+              "ko": "비겁"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Firefighters showed _____ during the downtown rescue.",
+            "blank_form": "heroism",
+            "example_ko": "소방관들은 시내 구조 작업 중 영웅적 행동을 보였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "heroism",
+              "past": "heroism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "journalism",
+            "ko": "저널리즘, 언론",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "journal(일지·신문) + ism(학·활동) = 저널리즘",
+            "parts": [
+              {
+                "form": "journal",
+                "role": "root",
+                "meaning_ko": "일지, 신문"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~학, 활동"
+              }
+            ]
+          },
+          "mainExample": "Students studied journalism by writing short news reports.",
+          "example_ko": "학생들은 짧은 뉴스 기사를 써 보며 저널리즘을 공부했다.",
+          "synonyms": [
+            {
+              "en": "reporting",
+              "ko": "보도"
+            },
+            {
+              "en": "press",
+              "ko": "언론"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "silence",
+              "ko": "침묵"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students studied _____ by writing short news reports.",
+            "blank_form": "journalism",
+            "example_ko": "학생들은 짧은 뉴스 기사를 써 보며 저널리즘을 공부했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "journalism",
+              "past": "journalism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mechanism",
+            "ko": "기계 장치, 작동 원리",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mechan(기계) + ism(구조) = 기계 장치",
+            "parts": [
+              {
+                "form": "mechan",
+                "role": "root",
+                "meaning_ko": "기계"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "구조·원리"
+              }
+            ]
+          },
+          "mainExample": "The clock mechanism stopped when the spring broke.",
+          "example_ko": "스프링이 부러지자 시계 기계 장치가 멈췄다.",
+          "synonyms": [
+            {
+              "en": "device",
+              "ko": "장치"
+            },
+            {
+              "en": "apparatus",
+              "ko": "기구"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "chaos",
+              "ko": "혼란"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The clock _____ stopped when the spring broke.",
+            "blank_form": "mechanism",
+            "example_ko": "스프링이 부러지자 시계 기계 장치가 멈췄다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mechanism",
+              "past": "mechanism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "organism",
+            "ko": "생물, 유기체",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "organ(기관) + ism(유기체) = 생물",
+            "parts": [
+              {
+                "form": "organ",
+                "role": "root",
+                "meaning_ko": "기관, 조직"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "유기체·상태"
+              }
+            ]
+          },
+          "mainExample": "Each organism in the pond depends on clean water.",
+          "example_ko": "연못의 각 생물은 깨끗한 물에 의존한다.",
+          "synonyms": [
+            {
+              "en": "creature",
+              "ko": "생물"
+            },
+            {
+              "en": "being",
+              "ko": "존재"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "object",
+              "ko": "사물"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each _____ in the pond depends on clean water.",
+            "blank_form": "organism",
+            "example_ko": "연못의 각 생물은 깨끗한 물에 의존한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "organism",
+              "past": "organism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "patriotism",
+            "ko": "애국심",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "patriot(애국자) + ism(~주의) = 애국심",
+            "parts": [
+              {
+                "form": "patriot",
+                "role": "root",
+                "meaning_ko": "애국자"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "The parade expressed quiet patriotism after the storm.",
+          "example_ko": "퍼레이드는 폭풍 이후 조용한 애국심을 표현했다.",
+          "synonyms": [
+            {
+              "en": "loyalty",
+              "ko": "충성"
+            },
+            {
+              "en": "devotion",
+              "ko": "헌신"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "treason",
+              "ko": "배신"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The parade expressed quiet _____ after the storm.",
+            "blank_form": "patriotism",
+            "example_ko": "퍼레이드는 폭풍 이후 조용한 애국심을 표현했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "patriotism",
+              "past": "patriotism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "criticism",
+            "ko": "비평, 비판",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "critic(비평가) + ism(활동) = 비평",
+            "parts": [
+              {
+                "form": "critic",
+                "role": "root",
+                "meaning_ko": "비평가"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "활동·상태"
+              }
+            ]
+          },
+          "mainExample": "Constructive criticism improved her essay before submission.",
+          "example_ko": "건설적인 비평이 제출 전 그녀의 에세이를 개선했다.",
+          "synonyms": [
+            {
+              "en": "review",
+              "ko": "평가"
+            },
+            {
+              "en": "evaluation",
+              "ko": "검토"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "praise",
+              "ko": "칭찬"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Constructive _____ improved her essay before submission.",
+            "blank_form": "criticism",
+            "example_ko": "건설적인 비평이 제출 전 그녀의 에세이를 개선했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "criticism",
+              "past": "criticism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "vandalism",
+            "ko": "기물 파손, 반사회적 행위",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "vandal(파괴자) + ism(행위) = 기물 파손",
+            "parts": [
+              {
+                "form": "vandal",
+                "role": "root",
+                "meaning_ko": "파괴자"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "행위·상태"
+              }
+            ]
+          },
+          "mainExample": "Graffiti vandalism damaged the walls of the subway station.",
+          "example_ko": "그래피티 기물 파손이 지하철역 벽을 손상시켰다.",
+          "synonyms": [
+            {
+              "en": "destruction",
+              "ko": "파괴"
+            },
+            {
+              "en": "damage",
+              "ko": "손상"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "preservation",
+              "ko": "보존"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Graffiti _____ damaged the walls of the subway station.",
+            "blank_form": "vandalism",
+            "example_ko": "그래피티 기물 파손이 지하철역 벽을 손상시켰다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "vandalism",
+              "past": "vandalism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "romanticism",
+            "ko": "낭만주의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "romantic(낭만적) + ism(~주의) = 낭만주의",
+            "parts": [
+              {
+                "form": "romantic",
+                "role": "root",
+                "meaning_ko": "낭만적"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "The poem reflects romanticism with images of moonlight.",
+          "example_ko": "그 시는 달빛 이미지로 낭만주의를 반영한다.",
+          "synonyms": [
+            {
+              "en": "emotion",
+              "ko": "감정"
+            },
+            {
+              "en": "sentiment",
+              "ko": "정서"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "realism",
+              "ko": "사실주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The poem reflects _____ with images of moonlight.",
+            "blank_form": "romanticism",
+            "example_ko": "그 시는 달빛 이미지로 낭만주의를 반영한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "romanticism",
+              "past": "romanticism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "athleticism",
+            "ko": "운동 능력, 체육적 재능",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "athletic(운동의) + ism(능력) = 운동 능력",
+            "parts": [
+              {
+                "form": "athletic",
+                "role": "root",
+                "meaning_ko": "운동의"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "능력·상태"
+              }
+            ]
+          },
+          "mainExample": "His athleticism impressed coaches during spring tryouts.",
+          "example_ko": "그의 운동 능력은 봄 선발 시험에서 코치들을 감동시켰다.",
+          "synonyms": [
+            {
+              "en": "fitness",
+              "ko": "체력"
+            },
+            {
+              "en": "agility",
+              "ko": "민첩함"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "weakness",
+              "ko": "약함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "His _____ impressed coaches during spring tryouts.",
+            "blank_form": "athleticism",
+            "example_ko": "그의 운동 능력은 봄 선발 시험에서 코치들을 감동시켰다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "athleticism",
+              "past": "athleticism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "magnetism",
+            "ko": "매력, 자석력",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "magnet(자석) + ism(성질) = 매력",
+            "parts": [
+              {
+                "form": "magnet",
+                "role": "root",
+                "meaning_ko": "자석"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "성질·상태"
+              }
+            ]
+          },
+          "mainExample": "The speaker's magnetism kept the audience listening closely.",
+          "example_ko": "연사의 매력이 청중이 집중해서 듣게 했다.",
+          "synonyms": [
+            {
+              "en": "charm",
+              "ko": "매력"
+            },
+            {
+              "en": "attraction",
+              "ko": "끌림"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "repulsion",
+              "ko": "거부감"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The speaker's _____ kept the audience listening closely.",
+            "blank_form": "magnetism",
+            "example_ko": "연사의 매력이 청중이 집중해서 듣게 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "magnetism",
+              "past": "magnetism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "capitalism",
+            "ko": "자본주의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "capital(자본) + ism(~주의) = 자본주의",
+            "parts": [
+              {
+                "form": "capital",
+                "role": "root",
+                "meaning_ko": "자본"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "The class debated how capitalism affects local shop owners.",
+          "example_ko": "학급은 자본주의가 지역 상점 주인에게 어떤 영향을 미치는지 토론했다.",
+          "synonyms": [
+            {
+              "en": "commerce",
+              "ko": "상업"
+            },
+            {
+              "en": "enterprise",
+              "ko": "기업"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "socialism",
+              "ko": "사회주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The class debated how _____ affects local shop owners.",
+            "blank_form": "capitalism",
+            "example_ko": "학급은 자본주의가 지역 상점 주인에게 어떤 영향을 미치는지 토론했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "capitalism",
+              "past": "capitalism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "modernism",
+            "ko": "모더니즘, 현대주의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "modern(현대) + ism(~주의) = 현대주의",
+            "parts": [
+              {
+                "form": "modern",
+                "role": "root",
+                "meaning_ko": "현대"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "The gallery exhibit explained modernism in twentieth-century art.",
+          "example_ko": "갤러리 전시는 20세기 예술의 현대주의를 설명했다.",
+          "synonyms": [
+            {
+              "en": "innovation",
+              "ko": "혁신"
+            },
+            {
+              "en": "progress",
+              "ko": "진보"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "tradition",
+              "ko": "전통"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The gallery exhibit explained _____ in twentieth-century art.",
+            "blank_form": "modernism",
+            "example_ko": "갤러리 전시는 20세기 예술의 현대주의를 설명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "modernism",
+              "past": "modernism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antagonism",
+            "ko": "적대감, 대립",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "antagon(대립) + ism(상태) = 적대감",
+            "parts": [
+              {
+                "form": "antagon",
+                "role": "root",
+                "meaning_ko": "대립, 적대"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "상태"
+              }
+            ]
+          },
+          "mainExample": "Long antagonism between clubs ended with a shared fundraiser.",
+          "example_ko": "동아리 간 오랜 적대감은 함께하는 모금 행사로 끝났다.",
+          "synonyms": [
+            {
+              "en": "hostility",
+              "ko": "적대"
+            },
+            {
+              "en": "rivalry",
+              "ko": "경쟁"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "harmony",
+              "ko": "조화"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Long _____ between clubs ended with a shared fundraiser.",
+            "blank_form": "antagonism",
+            "example_ko": "동아리 간 오랜 적대감은 함께하는 모금 행사로 끝났다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antagonism",
+              "past": "antagonism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "individualism",
+            "ko": "개인주의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "individual(개인) + ism(~주의) = 개인주의",
+            "parts": [
+              {
+                "form": "individual",
+                "role": "root",
+                "meaning_ko": "개인"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "The essay explores individualism in a connected digital age.",
+          "example_ko": "그 에세이는 연결된 디지털 시대의 개인주의를 탐구한다.",
+          "synonyms": [
+            {
+              "en": "independence",
+              "ko": "독립"
+            },
+            {
+              "en": "selfhood",
+              "ko": "자아"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "collectivism",
+              "ko": "집단주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The essay explores _____ in a connected digital age.",
+            "blank_form": "individualism",
+            "example_ko": "그 에세이는 연결된 디지털 시대의 개인주의를 탐구한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "individualism",
+              "past": "individualism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "altruism",
+            "ko": "이타주의, 남을 위한 행동",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "altru(타인) + ism(~주의) = 이타주의",
+            "parts": [
+              {
+                "form": "altru",
+                "role": "root",
+                "meaning_ko": "타인, 남"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~주의"
+              }
+            ]
+          },
+          "mainExample": "Her altruism showed when she tutored younger students for free.",
+          "example_ko": "그녀는 어린 학생들을 무료로 가르쳐 줄 때 이타주의를 보였다.",
+          "synonyms": [
+            {
+              "en": "generosity",
+              "ko": "관대함"
+            },
+            {
+              "en": "selflessness",
+              "ko": "이타심"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "selfishness",
+              "ko": "이기심"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ showed when she tutored younger students for free.",
+            "blank_form": "altruism",
+            "example_ko": "그녀는 어린 학생들을 무료로 가르쳐 줄 때 이타주의를 보였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "altruism",
+              "past": "altruism"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+ "figureId": "FG-ME-05",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "질량: 양팔저울",
+   "x": 0.2562,
+   "y": 0.0675,
+   "size": 0.0373,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단위 kg, g",
+   "x": 0.2562,
+   "y": 0.1125,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구",
+   "x": 0.1187,
+   "y": 0.2083,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6 kg",
+   "x": 0.2562,
+   "y": 0.5017,
+   "size": 0.0523,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달",
+   "x": 0.1187,
+   "y": 0.6083,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6 kg",
+   "x": 0.2562,
+   "y": 0.9017,
+   "size": 0.0523,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.2562,
+   "y": 0.95,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무게: 용수철저울",
+   "x": 0.7438,
+   "y": 0.0675,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단위 N",
+   "x": 0.7438,
+   "y": 0.1125,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구",
+   "x": 0.6062,
+   "y": 0.2083,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 N",
+   "x": 0.8531,
+   "y": 0.3333,
+   "size": 0.056,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달",
+   "x": 0.6062,
+   "y": 0.6083,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 N",
+   "x": 0.8531,
+   "y": 0.7333,
+   "size": 0.056,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.7438,
+   "y": 0.95,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

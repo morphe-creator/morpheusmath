@@ -1,0 +1,250 @@
+{
+ "figureId": "FG-IENR-07",
+ "canvas": [
+  1600,
+  973
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "이산화 탄소 배출(상댓값, 화력=100)",
+   "x": 0.2812,
+   "y": 0.0647,
+   "size": 0.03289,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화력 발전",
+   "x": 0.1219,
+   "y": 0.147,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.7319,
+   "y": 0.147,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원자력 발전",
+   "x": 0.1219,
+   "y": 0.2395,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.3044,
+   "y": 0.2395,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양광 발전",
+   "x": 0.1219,
+   "y": 0.332,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.3519,
+   "y": 0.332,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍력 발전",
+   "x": 0.1219,
+   "y": 0.4245,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.3044,
+   "y": 0.4245,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발전 방식",
+   "x": 0.1334,
+   "y": 0.5607,
+   "size": 0.03289,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소 배출(상댓값,\n화력=100)",
+   "x": 0.3912,
+   "y": 0.5607,
+   "size": 0.03289,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주요 한계",
+   "x": 0.7578,
+   "y": 0.5607,
+   "size": 0.03289,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화력 발전",
+   "x": 0.1334,
+   "y": 0.6598,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3912,
+   "y": 0.6598,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연료가 줄어들고 대기 오염 물질이 나온다",
+   "x": 0.7578,
+   "y": 0.6598,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원자력 발전",
+   "x": 0.1334,
+   "y": 0.7375,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.3912,
+   "y": 0.7375,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방사성 폐기물과 사고 위험",
+   "x": 0.7578,
+   "y": 0.7375,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양광 발전",
+   "x": 0.1334,
+   "y": 0.8152,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.3912,
+   "y": 0.8152,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "날씨와 낮밤에 따라 발전량이 변한다",
+   "x": 0.7578,
+   "y": 0.8152,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍력 발전",
+   "x": 0.1334,
+   "y": 0.9143,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.3912,
+   "y": 0.9143,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바람의 세기에 따라 발전량이 변하고 소음이\n생긴다",
+   "x": 0.7578,
+   "y": 0.9143,
+   "size": 0.03289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

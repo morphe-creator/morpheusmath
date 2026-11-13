@@ -1,0 +1,308 @@
+{
+  "id": "H-GEO-10",
+  "grade": "high",
+  "sGradeSeconds": 9.0,
+  "defaultCount": 10,
+  "problems": [
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 1\n3. 4\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 4π/3\n3. 2π\n4. π/3",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(x) 의 최댓값은?\n1. 2\n2. 3\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. π/2\n4. 4π/2",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(3x) 의 최댓값은?\n1. 2\n2. 3\n3. 2/3\n4. 6",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 2/2\n3. 4\n4. 1",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. 4π/3\n4. π/3",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(x) 의 최댓값은?\n1. 2\n2. 3\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 4π/2\n3. 2π\n4. π/2",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(3x) 의 최댓값은?\n1. 2\n2. 1\n3. 6\n4. 2/3",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 2/2\n3. 4\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. 4π/3\n4. π/3",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(x) 의 최댓값은?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. 4π/2\n4. π/2",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(3x) 의 최댓값은?\n1. 2\n2. 3\n3. 2/3\n4. 6",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 2/2\n3. 3\n4. 4",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. 4π/3\n4. π/3",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(x) 의 최댓값은?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. π/2\n4. 4π/2",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(3x) 의 최댓값은?\n1. 2\n2. 6\n3. 1\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 1\n3. 2/2\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. π/3\n4. 4π/3",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(x) 의 최댓값은?\n1. 2\n2. 3\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. π/2\n3. 2π\n4. 4π/2",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(3x) 의 최댓값은?\n1. 2\n2. 3\n3. 2/3\n4. 1",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 4\n3. 3\n4. 2/2",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. 4π/3\n4. π/3",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(x) 의 최댓값은?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. 4π/2\n4. π/2",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(3x) 의 최댓값은?\n1. 2\n2. 1\n3. 2/3\n4. 6",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 2/2\n3. 4\n4. 1",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. 4π/3\n4. π/3",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(x) 의 최댓값은?\n1. 2\n2. 3\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. π/2\n3. 4π/2\n4. 2π",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(3x) 의 최댓값은?\n1. 2\n2. 3\n3. 6\n4. 1",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 3\n3. 1\n4. 2/2",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. 4π/3\n4. π/3",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(x) 의 최댓값은?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. π/2\n3. 2π\n4. 4π/2",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(3x) 의 최댓값은?\n1. 2\n2. 1\n3. 3\n4. 2/3",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "주기는 b에만 영향. a,p,q는 주기 영향 없음. 2π/|b|.",
+      "hint": "a는 진폭, b는 주기."
+    },
+    {
+      "question": "y = 2 sin(2x) 의 최댓값은?\n1. 2\n2. 4\n3. 3\n4. 1",
+      "answer": "1",
+      "explanation": "최댓값은 a에만 영향. |a|=2. (b는 진동 속도만).",
+      "hint": "a는 진폭, b는 주기."
+    }
+  ]
+}

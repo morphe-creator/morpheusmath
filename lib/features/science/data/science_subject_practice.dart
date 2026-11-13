@@ -1,6 +1,6 @@
 import 'package:morpheusmath/features/science/domain/science_models.dart';
 
-/// 물질·생명·지구 연습. 족보 단골 유형(이름 가름, 자료 해석, 한 줄 장면).
+/// 물질·생명·지구 연습. 이름 가름, 자료 해석, 한 줄 장면.
 class ScienceSubjectPractice {
   ScienceSubjectPractice._();
 
@@ -42,14 +42,24 @@ class ScienceSubjectPractice {
     SciencePredictItem(
       id: 'IS2-CD-01-P-2',
       question: '환경 자료와 생물 자료를 함께 읽어야 하는 까닭은?',
-      choices: ['두 자료의 변화가 연결되는지 확인하기 위해', '자료의 개수를 줄이기 위해', '생물 이름을 외우기 위해', '지질 시대 이름을 임의로 바꾸기 위해'],
+      choices: [
+        '두 자료의 변화가 연결되는지 확인하기 위해',
+        '자료의 개수를 줄이기 위해',
+        '생물 이름을 외우기 위해',
+        '지질 시대 이름을 임의로 바꾸기 위해',
+      ],
       correctIndex: 0,
       why: '환경 조건의 변화가 생물의 분포와 다양성 변화와 연결되는지 확인해야 타당한 설명을 만들 수 있다.',
     ),
     SciencePredictItem(
       id: 'IS2-CD-01-P-3',
       question: '서식지 파괴가 생물다양성 감소의 원인이라면 우선 고려할 보전 방법은?',
-      choices: ['서식지를 보호하고 이어 주기', '모든 생물을 한 곳에 모으기', '관찰 자료를 없애기', '먹이 관계를 무시하기'],
+      choices: [
+        '서식지를 보호하고 이어 주기',
+        '모든 생물을 한 곳에 모으기',
+        '관찰 자료를 없애기',
+        '먹이 관계를 무시하기',
+      ],
       correctIndex: 0,
       why: '원인이 서식지 감소라면 서식지를 보호하고 단절된 공간을 연결하는 대응이 원인에 맞다.',
     ),
@@ -491,7 +501,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '①은 격자처럼 붙잡혀 있다. 고체.',
-      imageAsset: 'assets/science/practice/state_particles_numbers.png',
+      imageAsset: 'assets/science/practice/state_particles_plain_numbers.png',
       whyPoints:
           '① 고체 (자리 고정)\n'
           '② 액체 (흐른다)\n'
@@ -508,7 +518,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '②는 액체. 가깝지만 자리가 바뀐다. 그래도 잘 압축되지 않는다.',
-      imageAsset: 'assets/science/practice/state_particles_numbers.png',
+      imageAsset: 'assets/science/practice/state_particles_plain_numbers.png',
       whyPoints:
           '① 고체 (자리 고정)\n'
           '② 액체 (흐른다)\n'
@@ -525,7 +535,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '③은 기체. 고체·액체는 사이가 가까워 잘 안 눌린다.',
-      imageAsset: 'assets/science/practice/state_particles_numbers.png',
+      imageAsset: 'assets/science/practice/state_particles_plain_numbers.png',
       whyPoints:
           '① 고체 (자리 고정)\n'
           '② 액체 (흐른다)\n'
@@ -1274,7 +1284,7 @@ class ScienceSubjectPractice {
       choices: ['①', '④', '②만', '③만'],
       correctIndex: 0,
       why: '한가운데가 핵이다. 핵 안에 양성자와 중성자가 있다.',
-      imageAsset: 'assets/science/practice/atom_model_numbers.png',
+      imageAsset: 'assets/science/practice/atom_model_numbers.webp',
       whyPoints:
           '① 원자핵\n'
           '② 양성자 (+)\n'
@@ -1287,7 +1297,7 @@ class ScienceSubjectPractice {
       choices: ['③ 중성자', '② 양성자', '④ 전자', '① 원자핵 전체'],
       correctIndex: 0,
       why: '중성자는 전하가 없다. 핵 전체는 양성자 때문에 +다.',
-      imageAsset: 'assets/science/practice/atom_model_numbers.png',
+      imageAsset: 'assets/science/practice/atom_model_numbers.webp',
       whyPoints: '① 원자핵\n② 양성자 +\n③ 중성자 0\n④ 전자 −',
     ),
     SciencePredictItem(
@@ -1420,7 +1430,7 @@ class ScienceSubjectPractice {
       choices: ['나트륨', '칼륨', '구리', '칼슘'],
       correctIndex: 0,
       why: 'Na 노랑, K 보라, Cu 청록, Ca 주황.',
-      imageAsset: 'assets/science/practice/atom_flame_numbers.png',
+      imageAsset: 'assets/science/practice/atom_flame_numbers.webp',
       whyPoints:
           '① 리튬 빨강\n'
           '② 나트륨 노랑\n'
@@ -1434,7 +1444,7 @@ class ScienceSubjectPractice {
       choices: ['④ 구리', '② 나트륨', '③ 칼륨', '① 리튬'],
       correctIndex: 0,
       why: '구리는 청록. 같은 금속이면 염화 구리든 황산 구리든 색이 같다.',
-      imageAsset: 'assets/science/practice/atom_flame_numbers.png',
+      imageAsset: 'assets/science/practice/atom_flame_numbers.webp',
       whyPoints: '① Li 빨강\n② Na 노랑\n③ K 보라\n④ Cu 청록\n⑤ Ca 주황',
     ),
     SciencePredictItem(
@@ -1905,7 +1915,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '①은 동물·식물 세포 모두의 핵이다.',
-      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
+      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.webp',
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
           '⑤ 세포벽  ⑥ 엽록체  ⑦ 큰 액포(식물에서 두드러짐)',
@@ -1921,7 +1931,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 1,
       why: '③은 마이토콘드리아다. 엽록체(⑥)와 하는 일을 구별한다.',
-      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
+      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.webp',
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
           '⑤ 세포벽  ⑥ 엽록체  ⑦ 큰 액포(식물에서 두드러짐)',
@@ -1937,7 +1947,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '②는 세포막. 식물은 그 밖에 ⑤ 세포벽이 한 겹 더 있다.',
-      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
+      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.webp',
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
           '⑤ 세포벽  ⑥ 엽록체  ⑦ 큰 액포(식물에서 두드러짐)',
@@ -1948,7 +1958,7 @@ class ScienceSubjectPractice {
       choices: ['①·②·③', '⑤·⑥·⑦', '①·④', '③만'],
       correctIndex: 1,
       why: '⑤ 세포벽, ⑥ 엽록체, ⑦ 큰 액포. ①~④는 공통. ⑦은 이 그림의 큰 액포이고, 작은 액포는 일부 동물에도 있다.',
-      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
+      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.webp',
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
           '⑤ 세포벽  ⑥ 엽록체  ⑦ 큰 액포(식물에서 두드러짐)',
@@ -1964,7 +1974,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 1,
       why: '⑥은 식물만의 엽록체다. 마이토콘드리아(③)와 구별한다.',
-      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
+      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.webp',
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
           '⑤ 세포벽  ⑥ 엽록체  ⑦ 큰 액포(식물에서 두드러짐)',
@@ -1980,7 +1990,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '식물 세포는 세포벽(⑤) 안에 세포막(②)이 있다. 동물 세포는 세포막(②)만 있다.',
-      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
+      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.webp',
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
           '⑤ 세포벽  ⑥ 엽록체  ⑦ 큰 액포(식물에서 두드러짐)',
@@ -2000,7 +2010,7 @@ class ScienceSubjectPractice {
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
           '⑤ 세포벽  ⑥ 엽록체  ⑦ 큰 액포(식물에서 두드러짐)',
-      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
+      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.webp',
     ),
     SciencePredictItem(
       id: 'B-CELL-01-P-32',
@@ -2050,7 +2060,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '④는 소기관이 아니라 세포의 속이다. 동물·식물 공통.',
-      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.png',
+      imageAsset: 'assets/science/practice/cell_animal_plant_numbers.webp',
       whyPoints:
           '① 핵  ② 세포막  ③ 마이토콘드리아  ④ 세포질\n'
           '⑤ 세포벽  ⑥ 엽록체  ⑦ 큰 액포(식물에서 두드러짐)',
@@ -2700,7 +2710,7 @@ class ScienceSubjectPractice {
     ),
     SciencePredictItem(
       id: 'B-CONS-01-P-25',
-      question: '그림에서 왼쪽 그물이 약한 까닭은?',
+      question: '물풀 → 물고기처럼 먹이 관계가 한 가닥뿐인 단순한 그물이 약한 까닭은?',
       choices: [
         '실이 한 가닥이라 물풀이 사라지면 물고기도 끊겨서',
         '그물이 너무 복잡해서',
@@ -2709,11 +2719,10 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '단순한 그물은 한 가닥이 끊기면 전체가 흔들린다.',
-      imageAsset: 'assets/science/practice/conservation_webs.png',
     ),
     SciencePredictItem(
       id: 'B-CONS-01-P-26',
-      question: '그림에서 오른쪽 그물이 버티는 까닭은?',
+      question: '물풀, 물고기, 새우, 새가 여러 갈래로 얽힌 복잡한 먹이그물이 버티는 까닭은?',
       choices: [
         '종류가 많아 한 길이 끊겨도 다른 길이 남아서',
         '생물이 한 종뿐이라서',
@@ -2722,15 +2731,13 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '복잡한 먹이그물이 평형을 받친다. 새우가 사라져도 물고기는 물풀을 먹을 수 있다.',
-      imageAsset: 'assets/science/practice/conservation_webs.png',
     ),
     SciencePredictItem(
       id: 'B-CONS-01-P-27',
-      question: '그림에서 오른쪽이 왼쪽과 다른 점으로 알맞은 것은?',
+      question: '도로가 숲을 둘로 갈라놓았다. 동물이 다닐 수 있는 길을 도로 위나 아래에 만들어 주면 달라지는 점으로 알맞은 것은?',
       choices: ['도로가 더 넓다', '끊긴 숲을 생태 통로가 다시 잇는다', '보호 구역을 없앤다', '남획을 쉽게 한다'],
       correctIndex: 1,
       why: '서식지가 잘리면 이동 길이 끊긴다. 통로는 그 길을 다시 잇는 방법이다.',
-      imageAsset: 'assets/science/practice/conservation_corridor.png',
     ),
     SciencePredictItem(
       id: 'B-CONS-01-P-28',
@@ -2988,10 +2995,10 @@ class ScienceSubjectPractice {
     ),
     SciencePredictItem(
       id: 'B-PLANT-01-P-26',
-      question: '2022 본줄이 아니라 더 알아보기로 두는 것은?',
+      question: '광합성·호흡·저장 옆에서, 땅의 물을 끌어올리는 더 알아보기는?',
       choices: ['증산 작용', '광합성', '호흡', '산물 저장'],
       correctIndex: 0,
-      why: '본줄은 광합성·호흡·저장. 증산은 땅의 물을 끌어올리는 작용으로, 더 알아보기이다.',
+      why: '증산은 수증기를 내보내 물관의 물을 당겨 올려.',
     ),
     SciencePredictItem(
       id: 'B-PLANT-01-P-27',
@@ -3043,7 +3050,7 @@ class ScienceSubjectPractice {
       question: '마이토콘드리아가 하는 일에 가까운 것은?',
       choices: ['호흡으로 에너지를 만듦', '빛을 흡수해 포도당을 만듦', '아이오딘을 만듦', '체관을 만듦'],
       correctIndex: 0,
-      why: '엽록체는 광합성, 마이토콘드리아는 호흡. 2022 용어.',
+      why: '엽록체는 광합성, 마이토콘드리아는 호흡이야.',
     ),
     SciencePredictItem(
       id: 'B-PLANT-01-P-33',
@@ -3097,7 +3104,7 @@ class ScienceSubjectPractice {
       choices: ['아밀레이스', '펩신', '라이페이스', '인슐린'],
       correctIndex: 0,
       why: '침·이자의 아밀레이스. 펩신은 단백질, 라이페이스는 지방.',
-      imageAsset: 'assets/science/practice/animal_enzyme_numbers.png',
+      imageAsset: 'assets/science/practice/animal_enzyme_numbers.webp',
       whyPoints:
           '① 입: 아밀레이스\n'
           '② 위: 펩신\n'
@@ -3109,7 +3116,7 @@ class ScienceSubjectPractice {
       choices: ['② 위', '① 입', '③ 대장', '항문'],
       correctIndex: 0,
       why: '위의 펩신과 염산. 이자의 트립신이 이어서 자른다.',
-      imageAsset: 'assets/science/practice/animal_enzyme_numbers.png',
+      imageAsset: 'assets/science/practice/animal_enzyme_numbers.webp',
       whyPoints: '① 입 녹말\n② 위 단백질\n③ 소장 최종 분해',
     ),
     SciencePredictItem(
@@ -3302,7 +3309,7 @@ class ScienceSubjectPractice {
         '질량수가 필요해서',
       ],
       correctIndex: 0,
-      why: '2022는 기관계 세밀 암기보다 세포호흡으로 한 줄.',
+      why: '구성 단계는 중1에서 이미 봤어. 여기서는 네 계가 세포호흡으로 모이는 줄을 봐.',
     ),
     SciencePredictItem(
       id: 'B-ANIMAL-01-P-27',
@@ -3570,7 +3577,7 @@ class ScienceSubjectPractice {
       question: '천왕성이 누워서 도는 듯 보이는 까닭은?',
       choices: ['대기가 거의 없어서', '극관이 많아서', '자전축이 궤도면과 거의 나란해서', '혜성이라서'],
       correctIndex: 2,
-      why: '해왕성은 여덟 가운데 가장 바깥. 얼굴을 이름과 짝으로 남겨라.',
+      why: '자전축이 궤도면이랑 거의 나란해서, 누워서 도는 것처럼 보여.',
     ),
     SciencePredictItem(
       id: 'E-SUN-01-P-19',
@@ -3630,7 +3637,7 @@ class ScienceSubjectPractice {
       choices: ['지구형. 가깝고 작으며 바위 (수금지화)', '목성형. 멀고 크며 기체', '왜소 행성만', '혜성만'],
       correctIndex: 0,
       why: '수성·금성·지구·화성. 화성을 목성형에 두지 않는다.',
-      imageAsset: 'assets/science/practice/planet_types.png',
+      imageAsset: 'assets/science/practice/planet_types_plain.png',
     ),
     SciencePredictItem(
       id: 'E-SUN-01-P-26',
@@ -3638,7 +3645,7 @@ class ScienceSubjectPractice {
       choices: ['지구형', '목성형. 목토천해, 고리와 위성이 두드러짐', '소행성 띠만', '위성만'],
       correctIndex: 1,
       why: '목성·토성·천왕성·해왕성. 멀고 기체가 두껍다.',
-      imageAsset: 'assets/science/practice/planet_types.png',
+      imageAsset: 'assets/science/practice/planet_types_plain.png',
     ),
   ];
 
@@ -3976,7 +3983,8 @@ class ScienceSubjectPractice {
         '아래부터만 빠져나온다',
       ],
       correctIndex: 0,
-      why: '달은 태양 앞을 서쪽에서 동쪽으로 지나간다. 그래서 태양의 서쪽(남쪽을 보고 선 사람 기준 오른쪽)부터 가려지고, 같은 오른쪽부터 다시 드러난다.',
+      why:
+          '달은 태양 앞을 서쪽에서 동쪽으로 지나간다. 그래서 태양의 서쪽(남쪽을 보고 선 사람 기준 오른쪽)부터 가려지고, 같은 오른쪽부터 다시 드러난다.',
     ),
     SciencePredictItem(
       id: 'E-SUN-03-P-8',
@@ -4064,7 +4072,8 @@ class ScienceSubjectPractice {
         '아래부터만 빠져나온다',
       ],
       correctIndex: 0,
-      why: '달은 서쪽에서 동쪽으로 움직여 지구 그림자 속으로 들어간다. 그래서 달의 동쪽(남쪽을 보고 선 사람 기준 왼쪽)부터 가려지고, 같은 왼쪽부터 다시 밝아진다.',
+      why:
+          '달은 서쪽에서 동쪽으로 움직여 지구 그림자 속으로 들어간다. 그래서 달의 동쪽(남쪽을 보고 선 사람 기준 왼쪽)부터 가려지고, 같은 왼쪽부터 다시 밝아진다.',
     ),
     SciencePredictItem(
       id: 'E-SUN-03-P-17',
@@ -4299,10 +4308,10 @@ class ScienceSubjectPractice {
     ),
     SciencePredictItem(
       id: 'E-OCEAN-01-P-3',
-      question: '2022에서 뺀 것은?',
+      question: '바람과 해류가 기후를 나눌 때, 그 이야기의 중심이 아닌 것은?',
       choices: ['조석 현상', '해류와 기후', '수자원의 가치', '수온 분포'],
       correctIndex: 0,
-      why: '조석과 염분비 일정 법칙 삭제.',
+      why: '밀물 썰물은 이 칸에서 안 열어. 바람이 표층 해류를 밀어서 기후를 나눠.',
     ),
     SciencePredictItem(
       id: 'E-OCEAN-01-P-4',
@@ -4324,12 +4333,7 @@ class ScienceSubjectPractice {
     SciencePredictItem(
       id: 'S-INQ-01-P-2',
       question: '가설을 세우는 까닭에 가까운 것은?',
-      choices: [
-        '무엇을 비교할지 정하려고',
-        '결론을 먼저 확정하려고',
-        '단원 제목을 외우려고',
-        '자료를 버리려고',
-      ],
+      choices: ['무엇을 비교할지 정하려고', '결론을 먼저 확정하려고', '단원 제목을 외우려고', '자료를 버리려고'],
       correctIndex: 0,
       why: '가설은 확인할 예상이다. 설계의 방향을 정한다.',
     ),
@@ -4350,9 +4354,9 @@ class ScienceSubjectPractice {
       question: '변인을 나누는 이유로 가장 가까운 것은?',
       choices: [
         '결과가 무엇 때문에 나왔는지 가리려고',
-        '용어 개수를 채우려고',
-        '표를 세 칸으로 나누려고',
-        '결론을 먼저 쓰려고',
+        '측정한 결과를 원하는 값으로 바꾸려고',
+        '실험 표의 빈칸을 세 종류로 채우려고',
+        '자료를 보기 전에 결론을 정해 두려고',
       ],
       correctIndex: 0,
       why: '이름은 표지다. 일은 원인을 가리는 것이다.',
@@ -4375,10 +4379,10 @@ class ScienceSubjectPractice {
       id: 'S-INQ-01-P-7',
       question: '에이크만 실험에서 집·물을 같게 둔 까닭은?',
       choices: [
-        '먹이 말고 다른 조건의 영향을 막으려고',
-        '독립 변인을 늘리려고',
-        '종속 변인을 없애려고',
-        '가설을 숨기려고',
+        '먹이 외 조건이 결과에 끼어들지 않게 하려고',
+        '먹이와 물을 모두 독립 변인으로 바꾸려고',
+        '각기병 여부를 종속 변인에서 빼려고',
+        '실험자가 세운 가설을 다른 사람에게 숨기려고',
       ],
       correctIndex: 0,
       why: '결과에 끼어들 수 있는 것은 같게 둔다.',
@@ -4387,10 +4391,10 @@ class ScienceSubjectPractice {
       id: 'S-INQ-01-P-8',
       question: '현미 무리만 두고 백미 무리를 안 만든다면 생기는 일은?',
       choices: [
-        '현미의 효과인지 시간의 효과인지 가리기 어렵다',
-        '독립 변인이 두 개가 된다',
-        '가설이 자동으로 맞다',
-        '통제 변인이 필요 없어진다',
+        '현미 효과와 자연 회복을 서로 비교하기 어렵다',
+        '현미가 독립 변인이 아니라 종속 변인이 된다',
+        '닭장의 온도를 통제할 필요가 완전히 없어진다',
+        '관찰만으로 가설이 언제나 참이라고 확정할 수 있다',
       ],
       correctIndex: 0,
       why: '비교 무리가 있어야 차이가 먹이를 가리킨다.',
@@ -4410,12 +4414,7 @@ class ScienceSubjectPractice {
     SciencePredictItem(
       id: 'S-INQ-01-P-10',
       question: '백미 무리는 각기병에 걸리고 현미 무리는 걸리지 않았다. 이 단계에 가까운 것은?',
-      choices: [
-        '종속 변인을 잰 것',
-        '의문을 처음 만든 것',
-        '가설을 세우기 전',
-        '변인 이름을 외운 것',
-      ],
+      choices: ['종속 변인을 잰 것', '의문을 처음 만든 것', '가설을 세우기 전', '변인 이름을 외운 것'],
       correctIndex: 0,
       why: '설계한 대로 수행한 뒤, 재기로 한 것을 잰다.',
     ),
@@ -4431,9 +4430,9 @@ class ScienceSubjectPractice {
       question: '탐구 과정으로 알맞은 흐름은?',
       choices: [
         '의문 → 가설 → 변인 통제 → 자료 → 결론',
-        '결론 → 가설 → 의문 → 수행',
-        '변인 이름 → 결론 → 의문',
-        '수행 → 의문 없이 가설',
+        '결론 → 가설 → 의문 → 실험 수행 → 자료',
+        '변인 이름 → 결론 → 의문 → 자료 삭제',
+        '실험 수행 → 의문 생략 → 가설 확정 → 결론',
       ],
       correctIndex: 0,
       why: '물음이 먼저이고, 원인을 가릴 설계 뒤에 증거가 온다.',
@@ -4449,10 +4448,10 @@ class ScienceSubjectPractice {
       id: 'S-INQ-01-P-14',
       question: '가설 문장과 결론 문장을 한 줄로 두면 안 되는 까닭은?',
       choices: [
-        '둘 다 변인 이름이라서',
-        '둘 다 의문이라서',
+        '둘 다 실험에서 일부러 바꾸는 변인이라서',
+        '둘 다 관찰한 현상을 묻는 의문문이라서',
         '가설은 예상, 결론은 자료 뒤 판단이라서',
-        '둘 다 통제 변인이라서',
+        '둘 다 결과에 영향을 주지 않게 두는 통제 변인이라서',
       ],
       correctIndex: 2,
       why: '‘있을 것이다’와 ‘있다’는 자리가 다르다. 설계의 방향을 정하려고 가설을 세운다.',
@@ -4461,9 +4460,9 @@ class ScienceSubjectPractice {
       id: 'S-INQ-01-P-15',
       question: '잉크가 빨리 퍼지는 까닭을 보려 물의 온도를 올리면서 숟가락으로 젓기까지 했다. 이 설계의 문제는?',
       choices: [
-        '가설이 너무 짧다',
-        '관찰을 안 해서이다',
-        '종속 변인의 이름이 길다',
+        '가설이 짧으면 어떤 실험도 설계할 수 없다',
+        '잉크를 떨어뜨린 후에는 변화를 관찰하면 안 된다',
+        '퍼지는 빠르기라는 종속 변인의 이름이 너무 길다',
         '온도와 젓기를 함께 바꿔 원인을 가릴 수 없다',
       ],
       correctIndex: 3,
@@ -4473,10 +4472,10 @@ class ScienceSubjectPractice {
       id: 'S-INQ-01-P-16',
       question: '통제 변인을 붙들지 않으면 생기는 일에 가까운 것은?',
       choices: [
-        '독립 변인이 아닌 것이 결론을 훔친다',
-        '가설이 자동으로 맞다',
-        '종속 변인이 필요 없어진다',
-        '비교 무리가 필요 없어진다',
+        '확인하려는 원인 외의 조건이 결과를 바꿀 수 있다',
+        '실험을 시작하기도 전에 가설이 자동으로 참이 된다',
+        '달라진 결과를 측정하는 종속 변인을 정할 필요가 없다',
+        '조건에 따른 차이를 보는 비교 무리를 만들 필요가 없다',
       ],
       correctIndex: 0,
       why: '집·물·닭의 상태를 같게 두는 까닭은 먹이 말고 다른 원인이 결과를 섞지 않게 하려는 것이다.',
@@ -4504,10 +4503,10 @@ class ScienceSubjectPractice {
       id: 'S-INQ-01-P-19',
       question: '따뜻한 집 무리만 두고 보통 집 무리를 안 만들면 생기는 일은?',
       choices: [
-        '독립 변인이 두 개가 된다',
-        '가설이 자동으로 맞다',
-        '통제 변인이 필요 없어진다',
-        '집 때문인지 시간 때문인지 가리기 어렵다',
+        '집의 온도와 지나는 시간이 모두 독립 변인이 된다',
+        '따뜻한 집의 결과만 보면 가설이 자동으로 참이 된다',
+        '비교 무리가 없으면 집과 먹이를 같게 둘 필요가 없다',
+        '집 온도의 효과와 시간에 따른 회복을 비교하기 어렵다',
       ],
       correctIndex: 3,
       why: '비교 무리가 있어야 차이가 그 원인을 가리킨다. 현미만 둔 설계와 같은 구멍이다.',
@@ -4552,9 +4551,9 @@ class ScienceSubjectPractice {
       id: 'S-INQ-01-P-23',
       question: '에이크만 설계에서 먹이를 독립 변인으로 둔 까닭은?',
       choices: [
-        '집의 크기가 가설이 가리키는 원인이라서',
-        '각기병 여부가 일부러 바꾸는 것이라서',
-        '물의 양이 달라져야 해서',
+        '집의 크기가 가설에서 확인하려는 원인이기 때문에',
+        '각기병 여부가 실험자가 일부러 바꾸는 조건이기 때문에',
+        '먹이 종류에 따라 물의 양도 같이 달라져야 하기 때문에',
         '가설이 현미 쪽을 가리키므로 일부러 바꾸는 것이 먹이라서',
       ],
       correctIndex: 3,
@@ -4631,10 +4630,10 @@ class ScienceSubjectPractice {
       id: 'S-INQ-01-P-28',
       question: '표에서 ④처럼 두 무리로 나눈 까닭은?',
       choices: [
-        '표를 예쁘게 그리려고',
-        '독립 변인을 두 개로 만들려고',
+        '두 무리의 결과를 표에 대칭으로 예쁘게 그리려고',
+        '먹이와 닭의 건강을 둘 다 독립 변인으로 만들려고',
         '차이를 비교해 먹이 탓인지 말할 수 있게',
-        '관찰을 취소하려고',
+        '닭의 건강 상태를 더 이상 관찰하지 않으려고',
       ],
       correctIndex: 2,
       why: '현미만 있으면 나았다가 시간 탓인지 가릴 수 없다. 백미 무리가 비교의 기준이다.',
@@ -4650,13 +4649,12 @@ class ScienceSubjectPractice {
       question: '한쪽에 현미와 따뜻한 집, 다른 쪽에 백미와 보통 집을 두면 생기는 일은?',
       choices: [
         '먹이와 온도를 함께 바꿔 원인을 가릴 수 없다',
-        '통제 변인이 완벽해진다',
-        '가설이 자동으로 맞다',
-        '종속 변인이 필요 없어진다',
+        '먹이와 온도를 다르게 했으므로 통제 변인이 완벽해진다',
+        '두 무리의 결과가 다르면 가설이 자동으로 참이 된다',
+        '먹이와 온도를 재기 때문에 건강 상태는 측정할 필요가 없다',
       ],
       correctIndex: 0,
       why: '확인할 한 가지만 바꾼다. 집 온도는 같게 두어야 한다.',
-      imageAsset: 'assets/science/practice/inquiry_mixed.png',
     ),
     SciencePredictItem(
       id: 'S-INQ-01-P-30',
@@ -4798,10 +4796,10 @@ class ScienceSubjectPractice {
       id: 'S-LIFE-01-P-10',
       question: '과학이 물건만 늘리는 일이 아님을 가장 잘 보이는 사례는?',
       choices: [
-        '비열 공식 목록',
-        '에이크만의 가설 문장 그 자체',
+        '비열 공식을 순서대로 목록에 적은 것',
+        '에이크만의 가설 문장을 그대로 복사한 것',
         '태양 중심설이 우주를 보는 관점을 바꾼 것',
-        '판의 경계를 그린 것',
+        '교과서의 판 경계 지도를 그대로 따라 그린 것',
       ],
       correctIndex: 2,
       why: '문명의 지도가 바뀐 자리다. 가설 문장은 탐구 과정의 도구다.',
@@ -4809,14 +4807,24 @@ class ScienceSubjectPractice {
     SciencePredictItem(
       id: 'S-LIFE-01-P-11',
       question: '공기 속 질소를 붙잡는 원리가 밭까지 이어진 사례의 이름은?',
-      choices: ['증기 기관차', '정보 통신', '일식', '암모니아 합성으로 질소 비료 생산'],
+      choices: [
+        '증기 기관차로 농산물을 멀리 운송한 사례',
+        '정보 통신으로 농사 정보를 나눈 사례',
+        '일식을 관측해 태양의 위치를 알아낸 사례',
+        '암모니아 합성으로 질소 비료를 생산한 사례',
+      ],
       correctIndex: 3,
       why: '실험실의 원리가 식탁의 수확과 이어진다.',
     ),
     SciencePredictItem(
       id: 'S-LIFE-01-P-12',
       question: '흑설이 비료 포대를 가리키며 ‘발견이 배를 불렸다’고 했다. 이 말이 가리키는 것은?',
-      choices: ['암모니아 합성으로 식량을 늘리다', '달이 해를 가리다', '전류를 없애다', '가설을 세우지 않다'],
+      choices: [
+        '암모니아로 질소 비료를 만들어 식량 생산을 늘린 것',
+        '달이 해를 가리는 일식을 이용해 수확량을 늘린 것',
+        '농업 장비의 전류를 없애 에너지 사용을 막은 것',
+        '실험에서 가설을 세우지 않아 비료를 얻은 것',
+      ],
       correctIndex: 0,
       why: '원리 하나가 밭의 수확을 밀어 올렸다.',
     ),
@@ -4837,7 +4845,12 @@ class ScienceSubjectPractice {
     SciencePredictItem(
       id: 'S-LIFE-01-P-15',
       question: '기관차와 통신의 편리함만 보고 지나치기 쉬운 이웃으로 알맞은 것은?',
-      choices: ['태양 중심설의 그림', '현미와 백미', '가설과 결론의 가름', '에너지와 환경에 남는 값'],
+      choices: [
+        '태양 중심설이 바꾼 우주의 모습',
+        '현미와 백미가 각기병에 주는 영향',
+        '탐구에서 가설과 결론을 구분하는 기준',
+        '에너지 사용이 환경에 남기는 영향',
+      ],
       correctIndex: 3,
       why: '문명을 밀어 온 같은 과학이 자원과 기후를 흔들 수도 있다.',
     ),
@@ -4845,10 +4858,10 @@ class ScienceSubjectPractice {
       id: 'S-LIFE-01-P-16',
       question: '은설이 교실 온도를 재고 흑설이 에너지를 어디서 쓰는지 적는다. 이 단원에서 그 공부가 가리키는 것은?',
       choices: [
-        '에너지 사용을 근거로 줄이는 태도',
-        '공식 암기 목록',
-        '탐구 절차를 버리는 것',
-        '편리함만 남기는 것',
+        '에너지 사용량을 재고 그 근거로 사용을 줄이는 태도',
+        '에너지 문제와 관계없이 공식만 목록으로 정리하는 태도',
+        '전기 사용량을 조사하는 탐구 절차를 모두 버리는 태도',
+        '기술의 편리함만 남기고 환경 영향은 살피지 않는 태도',
       ],
       correctIndex: 0,
       why: '공식을 모으는 단원이 아니다. 쓰는 에너지를 읽고 줄이는 일이다.',
@@ -4892,12 +4905,7 @@ class ScienceSubjectPractice {
     SciencePredictItem(
       id: 'S-LIFE-01-P-20',
       question: '관측이 생각을 밀어낸 역사에 가까운 것은?',
-      choices: [
-        '태양 중심설',
-        '현미와 백미를 가름',
-        '가열 곡선의 평평한 구간',
-        '생태 통로를 냄',
-      ],
+      choices: ['태양 중심설', '현미와 백미를 가름', '가열 곡선의 평평한 구간', '생태 통로를 냄'],
       correctIndex: 0,
       why: '과학은 우리가 어디에 서 있는지에 대한 말을 바꾸기도 한다.',
     ),
@@ -4941,9 +4949,9 @@ class ScienceSubjectPractice {
       id: 'S-LIFE-01-P-24',
       question: '화석 연료를 많이 태울 때 생기는 문제로 알맞은 것은?',
       choices: [
-        '지구가 더 빨리 돈다',
-        '산소가 지구에서 모두 없어진다',
-        '별빛이 어두워진다',
+        '화석 연료의 열이 지구의 자전 속도를 더 빠르게 한다',
+        '연소에 산소가 쓰이므로 지구의 산소가 모두 없어진다',
+        '대기의 이산화탄소가 우주에서 오는 별빛을 모두 막는다',
         '이산화탄소가 늘어 지구 온난화에 영향을 준다',
       ],
       correctIndex: 3,

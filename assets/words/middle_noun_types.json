@@ -1,0 +1,5135 @@
+{
+  "description": "중등 명사 종류 — 보통·추상·물질·복합·집합·고유. 가산/불가산은 예문과 difference에 드러낸다.",
+  "themes": [
+    {
+      "id": "middle_noun_common",
+      "grade": "middle",
+      "pos": "noun",
+      "name_ko": "보통명사",
+      "name_en": "Common nouns",
+      "subtitle_ko": "가산 · a / 복수 -s",
+      "subtitle_en": "Countable common nouns",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "dog",
+          "ko": "개",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A dog barked at the empty school gate.",
+          "example_ko": "개가 텅 빈 학교 대문에서 짖었다."
+        },
+        {
+          "en": "book",
+          "ko": "책",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "She borrowed a book from the library.",
+          "example_ko": "그녀는 도서관에서 책을 한 권 빌렸다."
+        },
+        {
+          "en": "teacher",
+          "ko": "선생님",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Our teacher waited by the classroom door.",
+          "example_ko": "우리 선생님은 교실 문 앞에서 기다리셨다."
+        },
+        {
+          "en": "city",
+          "ko": "도시",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "This city has a quiet river in the center.",
+          "example_ko": "이 도시 한가운데에는 조용한 강이 있다."
+        },
+        {
+          "en": "apple",
+          "ko": "사과",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "He packed an apple for the afternoon hike.",
+          "example_ko": "그는 오후 등산용으로 사과를 하나 챙겼다."
+        },
+        {
+          "en": "chair",
+          "ko": "의자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Please move that chair closer to the window.",
+          "example_ko": "그 의자를 창가 쪽으로 옮겨 주세요."
+        },
+        {
+          "en": "student",
+          "ko": "학생",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A student asked a careful question.",
+          "example_ko": "한 학생이 조심스러운 질문을 했다."
+        },
+        {
+          "en": "river",
+          "ko": "강",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The river was too wide to jump across.",
+          "example_ko": "그 강은 뛰어넘기에는 너무 넓었다."
+        },
+        {
+          "en": "window",
+          "ko": "창문",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Open the window before the room gets stuffy.",
+          "example_ko": "방이 답답해지기 전에 창문을 여세요."
+        },
+        {
+          "en": "hospital",
+          "ko": "병원",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The hospital is across from the station.",
+          "example_ko": "병원은 역 건너편에 있다."
+        },
+        {
+          "en": "ticket",
+          "ko": "표",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "I lost my ticket on the crowded bus.",
+          "example_ko": "나는 붐비는 버스에서 표를 잃어버렸다."
+        },
+        {
+          "en": "island",
+          "ko": "섬",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "They spent a week on a small island.",
+          "example_ko": "그들은 작은 섬에서 일주일을 보냈다."
+        },
+        {
+          "en": "camera",
+          "ko": "카메라",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Her camera captured the last light on the hill.",
+          "example_ko": "그녀의 카메라는 언덕 위의 마지막 빛을 담았다."
+        },
+        {
+          "en": "village",
+          "ko": "마을",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The village woke up before the sun.",
+          "example_ko": "그 마을은 해보다 먼저 일어났다."
+        },
+        {
+          "en": "neighbor",
+          "ko": "이웃",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Our neighbor brought soup after the storm.",
+          "example_ko": "이웃이 폭풍이 지난 뒤 수프를 가져왔다."
+        },
+        {
+          "en": "kitchen",
+          "ko": "부엌",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The kitchen smelled like toasted bread.",
+          "example_ko": "부엌에서는 구운 빵 냄새가 났다."
+        },
+        {
+          "en": "engineer",
+          "ko": "기술자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "An engineer checked the bridge twice.",
+          "example_ko": "기술자가 다리를 두 번 점검했다."
+        },
+        {
+          "en": "museum",
+          "ko": "박물관",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The museum closes at six on Mondays.",
+          "example_ko": "그 박물관은 월요일에 여섯 시에 문을 닫는다."
+        },
+        {
+          "en": "bicycle",
+          "ko": "자전거",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "His bicycle leaned against the school fence.",
+          "example_ko": "그의 자전거는 학교 울타리에 기대어 있었다."
+        },
+        {
+          "en": "letter",
+          "ko": "편지",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "I wrote a letter and forgot to send it.",
+          "example_ko": "나는 편지를 써 놓고 보내는 것을 잊었다."
+        },
+        {
+          "en": "farmer",
+          "ko": "농부",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The farmer saved rainwater in a barrel.",
+          "example_ko": "농부는 빗물을 통에 모아 두었다."
+        },
+        {
+          "en": "bridge",
+          "ko": "다리",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A new bridge joined the two sleepy towns.",
+          "example_ko": "새 다리가 졸린 두 마을을 이었다."
+        },
+        {
+          "en": "garden",
+          "ko": "정원",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Tomatoes grew in the back garden.",
+          "example_ko": "뒷마당 정원에서 토마토가 자랐다."
+        },
+        {
+          "en": "market",
+          "ko": "시장",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "We bought peaches at the morning market.",
+          "example_ko": "우리는 아침 시장에서 복숭아를 샀다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "dog",
+            "ko": "개",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A dog barked at the empty school gate.",
+          "example_ko": "개가 텅 빈 학교 대문에서 짖었다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "A _____ barked at the empty school gate.",
+            "blank_form": "dog",
+            "example_ko": "개가 텅 빈 학교 대문에서 짖었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dog"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "book",
+            "ko": "책",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "She borrowed a book from the library.",
+          "example_ko": "그녀는 도서관에서 책을 한 권 빌렸다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "She borrowed a _____ from the library.",
+            "blank_form": "book",
+            "example_ko": "그녀는 도서관에서 책을 한 권 빌렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "book"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "teacher",
+            "ko": "선생님",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Our teacher waited by the classroom door.",
+          "example_ko": "우리 선생님은 교실 문 앞에서 기다리셨다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "Our _____ waited by the classroom door.",
+            "blank_form": "teacher",
+            "example_ko": "우리 선생님은 교실 문 앞에서 기다리셨다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "teacher"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "city",
+            "ko": "도시",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "This city has a quiet river in the center.",
+          "example_ko": "이 도시 한가운데에는 조용한 강이 있다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "This _____ has a quiet river in the center.",
+            "blank_form": "city",
+            "example_ko": "이 도시 한가운데에는 조용한 강이 있다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "city"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "apple",
+            "ko": "사과",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "He packed an apple for the afternoon hike.",
+          "example_ko": "그는 오후 등산용으로 사과를 하나 챙겼다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "He packed an _____ for the afternoon hike.",
+            "blank_form": "apple",
+            "example_ko": "그는 오후 등산용으로 사과를 하나 챙겼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "apple"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "chair",
+            "ko": "의자",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Please move that chair closer to the window.",
+          "example_ko": "그 의자를 창가 쪽으로 옮겨 주세요.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "Please move that _____ closer to the window.",
+            "blank_form": "chair",
+            "example_ko": "그 의자를 창가 쪽으로 옮겨 주세요.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "chair"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "student",
+            "ko": "학생",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A student asked a careful question.",
+          "example_ko": "한 학생이 조심스러운 질문을 했다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "A _____ asked a careful question.",
+            "blank_form": "student",
+            "example_ko": "한 학생이 조심스러운 질문을 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "student"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "river",
+            "ko": "강",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The river was too wide to jump across.",
+          "example_ko": "그 강은 뛰어넘기에는 너무 넓었다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "The _____ was too wide to jump across.",
+            "blank_form": "river",
+            "example_ko": "그 강은 뛰어넘기에는 너무 넓었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "river"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "window",
+            "ko": "창문",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Open the window before the room gets stuffy.",
+          "example_ko": "방이 답답해지기 전에 창문을 여세요.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "Open the _____ before the room gets stuffy.",
+            "blank_form": "window",
+            "example_ko": "방이 답답해지기 전에 창문을 여세요.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "window"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hospital",
+            "ko": "병원",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The hospital is across from the station.",
+          "example_ko": "병원은 역 건너편에 있다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "The _____ is across from the station.",
+            "blank_form": "hospital",
+            "example_ko": "병원은 역 건너편에 있다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hospital"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "ticket",
+            "ko": "표",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "I lost my ticket on the crowded bus.",
+          "example_ko": "나는 붐비는 버스에서 표를 잃어버렸다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "I lost my _____ on the crowded bus.",
+            "blank_form": "ticket",
+            "example_ko": "나는 붐비는 버스에서 표를 잃어버렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "ticket"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "island",
+            "ko": "섬",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "They spent a week on a small island.",
+          "example_ko": "그들은 작은 섬에서 일주일을 보냈다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "They spent a week on a small _____.",
+            "blank_form": "island",
+            "example_ko": "그들은 작은 섬에서 일주일을 보냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "island"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "camera",
+            "ko": "카메라",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Her camera captured the last light on the hill.",
+          "example_ko": "그녀의 카메라는 언덕 위의 마지막 빛을 담았다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "Her _____ captured the last light on the hill.",
+            "blank_form": "camera",
+            "example_ko": "그녀의 카메라는 언덕 위의 마지막 빛을 담았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "camera"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "village",
+            "ko": "마을",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The village woke up before the sun.",
+          "example_ko": "그 마을은 해보다 먼저 일어났다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "The _____ woke up before the sun.",
+            "blank_form": "village",
+            "example_ko": "그 마을은 해보다 먼저 일어났다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "village"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "neighbor",
+            "ko": "이웃",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Our neighbor brought soup after the storm.",
+          "example_ko": "이웃이 폭풍이 지난 뒤 수프를 가져왔다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "Our _____ brought soup after the storm.",
+            "blank_form": "neighbor",
+            "example_ko": "이웃이 폭풍이 지난 뒤 수프를 가져왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "neighbor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "kitchen",
+            "ko": "부엌",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The kitchen smelled like toasted bread.",
+          "example_ko": "부엌에서는 구운 빵 냄새가 났다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "The _____ smelled like toasted bread.",
+            "blank_form": "kitchen",
+            "example_ko": "부엌에서는 구운 빵 냄새가 났다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "kitchen"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "engineer",
+            "ko": "기술자",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "An engineer checked the bridge twice.",
+          "example_ko": "기술자가 다리를 두 번 점검했다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "An _____ checked the bridge twice.",
+            "blank_form": "engineer",
+            "example_ko": "기술자가 다리를 두 번 점검했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "engineer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "museum",
+            "ko": "박물관",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The museum closes at six on Mondays.",
+          "example_ko": "그 박물관은 월요일에 여섯 시에 문을 닫는다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "The _____ closes at six on Mondays.",
+            "blank_form": "museum",
+            "example_ko": "그 박물관은 월요일에 여섯 시에 문을 닫는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "museum"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bicycle",
+            "ko": "자전거",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "His bicycle leaned against the school fence.",
+          "example_ko": "그의 자전거는 학교 울타리에 기대어 있었다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "His _____ leaned against the school fence.",
+            "blank_form": "bicycle",
+            "example_ko": "그의 자전거는 학교 울타리에 기대어 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bicycle"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "letter",
+            "ko": "편지",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "I wrote a letter and forgot to send it.",
+          "example_ko": "나는 편지를 써 놓고 보내는 것을 잊었다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "I wrote a _____ and forgot to send it.",
+            "blank_form": "letter",
+            "example_ko": "나는 편지를 써 놓고 보내는 것을 잊었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "letter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "farmer",
+            "ko": "농부",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The farmer saved rainwater in a barrel.",
+          "example_ko": "농부는 빗물을 통에 모아 두었다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "The _____ saved rainwater in a barrel.",
+            "blank_form": "farmer",
+            "example_ko": "농부는 빗물을 통에 모아 두었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "farmer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bridge",
+            "ko": "다리",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A new bridge joined the two sleepy towns.",
+          "example_ko": "새 다리가 졸린 두 마을을 이었다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "A new _____ joined the two sleepy towns.",
+            "blank_form": "bridge",
+            "example_ko": "새 다리가 졸린 두 마을을 이었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bridge"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "garden",
+            "ko": "정원",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Tomatoes grew in the back garden.",
+          "example_ko": "뒷마당 정원에서 토마토가 자랐다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "Tomatoes grew in the back _____.",
+            "blank_form": "garden",
+            "example_ko": "뒷마당 정원에서 토마토가 자랐다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "garden"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "market",
+            "ko": "시장",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "We bought peaches at the morning market.",
+          "example_ko": "우리는 아침 시장에서 복숭아를 샀다.",
+          "difference": "가산명사. a/an 또는 복수 -s가 된다.",
+          "cloze": {
+            "sentence": "We bought peaches at the morning _____.",
+            "blank_form": "market",
+            "example_ko": "우리는 아침 시장에서 복숭아를 샀다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "market"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_noun_abstract",
+      "grade": "middle",
+      "pos": "noun",
+      "name_ko": "추상명사",
+      "name_en": "Abstract nouns",
+      "subtitle_ko": "불가산에 가깝다 · a/-s 잘 안 붙임",
+      "subtitle_en": "Ideas and feelings",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "freedom",
+          "ko": "자유",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Freedom is more than a loud slogan.",
+          "example_ko": "자유는 큰 구호보다 더 큰 말이다."
+        },
+        {
+          "en": "honesty",
+          "ko": "정직",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Honesty kept him out of a worse trouble.",
+          "example_ko": "정직이 그를 더 큰 곤경에서 지켜 주었다."
+        },
+        {
+          "en": "courage",
+          "ko": "용기",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Courage is quiet when nobody is watching.",
+          "example_ko": "용기는 아무도 보지 않을 때 조용하다."
+        },
+        {
+          "en": "kindness",
+          "ko": "친절",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Kindness costs little and stays long.",
+          "example_ko": "친절은 값이 싸지만 오래 남는다."
+        },
+        {
+          "en": "patience",
+          "ko": "인내",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Patience is needed for a slow experiment.",
+          "example_ko": "느린 실험에는 인내가 필요하다."
+        },
+        {
+          "en": "knowledge",
+          "ko": "지식",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Knowledge grows when we admit a mistake.",
+          "example_ko": "지식은 실수를 인정할 때 자란다."
+        },
+        {
+          "en": "peace",
+          "ko": "평화",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The village wanted peace after the argument.",
+          "example_ko": "그 마을은 다툼이 끝난 뒤 평화를 원했다."
+        },
+        {
+          "en": "justice",
+          "ko": "정의",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Justice should not depend on a loud voice.",
+          "example_ko": "정의는 큰 목소리에 기대면 안 된다."
+        },
+        {
+          "en": "wisdom",
+          "ko": "지혜",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Wisdom often arrives after a hard choice.",
+          "example_ko": "지혜는 어려운 선택 뒤에 오는 일이 많다."
+        },
+        {
+          "en": "anger",
+          "ko": "분노",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Anger made his hands shake.",
+          "example_ko": "분노 때문에 그의 손이 떨렸다."
+        },
+        {
+          "en": "fear",
+          "ko": "두려움",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Fear kept her from opening the letter.",
+          "example_ko": "두려움 때문에 그녀는 편지를 열지 못했다."
+        },
+        {
+          "en": "hope",
+          "ko": "희망",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Hope returned with the first spring rain.",
+          "example_ko": "희망은 첫 봄비와 함께 돌아왔다."
+        },
+        {
+          "en": "beauty",
+          "ko": "아름다움",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Beauty is not only in a photograph.",
+          "example_ko": "아름다움은 사진 속에만 있지 않다."
+        },
+        {
+          "en": "silence",
+          "ko": "고요, 침묵",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Silence filled the library after the bell.",
+          "example_ko": "종이 울린 뒤 도서관에 고요가 찼다."
+        },
+        {
+          "en": "success",
+          "ko": "성공",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Success came slowly after many small tries.",
+          "example_ko": "성공은 작은 시도가 쌓인 뒤에 천천히 왔다."
+        },
+        {
+          "en": "failure",
+          "ko": "실패",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Failure taught him a clearer plan.",
+          "example_ko": "실패가 그에게 더 분명한 계획을 가르쳐 주었다."
+        },
+        {
+          "en": "happiness",
+          "ko": "행복",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Happiness is not a prize on a shelf.",
+          "example_ko": "행복은 선반 위의 상이 아니다."
+        },
+        {
+          "en": "curiosity",
+          "ko": "호기심",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Curiosity pulled us into the old attic.",
+          "example_ko": "호기심이 우리를 낡은 다락으로 끌어들였다."
+        },
+        {
+          "en": "loyalty",
+          "ko": "충성, 의리",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Loyalty showed in the way they waited.",
+          "example_ko": "충성은 그들이 기다리는 방식에 보였다."
+        },
+        {
+          "en": "pride",
+          "ko": "자부심",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Pride kept him from asking for help.",
+          "example_ko": "자부심 때문에 그는 도움을 청하지 못했다."
+        },
+        {
+          "en": "grief",
+          "ko": "슬픔",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Grief sat with her for a long winter.",
+          "example_ko": "슬픔이 긴 겨울 동안 그녀 곁에 앉아 있었다."
+        },
+        {
+          "en": "envy",
+          "ko": "질투, 부러움",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Envy made the prize look larger.",
+          "example_ko": "질투 때문에 그 상이 더 커 보였다."
+        },
+        {
+          "en": "faith",
+          "ko": "믿음",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Faith is tested on an ordinary Tuesday.",
+          "example_ko": "믿음은 평범한 화요일에 시험받는다."
+        },
+        {
+          "en": "mercy",
+          "ko": "자비",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Mercy is stronger than a sharp reply.",
+          "example_ko": "자비는 날카로운 대답보다 강하다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "freedom",
+            "ko": "자유",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Freedom is more than a loud slogan.",
+          "example_ko": "자유는 큰 구호보다 더 큰 말이다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is more than a loud slogan.",
+            "blank_form": "Freedom",
+            "example_ko": "자유는 큰 구호보다 더 큰 말이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "freedom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "honesty",
+            "ko": "정직",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Honesty kept him out of a worse trouble.",
+          "example_ko": "정직이 그를 더 큰 곤경에서 지켜 주었다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ kept him out of a worse trouble.",
+            "blank_form": "Honesty",
+            "example_ko": "정직이 그를 더 큰 곤경에서 지켜 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "honesty"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "courage",
+            "ko": "용기",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Courage is quiet when nobody is watching.",
+          "example_ko": "용기는 아무도 보지 않을 때 조용하다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is quiet when nobody is watching.",
+            "blank_form": "Courage",
+            "example_ko": "용기는 아무도 보지 않을 때 조용하다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "courage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "kindness",
+            "ko": "친절",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Kindness costs little and stays long.",
+          "example_ko": "친절은 값이 싸지만 오래 남는다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ costs little and stays long.",
+            "blank_form": "Kindness",
+            "example_ko": "친절은 값이 싸지만 오래 남는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "kindness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "patience",
+            "ko": "인내",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Patience is needed for a slow experiment.",
+          "example_ko": "느린 실험에는 인내가 필요하다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is needed for a slow experiment.",
+            "blank_form": "Patience",
+            "example_ko": "느린 실험에는 인내가 필요하다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "patience"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "knowledge",
+            "ko": "지식",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Knowledge grows when we admit a mistake.",
+          "example_ko": "지식은 실수를 인정할 때 자란다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ grows when we admit a mistake.",
+            "blank_form": "Knowledge",
+            "example_ko": "지식은 실수를 인정할 때 자란다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "knowledge"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "peace",
+            "ko": "평화",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The village wanted peace after the argument.",
+          "example_ko": "그 마을은 다툼이 끝난 뒤 평화를 원했다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "The village wanted _____ after the argument.",
+            "blank_form": "peace",
+            "example_ko": "그 마을은 다툼이 끝난 뒤 평화를 원했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "peace"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "justice",
+            "ko": "정의",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Justice should not depend on a loud voice.",
+          "example_ko": "정의는 큰 목소리에 기대면 안 된다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ should not depend on a loud voice.",
+            "blank_form": "Justice",
+            "example_ko": "정의는 큰 목소리에 기대면 안 된다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "justice"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "wisdom",
+            "ko": "지혜",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Wisdom often arrives after a hard choice.",
+          "example_ko": "지혜는 어려운 선택 뒤에 오는 일이 많다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ often arrives after a hard choice.",
+            "blank_form": "Wisdom",
+            "example_ko": "지혜는 어려운 선택 뒤에 오는 일이 많다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "wisdom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "anger",
+            "ko": "분노",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Anger made his hands shake.",
+          "example_ko": "분노 때문에 그의 손이 떨렸다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ made his hands shake.",
+            "blank_form": "Anger",
+            "example_ko": "분노 때문에 그의 손이 떨렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "anger"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fear",
+            "ko": "두려움",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Fear kept her from opening the letter.",
+          "example_ko": "두려움 때문에 그녀는 편지를 열지 못했다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ kept her from opening the letter.",
+            "blank_form": "Fear",
+            "example_ko": "두려움 때문에 그녀는 편지를 열지 못했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fear"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hope",
+            "ko": "희망",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Hope returned with the first spring rain.",
+          "example_ko": "희망은 첫 봄비와 함께 돌아왔다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ returned with the first spring rain.",
+            "blank_form": "Hope",
+            "example_ko": "희망은 첫 봄비와 함께 돌아왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hope"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "beauty",
+            "ko": "아름다움",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Beauty is not only in a photograph.",
+          "example_ko": "아름다움은 사진 속에만 있지 않다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is not only in a photograph.",
+            "blank_form": "Beauty",
+            "example_ko": "아름다움은 사진 속에만 있지 않다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "beauty"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "silence",
+            "ko": "고요, 침묵",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Silence filled the library after the bell.",
+          "example_ko": "종이 울린 뒤 도서관에 고요가 찼다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ filled the library after the bell.",
+            "blank_form": "Silence",
+            "example_ko": "종이 울린 뒤 도서관에 고요가 찼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "silence"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "success",
+            "ko": "성공",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Success came slowly after many small tries.",
+          "example_ko": "성공은 작은 시도가 쌓인 뒤에 천천히 왔다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ came slowly after many small tries.",
+            "blank_form": "Success",
+            "example_ko": "성공은 작은 시도가 쌓인 뒤에 천천히 왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "success"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "failure",
+            "ko": "실패",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Failure taught him a clearer plan.",
+          "example_ko": "실패가 그에게 더 분명한 계획을 가르쳐 주었다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ taught him a clearer plan.",
+            "blank_form": "Failure",
+            "example_ko": "실패가 그에게 더 분명한 계획을 가르쳐 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "failure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "happiness",
+            "ko": "행복",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Happiness is not a prize on a shelf.",
+          "example_ko": "행복은 선반 위의 상이 아니다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is not a prize on a shelf.",
+            "blank_form": "Happiness",
+            "example_ko": "행복은 선반 위의 상이 아니다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "happiness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "curiosity",
+            "ko": "호기심",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Curiosity pulled us into the old attic.",
+          "example_ko": "호기심이 우리를 낡은 다락으로 끌어들였다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ pulled us into the old attic.",
+            "blank_form": "Curiosity",
+            "example_ko": "호기심이 우리를 낡은 다락으로 끌어들였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "curiosity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "loyalty",
+            "ko": "충성, 의리",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Loyalty showed in the way they waited.",
+          "example_ko": "충성은 그들이 기다리는 방식에 보였다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ showed in the way they waited.",
+            "blank_form": "Loyalty",
+            "example_ko": "충성은 그들이 기다리는 방식에 보였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "loyalty"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pride",
+            "ko": "자부심",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Pride kept him from asking for help.",
+          "example_ko": "자부심 때문에 그는 도움을 청하지 못했다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ kept him from asking for help.",
+            "blank_form": "Pride",
+            "example_ko": "자부심 때문에 그는 도움을 청하지 못했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pride"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "grief",
+            "ko": "슬픔",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Grief sat with her for a long winter.",
+          "example_ko": "슬픔이 긴 겨울 동안 그녀 곁에 앉아 있었다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ sat with her for a long winter.",
+            "blank_form": "Grief",
+            "example_ko": "슬픔이 긴 겨울 동안 그녀 곁에 앉아 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "grief"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "envy",
+            "ko": "질투, 부러움",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Envy made the prize look larger.",
+          "example_ko": "질투 때문에 그 상이 더 커 보였다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ made the prize look larger.",
+            "blank_form": "Envy",
+            "example_ko": "질투 때문에 그 상이 더 커 보였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "envy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "faith",
+            "ko": "믿음",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Faith is tested on an ordinary Tuesday.",
+          "example_ko": "믿음은 평범한 화요일에 시험받는다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is tested on an ordinary Tuesday.",
+            "blank_form": "Faith",
+            "example_ko": "믿음은 평범한 화요일에 시험받는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "faith"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mercy",
+            "ko": "자비",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Mercy is stronger than a sharp reply.",
+          "example_ko": "자비는 날카로운 대답보다 강하다.",
+          "difference": "추상명사. 대부분 불가산이라 a나 복수 -s를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is stronger than a sharp reply.",
+            "blank_form": "Mercy",
+            "example_ko": "자비는 날카로운 대답보다 강하다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mercy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_noun_material",
+      "grade": "middle",
+      "pos": "noun",
+      "name_ko": "물질명사",
+      "name_en": "Material nouns",
+      "subtitle_ko": "불가산 · a water 아님",
+      "subtitle_en": "Uncountable stuff",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "water",
+          "ko": "물",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Water boiled over the small pot.",
+          "example_ko": "물이 작은 냄비에서 끓어 넘쳤다."
+        },
+        {
+          "en": "air",
+          "ko": "공기",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Fresh air came in when we opened the window.",
+          "example_ko": "창문을 열자 신선한 공기가 들어왔다."
+        },
+        {
+          "en": "rice",
+          "ko": "쌀, 밥",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Rice was cooking in the back kitchen.",
+          "example_ko": "뒷쪽 부엌에서 밥이 익고 있었다."
+        },
+        {
+          "en": "bread",
+          "ko": "빵",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Bread smells sweet in the morning bakery.",
+          "example_ko": "아침 빵집에서는 빵 냄새가 달콤하다."
+        },
+        {
+          "en": "milk",
+          "ko": "우유",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Milk spilled across the breakfast table.",
+          "example_ko": "우유가 아침 식탁 위로 쏟아졌다."
+        },
+        {
+          "en": "sugar",
+          "ko": "설탕",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Sugar disappeared into the hot tea.",
+          "example_ko": "설탕이 뜨거운 차 속으로 사라졌다."
+        },
+        {
+          "en": "salt",
+          "ko": "소금",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Salt makes the soup taste awake.",
+          "example_ko": "소금이 수프 맛을 깨운다."
+        },
+        {
+          "en": "gold",
+          "ko": "금",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Gold does not rust in the rain.",
+          "example_ko": "금은 비에도 녹슬지 않는다."
+        },
+        {
+          "en": "wood",
+          "ko": "나무(목재)",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Wood from that forest built the desk.",
+          "example_ko": "그 숲의 목재로 책상을 만들었다."
+        },
+        {
+          "en": "paper",
+          "ko": "종이",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Paper is made from trees, not from wishes.",
+          "example_ko": "종이는 소원이 아니라 나무로 만든다."
+        },
+        {
+          "en": "glass",
+          "ko": "유리",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Glass breaks if you drop the jar.",
+          "example_ko": "유리병은 떨어뜨리면 깨진다."
+        },
+        {
+          "en": "iron",
+          "ko": "철",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Iron is heavier than a same-size block of wood.",
+          "example_ko": "철은 같은 크기 나무토막보다 무겁다."
+        },
+        {
+          "en": "oil",
+          "ko": "기름",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Oil floated on the surface of the puddle.",
+          "example_ko": "기름이 웅덩이 위에 떠 있었다."
+        },
+        {
+          "en": "sand",
+          "ko": "모래",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Sand got into every shoe after the beach.",
+          "example_ko": "해변 뒤에 모래가 신발마다 들어갔다."
+        },
+        {
+          "en": "snow",
+          "ko": "눈",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Snow covered the quiet playground.",
+          "example_ko": "눈이 조용한 운동장을 덮었다."
+        },
+        {
+          "en": "rain",
+          "ko": "비",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Rain tapped on the classroom roof.",
+          "example_ko": "비가 교실 지붕을 두드렸다."
+        },
+        {
+          "en": "cotton",
+          "ko": "면",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Cotton feels soft against the skin.",
+          "example_ko": "면은 피부에 부드럽게 닿는다."
+        },
+        {
+          "en": "plastic",
+          "ko": "플라스틱",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Plastic does not belong in the river.",
+          "example_ko": "플라스틱은 강에 들어가면 안 된다."
+        },
+        {
+          "en": "metal",
+          "ko": "금속",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Metal clicked when the lock closed.",
+          "example_ko": "자물쇠가 닫힐 때 금속이 찰깍 소리를 냈다."
+        },
+        {
+          "en": "flour",
+          "ko": "밀가루",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Flour rose in a white cloud.",
+          "example_ko": "밀가루가 흰 구름처럼 피어올랐다."
+        },
+        {
+          "en": "butter",
+          "ko": "버터",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Butter melted on the warm toast.",
+          "example_ko": "따뜻한 토스트 위에서 버터가 녹았다."
+        },
+        {
+          "en": "steam",
+          "ko": "김, 증기",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Steam fogged the bathroom mirror.",
+          "example_ko": "김이 화장실 거울을 흐리게 했다."
+        },
+        {
+          "en": "ice",
+          "ko": "얼음",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Ice cracked under the late-night lake.",
+          "example_ko": "한밤중 호수 위에서 얼음이 갈라졌다."
+        },
+        {
+          "en": "clay",
+          "ko": "진흙, 점토",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Clay stuck to our shoes after the field trip.",
+          "example_ko": "현장 학습 뒤 진흙이 신발에 붙었다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "water",
+            "ko": "물",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Water boiled over the small pot.",
+          "example_ko": "물이 작은 냄비에서 끓어 넘쳤다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ boiled over the small pot.",
+            "blank_form": "Water",
+            "example_ko": "물이 작은 냄비에서 끓어 넘쳤다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "water"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "air",
+            "ko": "공기",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Fresh air came in when we opened the window.",
+          "example_ko": "창문을 열자 신선한 공기가 들어왔다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "Fresh _____ came in when we opened the window.",
+            "blank_form": "air",
+            "example_ko": "창문을 열자 신선한 공기가 들어왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "air"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "rice",
+            "ko": "쌀, 밥",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Rice was cooking in the back kitchen.",
+          "example_ko": "뒷쪽 부엌에서 밥이 익고 있었다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ was cooking in the back kitchen.",
+            "blank_form": "Rice",
+            "example_ko": "뒷쪽 부엌에서 밥이 익고 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "rice"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bread",
+            "ko": "빵",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Bread smells sweet in the morning bakery.",
+          "example_ko": "아침 빵집에서는 빵 냄새가 달콤하다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ smells sweet in the morning bakery.",
+            "blank_form": "Bread",
+            "example_ko": "아침 빵집에서는 빵 냄새가 달콤하다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bread"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "milk",
+            "ko": "우유",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Milk spilled across the breakfast table.",
+          "example_ko": "우유가 아침 식탁 위로 쏟아졌다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ spilled across the breakfast table.",
+            "blank_form": "Milk",
+            "example_ko": "우유가 아침 식탁 위로 쏟아졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "milk"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sugar",
+            "ko": "설탕",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Sugar disappeared into the hot tea.",
+          "example_ko": "설탕이 뜨거운 차 속으로 사라졌다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ disappeared into the hot tea.",
+            "blank_form": "Sugar",
+            "example_ko": "설탕이 뜨거운 차 속으로 사라졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sugar"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "salt",
+            "ko": "소금",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Salt makes the soup taste awake.",
+          "example_ko": "소금이 수프 맛을 깨운다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ makes the soup taste awake.",
+            "blank_form": "Salt",
+            "example_ko": "소금이 수프 맛을 깨운다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "salt"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "gold",
+            "ko": "금",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Gold does not rust in the rain.",
+          "example_ko": "금은 비에도 녹슬지 않는다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ does not rust in the rain.",
+            "blank_form": "Gold",
+            "example_ko": "금은 비에도 녹슬지 않는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "gold"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "wood",
+            "ko": "나무(목재)",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Wood from that forest built the desk.",
+          "example_ko": "그 숲의 목재로 책상을 만들었다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ from that forest built the desk.",
+            "blank_form": "Wood",
+            "example_ko": "그 숲의 목재로 책상을 만들었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "wood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "paper",
+            "ko": "종이",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Paper is made from trees, not from wishes.",
+          "example_ko": "종이는 소원이 아니라 나무로 만든다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ is made from trees, not from wishes.",
+            "blank_form": "Paper",
+            "example_ko": "종이는 소원이 아니라 나무로 만든다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "paper"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "glass",
+            "ko": "유리",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Glass breaks if you drop the jar.",
+          "example_ko": "유리병은 떨어뜨리면 깨진다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ breaks if you drop the jar.",
+            "blank_form": "Glass",
+            "example_ko": "유리병은 떨어뜨리면 깨진다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "glass"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "iron",
+            "ko": "철",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Iron is heavier than a same-size block of wood.",
+          "example_ko": "철은 같은 크기 나무토막보다 무겁다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ is heavier than a same-size block of wood.",
+            "blank_form": "Iron",
+            "example_ko": "철은 같은 크기 나무토막보다 무겁다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "iron"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "oil",
+            "ko": "기름",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Oil floated on the surface of the puddle.",
+          "example_ko": "기름이 웅덩이 위에 떠 있었다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ floated on the surface of the puddle.",
+            "blank_form": "Oil",
+            "example_ko": "기름이 웅덩이 위에 떠 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "oil"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sand",
+            "ko": "모래",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Sand got into every shoe after the beach.",
+          "example_ko": "해변 뒤에 모래가 신발마다 들어갔다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ got into every shoe after the beach.",
+            "blank_form": "Sand",
+            "example_ko": "해변 뒤에 모래가 신발마다 들어갔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sand"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "snow",
+            "ko": "눈",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Snow covered the quiet playground.",
+          "example_ko": "눈이 조용한 운동장을 덮었다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ covered the quiet playground.",
+            "blank_form": "Snow",
+            "example_ko": "눈이 조용한 운동장을 덮었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "snow"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "rain",
+            "ko": "비",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Rain tapped on the classroom roof.",
+          "example_ko": "비가 교실 지붕을 두드렸다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ tapped on the classroom roof.",
+            "blank_form": "Rain",
+            "example_ko": "비가 교실 지붕을 두드렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "rain"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "cotton",
+            "ko": "면",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Cotton feels soft against the skin.",
+          "example_ko": "면은 피부에 부드럽게 닿는다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ feels soft against the skin.",
+            "blank_form": "Cotton",
+            "example_ko": "면은 피부에 부드럽게 닿는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "cotton"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "plastic",
+            "ko": "플라스틱",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Plastic does not belong in the river.",
+          "example_ko": "플라스틱은 강에 들어가면 안 된다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ does not belong in the river.",
+            "blank_form": "Plastic",
+            "example_ko": "플라스틱은 강에 들어가면 안 된다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "plastic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metal",
+            "ko": "금속",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Metal clicked when the lock closed.",
+          "example_ko": "자물쇠가 닫힐 때 금속이 찰깍 소리를 냈다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ clicked when the lock closed.",
+            "blank_form": "Metal",
+            "example_ko": "자물쇠가 닫힐 때 금속이 찰깍 소리를 냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "flour",
+            "ko": "밀가루",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Flour rose in a white cloud.",
+          "example_ko": "밀가루가 흰 구름처럼 피어올랐다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ rose in a white cloud.",
+            "blank_form": "Flour",
+            "example_ko": "밀가루가 흰 구름처럼 피어올랐다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "flour"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "butter",
+            "ko": "버터",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Butter melted on the warm toast.",
+          "example_ko": "따뜻한 토스트 위에서 버터가 녹았다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ melted on the warm toast.",
+            "blank_form": "Butter",
+            "example_ko": "따뜻한 토스트 위에서 버터가 녹았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "butter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "steam",
+            "ko": "김, 증기",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Steam fogged the bathroom mirror.",
+          "example_ko": "김이 화장실 거울을 흐리게 했다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ fogged the bathroom mirror.",
+            "blank_form": "Steam",
+            "example_ko": "김이 화장실 거울을 흐리게 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "steam"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "ice",
+            "ko": "얼음",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Ice cracked under the late-night lake.",
+          "example_ko": "한밤중 호수 위에서 얼음이 갈라졌다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ cracked under the late-night lake.",
+            "blank_form": "Ice",
+            "example_ko": "한밤중 호수 위에서 얼음이 갈라졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "ice"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "clay",
+            "ko": "진흙, 점토",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Clay stuck to our shoes after the field trip.",
+          "example_ko": "현장 학습 뒤 진흙이 신발에 붙었다.",
+          "difference": "물질명사. 불가산이라 a water, two rices처럼 세지 않는다.",
+          "cloze": {
+            "sentence": "_____ stuck to our shoes after the field trip.",
+            "blank_form": "Clay",
+            "example_ko": "현장 학습 뒤 진흙이 신발에 붙었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "clay"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_noun_compound",
+      "grade": "middle",
+      "pos": "noun",
+      "name_ko": "복합명사",
+      "name_en": "Compound nouns",
+      "subtitle_ko": "두 말이 한 이름",
+      "subtitle_en": "Two words, one name",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "classroom",
+          "ko": "교실",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The classroom grew quiet before the quiz.",
+          "example_ko": "퀴즈 전에 교실이 조용해졌다."
+        },
+        {
+          "en": "notebook",
+          "ko": "공책",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "I left my notebook on the science bench.",
+          "example_ko": "나는 과학 실험대 위에 공책을 두고 왔다."
+        },
+        {
+          "en": "basketball",
+          "ko": "농구",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Basketball practice starts after lunch.",
+          "example_ko": "농구 연습은 점심 뒤에 시작한다."
+        },
+        {
+          "en": "firefighter",
+          "ko": "소방관",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A firefighter carried the cat down the ladder.",
+          "example_ko": "소방관이 사다리를 타고 고양이를 내려왔다."
+        },
+        {
+          "en": "toothpaste",
+          "ko": "치약",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Toothpaste was missing from the bathroom shelf.",
+          "example_ko": "화장실 선반에서 치약이 사라져 있었다."
+        },
+        {
+          "en": "toothbrush",
+          "ko": "칫솔",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Her toothbrush fell behind the sink.",
+          "example_ko": "그녀의 칫솔이 세면대 뒤로 떨어졌다."
+        },
+        {
+          "en": "newspaper",
+          "ko": "신문",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Father read the newspaper at breakfast.",
+          "example_ko": "아버지는 아침 식사 때 신문을 읽으셨다."
+        },
+        {
+          "en": "playground",
+          "ko": "운동장, 놀이터",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The playground was wet after the rain.",
+          "example_ko": "비가 온 뒤 운동장이 젖어 있었다."
+        },
+        {
+          "en": "waterfall",
+          "ko": "폭포",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The waterfall roared behind the trees.",
+          "example_ko": "폭포가 나무 뒤에서 울렸다."
+        },
+        {
+          "en": "earthquake",
+          "ko": "지진",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The earthquake lasted only a few seconds.",
+          "example_ko": "지진은 겨우 몇 초 동안 이어졌다."
+        },
+        {
+          "en": "handshake",
+          "ko": "악수",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Their handshake ended the long argument.",
+          "example_ko": "그들의 악수가 긴 다툼을 끝냈다."
+        },
+        {
+          "en": "raincoat",
+          "ko": "비옷",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Take a raincoat even if the sky looks shy.",
+          "example_ko": "하늘이 수줍어 보여도 비옷을 가져가세요."
+        },
+        {
+          "en": "airport",
+          "ko": "공항",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The airport was crowded before the holiday.",
+          "example_ko": "휴일 전에 공항이 붐볐다."
+        },
+        {
+          "en": "supermarket",
+          "ko": "슈퍼마켓",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "We met by chance in the supermarket.",
+          "example_ko": "우리는 슈퍼마켓에서 우연히 만났다."
+        },
+        {
+          "en": "greenhouse",
+          "ko": "온실",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Tomatoes grew faster in the greenhouse.",
+          "example_ko": "온실에서는 토마토가 더 빨리 자랐다."
+        },
+        {
+          "en": "weekend",
+          "ko": "주말",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The weekend disappeared into homework.",
+          "example_ko": "주말이 숙제 속으로 사라졌다."
+        },
+        {
+          "en": "birthday",
+          "ko": "생일",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Her birthday cake leaned a little to the left.",
+          "example_ko": "그녀의 생일 케이크는 왼쪽으로 조금 기울었다."
+        },
+        {
+          "en": "sunlight",
+          "ko": "햇빛",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Sunlight filled the dusty classroom.",
+          "example_ko": "햇빛이 먼지 앉은 교실을 채웠다."
+        },
+        {
+          "en": "headphones",
+          "ko": "헤드폰",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "I bought new headphones for the long bus ride.",
+          "example_ko": "나는 긴 버스 여행을 위해 새 헤드폰을 샀다."
+        },
+        {
+          "en": "homework",
+          "ko": "숙제",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Homework followed us even on the trip.",
+          "example_ko": "숙제는 여행 중에도 우리를 따라왔다."
+        },
+        {
+          "en": "crosswalk",
+          "ko": "횡단보도",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Stop at the crosswalk even when the street is empty.",
+          "example_ko": "거리가 비어 있어도 횡단보도에서 멈추세요."
+        },
+        {
+          "en": "moonlight",
+          "ko": "달빛",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Moonlight made the snow look blue.",
+          "example_ko": "달빛 때문에 눈이 푸르게 보였다."
+        },
+        {
+          "en": "seafood",
+          "ko": "해산물",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Seafood must be kept cold on the way home.",
+          "example_ko": "해산물은 집에 가는 동안 차갑게 두어야 한다."
+        },
+        {
+          "en": "whiteboard",
+          "ko": "화이트보드",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The teacher wrote a clue on the whiteboard.",
+          "example_ko": "선생님은 화이트보드에 단서를 적으셨다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "classroom",
+            "ko": "교실",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The classroom grew quiet before the quiz.",
+          "example_ko": "퀴즈 전에 교실이 조용해졌다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "The _____ grew quiet before the quiz.",
+            "blank_form": "classroom",
+            "example_ko": "퀴즈 전에 교실이 조용해졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "classroom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "notebook",
+            "ko": "공책",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "I left my notebook on the science bench.",
+          "example_ko": "나는 과학 실험대 위에 공책을 두고 왔다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "I left my _____ on the science bench.",
+            "blank_form": "notebook",
+            "example_ko": "나는 과학 실험대 위에 공책을 두고 왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "notebook"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "basketball",
+            "ko": "농구",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Basketball practice starts after lunch.",
+          "example_ko": "농구 연습은 점심 뒤에 시작한다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "_____ practice starts after lunch.",
+            "blank_form": "Basketball",
+            "example_ko": "농구 연습은 점심 뒤에 시작한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "basketball"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "firefighter",
+            "ko": "소방관",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A firefighter carried the cat down the ladder.",
+          "example_ko": "소방관이 사다리를 타고 고양이를 내려왔다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "A _____ carried the cat down the ladder.",
+            "blank_form": "firefighter",
+            "example_ko": "소방관이 사다리를 타고 고양이를 내려왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "firefighter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "toothpaste",
+            "ko": "치약",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Toothpaste was missing from the bathroom shelf.",
+          "example_ko": "화장실 선반에서 치약이 사라져 있었다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "_____ was missing from the bathroom shelf.",
+            "blank_form": "Toothpaste",
+            "example_ko": "화장실 선반에서 치약이 사라져 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "toothpaste"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "toothbrush",
+            "ko": "칫솔",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Her toothbrush fell behind the sink.",
+          "example_ko": "그녀의 칫솔이 세면대 뒤로 떨어졌다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "Her _____ fell behind the sink.",
+            "blank_form": "toothbrush",
+            "example_ko": "그녀의 칫솔이 세면대 뒤로 떨어졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "toothbrush"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "newspaper",
+            "ko": "신문",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Father read the newspaper at breakfast.",
+          "example_ko": "아버지는 아침 식사 때 신문을 읽으셨다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "Father read the _____ at breakfast.",
+            "blank_form": "newspaper",
+            "example_ko": "아버지는 아침 식사 때 신문을 읽으셨다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "newspaper"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "playground",
+            "ko": "운동장, 놀이터",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The playground was wet after the rain.",
+          "example_ko": "비가 온 뒤 운동장이 젖어 있었다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "The _____ was wet after the rain.",
+            "blank_form": "playground",
+            "example_ko": "비가 온 뒤 운동장이 젖어 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "playground"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "waterfall",
+            "ko": "폭포",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The waterfall roared behind the trees.",
+          "example_ko": "폭포가 나무 뒤에서 울렸다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "The _____ roared behind the trees.",
+            "blank_form": "waterfall",
+            "example_ko": "폭포가 나무 뒤에서 울렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "waterfall"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "earthquake",
+            "ko": "지진",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The earthquake lasted only a few seconds.",
+          "example_ko": "지진은 겨우 몇 초 동안 이어졌다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "The _____ lasted only a few seconds.",
+            "blank_form": "earthquake",
+            "example_ko": "지진은 겨우 몇 초 동안 이어졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "earthquake"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "handshake",
+            "ko": "악수",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Their handshake ended the long argument.",
+          "example_ko": "그들의 악수가 긴 다툼을 끝냈다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "Their _____ ended the long argument.",
+            "blank_form": "handshake",
+            "example_ko": "그들의 악수가 긴 다툼을 끝냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "handshake"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "raincoat",
+            "ko": "비옷",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Take a raincoat even if the sky looks shy.",
+          "example_ko": "하늘이 수줍어 보여도 비옷을 가져가세요.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "Take a _____ even if the sky looks shy.",
+            "blank_form": "raincoat",
+            "example_ko": "하늘이 수줍어 보여도 비옷을 가져가세요.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "raincoat"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "airport",
+            "ko": "공항",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The airport was crowded before the holiday.",
+          "example_ko": "휴일 전에 공항이 붐볐다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "The _____ was crowded before the holiday.",
+            "blank_form": "airport",
+            "example_ko": "휴일 전에 공항이 붐볐다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "airport"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "supermarket",
+            "ko": "슈퍼마켓",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "We met by chance in the supermarket.",
+          "example_ko": "우리는 슈퍼마켓에서 우연히 만났다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "We met by chance in the _____.",
+            "blank_form": "supermarket",
+            "example_ko": "우리는 슈퍼마켓에서 우연히 만났다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "supermarket"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "greenhouse",
+            "ko": "온실",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Tomatoes grew faster in the greenhouse.",
+          "example_ko": "온실에서는 토마토가 더 빨리 자랐다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "Tomatoes grew faster in the _____.",
+            "blank_form": "greenhouse",
+            "example_ko": "온실에서는 토마토가 더 빨리 자랐다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "greenhouse"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "weekend",
+            "ko": "주말",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The weekend disappeared into homework.",
+          "example_ko": "주말이 숙제 속으로 사라졌다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "The _____ disappeared into homework.",
+            "blank_form": "weekend",
+            "example_ko": "주말이 숙제 속으로 사라졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "weekend"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "birthday",
+            "ko": "생일",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Her birthday cake leaned a little to the left.",
+          "example_ko": "그녀의 생일 케이크는 왼쪽으로 조금 기울었다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "Her _____ cake leaned a little to the left.",
+            "blank_form": "birthday",
+            "example_ko": "그녀의 생일 케이크는 왼쪽으로 조금 기울었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "birthday"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sunlight",
+            "ko": "햇빛",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Sunlight filled the dusty classroom.",
+          "example_ko": "햇빛이 먼지 앉은 교실을 채웠다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "_____ filled the dusty classroom.",
+            "blank_form": "Sunlight",
+            "example_ko": "햇빛이 먼지 앉은 교실을 채웠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sunlight"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "headphones",
+            "ko": "헤드폰",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "I bought new headphones for the long bus ride.",
+          "example_ko": "나는 긴 버스 여행을 위해 새 헤드폰을 샀다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "I bought new _____ for the long bus ride.",
+            "blank_form": "headphones",
+            "example_ko": "나는 긴 버스 여행을 위해 새 헤드폰을 샀다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "headphones"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "homework",
+            "ko": "숙제",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Homework followed us even on the trip.",
+          "example_ko": "숙제는 여행 중에도 우리를 따라왔다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "_____ followed us even on the trip.",
+            "blank_form": "Homework",
+            "example_ko": "숙제는 여행 중에도 우리를 따라왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "homework"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "crosswalk",
+            "ko": "횡단보도",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Stop at the crosswalk even when the street is empty.",
+          "example_ko": "거리가 비어 있어도 횡단보도에서 멈추세요.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "Stop at the _____ even when the street is empty.",
+            "blank_form": "crosswalk",
+            "example_ko": "거리가 비어 있어도 횡단보도에서 멈추세요.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "crosswalk"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "moonlight",
+            "ko": "달빛",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Moonlight made the snow look blue.",
+          "example_ko": "달빛 때문에 눈이 푸르게 보였다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "_____ made the snow look blue.",
+            "blank_form": "Moonlight",
+            "example_ko": "달빛 때문에 눈이 푸르게 보였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "moonlight"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "seafood",
+            "ko": "해산물",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Seafood must be kept cold on the way home.",
+          "example_ko": "해산물은 집에 가는 동안 차갑게 두어야 한다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "_____ must be kept cold on the way home.",
+            "blank_form": "Seafood",
+            "example_ko": "해산물은 집에 가는 동안 차갑게 두어야 한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "seafood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "whiteboard",
+            "ko": "화이트보드",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The teacher wrote a clue on the whiteboard.",
+          "example_ko": "선생님은 화이트보드에 단서를 적으셨다.",
+          "difference": "복합명사. 두 말이 붙어 하나의 이름을 만든다.",
+          "cloze": {
+            "sentence": "The teacher wrote a clue on the _____.",
+            "blank_form": "whiteboard",
+            "example_ko": "선생님은 화이트보드에 단서를 적으셨다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "whiteboard"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_noun_collective",
+      "grade": "middle",
+      "pos": "noun",
+      "name_ko": "집합명사",
+      "name_en": "Collective nouns",
+      "subtitle_ko": "무리를 한 덩어리로",
+      "subtitle_en": "A group as one",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "family",
+          "ko": "가족",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "My family eats dinner at the same table.",
+          "example_ko": "우리 가족은 같은 식탁에서 저녁을 먹는다."
+        },
+        {
+          "en": "team",
+          "ko": "팀",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The team is practicing in the gym.",
+          "example_ko": "그 팀은 체육관에서 연습하고 있다."
+        },
+        {
+          "en": "crowd",
+          "ko": "군중",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A crowd gathered in front of the station.",
+          "example_ko": "역 앞에 군중이 모였다."
+        },
+        {
+          "en": "audience",
+          "ko": "청중, 관객",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The audience grew quiet before the last song.",
+          "example_ko": "마지막 노래 전에 청중이 조용해졌다."
+        },
+        {
+          "en": "committee",
+          "ko": "위원회",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The committee meets every other Friday.",
+          "example_ko": "위원회는 격주 금요일에 모인다."
+        },
+        {
+          "en": "staff",
+          "ko": "직원들",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The staff is helpful at the front desk.",
+          "example_ko": "안내 데스크의 직원들은 도움이 된다."
+        },
+        {
+          "en": "crew",
+          "ko": "승무원, 팀원",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The crew checked the boat before sunrise.",
+          "example_ko": "승무원들이 해 뜨기 전에 배를 점검했다."
+        },
+        {
+          "en": "flock",
+          "ko": "떼 (새·양)",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A flock of birds crossed the evening sky.",
+          "example_ko": "새 떼가 저녁 하늘을 가로질렀다."
+        },
+        {
+          "en": "herd",
+          "ko": "떼 (소·사슴)",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A herd of cows blocked the narrow road.",
+          "example_ko": "소 떼가 좁은 길을 막았다."
+        },
+        {
+          "en": "swarm",
+          "ko": "떼 (벌·곤충)",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A swarm of bees hung near the old tree.",
+          "example_ko": "벌 떼가 오래된 나무 근처에 모여 있었다."
+        },
+        {
+          "en": "pack",
+          "ko": "무리 (늑대·개)",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A pack of dogs ran along the river path.",
+          "example_ko": "개 무리가 강변 길을 따라 달렸다."
+        },
+        {
+          "en": "army",
+          "ko": "군대",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The army moved supplies before the storm.",
+          "example_ko": "군대는 폭풍 전에 보급품을 옮겼다."
+        },
+        {
+          "en": "navy",
+          "ko": "해군",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The navy trained near the quiet harbor.",
+          "example_ko": "해군은 조용한 항구 근처에서 훈련했다."
+        },
+        {
+          "en": "government",
+          "ko": "정부",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The government announced a new school plan.",
+          "example_ko": "정부는 새 학교 계획을 발표했다."
+        },
+        {
+          "en": "jury",
+          "ko": "배심원단",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The jury left the room to talk in private.",
+          "example_ko": "배심원단은 따로 이야기하려고 방을 나갔다."
+        },
+        {
+          "en": "orchestra",
+          "ko": "오케스트라",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The orchestra tuned up behind the curtain.",
+          "example_ko": "오케스트라가 커튼 뒤에서 음을 맞추었다."
+        },
+        {
+          "en": "choir",
+          "ko": "합창단",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The choir practiced in the cold hallway.",
+          "example_ko": "합창단은 차가운 복도에서 연습했다."
+        },
+        {
+          "en": "class",
+          "ko": "학급, 수업 반",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The class is planting trees this Friday.",
+          "example_ko": "우리 반은 이번 금요일에 나무를 심는다."
+        },
+        {
+          "en": "club",
+          "ko": "동아리, 클럽",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The club meets after the last bell.",
+          "example_ko": "그 동아리는 마지막 종이 울린 뒤에 모인다."
+        },
+        {
+          "en": "troop",
+          "ko": "무리, 부대",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A troop of scouts hiked up the wet hill.",
+          "example_ko": "스카우트 무리가 젖은 언덕을 올라갔다."
+        },
+        {
+          "en": "bunch",
+          "ko": "송이, 다발",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "She bought a bunch of grapes for dessert.",
+          "example_ko": "그녀는 후식으로 포도 한 송이를 샀다."
+        },
+        {
+          "en": "fleet",
+          "ko": "선단, 함대",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A fleet of small boats left the dock.",
+          "example_ko": "작은 배들의 선단이 부두를 떠났다."
+        },
+        {
+          "en": "panel",
+          "ko": "위원단, 패널",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The panel asked three careful questions.",
+          "example_ko": "위원단이 조심스러운 질문 세 개를 했다."
+        },
+        {
+          "en": "public",
+          "ko": "대중",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The public waited for a clear answer.",
+          "example_ko": "대중이 분명한 답을 기다렸다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "family",
+            "ko": "가족",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "My family eats dinner at the same table.",
+          "example_ko": "우리 가족은 같은 식탁에서 저녁을 먹는다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "My _____ eats dinner at the same table.",
+            "blank_form": "family",
+            "example_ko": "우리 가족은 같은 식탁에서 저녁을 먹는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "family"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "team",
+            "ko": "팀",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The team is practicing in the gym.",
+          "example_ko": "그 팀은 체육관에서 연습하고 있다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ is practicing in the gym.",
+            "blank_form": "team",
+            "example_ko": "그 팀은 체육관에서 연습하고 있다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "team"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "crowd",
+            "ko": "군중",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A crowd gathered in front of the station.",
+          "example_ko": "역 앞에 군중이 모였다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "A _____ gathered in front of the station.",
+            "blank_form": "crowd",
+            "example_ko": "역 앞에 군중이 모였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "crowd"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "audience",
+            "ko": "청중, 관객",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The audience grew quiet before the last song.",
+          "example_ko": "마지막 노래 전에 청중이 조용해졌다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ grew quiet before the last song.",
+            "blank_form": "audience",
+            "example_ko": "마지막 노래 전에 청중이 조용해졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "audience"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "committee",
+            "ko": "위원회",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The committee meets every other Friday.",
+          "example_ko": "위원회는 격주 금요일에 모인다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ meets every other Friday.",
+            "blank_form": "committee",
+            "example_ko": "위원회는 격주 금요일에 모인다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "committee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "staff",
+            "ko": "직원들",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The staff is helpful at the front desk.",
+          "example_ko": "안내 데스크의 직원들은 도움이 된다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ is helpful at the front desk.",
+            "blank_form": "staff",
+            "example_ko": "안내 데스크의 직원들은 도움이 된다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "staff"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "crew",
+            "ko": "승무원, 팀원",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The crew checked the boat before sunrise.",
+          "example_ko": "승무원들이 해 뜨기 전에 배를 점검했다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ checked the boat before sunrise.",
+            "blank_form": "crew",
+            "example_ko": "승무원들이 해 뜨기 전에 배를 점검했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "crew"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "flock",
+            "ko": "떼 (새·양)",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A flock of birds crossed the evening sky.",
+          "example_ko": "새 떼가 저녁 하늘을 가로질렀다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "A _____ of birds crossed the evening sky.",
+            "blank_form": "flock",
+            "example_ko": "새 떼가 저녁 하늘을 가로질렀다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "flock"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "herd",
+            "ko": "떼 (소·사슴)",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A herd of cows blocked the narrow road.",
+          "example_ko": "소 떼가 좁은 길을 막았다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "A _____ of cows blocked the narrow road.",
+            "blank_form": "herd",
+            "example_ko": "소 떼가 좁은 길을 막았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "herd"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "swarm",
+            "ko": "떼 (벌·곤충)",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A swarm of bees hung near the old tree.",
+          "example_ko": "벌 떼가 오래된 나무 근처에 모여 있었다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "A _____ of bees hung near the old tree.",
+            "blank_form": "swarm",
+            "example_ko": "벌 떼가 오래된 나무 근처에 모여 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "swarm"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pack",
+            "ko": "무리 (늑대·개)",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A pack of dogs ran along the river path.",
+          "example_ko": "개 무리가 강변 길을 따라 달렸다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "A _____ of dogs ran along the river path.",
+            "blank_form": "pack",
+            "example_ko": "개 무리가 강변 길을 따라 달렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pack"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "army",
+            "ko": "군대",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The army moved supplies before the storm.",
+          "example_ko": "군대는 폭풍 전에 보급품을 옮겼다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ moved supplies before the storm.",
+            "blank_form": "army",
+            "example_ko": "군대는 폭풍 전에 보급품을 옮겼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "army"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "navy",
+            "ko": "해군",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The navy trained near the quiet harbor.",
+          "example_ko": "해군은 조용한 항구 근처에서 훈련했다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ trained near the quiet harbor.",
+            "blank_form": "navy",
+            "example_ko": "해군은 조용한 항구 근처에서 훈련했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "navy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "government",
+            "ko": "정부",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The government announced a new school plan.",
+          "example_ko": "정부는 새 학교 계획을 발표했다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ announced a new school plan.",
+            "blank_form": "government",
+            "example_ko": "정부는 새 학교 계획을 발표했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "government"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "jury",
+            "ko": "배심원단",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The jury left the room to talk in private.",
+          "example_ko": "배심원단은 따로 이야기하려고 방을 나갔다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ left the room to talk in private.",
+            "blank_form": "jury",
+            "example_ko": "배심원단은 따로 이야기하려고 방을 나갔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "jury"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "orchestra",
+            "ko": "오케스트라",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The orchestra tuned up behind the curtain.",
+          "example_ko": "오케스트라가 커튼 뒤에서 음을 맞추었다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ tuned up behind the curtain.",
+            "blank_form": "orchestra",
+            "example_ko": "오케스트라가 커튼 뒤에서 음을 맞추었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "orchestra"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "choir",
+            "ko": "합창단",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The choir practiced in the cold hallway.",
+          "example_ko": "합창단은 차가운 복도에서 연습했다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ practiced in the cold hallway.",
+            "blank_form": "choir",
+            "example_ko": "합창단은 차가운 복도에서 연습했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "choir"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "class",
+            "ko": "학급, 수업 반",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The class is planting trees this Friday.",
+          "example_ko": "우리 반은 이번 금요일에 나무를 심는다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ is planting trees this Friday.",
+            "blank_form": "class",
+            "example_ko": "우리 반은 이번 금요일에 나무를 심는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "class"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "club",
+            "ko": "동아리, 클럽",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The club meets after the last bell.",
+          "example_ko": "그 동아리는 마지막 종이 울린 뒤에 모인다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ meets after the last bell.",
+            "blank_form": "club",
+            "example_ko": "그 동아리는 마지막 종이 울린 뒤에 모인다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "club"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "troop",
+            "ko": "무리, 부대",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A troop of scouts hiked up the wet hill.",
+          "example_ko": "스카우트 무리가 젖은 언덕을 올라갔다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "A _____ of scouts hiked up the wet hill.",
+            "blank_form": "troop",
+            "example_ko": "스카우트 무리가 젖은 언덕을 올라갔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "troop"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bunch",
+            "ko": "송이, 다발",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "She bought a bunch of grapes for dessert.",
+          "example_ko": "그녀는 후식으로 포도 한 송이를 샀다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "She bought a _____ of grapes for dessert.",
+            "blank_form": "bunch",
+            "example_ko": "그녀는 후식으로 포도 한 송이를 샀다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bunch"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fleet",
+            "ko": "선단, 함대",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "A fleet of small boats left the dock.",
+          "example_ko": "작은 배들의 선단이 부두를 떠났다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "A _____ of small boats left the dock.",
+            "blank_form": "fleet",
+            "example_ko": "작은 배들의 선단이 부두를 떠났다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fleet"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "panel",
+            "ko": "위원단, 패널",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The panel asked three careful questions.",
+          "example_ko": "위원단이 조심스러운 질문 세 개를 했다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ asked three careful questions.",
+            "blank_form": "panel",
+            "example_ko": "위원단이 조심스러운 질문 세 개를 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "panel"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "public",
+            "ko": "대중",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The public waited for a clear answer.",
+          "example_ko": "대중이 분명한 답을 기다렸다.",
+          "difference": "집합명사. 여러 개를 한 덩어리로 본다. a crowd / the team.",
+          "cloze": {
+            "sentence": "The _____ waited for a clear answer.",
+            "blank_form": "public",
+            "example_ko": "대중이 분명한 답을 기다렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "public"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_noun_proper",
+      "grade": "middle",
+      "pos": "noun",
+      "name_ko": "고유명사",
+      "name_en": "Proper nouns",
+      "subtitle_ko": "이름 · 대문자",
+      "subtitle_en": "Names with capitals",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "Korea",
+          "ko": "한국",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Korea has four clear seasons.",
+          "example_ko": "한국에는 네 계절이 분명하다."
+        },
+        {
+          "en": "Seoul",
+          "ko": "서울",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Seoul lights up along the river at night.",
+          "example_ko": "서울은 밤에 강을 따라 불을 켠다."
+        },
+        {
+          "en": "London",
+          "ko": "런던",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "London was foggy when we arrived.",
+          "example_ko": "우리가 도착했을 때 런던은 안개가 끼어 있었다."
+        },
+        {
+          "en": "France",
+          "ko": "프랑스",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "France is west of Germany on the map.",
+          "example_ko": "지도에서 프랑스는 독일의 서쪽이다."
+        },
+        {
+          "en": "Monday",
+          "ko": "월요일",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Monday always arrives too early.",
+          "example_ko": "월요일은 언제나 너무 일찍 온다."
+        },
+        {
+          "en": "Christmas",
+          "ko": "크리스마스",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Christmas came with a quiet snowfall.",
+          "example_ko": "크리스마스는 조용한 눈과 함께 왔다."
+        },
+        {
+          "en": "January",
+          "ko": "1월",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "January is the coldest month here.",
+          "example_ko": "여기서는 1월이 가장 추운 달이다."
+        },
+        {
+          "en": "Earth",
+          "ko": "지구",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Earth goes around the Sun.",
+          "example_ko": "지구는 태양 주위를 돈다."
+        },
+        {
+          "en": "Pacific",
+          "ko": "태평양",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The Pacific is wider than it looks on a small map.",
+          "example_ko": "태평양은 작은 지도에서 보는 것보다 넓다."
+        },
+        {
+          "en": "Nile",
+          "ko": "나일강",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The Nile has fed farms for a long time.",
+          "example_ko": "나일강은 오랫동안 농장을 먹여 살렸다."
+        },
+        {
+          "en": "Everest",
+          "ko": "에베레스트",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Everest is not a weekend hike.",
+          "example_ko": "에베레스트는 주말 산책이 아니다."
+        },
+        {
+          "en": "Shakespeare",
+          "ko": "셰익스피어",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Shakespeare wrote plays that still travel.",
+          "example_ko": "셰익스피어는 아직도 여행하는 희곡을 썼다."
+        },
+        {
+          "en": "Africa",
+          "ko": "아프리카",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Africa is a continent, not a single country.",
+          "example_ko": "아프리카는 한 나라가 아니라 대륙이다."
+        },
+        {
+          "en": "Mars",
+          "ko": "화성",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Mars looks red even in a small telescope.",
+          "example_ko": "화성은 작은 망원경으로도 붉게 보인다."
+        },
+        {
+          "en": "Amazon",
+          "ko": "아마존",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The Amazon carries more water than many rivers together.",
+          "example_ko": "아마존은 여러 강을 합친 것보다 많은 물을 나른다."
+        },
+        {
+          "en": "England",
+          "ko": "잉글랜드",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "England is part of the United Kingdom.",
+          "example_ko": "잉글랜드는 영국의 한 부분이다."
+        },
+        {
+          "en": "Tokyo",
+          "ko": "도쿄",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Tokyo stations never really sleep.",
+          "example_ko": "도쿄의 역은 정말 잠을 자지 않는다."
+        },
+        {
+          "en": "China",
+          "ko": "중국",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "China has a long written history.",
+          "example_ko": "중국은 글로 남은 역사가 길다."
+        },
+        {
+          "en": "Saturday",
+          "ko": "토요일",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Saturday is for catching up on sleep.",
+          "example_ko": "토요일은 밀린 잠을 자는 날이다."
+        },
+        {
+          "en": "Halloween",
+          "ko": "할로윈",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Halloween turned the street into a small parade.",
+          "example_ko": "할로윈 때문에 거리가 작은 퍼레이드가 되었다."
+        },
+        {
+          "en": "Europe",
+          "ko": "유럽",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Europe is a short flight from Korea, but a long story.",
+          "example_ko": "유럽은 한국에서 비행기로는 가깝지만 이야기는 길다."
+        },
+        {
+          "en": "Jupiter",
+          "ko": "목성",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Jupiter is the giant among the nearby planets.",
+          "example_ko": "목성은 가까운 행성들 사이의 거인이다."
+        },
+        {
+          "en": "Himalayas",
+          "ko": "히말라야",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The Himalayas hold snow even in summer.",
+          "example_ko": "히말라야는 여름에도 눈을 품고 있다."
+        },
+        {
+          "en": "Einstein",
+          "ko": "아인슈타인",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Einstein changed how we talk about time.",
+          "example_ko": "아인슈타인은 시간에 대한 말을 바꾸었다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "Korea",
+            "ko": "한국",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Korea has four clear seasons.",
+          "example_ko": "한국에는 네 계절이 분명하다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ has four clear seasons.",
+            "blank_form": "Korea",
+            "example_ko": "한국에는 네 계절이 분명하다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Korea"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Seoul",
+            "ko": "서울",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Seoul lights up along the river at night.",
+          "example_ko": "서울은 밤에 강을 따라 불을 켠다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ lights up along the river at night.",
+            "blank_form": "Seoul",
+            "example_ko": "서울은 밤에 강을 따라 불을 켠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Seoul"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "London",
+            "ko": "런던",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "London was foggy when we arrived.",
+          "example_ko": "우리가 도착했을 때 런던은 안개가 끼어 있었다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ was foggy when we arrived.",
+            "blank_form": "London",
+            "example_ko": "우리가 도착했을 때 런던은 안개가 끼어 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "London"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "France",
+            "ko": "프랑스",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "France is west of Germany on the map.",
+          "example_ko": "지도에서 프랑스는 독일의 서쪽이다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is west of Germany on the map.",
+            "blank_form": "France",
+            "example_ko": "지도에서 프랑스는 독일의 서쪽이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "France"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Monday",
+            "ko": "월요일",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Monday always arrives too early.",
+          "example_ko": "월요일은 언제나 너무 일찍 온다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ always arrives too early.",
+            "blank_form": "Monday",
+            "example_ko": "월요일은 언제나 너무 일찍 온다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Monday"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Christmas",
+            "ko": "크리스마스",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Christmas came with a quiet snowfall.",
+          "example_ko": "크리스마스는 조용한 눈과 함께 왔다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ came with a quiet snowfall.",
+            "blank_form": "Christmas",
+            "example_ko": "크리스마스는 조용한 눈과 함께 왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Christmas"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "January",
+            "ko": "1월",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "January is the coldest month here.",
+          "example_ko": "여기서는 1월이 가장 추운 달이다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is the coldest month here.",
+            "blank_form": "January",
+            "example_ko": "여기서는 1월이 가장 추운 달이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "January"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Earth",
+            "ko": "지구",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Earth goes around the Sun.",
+          "example_ko": "지구는 태양 주위를 돈다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ goes around the Sun.",
+            "blank_form": "Earth",
+            "example_ko": "지구는 태양 주위를 돈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Earth"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Pacific",
+            "ko": "태평양",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The Pacific is wider than it looks on a small map.",
+          "example_ko": "태평양은 작은 지도에서 보는 것보다 넓다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "The _____ is wider than it looks on a small map.",
+            "blank_form": "Pacific",
+            "example_ko": "태평양은 작은 지도에서 보는 것보다 넓다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Pacific"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Nile",
+            "ko": "나일강",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The Nile has fed farms for a long time.",
+          "example_ko": "나일강은 오랫동안 농장을 먹여 살렸다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "The _____ has fed farms for a long time.",
+            "blank_form": "Nile",
+            "example_ko": "나일강은 오랫동안 농장을 먹여 살렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Nile"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Everest",
+            "ko": "에베레스트",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Everest is not a weekend hike.",
+          "example_ko": "에베레스트는 주말 산책이 아니다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is not a weekend hike.",
+            "blank_form": "Everest",
+            "example_ko": "에베레스트는 주말 산책이 아니다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Everest"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Shakespeare",
+            "ko": "셰익스피어",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Shakespeare wrote plays that still travel.",
+          "example_ko": "셰익스피어는 아직도 여행하는 희곡을 썼다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ wrote plays that still travel.",
+            "blank_form": "Shakespeare",
+            "example_ko": "셰익스피어는 아직도 여행하는 희곡을 썼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Shakespeare"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Africa",
+            "ko": "아프리카",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Africa is a continent, not a single country.",
+          "example_ko": "아프리카는 한 나라가 아니라 대륙이다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is a continent, not a single country.",
+            "blank_form": "Africa",
+            "example_ko": "아프리카는 한 나라가 아니라 대륙이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Africa"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Mars",
+            "ko": "화성",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Mars looks red even in a small telescope.",
+          "example_ko": "화성은 작은 망원경으로도 붉게 보인다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ looks red even in a small telescope.",
+            "blank_form": "Mars",
+            "example_ko": "화성은 작은 망원경으로도 붉게 보인다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Mars"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Amazon",
+            "ko": "아마존",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The Amazon carries more water than many rivers together.",
+          "example_ko": "아마존은 여러 강을 합친 것보다 많은 물을 나른다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "The _____ carries more water than many rivers together.",
+            "blank_form": "Amazon",
+            "example_ko": "아마존은 여러 강을 합친 것보다 많은 물을 나른다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Amazon"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "England",
+            "ko": "잉글랜드",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "England is part of the United Kingdom.",
+          "example_ko": "잉글랜드는 영국의 한 부분이다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is part of the United Kingdom.",
+            "blank_form": "England",
+            "example_ko": "잉글랜드는 영국의 한 부분이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "England"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Tokyo",
+            "ko": "도쿄",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Tokyo stations never really sleep.",
+          "example_ko": "도쿄의 역은 정말 잠을 자지 않는다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ stations never really sleep.",
+            "blank_form": "Tokyo",
+            "example_ko": "도쿄의 역은 정말 잠을 자지 않는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Tokyo"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "China",
+            "ko": "중국",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "China has a long written history.",
+          "example_ko": "중국은 글로 남은 역사가 길다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ has a long written history.",
+            "blank_form": "China",
+            "example_ko": "중국은 글로 남은 역사가 길다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "China"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Saturday",
+            "ko": "토요일",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Saturday is for catching up on sleep.",
+          "example_ko": "토요일은 밀린 잠을 자는 날이다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is for catching up on sleep.",
+            "blank_form": "Saturday",
+            "example_ko": "토요일은 밀린 잠을 자는 날이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Saturday"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Halloween",
+            "ko": "할로윈",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Halloween turned the street into a small parade.",
+          "example_ko": "할로윈 때문에 거리가 작은 퍼레이드가 되었다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ turned the street into a small parade.",
+            "blank_form": "Halloween",
+            "example_ko": "할로윈 때문에 거리가 작은 퍼레이드가 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Halloween"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Europe",
+            "ko": "유럽",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Europe is a short flight from Korea, but a long story.",
+          "example_ko": "유럽은 한국에서 비행기로는 가깝지만 이야기는 길다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is a short flight from Korea, but a long story.",
+            "blank_form": "Europe",
+            "example_ko": "유럽은 한국에서 비행기로는 가깝지만 이야기는 길다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Europe"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Jupiter",
+            "ko": "목성",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Jupiter is the giant among the nearby planets.",
+          "example_ko": "목성은 가까운 행성들 사이의 거인이다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ is the giant among the nearby planets.",
+            "blank_form": "Jupiter",
+            "example_ko": "목성은 가까운 행성들 사이의 거인이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Jupiter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Himalayas",
+            "ko": "히말라야",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "The Himalayas hold snow even in summer.",
+          "example_ko": "히말라야는 여름에도 눈을 품고 있다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "The _____ hold snow even in summer.",
+            "blank_form": "Himalayas",
+            "example_ko": "히말라야는 여름에도 눈을 품고 있다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "Himalayas"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "Einstein",
+            "ko": "아인슈타인",
+            "priority": 3
+          },
+          "synonyms": [],
+          "antonyms": [],
+          "mainExample": "Einstein changed how we talk about time.",
+          "example_ko": "아인슈타인은 시간에 대한 말을 바꾸었다.",
+          "difference": "고유명사. 사람·땅·달의 이름이라 맨 앞을 대문자로 쓴다. 앞에 a를 잘 붙이지 않는다.",
+          "cloze": {
+            "sentence": "_____ changed how we talk about time.",
+            "blank_form": "Einstein",
+            "example_ko": "아인슈타인은 시간에 대한 말을 바꾸었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "countable",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "Einstein"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1217 @@
+{
+  "description": "중등 meta- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "meta-",
+    "meaning_ko": "넘어서, 변화, ~에 대하여",
+    "note_ko": "meta-는 그리스어 meta(넘어서, 변화, ~에 대하여)에서 왔습니다. phor→metaphor(은유, 한 가지를 다른 것에 빗댐), data→metadata(데이터에 대한 정보), morph→metamorphosis(형태가 바뀜)처럼 원래 대상을 넘어선·변화·반성적 의미를 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_meta",
+      "grade": "middle",
+      "name_ko": "meta- 접두어",
+      "name_en": "Prefix meta-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "metaphor",
+          "ko": "은유, 비유",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The poem uses a metaphor comparing life to a journey.",
+          "example_ko": "그 시는 인생을 여행에 비유하는 은유를 쓴다."
+        },
+        {
+          "en": "metadata",
+          "ko": "메타데이터, 부가 정보",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Photo metadata shows when and where the picture was taken.",
+          "example_ko": "사진 메타데이터는 언제 어디서 찍혔는지 보여 준다."
+        },
+        {
+          "en": "metabolism",
+          "ko": "신진대사",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Exercise can speed up your metabolism after meals.",
+          "example_ko": "운동은 식사 후 신진대사를 빠르게 할 수 있다."
+        },
+        {
+          "en": "metamorphosis",
+          "ko": "변태, 변형",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A caterpillar undergoes metamorphosis to become a butterfly.",
+          "example_ko": "애벌레는 나비가 되기 위해 변태를 겪는다."
+        },
+        {
+          "en": "metaverse",
+          "ko": "메타버스, 가상 세계",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Students met friends in a school metaverse project.",
+          "example_ko": "학생들은 학교 메타버스 프로젝트에서 친구들을 만났다."
+        },
+        {
+          "en": "metaphorical",
+          "ko": "은유적인, 비유적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Calling someone a shining star is metaphorical praise.",
+          "example_ko": "누군가를 빛나는 별이라 부르는 것은 은유적인 칭찬이다."
+        },
+        {
+          "en": "metacognition",
+          "ko": "메타인지, 자기 인식적 사고",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Metacognition helps students check if they truly understand.",
+          "example_ko": "메타인지는 학생이 진짜 이해했는지 점검하게 돕는다."
+        },
+        {
+          "en": "metaphysics",
+          "ko": "형이상학",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The book chapter introduces basic ideas in metaphysics.",
+          "example_ko": "그 책 장은 형이상학의 기본 개념을 소개한다."
+        },
+        {
+          "en": "metafiction",
+          "ko": "메타픽션, 소설 속 소설",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The novel uses metafiction by talking to the reader directly.",
+          "example_ko": "그 소설은 독자에게 직접 말하며 메타픽션을 쓴다."
+        },
+        {
+          "en": "metalinguistic",
+          "ko": "메타언어의, 언어에 대한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "A metalinguistic comment explains how a word is used.",
+          "example_ko": "메타언어적 발언은 단어가 어떻게 쓰이는지 설명한다."
+        },
+        {
+          "en": "metagame",
+          "ko": "메타게임, 게임 밖 전략",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Players study the metagame to pick strong team choices.",
+          "example_ko": "선수들은 강한 팀을 고르기 위해 메타게임을 분석한다."
+        },
+        {
+          "en": "metamorphic",
+          "ko": "변성의, 변형된",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Heat and pressure create metamorphic rock underground.",
+          "example_ko": "열과 압력이 지하에서 변성암을 만든다."
+        },
+        {
+          "en": "metastasis",
+          "ko": "전이(암의 퍼짐)",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Doctors watch for metastasis after cancer treatment.",
+          "example_ko": "의사들은 암 치료 후 전이를 주의 깊게 살핀다."
+        },
+        {
+          "en": "metonymy",
+          "ko": "환유, 대표어로 대체",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Saying the White House decided is metonymy for the president.",
+          "example_ko": "백악관이 결정했다고 말하는 것은 대통령을 가리키는 환유이다."
+        },
+        {
+          "en": "metalinguistics",
+          "ko": "메타언어학",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Metalinguistics explores how people talk about language rules.",
+          "example_ko": "메타언어학은 사람들이 언어 규칙을 어떻게 말하는지 탐구한다."
+        },
+        {
+          "en": "metathesis",
+          "ko": "위치 바꿈, 음운·원소 교환",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Metathesis can swap sounds, as in ask becoming aks in speech.",
+          "example_ko": "위치 바꿈은 말할 때 ask가 aks처럼 소리가 바뀌는 현상이다."
+        },
+        {
+          "en": "metastructure",
+          "ko": "메타구조, 상위 구조",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The essay reveals a metastructure linking each chapter theme.",
+          "example_ko": "그 에세이는 각 장의 주제를 잇는 메타구조를 드러낸다."
+        },
+        {
+          "en": "metacognitive",
+          "ko": "메타인지의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Metacognitive skills include planning and reviewing your study.",
+          "example_ko": "메타인지 능력에는 공부를 계획하고 점검하는 것이 포함된다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "metaphor",
+            "ko": "은유, 비유",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + phor(나르다) = 다른 것에 빗대어 나르는 말 = 은유",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서, 다른 것에"
+              },
+              {
+                "form": "phor",
+                "role": "root",
+                "meaning_ko": "나르다, 옮기다"
+              }
+            ]
+          },
+          "mainExample": "The poem uses a metaphor comparing life to a journey.",
+          "example_ko": "그 시는 인생을 여행에 비유하는 은유를 쓴다.",
+          "synonyms": [
+            {
+              "en": "figure of speech",
+              "ko": "비유법"
+            },
+            {
+              "en": "comparison",
+              "ko": "비유"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "literal meaning",
+              "ko": "문자 그대로의 뜻"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The poem uses a _____ comparing life to a journey.",
+            "blank_form": "metaphor",
+            "example_ko": "그 시는 인생을 여행에 비유하는 은유를 쓴다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metaphor",
+              "past": "metaphor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metadata",
+            "ko": "메타데이터, 부가 정보",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "meta(에 대하여) + data(데이터) = 데이터에 대한 정보",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "~에 대하여"
+              },
+              {
+                "form": "data",
+                "role": "root",
+                "meaning_ko": "데이터"
+              }
+            ]
+          },
+          "mainExample": "Photo metadata shows when and where the picture was taken.",
+          "example_ko": "사진 메타데이터는 언제 어디서 찍혔는지 보여 준다.",
+          "synonyms": [
+            {
+              "en": "descriptive data",
+              "ko": "설명 데이터"
+            },
+            {
+              "en": "tag information",
+              "ko": "태그 정보"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "raw content",
+              "ko": "원본 내용"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Photo _____ shows when and where the picture was taken.",
+            "blank_form": "metadata",
+            "example_ko": "사진 메타데이터는 언제 어디서 찍혔는지 보여 준다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metadata",
+              "past": "metadata"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metabolism",
+            "ko": "신진대사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "meta(변화) + bol(던지다) + ism = 몸 안 물질이 바뀌는 과정",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "변화"
+              },
+              {
+                "form": "bol",
+                "role": "root",
+                "meaning_ko": "던지다, 변화시키다"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "과정·상태"
+              }
+            ]
+          },
+          "mainExample": "Exercise can speed up your metabolism after meals.",
+          "example_ko": "운동은 식사 후 신진대사를 빠르게 할 수 있다.",
+          "synonyms": [
+            {
+              "en": "body chemistry",
+              "ko": "신체 화학 작용"
+            },
+            {
+              "en": "energy conversion",
+              "ko": "에너지 전환"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inactivity",
+              "ko": "비활동"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Exercise can speed up your _____ after meals.",
+            "blank_form": "metabolism",
+            "example_ko": "운동은 식사 후 신진대사를 빠르게 할 수 있다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metabolism",
+              "past": "metabolism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metamorphosis",
+            "ko": "변태, 변형",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "meta(변화) + morph(형태) + osis = 형태가 완전히 바뀜",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "변화"
+              },
+              {
+                "form": "morph",
+                "role": "root",
+                "meaning_ko": "형태"
+              },
+              {
+                "form": "osis",
+                "role": "suffix",
+                "meaning_ko": "과정"
+              }
+            ]
+          },
+          "mainExample": "A caterpillar undergoes metamorphosis to become a butterfly.",
+          "example_ko": "애벌레는 나비가 되기 위해 변태를 겪는다.",
+          "synonyms": [
+            {
+              "en": "transformation",
+              "ko": "변형"
+            },
+            {
+              "en": "change of form",
+              "ko": "형태의 변화"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stagnation",
+              "ko": "정체"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A caterpillar undergoes _____ to become a butterfly.",
+            "blank_form": "metamorphosis",
+            "example_ko": "애벌레는 나비가 되기 위해 변태를 겪는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metamorphosis",
+              "past": "metamorphosis"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metaverse",
+            "ko": "메타버스, 가상 세계",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + verse(세계) = 현실을 넘어선 가상 세계",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "verse",
+                "role": "root",
+                "meaning_ko": "세계, 우주"
+              }
+            ]
+          },
+          "mainExample": "Students met friends in a school metaverse project.",
+          "example_ko": "학생들은 학교 메타버스 프로젝트에서 친구들을 만났다.",
+          "synonyms": [
+            {
+              "en": "virtual world",
+              "ko": "가상 세계"
+            },
+            {
+              "en": "digital space",
+              "ko": "디지털 공간"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "physical world",
+              "ko": "현실 세계"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students met friends in a school _____ project.",
+            "blank_form": "metaverse",
+            "example_ko": "학생들은 학교 메타버스 프로젝트에서 친구들을 만났다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "metaverse",
+              "past": "metaverse"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metaphorical",
+            "ko": "은유적인, 비유적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + phor(나르다) + ical = 은유로 표현하는",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "phor",
+                "role": "root",
+                "meaning_ko": "나르다"
+              },
+              {
+                "form": "ical",
+                "role": "suffix",
+                "meaning_ko": "~적인"
+              }
+            ]
+          },
+          "mainExample": "Calling someone a shining star is metaphorical praise.",
+          "example_ko": "누군가를 빛나는 별이라 부르는 것은 은유적인 칭찬이다.",
+          "synonyms": [
+            {
+              "en": "figurative",
+              "ko": "비유적인"
+            },
+            {
+              "en": "symbolic",
+              "ko": "상징적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "literal",
+              "ko": "문자 그대로의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Calling someone a shining star is _____ praise.",
+            "blank_form": "metaphorical",
+            "example_ko": "누군가를 빛나는 별이라 부르는 것은 은유적인 칭찬이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metaphorical",
+              "past": "metaphorical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metacognition",
+            "ko": "메타인지, 자기 인식적 사고",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + cognition(인지) = 생각에 대해 생각함",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서, ~에 대하여"
+              },
+              {
+                "form": "cognition",
+                "role": "root",
+                "meaning_ko": "인지, 인식"
+              }
+            ]
+          },
+          "mainExample": "Metacognition helps students check if they truly understand.",
+          "example_ko": "메타인지는 학생이 진짜 이해했는지 점검하게 돕는다.",
+          "synonyms": [
+            {
+              "en": "thinking about thinking",
+              "ko": "생각에 대한 생각"
+            },
+            {
+              "en": "self-awareness in learning",
+              "ko": "학습 중 자기 인식"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mindless habit",
+              "ko": "무의식적 습관"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ helps students check if they truly understand.",
+            "blank_form": "Metacognition",
+            "example_ko": "메타인지는 학생이 진짜 이해했는지 점검하게 돕는다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metacognition",
+              "past": "metacognition"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metaphysics",
+            "ko": "형이상학",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + physics(자연) = 물리를 넘어선 근본 원리",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "physics",
+                "role": "root",
+                "meaning_ko": "자연, 물리"
+              }
+            ]
+          },
+          "mainExample": "The book chapter introduces basic ideas in metaphysics.",
+          "example_ko": "그 책 장은 형이상학의 기본 개념을 소개한다.",
+          "synonyms": [
+            {
+              "en": "philosophy of reality",
+              "ko": "실재에 대한 철학"
+            },
+            {
+              "en": "abstract theory",
+              "ko": "추상 이론"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "empirical science",
+              "ko": "경험 과학"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The book chapter introduces basic ideas in _____.",
+            "blank_form": "metaphysics",
+            "example_ko": "그 책 장은 형이상학의 기본 개념을 소개한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metaphysics",
+              "past": "metaphysics"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metafiction",
+            "ko": "메타픽션, 소설 속 소설",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + fiction(허구) = 허구에 대해 말하는 허구",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서, ~에 대하여"
+              },
+              {
+                "form": "fiction",
+                "role": "root",
+                "meaning_ko": "허구, 소설"
+              }
+            ]
+          },
+          "mainExample": "The novel uses metafiction by talking to the reader directly.",
+          "example_ko": "그 소설은 독자에게 직접 말하며 메타픽션을 쓴다.",
+          "synonyms": [
+            {
+              "en": "self-aware story",
+              "ko": "자기 인식적 이야기"
+            },
+            {
+              "en": "story about stories",
+              "ko": "이야기에 대한 이야기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "straightforward realism",
+              "ko": "단순 사실주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The novel uses _____ by talking to the reader directly.",
+            "blank_form": "metafiction",
+            "example_ko": "그 소설은 독자에게 직접 말하며 메타픽션을 쓴다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metafiction",
+              "past": "metafiction"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metalinguistic",
+            "ko": "메타언어의, 언어에 대한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meta(에 대하여) + linguistic(언어의) = 언어 자체에 대한",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "~에 대하여"
+              },
+              {
+                "form": "linguistic",
+                "role": "root",
+                "meaning_ko": "언어의"
+              }
+            ]
+          },
+          "mainExample": "A metalinguistic comment explains how a word is used.",
+          "example_ko": "메타언어적 발언은 단어가 어떻게 쓰이는지 설명한다.",
+          "synonyms": [
+            {
+              "en": "about language",
+              "ko": "언어에 관한"
+            },
+            {
+              "en": "language-focused",
+              "ko": "언어 중심의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "content-only",
+              "ko": "내용만의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ comment explains how a word is used.",
+            "blank_form": "metalinguistic",
+            "example_ko": "메타언어적 발언은 단어가 어떻게 쓰이는지 설명한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metalinguistic",
+              "past": "metalinguistic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metagame",
+            "ko": "메타게임, 게임 밖 전략",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + game(게임) = 게임 자체를 넘어선 전략",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "game",
+                "role": "root",
+                "meaning_ko": "게임"
+              }
+            ]
+          },
+          "mainExample": "Players study the metagame to pick strong team choices.",
+          "example_ko": "선수들은 강한 팀을 고르기 위해 메타게임을 분석한다.",
+          "synonyms": [
+            {
+              "en": "outside-game strategy",
+              "ko": "게임 밖 전략"
+            },
+            {
+              "en": "trend analysis",
+              "ko": "유행 분석"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "in-game action only",
+              "ko": "게임 안 행동만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Players study the _____ to pick strong team choices.",
+            "blank_form": "metagame",
+            "example_ko": "선수들은 강한 팀을 고르기 위해 메타게임을 분석한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "metagame",
+              "past": "metagame"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metamorphic",
+            "ko": "변성의, 변형된",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meta(변화) + morph(형태) + ic = 형태가 바뀐",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "변화"
+              },
+              {
+                "form": "morph",
+                "role": "root",
+                "meaning_ko": "형태"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Heat and pressure create metamorphic rock underground.",
+          "example_ko": "열과 압력이 지하에서 변성암을 만든다.",
+          "synonyms": [
+            {
+              "en": "changed in form",
+              "ko": "형태가 바뀐"
+            },
+            {
+              "en": "transformed rock",
+              "ko": "변성암"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unchanged",
+              "ko": "변하지 않은"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Heat and pressure create _____ rock underground.",
+            "blank_form": "metamorphic",
+            "example_ko": "열과 압력이 지하에서 변성암을 만든다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metamorphic",
+              "past": "metamorphic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metastasis",
+            "ko": "전이(암의 퍼짐)",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "meta(변화·이동) + stasis(멈춤) = 병이 다른 곳으로 옮겨 감",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "변화, 이동"
+              },
+              {
+                "form": "stasis",
+                "role": "root",
+                "meaning_ko": "멈춤, 상태"
+              }
+            ]
+          },
+          "mainExample": "Doctors watch for metastasis after cancer treatment.",
+          "example_ko": "의사들은 암 치료 후 전이를 주의 깊게 살핀다.",
+          "synonyms": [
+            {
+              "en": "spread of disease",
+              "ko": "질병의 퍼짐"
+            },
+            {
+              "en": "secondary growth",
+              "ko": "이차 성장"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "localized tumor",
+              "ko": "국소 종양"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Doctors watch for _____ after cancer treatment.",
+            "blank_form": "metastasis",
+            "example_ko": "의사들은 암 치료 후 전이를 주의 깊게 살핀다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metastasis",
+              "past": "metastasis"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metonymy",
+            "ko": "환유, 대표어로 대체",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "meta(변화) + onym(이름) + y = 이름을 바꿔 부르는 표현",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "변화"
+              },
+              {
+                "form": "onym",
+                "role": "root",
+                "meaning_ko": "이름"
+              },
+              {
+                "form": "y",
+                "role": "suffix",
+                "meaning_ko": "표현법"
+              }
+            ]
+          },
+          "mainExample": "Saying the White House decided is metonymy for the president.",
+          "example_ko": "백악관이 결정했다고 말하는 것은 대통령을 가리키는 환유이다.",
+          "synonyms": [
+            {
+              "en": "name substitution",
+              "ko": "이름 대체"
+            },
+            {
+              "en": "related-term reference",
+              "ko": "관련어 지칭"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "direct naming",
+              "ko": "직접 명명"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Saying the White House decided is _____ for the president.",
+            "blank_form": "metonymy",
+            "example_ko": "백악관이 결정했다고 말하는 것은 대통령을 가리키는 환유이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metonymy",
+              "past": "metonymy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metalinguistics",
+            "ko": "메타언어학",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "meta(에 대하여) + linguistics(언어학) = 언어를 연구하는 학문",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "~에 대하여"
+              },
+              {
+                "form": "linguistics",
+                "role": "root",
+                "meaning_ko": "언어학"
+              }
+            ]
+          },
+          "mainExample": "Metalinguistics explores how people talk about language rules.",
+          "example_ko": "메타언어학은 사람들이 언어 규칙을 어떻게 말하는지 탐구한다.",
+          "synonyms": [
+            {
+              "en": "language study",
+              "ko": "언어 연구"
+            },
+            {
+              "en": "analysis of speech",
+              "ko": "말 분석"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pure content study",
+              "ko": "순수 내용 연구"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ explores how people talk about language rules.",
+            "blank_form": "Metalinguistics",
+            "example_ko": "메타언어학은 사람들이 언어 규칙을 어떻게 말하는지 탐구한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metalinguistics",
+              "past": "metalinguistics"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metathesis",
+            "ko": "위치 바꿈, 음운·원소 교환",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "meta(변화) + thesis(놓다) = 순서를 바꿔 놓음",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "변화"
+              },
+              {
+                "form": "thesis",
+                "role": "root",
+                "meaning_ko": "놓다, 배치"
+              }
+            ]
+          },
+          "mainExample": "Metathesis can swap sounds, as in ask becoming aks in speech.",
+          "example_ko": "위치 바꿈은 말할 때 ask가 aks처럼 소리가 바뀌는 현상이다.",
+          "synonyms": [
+            {
+              "en": "transposition",
+              "ko": "위치 교환"
+            },
+            {
+              "en": "reordering",
+              "ko": "순서 변경"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fixed order",
+              "ko": "고정된 순서"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ can swap sounds, as in ask becoming aks in speech.",
+            "blank_form": "Metathesis",
+            "example_ko": "위치 바꿈은 말할 때 ask가 aks처럼 소리가 바뀌는 현상이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metathesis",
+              "past": "metathesis"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metastructure",
+            "ko": "메타구조, 상위 구조",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + structure(구조) = 구조 위의 구조",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "structure",
+                "role": "root",
+                "meaning_ko": "구조"
+              }
+            ]
+          },
+          "mainExample": "The essay reveals a metastructure linking each chapter theme.",
+          "example_ko": "그 에세이는 각 장의 주제를 잇는 메타구조를 드러낸다.",
+          "synonyms": [
+            {
+              "en": "overarching framework",
+              "ko": "상위 틀"
+            },
+            {
+              "en": "higher-level pattern",
+              "ko": "상위 패턴"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "surface detail",
+              "ko": "표면 세부"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The essay reveals a _____ linking each chapter theme.",
+            "blank_form": "metastructure",
+            "example_ko": "그 에세이는 각 장의 주제를 잇는 메타구조를 드러낸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metastructure",
+              "past": "metastructure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "metacognitive",
+            "ko": "메타인지의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meta(넘어서) + cognitive(인지의) = 인지에 대해 생각하는",
+            "parts": [
+              {
+                "form": "meta",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "cognitive",
+                "role": "root",
+                "meaning_ko": "인지의"
+              }
+            ]
+          },
+          "mainExample": "Metacognitive skills include planning and reviewing your study.",
+          "example_ko": "메타인지 능력에는 공부를 계획하고 점검하는 것이 포함된다.",
+          "synonyms": [
+            {
+              "en": "self-reflective thinking",
+              "ko": "자기 성찰적 사고"
+            },
+            {
+              "en": "aware of learning",
+              "ko": "학습을 인식하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unreflective",
+              "ko": "성찰 없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ skills include planning and reviewing your study.",
+            "blank_form": "Metacognitive",
+            "example_ko": "메타인지 능력에는 공부를 계획하고 점검하는 것이 포함된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "metacognitive",
+              "past": "metacognitive"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

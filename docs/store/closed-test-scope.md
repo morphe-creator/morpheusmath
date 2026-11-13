@@ -1,6 +1,6 @@
 # Closed Test 테스터 안내
 
-버전: **0.1.4+23**  
+버전: **0.1.4+27**  
 패키지: `com.morpheus_academy.app`  
 브랜드: 모패스쿨 (Morpheschool)
 

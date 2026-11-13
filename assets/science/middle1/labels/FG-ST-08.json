@@ -1,0 +1,169 @@
+{
+ "figureId": "FG-ST-08",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "시간",
+   "x": 0.9656,
+   "y": 0.7333,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도",
+   "x": 0.1313,
+   "y": 0.3458,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0 °C",
+   "x": 0.1187,
+   "y": 0.5833,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100 °C",
+   "x": 0.1187,
+   "y": 0.4167,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "얼음 가열",
+   "x": 0.2281,
+   "y": 0.0683,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도 올라간다",
+   "x": 0.2281,
+   "y": 0.7917,
+   "size": 0.0289,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 운동을\n활발하게 한다",
+   "x": 0.2281,
+   "y": 0.8733,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "녹는 중",
+   "x": 0.4344,
+   "y": 0.0683,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도 일정하다",
+   "x": 0.4344,
+   "y": 0.7917,
+   "size": 0.0289,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 배열을\n바꾸는 데 쓰인다",
+   "x": 0.4344,
+   "y": 0.8733,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물 가열",
+   "x": 0.6406,
+   "y": 0.0683,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도 올라간다",
+   "x": 0.6406,
+   "y": 0.7917,
+   "size": 0.0289,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 운동을\n활발하게 한다",
+   "x": 0.6406,
+   "y": 0.8733,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "끓는 중",
+   "x": 0.8469,
+   "y": 0.0683,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도 일정하다",
+   "x": 0.8469,
+   "y": 0.7917,
+   "size": 0.0289,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자를 서로\n멀리 떨어뜨리는\n데 쓰인다",
+   "x": 0.8469,
+   "y": 0.8733,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

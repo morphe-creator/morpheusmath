@@ -1,0 +1,1257 @@
+{
+  "id": "E-GR-B-11-T",
+  "familyId": "E-GR-B-11",
+  "titleKo": "19 시제 종합",
+  "subtitleKo": "시간과 장면을 보고 동사 고르기",
+  "goalKo": "문장을 보고 먼저 언제의 이야기인지 찾습니다. 그 시간 안에서 사실·습관·진행 중인 장면·지나간 사건·미래 계획·임박·시간표·미래 진행 중 장면을 구분합니다. 시간 표현을 정답 표시가 아니라 시제를 예측하는 단서로 사용합니다. 비슷해 보이는 시제 표현을 문맥과 의미로 비교해 가장 자연스러운 형태를 고릅니다. 제시어를 활용해 현재·현재진행·과거·미래·미래진행 문장을 직접 만듭니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 시제를 고를 때 동사 모양부터 보지 않습니다",
+      "paragraphs": [
+        "시제 종합에서는 “이 단어가 있으면 현재, 저 단어가 있으면 과거”처럼 기계적으로 고르지 않습니다. 먼저 문장이 어느 시간에 놓여 있는지 보고, 그 시간 안에서 어떤 장면을 보여 주는지 확인합니다.",
+        "판단의 큰 순서",
+        "① 언제의 이야기인가? — 현재 / 과거 / 미래",
+        "② 그 시간 속 모습은 무엇인가? — 사실·습관 / 진행 / 지나간 사건·상태 / 계획·임박·일정 / 미래 진행",
+        "③ 시간 표현은 어떤 힌트를 주는가?",
+        "④ 알맞은 동사 형태를 고른다.",
+        "⑤ 완성한 문장의 의미가 상황과 맞는지 다시 확인한다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 같은 행동도 시간과 장면이 달라지면 형태가 달라집니다",
+      "paragraphs": [
+        "<<She drinks tea every day.>>  →  그녀는 매일 차를 마신다.\n→ 현재의 반복되는 습관",
+        "<<She is drinking tea now.>>  →  그녀는 지금 차를 마시고 있다.\n→ 현재 진행 중인 장면",
+        "<<She drank tea yesterday.>>  →  그녀는 어제 차를 마셨다.\n→ 이미 지난 사건",
+        "<<She will drink tea tomorrow.>>  →  그녀는 내일 차를 마실 것이다.\n→ 앞으로의 일",
+        "<<She will be drinking tea at ten tomorrow.>>  →  그녀는 내일 열 시에 차를 마시고 있을 것이다.\n→ 미래의 특정 시각에 진행 중인 장면",
+        "같은 drink라도 시제가 바뀌면 “언제”와 “어떤 모습”을 보여 주는지가 달라집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 현재와 현재진행 — 지금의 사실·습관인가, 지금 펼쳐지는 장면인가?",
+      "paragraphs": [
+        "<<I live in Seoul.>>  →  나는 서울에 산다.\n→ 현재 성립하는 사실·상태",
+        "<<He usually walks to school.>>  →  그는 보통 학교에 걸어간다.\n→ 현재의 습관",
+        "<<She is reading a book now.>>  →  그녀는 지금 책을 읽고 있다.\n→ 지금 진행 중인 장면",
+        "현재라고 해서 모두 진행형은 아닙니다. 현재 성립하는 사실·상태나 반복되는 습관은 단순현재로, 지금 펼쳐지는 동작 장면은 현재진행으로 표현하는 경우가 많습니다.",
+        "구분 질문",
+        "“평소에도 그런가?” → 현재 습관 후보",
+        "“지금 그 장면이 진행 중인가?” → 현재진행 후보",
+        "know, like, want 같은 상태동사는 기본 상태 의미에서 단순현재가 자연스러운 경우가 많다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 과거 — 이미 지나간 시간의 이야기",
+      "paragraphs": [
+        "<<He left an hour ago.>>  →  그는 한 시간 전에 떠났다.\n→ 지나간 사건",
+        "<<She was tired then.>>  →  그녀는 그때 피곤했다.\n→ 그때의 상태",
+        "<<When I was young, I walked to school every day.>>  →  나는 어렸을 때 매일 학교에 걸어갔다.\n→ 과거의 특정 시기 안에서 반복된 습관",
+        "과거의 상태라고 해서 지금은 반드시 그렇지 않다는 뜻은 아닙니다. 또한 과거의 습관이라고 해서 지금은 반드시 하지 않는다는 뜻도 아닙니다. 중요한 것은 그 이야기를 과거의 시간 틀에 놓았다는 점입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 미래 — 아직 오지 않은 일을 어떤 상황으로 말하는가?",
+      "paragraphs": [
+        "<<I'll help you.>>  →  내가 도와줄게.\n→ 지금 말하면서 결정하거나 약속하는 장면",
+        "<<I'm going to visit Busan this weekend.>>  →  나는 이번 주말에 부산을 방문할 예정이다.\n→ 이미 생각해 둔 계획",
+        "<<Look at those clouds. It's going to rain.>>  →  저 구름을 봐. 비가 오겠다.\n→ 지금 보이는 근거에서 이어지는 예상",
+        "<<The train is about to leave.>>  →  기차가 막 출발하려 한다.\n→ 바로 직전의 임박한 상황",
+        "<<The students are to meet the principal at ten.>>  →  학생들은 열 시에 교장 선생님을 만나기로 되어 있다.\n→ 공식적으로 정해진 예정",
+        "<<The train leaves at eight tomorrow.>>  →  기차는 내일 8시에 출발한다.\n→ 시간표·스케줄로 정해진 일정이므로 단순현재 가능",
+        "미래 표현은 “will=미래”처럼 하나로 끝나지 않습니다. 상황을 먼저 보고 어떤 미래 표현이 가장 자연스러운지 고릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 미래와 미래진행 — 그때 할 일인가, 그때 이미 하고 있을 일인가?",
+      "paragraphs": [
+        "<<I will call you at ten.>>  →  나는 열 시에 너에게 전화할 것이다.\n→ 열 시에 할 행동",
+        "<<I will be working at ten.>>  →  나는 열 시에 일하고 있을 것이다.\n→ 열 시에 가 보면 이미 진행 중인 장면",
+        "<<This time tomorrow, we will be flying to Jeju.>>  →  내일 이 시각 우리는 제주도로 날아가고 있을 것이다.\n→ 미래 시각에 이미 비행 중인 장면",
+        "구분 질문",
+        "“그때 무엇을 할까?” → 단순미래 후보",
+        "“그때 무엇을 하고 있을까?” → 미래진행 후보"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 시간 표현은 시제를 예측하게 해 주는 단서입니다",
+      "paragraphs": [
+        "자주 만나는 단서",
+        "every day / usually / often → 현재의 습관인지 확인",
+        "now / right now → 지금 진행 중인지 확인",
+        "yesterday / ago / last ... / in 2019 → 과거인지 확인",
+        "tomorrow / next ... / soon → 미래인지 확인",
+        "this time tomorrow / at ten tomorrow → 미래진행인지 확인",
+        "단서가 있다고 해서 자동으로 정답이 되는 것은 아닙니다. 항상 문장의 의미를 함께 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 지금까지 배운 시제 지도",
+      "paragraphs": [
+        "현재",
+        "현재 성립하는 사실·상태 / 반복되는 습관 / 일반 사실 / 시간표 일정",
+        "예: <<I live in Seoul.>> / 나는 서울에 산다.",
+        "현재진행",
+        "지금 또는 현재의 한시적인 기간에 진행 중인 장면",
+        "예: <<I am studying now.>> / 나는 지금 공부하고 있다.",
+        "과거",
+        "이미 지나간 시간의 사건·상태·반복",
+        "예: <<I studied yesterday.>> / 나는 어제 공부했다.",
+        "미래",
+        "아직 오지 않은 일을 상황에 맞는 표현으로 말함",
+        "예: <<I will study tomorrow.>> / 나는 내일 공부할 것이다.",
+        "미래진행",
+        "미래의 특정 시각에 이미 진행 중일 장면",
+        "예: <<I will be studying at ten.>> / 나는 열 시에 공부하고 있을 것이다.",
+        "이 지도는 지금까지 배운 단순 시제와 진행을 한자리에 모아 본 것입니다. have + p.p.로 기준 시점과 연결하는 완료 시제는 바로 다음 단원부터 이어서 봅니다. 지금은 “어느 시간에 어떤 장면인가?”를 먼저 말할 수 있으면 충분합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 시간과 장면을 판단합니다",
+      "paragraphs": [
+        "짧게 판단해 봅시다. 정답은 선택 후 해설에서 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11-a1",
+          "prompt": "이 문장에서 현재진행이 표현하려는 의미로 가장 알맞은 것은?",
+          "sentence": "She is cooking now.",
+          "options": [
+            "그녀는 지금 요리하는 중이다.",
+            "그녀는 평소에 요리하는 습관이 있다.",
+            "그녀는 이미 요리를 끝냈다.",
+            "그녀는 나중에 요리할 예정이다."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  그녀는 지금 요리하는 중이다.",
+          "explanation": "현재진행은 ‘지금 요리하는 중’이라는 장면을 전달합니다. 습관이라면 보통 단순현재가 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a2",
+          "prompt": "이 문장에서 과거시제가 표현하려는 의미로 가장 알맞은 것은?",
+          "sentence": "When I was young, I played here every day.",
+          "options": [
+            "나는 지금도 매일 여기서 노는 현재의 반복 습관을 말한다는 뜻이다.",
+            "나는 어렸을 때라는 과거 구간 안에서 반복해서 놀았다는 뜻이다.",
+            "나는 지금 이 자리에서 한창 놀고 있는 진행 중이라는 뜻이다.",
+            "나는 앞으로 이곳에서 매일 놀겠다는 미래 계획이라는 뜻이다."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  나는 어렸을 때라는 과거 구간 안에서 반복해서 놀았다는 뜻이다.",
+          "explanation": "every day가 있어도 when I was young이 전체 상황을 과거 구간에 놓으므로 ‘그때 반복되던 습관’으로 읽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a3",
+          "prompt": "이 문장에서 단순현재가 표현하려는 의미로 가장 알맞은 것은?",
+          "sentence": "I like this song.",
+          "options": [
+            "지금 노래를 좋아하는 행동이 진행 중이라는 뜻이다.",
+            "과거에는 좋아했지만 지금은 좋아하지 않는다는 뜻이다.",
+            "지금 성립하는 나의 감정·태도를 사실처럼 말한다.",
+            "앞으로 좋아하게 될 것이라는 예측이다."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  지금 성립하는 나의 감정·태도를 사실처럼 말한다.",
+          "explanation": "like는 기본적인 감정·상태 의미에서 ‘지금 성립하는 태도’를 단순현재로 말하는 것이 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a4",
+          "prompt": "미래의 일인데 단순현재를 썼을 때 문장에서 전달하고 싶은 내용은?",
+          "sentence": "The train leaves at eight tomorrow.",
+          "options": [
+            "기차가 지금 막 출발하고 있다는 장면",
+            "기차가 어제 이미 출발했다는 사실",
+            "기차가 내일 8시에 출발할지 아직 모른다는 예측",
+            "개인의 즉석 결정이 아니라 시간표에 정해진 일정이라는 느낌"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  개인의 즉석 결정이 아니라 시간표에 정해진 일정이라는 느낌",
+          "explanation": "내일의 일이지만, 화자는 개인의 결정이 아니라 이미 정해진 시간표 자체를 전달하고 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a5",
+          "prompt": "이 문장에서 be going to가 전달하는 느낌으로 가장 알맞은 것은?",
+          "sentence": "Look at those dark clouds. It's going to rain.",
+          "options": [
+            "지금 보이는 먹구름을 근거로 곧 비가 올 것이라고 예상한다.",
+            "지금 대화하면서 비가 오기로 그 자리에서 즉석으로 결정한다.",
+            "미리 정해진 시간표에 따라 비가 온다고 일정처럼 말한다.",
+            "과거에 비가 내리던 장면을 머릿속으로 회상하고 있다."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  지금 보이는 먹구름을 근거로 곧 비가 올 것이라고 예상한다.",
+          "explanation": "be going to는 여기서 먹구름이라는 현재의 근거에서 이어질 미래를 예상하는 느낌을 전달합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a6",
+          "prompt": "이 문장에서 미래진행이 표현하려는 의미로 가장 알맞은 것은?",
+          "sentence": "I will be working at ten tomorrow.",
+          "options": [
+            "내일 열 시에 일을 시작하겠다는 결정",
+            "내일 열 시에 가 보면 일이 이미 진행 중일 것이라는 장면",
+            "내일 열 시 전에 일을 모두 끝낼 것이라는 완료",
+            "지금 이 순간 일을 하고 있다는 장면"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  내일 열 시에 가 보면 일이 이미 진행 중일 것이라는 장면",
+          "explanation": "미래진행은 내일 열 시에 가 보면 일이 이미 진행 중이라는 장면을 보여 줍니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a7",
+          "prompt": "이 문장에서 과거시제가 분명히 전달하는 내용은?",
+          "sentence": "She was tired then.",
+          "options": [
+            "그녀는 지금은 절대로 피곤하지 않다.",
+            "그녀는 내일 피곤할 예정이다.",
+            "그녀는 그때 피곤한 상태였다.",
+            "그녀는 언제나 피곤한 사람이다."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  그녀는 그때 피곤한 상태였다.",
+          "explanation": "과거형 was가 확실히 말해 주는 것은 ‘그때 피곤했다’는 상태입니다. 지금 상태까지 자동으로 결정하지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a8",
+          "prompt": "이 미래표현이 전달하는 느낌은?",
+          "sentence": "대화 중 상대가 힘들어 보여 그 자리에서 “I will help you.”라고 말했습니다.",
+          "options": [
+            "평소에 반복해서 도와 주는 습관을 말하는 것이다.",
+            "이미 정해 둔 시간표의 일정을 알려 주는 것이다.",
+            "과거에 이미 도와준 일을 떠올려 회상하는 것이다.",
+            "지금 말하면서 앞으로 도와주겠다고 결정·약속한다."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  지금 말하면서 앞으로 도와주겠다고 결정·약속한다.",
+          "explanation": "말하는 순간 앞으로 도와주겠다고 정하거나 약속하는 상황이라 will이 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a9",
+          "prompt": "이 문장에서 미래진행이 표현하려는 의미는?",
+          "sentence": "This time tomorrow, we will be flying to Jeju.",
+          "options": [
+            "내일 이 시각에는 제주도로 이동하는 과정이 이미 진행 중일 것이다.",
+            "내일 이 시각에 비행을 시작하겠다고 지금 이 자리에서 말하며 결정한다.",
+            "어제 이미 제주도로 가던 비행을 모두 마쳤다는 뜻이다.",
+            "매일 같은 시각마다 제주도로 비행하는 반복되는 습관이다."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  내일 이 시각에는 제주도로 이동하는 과정이 이미 진행 중일 것이다.",
+          "explanation": "this time tomorrow가 미래의 기준 시각을 만들고, 그 시각에 비행 과정이 이미 진행 중입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-a10",
+          "prompt": "시제를 판단할 때 시간 표현을 가장 알맞게 사용하는 방법은?",
+          "sentence": "시간 표현의 역할",
+          "options": [
+            "시간 표현 하나만 보고 다른 상황은 보지 않고 시제를 바로 확정한다.",
+            "시간 표현으로 가능한 시제를 좁힌 뒤 문장의 상황과 의미로 확인한다.",
+            "시간 표현은 시제를 판단하는 일에 거의 도움이 되지 않는다고 본다.",
+            "시간 표현은 현재시제인지 아닌지만 가려 내는 용도로 사용한다."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  시간 표현으로 가능한 시제를 좁힌 뒤 문장의 상황과 의미로 확인한다.",
+          "explanation": "시간 표현은 좋은 힌트지만 정답표가 아닙니다. 먼저 후보를 좁히고 문맥과 의미로 최종 확인합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 비슷한 문장과 형태를 가릅니다",
+      "paragraphs": [
+        "가장 자연스러운 문장을 골라 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11-b1",
+          "prompt": "평소 매일 저녁 7시에 공부하는 습관을 말하고 싶습니다. 가장 자연스러운 문장은?",
+          "sentence": "습관 장면",
+          "options": [
+            "I am studying at seven every evening.",
+            "I studied at seven every evening.",
+            "I study at seven every evening.",
+            "I will study at seven every evening."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  I study at seven every evening.",
+          "explanation": "every evening은 반복되는 습관을 말하므로 단순현재가 가장 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b2",
+          "prompt": "친구가 지금 전화로 “뭐 해?”라고 물었고, 실제로 책을 읽는 중입니다. 가장 자연스러운 문장은?",
+          "sentence": "지금 장면",
+          "options": [
+            "I read a book now.",
+            "I read a book every evening.",
+            "I will read a book soon.",
+            "I am reading a book now."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  I am reading a book now.",
+          "explanation": "‘지금 실제로 읽는 중’이라는 장면이므로 현재진행이 필요합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b3",
+          "prompt": "‘한 시간 전에 이미 떠났다’는 뜻을 가장 자연스럽게 전달하는 문장은?",
+          "sentence": "과거 장면",
+          "options": [
+            "He left an hour ago.",
+            "He leaves an hour ago.",
+            "He is leaving now.",
+            "He will leave in an hour."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  He left an hour ago.",
+          "explanation": "an hour ago가 이미 지난 시점을 가리키므로 left가 맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b4",
+          "prompt": "지금 대화 중 “그럼 내가 10시에 전화할게.”라고 바로 결정했습니다. 가장 자연스러운 문장은?",
+          "sentence": "즉석 결정",
+          "options": [
+            "I call you at ten.",
+            "I will call you at ten.",
+            "I am going to call you at ten.",
+            "I will be calling you at ten."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  I will call you at ten.",
+          "explanation": "그 자리에서 바로 정한 약속이므로 will call이 가장 알맞습니다. going to는 미리 세운 계획의 느낌이 더 강합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b5",
+          "prompt": "이미 며칠 전부터 이번 주말 부산 여행을 계획해 두었습니다. 그 계획을 말할 때 가장 자연스러운 문장은?",
+          "sentence": "이미 세운 계획",
+          "options": [
+            "I will visit Busan this weekend.",
+            "I visit Busan this weekend.",
+            "I'm going to visit Busan this weekend.",
+            "I visited Busan this weekend."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  I'm going to visit Busan this weekend.",
+          "explanation": "며칠 전부터 세워 둔 계획을 말하므로 be going to가 가장 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b6",
+          "prompt": "기차의 공식 시간표가 내일 8시 출발로 정해져 있습니다. ‘시간표상 출발 시각’을 가장 자연스럽게 전달하는 문장은?",
+          "sentence": "시간표",
+          "options": [
+            "The train will leave at eight tomorrow.",
+            "The train is going to leave at eight tomorrow.",
+            "The train will be leaving at eight tomorrow.",
+            "The train leaves at eight tomorrow."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  The train leaves at eight tomorrow.",
+          "explanation": "‘공식 시간표상 8시 출발’이라는 정보를 전달하므로 단순현재 leaves가 가장 적절합니다. 다른 미래형도 문맥에 따라 가능하지만 초점이 달라집니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b7",
+          "prompt": "내일 10시에 누군가 사무실을 보면, 나는 이미 일을 하는 중일 예정입니다. 가장 자연스러운 문장은?",
+          "sentence": "미래 진행 장면",
+          "options": [
+            "I will be working at ten tomorrow.",
+            "I will work at ten tomorrow.",
+            "I work at ten tomorrow.",
+            "I am working at ten tomorrow."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  I will be working at ten tomorrow.",
+          "explanation": "내일 10시에 가 보면 일이 이미 진행 중이라는 상황이므로 미래진행이 가장 정확합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b8",
+          "prompt": "기차가 플랫폼에서 이미 움직일 준비를 끝냈고 몇 초 뒤 출발하려 합니다. 가장 자연스러운 문장은?",
+          "sentence": "임박",
+          "options": [
+            "The train leaves soon.",
+            "The train is about to leave.",
+            "The train will leave.",
+            "The train is going to leave."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  The train is about to leave.",
+          "explanation": "‘몇 초 뒤 바로 출발 직전’이라는 임박성을 가장 직접적으로 나타내는 것은 be about to입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b9",
+          "prompt": "‘어렸을 때는 매일 그 공원에서 놀았다’는 과거의 반복을 가장 자연스럽게 표현한 문장은?",
+          "sentence": "과거 습관",
+          "options": [
+            "I play in the park every day when I was young.",
+            "I am playing in the park every day when I was young.",
+            "I played in the park every day when I was young.",
+            "I will play in the park every day when I was young."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  I played in the park every day when I was young.",
+          "explanation": "when I was young이 과거 구간을 만들고 every day가 그 안의 반복을 나타내므로 played가 맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-b10",
+          "prompt": "현재의 거주 사실로 ‘나는 서울에 산다’라고 말할 때 가장 자연스러운 문장은?",
+          "sentence": "현재 사실",
+          "options": [
+            "I am living in Seoul now.",
+            "I lived in Seoul.",
+            "I will live in Seoul.",
+            "I live in Seoul."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  I live in Seoul.",
+          "explanation": "현재의 일반적인 거주 사실을 말하므로 단순현재 live가 가장 기본적이고 자연스럽습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "종합 적용 C · 문맥을 읽고 가장 자연스러운 시제를 고릅니다",
+      "paragraphs": [
+        "문맥을 읽고 알맞은 형태를 고릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11-c1",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "A: Why can’t you meet me at 8 tonight? B: ____ at that time. / A: 오늘 밤 8시에 왜 못 만나? / B: 그때는 이미 일을 하고 있는 중일 거야.",
+          "options": [
+            "I will be working",
+            "I work",
+            "I will work",
+            "I am going to work"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  I will be working",
+          "explanation": "8시라는 미래 시각에 ‘일하는 중’인 장면이므로 will be working이 가장 정확합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c2",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "You hear the doorbell and decide at that moment to answer it. “____ it.” / 초인종이 울린 바로 그 순간 ‘내가 받을게’라고 결정했습니다.",
+          "options": [
+            "I'm going to get",
+            "I'll get",
+            "I'm getting",
+            "I get"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  I'll get",
+          "explanation": "초인종을 들은 바로 그 순간 내린 결정이므로 I’ll get이 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c3",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "You planned the trip three days ago. “We ____ Jeju next weekend.” / 3일 전에 이미 제주도 여행 계획을 세워 두었습니다.",
+          "options": [
+            "will visit",
+            "visit",
+            "are going to visit",
+            "will be visiting"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  are going to visit",
+          "explanation": "이미 3일 전에 세워 둔 계획이므로 are going to visit가 가장 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c4",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "Look at the child losing balance near the puddle. “He ____ into the water.” / 아이의 현재 모습을 보고 바로 이어질 일을 예상합니다.",
+          "options": [
+            "will fall",
+            "falls",
+            "will be falling",
+            "is going to fall"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  is going to fall",
+          "explanation": "지금 보이는 아이의 균형 상태를 근거로 바로 이어질 미래를 예상하므로 is going to fall이 알맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c5",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "The museum timetable says it opens at 9 tomorrow. “The museum ____ at 9 tomorrow.” / 개인의 계획이 아니라 박물관의 공식 운영 시간을 말합니다.",
+          "options": [
+            "opens",
+            "will open",
+            "is going to open",
+            "will be opening"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  opens",
+          "explanation": "공식 운영 시간표 자체를 전달하므로 단순현재 opens가 가장 적절합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c6",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "A: What are you doing right now? B: “I ____ dinner.” / 질문은 바로 지금 진행 중인 장면을 묻고 있습니다.",
+          "options": [
+            "cook",
+            "am cooking",
+            "cooked",
+            "will cook"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  am cooking",
+          "explanation": "right now의 실제 진행 장면이므로 am cooking이 맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c7",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "“When I was in elementary school, I ____ the bus every morning.” / 초등학생이던 과거 구간 안에서 반복된 습관을 말합니다.",
+          "options": [
+            "take",
+            "am taking",
+            "took",
+            "will take"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  took",
+          "explanation": "초등학생이던 과거 구간의 반복 습관이므로 took가 맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c8",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "“At 3 tomorrow afternoon, the bus ____ the bridge.” The speaker imagines the bus in the middle of crossing at 3. / 내일 3시라는 미래 시각이 다리를 건너는 과정의 중간에 있습니다.",
+          "options": [
+            "crosses",
+            "is going to cross",
+            "will cross",
+            "will be crossing"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  will be crossing",
+          "explanation": "내일 3시가 다리를 건너는 과정의 중간이라는 설정이므로 will be crossing이 가장 정확합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c9",
+          "prompt": "미래의 ‘알고 있는 상태’를 자연스럽게 표현한 것은?",
+          "sentence": "“I ____ the answer tomorrow.” know는 기본적인 상태 의미로 사용됩니다.",
+          "options": [
+            "will know",
+            "will be knowing",
+            "am going to knowing",
+            "know yesterday"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  will know",
+          "explanation": "know는 기본적인 상태 의미이므로 미래의 상태는 will know로 표현하는 것이 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11-c10",
+          "prompt": "공식 안내문에서 정해진 예정·지시를 나타내려 합니다. 빈칸에 가장 알맞은 것은?",
+          "sentence": "The notice says: “All applicants ____ at the main office at 9 a.m.” / 개인의 즉석 결정이 아니라 공식적으로 정해진 예정이라는 상황입니다.",
+          "options": [
+            "will be reporting",
+            "are to report",
+            "reported",
+            "are reporting every day"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  are to report",
+          "explanation": "be to는 공식적으로 정해진 예정·지시를 나타낼 수 있습니다. 안내문에서 ‘9시에 본부에 보고해야 한다’는 뜻에 가장 잘 맞습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄 정리",
+      "paragraphs": [
+        "시제 = 일을 어느 시간에 놓고, 그 시간 속 모습을 어떤 형태로 보여 줄지 고르는 것.",
+        "언제의 이야기인가? → 그때 어떤 모습인가? → 단서 확인 → 형태 선택 → 의미 확인"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "시제",
+      "definition": "일을 어느 시간에 놓고, 그 시간 속 모습을 어떤 형태로 보여 줄지 고르는 것입니다. 예: I study every day. → 나는 매일 공부한다."
+    },
+    {
+      "term": "현재",
+      "definition": "현재 성립하는 사실·상태, 반복 습관, 일반 사실, 시간표 일정을 말하는 틀입니다. 예: Water boils at 100°C. → 물은 100°C에서 끓는다."
+    },
+    {
+      "term": "현재진행",
+      "definition": "지금 또는 현재의 한시적인 기간에 진행 중인 장면을 보여 주는 표현(be + -ing)입니다. 예: She is studying these days. → 그녀는 요즘 공부하고 있다."
+    },
+    {
+      "term": "과거",
+      "definition": "이미 지나간 시간의 사건·상태·반복을 말하는 틀입니다. 예: I visited Busan last year. → 나는 지난해 부산을 방문했다."
+    },
+    {
+      "term": "미래",
+      "definition": "아직 오지 않은 일을 will / be going to / about to / be to / 시간표 현재 등으로 상황에 맞게 말하는 표현입니다. 예: I am going to visit my grandmother this weekend. → 나는 이번 주말에 할머니를 방문할 예정이다."
+    },
+    {
+      "term": "미래진행",
+      "definition": "미래의 특정 시각에 이미 진행 중일 장면을 보여 주는 표현(will be + -ing)입니다. 예: This time tomorrow, we will be flying to Jeju. → 내일 이 시각 우리는 제주도로 날아가고 있을 것이다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b11-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 매일 차를 마신다.  〔현재 습관〕",
+      "correctWords": [
+        "She",
+        "drinks",
+        "tea",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "is drinking",
+        "drank"
+      ],
+      "explanation": "every day가 반복 습관을 나타내므로 단순현재를 씁니다. She에 맞춰 drink가 drinks가 됩니다."
+    },
+    {
+      "id": "b11-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 지금 차를 마시고 있다.  〔현재진행〕",
+      "correctWords": [
+        "She",
+        "is",
+        "drinking",
+        "tea",
+        "now"
+      ],
+      "distractors": [
+        "drinks",
+        "drank"
+      ],
+      "explanation": "now가 지금 진행 중인 장면을 나타내므로 is drinking을 씁니다."
+    },
+    {
+      "id": "b11-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 어제 차를 마셨다.  〔과거〕",
+      "correctWords": [
+        "She",
+        "drank",
+        "tea",
+        "yesterday"
+      ],
+      "distractors": [
+        "drinks",
+        "will drink"
+      ],
+      "explanation": "yesterday가 끝난 과거의 시점을 나타내므로 drink의 과거형 drank를 씁니다."
+    },
+    {
+      "id": "b11-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내일 너를 도울 것이다.  〔미래〕",
+      "correctWords": [
+        "I",
+        "will",
+        "help",
+        "you",
+        "tomorrow"
+      ],
+      "distractors": [
+        "helped",
+        "am helping"
+      ],
+      "explanation": "내일의 행동에 대한 의지나 약속을 will help로 나타냅니다."
+    },
+    {
+      "id": "b11-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내일 이 시각 나는 공부하고 있을 것이다.  〔미래진행〕",
+      "correctWords": [
+        "This",
+        "time",
+        "tomorrow",
+        "I",
+        "will",
+        "be",
+        "studying"
+      ],
+      "distractors": [
+        "will study",
+        "studied"
+      ],
+      "explanation": "내일 이 시각에 공부가 진행 중인 장면이므로 will be studying을 씁니다."
+    },
+    {
+      "id": "b11-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 보통 7시에 일어난다.  〔현재 습관〕",
+      "correctWords": [
+        "We",
+        "usually",
+        "get",
+        "up",
+        "at",
+        "seven"
+      ],
+      "distractors": [
+        "got up",
+        "are getting"
+      ],
+      "explanation": "usually는 반복 습관을 나타내므로 현재시제 get up을 씁니다."
+    },
+    {
+      "id": "b11-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 한 시간 전에 떠났다.  〔과거〕",
+      "correctWords": [
+        "He",
+        "left",
+        "an",
+        "hour",
+        "ago"
+      ],
+      "distractors": [
+        "leaves",
+        "will leave"
+      ],
+      "explanation": "an hour ago는 끝난 과거의 시점이고 leave의 과거형은 불규칙형 left입니다."
+    },
+    {
+      "id": "b11-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기차는 내일 8시에 출발한다. (시간표)  〔시간표 현재〕",
+      "correctWords": [
+        "The",
+        "train",
+        "leaves",
+        "at",
+        "eight",
+        "tomorrow"
+      ],
+      "distractors": [
+        "will leave",
+        "is leaving"
+      ],
+      "explanation": "기차 시간표에 정해진 출발은 미래라도 현재시제 leaves로 표현할 수 있습니다."
+    },
+    {
+      "id": "b11-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "지금 비가 오고 있다.  〔현재진행〕",
+      "correctWords": [
+        "It",
+        "is",
+        "raining",
+        "now"
+      ],
+      "distractors": [
+        "rains",
+        "rained"
+      ],
+      "explanation": "now가 지금 비가 내리는 장면을 나타내므로 is raining을 씁니다."
+    },
+    {
+      "id": "b11-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "네가 도착할 때 우리는 저녁을 먹고 있을 것이다.  〔미래진행〕",
+      "correctWords": [
+        "When",
+        "you",
+        "arrive",
+        "we",
+        "will",
+        "be",
+        "eating",
+        "dinner"
+      ],
+      "distractors": [
+        "will eat",
+        "ate"
+      ],
+      "explanation": "When절의 시점에 이미 저녁을 먹는 중인 장면이므로 주절에 will be eating을 씁니다. When절에는 현재형 arrive를 씁니다."
+    },
+    {
+      "id": "b11-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 서울에 산다.  〔현재〕",
+      "correctWords": [
+        "I",
+        "live",
+        "in",
+        "Seoul"
+      ],
+      "distractors": [
+        "am living",
+        "lived"
+      ],
+      "explanation": "현재의 거주 사실을 말하므로 단순현재 live를 씁니다. 지금 이 순간의 행동이 아니라 지속되는 사실입니다."
+    },
+    {
+      "id": "b11-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 보통 학교에 걸어간다.  〔현재 습관〕",
+      "correctWords": [
+        "He",
+        "usually",
+        "walks",
+        "to",
+        "school"
+      ],
+      "distractors": [
+        "is walking",
+        "walked"
+      ],
+      "explanation": "usually가 반복 습관을 나타내므로 단순현재 walks를 씁니다. He에 맞춰 walk에 -s를 붙입니다."
+    },
+    {
+      "id": "b11-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 지금 책을 읽고 있다.  〔현재진행〕",
+      "correctWords": [
+        "She",
+        "is",
+        "reading",
+        "a",
+        "book",
+        "now"
+      ],
+      "distractors": [
+        "reads",
+        "read"
+      ],
+      "explanation": "now가 말하는 순간 진행 중인 장면을 가리키므로 현재진행형 is reading을 씁니다."
+    },
+    {
+      "id": "b11-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 이 노래를 좋아한다.  〔현재〕",
+      "correctWords": [
+        "I",
+        "like",
+        "this",
+        "song"
+      ],
+      "distractors": [
+        "am liking",
+        "liked"
+      ],
+      "explanation": "like는 선호라는 상태를 나타내므로 보통 진행형이 아닌 단순현재 like를 씁니다."
+    },
+    {
+      "id": "b11-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 그때 피곤했다.  〔과거〕",
+      "correctWords": [
+        "She",
+        "was",
+        "tired",
+        "then"
+      ],
+      "distractors": [
+        "is",
+        "will be"
+      ],
+      "explanation": "then은 과거의 특정 시점을 가리키므로 그때의 상태를 was tired로 나타냅니다."
+    },
+    {
+      "id": "b11-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어렸을 때 매일 공원에서 놀았다.  〔과거〕",
+      "correctWords": [
+        "When",
+        "I",
+        "was",
+        "young",
+        "I",
+        "played",
+        "in",
+        "the",
+        "park",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "play",
+        "am playing"
+      ],
+      "explanation": "when I was young이라는 과거 기간 안에서 매일 반복한 일이므로 과거형 played를 씁니다."
+    },
+    {
+      "id": "b11-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 도와줄게.  〔미래〕",
+      "correctWords": [
+        "I",
+        "will",
+        "help",
+        "you"
+      ],
+      "distractors": [
+        "am going to help",
+        "helped"
+      ],
+      "explanation": "말하는 순간 도와주겠다고 결정하고 약속하는 상황이므로 will help를 씁니다."
+    },
+    {
+      "id": "b11-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 이번 주말에 부산을 방문할 예정이다.  〔미래〕",
+      "correctWords": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "visit",
+        "Busan",
+        "this",
+        "weekend"
+      ],
+      "distractors": [
+        "will visit",
+        "visited"
+      ],
+      "explanation": "this weekend에 하기로 미리 정한 계획이므로 be going to를 사용해 am going to visit라고 합니다."
+    },
+    {
+      "id": "b11-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "저 구름을 봐. 비가 오겠다.  〔미래〕",
+      "correctWords": [
+        "Look",
+        "at",
+        "those",
+        "clouds",
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain"
+      ],
+      "distractors": [
+        "will rain",
+        "rains"
+      ],
+      "explanation": "구름이라는 현재의 근거를 보고 비를 예상하므로 is going to rain을 씁니다."
+    },
+    {
+      "id": "b11-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기차가 막 출발하려 한다.  〔미래〕",
+      "correctWords": [
+        "The",
+        "train",
+        "is",
+        "about",
+        "to",
+        "leave"
+      ],
+      "distractors": [
+        "will leave",
+        "leaves"
+      ],
+      "explanation": "기차 출발이 바로 일어날 상황이므로 is about to leave를 씁니다. 단순한 먼 미래가 아닙니다."
+    },
+    {
+      "id": "b11-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 열 시에 너에게 전화할 것이다.  〔미래〕",
+      "correctWords": [
+        "I",
+        "will",
+        "call",
+        "you",
+        "at",
+        "ten"
+      ],
+      "distractors": [
+        "will be calling",
+        "called"
+      ],
+      "explanation": "열 시에 전화하겠다는 한 번의 미래 행동을 will call로 나타냅니다. 그 시각에 통화 중이라는 뜻은 아닙니다."
+    },
+    {
+      "id": "b11-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 열 시에 일하고 있을 것이다.  〔미래진행〕",
+      "correctWords": [
+        "I",
+        "will",
+        "be",
+        "working",
+        "at",
+        "ten"
+      ],
+      "distractors": [
+        "will work",
+        "work"
+      ],
+      "explanation": "열 시라는 미래의 특정 시점에 일하는 중인 장면이므로 will be working을 씁니다."
+    },
+    {
+      "id": "b11-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내일 이 시각 우리는 제주도로 날아가고 있을 것이다.  〔미래진행〕",
+      "correctWords": [
+        "This",
+        "time",
+        "tomorrow",
+        "we",
+        "will",
+        "be",
+        "flying",
+        "to",
+        "Jeju"
+      ],
+      "distractors": [
+        "will fly",
+        "fly"
+      ],
+      "explanation": "내일 이 시각에 비행이 진행 중인 장면을 보여 주므로 will be flying을 씁니다."
+    },
+    {
+      "id": "b11-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 내일 열 시에 차를 마시고 있을 것이다.  〔미래진행〕",
+      "correctWords": [
+        "She",
+        "will",
+        "be",
+        "drinking",
+        "tea",
+        "at",
+        "ten",
+        "tomorrow"
+      ],
+      "distractors": [
+        "will drink",
+        "drinks"
+      ],
+      "explanation": "내일 열 시라는 기준 시점에 차를 마시는 중이므로 will be drinking을 씁니다."
+    },
+    {
+      "id": "b11-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학생들은 열 시에 교장 선생님을 만나기로 되어 있다.  〔미래〕",
+      "correctWords": [
+        "The",
+        "students",
+        "are",
+        "to",
+        "meet",
+        "the",
+        "principal",
+        "at",
+        "ten"
+      ],
+      "distractors": [
+        "will meet"
+      ],
+      "explanation": "공식적으로 정해진 예정이므로 be to 구문인 are to meet를 씁니다."
+    },
+    {
+      "id": "b11-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 매일 저녁 7시에 공부한다.  〔현재 습관〕",
+      "correctWords": [
+        "She",
+        "studies",
+        "at",
+        "seven",
+        "every",
+        "evening"
+      ],
+      "distractors": [
+        "is studying",
+        "studied"
+      ],
+      "explanation": "매일 저녁 반복되는 습관이므로 단순현재 studies를 씁니다. She에 맞춰 -ies 형태가 됩니다."
+    },
+    {
+      "id": "b11-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 밖에서 기다리고 있다.  〔현재진행〕",
+      "correctWords": [
+        "They",
+        "are",
+        "waiting",
+        "outside"
+      ],
+      "distractors": [
+        "wait",
+        "waited"
+      ],
+      "explanation": "현재 진행 중인 장면이므로 현재진행형 are waiting을 씁니다. They와 함께 be동사 are를 사용합니다."
+    },
+    {
+      "id": "b11-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 2019년에 이사했다.  〔과거〕",
+      "correctWords": [
+        "They",
+        "moved",
+        "in",
+        "2019"
+      ],
+      "distractors": [
+        "move",
+        "will move"
+      ],
+      "explanation": "in 2019가 끝난 과거 시점을 가리키므로 단순과거 moved를 씁니다."
+    },
+    {
+      "id": "b11-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내일 오후 3시에 버스는 다리를 건너고 있을 것이다.  〔미래진행〕",
+      "correctWords": [
+        "At",
+        "3",
+        "tomorrow",
+        "afternoon",
+        "the",
+        "bus",
+        "will",
+        "be",
+        "crossing",
+        "the",
+        "bridge"
+      ],
+      "distractors": [
+        "will cross",
+        "crosses"
+      ],
+      "explanation": "내일 오후 3시에 버스가 다리를 건너는 과정의 중간을 나타내므로 will be crossing을 씁니다."
+    },
+    {
+      "id": "b11-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내일 답을 알게 될 것이다.  〔미래〕",
+      "correctWords": [
+        "I",
+        "will",
+        "know",
+        "the",
+        "answer",
+        "tomorrow"
+      ],
+      "distractors": [
+        "will be knowing",
+        "knew"
+      ],
+      "explanation": "내일 알게 될 미래의 상태를 말하므로 will know를 씁니다. know는 상태동사라 진행형으로 쓰지 않습니다."
+    }
+  ]
+}

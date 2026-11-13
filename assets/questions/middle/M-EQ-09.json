@@ -1,115 +1,265 @@
 {
-  "id": "M-EQ-09",
-  "grade": "middle",
-  "sGradeSeconds": 18.0,
-  "gradeStepSeconds": 0.5,
-  "defaultCount": 20,
-  "answerPrefix": "",
-  "symbols": [
-    "x",
-    "y",
-    "/"
-  ],
-  "problems": [
-    {
-      "question": "2(x + y) = 10, x − y = 1",
-      "answer": "x:3,y:2",
-      "explanation": "x + y = 5 → x = 3, y = 2 → x = 3"
-    },
-    {
-      "question": "3(x − y) = 6, x + y = 4",
-      "answer": "x:3,y:1",
-      "explanation": "x − y = 2 → x = 3, y = 1 → x = 3"
-    },
-    {
-      "question": "2(x + y) = 12, x − 2y = 2",
-      "answer": "x:4,y:2",
-      "explanation": "x + y = 6, x = 4, y = 2 → x = 4"
-    },
-    {
-      "question": "4(x − y) = 8, x + y = 5",
-      "answer": "x:7/2,y:3/2",
-      "explanation": "x − y = 2 → x = 7/2, y = 3/2 → x = 7/2"
-    },
-    {
-      "question": "3(x + y) = 15, 2x − y = 4",
-      "answer": "x:3,y:2",
-      "explanation": "x + y = 5 → x = 3, y = 2 → x = 3"
-    },
-    {
-      "question": "2(x − y) = 4, x + 2y = 8",
-      "answer": "x:4,y:2",
-      "explanation": "x − y = 2 → x = 4, y = 2 → x = 4"
-    },
-    {
-      "question": "5(x + y) = 20, x − y = 2",
-      "answer": "x:3,y:1",
-      "explanation": "x + y = 4 → x = 3, y = 1 → x = 3"
-    },
-    {
-      "question": "2(x + y) = 14, 3x − y = 5",
-      "answer": "x:3,y:4",
-      "explanation": "x + y = 7 → x = 3, y = 4 → x = 3"
-    },
-    {
-      "question": "3(x − y) = 9, x + y = 7",
-      "answer": "x:5,y:2",
-      "explanation": "x − y = 3 → x = 5, y = 2 → x = 5"
-    },
-    {
-      "question": "4(x + y) = 16, x − 2y = 1",
-      "answer": "x:3,y:1",
-      "explanation": "x + y = 4 → x = 3, y = 1 → x = 3"
-    },
-    {
-      "question": "2(x − y) = 6, x + y = 5",
-      "answer": "x:4,y:1",
-      "explanation": "x − y = 3 → x = 4, y = 1 → x = 4"
-    },
-    {
-      "question": "3(x + y) = 18, 2x − y = 3",
-      "answer": "x:3,y:3",
-      "explanation": "x + y = 6 → x = 3, y = 3 → x = 3"
-    },
-    {
-      "question": "2(x + y) = 8, 3x − 2y = 2",
-      "answer": "x:2,y:2",
-      "explanation": "x + y = 4 → x = 2, y = 2 → x = 2"
-    },
-    {
-      "question": "5(x − y) = 10, x + y = 6",
-      "answer": "x:4,y:2",
-      "explanation": "x − y = 2 → x = 4, y = 2 → x = 4"
-    },
-    {
-      "question": "2(x + y) = 16, x − y = 4",
-      "answer": "x:6,y:2",
-      "explanation": "x + y = 8 → x = 6, y = 2 → x = 6"
-    },
-    {
-      "question": "3(x − y) = 12, x + 2y = 10",
-      "answer": "x:6,y:2",
-      "explanation": "x − y = 4 → x = 6, y = 2 → x = 6"
-    },
-    {
-      "question": "4(x + y) = 20, 2x − y = 1",
-      "answer": "x:2,y:3",
-      "explanation": "x + y = 5 → x = 2, y = 3 → x = 2"
-    },
-    {
-      "question": "2(x − y) = 8, x + y = 6",
-      "answer": "x:5,y:1",
-      "explanation": "x − y = 4 → x = 5, y = 1 → x = 5"
-    },
-    {
-      "question": "3(x + y) = 21, x − 2y = 0",
-      "answer": "x:14/3,y:7/3",
-      "explanation": "x + y = 7, x = 2y → x = 14/3, y = 7/3 → x = 14/3"
-    },
-    {
-      "question": "2(x + y) = 18, 3x − y = 9",
-      "answer": "x:6,y:3",
-      "explanation": "x + y = 9 → x = 6, y = 3 → x = 6"
-    }
-  ]
+    "id":  "M-EQ-09",
+    "grade":  "middle",
+    "sGradeSeconds":  18.0,
+    "gradeStepSeconds":  0.5,
+    "defaultCount":  20,
+    "answerPrefix":  "",
+    "symbols":  [
+                    "x",
+                    "y",
+                    "/"
+                ],
+    "problems":  [
+                     {
+                         "question":  "2(x + y) = 10, x − y = 1",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x + y = 5 → x = 3, y = 2 → x = 3"
+                     },
+                     {
+                         "question":  "3(x − y) = 6, x + y = 4",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x − y = 2 → x = 3, y = 1 → x = 3"
+                     },
+                     {
+                         "question":  "2(x + y) = 12, x − 2y = 2",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x + y = 6, x = 4, y = 2 → x = 4"
+                     },
+                     {
+                         "question":  "4(x − y) = 8, x + y = 5",
+                         "answer":  "x:7/2,y:3/2",
+                         "explanation":  "x − y = 2 → x = 7/2, y = 3/2 → x = 7/2"
+                     },
+                     {
+                         "question":  "3(x + y) = 15, 2x − y = 4",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x + y = 5 → x = 3, y = 2 → x = 3"
+                     },
+                     {
+                         "question":  "2(x − y) = 4, x + 2y = 8",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x − y = 2 → x = 4, y = 2 → x = 4"
+                     },
+                     {
+                         "question":  "5(x + y) = 20, x − y = 2",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x + y = 4 → x = 3, y = 1 → x = 3"
+                     },
+                     {
+                         "question":  "2(x + y) = 14, 3x − y = 5",
+                         "answer":  "x:3,y:4",
+                         "explanation":  "x + y = 7 → x = 3, y = 4 → x = 3"
+                     },
+                     {
+                         "question":  "3(x − y) = 9, x + y = 7",
+                         "answer":  "x:5,y:2",
+                         "explanation":  "x − y = 3 → x = 5, y = 2 → x = 5"
+                     },
+                     {
+                         "question":  "4(x + y) = 16, x − 2y = 1",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x + y = 4 → x = 3, y = 1 → x = 3"
+                     },
+                     {
+                         "question":  "2(x − y) = 6, x + y = 5",
+                         "answer":  "x:4,y:1",
+                         "explanation":  "x − y = 3 → x = 4, y = 1 → x = 4"
+                     },
+                     {
+                         "question":  "3(x + y) = 18, 2x − y = 3",
+                         "answer":  "x:3,y:3",
+                         "explanation":  "x + y = 6 → x = 3, y = 3 → x = 3"
+                     },
+                     {
+                         "question":  "2(x + y) = 8, 3x − 2y = 2",
+                         "answer":  "x:2,y:2",
+                         "explanation":  "x + y = 4 → x = 2, y = 2 → x = 2"
+                     },
+                     {
+                         "question":  "5(x − y) = 10, x + y = 6",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x − y = 2 → x = 4, y = 2 → x = 4"
+                     },
+                     {
+                         "question":  "2(x + y) = 16, x − y = 4",
+                         "answer":  "x:6,y:2",
+                         "explanation":  "x + y = 8 → x = 6, y = 2 → x = 6"
+                     },
+                     {
+                         "question":  "3(x − y) = 12, x + 2y = 10",
+                         "answer":  "x:6,y:2",
+                         "explanation":  "x − y = 4 → x = 6, y = 2 → x = 6"
+                     },
+                     {
+                         "question":  "4(x + y) = 20, 2x − y = 1",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "x + y = 5 → x = 2, y = 3 → x = 2"
+                     },
+                     {
+                         "question":  "2(x − y) = 8, x + y = 6",
+                         "answer":  "x:5,y:1",
+                         "explanation":  "x − y = 4 → x = 5, y = 1 → x = 5"
+                     },
+                     {
+                         "question":  "3(x + y) = 21, x − 2y = 0",
+                         "answer":  "x:14/3,y:7/3",
+                         "explanation":  "x + y = 7, x = 2y → x = 14/3, y = 7/3 → x = 14/3"
+                     },
+                     {
+                         "question":  "2(x + y) = 18, 3x − y = 9",
+                         "answer":  "x:6,y:3",
+                         "explanation":  "x + y = 9 → x = 6, y = 3 → x = 6"
+                     },
+                     {
+                         "question":  "2(x + y) = 10, x − y = 1",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x + y = 5 → x = 3, y = 2 → x = 3"
+                     },
+                     {
+                         "question":  "3(x − y) = 6, x + y = 4",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x − y = 2 → x = 3, y = 1 → x = 3"
+                     },
+                     {
+                         "question":  "2(x + y) = 12, x − 2y = 2",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x + y = 6, x = 4, y = 2 → x = 4"
+                     },
+                     {
+                         "question":  "4(x − y) = 8, x + y = 5",
+                         "answer":  "x:7/2,y:3/2",
+                         "explanation":  "x − y = 2 → x = 7/2, y = 3/2 → x = 7/2"
+                     },
+                     {
+                         "question":  "3(x + y) = 15, 2x − y = 4",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x + y = 5 → x = 3, y = 2 → x = 3"
+                     },
+                     {
+                         "question":  "2(x − y) = 4, x + 2y = 8",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x − y = 2 → x = 4, y = 2 → x = 4"
+                     },
+                     {
+                         "question":  "5(x + y) = 20, x − y = 2",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x + y = 4 → x = 3, y = 1 → x = 3"
+                     },
+                     {
+                         "question":  "2(x + y) = 14, 3x − y = 5",
+                         "answer":  "x:3,y:4",
+                         "explanation":  "x + y = 7 → x = 3, y = 4 → x = 3"
+                     },
+                     {
+                         "question":  "3(x − y) = 9, x + y = 7",
+                         "answer":  "x:5,y:2",
+                         "explanation":  "x − y = 3 → x = 5, y = 2 → x = 5"
+                     },
+                     {
+                         "question":  "4(x + y) = 16, x − 2y = 1",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x + y = 4 → x = 3, y = 1 → x = 3"
+                     },
+                     {
+                         "question":  "2(x − y) = 6, x + y = 5",
+                         "answer":  "x:4,y:1",
+                         "explanation":  "x − y = 3 → x = 4, y = 1 → x = 4"
+                     },
+                     {
+                         "question":  "3(x + y) = 18, 2x − y = 3",
+                         "answer":  "x:3,y:3",
+                         "explanation":  "x + y = 6 → x = 3, y = 3 → x = 3"
+                     },
+                     {
+                         "question":  "2(x + y) = 8, 3x − 2y = 2",
+                         "answer":  "x:2,y:2",
+                         "explanation":  "x + y = 4 → x = 2, y = 2 → x = 2"
+                     },
+                     {
+                         "question":  "5(x − y) = 10, x + y = 6",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x − y = 2 → x = 4, y = 2 → x = 4"
+                     },
+                     {
+                         "question":  "2(x + y) = 16, x − y = 4",
+                         "answer":  "x:6,y:2",
+                         "explanation":  "x + y = 8 → x = 6, y = 2 → x = 6"
+                     },
+                     {
+                         "question":  "3(x − y) = 12, x + 2y = 10",
+                         "answer":  "x:6,y:2",
+                         "explanation":  "x − y = 4 → x = 6, y = 2 → x = 6"
+                     },
+                     {
+                         "question":  "4(x + y) = 20, 2x − y = 1",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "x + y = 5 → x = 2, y = 3 → x = 2"
+                     },
+                     {
+                         "question":  "2(x − y) = 8, x + y = 6",
+                         "answer":  "x:5,y:1",
+                         "explanation":  "x − y = 4 → x = 5, y = 1 → x = 5"
+                     },
+                     {
+                         "question":  "3(x + y) = 21, x − 2y = 0",
+                         "answer":  "x:14/3,y:7/3",
+                         "explanation":  "x + y = 7, x = 2y → x = 14/3, y = 7/3 → x = 14/3"
+                     },
+                     {
+                         "question":  "2(x + y) = 18, 3x − y = 9",
+                         "answer":  "x:6,y:3",
+                         "explanation":  "x + y = 9 → x = 6, y = 3 → x = 6"
+                     },
+                     {
+                         "question":  "2(x + y) = 10, x − y = 1",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x + y = 5 → x = 3, y = 2 → x = 3"
+                     },
+                     {
+                         "question":  "3(x − y) = 6, x + y = 4",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x − y = 2 → x = 3, y = 1 → x = 3"
+                     },
+                     {
+                         "question":  "2(x + y) = 12, x − 2y = 2",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x + y = 6, x = 4, y = 2 → x = 4"
+                     },
+                     {
+                         "question":  "4(x − y) = 8, x + y = 5",
+                         "answer":  "x:7/2,y:3/2",
+                         "explanation":  "x − y = 2 → x = 7/2, y = 3/2 → x = 7/2"
+                     },
+                     {
+                         "question":  "3(x + y) = 15, 2x − y = 4",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x + y = 5 → x = 3, y = 2 → x = 3"
+                     },
+                     {
+                         "question":  "2(x − y) = 4, x + 2y = 8",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x − y = 2 → x = 4, y = 2 → x = 4"
+                     },
+                     {
+                         "question":  "5(x + y) = 20, x − y = 2",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x + y = 4 → x = 3, y = 1 → x = 3"
+                     },
+                     {
+                         "question":  "2(x + y) = 14, 3x − y = 5",
+                         "answer":  "x:3,y:4",
+                         "explanation":  "x + y = 7 → x = 3, y = 4 → x = 3"
+                     },
+                     {
+                         "question":  "3(x − y) = 9, x + y = 7",
+                         "answer":  "x:5,y:2",
+                         "explanation":  "x − y = 3 → x = 5, y = 2 → x = 5"
+                     },
+                     {
+                         "question":  "4(x + y) = 16, x − 2y = 1",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x + y = 4 → x = 3, y = 1 → x = 3"
+                     }
+                 ]
 }

@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -ship 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ship",
+    "meaning_ko": "관계·자격·지위 명사",
+    "note_ko": "-ship은 명사·형용사 어근 뒤에 붙어 '관계·자격·지위·기술'을 나타내는 추상 명사를 만듭니다. friend→friendship(우정), leader→leadership(지도력), member→membership(회원 자격)처럼 사람·사물 사이의 관계나 어떤 지위·자격을 구체적인 명사로 바꿀 때 씁니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ship",
+      "grade": "middle",
+      "name_ko": "-ship 접미어",
+      "name_en": "Suffix -ship",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "friendship",
+          "ko": "우정",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Their friendship grew stronger after they worked on the project together.",
+          "example_ko": "그들은 함께 프로젝트를 하면서 우정이 더 깊어졌다."
+        },
+        {
+          "en": "leadership",
+          "ko": "리더십, 지도력",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Strong leadership helped the club finish the fundraiser on time.",
+          "example_ko": "강한 리더십이 동아리가 모금 행사를 제때 끝내는 데 도움이 되었다."
+        },
+        {
+          "en": "membership",
+          "ko": "회원 자격, 회원 신분",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "She renewed her membership at the public library last week.",
+          "example_ko": "그녀는 지난주에 공공 도서관 회원 자격을 갱신했다."
+        },
+        {
+          "en": "partnership",
+          "ko": "파트너십, 동업 관계",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The bakery formed a partnership with a local coffee shop.",
+          "example_ko": "그 베이커리는 지역 커피숍과 파트너십을 맺었다."
+        },
+        {
+          "en": "scholarship",
+          "ko": "장학금",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "He won a scholarship that paid for his first year of college.",
+          "example_ko": "그는 대학 1학년 등록금을 내 주는 장학금을 받았다."
+        },
+        {
+          "en": "citizenship",
+          "ko": "시민권, 시민 신분",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Voting is one important duty of citizenship in a democracy.",
+          "example_ko": "투표는 민주주의에서 시민권의 중요한 의무 중 하나이다."
+        },
+        {
+          "en": "relationship",
+          "ko": "관계",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Open communication improved their relationship at work.",
+          "example_ko": "솔직한 대화가 직장에서 그들의 관계를 개선했다."
+        },
+        {
+          "en": "ownership",
+          "ko": "소유권",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Proof of ownership was required before the bike could be registered.",
+          "example_ko": "자전거를 등록하려면 소유권 증명이 필요했다."
+        },
+        {
+          "en": "hardship",
+          "ko": "고난, 어려움",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The family faced hardship when the factory closed suddenly.",
+          "example_ko": "공장이 갑자기 문을 닫자 그 가족은 고난을 겪었다."
+        },
+        {
+          "en": "championship",
+          "ko": "챔피언십, 우승",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The team celebrated winning the regional championship last night.",
+          "example_ko": "그 팀은 어젯밤 지역 챔피언십 우승을 축하했다."
+        },
+        {
+          "en": "fellowship",
+          "ko": "동료 관계, 연구 장학",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Graduate students valued the fellowship they found in the lab.",
+          "example_ko": "대학원생들은 연구실에서 얻은 동료 관계를 소중히 여겼다."
+        },
+        {
+          "en": "companionship",
+          "ko": "동행, 교제",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The dog offered companionship to the elderly man living alone.",
+          "example_ko": "그 개는 혼자 사는 노인에게 동행을 해 주었다."
+        },
+        {
+          "en": "workmanship",
+          "ko": "솜씨, 장인 정신",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Visitors admired the fine workmanship on the wooden chair.",
+          "example_ko": "방문객들은 나무 의자의 정교한 솜씨를 감탄했다."
+        },
+        {
+          "en": "sponsorship",
+          "ko": "후원, 스폰서십",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Corporate sponsorship helped fund the school science fair.",
+          "example_ko": "기업 후원이 학교 과학 박람회 자금을 마련하는 데 도움이 되었다."
+        },
+        {
+          "en": "dictatorship",
+          "ko": "독재, 독재 정권",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The novel describes life under a harsh dictatorship in the 1970s.",
+          "example_ko": "그 소설은 1970년대 가혹한 독재 정권 아래의 삶을 묘사한다."
+        },
+        {
+          "en": "internship",
+          "ko": "인턴십, 실습",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Her summer internship at the hospital taught her basic patient care.",
+          "example_ko": "병원에서의 여름 인턴십이 기본적인 환자 돌봄을 가르쳐 주었다."
+        },
+        {
+          "en": "authorship",
+          "ko": "저작, 집필",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The library confirmed authorship of the rare manuscript.",
+          "example_ko": "도서관은 그 희귀 원고의 저작을 확인했다."
+        },
+        {
+          "en": "kinship",
+          "ko": "친족 관계, 혈연",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "DNA tests revealed a surprising kinship between the two families.",
+          "example_ko": "DNA 검사가 두 가족 사이의 놀라운 친족 관계를 밝혀 냈다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "friendship",
+            "ko": "우정",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "friend(친구) + ship(관계) = 우정",
+            "parts": [
+              {
+                "form": "friend",
+                "role": "root",
+                "meaning_ko": "친구"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Their friendship grew stronger after they worked on the project together.",
+          "example_ko": "그들은 함께 프로젝트를 하면서 우정이 더 깊어졌다.",
+          "synonyms": [
+            {
+              "en": "bond",
+              "ko": "유대"
+            },
+            {
+              "en": "companionship",
+              "ko": "교제"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "enmity",
+              "ko": "적대"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Their _____ grew stronger after they worked on the project together.",
+            "blank_form": "friendship",
+            "example_ko": "그들은 함께 프로젝트를 하면서 우정이 더 깊어졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "friendship",
+              "past": "friendship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "leadership",
+            "ko": "리더십, 지도력",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "leader(지도자) + ship(지위) = 지도력",
+            "parts": [
+              {
+                "form": "leader",
+                "role": "root",
+                "meaning_ko": "지도자"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Strong leadership helped the club finish the fundraiser on time.",
+          "example_ko": "강한 리더십이 동아리가 모금 행사를 제때 끝내는 데 도움이 되었다.",
+          "synonyms": [
+            {
+              "en": "guidance",
+              "ko": "안내"
+            },
+            {
+              "en": "direction",
+              "ko": "지휘"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "followership",
+              "ko": "추종"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Strong _____ helped the club finish the fundraiser on time.",
+            "blank_form": "leadership",
+            "example_ko": "강한 리더십이 동아리가 모금 행사를 제때 끝내는 데 도움이 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "leadership",
+              "past": "leadership"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "membership",
+            "ko": "회원 자격, 회원 신분",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "member(회원) + ship(자격) = 회원 자격",
+            "parts": [
+              {
+                "form": "member",
+                "role": "root",
+                "meaning_ko": "회원"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "She renewed her membership at the public library last week.",
+          "example_ko": "그녀는 지난주에 공공 도서관 회원 자격을 갱신했다.",
+          "synonyms": [
+            {
+              "en": "enrollment",
+              "ko": "가입"
+            },
+            {
+              "en": "affiliation",
+              "ko": "소속"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expulsion",
+              "ko": "제명"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She renewed her _____ at the public library last week.",
+            "blank_form": "membership",
+            "example_ko": "그녀는 지난주에 공공 도서관 회원 자격을 갱신했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "membership",
+              "past": "membership"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "partnership",
+            "ko": "파트너십, 동업 관계",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "partner(동료) + ship(관계) = 동업 관계",
+            "parts": [
+              {
+                "form": "partner",
+                "role": "root",
+                "meaning_ko": "동료·파트너"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "The bakery formed a partnership with a local coffee shop.",
+          "example_ko": "그 베이커리는 지역 커피숍과 파트너십을 맺었다.",
+          "synonyms": [
+            {
+              "en": "alliance",
+              "ko": "동맹"
+            },
+            {
+              "en": "collaboration",
+              "ko": "협력"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rivalry",
+              "ko": "경쟁"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The bakery formed a _____ with a local coffee shop.",
+            "blank_form": "partnership",
+            "example_ko": "그 베이커리는 지역 커피숍과 파트너십을 맺었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "partnership",
+              "past": "partnership"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "scholarship",
+            "ko": "장학금",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "scholar(학자) + ship(자격) = 장학금",
+            "parts": [
+              {
+                "form": "scholar",
+                "role": "root",
+                "meaning_ko": "학자"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "He won a scholarship that paid for his first year of college.",
+          "example_ko": "그는 대학 1학년 등록금을 내 주는 장학금을 받았다.",
+          "synonyms": [
+            {
+              "en": "grant",
+              "ko": "장학 지원금"
+            },
+            {
+              "en": "fellowship",
+              "ko": "연구 장학"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expense",
+              "ko": "비용"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He won a _____ that paid for his first year of college.",
+            "blank_form": "scholarship",
+            "example_ko": "그는 대학 1학년 등록금을 내 주는 장학금을 받았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "scholarship",
+              "past": "scholarship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "citizenship",
+            "ko": "시민권, 시민 신분",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "citizen(시민) + ship(지위) = 시민권",
+            "parts": [
+              {
+                "form": "citizen",
+                "role": "root",
+                "meaning_ko": "시민"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Voting is one important duty of citizenship in a democracy.",
+          "example_ko": "투표는 민주주의에서 시민권의 중요한 의무 중 하나이다.",
+          "synonyms": [
+            {
+              "en": "nationality",
+              "ko": "국적"
+            },
+            {
+              "en": "nativity",
+              "ko": "출생지"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "statelessness",
+              "ko": "무국적"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Voting is one important duty of _____ in a democracy.",
+            "blank_form": "citizenship",
+            "example_ko": "투표는 민주주의에서 시민권의 중요한 의무 중 하나이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "citizenship",
+              "past": "citizenship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "relationship",
+            "ko": "관계",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "relation(관련) + ship(관계) = 관계",
+            "parts": [
+              {
+                "form": "relation",
+                "role": "root",
+                "meaning_ko": "관련"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Open communication improved their relationship at work.",
+          "example_ko": "솔직한 대화가 직장에서 그들의 관계를 개선했다.",
+          "synonyms": [
+            {
+              "en": "connection",
+              "ko": "연결"
+            },
+            {
+              "en": "bond",
+              "ko": "유대"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "estrangement",
+              "ko": "소원"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Open communication improved their _____ at work.",
+            "blank_form": "relationship",
+            "example_ko": "솔직한 대화가 직장에서 그들의 관계를 개선했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "relationship",
+              "past": "relationship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "ownership",
+            "ko": "소유권",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "owner(소유자) + ship(지위) = 소유권",
+            "parts": [
+              {
+                "form": "owner",
+                "role": "root",
+                "meaning_ko": "소유자"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Proof of ownership was required before the bike could be registered.",
+          "example_ko": "자전거를 등록하려면 소유권 증명이 필요했다.",
+          "synonyms": [
+            {
+              "en": "possession",
+              "ko": "소유"
+            },
+            {
+              "en": "title",
+              "ko": "소유권"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rental",
+              "ko": "임대"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Proof of _____ was required before the bike could be registered.",
+            "blank_form": "ownership",
+            "example_ko": "자전거를 등록하려면 소유권 증명이 필요했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "ownership",
+              "past": "ownership"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hardship",
+            "ko": "고난, 어려움",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hard(어려운) + ship(상태) = 고난",
+            "parts": [
+              {
+                "form": "hard",
+                "role": "root",
+                "meaning_ko": "어려운"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "The family faced hardship when the factory closed suddenly.",
+          "example_ko": "공장이 갑자기 문을 닫자 그 가족은 고난을 겪었다.",
+          "synonyms": [
+            {
+              "en": "difficulty",
+              "ko": "곤란"
+            },
+            {
+              "en": "adversity",
+              "ko": "역경"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "comfort",
+              "ko": "안락"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The family faced _____ when the factory closed suddenly.",
+            "blank_form": "hardship",
+            "example_ko": "공장이 갑자기 문을 닫자 그 가족은 고난을 겪었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hardship",
+              "past": "hardship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "championship",
+            "ko": "챔피언십, 우승",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "champion(우승자) + ship(지위) = 챔피언십",
+            "parts": [
+              {
+                "form": "champion",
+                "role": "root",
+                "meaning_ko": "우승자"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "The team celebrated winning the regional championship last night.",
+          "example_ko": "그 팀은 어젯밤 지역 챔피언십 우승을 축하했다.",
+          "synonyms": [
+            {
+              "en": "title",
+              "ko": "우승"
+            },
+            {
+              "en": "trophy",
+              "ko": "트로피"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "defeat",
+              "ko": "패배"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The team celebrated winning the regional _____ last night.",
+            "blank_form": "championship",
+            "example_ko": "그 팀은 어젯밤 지역 챔피언십 우승을 축하했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "championship",
+              "past": "championship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fellowship",
+            "ko": "동료 관계, 연구 장학",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fellow(동료) + ship(관계) = 동료 관계",
+            "parts": [
+              {
+                "form": "fellow",
+                "role": "root",
+                "meaning_ko": "동료"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Graduate students valued the fellowship they found in the lab.",
+          "example_ko": "대학원생들은 연구실에서 얻은 동료 관계를 소중히 여겼다.",
+          "synonyms": [
+            {
+              "en": "camaraderie",
+              "ko": "동료애"
+            },
+            {
+              "en": "companionship",
+              "ko": "교제"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "isolation",
+              "ko": "고립"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Graduate students valued the _____ they found in the lab.",
+            "blank_form": "fellowship",
+            "example_ko": "대학원생들은 연구실에서 얻은 동료 관계를 소중히 여겼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fellowship",
+              "past": "fellowship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "companionship",
+            "ko": "동행, 교제",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "companion(동반자) + ship(관계) = 교제",
+            "parts": [
+              {
+                "form": "companion",
+                "role": "root",
+                "meaning_ko": "동반자"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "The dog offered companionship to the elderly man living alone.",
+          "example_ko": "그 개는 혼자 사는 노인에게 동행을 해 주었다.",
+          "synonyms": [
+            {
+              "en": "company",
+              "ko": "동행"
+            },
+            {
+              "en": "friendship",
+              "ko": "우정"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "loneliness",
+              "ko": "외로움"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The dog offered _____ to the elderly man living alone.",
+            "blank_form": "companionship",
+            "example_ko": "그 개는 혼자 사는 노인에게 동행을 해 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "companionship",
+              "past": "companionship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "workmanship",
+            "ko": "솜씨, 장인 정신",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "workman(장인) + ship(기술) = 솜씨",
+            "parts": [
+              {
+                "form": "workman",
+                "role": "root",
+                "meaning_ko": "장인"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Visitors admired the fine workmanship on the wooden chair.",
+          "example_ko": "방문객들은 나무 의자의 정교한 솜씨를 감탄했다.",
+          "synonyms": [
+            {
+              "en": "craftsmanship",
+              "ko": "장인 정신"
+            },
+            {
+              "en": "skill",
+              "ko": "기술"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sloppiness",
+              "ko": "대충함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Visitors admired the fine _____ on the wooden chair.",
+            "blank_form": "workmanship",
+            "example_ko": "방문객들은 나무 의자의 정교한 솜씨를 감탄했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "workmanship",
+              "past": "workmanship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sponsorship",
+            "ko": "후원, 스폰서십",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sponsor(후원자) + ship(지위) = 후원",
+            "parts": [
+              {
+                "form": "sponsor",
+                "role": "root",
+                "meaning_ko": "후원자"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Corporate sponsorship helped fund the school science fair.",
+          "example_ko": "기업 후원이 학교 과학 박람회 자금을 마련하는 데 도움이 되었다.",
+          "synonyms": [
+            {
+              "en": "backing",
+              "ko": "지원"
+            },
+            {
+              "en": "patronage",
+              "ko": "후원"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "withdrawal",
+              "ko": "철회"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Corporate _____ helped fund the school science fair.",
+            "blank_form": "sponsorship",
+            "example_ko": "기업 후원이 학교 과학 박람회 자금을 마련하는 데 도움이 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sponsorship",
+              "past": "sponsorship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dictatorship",
+            "ko": "독재, 독재 정권",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "dictator(독재자) + ship(지위) = 독재",
+            "parts": [
+              {
+                "form": "dictator",
+                "role": "root",
+                "meaning_ko": "독재자"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "The novel describes life under a harsh dictatorship in the 1970s.",
+          "example_ko": "그 소설은 1970년대 가혹한 독재 정권 아래의 삶을 묘사한다.",
+          "synonyms": [
+            {
+              "en": "tyranny",
+              "ko": "폭정"
+            },
+            {
+              "en": "autocracy",
+              "ko": "독재 정치"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "democracy",
+              "ko": "민주주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The novel describes life under a harsh _____ in the 1970s.",
+            "blank_form": "dictatorship",
+            "example_ko": "그 소설은 1970년대 가혹한 독재 정권 아래의 삶을 묘사한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dictatorship",
+              "past": "dictatorship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "internship",
+            "ko": "인턴십, 실습",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "intern(인턴) + ship(자격) = 인턴십",
+            "parts": [
+              {
+                "form": "intern",
+                "role": "root",
+                "meaning_ko": "인턴"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "Her summer internship at the hospital taught her basic patient care.",
+          "example_ko": "병원에서의 여름 인턴십이 기본적인 환자 돌봄을 가르쳐 주었다.",
+          "synonyms": [
+            {
+              "en": "training",
+              "ko": "연수"
+            },
+            {
+              "en": "apprenticeship",
+              "ko": "도제 실습"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "employment",
+              "ko": "고용"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her summer _____ at the hospital taught her basic patient care.",
+            "blank_form": "internship",
+            "example_ko": "병원에서의 여름 인턴십이 기본적인 환자 돌봄을 가르쳐 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "internship",
+              "past": "internship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "authorship",
+            "ko": "저작, 집필",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "author(저자) + ship(지위) = 저작",
+            "parts": [
+              {
+                "form": "author",
+                "role": "root",
+                "meaning_ko": "저자"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "The library confirmed authorship of the rare manuscript.",
+          "example_ko": "도서관은 그 희귀 원고의 저작을 확인했다.",
+          "synonyms": [
+            {
+              "en": "writing",
+              "ko": "집필"
+            },
+            {
+              "en": "composition",
+              "ko": "저작"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "plagiarism",
+              "ko": "표절"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The library confirmed _____ of the rare manuscript.",
+            "blank_form": "authorship",
+            "example_ko": "도서관은 그 희귀 원고의 저작을 확인했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "authorship",
+              "past": "authorship"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "kinship",
+            "ko": "친족 관계, 혈연",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "kin(친척) + ship(관계) = 친족 관계",
+            "parts": [
+              {
+                "form": "kin",
+                "role": "root",
+                "meaning_ko": "친척"
+              },
+              {
+                "form": "ship",
+                "role": "suffix",
+                "meaning_ko": "관계·자격"
+              }
+            ]
+          },
+          "mainExample": "DNA tests revealed a surprising kinship between the two families.",
+          "example_ko": "DNA 검사가 두 가족 사이의 놀라운 친족 관계를 밝혀 냈다.",
+          "synonyms": [
+            {
+              "en": "lineage",
+              "ko": "혈통"
+            },
+            {
+              "en": "relation",
+              "ko": "친족"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stranger",
+              "ko": "낯선 사람"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "DNA tests revealed a surprising _____ between the two families.",
+            "blank_form": "kinship",
+            "example_ko": "DNA 검사가 두 가족 사이의 놀라운 친족 관계를 밝혀 냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "kinship",
+              "past": "kinship"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

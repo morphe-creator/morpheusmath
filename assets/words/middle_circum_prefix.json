@@ -1,0 +1,1196 @@
+{
+  "description": "중등 circum- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "circum-",
+    "meaning_ko": "둘레, 주위, 에워싸다",
+    "note_ko": "circum-는 라틴어 circum(둘레, 주위)에서 왔습니다. ference→circumference(둘레 길이), spect→circumspect(주위를 살피는), navigate→circumnavigate(둘레를 돌아 항해)처럼 주변·에워쌈·둘러싼 의미를 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_circum",
+      "grade": "middle",
+      "name_ko": "circum- 접두어",
+      "name_en": "Prefix circum-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "circumference",
+          "ko": "둘레, 원주",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Students measured the circumference of a large pizza pan.",
+          "example_ko": "학생들은 큰 피자 팬의 둘레를 잰다."
+        },
+        {
+          "en": "circumstance",
+          "ko": "상황, 환경",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Under the circumstance, we postponed the outdoor concert.",
+          "example_ko": "그 상황에서 우리는 야외 콘서트를 연기했다."
+        },
+        {
+          "en": "circumnavigate",
+          "ko": "일주하다, 둘레를 돌아 항해하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Magellan tried to circumnavigate the globe by ship.",
+          "example_ko": "마젤란은 배로 지구를 일주하려 했다."
+        },
+        {
+          "en": "circumvent",
+          "ko": "우회하다, 피하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "They circumvented the closed road by taking a forest path.",
+          "example_ko": "그들은 숲길로 가서 막힌 도로를 우회했다."
+        },
+        {
+          "en": "circumscribe",
+          "ko": "제한하다, 둘러 그리다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "School rules circumscribe phone use during class hours.",
+          "example_ko": "학교 규칙은 수업 시간 휴대폰 사용을 제한한다."
+        },
+        {
+          "en": "circumspect",
+          "ko": "신중한, 주변을 살피는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "A circumspect driver slows down near icy corners.",
+          "example_ko": "신중한 운전자는 얼음 낀 모퉁이에서 속도를 줄인다."
+        },
+        {
+          "en": "circumstantial",
+          "ko": "정황상의, 간접적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The detective found only circumstantial evidence at first.",
+          "example_ko": "형사는 처음에 정황상 증거만 찾았다."
+        },
+        {
+          "en": "circumflex",
+          "ko": "곡음 부호(^), 굴곡음",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "French uses a circumflex over some vowel letters.",
+          "example_ko": "프랑스어는 일부 모음 글자 위에 곡음 부호를 쓴다."
+        },
+        {
+          "en": "circumlocution",
+          "ko": "완곡어법, 돌려 말하기",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "His circumlocution hid the simple answer for minutes.",
+          "example_ko": "그의 완곡어법은 간단한 답을 몇 분 동안 숨겼다."
+        },
+        {
+          "en": "circumambulate",
+          "ko": "둘레를 돌다, 우회하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Pilgrims circumambulate the sacred stone each morning.",
+          "example_ko": "순례자들은 매일 아침 성스러운 돌 주위를 돈다."
+        },
+        {
+          "en": "circumnavigation",
+          "ko": "일주 항해, 둘레 항해",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The museum display tells the story of circumnavigation.",
+          "example_ko": "박물관 전시는 일주 항해의 이야기를 들려 준다."
+        },
+        {
+          "en": "circumferential",
+          "ko": "둘레의, 원주 방향의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Engineers checked circumferential cracks on the pipe.",
+          "example_ko": "엔지니어들은 파이프의 둘레 방향 균열을 점검했다."
+        },
+        {
+          "en": "circumjacent",
+          "ko": "인접한 둘레의, 둘러싼",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Circumjacent hills blocked the view of the valley.",
+          "example_ko": "인접한 언덕들이 계곡의 전망을 가렸다."
+        },
+        {
+          "en": "circumambient",
+          "ko": "둘러싼, 주위의(공기·환경)",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Circumambient fog made the lighthouse beam look soft.",
+          "example_ko": "둘러싼 안개가 등대 불빛을 부드럽게 보이게 했다."
+        },
+        {
+          "en": "circumplanetary",
+          "ko": "행성 주위의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Scientists study circumplanetary dust near young planets.",
+          "example_ko": "과학자들은 어린 행성 근처의 행성 주위 먼지를 연구한다."
+        },
+        {
+          "en": "circumstellar",
+          "ko": "항성 주위의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "The telescope detected a circumstellar disk of gas.",
+          "example_ko": "망원경은 항성 주위 가스 원반을 포착했다."
+        },
+        {
+          "en": "circumterrestrial",
+          "ko": "지구 주위의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "Satellites form a circumterrestrial network for weather data.",
+          "example_ko": "위성들은 날씨 데이터를 위한 지구 주위 네트워크를 이룬다."
+        },
+        {
+          "en": "circumvallate",
+          "ko": "성벽으로 둘러싸다, 둘레에 벽을 쌓다",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Ancient armies circumvallate a town to cut off supplies.",
+          "example_ko": "고대 군대는 보급을 끊기 위해 마을을 성벽으로 둘러쌌다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "circumference",
+            "ko": "둘레, 원주",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + ference(나르다) = 가장자리를 따라 나른 길이",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레, 주위"
+              },
+              {
+                "form": "ference",
+                "role": "root",
+                "meaning_ko": "나르다, 운반"
+              }
+            ]
+          },
+          "mainExample": "Students measured the circumference of a large pizza pan.",
+          "example_ko": "학생들은 큰 피자 팬의 둘레를 잰다.",
+          "synonyms": [
+            {
+              "en": "perimeter",
+              "ko": "둘레"
+            },
+            {
+              "en": "outer length",
+              "ko": "외곽 길이"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "diameter",
+              "ko": "지름"
+            },
+            {
+              "en": "radius",
+              "ko": "반지름"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students measured the _____ of a large pizza pan.",
+            "blank_form": "circumference",
+            "example_ko": "학생들은 큰 피자 팬의 둘레를 잰다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumference",
+              "past": "circumference"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumstance",
+            "ko": "상황, 환경",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘러싼) + stance(서 있음) = 주위에 펼쳐진 상황",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘러싼"
+              },
+              {
+                "form": "stance",
+                "role": "root",
+                "meaning_ko": "서 있음, 상태"
+              }
+            ]
+          },
+          "mainExample": "Under the circumstance, we postponed the outdoor concert.",
+          "example_ko": "그 상황에서 우리는 야외 콘서트를 연기했다.",
+          "synonyms": [
+            {
+              "en": "situation",
+              "ko": "상황"
+            },
+            {
+              "en": "condition",
+              "ko": "조건"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "certainty",
+              "ko": "확실함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Under the _____, we postponed the outdoor concert.",
+            "blank_form": "circumstance",
+            "example_ko": "그 상황에서 우리는 야외 콘서트를 연기했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "circumstance",
+              "past": "circumstance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumnavigate",
+            "ko": "일주하다, 둘레를 돌아 항해하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + navigate(항해하다) = 둘레를 돌아 이동",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "navigate",
+                "role": "root",
+                "meaning_ko": "항해하다, 길을 찾다"
+              }
+            ]
+          },
+          "mainExample": "Magellan tried to circumnavigate the globe by ship.",
+          "example_ko": "마젤란은 배로 지구를 일주하려 했다.",
+          "synonyms": [
+            {
+              "en": "sail around",
+              "ko": "둘레를 항해하다"
+            },
+            {
+              "en": "go around",
+              "ko": "돌아가다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cross directly",
+              "ko": "직접 가로지르다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Magellan tried to _____ the globe by ship.",
+            "blank_form": "circumnavigate",
+            "example_ko": "마젤란은 배로 지구를 일주하려 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumnavigate",
+              "past": "circumnavigated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumvent",
+            "ko": "우회하다, 피하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + vent(오다) = 정면 대신 둘레로 돌아감",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "vent",
+                "role": "root",
+                "meaning_ko": "오다, 가다"
+              }
+            ]
+          },
+          "mainExample": "They circumvented the closed road by taking a forest path.",
+          "example_ko": "그들은 숲길로 가서 막힌 도로를 우회했다.",
+          "synonyms": [
+            {
+              "en": "bypass",
+              "ko": "우회하다"
+            },
+            {
+              "en": "avoid",
+              "ko": "피하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "confront",
+              "ko": "직면하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They _____ the closed road by taking a forest path.",
+            "blank_form": "circumvented",
+            "example_ko": "그들은 숲길로 가서 막힌 도로를 우회했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "circumvent",
+              "past": "circumvented"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumscribe",
+            "ko": "제한하다, 둘러 그리다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + scribe(그리다) = 둘레에 선을 그어 한정",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "scribe",
+                "role": "root",
+                "meaning_ko": "그리다, 쓰다"
+              }
+            ]
+          },
+          "mainExample": "School rules circumscribe phone use during class hours.",
+          "example_ko": "학교 규칙은 수업 시간 휴대폰 사용을 제한한다.",
+          "synonyms": [
+            {
+              "en": "limit",
+              "ko": "제한하다"
+            },
+            {
+              "en": "draw a boundary",
+              "ko": "경계를 그리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expand",
+              "ko": "확장하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "School rules _____ phone use during class hours.",
+            "blank_form": "circumscribe",
+            "example_ko": "학교 규칙은 수업 시간 휴대폰 사용을 제한한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "circumscribe",
+              "past": "circumscribed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumspect",
+            "ko": "신중한, 주변을 살피는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "circum(주위) + spect(보다) = 주위를 잘 살피는",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "주위"
+              },
+              {
+                "form": "spect",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "A circumspect driver slows down near icy corners.",
+          "example_ko": "신중한 운전자는 얼음 낀 모퉁이에서 속도를 줄인다.",
+          "synonyms": [
+            {
+              "en": "cautious",
+              "ko": "조심스러운"
+            },
+            {
+              "en": "careful",
+              "ko": "신중한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reckless",
+              "ko": "무모한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ driver slows down near icy corners.",
+            "blank_form": "circumspect",
+            "example_ko": "신중한 운전자는 얼음 낀 모퉁이에서 속도를 줄인다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumspect",
+              "past": "circumspect"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumstantial",
+            "ko": "정황상의, 간접적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘러싼) + stantial(상황의) = 주변 정황에 따른",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘러싼"
+              },
+              {
+                "form": "stantial",
+                "role": "root",
+                "meaning_ko": "상황의, 서 있는"
+              }
+            ]
+          },
+          "mainExample": "The detective found only circumstantial evidence at first.",
+          "example_ko": "형사는 처음에 정황상 증거만 찾았다.",
+          "synonyms": [
+            {
+              "en": "indirect",
+              "ko": "간접적인"
+            },
+            {
+              "en": "based on context",
+              "ko": "맥락에 따른"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "direct",
+              "ko": "직접적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The detective found only _____ evidence at first.",
+            "blank_form": "circumstantial",
+            "example_ko": "형사는 처음에 정황상 증거만 찾았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumstantial",
+              "past": "circumstantial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumflex",
+            "ko": "곡음 부호(^), 굴곡음",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + flex(구부리다) = 소리를 둘러 구부린 표기",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "flex",
+                "role": "root",
+                "meaning_ko": "구부리다"
+              }
+            ]
+          },
+          "mainExample": "French uses a circumflex over some vowel letters.",
+          "example_ko": "프랑스어는 일부 모음 글자 위에 곡음 부호를 쓴다.",
+          "synonyms": [
+            {
+              "en": "accent mark",
+              "ko": "악센트 기호"
+            },
+            {
+              "en": "bent vowel sign",
+              "ko": "굽은 모음 표시"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "plain vowel",
+              "ko": "단순 모음"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "French uses a _____ over some vowel letters.",
+            "blank_form": "circumflex",
+            "example_ko": "프랑스어는 일부 모음 글자 위에 곡음 부호를 쓴다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumflex",
+              "past": "circumflex"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumlocution",
+            "ko": "완곡어법, 돌려 말하기",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + locution(말하기) = 둘러 말함",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "locution",
+                "role": "root",
+                "meaning_ko": "말하기, 표현"
+              }
+            ]
+          },
+          "mainExample": "His circumlocution hid the simple answer for minutes.",
+          "example_ko": "그의 완곡어법은 간단한 답을 몇 분 동안 숨겼다.",
+          "synonyms": [
+            {
+              "en": "roundabout speech",
+              "ko": "돌려 말하기"
+            },
+            {
+              "en": "indirect wording",
+              "ko": "간접 표현"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "straight talk",
+              "ko": "직설"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "His _____ hid the simple answer for minutes.",
+            "blank_form": "circumlocution",
+            "example_ko": "그의 완곡어법은 간단한 답을 몇 분 동안 숨겼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumlocution",
+              "past": "circumlocution"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumambulate",
+            "ko": "둘레를 돌다, 우회하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + ambulate(걷다) = 둘레를 걸어 돎",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "ambulate",
+                "role": "root",
+                "meaning_ko": "걷다"
+              }
+            ]
+          },
+          "mainExample": "Pilgrims circumambulate the sacred stone each morning.",
+          "example_ko": "순례자들은 매일 아침 성스러운 돌 주위를 돈다.",
+          "synonyms": [
+            {
+              "en": "walk around",
+              "ko": "둘레를 걷다"
+            },
+            {
+              "en": "circle on foot",
+              "ko": "발로 돌다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "walk through",
+              "ko": "가로지르다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Pilgrims _____ the sacred stone each morning.",
+            "blank_form": "circumambulate",
+            "example_ko": "순례자들은 매일 아침 성스러운 돌 주위를 돈다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "circumambulate",
+              "past": "circumambulated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumnavigation",
+            "ko": "일주 항해, 둘레 항해",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + navigation(항해) = 둘레를 도는 항해",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "navigation",
+                "role": "root",
+                "meaning_ko": "항해"
+              }
+            ]
+          },
+          "mainExample": "The museum display tells the story of circumnavigation.",
+          "example_ko": "박물관 전시는 일주 항해의 이야기를 들려 준다.",
+          "synonyms": [
+            {
+              "en": "global voyage",
+              "ko": "세계 일주"
+            },
+            {
+              "en": "sailing around",
+              "ko": "둘레 항해"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "short crossing",
+              "ko": "짧은 횡단"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The museum display tells the story of _____.",
+            "blank_form": "circumnavigation",
+            "example_ko": "박물관 전시는 일주 항해의 이야기를 들려 준다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumnavigation",
+              "past": "circumnavigation"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumferential",
+            "ko": "둘레의, 원주 방향의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + ferential(나르는) = 둘레를 따라가는",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "ferential",
+                "role": "root",
+                "meaning_ko": "나르는, 운반하는"
+              }
+            ]
+          },
+          "mainExample": "Engineers checked circumferential cracks on the pipe.",
+          "example_ko": "엔지니어들은 파이프의 둘레 방향 균열을 점검했다.",
+          "synonyms": [
+            {
+              "en": "peripheral",
+              "ko": "주변의"
+            },
+            {
+              "en": "around the edge",
+              "ko": "가장자리의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "central",
+              "ko": "중심의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Engineers checked _____ cracks on the pipe.",
+            "blank_form": "circumferential",
+            "example_ko": "엔지니어들은 파이프의 둘레 방향 균열을 점검했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "circumferential",
+              "past": "circumferential"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumjacent",
+            "ko": "인접한 둘레의, 둘러싼",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘러싼) + jacent(누운) = 주위에 인접한",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘러싼"
+              },
+              {
+                "form": "jacent",
+                "role": "root",
+                "meaning_ko": "누운, 인접한"
+              }
+            ]
+          },
+          "mainExample": "Circumjacent hills blocked the view of the valley.",
+          "example_ko": "인접한 언덕들이 계곡의 전망을 가렸다.",
+          "synonyms": [
+            {
+              "en": "surrounding",
+              "ko": "둘러싼"
+            },
+            {
+              "en": "neighboring",
+              "ko": "이웃한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "distant",
+              "ko": "먼"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ hills blocked the view of the valley.",
+            "blank_form": "Circumjacent",
+            "example_ko": "인접한 언덕들이 계곡의 전망을 가렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "circumjacent",
+              "past": "circumjacent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumambient",
+            "ko": "둘러싼, 주위의(공기·환경)",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + ambient(둘러싼) = 사방을 에워싼",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "ambient",
+                "role": "root",
+                "meaning_ko": "둘러싼, 주변의"
+              }
+            ]
+          },
+          "mainExample": "Circumambient fog made the lighthouse beam look soft.",
+          "example_ko": "둘러싼 안개가 등대 불빛을 부드럽게 보이게 했다.",
+          "synonyms": [
+            {
+              "en": "surrounding air",
+              "ko": "주위 공기"
+            },
+            {
+              "en": "enveloping",
+              "ko": "에워싸는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "isolated",
+              "ko": "고립된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ fog made the lighthouse beam look soft.",
+            "blank_form": "Circumambient",
+            "example_ko": "둘러싼 안개가 등대 불빛을 부드럽게 보이게 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumambient",
+              "past": "circumambient"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumplanetary",
+            "ko": "행성 주위의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + planetary(행성의) = 행성을 둘러싼",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "planetary",
+                "role": "root",
+                "meaning_ko": "행성의"
+              }
+            ]
+          },
+          "mainExample": "Scientists study circumplanetary dust near young planets.",
+          "example_ko": "과학자들은 어린 행성 근처의 행성 주위 먼지를 연구한다.",
+          "synonyms": [
+            {
+              "en": "orbiting a planet",
+              "ko": "행성을 도는"
+            },
+            {
+              "en": "planet-surrounding",
+              "ko": "행성 주변"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "interstellar",
+              "ko": "성간의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists study _____ dust near young planets.",
+            "blank_form": "circumplanetary",
+            "example_ko": "과학자들은 어린 행성 근처의 행성 주위 먼지를 연구한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumplanetary",
+              "past": "circumplanetary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumstellar",
+            "ko": "항성 주위의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + stellar(별의) = 별을 둘러싼",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "stellar",
+                "role": "root",
+                "meaning_ko": "별의, 항성의"
+              }
+            ]
+          },
+          "mainExample": "The telescope detected a circumstellar disk of gas.",
+          "example_ko": "망원경은 항성 주위 가스 원반을 포착했다.",
+          "synonyms": [
+            {
+              "en": "around a star",
+              "ko": "별 주위의"
+            },
+            {
+              "en": "star-orbiting",
+              "ko": "별을 도는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "galactic core",
+              "ko": "은하 중심"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The telescope detected a _____ disk of gas.",
+            "blank_form": "circumstellar",
+            "example_ko": "망원경은 항성 주위 가스 원반을 포착했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumstellar",
+              "past": "circumstellar"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumterrestrial",
+            "ko": "지구 주위의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + terrestrial(지구의) = 지구를 둘러싼",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "terrestrial",
+                "role": "root",
+                "meaning_ko": "지구의"
+              }
+            ]
+          },
+          "mainExample": "Satellites form a circumterrestrial network for weather data.",
+          "example_ko": "위성들은 날씨 데이터를 위한 지구 주위 네트워크를 이룬다.",
+          "synonyms": [
+            {
+              "en": "Earth-orbiting",
+              "ko": "지구 궤도의"
+            },
+            {
+              "en": "around our planet",
+              "ko": "지구 주위"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lunar",
+              "ko": "달의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Satellites form a _____ network for weather data.",
+            "blank_form": "circumterrestrial",
+            "example_ko": "위성들은 날씨 데이터를 위한 지구 주위 네트워크를 이룬다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "circumterrestrial",
+              "past": "circumterrestrial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "circumvallate",
+            "ko": "성벽으로 둘러싸다, 둘레에 벽을 쌓다",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "circum(둘레) + vallate(벽으로) = 둘레에 성벽을 쌓음",
+            "parts": [
+              {
+                "form": "circum",
+                "role": "prefix",
+                "meaning_ko": "둘레"
+              },
+              {
+                "form": "vallate",
+                "role": "root",
+                "meaning_ko": "벽으로 둘러싸다"
+              }
+            ]
+          },
+          "mainExample": "Ancient armies circumvallate a town to cut off supplies.",
+          "example_ko": "고대 군대는 보급을 끊기 위해 마을을 성벽으로 둘러쌌다.",
+          "synonyms": [
+            {
+              "en": "surround with walls",
+              "ko": "벽으로 둘러싸다"
+            },
+            {
+              "en": "besiege with ramparts",
+              "ko": "성벽으로 포위하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "leave open",
+              "ko": "열어 두다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Ancient armies _____ a town to cut off supplies.",
+            "blank_form": "circumvallate",
+            "example_ko": "고대 군대는 보급을 끊기 위해 마을을 성벽으로 둘러쌌다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "circumvallate",
+              "past": "circumvallated"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

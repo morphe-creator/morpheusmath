@@ -1,0 +1,339 @@
+{
+ "figureId": "FG-ST-01",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "고체",
+   "x": 0.175,
+   "y": 0.0758,
+   "size": 0.0448,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배열",
+   "x": 0.0413,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "규칙적",
+   "x": 0.09,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "거리",
+   "x": 0.0413,
+   "y": 0.5917,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매우 가깝다",
+   "x": 0.09,
+   "y": 0.5917,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동",
+   "x": 0.0413,
+   "y": 0.6833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "제자리에서 진동",
+   "x": 0.09,
+   "y": 0.6833,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양",
+   "x": 0.0413,
+   "y": 0.775,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일정",
+   "x": 0.09,
+   "y": 0.775,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.0413,
+   "y": 0.8667,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일정",
+   "x": 0.09,
+   "y": 0.8667,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액체",
+   "x": 0.5,
+   "y": 0.0758,
+   "size": 0.0448,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배열",
+   "x": 0.3663,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "불규칙",
+   "x": 0.415,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "거리",
+   "x": 0.3663,
+   "y": 0.5917,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가깝다",
+   "x": 0.415,
+   "y": 0.5917,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동",
+   "x": 0.3663,
+   "y": 0.6833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이웃을 바꾸며 움직임",
+   "x": 0.415,
+   "y": 0.6833,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양",
+   "x": 0.3663,
+   "y": 0.775,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "그릇에 따라 변함",
+   "x": 0.415,
+   "y": 0.775,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.3663,
+   "y": 0.8667,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일정",
+   "x": 0.415,
+   "y": 0.8667,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체",
+   "x": 0.825,
+   "y": 0.0758,
+   "size": 0.0448,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배열",
+   "x": 0.6913,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매우 불규칙",
+   "x": 0.74,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "거리",
+   "x": 0.6913,
+   "y": 0.5917,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매우 멀다",
+   "x": 0.74,
+   "y": 0.5917,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동",
+   "x": 0.6913,
+   "y": 0.6833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매우 활발하게 움직임",
+   "x": 0.74,
+   "y": 0.6833,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양",
+   "x": 0.6913,
+   "y": 0.775,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일정하지 않음",
+   "x": 0.74,
+   "y": 0.775,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.6913,
+   "y": 0.8667,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일정하지 않음",
+   "x": 0.74,
+   "y": 0.8667,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

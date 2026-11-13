@@ -1,0 +1,250 @@
+{
+ "figureId": "FG-IECO-05",
+ "canvas": [
+  1600,
+  986
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "개체 수",
+   "x": 0.1531,
+   "y": 0.0659,
+   "size": 0.03448,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물량",
+   "x": 0.3925,
+   "y": 0.0659,
+   "size": 0.03448,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지",
+   "x": 0.6319,
+   "y": 0.0659,
+   "size": 0.03448,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "참나무 숲",
+   "x": 0.8712,
+   "y": 0.0659,
+   "size": 0.03448,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생산자",
+   "x": 0.0625,
+   "y": 0.574,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1차 소비자",
+   "x": 0.3,
+   "y": 0.574,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2차 소비자",
+   "x": 0.5375,
+   "y": 0.574,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3차 소비자",
+   "x": 0.775,
+   "y": 0.574,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종류",
+   "x": 0.1328,
+   "y": 0.6641,
+   "size": 0.03245,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나타내는 것",
+   "x": 0.375,
+   "y": 0.6641,
+   "size": 0.03245,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위 단계로 갈수록",
+   "x": 0.61,
+   "y": 0.6641,
+   "size": 0.03245,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예외",
+   "x": 0.8453,
+   "y": 0.6641,
+   "size": 0.03245,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체 수 피라미드",
+   "x": 0.1328,
+   "y": 0.7408,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "영양 단계별 개체 수",
+   "x": 0.375,
+   "y": 0.7408,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대체로 줄어든다",
+   "x": 0.61,
+   "y": 0.7408,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "있다(참나무 한 그루와 곤충)",
+   "x": 0.8453,
+   "y": 0.7408,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물량 피라미드",
+   "x": 0.1328,
+   "y": 0.8385,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "영양 단계별 생물체의 총\n질량",
+   "x": 0.375,
+   "y": 0.8385,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대체로 줄어든다",
+   "x": 0.61,
+   "y": 0.8385,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "있다(바다의 식물성\n플랑크톤)",
+   "x": 0.8453,
+   "y": 0.8385,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지 피라미드",
+   "x": 0.1328,
+   "y": 0.9363,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "영양 단계별 에너지량",
+   "x": 0.375,
+   "y": 0.9363,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항상 줄어든다",
+   "x": 0.61,
+   "y": 0.9363,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "없다",
+   "x": 0.8453,
+   "y": 0.9363,
+   "size": 0.03245,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

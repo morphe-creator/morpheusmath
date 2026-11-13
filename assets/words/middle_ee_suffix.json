@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -ee 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ee",
+    "meaning_ko": "~당하는 사람",
+    "note_ko": "-ee는 '~당하는 사람, ~을 받는 사람'을 뜻합니다. employer(고용하는 사람=고용주)와 employee(고용당하는 사람=직원)처럼 -er가 행위를 하는 사람, -ee가 그 행위를 받는 사람으로 짝을 이루는 경우가 많습니다. pay→payee(돈을 받는 사람), train→trainee(훈련받는 사람)도 같은 패턴입니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ee",
+      "grade": "middle",
+      "name_ko": "-ee 접미어",
+      "name_en": "Suffix -ee",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "employee",
+          "ko": "직원, 피고용인",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Every employee must wear an ID badge at work.",
+          "example_ko": "모든 직원은 직장에서 신분증을 착용해야 한다."
+        },
+        {
+          "en": "trainee",
+          "ko": "수습생, 연수생",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The trainee learned how to use the cash register.",
+          "example_ko": "수습생은 계산대 사용법을 배웠다."
+        },
+        {
+          "en": "interviewee",
+          "ko": "면접 대상자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The interviewee answered each question calmly.",
+          "example_ko": "면접 대상자는 모든 질문에 침착하게 답했다."
+        },
+        {
+          "en": "referee",
+          "ko": "심판",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The referee stopped the game after a foul.",
+          "example_ko": "심판은 파울 후 경기를 중단했다."
+        },
+        {
+          "en": "absentee",
+          "ko": "결석자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "An absentee must bring a note from a parent.",
+          "example_ko": "결석자는 부모님 쪽지를 가져와야 한다."
+        },
+        {
+          "en": "attendee",
+          "ko": "참석자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Each attendee received a folder at the workshop.",
+          "example_ko": "각 참석자는 워크숍에서 서류 봉투를 받았다."
+        },
+        {
+          "en": "nominee",
+          "ko": "후보자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The nominee gave a short speech at the awards night.",
+          "example_ko": "후보자는 시상식에서 짧은 연설을 했다."
+        },
+        {
+          "en": "appointee",
+          "ko": "임명된 사람",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The appointee will lead the student council next term.",
+          "example_ko": "임명된 사람이 다음 학기 학생회를 이끌 것이다."
+        },
+        {
+          "en": "escapee",
+          "ko": "탈출자, 도망자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Police searched for the escapee near the river.",
+          "example_ko": "경찰은 강 근처에서 탈출자를 수색했다."
+        },
+        {
+          "en": "returnee",
+          "ko": "귀국자, 복귀자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The returnee shared stories about life abroad.",
+          "example_ko": "귀국자는 해외 생활 이야기를 나누었다."
+        },
+        {
+          "en": "invitee",
+          "ko": "초대받은 사람",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Every invitee replied to the birthday invitation.",
+          "example_ko": "모든 초대받은 사람이 생일 초대장에 답했다."
+        },
+        {
+          "en": "mentee",
+          "ko": "멘티, 멘토링 받는 사람",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The mentee met her mentor once a week after school.",
+          "example_ko": "멘티는 방과 후에 일주일에 한 번 멘토를 만났다."
+        },
+        {
+          "en": "payee",
+          "ko": "수취인",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Write the payee name clearly on the check.",
+          "example_ko": "수표에 수취인 이름을 또렷하게 적어라."
+        },
+        {
+          "en": "vendee",
+          "ko": "매수인",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The vendee signed the contract after reading it.",
+          "example_ko": "매수인은 계약서를 읽은 뒤 서명했다."
+        },
+        {
+          "en": "mortgagee",
+          "ko": "저당권자",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The mortgagee holds the title until the loan is paid.",
+          "example_ko": "저당권자는 대출이 갚아질 때까지 소유권을 보유한다."
+        },
+        {
+          "en": "honoree",
+          "ko": "수상자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The honoree thanked the club for the scholarship.",
+          "example_ko": "수상자는 장학금을 준 동아리에 감사를 표했다."
+        },
+        {
+          "en": "addressee",
+          "ko": "수신인",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The addressee name was printed on the envelope.",
+          "example_ko": "수신인 이름이 봉투에 인쇄되어 있었다."
+        },
+        {
+          "en": "transferee",
+          "ko": "양수인",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The transferee received the keys to the apartment.",
+          "example_ko": "양수인은 아파트 열쇠를 받았다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "employee",
+            "ko": "직원, 피고용인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "employ(고용하다) + -ee = 고용당하는 사람",
+            "parts": [
+              {
+                "form": "employ",
+                "role": "root",
+                "meaning_ko": "고용하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Every employee must wear an ID badge at work.",
+          "example_ko": "모든 직원은 직장에서 신분증을 착용해야 한다.",
+          "synonyms": [
+            {
+              "en": "worker",
+              "ko": "근로자"
+            },
+            {
+              "en": "staffer",
+              "ko": "직원"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "employer",
+              "ko": "고용주"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Every _____ must wear an ID badge at work.",
+            "blank_form": "employee",
+            "example_ko": "모든 직원은 직장에서 신분증을 착용해야 한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "employee",
+              "past": "employee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "trainee",
+            "ko": "수습생, 연수생",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "train(훈련하다) + -ee = 훈련받는 사람",
+            "parts": [
+              {
+                "form": "train",
+                "role": "root",
+                "meaning_ko": "훈련하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The trainee learned how to use the cash register.",
+          "example_ko": "수습생은 계산대 사용법을 배웠다.",
+          "synonyms": [
+            {
+              "en": "apprentice",
+              "ko": "견습생"
+            },
+            {
+              "en": "intern",
+              "ko": "인턴"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "trainer",
+              "ko": "훈련자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ learned how to use the cash register.",
+            "blank_form": "trainee",
+            "example_ko": "수습생은 계산대 사용법을 배웠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "trainee",
+              "past": "trainee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interviewee",
+            "ko": "면접 대상자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "interview(면접하다) + -ee = 면접받는 사람",
+            "parts": [
+              {
+                "form": "interview",
+                "role": "root",
+                "meaning_ko": "면접하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The interviewee answered each question calmly.",
+          "example_ko": "면접 대상자는 모든 질문에 침착하게 답했다.",
+          "synonyms": [
+            {
+              "en": "candidate",
+              "ko": "지원자"
+            },
+            {
+              "en": "applicant",
+              "ko": "응시자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "interviewer",
+              "ko": "면접관"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ answered each question calmly.",
+            "blank_form": "interviewee",
+            "example_ko": "면접 대상자는 모든 질문에 침착하게 답했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "interviewee",
+              "past": "interviewee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "referee",
+            "ko": "심판",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "refer(판정을 맡기다) + -ee = 판정을 받는 심판",
+            "parts": [
+              {
+                "form": "refer",
+                "role": "root",
+                "meaning_ko": "판정을 맡기다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The referee stopped the game after a foul.",
+          "example_ko": "심판은 파울 후 경기를 중단했다.",
+          "synonyms": [
+            {
+              "en": "umpire",
+              "ko": "심판"
+            },
+            {
+              "en": "judge",
+              "ko": "심판"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "player",
+              "ko": "선수"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ stopped the game after a foul.",
+            "blank_form": "referee",
+            "example_ko": "심판은 파울 후 경기를 중단했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "referee",
+              "past": "referee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "absentee",
+            "ko": "결석자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "absent(결석한) + -ee = 결석한 사람",
+            "parts": [
+              {
+                "form": "absent",
+                "role": "root",
+                "meaning_ko": "결석한"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "An absentee must bring a note from a parent.",
+          "example_ko": "결석자는 부모님 쪽지를 가져와야 한다.",
+          "synonyms": [
+            {
+              "en": "no-show",
+              "ko": "불참자"
+            },
+            {
+              "en": "truant",
+              "ko": "무단 결석자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "attendee",
+              "ko": "참석자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "An _____ must bring a note from a parent.",
+            "blank_form": "absentee",
+            "example_ko": "결석자는 부모님 쪽지를 가져와야 한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "absentee",
+              "past": "absentee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "attendee",
+            "ko": "참석자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "attend(참석하다) + -ee = 참석하는 사람",
+            "parts": [
+              {
+                "form": "attend",
+                "role": "root",
+                "meaning_ko": "참석하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Each attendee received a folder at the workshop.",
+          "example_ko": "각 참석자는 워크숍에서 서류 봉투를 받았다.",
+          "synonyms": [
+            {
+              "en": "participant",
+              "ko": "참가자"
+            },
+            {
+              "en": "guest",
+              "ko": "참석객"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "absentee",
+              "ko": "결석자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each _____ received a folder at the workshop.",
+            "blank_form": "attendee",
+            "example_ko": "각 참석자는 워크숍에서 서류 봉투를 받았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "attendee",
+              "past": "attendee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "nominee",
+            "ko": "후보자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "nominate(지명하다) + -ee = 지명받은 사람",
+            "parts": [
+              {
+                "form": "nominate",
+                "role": "root",
+                "meaning_ko": "지명하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The nominee gave a short speech at the awards night.",
+          "example_ko": "후보자는 시상식에서 짧은 연설을 했다.",
+          "synonyms": [
+            {
+              "en": "candidate",
+              "ko": "후보"
+            },
+            {
+              "en": "finalist",
+              "ko": "최종 후보"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "nominator",
+              "ko": "추천인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ gave a short speech at the awards night.",
+            "blank_form": "nominee",
+            "example_ko": "후보자는 시상식에서 짧은 연설을 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "nominee",
+              "past": "nominee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "appointee",
+            "ko": "임명된 사람",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "appoint(임명하다) + -ee = 임명받은 사람",
+            "parts": [
+              {
+                "form": "appoint",
+                "role": "root",
+                "meaning_ko": "임명하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The appointee will lead the student council next term.",
+          "example_ko": "임명된 사람이 다음 학기 학생회를 이끌 것이다.",
+          "synonyms": [
+            {
+              "en": "assignee",
+              "ko": "임명자"
+            },
+            {
+              "en": "designee",
+              "ko": "지정된 사람"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "appointer",
+              "ko": "임명권자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ will lead the student council next term.",
+            "blank_form": "appointee",
+            "example_ko": "임명된 사람이 다음 학기 학생회를 이끌 것이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "future",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "appointee",
+              "past": "appointee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "escapee",
+            "ko": "탈출자, 도망자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "escape(탈출하다) + -ee = 탈출한 사람",
+            "parts": [
+              {
+                "form": "escape",
+                "role": "root",
+                "meaning_ko": "탈출하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Police searched for the escapee near the river.",
+          "example_ko": "경찰은 강 근처에서 탈출자를 수색했다.",
+          "synonyms": [
+            {
+              "en": "fugitive",
+              "ko": "도주자"
+            },
+            {
+              "en": "runaway",
+              "ko": "도망자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "captor",
+              "ko": "체포자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Police searched for the _____ near the river.",
+            "blank_form": "escapee",
+            "example_ko": "경찰은 강 근처에서 탈출자를 수색했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "escapee",
+              "past": "escapee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "returnee",
+            "ko": "귀국자, 복귀자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "return(돌아오다) + -ee = 돌아온 사람",
+            "parts": [
+              {
+                "form": "return",
+                "role": "root",
+                "meaning_ko": "돌아오다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The returnee shared stories about life abroad.",
+          "example_ko": "귀국자는 해외 생활 이야기를 나누었다.",
+          "synonyms": [
+            {
+              "en": "homecomer",
+              "ko": "귀환자"
+            },
+            {
+              "en": "repatriate",
+              "ko": "귀국자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "departee",
+              "ko": "떠나는 사람"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ shared stories about life abroad.",
+            "blank_form": "returnee",
+            "example_ko": "귀국자는 해외 생활 이야기를 나누었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "returnee",
+              "past": "returnee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "invitee",
+            "ko": "초대받은 사람",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "invite(초대하다) + -ee = 초대받은 사람",
+            "parts": [
+              {
+                "form": "invite",
+                "role": "root",
+                "meaning_ko": "초대하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Every invitee replied to the birthday invitation.",
+          "example_ko": "모든 초대받은 사람이 생일 초대장에 답했다.",
+          "synonyms": [
+            {
+              "en": "guest",
+              "ko": "초대 손님"
+            },
+            {
+              "en": "participant",
+              "ko": "참여자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "host",
+              "ko": "주최자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Every _____ replied to the birthday invitation.",
+            "blank_form": "invitee",
+            "example_ko": "모든 초대받은 사람이 생일 초대장에 답했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "invitee",
+              "past": "invitee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mentee",
+            "ko": "멘티, 멘토링 받는 사람",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mentor(멘토) + -ee = 멘토링받는 사람",
+            "parts": [
+              {
+                "form": "mentor",
+                "role": "root",
+                "meaning_ko": "멘토, 지도하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The mentee met her mentor once a week after school.",
+          "example_ko": "멘티는 방과 후에 일주일에 한 번 멘토를 만났다.",
+          "synonyms": [
+            {
+              "en": "protégé",
+              "ko": "제자"
+            },
+            {
+              "en": "learner",
+              "ko": "학습자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mentor",
+              "ko": "멘토"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ met her mentor once a week after school.",
+            "blank_form": "mentee",
+            "example_ko": "멘티는 방과 후에 일주일에 한 번 멘토를 만났다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mentee",
+              "past": "mentee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "payee",
+            "ko": "수취인",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "pay(지불하다) + -ee = 돈을 받는 사람",
+            "parts": [
+              {
+                "form": "pay",
+                "role": "root",
+                "meaning_ko": "지불하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Write the payee name clearly on the check.",
+          "example_ko": "수표에 수취인 이름을 또렷하게 적어라.",
+          "synonyms": [
+            {
+              "en": "recipient",
+              "ko": "수령인"
+            },
+            {
+              "en": "beneficiary",
+              "ko": "수익자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "payer",
+              "ko": "지불자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Write the _____ name clearly on the check.",
+            "blank_form": "payee",
+            "example_ko": "수표에 수취인 이름을 또렷하게 적어라.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "payee",
+              "past": "payee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "vendee",
+            "ko": "매수인",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "vend(팔다) + -ee = 사는 사람",
+            "parts": [
+              {
+                "form": "vend",
+                "role": "root",
+                "meaning_ko": "팔다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The vendee signed the contract after reading it.",
+          "example_ko": "매수인은 계약서를 읽은 뒤 서명했다.",
+          "synonyms": [
+            {
+              "en": "buyer",
+              "ko": "구매자"
+            },
+            {
+              "en": "purchaser",
+              "ko": "매수인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "vendor",
+              "ko": "판매자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ signed the contract after reading it.",
+            "blank_form": "vendee",
+            "example_ko": "매수인은 계약서를 읽은 뒤 서명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "vendee",
+              "past": "vendee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mortgagee",
+            "ko": "저당권자",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "mortgage(저당) + -ee = 저당권을 가진 사람",
+            "parts": [
+              {
+                "form": "mortgage",
+                "role": "root",
+                "meaning_ko": "저당"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The mortgagee holds the title until the loan is paid.",
+          "example_ko": "저당권자는 대출이 갚아질 때까지 소유권을 보유한다.",
+          "synonyms": [
+            {
+              "en": "lender",
+              "ko": "대출자"
+            },
+            {
+              "en": "creditor",
+              "ko": "채권자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mortgagor",
+              "ko": "담보 제공자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ holds the title until the loan is paid.",
+            "blank_form": "mortgagee",
+            "example_ko": "저당권자는 대출이 갚아질 때까지 소유권을 보유한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mortgagee",
+              "past": "mortgagee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "honoree",
+            "ko": "수상자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "honor(표창하다) + -ee = 표창받는 사람",
+            "parts": [
+              {
+                "form": "honor",
+                "role": "root",
+                "meaning_ko": "표창하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The honoree thanked the club for the scholarship.",
+          "example_ko": "수상자는 장학금을 준 동아리에 감사를 표했다.",
+          "synonyms": [
+            {
+              "en": "laureate",
+              "ko": "수상자"
+            },
+            {
+              "en": "recipient",
+              "ko": "수여 대상자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "presenter",
+              "ko": "시상자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ thanked the club for the scholarship.",
+            "blank_form": "honoree",
+            "example_ko": "수상자는 장학금을 준 동아리에 감사를 표했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "honoree",
+              "past": "honoree"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "addressee",
+            "ko": "수신인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "address(주소를 적다) + -ee = 받는 사람",
+            "parts": [
+              {
+                "form": "address",
+                "role": "root",
+                "meaning_ko": "주소를 적다, 말하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The addressee name was printed on the envelope.",
+          "example_ko": "수신인 이름이 봉투에 인쇄되어 있었다.",
+          "synonyms": [
+            {
+              "en": "recipient",
+              "ko": "수신인"
+            },
+            {
+              "en": "receiver",
+              "ko": "받는 사람"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sender",
+              "ko": "발신인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ name was printed on the envelope.",
+            "blank_form": "addressee",
+            "example_ko": "수신인 이름이 봉투에 인쇄되어 있었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "addressee",
+              "past": "addressee"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transferee",
+            "ko": "양수인",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "transfer(양도하다) + -ee = 양도받는 사람",
+            "parts": [
+              {
+                "form": "transfer",
+                "role": "root",
+                "meaning_ko": "양도하다"
+              },
+              {
+                "form": "-ee",
+                "role": "suffix",
+                "meaning_ko": "~당하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The transferee received the keys to the apartment.",
+          "example_ko": "양수인은 아파트 열쇠를 받았다.",
+          "synonyms": [
+            {
+              "en": "recipient",
+              "ko": "양수인"
+            },
+            {
+              "en": "assignee",
+              "ko": "양수인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "transferor",
+              "ko": "양도인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ received the keys to the apartment.",
+            "blank_form": "transferee",
+            "example_ko": "양수인은 아파트 열쇠를 받았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transferee",
+              "past": "transferee"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

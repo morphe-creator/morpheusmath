@@ -1,0 +1,149 @@
+{
+ "figureId": "FG-ME-11",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "책상 위의 책",
+   "x": 0.2188,
+   "y": 0.0875,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "책",
+   "x": 0.2188,
+   "y": 0.2875,
+   "size": 0.0336,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "받치는 힘 5 N",
+   "x": 0.2437,
+   "y": 0.5583,
+   "size": 0.0299,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중력 5 N",
+   "x": 0.2437,
+   "y": 0.775,
+   "size": 0.0299,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작용선",
+   "x": 0.2062,
+   "y": 0.5,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "① 크기",
+   "x": 0.5312,
+   "y": 0.1,
+   "size": 0.0448,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "두 힘의 크기가 같다",
+   "x": 0.4625,
+   "y": 0.1875,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "책상 위의 책: 중력 5 N, 받치는 힘 5 N",
+   "x": 0.4781,
+   "y": 0.2625,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "② 방향",
+   "x": 0.5312,
+   "y": 0.4208,
+   "size": 0.0448,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "두 힘의 방향이 반대이다",
+   "x": 0.4625,
+   "y": 0.5083,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "책상 위의 책: 아래쪽, 위쪽",
+   "x": 0.4781,
+   "y": 0.5833,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "③ 작용선",
+   "x": 0.5312,
+   "y": 0.7417,
+   "size": 0.0448,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "두 힘이 한 직선 위에서 작용한다",
+   "x": 0.4625,
+   "y": 0.8292,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "책상 위의 책: 같은 직선 위",
+   "x": 0.4781,
+   "y": 0.9042,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

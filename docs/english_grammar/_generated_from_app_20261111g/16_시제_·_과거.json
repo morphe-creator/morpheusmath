@@ -1,0 +1,883 @@
+{
+  "id": "E-GR-B-09-T",
+  "familyId": "E-GR-B-09",
+  "titleKo": "16 시제 · 과거",
+  "subtitleKo": "끝난 일 · 그때 · 과거 습관",
+  "goalKo": "과거시제의 목적(끝난 일·그때 상태·과거 습관)과 신호로 유추하고 현재 습관과 가른다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "과거시제는 일을 이미 지난 자리에 올려 두는 시제입니다. 이 단원에서는 형태를 외우는 일에 그치지 않고, 왜 과거인가를 말할 수 있게 합니다.",
+        "끝난 사건, 그때의 상태와 이야기, 과거 구간 속의 습관을 나누어 읽고, 규칙·불규칙 과거형의 기본 모양을 자리로 확인합니다.",
+        "과거 습관을 더 분명히 말하는 used to / would는 31-1 조동사2에서 이어서 봅니다. 여기서는 단순 과거형으로 그때의 반복을 읽는 데 집중합니다.",
+        "한 줄 정리 : 과거시제 = 이미 지난 자리의 사건·상태·습관을 보여주는 시제입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 시제의 목적 — 과거형이 하는 일",
+      "paragraphs": [
+        "시제는 화자가 일을 어느 시간 틀에 올려 놓을지 표시하는 장치입니다. ",
+        "과거시제(단순 과거)는 일을 이미 지난 자리에 올려 둡니다.",
+        "“그때 그런 일이 있었다 / 그런 상태였다”를 말합니다. ",
+        "끝난 사건뿐 아니라, 그때의 상태·이야기도 과거 틀에 올립니다.",
+        "학습 목표는 과거 형태 암기만이 아니라, 왜 과거인가? 를 말하는 것입니다. ",
+        "— 끝난 사건인지, 그때 이야기인지, 과거 구간 속 습관인지."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 기본: 끝난 사실·사건",
+      "paragraphs": [
+        "가장 직관적인 쓰임은 이미 끝난 사건·사실입니다.",
+        "예) She visited Busan last year. → 작년에 부산을 방문했다. (끝남)",
+        "예) I opened the door. → 문을 열었다. (과거 사건)",
+        "형식(1~5)과 무관하게, 동사의 시제 선택이 사건의 시간 자리를 과거로 정합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 그때의 상태·이야기",
+      "paragraphs": [
+        "과거 배경 속의 상태나 이야기 흐름도 과거형으로 말합니다. ",
+        "“지금”이 아니라 “그때”의 장면을 과거 틀에 올려 둔 것입니다.",
+        "예) It was cold that night. → 그날 밤은 추웠다. (그때 상태)",
+        "예) She was tired after the trip. → 여행 후 피곤했다.",
+        "이야기에서는 과거 사건들이 이어지며 장면을 만듭니다. ",
+        "예) He entered the room and sat down."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 과거형의 모양 — 규칙과 불규칙",
+      "paragraphs": [
+        "과거 틀에 올리는 표시는 동사마다 조금 다릅니다. 많은 동사는 뒤에 -ed를 붙입니다. work → worked, play → played, visit → visited.",
+        "일부 동사는 모양 자체가 바뀝니다. go → went, see → saw, take → took, leave → left. 이런 동사를 불규칙 과거형이라고 부릅니다.",
+        "be는 was / were로 나뉩니다. I / he / she / it was, you / we / they were. 주어의 수와 인칭에 따라 과거 표시가 달라지는 대표적인 경우입니다.",
+        "형태를 모두 한 번에 외우려 하지 말고, 문장에서 “이미 지난 자리의 표시인가?”를 먼저 확인합니다. 자주 만나는 불규칙 동사는 쓰이며 익힙니다.",
+        "한 줄 정리 : -ed 또는 불규칙 형태는 일을 과거 틀에 올려 두었다는 표시입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 과거 습관 — 그때 구간 속 반복",
+      "paragraphs": [
+        "과거 배경 안에서 반복·습관을 말할 때도 과거형을 씁니다. ",
+        "“매번 그렇게 했다”는 틀을 과거 구간에 올려 둔 것입니다.",
+        "예) When I was young, I walked to school every day. ",
+        "→ 어릴 때 매일 걸어 다녔다.",
+        "B-08의 현재 습관(always + 현재)과 달리, ",
+        "지금은 하지 않거나 그때 구간에 묶인 반복입니다. ",
+        "같은 every day 라도 when I was… 같은 과거 구간 신호가 있으면 과거를 먼저 검토합니다.",
+        "신호: when I was … / in those days / long ago / as a child 등.",
+        "이 반복을 “예전에 하곤 했다”는 느낌으로 더 분명히 말할 때는 used to + 원형도 씁니다. would + 원형은 과거 구간의 반복 행동에 가깝습니다. 이 조동사 표현은 31-1 조동사2에서 이어서 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 신호로 유추 · 한 줄 기억",
+      "paragraphs": [
+        "읽기 순서: ① 핵심(주어·동사) ② 시제 형태 ③ 시간 신호 ④ 용법(끝난 일/그때 상태/과거 습관).",
+        "yesterday / last week / last year / … ago / in 2019 / when I was … 등이 있으면 → 과거 후보를 먼저 검토.",
+        "예) They arrived an hour ago. → ago 가 과거 단서.",
+        "often·every day 만 있고 과거 신호가 없으면 → 현재 습관(B-08)을 먼저 검토.",
+        "한 줄: 과거시제 = 끝난 일·그때의 일(상태·습관)을 이미 지난 자리에 올리는 시제.",
+        "※ have + p.p.(현재완료: 경험·결과 등)는 후속 단원에서 다룹니다. 이 레벨은 단순 과거에 집중합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 추가 학습 · 현재와 가른다",
+      "paragraphs": [
+        "같은 “반복”이라도 시간 틀이 다릅니다.",
+        "· 지금도 하는 습관 → 현재: She walks to school every morning.",
+        "· 그때(어릴 때 등)의 습관 → 과거: When she was little, she walked to school every morning.",
+        "· 어제 한 번 끝남 → 과거: She walked to school yesterday.",
+        "신호와 “지금도인가 / 그때인가 / 한 번 끝인가”를 함께 보면 현재·과거가 갈립니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 왜 과거인가",
+      "paragraphs": [
+        "짧게 판단해 봅시다. 정답은 선택 후 해설에서 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b09-a1",
+          "prompt": "이 문장에서 과거형이 하는 일로 가장 알맞은 것은?",
+          "sentence": "She visited Busan last year.",
+          "options": [
+            "이미 끝난 과거 사건",
+            "지금도 반복되는 습관",
+            "지금 진행 중인 장면",
+            "앞으로의 계획"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  이미 끝난 과거 사건",
+          "explanation": "last year이 과거 구간을 보여 주며, visited는 이미 끝난 사건을 과거 틀에 올려 둡니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b09-a2",
+          "prompt": "It was cold that night.의 읽기로 알맞은 것은?",
+          "sentence": "It was cold that night.",
+          "options": [
+            "지금 춥다는 현재 상태",
+            "그때의 상태를 과거 틀에 올려 둔다",
+            "앞으로 추울 것이라는 예측",
+            "습관적으로 매일 춥다는 현재의 반복"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  그때의 상태를 과거 틀에 올려 둔다",
+          "explanation": "that night은 그때를 가리키므로, was는 그때의 상태를 과거 틀에 올려 둡니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b09-a3",
+          "prompt": "When I was young, I walked to school every day.에서 every day가 있어도 과거인 이유는?",
+          "sentence": "When I was young, I walked to school every day.",
+          "options": [
+            "every day가 있으면 언제나 현재이므로 잘못이다",
+            "walked가 불규칙 동사라서이다",
+            "when I was young이 전체 상황을 과거 구간에 놓기 때문이다",
+            "school 앞에 to가 있어서이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  when I was young이 전체 상황을 과거 구간에 놓기 때문이다",
+          "explanation": "every day는 반복의 신호이고, when I was young이 그 반복을 과거 구간에 묶어 둡니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b09-a4",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "과거형은 끝난 사건만 나타내고, 그때의 상태는 나타내지 않는다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "끝난 사건뿐 아니라 그때의 상태와 이야기도 과거 틀에 올립니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b09-a5",
+          "prompt": "빈칸에 알맞은 과거 형태는?",
+          "sentence": "They _____ an hour ago. (arrive)",
+          "options": [
+            "arrive",
+            "arrives",
+            "arriving",
+            "arrived"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  arrived",
+          "explanation": "ago는 강한 과거 단서이고, arrive의 규칙 과거형은 arrived입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 형태와 현재·과거 가르기",
+      "paragraphs": [
+        "형태와 시간 틀을 함께 가려 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b09-b1",
+          "prompt": "go의 과거형으로 알맞은 것은?",
+          "sentence": "She _____ home early.",
+          "options": [
+            "went",
+            "goed",
+            "gone",
+            "going"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  went",
+          "explanation": "go는 불규칙 동사로 과거형이 went입니다. goed는 쓰지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b09-b2",
+          "prompt": "be의 과거형 짝으로 알맞은 것은?",
+          "sentence": "I _____ tired. They _____ late.",
+          "options": [
+            "was / was",
+            "was / were",
+            "were / were",
+            "were / was"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  was / were",
+          "explanation": "I was, they were처럼 be의 과거는 주어에 따라 was / were로 나뉩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b09-b3",
+          "prompt": "지금도 하는 습관에 더 자연스러운 것은?",
+          "sentence": "학교에 가는 습관",
+          "options": [
+            "When she was little, she walked to school every morning.",
+            "She walked to school yesterday.",
+            "She walks to school every morning.",
+            "She was walking to school then."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  She walks to school every morning.",
+          "explanation": "지금도 하는 습관은 단순현재가 자연스럽습니다. when she was little은 과거 구간입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b09-b4",
+          "prompt": "어제 한 번 끝난 일에 자연스러운 것은?",
+          "sentence": "어제 학교에 걸어갔다.",
+          "options": [
+            "She walks to school every morning.",
+            "She is walking to school now.",
+            "She will walk to school tomorrow.",
+            "She walked to school yesterday."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  She walked to school yesterday.",
+          "explanation": "yesterday는 한 번 끝난 과거 사건의 신호이므로 walked가 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b09-b5",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "used to / would로 과거 습관을 더 분명히 말하는 방법은 31-1 조동사2에서 이어서 본다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "이 단원은 단순 과거형으로 그때의 반복을 읽고, used to / would는 31-1 조동사2에서 이어서 봅니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄 정리",
+      "paragraphs": [
+        "과거시제는 이미 지난 자리의 사건·상태·습관을 보여 줍니다. 형태는 -ed 또는 불규칙 과거형, be는 was / were입니다.",
+        "읽기 순서: 핵심을 찾고, 과거 형태와 시간 신호를 확인한 뒤, 끝난 일인지 그때의 상태·습관인지를 말합니다.",
+        "현재의 습관과 과거의 습관은 시간 틀이 다릅니다. used to / would는 31-1 조동사2에서 이어서 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [],
+  "practice": [
+    {
+      "id": "b09-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 어제 문을 열었다.  〔과거〕",
+      "correctWords": [
+        "She",
+        "opened",
+        "the",
+        "door",
+        "yesterday"
+      ],
+      "distractors": [
+        "opens",
+        "open"
+      ],
+      "explanation": "yesterday가 끝난 과거의 일을 가리키므로 과거형 opened를 씁니다."
+    },
+    {
+      "id": "b09-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 작년에 그 도시를 방문했다.  〔과거〕",
+      "correctWords": [
+        "We",
+        "visited",
+        "the",
+        "city",
+        "last",
+        "year"
+      ],
+      "distractors": [
+        "visit",
+        "visits"
+      ],
+      "explanation": "last year는 이미 끝난 시점을 나타내므로 visit의 과거형 visited를 씁니다."
+    },
+    {
+      "id": "b09-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 그때 피곤했다.  〔과거 상태〕",
+      "correctWords": [
+        "She",
+        "was",
+        "tired",
+        "then"
+      ],
+      "distractors": [
+        "is",
+        "were"
+      ],
+      "explanation": "then은 그때의 상태를 가리킵니다. 주어 She에 맞는 be동사의 과거형은 was입니다."
+    },
+    {
+      "id": "b09-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어렸을 때 매일 그 공원에서 놀았다.  〔과거 습관〕",
+      "correctWords": [
+        "I",
+        "played",
+        "in",
+        "the",
+        "park",
+        "every",
+        "day",
+        "when",
+        "I",
+        "was",
+        "young"
+      ],
+      "distractors": [
+        "play",
+        "plays"
+      ],
+      "explanation": "when I was young은 과거의 한 시기를 나타내고, 그 시기의 반복 행동이므로 played를 씁니다."
+    },
+    {
+      "id": "b09-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 한 시간 전에 떠났다.  〔과거〕",
+      "correctWords": [
+        "He",
+        "left",
+        "an",
+        "hour",
+        "ago"
+      ],
+      "distractors": [
+        "leaves",
+        "leave"
+      ],
+      "explanation": "ago는 지금보다 이전의 끝난 시점을 나타냅니다. leave의 과거형은 불규칙형 left입니다."
+    },
+    {
+      "id": "b09-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 지난주에 만났다.  〔과거〕",
+      "correctWords": [
+        "They",
+        "met",
+        "last",
+        "week"
+      ],
+      "distractors": [
+        "meet",
+        "meets"
+      ],
+      "explanation": "last week는 끝난 과거의 시점입니다. meet의 과거형은 불규칙형 met입니다."
+    },
+    {
+      "id": "b09-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 매일 학교에 걸어간다.  〔현재 습관〕",
+      "correctWords": [
+        "He",
+        "walks",
+        "to",
+        "school",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "walked",
+        "walk"
+      ],
+      "explanation": "매일 반복되는 현재의 습관이므로 현재시제 walks를 씁니다. 주어 He가 3인칭 단수입니다."
+    },
+    {
+      "id": "b09-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 어렸을 때 매일 학교에 걸어갔다.  〔과거 습관〕",
+      "correctWords": [
+        "He",
+        "walked",
+        "to",
+        "school",
+        "every",
+        "day",
+        "when",
+        "he",
+        "was",
+        "young"
+      ],
+      "distractors": [
+        "walks",
+        "walk"
+      ],
+      "explanation": "어렸을 때라는 과거의 기간 안에서 반복된 일이므로 과거형 walked를 씁니다."
+    },
+    {
+      "id": "b09-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 책을 읽었다.  〔과거〕",
+      "correctWords": [
+        "I",
+        "read",
+        "a",
+        "book",
+        "yesterday"
+      ],
+      "distractors": [
+        "reads",
+        "reading"
+      ],
+      "explanation": "yesterday가 과거를 나타내므로 read의 과거형을 씁니다. 철자는 같지만 이 문장에서는 /red/로 읽습니다."
+    },
+    {
+      "id": "b09-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 그때 바빴다.  〔과거 상태〕",
+      "correctWords": [
+        "They",
+        "were",
+        "busy",
+        "then"
+      ],
+      "distractors": [
+        "are",
+        "was"
+      ],
+      "explanation": "과거의 상태를 말하고 주어가 They이므로 be동사의 과거형 were를 씁니다."
+    },
+    {
+      "id": "b09-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 문을 열었다.  〔과거〕",
+      "correctWords": [
+        "I",
+        "opened",
+        "the",
+        "door"
+      ],
+      "distractors": [
+        "open",
+        "opens"
+      ],
+      "explanation": "이미 끝난 한 사건을 말하므로 open의 과거형 opened를 씁니다."
+    },
+    {
+      "id": "b09-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 한 시간 전에 도착했다.  〔과거〕",
+      "correctWords": [
+        "They",
+        "arrived",
+        "an",
+        "hour",
+        "ago"
+      ],
+      "distractors": [
+        "arrive",
+        "arrives"
+      ],
+      "explanation": "an hour ago는 한 시간 전에 끝난 일을 나타냅니다. 따라서 arrive가 arrived가 됩니다."
+    },
+    {
+      "id": "b09-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "어제 비가 왔다.  〔과거〕",
+      "correctWords": [
+        "It",
+        "rained",
+        "yesterday"
+      ],
+      "distractors": [
+        "rains",
+        "rain"
+      ],
+      "explanation": "yesterday가 끝난 과거의 시점을 나타내므로 rain의 과거형 rained를 씁니다."
+    },
+    {
+      "id": "b09-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그날 밤은 추웠다.  〔과거 상태〕",
+      "correctWords": [
+        "It",
+        "was",
+        "cold",
+        "that",
+        "night"
+      ],
+      "distractors": [
+        "is",
+        "were"
+      ],
+      "explanation": "that night의 과거 날씨 상태를 말합니다. 날씨의 주어 It에는 was를 씁니다."
+    },
+    {
+      "id": "b09-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그때 답을 알고 있었다.  〔과거 상태〕",
+      "correctWords": [
+        "I",
+        "knew",
+        "the",
+        "answer",
+        "then"
+      ],
+      "distractors": [
+        "know",
+        "knows"
+      ],
+      "explanation": "then은 과거의 시점을 가리키고, know의 과거형은 불규칙형 knew입니다."
+    },
+    {
+      "id": "b09-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 점심 후에 걸었다.  〔과거〕",
+      "correctWords": [
+        "We",
+        "walked",
+        "after",
+        "lunch"
+      ],
+      "distractors": [
+        "walk",
+        "walks"
+      ],
+      "explanation": "점심 후에 이미 끝난 행동이므로 walk의 과거형 walked를 씁니다."
+    },
+    {
+      "id": "b09-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 작년에 부산을 방문했다.  〔과거〕",
+      "correctWords": [
+        "She",
+        "visited",
+        "Busan",
+        "last",
+        "year"
+      ],
+      "distractors": [
+        "visits",
+        "visit"
+      ],
+      "explanation": "last year는 끝난 과거의 시점이므로 visited를 씁니다."
+    },
+    {
+      "id": "b09-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 매일 학교에 걸어간다.  〔현재 습관〕",
+      "correctWords": [
+        "I",
+        "walk",
+        "to",
+        "school",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "walked",
+        "walks"
+      ],
+      "explanation": "매일 반복되는 현재의 습관을 말합니다. 주어 I에는 동사 원형 walk를 씁니다."
+    },
+    {
+      "id": "b09-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어렸을 때 매일 학교에 걸어갔다.  〔과거 습관〕",
+      "correctWords": [
+        "I",
+        "walked",
+        "to",
+        "school",
+        "every",
+        "day",
+        "when",
+        "I",
+        "was",
+        "young"
+      ],
+      "distractors": [
+        "walk",
+        "walks"
+      ],
+      "explanation": "when I was young이 과거의 기간을 정하므로 그 안의 반복 행동도 walked로 나타냅니다."
+    },
+    {
+      "id": "b09-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 학교에 걸어갔다.  〔과거〕",
+      "correctWords": [
+        "I",
+        "walked",
+        "to",
+        "school",
+        "yesterday"
+      ],
+      "distractors": [
+        "walk",
+        "walks"
+      ],
+      "explanation": "yesterday에 일어난 끝난 사건이므로 walked를 씁니다."
+    },
+    {
+      "id": "b09-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 여행 후 피곤했다.  〔과거 상태〕",
+      "correctWords": [
+        "She",
+        "was",
+        "tired",
+        "after",
+        "the",
+        "trip"
+      ],
+      "distractors": [
+        "is",
+        "were"
+      ],
+      "explanation": "여행 후의 과거 상태를 말하고 주어 She가 단수이므로 was를 씁니다."
+    },
+    {
+      "id": "b09-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 2019년에 이사했다.  〔과거〕",
+      "correctWords": [
+        "We",
+        "moved",
+        "in",
+        "2019"
+      ],
+      "distractors": [
+        "move",
+        "moves"
+      ],
+      "explanation": "in 2019는 이미 지나간 시점을 나타내므로 move의 과거형 moved를 씁니다."
+    },
+    {
+      "id": "b09-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 어제 영화를 봤다.  〔과거〕",
+      "correctWords": [
+        "He",
+        "saw",
+        "a",
+        "movie",
+        "yesterday"
+      ],
+      "distractors": [
+        "see",
+        "sees"
+      ],
+      "explanation": "yesterday가 과거를 나타내고 see의 과거형은 불규칙형 saw입니다."
+    },
+    {
+      "id": "b09-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 저녁을 먹었다.  〔과거〕",
+      "correctWords": [
+        "I",
+        "ate",
+        "dinner",
+        "yesterday"
+      ],
+      "distractors": [
+        "eat",
+        "eats"
+      ],
+      "explanation": "yesterday가 끝난 과거의 일을 가리키며 eat의 과거형은 ate입니다."
+    },
+    {
+      "id": "b09-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 지난주에 친구를 만났다.  〔과거〕",
+      "correctWords": [
+        "She",
+        "met",
+        "a",
+        "friend",
+        "last",
+        "week"
+      ],
+      "distractors": [
+        "meet",
+        "meets"
+      ],
+      "explanation": "last week는 끝난 과거의 시점이고 meet의 과거형은 met입니다."
+    },
+    {
+      "id": "b09-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 두 달 전에 떠났다.  〔과거〕",
+      "correctWords": [
+        "They",
+        "left",
+        "two",
+        "months",
+        "ago"
+      ],
+      "distractors": [
+        "leave",
+        "leaves"
+      ],
+      "explanation": "two months ago는 두 달 전에 끝난 일을 나타냅니다. leave의 과거형 left를 씁니다."
+    },
+    {
+      "id": "b09-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 피곤했다.  〔과거 상태〕",
+      "correctWords": [
+        "I",
+        "was",
+        "tired"
+      ],
+      "distractors": [
+        "am",
+        "were"
+      ],
+      "explanation": "과거의 상태를 말하는 I에는 be동사의 과거형 was가 옵니다."
+    },
+    {
+      "id": "b09-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 바빴다.  〔과거 상태〕",
+      "correctWords": [
+        "We",
+        "were",
+        "busy"
+      ],
+      "distractors": [
+        "are",
+        "was"
+      ],
+      "explanation": "과거의 상태를 말하는 We에는 be동사의 과거형 were가 옵니다."
+    },
+    {
+      "id": "b09-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 매일 아침 학교에 걸어간다.  〔현재 습관〕",
+      "correctWords": [
+        "She",
+        "walks",
+        "to",
+        "school",
+        "every",
+        "morning"
+      ],
+      "distractors": [
+        "walked",
+        "walk"
+      ],
+      "explanation": "지금도 반복되는 습관을 말하므로 현재시제를 씁니다. 주어 She가 3인칭 단수라 walks가 됩니다."
+    },
+    {
+      "id": "b09-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 어렸을 때 매일 아침 학교에 걸어갔다.  〔과거 습관〕",
+      "correctWords": [
+        "She",
+        "walked",
+        "to",
+        "school",
+        "every",
+        "morning",
+        "when",
+        "she",
+        "was",
+        "little"
+      ],
+      "distractors": [
+        "walks",
+        "walk"
+      ],
+      "explanation": "when she was little이 과거의 기간을 나타내므로 그때의 반복 습관을 walked로 씁니다."
+    }
+  ]
+}

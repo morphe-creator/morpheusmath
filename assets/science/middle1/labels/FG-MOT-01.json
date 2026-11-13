@@ -1,0 +1,129 @@
+{
+ "figureId": "FG-MOT-01",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "10 °C",
+   "x": 0.175,
+   "y": 0.0842,
+   "size": 0.0523,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "조금 퍼졌다",
+   "x": 0.175,
+   "y": 0.6833,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고르게 퍼질 때까지",
+   "x": 0.175,
+   "y": 0.7542,
+   "size": 0.0289,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20분",
+   "x": 0.175,
+   "y": 0.8583,
+   "size": 0.0747,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30 °C",
+   "x": 0.5,
+   "y": 0.0842,
+   "size": 0.0523,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "더 퍼졌다",
+   "x": 0.5,
+   "y": 0.6833,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고르게 퍼질 때까지",
+   "x": 0.5,
+   "y": 0.7542,
+   "size": 0.0289,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10분",
+   "x": 0.5,
+   "y": 0.8583,
+   "size": 0.0747,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 °C",
+   "x": 0.825,
+   "y": 0.0842,
+   "size": 0.0523,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고르게 퍼졌다",
+   "x": 0.825,
+   "y": 0.6833,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고르게 퍼질 때까지",
+   "x": 0.825,
+   "y": 0.7542,
+   "size": 0.0289,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2분",
+   "x": 0.825,
+   "y": 0.8583,
+   "size": 0.0747,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

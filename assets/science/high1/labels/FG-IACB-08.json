@@ -1,0 +1,270 @@
+{
+ "figureId": "FG-IACB-08",
+ "canvas": [
+  1600,
+  1130
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "이온",
+   "x": 0.0719,
+   "y": 0.0434,
+   "size": 0.02832,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺",
+   "x": 0.1981,
+   "y": 0.0434,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cl⁻",
+   "x": 0.3169,
+   "y": 0.0434,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Na⁺",
+   "x": 0.4356,
+   "y": 0.0434,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "OH⁻",
+   "x": 0.5544,
+   "y": 0.0434,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 mL마다 각 이온 2개",
+   "x": 0.8031,
+   "y": 0.0434,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응 전",
+   "x": 0.2875,
+   "y": 0.1106,
+   "size": 0.02832,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응 후 남은 이온",
+   "x": 0.5625,
+   "y": 0.1106,
+   "size": 0.02832,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(가)",
+   "x": 0.0719,
+   "y": 0.1956,
+   "size": 0.03186,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl 20 mL",
+   "x": 0.1094,
+   "y": 0.2779,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH 30 mL",
+   "x": 0.1094,
+   "y": 0.3637,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cl⁻ 4개, Na⁺ 6개, OH⁻ 2개",
+   "x": 0.7937,
+   "y": 0.2221,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "총 12개",
+   "x": 0.7094,
+   "y": 0.3124,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기성",
+   "x": 0.8781,
+   "y": 0.3124,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(나)",
+   "x": 0.0719,
+   "y": 0.4788,
+   "size": 0.03186,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl 30 mL",
+   "x": 0.1094,
+   "y": 0.5611,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH 30 mL",
+   "x": 0.1094,
+   "y": 0.6469,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cl⁻ 6개, Na⁺ 6개",
+   "x": 0.7937,
+   "y": 0.5053,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "총 12개",
+   "x": 0.7094,
+   "y": 0.5956,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중성",
+   "x": 0.8781,
+   "y": 0.5956,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(다)",
+   "x": 0.0719,
+   "y": 0.7619,
+   "size": 0.03186,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl 40 mL",
+   "x": 0.1094,
+   "y": 0.8442,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH 20 mL",
+   "x": 0.1094,
+   "y": 0.9301,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺ 4개, Cl⁻ 8개, Na⁺ 4개",
+   "x": 0.7937,
+   "y": 0.7885,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "총 16개",
+   "x": 0.7094,
+   "y": 0.8788,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산성",
+   "x": 0.8781,
+   "y": 0.8788,
+   "size": 0.02832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

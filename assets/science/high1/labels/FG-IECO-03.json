@@ -1,0 +1,180 @@
+{
+ "figureId": "FG-IECO-03",
+ "canvas": [
+  1600,
+  834
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "비생물 환경",
+   "x": 0.1437,
+   "y": 0.1019,
+   "size": 0.04077,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물",
+   "x": 0.1125,
+   "y": 0.4137,
+   "size": 0.04077,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작용",
+   "x": 0.225,
+   "y": 0.2962,
+   "size": 0.04077,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반작용",
+   "x": 0.3312,
+   "y": 0.2962,
+   "size": 0.04077,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상호 작용",
+   "x": 0.7656,
+   "y": 0.3825,
+   "size": 0.04077,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1069,
+   "y": 0.6532,
+   "size": 0.03837,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "영향의 방향",
+   "x": 0.3278,
+   "y": 0.6532,
+   "size": 0.03837,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.7209,
+   "y": 0.6532,
+   "size": 0.03837,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작용",
+   "x": 0.1069,
+   "y": 0.7439,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "비생물 환경 → 생물",
+   "x": 0.3278,
+   "y": 0.7439,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛이 약한 곳의 식물은 잎이 넓고 얇다",
+   "x": 0.7209,
+   "y": 0.7439,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반작용",
+   "x": 0.1069,
+   "y": 0.8345,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물 → 비생물 환경",
+   "x": 0.3278,
+   "y": 0.8345,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지렁이가 흙 속에 길을 내어 토양에 공기가 잘 통한다",
+   "x": 0.7209,
+   "y": 0.8345,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상호 작용",
+   "x": 0.1069,
+   "y": 0.9252,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물 ↔ 생물",
+   "x": 0.3278,
+   "y": 0.9252,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개구리가 메뚜기를 잡아먹는다",
+   "x": 0.7209,
+   "y": 0.9252,
+   "size": 0.03837,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

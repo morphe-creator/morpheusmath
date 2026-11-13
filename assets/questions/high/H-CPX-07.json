@@ -1,0 +1,8 @@
+{
+  "id": "H-CPX-07",
+  "grade": "high",
+  "sGradeSeconds": 10.0,
+  "gradeStepSeconds": 0.5,
+  "defaultCount": 20,
+  "problems": []
+}

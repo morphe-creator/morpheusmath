@@ -1,0 +1,1346 @@
+{
+  "description": "중등 over- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "over-",
+    "meaning_ko": "넘어서, 지나치게, 과도하게 / 위에",
+    "note_ko": "over-는 'too much / above / across'의 뜻으로, 정도가 지나치거나(overwork), 위로 넘어가거나(overcome) 넘치는(overflow) 의미를 만듭니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_over",
+      "grade": "middle",
+      "name_ko": "over- 접두어",
+      "name_en": "Prefix over-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "overcome",
+          "ko": "극복하다, 이겨내다",
+          "pos": "verb",
+          "example_en": "She overcame her fear of speaking in public.",
+          "example_ko": "그녀는 대중 앞에서 말하는 두려움을 극복했다.",
+          "priority": 3
+        },
+        {
+          "en": "overlook",
+          "ko": "간과하다, 놓치다",
+          "pos": "verb",
+          "example_en": "I overlooked a small mistake on the last page.",
+          "example_ko": "나는 마지막 페이지의 작은 실수를 간과했다.",
+          "priority": 3
+        },
+        {
+          "en": "overnight",
+          "ko": "하룻밤 사이에, 밤새",
+          "pos": "adverb",
+          "example_en": "The snow melted overnight after the warm wind.",
+          "example_ko": "따뜻한 바람 뒤 눈은 하룻밤 사이에 녹았다.",
+          "priority": 3
+        },
+        {
+          "en": "overseas",
+          "ko": "해외의, 해외로",
+          "pos": "adjective",
+          "example_en": "My uncle works for an overseas company in Singapore.",
+          "example_ko": "삼촌은 싱가포르의 해외 기업에서 일한다.",
+          "priority": 3
+        },
+        {
+          "en": "overweight",
+          "ko": "과체중의",
+          "pos": "adjective",
+          "example_en": "The airline said our suitcase was overweight.",
+          "example_ko": "항공사는 우리 여행 가방이 과중이라고 말했다.",
+          "priority": 3
+        },
+        {
+          "en": "overwork",
+          "ko": "과로하다, 지나치게 일하다",
+          "pos": "verb",
+          "example_en": "Do not overwork yourself before the exam week.",
+          "example_ko": "시험 주 전에 자신을 과로하지 마라.",
+          "priority": 3
+        },
+        {
+          "en": "overload",
+          "ko": "과부하를 주다, 너무 많이 싣다",
+          "pos": "verb",
+          "example_en": "Too many apps can overload your phone memory.",
+          "example_ko": "앱이 너무 많으면 휴대폰 메모리에 과부하가 걸릴 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "overreact",
+          "ko": "과잉 반응하다",
+          "pos": "verb",
+          "example_en": "Try not to overreact to a small mistake.",
+          "example_ko": "작은 실수에 과잉 반응하지 않도록 하세요.",
+          "priority": 2
+        },
+        {
+          "en": "overhear",
+          "ko": "우연히 듣다, 엿듣다",
+          "pos": "verb",
+          "example_en": "I overheard their plan while waiting in the hall.",
+          "example_ko": "나는 홀에서 기다리는 동안 그들의 계획을 우연히 들었다.",
+          "priority": 2
+        },
+        {
+          "en": "overflow",
+          "ko": "넘치다, 범람하다",
+          "pos": "verb",
+          "example_en": "Water began to overflow from the bathtub.",
+          "example_ko": "욕조에서 물이 넘치기 시작했다.",
+          "priority": 2
+        },
+        {
+          "en": "overestimate",
+          "ko": "과대평가하다",
+          "pos": "verb",
+          "example_en": "We overestimated how long the project would take.",
+          "example_ko": "우리는 그 프로젝트에 걸릴 시간을 과대평가했다.",
+          "priority": 2
+        },
+        {
+          "en": "overconfident",
+          "ko": "지나친 자신감의, 자만하는",
+          "pos": "adjective",
+          "example_en": "He was overconfident and did not study enough.",
+          "example_ko": "그는 지나친 자신감 때문에 충분히 공부하지 않았다.",
+          "priority": 2
+        },
+        {
+          "en": "overcrowded",
+          "ko": "과밀한, 너무 붐비는",
+          "pos": "adjective",
+          "example_en": "The subway was overcrowded during rush hour.",
+          "example_ko": "출퇴근 시간에 지하철은 매우 붐볐다.",
+          "priority": 3
+        },
+        {
+          "en": "oversleep",
+          "ko": "늦잠 자다",
+          "pos": "verb",
+          "example_en": "I overslept and missed the first school bus.",
+          "example_ko": "나는 늦잠을 자서 첫 학교 버스를 놓쳤다.",
+          "priority": 2
+        },
+        {
+          "en": "overuse",
+          "ko": "과용하다, 지나치게 사용하다",
+          "pos": "verb",
+          "example_en": "Do not overuse your eyes on bright screens at night.",
+          "example_ko": "밤에 밝은 화면으로 눈을 과용하지 마라.",
+          "priority": 3
+        },
+        {
+          "en": "overeat",
+          "ko": "과식하다",
+          "pos": "verb",
+          "example_en": "It is easy to overeat at a birthday party.",
+          "example_ko": "생일 파티에서 과식하기 쉽다.",
+          "priority": 2
+        },
+        {
+          "en": "overpay",
+          "ko": "과다 지불하다",
+          "pos": "verb",
+          "example_en": "Tourists sometimes overpay for souvenirs.",
+          "example_ko": "관광객들은 때때로 기념품에 과다 지불한다.",
+          "priority": 2
+        },
+        {
+          "en": "overtake",
+          "ko": "따라잡아 지나가다, 추월하다",
+          "pos": "verb",
+          "example_en": "The blue car overtook us on the highway.",
+          "example_ko": "파란 차가 고속도로에서 우리를 추월했다.",
+          "priority": 3
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "overcome",
+            "ko": "극복하다, 이겨내다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(넘어) + come(오다) = 넘어서 오다 = (어려움을) 극복하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "come",
+                "role": "root",
+                "meaning_ko": "오다"
+              }
+            ]
+          },
+          "mainExample": "She overcame her fear of speaking in public.",
+          "example_ko": "그녀는 대중 앞에서 말하는 두려움을 극복했다.",
+          "synonyms": [
+            {
+              "en": "defeat",
+              "ko": "이기다"
+            },
+            {
+              "en": "conquer",
+              "ko": "정복하다"
+            },
+            {
+              "en": "beat",
+              "ko": "이기다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "surrender",
+              "ko": "항복하다"
+            },
+            {
+              "en": "fail",
+              "ko": "실패하다"
+            },
+            {
+              "en": "yield",
+              "ko": "굴복하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She _____ her fear of speaking in public.",
+            "blank_form": "overcame",
+            "example_ko": "그녀는 대중 앞에서 말하는 두려움을 극복했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overcome",
+              "third_singular": "overcomes",
+              "past": "overcame"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overlook",
+            "ko": "간과하다, 놓치다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(위에서) + look(보다) = 위에서 내려다보다 → (세부를) 간과하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "위에, 넘어"
+              },
+              {
+                "form": "look",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "I overlooked a small mistake on the last page.",
+          "example_ko": "나는 마지막 페이지의 작은 실수를 간과했다.",
+          "synonyms": [
+            {
+              "en": "miss",
+              "ko": "놓치다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "neglect",
+              "ko": "소홀히 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "notice",
+              "ko": "알아채다"
+            },
+            {
+              "en": "observe",
+              "ko": "관찰하다"
+            },
+            {
+              "en": "check",
+              "ko": "확인하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ a small mistake on the last page.",
+            "blank_form": "overlooked",
+            "example_ko": "나는 마지막 페이지의 작은 실수를 간과했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overlook",
+              "third_singular": "overlooks",
+              "past": "overlooked"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overnight",
+            "ko": "하룻밤 사이에, 밤새",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(지나는) + night(밤) = 밤을 넘어 = 하룻밤 사이에",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "넘어, 동안"
+              },
+              {
+                "form": "night",
+                "role": "root",
+                "meaning_ko": "밤"
+              }
+            ]
+          },
+          "mainExample": "The snow melted overnight after the warm wind.",
+          "example_ko": "따뜻한 바람 뒤 눈은 하룻밤 사이에 녹았다.",
+          "synonyms": [
+            {
+              "en": "all night",
+              "ko": "밤새"
+            },
+            {
+              "en": "by morning",
+              "ko": "아침까지"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "gradually",
+              "ko": "점차"
+            },
+            {
+              "en": "long-term",
+              "ko": "장기간"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The snow melted _____ after the warm wind.",
+            "blank_form": "overnight",
+            "example_ko": "따뜻한 바람 뒤 눈은 하룻밤 사이에 녹았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overnight",
+              "past": "overnight"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overseas",
+            "ko": "해외의, 해외로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(건너) + seas(바다들) = 바다를 건너 = 해외의",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "건너, 넘어"
+              },
+              {
+                "form": "sea",
+                "role": "root",
+                "meaning_ko": "바다"
+              }
+            ]
+          },
+          "mainExample": "My uncle works for an overseas company in Singapore.",
+          "example_ko": "삼촌은 싱가포르의 해외 기업에서 일한다.",
+          "synonyms": [
+            {
+              "en": "abroad",
+              "ko": "해외에"
+            },
+            {
+              "en": "foreign",
+              "ko": "외국의"
+            },
+            {
+              "en": "international",
+              "ko": "국제의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "domestic",
+              "ko": "국내의"
+            },
+            {
+              "en": "local",
+              "ko": "지역의"
+            },
+            {
+              "en": "home",
+              "ko": "국내의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My uncle works for an _____ company in Singapore.",
+            "blank_form": "overseas",
+            "example_ko": "삼촌은 싱가포르의 해외 기업에서 일한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overseas",
+              "past": "overseas"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overweight",
+            "ko": "과체중의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + weight(무게) = 무게가 지나친 = 과체중의",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "weight",
+                "role": "root",
+                "meaning_ko": "무게"
+              }
+            ]
+          },
+          "mainExample": "The airline said our suitcase was overweight.",
+          "example_ko": "항공사는 우리 여행 가방이 과중이라고 말했다.",
+          "synonyms": [
+            {
+              "en": "too heavy",
+              "ko": "너무 무거운"
+            },
+            {
+              "en": "obese",
+              "ko": "비만의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "underweight",
+              "ko": "저체중의"
+            },
+            {
+              "en": "light",
+              "ko": "가벼운"
+            },
+            {
+              "en": "fit",
+              "ko": "건강한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The airline said our suitcase was _____.",
+            "blank_form": "overweight",
+            "example_ko": "항공사는 우리 여행 가방이 과중이라고 말했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overweight",
+              "past": "overweight"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overwork",
+            "ko": "과로하다, 지나치게 일하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + work(일하다) = 지나치게 일하다 = 과로하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "work",
+                "role": "root",
+                "meaning_ko": "일하다"
+              }
+            ]
+          },
+          "mainExample": "Do not overwork yourself before the exam week.",
+          "example_ko": "시험 주 전에 자신을 과로하지 마라.",
+          "synonyms": [
+            {
+              "en": "exhaust oneself",
+              "ko": "지치게 일하다"
+            },
+            {
+              "en": "strain",
+              "ko": "무리하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rest",
+              "ko": "쉬다"
+            },
+            {
+              "en": "relax",
+              "ko": "쉬다"
+            },
+            {
+              "en": "take it easy",
+              "ko": "느긋히 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ yourself before the exam week.",
+            "blank_form": "overwork",
+            "example_ko": "시험 주 전에 자신을 과로하지 마라.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overwork",
+              "third_singular": "overworks",
+              "past": "overworked"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overload",
+            "ko": "과부하를 주다, 너무 많이 싣다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + load(싣다) = 지나치게 싣다 = 과부하를 주다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "load",
+                "role": "root",
+                "meaning_ko": "싣다, 짐"
+              }
+            ]
+          },
+          "mainExample": "Too many apps can overload your phone memory.",
+          "example_ko": "앱이 너무 많으면 휴대폰 메모리에 과부하가 걸릴 수 있다.",
+          "synonyms": [
+            {
+              "en": "overburden",
+              "ko": "부담을 지나치게 주다"
+            },
+            {
+              "en": "fill too much",
+              "ko": "너무 채우다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unload",
+              "ko": "내리다"
+            },
+            {
+              "en": "lighten",
+              "ko": "가볍게 하다"
+            },
+            {
+              "en": "reduce",
+              "ko": "줄이다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Too many apps can _____ your phone memory.",
+            "blank_form": "overload",
+            "example_ko": "앱이 너무 많으면 휴대폰 메모리에 과부하가 걸릴 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overload",
+              "third_singular": "overloads",
+              "past": "overloaded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overreact",
+            "ko": "과잉 반응하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + react(반응하다) = 지나치게 반응하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "react",
+                "role": "root",
+                "meaning_ko": "반응하다"
+              }
+            ]
+          },
+          "mainExample": "Try not to overreact to a small mistake.",
+          "example_ko": "작은 실수에 과잉 반응하지 않도록 하세요.",
+          "synonyms": [
+            {
+              "en": "exaggerate",
+              "ko": "과장하다"
+            },
+            {
+              "en": "blow up",
+              "ko": "과민 반응하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stay calm",
+              "ko": "침착하다"
+            },
+            {
+              "en": "underreact",
+              "ko": "반응이 약하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Try not to _____ to a small mistake.",
+            "blank_form": "overreact",
+            "example_ko": "작은 실수에 과잉 반응하지 않도록 하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overreact",
+              "third_singular": "overreacts",
+              "past": "overreacted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overhear",
+            "ko": "우연히 듣다, 엿듣다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(넘어) + hear(듣다) = (의도치 않게) 넘어 들리다 = 우연히 듣다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "넘어, 가로질러"
+              },
+              {
+                "form": "hear",
+                "role": "root",
+                "meaning_ko": "듣다"
+              }
+            ]
+          },
+          "mainExample": "I overheard their plan while waiting in the hall.",
+          "example_ko": "나는 홀에서 기다리는 동안 그들의 계획을 우연히 들었다.",
+          "synonyms": [
+            {
+              "en": "eavesdrop",
+              "ko": "엿듣다"
+            },
+            {
+              "en": "catch",
+              "ko": "들리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "miss",
+              "ko": "놓치다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ their plan while waiting in the hall.",
+            "blank_form": "overheard",
+            "example_ko": "나는 홀에서 기다리는 동안 그들의 계획을 우연히 들었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overhear",
+              "third_singular": "overhears",
+              "past": "overheard"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overflow",
+            "ko": "넘치다, 범람하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(넘어) + flow(흐르다) = 넘쳐 흐르다 = 넘치다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "flow",
+                "role": "root",
+                "meaning_ko": "흐르다"
+              }
+            ]
+          },
+          "mainExample": "Water began to overflow from the bathtub.",
+          "example_ko": "욕조에서 물이 넘치기 시작했다.",
+          "synonyms": [
+            {
+              "en": "spill over",
+              "ko": "넘쳐 흐르다"
+            },
+            {
+              "en": "flood",
+              "ko": "범람하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "empty",
+              "ko": "비우다"
+            },
+            {
+              "en": "drain",
+              "ko": "빼내다"
+            },
+            {
+              "en": "contain",
+              "ko": "담다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Water began to _____ from the bathtub.",
+            "blank_form": "overflow",
+            "example_ko": "욕조에서 물이 넘치기 시작했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overflow",
+              "third_singular": "overflows",
+              "past": "overflowed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overestimate",
+            "ko": "과대평가하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + estimate(평가하다) = 지나치게 평가하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "estimate",
+                "role": "root",
+                "meaning_ko": "평가하다, 추정하다"
+              }
+            ]
+          },
+          "mainExample": "We overestimated how long the project would take.",
+          "example_ko": "우리는 그 프로젝트에 걸릴 시간을 과대평가했다.",
+          "synonyms": [
+            {
+              "en": "exaggerate",
+              "ko": "과장하다"
+            },
+            {
+              "en": "overrate",
+              "ko": "과대평가하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "underestimate",
+              "ko": "과소평가하다"
+            },
+            {
+              "en": "underrate",
+              "ko": "평가를 낮추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ how long the project would take.",
+            "blank_form": "overestimated",
+            "example_ko": "우리는 그 프로젝트에 걸릴 시간을 과대평가했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "overestimate",
+              "third_singular": "overestimates",
+              "past": "overestimated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overconfident",
+            "ko": "지나친 자신감의, 자만하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + confident(자신 있는) = 지나치게 자신 있는",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "confident",
+                "role": "root",
+                "meaning_ko": "자신 있는"
+              }
+            ]
+          },
+          "mainExample": "He was overconfident and did not study enough.",
+          "example_ko": "그는 지나친 자신감 때문에 충분히 공부하지 않았다.",
+          "synonyms": [
+            {
+              "en": "arrogant",
+              "ko": "거만한"
+            },
+            {
+              "en": "cocky",
+              "ko": "건방진"
+            },
+            {
+              "en": "too sure",
+              "ko": "지나치게 확신하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "humble",
+              "ko": "겸손한"
+            },
+            {
+              "en": "cautious",
+              "ko": "신중한"
+            },
+            {
+              "en": "insecure",
+              "ko": "자신 없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He was _____ and did not study enough.",
+            "blank_form": "overconfident",
+            "example_ko": "그는 지나친 자신감 때문에 충분히 공부하지 않았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overconfident",
+              "past": "overconfident"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overcrowded",
+            "ko": "과밀한, 너무 붐비는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + crowded(붐비는) = 지나치게 붐비는 = 과밀한",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "crowd",
+                "role": "root",
+                "meaning_ko": "군중"
+              },
+              {
+                "form": "ed",
+                "role": "suffix",
+                "meaning_ko": "~된"
+              }
+            ]
+          },
+          "mainExample": "The subway was overcrowded during rush hour.",
+          "example_ko": "출퇴근 시간에 지하철은 매우 붐볐다.",
+          "synonyms": [
+            {
+              "en": "packed",
+              "ko": "꽉 찬"
+            },
+            {
+              "en": "jammed",
+              "ko": "붐비는"
+            },
+            {
+              "en": "full",
+              "ko": "가득한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "empty",
+              "ko": "비어 있는"
+            },
+            {
+              "en": "spacious",
+              "ko": "넓은"
+            },
+            {
+              "en": "quiet",
+              "ko": "한적한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The subway was _____ during rush hour.",
+            "blank_form": "overcrowded",
+            "example_ko": "출퇴근 시간에 지하철은 매우 붐볐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overcrowded",
+              "past": "overcrowded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "oversleep",
+            "ko": "늦잠 자다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + sleep(자다) = 지나치게 자다 = 늦잠 자다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "sleep",
+                "role": "root",
+                "meaning_ko": "자다"
+              }
+            ]
+          },
+          "mainExample": "I overslept and missed the first school bus.",
+          "example_ko": "나는 늦잠을 자서 첫 학교 버스를 놓쳤다.",
+          "synonyms": [
+            {
+              "en": "sleep in",
+              "ko": "늦게까지 자다"
+            },
+            {
+              "en": "wake up late",
+              "ko": "늦게 일어나다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "wake early",
+              "ko": "일찍 일어나다"
+            },
+            {
+              "en": "get up on time",
+              "ko": "제시간에 일어나다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ and missed the first school bus.",
+            "blank_form": "overslept",
+            "example_ko": "나는 늦잠을 자서 첫 학교 버스를 놓쳤다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "oversleep",
+              "third_singular": "oversleeps",
+              "past": "overslept"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overuse",
+            "ko": "과용하다, 지나치게 사용하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + use(사용하다) = 지나치게 사용하다 = 과용하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "use",
+                "role": "root",
+                "meaning_ko": "사용하다"
+              }
+            ]
+          },
+          "mainExample": "Do not overuse your eyes on bright screens at night.",
+          "example_ko": "밤에 밝은 화면으로 눈을 과용하지 마라.",
+          "synonyms": [
+            {
+              "en": "abuse",
+              "ko": "남용하다"
+            },
+            {
+              "en": "overdo",
+              "ko": "지나치게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "use sparingly",
+              "ko": "아껴 쓰다"
+            },
+            {
+              "en": "conserve",
+              "ko": "절약하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ your eyes on bright screens at night.",
+            "blank_form": "overuse",
+            "example_ko": "밤에 밝은 화면으로 눈을 과용하지 마라.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overuse",
+              "third_singular": "overuses",
+              "past": "overused"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overeat",
+            "ko": "과식하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + eat(먹다) = 지나치게 먹다 = 과식하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "eat",
+                "role": "root",
+                "meaning_ko": "먹다"
+              }
+            ]
+          },
+          "mainExample": "It is easy to overeat at a birthday party.",
+          "example_ko": "생일 파티에서 과식하기 쉽다.",
+          "synonyms": [
+            {
+              "en": "eat too much",
+              "ko": "너무 많이 먹다"
+            },
+            {
+              "en": "binge",
+              "ko": "폭식하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "undereat",
+              "ko": "적게 먹다"
+            },
+            {
+              "en": "diet",
+              "ko": "식이 조절하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is easy to _____ at a birthday party.",
+            "blank_form": "overeat",
+            "example_ko": "생일 파티에서 과식하기 쉽다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overeat",
+              "third_singular": "overeats",
+              "past": "overate"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overpay",
+            "ko": "과다 지불하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "over(지나치게) + pay(지불하다) = 지나치게 지불하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "지나치게"
+              },
+              {
+                "form": "pay",
+                "role": "root",
+                "meaning_ko": "지불하다"
+              }
+            ]
+          },
+          "mainExample": "Tourists sometimes overpay for souvenirs.",
+          "example_ko": "관광객들은 때때로 기념품에 과다 지불한다.",
+          "synonyms": [
+            {
+              "en": "pay too much",
+              "ko": "너무 많이 내다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "underpay",
+              "ko": "적게 지불하다"
+            },
+            {
+              "en": "save",
+              "ko": "절약하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Tourists sometimes _____ for souvenirs.",
+            "blank_form": "overpay",
+            "example_ko": "관광객들은 때때로 기념품에 과다 지불한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "overpay",
+              "third_singular": "overpays",
+              "past": "overpaid"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "overtake",
+            "ko": "따라잡아 지나가다, 추월하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "over(넘어) + take(잡다, 가져가다) = 넘어서 잡다 = 추월하다",
+            "parts": [
+              {
+                "form": "over",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "take",
+                "role": "root",
+                "meaning_ko": "잡다, 가져가다"
+              }
+            ]
+          },
+          "mainExample": "The blue car overtook us on the highway.",
+          "example_ko": "파란 차가 고속도로에서 우리를 추월했다.",
+          "synonyms": [
+            {
+              "en": "pass",
+              "ko": "지나가다"
+            },
+            {
+              "en": "outrun",
+              "ko": "따라잡다"
+            },
+            {
+              "en": "catch up",
+              "ko": "따라잡다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fall behind",
+              "ko": "뒤처지다"
+            },
+            {
+              "en": "lag",
+              "ko": "지연되다"
+            },
+            {
+              "en": "follow",
+              "ko": "따르다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The blue car _____ us on the highway.",
+            "blank_form": "overtook",
+            "example_ko": "파란 차가 고속도로에서 우리를 추월했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "overtake",
+              "third_singular": "overtakes",
+              "past": "overtook"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

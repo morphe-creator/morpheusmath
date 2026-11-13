@@ -1,0 +1,259 @@
+{
+ "figureId": "FG-INQ-04",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "0",
+   "x": 0.1075,
+   "y": 0.8,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.1075,
+   "y": 0.6417,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.1075,
+   "y": 0.4833,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.1075,
+   "y": 0.325,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.1075,
+   "y": 0.1667,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.2625,
+   "y": 0.83,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.4062,
+   "y": 0.83,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.55,
+   "y": 0.83,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "녹는 시간 (초)",
+   "x": 0.1313,
+   "y": 0.0783,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 온도 (°C)",
+   "x": 0.3775,
+   "y": 0.8792,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60초",
+   "x": 0.2781,
+   "y": 0.2967,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40초",
+   "x": 0.4219,
+   "y": 0.455,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20초",
+   "x": 0.5656,
+   "y": 0.6133,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "측정한 범위",
+   "x": 0.4062,
+   "y": 0.7217,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 온도(°C)",
+   "x": 0.7359,
+   "y": 0.2167,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "녹는 시간(초)",
+   "x": 0.8828,
+   "y": 0.2167,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.7359,
+   "y": 0.2833,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.8828,
+   "y": 0.2833,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.7359,
+   "y": 0.35,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.8828,
+   "y": 0.35,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.7359,
+   "y": 0.4167,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.8828,
+   "y": 0.4167,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 높을수록\n녹는 시간이 짧아져요",
+   "x": 0.8094,
+   "y": 0.5792,
+   "size": 0.0308,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가로축: 조작 변인",
+   "x": 0.8094,
+   "y": 0.7,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세로축: 종속 변인",
+   "x": 0.8094,
+   "y": 0.7375,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "figureId": "FG-ME-07",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "유리판 (추 없음)",
+   "x": 0.2562,
+   "y": 0.0792,
+   "size": 0.0373,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "끄는 힘",
+   "x": 0.4094,
+   "y": 0.2167,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "움직이기 시작할 때 4 N",
+   "x": 0.2562,
+   "y": 0.4125,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사포 (추 없음)",
+   "x": 0.7438,
+   "y": 0.0792,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "끄는 힘",
+   "x": 0.8969,
+   "y": 0.2167,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "움직이기 시작할 때 8 N",
+   "x": 0.7438,
+   "y": 0.4125,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유리판 + 추 1개",
+   "x": 0.2562,
+   "y": 0.5625,
+   "size": 0.0373,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.1656,
+   "y": 0.6708,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "끄는 힘",
+   "x": 0.4094,
+   "y": 0.7,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "움직이기 시작할 때 8 N",
+   "x": 0.2562,
+   "y": 0.8958,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사포 + 추 1개",
+   "x": 0.7438,
+   "y": 0.5625,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.6531,
+   "y": 0.6708,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "끄는 힘",
+   "x": 0.8969,
+   "y": 0.7,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "움직이기 시작할 때 16 N",
+   "x": 0.7438,
+   "y": 0.8958,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "figureId": "FG-ST-06",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "고체",
+   "x": 0.1437,
+   "y": 0.285,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액체",
+   "x": 0.5,
+   "y": 0.285,
+   "size": 0.0392,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체",
+   "x": 0.8562,
+   "y": 0.285,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "융해",
+   "x": 0.3219,
+   "y": 0.3233,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "응고",
+   "x": 0.3219,
+   "y": 0.4683,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.3219,
+   "y": 0.285,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방열",
+   "x": 0.3219,
+   "y": 0.5042,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기화",
+   "x": 0.6781,
+   "y": 0.3233,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액화",
+   "x": 0.6781,
+   "y": 0.4683,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.6781,
+   "y": 0.285,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방열",
+   "x": 0.6781,
+   "y": 0.5042,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "승화 (흡열)",
+   "x": 0.5,
+   "y": 0.1458,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "승화 (방열)",
+   "x": 0.5,
+   "y": 0.6417,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열: 입자가 멀어진다",
+   "x": 0.2562,
+   "y": 0.7708,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "융해 · 기화 · 승화(고체 → 기체)",
+   "x": 0.2562,
+   "y": 0.8458,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "움직임이 더 자유로워진다",
+   "x": 0.2562,
+   "y": 0.9042,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방열: 입자가 가까워진다",
+   "x": 0.7438,
+   "y": 0.7708,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "응고 · 액화 · 승화(기체 → 고체)",
+   "x": 0.7438,
+   "y": 0.8458,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배열이 더 규칙적이 된다",
+   "x": 0.7438,
+   "y": 0.9042,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

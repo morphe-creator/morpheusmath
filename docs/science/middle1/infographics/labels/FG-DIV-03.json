@@ -1,0 +1,249 @@
+{
+ "figureId": "FG-DIV-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "유전적 다양성",
+   "x": 0.1781,
+   "y": 0.075,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 종 안의 변이",
+   "x": 0.1781,
+   "y": 0.4083,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종 다양성",
+   "x": 0.4938,
+   "y": 0.075,
+   "size": 0.0392,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종의 수와 고른 정도",
+   "x": 0.4938,
+   "y": 0.4083,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생태계 다양성",
+   "x": 0.8094,
+   "y": 0.075,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "숲 · 갯벌 · 사막 같은 환경",
+   "x": 0.8094,
+   "y": 0.4083,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지역별 종 구성 (세 지역 모두 합계 100마리)",
+   "x": 0.0312,
+   "y": 0.5167,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지역 A",
+   "x": 0.0375,
+   "y": 0.6125,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.2422,
+   "y": 0.6125,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.4141,
+   "y": 0.6125,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.5859,
+   "y": 0.6125,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.7578,
+   "y": 0.6125,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종 4가지",
+   "x": 0.8625,
+   "y": 0.6125,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지역 B",
+   "x": 0.0375,
+   "y": 0.725,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90",
+   "x": 0.4656,
+   "y": 0.725,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.8094,
+   "y": 0.725,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종 2가지",
+   "x": 0.8625,
+   "y": 0.725,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지역 C",
+   "x": 0.0375,
+   "y": 0.8375,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "85",
+   "x": 0.4484,
+   "y": 0.8375,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.7578,
+   "y": 0.8375,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.7922,
+   "y": 0.8375,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.8266,
+   "y": 0.8375,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종 4가지",
+   "x": 0.8625,
+   "y": 0.8375,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종의 수가 많고 고르게 분포할수록 종 다양성이 높아요 (A > C > B)",
+   "x": 0.5,
+   "y": 0.9517,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

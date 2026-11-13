@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-CELL-01",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "현미경 시야: 양파 표피 세포 (핵 염색)",
+   "x": 0.2562,
+   "y": 0.8083,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "접안렌즈",
+   "x": 0.775,
+   "y": 0.1,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(눈을 대는 렌즈)",
+   "x": 0.775,
+   "y": 0.14,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대물렌즈",
+   "x": 0.775,
+   "y": 0.2792,
+   "size": 0.0317,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(시료 쪽 렌즈)",
+   "x": 0.775,
+   "y": 0.3192,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배율 = 접안렌즈 × 대물렌즈",
+   "x": 0.7562,
+   "y": 0.3958,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10배",
+   "x": 0.5969,
+   "y": 0.5167,
+   "size": 0.0429,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "×",
+   "x": 0.6813,
+   "y": 0.5167,
+   "size": 0.056,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4배",
+   "x": 0.7656,
+   "y": 0.5167,
+   "size": 0.0429,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "=",
+   "x": 0.85,
+   "y": 0.5167,
+   "size": 0.056,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40배",
+   "x": 0.9313,
+   "y": 0.5167,
+   "size": 0.0429,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10배",
+   "x": 0.5969,
+   "y": 0.6542,
+   "size": 0.0429,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "×",
+   "x": 0.6813,
+   "y": 0.6542,
+   "size": 0.056,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10배",
+   "x": 0.7656,
+   "y": 0.6542,
+   "size": 0.0429,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "=",
+   "x": 0.85,
+   "y": 0.6542,
+   "size": 0.056,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100배",
+   "x": 0.9313,
+   "y": 0.6542,
+   "size": 0.0429,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10배",
+   "x": 0.5969,
+   "y": 0.7917,
+   "size": 0.0429,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "×",
+   "x": 0.6813,
+   "y": 0.7917,
+   "size": 0.056,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40배",
+   "x": 0.7656,
+   "y": 0.7917,
+   "size": 0.0429,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "=",
+   "x": 0.85,
+   "y": 0.7917,
+   "size": 0.056,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "400배",
+   "x": 0.9313,
+   "y": 0.7917,
+   "size": 0.0429,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

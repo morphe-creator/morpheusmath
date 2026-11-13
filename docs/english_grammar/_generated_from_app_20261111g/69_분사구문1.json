@@ -1,0 +1,1606 @@
+{
+  "id": "E-GR-D-52R-T",
+  "familyId": "E-GR-D-52R",
+  "titleKo": "69 분사구문1",
+  "subtitleKo": "부사절을 줄여 상황을 덧붙이다 · 주어와 시제를 왜 반복하지 않을까?",
+  "goalKo": "분사구문이 부사절의 시간·이유·동시 상황 정보를 더 간결하게 덧붙이는 구조임을 이해합니다. 분사의 의미상 주어가 보통 중심 문장의 주어와 같아 공통 주어를 반복하지 않을 수 있음을 이해합니다. V-ing·p.p.는 독립된 시제를 표시하지 않으며, 주어가 다르거나 시간 관계가 분명하지 않으면 함부로 줄이지 않습니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "분사구문이 부사절의 시간·이유·동시 상황 정보를 더 간결하게 덧붙이는 구조임을 이해합니다.",
+        "분사의 의미상 주어가 보통 중심 문장의 주어와 같기 때문에 공통 주어를 반복하지 않을 수 있음을 이해합니다.",
+        "분사구문의 V-ing·p.p.는 독립된 시제를 표시하지 않으며, 시간은 중심 문장의 시제와 문맥에서 읽습니다.",
+        "중심 문장의 주어가 V-ing의 동작·상태의 주체인지, p.p.의 동작을 받거나 결과 상태에 놓이는지를 기준으로 해석합니다.",
+        "한 줄 정리 : 일반적인 분사구문은 중심 문장과 주어를 공유할 수 있을 때 반복되는 주어를 줄이고, 분사 자체에는 독립된 시제를 두지 않은 채 시간 관계를 중심 문장과 문맥에서 읽는 구조입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "관계절을 지나 · 부사절을 분사로 짧게 쓰다",
+      "paragraphs": [
+        "직전 단원 68에서는 관계절로 명사를 설명하는 길을 정리했습니다. 이제부터는 이미 알고 있는 분사를 써서, 56에서 배운 부사절을 더 짧은 구조로 바꾸는 길을 읽습니다.",
+        "부사절 접속사는 접속사 + 주어 + 동사가 갖춰진 절을 중심 문장에 연결하여 시간·이유·조건·양보·목적·결과 같은 관계를 나타냅니다.",
+        "<<When I walked home, I met my teacher.>>  →  When I walked home은 완전한 시간 부사절이고, I met my teacher가 중심 문장입니다. 이번 단원에서는 이런 부사절을 분사구문으로 줄여 봅니다.",
+        "분사는 앞에서 이미 배운 준동사입니다. V-ing와 p.p. 자체가 문장의 시제를 담당하는 핵심 동사는 아닙니다. 관계절 쪽에서 명사를 설명하는 쓰임(<<The boy swimming in the pool waved at me.>>)도 있지만, 이번 단원의 초점은 부사절을 줄여 중심 문장에 시간·이유 같은 관계를 붙이는 분사구문입니다.",
+        "한 줄 정리 : 관계절을 정리한 다음, 이미 아는 분사로 부사절을 짧게 쓰는 길이 분사구문입니다."
+      ],
+      "tables": [
+        {
+          "caption": "이 단원에서 자주 쓰는 말",
+          "headers": [
+            "말",
+            "하는 일",
+            "예"
+          ],
+          "rows": [
+            [
+              "완전한 절",
+              "주어+핵심 동사로 관계 완성",
+              "I walked home."
+            ],
+            [
+              "부사절",
+              "중심 문장에 시간·이유 등을 더함",
+              "When I walked home, ..."
+            ],
+            [
+              "준동사",
+              "시제를 직접 담당하지 않음",
+              "to-V / V-ing / p.p."
+            ]
+          ],
+          "afterParagraphIndex": -1
+        }
+      ],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 출발점 · 부사절의 정보를 더 짧게 덧붙이기",
+      "paragraphs": [
+        "부사절이 중심 문장과 같은 주어를 반복하고 시간·이유·동시 상황처럼 부수적인 정보를 덧붙일 때, 관계가 충분히 분명하면 반복되는 정보를 줄여 같은 상황을 더 간결하게 표현할 수 있습니다.",
+        "분사구문을 “접속사를 지운 문장”이라고만 외우면 관계를 놓치기 쉽습니다. 먼저 완전한 부사절과 중심 문장을 비교하고, 어떤 정보가 반복되기 때문에 줄어들었는지를 봅니다.",
+        "<<Because she knew the answer, she raised her hand.>>  →  ① 중심 문장 she raised her hand  ② 주어 she = she  ③ 반복되는 접속사와 주어를 줄임  ④ know → Knowing.",
+        "<<Knowing the answer, she raised her hand.>>  →  이 순서는 무조건 적용하는 삭제 공식이 아닙니다. 두 절의 주어와 의미 관계가 자연스럽게 이어질 때 사용하는 압축입니다.",
+        "한 줄 정리 : 먼저 관계를 확인하고, 그다음 반복되는 정보를 줄입니다."
+      ],
+      "tables": [
+        {
+          "caption": "부사절이 덧붙이는 관계 → 분사구문",
+          "headers": [
+            "관계",
+            "완전한 부사절",
+            "분사구문"
+          ],
+          "rows": [
+            [
+              "시간",
+              "When I walked home, I met my teacher.",
+              "Walking home, I met my teacher."
+            ],
+            [
+              "이유",
+              "Because she felt tired, she went to bed early.",
+              "Feeling tired, she went to bed early."
+            ],
+            [
+              "동시 상황",
+              "While he listened to music, he cleaned his room.",
+              "Listening to music, he cleaned his room."
+            ]
+          ],
+          "afterParagraphIndex": 0
+        }
+      ],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 왜 주어를 줄일 수 있을까?",
+      "paragraphs": [
+        "<<When I walked home, I met my teacher.>>  →  I walked home의 주어 = I, I met my teacher의 주어 = I. 같은 사람을 두 번 적지 않아도 walking의 주체가 I라는 관계가 분명합니다.",
+        "<<Walking home, I met my teacher.>>  →  분사구문의 주어가 사라진 것이 아니라, 중심 문장의 주어 I가 walking의 의미상 주어까지 함께 맡습니다.",
+        "<<Knowing the answer, she raised her hand.>>  →  knowing하는 사람도 she이고, raised하는 사람도 she입니다.",
+        "이 원리는 병렬구조에서 공통 주어를 반복하지 않았던 것과도 닮아 있습니다. 의미 관계가 분명한 공통 정보를 한 번만 표현하는 것입니다.",
+        "한 줄 정리 : 일반적인 분사구문에서는 분사의 의미상 주어와 중심 문장의 주어가 같습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52r-a1",
+          "prompt": "walking하는 사람은 누구인가?",
+          "sentence": "Walking to school, Mina met her friend.",
+          "options": [
+            "Mina",
+            "her friend",
+            "school",
+            "문장에 나타나지 않아 알 수 없다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  Mina",
+          "explanation": "분사의 의미상 주어는 중심 문장의 주어 Mina입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-a2",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "Knowing the answer, Joon raised his hand.",
+          "options": [
+            "the answer가 raised의 주어이다",
+            "Joon이 know와 raise 두 관계의 주체이다",
+            "Knowing은 현재시제를 직접 표시한다",
+            "Knowing은 Joon을 꾸미는 현재분사이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Joon이 know와 raise 두 관계의 주체이다",
+          "explanation": "Joon이 know와 raise 두 관계의 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-a3",
+          "prompt": "분사구문으로 줄이기 쉬운 가장 중요한 이유는?",
+          "sentence": "Because I was hungry, I made a sandwich.",
+          "options": [
+            "because가 항상 생략되기 때문이다",
+            "과거시제 문장이기 때문이다",
+            "두 절의 주어가 모두 I이기 때문이다",
+            "sandwich가 목적어이기 때문이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  두 절의 주어가 모두 I이기 때문이다",
+          "explanation": "두 절의 주어가 모두 I이기 때문에 공통 주어를 반복하지 않을 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 주어가 다르면 왜 함부로 줄일 수 없을까?",
+      "paragraphs": [
+        "분사구문에서는 보이지 않는 주어를 보통 중심 문장의 주어로 연결합니다. 원래 두 절의 주어가 다른데 부사절의 주어를 없애 버리면, 분사의 동작·상태를 담당하는 대상이 엉뚱하게 연결될 수 있습니다.",
+        "<<While Tom was cooking dinner, Jane was studying in her room.>>  →  cooking의 주체 = Tom, studying의 주체 = Jane.",
+        "<<Cooking dinner, Jane was studying in her room.>>  →  cooking의 주체가 Jane으로 연결되어 “Tom이 요리했다”는 뜻이 사라집니다.",
+        "<<Because the road was icy, I drove slowly.>>  →  icy한 대상 = the road / drove한 사람 = I.",
+        "<<Being icy, I drove slowly.>>  →  being icy가 I에 연결되어 원래 의미와 달라집니다.",
+        "이럴 때는 완전한 부사절을 그대로 두는 것이 가장 분명합니다. 주어가 다른 분사구문을 만드는 별도의 구조는 뒤 단원에서 다룹니다.",
+        "한 줄 정리 : 주어를 줄인 뒤에도 “누가 이 분사의 동작·상태를 담당하는가?”가 원래 의미와 같아야 합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 분사형 자체는 시제를 나타내지 않는다",
+      "paragraphs": [
+        "독립된 절의 핵심 동사는 현재·과거 같은 시제를 직접 표시합니다. 그러나 분사구문의 V-ing나 p.p.는 중심 문장의 핵심 동사가 아니라 상황을 덧붙이는 준동사입니다.",
+        "따라서 V-ing 자체를 현재시제, p.p. 자체를 과거시제로 읽지 않습니다. ‘현재분사’의 ‘현재’와 ‘과거분사’의 ‘과거’라는 이름도 이 자리에서 문장의 시제를 뜻하지 않습니다.",
+        "<<Walking home, I met my teacher.>>  →  Walking은 현재시제가 아닙니다. 중심 동사 met이 과거 시점을 잡고, walking home은 그때의 상황으로 읽습니다.",
+        "<<Feeling tired, she went to bed early.>>  →  Feeling은 현재시제가 아닙니다. went가 과거 시점을 잡고, Feeling tired는 그 시점의 상태입니다. tired는 형용사이므로 이 구조를 수동태로 해석하지 않습니다.",
+        "한 줄 정리 : 분사구문의 시간은 V-ing 모양만 보고 정하지 않고 중심 문장의 시제와 사건의 관계를 함께 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52r-a4",
+          "prompt": "Walking에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "Walking home yesterday, I met my teacher.",
+          "options": [
+            "Walking 자체가 지금을 가리키는 현재시제를 나타낸다",
+            "Walking 자체가 앞으로를 가리키는 미래시제를 나타낸다",
+            "문장 앞의 Walking이 주어 I를 꾸미는 형용사이다",
+            "met이 잡아 주는 과거 시점의 상황을 나타낸다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  met이 잡아 주는 과거 시점의 상황을 나타낸다",
+          "explanation": "Walking은 현재시제가 아니라 met이 잡아 주는 과거 시점의 상황입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-a5",
+          "prompt": "feeling의 주체와 시간 관계로 알맞은 것은?",
+          "sentence": "Feeling tired, she went to bed early.",
+          "options": [
+            "주체는 she이고, went가 보여 주는 과거 상황과 연결된다",
+            "주체는 bed이고, feeling은 지금을 가리키는 현재시제이다",
+            "주체는 tired이고, feeling은 앞날을 가리키는 미래시제이다",
+            "feeling의 주체를 알 수 없고, 시간 관계도 문장에 없다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  주체는 she이고, went가 보여 주는 과거 상황과 연결된다",
+          "explanation": "주체는 she이고, went가 보여 주는 과거 상황과 연결됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-a6",
+          "prompt": "분사구문이 독립된 시제를 표시하지 않는 이유는?",
+          "sentence": "시제",
+          "options": [
+            "영어에는 분사 시제가 없기 때문이다",
+            "중심 동사가 아니라 덧붙는 준동사이기 때문이다",
+            "과거형을 사용할 수 없기 때문이다",
+            "접속사가 항상 있기 때문이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  중심 동사가 아니라 덧붙는 준동사이기 때문이다",
+          "explanation": "분사는 중심 동사가 아니라 상황을 덧붙이는 준동사이기 때문입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 해석의 핵심 · 주체인가, 받는가?",
+      "paragraphs": [
+        "먼저 중심 문장의 주어를 찾습니다. 그다음 그 주어가 V-ing가 나타내는 동작·상태의 주체인지, p.p.가 나타내는 동작을 받거나 그 결과 상태에 놓이는지를 확인합니다.",
+        "<<Seeing the dog, Mina stopped.>>  →  Mina → see the dog. 중심 주어가 see의 행동을 합니다.",
+        "<<Surprised by the news, Mina said nothing.>>  →  Mina ← surprised. 중심 주어가 놀라게 되는 쪽입니다. p.p. 분사구문의 자세한 능동·수동 관계는 다음 단원에서 확장합니다.",
+        "V-ing를 무조건 “~하면서”, p.p.를 무조건 “~되어서”로 번역하지 않습니다. 먼저 관계를 잡고, 그다음 시간·이유·동시 상황에 맞게 자연스럽게 해석합니다.",
+        "문맥에 따라서는 조건이나 양보로 읽히는 경우도 있습니다. 새로운 공식을 하나 더 외우기보다, 중심 문장과의 관계를 문맥에서 판단하는 갈래로 이해하면 됩니다.",
+        "<<Turning left, you will see the station.>>  →  왼쪽으로 돌면 역이 보일 것입니다. 조건을 제시하는 느낌입니다.",
+        "<<Worn by anyone, the coat looks nice.>>  →  누가 입어도 그 코트가 좋아 보입니다. 양보에 가깝게 읽힙니다.",
+        "한 줄 정리 : 해석은 “중심 문장의 주어가 V-ing의 동작·상태의 주체인가, p.p.의 동작을 받거나 결과 상태에 있는가?”에서 시작한 뒤, 시간·이유·조건·양보를 문맥에서 읽습니다."
+      ],
+      "tables": [
+        {
+          "caption": "형태보다 관계 질문",
+          "headers": [
+            "형태",
+            "관계 질문",
+            "대표 해석",
+            "예문"
+          ],
+          "rows": [
+            [
+              "V-ing",
+              "중심 주어가 V하는가?",
+              "~하면서 / ~해서 / ~할 때",
+              "Seeing the dog, Mina stopped."
+            ],
+            [
+              "p.p.",
+              "중심 주어가 V되는가, V된 상태인가?",
+              "~되어 / ~된 채 / ~을 받고",
+              "Surprised by the news, Mina said nothing."
+            ]
+          ],
+          "afterParagraphIndex": 0
+        }
+      ],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6–7. 접속사를 남기는 이유 · 선후 관계",
+      "paragraphs": [
+        "분사구문에서는 부사절 접속사가 없어도 문맥으로 시간·이유·동시 상황 관계가 충분히 드러나는 경우가 많습니다. 관계를 더 분명하게 보여 주고 싶을 때는 일부 접속사를 남길 수 있습니다.",
+        "<<While walking home, I listened to music.>>  →  while을 남겨 두 행동이 동시에 진행되는 시간 관계를 분명히 합니다.",
+        "<<When leaving the room, you should turn off the lights.>>  →  when을 남겨 “언제”를 더 분명하게 표시합니다.",
+        "<<Knowing the answer, I raised my hand.>>  →  because가 없어도 문맥에서 이유 관계가 자연스럽게 읽힙니다.",
+        "모든 접속사가 어떤 분사 앞에나 자유롭게 남는 것은 아닙니다. 이번 단원에서는 when / while처럼 시간 관계를 분명히 하는 대표적인 경우를 중심으로 익힙니다.",
+        "앞 사건이 먼저 끝났다는 사실을 분명히 보여 주어야 할 때는 단순 V-ing만으로는 관계가 충분히 드러나지 않을 수 있습니다.",
+        "<<After finishing her homework, she went outside.>>  →  after를 남기면 선후 관계가 분명합니다. Finishing her homework, she went outside.는 문맥상 앞선 행동으로 이해될 수 있지만 after가 있을 때보다 덜 명시적입니다.",
+        "Having finished her homework, she went outside.처럼 앞선 완료를 분사 형태로 더 분명히 나타내는 방법은 다음 단원에서 다룹니다.",
+        "참고 : Walking home, I met my teacher.처럼 앞에서 상황을 덧붙일 때는 보통 쉼표 뒤에 중심 문장을 이어 줍니다. I walked home, listening to music.처럼 뒤에도 올 수 있습니다.",
+        "한 줄 정리 : 접속사는 무조건 지우는 표지가 아니며, 선후 관계가 중요하면 접속사를 남기거나 완전한 부사절을 유지할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 같은 -ing, 다른 역할",
+      "paragraphs": [
+        "<<Swimming is good exercise.>>  →  Swimming 전체가 문장의 주어이므로 동명사입니다.",
+        "<<The boy swimming in the pool waved at me.>>  →  swimming in the pool이 the boy를 설명하므로 현재분사구입니다.",
+        "<<Swimming across the river, the boy looked tired.>>  →  중심 문장에 상황을 덧붙이므로 분사구문입니다. 동작 주체는 the boy입니다.",
+        "<<Walking to school, I saw a boy running across the street.>>  →  Walking to school = 중심 주어 I에 연결되는 분사구문. running across the street = 지각동사 saw의 목적어 a boy의 행동을 설명하는 목적격보어.",
+        "한 줄 정리 : -ing의 이름을 먼저 붙이지 말고, 명사 자리인지 · 명사를 설명하는지 · 중심 문장에 상황을 덧붙이는지 · 목적어의 행동을 설명하는지 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52r-a7",
+          "prompt": "Swimming의 역할은?",
+          "sentence": "Swimming is good exercise.",
+          "options": [
+            "현재분사로 exercise를 꾸민다",
+            "분사구문이다",
+            "동명사로 문장의 주어이다",
+            "지각동사의 목적격보어이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  동명사로 문장의 주어이다",
+          "explanation": "Swimming 전체가 문장의 주어이므로 동명사입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-a8",
+          "prompt": "Swimming across the river의 역할은?",
+          "sentence": "Swimming across the river, the boy looked tired.",
+          "options": [
+            "동명사로 문장의 주어이다",
+            "boy를 앞에서 꾸미는 현재분사이다",
+            "핵심 동사이다",
+            "분사구문으로 중심 문장에 상황을 덧붙인다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  분사구문으로 중심 문장에 상황을 덧붙인다",
+          "explanation": "중심 문장에 상황을 덧붙이는 분사구문입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-a9",
+          "prompt": "두 -ing의 설명으로 알맞은 것은?",
+          "sentence": "Walking to school, I saw a boy running across the street.",
+          "options": [
+            "Walking은 분사구문이고 running은 a boy의 행동을 설명하는 목적격보어이다",
+            "Walking to school과 길을 건너는 running은 둘 다 주어 자리의 동명사이다",
+            "Walking과 running은 둘 다 바로 이 중심 문장에 상황을 덧붙이는 분사구문이다",
+            "Walking은 a boy를 꾸미는 현재분사이고 running은 문장의 주어로 쓰인 동명사이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  Walking은 분사구문이고 running은 a boy의 행동을 설명하는 목적격보어이다",
+          "explanation": "Walking은 분사구문이고 running은 목적격보어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "9. 최종 판단 순서",
+      "paragraphs": [
+        "중심 문장의 주어와 핵심 동사를 찾고, 분사가 더하는 시간·이유·동시 상황 정보를 봅니다.",
+        "“누가 이 분사의 동작·상태를 담당하는가?”를 묻고, 의미상 주어가 중심 문장의 주어와 같은지 확인합니다.",
+        "V-ing이면 중심 주어가 그 동작·상태의 주체인지, p.p.이면 그 동작을 받거나 결과 상태에 놓이는지 확인합니다.",
+        "주어가 다르거나 선후 관계를 반드시 분명히 해야 한다면 무리하게 일반적인 분사구문으로 줄이지 않습니다.",
+        "한 줄 정리 : 중심 문장 → 분사가 더하는 정보 → 분사의 주체 → 능동·수동·상태 관계 → 시간 관계 순서로 읽습니다."
+      ],
+      "tables": [],
+      "steps": [
+        {
+          "steps": [
+            "중심 주어",
+            "분사가 더하는 정보",
+            "의미상 주어",
+            "V-ing / p.p.",
+            "시간 관계"
+          ],
+          "afterParagraphIndex": 0
+        }
+      ],
+      "miniChecks": [
+        {
+          "id": "d52r-b1",
+          "prompt": "walking의 의미상 주어는?",
+          "sentence": "Walking home, I met my teacher.",
+          "options": [
+            "my teacher",
+            "I",
+            "home",
+            "알 수 없다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  I",
+          "explanation": "분사의 의미상 주어는 중심 문장의 주어 I입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b2",
+          "prompt": "주어를 줄일 수 있는 대표적인 이유는?",
+          "sentence": "분사구문",
+          "options": [
+            "주어가 중요하지 않기 때문이다",
+            "모든 영어 문장에서 주어를 생략할 수 있기 때문이다",
+            "분사의 동작·상태의 주체와 중심 문장의 주어가 같기 때문이다",
+            "접속사가 있기 때문이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  분사의 동작·상태의 주체와 중심 문장의 주어가 같기 때문이다",
+          "explanation": "분사의 동작·상태의 주체와 중심 문장의 주어가 같기 때문입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b3",
+          "prompt": "Cooking dinner, Jane was studying.으로 바꾸면 생기는 문제는?",
+          "sentence": "While Tom was cooking dinner, Jane was studying.",
+          "options": [
+            "시제가 미래로 바뀐다",
+            "Jane이 목적어가 된다",
+            "dinner가 문장 주어가 된다",
+            "cooking의 주체가 Jane으로 바뀐다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  cooking의 주체가 Jane으로 바뀐다",
+          "explanation": "주어가 다른데 줄이면 cooking의 주체가 Jane으로 잘못 연결됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b4",
+          "prompt": "Feeling에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "Feeling tired, she went to bed early.",
+          "options": [
+            "과거와 연결되고 she가 주체이다",
+            "현재시제의 핵심 동사이다",
+            "bed를 꾸미는 현재분사이다",
+            "she와는 관계가 없다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  과거와 연결되고 she가 주체이다",
+          "explanation": "went가 잡아 주는 과거 상황과 연결되며 she가 feeling의 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b5",
+          "prompt": "Mina와 surprised의 관계는?",
+          "sentence": "Surprised by the news, Mina said nothing.",
+          "options": [
+            "Mina가 news를 놀라게 한다",
+            "Mina가 놀라게 되는 쪽이다",
+            "Mina가 surprise의 목적어와 무관하다",
+            "surprised가 현재시제이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Mina가 놀라게 되는 쪽이다",
+          "explanation": "Mina는 놀라게 되는 쪽입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b6",
+          "prompt": "분사구문의 해석 방법으로 가장 알맞은 것은?",
+          "sentence": "해석",
+          "options": [
+            "V-ing는 시간이나 이유와 상관없이 언제나 “~하면서”로만 해석한다",
+            "p.p.는 이름만 보고 언제나 문장의 과거시제로 해석한다",
+            "주어와 분사의 관계를 본 뒤 시간·이유·상황으로 해석한다",
+            "빠진 접속사를 문맥과 상관없이 하나씩 무조건 다시 복원한다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  주어와 분사의 관계를 본 뒤 시간·이유·상황으로 해석한다",
+          "explanation": "관계를 먼저 확인한 뒤 문맥에 맞게 해석합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b7",
+          "prompt": "while을 남긴 이유는?",
+          "sentence": "While walking home, I listened to music.",
+          "options": [
+            "walking home을 문장의 주어인 동명사로 만들기 위해서이다",
+            "while을 남긴 것은 중심 문장의 주어 I를 생략하기 위해서이다",
+            "while로 listened의 과거시제를 만들어 주기 위해서이다",
+            "두 행동의 동시 시간 관계를 더 분명하게 보여 주기 위해서이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  두 행동의 동시 시간 관계를 더 분명하게 보여 주기 위해서이다",
+          "explanation": "동시 시간 관계를 더 분명하게 보여 주기 위해서입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b8",
+          "prompt": "선후 관계가 중요할 때의 판단으로 가장 알맞은 것은?",
+          "sentence": "After she finished her homework, she went outside.",
+          "options": [
+            "단순 V-ing로 무조건 바꾸지 않고 완전한 부사절을 유지하거나 시간 관계를 따로 표시한다",
+            "그 문장을 항상 Finishing으로만 바꾸면 숙제를 마친 선후가 원래 부사절과 완전히 같다",
+            "after만 지우고 she finished 절은 그대로 두면 선후가 분명한 분사구문이 된다",
+            "주절에 남은 went outside의 과거시제를 꼭 없애야 숙제와의 선후 관계가 분명해진다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  단순 V-ing로 무조건 바꾸지 않고 완전한 부사절을 유지하거나 시간 관계를 따로 표시한다",
+          "explanation": "선후가 중요하면 완전한 부사절을 유지하거나 시간 관계를 따로 표시합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b9",
+          "prompt": "running의 역할은?",
+          "sentence": "Walking to school, I saw a boy running across the street.",
+          "options": [
+            "중심 주어 I에 붙는 문두 분사구문이다",
+            "a boy의 행동을 설명하는 목적격보어",
+            "a boy가 아닌 문장 전체의 동명사 주어",
+            "중심 주어 I를 문장 앞에서 꾸미는 현재분사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  a boy의 행동을 설명하는 목적격보어",
+          "explanation": "running은 a boy의 행동을 설명하는 목적격보어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-b10",
+          "prompt": "분사구문에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "분사구문",
+          "options": [
+            "접속사와 주어를 무조건 지우는 공식이다",
+            "V-ing가 나오면 모두 분사구문이다",
+            "주어가 같아 줄일 수 있고, 시간은 문맥에서 읽는다",
+            "항상 두 사건이 동시에 일어난다는 뜻이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  주어가 같아 줄일 수 있고, 시간은 문맥에서 읽는다",
+          "explanation": "공통 주어를 줄일 수 있고, 시간 관계는 중심 문장과 문맥에서 읽습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "문법 종합",
+      "paragraphs": [
+        "주어가 같은지, 분사의 주체가 누구인지, -ing의 자리가 어디인지를 문장 전체에서 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52r-g1",
+          "prompt": "일반적인 분사구문으로 그대로 줄이는 것에 대한 설명은?",
+          "sentence": "When I entered the room, everyone looked at me.",
+          "options": [
+            "Entering the room, everyone looked at me.로 바꾸면 의미가 같다",
+            "Entered the room, everyone looked at me.로 바꾸면 된다",
+            "접속사 when만 지우면 된다",
+            "두 절의 주어가 I와 everyone으로 다르므로 그대로 줄이기 어렵다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  두 절의 주어가 I와 everyone으로 다르므로 그대로 줄이기 어렵다",
+          "explanation": "주어가 I / everyone으로 달라 그대로 줄이면 entering의 주체가 everyone으로 잘못 연결됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g2",
+          "prompt": "가장 가까운 분사구문은?",
+          "sentence": "Because she knew the answer, she raised her hand.",
+          "options": [
+            "Knowing the answer, she raised her hand.",
+            "Known the answer, she raised her hand.",
+            "Knowing the answer, the hand was raised by her.",
+            "She knowing the answer, raised her hand."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  Knowing the answer, she raised her hand.",
+          "explanation": "she가 know와 raise의 공통 주어이므로 Knowing the answer로 줄일 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g3",
+          "prompt": "일반적인 분사구문으로 줄일 때 주어 관계가 자연스러운 문장은?",
+          "sentence": "주어 일치",
+          "options": [
+            "Because the weather was cold, I wore a coat.",
+            "Because I was tired, I went home early.",
+            "While Tom was cooking, Jane studied.",
+            "Because the road was wet, I drove slowly."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Because I was tired, I went home early.",
+          "explanation": "I가 두 절의 공통 주어이므로 일반적인 분사구문으로 연결할 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g4",
+          "prompt": "running의 주체는?",
+          "sentence": "Running to catch the bus, Jisoo dropped her phone.",
+          "options": [
+            "the bus",
+            "her phone",
+            "Jisoo",
+            "알 수 없다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  Jisoo",
+          "explanation": "running의 의미상 주어는 중심 문장의 주어 Jisoo입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g5",
+          "prompt": "Feeling의 시간 관계를 가장 잘 설명한 것은?",
+          "sentence": "Feeling nervous, he spoke slowly.",
+          "options": [
+            "Feeling 형태 자체가 가리키는 현재시제이다",
+            "Feeling 형태 자체가 가리키는 미래시제이다",
+            "Feeling은 시제와 주변 문맥 모두와 관계없다",
+            "spoke가 나타내는 과거 상황에서의 상태이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  spoke가 나타내는 과거 상황에서의 상태이다",
+          "explanation": "Feeling은 현재시제가 아니라 spoke가 나타내는 과거 상황의 상태입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g6",
+          "prompt": "the students와 surprised의 관계는?",
+          "sentence": "Surprised by the result, the students became quiet.",
+          "options": [
+            "the students가 놀라게 된 쪽이다",
+            "the students가 result를 놀라게 했다",
+            "surprised가 중심 동사이다",
+            "the students가 surprised의 목적어가 아니다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  the students가 놀라게 된 쪽이다",
+          "explanation": "students는 놀라게 된 쪽입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g7",
+          "prompt": "while의 역할은?",
+          "sentence": "While walking through the park, I talked with my friend.",
+          "options": [
+            "walking을 명사로 만든다",
+            "동시 시간 관계를 분명하게 보여 준다",
+            "my friend를 꾸민다",
+            "과거시제를 만든다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  동시 시간 관계를 분명하게 보여 준다",
+          "explanation": "while은 두 행동의 동시 시간 관계를 분명히 합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g8",
+          "prompt": "단순 분사구문으로 바꾸기 가장 어려운 문장은?",
+          "sentence": "주어가 다른 경우",
+          "options": [
+            "Because Mina was very tired, Mina rested quietly.",
+            "When I saw him near the school gate, I smiled warmly.",
+            "While Mina was reading, her brother was cooking.",
+            "While I walked home slowly, I listened to quiet music."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  While Mina was reading, her brother was cooking.",
+          "explanation": "Mina / her brother로 주어가 달라 단순 분사구문으로 줄이면 의미가 달라질 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "문법 종합 · 같은 -ing의 역할",
+      "paragraphs": [
+        "동명사 주어, 현재분사 수식, 분사구문, 목적격보어를 문장 전체에서 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52r-g9",
+          "prompt": "Reading의 역할은?",
+          "sentence": "Reading books is useful.",
+          "options": [
+            "분사구문",
+            "현재분사 수식",
+            "목적격보어",
+            "동명사 주어"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  동명사 주어",
+          "explanation": "Reading books 전체가 주어 자리이므로 동명사입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g10",
+          "prompt": "reading의 역할은?",
+          "sentence": "The girl reading by the window is my sister.",
+          "options": [
+            "girl을 설명하는 현재분사",
+            "동명사 주어",
+            "분사구문",
+            "지각동사 목적격보어"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  girl을 설명하는 현재분사",
+          "explanation": "reading by the window는 the girl을 설명하는 현재분사구입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g11",
+          "prompt": "Reading by the window의 역할은?",
+          "sentence": "Reading by the window, my sister drank coffee.",
+          "options": [
+            "동명사 주어",
+            "분사구문",
+            "sister를 앞에서 꾸미는 현재분사",
+            "핵심 동사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  분사구문",
+          "explanation": "중심 문장에 상황을 덧붙이는 분사구문입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g12",
+          "prompt": "reading의 역할은?",
+          "sentence": "I saw my sister reading by the window.",
+          "options": [
+            "문두의 분사구문",
+            "동명사 목적어",
+            "sister의 목적격보어",
+            "문장의 핵심 동사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  sister의 목적격보어",
+          "explanation": "reading은 목적어 my sister의 행동을 설명하는 목적격보어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g13",
+          "prompt": "앞선 완료를 분명히 유지하려는 판단으로 가장 알맞은 것은?",
+          "sentence": "After he finished the report, he sent it to his manager.",
+          "options": [
+            "Finishing으로 바꾸면 언제나 정확히 같다",
+            "after만 지우고 he finished를 그대로 둔다",
+            "sent를 생략한다",
+            "완전한 after절을 유지하거나 완료형 분사구문을 사용한다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  완전한 after절을 유지하거나 완료형 분사구문을 사용한다",
+          "explanation": "앞선 완료를 분명히 하려면 after절을 유지하거나 완료형 분사구문을 사용합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g14",
+          "prompt": "이 설명이 맞으면 알맞은 선택은?",
+          "sentence": "분사구문의 V-ing는 현재시제를 뜻한다.",
+          "options": [
+            "X. 중심 문장의 시제와 문맥에서 시간을 읽는다",
+            "O. 분사구문의 -ing는 항상 지금 현재시제를 뜻한다",
+            "O. 분사구문의 V-ing는 현재진행형과 같은 구조이다",
+            "X. 분사구문의 V-ing는 항상 미래시제만을 뜻한다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  X. 중심 문장의 시제와 문맥에서 시간을 읽는다",
+          "explanation": "V-ing 자체는 현재시제를 뜻하지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52r-g15",
+          "prompt": "이 설명이 맞을까요?",
+          "sentence": "분사구문을 해석할 때는 중심 문장의 주어가 V-ing의 동작·상태의 주체인지, p.p.의 동작을 받는지 먼저 확인하면 도움이 된다.",
+          "options": [
+            "X",
+            "O",
+            "V-ing에서만 O",
+            "p.p.에서만 O"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  O",
+          "explanation": "중심 문장의 주어와 분사의 동작·상태 관계를 먼저 확인하는 것이 해석의 출발점입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "분사구문을 접속사·주어를 지우는 공식으로 외우지 않습니다. 중심 문장의 주어가 V-ing의 동작·상태의 주체인지, 또는 p.p.의 동작을 받는지 먼저 봅니다. 주어를 공유할 수 있는지와 시간 관계가 문맥에서 자연스러운지도 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리입니다."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절입니다. I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태입니다. to-V, V-ing, p.p."
+    },
+    {
+      "term": "분사구문",
+      "definition": "부사절이 하던 시간·이유·동시 상황 정보를, 공통 주어를 반복하지 않고 준동사로 짧게 덧붙인 구조입니다."
+    },
+    {
+      "term": "의미상 주어",
+      "definition": "준동사에 주어가 적혀 있지 않아도 그 동작·상태를 실제로 담당하는 대상. 일반 분사구문에서는 중심 문장의 주어입니다."
+    },
+    {
+      "term": "중심 문장",
+      "definition": "문장에서 가장 중요한 사건이나 판단을 말하는 부분. 분사구문은 여기에 상황을 덧붙입니다."
+    },
+    {
+      "term": "부사절",
+      "definition": "시간·이유·조건·양보처럼 중심 문장에 상황 정보를 더하는 절입니다. When I walked home, ."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52r-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "집으로 걸어가다가 나는 선생님을 만났다.",
+      "correctWords": [
+        "Walking",
+        "home",
+        "I",
+        "met",
+        "my",
+        "teacher"
+      ],
+      "distractors": [
+        "Walked",
+        "When",
+        "Because"
+      ],
+      "explanation": "Walking home이 집으로 걸어가던 상황을 나타내고, walking의 의미상 주어는 주절의 I입니다."
+    },
+    {
+      "id": "d52r-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "답을 알고 있었기 때문에 그녀는 손을 들었다.",
+      "correctWords": [
+        "Knowing",
+        "the",
+        "answer",
+        "she",
+        "raised",
+        "her",
+        "hand"
+      ],
+      "distractors": [
+        "Known",
+        "Because",
+        "Knew"
+      ],
+      "explanation": "Knowing the answer가 이유나 배경을 나타내며, knowing과 raised의 주체는 모두 she입니다."
+    },
+    {
+      "id": "d52r-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "음악을 들으면서 그는 자기 방을 청소했다.",
+      "correctWords": [
+        "Listening",
+        "to",
+        "music",
+        "he",
+        "cleaned",
+        "his",
+        "room"
+      ],
+      "distractors": [
+        "Listened",
+        "While",
+        "Because"
+      ],
+      "explanation": "Listening to music이 청소와 동시에 일어난 상황을 나타내고, listening의 주체는 주절의 he입니다."
+    },
+    {
+      "id": "d52r-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "피곤해서 나는 일찍 잠자리에 들었다.",
+      "correctWords": [
+        "Feeling",
+        "tired",
+        "I",
+        "went",
+        "to",
+        "bed",
+        "early"
+      ],
+      "distractors": [
+        "Felt",
+        "Because",
+        "Being"
+      ],
+      "explanation": "Feeling tired가 피곤한 상태를 이유로 덧붙입니다. feeling과 went의 주어는 모두 I입니다."
+    },
+    {
+      "id": "d52r-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 개를 보고 미나는 멈췄다.",
+      "correctWords": [
+        "Seeing",
+        "the",
+        "dog",
+        "Mina",
+        "stopped"
+      ],
+      "distractors": [
+        "Seen",
+        "When",
+        "Because"
+      ],
+      "explanation": "Seeing the dog가 개를 본 뒤의 상황을 나타내며, seeing의 주체는 Mina입니다."
+    },
+    {
+      "id": "d52r-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "집으로 걸어가는 동안 나는 친구와 이야기했다.",
+      "correctWords": [
+        "While",
+        "walking",
+        "home",
+        "I",
+        "talked",
+        "with",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "When",
+        "Because",
+        "After"
+      ],
+      "explanation": "while walking home이 집으로 걸어가는 동안이라는 시간 관계를 분명히 합니다. 생략된 주어는 주절의 I입니다."
+    },
+    {
+      "id": "d52r-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "방을 나갈 때 너는 불을 꺼야 한다.",
+      "correctWords": [
+        "When",
+        "leaving",
+        "the",
+        "room",
+        "you",
+        "should",
+        "turn",
+        "off",
+        "the",
+        "lights"
+      ],
+      "distractors": [
+        "While",
+        "Because",
+        "After"
+      ],
+      "explanation": "when leaving the room이 방을 나갈 때라는 시간절입니다. leaving의 의미상 주어는 주절의 you입니다."
+    },
+    {
+      "id": "d52r-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "강을 헤엄쳐 건너면서 그 소년은 피곤해 보였다.",
+      "correctWords": [
+        "Swimming",
+        "across",
+        "the",
+        "river",
+        "the",
+        "boy",
+        "looked",
+        "tired"
+      ],
+      "distractors": [
+        "Swam",
+        "Because",
+        "While"
+      ],
+      "explanation": "Swimming across the river가 소년이 강을 건너는 상황을 덧붙이고, swimming의 주체는 the boy입니다."
+    },
+    {
+      "id": "d52r-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "먹구름을 보고 나는 우산을 챙겼다.",
+      "correctWords": [
+        "Seeing",
+        "the",
+        "dark",
+        "clouds",
+        "I",
+        "took",
+        "an",
+        "umbrella"
+      ],
+      "distractors": [
+        "Seen",
+        "When",
+        "Because"
+      ],
+      "explanation": "Seeing the dark clouds가 우산을 챙긴 계기를 나타내며, seeing의 주체는 I입니다."
+    },
+    {
+      "id": "d52r-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학교로 걸어가다가 나는 길을 건너고 있는 소년을 보았다.",
+      "correctWords": [
+        "Walking",
+        "to",
+        "school",
+        "I",
+        "saw",
+        "a",
+        "boy",
+        "running",
+        "across",
+        "the",
+        "street"
+      ],
+      "distractors": [
+        "Walked",
+        "When",
+        "Because"
+      ],
+      "explanation": "Walking to school이 배경 상황이고, saw a boy running에서 running은 boy가 하고 있는 동작을 나타내는 목적격보어입니다."
+    },
+    {
+      "id": "d52r-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "도서관으로 걸어가면서 나는 시험을 위해 공부할 계획을 세웠다.",
+      "correctWords": [
+        "Walking",
+        "to",
+        "the",
+        "library",
+        "I",
+        "planned",
+        "to",
+        "study",
+        "for",
+        "the",
+        "test"
+      ],
+      "distractors": [
+        "Walked",
+        "When",
+        "Because"
+      ],
+      "explanation": "Walking to the library가 배경 상황이고, to study for the test는 도서관에 가는 목적을 나타냅니다."
+    },
+    {
+      "id": "d52r-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "영어를 배우는 것이 즐거워서 그녀는 매일 새로운 단어를 복습한다.",
+      "correctWords": [
+        "Enjoying",
+        "learning",
+        "English",
+        "she",
+        "reviews",
+        "new",
+        "words",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "Enjoyed",
+        "Because",
+        "When"
+      ],
+      "explanation": "Enjoying learning English에서 enjoying의 주체는 she이고, learning English는 enjoy의 목적어인 동명사구입니다."
+    },
+    {
+      "id": "d52r-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "음악을 들으면서 그는 시험 공부를 계속했고 마침내 숙제를 끝냈다.",
+      "correctWords": [
+        "Listening",
+        "to",
+        "music",
+        "he",
+        "continued",
+        "studying",
+        "for",
+        "the",
+        "test",
+        "and",
+        "finally",
+        "finished",
+        "his",
+        "homework"
+      ],
+      "distractors": [
+        "Listened",
+        "While",
+        "Because"
+      ],
+      "explanation": "Listening to music이 동시 상황을 덧붙이고, and가 continued studying과 finally finished his homework를 연결합니다."
+    },
+    {
+      "id": "d52r-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "교실로 들어가면서 나는 선생님이 한 학생에게 칠판을 닦게 하는 것을 보았다.",
+      "correctWords": [
+        "Entering",
+        "the",
+        "classroom",
+        "I",
+        "saw",
+        "the",
+        "teacher",
+        "make",
+        "a",
+        "student",
+        "clean",
+        "the",
+        "board"
+      ],
+      "distractors": [
+        "Entered",
+        "When",
+        "Because"
+      ],
+      "explanation": "Entering the classroom이 배경 상황이고, saw the teacher make a student clean은 지각동사 뒤에 사역 구조가 이어진 형태입니다. make 뒤에는 목적어와 동사원형이 옵니다."
+    },
+    {
+      "id": "d52r-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 처음 만났던 장소를 지나가면서 나는 그날을 기억했다.",
+      "correctWords": [
+        "Passing",
+        "the",
+        "place",
+        "where",
+        "we",
+        "first",
+        "met",
+        "I",
+        "remembered",
+        "that",
+        "day"
+      ],
+      "distractors": [
+        "Passed",
+        "When",
+        "which"
+      ],
+      "explanation": "Passing the place where we first met가 배경 상황입니다. where we first met은 place를 설명하는 장소 관계절입니다."
+    },
+    {
+      "id": "d52r-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "공원을 걷다가 나는 아버지가 사 준 자전거를 타고 있는 소년을 보았다.",
+      "correctWords": [
+        "Walking",
+        "through",
+        "the",
+        "park",
+        "I",
+        "saw",
+        "a",
+        "boy",
+        "riding",
+        "the",
+        "bike",
+        "that",
+        "my",
+        "father",
+        "bought",
+        "me"
+      ],
+      "distractors": [
+        "Walked",
+        "When",
+        "who"
+      ],
+      "explanation": "Walking through the park가 배경 상황이고, riding은 boy의 동작을 나타내는 지각동사의 목적격보어입니다. that my father bought me가 bike를 설명합니다."
+    },
+    {
+      "id": "d52r-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "시험에 합격했다는 소식을 듣고 그녀는 기뻐서 울기 시작했다.",
+      "correctWords": [
+        "Hearing",
+        "that",
+        "she",
+        "passed",
+        "the",
+        "test",
+        "she",
+        "began",
+        "to",
+        "cry",
+        "with",
+        "joy"
+      ],
+      "distractors": [
+        "Heard",
+        "When",
+        "Because"
+      ],
+      "explanation": "Hearing that she passed the test에서 hearing의 주체는 she이고, that절은 들은 내용을 나타냅니다."
+    },
+    {
+      "id": "d52r-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 공부하던 방을 청소하면서 나는 책상 위에 놓인 사진을 발견했다.",
+      "correctWords": [
+        "Cleaning",
+        "the",
+        "room",
+        "where",
+        "I",
+        "studied",
+        "I",
+        "found",
+        "the",
+        "photo",
+        "placed",
+        "on",
+        "the",
+        "desk"
+      ],
+      "distractors": [
+        "Cleaned",
+        "When",
+        "which"
+      ],
+      "explanation": "Cleaning the room이 배경 상황이고, where I studied가 room을 설명합니다. placed on the desk는 photo가 놓인 상태를 나타내는 과거분사구입니다."
+    },
+    {
+      "id": "d52r-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "친구가 나를 기다리게 했던 날을 기억하면서 나는 다시 늦지 않기로 결정했다.",
+      "correctWords": [
+        "Remembering",
+        "the",
+        "day",
+        "when",
+        "my",
+        "friend",
+        "made",
+        "me",
+        "wait",
+        "I",
+        "decided",
+        "not",
+        "to",
+        "be",
+        "late",
+        "again"
+      ],
+      "distractors": [
+        "Remembered",
+        "While",
+        "Because"
+      ],
+      "explanation": "Remembering the day가 기억하는 상황을 덧붙이고, when my friend made me wait가 day를 설명합니다. made me wait는 사역동사 구조입니다."
+    },
+    {
+      "id": "d52r-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 처음 만났던 공원을 걷다가 나는 아이들이 아버지가 만들어 준 연을 날리고 있는 것을 보았다.",
+      "correctWords": [
+        "Walking",
+        "through",
+        "the",
+        "park",
+        "where",
+        "we",
+        "first",
+        "met",
+        "I",
+        "saw",
+        "children",
+        "flying",
+        "the",
+        "kite",
+        "that",
+        "my",
+        "father",
+        "made",
+        "for",
+        "them"
+      ],
+      "distractors": [
+        "Walked",
+        "When",
+        "who"
+      ],
+      "explanation": "Walking through the park where we first met가 배경 상황입니다. flying은 children의 동작을, that my father made for them은 kite를 설명합니다."
+    },
+    {
+      "id": "d52r-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학교로 걸어가다가 나는 친구를 만났다.",
+      "correctWords": [
+        "Walking",
+        "to",
+        "school",
+        "I",
+        "met",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "Walked",
+        "When",
+        "Because"
+      ],
+      "explanation": "Walking to school이 배경 상황이고 walking의 의미상 주어는 주절의 I입니다."
+    },
+    {
+      "id": "d52r-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "배가 고파서 나는 샌드위치를 만들었다.",
+      "correctWords": [
+        "Feeling",
+        "hungry",
+        "I",
+        "made",
+        "a",
+        "sandwich"
+      ],
+      "distractors": [
+        "Felt",
+        "Because",
+        "Being"
+      ],
+      "explanation": "Feeling hungry가 배고픈 상태를 이유로 나타내며, feeling과 made의 주어는 모두 I입니다."
+    },
+    {
+      "id": "d52r-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "공원을 걷는 동안 나는 음악을 들었다.",
+      "correctWords": [
+        "While",
+        "walking",
+        "through",
+        "the",
+        "park",
+        "I",
+        "listened",
+        "to",
+        "music"
+      ],
+      "distractors": [
+        "When",
+        "Because",
+        "After"
+      ],
+      "explanation": "while walking through the park가 공원을 걷는 동안이라는 동시 시간 관계를 나타냅니다. walking의 주어는 I입니다."
+    },
+    {
+      "id": "d52r-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 연기를 보고 미나는 소방서에 전화했다.",
+      "correctWords": [
+        "Seeing",
+        "the",
+        "smoke",
+        "Mina",
+        "called",
+        "the",
+        "fire",
+        "station"
+      ],
+      "distractors": [
+        "Seen",
+        "When",
+        "Because"
+      ],
+      "explanation": "Seeing the smoke가 소방서에 전화한 계기를 나타내고, seeing의 주체는 Mina입니다."
+    },
+    {
+      "id": "d52r-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "버스를 잡으러 달려가다가 지수는 휴대전화를 떨어뜨렸다.",
+      "correctWords": [
+        "Running",
+        "to",
+        "catch",
+        "the",
+        "bus",
+        "Jisoo",
+        "dropped",
+        "her",
+        "phone"
+      ],
+      "distractors": [
+        "Ran",
+        "When",
+        "Because"
+      ],
+      "explanation": "Running to catch the bus가 버스를 잡으려 달리던 상황을 나타냅니다. to catch the bus는 달리는 목적이고 running의 주체는 Jisoo입니다."
+    },
+    {
+      "id": "d52r-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "창가에서 책을 읽으면서 언니는 커피를 마셨다.",
+      "correctWords": [
+        "Reading",
+        "by",
+        "the",
+        "window",
+        "my",
+        "sister",
+        "drank",
+        "coffee"
+      ],
+      "distractors": [
+        "Read",
+        "When",
+        "Because"
+      ],
+      "explanation": "Reading by the window가 언니가 책을 읽는 동시 상황을 나타내며, reading의 주체는 my sister입니다."
+    },
+    {
+      "id": "d52r-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "창문을 열면서 나는 차가운 공기를 느꼈다.",
+      "correctWords": [
+        "Opening",
+        "the",
+        "window",
+        "I",
+        "felt",
+        "the",
+        "cold",
+        "air"
+      ],
+      "distractors": [
+        "Opened",
+        "When",
+        "Because"
+      ],
+      "explanation": "Opening the window가 창문을 여는 동작을 먼저 제시하고, opening의 주체는 I입니다."
+    },
+    {
+      "id": "d52r-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "숙제를 끝낸 뒤 그녀는 밖으로 나갔다.",
+      "correctWords": [
+        "After",
+        "finishing",
+        "her",
+        "homework",
+        "she",
+        "went",
+        "outside"
+      ],
+      "distractors": [
+        "Having",
+        "When",
+        "Because"
+      ],
+      "explanation": "after finishing her homework가 숙제를 끝낸 뒤라는 선후 관계를 분명히 합니다. finishing의 주체는 she입니다."
+    },
+    {
+      "id": "d52r-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "방을 청소하면서 나는 노래를 불렀다.",
+      "correctWords": [
+        "Cleaning",
+        "the",
+        "room",
+        "I",
+        "sang",
+        "a",
+        "song"
+      ],
+      "distractors": [
+        "Cleaned",
+        "While",
+        "Because"
+      ],
+      "explanation": "Cleaning the room이 노래를 부르는 동안의 배경 상황이고, cleaning의 주체는 I입니다."
+    },
+    {
+      "id": "d52r-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비가 오는 것을 보고 우리는 택시를 잡았다.",
+      "correctWords": [
+        "Seeing",
+        "it",
+        "rain",
+        "we",
+        "caught",
+        "a",
+        "taxi"
+      ],
+      "distractors": [
+        "Seen",
+        "When",
+        "Because"
+      ],
+      "explanation": "Seeing it rain에서 it은 비가 오는 상황을 가리키고, seeing의 주체는 we입니다."
+    },
+    {
+      "id": "d52r-w31",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "왼쪽으로 돌면 너는 역을 볼 것이다.",
+      "correctWords": [
+        "Turning",
+        "left",
+        "you",
+        "will",
+        "see",
+        "the",
+        "station"
+      ],
+      "distractors": [
+        "Turned",
+        "When",
+        "Because"
+      ],
+      "explanation": "Turning left는 시간·이유라기보다 ‘돌면’이라는 조건을 제시하는 느낌입니다. turning의 의미상 주어는 주절의 you입니다."
+    },
+    {
+      "id": "d52r-w32",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "일찍 출발하면 우리는 기차를 탈 수 있다.",
+      "correctWords": [
+        "Leaving",
+        "early",
+        "we",
+        "can",
+        "catch",
+        "the",
+        "train"
+      ],
+      "distractors": [
+        "Left",
+        "After",
+        "Because"
+      ],
+      "explanation": "Leaving early가 ‘일찍 출발하면’이라는 조건을 덧붙입니다. leaving의 주체는 주절의 we입니다."
+    }
+  ]
+}

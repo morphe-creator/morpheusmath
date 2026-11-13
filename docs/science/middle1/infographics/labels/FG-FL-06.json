@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-FL-06",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "부피 40 mL",
+   "x": 0.175,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 수",
+   "x": 0.0413,
+   "y": 0.6125,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같다",
+   "x": 0.3088,
+   "y": 0.6125,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벽에 부딪치는 횟수",
+   "x": 0.0413,
+   "y": 0.6792,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1배",
+   "x": 0.3088,
+   "y": 0.6792,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력",
+   "x": 0.175,
+   "y": 0.8042,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1기압",
+   "x": 0.175,
+   "y": 0.875,
+   "size": 0.0504,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피 20 mL",
+   "x": 0.5,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 수",
+   "x": 0.3663,
+   "y": 0.6125,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같다",
+   "x": 0.6338,
+   "y": 0.6125,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벽에 부딪치는 횟수",
+   "x": 0.3663,
+   "y": 0.6792,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2배",
+   "x": 0.6338,
+   "y": 0.6792,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력",
+   "x": 0.5,
+   "y": 0.8042,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2기압",
+   "x": 0.5,
+   "y": 0.875,
+   "size": 0.0504,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피 10 mL",
+   "x": 0.825,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 수",
+   "x": 0.6913,
+   "y": 0.6125,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같다",
+   "x": 0.9587,
+   "y": 0.6125,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벽에 부딪치는 횟수",
+   "x": 0.6913,
+   "y": 0.6792,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4배",
+   "x": 0.9587,
+   "y": 0.6792,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력",
+   "x": 0.825,
+   "y": 0.8042,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4기압",
+   "x": 0.825,
+   "y": 0.875,
+   "size": 0.0504,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

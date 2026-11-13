@@ -1,7 +1,11 @@
 // ignore_for_file: avoid_print
 // dart run tool/import_abr_words.dart
 //
-// ABR 800단어 PDF → 초등 테마(일차별 + 기존 갈래 보강) 병합
+// [참고용 보관] ABR 800단어 PDF 파서·병합 스크립트.
+// 초등 단어장은 tool/generate_elementary_pos_json.dart (품사별)로 운영합니다.
+// abr_raw.txt는 단어 선정 참고용만 — 자동 JSON 편입하지 마세요.
+//
+// (레거시) ABR 800단어 → 초등 테마(일차별 + 기존 갈래 보강) 병합
 import 'dart:convert';
 import 'dart:io';
 
@@ -37,10 +41,10 @@ void main() {
         (w) => _enKey((w as Map)['en'] as String) == _enKey(e.en),
       );
       if (!hit) continue;
-      final duplicate = words.any(
-        (w) =>
-            (w as Map)['en'] == e.en && (w as Map)['ko'] == e.ko,
-      );
+      final duplicate = words.any((w) {
+        final map = w as Map;
+        return map['en'] == e.en && map['ko'] == e.ko;
+      });
       if (duplicate) continue;
       words.add({'en': e.en, 'ko': e.ko});
       crossThemeAdds++;

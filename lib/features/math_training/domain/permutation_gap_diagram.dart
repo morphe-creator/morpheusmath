@@ -10,7 +10,7 @@ class PermutationGapDiagramData {
     required this.constrainedLabels,
   });
 
-  const PermutationGapDiagramData.pair({
+  PermutationGapDiagramData.pair({
     required int totalPeople,
     List<String> constrainedLabels = const ['A', 'B'],
   }) : this._(

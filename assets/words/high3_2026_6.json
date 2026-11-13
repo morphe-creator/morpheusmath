@@ -1,0 +1,127 @@
+{
+  "description": "2026년 6월 고3 모의고사 영어 문제지 기반 고3 필수 어휘 (21번부터 주요 지문, 지문당 18~22개 우선순위 어휘 + 유의어/반의어, H3.26.6.21 ~ H3.26.6.45)",
+  "themes": [
+    {
+      "id": "H3.26.6.21",
+      "grade": "high",
+      "name_ko": "고3 26.6 모의 21번 (동물 의식)",
+      "name_en": "H3.26.6.21 Animal Consciousness",
+      "words": [
+        {"en": "attributing", "ko": "귀속시키는"},
+        {"en": "consciousness", "ko": "의식"},
+        {"en": "zoologist", "ko": "동물학자"},
+        {"en": "cognition", "ko": "인지"},
+        {"en": "navigate", "ko": "길을 찾다"},
+        {"en": "echolocation", "ko": "반향정위"},
+        {"en": "convinced", "ko": "확신한"},
+        {"en": "inner", "ko": "내면의"},
+        {"en": "flexible", "ko": "유연한"},
+        {"en": "behavior", "ko": "행동"},
+        {"en": "hallmark", "ko": "특징"},
+        {"en": "intelligence", "ko": "지능"},
+        {"en": "clever", "ko": "영리한"},
+        {"en": "techniques", "ko": "기술"},
+        {"en": "decisions", "ko": "결정"},
+        {"en": "problem-solving", "ko": "문제 해결"},
+        {"en": "seriously", "ko": "진지하게"},
+        {"en": "neuroscience", "ko": "신경과학"},
+        {"en": "unique", "ko": "독특한"},
+        {"en": "hallowed", "ko": "신성한"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "consciousness", "ko": "의식"},
+          "synonyms": [{"en": "awareness", "ko": "인식", "example": "The awareness of danger saved his life."}],
+          "antonyms": [{"en": "unconsciousness", "ko": "무의식", "example": "He fell into unconsciousness after the accident."}],
+          "mainExample": "Scientists study animal consciousness.",
+          "difference": "Consciousness refers to the state of being aware, while unconsciousness is the opposite state."
+        },
+        {
+          "essential": {"en": "flexible", "ko": "유연한"},
+          "synonyms": [{"en": "adaptable", "ko": "적응력 있는", "example": "She is adaptable to new environments."}],
+          "antonyms": [{"en": "rigid", "ko": "경직된", "example": "His rigid attitude caused problems."}],
+          "mainExample": "Bats have flexible behavior.",
+          "difference": "Flexible means able to change easily, rigid means stiff and unchanging."
+        },
+        {
+          "essential": {"en": "intelligence", "ko": "지능"},
+          "synonyms": [{"en": "intellect", "ko": "지성", "example": "He has a sharp intellect."}],
+          "antonyms": [{"en": "stupidity", "ko": "어리석음", "example": "His stupidity led to mistakes."}],
+          "mainExample": "True intelligence shows in problem-solving.",
+          "difference": "Intelligence is the ability to learn and solve problems; stupidity is the lack of it."
+        },
+        {
+          "essential": {"en": "clever", "ko": "영리한"},
+          "synonyms": [{"en": "smart", "ko": "똑똑한", "example": "The smart student solved it quickly."}],
+          "antonyms": [{"en": "foolish", "ko": "어리석은", "example": "A foolish decision can lead to regret."}],
+          "mainExample": "Bats develop clever techniques.",
+          "difference": "Clever implies quick thinking, foolish implies lack of judgment."
+        },
+        {
+          "essential": {"en": "unique", "ko": "독특한"},
+          "synonyms": [{"en": "distinctive", "ko": "독특한", "example": "Her distinctive style is recognizable."}],
+          "antonyms": [{"en": "common", "ko": "흔한", "example": "This is a common problem."}],
+          "mainExample": "No part unique to humans.",
+          "difference": "Unique means one of a kind, common means ordinary or shared."
+        },
+        {
+          "essential": {"en": "hallowed", "ko": "신성한"},
+          "synonyms": [{"en": "sacred", "ko": "신성한", "example": "The sacred ground was respected."}],
+          "antonyms": [{"en": "profane", "ko": "속된", "example": "Profane language is not allowed."}],
+          "mainExample": "This hallowed “consciousness.”",
+          "difference": "Hallowed means holy or revered, profane means irreverent or secular."
+        }
+      ]
+    },
+    {
+      "id": "H3.26.6.22",
+      "grade": "high",
+      "name_ko": "고3 26.6 모의 22번 (자동차 얼굴)",
+      "name_en": "H3.26.6.22 Car Faces",
+      "words": [
+        {"en": "manufacturers", "ko": "제조업자"},
+        {"en": "emotional", "ko": "감정의"},
+        {"en": "attachments", "ko": "애착"},
+        {"en": "automobile", "ko": "자동차"},
+        {"en": "hyper-competitive", "ko": "초경쟁적인"},
+        {"en": "psychologists", "ko": "심리학자"},
+        {"en": "anthropologists", "ko": "인류학자"},
+        {"en": "monitoring", "ko": "모니터링"},
+        {"en": "automotive", "ko": "자동차의"},
+        {"en": "identify", "ko": "식별하다"},
+        {"en": "judge", "ko": "판단하다"},
+        {"en": "vehicles", "ko": "차량"},
+        {"en": "headlights", "ko": "헤드라이트"},
+        {"en": "grille", "ko": "그릴"},
+        {"en": "hypothesized", "ko": "가설을 세웠다"},
+        {"en": "safer", "ko": "더 안전한"},
+        {"en": "heavier", "ko": "더 무거운"},
+        {"en": "traffic", "ko": "교통"},
+        {"en": "oversize", "ko": "과대형"}
+      ],
+      "groups": []
+    },
+    {
+      "id": "H3.26.6.31",
+      "grade": "high",
+      "name_ko": "고3 26.6 모의 31번 (변화하는 세계)",
+      "name_en": "H3.26.6.31 Changing World",
+      "words": [
+        {"en": "changing", "ko": "변화하는"},
+        {"en": "neural", "ko": "신경의"},
+        {"en": "networks", "ko": "네트워크"},
+        {"en": "perceive", "ko": "지각하다"},
+        {"en": "crucially", "ko": "결정적으로"},
+        {"en": "events", "ko": "사건"},
+        {"en": "surroundings", "ko": "주변"},
+        {"en": "realize", "ko": "깨닫다"},
+        {"en": "philosopher", "ko": "철학자"},
+        {"en": "river", "ko": "강"},
+        {"en": "imperceptibly", "ko": "감지할 수 없게"},
+        {"en": "microscopic", "ko": "미세한"},
+        {"en": "add", "ko": "더하다"}
+      ],
+      "groups": []
+    }
+  ]
+}

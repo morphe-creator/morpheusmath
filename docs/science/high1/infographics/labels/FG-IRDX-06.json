@@ -1,0 +1,130 @@
+{
+ "figureId": "FG-IRDX-06",
+ "canvas": [
+  1600,
+  553
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "반응",
+   "x": 0.1281,
+   "y": 0.0991,
+   "size": 0.05787,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소의 이동으로 보면",
+   "x": 0.4288,
+   "y": 0.0991,
+   "size": 0.05787,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자의 이동으로 보면",
+   "x": 0.8013,
+   "y": 0.0991,
+   "size": 0.05787,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2Mg + O₂ → 2MgO",
+   "x": 0.1281,
+   "y": 0.3241,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg는 산소를 얻음(산화)",
+   "x": 0.4288,
+   "y": 0.3241,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg는 전자를 잃음(산화), O₂는 전자를\n얻음(환원)",
+   "x": 0.8013,
+   "y": 0.3241,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg + CuO → MgO\n+ Cu",
+   "x": 0.1281,
+   "y": 0.5866,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg는 산소를 얻음(산화), CuO는\n산소를 잃음(환원)",
+   "x": 0.4288,
+   "y": 0.5866,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg는 전자를 잃음(산화), Cu²⁺은\n전자를 얻음(환원)",
+   "x": 0.8013,
+   "y": 0.5866,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2Cu + O₂ → 2CuO",
+   "x": 0.1281,
+   "y": 0.8492,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu는 산소를 얻음(산화)",
+   "x": 0.4288,
+   "y": 0.8492,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu는 전자를 잃음(산화), O₂는 전자를\n얻음(환원)",
+   "x": 0.8013,
+   "y": 0.8492,
+   "size": 0.05787,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

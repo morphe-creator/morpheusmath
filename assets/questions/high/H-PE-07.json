@@ -1,116 +1,14 @@
-{
-  "id": "H-PE-07",
-  "grade": "high",
-  "sGradeSeconds": 10.5,
-  "gradeStepSeconds": 0.5,
-  "defaultCount": 20,
-  "answerPrefix": "",
-  "symbols": [],
-  "problems": [
-    {
-      "question": "6명을 세울 때 C가 맨 앞, A·B가 이웃하는 경우의 수 =",
-      "answer": "AB블록 4!×2! = 48",
-      "explanation": "C고정 → AB블록 4!×2! = 48",
-      "hint": "① 조건을 순서대로 적용: 끝자리 고정 → 이웃 블록 → 나머지"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록 4!×2! = 48",
-      "explanation": "A고정 → BC블록 4!×2! = 48",
-      "hint": "② 맨 앞 고정 후 남은 n−1명에서 이웃 조건 처리"
-    },
-    {
-      "question": "7명을 세울 때 D가 맨 뒤, A·B가 이웃하는 경우의 수 =",
-      "answer": "AB블록 5!×2! = 240",
-      "explanation": "D고정 → AB블록 5!×2! = 240",
-      "hint": "③ 각 단계의 경우의 수를 곱의 법칙으로 연결"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록 3!×2! = 12",
-      "explanation": "A고정 → BC블록 3!×2! = 12",
-      "hint": "④ 이웃 + 끝 조건: 고정 자리와 블록이 겹치지 않게 확인"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B가 맨 뒤, C·D가 이웃하는 경우의 수 =",
-      "answer": "CD블록 2!×2! = 8",
-      "explanation": "A·B 고정 → CD블록 2!×2! = 8",
-      "hint": "⑤ 경우를 나눌 때 빠짐·겹침이 없는지 점검"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "6명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    },
-    {
-      "question": "5명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수 =",
-      "answer": "BC블록",
-      "explanation": "A고정 → BC블록"
-    }
-  ]
+﻿{
+    "id":  "H-PE-07",
+    "grade":  "high",
+    "sGradeSeconds":  10.5,
+    "gradeStepSeconds":  0.5,
+    "defaultCount":  20,
+    "answerPrefix":  "",
+    "symbols":  [
+
+                ],
+    "problems":  [
+
+                 ]
 }

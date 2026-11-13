@@ -1,0 +1,210 @@
+{
+ "figureId": "FG-IACB-07",
+ "canvas": [
+  1600,
+  691
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "상황",
+   "x": 0.1031,
+   "y": 0.4122,
+   "size": 0.04631,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "문제가 되는 성질",
+   "x": 0.3175,
+   "y": 0.4122,
+   "size": 0.04631,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "넣는 물질",
+   "x": 0.5569,
+   "y": 0.4122,
+   "size": 0.04631,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "효과",
+   "x": 0.8213,
+   "y": 0.4122,
+   "size": 0.04631,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "속쓰림",
+   "x": 0.1031,
+   "y": 0.5216,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위산이 많아 산성이 강함",
+   "x": 0.3175,
+   "y": 0.5216,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "제산제(염기성)",
+   "x": 0.5569,
+   "y": 0.5216,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위산을 중화하여 속쓰림을 줄임",
+   "x": 0.8213,
+   "y": 0.5216,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산성 토양",
+   "x": 0.1031,
+   "y": 0.631,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토양이 산성임",
+   "x": 0.3175,
+   "y": 0.631,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "석회 가루(염기성)",
+   "x": 0.5569,
+   "y": 0.631,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토양의 산성을 약하게 함",
+   "x": 0.8213,
+   "y": 0.631,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생선 비린내",
+   "x": 0.1031,
+   "y": 0.7705,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기성 물질이 냄새를 냄",
+   "x": 0.3175,
+   "y": 0.7705,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "레몬즙(산성)",
+   "x": 0.5569,
+   "y": 0.7705,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기성 물질을 중화하여 냄새를\n줄임",
+   "x": 0.8213,
+   "y": 0.7705,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산성 공장 폐수",
+   "x": 0.1031,
+   "y": 0.91,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "폐수가 산성임",
+   "x": 0.3175,
+   "y": 0.91,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기성 물질",
+   "x": 0.5569,
+   "y": 0.91,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중화한 뒤 내보냄",
+   "x": 0.8213,
+   "y": 0.91,
+   "size": 0.04631,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

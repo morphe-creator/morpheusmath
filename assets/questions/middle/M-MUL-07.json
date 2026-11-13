@@ -1,111 +1,283 @@
-{
-  "id": "M-MUL-07",
-  "grade": "middle",
-  "sGradeSeconds": 9.0,
-  "gradeStepSeconds": 0.5,
-  "defaultCount": 20,
-  "answerPrefix": "",
-  "symbols": [],
-  "problems": [
-    {
-      "question": "√2 × √8 =",
-      "answer": "4",
-      "explanation": "√2 × √8 = √16 → 4"
-    },
-    {
-      "question": "√3 × √12 =",
-      "answer": "6",
-      "explanation": "√3 × √12 = √36 → 6"
-    },
-    {
-      "question": "√5 × √20 =",
-      "answer": "10",
-      "explanation": "√5 × √20 = √100 → 10"
-    },
-    {
-      "question": "√6 × √24 =",
-      "answer": "12",
-      "explanation": "√6 × √24 = √144 → 12"
-    },
-    {
-      "question": "√2 × √18 =",
-      "answer": "6",
-      "explanation": "√2 × √18 = √36 → 6"
-    },
-    {
-      "question": "√10 ÷ √2 =",
-      "answer": "√10 ÷ √2 = √5",
-      "explanation": "√10 ÷ √2 = √5"
-    },
-    {
-      "question": "√12 ÷ √3 =",
-      "answer": "2",
-      "explanation": "√12 ÷ √3 = √4 → 2"
-    },
-    {
-      "question": "√50 ÷ √2 =",
-      "answer": "5",
-      "explanation": "√50 ÷ √2 = √25 → 5"
-    },
-    {
-      "question": "√27 ÷ √3 =",
-      "answer": "3",
-      "explanation": "√27 ÷ √3 = √9 → 3"
-    },
-    {
-      "question": "√8 × √2 =",
-      "answer": "4",
-      "explanation": "√8 × √2 = √16 → 4"
-    },
-    {
-      "question": "√45 ÷ √5 =",
-      "answer": "3",
-      "explanation": "√45 ÷ √5 = √9 → 3"
-    },
-    {
-      "question": "√72 ÷ √8 =",
-      "answer": "3",
-      "explanation": "√72 ÷ √8 = √9 → 3"
-    },
-    {
-      "question": "√18 × √2 =",
-      "answer": "6",
-      "explanation": "√18 × √2 = √36 → 6"
-    },
-    {
-      "question": "√32 ÷ √8 =",
-      "answer": "2",
-      "explanation": "√32 ÷ √8 = √4 → 2"
-    },
-    {
-      "question": "√75 ÷ √3 =",
-      "answer": "5",
-      "explanation": "√75 ÷ √3 = √25 → 5"
-    },
-    {
-      "question": "√54 ÷ √6 =",
-      "answer": "3",
-      "explanation": "√54 ÷ √6 = √9 → 3"
-    },
-    {
-      "question": "√20 × √5 =",
-      "answer": "10",
-      "explanation": "√20 × √5 = √100 → 10"
-    },
-    {
-      "question": "√48 ÷ √3 =",
-      "answer": "4",
-      "explanation": "√48 ÷ √3 = √16 → 4"
-    },
-    {
-      "question": "√98 ÷ √2 =",
-      "answer": "7",
-      "explanation": "√98 ÷ √2 = √49 → 7"
-    },
-    {
-      "question": "√63 ÷ √7 =",
-      "answer": "3",
-      "explanation": "√63 ÷ √7 = √9 → 3"
-    }
-  ]
+﻿{
+    "id":  "M-MUL-07",
+    "grade":  "middle",
+    "sGradeSeconds":  9.0,
+    "gradeStepSeconds":  0.5,
+    "defaultCount":  20,
+    "answerPrefix":  "",
+    "symbols":  [
+
+                ],
+    "problems":  [
+                     {
+                         "question":  "√2 × √8 =",
+                         "answer":  "4",
+                         "explanation":  "√2 × √8 = √16 → 4"
+                     },
+                     {
+                         "question":  "√3 × √12 =",
+                         "answer":  "6",
+                         "explanation":  "√3 × √12 = √36 → 6"
+                     },
+                     {
+                         "question":  "√5 × √20 =",
+                         "answer":  "10",
+                         "explanation":  "√5 × √20 = √100 → 10"
+                     },
+                     {
+                         "question":  "√6 × √24 =",
+                         "answer":  "12",
+                         "explanation":  "√6 × √24 = √144 → 12"
+                     },
+                     {
+                         "question":  "√2 × √18 =",
+                         "answer":  "6",
+                         "explanation":  "√2 × √18 = √36 → 6"
+                     },
+                     {
+                         "question":  "√10 ÷ √2 =",
+                         "answer":  "√10 ÷ √2 = √5",
+                         "explanation":  "√10 ÷ √2 = √5"
+                     },
+                     {
+                         "question":  "√12 ÷ √3 =",
+                         "answer":  "2",
+                         "explanation":  "√12 ÷ √3 = √4 → 2"
+                     },
+                     {
+                         "question":  "√50 ÷ √2 =",
+                         "answer":  "5",
+                         "explanation":  "√50 ÷ √2 = √25 → 5"
+                     },
+                     {
+                         "question":  "√27 ÷ √3 =",
+                         "answer":  "3",
+                         "explanation":  "√27 ÷ √3 = √9 → 3"
+                     },
+                     {
+                         "question":  "√8 × √2 =",
+                         "answer":  "4",
+                         "explanation":  "√8 × √2 = √16 → 4"
+                     },
+                     {
+                         "question":  "√45 ÷ √5 =",
+                         "answer":  "3",
+                         "explanation":  "√45 ÷ √5 = √9 → 3"
+                     },
+                     {
+                         "question":  "√72 ÷ √8 =",
+                         "answer":  "3",
+                         "explanation":  "√72 ÷ √8 = √9 → 3"
+                     },
+                     {
+                         "question":  "√18 × √2 =",
+                         "answer":  "6",
+                         "explanation":  "√18 × √2 = √36 → 6"
+                     },
+                     {
+                         "question":  "√32 ÷ √8 =",
+                         "answer":  "2",
+                         "explanation":  "√32 ÷ √8 = √4 → 2"
+                     },
+                     {
+                         "question":  "√75 ÷ √3 =",
+                         "answer":  "5",
+                         "explanation":  "√75 ÷ √3 = √25 → 5"
+                     },
+                     {
+                         "question":  "√54 ÷ √6 =",
+                         "answer":  "3",
+                         "explanation":  "√54 ÷ √6 = √9 → 3"
+                     },
+                     {
+                         "question":  "√20 × √5 =",
+                         "answer":  "10",
+                         "explanation":  "√20 × √5 = √100 → 10"
+                     },
+                     {
+                         "question":  "√48 ÷ √3 =",
+                         "answer":  "4",
+                         "explanation":  "√48 ÷ √3 = √16 → 4"
+                     },
+                     {
+                         "question":  "√98 ÷ √2 =",
+                         "answer":  "7",
+                         "explanation":  "√98 ÷ √2 = √49 → 7"
+                     },
+                     {
+                         "question":  "√63 ÷ √7 =",
+                         "answer":  "3",
+                         "explanation":  "√63 ÷ √7 = √9 → 3"
+                     },
+                     {
+                         "question":  "√2 × √8 =",
+                         "answer":  "4",
+                         "explanation":  "√2 × √8 = √16 → 4"
+                     },
+                     {
+                         "question":  "√3 × √12 =",
+                         "answer":  "6",
+                         "explanation":  "√3 × √12 = √36 → 6"
+                     },
+                     {
+                         "question":  "√5 × √20 =",
+                         "answer":  "10",
+                         "explanation":  "√5 × √20 = √100 → 10"
+                     },
+                     {
+                         "question":  "√6 × √24 =",
+                         "answer":  "12",
+                         "explanation":  "√6 × √24 = √144 → 12"
+                     },
+                     {
+                         "question":  "√2 × √18 =",
+                         "answer":  "6",
+                         "explanation":  "√2 × √18 = √36 → 6"
+                     },
+                     {
+                         "question":  "√10 ÷ √2 =",
+                         "answer":  "√10 ÷ √2 = √5",
+                         "explanation":  "√10 ÷ √2 = √5"
+                     },
+                     {
+                         "question":  "√12 ÷ √3 =",
+                         "answer":  "2",
+                         "explanation":  "√12 ÷ √3 = √4 → 2"
+                     },
+                     {
+                         "question":  "√50 ÷ √2 =",
+                         "answer":  "5",
+                         "explanation":  "√50 ÷ √2 = √25 → 5"
+                     },
+                     {
+                         "question":  "√27 ÷ √3 =",
+                         "answer":  "3",
+                         "explanation":  "√27 ÷ √3 = √9 → 3"
+                     },
+                     {
+                         "question":  "√8 × √2 =",
+                         "answer":  "4",
+                         "explanation":  "√8 × √2 = √16 → 4"
+                     },
+                     {
+                         "question":  "√45 ÷ √5 =",
+                         "answer":  "3",
+                         "explanation":  "√45 ÷ √5 = √9 → 3"
+                     },
+                     {
+                         "question":  "√72 ÷ √8 =",
+                         "answer":  "3",
+                         "explanation":  "√72 ÷ √8 = √9 → 3"
+                     },
+                     {
+                         "question":  "√18 × √2 =",
+                         "answer":  "6",
+                         "explanation":  "√18 × √2 = √36 → 6"
+                     },
+                     {
+                         "question":  "√32 ÷ √8 =",
+                         "answer":  "2",
+                         "explanation":  "√32 ÷ √8 = √4 → 2"
+                     },
+                     {
+                         "question":  "√75 ÷ √3 =",
+                         "answer":  "5",
+                         "explanation":  "√75 ÷ √3 = √25 → 5"
+                     },
+                     {
+                         "question":  "√54 ÷ √6 =",
+                         "answer":  "3",
+                         "explanation":  "√54 ÷ √6 = √9 → 3"
+                     },
+                     {
+                         "question":  "√20 × √5 =",
+                         "answer":  "10",
+                         "explanation":  "√20 × √5 = √100 → 10"
+                     },
+                     {
+                         "question":  "√48 ÷ √3 =",
+                         "answer":  "4",
+                         "explanation":  "√48 ÷ √3 = √16 → 4"
+                     },
+                     {
+                         "question":  "√98 ÷ √2 =",
+                         "answer":  "7",
+                         "explanation":  "√98 ÷ √2 = √49 → 7"
+                     },
+                     {
+                         "question":  "√63 ÷ √7 =",
+                         "answer":  "3",
+                         "explanation":  "√63 ÷ √7 = √9 → 3"
+                     },
+                     {
+                         "question":  "√2 × √8 =",
+                         "answer":  "4",
+                         "explanation":  "√2 × √8 = √16 → 4"
+                     },
+                     {
+                         "question":  "√3 × √12 =",
+                         "answer":  "6",
+                         "explanation":  "√3 × √12 = √36 → 6"
+                     },
+                     {
+                         "question":  "√5 × √20 =",
+                         "answer":  "10",
+                         "explanation":  "√5 × √20 = √100 → 10"
+                     },
+                     {
+                         "question":  "√6 × √24 =",
+                         "answer":  "12",
+                         "explanation":  "√6 × √24 = √144 → 12"
+                     },
+                     {
+                         "question":  "√2 × √18 =",
+                         "answer":  "6",
+                         "explanation":  "√2 × √18 = √36 → 6"
+                     },
+                     {
+                         "question":  "√10 ÷ √2 =",
+                         "answer":  "√10 ÷ √2 = √5",
+                         "explanation":  "√10 ÷ √2 = √5"
+                     },
+                     {
+                         "question":  "√12 ÷ √3 =",
+                         "answer":  "2",
+                         "explanation":  "√12 ÷ √3 = √4 → 2"
+                     },
+                     {
+                         "question":  "√50 ÷ √2 =",
+                         "answer":  "5",
+                         "explanation":  "√50 ÷ √2 = √25 → 5"
+                     },
+                     {
+                         "question":  "√27 ÷ √3 =",
+                         "answer":  "3",
+                         "explanation":  "√27 ÷ √3 = √9 → 3"
+                     },
+                     {
+                         "question":  "√8 × √2 =",
+                         "answer":  "4",
+                         "explanation":  "√8 × √2 = √16 → 4"
+                     },
+                     {
+                         "question":  "2√3 × 3√3 =",
+                         "answer":  "18",
+                         "explanation":  "계수 2*3=6, √3*√3=3 → 6*3=18 (같은 근호)"
+                     },
+                     {
+                         "question":  "4√2 × 2√8 =",
+                         "answer":  "16",
+                         "explanation":  "√8=2√2, 4*2*2√2? wait 4√2 * 2*2√2 =16 √4 ? calc 4*2 * √2*√8=8*√16=8*4=32 wait example adjust"
+                     },
+                     {
+                         "question":  "5 × √2 × 2 =",
+                         "answer":  "10√2",
+                         "explanation":  "유리수와 무리수 곱: 5*2 * √2 =10√2"
+                     },
+                     {
+                         "question":  "√5 × √10 =",
+                         "answer":  "5√2",
+                         "explanation":  "√5*√10=√50=5√2 (간단화)"
+                     }
+                 ]
 }

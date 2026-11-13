@@ -1,0 +1,129 @@
+{
+ "figureId": "FG-LIFE-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "화석 연료",
+   "x": 0.2562,
+   "y": 0.0792,
+   "size": 0.0504,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "재생 에너지",
+   "x": 0.7438,
+   "y": 0.0792,
+   "size": 0.0504,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "석유 · 석탄 · 천연가스",
+   "x": 0.2562,
+   "y": 0.5417,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양광 · 풍력 · 수력",
+   "x": 0.7438,
+   "y": 0.5417,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다시 생기려면",
+   "x": 0.2562,
+   "y": 0.6292,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매우 오랜 시간이 걸림",
+   "x": 0.2562,
+   "y": 0.6875,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쓰고 난 뒤",
+   "x": 0.7438,
+   "y": 0.6292,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "계속 이용할 수 있음",
+   "x": 0.7438,
+   "y": 0.6875,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소(CO₂)",
+   "x": 0.2562,
+   "y": 0.8125,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태우면 많이 발생함",
+   "x": 0.2562,
+   "y": 0.8708,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소(CO₂)",
+   "x": 0.7438,
+   "y": 0.8125,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발전 과정에서 거의 없음",
+   "x": 0.7438,
+   "y": 0.8708,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

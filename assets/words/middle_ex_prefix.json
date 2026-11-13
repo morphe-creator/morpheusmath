@@ -1,0 +1,1363 @@
+{
+  "description": "중등 ex- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "ex-",
+    "meaning_ko": "밖으로, 밖에서 / 완전히, 철저히",
+    "note_ko": "ex-는 'out / from / away' 또는 'thoroughly'의 뜻으로, port→export(밖으로 나르다), plain→explain(뜻을 펼치다)처럼 밖으로 나가거나 밖에서 오는 것, 또는 꼼꼼히 해내는 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_ex",
+      "grade": "middle",
+      "name_ko": "ex- 접두어",
+      "name_en": "Prefix ex-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "export",
+          "ko": "수출하다",
+          "pos": "verb",
+          "example_en": "Korea exports smartphones to many countries.",
+          "example_ko": "한국은 스마트폰을 여러 나라에 수출한다.",
+          "priority": 3
+        },
+        {
+          "en": "extract",
+          "ko": "추출하다, 뽑아내다",
+          "pos": "verb",
+          "example_en": "We extract juice from fresh oranges.",
+          "example_ko": "우리는 신선한 오렌지에서 주스를 추출한다.",
+          "priority": 2
+        },
+        {
+          "en": "explain",
+          "ko": "설명하다",
+          "pos": "verb",
+          "example_en": "The teacher will explain the math problem clearly.",
+          "example_ko": "선생님은 수학 문제를 분명하게 설명할 것이다.",
+          "priority": 3
+        },
+        {
+          "en": "explore",
+          "ko": "탐험하다, 탐구하다",
+          "pos": "verb",
+          "example_en": "Students explore the science museum on Friday.",
+          "example_ko": "학생들은 금요일에 과학 박물관을 탐험한다.",
+          "priority": 3
+        },
+        {
+          "en": "express",
+          "ko": "표현하다",
+          "pos": "verb",
+          "example_en": "She expressed her feelings in a letter.",
+          "example_ko": "그녀는 편지로 자신의 감정을 표현했다.",
+          "priority": 3
+        },
+        {
+          "en": "exclude",
+          "ko": "제외하다",
+          "pos": "verb",
+          "example_en": "The club excludes members who break the rules.",
+          "example_ko": "그 동아리는 규칙을 어기는 회원을 제외한다.",
+          "priority": 2
+        },
+        {
+          "en": "exceed",
+          "ko": "초과하다, 넘어서다",
+          "pos": "verb",
+          "example_en": "Sales exceeded our target this quarter.",
+          "example_ko": "이번 분기 매출이 우리 목표를 초과했다.",
+          "priority": 2
+        },
+        {
+          "en": "exchange",
+          "ko": "교환하다",
+          "pos": "verb",
+          "example_en": "We exchange gifts on New Year's Day.",
+          "example_ko": "우리는 새해 첫날에 선물을 교환한다.",
+          "priority": 2
+        },
+        {
+          "en": "excite",
+          "ko": "흥분시키다, 들뜨게 하다",
+          "pos": "verb",
+          "example_en": "The surprise party excited the birthday girl.",
+          "example_ko": "깜짝 파티가 생일 소녀를 흥분시켰다.",
+          "priority": 3
+        },
+        {
+          "en": "examine",
+          "ko": "검사하다, 조사하다",
+          "pos": "verb",
+          "example_en": "Doctors examine patients before giving advice.",
+          "example_ko": "의사들은 조언하기 전에 환자를 검사한다.",
+          "priority": 2
+        },
+        {
+          "en": "example",
+          "ko": "예, 본보기",
+          "pos": "noun",
+          "example_en": "Follow this example when you write your essay.",
+          "example_ko": "에세이를 쓸 때 이 예를 따라 하세요.",
+          "priority": 3
+        },
+        {
+          "en": "exception",
+          "ko": "예외",
+          "pos": "noun",
+          "example_en": "Sunday is an exception to our usual study schedule.",
+          "example_ko": "일요일은 우리 평소 공부 일정의 예외이다.",
+          "priority": 2
+        },
+        {
+          "en": "experience",
+          "ko": "경험",
+          "pos": "noun",
+          "example_en": "Travel gives you new experiences.",
+          "example_ko": "여행은 새로운 경험을 준다.",
+          "priority": 2
+        },
+        {
+          "en": "experiment",
+          "ko": "실험",
+          "pos": "noun",
+          "example_en": "Our class did a simple chemistry experiment.",
+          "example_ko": "우리 반은 간단한 화학 실험을 했다.",
+          "priority": 2
+        },
+        {
+          "en": "expert",
+          "ko": "전문가",
+          "pos": "noun",
+          "example_en": "An expert answered our questions about climate change.",
+          "example_ko": "전문가가 기후 변화에 관한 우리 질문에 답했다.",
+          "priority": 3
+        },
+        {
+          "en": "external",
+          "ko": "외부의, 바깥의",
+          "pos": "adjective",
+          "example_en": "Check the external hard drive for backups.",
+          "example_ko": "백업을 위해 외부 하드 드라이브를 확인하세요.",
+          "priority": 2
+        },
+        {
+          "en": "extreme",
+          "ko": "극단적인, 지나친",
+          "pos": "adjective",
+          "example_en": "Avoid extreme sports without proper safety gear.",
+          "example_ko": "적절한 안전 장비 없이 극한 스포츠는 피하세요.",
+          "priority": 3
+        },
+        {
+          "en": "excellent",
+          "ko": "훌륭한, 뛰어난",
+          "pos": "adjective",
+          "example_en": "She received an excellent score on the test.",
+          "example_ko": "그녀는 시험에서 훌륭한 점수를 받았다.",
+          "priority": 3
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "export",
+            "ko": "수출하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + port(나르다) = 밖으로 나르다 = 수출하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "port",
+                "role": "root",
+                "meaning_ko": "나르다"
+              }
+            ]
+          },
+          "mainExample": "Korea exports smartphones to many countries.",
+          "example_ko": "한국은 스마트폰을 여러 나라에 수출한다.",
+          "synonyms": [
+            {
+              "en": "ship",
+              "ko": "배송하다"
+            },
+            {
+              "en": "send abroad",
+              "ko": "해외로 보내다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "import",
+              "ko": "수입하다"
+            },
+            {
+              "en": "keep",
+              "ko": "보관하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Korea _____ smartphones to many countries.",
+            "blank_form": "exports",
+            "example_ko": "한국은 스마트폰을 여러 나라에 수출한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "export",
+              "third_singular": "exports",
+              "past": "exported"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extract",
+            "ko": "추출하다, 뽑아내다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + tract(끌다) = 밖으로 끌어내다 = 추출하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "tract",
+                "role": "root",
+                "meaning_ko": "끌다"
+              }
+            ]
+          },
+          "mainExample": "We extract juice from fresh oranges.",
+          "example_ko": "우리는 신선한 오렌지에서 주스를 추출한다.",
+          "synonyms": [
+            {
+              "en": "pull out",
+              "ko": "뽑다"
+            },
+            {
+              "en": "remove",
+              "ko": "제거하다"
+            },
+            {
+              "en": "draw out",
+              "ko": "끌어내다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "insert",
+              "ko": "넣다"
+            },
+            {
+              "en": "add",
+              "ko": "더하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ juice from fresh oranges.",
+            "blank_form": "extract",
+            "example_ko": "우리는 신선한 오렌지에서 주스를 추출한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "extract",
+              "third_singular": "extracts",
+              "past": "extracted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "explain",
+            "ko": "설명하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + plain(펼치다) = (뜻을) 펼쳐 말하다 = 설명하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "plain",
+                "role": "root",
+                "meaning_ko": "펼치다, 분명히 하다"
+              }
+            ]
+          },
+          "mainExample": "The teacher will explain the math problem clearly.",
+          "example_ko": "선생님은 수학 문제를 분명하게 설명할 것이다.",
+          "synonyms": [
+            {
+              "en": "describe",
+              "ko": "설명하다"
+            },
+            {
+              "en": "clarify",
+              "ko": "분명히 하다"
+            },
+            {
+              "en": "tell",
+              "ko": "말하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "confuse",
+              "ko": "혼란스럽게 하다"
+            },
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher will _____ the math problem clearly.",
+            "blank_form": "explain",
+            "example_ko": "선생님은 수학 문제를 분명하게 설명할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "explain",
+              "third_singular": "explains",
+              "past": "explained"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "explore",
+            "ko": "탐험하다, 탐구하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + plore(울다, 탐색하다) = 밖으로 나가 탐색하다 = 탐험하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "plore",
+                "role": "root",
+                "meaning_ko": "탐색하다"
+              }
+            ]
+          },
+          "mainExample": "Students explore the science museum on Friday.",
+          "example_ko": "학생들은 금요일에 과학 박물관을 탐험한다.",
+          "synonyms": [
+            {
+              "en": "investigate",
+              "ko": "조사하다"
+            },
+            {
+              "en": "discover",
+              "ko": "발견하다"
+            },
+            {
+              "en": "search",
+              "ko": "찾다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "avoid",
+              "ko": "피하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students _____ the science museum on Friday.",
+            "blank_form": "explore",
+            "example_ko": "학생들은 금요일에 과학 박물관을 탐험한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "explore",
+              "third_singular": "explores",
+              "past": "explored"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "express",
+            "ko": "표현하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + press(누르다) = 밖으로 눌러 내다 = 표현하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "press",
+                "role": "root",
+                "meaning_ko": "누르다"
+              }
+            ]
+          },
+          "mainExample": "She expressed her feelings in a letter.",
+          "example_ko": "그녀는 편지로 자신의 감정을 표현했다.",
+          "synonyms": [
+            {
+              "en": "show",
+              "ko": "보이다"
+            },
+            {
+              "en": "state",
+              "ko": "말하다"
+            },
+            {
+              "en": "communicate",
+              "ko": "전달하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "suppress",
+              "ko": "억누르다"
+            },
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She _____ her feelings in a letter.",
+            "blank_form": "expressed",
+            "example_ko": "그녀는 편지로 자신의 감정을 표현했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "express",
+              "third_singular": "expresses",
+              "past": "expressed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "exclude",
+            "ko": "제외하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + clude(닫다) = 밖으로 닫아내다 = 제외하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "clude",
+                "role": "root",
+                "meaning_ko": "닫다"
+              }
+            ]
+          },
+          "mainExample": "The club excludes members who break the rules.",
+          "example_ko": "그 동아리는 규칙을 어기는 회원을 제외한다.",
+          "synonyms": [
+            {
+              "en": "leave out",
+              "ko": "빼다"
+            },
+            {
+              "en": "remove",
+              "ko": "제거하다"
+            },
+            {
+              "en": "ban",
+              "ko": "금지하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "include",
+              "ko": "포함하다"
+            },
+            {
+              "en": "welcome",
+              "ko": "환영하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The club _____ members who break the rules.",
+            "blank_form": "excludes",
+            "example_ko": "그 동아리는 규칙을 어기는 회원을 제외한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "exclude",
+              "third_singular": "excludes",
+              "past": "excluded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "exceed",
+            "ko": "초과하다, 넘어서다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(넘어서) + ceed(가다) = 넘어서 가다 = 초과하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "ceed",
+                "role": "root",
+                "meaning_ko": "가다"
+              }
+            ]
+          },
+          "mainExample": "Sales exceeded our target this quarter.",
+          "example_ko": "이번 분기 매출이 우리 목표를 초과했다.",
+          "synonyms": [
+            {
+              "en": "surpass",
+              "ko": "뛰어넘다"
+            },
+            {
+              "en": "go beyond",
+              "ko": "넘어서다"
+            },
+            {
+              "en": "outdo",
+              "ko": "능가하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fall short",
+              "ko": "미치지 못하다"
+            },
+            {
+              "en": "limit",
+              "ko": "제한하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Sales _____ our target this quarter.",
+            "blank_form": "exceeded",
+            "example_ko": "이번 분기 매출이 우리 목표를 초과했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "exceed",
+              "third_singular": "exceeds",
+              "past": "exceeded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "exchange",
+            "ko": "교환하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(서로) + change(바꾸다) = 서로 바꾸다 = 교환하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "서로, 밖으로"
+              },
+              {
+                "form": "change",
+                "role": "root",
+                "meaning_ko": "바꾸다"
+              }
+            ]
+          },
+          "mainExample": "We exchange gifts on New Year's Day.",
+          "example_ko": "우리는 새해 첫날에 선물을 교환한다.",
+          "synonyms": [
+            {
+              "en": "swap",
+              "ko": "바꾸다"
+            },
+            {
+              "en": "trade",
+              "ko": "거래하다"
+            },
+            {
+              "en": "switch",
+              "ko": "교체하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            },
+            {
+              "en": "hold",
+              "ko": "보유하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ gifts on New Year's Day.",
+            "blank_form": "exchange",
+            "example_ko": "우리는 새해 첫날에 선물을 교환한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "exchange",
+              "third_singular": "exchanges",
+              "past": "exchanged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "excite",
+            "ko": "흥분시키다, 들뜨게 하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + cite(일으키다) = (감정을) 밖으로 일으키다 = 흥분시키다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "cite",
+                "role": "root",
+                "meaning_ko": "일으키다, 부르다"
+              }
+            ]
+          },
+          "mainExample": "The surprise party excited the birthday girl.",
+          "example_ko": "깜짝 파티가 생일 소녀를 흥분시켰다.",
+          "synonyms": [
+            {
+              "en": "thrill",
+              "ko": "짜릿하게 하다"
+            },
+            {
+              "en": "stir up",
+              "ko": "들끓게 하다"
+            },
+            {
+              "en": "energize",
+              "ko": "활기를 주다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bore",
+              "ko": "지루하게 하다"
+            },
+            {
+              "en": "calm",
+              "ko": "진정시키다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The surprise party _____ the birthday girl.",
+            "blank_form": "excited",
+            "example_ko": "깜짝 파티가 생일 소녀를 흥분시켰다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "excite",
+              "third_singular": "excites",
+              "past": "excited"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "examine",
+            "ko": "검사하다, 조사하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(꼼꼼히) + amine(검토하다) = 꼼꼼히 살피다 = 검사하다",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "꼼꼼히"
+              },
+              {
+                "form": "amine",
+                "role": "root",
+                "meaning_ko": "검토하다"
+              }
+            ]
+          },
+          "mainExample": "Doctors examine patients before giving advice.",
+          "example_ko": "의사들은 조언하기 전에 환자를 검사한다.",
+          "synonyms": [
+            {
+              "en": "inspect",
+              "ko": "점검하다"
+            },
+            {
+              "en": "check",
+              "ko": "확인하다"
+            },
+            {
+              "en": "study",
+              "ko": "연구하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "overlook",
+              "ko": "간과하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Doctors _____ patients before giving advice.",
+            "blank_form": "examine",
+            "example_ko": "의사들은 조언하기 전에 환자를 검사한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "examine",
+              "third_singular": "examines",
+              "past": "examined"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "example",
+            "ko": "예, 본보기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + ample(채우다) = 밖으로 보여주는 것 = 예, 본보기",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "ample",
+                "role": "root",
+                "meaning_ko": "채우다, 보여주다"
+              }
+            ]
+          },
+          "mainExample": "Follow this example when you write your essay.",
+          "example_ko": "에세이를 쓸 때 이 예를 따라 하세요.",
+          "synonyms": [
+            {
+              "en": "model",
+              "ko": "모범"
+            },
+            {
+              "en": "sample",
+              "ko": "견본"
+            },
+            {
+              "en": "instance",
+              "ko": "사례"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "exception",
+              "ko": "예외"
+            },
+            {
+              "en": "counterexample",
+              "ko": "반례"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Follow this _____ when you write your essay.",
+            "blank_form": "example",
+            "example_ko": "에세이를 쓸 때 이 예를 따라 하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "example",
+              "past": "example"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "exception",
+            "ko": "예외",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖으로) + cept(잡다) + ion = 밖으로 잡아낸 것 = 예외",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖으로"
+              },
+              {
+                "form": "cept",
+                "role": "root",
+                "meaning_ko": "잡다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "상태, 결과"
+              }
+            ]
+          },
+          "mainExample": "Sunday is an exception to our usual study schedule.",
+          "example_ko": "일요일은 우리 평소 공부 일정의 예외이다.",
+          "synonyms": [
+            {
+              "en": "special case",
+              "ko": "특별한 경우"
+            },
+            {
+              "en": "anomaly",
+              "ko": "이례"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rule",
+              "ko": "규칙"
+            },
+            {
+              "en": "norm",
+              "ko": "규범"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Sunday is an _____ to our usual study schedule.",
+            "blank_form": "exception",
+            "example_ko": "일요일은 우리 평소 공부 일정의 예외이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "exception",
+              "past": "exception"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "experience",
+            "ko": "경험",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(통해) + peri(시도하다) + ence = 겪어 본 것 = 경험",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "통해, 완전히"
+              },
+              {
+                "form": "peri",
+                "role": "root",
+                "meaning_ko": "시도하다, 겪다"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태, 결과"
+              }
+            ]
+          },
+          "mainExample": "Travel gives you new experiences.",
+          "example_ko": "여행은 새로운 경험을 준다.",
+          "synonyms": [
+            {
+              "en": "practice",
+              "ko": "실천"
+            },
+            {
+              "en": "knowledge",
+              "ko": "지식"
+            },
+            {
+              "en": "background",
+              "ko": "배경"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inexperience",
+              "ko": "경험 부족"
+            },
+            {
+              "en": "ignorance",
+              "ko": "무지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Travel gives you new _____.",
+            "blank_form": "experiences",
+            "example_ko": "여행은 새로운 경험을 준다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "experience",
+              "past": "experience"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "experiment",
+            "ko": "실험",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(꼼꼼히) + peri(시도하다) + ment = 시도해 보는 것 = 실험",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "꼼꼼히"
+              },
+              {
+                "form": "peri",
+                "role": "root",
+                "meaning_ko": "시도하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "행위, 결과"
+              }
+            ]
+          },
+          "mainExample": "Our class did a simple chemistry experiment.",
+          "example_ko": "우리 반은 간단한 화학 실험을 했다.",
+          "synonyms": [
+            {
+              "en": "test",
+              "ko": "시험"
+            },
+            {
+              "en": "trial",
+              "ko": "시도"
+            },
+            {
+              "en": "study",
+              "ko": "연구"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "theory only",
+              "ko": "이론만"
+            },
+            {
+              "en": "guess",
+              "ko": "추측"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class did a simple chemistry _____.",
+            "blank_form": "experiment",
+            "example_ko": "우리 반은 간단한 화학 실험을 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "experiment",
+              "past": "experiment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "expert",
+            "ko": "전문가",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(완전히) + pert(시도하다) = 충분히 해본 사람 = 전문가",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "pert",
+                "role": "root",
+                "meaning_ko": "시도하다"
+              }
+            ]
+          },
+          "mainExample": "An expert answered our questions about climate change.",
+          "example_ko": "전문가가 기후 변화에 관한 우리 질문에 답했다.",
+          "synonyms": [
+            {
+              "en": "specialist",
+              "ko": "전문가"
+            },
+            {
+              "en": "professional",
+              "ko": "전문가"
+            },
+            {
+              "en": "master",
+              "ko": "달인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "beginner",
+              "ko": "초보자"
+            },
+            {
+              "en": "novice",
+              "ko": "초심자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "An _____ answered our questions about climate change.",
+            "blank_form": "expert",
+            "example_ko": "전문가가 기후 변화에 관한 우리 질문에 답했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "expert",
+              "past": "expert"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "external",
+            "ko": "외부의, 바깥의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ex(밖) + tern(바깥) + al = 바깥의 = 외부의",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "tern",
+                "role": "root",
+                "meaning_ko": "바깥"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Check the external hard drive for backups.",
+          "example_ko": "백업을 위해 외부 하드 드라이브를 확인하세요.",
+          "synonyms": [
+            {
+              "en": "outer",
+              "ko": "바깥의"
+            },
+            {
+              "en": "outside",
+              "ko": "외부의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "internal",
+              "ko": "내부의"
+            },
+            {
+              "en": "inner",
+              "ko": "안쪽의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Check the _____ hard drive for backups.",
+            "blank_form": "external",
+            "example_ko": "백업을 위해 외부 하드 드라이브를 확인하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "external",
+              "past": "external"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extreme",
+            "ko": "극단적인, 지나친",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(넘어) + trem(가장자리) = 가장자리 너머 = 극단적인",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "trem",
+                "role": "root",
+                "meaning_ko": "가장자리, 떨다"
+              }
+            ]
+          },
+          "mainExample": "Avoid extreme sports without proper safety gear.",
+          "example_ko": "적절한 안전 장비 없이 극한 스포츠는 피하세요.",
+          "synonyms": [
+            {
+              "en": "severe",
+              "ko": "극심한"
+            },
+            {
+              "en": "intense",
+              "ko": "강렬한"
+            },
+            {
+              "en": "radical",
+              "ko": "급진적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mild",
+              "ko": "온건한"
+            },
+            {
+              "en": "moderate",
+              "ko": "적당한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Avoid _____ sports without proper safety gear.",
+            "blank_form": "extreme",
+            "example_ko": "적절한 안전 장비 없이 극한 스포츠는 피하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extreme",
+              "past": "extreme"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "excellent",
+            "ko": "훌륭한, 뛰어난",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ex(넘어서) + cell(오르다) + ent = 남보다 뛰어난 = 훌륭한",
+            "parts": [
+              {
+                "form": "ex",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "cell",
+                "role": "root",
+                "meaning_ko": "오르다, 뛰어나다"
+              },
+              {
+                "form": "ent",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "She received an excellent score on the test.",
+          "example_ko": "그녀는 시험에서 훌륭한 점수를 받았다.",
+          "synonyms": [
+            {
+              "en": "outstanding",
+              "ko": "뛰어난"
+            },
+            {
+              "en": "superb",
+              "ko": "최고의"
+            },
+            {
+              "en": "great",
+              "ko": "훌륭한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "poor",
+              "ko": "형편없는"
+            },
+            {
+              "en": "bad",
+              "ko": "나쁜"
+            },
+            {
+              "en": "terrible",
+              "ko": "끔찍한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She received an _____ score on the test.",
+            "blank_form": "excellent",
+            "example_ko": "그녀는 시험에서 훌륭한 점수를 받았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "excellent",
+              "past": "excellent"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

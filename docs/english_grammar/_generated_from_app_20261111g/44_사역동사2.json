@@ -1,0 +1,982 @@
+{
+  "id": "E-GR-D-47-T",
+  "familyId": "E-GR-D-47",
+  "titleKo": "44 사역동사2",
+  "subtitleKo": "make · let · have · 같은 구조, 다른 영향 방식",
+  "goalKo": "make / let / have는 목적어 + 동사원형 구조는 같지만, 원인·압력 / 허락 / 지시·부탁·역할 부여의 관계가 다름을 읽습니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "make / let / have가 모두 목적어 + 동사원형 구조를 만들 수 있지만, 주어가 목적어의 행동에 관여하는 방식은 서로 다름을 이해합니다.",
+        "make는 목적어가 행동하게 되는 원인·압력, let은 허락·허용, have는 지시·부탁·역할 부여의 관계를 나타내는 대표적인 차이를 읽습니다.",
+        "같은 상황을 make / let / have로 바꾸었을 때 의미가 어떻게 달라지는지 문맥으로 판단합니다.",
+        "make와 have가 일반적인 동사로 쓰일 때와 사역 구조로 쓰일 때를 뒤에 오는 자리로 구분합니다.",
+        "시제와 주어 일치는 make / let / have가 담당하고, 목적어가 하는 행동은 동사원형으로 유지됩니다. 목적어가 대명사일 때 목적격을 사용합니다.",
+        "한 줄 정리 : make / let / have는 구조는 비슷하지만, 주어가 목적어의 행동에 영향을 주는 방식이 다릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "사역 구조의 기본 틀은 같습니다. 주어가 사역동사로 목적어에 영향을 주고, 목적어 뒤의 동사원형이 그 목적어가 하게 되는 행동을 나타냅니다.",
+        "make: <<The teacher made us stay.>>  →  원인이 되거나 압력을 주어 하게 만들다.",
+        "let: <<The teacher let us leave.>>  →  하도록 허락하거나 막지 않다.",
+        "have: <<The teacher had us read the passage.>>  →  시키거나 부탁하거나 역할을 맡기다.",
+        "세 문장 모두 us가 목적어이고 stay / leave / read가 us가 하는 행동입니다. 차이는 앞의 make / let / have가 그 행동에 어떤 관계를 만드는지에 있습니다.",
+        "한 줄 정리 : 같은 O + 동사원형이라도 make / let / have가 만드는 관계를 읽어야 합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. make · 원인이 되어 행동하게 만들다",
+      "paragraphs": [
+        "make의 사역 구조는 주어가 원인이 되어 목적어가 어떤 행동을 하게 되는 관계를 나타냅니다. 반드시 사람이 의도적으로 시켜야만 하는 것은 아닙니다.",
+        "<<The teacher made us stay after school.>>  →  선생님의 요구나 압력 때문에 us가 stay하게 됩니다.",
+        "<<My parents made me apologize.>>  →  부모님의 요구로 me가 apologize합니다.",
+        "<<The joke made everyone laugh.>>  →  농담이 원인이 되어 everyone이 laugh합니다. 누군가가 명령한 상황은 아닙니다.",
+        "<<The cold wind made me shiver.>>  →  찬 바람이 원인이 되어 me가 shiver합니다.",
+        "한 줄 정리 : make + O + V = 주어가 원인이 되어 O가 V하게 됩니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d47-a1",
+          "prompt": "make의 관계로 가장 알맞은 것은?",
+          "sentence": "The joke made everyone laugh.",
+          "options": [
+            "농담이 원인이 되어 everyone이 웃게 되었다",
+            "농담이 everyone의 웃음을 허락해 준 관계이다",
+            "everyone에게 웃는 일을 역할로 맡긴 관계이다",
+            "everyone이 그 농담을 직접 만들어 낸 관계이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  농담이 원인이 되어 everyone이 웃게 되었다",
+          "explanation": "사건이나 사물도 make의 원인이 될 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. let · 하도록 허락하거나 막지 않다",
+      "paragraphs": [
+        "let은 목적어가 하려는 행동을 허락하거나, 그 행동을 막지 않고 가능하게 두는 관계를 나타냅니다. make처럼 행동을 밀어붙이는 이미지와는 방향이 다릅니다.",
+        "<<My mother let me go out.>>  →  me가 go out할 수 있도록 허락했습니다.",
+        "<<The teacher let us use a dictionary.>>  →  us가 use할 수 있도록 막지 않았습니다.",
+        "<<Let me explain.>>  →  상대에게 자신의 explain 행동을 허락해 달라고 하는 자주 쓰이는 표현입니다.",
+        "<<Do not let the dog run outside.>>  →  let을 부정하면 목적어가 그 행동을 하지 못하도록 막는 의미가 됩니다.",
+        "한 줄 정리 : let + O + V = O가 V하도록 허락하거나 막지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d47-a2",
+          "prompt": "let은?",
+          "sentence": "My mother let me go out.",
+          "options": [
+            "강제로 밖에 나가게 했다",
+            "밖에 나가도록 허락했다",
+            "밖에 나가는 일을 업무로 맡겼다",
+            "밖에 나간 일을 기억했다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  밖에 나가도록 허락했다",
+          "explanation": "let은 허락·허용의 관계입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. have · 시키다, 부탁하다, 맡기다",
+      "paragraphs": [
+        "have의 사역 구조는 주어가 목적어에게 어떤 일을 하도록 지시하거나 부탁하거나 역할을 맡기는 관계를 나타냅니다.",
+        "<<I had him check the computer.>>  →  him에게 check라는 일을 맡기거나 지시했습니다.",
+        "<<The teacher had us read the passage aloud.>>  →  수업에서 us에게 read라는 일을 하도록 지시했습니다.",
+        "<<She had her assistant send the email.>>  →  assistant에게 send라는 업무를 맡겼습니다.",
+        "have는 make처럼 강한 압력을 반드시 뜻하지 않고, let처럼 단순히 허락하는 것도 아닙니다. 주어가 일을 정하고 목적어가 그 일을 수행하도록 마련하는 이미지가 중심입니다.",
+        "한 줄 정리 : have + O + V = 주어가 O에게 V라는 일을 시키거나 부탁하거나 맡깁니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d47-a3",
+          "prompt": "have는?",
+          "sentence": "I had him check the computer.",
+          "options": [
+            "컴퓨터를 소유했다",
+            "him이 확인하는 것을 금지했다",
+            "him에게 확인하는 일을 시키거나 맡겼다",
+            "him을 컴퓨터처럼 만들었다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  him에게 확인하는 일을 시키거나 맡겼다",
+          "explanation": "have + O + V는 O에게 V라는 일을 하도록 지시·부탁·배정하는 관계입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 같은 상황에서 make / let / have를 비교하기",
+      "paragraphs": [
+        "세 동사는 같은 O + 동사원형 구조를 사용해도 상황의 관계를 다르게 만듭니다.",
+        "<<The coach made him run.>>  →  원인·압력. 코치는 그를 뛰게 했다.",
+        "<<The coach let him run.>>  →  허락. 코치는 그가 뛰도록 허락했다.",
+        "<<The coach had him run.>>  →  지시·훈련 과제 부여. 코치는 그에게 뛰게 했다 / 뛰라고 시켰다.",
+        "한국어로 세 문장이 모두 “~하게 했다”처럼 번역될 수 있기 때문에 번역만으로는 차이가 흐려질 수 있습니다. 영어에서는 주어가 목적어의 행동에 관여하는 방식이 핵심입니다.",
+        "한 줄 정리 : make = 원인·압력 / let = 허락 / have = 지시·부탁·역할 부여."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d47-b1",
+          "prompt": "의미에 가장 가까운 것은?",
+          "sentence": "She made me stay.",
+          "options": [
+            "내가 남는 것을 허락했다",
+            "나에게 남아 있는 차를 주었다",
+            "내가 남는 것을 막았다",
+            "내가 남도록 원인·압력을 주었다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  내가 남도록 원인·압력을 주었다",
+          "explanation": "make는 목적어가 행동하게 되는 원인·압력을 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d47-b2",
+          "prompt": "의미에 가장 가까운 것은?",
+          "sentence": "She let me stay.",
+          "options": [
+            "내가 남는 것을 허락했다",
+            "반드시 남도록 강제했다",
+            "남는 일을 업무로 배정했다",
+            "내가 그녀를 남게 했다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  내가 남는 것을 허락했다",
+          "explanation": "let은 허락의 관계입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d47-b3",
+          "prompt": "의미에 가장 가까운 것은?",
+          "sentence": "She had me stay.",
+          "options": [
+            "내가 남는 것을 단지 허락했다",
+            "나에게 남아 있으라고 지시하거나 요청했다",
+            "내가 그녀를 남게 했다",
+            "stay가 과거형이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  나에게 남아 있으라고 지시하거나 요청했다",
+          "explanation": "have는 지시·부탁·역할 부여의 관계가 중심입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 일반적인 쓰임과 사역 구조를 뒤 자리로 구분하기",
+      "paragraphs": [
+        "같은 단어라도 항상 사역동사로 쓰이는 것은 아닙니다. 번역보다 뒤에 어떤 자리가 이어지는지 먼저 봅니다.",
+        "make: <<She made a cake.>> 만들다. <<The news made me sad.>> 상태. <<She made me wait.>> 행동하게 하다.",
+        "have: <<I have a car.>> 소유. <<We had lunch at noon.>> 식사. <<I had him wash the car.>> 시키다.",
+        "let은 기본 의미 자체가 “허락하다, ~하게 두다”이므로 목적어 + 동사원형 구조와 매우 자연스럽게 연결됩니다. <<Let me use your phone.>>",
+        "한 줄 정리 : 동사의 뜻만 보지 말고, 뒤에 O만 오는지 / O + 상태가 오는지 / O + 동사원형이 오는지 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d47-c1",
+          "prompt": "make는?",
+          "sentence": "She made a cake.",
+          "options": [
+            "케이크가 행동하게 하다",
+            "목적어 + 동사원형 사역 구조",
+            "케이크를 만들다",
+            "허락하다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  케이크를 만들다",
+          "explanation": "뒤에 a cake라는 목적어만 오는 일반적인 make입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d47-c2",
+          "prompt": "have는?",
+          "sentence": "I have a car.",
+          "options": [
+            "사역 관계",
+            "허락 관계",
+            "목적격보어 관계",
+            "소유 관계"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  소유 관계",
+          "explanation": "car를 소유한다는 일반적인 have입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d47-c3",
+          "prompt": "사역 구조를 만드는 부분은?",
+          "sentence": "I had him wash the car.",
+          "options": [
+            "had + him + wash",
+            "wash + the car만",
+            "I + car",
+            "him + the car만"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  had + him + wash",
+          "explanation": "had가 핵심 동사, him이 목적어, wash가 목적격보어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 형태는 달라져도 뒤의 동사원형은 유지됩니다",
+      "paragraphs": [
+        "사역 구조에서 시제와 주어 일치는 앞의 사역동사가 담당합니다. 목적어 뒤의 행동은 동사원형으로 유지됩니다.",
+        "<<She makes me wait.>> / <<She made me wait.>>  →  wait 그대로.",
+        "<<He lets me use it.>> / <<He let me use it.>>  →  use 그대로. let은 현재형과 과거형의 모양이 같습니다.",
+        "<<She has him check it.>> / <<She had him check it.>>  →  check 그대로.",
+        "특히 let은 원형·현재형·과거형이 모두 let이므로 형태만 보고 시제를 정할 수 없습니다. yesterday, every day 같은 시간 표현이나 문맥을 함께 확인합니다.",
+        "한 줄 정리 : 시제·주어 일치는 make / let / have가 담당하고, O가 하는 행동은 동사원형으로 둡니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 목적어 자리이므로 목적격을 사용합니다",
+      "paragraphs": [
+        "사역동사 뒤의 사람은 문장 전체에서 목적어 자리입니다. 따라서 대명사를 쓸 때는 me / him / her / us / them을 사용합니다.",
+        "<<She made me wait.>>  <<I let him go.>>  <<We had her check it.>>",
+        "<<The teacher made us read.>>  <<She let them play.>>",
+        "목적격이지만 안쪽 행동 관계에서는 그 목적어가 뒤 동사의 의미상 주체가 됩니다. <<She let him go.>>에서 him은 let의 목적어이면서 go하는 사람입니다.",
+        "한 줄 정리 : 바깥에서는 목적어이므로 목적격, 안쪽에서는 뒤 행동의 의미상 주체입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "판단 순서",
+      "paragraphs": [
+        "① 문장의 핵심 사역동사가 make / let / have 중 무엇인지 찾습니다.",
+        "② 목적어가 누구인지 확인합니다. 대명사라면 목적격 형태인지 봅니다.",
+        "③ 목적어 뒤의 동사원형을 찾아 “O가 V한다”는 안쪽 행동 관계를 만듭니다.",
+        "④ 주어가 그 행동을 일으키는 원인인지(make), 허락하는지(let), 지시·부탁·역할을 주는지(have) 판단합니다.",
+        "⑤ 시제와 주어 일치는 앞의 사역동사에서 확인하고, 번역 하나에 맞추기보다 전체 상황에서 가장 자연스러운 관계를 선택합니다.",
+        "한 줄 정리 : 핵심 동사 → 목적어 → O가 하는 행동 → 주어의 관여 방식 순서로 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 B · 형태와 목적격",
+      "paragraphs": [
+        "앞에서 본 자리를 한 번에 확인해 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d47-d1",
+          "prompt": "자연스러운 문장은?",
+          "sentence": "기다리게 하다",
+          "options": [
+            "She made he wait.",
+            "She made him wait.",
+            "She made him waits.",
+            "She made him waited."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  She made him wait.",
+          "explanation": "사역동사 뒤는 목적어 자리이므로 him, 뒤 행동은 동사원형 wait입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d47-d2",
+          "prompt": "3인칭 단수 형태가 나타나는 곳은?",
+          "sentence": "She has him check it.",
+          "options": [
+            "him",
+            "check",
+            "has",
+            "it"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  has",
+          "explanation": "주어 일치는 핵심 동사 has가 담당합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d47-d3",
+          "prompt": "과거를 판단하는 데 가장 도움이 되는 것은?",
+          "sentence": "He let me use it yesterday.",
+          "options": [
+            "let의 -ed",
+            "use의 과거형",
+            "me의 형태",
+            "yesterday와 문맥"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  yesterday와 문맥",
+          "explanation": "let은 현재형과 과거형의 모양이 같으므로 문맥과 시간 표현을 봅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "make / let / have는 모두 목적어 뒤에 동사원형을 붙여 “O가 V한다”는 행동 관계를 만들 수 있습니다. make는 그 행동의 원인이 되거나 압력을 주고, let은 행동을 허락하며, have는 일을 시키거나 부탁하거나 맡깁니다. 같은 구조라도 주어가 행동에 관여하는 방식이 다릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "make + O + V",
+      "definition": "주어가 원인이 되어 O가 V하게 됨. 사람 요구뿐 아니라 사건·환경도 원인입니다. The joke made everyone laugh"
+    },
+    {
+      "term": "let + O + V",
+      "definition": "O가 V하도록 허락하거나 막지 않습니다. My mother let me go out"
+    },
+    {
+      "term": "have + O + V",
+      "definition": "O에게 V라는 일을 시키거나 부탁하거나 맡김입니다. I had him check the computer"
+    }
+  ],
+  "practice": [
+    {
+      "id": "d47-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님은 우리를 방과 후에 남게 했다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "made",
+        "us",
+        "stay",
+        "after",
+        "school"
+      ],
+      "distractors": [
+        "stays",
+        "stayed",
+        "staying"
+      ],
+      "explanation": "요구·압력으로 us가 stay하게 된 관계입니다. make는 원인·압력입니다. stay는 동사원형입니다."
+    },
+    {
+      "id": "d47-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 농담은 모두를 웃게 했다.",
+      "correctWords": [
+        "The",
+        "joke",
+        "made",
+        "everyone",
+        "laugh"
+      ],
+      "distractors": [
+        "laughs",
+        "laughed",
+        "laughing"
+      ],
+      "explanation": "농담이 laugh의 원인이 됩니다. 사람이 시킨 상황이 아닙니다. make는 사건도 원인이 될 수 있습니다."
+    },
+    {
+      "id": "d47-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "부모님은 나에게 사과하게 하셨다.",
+      "correctWords": [
+        "My",
+        "parents",
+        "made",
+        "me",
+        "apologize"
+      ],
+      "distractors": [
+        "apologizes",
+        "apologized",
+        "apologizing"
+      ],
+      "explanation": "부모님의 요구로 me가 apologize합니다. make의 원인·압력 관계입니다. apologize는 원형입니다."
+    },
+    {
+      "id": "d47-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "어머니는 내가 밖에 나가는 것을 허락하셨다.",
+      "correctWords": [
+        "My",
+        "mother",
+        "let",
+        "me",
+        "go",
+        "out"
+      ],
+      "distractors": [
+        "goes",
+        "went",
+        "going"
+      ],
+      "explanation": "let은 허락입니다. me가 go out하도록 막지 않았습니다. make처럼 밀어붙이는 이미지가 아닙니다."
+    },
+    {
+      "id": "d47-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님은 우리가 사전을 사용하도록 허락하셨다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "let",
+        "us",
+        "use",
+        "a",
+        "dictionary"
+      ],
+      "distractors": [
+        "uses",
+        "used",
+        "using"
+      ],
+      "explanation": "us가 use하도록 허락했습니다. let + 목적어 + 동사원형입니다. use는 원형입니다."
+    },
+    {
+      "id": "d47-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 설명하게 해 줘.",
+      "correctWords": [
+        "Let",
+        "me",
+        "explain"
+      ],
+      "distractors": [
+        "explains",
+        "explained",
+        "explaining"
+      ],
+      "explanation": "me가 explain하도록 허락해 달라는 표현입니다. Let me …는 자주 쓰입니다. explain은 원형입니다."
+    },
+    {
+      "id": "d47-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그에게 컴퓨터를 확인하게 했다.",
+      "correctWords": [
+        "I",
+        "had",
+        "him",
+        "check",
+        "the",
+        "computer"
+      ],
+      "distractors": [
+        "checks",
+        "checked",
+        "checking"
+      ],
+      "explanation": "him에게 확인하는 일을 시키거나 맡겼습니다. have + O + V입니다. check는 원형입니다."
+    },
+    {
+      "id": "d47-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님은 우리에게 그 글을 소리 내어 읽게 했다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "had",
+        "us",
+        "read",
+        "the",
+        "passage",
+        "aloud"
+      ],
+      "distractors": [
+        "reads",
+        "reading",
+        "to"
+      ],
+      "explanation": "수업 과제로 us에게 read하도록 했습니다. have는 지시·역할 부여입니다. aloud는 read를 수식합니다."
+    },
+    {
+      "id": "d47-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 비서에게 이메일을 보내게 했다.",
+      "correctWords": [
+        "She",
+        "had",
+        "her",
+        "assistant",
+        "send",
+        "the",
+        "email"
+      ],
+      "distractors": [
+        "sends",
+        "sent",
+        "sending"
+      ],
+      "explanation": "업무를 맡긴 관계입니다. assistant가 send합니다. have + O + V입니다."
+    },
+    {
+      "id": "d47-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나를 남게 했다.",
+      "correctWords": [
+        "She",
+        "made",
+        "me",
+        "stay"
+      ],
+      "distractors": [
+        "stays",
+        "stayed",
+        "staying"
+      ],
+      "explanation": "원인·압력의 관계입니다. 내 의사와 관계없이 stay하게 만들었습니다. let me stay와 관여 방식이 다릅니다."
+    },
+    {
+      "id": "d47-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 내가 남아 있도록 허락했다.",
+      "correctWords": [
+        "She",
+        "let",
+        "me",
+        "stay"
+      ],
+      "distractors": [
+        "stays",
+        "stayed",
+        "staying"
+      ],
+      "explanation": "허락의 관계입니다. 내가 stay하는 것을 허용했습니다. make me stay와 방향이 다릅니다."
+    },
+    {
+      "id": "d47-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나에게 남아 있으라고 했다.",
+      "correctWords": [
+        "She",
+        "had",
+        "me",
+        "stay"
+      ],
+      "distractors": [
+        "stays",
+        "stayed",
+        "staying"
+      ],
+      "explanation": "지시·요청의 관계입니다. stay라는 일을 정해서 맡겼습니다. have + O + V입니다."
+    },
+    {
+      "id": "d47-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 그에게 그것을 확인하게 한다.",
+      "correctWords": [
+        "She",
+        "has",
+        "him",
+        "check",
+        "it"
+      ],
+      "distractors": [
+        "have",
+        "checks",
+        "checked"
+      ],
+      "explanation": "현재시제 3인칭 단수는 has가 담당합니다. check는 원형입니다. him이 check하는 주체입니다."
+    },
+    {
+      "id": "d47-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 그에게 그것을 확인하게 했다.",
+      "correctWords": [
+        "She",
+        "had",
+        "him",
+        "check",
+        "it"
+      ],
+      "distractors": [
+        "has",
+        "checks",
+        "checked"
+      ],
+      "explanation": "과거시제는 had가 담당합니다. check는 원형입니다. have의 사역 과거입니다."
+    },
+    {
+      "id": "d47-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그들이 놀도록 허락했다.",
+      "correctWords": [
+        "I",
+        "let",
+        "them",
+        "play"
+      ],
+      "distractors": [
+        "they",
+        "plays",
+        "played"
+      ],
+      "explanation": "목적어 자리이므로 them을 사용합니다. they가 아닙니다. let은 허락입니다."
+    },
+    {
+      "id": "d47-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "코치는 그를 뛰게 했다.",
+      "correctWords": [
+        "The",
+        "coach",
+        "made",
+        "him",
+        "run"
+      ],
+      "distractors": [
+        "runs",
+        "ran",
+        "running"
+      ],
+      "explanation": "원인·압력입니다. him이 run합니다. let him run과 관여 방식이 다릅니다."
+    },
+    {
+      "id": "d47-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "코치는 그가 뛰도록 허락했다.",
+      "correctWords": [
+        "The",
+        "coach",
+        "let",
+        "him",
+        "run"
+      ],
+      "distractors": [
+        "runs",
+        "ran",
+        "running"
+      ],
+      "explanation": "허락의 관계입니다. him이 run하는 것을 허용했습니다. make him run과 방향이 다릅니다."
+    },
+    {
+      "id": "d47-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "코치는 그에게 뛰라고 했다.",
+      "correctWords": [
+        "The",
+        "coach",
+        "had",
+        "him",
+        "run"
+      ],
+      "distractors": [
+        "runs",
+        "ran",
+        "running"
+      ],
+      "explanation": "지시·훈련 과제입니다. him에게 run을 맡겼습니다. have + O + V입니다."
+    },
+    {
+      "id": "d47-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아버지는 내가 그 게임을 하도록 허락하셨다.",
+      "correctWords": [
+        "My",
+        "father",
+        "let",
+        "me",
+        "play",
+        "the",
+        "game"
+      ],
+      "distractors": [
+        "plays",
+        "played",
+        "playing"
+      ],
+      "explanation": "허락의 let입니다. me가 play합니다. the game은 안쪽 목적어입니다."
+    },
+    {
+      "id": "d47-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그에게 창문을 열게 했다.",
+      "correctWords": [
+        "I",
+        "had",
+        "him",
+        "open",
+        "the",
+        "window"
+      ],
+      "distractors": [
+        "opens",
+        "opened",
+        "opening"
+      ],
+      "explanation": "일을 맡긴 have입니다. him이 open합니다. open은 원형입니다."
+    },
+    {
+      "id": "d47-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나를 돕게 했다.",
+      "correctWords": [
+        "She",
+        "made",
+        "me",
+        "help",
+        "her"
+      ],
+      "distractors": [
+        "helps",
+        "helped",
+        "helping"
+      ],
+      "explanation": "원인·압력의 make입니다. me가 help합니다. help는 원형입니다."
+    },
+    {
+      "id": "d47-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나를 지나가게 해 줘.",
+      "correctWords": [
+        "Let",
+        "me",
+        "pass"
+      ],
+      "distractors": [
+        "passes",
+        "passed",
+        "passing"
+      ],
+      "explanation": "Let me V는 자주 쓰이는 허락 요청입니다. me가 pass합니다. pass는 원형입니다."
+    },
+    {
+      "id": "d47-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 매일 나를 기다리게 한다.",
+      "correctWords": [
+        "He",
+        "makes",
+        "me",
+        "wait",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "make",
+        "lets",
+        "waited"
+      ],
+      "explanation": "현재 3인칭은 makes입니다. me가 wait합니다. wait는 원형입니다."
+    },
+    {
+      "id": "d47-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 우리가 들어가도록 허락했다.",
+      "correctWords": [
+        "They",
+        "let",
+        "us",
+        "go",
+        "in"
+      ],
+      "distractors": [
+        "goes",
+        "went",
+        "going"
+      ],
+      "explanation": "허락의 let입니다. us가 go in합니다. go는 원형입니다."
+    },
+    {
+      "id": "d47-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 비서에게 그에게 전화하게 했다.",
+      "correctWords": [
+        "I",
+        "had",
+        "my",
+        "assistant",
+        "call",
+        "him"
+      ],
+      "distractors": [
+        "calls",
+        "called",
+        "calling"
+      ],
+      "explanation": "업무를 맡긴 have입니다. assistant가 call합니다. call은 원형입니다."
+    },
+    {
+      "id": "d47-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님은 우리가 질문하도록 허락하셨다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "let",
+        "us",
+        "ask",
+        "questions"
+      ],
+      "distractors": [
+        "asks",
+        "asked",
+        "asking"
+      ],
+      "explanation": "허락의 let입니다. us가 ask합니다. ask는 원형입니다."
+    },
+    {
+      "id": "d47-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "부모님은 나를 일찍 자게 하셨다.",
+      "correctWords": [
+        "My",
+        "parents",
+        "made",
+        "me",
+        "go",
+        "to",
+        "bed",
+        "early"
+      ],
+      "distractors": [
+        "goes",
+        "went",
+        "going"
+      ],
+      "explanation": "원인·압력의 make입니다. me가 go합니다. go는 원형입니다."
+    },
+    {
+      "id": "d47-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 그에게 그것을 고치게 한다.",
+      "correctWords": [
+        "She",
+        "has",
+        "him",
+        "fix",
+        "it"
+      ],
+      "distractors": [
+        "have",
+        "fixes",
+        "fixed"
+      ],
+      "explanation": "현재 3인칭은 has입니다. him이 fix합니다. fix는 원형입니다."
+    },
+    {
+      "id": "d47-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "어제 그는 내가 그것을 쓰도록 허락했다.",
+      "correctWords": [
+        "He",
+        "let",
+        "me",
+        "use",
+        "it",
+        "yesterday"
+      ],
+      "distractors": [
+        "uses",
+        "used",
+        "using"
+      ],
+      "explanation": "let은 현재·과거 모양이 같습니다. yesterday로 과거를 읽습니다. use는 원형입니다."
+    },
+    {
+      "id": "d47-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀에게 문을 닫게 했다.",
+      "correctWords": [
+        "I",
+        "had",
+        "her",
+        "close",
+        "the",
+        "door"
+      ],
+      "distractors": [
+        "closes",
+        "closed",
+        "closing"
+      ],
+      "explanation": "일을 맡긴 have입니다. her가 close합니다. close는 원형입니다."
+    }
+  ]
+}

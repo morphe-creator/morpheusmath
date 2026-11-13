@@ -1,0 +1,1388 @@
+{
+  "description": "중등 con- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "con-",
+    "meaning_ko": "함께, 같이 / 완전히, 강하게",
+    "note_ko": "con-는 com-과 같이 'together / with' 또는 'thoroughly'의 뜻으로, struct→construct(함께 쌓다), firm→confirm(완전히 굳히다), sider→consider(함께 생각하다)처럼 함께 하거나 완전히 이루는 동작을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_con",
+      "grade": "middle",
+      "name_ko": "con- 접두어",
+      "name_en": "Prefix con-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "construct",
+          "ko": "건설하다, 짓다",
+          "pos": "verb",
+          "example_en": "Workers construct a new bridge over the river.",
+          "example_ko": "노동자들이 강 위에 새 다리를 건설한다.",
+          "priority": 3
+        },
+        {
+          "en": "confirm",
+          "ko": "확인하다, 확증하다",
+          "pos": "verb",
+          "example_en": "Please confirm your email address in the app.",
+          "example_ko": "앱에서 이메일 주소를 확인해 주세요.",
+          "priority": 3
+        },
+        {
+          "en": "control",
+          "ko": "통제하다, 조절하다",
+          "pos": "verb",
+          "example_en": "Use this knob to control the volume.",
+          "example_ko": "이 손잡이로 음량을 조절하세요.",
+          "priority": 3
+        },
+        {
+          "en": "convince",
+          "ko": "설득하다",
+          "pos": "verb",
+          "example_en": "Facts convinced the jury of his innocence.",
+          "example_ko": "사실들이 배심원을 그의 무죄로 설득했다.",
+          "priority": 3
+        },
+        {
+          "en": "conduct",
+          "ko": "수행하다, 지휘하다 / 행동",
+          "pos": "verb",
+          "example_en": "The teacher will conduct the science experiment today.",
+          "example_ko": "선생님이 오늘 과학 실험을 진행할 것이다.",
+          "priority": 3
+        },
+        {
+          "en": "consider",
+          "ko": "고려하다, 생각하다",
+          "pos": "verb",
+          "example_en": "Consider all options before you decide.",
+          "example_ko": "결정하기 전에 모든 선택지를 고려하세요.",
+          "priority": 3
+        },
+        {
+          "en": "continue",
+          "ko": "계속하다",
+          "pos": "verb",
+          "example_en": "Rain did not stop the runners; they continued the race.",
+          "example_ko": "비가 내리지만 주자들은 경주를 계속했다.",
+          "priority": 3
+        },
+        {
+          "en": "concentrate",
+          "ko": "집중하다",
+          "pos": "verb",
+          "example_en": "Please concentrate during the listening test.",
+          "example_ko": "듣기 시험 중에는 집중해 주세요.",
+          "priority": 3
+        },
+        {
+          "en": "conclude",
+          "ko": "결론짓다, 끝내다",
+          "pos": "verb",
+          "example_en": "The report concludes that exercise improves sleep.",
+          "example_ko": "그 보고서는 운동이 수면을 개선한다고 결론짓는다.",
+          "priority": 2
+        },
+        {
+          "en": "confess",
+          "ko": "고백하다, 인정하다",
+          "pos": "verb",
+          "example_en": "He confessed that he forgot to submit the homework.",
+          "example_ko": "그는 숙제 제출을 잊었다고 고백했다.",
+          "priority": 2
+        },
+        {
+          "en": "conflict",
+          "ko": "갈등, 충돌",
+          "pos": "noun",
+          "example_en": "The two friends resolved their conflict quickly.",
+          "example_ko": "두 친구는 갈등을 빠르게 해결했다.",
+          "priority": 2
+        },
+        {
+          "en": "contact",
+          "ko": "연락, 접촉",
+          "pos": "noun",
+          "example_en": "Contact the office if you have any questions.",
+          "example_ko": "질문이 있으면 사무실에 연락하세요.",
+          "priority": 3
+        },
+        {
+          "en": "contract",
+          "ko": "계약 / 수축하다",
+          "pos": "noun",
+          "example_en": "She signed a one-year contract with the company.",
+          "example_ko": "그녀는 회사와 1년 계약을 체결했다.",
+          "priority": 2
+        },
+        {
+          "en": "conference",
+          "ko": "회의, 학술대회",
+          "pos": "noun",
+          "example_en": "Our school hosted an environmental conference last month.",
+          "example_ko": "우리 학교는 지난달 환경 학술대회를 개최했다.",
+          "priority": 2
+        },
+        {
+          "en": "concept",
+          "ko": "개념, 생각",
+          "pos": "noun",
+          "example_en": "The concept of gravity is easy to demonstrate.",
+          "example_ko": "중력의 개념은 시연하기 쉽다.",
+          "priority": 2
+        },
+        {
+          "en": "confident",
+          "ko": "자신 있는",
+          "pos": "adjective",
+          "example_en": "She felt confident before the presentation.",
+          "example_ko": "그녀는 발표 전에 자신감을 느꼈다.",
+          "priority": 3
+        },
+        {
+          "en": "conscious",
+          "ko": "의식하는, 깨어 있는",
+          "pos": "adjective",
+          "example_en": "Be conscious of how much water you drink each day.",
+          "example_ko": "하루에 물을 얼마나 마시는지 의식하세요.",
+          "priority": 2
+        },
+        {
+          "en": "constant",
+          "ko": "끊임없는, 일정한",
+          "pos": "adjective",
+          "example_en": "Practice requires constant effort over many weeks.",
+          "example_ko": "연습에는 여러 주에 걸친 꾸준한 노력이 필요하다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "construct",
+            "ko": "건설하다, 짓다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + struct(쌓다) = 함께 쌓다 = 건설하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "struct",
+                "role": "root",
+                "meaning_ko": "쌓다"
+              }
+            ]
+          },
+          "mainExample": "Workers construct a new bridge over the river.",
+          "example_ko": "노동자들이 강 위에 새 다리를 건설한다.",
+          "synonyms": [
+            {
+              "en": "build",
+              "ko": "짓다"
+            },
+            {
+              "en": "create",
+              "ko": "만들다"
+            },
+            {
+              "en": "assemble",
+              "ko": "조립하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "destroy",
+              "ko": "파괴하다"
+            },
+            {
+              "en": "demolish",
+              "ko": "철거하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Workers _____ a new bridge over the river.",
+            "blank_form": "construct",
+            "example_ko": "노동자들이 강 위에 새 다리를 건설한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "construct",
+              "third_singular": "constructs",
+              "past": "constructed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "confirm",
+            "ko": "확인하다, 확증하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(완전히) + firm(굳히다) = 완전히 굳히다 = 확인하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "firm",
+                "role": "root",
+                "meaning_ko": "굳히다"
+              }
+            ]
+          },
+          "mainExample": "Please confirm your email address in the app.",
+          "example_ko": "앱에서 이메일 주소를 확인해 주세요.",
+          "synonyms": [
+            {
+              "en": "verify",
+              "ko": "확인하다"
+            },
+            {
+              "en": "prove",
+              "ko": "증명하다"
+            },
+            {
+              "en": "check",
+              "ko": "점검하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "deny",
+              "ko": "부인하다"
+            },
+            {
+              "en": "doubt",
+              "ko": "의심하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ your email address in the app.",
+            "blank_form": "confirm",
+            "example_ko": "앱에서 이메일 주소를 확인해 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "confirm",
+              "third_singular": "confirms",
+              "past": "confirmed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "control",
+            "ko": "통제하다, 조절하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(완전히) + trol(굴리다) = 완전히 굴리다 = 통제하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "trol",
+                "role": "root",
+                "meaning_ko": "굴리다, 다루다"
+              }
+            ]
+          },
+          "mainExample": "Use this knob to control the volume.",
+          "example_ko": "이 손잡이로 음량을 조절하세요.",
+          "synonyms": [
+            {
+              "en": "manage",
+              "ko": "관리하다"
+            },
+            {
+              "en": "regulate",
+              "ko": "조절하다"
+            },
+            {
+              "en": "direct",
+              "ko": "지휘하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lose control",
+              "ko": "통제 잃다"
+            },
+            {
+              "en": "release",
+              "ko": "풀어주다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Use this knob to _____ the volume.",
+            "blank_form": "control",
+            "example_ko": "이 손잡이로 음량을 조절하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "control",
+              "third_singular": "controls",
+              "past": "controlled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "convince",
+            "ko": "설득하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(완전히) + vince(이기다) = 완전히 이기다 = 설득하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "vince",
+                "role": "root",
+                "meaning_ko": "이기다"
+              }
+            ]
+          },
+          "mainExample": "Facts convinced the jury of his innocence.",
+          "example_ko": "사실들이 배심원을 그의 무죄로 설득했다.",
+          "synonyms": [
+            {
+              "en": "persuade",
+              "ko": "설득하다"
+            },
+            {
+              "en": "sway",
+              "ko": "움직이다"
+            },
+            {
+              "en": "win over",
+              "ko": "마음을 얻다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dissuade",
+              "ko": "만류하다"
+            },
+            {
+              "en": "discourage",
+              "ko": "의욕 꺾다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Facts _____ the jury of his innocence.",
+            "blank_form": "convinced",
+            "example_ko": "사실들이 배심원을 그의 무죄로 설득했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "convince",
+              "third_singular": "convinces",
+              "past": "convinced"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "conduct",
+            "ko": "수행하다, 지휘하다 / 행동",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + duct(이끌다) = 함께 이끌다 = 수행하다, 지휘하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "duct",
+                "role": "root",
+                "meaning_ko": "이끌다"
+              }
+            ]
+          },
+          "mainExample": "The teacher will conduct the science experiment today.",
+          "example_ko": "선생님이 오늘 과학 실험을 진행할 것이다.",
+          "synonyms": [
+            {
+              "en": "lead",
+              "ko": "이끌다"
+            },
+            {
+              "en": "carry out",
+              "ko": "수행하다"
+            },
+            {
+              "en": "guide",
+              "ko": "안내하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "follow",
+              "ko": "따르다"
+            },
+            {
+              "en": "misconduct",
+              "ko": "비행"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher will _____ the science experiment today.",
+            "blank_form": "conduct",
+            "example_ko": "선생님이 오늘 과학 실험을 진행할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "conduct",
+              "third_singular": "conducts",
+              "past": "conducted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "consider",
+            "ko": "고려하다, 생각하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + sider(별) = 별들과 함께 생각하다 = 고려하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께, 깊이"
+              },
+              {
+                "form": "sider",
+                "role": "root",
+                "meaning_ko": "별, 생각하다"
+              }
+            ]
+          },
+          "mainExample": "Consider all options before you decide.",
+          "example_ko": "결정하기 전에 모든 선택지를 고려하세요.",
+          "synonyms": [
+            {
+              "en": "think about",
+              "ko": "생각하다"
+            },
+            {
+              "en": "ponder",
+              "ko": "숙고하다"
+            },
+            {
+              "en": "weigh",
+              "ko": "저울질하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "dismiss",
+              "ko": "일축하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ all options before you decide.",
+            "blank_form": "Consider",
+            "example_ko": "결정하기 전에 모든 선택지를 고려하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "consider",
+              "third_singular": "considers",
+              "past": "considered"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "continue",
+            "ko": "계속하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + tin(잡다) + ue = 계속 잡아가다 = 계속하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께, 계속"
+              },
+              {
+                "form": "tin",
+                "role": "root",
+                "meaning_ko": "잡다, 유지하다"
+              },
+              {
+                "form": "ue",
+                "role": "suffix",
+                "meaning_ko": "하다"
+              }
+            ]
+          },
+          "mainExample": "Rain did not stop the runners; they continued the race.",
+          "example_ko": "비가 내리지만 주자들은 경주를 계속했다.",
+          "synonyms": [
+            {
+              "en": "keep going",
+              "ko": "계속 가다"
+            },
+            {
+              "en": "proceed",
+              "ko": "진행하다"
+            },
+            {
+              "en": "resume",
+              "ko": "재개하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stop",
+              "ko": "멈추다"
+            },
+            {
+              "en": "quit",
+              "ko": "그만두다"
+            },
+            {
+              "en": "pause",
+              "ko": "멈추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rain did not stop the runners; they _____ the race.",
+            "blank_form": "continued",
+            "example_ko": "비가 내리지만 주자들은 경주를 계속했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "continue",
+              "third_singular": "continues",
+              "past": "continued"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "concentrate",
+            "ko": "집중하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + centr(중심) + ate = 중심으로 모으다 = 집중하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께, 한곳으로"
+              },
+              {
+                "form": "centr",
+                "role": "root",
+                "meaning_ko": "중심"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "하다"
+              }
+            ]
+          },
+          "mainExample": "Please concentrate during the listening test.",
+          "example_ko": "듣기 시험 중에는 집중해 주세요.",
+          "synonyms": [
+            {
+              "en": "focus",
+              "ko": "집중하다"
+            },
+            {
+              "en": "pay attention",
+              "ko": "주의하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "distract",
+              "ko": "산만하게 하다"
+            },
+            {
+              "en": "wander",
+              "ko": "멍하니 있다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ during the listening test.",
+            "blank_form": "concentrate",
+            "example_ko": "듣기 시험 중에는 집중해 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "concentrate",
+              "third_singular": "concentrates",
+              "past": "concentrated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "conclude",
+            "ko": "결론짓다, 끝내다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "con(완전히) + clude(닫다) = 완전히 닫다 = 결론짓다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "clude",
+                "role": "root",
+                "meaning_ko": "닫다"
+              }
+            ]
+          },
+          "mainExample": "The report concludes that exercise improves sleep.",
+          "example_ko": "그 보고서는 운동이 수면을 개선한다고 결론짓는다.",
+          "synonyms": [
+            {
+              "en": "finish",
+              "ko": "끝내다"
+            },
+            {
+              "en": "decide",
+              "ko": "결정하다"
+            },
+            {
+              "en": "end",
+              "ko": "마치다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "begin",
+              "ko": "시작하다"
+            },
+            {
+              "en": "open",
+              "ko": "열다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The report _____ that exercise improves sleep.",
+            "blank_form": "concludes",
+            "example_ko": "그 보고서는 운동이 수면을 개선한다고 결론짓는다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "conclude",
+              "third_singular": "concludes",
+              "past": "concluded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "confess",
+            "ko": "고백하다, 인정하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "con(완전히) + fess(말하다) = 완전히 말하다 = 고백하다",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "fess",
+                "role": "root",
+                "meaning_ko": "말하다"
+              }
+            ]
+          },
+          "mainExample": "He confessed that he forgot to submit the homework.",
+          "example_ko": "그는 숙제 제출을 잊었다고 고백했다.",
+          "synonyms": [
+            {
+              "en": "admit",
+              "ko": "인정하다"
+            },
+            {
+              "en": "acknowledge",
+              "ko": "시인하다"
+            },
+            {
+              "en": "reveal",
+              "ko": "드러내다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "deny",
+              "ko": "부인하다"
+            },
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He _____ that he forgot to submit the homework.",
+            "blank_form": "confessed",
+            "example_ko": "그는 숙제 제출을 잊었다고 고백했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "confess",
+              "third_singular": "confesses",
+              "past": "confessed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "conflict",
+            "ko": "갈등, 충돌",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + flict(치다) = 함께 부딪치다 = 갈등",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "flict",
+                "role": "root",
+                "meaning_ko": "치다, 부딪치다"
+              }
+            ]
+          },
+          "mainExample": "The two friends resolved their conflict quickly.",
+          "example_ko": "두 친구는 갈등을 빠르게 해결했다.",
+          "synonyms": [
+            {
+              "en": "clash",
+              "ko": "충돌"
+            },
+            {
+              "en": "dispute",
+              "ko": "분쟁"
+            },
+            {
+              "en": "fight",
+              "ko": "싸움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "harmony",
+              "ko": "조화"
+            },
+            {
+              "en": "peace",
+              "ko": "평화"
+            },
+            {
+              "en": "agreement",
+              "ko": "합의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The two friends resolved their _____ quickly.",
+            "blank_form": "conflict",
+            "example_ko": "두 친구는 갈등을 빠르게 해결했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "conflict",
+              "past": "conflict"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "contact",
+            "ko": "연락, 접촉",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + tact(닿다) = 함께 닿다 = 연락, 접촉",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "tact",
+                "role": "root",
+                "meaning_ko": "닿다"
+              }
+            ]
+          },
+          "mainExample": "Contact the office if you have any questions.",
+          "example_ko": "질문이 있으면 사무실에 연락하세요.",
+          "synonyms": [
+            {
+              "en": "touch",
+              "ko": "접촉"
+            },
+            {
+              "en": "connection",
+              "ko": "연결"
+            },
+            {
+              "en": "reach",
+              "ko": "연락"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "distance",
+              "ko": "거리"
+            },
+            {
+              "en": "separation",
+              "ko": "분리"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ the office if you have any questions.",
+            "blank_form": "Contact",
+            "example_ko": "질문이 있으면 사무실에 연락하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "contact",
+              "past": "contact"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "contract",
+            "ko": "계약 / 수축하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + tract(끌다) = 함께 끌어 맺다 = 계약",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "tract",
+                "role": "root",
+                "meaning_ko": "끌다"
+              }
+            ]
+          },
+          "mainExample": "She signed a one-year contract with the company.",
+          "example_ko": "그녀는 회사와 1년 계약을 체결했다.",
+          "synonyms": [
+            {
+              "en": "agreement",
+              "ko": "합의"
+            },
+            {
+              "en": "deal",
+              "ko": "거래"
+            },
+            {
+              "en": "pact",
+              "ko": "협약"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disagreement",
+              "ko": "불일치"
+            },
+            {
+              "en": "break contract",
+              "ko": "계약 파기"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She signed a one-year _____ with the company.",
+            "blank_form": "contract",
+            "example_ko": "그녀는 회사와 1년 계약을 체결했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "contract",
+              "past": "contract"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "conference",
+            "ko": "회의, 학술대회",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + fer(나르다) + ence = 함께 모여 나누다 = 회의",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "fer",
+                "role": "root",
+                "meaning_ko": "나르다, 전달하다"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "행위, 모임"
+              }
+            ]
+          },
+          "mainExample": "Our school hosted an environmental conference last month.",
+          "example_ko": "우리 학교는 지난달 환경 학술대회를 개최했다.",
+          "synonyms": [
+            {
+              "en": "meeting",
+              "ko": "회의"
+            },
+            {
+              "en": "summit",
+              "ko": "정상 회담"
+            },
+            {
+              "en": "forum",
+              "ko": "포럼"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "solitude",
+              "ko": "고독"
+            },
+            {
+              "en": "private talk",
+              "ko": "개인 대화"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our school hosted an environmental _____ last month.",
+            "blank_form": "conference",
+            "example_ko": "우리 학교는 지난달 환경 학술대회를 개최했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "conference",
+              "past": "conference"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "concept",
+            "ko": "개념, 생각",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + cept(잡다) = 마음에 함께 잡힌 것 = 개념",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께, 마음속"
+              },
+              {
+                "form": "cept",
+                "role": "root",
+                "meaning_ko": "잡다"
+              }
+            ]
+          },
+          "mainExample": "The concept of gravity is easy to demonstrate.",
+          "example_ko": "중력의 개념은 시연하기 쉽다.",
+          "synonyms": [
+            {
+              "en": "idea",
+              "ko": "아이디어"
+            },
+            {
+              "en": "notion",
+              "ko": "개념"
+            },
+            {
+              "en": "thought",
+              "ko": "생각"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "misconception",
+              "ko": "오개념"
+            },
+            {
+              "en": "confusion",
+              "ko": "혼란"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ of gravity is easy to demonstrate.",
+            "blank_form": "concept",
+            "example_ko": "중력의 개념은 시연하기 쉽다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "concept",
+              "past": "concept"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "confident",
+            "ko": "자신 있는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "con(완전히) + fid(믿다) + ent = 완전히 믿는 = 자신 있는",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "완전히"
+              },
+              {
+                "form": "fid",
+                "role": "root",
+                "meaning_ko": "믿다"
+              },
+              {
+                "form": "ent",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "She felt confident before the presentation.",
+          "example_ko": "그녀는 발표 전에 자신감을 느꼈다.",
+          "synonyms": [
+            {
+              "en": "sure",
+              "ko": "확신하는"
+            },
+            {
+              "en": "self-assured",
+              "ko": "자신감 있는"
+            },
+            {
+              "en": "bold",
+              "ko": "대담한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uncertain",
+              "ko": "불확실한"
+            },
+            {
+              "en": "shy",
+              "ko": "수줍은"
+            },
+            {
+              "en": "doubtful",
+              "ko": "의심하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She felt _____ before the presentation.",
+            "blank_form": "confident",
+            "example_ko": "그녀는 발표 전에 자신감을 느꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "confident",
+              "past": "confident"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "conscious",
+            "ko": "의식하는, 깨어 있는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + sci(알다) + ous = 함께 알고 있는 = 의식하는",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께, 완전히"
+              },
+              {
+                "form": "sci",
+                "role": "root",
+                "meaning_ko": "알다"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "Be conscious of how much water you drink each day.",
+          "example_ko": "하루에 물을 얼마나 마시는지 의식하세요.",
+          "synonyms": [
+            {
+              "en": "aware",
+              "ko": "알고 있는"
+            },
+            {
+              "en": "mindful",
+              "ko": "의식하는"
+            },
+            {
+              "en": "alert",
+              "ko": "깨어 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unconscious",
+              "ko": "무의식의"
+            },
+            {
+              "en": "unaware",
+              "ko": "모르는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Be _____ of how much water you drink each day.",
+            "blank_form": "conscious",
+            "example_ko": "하루에 물을 얼마나 마시는지 의식하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "conscious",
+              "past": "conscious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "constant",
+            "ko": "끊임없는, 일정한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "con(함께) + st(서다) + ant = 함께 굳게 서 있는 = 일정한",
+            "parts": [
+              {
+                "form": "con",
+                "role": "prefix",
+                "meaning_ko": "함께, 완전히"
+              },
+              {
+                "form": "st",
+                "role": "root",
+                "meaning_ko": "서다"
+              },
+              {
+                "form": "ant",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "Practice requires constant effort over many weeks.",
+          "example_ko": "연습에는 여러 주에 걸친 꾸준한 노력이 필요하다.",
+          "synonyms": [
+            {
+              "en": "steady",
+              "ko": "꾸준한"
+            },
+            {
+              "en": "continuous",
+              "ko": "연속적인"
+            },
+            {
+              "en": "unchanging",
+              "ko": "변하지 않는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "changing",
+              "ko": "변하는"
+            },
+            {
+              "en": "irregular",
+              "ko": "불규칙한"
+            },
+            {
+              "en": "temporary",
+              "ko": "일시적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Practice requires _____ effort over many weeks.",
+            "blank_form": "constant",
+            "example_ko": "연습에는 여러 주에 걸친 꾸준한 노력이 필요하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "constant",
+              "past": "constant"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

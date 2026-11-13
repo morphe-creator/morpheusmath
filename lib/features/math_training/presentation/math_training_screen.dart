@@ -1,13 +1,22 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/widgets/starry_background.dart';
+import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/widgets/star_burst_button.dart';
+import 'package:morpheusmath/features/english/presentation/widgets/wallet_star_app_bar_action.dart';
+import 'package:morpheusmath/features/math_training/domain/curriculum_progress_tree.dart';
 import 'package:morpheusmath/features/math_training/domain/math_skill_tab.dart';
 import 'package:morpheusmath/features/math_training/presentation/skill_tree/skill_tree_tab_panel.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 import 'package:go_router/go_router.dart';
+import 'package:morpheusmath/features/math_training/presentation/widgets/gamification_header.dart';
 
 enum MathTrainingTab {
   numbersAndExpressions,
@@ -16,6 +25,9 @@ enum MathTrainingTab {
   probability,
   geometry,
   sequences,
+  matrices,  // 고등 행렬 탭
+  sets,      // 집합·명제 (공수2)
+  calculus,  // 고등 미적분 (극한·미분·적분)
 }
 
 extension on MathTrainingTab {
@@ -27,6 +39,9 @@ extension on MathTrainingTab {
     MathTrainingTab.probability => MathSkillTab.probability,
     MathTrainingTab.geometry => MathSkillTab.geometry,
     MathTrainingTab.sequences => MathSkillTab.sequences,
+    MathTrainingTab.matrices => MathSkillTab.matrices,
+    MathTrainingTab.sets => MathSkillTab.sets,
+    MathTrainingTab.calculus => MathSkillTab.calculus,
   };
 
   bool get hasSkillTree => switch (this) {
@@ -36,6 +51,9 @@ extension on MathTrainingTab {
     MathTrainingTab.probability => true,
     MathTrainingTab.geometry => true,
     MathTrainingTab.sequences => true,
+    MathTrainingTab.matrices => true,
+    MathTrainingTab.sets => true,
+    MathTrainingTab.calculus => true,
   };
 
   String label(AppLocalizations l10n) => switch (this) {
@@ -45,92 +63,197 @@ extension on MathTrainingTab {
     MathTrainingTab.probability => l10n.tabProbability,
     MathTrainingTab.geometry => l10n.tabGeometry,
     MathTrainingTab.sequences => l10n.tabSequences,
+    MathTrainingTab.matrices => l10n.tabMatrices,
+    MathTrainingTab.sets => l10n.tabSets,
+    MathTrainingTab.calculus => l10n.tabCalculus,
   };
 }
 
-class MathTrainingScreen extends StatefulWidget {
+class MathTrainingScreen extends ConsumerStatefulWidget {
   const MathTrainingScreen({super.key});
 
   @override
-  State<MathTrainingScreen> createState() => _MathTrainingScreenState();
+  ConsumerState<MathTrainingScreen> createState() => _MathTrainingScreenState();
 }
 
-class _MathTrainingScreenState extends State<MathTrainingScreen> {
-  MathTrainingTab _selected = MathTrainingTab.numbersAndExpressions;
-  var _showGradeSelectionHint = true;
+class _MathTrainingScreenState extends ConsumerState<MathTrainingScreen> {
+  MathTrainingTab _selectedTab = MathTrainingTab.numbersAndExpressions;
+  CurriculumProgressTab _progressTab = CurriculumProgressTab.middle1Term1;
+  var _byProgress = false;
 
-  void _dismissGradeSelectionHint() {
-    if (!_showGradeSelectionHint) return;
-    setState(() => _showGradeSelectionHint = false);
+  static const _browseKey = 'math_browse_by_progress';
+
+  @override
+  void initState() {
+    super.initState();
+    // Start background music for the entire learning session (respect user setting)
+    Future.microtask(() {
+      if (mounted && ref.read(backgroundMusicEnabledProvider)) {
+        unawaited(ref.read(quizSoundServiceProvider).startBackground());
+      }
+      final prefs = ref.read(sharedPreferencesProvider);
+      final stored = prefs.getBool(_browseKey) ?? false;
+      if (stored && mounted) {
+        setState(() => _byProgress = true);
+      }
+    });
+  }
+
+  Future<void> _setByProgress(bool value) async {
+    if (_byProgress == value) return;
+    setState(() => _byProgress = value);
+    await ref.read(sharedPreferencesProvider).setBool(_browseKey, value);
   }
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final tabWidth = responsiveScaled(context, phone: 64, tablet: 84);
 
     return PopScope(
       canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) context.go(AppRoutes.main);
+        if (!didPop) context.go(AppRoutes.classroomMath);
       },
       child: StarryBackground(
         child: Scaffold(
           backgroundColor: Colors.transparent,
           appBar: AppBar(
+            backgroundColor: const Color(0xFF1B3A22),
+            foregroundColor: const Color(0xFFF6EED4),
             leading: StarBurstButton(
               scale: ButtonScale.small,
               onPressed: () {
                 if (context.canPop()) {
                   context.pop();
                 } else {
-                  context.go(AppRoutes.main);
+                  context.go(AppRoutes.classroomMath);
                 }
               },
               padding: const EdgeInsets.all(8),
               borderRadius: 10,
               child: const Icon(Icons.arrow_back, size: 18),
             ),
-            title: Text(l10n.mathTrainingTitle),
-          ),
-          body: SafeArea(
-            child: Row(
+            title: Row(
               children: [
-                SizedBox(
-                  width: tabWidth + scaledSpacing(context, 12),
-                  child: Align(
-                    alignment: Alignment.bottomLeft,
-                    child: Padding(
-                      padding: EdgeInsets.only(
-                        left: scaledSpacing(context, 6),
-                        bottom: scaledSpacing(context, 8),
-                      ),
-                      child: SingleChildScrollView(
-                        child: Column(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            for (final tab in MathTrainingTab.values) ...[
-                              _TabLabelButton(
-                                label: tab.label(l10n),
-                                selected: _selected == tab,
-                                width: tabWidth,
-                                onTap: () => setState(() => _selected = tab),
-                              ),
-                              SizedBox(height: scaledSpacing(context, 6)),
-                            ],
-                          ],
+                Flexible(
+                  flex: 2,
+                  child: Text(
+                    l10n.mathTrainingTitle,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  flex: 5,
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: _MathStarGradeConsumeHint(
+                          text: l10n.mathStarGradeNoConsumeHint,
                         ),
                       ),
+                      const SizedBox(width: 6),
+                      const _SkillTreeFontScaleControls(),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+            actions: const [
+              WalletStarAppBarAction(focus: StarKind.blue),
+            ],
+          ),
+          body: SafeArea(
+            child: Column(
+              children: [
+                // Combined top bar: Gamification stats + category tabs between XP and Stars
+                // This saves vertical space (important for landscape on height-constrained devices)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(12, 4, 12, 0),
+                  child: Row(
+                    children: [
+                      _BrowseModeChip(
+                        label: '개념별 보기',
+                        selected: !_byProgress,
+                        onTap: () => unawaited(_setByProgress(false)),
+                      ),
+                      const SizedBox(width: 8),
+                      _BrowseModeChip(
+                        label: '진도별 보기',
+                        selected: _byProgress,
+                        onTap: () => unawaited(_setByProgress(true)),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Text(
+                          _byProgress
+                              ? '개념정리의 개선작업을 진행중입니다!'
+                              : '개념정리의 개선작업을 진행중입니다!',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                            color: Colors.white.withValues(alpha: 0.62),
+                            fontSize: scaledFont(context, 11),
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                GamificationHeader(
+                  middle: SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        if (_byProgress) ...[
+                          for (final tab in CurriculumProgressTab.values)
+                            if (CurriculumProgressTree.lanesFor(tab).isNotEmpty)
+                              Padding(
+                                padding:
+                                    const EdgeInsets.symmetric(horizontal: 2),
+                                child: _TopTab(
+                                  label: tab.labelKo,
+                                  isSelected: _progressTab == tab,
+                                  onTap: () =>
+                                      setState(() => _progressTab = tab),
+                                ),
+                              ),
+                        ] else ...[
+                          for (final tab in MathTrainingTab.values)
+                            Padding(
+                              padding:
+                                  const EdgeInsets.symmetric(horizontal: 2),
+                              child: _TopTab(
+                                label: tab.label(l10n),
+                                isSelected: _selectedTab == tab,
+                                onTap: () =>
+                                    setState(() => _selectedTab = tab),
+                              ),
+                            ),
+                        ],
+                      ],
                     ),
                   ),
                 ),
+
+                // Main content area (left buttons + tree)
                 Expanded(
-                  child: _TabContentPanel(
-                    tab: _selected,
-                    l10n: l10n,
-                    showGradeSelectionHint: _showGradeSelectionHint,
-                    onGradeSelectionHintComplete: _dismissGradeSelectionHint,
-                  ),
+                  child: _byProgress
+                      ? SkillTreeTabPanel(
+                          key: ValueKey('progress_${_progressTab.name}'),
+                          tab: MathSkillTab.numbersAndExpressions,
+                          l10n: l10n,
+                          lockGradeBand: _progressTab.gradeBand,
+                          hideGradeSelect: true,
+                          lanes: CurriculumProgressTree.lanesFor(_progressTab),
+                        )
+                      : _TabContentPanel(
+                          tab: _selectedTab,
+                          l10n: l10n,
+                        ),
                 ),
               ],
             ),
@@ -141,40 +264,188 @@ class _MathTrainingScreenState extends State<MathTrainingScreen> {
   }
 }
 
-class _TabLabelButton extends StatelessWidget {
-  const _TabLabelButton({
+class _MathStarGradeConsumeHint extends StatelessWidget {
+  const _MathStarGradeConsumeHint({required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
+      decoration: BoxDecoration(
+        color: Colors.black.withValues(alpha: 0.28),
+        borderRadius: BorderRadius.circular(8),
+        border: Border.all(color: Colors.amber.withValues(alpha: 0.45)),
+      ),
+      child: Row(
+        children: [
+          Icon(Icons.star_rounded, size: 14, color: Colors.amber.shade200),
+          const SizedBox(width: 4),
+          Expanded(
+            child: Text(
+              text,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.right,
+              style: TextStyle(
+                color: Colors.white.withValues(alpha: 0.92),
+                fontSize: scaledFont(context, 10),
+                fontWeight: FontWeight.w600,
+                height: 1.25,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _SkillTreeFontScaleControls extends ConsumerWidget {
+  const _SkillTreeFontScaleControls();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final scale = ref.watch(mathSkillTreeFontScaleProvider);
+    final canDecrease = scale > kMathSkillTreeFontScaleMin + 0.001;
+    final canIncrease = scale < kMathSkillTreeFontScaleMax - 0.001;
+    const iconSize = 15.0;
+    const btnConstraints = BoxConstraints(minWidth: 26, minHeight: 26);
+
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: Colors.black.withValues(alpha: 0.28),
+        borderRadius: BorderRadius.circular(6),
+        border: Border.all(color: Colors.amberAccent.withValues(alpha: 0.45)),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          IconButton(
+            tooltip: '글자 작게',
+            onPressed: canDecrease
+                ? () => ref
+                    .read(mathSkillTreeFontScaleProvider.notifier)
+                    .decrease()
+                : null,
+            icon: Icon(
+              Icons.remove,
+              size: iconSize,
+              color: canDecrease ? Colors.amberAccent : Colors.white24,
+            ),
+            padding: EdgeInsets.zero,
+            constraints: btnConstraints,
+            visualDensity: VisualDensity.compact,
+          ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 1),
+            child: Text(
+              '${(scale * 100).round()}%',
+              style: const TextStyle(
+                color: Colors.amberAccent,
+                fontSize: 10,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+          ),
+          IconButton(
+            tooltip: '글자 크게',
+            onPressed: canIncrease
+                ? () => ref
+                    .read(mathSkillTreeFontScaleProvider.notifier)
+                    .increase()
+                : null,
+            icon: Icon(
+              Icons.add,
+              size: iconSize,
+              color: canIncrease ? Colors.amberAccent : Colors.white24,
+            ),
+            padding: EdgeInsets.zero,
+            constraints: btnConstraints,
+            visualDensity: VisualDensity.compact,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+// 위쪽 가로 카테고리 탭
+class _BrowseModeChip extends StatelessWidget {
+  const _BrowseModeChip({
     required this.label,
     required this.selected,
-    required this.width,
     required this.onTap,
   });
 
   final String label;
   final bool selected;
-  final double width;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    return StarBurstButton(
-      onPressed: onTap,
-      scale: ButtonScale.small,
-      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 10),
-      borderRadius: 12,
-      backgroundColor: selected
-          ? Theme.of(context).colorScheme.primary.withValues(alpha: 0.45)
-          : Colors.white.withValues(alpha: 0.08),
-      child: SizedBox(
-        width: width,
+    return Material(
+      color: selected ? const Color(0xFF81C784) : const Color(0xFF1B3A22),
+      borderRadius: BorderRadius.circular(999),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(999),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(999),
+            border: Border.all(
+              color: selected
+                  ? const Color(0xFFE8F5E9)
+                  : Colors.white.withValues(alpha: 0.28),
+            ),
+          ),
+          child: Text(
+            label,
+            style: TextStyle(
+              color: selected ? const Color(0xFF1B3A22) : const Color(0xFFF6EED4),
+              fontSize: 12,
+              fontWeight: FontWeight.w800,
+              height: 1.0,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _TopTab extends StatelessWidget {
+  const _TopTab({
+    required this.label,
+    required this.isSelected,
+    required this.onTap,
+  });
+
+  final String label;
+  final bool isSelected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+        decoration: BoxDecoration(
+          color: isSelected ? Colors.white.withValues(alpha: 0.1) : Colors.transparent,
+          borderRadius: BorderRadius.circular(6),
+          border: Border.all(
+            color: isSelected ? Colors.white24 : Colors.transparent,
+          ),
+        ),
         child: Text(
           label,
-          textAlign: TextAlign.center,
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
-          style: AppTypography.buttonLabel(context, scale: ButtonScale.small)
-              .copyWith(
-            fontWeight: selected ? FontWeight.w800 : FontWeight.w600,
-            height: 1.15,
+          style: TextStyle(
+            color: isSelected ? Colors.white : Colors.white70,
+            fontSize: 12,
+            fontWeight: isSelected ? FontWeight.w600 : FontWeight.normal,
           ),
         ),
       ),
@@ -186,14 +457,10 @@ class _TabContentPanel extends StatelessWidget {
   const _TabContentPanel({
     required this.tab,
     required this.l10n,
-    required this.showGradeSelectionHint,
-    required this.onGradeSelectionHintComplete,
   });
 
   final MathTrainingTab tab;
   final AppLocalizations l10n;
-  final bool showGradeSelectionHint;
-  final VoidCallback onGradeSelectionHintComplete;
 
   @override
   Widget build(BuildContext context) {
@@ -201,8 +468,6 @@ class _TabContentPanel extends StatelessWidget {
       return SkillTreeTabPanel(
         tab: tab.skillTab,
         l10n: l10n,
-        showGradeSelectionHint: showGradeSelectionHint,
-        onGradeSelectionHintComplete: onGradeSelectionHintComplete,
       );
     }
 

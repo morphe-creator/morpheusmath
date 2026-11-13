@@ -1,0 +1,160 @@
+{
+ "figureId": "FG-IFUT-10",
+ "canvas": [
+  1600,
+  836
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "쟁점",
+   "x": 0.5,
+   "y": 0.0766,
+   "size": 0.04067,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과학적으로 확인할 수 있는 질문",
+   "x": 0.2375,
+   "y": 0.3959,
+   "size": 0.04067,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가치 판단이 필요한 질문",
+   "x": 0.7625,
+   "y": 0.3959,
+   "size": 0.04067,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쟁점",
+   "x": 0.1559,
+   "y": 0.6038,
+   "size": 0.03828,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과학적으로 확인할 수 있는 질문",
+   "x": 0.4556,
+   "y": 0.6038,
+   "size": 0.03828,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가치 판단이 필요한 질문",
+   "x": 0.7997,
+   "y": 0.6038,
+   "size": 0.03828,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원자력 발전 확대",
+   "x": 0.1559,
+   "y": 0.6943,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발전 단가와 폐기물 양은 얼마인가?",
+   "x": 0.4556,
+   "y": 0.6943,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위험을 감수하고 확대해야 하는가?",
+   "x": 0.7997,
+   "y": 0.6943,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유전자 변형 작물 재배",
+   "x": 0.1559,
+   "y": 0.7847,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사람에게 해로운 성분이 있는가?",
+   "x": 0.4556,
+   "y": 0.7847,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자연에 없던 품종을 재배해도 되는가?",
+   "x": 0.7997,
+   "y": 0.7847,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개인 정보를 이용한 서비스",
+   "x": 0.1559,
+   "y": 0.9,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "어떤 정보가 모이고 어떻게\n보호되는가?",
+   "x": 0.4556,
+   "y": 0.9,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "편리함을 위해 정보를 내어 줘도\n되는가?",
+   "x": 0.7997,
+   "y": 0.9,
+   "size": 0.03828,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

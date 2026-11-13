@@ -90,6 +90,7 @@ abstract final class MathProblemCodec {
           'hintPoint1': _pointToJson(extras.hintPoint1!),
         if (extras.hintPoint2 != null)
           'hintPoint2': _pointToJson(extras.hintPoint2!),
+        'showGraph': extras.showGraph,
         'showDeltaHints': extras.showDeltaHints,
         'latticePoints': extras.latticePoints.map(_pointToJson).toList(),
         'showLatticeDots': extras.showLatticeDots,
@@ -126,6 +127,7 @@ abstract final class MathProblemCodec {
       yIntercept: (json['yIntercept'] as num?)?.toInt() ?? 0,
       hintPoint1: _pointFromJson(json['hintPoint1']),
       hintPoint2: _pointFromJson(json['hintPoint2']),
+      showGraph: json['showGraph'] as bool? ?? true,
       showDeltaHints: json['showDeltaHints'] as bool? ?? false,
       latticePoints: _pointsFromJson(json['latticePoints']),
       showLatticeDots: json['showLatticeDots'] as bool? ?? false,

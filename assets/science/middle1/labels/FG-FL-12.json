@@ -1,0 +1,269 @@
+{
+ "figureId": "FG-FL-12",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "가  주사기 누르기",
+   "x": 0.175,
+   "y": 0.0758,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.175,
+   "y": 0.2283,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.175,
+   "y": 0.195,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같게 하는 것",
+   "x": 0.0437,
+   "y": 0.4542,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도, 기체의 양",
+   "x": 0.175,
+   "y": 0.5117,
+   "size": 0.0355,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바꾸는 것",
+   "x": 0.0437,
+   "y": 0.5708,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력",
+   "x": 0.175,
+   "y": 0.6283,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변하는 것",
+   "x": 0.0437,
+   "y": 0.6875,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.175,
+   "y": 0.745,
+   "size": 0.0355,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력이 커지면\n부피가 작아진다",
+   "x": 0.175,
+   "y": 0.875,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나  풍선 따뜻하게",
+   "x": 0.5,
+   "y": 0.0758,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같게 하는 것",
+   "x": 0.3688,
+   "y": 0.4542,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력, 기체의 양",
+   "x": 0.5,
+   "y": 0.5117,
+   "size": 0.0355,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바꾸는 것",
+   "x": 0.3688,
+   "y": 0.5708,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도",
+   "x": 0.5,
+   "y": 0.6283,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변하는 것",
+   "x": 0.3688,
+   "y": 0.6875,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.5,
+   "y": 0.745,
+   "size": 0.0355,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 높아지면\n부피가 커진다",
+   "x": 0.5,
+   "y": 0.875,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다  물속 깊이 가져가기",
+   "x": 0.825,
+   "y": 0.0758,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같게 하는 것",
+   "x": 0.6937,
+   "y": 0.4542,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도, 기체의 양",
+   "x": 0.825,
+   "y": 0.5117,
+   "size": 0.0355,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바꾸는 것",
+   "x": 0.6937,
+   "y": 0.5708,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "깊이(압력)",
+   "x": 0.825,
+   "y": 0.6283,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변하는 것",
+   "x": 0.6937,
+   "y": 0.6875,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.825,
+   "y": 0.745,
+   "size": 0.0355,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "깊이 갈수록\n부피가 작아진다",
+   "x": 0.825,
+   "y": 0.875,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

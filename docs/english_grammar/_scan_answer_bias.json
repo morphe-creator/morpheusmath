@@ -1,0 +1,1036 @@
+{
+  "totNumbered": [
+    78,
+    73,
+    61,
+    60,
+    0
+  ],
+  "totInline": [
+    99,
+    102,
+    77,
+    67,
+    0
+  ],
+  "totNumberedSum": 272,
+  "totInlineSum": 345,
+  "filesWithMc": [
+    {
+      "file": "E-GR-B-00.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        2,
+        5,
+        2,
+        1,
+        0
+      ],
+      "iSum": 10,
+      "ox": 0,
+      "other": 11
+    },
+    {
+      "file": "E-GR-B-01.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        5,
+        8,
+        3,
+        3,
+        0
+      ],
+      "iSum": 19,
+      "ox": 0,
+      "other": 1
+    },
+    {
+      "file": "E-GR-B-01B.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        7,
+        7,
+        3,
+        0,
+        0
+      ],
+      "iSum": 17,
+      "ox": 0,
+      "other": 22
+    },
+    {
+      "file": "E-GR-B-02.docx",
+      "numbered": [
+        6,
+        4,
+        3,
+        4,
+        0
+      ],
+      "nSum": 17,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 3
+    },
+    {
+      "file": "E-GR-B-03.docx",
+      "numbered": [
+        5,
+        6,
+        4,
+        3,
+        0
+      ],
+      "nSum": 18,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 4
+    },
+    {
+      "file": "E-GR-B-04.docx",
+      "numbered": [
+        5,
+        6,
+        4,
+        3,
+        0
+      ],
+      "nSum": 18,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 4
+    },
+    {
+      "file": "E-GR-B-05.docx",
+      "numbered": [
+        5,
+        5,
+        4,
+        4,
+        0
+      ],
+      "nSum": 18,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 4
+    },
+    {
+      "file": "E-GR-B-06.docx",
+      "numbered": [
+        4,
+        6,
+        4,
+        2,
+        0
+      ],
+      "nSum": 16,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 1
+    },
+    {
+      "file": "E-GR-B-07.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        3,
+        4,
+        3,
+        3,
+        0
+      ],
+      "iSum": 13,
+      "ox": 0,
+      "other": 12
+    },
+    {
+      "file": "E-GR-B-08.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        4,
+        4,
+        1,
+        1,
+        0
+      ],
+      "iSum": 10,
+      "ox": 0,
+      "other": 3
+    },
+    {
+      "file": "E-GR-B-08B.docx",
+      "numbered": [
+        6,
+        5,
+        0,
+        0,
+        0
+      ],
+      "nSum": 11,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 2
+    },
+    {
+      "file": "E-GR-B-09.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        6,
+        4,
+        0,
+        0,
+        0
+      ],
+      "iSum": 10,
+      "ox": 0,
+      "other": 11
+    },
+    {
+      "file": "E-GR-B-10.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        7,
+        4,
+        2,
+        0,
+        0
+      ],
+      "iSum": 13,
+      "ox": 0,
+      "other": 4
+    },
+    {
+      "file": "E-GR-B-10B.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        5,
+        5,
+        1,
+        0,
+        0
+      ],
+      "iSum": 11,
+      "ox": 0,
+      "other": 3
+    },
+    {
+      "file": "E-GR-B-11.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        5,
+        5,
+        10,
+        10,
+        0
+      ],
+      "iSum": 30,
+      "ox": 0,
+      "other": 4
+    },
+    {
+      "file": "E-GR-B-11B.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        4,
+        4,
+        4,
+        4,
+        0
+      ],
+      "iSum": 16,
+      "ox": 0,
+      "other": 4
+    },
+    {
+      "file": "E-GR-B-11C.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        4,
+        4,
+        5,
+        3,
+        0
+      ],
+      "iSum": 16,
+      "ox": 0,
+      "other": 3
+    },
+    {
+      "file": "E-GR-B-11D.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        4,
+        4,
+        4,
+        3,
+        0
+      ],
+      "iSum": 15,
+      "ox": 0,
+      "other": 3
+    },
+    {
+      "file": "E-GR-B-11E.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        6,
+        6,
+        5,
+        5,
+        0
+      ],
+      "iSum": 22,
+      "ox": 0,
+      "other": 13
+    },
+    {
+      "file": "E-GR-B-14B.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        5,
+        5,
+        4,
+        4,
+        0
+      ],
+      "iSum": 18,
+      "ox": 0,
+      "other": 2
+    },
+    {
+      "file": "E-GR-B-ARTB.docx",
+      "numbered": [
+        5,
+        1,
+        7,
+        8,
+        0
+      ],
+      "nSum": 21,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 3
+    },
+    {
+      "file": "E-GR-B-FIVE.docx",
+      "numbered": [
+        4,
+        4,
+        3,
+        3,
+        0
+      ],
+      "nSum": 14,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 1
+    },
+    {
+      "file": "E-GR-B-NOUN.docx",
+      "numbered": [
+        3,
+        4,
+        2,
+        2,
+        0
+      ],
+      "nSum": 11,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 1
+    },
+    {
+      "file": "E-GR-B-PREP.docx",
+      "numbered": [
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "nSum": 20,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 3
+    },
+    {
+      "file": "E-GR-D-50.docx",
+      "numbered": [
+        9,
+        9,
+        8,
+        8,
+        0
+      ],
+      "nSum": 34,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 2
+    },
+    {
+      "file": "E-GR-D-51.docx",
+      "numbered": [
+        9,
+        9,
+        8,
+        8,
+        0
+      ],
+      "nSum": 34,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 1
+    },
+    {
+      "file": "E-GR-D-52I.docx",
+      "numbered": [
+        12,
+        9,
+        9,
+        10,
+        0
+      ],
+      "nSum": 40,
+      "inline": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "iSum": 0,
+      "ox": 0,
+      "other": 2
+    },
+    {
+      "file": "E-GR-D-54.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        7,
+        6,
+        6,
+        6,
+        0
+      ],
+      "iSum": 25,
+      "ox": 3,
+      "other": 24
+    },
+    {
+      "file": "E-GR-D-54B.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        7,
+        6,
+        6,
+        6,
+        0
+      ],
+      "iSum": 25,
+      "ox": 6,
+      "other": 22
+    },
+    {
+      "file": "E-GR-D-55.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        6,
+        7,
+        6,
+        6,
+        0
+      ],
+      "iSum": 25,
+      "ox": 0,
+      "other": 28
+    },
+    {
+      "file": "E-GR-D-56.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        6,
+        7,
+        6,
+        6,
+        0
+      ],
+      "iSum": 25,
+      "ox": 3,
+      "other": 25
+    },
+    {
+      "file": "E-GR-D-57.docx",
+      "numbered": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nSum": 0,
+      "inline": [
+        6,
+        7,
+        6,
+        6,
+        0
+      ],
+      "iSum": 25,
+      "ox": 0,
+      "other": 31
+    }
+  ],
+  "samples": [
+    {
+      "file": "E-GR-B-00.docx",
+      "numberedHead": [],
+      "inlineHead": [
+        {
+          "mark": "①",
+          "line": "정답 ①"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "③",
+          "line": "정답 ③"
+        },
+        {
+          "mark": "④",
+          "line": "정답 ④"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "①",
+          "line": "정답 ①"
+        }
+      ],
+      "oxHead": [],
+      "otherHead": [
+        "제시어에 형태가 들어 있습니다. 핵심과 추가 정보의 자리만 보면 됩니다. 정답은 오른쪽.",
+        "정답 Birds fly in the sky.",
+        "정답 Cats sleep.",
+        "정답 Cats sleep on the sofa.",
+        "정답 Students study in the classroom.",
+        "정답 My friend talks with me."
+      ],
+      "headings": [
+        "개념확인",
+        "개념을 읽고 한 줄로 확인해 보세요. 정답은 오른쪽에 있습니다.",
+        "정답 ①",
+        "정답 ②",
+        "정답 ②",
+        "정답 ②",
+        "정답 ③",
+        "정답 ④",
+        "정답 ②",
+        "정답 ①",
+        "정답 ②",
+        "정답 ③",
+        "작문 · 제시어로 문장 만들기",
+        "제시어에 형태가 들어 있습니다. 핵심과 추가 정보의 자리만 보면 됩니다. 정답은 오른쪽.",
+        "정답 Birds fly in the sky.",
+        "정답 Cats sleep.",
+        "정답 Cats sleep on the sofa.",
+        "정답 Students study in the classroom.",
+        "정답 My friend talks with me.",
+        "정답 Birds fly in the park."
+      ]
+    },
+    {
+      "file": "E-GR-B-01.docx",
+      "numberedHead": [],
+      "inlineHead": [
+        {
+          "mark": "①",
+          "line": "정답 ①"
+        },
+        {
+          "mark": "①",
+          "line": "정답 ①"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "①",
+          "line": "정답 ①"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        }
+      ],
+      "oxHead": [],
+      "otherHead": [
+        "앱 01 연습문제와 같은 10문항. 정답은 오른쪽."
+      ],
+      "headings": [
+        "앱 반영본. DualPane(왼 요점 / 오른 풀어읽기) · 개념확인 · 연습 10문항.",
+        "정답 ①",
+        "정답 ①",
+        "정답 ②",
+        "정답 ②",
+        "작문할 때에는 핵심을 먼저 정하고, 수식어구를 어떤 말로 붙일지를 고릅니다.",
+        "정답 ②",
+        "정답 ②",
+        "정답 ①",
+        "정답 ②",
+        "정답 ②",
+        "연습문제",
+        "앱 01 연습문제와 같은 10문항. 정답은 오른쪽.",
+        "정답 ③",
+        "정답 ④",
+        "정답 ①",
+        "정답 ②",
+        "정답 ③",
+        "정답 ④",
+        "정답 ①"
+      ]
+    },
+    {
+      "file": "E-GR-B-01B.docx",
+      "numberedHead": [],
+      "inlineHead": [
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "①",
+          "line": "정답 ①"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "①",
+          "line": "정답 ①"
+        },
+        {
+          "mark": "①",
+          "line": "정답 ①"
+        },
+        {
+          "mark": "②",
+          "line": "정답 ②"
+        },
+        {
+          "mark": "③",
+          "line": "정답 ③"
+        }
+      ],
+      "oxHead": [],
+      "otherHead": [
+        "동사 자리에 알맞은 것을 고르세요. 정답은 오른쪽.",
+        "한글 뜻을 보고 영어 문장을 세우세요. 정답은 오른쪽.",
+        "정답 The dog barks.",
+        "정답 The dogs bark.",
+        "정답 He runs.",
+        "정답 They run."
+      ],
+      "headings": [
+        "개념확인",
+        "개념을 읽고 한 줄로 확인해 보세요. 정답은 오른쪽에 있습니다.",
+        "정답 ②",
+        "정답 ②",
+        "정답 ①",
+        "정답 ②",
+        "정답 ①",
+        "정답 ①",
+        "정답 ②",
+        "동사 자리에 알맞은 것을 고르세요. 정답은 오른쪽.",
+        "정답 ③",
+        "정답 ①",
+        "정답 ②",
+        "정답 ③",
+        "정답 ①",
+        "정답 ②",
+        "정답 ③",
+        "정답 ①",
+        "정답 ①",
+        "정답 ②"
+      ]
+    },
+    {
+      "file": "E-GR-B-02.docx",
+      "numberedHead": [
+        {
+          "n": 1,
+          "mark": "②",
+          "line": "1. ② S + V"
+        },
+        {
+          "n": 2,
+          "mark": "③",
+          "line": "2. ③"
+        },
+        {
+          "n": 3,
+          "mark": "④",
+          "line": "3. ④ We arrived"
+        },
+        {
+          "n": 4,
+          "mark": "①",
+          "line": "4. ① 시간 수식어구"
+        },
+        {
+          "n": 5,
+          "mark": "②",
+          "line": "5. ② The baby cried."
+        },
+        {
+          "n": 6,
+          "mark": "①",
+          "line": "6. ① X"
+        },
+        {
+          "n": 7,
+          "mark": "③",
+          "line": "7. ③ She laughed"
+        },
+        {
+          "n": 1,
+          "mark": "④",
+          "line": "1. ④ The dog barked"
+        }
+      ],
+      "inlineHead": [],
+      "oxHead": [],
+      "otherHead": [
+        "정답 · 해설",
+        "개념확인 정답",
+        "연습문제 정답"
+      ],
+      "headings": [
+        "개념확인",
+        "연습문제",
+        "정답 · 해설",
+        "개념확인 정답",
+        "연습문제 정답"
+      ]
+    },
+    {
+      "file": "E-GR-B-15.docx",
+      "numberedHead": [],
+      "inlineHead": [],
+      "oxHead": [],
+      "otherHead": [
+        "짧게 판단해 봅시다. 정답은 뒤의 「정답·해설」에서 확인합니다.",
+        "정답 · 해설"
+      ],
+      "headings": [
+        "tomorrow, next week 같은 시간 표현은 미래를 예상하게 하는 힌트이지 will의 자동 정답이 아닙니다. will을 고를 때도 “말하는 사람이 어떤 태도로 미래를 말하는가?”를 먼저 봅니다.",
+        "개념확인 A · 원리 이해하기",
+        "짧게 판단해 봅시다. 정답은 뒤의 「정답·해설」에서 확인합니다.",
+        "개념확인 B · 조동사 뒤 형태",
+        "개념확인 C · 태도 고르기",
+        "개념확인 D · be와 will be",
+        "작문 · 조동사 + 원형으로 문장 만들기",
+        "정답 · 해설",
+        "개념확인 A",
+        "개념확인 B",
+        "개념확인 C",
+        "개념확인 D",
+        "작문",
+        "이론: 목표 + 섹션 1~8 + 개념확인 A~D. 연습: 작문 은행 15개를 중심으로 매 회 10문항."
+      ]
+    },
+    {
+      "file": "E-GR-D-50.docx",
+      "numberedHead": [
+        {
+          "n": 1,
+          "mark": "①",
+          "line": "1. ① — in the classroom은 students를 꾸미는 수식어구입니다."
+        },
+        {
+          "n": 2,
+          "mark": "②",
+          "line": "2. ② — plays가 시제를 가진 핵심 동사입니다."
+        },
+        {
+          "n": 3,
+          "mark": "③",
+          "line": "3. ③ — 수식어구를 걷어 내면 The dog barked.가 뼈대입니다."
+        },
+        {
+          "n": 4,
+          "mark": "④",
+          "line": "4. ④ — are가 주어 The books와 보어 new를 연결합니다."
+        },
+        {
+          "n": 5,
+          "mark": "①",
+          "line": "5. ① — after dinner는 시간 정보를 더하는 수식어구입니다."
+        },
+        {
+          "n": 6,
+          "mark": "②",
+          "line": "6. ② — 주어의 중심어는 students, 핵심 동사는 listened입니다."
+        },
+        {
+          "n": 7,
+          "mark": "③",
+          "line": "7. ③ — She = a teacher 관계이므로 주격보어입니다."
+        },
+        {
+          "n": 8,
+          "mark": "④",
+          "line": "8. ④ — a teacher는 met의 행동 대상이므로 목적어입니다."
+        }
+      ],
+      "inlineHead": [],
+      "oxHead": [],
+      "otherHead": [
+        "정답 · 해설",
+        "오답 시 정답을 즉시 길게 설명하기보다 ‘주어와 핵심 동사부터 다시 찾기’처럼 한 단계의 판단 힌트를 먼저 제공합니다."
+      ],
+      "headings": [
+        "정답 · 해설",
+        "오답 시 정답을 즉시 길게 설명하기보다 ‘주어와 핵심 동사부터 다시 찾기’처럼 한 단계의 판단 힌트를 먼저 제공합니다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+ "figureId": "FG-IHEA-03",
+ "canvas": [
+  1600,
+  805
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "발열",
+   "x": 0.1156,
+   "y": 0.3304,
+   "size": 0.04224,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발열",
+   "x": 0.3075,
+   "y": 0.3304,
+   "size": 0.04224,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발열",
+   "x": 0.4994,
+   "y": 0.3304,
+   "size": 0.04224,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.6913,
+   "y": 0.3304,
+   "size": 0.04224,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.8831,
+   "y": 0.3304,
+   "size": 0.04224,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사례",
+   "x": 0.1031,
+   "y": 0.4532,
+   "size": 0.03975,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이용한 반응",
+   "x": 0.3175,
+   "y": 0.4532,
+   "size": 0.03975,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발열·흡열",
+   "x": 0.5225,
+   "y": 0.4532,
+   "size": 0.03975,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이용 목적",
+   "x": 0.7806,
+   "y": 0.4532,
+   "size": 0.03975,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발열 도시락",
+   "x": 0.1031,
+   "y": 0.5471,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생석회와 물의 반응",
+   "x": 0.3175,
+   "y": 0.5471,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발열",
+   "x": 0.5225,
+   "y": 0.5471,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가열 장치 없이 음식을 데움",
+   "x": 0.7806,
+   "y": 0.5471,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "손난로",
+   "x": 0.1031,
+   "y": 0.641,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철의 산화",
+   "x": 0.3175,
+   "y": 0.641,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발열",
+   "x": 0.5225,
+   "y": 0.641,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "손을 따뜻하게 함",
+   "x": 0.7806,
+   "y": 0.641,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가스레인지",
+   "x": 0.1031,
+   "y": 0.7349,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연료의 연소",
+   "x": 0.3175,
+   "y": 0.7349,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발열",
+   "x": 0.5225,
+   "y": 0.7349,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음식을 조리함",
+   "x": 0.7806,
+   "y": 0.7349,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "냉찜질 팩",
+   "x": 0.1031,
+   "y": 0.8288,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질산 암모늄의 용해",
+   "x": 0.3175,
+   "y": 0.8288,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.5225,
+   "y": 0.8288,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다친 곳을 식힘",
+   "x": 0.7806,
+   "y": 0.8288,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "제빵",
+   "x": 0.1031,
+   "y": 0.9227,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "베이킹 소다의 가열 분해",
+   "x": 0.3175,
+   "y": 0.9227,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.5225,
+   "y": 0.9227,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소로 반죽을 부풀림",
+   "x": 0.7806,
+   "y": 0.9227,
+   "size": 0.03975,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

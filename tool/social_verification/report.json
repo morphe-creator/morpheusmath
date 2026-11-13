@@ -1,0 +1,160 @@
+{
+  "checkedAt": "2026-09-17T02:26:55.427Z",
+  "environment": "Firebase Auth + Firestore emulators; repository firestore.rules; REST clients, not device UI",
+  "project": "demo-social-connections",
+  "total": 38,
+  "results": [
+    {
+      "name": "friend: index lookup works while private profile is denied",
+      "passed": true
+    },
+    {
+      "name": "friend: send and recipient inbox query",
+      "passed": true
+    },
+    {
+      "name": "friend: sender cannot accept and outsider cannot read",
+      "passed": true
+    },
+    {
+      "name": "friend: transaction accepts and both sides can read profiles and links",
+      "passed": true
+    },
+    {
+      "name": "friend: denied relationship write rolls back request acceptance",
+      "passed": true
+    },
+    {
+      "name": "friend: recipient can reject",
+      "passed": true
+    },
+    {
+      "name": "friend: direct relationship edit without acceptance is denied",
+      "passed": true
+    },
+    {
+      "name": "friend: relationship change waits for recipient and commits atomically",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: index lookup works while private profile is denied",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: send and recipient inbox query",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: sender cannot accept and outsider cannot read",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: transaction accepts and both sides can read profiles and links",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: connected teacher can assign and student can read homework",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: custom title homework math",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: custom title homework word",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: custom title homework grammar",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: custom title homework science",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: custom title homework korean",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: custom title homework history",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: denied relationship write rolls back request acceptance",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: recipient can reject",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: direct relationship edit without acceptance is denied",
+      "passed": true
+    },
+    {
+      "name": "i_am_teacher: relationship change waits for recipient and commits atomically",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: index lookup works while private profile is denied",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: send and recipient inbox query",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: sender cannot accept and outsider cannot read",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: transaction accepts and both sides can read profiles and links",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: connected teacher can assign and student can read homework",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: custom title homework math",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: custom title homework word",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: custom title homework grammar",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: custom title homework science",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: custom title homework korean",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: custom title homework history",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: denied relationship write rolls back request acceptance",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: recipient can reject",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: direct relationship edit without acceptance is denied",
+      "passed": true
+    },
+    {
+      "name": "i_am_student: relationship change waits for recipient and commits atomically",
+      "passed": true
+    }
+  ]
+}

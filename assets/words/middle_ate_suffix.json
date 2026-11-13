@@ -1,0 +1,1354 @@
+{
+  "description": "중등 -ate 접미어(동사) — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ate",
+    "meaning_ko": "~하게 하다, ~시키다",
+    "note_ko": "-ate는 '~하게 하다', '~시키다'의 뜻으로 동사를 만드는 접미어입니다. creat(만들다) + ate→create(만들다), educ(배우게 하다) + ate→educate(교육하다), loc(장소) + ate→locate(위치를 찾다)처럼 라틴어 어근 뒤에 붙어 동작을 나타냅니다. 같은 어근에 -ation을 붙이면 명사가 되기도 합니다(educate→education)."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ate",
+      "grade": "middle",
+      "name_ko": "-ate 접미어 (동사)",
+      "name_en": "Suffix -ate (verbs)",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "verb",
+      "words": [
+        {
+          "en": "create",
+          "ko": "만들다, 창조하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "The design team creates a model for the science fair.",
+          "example_ko": "디자인 팀은 과학 박람회를 위한 모형을 만든다."
+        },
+        {
+          "en": "celebrate",
+          "ko": "축하하다, 기념하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Our class celebrated the winning goal after the match.",
+          "example_ko": "우리 반은 경기 후 승리 골을 축하했다."
+        },
+        {
+          "en": "decorate",
+          "ko": "장식하다, 꾸미다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "They decorated the gym with lights for the winter party.",
+          "example_ko": "그들은 겨울 파티를 위해 체육관을 불빛으로 장식했다."
+        },
+        {
+          "en": "educate",
+          "ko": "교육하다, 가르치다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Good documentaries educate viewers about climate change.",
+          "example_ko": "좋은 다큐멘터리는 시청자에게 기후 변화를 교육한다."
+        },
+        {
+          "en": "locate",
+          "ko": "위치를 찾다, 자리를 잡다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "The app locates the nearest recycling center on the map.",
+          "example_ko": "그 앱은 지도에서 가장 가까운 재활용 센터 위치를 찾아 준다."
+        },
+        {
+          "en": "operate",
+          "ko": "작동하다, 운영하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Volunteers operate the snack booth during school games.",
+          "example_ko": "자원봉사자들은 학교 경기 중 간식 부스를 운영한다."
+        },
+        {
+          "en": "participate",
+          "ko": "참여하다, 참가하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "She participates in the debate club every Thursday.",
+          "example_ko": "그녀는 매주 목요일 토론 동아리에 참여한다."
+        },
+        {
+          "en": "appreciate",
+          "ko": "감사하다, 소중히 여기다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Teachers appreciate students who ask thoughtful questions.",
+          "example_ko": "선생님들은 생각 깊은 질문을 하는 학생을 소중히 여긴다."
+        },
+        {
+          "en": "investigate",
+          "ko": "조사하다, 수사하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Reporters investigated the cause of the power outage.",
+          "example_ko": "기자들은 정전의 원인을 조사했다."
+        },
+        {
+          "en": "demonstrate",
+          "ko": "보여주다, 시연하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "The instructor demonstrates the lab procedure step by step.",
+          "example_ko": "강사는 실험 절차를 단계별로 시연한다."
+        },
+        {
+          "en": "eliminate",
+          "ko": "제거하다, 없애다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "This routine eliminates most spelling errors on essays.",
+          "example_ko": "이 루틴은 에세이의 대부분의 철자 오류를 없앤다."
+        },
+        {
+          "en": "calculate",
+          "ko": "계산하다, 산출하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "The computer calculates the average score instantly.",
+          "example_ko": "컴퓨터는 평균 점수를 즉시 계산한다."
+        },
+        {
+          "en": "activate",
+          "ko": "활성화하다, 작동시키다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "This switch activates the classroom projector.",
+          "example_ko": "이 스위치는 교실 프로젝터를 작동시킨다."
+        },
+        {
+          "en": "hesitate",
+          "ko": "망설이다, 주저하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "He hesitated before answering the difficult math problem.",
+          "example_ko": "그는 어려운 수학 문제에 답하기 전에 망설였다."
+        },
+        {
+          "en": "illustrate",
+          "ko": "설명하다, 삽화로 보여주다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Charts illustrate trends in the population data.",
+          "example_ko": "도표는 인구 자료의 추세를 설명한다."
+        },
+        {
+          "en": "donate",
+          "ko": "기부하다, 기증하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "She donated her old coat to the school charity drive.",
+          "example_ko": "그녀는 학교 자선 모금 행사에 낡은 코트를 기부했다."
+        },
+        {
+          "en": "estimate",
+          "ko": "추정하다, 어림잡다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Engineers estimated the repair cost at two thousand dollars.",
+          "example_ko": "기술자들은 수리 비용을 2천 달러로 추정했다."
+        },
+        {
+          "en": "validate",
+          "ko": "확인하다, 검증하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "The teacher validated our project results yesterday.",
+          "example_ko": "선생님은 어제 우리 프로젝트 결과를 검증했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "create",
+            "ko": "만들다, 창조하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "creat(만들다) + ate(~하게 하다) = 만들다",
+            "parts": [
+              {
+                "form": "creat",
+                "role": "root",
+                "meaning_ko": "만들다, 창조하다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다, ~시키다"
+              }
+            ]
+          },
+          "mainExample": "The design team creates a model for the science fair.",
+          "example_ko": "디자인 팀은 과학 박람회를 위한 모형을 만든다.",
+          "synonyms": [
+            {
+              "en": "make",
+              "ko": "만들다"
+            },
+            {
+              "en": "build",
+              "ko": "짓다"
+            },
+            {
+              "en": "produce",
+              "ko": "생산하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "destroy",
+              "ko": "파괴하다"
+            },
+            {
+              "en": "break",
+              "ko": "부수다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The design team _____ a model for the science fair.",
+            "blank_form": "creates",
+            "example_ko": "디자인 팀은 과학 박람회를 위한 모형을 만든다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "create",
+              "third_singular": "creates",
+              "past": "created"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "celebrate",
+            "ko": "축하하다, 기념하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "celebr(축하) + ate(~하게 하다) = 축하하다",
+            "parts": [
+              {
+                "form": "celebr",
+                "role": "root",
+                "meaning_ko": "축하, 기념"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Our class celebrated the winning goal after the match.",
+          "example_ko": "우리 반은 경기 후 승리 골을 축하했다.",
+          "synonyms": [
+            {
+              "en": "honor",
+              "ko": "기리다"
+            },
+            {
+              "en": "observe",
+              "ko": "기념하다"
+            },
+            {
+              "en": "rejoice",
+              "ko": "기뻐하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mourn",
+              "ko": "애도하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class _____ the winning goal after the match.",
+            "blank_form": "celebrated",
+            "example_ko": "우리 반은 경기 후 승리 골을 축하했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "celebrate",
+              "third_singular": "celebrates",
+              "past": "celebrated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "decorate",
+            "ko": "장식하다, 꾸미다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "decor(장식) + ate(~하게 하다) = 장식하다",
+            "parts": [
+              {
+                "form": "decor",
+                "role": "root",
+                "meaning_ko": "장식, 꾸밈"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "They decorated the gym with lights for the winter party.",
+          "example_ko": "그들은 겨울 파티를 위해 체육관을 불빛으로 장식했다.",
+          "synonyms": [
+            {
+              "en": "adorn",
+              "ko": "꾸미다"
+            },
+            {
+              "en": "embellish",
+              "ko": "장식하다"
+            },
+            {
+              "en": "trim",
+              "ko": "다듬어 꾸미다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "strip",
+              "ko": "벗기다"
+            },
+            {
+              "en": "bare",
+              "ko": "드러내다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They _____ the gym with lights for the winter party.",
+            "blank_form": "decorated",
+            "example_ko": "그들은 겨울 파티를 위해 체육관을 불빛으로 장식했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "decorate",
+              "third_singular": "decorates",
+              "past": "decorated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "educate",
+            "ko": "교육하다, 가르치다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "educ(배우게 하다) + ate(~시키다) = 교육하다",
+            "parts": [
+              {
+                "form": "educ",
+                "role": "root",
+                "meaning_ko": "배우게 하다, 이끌다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~시키다, ~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Good documentaries educate viewers about climate change.",
+          "example_ko": "좋은 다큐멘터리는 시청자에게 기후 변화를 교육한다.",
+          "synonyms": [
+            {
+              "en": "teach",
+              "ko": "가르치다"
+            },
+            {
+              "en": "instruct",
+              "ko": "지도하다"
+            },
+            {
+              "en": "train",
+              "ko": "훈련시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mislead",
+              "ko": "잘못 이끌다"
+            },
+            {
+              "en": "neglect",
+              "ko": "소홀히 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good documentaries _____ viewers about climate change.",
+            "blank_form": "educate",
+            "example_ko": "좋은 다큐멘터리는 시청자에게 기후 변화를 교육한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "educate",
+              "third_singular": "educates",
+              "past": "educated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "locate",
+            "ko": "위치를 찾다, 자리를 잡다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "loc(장소) + ate(~하게 하다) = 위치를 찾다",
+            "parts": [
+              {
+                "form": "loc",
+                "role": "root",
+                "meaning_ko": "장소, 위치"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "The app locates the nearest recycling center on the map.",
+          "example_ko": "그 앱은 지도에서 가장 가까운 재활용 센터 위치를 찾아 준다.",
+          "synonyms": [
+            {
+              "en": "find",
+              "ko": "찾다"
+            },
+            {
+              "en": "spot",
+              "ko": "발견하다"
+            },
+            {
+              "en": "pinpoint",
+              "ko": "정확히 찾다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lose",
+              "ko": "잃어버리다"
+            },
+            {
+              "en": "misplace",
+              "ko": "잘못 두다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The app _____ the nearest recycling center on the map.",
+            "blank_form": "locates",
+            "example_ko": "그 앱은 지도에서 가장 가까운 재활용 센터 위치를 찾아 준다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "locate",
+              "third_singular": "locates",
+              "past": "located"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "operate",
+            "ko": "작동하다, 운영하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "oper(일하다) + ate(~하게 하다) = 작동하다, 운영하다",
+            "parts": [
+              {
+                "form": "oper",
+                "role": "root",
+                "meaning_ko": "일하다, 작동하다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Volunteers operate the snack booth during school games.",
+          "example_ko": "자원봉사자들은 학교 경기 중 간식 부스를 운영한다.",
+          "synonyms": [
+            {
+              "en": "run",
+              "ko": "운영하다"
+            },
+            {
+              "en": "manage",
+              "ko": "관리하다"
+            },
+            {
+              "en": "work",
+              "ko": "작동하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stop",
+              "ko": "멈추다"
+            },
+            {
+              "en": "halt",
+              "ko": "중단하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Volunteers _____ the snack booth during school games.",
+            "blank_form": "operate",
+            "example_ko": "자원봉사자들은 학교 경기 중 간식 부스를 운영한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "operate",
+              "third_singular": "operates",
+              "past": "operated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "participate",
+            "ko": "참여하다, 참가하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "particip(참여) + ate(~하게 하다) = 참여하다",
+            "parts": [
+              {
+                "form": "particip",
+                "role": "root",
+                "meaning_ko": "참여, 몫"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "She participates in the debate club every Thursday.",
+          "example_ko": "그녀는 매주 목요일 토론 동아리에 참여한다.",
+          "synonyms": [
+            {
+              "en": "join",
+              "ko": "참가하다"
+            },
+            {
+              "en": "attend",
+              "ko": "참석하다"
+            },
+            {
+              "en": "engage",
+              "ko": "관여하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "withdraw",
+              "ko": "빠지다"
+            },
+            {
+              "en": "skip",
+              "ko": "빠뜨리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She _____ in the debate club every Thursday.",
+            "blank_form": "participates",
+            "example_ko": "그녀는 매주 목요일 토론 동아리에 참여한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "participate",
+              "third_singular": "participates",
+              "past": "participated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "appreciate",
+            "ko": "감사하다, 소중히 여기다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "appreci(가치) + ate(~하게 하다) = 소중히 여기다",
+            "parts": [
+              {
+                "form": "appreci",
+                "role": "root",
+                "meaning_ko": "가치, 평가"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Teachers appreciate students who ask thoughtful questions.",
+          "example_ko": "선생님들은 생각 깊은 질문을 하는 학생을 소중히 여긴다.",
+          "synonyms": [
+            {
+              "en": "value",
+              "ko": "소중히 여기다"
+            },
+            {
+              "en": "thank",
+              "ko": "감사하다"
+            },
+            {
+              "en": "treasure",
+              "ko": "소중히 여기다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "disregard",
+              "ko": "경시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Teachers _____ students who ask thoughtful questions.",
+            "blank_form": "appreciate",
+            "example_ko": "선생님들은 생각 깊은 질문을 하는 학생을 소중히 여긴다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "appreciate",
+              "third_singular": "appreciates",
+              "past": "appreciated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "investigate",
+            "ko": "조사하다, 수사하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "investig(조사) + ate(~하게 하다) = 조사하다",
+            "parts": [
+              {
+                "form": "investig",
+                "role": "root",
+                "meaning_ko": "조사, 추적"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Reporters investigated the cause of the power outage.",
+          "example_ko": "기자들은 정전의 원인을 조사했다.",
+          "synonyms": [
+            {
+              "en": "examine",
+              "ko": "조사하다"
+            },
+            {
+              "en": "explore",
+              "ko": "탐구하다"
+            },
+            {
+              "en": "inspect",
+              "ko": "점검하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "overlook",
+              "ko": "간과하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Reporters _____ the cause of the power outage.",
+            "blank_form": "investigated",
+            "example_ko": "기자들은 정전의 원인을 조사했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "investigate",
+              "third_singular": "investigates",
+              "past": "investigated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "demonstrate",
+            "ko": "보여주다, 시연하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "demonstr(보여주다) + ate(~하게 하다) = 보여주다, 시연하다",
+            "parts": [
+              {
+                "form": "demonstr",
+                "role": "root",
+                "meaning_ko": "보여주다, 증명하다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "The instructor demonstrates the lab procedure step by step.",
+          "example_ko": "강사는 실험 절차를 단계별로 시연한다.",
+          "synonyms": [
+            {
+              "en": "show",
+              "ko": "보여주다"
+            },
+            {
+              "en": "display",
+              "ko": "나타내다"
+            },
+            {
+              "en": "prove",
+              "ko": "증명하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            },
+            {
+              "en": "conceal",
+              "ko": "감추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The instructor _____ the lab procedure step by step.",
+            "blank_form": "demonstrates",
+            "example_ko": "강사는 실험 절차를 단계별로 시연한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "demonstrate",
+              "third_singular": "demonstrates",
+              "past": "demonstrated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "eliminate",
+            "ko": "제거하다, 없애다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "elimin(제거) + ate(~시키다) = 제거하다",
+            "parts": [
+              {
+                "form": "elimin",
+                "role": "root",
+                "meaning_ko": "문지르다, 제거하다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~시키다"
+              }
+            ]
+          },
+          "mainExample": "This routine eliminates most spelling errors on essays.",
+          "example_ko": "이 루틴은 에세이의 대부분의 철자 오류를 없앤다.",
+          "synonyms": [
+            {
+              "en": "remove",
+              "ko": "제거하다"
+            },
+            {
+              "en": "erase",
+              "ko": "없애다"
+            },
+            {
+              "en": "delete",
+              "ko": "삭제하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "add",
+              "ko": "더하다"
+            },
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This routine _____ most spelling errors on essays.",
+            "blank_form": "eliminates",
+            "example_ko": "이 루틴은 에세이의 대부분의 철자 오류를 없앤다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "eliminate",
+              "third_singular": "eliminates",
+              "past": "eliminated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "calculate",
+            "ko": "계산하다, 산출하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "calcul(계산) + ate(~하게 하다) = 계산하다",
+            "parts": [
+              {
+                "form": "calcul",
+                "role": "root",
+                "meaning_ko": "계산, 돌다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "The computer calculates the average score instantly.",
+          "example_ko": "컴퓨터는 평균 점수를 즉시 계산한다.",
+          "synonyms": [
+            {
+              "en": "compute",
+              "ko": "계산하다"
+            },
+            {
+              "en": "add",
+              "ko": "더하다"
+            },
+            {
+              "en": "total",
+              "ko": "합산하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "guess",
+              "ko": "추측하다"
+            },
+            {
+              "en": "approximate",
+              "ko": "대략 잡다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The computer _____ the average score instantly.",
+            "blank_form": "calculates",
+            "example_ko": "컴퓨터는 평균 점수를 즉시 계산한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "calculate",
+              "third_singular": "calculates",
+              "past": "calculated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "activate",
+            "ko": "활성화하다, 작동시키다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "activ(활동) + ate(~시키다) = 활성화하다",
+            "parts": [
+              {
+                "form": "activ",
+                "role": "root",
+                "meaning_ko": "활동, 활성"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~시키다"
+              }
+            ]
+          },
+          "mainExample": "This switch activates the classroom projector.",
+          "example_ko": "이 스위치는 교실 프로젝터를 작동시킨다.",
+          "synonyms": [
+            {
+              "en": "start",
+              "ko": "시작하다"
+            },
+            {
+              "en": "enable",
+              "ko": "활성화하다"
+            },
+            {
+              "en": "trigger",
+              "ko": "작동시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "deactivate",
+              "ko": "비활성화하다"
+            },
+            {
+              "en": "disable",
+              "ko": "끄다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This switch _____ the classroom projector.",
+            "blank_form": "activates",
+            "example_ko": "이 스위치는 교실 프로젝터를 작동시킨다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "activate",
+              "third_singular": "activates",
+              "past": "activated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hesitate",
+            "ko": "망설이다, 주저하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hesit(망설임) + ate(~하게 하다) = 망설이다",
+            "parts": [
+              {
+                "form": "hesit",
+                "role": "root",
+                "meaning_ko": "망설임, 주저"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "He hesitated before answering the difficult math problem.",
+          "example_ko": "그는 어려운 수학 문제에 답하기 전에 망설였다.",
+          "synonyms": [
+            {
+              "en": "pause",
+              "ko": "잠시 멈추다"
+            },
+            {
+              "en": "waver",
+              "ko": "흔들리다"
+            },
+            {
+              "en": "delay",
+              "ko": "미루다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "decide",
+              "ko": "결정하다"
+            },
+            {
+              "en": "proceed",
+              "ko": "진행하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He _____ before answering the difficult math problem.",
+            "blank_form": "hesitated",
+            "example_ko": "그는 어려운 수학 문제에 답하기 전에 망설였다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hesitate",
+              "third_singular": "hesitates",
+              "past": "hesitated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "illustrate",
+            "ko": "설명하다, 삽화로 보여주다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "illustr(그림) + ate(~하게 하다) = 삽화로 보여주다, 설명하다",
+            "parts": [
+              {
+                "form": "illustr",
+                "role": "root",
+                "meaning_ko": "그림, 빛"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Charts illustrate trends in the population data.",
+          "example_ko": "도표는 인구 자료의 추세를 설명한다.",
+          "synonyms": [
+            {
+              "en": "explain",
+              "ko": "설명하다"
+            },
+            {
+              "en": "show",
+              "ko": "보여주다"
+            },
+            {
+              "en": "depict",
+              "ko": "묘사하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "confuse",
+              "ko": "혼란스럽게 하다"
+            },
+            {
+              "en": "obscure",
+              "ko": "불분명하게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Charts _____ trends in the population data.",
+            "blank_form": "illustrate",
+            "example_ko": "도표는 인구 자료의 추세를 설명한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "illustrate",
+              "third_singular": "illustrates",
+              "past": "illustrated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "donate",
+            "ko": "기부하다, 기증하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "don(주다) + ate(~하게 하다) = 기부하다",
+            "parts": [
+              {
+                "form": "don",
+                "role": "root",
+                "meaning_ko": "주다, 선물하다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "She donated her old coat to the school charity drive.",
+          "example_ko": "그녀는 학교 자선 모금 행사에 낡은 코트를 기부했다.",
+          "synonyms": [
+            {
+              "en": "give",
+              "ko": "주다"
+            },
+            {
+              "en": "contribute",
+              "ko": "기여하다"
+            },
+            {
+              "en": "offer",
+              "ko": "제공하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "가지다"
+            },
+            {
+              "en": "withhold",
+              "ko": "주지 않다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She _____ her old coat to the school charity drive.",
+            "blank_form": "donated",
+            "example_ko": "그녀는 학교 자선 모금 행사에 낡은 코트를 기부했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "donate",
+              "third_singular": "donates",
+              "past": "donated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "estimate",
+            "ko": "추정하다, 어림잡다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "estim(평가) + ate(~하게 하다) = 추정하다",
+            "parts": [
+              {
+                "form": "estim",
+                "role": "root",
+                "meaning_ko": "평가, 가치"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~하게 하다"
+              }
+            ]
+          },
+          "mainExample": "Engineers estimated the repair cost at two thousand dollars.",
+          "example_ko": "기술자들은 수리 비용을 2천 달러로 추정했다.",
+          "synonyms": [
+            {
+              "en": "guess",
+              "ko": "추측하다"
+            },
+            {
+              "en": "approximate",
+              "ko": "대략 잡다"
+            },
+            {
+              "en": "judge",
+              "ko": "판단하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "measure",
+              "ko": "측정하다"
+            },
+            {
+              "en": "calculate",
+              "ko": "계산하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Engineers _____ the repair cost at two thousand dollars.",
+            "blank_form": "estimated",
+            "example_ko": "기술자들은 수리 비용을 2천 달러로 추정했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "estimate",
+              "third_singular": "estimates",
+              "past": "estimated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "validate",
+            "ko": "확인하다, 검증하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "valid(유효한) + ate(~시키다) = 검증하다",
+            "parts": [
+              {
+                "form": "valid",
+                "role": "root",
+                "meaning_ko": "유효한, 강한"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~시키다"
+              }
+            ]
+          },
+          "mainExample": "The teacher validated our project results yesterday.",
+          "example_ko": "선생님은 어제 우리 프로젝트 결과를 검증했다.",
+          "synonyms": [
+            {
+              "en": "confirm",
+              "ko": "확인하다"
+            },
+            {
+              "en": "verify",
+              "ko": "검증하다"
+            },
+            {
+              "en": "check",
+              "ko": "점검하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reject",
+              "ko": "거부하다"
+            },
+            {
+              "en": "invalidate",
+              "ko": "무효화하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher _____ our project results yesterday.",
+            "blank_form": "validated",
+            "example_ko": "선생님은 어제 우리 프로젝트 결과를 검증했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "validate",
+              "third_singular": "validates",
+              "past": "validated"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

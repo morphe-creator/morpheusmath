@@ -1,0 +1,227 @@
+38 to부정사4
+It과 to부정사 · 긴 행동 내용을 자연스럽게 배치하기
+앱 맵 38 · E-GR-B-24
+이 단원의 목표
+1. 긴 to부정사 주어를 문장 뒤에 두고 앞자리에 it을 놓는 It ... to V 구조를 이해합니다.
+2. 가주어 it과 뒤의 to부정사가 각각 어떤 역할을 하는지 자리와 의미로 설명합니다.
+3. for + 사람 + to V가 to부정사의 행동 주체를 나타내는 구조임을 이해합니다.
+4. of + 사람 + to V에서는 형용사가 그 사람의 태도·성질을 평가한다는 점을 for와 구분합니다.
+5. find / think / make 등의 구조에서 가목적어 it을 사용해 긴 to부정사 내용을 뒤에 둘 수 있음을 이해합니다.
+6. 공식 암기보다 “무엇을 평가하는가, 누가 행동하는가, 긴 내용이 어느 자리에 놓이는가”를 순서대로 판단합니다.
+한 줄 정리  긴 to V 내용을 뒤에 두고 it을 앞자리에 놓으면 문장의 중심 구조가 먼저 보입니다.
+이번 단원의 핵심
+to부정사 덩어리가 주어나 목적어가 되면 매우 길어질 수 있습니다. 영어는 이런 긴 내용을 문장 뒤에 두고, 앞의 필요한 자리를 it으로 먼저 채우는 구조를 자주 사용합니다.
+To learn a new language takes time.새로운 언어를 배우는 데는 시간이 걸린다.→ 긴 to부정사 주어가 문장 앞에 있습니다.
+It takes time to learn a new language.새로운 언어를 배우는 데는 시간이 걸린다.→ it이 주어 자리를 먼저 채우고 실제 내용인 to learn a new language가 뒤에 옵니다.
+두 문장은 기본 의미가 비슷하지만, 두 번째 문장은 짧은 it으로 문장의 뼈대를 먼저 보여 준 뒤 긴 내용을 뒤에서 제시합니다.
+한 줄 정리  it은 자리를 먼저 채우고, 뒤의 to V가 실제 행동 내용을 보여 줄 수 있습니다.
+1. It ... to V · 긴 주어를 뒤로 보내기
+to V 전체가 주어 역할을 할 수 있지만, 길어지면 문장 앞부분이 무거워질 수 있습니다. 그래서 영어는 it을 주어 자리에 두고 to V를 뒤에 놓는 표현을 매우 자주 사용합니다.
+To solve this problem is difficult.이 문제를 푸는 것은 어렵다.→ to solve this problem 전체가 주어입니다.
+It is difficult to solve this problem.이 문제를 푸는 것은 어렵다.→ it이 앞의 주어 자리를 채우고, to solve this problem이 실제 판단 내용을 보여 줍니다.
+학교 문법에서는 앞의 it을 가주어, 뒤의 to부정사를 진주어라고 부릅니다. 용어보다 중요한 것은 it 자체가 구체적인 사물을 가리키는 것이 아니라 문장 구조를 먼저 세우는 역할을 한다는 점입니다.
+한 줄 정리  가주어 it = 주어 자리를 먼저 채움 / 진주어 to V = 실제 행동 내용.
+2. for + 사람 + to V · 누가 그 행동을 하는가
+to부정사만으로는 그 행동을 누가 하는지 문맥상 분명하지 않을 때가 있습니다. 이때 for + 사람을 넣어 to V의 행동 주체를 나타낼 수 있습니다.
+It is difficult to solve this problem.이 문제를 푸는 것은 어렵다.→ 누가 푸는지는 문맥에 맡겨져 있습니다.
+It is difficult for me to solve this problem.내가 이 문제를 푸는 것은 어렵다.→ for me가 solve의 행동 주체를 나타냅니다.
+It is important for students to get enough sleep.학생들이 충분히 자는 것은 중요하다.→ students가 get enough sleep의 행동 주체입니다.
+It is dangerous for children to play here.아이들이 여기서 노는 것은 위험하다.→ children이 play의 행동 주체입니다.
+for + 사람은 “그 사람에게 어렵다”라고만 해석하는 것이 아니라, 뒤의 to V를 실제로 하는 사람이 누구인지 보여 주는 역할이 핵심입니다.
+한 줄 정리  for + 사람 + to V = 그 사람이 V하는 것.
+3. for와 of의 차이 · 무엇을 평가하는가
+for와 of가 모두 사람 앞에 올 수 있지만 의미 관계는 다릅니다. 판단할 때는 형용사가 행동·상황을 평가하는지, 그 행동을 한 사람의 성질·태도를 평가하는지 봅니다.
+구조
+무엇을 평가하는가
+예
+It is difficult for me to solve it.
+그 행동의 난이도·조건
+내가 그것을 푸는 것은 어렵다.
+It is important for you to be careful.
+그 행동의 중요성
+네가 조심하는 것은 중요하다.
+It was kind of you to help me.
+그 행동을 한 사람의 태도·성질
+나를 도와주다니 너는 친절했다.
+It was careless of him to lose the key.
+그 행동에서 드러난 사람의 성질
+열쇠를 잃어버리다니 그는 부주의했다.
+① for · 행동이나 상황을 평가
+It is hard for me to wake up early.내가 일찍 일어나는 것은 어렵다.→ hard는 me라는 사람의 성격을 평가하는 것이 아니라, 일찍 일어나는 행동의 어려움을 말합니다.
+② of · 사람의 태도나 성질을 평가
+It was kind of you to help me.나를 도와주다니 너는 친절했다.→ kind라는 평가는 help라는 행동을 한 you에게 돌아갑니다.
+It was rude of him to interrupt her.그녀의 말을 끊다니 그는 무례했다.→ rude가 him의 태도를 평가합니다.
+of 구조에서는 to V가 그 사람이 어떤 사람인지 판단할 근거가 됩니다. 따라서 kind, nice, polite, rude, careless, foolish처럼 사람의 태도·성질을 평가하는 형용사와 자주 어울립니다.
+한 줄 정리  for = 행동·상황 평가 / of = 그 행동에서 드러난 사람의 성질·태도 평가.
+4. 가목적어 it · 긴 목적어를 뒤에 두기
+긴 to V가 목적어 역할을 할 때도 비슷한 원리가 나타납니다. 목적어 자리에 it을 먼저 두고, 실제 내용인 to V를 뒤에 놓을 수 있습니다.
+I find it difficult to understand this book.나는 이 책을 이해하는 것이 어렵다고 느낀다.→ it이 목적어 자리를 먼저 채우고, to understand this book이 실제 내용을 보여 줍니다.
+이 문장의 뼈대는 find + 목적어 + 목적격보어입니다. 먼저 I find it difficult라는 구조를 세우고, 뒤의 to understand this book이 무엇이 어렵다고 느끼는지 구체적으로 설명합니다.
+She thinks it important to keep promises.그녀는 약속을 지키는 것이 중요하다고 생각한다.→ it이 목적어 자리, important가 목적격보어, to keep promises가 실제 내용입니다.
+The new app makes it easy to review vocabulary.새 앱은 어휘를 복습하기 쉽게 해 준다.→ it이 목적어 자리를 채우고 to review vocabulary가 실제 행동 내용입니다.
+학교 문법에서는 이런 it을 가목적어라고 부릅니다. 핵심은 it이 특별한 사물을 뜻하는 것이 아니라, 긴 목적어 내용을 뒤에 놓기 위해 앞의 목적어 자리를 먼저 채운다는 점입니다.
+한 줄 정리  가목적어 it = 목적어 자리를 먼저 채우고, 실제 to V 내용을 뒤에 둡니다.
+5. 가주어와 가목적어를 구분하기
+문장
+it의 자리
+뒤 to V의 역할
+It is important to study. 공부하는 것은 중요하다.
+주어 자리
+실제 주어 내용
+It is hard for me to study at night. 내가 밤에 공부하는 것은 어렵다.
+주어 자리
+for me가 행동 주체인 실제 주어 내용
+I find it hard to study at night. 나는 밤에 공부하는 것이 어렵다고 느낀다.
+목적어 자리
+실제 목적어 내용
+가주어인지 가목적어인지는 it의 모양으로 구분하지 않습니다. it이 문장의 주어 자리에 있는지, 동사 뒤 목적어 자리에 있는지를 먼저 확인합니다.
+한 줄 정리  it의 이름은 모양이 아니라 자리로 결정합니다: 주어 자리면 가주어, 목적어 자리면 가목적어.
+6. 구조를 한 번에 읽는 순서
+It was kind of you to help the child.그 아이를 도와주다니 너는 친절했다.→ ① it은 가주어 → ② kind는 사람의 태도 평가 → ③ of you가 평가 대상이자 help의 행동 주체 → ④ to help the child가 판단 근거입니다.
+I find it difficult for beginners to understand this rule.나는 초보자들이 이 규칙을 이해하는 것이 어렵다고 생각한다.→ ① find 뒤 it은 가목적어 → ② difficult가 평가 → ③ for beginners가 understand의 행동 주체 → ④ to understand this rule이 실제 내용입니다.
+긴 문장도 it의 자리, 형용사의 평가 대상, for/of의 사람, to V의 행동 관계를 차례로 보면 구조가 정리됩니다.
+한 줄 정리  it의 자리 → 평가 형용사 → for/of의 사람 → to V의 행동 관계 순서로 읽습니다.
+판단 순서
+① it이 주어 자리인가, 동사 뒤 목적어 자리인가를 확인합니다.
+② 뒤의 to V가 실제로 어떤 행동 내용을 나타내는지 찾습니다.
+③ for + 사람이 있다면 그 사람이 to V의 행동 주체인지 확인합니다.
+④ of + 사람이 있다면 형용사가 그 사람의 태도·성질을 평가하는지 봅니다.
+⑤ 가목적어 구조라면 목적격보어와 실제 to V 내용을 함께 묶어 읽습니다.
+⑥ 전체 문장을 자연스러운 한국어 한 줄로 정리합니다.
+한 줄 정리  자리 → 행동 주체 → 평가 대상 → 실제 to V 내용의 순서로 판단합니다.
+개념확인 A · 가주어 it
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+A1  It is difficult to solve this problem.에서 it의 역할은?
+① 가주어
+② 일반 대명사로 특정 물건을 가리킴
+③ 목적어
+④ 접속사
+A2  To solve this problem is difficult.와 It is difficult to solve this problem.의 관계로 알맞은 것은?
+① 기본 의미가 비슷하고 긴 주어를 뒤로 보낸 표현
+② 능동/수동 관계
+③ 현재/과거 관계
+④ 서로 전혀 다른 의미
+A3  가주어 it을 판단할 때 가장 먼저 볼 것은?
+① it의 철자
+② it이 주어 자리에 있는가
+③ to의 발음
+④ 형용사의 길이
+개념확인 B · for와 of
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+B1  It is difficult for me to solve it.에서 for me는?
+① solve의 행동 주체
+② difficult를 꾸미는 부사만
+③ 목적어
+④ 과거분사
+B2  It was kind of you to help me.에서 kind가 평가하는 쪽은?
+① you의 태도·성질
+② help의 난이도
+③ me의 성격
+④ 과거시제
+B3  for와 of의 대표 차이로 알맞은 것은?
+① for는 행동·상황 평가, of는 사람의 성질·태도 평가
+② 둘은 항상 같은 뜻
+③ of 뒤에는 사람을 쓸 수 없음
+④ for는 미래시제 표시
+개념확인 C · 가목적어 it
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+C1  I find it difficult to understand this book.에서 it은?
+① 가목적어
+② 가주어
+③ 전치사
+④ 현재분사
+C2  위 문장에서 difficult의 역할은?
+① 목적격보어
+② 주어
+③ 전치사
+④ 과거형
+C3  다음 설명은 맞을까요? “가주어와 가목적어는 it의 모양으로 구분한다.”
+① O
+② X
+개념확인 D · 전체 구조
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+D1  It is important for students to sleep enough.에서 to sleep enough의 행동 주체는?
+① students
+② it
+③ important
+④ enough
+D2  It was careless of him to lose the key.에서 careless가 평가하는 것은?
+① him의 태도·성질
+② key의 상태
+③ lose의 시제
+④ it이라는 물건
+D3  I find it hard for beginners to understand this rule.에서 it은?
+① find의 목적어 자리를 채우는 가목적어
+② 문장의 주어
+③ 전치사 목적어
+④ 실제 사람을 가리킴
+작문
+1. 이 문제를 푸는 것은 어렵다.
+제시어: It / is difficult / to solve this problem
+답: ________________________________________________
+2. 새로운 언어를 배우는 데는 시간이 걸린다.
+제시어: It / takes time / to learn a new language
+답: ________________________________________________
+3. 내가 이 문제를 푸는 것은 어렵다.
+제시어: It / is difficult / for me / to solve this problem
+답: ________________________________________________
+4. 학생들이 충분히 자는 것은 중요하다.
+제시어: It / is important / for students / to get enough sleep
+답: ________________________________________________
+5. 나를 도와주다니 너는 친절했다.
+제시어: It / was kind / of you / to help me
+답: ________________________________________________
+6. 그녀의 말을 끊다니 그는 무례했다.
+제시어: It / was rude / of him / to interrupt her
+답: ________________________________________________
+7. 나는 이 책을 이해하는 것이 어렵다고 느낀다.
+제시어: I / find / it / difficult / to understand this book
+답: ________________________________________________
+8. 그녀는 약속을 지키는 것이 중요하다고 생각한다.
+제시어: She / thinks / it / important / to keep promises
+답: ________________________________________________
+9. 새 앱은 어휘를 복습하기 쉽게 해 준다.
+제시어: The new app / makes / it / easy / to review vocabulary
+답: ________________________________________________
+10. 나는 초보자들이 이 규칙을 이해하는 것이 어렵다고 생각한다.
+제시어: I / find / it / difficult / for beginners / to understand this rule
+답: ________________________________________________
+정답 · 해설
+A · 가주어 it
+A1  ①  —  뒤의 to solve this problem이 실제 판단 내용입니다.
+A2  ①  —  it이 주어 자리를 먼저 채웁니다.
+A3  ②  —  문법 역할은 자리로 판단합니다.
+B · for와 of
+B1  ①  —  me가 solve하는 사람입니다.
+B2  ①  —  도와준 행동에서 you의 친절함을 평가합니다.
+B3  ①  —  평가 대상이 다릅니다.
+C · 가목적어 it
+C1  ①  —  find 뒤 목적어 자리를 먼저 채웁니다.
+C2  ①  —  find + O + C 구조에서 it을 설명합니다.
+C3  ②  —  it이 어느 자리에 있는지를 봐야 합니다.
+D · 전체 구조
+D1  ①  —  for students가 to V의 행동 주체입니다.
+D2  ①  —  열쇠를 잃은 행동에서 그의 부주의함을 평가합니다.
+D3  ①  —  실제 내용은 뒤의 to understand this rule입니다.
+작문
+1. It is difficult to solve this problem.  —  it이 가주어이고 to V가 실제 내용입니다.
+2. It takes time to learn a new language.  —  긴 행동 내용을 뒤에 둡니다.
+3. It is difficult for me to solve this problem.  —  for me가 solve의 행동 주체입니다.
+4. It is important for students to get enough sleep.  —  students가 행동 주체입니다.
+5. It was kind of you to help me.  —  kind가 you의 태도를 평가합니다.
+6. It was rude of him to interrupt her.  —  rude가 him의 태도를 평가합니다.
+7. I find it difficult to understand this book.  —  it은 가목적어입니다.
+8. She thinks it important to keep promises.  —  it이 목적어 자리, important가 목적격보어입니다.
+9. The new app makes it easy to review vocabulary.  —  it이 목적어 자리를 먼저 채웁니다.
+10. I find it difficult for beginners to understand this rule.  —  for beginners가 understand의 행동 주체입니다.
+앱 적용 지침
+표시 제목: 38 to부정사4
+부제: It과 to부정사 · 긴 행동 내용을 자연스럽게 배치하기
+가주어/진주어는 “긴 주어를 뒤로 보내고 it이 주어 자리를 먼저 채운다”는 자리 원리로 설명합니다.
+for + 사람 + to V는 그 사람이 to V의 행동 주체라는 점을 중심으로 지도합니다.
+for와 of는 전치사 암기표보다 “행동·상황을 평가하는가 / 사람의 태도·성질을 평가하는가”로 구분합니다.
+가목적어 it은 5형식의 목적어 자리와 목적격보어를 먼저 찾게 합니다.
+가주어와 가목적어는 it의 모양이 아니라 주어 자리/목적어 자리로 구분합니다.
+긴 문장에서는 it의 자리 → 형용사의 평가 대상 → for/of의 사람 → to V의 실제 행동 내용을 순서대로 표시합니다.
+마지막 한 줄
+It ... to V 구조는 긴 행동 내용을 뒤에 두고 it으로 필요한 자리를 먼저 채우는 방법입니다. for는 to V의 행동 주체를 나타낼 수 있고, of는 그 행동에서 드러난 사람의 태도·성질을 평가할 때 쓰입니다. it의 역할은 모양이 아니라 주어 자리인지 목적어 자리인지로 판단합니다.

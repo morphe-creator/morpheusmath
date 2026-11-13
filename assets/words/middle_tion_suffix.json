@@ -1,0 +1,1196 @@
+{
+  "description": "중등 -tion/-sion 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-tion / -sion",
+    "meaning_ko": "명사화 (행위·과정·상태)",
+    "note_ko": "-tion/-sion은 동사·형용사 어간 뒤에 붙어 행위·과정·상태를 나타내는 명사를 만듭니다. act→action(행동), educate→education(교육), permit→permission(허가)처럼 동사를 명사로 바꿀 때 자주 쓰이며, 철자는 -tion과 -sion 두 가지로 나뉩니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_tion",
+      "grade": "middle",
+      "name_ko": "-tion/-sion 접미어",
+      "name_en": "Suffix -tion/-sion",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "action",
+          "ko": "행동, 조치",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Quick action by the lifeguard saved the swimmer.",
+          "example_ko": "인명 구조원의 빠른 조치가 수영하는 사람을 구했다."
+        },
+        {
+          "en": "education",
+          "ko": "교육",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A good education opens doors to many careers.",
+          "example_ko": "좋은 교육은 많은 진로의 문을 연다."
+        },
+        {
+          "en": "question",
+          "ko": "질문",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The student raised a question about the homework deadline.",
+          "example_ko": "그 학생은 숙제 마감일에 대해 질문을 했다."
+        },
+        {
+          "en": "reaction",
+          "ko": "반응",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Her reaction to the surprise party was pure joy.",
+          "example_ko": "깜짝 파티에 대한 그녀의 반응은 순수한 기쁨이었다."
+        },
+        {
+          "en": "collection",
+          "ko": "수집, 모음",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The museum displayed a collection of ancient coins.",
+          "example_ko": "박물관은 고대 동전 수집품을 전시했다."
+        },
+        {
+          "en": "infection",
+          "ko": "감염",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The nurse checked the wound for signs of infection.",
+          "example_ko": "간호사는 상처에 감염 징후가 있는지 확인했다."
+        },
+        {
+          "en": "permission",
+          "ko": "허가, 승인",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "You need permission to use the science lab after school.",
+          "example_ko": "방과 후 과학 실험실을 쓰려면 허가가 필요하다."
+        },
+        {
+          "en": "discussion",
+          "ko": "토론, 논의",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The class had a lively discussion about climate change.",
+          "example_ko": "학급은 기후 변화에 대해 활발한 토론을 했다."
+        },
+        {
+          "en": "pollution",
+          "ko": "오염",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Air pollution was worse near the busy highway.",
+          "example_ko": "바쁜 고속도로 근처에서 대기 오염이 더 심했다."
+        },
+        {
+          "en": "invention",
+          "ko": "발명",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The invention of the telephone changed how people communicate.",
+          "example_ko": "전화의 발명은 사람들이 소통하는 방식을 바꿨다."
+        },
+        {
+          "en": "attention",
+          "ko": "주의, 관심",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Pay close attention to the safety instructions on the label.",
+          "example_ko": "라벨의 안전 지침에 세심한 주의를 기울여라."
+        },
+        {
+          "en": "formation",
+          "ko": "형성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Cloud formation increased as the humid air rose.",
+          "example_ko": "습한 공기가 올라가면서 구름 형성이 늘었다."
+        },
+        {
+          "en": "acquisition",
+          "ko": "취득, 인수",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The acquisition of new skills helped her change careers.",
+          "example_ko": "새 기술의 취득이 그녀의 직업 전환에 도움이 되었다."
+        },
+        {
+          "en": "apprehension",
+          "ko": "불안, 이해",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "She felt apprehension before speaking in front of the crowd.",
+          "example_ko": "그녀는 군중 앞에서 말하기 전에 불안을 느꼈다."
+        },
+        {
+          "en": "comprehension",
+          "ko": "이해",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Reading aloud improved his comprehension of the story.",
+          "example_ko": "소리 내어 읽기가 이야기에 대한 그의 이해를 높였다."
+        },
+        {
+          "en": "discretion",
+          "ko": "신중함, 재량",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Use discretion when sharing personal information online.",
+          "example_ko": "온라인에서 개인 정보를 공유할 때는 신중함을 발휘해라."
+        },
+        {
+          "en": "prosecution",
+          "ko": "기소, 수행",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The prosecution presented evidence from the security camera.",
+          "example_ko": "검찰이 보안 카메라의 증거를 제시했다."
+        },
+        {
+          "en": "supervision",
+          "ko": "감독",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Children need adult supervision near the swimming pool.",
+          "example_ko": "수영장 근처에서는 어린이에게 어른의 감독이 필요하다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "action",
+            "ko": "행동, 조치",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "act(행동하다) + ion(명사화) = 행동",
+            "parts": [
+              {
+                "form": "act",
+                "role": "root",
+                "meaning_ko": "행동하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "Quick action by the lifeguard saved the swimmer.",
+          "example_ko": "인명 구조원의 빠른 조치가 수영하는 사람을 구했다.",
+          "synonyms": [
+            {
+              "en": "deed",
+              "ko": "행위"
+            },
+            {
+              "en": "step",
+              "ko": "조치"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inaction",
+              "ko": "무행동"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Quick _____ by the lifeguard saved the swimmer.",
+            "blank_form": "action",
+            "example_ko": "인명 구조원의 빠른 조치가 수영하는 사람을 구했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "action",
+              "past": "action"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "education",
+            "ko": "교육",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "educat(가르치다) + ion(명사화) = 교육",
+            "parts": [
+              {
+                "form": "educat",
+                "role": "root",
+                "meaning_ko": "가르치다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "A good education opens doors to many careers.",
+          "example_ko": "좋은 교육은 많은 진로의 문을 연다.",
+          "synonyms": [
+            {
+              "en": "schooling",
+              "ko": "학교 교육"
+            },
+            {
+              "en": "instruction",
+              "ko": "지도"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignorance",
+              "ko": "무지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A good _____ opens doors to many careers.",
+            "blank_form": "education",
+            "example_ko": "좋은 교육은 많은 진로의 문을 연다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "education",
+              "past": "education"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "question",
+            "ko": "질문",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "quest(묻다) + ion(명사화) = 질문",
+            "parts": [
+              {
+                "form": "quest",
+                "role": "root",
+                "meaning_ko": "묻다, 구하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "The student raised a question about the homework deadline.",
+          "example_ko": "그 학생은 숙제 마감일에 대해 질문을 했다.",
+          "synonyms": [
+            {
+              "en": "inquiry",
+              "ko": "문의"
+            },
+            {
+              "en": "query",
+              "ko": "질의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "answer",
+              "ko": "답"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The student raised a _____ about the homework deadline.",
+            "blank_form": "question",
+            "example_ko": "그 학생은 숙제 마감일에 대해 질문을 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "question",
+              "past": "question"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "reaction",
+            "ko": "반응",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "react(반응하다) + ion(명사화) = 반응",
+            "parts": [
+              {
+                "form": "react",
+                "role": "root",
+                "meaning_ko": "반응하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "Her reaction to the surprise party was pure joy.",
+          "example_ko": "깜짝 파티에 대한 그녀의 반응은 순수한 기쁨이었다.",
+          "synonyms": [
+            {
+              "en": "response",
+              "ko": "응답"
+            },
+            {
+              "en": "reply",
+              "ko": "반응"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "silence",
+              "ko": "침묵"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ to the surprise party was pure joy.",
+            "blank_form": "reaction",
+            "example_ko": "깜짝 파티에 대한 그녀의 반응은 순수한 기쁨이었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "reaction",
+              "past": "reaction"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "collection",
+            "ko": "수집, 모음",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "collect(모으다) + ion(명사화) = 수집",
+            "parts": [
+              {
+                "form": "collect",
+                "role": "root",
+                "meaning_ko": "모으다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "The museum displayed a collection of ancient coins.",
+          "example_ko": "박물관은 고대 동전 수집품을 전시했다.",
+          "synonyms": [
+            {
+              "en": "set",
+              "ko": "모음"
+            },
+            {
+              "en": "group",
+              "ko": "집합"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dispersal",
+              "ko": "분산"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The museum displayed a _____ of ancient coins.",
+            "blank_form": "collection",
+            "example_ko": "박물관은 고대 동전 수집품을 전시했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "collection",
+              "past": "collection"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "infection",
+            "ko": "감염",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "infect(감염시키다) + ion(명사화) = 감염",
+            "parts": [
+              {
+                "form": "infect",
+                "role": "root",
+                "meaning_ko": "감염시키다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "The nurse checked the wound for signs of infection.",
+          "example_ko": "간호사는 상처에 감염 징후가 있는지 확인했다.",
+          "synonyms": [
+            {
+              "en": "contagion",
+              "ko": "전염"
+            },
+            {
+              "en": "outbreak",
+              "ko": "질병 확산"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "immunity",
+              "ko": "면역"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The nurse checked the wound for signs of _____.",
+            "blank_form": "infection",
+            "example_ko": "간호사는 상처에 감염 징후가 있는지 확인했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "infection",
+              "past": "infection"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "permission",
+            "ko": "허가, 승인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "permit(허락하다) + sion(명사화) = 허가",
+            "parts": [
+              {
+                "form": "permit",
+                "role": "root",
+                "meaning_ko": "허락하다"
+              },
+              {
+                "form": "sion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "You need permission to use the science lab after school.",
+          "example_ko": "방과 후 과학 실험실을 쓰려면 허가가 필요하다.",
+          "synonyms": [
+            {
+              "en": "approval",
+              "ko": "승인"
+            },
+            {
+              "en": "consent",
+              "ko": "동의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "refusal",
+              "ko": "거절"
+            },
+            {
+              "en": "ban",
+              "ko": "금지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "You need _____ to use the science lab after school.",
+            "blank_form": "permission",
+            "example_ko": "방과 후 과학 실험실을 쓰려면 허가가 필요하다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "permission",
+              "past": "permission"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "discussion",
+            "ko": "토론, 논의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "discuss(논의하다) + ion(명사화) = 토론",
+            "parts": [
+              {
+                "form": "discuss",
+                "role": "root",
+                "meaning_ko": "논의하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "The class had a lively discussion about climate change.",
+          "example_ko": "학급은 기후 변화에 대해 활발한 토론을 했다.",
+          "synonyms": [
+            {
+              "en": "debate",
+              "ko": "토론"
+            },
+            {
+              "en": "talk",
+              "ko": "대화"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "silence",
+              "ko": "침묵"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The class had a lively _____ about climate change.",
+            "blank_form": "discussion",
+            "example_ko": "학급은 기후 변화에 대해 활발한 토론을 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "discussion",
+              "past": "discussion"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pollution",
+            "ko": "오염",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pollut(오염시키다) + ion(명사화) = 오염",
+            "parts": [
+              {
+                "form": "pollut",
+                "role": "root",
+                "meaning_ko": "오염시키다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "Air pollution was worse near the busy highway.",
+          "example_ko": "바쁜 고속도로 근처에서 대기 오염이 더 심했다.",
+          "synonyms": [
+            {
+              "en": "contamination",
+              "ko": "오염"
+            },
+            {
+              "en": "smog",
+              "ko": "스모그"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cleanliness",
+              "ko": "청결"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Air _____ was worse near the busy highway.",
+            "blank_form": "pollution",
+            "example_ko": "바쁜 고속도로 근처에서 대기 오염이 더 심했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pollution",
+              "past": "pollution"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "invention",
+            "ko": "발명",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "invent(발명하다) + ion(명사화) = 발명",
+            "parts": [
+              {
+                "form": "invent",
+                "role": "root",
+                "meaning_ko": "발명하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "The invention of the telephone changed how people communicate.",
+          "example_ko": "전화의 발명은 사람들이 소통하는 방식을 바꿨다.",
+          "synonyms": [
+            {
+              "en": "creation",
+              "ko": "창작"
+            },
+            {
+              "en": "innovation",
+              "ko": "혁신"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "imitation",
+              "ko": "모방"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ of the telephone changed how people communicate.",
+            "blank_form": "invention",
+            "example_ko": "전화의 발명은 사람들이 소통하는 방식을 바꿨다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "invention",
+              "past": "invention"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "attention",
+            "ko": "주의, 관심",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "attent(주의하다) + ion(명사화) = 주의",
+            "parts": [
+              {
+                "form": "attent",
+                "role": "root",
+                "meaning_ko": "주의하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "Pay close attention to the safety instructions on the label.",
+          "example_ko": "라벨의 안전 지침에 세심한 주의를 기울여라.",
+          "synonyms": [
+            {
+              "en": "focus",
+              "ko": "집중"
+            },
+            {
+              "en": "notice",
+              "ko": "주목"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "neglect",
+              "ko": "방치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Pay close _____ to the safety instructions on the label.",
+            "blank_form": "attention",
+            "example_ko": "라벨의 안전 지침에 세심한 주의를 기울여라.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "attention",
+              "past": "attention"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "formation",
+            "ko": "형성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "format(만들다) + ion(명사화) = 형성",
+            "parts": [
+              {
+                "form": "format",
+                "role": "root",
+                "meaning_ko": "만들다, 형성하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "Cloud formation increased as the humid air rose.",
+          "example_ko": "습한 공기가 올라가면서 구름 형성이 늘었다.",
+          "synonyms": [
+            {
+              "en": "creation",
+              "ko": "생성"
+            },
+            {
+              "en": "development",
+              "ko": "발달"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dissolution",
+              "ko": "해체"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Cloud _____ increased as the humid air rose.",
+            "blank_form": "formation",
+            "example_ko": "습한 공기가 올라가면서 구름 형성이 늘었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "formation",
+              "past": "formation"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "acquisition",
+            "ko": "취득, 인수",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "acquisit(얻다) + ion(명사화) = 취득",
+            "parts": [
+              {
+                "form": "acquisit",
+                "role": "root",
+                "meaning_ko": "얻다, 취득하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "The acquisition of new skills helped her change careers.",
+          "example_ko": "새 기술의 취득이 그녀의 직업 전환에 도움이 되었다.",
+          "synonyms": [
+            {
+              "en": "purchase",
+              "ko": "구매"
+            },
+            {
+              "en": "takeover",
+              "ko": "인수"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "loss",
+              "ko": "상실"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ of new skills helped her change careers.",
+            "blank_form": "acquisition",
+            "example_ko": "새 기술의 취득이 그녀의 직업 전환에 도움이 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "acquisition",
+              "past": "acquisition"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "apprehension",
+            "ko": "불안, 이해",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "apprehend(붙잡다·이해하다) + sion(명사화) = 불안·이해",
+            "parts": [
+              {
+                "form": "apprehend",
+                "role": "root",
+                "meaning_ko": "붙잡다, 이해하다"
+              },
+              {
+                "form": "sion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "She felt apprehension before speaking in front of the crowd.",
+          "example_ko": "그녀는 군중 앞에서 말하기 전에 불안을 느꼈다.",
+          "synonyms": [
+            {
+              "en": "anxiety",
+              "ko": "불안"
+            },
+            {
+              "en": "understanding",
+              "ko": "이해"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "confidence",
+              "ko": "자신감"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She felt _____ before speaking in front of the crowd.",
+            "blank_form": "apprehension",
+            "example_ko": "그녀는 군중 앞에서 말하기 전에 불안을 느꼈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "apprehension",
+              "past": "apprehension"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "comprehension",
+            "ko": "이해",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "comprehend(이해하다) + sion(명사화) = 이해",
+            "parts": [
+              {
+                "form": "comprehend",
+                "role": "root",
+                "meaning_ko": "이해하다"
+              },
+              {
+                "form": "sion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "Reading aloud improved his comprehension of the story.",
+          "example_ko": "소리 내어 읽기가 이야기에 대한 그의 이해를 높였다.",
+          "synonyms": [
+            {
+              "en": "understanding",
+              "ko": "이해"
+            },
+            {
+              "en": "grasp",
+              "ko": "파악"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "confusion",
+              "ko": "혼란"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Reading aloud improved his _____ of the story.",
+            "blank_form": "comprehension",
+            "example_ko": "소리 내어 읽기가 이야기에 대한 그의 이해를 높였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "comprehension",
+              "past": "comprehension"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "discretion",
+            "ko": "신중함, 재량",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "discret(신중한) + ion(명사화) = 신중함",
+            "parts": [
+              {
+                "form": "discret",
+                "role": "root",
+                "meaning_ko": "신중한"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "Use discretion when sharing personal information online.",
+          "example_ko": "온라인에서 개인 정보를 공유할 때는 신중함을 발휘해라.",
+          "synonyms": [
+            {
+              "en": "caution",
+              "ko": "신중"
+            },
+            {
+              "en": "judgment",
+              "ko": "판단"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "recklessness",
+              "ko": "무모함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Use _____ when sharing personal information online.",
+            "blank_form": "discretion",
+            "example_ko": "온라인에서 개인 정보를 공유할 때는 신중함을 발휘해라.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "discretion",
+              "past": "discretion"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prosecution",
+            "ko": "기소, 수행",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "prosecut(기소하다) + ion(명사화) = 기소",
+            "parts": [
+              {
+                "form": "prosecut",
+                "role": "root",
+                "meaning_ko": "기소하다, 수행하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "The prosecution presented evidence from the security camera.",
+          "example_ko": "검찰이 보안 카메라의 증거를 제시했다.",
+          "synonyms": [
+            {
+              "en": "lawsuit",
+              "ko": "소송"
+            },
+            {
+              "en": "trial",
+              "ko": "재판"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "defense",
+              "ko": "방어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ presented evidence from the security camera.",
+            "blank_form": "prosecution",
+            "example_ko": "검찰이 보안 카메라의 증거를 제시했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prosecution",
+              "past": "prosecution"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "supervision",
+            "ko": "감독",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "supervis(감독하다) + ion(명사화) = 감독",
+            "parts": [
+              {
+                "form": "supervis",
+                "role": "root",
+                "meaning_ko": "감독하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "명사화"
+              }
+            ]
+          },
+          "mainExample": "Children need adult supervision near the swimming pool.",
+          "example_ko": "수영장 근처에서는 어린이에게 어른의 감독이 필요하다.",
+          "synonyms": [
+            {
+              "en": "oversight",
+              "ko": "감시"
+            },
+            {
+              "en": "management",
+              "ko": "관리"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "neglect",
+              "ko": "방치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Children need adult _____ near the swimming pool.",
+            "blank_form": "supervision",
+            "example_ko": "수영장 근처에서는 어린이에게 어른의 감독이 필요하다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "supervision",
+              "past": "supervision"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

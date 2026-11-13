@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-ME-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "가",
+   "x": 0.0688,
+   "y": 0.1467,
+   "size": 0.039,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽 20 N",
+   "x": 0.4175,
+   "y": 0.07,
+   "size": 0.0289,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30 N",
+   "x": 0.5863,
+   "y": 0.07,
+   "size": 0.0289,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "합력 50 N",
+   "x": 0.7,
+   "y": 0.215,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 방향",
+   "x": 0.8812,
+   "y": 0.1458,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나",
+   "x": 0.0688,
+   "y": 0.3883,
+   "size": 0.039,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽 40 N",
+   "x": 0.635,
+   "y": 0.3117,
+   "size": 0.0289,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "왼쪽 30 N",
+   "x": 0.3987,
+   "y": 0.3117,
+   "size": 0.0289,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "합력 10 N",
+   "x": 0.58,
+   "y": 0.4567,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반대 방향",
+   "x": 0.8812,
+   "y": 0.3875,
+   "size": 0.0336,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다",
+   "x": 0.0688,
+   "y": 0.63,
+   "size": 0.039,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽 30 N",
+   "x": 0.6012,
+   "y": 0.5533,
+   "size": 0.0289,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "왼쪽 30 N",
+   "x": 0.3987,
+   "y": 0.5533,
+   "size": 0.0289,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "합력 0 N",
+   "x": 0.525,
+   "y": 0.6983,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반대 방향",
+   "x": 0.8812,
+   "y": 0.6292,
+   "size": 0.0336,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "라",
+   "x": 0.0688,
+   "y": 0.8717,
+   "size": 0.039,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "왼쪽 50 N",
+   "x": 0.4875,
+   "y": 0.795,
+   "size": 0.0289,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 N",
+   "x": 0.285,
+   "y": 0.795,
+   "size": 0.0289,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "합력 60 N",
+   "x": 0.2387,
+   "y": 0.94,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 방향",
+   "x": 0.8812,
+   "y": 0.8708,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.0375,
+   "y": 0.9792,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

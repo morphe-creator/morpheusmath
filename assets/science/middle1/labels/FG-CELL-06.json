@@ -1,0 +1,189 @@
+{
+ "figureId": "FG-CELL-06",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "동물",
+   "x": 0.0969,
+   "y": 0.0442,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포",
+   "x": 0.1187,
+   "y": 0.1333,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "조직",
+   "x": 0.3106,
+   "y": 0.1333,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기관",
+   "x": 0.5025,
+   "y": 0.1333,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기관계",
+   "x": 0.6944,
+   "y": 0.1333,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동물만",
+   "x": 0.6944,
+   "y": 0.4425,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체",
+   "x": 0.8862,
+   "y": 0.1333,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식물",
+   "x": 0.0969,
+   "y": 0.49,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포",
+   "x": 0.1187,
+   "y": 0.5792,
+   "size": 0.0392,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "조직",
+   "x": 0.3106,
+   "y": 0.5792,
+   "size": 0.0392,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "조직계",
+   "x": 0.5025,
+   "y": 0.5792,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "표피",
+   "x": 0.5025,
+   "y": 0.6858,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "관다발",
+   "x": 0.5025,
+   "y": 0.7542,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기본",
+   "x": 0.5025,
+   "y": 0.8225,
+   "size": 0.028,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식물만",
+   "x": 0.5025,
+   "y": 0.8883,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기관",
+   "x": 0.6944,
+   "y": 0.5792,
+   "size": 0.0392,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체",
+   "x": 0.8862,
+   "y": 0.5792,
+   "size": 0.0392,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기관계는 동물에만, 조직계는 식물에만 있어요",
+   "x": 0.5,
+   "y": 0.9458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

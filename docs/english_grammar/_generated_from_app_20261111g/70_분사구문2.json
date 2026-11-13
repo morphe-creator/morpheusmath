@@ -1,0 +1,1664 @@
+{
+  "id": "E-GR-D-52S-T",
+  "familyId": "E-GR-D-52S",
+  "titleKo": "70 분사구문2",
+  "subtitleKo": "분사의 방향과 시간 · 누가 하고, 누가 받고, 무엇이 먼저인가?",
+  "goalKo": "중심 문장의 주어와 분사의 관계를 보고 V-ing와 p.p.를 구별합니다. p.p. 분사구문에서 중심 문장의 주어가 받은 행동이나 결과 상태를 어떻게 나타내는지 이해합니다. 분사구문의 사건이 중심 사건보다 먼저 일어났음을 완료형 분사구문(Having + p.p.)으로 분명히 나타내는 이유를 이해합니다. Not과 완료형 수동 분사구문(Having been + p.p.)까지 연결하여 능동·수동과 시간 관계를 함께 읽습니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "중심 문장의 주어와 분사의 관계를 보고 V-ing와 p.p.를 구별합니다.",
+        "p.p. 분사구문에서 중심 문장의 주어가 받은 행동이나 결과 상태를 어떻게 나타내는지 이해합니다.",
+        "분사구문의 사건이 중심 사건보다 먼저 일어났음을 완료형 분사구문(Having + p.p.)으로 분명히 나타내는 이유를 이해합니다.",
+        "Not과 완료형 수동 분사구문(Having been + p.p.)까지 연결하여 능동·수동과 시간 관계를 함께 읽습니다.",
+        "한 줄 정리 : 중심 문장의 주어가 분사의 동작·상태의 주체인지, 동작을 받거나 결과 상태에 있는지를 먼저 보고, 이어서 그 사건이 중심 사건과 비슷한 때인지 더 먼저인지 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이전 단원의 핵심",
+      "paragraphs": [
+        "분사구문1에서는 부사절의 부수적인 정보를 더 간결하게 표현할 때 먼저 중심 문장의 주어와 분사의 의미상 주어가 같은지 확인했습니다.",
+        "<<Walking home, I met my teacher.>>  →  walking의 의미상 주어와 met의 주어는 모두 I입니다. Walking은 현재시제가 아니라 met이 보여 주는 과거 상황에 덧붙은 분사구문입니다.",
+        "<<Feeling tired, she went to bed early.>>  →  feeling의 의미상 주어는 she입니다. tired는 she의 상태를 설명하며, Feeling 자체를 현재시제로 읽지 않습니다.",
+        "두 절의 주어가 다르면 일반적인 분사구문으로 함부로 줄이지 않았고, 선후 관계를 분명히 보여 주어야 할 때는 접속사를 남기거나 완전한 부사절을 유지할 수 있었습니다.",
+        "한 줄 정리 : 일반적인 분사구문에서는 분사의 의미상 주어가 중심 문장의 주어와 같고, 분사 자체의 시제 대신 중심 문장과 문맥을 통해 시간 관계를 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. V-ing와 p.p. · 모양보다 중심 주어와의 관계를 읽기",
+      "paragraphs": [
+        "<<Because Mina knew the answer, she raised her hand.>>  →  Mina가 know의 동작·상태 주체입니다.",
+        "<<Knowing the answer, Mina raised her hand.>>  →  Mina → know이므로 V-ing를 사용합니다.",
+        "<<Because Mina was surprised by the news, she said nothing.>>  →  Mina는 surprise의 행동을 받는 쪽입니다.",
+        "<<Surprised by the news, Mina said nothing.>>  →  Mina ← surprise이므로 p.p. 관계로 읽습니다.",
+        "V-ing를 무조건 “능동”, p.p.를 무조건 “수동”이라고 번역하는 것보다 중심 문장의 주어와 분사의 관계를 먼저 확인하는 것이 중요합니다. Knowing처럼 상태를 나타내는 V-ing도 있고, Tired처럼 p.p. 모양이 형용사적 상태로 굳어진 경우도 있습니다.",
+        "참고 : ‘현재분사’의 ‘현재’와 ‘과거분사’의 ‘과거’는 이 자리에서 문장의 현재시제·과거시제를 뜻하지 않습니다. 분사형 자체는 독립된 시제를 표시하지 않습니다."
+      ],
+      "tables": [
+        {
+          "caption": "관계 질문",
+          "headers": [
+            "형태",
+            "질문",
+            "예문"
+          ],
+          "rows": [
+            [
+              "V-ing",
+              "중심 주어가 V하는가?",
+              "Knowing the answer, Mina raised her hand."
+            ],
+            [
+              "p.p.",
+              "중심 주어가 V되는가, V된 상태인가?",
+              "Surprised by the news, Mina said nothing."
+            ]
+          ],
+          "afterParagraphIndex": 3
+        }
+      ],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52s-a1",
+          "prompt": "seeing의 주체는 누구인가?",
+          "sentence": "Seeing the smoke, Mina called the fire station.",
+          "options": [
+            "Mina",
+            "the smoke",
+            "the fire station",
+            "알 수 없다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  Mina",
+          "explanation": "Mina가 see의 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-a2",
+          "prompt": "Joon과 surprised의 관계로 가장 알맞은 것은?",
+          "sentence": "Surprised by the question, Joon stayed silent.",
+          "options": [
+            "Joon이 질문을 놀라게 한다",
+            "Joon이 놀라게 된 쪽이다",
+            "Joon이 surprise와 관계없다",
+            "surprised가 과거시제이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Joon이 놀라게 된 쪽이다",
+          "explanation": "Joon이 놀라게 된 쪽입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-a3",
+          "prompt": "현재분사와 과거분사의 이름에 들어 있는 현재·과거는?",
+          "sentence": "시제 이름",
+          "options": [
+            "분사의 현재·과거는 문장 시제를 그대로 직접 나타낸다고 본다",
+            "현재분사는 언제나 현재, 과거분사는 언제나 과거를 뜻한다",
+            "분사의 형태 이름이며 문장의 시제와 같다고 볼 수 없다",
+            "그 현재·과거 이름이 주절의 시제를 직접 바꾸어 놓는다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  분사의 형태 이름이며 문장의 시제와 같다고 볼 수 없다",
+          "explanation": "형태 이름이며 문장의 시제와 같다고 볼 수 없습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. p.p. 분사구문은 어떻게 만들어질까?",
+      "paragraphs": [
+        "p.p. 분사구문을 이해할 때는 be동사를 지우는 과정보다, 완전한 부사절에서 중심 문장의 주어와 p.p.가 어떤 관계를 이루는지 먼저 확인하는 것이 중요합니다.",
+        "<<Because Mina was surprised by the news, Mina said nothing.>>  →  두 절의 주어는 Mina로 같습니다. Mina는 surprise의 행동을 하는 쪽이 아니라 받는 쪽입니다.",
+        "① 두 절의 주어가 같은지 확인합니다. → Mina = Mina",
+        "② 중심 주어 Mina와 surprise의 관계를 확인합니다. → Mina ← surprise",
+        "③ 반복되는 접속사와 주어를 줄이고, 받은 행동·상태를 나타내는 p.p.를 남깁니다.",
+        "④ <<Surprised by the news, Mina said nothing.>>이 됩니다.",
+        "<<Because Mina was exhausted after the trip, she went straight to bed.>>",
+        "<<Exhausted after the trip, Mina went straight to bed.>>  →  exhausted는 중심 주어 Mina가 놓인 상태를 설명합니다.",
+        "주의 : “be동사가 보이면 무조건 지운다”고 암기해서는 안 됩니다. 중요한 것은 중심 문장의 주어와 p.p.의 관계가 자연스럽게 이어지고, 받은 행동이나 결과 상태가 분명하게 남는지 확인하는 것입니다."
+      ],
+      "tables": [],
+      "steps": [
+        {
+          "steps": [
+            "주어가 같은가",
+            "받는가 / 상태인가",
+            "접속사·주어를 줄임",
+            "p.p.를 남김"
+          ],
+          "afterParagraphIndex": 1
+        }
+      ],
+      "miniChecks": []
+    },
+    {
+      "title": "3. p.p.는 “당했다”로만 해석할까?",
+      "paragraphs": [
+        "<<Surprised by the result, the students became quiet.>>  →  students는 surprise의 행동을 받은 쪽이며, 놀란 상태가 이어집니다.",
+        "<<Exhausted after the trip, Mina went straight to bed.>>  →  exhausted는 Mina가 매우 지친 결과 상태에 있음을 나타냅니다.",
+        "<<Encouraged by her teacher, Mina tried the problem again.>>  →  Mina는 encourage의 행동을 받은 쪽이고, 그 결과 다시 시도합니다.",
+        "한 줄 정리 : p.p.는 중심 주어가 어떤 행동을 받은 관계뿐 아니라, 그 결과 어떤 상태에 놓여 있는지도 나타낼 수 있습니다. “~당했다”로만 기계적으로 번역하지 않고 문맥에 맞게 자연스럽게 읽습니다."
+      ],
+      "tables": [
+        {
+          "caption": "받은 행동과 결과 상태",
+          "headers": [
+            "예문",
+            "관계",
+            "읽기"
+          ],
+          "rows": [
+            [
+              "Surprised by the result, the students became quiet.",
+              "students ← surprise",
+              "받은 행동 + 놀란 상태"
+            ],
+            [
+              "Exhausted after the trip, Mina went straight to bed.",
+              "Mina의 상태",
+              "지친 결과 상태"
+            ],
+            [
+              "Encouraged by her teacher, Mina tried the problem again.",
+              "Mina ← encourage",
+              "격려를 받고 다시 시도"
+            ]
+          ],
+          "afterParagraphIndex": 2
+        }
+      ],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52s-a4",
+          "prompt": "exhausted가 설명하는 대상은?",
+          "sentence": "Exhausted after the trip, Mina went straight to bed.",
+          "options": [
+            "the trip",
+            "bed",
+            "straight",
+            "Mina"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Mina",
+          "explanation": "exhausted가 설명하는 대상은 Mina입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-a5",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "Surprised by the result, the students became quiet.",
+          "options": [
+            "students가 surprise의 행동을 받고 놀란 상태에 놓인다",
+            "students가 놀란 쪽이 아니라 result를 직접 놀라게 한다",
+            "surprised가 상태 분사가 아니라 문장의 과거시제를 만든다고 본다",
+            "students가 아니라 quiet이 surprised의 주어라고 보는 것이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  students가 surprise의 행동을 받고 놀란 상태에 놓인다",
+          "explanation": "students가 surprise의 행동을 받고 놀란 상태에 놓입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-a6",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "Encouraged by her teacher, Mina tried the problem again.",
+          "options": [
+            "Mina가 격려를 받은 것이 아니라 teacher를 격려한다",
+            "Mina가 격려를 받은 쪽이며 그 결과 다시 시도한다",
+            "Encouraged가 주절의 현재시제를 만드는 말이라고 본다",
+            "teacher가 tried의 주어이고 Mina는 대상이라고 본다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Mina가 격려를 받은 쪽이며 그 결과 다시 시도한다",
+          "explanation": "Mina가 격려를 받은 쪽이며 그 결과 다시 시도합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 완료형 분사구문(Having + p.p.)",
+      "paragraphs": [
+        "<<Walking home, I listened to music.>>  →  걷기와 음악 듣기는 같은 시간대의 상황으로 자연스럽게 읽힙니다.",
+        "<<After Mina finished her homework, she went outside.>>  →  after가 숙제를 끝낸 일이 먼저라는 관계를 직접 밝혀 줍니다.",
+        "<<After finishing her homework, Mina went outside.>>  →  after를 남긴 채 선후 관계를 분명하게 유지할 수 있습니다.",
+        "<<Having finished her homework, Mina went outside.>>  →  완료형 분사구문 Having finished her homework는 숙제를 끝낸 일이 밖으로 나간 일보다 먼저였음을 분명하게 나타냅니다.",
+        "단순 V-ing도 문맥에 따라 먼저 일어난 일을 나타낼 수 있습니다. 그러나 두 사건의 선후 관계를 분명하게 보여 주고 싶다면 after를 남기거나 완료형 분사구문(Having + p.p.)을 사용할 수 있습니다.",
+        "<<Having finished the report, he sent it to his manager.>>  →  finish가 send보다 먼저 일어났습니다.",
+        "<<Having seen the movie before, Mina knew the ending.>>  →  영화를 본 일이 결말을 알고 있는 상황보다 먼저입니다.",
+        "원래 문장의 시제가 반드시 had + p.p.여야만 완료형 분사구문이 되는 것은 아닙니다. 원래 시제 모양을 외워 바꾸기보다, 두 사건 중 분사구문의 사건이 먼저인지 확인하는 것이 핵심입니다.",
+        "한 줄 정리 : 완료형 분사구문(Having + p.p.)은 과거시제를 만드는 형태가 아니라, 분사구문의 사건이 중심 사건보다 먼저 일어났음을 분명하게 나타내는 구조입니다."
+      ],
+      "tables": [
+        {
+          "caption": "같은 때인가, 더 먼저인가",
+          "headers": [
+            "표현",
+            "시간 관계"
+          ],
+          "rows": [
+            [
+              "Walking home, I listened to music.",
+              "같은 시간대의 상황"
+            ],
+            [
+              "After finishing her homework, Mina went outside.",
+              "after가 선후를 남김"
+            ],
+            [
+              "Having finished her homework, Mina went outside.",
+              "완료형 분사구문이 선후를 분명히 함"
+            ]
+          ],
+          "afterParagraphIndex": 3
+        }
+      ],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52s-a7",
+          "prompt": "먼저 일어난 사건은?",
+          "sentence": "Having finished the report, Joon sent it to his manager.",
+          "options": [
+            "관리자에게 보낸 일",
+            "두 사건이 반드시 동시에 일어남",
+            "보고서를 끝낸 일",
+            "문장만으로는 어떤 관계도 알 수 없음"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  보고서를 끝낸 일",
+          "explanation": "보고서를 끝낸 일이 보낸 일보다 먼저입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-a8",
+          "prompt": "완료형 분사구문 Having finished the report가 나타내는 관계는?",
+          "sentence": "Having finished the report, Joon sent it to his manager.",
+          "options": [
+            "선후 관계가 아니라 시제와 상관없이 항상 현재완료만을 바로 뜻한다",
+            "끝낸 일의 순서가 아니라 주절의 과거시제를 현재시제로만 바꾼다",
+            "먼저 끝낸 능동이 아니라 보고서를 받은 수동 관계만 나타낸다고 본다",
+            "보고서를 끝낸 일이 보내는 일보다 먼저 일어났음을 분명히 한다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  보고서를 끝낸 일이 보내는 일보다 먼저 일어났음을 분명히 한다",
+          "explanation": "보고서를 끝낸 일이 보내는 일보다 먼저임을 분명히 합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-a9",
+          "prompt": "after가 하는 일로 가장 알맞은 것은?",
+          "sentence": "After finishing her homework, Mina went outside.",
+          "options": [
+            "숙제를 끝낸 일이 먼저라는 시간 관계를 분명하게 남긴다",
+            "after가 Mina를 finishing의 목적어로 만들어 준다",
+            "after가 finishing을 과거시제 동사로 바꾸어 준다",
+            "after가 outside를 꾸미는 형용사처럼 쓰인다고 본다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  숙제를 끝낸 일이 먼저라는 시간 관계를 분명하게 남긴다",
+          "explanation": "선후 관계를 분명하게 남깁니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5–6. 완료형 수동 분사구문 · Not + 분사",
+      "paragraphs": [
+        "<<After Mina had been chosen as the captain, she thanked her teammates.>>  →  Mina는 선택받은 사람이고, 선택된 일이 감사한 일보다 먼저입니다.",
+        "<<Having been chosen as the captain, Mina thanked her teammates.>>  →  완료형 수동 분사구문 Having been chosen as the captain은 선택받은 수동 관계와 그 일이 감사보다 먼저라는 시간 관계를 함께 나타냅니다.",
+        "앞선 일과 수동 관계가 동시에 필요하면 두 정보를 모두 남깁니다. “중심 주어가 그 행동을 받는가?”와 “그 일이 중심 사건보다 먼저인가?”를 차례로 판단합니다.",
+        "<<Not knowing the answer, I asked my teacher.>>  →  not이 knowing이라는 동작·상태 자체를 부정하므로 분사 앞에 놓입니다.",
+        "<<Not having finished the work, I stayed at the office.>>  →  not은 having finished 전체를 부정하며, 일이 아직 완료되지 않았다는 상태가 중심 사건보다 앞서 존재합니다.",
+        "한 줄 정리 : 부정은 분사구문의 동작·상태 전체를 부정하므로 일반적으로 Not을 분사 앞에 둡니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52s-a10",
+          "prompt": "Joon과 invite의 관계는?",
+          "sentence": "Having been invited to the ceremony, Joon prepared a short speech.",
+          "options": [
+            "Joon이 다른 사람을 초대한다",
+            "Joon이 초대받은 쪽이다",
+            "Joon이 ceremony를 초대한다",
+            "invite가 미래시제이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Joon이 초대받은 쪽이다",
+          "explanation": "Joon이 초대받은 쪽입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-a11",
+          "prompt": "not이 부정하는 것은?",
+          "sentence": "Not knowing the answer, I asked my teacher.",
+          "options": [
+            "my teacher",
+            "asked my teacher",
+            "knowing the answer",
+            "the answer"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  knowing the answer",
+          "explanation": "not은 분사구문의 내용 자체를 부정합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-a12",
+          "prompt": "구조를 가장 잘 설명한 것은?",
+          "sentence": "Having been warned about the storm, we stayed inside.",
+          "options": [
+            "동시 사건 + 능동 관계",
+            "현재시제 + 목적격보어",
+            "과거시제 + 동명사",
+            "앞선 사건 + 수동 관계"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  앞선 사건 + 수동 관계",
+          "explanation": "완료형 수동 분사구문은 앞선 사건과 수동 관계를 함께 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "7. 해석의 순서 · 관계를 복원하기",
+      "paragraphs": [
+        "형태를 바로 번역하지 말고, 중심 주어와 분사의 관계를 먼저 복원합니다.",
+        "<<Seeing the dog, Mina stopped.>>  →  ① 중심 주어는 Mina  ② Mina가 see의 주체  ③ 문맥에서 시간·계기 관계.",
+        "<<Surprised by the news, Mina said nothing.>>  →  ① 중심 주어는 Mina  ② Mina가 surprise를 받는 쪽  ③ 문맥에서 이유 관계.",
+        "<<Having finished her homework, Mina went outside.>>  →  ① 중심 주어는 Mina  ② Mina가 finish의 주체  ③ finish가 go보다 먼저.",
+        "<<Having been invited to the party, Mina bought a gift.>>  →  ① 중심 주어는 Mina  ② Mina가 invite를 받는 쪽  ③ 초대가 선물 구매보다 먼저.",
+        "참고 : 분사구문이 문장 앞에서 상황을 먼저 제시할 때는 보통 뒤에 쉼표를 두고 중심 문장을 이어 줍니다. 분사구문은 문장 뒤에 올 수도 있습니다. <<I walked home, listening to music.>>",
+        "시간·이유·선후만이 전부가 아닙니다. 문맥에 따라 조건이나 양보로 읽힐 수도 있습니다. <<Turning left, you will see the station.>>은 ‘돌면’이라는 조건, <<Worn by anyone, the coat looks nice.>>는 ‘누가 입어도’라는 양보에 가깝습니다. 앞 단원에서 본 것처럼, 별도의 공식으로 외우기보다 관계를 문맥에서 가립니다.",
+        "한 줄 정리 : 중심 주어와 분사의 관계를 복원한 뒤, 시간·이유·선후·조건·양보를 문맥에서 읽습니다."
+      ],
+      "tables": [],
+      "steps": [
+        {
+          "steps": [
+            "중심 주어",
+            "하는가 / 받는가",
+            "같은 때 / 먼저",
+            "문맥 해석"
+          ],
+          "afterParagraphIndex": 0
+        }
+      ],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 최종 판단 순서",
+      "paragraphs": [
+        "중심 문장의 주어와 핵심 동사를 먼저 찾고, 분사구문의 의미상 주어가 중심 문장의 주어와 같은지 확인합니다.",
+        "중심 주어가 분사의 동작·상태의 주체인지, 동작을 받거나 결과 상태에 있는지 확인합니다.",
+        "주체 관계라면 V-ing, 수동·결과 상태라면 p.p. 관계를 먼저 봅니다.",
+        "분사구문의 사건이 중심 사건과 비슷한 때인지, 더 먼저 일어났는지 확인합니다.",
+        "앞선 완료를 분명히 나타내야 하면 완료형 분사구문(Having + p.p.)을, 앞선 사건이 수동이면 완료형 수동 분사구문(Having been + p.p.)을 사용할 수 있습니다.",
+        "분사구문의 내용을 부정할 때는 Not을 분사 앞에 둡니다. 마지막으로 시간·이유·동시 상황·조건·양보 등 문맥에 맞게 자연스럽게 해석합니다.",
+        "한 줄 정리 : 중심 주어 → 하는가/받는가 → 같은 때인가/먼저인가 → 부정인가를 순서대로 확인하면 분사구문의 형태와 해석을 함께 판단할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [
+        {
+          "steps": [
+            "중심 주어",
+            "관계 방향",
+            "시간의 앞뒤",
+            "부정 여부"
+          ],
+          "afterParagraphIndex": -1
+        }
+      ],
+      "miniChecks": [
+        {
+          "id": "d52s-b1",
+          "prompt": "seeing의 의미상 주어는?",
+          "sentence": "Seeing the smoke, Mina called the fire station.",
+          "options": [
+            "Mina",
+            "the smoke",
+            "the fire station",
+            "알 수 없다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  Mina",
+          "explanation": "Mina가 see의 의미상 주어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b2",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "Surprised by the question, Joon stayed silent.",
+          "options": [
+            "Joon이 질문을 놀라게 했다",
+            "Joon이 놀라게 된 쪽이다",
+            "surprised는 과거시제이다",
+            "question이 stayed의 주어이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Joon이 놀라게 된 쪽이다",
+          "explanation": "Joon이 놀라게 된 쪽입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b3",
+          "prompt": "완료형 분사구문이 나타내는 핵심 관계는?",
+          "sentence": "Having finished her homework, Mina went outside.",
+          "options": [
+            "두 사건이 반드시 동시에 일어난다",
+            "Mina가 수동 관계이다",
+            "숙제를 끝낸 일이 밖으로 나간 일보다 먼저이다",
+            "outside가 homework를 꾸민다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  숙제를 끝낸 일이 밖으로 나간 일보다 먼저이다",
+          "explanation": "숙제를 끝낸 일이 밖으로 나간 일보다 먼저입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b4",
+          "prompt": "다음 설명으로 알맞은 것은?",
+          "sentence": "Having been chosen as the captain, Mina thanked her teammates.",
+          "options": [
+            "Mina가 다른 사람을 주장으로 선택했다",
+            "chosen이 현재시제이다",
+            "thanked가 분사이다",
+            "Mina가 선택받았고 그 일이 감사보다 먼저이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Mina가 선택받았고 그 일이 감사보다 먼저이다",
+          "explanation": "Mina가 선택받았고 그 일이 감사보다 먼저입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b5",
+          "prompt": "현재분사의 “현재”에 대한 설명으로 알맞은 것은?",
+          "sentence": "현재분사",
+          "options": [
+            "형태 이름이며 문장의 현재시제를 직접 뜻하지 않는다",
+            "현재분사의 현재는 항상 그 문장의 현재시제를 나타낸다",
+            "현재분사는 항상 현재진행 시제를 만드는 형태라고 본다",
+            "현재분사가 있으면 주절 동사를 현재시제로 바꾼다고 본다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  형태 이름이며 문장의 현재시제를 직접 뜻하지 않는다",
+          "explanation": "형태 이름이며 문장의 현재시제를 직접 뜻하지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b6",
+          "prompt": "not의 위치가 보여 주는 원리는?",
+          "sentence": "Not knowing the answer, I asked my teacher.",
+          "options": [
+            "분사구문의 내용이 아니라 주절의 주어 I만 부정한다",
+            "분사구문의 내용 자체를 부정하므로 분사 앞에 둔다",
+            "답을 모르는 일이 아니라 teacher만을 부정한다",
+            "asked의 과거시제만을 부정하려고 Not을 앞에 둔다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  분사구문의 내용 자체를 부정하므로 분사 앞에 둔다",
+          "explanation": "분사구문의 내용 자체를 부정하므로 분사 앞에 둡니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b7",
+          "prompt": "after를 남긴 이유로 가장 알맞은 것은?",
+          "sentence": "After finishing the report, Joon sent it to his manager.",
+          "options": [
+            "finishing이라는 분사를 보통 명사로 만들기 위해서이다",
+            "앞에 나온 주어인 Joon만을 문장에서 생략하기 위해서이다",
+            "보고서 완료가 먼저라는 시간 관계를 분명히 하기 위해서이다",
+            "뒤에 있는 manager를 꾸미는 수식어로 쓰기 위해서이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  보고서 완료가 먼저라는 시간 관계를 분명히 하기 위해서이다",
+          "explanation": "선후 관계를 분명히 하기 위해서입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b8",
+          "prompt": "nervous의 역할에 대한 설명으로 알맞은 것은?",
+          "sentence": "Nervous, Joon spoke slowly.",
+          "options": [
+            "Joon과 무관한 부사이다",
+            "과거시제의 핵심 동사이다",
+            "slowly의 목적어이다",
+            "Joon의 상태를 설명한다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Joon의 상태를 설명한다",
+          "explanation": "nervous가 Joon의 상태를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b9",
+          "prompt": "warned의 관계는?",
+          "sentence": "Having been warned about the storm, we stayed inside.",
+          "options": [
+            "we가 경고를 받은 쪽이다",
+            "we가 storm을 경고한 쪽이다",
+            "warned가 현재시제이다",
+            "inside가 warned의 주어이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  we가 경고를 받은 쪽이다",
+          "explanation": "we가 경고를 받은 쪽입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-b10",
+          "prompt": "분사구문2를 판단하는 순서로 가장 알맞은 것은?",
+          "sentence": "판단 순서",
+          "options": [
+            "시제 이름부터 보고 → 단어 뜻 → 주어 생략 순서로 판단한다",
+            "중심 주어 → 관계 방향 → 시간의 앞뒤 → 부정 여부",
+            "먼저 번역하고 → 시제를 정한 뒤 → 접속사를 복원한다",
+            "분사의 모양만 보고 → 뜻은 따지지 않고 무조건 번역한다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  중심 주어 → 관계 방향 → 시간의 앞뒤 → 부정 여부",
+          "explanation": "중심 주어 → 관계 방향 → 시간의 앞뒤 → 부정 여부입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "문법 종합 · 형태와 관계를 판단하기",
+      "paragraphs": [
+        "모양만 보고 고르지 말고, 중심 주어와 분사의 관계 방향, 그다음 사건의 시간 관계를 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52s-g1",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "___ by the sudden noise, the baby began to cry.",
+          "options": [
+            "Surprising",
+            "Having surprised",
+            "Surprised",
+            "To surprise"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  Surprised",
+          "explanation": "행동을 받는 the baby와 surprise의 관계이므로 Surprised가 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g2",
+          "prompt": "가장 가까운 뜻의 문장은?",
+          "sentence": "Having finished the report, Joon sent it to his manager.",
+          "options": [
+            "While Joon was finishing the report, his manager sent it.",
+            "Because the report finished Joon, he sent it.",
+            "Joon sent the report before he finished it.",
+            "After Joon finished the report, he sent it to his manager."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  After Joon finished the report, he sent it to his manager.",
+          "explanation": "Having finished는 보고서 완료가 발송보다 먼저임을 나타내므로 After절과 대응합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g3",
+          "prompt": "자연스럽게 줄인 문장은?",
+          "sentence": "Because Mina did not know the answer, she asked for help.",
+          "options": [
+            "Not knowing the answer, Mina asked for help.",
+            "Knowing not the answer, Mina asked for help.",
+            "Not known the answer, Mina asked for help.",
+            "Having not know the answer, Mina asked for help."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  Not knowing the answer, Mina asked for help.",
+          "explanation": "부정은 분사 앞에 두어 Not knowing으로 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g4",
+          "prompt": "Mina와 choose의 관계는?",
+          "sentence": "Having been chosen as the leader, Mina thanked everyone.",
+          "options": [
+            "Mina가 everyone을 선택한다",
+            "Mina가 선택받은 쪽이다",
+            "Mina가 choose와 무관하다",
+            "Mina가 leader를 선택한다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Mina가 선택받은 쪽이다",
+          "explanation": "Mina는 choose의 행동을 받는 쪽입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g5",
+          "prompt": "중심 문장의 주어가 분사의 동작 주체인 문장은?",
+          "sentence": "동작 주체",
+          "options": [
+            "Surprised by the news, Mina said nothing.",
+            "Chosen as captain, Joon thanked the team.",
+            "Knowing the answer, Mina raised her hand.",
+            "Warned about the storm, we stayed inside."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  Knowing the answer, Mina raised her hand.",
+          "explanation": "Mina가 know의 동작·상태 주체이므로 Knowing이 능동 관계입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g6",
+          "prompt": "완료형 분사구문(Having + p.p.)에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "완료형 분사구문",
+          "options": [
+            "두 사건 중 먼저인지와 상관없이 항상 현재완료 시제만을 뜻한다",
+            "Having 뒤 p.p.는 시제와 상관없이 항상 과거시제이다",
+            "Having의 V-ing는 완료형이 아니라 항상 현재시제이다",
+            "분사구문의 사건이 중심 사건보다 먼저임을 분명히 할 수 있다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  분사구문의 사건이 중심 사건보다 먼저임을 분명히 할 수 있다",
+          "explanation": "완료형 분사구문은 분사구문의 사건이 중심 사건보다 먼저임을 분명하게 나타낼 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g7",
+          "prompt": "after의 역할은?",
+          "sentence": "After finishing her homework, Mina went outside.",
+          "options": [
+            "숙제 완료가 먼저라는 시간 관계를 분명하게 한다",
+            "after가 사람 Mina를 꾸미는 수식어가 된다",
+            "after가 finishing을 동명사 명사로 바꾸어 준다",
+            "after가 outside를 went의 목적어로 만들어 준다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  숙제 완료가 먼저라는 시간 관계를 분명하게 한다",
+          "explanation": "after가 선후 관계를 남깁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g8",
+          "prompt": "앞선 사건과 수동 관계를 함께 나타내는 문장은?",
+          "sentence": "완료형 수동",
+          "options": [
+            "Seeing the sign by the front door, I stopped and looked around.",
+            "Having been invited to the ceremony, Joon prepared a speech.",
+            "Having finished the work on my desk, I left the room quietly.",
+            "Not knowing the answer to that hard question, I asked for help."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Having been invited to the ceremony, Joon prepared a speech.",
+          "explanation": "완료형 수동 분사구문은 앞선 사건과 수동 관계를 함께 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "문법 종합 · 상태·복원·해석의 출발점",
+      "paragraphs": [
+        "p.p.의 상태, Not의 위치, 원래 부사절로 복원하기, 해석에서 가장 먼저 볼 것을 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52s-g9",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "Nervous, Joon spoke slowly.",
+          "options": [
+            "Nervous가 과거시제의 동사이다",
+            "slowly가 Nervous를 수식하는 주어이다",
+            "Nervous가 Joon의 상태를 설명한다",
+            "Joon이 nervous라는 행동을 한다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  Nervous가 Joon의 상태를 설명한다",
+          "explanation": "Nervous는 Joon의 상태를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g10",
+          "prompt": "Not의 위치가 자연스러운 문장은?",
+          "sentence": "Not의 위치",
+          "options": [
+            "Knowing not the answer, I asked my teacher.",
+            "Having not finished the work, I stayed late.",
+            "Not the answer knowing, I asked my teacher.",
+            "Not knowing the answer, I asked my teacher."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Not knowing the answer, I asked my teacher.",
+          "explanation": "Not은 knowing 앞에서 분사구문의 내용을 부정합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g11",
+          "prompt": "완전한 부사절로 가장 자연스러운 것은?",
+          "sentence": "Surprised by the result, the students became quiet.",
+          "options": [
+            "Because the students were surprised by the result, they became quiet.",
+            "Because the result surprised them at once, the students were quieting down.",
+            "While the students surprised the result themselves, they became very quiet.",
+            "After the result was quiet for a while, the students were surprised by it."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  Because the students were surprised by the result, they became quiet.",
+          "explanation": "원래의 수동·상태 관계는 Because the students were surprised...로 복원할 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g12",
+          "prompt": "시간 관계로 알맞은 것은?",
+          "sentence": "Having seen the movie before, Mina knew the ending.",
+          "options": [
+            "영화를 본 일과 결말을 아는 일이 반드시 동시에 일어났다",
+            "영화를 본 일이 먼저이고, 그 뒤 결말을 알고 있는 상태이다",
+            "결말을 안 뒤 영화를 보았다",
+            "시간 관계를 전혀 나타낼 수 없다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  영화를 본 일이 먼저이고, 그 뒤 결말을 알고 있는 상태이다",
+          "explanation": "영화를 본 일이 먼저이고 그 결과 결말을 알고 있는 상태가 뒤에 옵니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g13",
+          "prompt": "분사의 형태 이름과 시제를 올바르게 설명한 것은?",
+          "sentence": "현재분사 · 과거분사",
+          "options": [
+            "현재분사라는 이름만 보고 그 문장 전체가 항상 현재시제라고 보아야 한다",
+            "과거분사라는 이름만 보고 그 문장 전체가 항상 과거시제라고 보아야 한다",
+            "현재분사·과거분사의 이름은 문장의 현재·과거 시제를 직접 뜻하지 않는다",
+            "현재분사와 과거분사의 이름이 문장의 현재·과거 시제를 직접 정한다고 본다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  현재분사·과거분사의 이름은 문장의 현재·과거 시제를 직접 뜻하지 않는다",
+          "explanation": "분사 이름의 현재·과거는 문장 시제를 직접 뜻하지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g14",
+          "prompt": "자연스럽게 줄인 문장은?",
+          "sentence": "Because Mina was exhausted after the trip, she went straight to bed.",
+          "options": [
+            "Exhausting after the trip, Mina went straight to bed.",
+            "Having exhaust the trip, Mina went straight to bed.",
+            "Mina exhausted, the trip went to bed.",
+            "Exhausted after the trip, Mina went straight to bed."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Exhausted after the trip, Mina went straight to bed.",
+          "explanation": "exhausted가 Mina의 상태를 설명하므로 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52s-g15",
+          "prompt": "분사구문을 해석할 때 가장 먼저 확인할 내용은?",
+          "sentence": "해석의 출발점",
+          "options": [
+            "중심 문장의 주어가 분사의 동작·상태와 어떤 관계인지 확인한다",
+            "뜻을 읽기보다 먼저 알맞은 접속사 하나를 무조건 바로 복원한다",
+            "-ing로 보이면 중심 관계와 상관없이 현재시제로 바로 번역한다",
+            "p.p.로 보이면 중심 관계와 상관없이 과거시제로 바로 번역한다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  중심 문장의 주어가 분사의 동작·상태와 어떤 관계인지 확인한다",
+          "explanation": "해석은 중심 주어와 분사의 관계 방향을 먼저 확인하는 데서 시작합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "분사구문의 모양을 먼저 외우지 않습니다. 중심 문장의 주어가 분사의 동작·상태를 하는지 받는지, 그 사건이 중심 사건보다 먼저인지를 확인합니다. 그다음 V-ing · p.p. · 완료형 분사구문(Having + p.p.) · 완료형 수동 분사구문(Having been + p.p.)을 고릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. 접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태. to-V, V-ing, p.p."
+    },
+    {
+      "term": "의미상 주어",
+      "definition": "분사의 동작·상태를 실제로 담당하는 대상. 일반적인 분사구문에서는 보통 중심 문장의 주어와 같습니다."
+    },
+    {
+      "term": "V-ing",
+      "definition": "동사의 -ing형 분사. 이 단원에서는 중심 문장의 주어가 그 동작·상태의 주체인지 확인합니다."
+    },
+    {
+      "term": "p.p.",
+      "definition": "과거분사 형태. 중심 문장의 주어가 그 동작을 받거나 결과 상태에 있는지 확인합니다."
+    },
+    {
+      "term": "완료형 분사구문",
+      "definition": "Having + p.p. 형태. 분사구문의 사건이 중심 사건보다 먼저 일어났음을 분명히 나타냅니다. 과거시제를 만드는 형태가 아니다."
+    },
+    {
+      "term": "완료형 수동 분사구문",
+      "definition": "Having been + p.p. 형태. 앞선 일이면서 수동 관계일 때입니다. Having been chosen as the captain, Mina thanked her teammates."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52s-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 연기를 보고 미나는 소방서에 전화했다.",
+      "correctWords": [
+        "Seeing",
+        "the",
+        "smoke",
+        "Mina",
+        "called",
+        "the",
+        "fire",
+        "station"
+      ],
+      "distractors": [
+        "Seen",
+        "When",
+        "Because"
+      ],
+      "explanation": "Seeing the smoke에서 Mina가 smoke를 본 주체이므로 현재분사 seeing을 씁니다."
+    },
+    {
+      "id": "d52s-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 질문에 놀라 준은 잠자코 있었다.",
+      "correctWords": [
+        "Surprised",
+        "by",
+        "the",
+        "question",
+        "Joon",
+        "stayed",
+        "silent"
+      ],
+      "distractors": [
+        "Surprising",
+        "Because",
+        "When"
+      ],
+      "explanation": "Joon은 질문 때문에 놀란 사람이므로 Surprised라는 과거분사를 씁니다. by the question이 원인을 나타냅니다."
+    },
+    {
+      "id": "d52s-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "긴 여행 뒤 지쳐서 우리는 곧장 집에 갔다.",
+      "correctWords": [
+        "Tired",
+        "after",
+        "the",
+        "long",
+        "trip",
+        "we",
+        "went",
+        "straight",
+        "home"
+      ],
+      "distractors": [
+        "Tiring",
+        "Because",
+        "Being"
+      ],
+      "explanation": "Tired after the long trip이 we의 지친 상태를 나타냅니다. 사람이 느끼는 상태이므로 tired를 씁니다."
+    },
+    {
+      "id": "d52s-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "답을 몰라서 나는 선생님께 물었다.",
+      "correctWords": [
+        "Not",
+        "knowing",
+        "the",
+        "answer",
+        "I",
+        "asked",
+        "my",
+        "teacher"
+      ],
+      "distractors": [
+        "Knew",
+        "Because",
+        "Did"
+      ],
+      "explanation": "Not knowing the answer가 답을 몰랐다는 부정 상황을 나타냅니다. not은 knowing 앞에 둡니다."
+    },
+    {
+      "id": "d52s-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "보고서를 끝낸 뒤 그녀는 그것을 관리자에게 보냈다.",
+      "correctWords": [
+        "Having",
+        "finished",
+        "the",
+        "report",
+        "she",
+        "sent",
+        "it",
+        "to",
+        "her",
+        "manager"
+      ],
+      "distractors": [
+        "Finishing",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having finished the report가 보고서를 끝낸 일이 보낸 일보다 먼저임을 나타냅니다. 완료 분사구문 뒤의 주어는 she입니다."
+    },
+    {
+      "id": "d52s-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 영화를 전에 본 적이 있어서 그는 결말을 알고 있었다.",
+      "correctWords": [
+        "Having",
+        "seen",
+        "the",
+        "movie",
+        "before",
+        "he",
+        "knew",
+        "the",
+        "ending"
+      ],
+      "distractors": [
+        "Seeing",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having seen the movie before가 영화를 본 일이 결말을 알고 있던 상황보다 먼저임을 나타냅니다."
+    },
+    {
+      "id": "d52s-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "주장으로 뽑힌 뒤 미나는 팀원들에게 감사했다.",
+      "correctWords": [
+        "Having",
+        "been",
+        "chosen",
+        "as",
+        "the",
+        "captain",
+        "Mina",
+        "thanked",
+        "her",
+        "teammates"
+      ],
+      "distractors": [
+        "Choosing",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having been chosen as the captain은 Mina가 먼저 선택받았다는 완료·수동 의미를 나타냅니다."
+    },
+    {
+      "id": "d52s-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "일을 끝내지 못했기 때문에 나는 사무실에 남았다.",
+      "correctWords": [
+        "Not",
+        "having",
+        "finished",
+        "the",
+        "work",
+        "I",
+        "stayed",
+        "at",
+        "the",
+        "office"
+      ],
+      "distractors": [
+        "Because",
+        "After",
+        "When"
+      ],
+      "explanation": "Not having finished the work가 일을 끝내지 못한 선행 상황을 나타냅니다. not이 완료 분사구문 전체를 부정합니다."
+    },
+    {
+      "id": "d52s-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "폭풍 경고를 받은 뒤 우리는 안에 머물렀다.",
+      "correctWords": [
+        "Having",
+        "been",
+        "warned",
+        "about",
+        "the",
+        "storm",
+        "we",
+        "stayed",
+        "inside"
+      ],
+      "distractors": [
+        "Warning",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having been warned about the storm은 우리가 폭풍 경고를 먼저 받은 수동 상황을 나타냅니다."
+    },
+    {
+      "id": "d52s-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "식에 초대받은 뒤 준은 짧은 연설을 준비했다.",
+      "correctWords": [
+        "Having",
+        "been",
+        "invited",
+        "to",
+        "the",
+        "ceremony",
+        "Joon",
+        "prepared",
+        "a",
+        "short",
+        "speech"
+      ],
+      "distractors": [
+        "Inviting",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having been invited to the ceremony는 Joon이 먼저 초대받았다는 완료·수동 의미를 나타냅니다."
+    },
+    {
+      "id": "d52s-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님의 메시지에 놀라 나는 이메일을 다시 확인했다.",
+      "correctWords": [
+        "Surprised",
+        "by",
+        "the",
+        "message",
+        "from",
+        "my",
+        "teacher",
+        "I",
+        "checked",
+        "my",
+        "email",
+        "again"
+      ],
+      "distractors": [
+        "Surprising",
+        "Because",
+        "When"
+      ],
+      "explanation": "Surprised by the message에서 I가 메시지 때문에 놀란 사람이므로 과거분사 surprised를 씁니다."
+    },
+    {
+      "id": "d52s-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "더 많은 연습이 필요하다는 것을 알고 나는 매일 저녁 공부하기로 했다.",
+      "correctWords": [
+        "Knowing",
+        "that",
+        "I",
+        "needed",
+        "more",
+        "practice",
+        "I",
+        "decided",
+        "to",
+        "study",
+        "every",
+        "evening"
+      ],
+      "distractors": [
+        "Known",
+        "Because",
+        "When"
+      ],
+      "explanation": "Knowing that I needed more practice에서 knowing의 주체는 I이고, that절은 알고 있던 내용을 나타냅니다."
+    },
+    {
+      "id": "d52s-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "혼자 공부하는 것을 즐기지 않아서 미나는 스터디 그룹에 들어갔다.",
+      "correctWords": [
+        "Not",
+        "enjoying",
+        "studying",
+        "alone",
+        "Mina",
+        "joined",
+        "a",
+        "study",
+        "group"
+      ],
+      "distractors": [
+        "Enjoyed",
+        "Because",
+        "When"
+      ],
+      "explanation": "Not enjoying studying alone에서 not이 enjoying을 부정하고, studying alone은 enjoy의 목적어인 동명사구입니다."
+    },
+    {
+      "id": "d52s-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "언니가 공부하는 도서관을 방문한 뒤 나는 다시 가기로 했다.",
+      "correctWords": [
+        "Having",
+        "visited",
+        "the",
+        "library",
+        "where",
+        "my",
+        "sister",
+        "studies",
+        "I",
+        "decided",
+        "to",
+        "go",
+        "there",
+        "again"
+      ],
+      "distractors": [
+        "Visiting",
+        "After",
+        "which"
+      ],
+      "explanation": "Having visited the library가 도서관을 방문한 일이 먼저였음을 나타내고, where my sister studies가 library를 설명합니다."
+    },
+    {
+      "id": "d52s-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나를 도와준 선생님에게 용기를 얻어 나는 그 문제를 다시 풀어 보았다.",
+      "correctWords": [
+        "Encouraged",
+        "by",
+        "the",
+        "teacher",
+        "who",
+        "helped",
+        "me",
+        "I",
+        "tried",
+        "the",
+        "problem",
+        "again"
+      ],
+      "distractors": [
+        "Encouraging",
+        "Because",
+        "which"
+      ],
+      "explanation": "Encouraged by the teacher에서 I가 용기를 얻은 사람이므로 과거분사 encouraged를 씁니다. who helped me가 teacher를 설명합니다."
+    },
+    {
+      "id": "d52s-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리에게 대화를 두 번 연습하게 한 뒤 선생님은 쉬게 해 주었다.",
+      "correctWords": [
+        "Having",
+        "made",
+        "us",
+        "practice",
+        "the",
+        "dialogue",
+        "twice",
+        "the",
+        "teacher",
+        "let",
+        "us",
+        "take",
+        "a",
+        "break"
+      ],
+      "distractors": [
+        "Making",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having made us practice the dialogue가 선생님이 먼저 연습을 시킨 상황을 나타냅니다. make 뒤에는 목적어 us와 동사원형 practice가 옵니다."
+    },
+    {
+      "id": "d52s-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 본 것에 놀라 나는 아이들이 모형을 만들고 있는 것을 지켜보았다.",
+      "correctWords": [
+        "Surprised",
+        "by",
+        "what",
+        "I",
+        "saw",
+        "I",
+        "watched",
+        "the",
+        "children",
+        "building",
+        "a",
+        "model"
+      ],
+      "distractors": [
+        "Surprising",
+        "When",
+        "Because"
+      ],
+      "explanation": "Surprised by what I saw에서 I가 본 것에 놀란 사람이므로 surprised를 씁니다. building a model은 children의 동작을 나타내는 목적격보어입니다."
+    },
+    {
+      "id": "d52s-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내 이름이 불리는 것을 들은 뒤 나는 돌아섰다.",
+      "correctWords": [
+        "Having",
+        "heard",
+        "my",
+        "name",
+        "called",
+        "I",
+        "turned",
+        "around"
+      ],
+      "distractors": [
+        "Hearing",
+        "After",
+        "When"
+      ],
+      "explanation": "Having heard my name called가 이름이 불린 것을 들은 일이 먼저였음을 나타냅니다. my name은 called의 대상입니다."
+    },
+    {
+      "id": "d52s-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "팀을 이끌도록 뽑힌 뒤 미나는 꼼꼼히 준비하기로 했다.",
+      "correctWords": [
+        "Having",
+        "been",
+        "selected",
+        "to",
+        "lead",
+        "the",
+        "team",
+        "Mina",
+        "decided",
+        "to",
+        "prepare",
+        "carefully"
+      ],
+      "distractors": [
+        "Selecting",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having been selected to lead the team은 Mina가 먼저 뽑힌 수동 상황을 나타내고, to lead the team은 선발된 역할을 설명합니다."
+    },
+    {
+      "id": "d52s-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님이 완성하라고 한 프로젝트를 끝낸 뒤 우리는 다른 팀들이 발표하는 것을 보았다.",
+      "correctWords": [
+        "Having",
+        "finished",
+        "the",
+        "project",
+        "that",
+        "our",
+        "teacher",
+        "asked",
+        "us",
+        "to",
+        "complete",
+        "we",
+        "watched",
+        "the",
+        "other",
+        "teams",
+        "presenting",
+        "their",
+        "work"
+      ],
+      "distractors": [
+        "Finishing",
+        "After",
+        "who"
+      ],
+      "explanation": "Having finished the project가 프로젝트를 끝낸 일이 먼저였음을 나타냅니다. that our teacher asked us to complete가 project를 설명하고, presenting their work는 teams의 동작을 나타냅니다."
+    },
+    {
+      "id": "d52s-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "버스를 보고 미나는 달리기 시작했다.",
+      "correctWords": [
+        "Seeing",
+        "the",
+        "bus",
+        "Mina",
+        "started",
+        "to",
+        "run"
+      ],
+      "distractors": [
+        "Seen",
+        "When",
+        "Because"
+      ],
+      "explanation": "Seeing the bus에서 Mina가 버스를 본 주체이므로 현재분사 seeing을 씁니다."
+    },
+    {
+      "id": "d52s-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "연습 뒤 지쳐서 선수들은 일찍 집에 갔다.",
+      "correctWords": [
+        "Exhausted",
+        "after",
+        "practice",
+        "the",
+        "players",
+        "went",
+        "home",
+        "early"
+      ],
+      "distractors": [
+        "Exhausting",
+        "Because",
+        "When"
+      ],
+      "explanation": "Exhausted after practice가 선수들이 연습 뒤 지친 상태임을 나타냅니다. 사람이 느끼는 상태이므로 exhausted를 씁니다."
+    },
+    {
+      "id": "d52s-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "긴장해서 그녀는 더 천천히 말했다.",
+      "correctWords": [
+        "Feeling",
+        "nervous",
+        "she",
+        "spoke",
+        "more",
+        "slowly"
+      ],
+      "distractors": [
+        "Felt",
+        "Because",
+        "When"
+      ],
+      "explanation": "Feeling nervous에서 she가 긴장한 상태를 느끼는 주체입니다. feeling과 spoke의 주어가 같으므로 현재분사 형태를 씁니다."
+    },
+    {
+      "id": "d52s-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 책을 다 읽은 뒤 나는 도서관에 반납했다.",
+      "correctWords": [
+        "Having",
+        "finished",
+        "the",
+        "book",
+        "I",
+        "returned",
+        "it",
+        "to",
+        "the",
+        "library"
+      ],
+      "distractors": [
+        "Finishing",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having finished the book이 책을 다 읽은 일이 반납보다 먼저였음을 나타냅니다. it은 the book을 가리킵니다."
+    },
+    {
+      "id": "d52s-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "방을 치운 뒤 준은 밖으로 나갔다.",
+      "correctWords": [
+        "Having",
+        "cleaned",
+        "his",
+        "room",
+        "Joon",
+        "went",
+        "outside"
+      ],
+      "distractors": [
+        "Cleaning",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having cleaned his room이 방을 치운 일이 나간 일보다 먼저였음을 나타내며, 두 동작의 주체는 Joon입니다."
+    },
+    {
+      "id": "d52s-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님에게 칭찬받은 뒤 미나는 미소 지었다.",
+      "correctWords": [
+        "Having",
+        "been",
+        "praised",
+        "by",
+        "her",
+        "teacher",
+        "Mina",
+        "smiled"
+      ],
+      "distractors": [
+        "Praising",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having been praised by her teacher가 Mina가 먼저 칭찬받은 완료·수동 상황임을 나타냅니다."
+    },
+    {
+      "id": "d52s-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "주소를 몰라서 나는 친구에게 전화했다.",
+      "correctWords": [
+        "Not",
+        "knowing",
+        "the",
+        "address",
+        "I",
+        "called",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "Knew",
+        "Because",
+        "Did"
+      ],
+      "explanation": "Not knowing the address가 주소를 몰랐다는 이유를 나타냅니다. not은 knowing 앞에 둡니다."
+    },
+    {
+      "id": "d52s-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "몸이 좋지 않아서 준은 집에 있었다.",
+      "correctWords": [
+        "Not",
+        "feeling",
+        "well",
+        "Joon",
+        "stayed",
+        "home"
+      ],
+      "distractors": [
+        "Felt",
+        "Because",
+        "When"
+      ],
+      "explanation": "Not feeling well이 Joon의 좋지 않은 몸 상태를 부정 형태로 나타냅니다. not이 feeling 앞에 옵니다."
+    },
+    {
+      "id": "d52s-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "메시지를 보지 못해서 미나는 답장을 하지 않았다.",
+      "correctWords": [
+        "Not",
+        "having",
+        "seen",
+        "the",
+        "message",
+        "Mina",
+        "did",
+        "not",
+        "reply"
+      ],
+      "distractors": [
+        "Seeing",
+        "After",
+        "Because"
+      ],
+      "explanation": "Not having seen the message가 메시지를 보지 못한 일이 답장하지 않은 일보다 먼저였음을 나타냅니다."
+    },
+    {
+      "id": "d52s-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "시험을 마친 뒤 학생들은 답을 확인했다.",
+      "correctWords": [
+        "Having",
+        "completed",
+        "the",
+        "test",
+        "the",
+        "students",
+        "checked",
+        "their",
+        "answers"
+      ],
+      "distractors": [
+        "Completing",
+        "After",
+        "Because"
+      ],
+      "explanation": "Having completed the test가 시험을 끝낸 일이 답을 확인한 일보다 먼저였음을 나타냅니다. 주체는 the students입니다."
+    },
+    {
+      "id": "d52s-w31",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "누가 입어도 그 코트는 좋아 보인다.",
+      "correctWords": [
+        "Worn",
+        "by",
+        "anyone",
+        "the",
+        "coat",
+        "looks",
+        "nice"
+      ],
+      "distractors": [
+        "Wearing",
+        "Because",
+        "When"
+      ],
+      "explanation": "Worn by anyone은 ‘누가 입어도’라는 양보에 가깝게 읽힙니다. 코트가 입히는 대상이므로 과거분사 worn을 씁니다."
+    },
+    {
+      "id": "d52s-w32",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "오래 사용해도 그 가방은 튼튼해 보인다.",
+      "correctWords": [
+        "Used",
+        "for",
+        "years",
+        "the",
+        "bag",
+        "still",
+        "looks",
+        "strong"
+      ],
+      "distractors": [
+        "Using",
+        "Because",
+        "After"
+      ],
+      "explanation": "Used for years는 ‘오래 사용해도’라는 양보의 배경입니다. 가방이 사용되는 대상이므로 used를 씁니다."
+    }
+  ]
+}

@@ -18,10 +18,10 @@ class OpticsLabScene extends StatelessWidget {
     required this.sharpness,
   });
 
-  static const concaveAsset = 'assets/science/optics_mirror_concave.png';
-  static const convexAsset = 'assets/science/optics_mirror_convex.png';
-  static const objectAsset = 'assets/science/optics_candle.png';
-  static const imageAsset = 'assets/science/optics_image.png';
+  static const concaveAsset = 'assets/science/optics_mirror_concave.webp';
+  static const convexAsset = 'assets/science/optics_mirror_convex.webp';
+  static const objectAsset = 'assets/science/optics_candle.webp';
+  static const imageAsset = 'assets/science/optics_image.webp';
 
   /// Wick / flame x in the candle PNG (handle sticks out to the right).
   static const candleAxisFrac = 0.438;

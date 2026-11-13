@@ -1,0 +1,240 @@
+{
+ "figureId": "FG-IEVO-06",
+ "canvas": [
+  1600,
+  1090
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "서식지 파괴",
+   "x": 0.1187,
+   "y": 0.0725,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "외래종",
+   "x": 0.4594,
+   "y": 0.0725,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환경 오염",
+   "x": 0.7156,
+   "y": 0.3422,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남획",
+   "x": 0.8969,
+   "y": 0.356,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토종",
+   "x": 0.2375,
+   "y": 0.345,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원인",
+   "x": 0.1344,
+   "y": 0.455,
+   "size": 0.02936,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사례",
+   "x": 0.3894,
+   "y": 0.455,
+   "size": 0.02936,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물다양성에 미치는 영향",
+   "x": 0.7556,
+   "y": 0.455,
+   "size": 0.02936,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서식지 파괴·단편화",
+   "x": 0.1344,
+   "y": 0.533,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "숲 벌채, 도로 건설",
+   "x": 0.3894,
+   "y": 0.533,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "살 곳이 줄고 집단이 고립됨",
+   "x": 0.7556,
+   "y": 0.533,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남획",
+   "x": 0.1344,
+   "y": 0.6174,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지나친 사냥과 어획",
+   "x": 0.3894,
+   "y": 0.6174,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개체 수가 회복되지 못해 줄어듦",
+   "x": 0.7556,
+   "y": 0.6174,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "외래종",
+   "x": 0.1344,
+   "y": 0.7092,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "큰입배스, 황소개구리",
+   "x": 0.3894,
+   "y": 0.7092,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토종 생물이 먹히거나\n경쟁에서 밀림",
+   "x": 0.7556,
+   "y": 0.7092,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환경 오염",
+   "x": 0.1344,
+   "y": 0.8009,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생활 하수, 기름 유출",
+   "x": 0.3894,
+   "y": 0.8009,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오염에 약한 생물이 줄어듦",
+   "x": 0.7556,
+   "y": 0.8009,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기후 변화",
+   "x": 0.1344,
+   "y": 0.8927,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구 온난화",
+   "x": 0.3894,
+   "y": 0.8927,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알맞은 서식지가 달라져\n산호 백화 등이 일어남",
+   "x": 0.7556,
+   "y": 0.8927,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

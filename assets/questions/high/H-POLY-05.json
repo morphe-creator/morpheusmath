@@ -1,0 +1,114 @@
+{
+  "id": "H-POLY-05",
+  "grade": "high",
+  "title": "다항식 곱셈",
+  "sGradeSeconds": 8.5,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "2x(x - 3)를 전개하면?\n1. 2x² - 6x\n2. 3x² - x\n3. 2x - 6\n4. -3x² + 2x",
+      "answer": "1",
+      "explanation": "정답: 2x² - 6x\n분배법칙으로 2x×x=2x², 2x×-3=-6x입니다."
+    },
+    {
+      "question": "3x(2x - 2)를 전개하면?\n1. 6x² - 6x\n2. 5x² + x\n3. 6x - 6\n4. -4x² + 3x",
+      "answer": "1",
+      "explanation": "정답: 6x² - 6x\n분배법칙으로 3x×2x=6x², 3x×-2=-6x입니다."
+    },
+    {
+      "question": "4x(3x - 1)를 전개하면?\n1. 12x² - 4x\n2. 7x² + 3x\n3. 12x - 4\n4. -3x² + 4x",
+      "answer": "1",
+      "explanation": "정답: 12x² - 4x\n분배법칙으로 4x×3x=12x², 4x×-1=-4x입니다."
+    },
+    {
+      "question": "5x(4x + 0)를 전개하면?\n1. 20x² + 0x\n2. 9x² + 5x\n3. 20x + 0\n4. 0x² + 5x",
+      "answer": "1",
+      "explanation": "정답: 20x² + 0x\n분배법칙으로 5x×4x=20x², 5x×0=0x입니다."
+    },
+    {
+      "question": "2x(5x + 1)를 전개하면?\n1. 10x² + 2x\n2. 7x² + 3x\n3. 10x + 2\n4. 5x² + 2x",
+      "answer": "1",
+      "explanation": "정답: 10x² + 2x\n분배법칙으로 2x×5x=10x², 2x×1=2x입니다."
+    },
+    {
+      "question": "3x(x + 2)를 전개하면?\n1. 3x² + 6x\n2. 4x² + 5x\n3. 3x + 6\n4. 2x² + 3x",
+      "answer": "1",
+      "explanation": "정답: 3x² + 6x\n분배법칙으로 3x×x=3x², 3x×2=6x입니다."
+    },
+    {
+      "question": "4x(2x + 3)를 전개하면?\n1. 8x² + 12x\n2. 6x² + 7x\n3. 8x + 12\n4. 6x² + 4x",
+      "answer": "1",
+      "explanation": "정답: 8x² + 12x\n분배법칙으로 4x×2x=8x², 4x×3=12x입니다."
+    },
+    {
+      "question": "5x(3x - 3)를 전개하면?\n1. 15x² - 15x\n2. 8x² + 2x\n3. 15x - 15\n4. -9x² + 5x",
+      "answer": "1",
+      "explanation": "정답: 15x² - 15x\n분배법칙으로 5x×3x=15x², 5x×-3=-15x입니다."
+    },
+    {
+      "question": "2x(4x - 2)를 전개하면?\n1. 8x² - 4x\n2. 6x² + 0x\n3. 8x - 4\n4. -8x² + 2x",
+      "answer": "1",
+      "explanation": "정답: 8x² - 4x\n분배법칙으로 2x×4x=8x², 2x×-2=-4x입니다."
+    },
+    {
+      "question": "3x(5x - 1)를 전개하면?\n1. 15x² - 3x\n2. 8x² + 2x\n3. 15x - 3\n4. -5x² + 3x",
+      "answer": "1",
+      "explanation": "정답: 15x² - 3x\n분배법칙으로 3x×5x=15x², 3x×-1=-3x입니다."
+    },
+    {
+      "question": "4x(x + 0)를 전개하면?\n1. 4x² + 0x\n2. 5x² + 4x\n3. 4x + 0\n4. 0x² + 4x",
+      "answer": "1",
+      "explanation": "정답: 4x² + 0x\n분배법칙으로 4x×x=4x², 4x×0=0x입니다."
+    },
+    {
+      "question": "5x(2x + 1)를 전개하면?\n1. 10x² + 5x\n2. 7x² + 6x\n3. 10x + 5\n4. 2x² + 5x",
+      "answer": "1",
+      "explanation": "정답: 10x² + 5x\n분배법칙으로 5x×2x=10x², 5x×1=5x입니다."
+    },
+    {
+      "question": "2x(3x + 2)를 전개하면?\n1. 6x² + 4x\n2. 5x² + 4x\n3. 6x + 4\n4. 6x² + 2x",
+      "answer": "1",
+      "explanation": "정답: 6x² + 4x\n분배법칙으로 2x×3x=6x², 2x×2=4x입니다."
+    },
+    {
+      "question": "3x(4x + 3)를 전개하면?\n1. 12x² + 9x\n2. 7x² + 6x\n3. 12x + 9\n4. 12x² + 3x",
+      "answer": "1",
+      "explanation": "정답: 12x² + 9x\n분배법칙으로 3x×4x=12x², 3x×3=9x입니다."
+    },
+    {
+      "question": "4x(5x - 3)를 전개하면?\n1. 20x² - 12x\n2. 9x² + x\n3. 20x - 12\n4. -15x² + 4x",
+      "answer": "1",
+      "explanation": "정답: 20x² - 12x\n분배법칙으로 4x×5x=20x², 4x×-3=-12x입니다."
+    },
+    {
+      "question": "5x(x - 2)를 전개하면?\n1. 5x² - 10x\n2. 6x² + 3x\n3. 5x - 10\n4. -2x² + 5x",
+      "answer": "1",
+      "explanation": "정답: 5x² - 10x\n분배법칙으로 5x×x=5x², 5x×-2=-10x입니다."
+    },
+    {
+      "question": "2x(2x - 1)를 전개하면?\n1. 4x² - 2x\n2. 4x² + x\n3. 4x - 2\n4. -2x² + 2x",
+      "answer": "1",
+      "explanation": "정답: 4x² - 2x\n분배법칙으로 2x×2x=4x², 2x×-1=-2x입니다."
+    },
+    {
+      "question": "3x(3x + 0)를 전개하면?\n1. 9x² + 0x\n2. 6x² + 3x\n3. 9x + 0\n4. 0x² + 3x",
+      "answer": "1",
+      "explanation": "정답: 9x² + 0x\n분배법칙으로 3x×3x=9x², 3x×0=0x입니다."
+    },
+    {
+      "question": "4x(4x + 1)를 전개하면?\n1. 16x² + 4x\n2. 8x² + 5x\n3. 16x + 4\n4. 4x² + 4x",
+      "answer": "1",
+      "explanation": "정답: 16x² + 4x\n분배법칙으로 4x×4x=16x², 4x×1=4x입니다."
+    },
+    {
+      "question": "5x(5x + 2)를 전개하면?\n1. 25x² + 10x\n2. 10x² + 7x\n3. 25x + 10\n4. 10x² + 5x",
+      "answer": "1",
+      "explanation": "정답: 25x² + 10x\n분배법칙으로 5x×5x=25x², 5x×2=10x입니다."
+    }
+  ]
+}

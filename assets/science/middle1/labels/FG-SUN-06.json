@@ -1,0 +1,179 @@
+{
+ "figureId": "FG-SUN-06",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "태양에서 날아오는 입자",
+   "x": 0.3812,
+   "y": 0.125,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양",
+   "x": 0.1187,
+   "y": 0.4333,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구",
+   "x": 0.6813,
+   "y": 0.4917,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "인공위성",
+   "x": 0.8562,
+   "y": 0.225,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "극지방의 오로라",
+   "x": 0.6813,
+   "y": 0.0833,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "극지방의 하늘",
+   "x": 0.1388,
+   "y": 0.6125,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오로라가",
+   "x": 0.1388,
+   "y": 0.8875,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자주 나타난다",
+   "x": 0.1388,
+   "y": 0.925,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구의 통신",
+   "x": 0.3825,
+   "y": 0.6125,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전파가 방해받아",
+   "x": 0.3825,
+   "y": 0.8875,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "통신 장애",
+   "x": 0.3825,
+   "y": 0.925,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "인공위성",
+   "x": 0.6262,
+   "y": 0.6125,
+   "size": 0.0355,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고장이 나거나",
+   "x": 0.6262,
+   "y": 0.8875,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오작동할 수 있다",
+   "x": 0.6262,
+   "y": 0.925,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "송전 시설",
+   "x": 0.87,
+   "y": 0.6125,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기가 끊기는",
+   "x": 0.87,
+   "y": 0.8875,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "문제가 생길 수 있다",
+   "x": 0.87,
+   "y": 0.925,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

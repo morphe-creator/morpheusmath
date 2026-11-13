@@ -1,0 +1,120 @@
+{
+ "figureId": "FG-IACB-02",
+ "canvas": [
+  1600,
+  750
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "염기 수용액",
+   "x": 0.1562,
+   "y": 0.0973,
+   "size": 0.048,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쓴맛과\n미끈거림",
+   "x": 0.1313,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쓴맛이 나고\n미끈거린다",
+   "x": 0.1313,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉은색\n리트머스 종이",
+   "x": 0.3187,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "푸르게 변한다",
+   "x": 0.3187,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마그네슘 리본",
+   "x": 0.5062,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화가 없다",
+   "x": 0.5062,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "삶은 달걀 흰자",
+   "x": 0.6937,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물러지며 녹는다",
+   "x": 0.6937,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전류",
+   "x": 0.8812,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전류가 흐른다",
+   "x": 0.8812,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

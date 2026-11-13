@@ -1,0 +1,230 @@
+{
+ "figureId": "FG-IRDX-08",
+ "canvas": [
+  1600,
+  800
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "연료가 산소를 얻음(산화)",
+   "x": 0.7469,
+   "y": 0.0788,
+   "size": 0.0425,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연료",
+   "x": 0.5781,
+   "y": 0.2137,
+   "size": 0.045,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "+",
+   "x": 0.6687,
+   "y": 0.2125,
+   "size": 0.055,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소",
+   "x": 0.7594,
+   "y": 0.2137,
+   "size": 0.045,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소",
+   "x": 0.6188,
+   "y": 0.4075,
+   "size": 0.045,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "+",
+   "x": 0.7469,
+   "y": 0.4062,
+   "size": 0.055,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물",
+   "x": 0.825,
+   "y": 0.4075,
+   "size": 0.045,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연료",
+   "x": 0.1719,
+   "y": 0.5435,
+   "size": 0.04,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주성분",
+   "x": 0.4081,
+   "y": 0.5435,
+   "size": 0.04,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "완전 연소 반응식",
+   "x": 0.735,
+   "y": 0.5435,
+   "size": 0.04,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "천연가스(LNG)",
+   "x": 0.1719,
+   "y": 0.6396,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "메테인",
+   "x": 0.4081,
+   "y": 0.6396,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+   "x": 0.735,
+   "y": 0.6396,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "LPG",
+   "x": 0.1719,
+   "y": 0.7374,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "프로페인",
+   "x": 0.4081,
+   "y": 0.7374,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+   "x": 0.735,
+   "y": 0.7374,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "석탄(탄소 기준)",
+   "x": 0.1719,
+   "y": 0.8351,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "탄소",
+   "x": 0.4081,
+   "y": 0.8351,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C + O₂ → CO₂",
+   "x": 0.735,
+   "y": 0.8351,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소가 부족할 때(탄소)",
+   "x": 0.1719,
+   "y": 0.9329,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "탄소",
+   "x": 0.4081,
+   "y": 0.9329,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2C + O₂ → 2CO",
+   "x": 0.735,
+   "y": 0.9329,
+   "size": 0.0425,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

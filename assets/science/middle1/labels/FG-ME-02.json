@@ -1,0 +1,259 @@
+{
+ "figureId": "FG-ME-02",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "찰흙을\n누른다",
+   "x": 0.1175,
+   "y": 0.1042,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화",
+   "x": 0.0375,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "찰흙이\n납작해진다",
+   "x": 0.1175,
+   "y": 0.6125,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화의 종류",
+   "x": 0.0375,
+   "y": 0.7333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양의 변화",
+   "x": 0.1175,
+   "y": 0.85,
+   "size": 0.0317,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "정지한 공을\n발로 찬다",
+   "x": 0.315,
+   "y": 0.1042,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화",
+   "x": 0.235,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "멈춰 있던 공이\n움직인다",
+   "x": 0.315,
+   "y": 0.6125,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화의 종류",
+   "x": 0.235,
+   "y": 0.7333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동 상태의\n변화(속력)",
+   "x": 0.315,
+   "y": 0.85,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "굴러가는 공을\n발로 막는다",
+   "x": 0.5125,
+   "y": 0.1042,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화",
+   "x": 0.4325,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공의 속력이\n줄어 멈춘다",
+   "x": 0.5125,
+   "y": 0.6125,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화의 종류",
+   "x": 0.4325,
+   "y": 0.7333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동 상태의\n변화(속력)",
+   "x": 0.5125,
+   "y": 0.85,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "날아오는 공을\n라켓으로 친다",
+   "x": 0.71,
+   "y": 0.1042,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화",
+   "x": 0.63,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공이 날아가는\n방향이 바뀐다",
+   "x": 0.71,
+   "y": 0.6125,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화의 종류",
+   "x": 0.63,
+   "y": 0.7333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동 상태의\n변화(방향)",
+   "x": 0.71,
+   "y": 0.85,
+   "size": 0.0317,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고무줄을\n잡아당긴다",
+   "x": 0.9075,
+   "y": 0.1042,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화",
+   "x": 0.8275,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고무줄이\n길어진다",
+   "x": 0.9075,
+   "y": 0.6125,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화의 종류",
+   "x": 0.8275,
+   "y": 0.7333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양의 변화",
+   "x": 0.9075,
+   "y": 0.85,
+   "size": 0.0317,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+B-11D APPLY NOTES — 시제 · 미래완료
+====================================
+Date: 2026-09-06 (KST)
+Project: MorpheusMath (NOT ColorBurst)
+IDs: E-GR-B-11D-T / E-GR-B-11D-P
+Display: 22 시제 · 미래완료 (Word file numbered 23; app map 과거완료 already 21)
+unitIndex: 22 (inserted after B-11C 과거완료 / before B-12 전치사1)
+Pattern: mirrors B-11C (suffix D after B-11C)
+
+Word source
+-----------
+Priority search: C:\Users\janghwi\Downloads
+Chosen: 23_시제_미래완료_내용정리_개정본.docx (no 「최종본」 in Downloads; 개정본 only)
+Box extract: /workspace/23_미래완료_extract.txt
+Also box Word: /workspace/23_시제_미래완료_내용정리_개정본.docx
+
+Theory (grammar_tense_track.dart)
+---------------------------------
+- b11dGlossary: 5 entries (미래완료, will have+p.p., 미래 기준점, 단순미래, by/by the time/before)
+- b11dTheory: sections 1–10 + 개념확인 A/B/C + 마지막 한 줄
+  - 개념확인 A: 5 MC
+  - 개념확인 B: 5 MC
+  - 개념확인 C: 5 MC
+- b11dPractice: empty list (checks live in miniChecks; same as B-11C)
+
+Practice bank (grammar_practice_tense_bank.dart)
+-----------------------------------------------
+- b11dPracticeBank: 30 gCompose
+  - Word 작문 1–10 + expand 11–30
+  - hints: 미래완료 / 단순미래 (time clues as HINTS)
+  - distractors: will finish vs will have finished, arrive vs will have arrived
+  - mixes clear future-perfect with simple-future and by+simple-future cases
+
+Registration
+------------
+- grammar_basic_unit1.dart: levels + glossaryFor + theoryPagesFor + practiceProblemsFor
+- grammar_practice_banks.dart: practiceBankFor + allInterpretMcProblems id list
+- grammar_practice_session.dart: compose-only set + take(10) branch with B-08…B-11D
+
+Renumber range
+--------------
+All main-spine levels with unitIndex ≥ 22 bumped +1; titleKo leading numbers bumped to match.
+IDs unchanged for existing units.
+
+  Before → After (examples):
+  22 전치사1       → 23
+  23 수동태1       → 24
+  …                → …
+  C1–C3 39–41      → 40–42
+  M-00 42          → 43
+  …                → …
+  D-49 111         → 112
+  M-14 title 56B   → 57B (special B label kept)
+
+Spine contiguous after insert. Max unitIndex 112.
+
+Files changed (PC: lib/features/english_grammar/data/)
+-----------------------------------------------------
+NEW content:
+  grammar_tense_track.dart          (+ b11dTheory/glossary/practice stub)
+  grammar_practice_tense_bank.dart  (+ b11dPracticeBank ×30)
+  grammar_basic_unit1.dart          (+ levels + switches + header comments)
+  grammar_practice_session.dart     (+ E-GR-B-11D-P)
+  grammar_practice_banks.dart       (+ E-GR-B-11D-P)
+
+Renumber only (unitIndex + titleKo + header comments):
+  grammar_infinitive_track.dart
+  grammar_conjunction_track.dart
+  grammar_indirect_question_track.dart
+  grammar_adverb_clause_track.dart
+  grammar_comparison_track.dart
+  grammar_relative_track.dart
+  grammar_subjunctive_track.dart
+  grammar_cycle1_combo_track.dart
+  grammar_cycle2_intro.dart
+  grammar_cycle2_connect_track.dart
+  grammar_cycle2_conj_prep_track.dart
+  grammar_cycle2_agreement_track.dart
+  grammar_cycle3_tense_track.dart
+  grammar_cycle3_relative_track.dart
+  grammar_cycle3_participle_track.dart
+  grammar_cycle3_comparison_track.dart
+  grammar_cycle3_mood_noun_track.dart
+  grammar_cycle3_speech_track.dart
+  grammar_cycle3_verbal_track.dart
+  grammar_cycle3_causative_track.dart
+
+Unchanged (no unitIndex; theory-only tracks):
+  grammar_prep_track.dart / grammar_passive_track.dart / grammar_modal_track.dart
+  grammar_participle_track.dart / grammar_gerund_track.dart
+
+Deferred
+--------
+- 구동사/phrasal verbs not added (STOP after 미래완료)
+- Cycle-2/3 perfect units not touched beyond spine renumber
+
+Not done (per rules)
+--------------------
+- No git commit
+- No ColorBurst touch
+- No PC shutdown
+- No dart test
+
+Ambiguity / notes
+-----------------
+- Word title 「23」 vs app map 22: same pattern as 과거완료 (Word 22 → map 21).
+- Unlock is sequential by unitIndex on main spine.
+- Progress saved under level IDs (unchanged for old units); only display numbers / unlock order shifted for ≥22.
+- by + simple future included so “by = 무조건 will have+p.p.” misconception is countered.
+- Time expressions treated as hints, not hard keys.
+
+Analyze
+-------
+(see flutter analyze result in agent report)

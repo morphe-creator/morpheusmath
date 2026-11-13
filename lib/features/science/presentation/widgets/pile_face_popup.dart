@@ -14,14 +14,14 @@ class PileFacePopup extends StatefulWidget {
   final bool heavy;
   final VoidCallback onFinished;
 
-  static const eunCurious = 'assets/image/cast/expr/eunseol/pile_curious.png';
-  static const eunHeavy = 'assets/image/cast/expr/eunseol/pile_heavy.png';
-  static const heukCurious = 'assets/image/cast/expr/heukseol/pile_curious.png';
-  static const heukHeavy = 'assets/image/cast/expr/heukseol/pile_heavy.png';
-  static const eunExcited = 'assets/image/cast/expr/eunseol/excited.png';
-  static const eunStrain = 'assets/image/cast/expr/eunseol/strain.png';
-  static const heukExcited = 'assets/image/cast/expr/heukseol/excited.png';
-  static const heukStrain = 'assets/image/cast/expr/heukseol/strain.png';
+  static const eunCurious = 'assets/image/cast/expr/eunseol/pile_curious.webp';
+  static const eunHeavy = 'assets/image/cast/expr/eunseol/pile_heavy.webp';
+  static const heukCurious = 'assets/image/cast/expr/heukseol/pile_curious.webp';
+  static const heukHeavy = 'assets/image/cast/expr/heukseol/pile_heavy.webp';
+  static const eunExcited = 'assets/image/cast/expr/eunseol/excited.webp';
+  static const eunStrain = 'assets/image/cast/expr/eunseol/strain.webp';
+  static const heukExcited = 'assets/image/cast/expr/heukseol/excited.webp';
+  static const heukStrain = 'assets/image/cast/expr/heukseol/strain.webp';
 
   @override
   State<PileFacePopup> createState() => _PileFacePopupState();

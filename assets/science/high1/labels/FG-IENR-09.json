@@ -1,0 +1,440 @@
+{
+ "figureId": "FG-IENR-09",
+ "canvas": [
+  1600,
+  1105
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "효율",
+   "x": 0.8406,
+   "y": 0.0597,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "백열전구",
+   "x": 0.1219,
+   "y": 0.1231,
+   "size": 0.03077,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 %",
+   "x": 0.8406,
+   "y": 0.1231,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "LED 전구",
+   "x": 0.1219,
+   "y": 0.2063,
+   "size": 0.03077,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 %",
+   "x": 0.8406,
+   "y": 0.2063,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 모터",
+   "x": 0.1219,
+   "y": 0.2896,
+   "size": 0.03077,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80 %",
+   "x": 0.8406,
+   "y": 0.2896,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화력 발전소",
+   "x": 0.1219,
+   "y": 0.3729,
+   "size": 0.03077,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 %",
+   "x": 0.8406,
+   "y": 0.3729,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자동차 엔진",
+   "x": 0.1219,
+   "y": 0.4561,
+   "size": 0.03077,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25 %",
+   "x": 0.8406,
+   "y": 0.4561,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유용한 출력 에너지",
+   "x": 0.2431,
+   "y": 0.0597,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흩어진 열 등",
+   "x": 0.5556,
+   "y": 0.0597,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기기",
+   "x": 0.13,
+   "y": 0.6016,
+   "size": 0.02896,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공급한 에너지(J)",
+   "x": 0.3275,
+   "y": 0.6016,
+   "size": 0.02896,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유용한 출력 에너지(J)",
+   "x": 0.525,
+   "y": 0.6016,
+   "size": 0.02896,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흩어진 열 등(J)",
+   "x": 0.7312,
+   "y": 0.6016,
+   "size": 0.02896,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "효율(%)",
+   "x": 0.9038,
+   "y": 0.6016,
+   "size": 0.02896,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "백열전구",
+   "x": 0.13,
+   "y": 0.67,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3275,
+   "y": 0.67,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.525,
+   "y": 0.67,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90",
+   "x": 0.7312,
+   "y": 0.67,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.9038,
+   "y": 0.67,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "LED 전구",
+   "x": 0.13,
+   "y": 0.7385,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3275,
+   "y": 0.7385,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.525,
+   "y": 0.7385,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.7312,
+   "y": 0.7385,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.9038,
+   "y": 0.7385,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 모터",
+   "x": 0.13,
+   "y": 0.8069,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3275,
+   "y": 0.8069,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.525,
+   "y": 0.8069,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.7312,
+   "y": 0.8069,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.9038,
+   "y": 0.8069,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화력 발전소",
+   "x": 0.13,
+   "y": 0.8753,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3275,
+   "y": 0.8753,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.525,
+   "y": 0.8753,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.7312,
+   "y": 0.8753,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.9038,
+   "y": 0.8753,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자동차 엔진",
+   "x": 0.13,
+   "y": 0.9437,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3275,
+   "y": 0.9437,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.525,
+   "y": 0.9437,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "75",
+   "x": 0.7312,
+   "y": 0.9437,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.9038,
+   "y": 0.9437,
+   "size": 0.02896,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

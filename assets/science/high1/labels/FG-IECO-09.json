@@ -1,0 +1,310 @@
+{
+ "figureId": "FG-IECO-09",
+ "canvas": [
+  1600,
+  980
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "200",
+   "x": 0.0594,
+   "y": 0.4143,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "400",
+   "x": 0.0594,
+   "y": 0.3173,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600",
+   "x": 0.0594,
+   "y": 0.2204,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "800",
+   "x": 0.0594,
+   "y": 0.1235,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "첫해",
+   "x": 0.2144,
+   "y": 0.5449,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2년째",
+   "x": 0.4269,
+   "y": 0.5449,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3년째",
+   "x": 0.6394,
+   "y": 0.5449,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4년째",
+   "x": 0.8519,
+   "y": 0.5449,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "외래종 개체 수",
+   "x": 0.1437,
+   "y": 0.0408,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토종 물고기 개체 수",
+   "x": 0.4188,
+   "y": 0.0408,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연도",
+   "x": 0.1166,
+   "y": 0.6273,
+   "size": 0.03265,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "외래종 개체 수",
+   "x": 0.3322,
+   "y": 0.6273,
+   "size": 0.03265,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토종 물고기 개체 수",
+   "x": 0.5938,
+   "y": 0.6273,
+   "size": 0.03265,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물속 오염 정도",
+   "x": 0.8556,
+   "y": 0.6273,
+   "size": 0.03265,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "첫해",
+   "x": 0.1166,
+   "y": 0.7045,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0",
+   "x": 0.3322,
+   "y": 0.7045,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "800",
+   "x": 0.5938,
+   "y": 0.7045,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮음",
+   "x": 0.8556,
+   "y": 0.7045,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2년째",
+   "x": 0.1166,
+   "y": 0.7816,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3322,
+   "y": 0.7816,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600",
+   "x": 0.5938,
+   "y": 0.7816,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮음",
+   "x": 0.8556,
+   "y": 0.7816,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3년째",
+   "x": 0.1166,
+   "y": 0.8588,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "400",
+   "x": 0.3322,
+   "y": 0.8588,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "300",
+   "x": 0.5938,
+   "y": 0.8588,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮음",
+   "x": 0.8556,
+   "y": 0.8588,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4년째",
+   "x": 0.1166,
+   "y": 0.9359,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "800",
+   "x": 0.3322,
+   "y": 0.9359,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.5938,
+   "y": 0.9359,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮음",
+   "x": 0.8556,
+   "y": 0.9359,
+   "size": 0.03265,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,1334 @@
+{
+  "description": "중등 pre- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "pre-",
+    "meaning_ko": "앞, 미리, 사전에",
+    "note_ko": "pre-는 'before / in advance'의 뜻으로, 시간·순서·위치상 앞서거나 미리 하는 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_pre",
+      "grade": "middle",
+      "name_ko": "pre- 접두어",
+      "name_en": "Prefix pre-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "prepare",
+          "ko": "준비하다",
+          "pos": "verb",
+          "example_en": "I prepare my school bag every night before bed.",
+          "example_ko": "나는 매일 밤 자기 전에 학교 가방을 준비한다.",
+          "priority": 3
+        },
+        {
+          "en": "preview",
+          "ko": "미리 보다, 예고편",
+          "pos": "verb",
+          "example_en": "We watched a preview of the new science movie.",
+          "example_ko": "우리는 새 과학 영화의 예고편을 봤다.",
+          "priority": 3
+        },
+        {
+          "en": "predict",
+          "ko": "예측하다",
+          "pos": "verb",
+          "example_en": "Scientists predict warmer weather next week.",
+          "example_ko": "과학자들은 다음 주에 더 따뜻한 날씨를 예측한다.",
+          "priority": 3
+        },
+        {
+          "en": "prevent",
+          "ko": "막다, 예방하다",
+          "pos": "verb",
+          "example_en": "Washing your hands can prevent many illnesses.",
+          "example_ko": "손을 씻으면 많은 질병을 예방할 수 있다.",
+          "priority": 3
+        },
+        {
+          "en": "prefer",
+          "ko": "더 좋아하다, 선호하다",
+          "pos": "verb",
+          "example_en": "I prefer tea to coffee in the morning.",
+          "example_ko": "나는 아침에 커피보다 차를 더 좋아한다.",
+          "priority": 3
+        },
+        {
+          "en": "prefix",
+          "ko": "접두사",
+          "pos": "noun",
+          "example_en": "The prefix re- means again in many English words.",
+          "example_ko": "접두사 re-는 많은 영어 단어에서 다시라는 뜻이다.",
+          "priority": 2
+        },
+        {
+          "en": "prehistoric",
+          "ko": "선사 시대의",
+          "pos": "adjective",
+          "example_en": "We learned about prehistoric animals in science class.",
+          "example_ko": "우리는 과학 시간에 선사 시대 동물에 대해 배웠다.",
+          "priority": 2
+        },
+        {
+          "en": "precaution",
+          "ko": "예방 조치",
+          "pos": "noun",
+          "example_en": "Wear a helmet as a precaution when you ride a bike.",
+          "example_ko": "자전거를 탈 때는 예방 조치로 헬멧을 쓰세요.",
+          "priority": 2
+        },
+        {
+          "en": "preposition",
+          "ko": "전치사",
+          "pos": "noun",
+          "example_en": "In is a preposition that shows location.",
+          "example_ko": "in은 위치를 나타내는 전치사이다.",
+          "priority": 3
+        },
+        {
+          "en": "preschool",
+          "ko": "유치원, 학령전의",
+          "pos": "noun",
+          "example_en": "My little sister goes to preschool every morning.",
+          "example_ko": "내 여동생은 매일 아침 유치원에 간다.",
+          "priority": 3
+        },
+        {
+          "en": "preheat",
+          "ko": "예열하다",
+          "pos": "verb",
+          "example_en": "Preheat the oven to 180 degrees before baking.",
+          "example_ko": "굽기 전에 오븐을 180도로 예열하세요.",
+          "priority": 2
+        },
+        {
+          "en": "prepaid",
+          "ko": "선불의, 미리 지불한",
+          "pos": "adjective",
+          "example_en": "She bought a prepaid card for the bus.",
+          "example_ko": "그녀는 버스용 선불 카드를 샀다.",
+          "priority": 2
+        },
+        {
+          "en": "pretest",
+          "ko": "사전 시험, 예비 시험",
+          "pos": "noun",
+          "example_en": "Our teacher gave us a pretest before the real exam.",
+          "example_ko": "선생님은 본 시험 전에 사전 시험을 내주셨다.",
+          "priority": 2
+        },
+        {
+          "en": "precede",
+          "ko": "앞서다, 선행하다",
+          "pos": "verb",
+          "example_en": "Dinner usually precedes dessert at our house.",
+          "example_ko": "우리 집에서는 보통 저녁 식사 후에 디저트가 나온다.",
+          "priority": 2
+        },
+        {
+          "en": "prejudge",
+          "ko": "미리 판단하다, 편견을 갖다",
+          "pos": "verb",
+          "example_en": "Try not to prejudge people before you know them.",
+          "example_ko": "사람을 알기 전에 미리 판단하지 않도록 하세요.",
+          "priority": 2
+        },
+        {
+          "en": "prewar",
+          "ko": "전쟁 이전의",
+          "pos": "adjective",
+          "example_en": "The museum shows photos of prewar city life.",
+          "example_ko": "그 박물관은 전쟁 이전 도시 생활 사진을 전시한다.",
+          "priority": 2
+        },
+        {
+          "en": "preorder",
+          "ko": "미리 주문하다, 선주문하다",
+          "pos": "verb",
+          "example_en": "Fans preordered the new album online.",
+          "example_ko": "팬들은 새 앨범을 온라인으로 선주문했다.",
+          "priority": 2
+        },
+        {
+          "en": "premature",
+          "ko": "조숙한, 때 이른",
+          "pos": "adjective",
+          "example_en": "It is premature to decide before hearing all the facts.",
+          "example_ko": "모든 사실을 듣기 전에 결정하는 것은 때가 이르다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "prepare",
+            "ko": "준비하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + pare(갖추다) = 미리 갖추다 = 준비하다",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리, 앞서"
+              },
+              {
+                "form": "pare",
+                "role": "root",
+                "meaning_ko": "갖추다, 마련하다"
+              }
+            ]
+          },
+          "mainExample": "I prepare my school bag every night before bed.",
+          "example_ko": "나는 매일 밤 자기 전에 학교 가방을 준비한다.",
+          "synonyms": [
+            {
+              "en": "get ready",
+              "ko": "준비하다"
+            },
+            {
+              "en": "plan",
+              "ko": "계획하다"
+            },
+            {
+              "en": "arrange",
+              "ko": "마련하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "neglect",
+              "ko": "소홀히 하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "delay",
+              "ko": "미루다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ my school bag every night before bed.",
+            "blank_form": "prepare",
+            "example_ko": "나는 매일 밤 자기 전에 학교 가방을 준비한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prepare",
+              "third_singular": "prepares",
+              "past": "prepared"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "preview",
+            "ko": "미리 보다, 예고편",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + view(보다) = 미리 보다, 예고편",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "view",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "We watched a preview of the new science movie.",
+          "example_ko": "우리는 새 과학 영화의 예고편을 봤다.",
+          "synonyms": [
+            {
+              "en": "sneak peek",
+              "ko": "살짝 보기"
+            },
+            {
+              "en": "trailer",
+              "ko": "예고편"
+            },
+            {
+              "en": "sample",
+              "ko": "견본"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "review",
+              "ko": "복습하다"
+            },
+            {
+              "en": "recall",
+              "ko": "상기하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We watched a _____ of the new science movie.",
+            "blank_form": "preview",
+            "example_ko": "우리는 새 과학 영화의 예고편을 봤다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "preview",
+              "third_singular": "previews",
+              "past": "previewed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "predict",
+            "ko": "예측하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + dict(말하다) = 미리 말하다 = 예측하다",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "dict",
+                "role": "root",
+                "meaning_ko": "말하다"
+              }
+            ]
+          },
+          "mainExample": "Scientists predict warmer weather next week.",
+          "example_ko": "과학자들은 다음 주에 더 따뜻한 날씨를 예측한다.",
+          "synonyms": [
+            {
+              "en": "forecast",
+              "ko": "예보하다"
+            },
+            {
+              "en": "expect",
+              "ko": "예상하다"
+            },
+            {
+              "en": "guess",
+              "ko": "추측하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "doubt",
+              "ko": "의심하다"
+            },
+            {
+              "en": "recall",
+              "ko": "회상하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists _____ warmer weather next week.",
+            "blank_form": "predict",
+            "example_ko": "과학자들은 다음 주에 더 따뜻한 날씨를 예측한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "predict",
+              "third_singular": "predicts",
+              "past": "predicted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prevent",
+            "ko": "막다, 예방하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + vent(오다) = 미리 막다 = 예방하다",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "vent",
+                "role": "root",
+                "meaning_ko": "오다, 나오다"
+              }
+            ]
+          },
+          "mainExample": "Washing your hands can prevent many illnesses.",
+          "example_ko": "손을 씻으면 많은 질병을 예방할 수 있다.",
+          "synonyms": [
+            {
+              "en": "stop",
+              "ko": "멈추다"
+            },
+            {
+              "en": "block",
+              "ko": "막다"
+            },
+            {
+              "en": "avoid",
+              "ko": "피하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "allow",
+              "ko": "허락하다"
+            },
+            {
+              "en": "cause",
+              "ko": "야기하다"
+            },
+            {
+              "en": "encourage",
+              "ko": "조장하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Washing your hands can _____ many illnesses.",
+            "blank_form": "prevent",
+            "example_ko": "손을 씻으면 많은 질병을 예방할 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prevent",
+              "third_singular": "prevents",
+              "past": "prevented"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prefer",
+            "ko": "더 좋아하다, 선호하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pre(앞서) + fer(나르다, 가져가다) = 앞세우다 = 더 좋아하다",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "앞서"
+              },
+              {
+                "form": "fer",
+                "role": "root",
+                "meaning_ko": "나르다, 가져가다"
+              }
+            ]
+          },
+          "mainExample": "I prefer tea to coffee in the morning.",
+          "example_ko": "나는 아침에 커피보다 차를 더 좋아한다.",
+          "synonyms": [
+            {
+              "en": "like better",
+              "ko": "더 좋아하다"
+            },
+            {
+              "en": "favor",
+              "ko": "선호하다"
+            },
+            {
+              "en": "choose",
+              "ko": "선택하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dislike",
+              "ko": "싫어하다"
+            },
+            {
+              "en": "reject",
+              "ko": "거부하다"
+            },
+            {
+              "en": "avoid",
+              "ko": "피하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ tea to coffee in the morning.",
+            "blank_form": "prefer",
+            "example_ko": "나는 아침에 커피보다 차를 더 좋아한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prefer",
+              "third_singular": "prefers",
+              "past": "preferred"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prefix",
+            "ko": "접두사",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(앞) + fix(붙이다) = 앞에 붙이는 것 = 접두사",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "fix",
+                "role": "root",
+                "meaning_ko": "붙이다"
+              }
+            ]
+          },
+          "mainExample": "The prefix re- means again in many English words.",
+          "example_ko": "접두사 re-는 많은 영어 단어에서 다시라는 뜻이다.",
+          "synonyms": [
+            {
+              "en": "beginning",
+              "ko": "앞부분"
+            },
+            {
+              "en": "lead-in",
+              "ko": "도입부"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "suffix",
+              "ko": "접미사"
+            },
+            {
+              "en": "ending",
+              "ko": "끝부분"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ re- means again in many English words.",
+            "blank_form": "prefix",
+            "example_ko": "접두사 re-는 많은 영어 단어에서 다시라는 뜻이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prefix",
+              "past": "prefix"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prehistoric",
+            "ko": "선사 시대의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(이전) + historic(역사의) = 역사 이전의 = 선사 시대의",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "이전"
+              },
+              {
+                "form": "historic",
+                "role": "root",
+                "meaning_ko": "역사의"
+              }
+            ]
+          },
+          "mainExample": "We learned about prehistoric animals in science class.",
+          "example_ko": "우리는 과학 시간에 선사 시대 동물에 대해 배웠다.",
+          "synonyms": [
+            {
+              "en": "ancient",
+              "ko": "고대의"
+            },
+            {
+              "en": "early",
+              "ko": "이른"
+            },
+            {
+              "en": "primitive",
+              "ko": "원시의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "modern",
+              "ko": "현대의"
+            },
+            {
+              "en": "recent",
+              "ko": "최근의"
+            },
+            {
+              "en": "current",
+              "ko": "현재의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We learned about _____ animals in science class.",
+            "blank_form": "prehistoric",
+            "example_ko": "우리는 과학 시간에 선사 시대 동물에 대해 배웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "prehistoric",
+              "past": "prehistoric"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "precaution",
+            "ko": "예방 조치",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + caution(주의) = 미리 조심함 = 예방 조치",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "caution",
+                "role": "root",
+                "meaning_ko": "주의"
+              }
+            ]
+          },
+          "mainExample": "Wear a helmet as a precaution when you ride a bike.",
+          "example_ko": "자전거를 탈 때는 예방 조치로 헬멧을 쓰세요.",
+          "synonyms": [
+            {
+              "en": "prevention",
+              "ko": "예방"
+            },
+            {
+              "en": "safety measure",
+              "ko": "안전 조치"
+            },
+            {
+              "en": "care",
+              "ko": "주의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "risk",
+              "ko": "위험"
+            },
+            {
+              "en": "neglect",
+              "ko": "소홀"
+            },
+            {
+              "en": "carelessness",
+              "ko": "부주의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Wear a helmet as a _____ when you ride a bike.",
+            "blank_form": "precaution",
+            "example_ko": "자전거를 탈 때는 예방 조치로 헬멧을 쓰세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "precaution",
+              "past": "precaution"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "preposition",
+            "ko": "전치사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pre(앞) + position(위치) = 앞에 놓는 말 = 전치사",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "position",
+                "role": "root",
+                "meaning_ko": "위치"
+              }
+            ]
+          },
+          "mainExample": "In is a preposition that shows location.",
+          "example_ko": "in은 위치를 나타내는 전치사이다.",
+          "synonyms": [
+            {
+              "en": "connector",
+              "ko": "연결어"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conjunction",
+              "ko": "접속사"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "In is a _____ that shows location.",
+            "blank_form": "preposition",
+            "example_ko": "in은 위치를 나타내는 전치사이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "preposition",
+              "past": "preposition"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "preschool",
+            "ko": "유치원, 학령전의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pre(이전) + school(학교) = 학교 이전 = 유치원",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "이전"
+              },
+              {
+                "form": "school",
+                "role": "root",
+                "meaning_ko": "학교"
+              }
+            ]
+          },
+          "mainExample": "My little sister goes to preschool every morning.",
+          "example_ko": "내 여동생은 매일 아침 유치원에 간다.",
+          "synonyms": [
+            {
+              "en": "kindergarten",
+              "ko": "유치원"
+            },
+            {
+              "en": "nursery school",
+              "ko": "보육원"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "elementary school",
+              "ko": "초등학교"
+            },
+            {
+              "en": "high school",
+              "ko": "고등학교"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My little sister goes to _____ every morning.",
+            "blank_form": "preschool",
+            "example_ko": "내 여동생은 매일 아침 유치원에 간다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "preschool",
+              "past": "preschool"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "preheat",
+            "ko": "예열하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + heat(데우다) = 미리 데우다 = 예열하다",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "heat",
+                "role": "root",
+                "meaning_ko": "데우다"
+              }
+            ]
+          },
+          "mainExample": "Preheat the oven to 180 degrees before baking.",
+          "example_ko": "굽기 전에 오븐을 180도로 예열하세요.",
+          "synonyms": [
+            {
+              "en": "warm up",
+              "ko": "예열하다"
+            },
+            {
+              "en": "heat beforehand",
+              "ko": "미리 가열하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cool",
+              "ko": "식히다"
+            },
+            {
+              "en": "freeze",
+              "ko": "얼리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ the oven to 180 degrees before baking.",
+            "blank_form": "Preheat",
+            "example_ko": "굽기 전에 오븐을 180도로 예열하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "preheat",
+              "third_singular": "preheats",
+              "past": "preheated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prepaid",
+            "ko": "선불의, 미리 지불한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + paid(지불한) = 미리 지불한 = 선불의",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "pay",
+                "role": "root",
+                "meaning_ko": "지불하다"
+              },
+              {
+                "form": "d",
+                "role": "suffix",
+                "meaning_ko": "과거분사"
+              }
+            ]
+          },
+          "mainExample": "She bought a prepaid card for the bus.",
+          "example_ko": "그녀는 버스용 선불 카드를 샀다.",
+          "synonyms": [
+            {
+              "en": "paid in advance",
+              "ko": "선불의"
+            },
+            {
+              "en": "advance-paid",
+              "ko": "선납한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "postpaid",
+              "ko": "후불의"
+            },
+            {
+              "en": "unpaid",
+              "ko": "미지불의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She bought a _____ card for the bus.",
+            "blank_form": "prepaid",
+            "example_ko": "그녀는 버스용 선불 카드를 샀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prepaid",
+              "past": "prepaid"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pretest",
+            "ko": "사전 시험, 예비 시험",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(사전) + test(시험) = 사전 시험",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "사전"
+              },
+              {
+                "form": "test",
+                "role": "root",
+                "meaning_ko": "시험"
+              }
+            ]
+          },
+          "mainExample": "Our teacher gave us a pretest before the real exam.",
+          "example_ko": "선생님은 본 시험 전에 사전 시험을 내주셨다.",
+          "synonyms": [
+            {
+              "en": "practice test",
+              "ko": "연습 시험"
+            },
+            {
+              "en": "trial test",
+              "ko": "예비 시험"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "final exam",
+              "ko": "기말 시험"
+            },
+            {
+              "en": "post-test",
+              "ko": "사후 시험"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our teacher gave us a _____ before the real exam.",
+            "blank_form": "pretest",
+            "example_ko": "선생님은 본 시험 전에 사전 시험을 내주셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "pretest",
+              "past": "pretest"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "precede",
+            "ko": "앞서다, 선행하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(앞) + cede(가다) = 앞서 가다 = 앞서다",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "cede",
+                "role": "root",
+                "meaning_ko": "가다"
+              }
+            ]
+          },
+          "mainExample": "Dinner usually precedes dessert at our house.",
+          "example_ko": "우리 집에서는 보통 저녁 식사 후에 디저트가 나온다.",
+          "synonyms": [
+            {
+              "en": "come before",
+              "ko": "앞서다"
+            },
+            {
+              "en": "lead",
+              "ko": "이끌다"
+            },
+            {
+              "en": "go ahead",
+              "ko": "먼저 가다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "follow",
+              "ko": "따르다"
+            },
+            {
+              "en": "come after",
+              "ko": "뒤따르다"
+            },
+            {
+              "en": "trail",
+              "ko": "뒤처지다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Dinner usually _____ dessert at our house.",
+            "blank_form": "precedes",
+            "example_ko": "우리 집에서는 보통 저녁 식사 후에 디저트가 나온다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "precede",
+              "third_singular": "precedes",
+              "past": "preceded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prejudge",
+            "ko": "미리 판단하다, 편견을 갖다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + judge(판단하다) = 미리 판단하다",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "judge",
+                "role": "root",
+                "meaning_ko": "판단하다"
+              }
+            ]
+          },
+          "mainExample": "Try not to prejudge people before you know them.",
+          "example_ko": "사람을 알기 전에 미리 판단하지 않도록 하세요.",
+          "synonyms": [
+            {
+              "en": "assume",
+              "ko": "추정하다"
+            },
+            {
+              "en": "stereotype",
+              "ko": "고정관념을 갖다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "judge fairly",
+              "ko": "공정히 판단하다"
+            },
+            {
+              "en": "wait",
+              "ko": "기다리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Try not to _____ people before you know them.",
+            "blank_form": "prejudge",
+            "example_ko": "사람을 알기 전에 미리 판단하지 않도록 하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prejudge",
+              "third_singular": "prejudges",
+              "past": "prejudged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prewar",
+            "ko": "전쟁 이전의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(이전) + war(전쟁) = 전쟁 이전의",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "이전"
+              },
+              {
+                "form": "war",
+                "role": "root",
+                "meaning_ko": "전쟁"
+              }
+            ]
+          },
+          "mainExample": "The museum shows photos of prewar city life.",
+          "example_ko": "그 박물관은 전쟁 이전 도시 생활 사진을 전시한다.",
+          "synonyms": [
+            {
+              "en": "before the war",
+              "ko": "전쟁 전의"
+            },
+            {
+              "en": "earlier",
+              "ko": "이전의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "postwar",
+              "ko": "전후의"
+            },
+            {
+              "en": "wartime",
+              "ko": "전시의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The museum shows photos of _____ city life.",
+            "blank_form": "prewar",
+            "example_ko": "그 박물관은 전쟁 이전 도시 생활 사진을 전시한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "prewar",
+              "past": "prewar"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "preorder",
+            "ko": "미리 주문하다, 선주문하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(미리) + order(주문하다) = 미리 주문하다",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "미리"
+              },
+              {
+                "form": "order",
+                "role": "root",
+                "meaning_ko": "주문하다"
+              }
+            ]
+          },
+          "mainExample": "Fans preordered the new album online.",
+          "example_ko": "팬들은 새 앨범을 온라인으로 선주문했다.",
+          "synonyms": [
+            {
+              "en": "reserve",
+              "ko": "예약하다"
+            },
+            {
+              "en": "book ahead",
+              "ko": "미리 예약하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cancel",
+              "ko": "취소하다"
+            },
+            {
+              "en": "return",
+              "ko": "반품하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fans _____ the new album online.",
+            "blank_form": "preordered",
+            "example_ko": "팬들은 새 앨범을 온라인으로 선주문했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "preorder",
+              "third_singular": "preorders",
+              "past": "preordered"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "premature",
+            "ko": "조숙한, 때 이른",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pre(이르게) + mature(성숙한) = 성숙하기 이른 = 조숙한, 때 이른",
+            "parts": [
+              {
+                "form": "pre",
+                "role": "prefix",
+                "meaning_ko": "이르게, 앞서"
+              },
+              {
+                "form": "mature",
+                "role": "root",
+                "meaning_ko": "성숙한"
+              }
+            ]
+          },
+          "mainExample": "It is premature to decide before hearing all the facts.",
+          "example_ko": "모든 사실을 듣기 전에 결정하는 것은 때가 이르다.",
+          "synonyms": [
+            {
+              "en": "early",
+              "ko": "이른"
+            },
+            {
+              "en": "untimely",
+              "ko": "시기상조의"
+            },
+            {
+              "en": "hasty",
+              "ko": "성급한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "late",
+              "ko": "늦은"
+            },
+            {
+              "en": "mature",
+              "ko": "성숙한"
+            },
+            {
+              "en": "timely",
+              "ko": "때맞은"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is _____ to decide before hearing all the facts.",
+            "blank_form": "premature",
+            "example_ko": "모든 사실을 듣기 전에 결정하는 것은 때가 이르다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "premature",
+              "past": "premature"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

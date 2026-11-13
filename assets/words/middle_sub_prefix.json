@@ -1,0 +1,1314 @@
+{
+  "description": "중등 sub- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "sub-",
+    "meaning_ko": "아래, 밑 / 부차적인, 하위의",
+    "note_ko": "sub-는 라틴어 'under'에서 왔으며, marine→submarine(바다 아래), title→subtitle(부제)처럼 위치가 아래이거나 차순위·하위임을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_sub",
+      "grade": "middle",
+      "name_ko": "sub- 접두어",
+      "name_en": "Prefix sub-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "submarine",
+          "ko": "잠수함",
+          "pos": "noun",
+          "example_en": "The submarine dived deep into the cold ocean.",
+          "example_ko": "잠수함은 차가운 바다 깊숙이 잠수했다.",
+          "priority": 3
+        },
+        {
+          "en": "subway",
+          "ko": "지하철",
+          "pos": "noun",
+          "example_en": "We took the subway to the science museum.",
+          "example_ko": "우리는 과학 박물관까지 지하철을 탔다.",
+          "priority": 3
+        },
+        {
+          "en": "subtitle",
+          "ko": "자막, 부제",
+          "pos": "noun",
+          "example_en": "Turn on the subtitles if the dialogue is hard to hear.",
+          "example_ko": "대사가 잘 안 들리면 자막을 켜세요.",
+          "priority": 3
+        },
+        {
+          "en": "subtract",
+          "ko": "빼다",
+          "pos": "verb",
+          "example_en": "Subtract twelve from twenty to get eight.",
+          "example_ko": "이십에서 십이를 빼면 팔이 된다.",
+          "priority": 3
+        },
+        {
+          "en": "submerge",
+          "ko": "잠수하다, 물에 잠기다",
+          "pos": "verb",
+          "example_en": "The boat began to submerge during the storm.",
+          "example_ko": "폭풍 동안 그 배는 물에 잠기기 시작했다.",
+          "priority": 3
+        },
+        {
+          "en": "substitute",
+          "ko": "대체하다, 대리하다 / 대용품",
+          "pos": "verb",
+          "example_en": "The coach asked me to substitute for the injured player.",
+          "example_ko": "코치는 부상당한 선수를 대신해 나가라고 했다.",
+          "priority": 3
+        },
+        {
+          "en": "subdivide",
+          "ko": "세분하다, 더 나누다",
+          "pos": "verb",
+          "example_en": "The teacher asked us to subdivide the topic into three parts.",
+          "example_ko": "선생님은 그 주제를 세 부분으로 나누라고 하셨다.",
+          "priority": 2
+        },
+        {
+          "en": "substandard",
+          "ko": "기준 이하의, 불량의",
+          "pos": "adjective",
+          "example_en": "The inspector rejected the substandard parts.",
+          "example_ko": "검사관은 기준 이하의 부품을 반려했다.",
+          "priority": 2
+        },
+        {
+          "en": "subdue",
+          "ko": "굴복시키다, 억제하다",
+          "pos": "verb",
+          "example_en": "Firefighters worked hard to subdue the forest fire.",
+          "example_ko": "소방관들은 산불을 진압하기 위해 힘썼다.",
+          "priority": 2
+        },
+        {
+          "en": "subgroup",
+          "ko": "소그룹, 하위 집단",
+          "pos": "noun",
+          "example_en": "Each subgroup presented one part of the project.",
+          "example_ko": "각 소그룹은 프로젝트의 한 부분을 발표했다.",
+          "priority": 2
+        },
+        {
+          "en": "subtopic",
+          "ko": "하위 주제, 소주제",
+          "pos": "noun",
+          "example_en": "Climate change is a subtopic in our science report.",
+          "example_ko": "기후 변화는 우리 과학 보고서의 하위 주제이다.",
+          "priority": 2
+        },
+        {
+          "en": "subzero",
+          "ko": "영하의, 영도 이하의",
+          "pos": "adjective",
+          "example_en": "Subzero temperatures froze the lake overnight.",
+          "example_ko": "영하의 기온이 하룻밤 사이 호수를 얼렸다.",
+          "priority": 2
+        },
+        {
+          "en": "subculture",
+          "ko": "하위 문화, 서브컬처",
+          "pos": "noun",
+          "example_en": "Skateboarding became a popular youth subculture.",
+          "example_ko": "스케이트보드는 인기 있는 청소년 하위 문화가 되었다.",
+          "priority": 2
+        },
+        {
+          "en": "subconscious",
+          "ko": "잠재의식의, 무의식의",
+          "pos": "adjective",
+          "example_en": "Some habits come from our subconscious mind.",
+          "example_ko": "어떤 습관은 우리의 잠재의식에서 나온다.",
+          "priority": 2
+        },
+        {
+          "en": "subcontract",
+          "ko": "하도급을 주다",
+          "pos": "verb",
+          "example_en": "The builder decided to subcontract the electrical work.",
+          "example_ko": "건설업자는 전기 공사를 하도급 주기로 결정했다.",
+          "priority": 2
+        },
+        {
+          "en": "subsoil",
+          "ko": "심토, 표토 아래의 흙",
+          "pos": "noun",
+          "example_en": "Farmers tested the subsoil before planting trees.",
+          "example_ko": "농부들은 나무를 심기 전에 심토를 검사했다.",
+          "priority": 1
+        },
+        {
+          "en": "subheading",
+          "ko": "소제목, 부제목",
+          "pos": "noun",
+          "example_en": "Write a clear subheading for each section of your essay.",
+          "example_ko": "에세이의 각 절에 분명한 소제목을 쓰세요.",
+          "priority": 2
+        },
+        {
+          "en": "subordinate",
+          "ko": "하위의, 부속적인 / 부하",
+          "pos": "adjective",
+          "example_en": "A subordinate clause cannot stand alone as a sentence.",
+          "example_ko": "종속절은 그 자체로 문장이 될 수 없다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "submarine",
+            "ko": "잠수함",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + marine(바다의) = 바다 아래 = 잠수함",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "marine",
+                "role": "root",
+                "meaning_ko": "바다의"
+              }
+            ]
+          },
+          "mainExample": "The submarine dived deep into the cold ocean.",
+          "example_ko": "잠수함은 차가운 바다 깊숙이 잠수했다.",
+          "synonyms": [
+            {
+              "en": "sub",
+              "ko": "잠수함"
+            },
+            {
+              "en": "underwater vessel",
+              "ko": "수중 함정"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "surface ship",
+              "ko": "수상 함정"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ dived deep into the cold ocean.",
+            "blank_form": "submarine",
+            "example_ko": "잠수함은 차가운 바다 깊숙이 잠수했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "submarine",
+              "past": "submarine"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subway",
+            "ko": "지하철",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + way(길) = 땅 아래 길 = 지하철",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "way",
+                "role": "root",
+                "meaning_ko": "길"
+              }
+            ]
+          },
+          "mainExample": "We took the subway to the science museum.",
+          "example_ko": "우리는 과학 박물관까지 지하철을 탔다.",
+          "synonyms": [
+            {
+              "en": "metro",
+              "ko": "지하철"
+            },
+            {
+              "en": "underground",
+              "ko": "지하철"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bus",
+              "ko": "버스"
+            },
+            {
+              "en": "taxi",
+              "ko": "택시"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We took the _____ to the science museum.",
+            "blank_form": "subway",
+            "example_ko": "우리는 과학 박물관까지 지하철을 탔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "subway",
+              "past": "subway"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subtitle",
+            "ko": "자막, 부제",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sub(부차적) + title(제목) = 부가 제목 = 자막, 부제",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "부차적, 아래"
+              },
+              {
+                "form": "title",
+                "role": "root",
+                "meaning_ko": "제목"
+              }
+            ]
+          },
+          "mainExample": "Turn on the subtitles if the dialogue is hard to hear.",
+          "example_ko": "대사가 잘 안 들리면 자막을 켜세요.",
+          "synonyms": [
+            {
+              "en": "caption",
+              "ko": "자막"
+            },
+            {
+              "en": "secondary title",
+              "ko": "부제"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "main title",
+              "ko": "본제목"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Turn on the _____ if the dialogue is hard to hear.",
+            "blank_form": "subtitles",
+            "example_ko": "대사가 잘 안 들리면 자막을 켜세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subtitle",
+              "past": "subtitle"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subtract",
+            "ko": "빼다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래로) + tract(끌다) = 아래로 끌어 빼다 = 빼다",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래로, 빼다"
+              },
+              {
+                "form": "tract",
+                "role": "root",
+                "meaning_ko": "끌다"
+              }
+            ]
+          },
+          "mainExample": "Subtract twelve from twenty to get eight.",
+          "example_ko": "이십에서 십이를 빼면 팔이 된다.",
+          "synonyms": [
+            {
+              "en": "take away",
+              "ko": "빼다"
+            },
+            {
+              "en": "deduct",
+              "ko": "공제하다"
+            },
+            {
+              "en": "minus",
+              "ko": "빼다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "add",
+              "ko": "더하다"
+            },
+            {
+              "en": "plus",
+              "ko": "더하다"
+            },
+            {
+              "en": "increase",
+              "ko": "늘리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ twelve from twenty to get eight.",
+            "blank_form": "Subtract",
+            "example_ko": "이십에서 십이를 빼면 팔이 된다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subtract",
+              "third_singular": "subtracts",
+              "past": "subtracted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "submerge",
+            "ko": "잠수하다, 물에 잠기다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + merge(가라앉다) = 아래로 가라앉다 = 잠수하다",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "merge",
+                "role": "root",
+                "meaning_ko": "가라앉다, 잠기다"
+              }
+            ]
+          },
+          "mainExample": "The boat began to submerge during the storm.",
+          "example_ko": "폭풍 동안 그 배는 물에 잠기기 시작했다.",
+          "synonyms": [
+            {
+              "en": "sink",
+              "ko": "가라앉다"
+            },
+            {
+              "en": "dive",
+              "ko": "잠수하다"
+            },
+            {
+              "en": "immerse",
+              "ko": "잠기다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "surface",
+              "ko": "수면에 오르다"
+            },
+            {
+              "en": "float",
+              "ko": "뜨다"
+            },
+            {
+              "en": "emerge",
+              "ko": "나오다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The boat began to _____ during the storm.",
+            "blank_form": "submerge",
+            "example_ko": "폭풍 동안 그 배는 물에 잠기기 시작했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "submerge",
+              "third_singular": "submerges",
+              "past": "submerged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "substitute",
+            "ko": "대체하다, 대리하다 / 대용품",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sub(대신) + stitute(놓다) = 대신 놓다 = 대체하다",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "대신, 아래"
+              },
+              {
+                "form": "stitute",
+                "role": "root",
+                "meaning_ko": "놓다, 세우다"
+              }
+            ]
+          },
+          "mainExample": "The coach asked me to substitute for the injured player.",
+          "example_ko": "코치는 부상당한 선수를 대신해 나가라고 했다.",
+          "synonyms": [
+            {
+              "en": "replace",
+              "ko": "대체하다"
+            },
+            {
+              "en": "swap",
+              "ko": "바꾸다"
+            },
+            {
+              "en": "stand in",
+              "ko": "대리하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            },
+            {
+              "en": "retain",
+              "ko": "보유하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The coach asked me to _____ for the injured player.",
+            "blank_form": "substitute",
+            "example_ko": "코치는 부상당한 선수를 대신해 나가라고 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "substitute",
+              "third_singular": "substitutes",
+              "past": "substituted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subdivide",
+            "ko": "세분하다, 더 나누다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(더 작게) + divide(나누다) = 더 나누다 = 세분하다",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "더 작게, 하위"
+              },
+              {
+                "form": "divide",
+                "role": "root",
+                "meaning_ko": "나누다"
+              }
+            ]
+          },
+          "mainExample": "The teacher asked us to subdivide the topic into three parts.",
+          "example_ko": "선생님은 그 주제를 세 부분으로 나누라고 하셨다.",
+          "synonyms": [
+            {
+              "en": "split",
+              "ko": "나누다"
+            },
+            {
+              "en": "break down",
+              "ko": "분해하다"
+            },
+            {
+              "en": "section",
+              "ko": "구획하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "combine",
+              "ko": "합치다"
+            },
+            {
+              "en": "merge",
+              "ko": "합병하다"
+            },
+            {
+              "en": "unite",
+              "ko": "통합하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher asked us to _____ the topic into three parts.",
+            "blank_form": "subdivide",
+            "example_ko": "선생님은 그 주제를 세 부분으로 나누라고 하셨다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "subdivide",
+              "third_singular": "subdivides",
+              "past": "subdivided"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "substandard",
+            "ko": "기준 이하의, 불량의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + standard(기준) = 기준 아래 = 기준 이하의",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래, 미만"
+              },
+              {
+                "form": "standard",
+                "role": "root",
+                "meaning_ko": "기준"
+              }
+            ]
+          },
+          "mainExample": "The inspector rejected the substandard parts.",
+          "example_ko": "검사관은 기준 이하의 부품을 반려했다.",
+          "synonyms": [
+            {
+              "en": "inferior",
+              "ko": "질이 낮은"
+            },
+            {
+              "en": "poor",
+              "ko": "나쁜"
+            },
+            {
+              "en": "below par",
+              "ko": "기준 이하의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "standard",
+              "ko": "표준의"
+            },
+            {
+              "en": "excellent",
+              "ko": "우수한"
+            },
+            {
+              "en": "quality",
+              "ko": "양질의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The inspector rejected the _____ parts.",
+            "blank_form": "substandard",
+            "example_ko": "검사관은 기준 이하의 부품을 반려했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "substandard",
+              "past": "substandard"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subdue",
+            "ko": "굴복시키다, 억제하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + due(놓이다) = 아래로 누르다 = 굴복시키다",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "due",
+                "role": "root",
+                "meaning_ko": "놓이다"
+              }
+            ]
+          },
+          "mainExample": "Firefighters worked hard to subdue the forest fire.",
+          "example_ko": "소방관들은 산불을 진압하기 위해 힘썼다.",
+          "synonyms": [
+            {
+              "en": "conquer",
+              "ko": "정복하다"
+            },
+            {
+              "en": "suppress",
+              "ko": "억제하다"
+            },
+            {
+              "en": "control",
+              "ko": "제압하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "release",
+              "ko": "풀어주다"
+            },
+            {
+              "en": "free",
+              "ko": "해방하다"
+            },
+            {
+              "en": "surrender",
+              "ko": "항복하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Firefighters worked hard to _____ the forest fire.",
+            "blank_form": "subdue",
+            "example_ko": "소방관들은 산불을 진압하기 위해 힘썼다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "subdue",
+              "third_singular": "subdues",
+              "past": "subdued"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subgroup",
+            "ko": "소그룹, 하위 집단",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(하위) + group(집단) = 하위 집단 = 소그룹",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "하위"
+              },
+              {
+                "form": "group",
+                "role": "root",
+                "meaning_ko": "집단"
+              }
+            ]
+          },
+          "mainExample": "Each subgroup presented one part of the project.",
+          "example_ko": "각 소그룹은 프로젝트의 한 부분을 발표했다.",
+          "synonyms": [
+            {
+              "en": "small group",
+              "ko": "소그룹"
+            },
+            {
+              "en": "team",
+              "ko": "팀"
+            },
+            {
+              "en": "division",
+              "ko": "분과"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "whole group",
+              "ko": "전체 집단"
+            },
+            {
+              "en": "main group",
+              "ko": "주 그룹"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each _____ presented one part of the project.",
+            "blank_form": "subgroup",
+            "example_ko": "각 소그룹은 프로젝트의 한 부분을 발표했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subgroup",
+              "past": "subgroup"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subtopic",
+            "ko": "하위 주제, 소주제",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(하위) + topic(주제) = 하위 주제",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "하위"
+              },
+              {
+                "form": "topic",
+                "role": "root",
+                "meaning_ko": "주제"
+              }
+            ]
+          },
+          "mainExample": "Climate change is a subtopic in our science report.",
+          "example_ko": "기후 변화는 우리 과학 보고서의 하위 주제이다.",
+          "synonyms": [
+            {
+              "en": "section",
+              "ko": "항목"
+            },
+            {
+              "en": "branch topic",
+              "ko": "분기 주제"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "main topic",
+              "ko": "주제"
+            },
+            {
+              "en": "theme",
+              "ko": "큰 주제"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Climate change is a _____ in our science report.",
+            "blank_form": "subtopic",
+            "example_ko": "기후 변화는 우리 과학 보고서의 하위 주제이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subtopic",
+              "past": "subtopic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subzero",
+            "ko": "영하의, 영도 이하의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + zero(영) = 영 아래 = 영하의",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "zero",
+                "role": "root",
+                "meaning_ko": "영(0)"
+              }
+            ]
+          },
+          "mainExample": "Subzero temperatures froze the lake overnight.",
+          "example_ko": "영하의 기온이 하룻밤 사이 호수를 얼렸다.",
+          "synonyms": [
+            {
+              "en": "below freezing",
+              "ko": "영하의"
+            },
+            {
+              "en": "freezing",
+              "ko": "꽁꽁 언"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "above zero",
+              "ko": "영상의"
+            },
+            {
+              "en": "warm",
+              "ko": "따뜻한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ temperatures froze the lake overnight.",
+            "blank_form": "Subzero",
+            "example_ko": "영하의 기온이 하룻밤 사이 호수를 얼렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subzero",
+              "past": "subzero"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subculture",
+            "ko": "하위 문화, 서브컬처",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(하위) + culture(문화) = 하위 문화",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "하위"
+              },
+              {
+                "form": "culture",
+                "role": "root",
+                "meaning_ko": "문화"
+              }
+            ]
+          },
+          "mainExample": "Skateboarding became a popular youth subculture.",
+          "example_ko": "스케이트보드는 인기 있는 청소년 하위 문화가 되었다.",
+          "synonyms": [
+            {
+              "en": "minor culture",
+              "ko": "소수 문화"
+            },
+            {
+              "en": "niche culture",
+              "ko": "틈새 문화"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mainstream culture",
+              "ko": "주류 문화"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Skateboarding became a popular youth _____.",
+            "blank_form": "subculture",
+            "example_ko": "스케이트보드는 인기 있는 청소년 하위 문화가 되었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subculture",
+              "past": "subculture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subconscious",
+            "ko": "잠재의식의, 무의식의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + conscious(의식의) = 의식 아래 = 잠재의식의",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "conscious",
+                "role": "root",
+                "meaning_ko": "의식의"
+              }
+            ]
+          },
+          "mainExample": "Some habits come from our subconscious mind.",
+          "example_ko": "어떤 습관은 우리의 잠재의식에서 나온다.",
+          "synonyms": [
+            {
+              "en": "unconscious",
+              "ko": "무의식의"
+            },
+            {
+              "en": "hidden",
+              "ko": "숨은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conscious",
+              "ko": "의식적인"
+            },
+            {
+              "en": "aware",
+              "ko": "알고 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Some habits come from our _____ mind.",
+            "blank_form": "subconscious",
+            "example_ko": "어떤 습관은 우리의 잠재의식에서 나온다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subconscious",
+              "past": "subconscious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subcontract",
+            "ko": "하도급을 주다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(하위) + contract(계약) = 하위 계약 = 하도급",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "하위"
+              },
+              {
+                "form": "contract",
+                "role": "root",
+                "meaning_ko": "계약"
+              }
+            ]
+          },
+          "mainExample": "The builder decided to subcontract the electrical work.",
+          "example_ko": "건설업자는 전기 공사를 하도급 주기로 결정했다.",
+          "synonyms": [
+            {
+              "en": "outsource",
+              "ko": "외주하다"
+            },
+            {
+              "en": "delegate",
+              "ko": "위임하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "handle directly",
+              "ko": "직접 맡다"
+            },
+            {
+              "en": "keep in-house",
+              "ko": "내부 처리하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The builder decided to _____ the electrical work.",
+            "blank_form": "subcontract",
+            "example_ko": "건설업자는 전기 공사를 하도급 주기로 결정했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subcontract",
+              "third_singular": "subcontracts",
+              "past": "subcontracted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subsoil",
+            "ko": "심토, 표토 아래의 흙",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + soil(흙) = 아래층 흙 = 심토",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "soil",
+                "role": "root",
+                "meaning_ko": "흙"
+              }
+            ]
+          },
+          "mainExample": "Farmers tested the subsoil before planting trees.",
+          "example_ko": "농부들은 나무를 심기 전에 심토를 검사했다.",
+          "synonyms": [
+            {
+              "en": "underlayer",
+              "ko": "하층"
+            },
+            {
+              "en": "bedrock soil",
+              "ko": "심층 토양"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "topsoil",
+              "ko": "표토"
+            },
+            {
+              "en": "surface soil",
+              "ko": "표층 흙"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Farmers tested the _____ before planting trees.",
+            "blank_form": "subsoil",
+            "example_ko": "농부들은 나무를 심기 전에 심토를 검사했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "subsoil",
+              "past": "subsoil"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subheading",
+            "ko": "소제목, 부제목",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(부차적) + heading(제목) = 부가 제목 = 소제목",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "부차적"
+              },
+              {
+                "form": "heading",
+                "role": "root",
+                "meaning_ko": "제목"
+              }
+            ]
+          },
+          "mainExample": "Write a clear subheading for each section of your essay.",
+          "example_ko": "에세이의 각 절에 분명한 소제목을 쓰세요.",
+          "synonyms": [
+            {
+              "en": "subtitle",
+              "ko": "부제"
+            },
+            {
+              "en": "section title",
+              "ko": "절 제목"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "main heading",
+              "ko": "큰 제목"
+            },
+            {
+              "en": "title",
+              "ko": "제목"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Write a clear _____ for each section of your essay.",
+            "blank_form": "subheading",
+            "example_ko": "에세이의 각 절에 분명한 소제목을 쓰세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subheading",
+              "past": "subheading"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "subordinate",
+            "ko": "하위의, 부속적인 / 부하",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sub(아래) + ordinate(순서를 맞추다) = 순서가 아래 = 하위의",
+            "parts": [
+              {
+                "form": "sub",
+                "role": "prefix",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "ordinate",
+                "role": "root",
+                "meaning_ko": "순서, 놓다"
+              }
+            ]
+          },
+          "mainExample": "A subordinate clause cannot stand alone as a sentence.",
+          "example_ko": "종속절은 그 자체로 문장이 될 수 없다.",
+          "synonyms": [
+            {
+              "en": "junior",
+              "ko": "하급의"
+            },
+            {
+              "en": "secondary",
+              "ko": "부차적인"
+            },
+            {
+              "en": "lower",
+              "ko": "하위의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "superior",
+              "ko": "상급의"
+            },
+            {
+              "en": "chief",
+              "ko": "우두머리"
+            },
+            {
+              "en": "main",
+              "ko": "주요한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ clause cannot stand alone as a sentence.",
+            "blank_form": "subordinate",
+            "example_ko": "종속절은 그 자체로 문장이 될 수 없다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "subordinate",
+              "past": "subordinate"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

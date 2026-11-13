@@ -1,0 +1,109 @@
+{
+ "figureId": "FG-FL-10",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "해수면 근처",
+   "x": 0.2562,
+   "y": 0.0842,
+   "size": 0.0448,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바깥 압력",
+   "x": 0.2562,
+   "y": 0.6208,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1기압",
+   "x": 0.2562,
+   "y": 0.7083,
+   "size": 0.0597,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "봉지의 부피",
+   "x": 0.2562,
+   "y": 0.7917,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 mL",
+   "x": 0.2562,
+   "y": 0.8833,
+   "size": 0.0597,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높은 산 위",
+   "x": 0.7438,
+   "y": 0.0842,
+   "size": 0.0448,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바깥 압력",
+   "x": 0.7438,
+   "y": 0.6208,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0.5기압",
+   "x": 0.7438,
+   "y": 0.7083,
+   "size": 0.0597,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "봉지의 부피",
+   "x": 0.7438,
+   "y": 0.7917,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "120 mL",
+   "x": 0.7438,
+   "y": 0.8833,
+   "size": 0.0597,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

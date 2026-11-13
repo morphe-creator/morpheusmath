@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -ance/-ence 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ance / -ence",
+    "meaning_ko": "상태·성질·행위 명사",
+    "note_ko": "-ance/-ence는 형용사·동사 어간 뒤에 붙어 상태·성질·행위를 나타내는 명사를 만듭니다. important→importance(중요함), differ→difference(차이), exist→existence(존재)처럼 추상적인 개념을 명사로 바꿀 때 쓰이며, 철자는 -ance와 -ence 두 가지로 나뉩니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ance",
+      "grade": "middle",
+      "name_ko": "-ance/-ence 접미어",
+      "name_en": "Suffix -ance/-ence",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "importance",
+          "ko": "중요함",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Teachers explained the importance of reading every day.",
+          "example_ko": "선생님들은 매일 읽기의 중요함을 설명했다."
+        },
+        {
+          "en": "difference",
+          "ko": "차이",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Can you tell the difference between these two pictures?",
+          "example_ko": "이 두 그림의 차이를 알 수 있니?"
+        },
+        {
+          "en": "confidence",
+          "ko": "자신감",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Hard work slowly built her confidence before the exam.",
+          "example_ko": "노력이 시험 전 그녀의 자신감을 천천히 키웠다."
+        },
+        {
+          "en": "distance",
+          "ko": "거리",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "We measured the distance from home to school on the map.",
+          "example_ko": "우리는 지도에서 집에서 학교까지의 거리를 재었다."
+        },
+        {
+          "en": "balance",
+          "ko": "균형",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Good balance helps you ride a bike without falling.",
+          "example_ko": "좋은 균형이 자전거를 넘어지지 않고 탈 수 있게 해 준다."
+        },
+        {
+          "en": "performance",
+          "ko": "수행, 공연",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The band gave an amazing performance at the school festival.",
+          "example_ko": "밴드는 학교 축제에서 놀라운 공연을 선보였다."
+        },
+        {
+          "en": "existence",
+          "ko": "존재",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Scientists debate the existence of life on other planets.",
+          "example_ko": "과학자들은 다른 행성에 생명체의 존재를 논쟁한다."
+        },
+        {
+          "en": "patience",
+          "ko": "인내",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Fishing requires a lot of patience on quiet afternoons.",
+          "example_ko": "낚시는 조용한 오후에 많은 인내를 필요로 한다."
+        },
+        {
+          "en": "evidence",
+          "ko": "증거",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The detective gathered evidence from the crime scene.",
+          "example_ko": "형사는 범죄 현장에서 증거를 수집했다."
+        },
+        {
+          "en": "tolerance",
+          "ko": "관용, 허용",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Our class learned about tolerance for different opinions.",
+          "example_ko": "우리 반은 다른 의견에 대한 관용을 배웠다."
+        },
+        {
+          "en": "independence",
+          "ko": "독립",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Financial independence is a goal for many young adults.",
+          "example_ko": "경제적 독립은 많은 청년들의 목표이다."
+        },
+        {
+          "en": "reference",
+          "ko": "참고, 언급",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Please include a reference to the source in your essay.",
+          "example_ko": "에세이에 출처에 대한 참고를 포함해 주세요."
+        },
+        {
+          "en": "maintenance",
+          "ko": "유지, 정비",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Regular maintenance keeps the old bicycle running safely.",
+          "example_ko": "정기적인 정비가 낡은 자전거를 안전하게 달리게 한다."
+        },
+        {
+          "en": "attendance",
+          "ko": "출석",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Perfect attendance earned him a certificate at graduation.",
+          "example_ko": "완벽한 출석이 그에게 졸업식에서 상장을 안겨 주었다."
+        },
+        {
+          "en": "consequence",
+          "ko": "결과",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Breaking the rules had a serious consequence for the team.",
+          "example_ko": "규칙을 어긴 것은 팀에게 심각한 결과를 가져왔다."
+        },
+        {
+          "en": "interference",
+          "ko": "간섭",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Phone interference disrupted the radio broadcast.",
+          "example_ko": "전화 간섭이 라디오 방송을 방해했다."
+        },
+        {
+          "en": "absence",
+          "ko": "부재, 결석",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "His absence from class was explained by a doctor's note.",
+          "example_ko": "그의 수업 결석은 의사 소견서로 설명되었다."
+        },
+        {
+          "en": "preference",
+          "ko": "선호",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "She stated her preference for tea over coffee.",
+          "example_ko": "그녀는 커피보다 차를 선호한다고 말했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "importance",
+            "ko": "중요함",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "important(중요한) + ance(상태) = 중요함",
+            "parts": [
+              {
+                "form": "important",
+                "role": "root",
+                "meaning_ko": "중요한"
+              },
+              {
+                "form": "ance",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Teachers explained the importance of reading every day.",
+          "example_ko": "선생님들은 매일 읽기의 중요함을 설명했다.",
+          "synonyms": [
+            {
+              "en": "significance",
+              "ko": "중요성"
+            },
+            {
+              "en": "value",
+              "ko": "가치"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "triviality",
+              "ko": "사소함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Teachers explained the _____ of reading every day.",
+            "blank_form": "importance",
+            "example_ko": "선생님들은 매일 읽기의 중요함을 설명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "importance",
+              "past": "importance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "difference",
+            "ko": "차이",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "differ(다르다) + ence(상태) = 차이",
+            "parts": [
+              {
+                "form": "differ",
+                "role": "root",
+                "meaning_ko": "다르다"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Can you tell the difference between these two pictures?",
+          "example_ko": "이 두 그림의 차이를 알 수 있니?",
+          "synonyms": [
+            {
+              "en": "distinction",
+              "ko": "차별"
+            },
+            {
+              "en": "gap",
+              "ko": "격차"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "similarity",
+              "ko": "유사함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Can you tell the _____ between these two pictures?",
+            "blank_form": "difference",
+            "example_ko": "이 두 그림의 차이를 알 수 있니?",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "difference",
+              "past": "difference"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "confidence",
+            "ko": "자신감",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "confident(자신 있는) + ence(상태) = 자신감",
+            "parts": [
+              {
+                "form": "confident",
+                "role": "root",
+                "meaning_ko": "자신 있는"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Hard work slowly built her confidence before the exam.",
+          "example_ko": "노력이 시험 전 그녀의 자신감을 천천히 키웠다.",
+          "synonyms": [
+            {
+              "en": "self-assurance",
+              "ko": "자신"
+            },
+            {
+              "en": "trust",
+              "ko": "신뢰"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "doubt",
+              "ko": "의심"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Hard work slowly built her _____ before the exam.",
+            "blank_form": "confidence",
+            "example_ko": "노력이 시험 전 그녀의 자신감을 천천히 키웠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "confidence",
+              "past": "confidence"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "distance",
+            "ko": "거리",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "distant(먼) + ance(상태) = 거리",
+            "parts": [
+              {
+                "form": "distant",
+                "role": "root",
+                "meaning_ko": "먼"
+              },
+              {
+                "form": "ance",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "We measured the distance from home to school on the map.",
+          "example_ko": "우리는 지도에서 집에서 학교까지의 거리를 재었다.",
+          "synonyms": [
+            {
+              "en": "length",
+              "ko": "길이"
+            },
+            {
+              "en": "span",
+              "ko": "간격"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "closeness",
+              "ko": "가까움"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We measured the _____ from home to school on the map.",
+            "blank_form": "distance",
+            "example_ko": "우리는 지도에서 집에서 학교까지의 거리를 재었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "distance",
+              "past": "distance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "balance",
+            "ko": "균형",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "balanc(균형) + ance(상태) = 균형",
+            "parts": [
+              {
+                "form": "balanc",
+                "role": "root",
+                "meaning_ko": "균형"
+              },
+              {
+                "form": "ance",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Good balance helps you ride a bike without falling.",
+          "example_ko": "좋은 균형이 자전거를 넘어지지 않고 탈 수 있게 해 준다.",
+          "synonyms": [
+            {
+              "en": "stability",
+              "ko": "안정"
+            },
+            {
+              "en": "equilibrium",
+              "ko": "평형"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "imbalance",
+              "ko": "불균형"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good _____ helps you ride a bike without falling.",
+            "blank_form": "balance",
+            "example_ko": "좋은 균형이 자전거를 넘어지지 않고 탈 수 있게 해 준다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "balance",
+              "past": "balance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "performance",
+            "ko": "수행, 공연",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "perform(수행하다) + ance(행위) = 수행·공연",
+            "parts": [
+              {
+                "form": "perform",
+                "role": "root",
+                "meaning_ko": "수행하다"
+              },
+              {
+                "form": "ance",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "The band gave an amazing performance at the school festival.",
+          "example_ko": "밴드는 학교 축제에서 놀라운 공연을 선보였다.",
+          "synonyms": [
+            {
+              "en": "show",
+              "ko": "공연"
+            },
+            {
+              "en": "execution",
+              "ko": "실행"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "failure",
+              "ko": "실패"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The band gave an amazing _____ at the school festival.",
+            "blank_form": "performance",
+            "example_ko": "밴드는 학교 축제에서 놀라운 공연을 선보였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "performance",
+              "past": "performance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "existence",
+            "ko": "존재",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "exist(존재하다) + ence(상태) = 존재",
+            "parts": [
+              {
+                "form": "exist",
+                "role": "root",
+                "meaning_ko": "존재하다"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Scientists debate the existence of life on other planets.",
+          "example_ko": "과학자들은 다른 행성에 생명체의 존재를 논쟁한다.",
+          "synonyms": [
+            {
+              "en": "being",
+              "ko": "존재"
+            },
+            {
+              "en": "presence",
+              "ko": "있음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "nonexistence",
+              "ko": "부재"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists debate the _____ of life on other planets.",
+            "blank_form": "existence",
+            "example_ko": "과학자들은 다른 행성에 생명체의 존재를 논쟁한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "existence",
+              "past": "existence"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "patience",
+            "ko": "인내",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "patient(참을성 있는) + ence(상태) = 인내",
+            "parts": [
+              {
+                "form": "patient",
+                "role": "root",
+                "meaning_ko": "참을성 있는"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Fishing requires a lot of patience on quiet afternoons.",
+          "example_ko": "낚시는 조용한 오후에 많은 인내를 필요로 한다.",
+          "synonyms": [
+            {
+              "en": "endurance",
+              "ko": "인내"
+            },
+            {
+              "en": "forbearance",
+              "ko": "참음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "impatience",
+              "ko": "조급함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fishing requires a lot of _____ on quiet afternoons.",
+            "blank_form": "patience",
+            "example_ko": "낚시는 조용한 오후에 많은 인내를 필요로 한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "patience",
+              "past": "patience"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "evidence",
+            "ko": "증거",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "evident(명백한) + ence(상태) = 증거",
+            "parts": [
+              {
+                "form": "evident",
+                "role": "root",
+                "meaning_ko": "명백한"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The detective gathered evidence from the crime scene.",
+          "example_ko": "형사는 범죄 현장에서 증거를 수집했다.",
+          "synonyms": [
+            {
+              "en": "proof",
+              "ko": "증명"
+            },
+            {
+              "en": "testimony",
+              "ko": "증언"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "speculation",
+              "ko": "추측"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The detective gathered _____ from the crime scene.",
+            "blank_form": "evidence",
+            "example_ko": "형사는 범죄 현장에서 증거를 수집했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "evidence",
+              "past": "evidence"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tolerance",
+            "ko": "관용, 허용",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "toler(참다) + ance(성질) = 관용",
+            "parts": [
+              {
+                "form": "toler",
+                "role": "root",
+                "meaning_ko": "참다"
+              },
+              {
+                "form": "ance",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Our class learned about tolerance for different opinions.",
+          "example_ko": "우리 반은 다른 의견에 대한 관용을 배웠다.",
+          "synonyms": [
+            {
+              "en": "acceptance",
+              "ko": "수용"
+            },
+            {
+              "en": "open-mindedness",
+              "ko": "개방성"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "intolerance",
+              "ko": "편협함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class learned about _____ for different opinions.",
+            "blank_form": "tolerance",
+            "example_ko": "우리 반은 다른 의견에 대한 관용을 배웠다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "tolerance",
+              "past": "tolerance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "independence",
+            "ko": "독립",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "independ(독립적인) + ence(상태) = 독립",
+            "parts": [
+              {
+                "form": "independ",
+                "role": "root",
+                "meaning_ko": "독립적인"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Financial independence is a goal for many young adults.",
+          "example_ko": "경제적 독립은 많은 청년들의 목표이다.",
+          "synonyms": [
+            {
+              "en": "freedom",
+              "ko": "자유"
+            },
+            {
+              "en": "autonomy",
+              "ko": "자율"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dependence",
+              "ko": "의존"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Financial _____ is a goal for many young adults.",
+            "blank_form": "independence",
+            "example_ko": "경제적 독립은 많은 청년들의 목표이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "independence",
+              "past": "independence"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "reference",
+            "ko": "참고, 언급",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "refer(가리키다) + ence(행위) = 참고",
+            "parts": [
+              {
+                "form": "refer",
+                "role": "root",
+                "meaning_ko": "가리키다"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "Please include a reference to the source in your essay.",
+          "example_ko": "에세이에 출처에 대한 참고를 포함해 주세요.",
+          "synonyms": [
+            {
+              "en": "citation",
+              "ko": "인용"
+            },
+            {
+              "en": "mention",
+              "ko": "언급"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "omission",
+              "ko": "생략"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please include a _____ to the source in your essay.",
+            "blank_form": "reference",
+            "example_ko": "에세이에 출처에 대한 참고를 포함해 주세요.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "reference",
+              "past": "reference"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "maintenance",
+            "ko": "유지, 정비",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "maintain(유지하다) + ance(행위) = 유지·정비",
+            "parts": [
+              {
+                "form": "maintain",
+                "role": "root",
+                "meaning_ko": "유지하다"
+              },
+              {
+                "form": "ance",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "Regular maintenance keeps the old bicycle running safely.",
+          "example_ko": "정기적인 정비가 낡은 자전거를 안전하게 달리게 한다.",
+          "synonyms": [
+            {
+              "en": "upkeep",
+              "ko": "유지"
+            },
+            {
+              "en": "care",
+              "ko": "관리"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "neglect",
+              "ko": "방치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Regular _____ keeps the old bicycle running safely.",
+            "blank_form": "maintenance",
+            "example_ko": "정기적인 정비가 낡은 자전거를 안전하게 달리게 한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "maintenance",
+              "past": "maintenance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "attendance",
+            "ko": "출석",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "attend(참석하다) + ance(행위) = 출석",
+            "parts": [
+              {
+                "form": "attend",
+                "role": "root",
+                "meaning_ko": "참석하다"
+              },
+              {
+                "form": "ance",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "Perfect attendance earned him a certificate at graduation.",
+          "example_ko": "완벽한 출석이 그에게 졸업식에서 상장을 안겨 주었다.",
+          "synonyms": [
+            {
+              "en": "presence",
+              "ko": "참석"
+            },
+            {
+              "en": "participation",
+              "ko": "참여"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "absence",
+              "ko": "결석"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Perfect _____ earned him a certificate at graduation.",
+            "blank_form": "attendance",
+            "example_ko": "완벽한 출석이 그에게 졸업식에서 상장을 안겨 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "attendance",
+              "past": "attendance"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "consequence",
+            "ko": "결과",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "consequ(뒤따르는) + ence(결과) = 결과",
+            "parts": [
+              {
+                "form": "consequ",
+                "role": "root",
+                "meaning_ko": "뒤따르는"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·결과"
+              }
+            ]
+          },
+          "mainExample": "Breaking the rules had a serious consequence for the team.",
+          "example_ko": "규칙을 어긴 것은 팀에게 심각한 결과를 가져왔다.",
+          "synonyms": [
+            {
+              "en": "result",
+              "ko": "결과"
+            },
+            {
+              "en": "outcome",
+              "ko": "성과"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cause",
+              "ko": "원인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Breaking the rules had a serious _____ for the team.",
+            "blank_form": "consequence",
+            "example_ko": "규칙을 어긴 것은 팀에게 심각한 결과를 가져왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "consequence",
+              "past": "consequence"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interference",
+            "ko": "간섭",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "interfer(방해하다) + ence(행위) = 간섭",
+            "parts": [
+              {
+                "form": "interfer",
+                "role": "root",
+                "meaning_ko": "방해하다"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "행위·결과"
+              }
+            ]
+          },
+          "mainExample": "Phone interference disrupted the radio broadcast.",
+          "example_ko": "전화 간섭이 라디오 방송을 방해했다.",
+          "synonyms": [
+            {
+              "en": "meddling",
+              "ko": "참견"
+            },
+            {
+              "en": "obstruction",
+              "ko": "방해"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "assistance",
+              "ko": "도움"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Phone _____ disrupted the radio broadcast.",
+            "blank_form": "interference",
+            "example_ko": "전화 간섭이 라디오 방송을 방해했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "interference",
+              "past": "interference"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "absence",
+            "ko": "부재, 결석",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "abs(없는) + ence(상태) = 부재",
+            "parts": [
+              {
+                "form": "abs",
+                "role": "root",
+                "meaning_ko": "없는"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "His absence from class was explained by a doctor's note.",
+          "example_ko": "그의 수업 결석은 의사 소견서로 설명되었다.",
+          "synonyms": [
+            {
+              "en": "lack",
+              "ko": "부족"
+            },
+            {
+              "en": "nonattendance",
+              "ko": "불참"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "presence",
+              "ko": "존재"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "His _____ from class was explained by a doctor's note.",
+            "blank_form": "absence",
+            "example_ko": "그의 수업 결석은 의사 소견서로 설명되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "absence",
+              "past": "absence"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "preference",
+            "ko": "선호",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "prefer(선호하다) + ence(상태) = 선호",
+            "parts": [
+              {
+                "form": "prefer",
+                "role": "root",
+                "meaning_ko": "선호하다"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "She stated her preference for tea over coffee.",
+          "example_ko": "그녀는 커피보다 차를 선호한다고 말했다.",
+          "synonyms": [
+            {
+              "en": "choice",
+              "ko": "선택"
+            },
+            {
+              "en": "liking",
+              "ko": "호감"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "aversion",
+              "ko": "혐오"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She stated her _____ for tea over coffee.",
+            "blank_form": "preference",
+            "example_ko": "그녀는 커피보다 차를 선호한다고 말했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "preference",
+              "past": "preference"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

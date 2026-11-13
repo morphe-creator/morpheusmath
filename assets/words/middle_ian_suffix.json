@@ -1,0 +1,1196 @@
+{
+  "description": "중등 -ian 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ian",
+    "meaning_ko": "～에 속하는 사람, 전문가",
+    "note_ko": "-ian은 특정 분야·지역·직업과 관련된 사람을 뜻하는 접미어입니다. history→historian(역사학자), library→librarian(사서), magic→magician(마술사)처럼 「~ 분야의 사람·전문가」를 만듭니다. -ist와 비슷해 보이지만, 어근 형태가 다릅니다. history→historian(역사학자)은 -ian이, art→artist(예술가)는 -ist가 붙는 식으로 같은 뜻이라도 어근에 따라 -ian과 -ist 중 하나가 쓰입니다. civilian(민간인)처럼 「~에 속하는 사람」을 나타내기도 합니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ian",
+      "grade": "middle",
+      "name_ko": "-ian 접미어",
+      "name_en": "Suffix -ian",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "historian",
+          "ko": "역사학자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The historian showed old maps from the kingdom period.",
+          "example_ko": "그 역사학자는 왕국 시대의 옛 지도를 보여 주었다."
+        },
+        {
+          "en": "librarian",
+          "ko": "사서",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The librarian helped students find books on climate change.",
+          "example_ko": "사서는 학생들이 기후 변화 관련 책을 찾도록 도왔다."
+        },
+        {
+          "en": "politician",
+          "ko": "정치인",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The politician spoke about safer streets for young people.",
+          "example_ko": "그 정치인은 청소년을 위한 더 안전한 거리에 대해 말했다."
+        },
+        {
+          "en": "physician",
+          "ko": "의사",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A physician checked the athlete before the long race.",
+          "example_ko": "한 의사가 장거리 경주 전에 선수를 진찰했다."
+        },
+        {
+          "en": "comedian",
+          "ko": "코미디언, 희극 배우",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The comedian made the audience laugh with simple jokes.",
+          "example_ko": "그 코미디언은 간단한 농담으로 관객을 웃게 했다."
+        },
+        {
+          "en": "technician",
+          "ko": "기술자, 기사",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A technician repaired the broken projector in our classroom.",
+          "example_ko": "한 기술자가 교실의 고장 난 프로젝터를 수리했다."
+        },
+        {
+          "en": "magician",
+          "ko": "마술사",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The magician pulled a ribbon from an empty hat.",
+          "example_ko": "그 마술사는 빈 모자에서 리본을 꺼냈다."
+        },
+        {
+          "en": "electrician",
+          "ko": "전기 기술자",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "An electrician fixed the lights in the school hallway.",
+          "example_ko": "한 전기 기술자가 학교 복도의 조명을 고쳤다."
+        },
+        {
+          "en": "statistician",
+          "ko": "통계학자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The statistician explained how survey results were counted.",
+          "example_ko": "그 통계학자는 설문 결과가 어떻게 집계되었는지 설명했다."
+        },
+        {
+          "en": "pediatrician",
+          "ko": "소아과 의사",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The pediatrician gave advice on healthy sleep for children.",
+          "example_ko": "그 소아과 의사는 아이들의 건강한 수면에 대한 조언을 했다."
+        },
+        {
+          "en": "dietitian",
+          "ko": "영양사",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A dietitian planned balanced meals for the school cafeteria.",
+          "example_ko": "한 영양사가 학교 급식소의 균형 잡힌 식단을 계획했다."
+        },
+        {
+          "en": "beautician",
+          "ko": "미용사",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The beautician showed simple skin-care steps after exercise.",
+          "example_ko": "그 미용사는 운동 후 간단한 피부 관리 방법을 보여 주었다."
+        },
+        {
+          "en": "academician",
+          "ko": "학계인, 학술인",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The academician discussed new research on clean energy.",
+          "example_ko": "그 학계인은 청정 에너지에 관한 새 연구를 논의했다."
+        },
+        {
+          "en": "mathematician",
+          "ko": "수학자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A mathematician solved a puzzle about number patterns.",
+          "example_ko": "한 수학자가 수의 규칙에 관한 퍼즐을 풀었다."
+        },
+        {
+          "en": "civilian",
+          "ko": "민간인",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Each civilian received safety instructions before the drill.",
+          "example_ko": "각 민간인은 훈련 전에 안전 지침을 받았다."
+        },
+        {
+          "en": "guardian",
+          "ko": "보호자, 수호자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Her guardian signed the form for the school trip.",
+          "example_ko": "그녀의 보호자가 학교 여행 서류에 서명했다."
+        },
+        {
+          "en": "veterinarian",
+          "ko": "수의사",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The veterinarian checked the puppy after its vaccination.",
+          "example_ko": "그 수의사는 예방 접종 후 강아지를 진찰했다."
+        },
+        {
+          "en": "mortician",
+          "ko": "장의사",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The mortician prepared the ceremony hall with quiet respect.",
+          "example_ko": "그 장의사는 조용한 존중으로 예식장을 준비했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "historian",
+            "ko": "역사학자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "histor(역사) + ian(～에 속하는 사람) = 역사학자",
+            "parts": [
+              {
+                "form": "histor",
+                "role": "root",
+                "meaning_ko": "역사"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "～에 속하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The historian showed old maps from the kingdom period.",
+          "example_ko": "그 역사학자는 왕국 시대의 옛 지도를 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "chronicler",
+              "ko": "연대기 작가"
+            },
+            {
+              "en": "archivist",
+              "ko": "기록 보관 전문가"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "amateur",
+              "ko": "아마추어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ showed old maps from the kingdom period.",
+            "blank_form": "historian",
+            "example_ko": "그 역사학자는 왕국 시대의 옛 지도를 보여 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "historian",
+              "past": "historian"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "librarian",
+            "ko": "사서",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "librar(도서관) + ian(～에 속하는 사람) = 사서",
+            "parts": [
+              {
+                "form": "librar",
+                "role": "root",
+                "meaning_ko": "도서관"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "～에 속하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The librarian helped students find books on climate change.",
+          "example_ko": "사서는 학생들이 기후 변화 관련 책을 찾도록 도왔다.",
+          "synonyms": [
+            {
+              "en": "cataloger",
+              "ko": "목록 정리자"
+            },
+            {
+              "en": "archivist",
+              "ko": "기록 관리자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "borrower",
+              "ko": "대출자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ helped students find books on climate change.",
+            "blank_form": "librarian",
+            "example_ko": "사서는 학생들이 기후 변화 관련 책을 찾도록 도왔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "librarian",
+              "past": "librarian"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "politician",
+            "ko": "정치인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "polit(정치) + ian(～에 속하는 사람) = 정치인",
+            "parts": [
+              {
+                "form": "polit",
+                "role": "root",
+                "meaning_ko": "정치"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "～에 속하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The politician spoke about safer streets for young people.",
+          "example_ko": "그 정치인은 청소년을 위한 더 안전한 거리에 대해 말했다.",
+          "synonyms": [
+            {
+              "en": "lawmaker",
+              "ko": "입법자"
+            },
+            {
+              "en": "statesman",
+              "ko": "정치 지도자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "citizen",
+              "ko": "일반 시민"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ spoke about safer streets for young people.",
+            "blank_form": "politician",
+            "example_ko": "그 정치인은 청소년을 위한 더 안전한 거리에 대해 말했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "politician",
+              "past": "politician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "physician",
+            "ko": "의사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "physic(의학) + ian(전문가) = 의사",
+            "parts": [
+              {
+                "form": "physic",
+                "role": "root",
+                "meaning_ko": "의학"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "A physician checked the athlete before the long race.",
+          "example_ko": "한 의사가 장거리 경주 전에 선수를 진찰했다.",
+          "synonyms": [
+            {
+              "en": "doctor",
+              "ko": "의사"
+            },
+            {
+              "en": "clinician",
+              "ko": "임상 의사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "patient",
+              "ko": "환자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ checked the athlete before the long race.",
+            "blank_form": "physician",
+            "example_ko": "한 의사가 장거리 경주 전에 선수를 진찰했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "physician",
+              "past": "physician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "comedian",
+            "ko": "코미디언, 희극 배우",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "comed(희극) + ian(～하는 사람) = 코미디언",
+            "parts": [
+              {
+                "form": "comed",
+                "role": "root",
+                "meaning_ko": "희극, 웃음"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The comedian made the audience laugh with simple jokes.",
+          "example_ko": "그 코미디언은 간단한 농담으로 관객을 웃게 했다.",
+          "synonyms": [
+            {
+              "en": "comic",
+              "ko": "코믹 배우"
+            },
+            {
+              "en": "entertainer",
+              "ko": "연예인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "orator",
+              "ko": "연설가"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ made the audience laugh with simple jokes.",
+            "blank_form": "comedian",
+            "example_ko": "그 코미디언은 간단한 농담으로 관객을 웃게 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "comedian",
+              "past": "comedian"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "technician",
+            "ko": "기술자, 기사",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "techn(기술) + ian(전문가) = 기술자",
+            "parts": [
+              {
+                "form": "techn",
+                "role": "root",
+                "meaning_ko": "기술"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "A technician repaired the broken projector in our classroom.",
+          "example_ko": "한 기술자가 교실의 고장 난 프로젝터를 수리했다.",
+          "synonyms": [
+            {
+              "en": "specialist",
+              "ko": "전문가"
+            },
+            {
+              "en": "engineer",
+              "ko": "기술자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "amateur",
+              "ko": "아마추어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ repaired the broken projector in our classroom.",
+            "blank_form": "technician",
+            "example_ko": "한 기술자가 교실의 고장 난 프로젝터를 수리했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "technician",
+              "past": "technician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "magician",
+            "ko": "마술사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "magic(마술) + ian(～하는 사람) = 마술사",
+            "parts": [
+              {
+                "form": "magic",
+                "role": "root",
+                "meaning_ko": "마술"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The magician pulled a ribbon from an empty hat.",
+          "example_ko": "그 마술사는 빈 모자에서 리본을 꺼냈다.",
+          "synonyms": [
+            {
+              "en": "illusionist",
+              "ko": "환술사"
+            },
+            {
+              "en": "conjurer",
+              "ko": "마술 연출자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "skeptic",
+              "ko": "회의자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ pulled a ribbon from an empty hat.",
+            "blank_form": "magician",
+            "example_ko": "그 마술사는 빈 모자에서 리본을 꺼냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "magician",
+              "past": "magician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "electrician",
+            "ko": "전기 기술자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "electric(전기) + ian(전문가) = 전기 기술자",
+            "parts": [
+              {
+                "form": "electric",
+                "role": "root",
+                "meaning_ko": "전기"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "An electrician fixed the lights in the school hallway.",
+          "example_ko": "한 전기 기술자가 학교 복도의 조명을 고쳤다.",
+          "synonyms": [
+            {
+              "en": "wireman",
+              "ko": "배선 기술자"
+            },
+            {
+              "en": "installer",
+              "ko": "설치 기술자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "homeowner",
+              "ko": "집주인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "An _____ fixed the lights in the school hallway.",
+            "blank_form": "electrician",
+            "example_ko": "한 전기 기술자가 학교 복도의 조명을 고쳤다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "electrician",
+              "past": "electrician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "statistician",
+            "ko": "통계학자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "statistic(통계) + ian(전문가) = 통계학자",
+            "parts": [
+              {
+                "form": "statistic",
+                "role": "root",
+                "meaning_ko": "통계"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "The statistician explained how survey results were counted.",
+          "example_ko": "그 통계학자는 설문 결과가 어떻게 집계되었는지 설명했다.",
+          "synonyms": [
+            {
+              "en": "analyst",
+              "ko": "분석가"
+            },
+            {
+              "en": "actuary",
+              "ko": "보험 계리사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "layperson",
+              "ko": "일반인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ explained how survey results were counted.",
+            "blank_form": "statistician",
+            "example_ko": "그 통계학자는 설문 결과가 어떻게 집계되었는지 설명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "statistician",
+              "past": "statistician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pediatrician",
+            "ko": "소아과 의사",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pediatric(소아) + ian(전문가) = 소아과 의사",
+            "parts": [
+              {
+                "form": "pediatric",
+                "role": "root",
+                "meaning_ko": "소아"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "The pediatrician gave advice on healthy sleep for children.",
+          "example_ko": "그 소아과 의사는 아이들의 건강한 수면에 대한 조언을 했다.",
+          "synonyms": [
+            {
+              "en": "doctor",
+              "ko": "의사"
+            },
+            {
+              "en": "clinician",
+              "ko": "임상 의사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "geriatrician",
+              "ko": "노인과 의사"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ gave advice on healthy sleep for children.",
+            "blank_form": "pediatrician",
+            "example_ko": "그 소아과 의사는 아이들의 건강한 수면에 대한 조언을 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pediatrician",
+              "past": "pediatrician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "dietitian",
+            "ko": "영양사",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "diet(식이) + ian(전문가) = 영양사",
+            "parts": [
+              {
+                "form": "diet",
+                "role": "root",
+                "meaning_ko": "식이, 식단"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "A dietitian planned balanced meals for the school cafeteria.",
+          "example_ko": "한 영양사가 학교 급식소의 균형 잡힌 식단을 계획했다.",
+          "synonyms": [
+            {
+              "en": "nutritionist",
+              "ko": "영양 전문가"
+            },
+            {
+              "en": "dietician",
+              "ko": "영양사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "patient",
+              "ko": "환자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ planned balanced meals for the school cafeteria.",
+            "blank_form": "dietitian",
+            "example_ko": "한 영양사가 학교 급식소의 균형 잡힌 식단을 계획했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dietitian",
+              "past": "dietitian"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "beautician",
+            "ko": "미용사",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "beaut(미용) + ian(전문가) = 미용사",
+            "parts": [
+              {
+                "form": "beaut",
+                "role": "root",
+                "meaning_ko": "미용"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "The beautician showed simple skin-care steps after exercise.",
+          "example_ko": "그 미용사는 운동 후 간단한 피부 관리 방법을 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "cosmetologist",
+              "ko": "피부 미용 전문가"
+            },
+            {
+              "en": "hairstylist",
+              "ko": "헤어 디자이너"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "customer",
+              "ko": "고객"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ showed simple skin-care steps after exercise.",
+            "blank_form": "beautician",
+            "example_ko": "그 미용사는 운동 후 간단한 피부 관리 방법을 보여 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "beautician",
+              "past": "beautician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "academician",
+            "ko": "학계인, 학술인",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "academ(학문) + ian(～에 속하는 사람) = 학계인",
+            "parts": [
+              {
+                "form": "academ",
+                "role": "root",
+                "meaning_ko": "학문, 학계"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "～에 속하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The academician discussed new research on clean energy.",
+          "example_ko": "그 학계인은 청정 에너지에 관한 새 연구를 논의했다.",
+          "synonyms": [
+            {
+              "en": "scholar",
+              "ko": "학자"
+            },
+            {
+              "en": "professor",
+              "ko": "교수"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "outsider",
+              "ko": "외부인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ discussed new research on clean energy.",
+            "blank_form": "academician",
+            "example_ko": "그 학계인은 청정 에너지에 관한 새 연구를 논의했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "academician",
+              "past": "academician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mathematician",
+            "ko": "수학자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mathematic(수학) + ian(전문가) = 수학자",
+            "parts": [
+              {
+                "form": "mathematic",
+                "role": "root",
+                "meaning_ko": "수학"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "A mathematician solved a puzzle about number patterns.",
+          "example_ko": "한 수학자가 수의 규칙에 관한 퍼즐을 풀었다.",
+          "synonyms": [
+            {
+              "en": "arithmetician",
+              "ko": "산수 전문가"
+            },
+            {
+              "en": "geometer",
+              "ko": "기하학자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "beginner",
+              "ko": "초보자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ solved a puzzle about number patterns.",
+            "blank_form": "mathematician",
+            "example_ko": "한 수학자가 수의 규칙에 관한 퍼즐을 풀었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mathematician",
+              "past": "mathematician"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "civilian",
+            "ko": "민간인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "civil(시민·민간) + ian(～에 속하는 사람) = 민간인",
+            "parts": [
+              {
+                "form": "civil",
+                "role": "root",
+                "meaning_ko": "시민, 민간"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "～에 속하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Each civilian received safety instructions before the drill.",
+          "example_ko": "각 민간인은 훈련 전에 안전 지침을 받았다.",
+          "synonyms": [
+            {
+              "en": "noncombatant",
+              "ko": "비전투원"
+            },
+            {
+              "en": "citizen",
+              "ko": "시민"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "soldier",
+              "ko": "군인"
+            },
+            {
+              "en": "combatant",
+              "ko": "전투원"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each _____ received safety instructions before the drill.",
+            "blank_form": "civilian",
+            "example_ko": "각 민간인은 훈련 전에 안전 지침을 받았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "civilian",
+              "past": "civilian"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "guardian",
+            "ko": "보호자, 수호자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "guard(지키다) + ian(～하는 사람) = 보호자",
+            "parts": [
+              {
+                "form": "guard",
+                "role": "root",
+                "meaning_ko": "지키다, 보호"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "～하는 사람"
+              }
+            ]
+          },
+          "mainExample": "Her guardian signed the form for the school trip.",
+          "example_ko": "그녀의 보호자가 학교 여행 서류에 서명했다.",
+          "synonyms": [
+            {
+              "en": "protector",
+              "ko": "보호자"
+            },
+            {
+              "en": "caretaker",
+              "ko": "보살피는 사람"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "neglecter",
+              "ko": "방치하는 사람"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ signed the form for the school trip.",
+            "blank_form": "guardian",
+            "example_ko": "그녀의 보호자가 학교 여행 서류에 서명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "guardian",
+              "past": "guardian"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "veterinarian",
+            "ko": "수의사",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "veterinar(동물 의료) + ian(전문가) = 수의사",
+            "parts": [
+              {
+                "form": "veterinar",
+                "role": "root",
+                "meaning_ko": "동물 의료"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "The veterinarian checked the puppy after its vaccination.",
+          "example_ko": "그 수의사는 예방 접종 후 강아지를 진찰했다.",
+          "synonyms": [
+            {
+              "en": "vet",
+              "ko": "수의사"
+            },
+            {
+              "en": "clinician",
+              "ko": "임상 수의사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "owner",
+              "ko": "주인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ checked the puppy after its vaccination.",
+            "blank_form": "veterinarian",
+            "example_ko": "그 수의사는 예방 접종 후 강아지를 진찰했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "veterinarian",
+              "past": "veterinarian"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mortician",
+            "ko": "장의사",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "mort(죽음) + ian(전문가) = 장의사",
+            "parts": [
+              {
+                "form": "mort",
+                "role": "root",
+                "meaning_ko": "죽음"
+              },
+              {
+                "form": "ian",
+                "role": "suffix",
+                "meaning_ko": "전문가"
+              }
+            ]
+          },
+          "mainExample": "The mortician prepared the ceremony hall with quiet respect.",
+          "example_ko": "그 장의사는 조용한 존중으로 예식장을 준비했다.",
+          "synonyms": [
+            {
+              "en": "undertaker",
+              "ko": "장의사"
+            },
+            {
+              "en": "embalmer",
+              "ko": "장의사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mourner",
+              "ko": "조문객"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ prepared the ceremony hall with quiet respect.",
+            "blank_form": "mortician",
+            "example_ko": "그 장의사는 조용한 존중으로 예식장을 준비했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mortician",
+              "past": "mortician"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

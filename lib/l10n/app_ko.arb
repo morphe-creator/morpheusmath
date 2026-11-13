@@ -1,6 +1,6 @@
 {
   "@@locale": "ko",
-  "appTitle": "모르페우스 훈련소",
+  "appTitle": "모패스쿨",
   "languageSelectionTitle": "언어를 선택하세요",
   "languageSelectionSubtitle": "설정에서 나중에 변경할 수 있습니다.",
   "languageKorean": "한국어",
@@ -8,41 +8,58 @@
   "languageJapanese": "日本語",
   "languageChinese": "中文",
   "confirm": "확인",
-  "introTitle": "모르페우스 학습훈련소",
+  "introTitle": "모패스쿨",
   "start": "시작",
   "mainMathTraining": "연산훈련소",
-  "mainWordTraining": "단어훈련소",
-  "mainGrammar": "영문법학습소",
-  "mainPractice": "실전 훈련소",
+  "mainMathAdvanced": "수학고등학습소",
+  "mathAdvancedTitle": "수학고등학습소",
+  "mainWordTraining": "단어학습소",
+  "mainEnglishMaker": "문제제작소",
+  "mainGrammar": "문법학습소",
+  "mainPractice": "과학훈련소",
+  "mainKoreanTraining": "국어학습소",
+  "koreanGrammarStudio": "국어 문법학습소",
+  "koreanGrammarStudioDesc": "음운·단어·문장·담화를 옆에서 천천히 풀어 주는 개념과 족보형 연습",
+  "koreanProblemStudio": "비문학 분석실",
+  "koreanProblemStudioDesc": "저장된 비문학 지문으로 주제·내용·순서·삽입 유형 생성·풀이",
+  "koreanDataStudio": "데이터 생산소",
+  "koreanDataStudioDesc": "비문학 지문 입력·AI 지문 추출",
   "settings": "설정",
   "vibration": "진동",
   "comingSoonTitle": "준비 중입니다",
   "comingSoonMessage": "열심히 준비하고 있어요!\n조금만 기다려 주세요.",
   "comingSoonOk": "확인",
   "mathTrainingTitle": "연산훈련소",
-  "wordTrainingTitle": "단어훈련소",
-  "tabNumbersAndExpressions": "수와식",
+  "wordTrainingTitle": "단어학습소",
+  "tabNumbersAndExpressions": "수와 연산",
   "tabEquations": "방정식",
   "tabFunctions": "함수",
   "tabProbability": "확률",
   "tabGeometry": "도형",
   "tabSequences": "수열",
+  "tabMatrices": "행렬",
+  "tabSets": "집합",
+  "tabCalculus": "미적분",
   "elementary": "초등",
   "middle": "중등",
   "high": "고등",
   "back": "뒤로",
-  "wordTrainingPlaceholder": "초등 영단어 800개 · 테마별 분류\n(감정, 인체, 학교 등 — 다음 단계에서 구현)",
+  "wordTrainingPlaceholder": "초등 영단어 · 품사별 분류\n(명사, 동사, 형용사 등)",
   "problemCount": "문제 수",
   "quizTotal": "전체",
   "cancel": "취소",
   "quizResult": "결과",
   "gradeLabel": "등급",
   "gradeSelectionHint": "← 학년선택",
+  "mathStarGradeNoConsumeHint": "S등급이나 A등급은 별이 소모되지 않습니다.",
+  "hideTutorial": "튜토리얼 감추기",
   "scoreCheck": "점수확인",
   "bestScoresTitle": "{grade} 최고 점수",
   "@bestScoresTitle": {
     "placeholders": {
-      "grade": {"type": "String"}
+      "grade": {
+        "type": "String"
+      }
     }
   },
   "noScoreYet": "기록 없음",
@@ -61,6 +78,9 @@
   "scratchPad": "연습장",
   "scratchPadExpandHint": "아래로 드래그해 공간 확장",
   "quizGraphTab": "그래프",
+  "quizDiagramTab": "도형",
+  "quizReferenceGraphTab": "참고 그래프",
+  "quizReferenceDiagramTab": "참고 도형",
   "penTool": "펜",
   "eraserTool": "지우개",
   "correct": "정답!",
@@ -72,14 +92,20 @@
   "sGradeTime": "S {seconds}초 · 간격 {step}초",
   "@sGradeTime": {
     "placeholders": {
-      "seconds": {"type": "String"},
-      "step": {"type": "String"}
+      "seconds": {
+        "type": "String"
+      },
+      "step": {
+        "type": "String"
+      }
     }
   },
   "levelGradingStandard": "시간 만점(50): 문항당 {seconds}초 이내",
   "@levelGradingStandard": {
     "placeholders": {
-      "seconds": {"type": "String"}
+      "seconds": {
+        "type": "String"
+      }
     }
   },
   "levelGradingNextStep": "등급: 100점 S · 90~99 A · 80~89 B · 80미만 C",
@@ -96,7 +122,9 @@
   "multipleChoiceHint": "보기 번호 선택 (1~{count})",
   "@multipleChoiceHint": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "slopeRankTouchHint": "보기를 터치하세요",
@@ -110,31 +138,70 @@
   "answerInkRecognizing": "인식 중…",
   "answerKeypadMode": "필기 모드",
   "wordSelectTheme": "테마를 선택하세요",
+  "wordViewWordList": "단어 확인",
   "wordThemeWordCount": "{count}개 단어",
   "@wordThemeWordCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordModeStudy": "학습",
   "wordModeTest": "테스트",
   "wordModeStudyHint": "뜻·철자 플래시 후 유사 보기에서 고릅니다",
   "wordModeTestHint": "한글 뜻을 보고 영어 단어를 고릅니다",
+  "wordClozeStudyHint": "예문·뜻을 보고 영어 단어를 암기합니다",
+  "wordClozeTestHint": "예문 빈칸에 알맞은 영어 단어를 필기로 입력합니다",
+  "wordVocabModeLabel": "암기 범위",
+  "wordClozeQuizPrompt": "빈칸에 알맞은 단어를 필기로 쓰세요",
+  "wordClozeInkUnavailable": "이 기기에서는 필기 입력을 사용할 수 없습니다",
+  "wordClozeCorrectAnswer": "정답",
+  "wordClozeSubmitAnswer": "정답입력",
+  "wordClozeShowTranslation": "해석 보기",
+  "wordClozeHideTranslation": "해석 숨기기",
+  "wordAnswerLetterCount": "정답 {count}글자",
+  "@wordAnswerLetterCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordTestFormatLabel": "테스트 방식",
+  "wordTestSubjectiveHint": "예문 빈칸에 영어 단어를 필기로 입력합니다",
+  "wordTestMcHint": "한글 뜻을 보고 영어 단어 4지선다를 고릅니다",
+  "wordMcChoicesShort": "보기가 부족해 4지선다를 채우지 못했습니다",
   "wordCountLabel": "단어 수",
+  "wordAllWordsChip": "전체단어",
+  "wordAllWordsTotal": "전체단어 {count}개",
+  "@wordAllWordsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "wordStudyLearnTitle": "단어 학습 — 뜻 맞추기",
   "wordStudyRecallTitle": "단어 학습 — 영어 맞추기",
   "wordStudyProgress": "학습 {current}/{total}",
   "@wordStudyProgress": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordStudyComplete": "학습 완료",
   "wordStudyFinishedMessage": "{count}개 단어 학습을 마쳤습니다",
   "@wordStudyFinishedMessage": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordStudyWaitChoices": "플래시가 끝나면 보기가 나타납니다",
@@ -147,8 +214,12 @@
   "wordCorrectCount": "정답: {count}/{total}",
   "@wordCorrectCount": {
     "placeholders": {
-      "count": {"type": "int"},
-      "total": {"type": "int"}
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolTitle": "오답 모아풀기",
@@ -156,7 +227,9 @@
   "wordWrongPoolCount": "오답 {count}개",
   "@wordWrongPoolCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolEmptyHint": "테마 퀴즈에서 틀린 단어가 여기에 쌓입니다",
@@ -168,22 +241,32 @@
   "wordWrongPoolStreakCount": "연속 {current}/{total}",
   "@wordWrongPoolStreakCount": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolRemoved": "오답 목록에서 제거됨",
   "wordWrongPoolProgress": "오답 {current}/{total}",
   "@wordWrongPoolProgress": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "mathWrongPoolButton": "오답노트({count})",
   "@mathWrongPoolButton": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "mathWrongPoolTitle": "오답노트",
@@ -191,9 +274,24 @@
   "mathWrongPoolNeedMore": "오답노트는 {min}문제 이상부터 풀 수 있습니다",
   "@mathWrongPoolNeedMore": {
     "placeholders": {
-      "min": {"type": "int"}
+      "min": {
+        "type": "int"
+      }
     }
   },
+  "mathWrongPoolStartConfirm": "오답노트에 저장된 {count}문항을 시작할까요?",
+  "@mathWrongPoolStartConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mathWrongPoolStartAction": "시작하기",
+  "mathWrongPoolClearAction": "오답노트 비우기",
+  "mathWrongPoolClearConfirm": "반복해서 3회 이상 맞춘 오답은 이미 목록에서 제거됩니다.\n그래도 삭제하시겠습니까?",
+  "mathWrongPoolClearDone": "오답노트를 비웠습니다.",
+  "mathWrongPoolStreakHint": "같은 문제를 연속 3번 맞히면 오답노트에서 자동으로 사라집니다.",
   "categoryAddition": "덧셈",
   "categorySubtraction": "뺄셈",
   "categoryMultiplication": "곱셈",
@@ -202,19 +300,21 @@
   "categoryBasicEquation": "기초 방정식",
   "categoryDistributiveEquation": "분배·분수",
   "categoryFractionEquation": "분수식",
-  "categorySystemEquation": "연립방정식",
+  "categorySystemEquation": "연립일차방정식",
   "categoryCountingPrinciple": "합·곱의 법칙",
   "categoryPermutation": "순열",
+  "categoryCombination": "조합",
   "categoryCoordinatePlane": "좌표평면",
   "categoryLinearFunction": "일차함수",
+  "categoryQuadraticFunction": "이차함수",
   "sequenceA1dHint": "a₁ 입력 후 [입력] → d 입력",
   "sequenceA1dFieldA1": "a₁ (첫째항)",
   "sequenceA1dFieldD": "d (공차)",
   "sequenceA1dConfirm": "입력",
-  "sequenceSumEvenHint": "① 처음+마지막 → ② 같은 합 개수 → ③ 곱(합) 순서로 입력",
+  "sequenceSumEvenHint": "칸을 탭해 선택 후 입력 · 세 칸 모두 채운 뒤 정답확인",
   "sequenceSumEvenFieldEnds": "처음+마지막",
   "sequenceSumEvenFieldPairs": "같은 합 개수",
-  "sequenceSumEvenFieldTotal": "합",
+  "sequenceSumEvenFieldTotal": "수열의 합",
   "categoryArithmeticSequence": "등차수열",
   "categoryLineSegmentRay": "선분·반직선·직선",
   "categorySegmentDistance": "두 점 거리",
@@ -228,8 +328,900 @@
   "answerPrefixHint": "답: {prefix} 뒤에 값 입력",
   "@answerPrefixHint": {
     "placeholders": {
-      "prefix": {"type": "String"}
+      "prefix": {
+        "type": "String"
+      }
     }
   },
-  "errorPageNotFound": "페이지를 찾을 수 없습니다: {path}"
+  "errorPageNotFound": "페이지를 찾을 수 없습니다: {path}",
+  "on": "켜짐",
+  "off": "꺼짐",
+  "close": "닫기",
+  "save": "저장",
+  "delete": "삭제",
+  "generate": "생성",
+  "skip": "건너뛰기",
+  "enter": "진입",
+  "apply": "적용",
+  "done": "완료",
+  "hint": "힌트",
+  "explanation": "해설",
+  "problem": "문제",
+  "options": "보기",
+  "checkAnswer": "정답 확인",
+  "backToStudio": "제작소로 돌아가기",
+  "fontSize": "글자 크기",
+  "settingsBackgroundMusic": "배경음악",
+  "settingsSoundEffects": "효과음 (정답/오답)",
+  "settingsGeminiNotConfigured": "Gemini: 미설정",
+  "settingsGeminiConfigured": "Gemini: ...{suffix}",
+  "@settingsGeminiConfigured": {
+    "placeholders": {
+      "suffix": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsCloudAiApiKeyTitle": "Cloud AI API 키 (영어문제 제작소)",
+  "settingsCloudAiApiKeySubtitle": "Gemini(기본) / OpenAI(GPT) / xAI(Grok). 언제든 교체 가능",
+  "settingsCloudAiManageButton": "AI 키 입력 / 관리 / 테스트 (멀티)",
+  "englishMakerTitle": "영어문제 제작소",
+  "englishMakerProblemStudio": "문제 생산소",
+  "englishMakerProblemStudioDesc": "저장된 지문으로 다양한 문제 유형 생산",
+  "englishMakerDataStudio": "문제데이터 생산소",
+  "englishMakerDataStudioDesc": "새 지문 입력 및 AI 지문 추출로 데이터 추가",
+  "englishMakerHint": "우선 문제 데이터를 생산하면 문제 생산소에 저장됩니다.",
+  "problemProductionTitle": "문제 생산소",
+  "problemProductionMultiSelect": "문제 생산소 ({count} 선택)",
+  "@problemProductionMultiSelect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practicalExamPractice": "실전 종합 연습",
+  "retryWrongOnly": "오답 다시풀기",
+  "retryWrongButton": "오답다시풀기 ({count})",
+  "@retryWrongButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examSelectPassageRequired": "시험에 포함할 지문을 1개 이상 선택하세요.",
+  "examNoQuestionsAvailable": "출제 가능한 문제가 없습니다. 각 지문의 AI DB·문장 수를 확인하세요.",
+  "examPartialQuestionsIssued": "요청 {requested}문항 중 {actual}문항만 출제되었습니다. (지문당 유형·DB 제한)",
+  "@examPartialQuestionsIssued": {
+    "placeholders": {
+      "requested": {
+        "type": "int"
+      },
+      "actual": {
+        "type": "int"
+      }
+    }
+  },
+  "wrongNoteEmpty": "오답노트에 저장된 문제가 없습니다.",
+  "clearWrongNote": "오답노트 비우기",
+  "clearWrongNoteTitle": "오답노트 비우기",
+  "clearWrongNoteConfirm": "저장된 오답 {count}문항을 모두 삭제할까요?",
+  "@clearWrongNoteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearWrongNoteDone": "오답노트를 비웠습니다.",
+  "examSheetCustomizeTitle": "시험지 제작 (커스터마이징)",
+  "examSheetSelectedPassages": "선택된 지문 {count}개 (여러 학교 시험의 다양한 부가지문 대응 가능)",
+  "@examSheetSelectedPassages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sentenceCount": "{count} 문장",
+  "@sentenceCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supplementaryLabel": "부가",
+  "examSheetLayoutTwoColumn": "레이아웃: 시험지 스타일 (좌우 2단)",
+  "examSheetLayoutTwoColumnDesc": "한 페이지에 좌우 단으로 배치 (실제 시험지 느낌). Word에서 열어 확인하세요.",
+  "generateWordExamSheet": "Word 시험지 생성",
+  "examSheetGenerated": "시험지 Word 파일 생성됨: {filename}",
+  "@examSheetGenerated": {
+    "placeholders": {
+      "filename": {
+        "type": "String"
+      }
+    }
+  },
+  "examSheetGenerateFailed": "시험지 생성 실패: {error}",
+  "@examSheetGenerateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "passageDeleteTitle": "지문 삭제",
+  "passageDeleteConfirm": "\"{title}\" 지문을 삭제할까요?\n삭제 후 복구할 수 없습니다.",
+  "@passageDeleteConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "passageDeleted": "\"{title}\" 지문이 삭제되었습니다.",
+  "@passageDeleted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "examSheetWordButton": "시험지 제작 (Word)",
+  "multiSelectEnd": "다중 선택 종료",
+  "multiSelectStart": "다중 선택 (시험지 제작)",
+  "clearSelection": "선택 해제",
+  "examSelectPassagesHint": "시험에 추가할 지문들을 선택해주세요.",
+  "savedPassagesHeader": "저장된 지문 (윈도우 아이콘 스타일)",
+  "noSavedPassages": "아직 저장된 지문이 없습니다.\n문제데이터 생산소에서 지문을 추가하세요.",
+  "selectionComplete": "선택완료",
+  "practicalExam": "실전 시험",
+  "problemProductionFooter": "※ 다중 선택 → Word 시험지 제작 · 우하단 「실전 시험」으로 종합 연습 · 「오답다시풀기」로 틀린 문항 복습",
+  "passageProductionLaunchTitle": "지문 생산 시작",
+  "passageProductionLaunchButton": "지문생산",
+  "passageAiDataCount": "AI 데이터 {count}종",
+  "@passageAiDataCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passageNoAiData": "AI 데이터 없음",
+  "passageProductionLaunchDesc": "이 지문으로 다양한 영어 문제를 생산하고 저장할 수 있습니다.",
+  "availableProductionTypes": "생산 가능 유형",
+  "typeReorder": "문장순서배열",
+  "typeWordArrangement": "작문배열",
+  "typeInsertion": "문장삽입형",
+  "typeVocabReinforcement": "어휘력 강화",
+  "typeAiProblem": "AI 문제",
+  "typePassageAnalysis": "지문 분석",
+  "practicalExamCountTitle": "문제 수 선택",
+  "practicalExamCountSubtitle": "선택 지문 {passageCount}개 · 최대 {max}문항 (지문당 최대 {perPassage}개)",
+  "@practicalExamCountSubtitle": {
+    "placeholders": {
+      "passageCount": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      },
+      "perPassage": {
+        "type": "int"
+      }
+    }
+  },
+  "practicalExamCountPrompt": "문제수를 선택하세요.",
+  "practicalExamCountOption": "{n}문항",
+  "@practicalExamCountOption": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeQuizLaunchTitle": "종합 유형 출제 설정",
+  "compositeQuizLaunchBody": "출제할 유형과 문항 수를 선택하세요.\n선택한 유형만 골고루 섞어 출제합니다.",
+  "compositeTypeAvailableWithAi": "사용 가능 {count}개 · AI DB",
+  "@compositeTypeAvailableWithAi": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeTypeUnavailable": "사용 가능한 문제 없음",
+  "compositeQuizTotalQuestions": "총 {total}문제 출제",
+  "@compositeQuizTotalQuestions": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeQuizLaunchButton": "{total}문제 출제",
+  "@compositeQuizLaunchButton": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "englishLearningSettingsTitle": "학습 설정",
+  "dataProductionTitle": "문제데이터 생산소",
+  "passageEnterContentRequired": "지문 내용을 입력해주세요.",
+  "passageSaveComplete": "지문 저장 완료: {title}",
+  "@passageSaveComplete": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "passageSave": "지문 저장",
+  "passageSaving": "저장 중...",
+  "newPassageInputHeader": "새 지문 입력 (제목 + 내용)",
+  "passageTitleLabel": "지문 제목 (선택)",
+  "passageContentLabel": "지문 내용",
+  "passageContentHint": "영어 지문을 입력하거나 OCR / AI 지문축출을 사용하세요...",
+  "ocrRecognizing": "OCR 인식 중...",
+  "ocrCompleteCheckAndSave": "OCR 인식이 완료되었습니다. 내용을 확인 후 저장하세요.",
+  "ocrFailed": "OCR 실패: {error}",
+  "@ocrFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "captureWithCamera": "카메라로 촬영",
+  "selectFromGallery": "갤러리에서 선택",
+  "aiRequestAttemptProgress": "{attempt} / {maxAttempts}차 시도",
+  "@aiRequestAttemptProgress": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "maxAttempts": {
+        "type": "int"
+      }
+    }
+  },
+  "aiRequestPreparing": "준비 중",
+  "aiRequestGenerationStatus": "생성 현황",
+  "aiRequestRetryHint": "부족한 항목만 골라 AI에 재분석합니다.",
+  "cloudAiErrorRateLimitTitle": "요청이 너무 많습니다",
+  "cloudAiErrorRateLimitMessage": "{actionPrefix}{provider} 서버가 짧은 시간에 너무 많은 요청이 들어와 일시적으로 처리를 멈췄습니다.\n\n잠시(보통 30초~1분) 기다린 뒤 다시 시도해 주세요. 연속으로 여러 유형을 생성할 때 자주 발생할 수 있습니다.",
+  "@cloudAiErrorRateLimitMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorRateLimitHint": "같은 지문에서 문제 유형을 하나씩 순서대로 생성하면 안정적입니다.",
+  "cloudAiErrorQuotaTitle": "사용 한도를 초과했습니다",
+  "cloudAiErrorQuotaMessage": "{actionPrefix}{provider} API의 무료/일일 사용 한도에 도달했습니다.\n\nGoogle AI Studio 또는 해당 서비스 대시보드에서 남은 할당량을 확인하거나, 잠시 후(다음 날) 다시 시도해 주세요.",
+  "@cloudAiErrorQuotaMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorQuotaHintGemini": "설정 → API 키 관리에서 키가 올바른지 확인하고, aistudio.google.com 에서 사용량을 확인하세요.",
+  "cloudAiErrorQuotaHintOther": "설정 → API 키 관리에서 키와 요금제/크레딧을 확인하세요.",
+  "cloudAiErrorAuthTitle": "API 키 인증 실패",
+  "cloudAiErrorAuthMessage": "{actionPrefix}{provider} API 키가 올바르지 않거나 권한이 없습니다.\n\n설정 화면에서 키를 다시 붙여넣고 \"테스트\"로 연결을 확인해 주세요.",
+  "@cloudAiErrorAuthMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorAuthHintGemini": "Vertex AI가 아닌 Google AI Studio에서 발급한 개인 API 키(AQ. 로 시작)를 사용해야 합니다.",
+  "cloudAiErrorModelNotFoundTitle": "AI 모델을 찾을 수 없습니다",
+  "cloudAiErrorModelNotFoundMessage": "{actionPrefix}요청한 AI 모델(gemini-2.5-flash 등)을 {provider}에서 사용할 수 없습니다.\n\n앱 업데이트가 필요하거나, 해당 모델이 일시적으로 중단되었을 수 있습니다.",
+  "@cloudAiErrorModelNotFoundMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorModelNotFoundHint": "잠시 후 다시 시도하거나, 설정에서 다른 AI 제공자(OpenAI/Grok)로 전환해 보세요.",
+  "cloudAiErrorNetworkTitle": "네트워크 연결 오류",
+  "cloudAiErrorNetworkMessage": "{actionPrefix}인터넷 연결이 불안정하거나 {provider} 서버에 접속하지 못했습니다.\n\nWi-Fi/모바일 데이터 연결을 확인한 뒤 다시 시도해 주세요.",
+  "@cloudAiErrorNetworkMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorEmptyResponseTitle": "AI 응답이 비어 있습니다",
+  "cloudAiErrorEmptyResponseMessage": "{actionPrefix}{provider}가 결과를 반환하지 않았습니다.\n\n지문이 너무 길거나 요청이 차단되었을 수 있습니다. 잠시 후 다시 시도해 주세요.",
+  "@cloudAiErrorEmptyResponseMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorServerTitle": "AI 서버 일시 오류",
+  "cloudAiErrorServerMessage": "{actionPrefix}{provider} 서버에 일시적인 문제가 있습니다.\n\n잠시 후 다시 시도해 주세요. 문제가 계속되면 다른 AI 제공자를 사용해 보세요.",
+  "@cloudAiErrorServerMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorGenericTitle": "AI 요청 실패",
+  "cloudAiErrorGenericMessage": "{actionPrefix}{provider} 요청을 완료하지 못했습니다.\n\nAPI 키, 인터넷 연결, 사용 한도를 확인한 뒤 다시 시도해 주세요.",
+  "@cloudAiErrorGenericMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorGenericHint": "문제가 반복되면 설정 → API 키 관리에서 키 테스트를 실행해 보세요.",
+  "questionProgress": "문제 {current} / {total}",
+  "@questionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "presentedSentence": "제시 문장",
+  "passageLabelDefault": "지문 (Passage)",
+  "correctAnswerNumber": "정답: {index}번",
+  "@correctAnswerNumber": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "quizCompleteTitle": "{title} 완료",
+  "@quizCompleteTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "quizCompleteMessage": "총 {total}문제 중 정답 확인 + 해설을 모두 보셨습니다.\n\nAI가 생성한 문제와 해설로 지문 내용을 깊이 이해하세요!",
+  "@quizCompleteMessage": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultTitle": "{subtitle} 결과",
+  "@examResultTitle": {
+    "placeholders": {
+      "subtitle": {
+        "type": "String"
+      }
+    }
+  },
+  "scorePoints": "{score}점",
+  "@scorePoints": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "totalProblems": "전체 문제",
+  "correctProblems": "맞힌 문제",
+  "accuracy": "정확도",
+  "elapsedTime": "소요 시간",
+  "andMoreCount": "외 {count}개...",
+  "@andMoreCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "correctColon": "정답:",
+  "myChoiceColon": "내 선택:",
+  "resultReport": "결과 보고서",
+  "saveToWrongNote": "오답노트에 저장",
+  "savedToWrongNote": "오답노트에 저장했습니다. 나중에 다시 풀 수 있어요.",
+  "passageProductionTitle": "지문 생산 - {title}",
+  "@passageProductionTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "autoTranslate": "자동 번역",
+  "saveTranslation": "번역 저장",
+  "passageAndTranslation": "지문·해석",
+  "selectProblemTypeDb": "문제 유형 선택",
+  "selectProblemTypeNotGenerated": "문제 유형 선택 [미생성]",
+  "passageAnalysisAiDb": "지문 분석 (AI)",
+  "passageAnalysisAiNotGenerated": "지문 분석 (AI) [미생성]",
+  "analysisDifficulty": "분석난이도",
+  "dbEdit": "DB편집",
+  "problemTypeSelectTitle": "문제 유형 선택",
+  "compositeType": "종합 유형",
+  "aiGenerate": "AI 생성",
+  "aiGenerateConfirmTitle": "AI 생성 확인",
+  "translationSaved": "번역이 저장되었습니다.",
+  "autoTranslateComplete": "자동 번역이 완료되어 저장되었습니다. 필요시 직접 수정하세요.",
+  "autoTranslateFailed": "자동 번역 실패: {error}",
+  "@autoTranslateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mlKitTranslating": "ML Kit 번역 중...",
+  "aiTranslating": "AI 번역 중...",
+  "reorderMinSentences": "문장 순서배열은 문장이 4개 이상 필요합니다.",
+  "insertionMinSentences": "문장삽입형은 지문에 5문장 이상 필요합니다.",
+  "noAiProblemData": "이 지문에 저장된 AI 문제 데이터가 없습니다. AI 유형(제목/문법 등) 생성 후 저장해 보세요.",
+  "passageAnalysisTitle": "지문 분석 (AI)",
+  "passageMemorizationTitle": "지문 암기 연습소",
+  "passageLearning": "지문 학습",
+  "passageMemorization": "지문 암기",
+  "vocabReinforcementTitle": "어휘력 강화 - 지문 단어 암기 선택",
+  "englishTrainingTitle": "영어 학습 훈련소 (실제 생산 데이터)",
+  "aiGenerateConfirmMessage": "\"{typeLabel}\"을(를) AI로 생성할까요?\n\n생성이 완료되면 DB에 저장되고, 해당 유형에 초록 테두리가 표시됩니다.",
+  "@aiGenerateConfirmMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "enterConfirmTitle": "진입 확인",
+  "enterConfirmAnalysisScreen": "지문 분석 화면",
+  "enterConfirmQuizScreen": "문제 풀이 화면",
+  "enterConfirmMessage": "DB에 저장된 \"{typeLabel}\" 데이터로\n{dest}에 진입할까요?",
+  "@enterConfirmMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      },
+      "dest": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationCompleteTitle": "생성 완료",
+  "aiGenerationCompleteMessage": "\"{typeLabel}\"이(가) AI로 생성되어 DB에 저장되었습니다.\n\n{enterHint}",
+  "@aiGenerationCompleteMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      },
+      "enterHint": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationCompleteHintAnalysis": "지문 분석 (AI) 버튼의 초록 테두리 [DB]를 누르면\n지문 학습 또는 지문 암기를 선택할 수 있습니다.",
+  "aiGenerationCompleteHintProblem": "문제 유형 선택에서 초록 테두리 [DB] 항목을 누르면 진입할 수 있습니다.",
+  "aiGenerationCompleteEnterPrompt": "\"{typeLabel}\" 생성이 완료되었습니다.\n바로 문제를 풀어보시겠습니까?",
+  "@aiGenerationCompleteEnterPrompt": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationEnterLater": "나중에",
+  "aiGenerationEnterNow": "바로 풀기",
+  "aiProblemTypeDialogTitle": "AI 문제 유형",
+  "aiProblemTypeDialogBody": "AI 문제 유형을 선택합니다.\n\n• 노란 테두리 [미생성]: 탭 시 생성 여부를 확인한 뒤 AI가 문제를 만듭니다.\n• 초록 테두리 [DB]: 탭 시 진입 여부를 확인한 뒤 저장된 문제로 이동합니다.",
+  "selectType": "유형 선택",
+  "passageAnalysisUsageTitle": "지문 분석 활용",
+  "passageAnalysisUsageBody": "저장된 지문 분석 DB를 어떻게 활용할까요?\n\n• 지문 학습: AI 분석 화면에서 어휘·문법·직독직해·요약 확인\n• 지문 암기: 직독직해 기반 암기 연습소",
+  "noMemorizationSentences": "암기할 문장이 없습니다.",
+  "typeTitleFindingAi": "제목 찾기 (AI)",
+  "typeGrammarErrorAi": "문법 오류 찾기 (AI)",
+  "typeContentMatchKoAi": "내용 일치 한글형 (AI)",
+  "typeContentMatchEnAi": "내용 일치 영문형 (AI)",
+  "typeVocabTransformAi": "어휘 변형 (AI)",
+  "typeAiVocabReinforcement": "AI어휘력 강화",
+  "statusDbSuffix": "  [DB]",
+  "statusNotGeneratedSuffix": "  [미생성]",
+  "dbEditModeTitle": "데이터베이스 편집 모드",
+  "dbEditModeSubtitle": "켜면 저장된 AI DB(초록) 선택 시 확인 팝업 후 별도 편집 화면이 열립니다. (최대 50개 제한 적용)",
+  "compositeTypeMixDesc": "유형·문항 수를 선택해 AI·기본 유형을 섞어 출제합니다.",
+  "compositeTypeNoProblemsDesc": "출제 가능한 문제가 없습니다. (문장 2개 이상 또는 AI DB 필요)",
+  "aiProblemTypesHeader": "AI 생성 문제 유형 (DB 상태 표시)",
+  "aiBulkGenerateButton": "AI 유형 일괄 생성",
+  "aiBulkGenerateButtonPending": "AI 유형 일괄 생성 ({count}개)",
+  "@aiBulkGenerateButtonPending": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "aiBulkGenerateSubtitle": "미생성 AI 문제 유형을 한 번에 생성합니다. (유형당 별 2개)",
+  "aiBulkGenerateAllDone": "모든 AI 문제 유형이 이미 생성되어 있습니다.",
+  "aiBulkGenerateConfirmTitle": "AI 유형 일괄 생성",
+  "aiBulkGenerateConfirmBody": "다음 {count}개 유형을 생성합니다.\n별 {stars}개가 사용됩니다.\n\n{typeList}",
+  "@aiBulkGenerateConfirmBody": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "stars": { "type": "int" },
+      "typeList": { "type": "String" }
+    }
+  },
+  "aiBulkGenerateProgress": "{current}/{total} — {typeName} 분석 중…",
+  "@aiBulkGenerateProgress": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" },
+      "typeName": { "type": "String" }
+    }
+  },
+  "aiBulkGenerateComplete": "일괄 생성 완료: 성공 {succeeded}건, 실패 {failed}건",
+  "@aiBulkGenerateComplete": {
+    "placeholders": {
+      "succeeded": { "type": "int" },
+      "failed": { "type": "int" }
+    }
+  },
+  "aiBulkGenerateActionLabel": "AI 문제 유형 일괄 생성",
+  "basicProblemTypesHeader": "기본 문제 유형",
+  "typeTitleFindingDesc": "적합/부적절 제목 + 이유 (good/bad). DB 있으면 재사용/편집 가능.",
+  "typeGrammarErrorDesc": "긴 문장 5개 선별 → 변형 10개 풀 → 연속 지문(최대 10문장) + 보기 5지선다(옳지 않은 문장).",
+  "typeContentMatchKoDesc": "지문과 일치/불일치 한글 문장 고르기 (correct/incorrect + 해설). 최대 50개.",
+  "typeContentMatchEnDesc": "지문과 일치/불일치 영문 문장 고르기. 최대 50개.",
+  "typeVocabTransformDesc": "문장별 유의어·반의어 변형 DB → 연속 지문(최대 8문장) 밑줄 5지선다 (고등 모의고사 스타일).",
+  "typeAiVocabReinforcementDesc": "AI 단어+유의반의어 추출, 선택 후 저장 (지문 연동 단어장)",
+  "typeReorderDesc": "4개 문장 제시 · 5지선다 순서 선택 (실제 생산 데이터)",
+  "typeWordArrangementDesc": "단어 카드 배열로 문장 완성",
+  "typeInsertionDesc": "보기 문장 → (1)~(5) 삽입 위치 찾기",
+  "typeVocabReinforcementDesc": "품사별 단어 선택 + ML Kit 뜻 (명시적 ML 버튼)",
+  "dbEditEntryTitle": "DB 편집 화면 진입",
+  "dbEditEntryMessage": "\"{screenTitle}\" 저장 데이터를 편집 화면에서 열까요?\n\n수정·삭제·AI 추가 생성이 가능합니다. 변경 내용은 데이터베이스에 저장됩니다.",
+  "@dbEditEntryMessage": {
+    "placeholders": {
+      "screenTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "openEditScreen": "편집 화면 열기",
+  "dbEditSaved": "{screenTitle} DB 편집이 저장되었습니다.",
+  "@dbEditSaved": {
+    "placeholders": {
+      "screenTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDataViewTitle": "AI 생성 데이터 보기\n지문: {title}",
+  "@aiDataViewTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDataItemsSaved": "{count} 개 항목 저장됨",
+  "@aiDataItemsSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiDataResetAll": "전체 초기화",
+  "aiDataResetComplete": "AI 데이터 전체 초기화됨.",
+  "noCompositeProblems": "종합 출제에 사용할 문제가 없습니다. AI 유형을 생성하거나 문장 수를 확인하세요.",
+  "vocabTransformDbNeededTitle": "어휘 변형 DB 필요",
+  "vocabTransformDbNeededMessage": "어휘 변형 문제 DB가 없습니다.\nAI로 문장별 변형 데이터를 먼저 생성할까요?",
+  "noProblemsForSelectedTypes": "선택한 유형에 사용 가능한 문제가 없습니다.",
+  "aiVocabSelectTitle": "AI 어휘력 강화 - 단어 선택 ({difficulty})",
+  "@aiVocabSelectTitle": {
+    "placeholders": {
+      "difficulty": {
+        "type": "String"
+      }
+    }
+  },
+  "essentialVocab": "필수 어휘",
+  "synonymLabel": "유의어",
+  "antonymLabel": "반의어",
+  "noneLabel": "없음",
+  "aiVocabSaveCompleteTitle": "저장 완료",
+  "aiVocabSaveCompleteMessage": "AI 어휘가 저장되었습니다.\n지문 생산으로 돌아가시겠습니까, 아니면 생성된 단어장으로 이동하시겠습니까?",
+  "backToPassageProduction": "지문 생산으로 돌아가기",
+  "goToGeneratedWordbook": "생성된 단어장으로 가기",
+  "saveWithCounts": "저장 (필수 {mainCount} + 관련 {relatedCount})",
+  "@saveWithCounts": {
+    "placeholders": {
+      "mainCount": {
+        "type": "int"
+      },
+      "relatedCount": {
+        "type": "int"
+      }
+    }
+  },
+  "oneLineKoreanTranslation": "한줄 한국어 해석",
+  "oneLineKoreanHint": "자동 번역 또는 직접 입력",
+  "productionFooterHint": "※ 한줄해석 수정 · 문제 유형은 팝업에서 선택",
+  "problemPrintTesting": "문제인쇄 (testing) — Word(.docx) 2단 시험지",
+  "passageLabelFallback": "지문",
+  "wordbookSaveSuccess": "\"{themeTitle}\" 이(가) 나의 단어장에 저장되었습니다. (필수어휘 + 선택 유의/반의어)",
+  "@wordbookSaveSuccess": {
+    "placeholders": {
+      "themeTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "wordbookSaveFailed": "단어장 저장 실패: {error}",
+  "@wordbookSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mlKitTranslateFailed": "ML Kit 문장 번역 실패: {error}",
+  "@mlKitTranslateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "exportNoAiData": "보낼 AI 문제 데이터가 없습니다. 먼저 유형을 생성/저장하세요.",
+  "exportShareText": "영어 문제집: {title}",
+  "@exportShareText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "exportShareSubject": "영어 문제집 - {title}",
+  "@exportShareSubject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWordReady": "Word 파일 공유/저장 준비됨: {filename}",
+  "@exportWordReady": {
+    "placeholders": {
+      "filename": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWordFailed": "Word보내기 실패: {error}",
+  "@exportWordFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "passageAnalysisPartialGenerate": "지문 분석 (부족분만 AI 생성)",
+  "passageAnalysisShort": "지문 분석",
+  "optionsInsertionSentence": "보기 (삽입할 문장)",
+  "passageLabelGrammar": "지문 (연속 문장 · 최대 10문장)",
+  "passageLabelInsertion": "지문 (삽입 위치)",
+  "passageLabelVocabTransform": "지문 (밑줄 어휘 변형 · 최대 8문장)",
+  "givenWords": "주어진 단어",
+  "correctAnswerWithCaption": "정답: {index}번 {caption}",
+  "@correctAnswerWithCaption": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "caption": {
+        "type": "String"
+      }
+    }
+  },
+  "questionNumberAndType": "{index}번 · {type}",
+  "@questionNumberAndType": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "shopTab": "상점",
+  "shopTitle": "별 상점",
+  "shopMyStars": "보유 별",
+  "shopStarCount": "{count}개",
+  "@shopStarCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shopBuyStars": "별 구매하기",
+  "shopWatchAd": "광고 시청으로 별 받기",
+  "shopBuy": "구매",
+  "shopPricePerStar": "별 1개당 약 {price}원",
+  "@shopPricePerStar": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopPurchaseConfirmTitle": "별 구매",
+  "shopPurchaseConfirmBody": "{stars}개 별을 {price}에 구매할까요?\n(스토어 인앱 결제가 진행됩니다)",
+  "@shopPurchaseConfirmBody": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPurchaseSuccess": "{granted}개 별이 충전되었습니다! (보유: {balance}개)",
+  "@shopPurchaseSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "shopIapSectionHint": "아래 구매는 Google Play / App Store 인앱 결제입니다.",
+  "shopIapProcessing": "결제 처리 중…",
+  "shopIapReadyNotice": "인앱 결제(IAP) 준비됨. 스토어 상품이 등록되어 있어야 구매할 수 있습니다.",
+  "shopIapUnavailable": "이 기기에서 스토어 결제를 사용할 수 없습니다. 테스트 별 충전을 이용해 주세요.",
+  "shopIapProductNotFound": "스토어에 해당 상품이 없습니다. Play Console 상품 ID를 확인해 주세요.",
+  "shopIapCanceled": "결제가 취소되었습니다.",
+  "shopIapFailed": "결제에 실패했습니다. 잠시 후 다시 시도해 주세요.",
+  "shopStorePriceHint": "스토어 현지 가격",
+  "shopTestChargeTitle": "테스트 별 충전",
+  "shopTestChargeHint": "결제 없이 별을 지급합니다. 개발·내부 테스트용이며 출시 빌드에서는 끌 수 있습니다.",
+  "shopTestChargeButton": "+{amount} 테스트",
+  "@shopTestChargeButton": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "shopTestChargeLoading": "테스트 충전 중…",
+  "shopTestChargeSuccess": "테스트로 별 {granted}개 충전! (보유: {balance}개)",
+  "@shopTestChargeSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "shopTestChargeDisabled": "테스트 별 충전이 비활성화되어 있습니다.",
+  "shopAdDescription": "짧은 광고를 시청하면 별 {stars}개를 받을 수 있어요.",
+  "@shopAdDescription": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "shopAdRemaining": "오늘 남은 시청: {remaining}/{max}회",
+  "@shopAdRemaining": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "shopWatchAdButton": "광고 시청하기",
+  "shopAdDailyLimit": "오늘 광고 시청 횟수를 모두 사용했어요. 내일 다시 시도해 주세요.",
+  "shopAdRewardSuccess": "별 {granted}개 획득! (보유: {balance}개, 오늘 남은 시청 {remaining}회)",
+  "@shopAdRewardSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "shopFutureUseHint": "보유 별은 영어 지문 분석 등 프리미엄 기능에 사용됩니다.",
+  "shopBetaPaymentNotice": "별 패키지 구매는 스토어 인앱 결제입니다. 테스트 충전은 아래 별도 섹션을 이용하세요.",
+  "shopAdmobNotice": "광고 시청 보상은 AdMob 리워드 광고로 제공됩니다. (현재 테스트 광고 ID 사용)",
+  "shopAdSimulatedNotice": "이 기기에서는 AdMob을 쓸 수 없어 개발용 시뮬레이션으로 별이 지급됩니다.",
+  "shopAdLoading": "광고를 불러오는 중…",
+  "shopAdLoadFailed": "광고를 불러오지 못했어요. 네트워크를 확인한 뒤 다시 시도해 주세요.",
+  "shopAdDismissed": "광고를 끝까지 시청해야 별을 받을 수 있어요.",
+  "shopAdNotSupported": "이 기기에서는 광고 시청을 지원하지 않습니다.",
+  "googleAccountTitle": "Google 계정",
+  "googleAccountNotLinked": "연동되지 않음",
+  "googleAccountSettingsHint": "계정 연동 후 상점·광고 보상을 안전하게 이용할 수 있어요.",
+  "googleSignIn": "Google 로그인",
+  "googleSignOut": "연동 해제",
+  "googleSignInLoading": "Google 로그인 중…",
+  "googleSignInSuccess": "{name} 계정으로 연동되었습니다.",
+  "@googleSignInSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "googleSignInFailed": "Google 로그인에 실패했습니다. 네트워크·Play 서비스 설정을 확인해 주세요.",
+  "googleSignOutSuccess": "Google 계정 연동이 해제되었습니다.",
+  "settingsAboutTitle": "앱 정보",
+  "settingsAppVersion": "버전 {version}",
+  "@settingsAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSupportEmail": "고객지원",
+  "settingsSupportEmailPending": "출시 준비 중 (이메일 미설정)",
+  "settingsPrivacyPolicy": "개인정보처리방침",
+  "settingsTermsOfService": "이용약관",
+  "settingsPolicyPending": "문서 준비 중",
+  "settingsPolicyOpenFailed": "링크를 열 수 없습니다"
 }

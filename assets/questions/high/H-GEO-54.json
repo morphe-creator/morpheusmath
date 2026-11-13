@@ -1,0 +1,123 @@
+{
+  "id": "H-GEO-54",
+  "grade": "high",
+  "title": "삼각함수 방정식",
+  "sGradeSeconds": 12.0,
+  "defaultCount": 10,
+  "answerPrefix": "",
+  "symbols": [],
+  "multipleChoiceGridLayout": true,
+  "note": "삼각방정식 기본형·구간 내 해 4지 객관식",
+  "problems": [
+    {
+      "question": "0 ≤ x < 2π 에서 sin x = 1/2 의 해는?\n1. x = π/6, 5π/6\n2. x = π/6, 11π/6\n3. x = π/3, 2π/3\n4. x = π/2 만",
+      "answer": "1",
+      "explanation": "【sin x = k】\n기준각 π/6, 2사분면 π−π/6=5π/6.\n해: π/6, 5π/6."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 cos x = 1/2 의 해는?\n1. x = π/3, 5π/3\n2. x = π/3, 2π/3\n3. x = π/6, 11π/6\n4. x = π/2, 3π/2",
+      "answer": "1",
+      "explanation": "【cos x = k】\n기준각 π/3, 4사분면 2π−π/3=5π/3.\n해: π/3, 5π/3."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 tan x = 1 의 해는?\n1. x = π/4, 5π/4\n2. x = π/4 만\n3. x = π/4, 3π/4\n4. x = π/2, 3π/2",
+      "answer": "1",
+      "explanation": "【tan x = k】\nx = π/4 + nπ.\n0≤x<2π → π/4, 5π/4."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 sin x = 0 의 해는?\n1. x = 0, π\n2. x = π/2, 3π/2\n3. x = 0 만\n4. x = π 만",
+      "answer": "1",
+      "explanation": "【sin x = 0】\nx = nπ → 0, π (구간 [0,2π))."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 cos x = 0 의 해는?\n1. x = π/2, 3π/2\n2. x = 0, π\n3. x = π/2 만\n4. x = π, 2π",
+      "answer": "1",
+      "explanation": "【cos x = 0】\nx = π/2 + nπ → π/2, 3π/2."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 sin x = 1 의 해는?\n1. x = π/2\n2. x = π/2, 3π/2\n3. x = π\n4. x = 0",
+      "answer": "1",
+      "explanation": "【sin x = 1】\nx = π/2 + 2nπ → 구간 안 π/2 하나."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 cos x = −1 의 해는?\n1. x = π\n2. x = 0\n3. x = π/2\n4. x = 3π/2",
+      "answer": "1",
+      "explanation": "【cos x = −1】\nx = π + 2nπ → π."
+    },
+    {
+      "question": "2 sin x − 1 = 0 (0 ≤ x < 2π) 의 해는?\n1. x = π/6, 5π/6\n2. x = π/3, 2π/3\n3. x = π/2\n4. 해 없음",
+      "answer": "1",
+      "explanation": "【변형】\nsin x = 1/2 → π/6, 5π/6."
+    },
+    {
+      "question": "sin x = cos x (0 ≤ x < 2π, cos x ≠ 0) 의 해는?\n1. x = π/4, 5π/4\n2. x = π/4 만\n3. x = 3π/4, 7π/4\n4. x = π/2",
+      "answer": "1",
+      "explanation": "【변형】\ntan x = 1 → π/4, 5π/4."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 tan x = 0 의 해는?\n1. x = 0, π\n2. x = π/2, 3π/2\n3. x = π/4, 5π/4\n4. x = 0 만",
+      "answer": "1",
+      "explanation": "【tan x = 0】\nx = nπ → 0, π."
+    },
+    {
+      "question": "sin x = 2 의 실수 해는?\n1. 해 없음\n2. x = π/2\n3. x = π\n4. x = 0",
+      "answer": "1",
+      "explanation": "【치역】\n|sin x| ≤ 1 이므로 sin x = 2 는 해 없음."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 sin x = −1/2 의 해는?\n1. x = 7π/6, 11π/6\n2. x = π/6, 5π/6\n3. x = 4π/3, 5π/3\n4. x = 3π/2 만",
+      "answer": "1",
+      "explanation": "【sin x = −k】\n기준각 π/6 → 3사분면 π+π/6=7π/6,\n4사분면 2π−π/6=11π/6."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 cos x = −1/2 의 해는?\n1. x = 2π/3, 4π/3\n2. x = π/3, 5π/3\n3. x = π/3, 2π/3\n4. x = π 만",
+      "answer": "1",
+      "explanation": "【cos x = −1/2】\n기준각 π/3 → 2·3사분면:\n2π/3, 4π/3."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 tan x = √3 의 해는?\n1. x = π/3, 4π/3\n2. x = π/3 만\n3. x = π/6, 7π/6\n4. x = π/4, 5π/4",
+      "answer": "1",
+      "explanation": "【tan x = √3】\nx = π/3 + nπ → π/3, 4π/3."
+    },
+    {
+      "question": "sin²x = 1 (0 ≤ x < 2π) 의 해는?\n1. x = π/2, 3π/2\n2. x = 0, π\n3. x = π/2 만\n4. x = π 만",
+      "answer": "1",
+      "explanation": "【변형】\nsin x = ±1 → π/2, 3π/2."
+    },
+    {
+      "question": "삼각방정식 풀이 순서로 알맞은 것은?\n1. 기본형으로 변형 → 기준각 → 구간 내 모든 해\n2. 미분한다\n3. 항상 x=0 만 본다\n4. 부등호를 붙인다",
+      "answer": "1",
+      "explanation": "【절차】\n변형 → 기준각·사분면 → 주기 확장 후 구간 교집합."
+    },
+    {
+      "question": "0 ≤ x < 2π 에서 cos x = 1 의 해는?\n1. x = 0\n2. x = 0, π\n3. x = π\n4. x = π/2",
+      "answer": "1",
+      "explanation": "【cos x = 1】\nx = 2nπ → 구간 [0,2π) 에서 0.\n(2π는 구간에 안 넣음)"
+    },
+    {
+      "question": "sin x = −1 (0 ≤ x < 2π) 의 해는?\n1. x = 3π/2\n2. x = π/2\n3. x = π\n4. x = 0",
+      "answer": "1",
+      "explanation": "【sin x = −1】\nx = 3π/2 + 2nπ → 3π/2."
+    },
+    {
+      "question": "2 cos x + 1 = 0 (0 ≤ x < 2π) 의 해는?\n1. x = 2π/3, 4π/3\n2. x = π/3, 5π/3\n3. x = π/2, 3π/2\n4. 해 없음",
+      "answer": "1",
+      "explanation": "【변형】\ncos x = −1/2 → 2π/3, 4π/3."
+    },
+    {
+      "question": "tan x 가 정의되지 않는 x (0 ≤ x < 2π) 는?\n1. x = π/2, 3π/2\n2. x = 0, π\n3. x = π/4, 5π/4\n4. 없음",
+      "answer": "1",
+      "explanation": "【정의】\ncos x = 0 인 곳에서 tan 불가 → π/2, 3π/2."
+    },
+    {
+      "question": "0 ≤ x < π 에서 tan x = 1 의 해의 개수는?\n1. 1개\n2. 2개\n3. 0개\n4. 3개",
+      "answer": "1",
+      "explanation": "【구간】\nx = π/4 + nπ 중 [0,π) → π/4 만 (5π/4 ≥ π)."
+    },
+    {
+      "question": "다음 중 해가 존재하는 것은?\n1. cos x = 1/2\n2. sin x = 2\n3. cos x = −3\n4. sin x = 1.5",
+      "answer": "1",
+      "explanation": "【치역】\n|sin|,|cos| ≤ 1 이므로 1만 가능."
+    }
+  ]
+}

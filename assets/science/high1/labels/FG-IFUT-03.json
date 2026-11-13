@@ -1,0 +1,410 @@
+{
+ "figureId": "FG-IFUT-03",
+ "canvas": [
+  1600,
+  1275
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "20",
+   "x": 0.1875,
+   "y": 0.1875,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1주",
+   "x": 0.1875,
+   "y": 0.2839,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.3563,
+   "y": 0.1404,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2주",
+   "x": 0.3563,
+   "y": 0.2839,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.525,
+   "y": 0.0463,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3주",
+   "x": 0.525,
+   "y": 0.2839,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.6937,
+   "y": 0.0933,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4주",
+   "x": 0.6937,
+   "y": 0.2839,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.8625,
+   "y": 0.1639,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5주",
+   "x": 0.8625,
+   "y": 0.2839,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신규 환자 수(명)",
+   "x": 0.6438,
+   "y": 0.0408,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.1875,
+   "y": 0.5263,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1주",
+   "x": 0.1875,
+   "y": 0.5976,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.3563,
+   "y": 0.4949,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2주",
+   "x": 0.3563,
+   "y": 0.5976,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "140",
+   "x": 0.525,
+   "y": 0.4322,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3주",
+   "x": 0.525,
+   "y": 0.5976,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "200",
+   "x": 0.6937,
+   "y": 0.3851,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4주",
+   "x": 0.6937,
+   "y": 0.5976,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "230",
+   "x": 0.8625,
+   "y": 0.3616,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5주",
+   "x": 0.8625,
+   "y": 0.5976,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누적 환자 수(명)",
+   "x": 0.1625,
+   "y": 0.3451,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주",
+   "x": 0.1425,
+   "y": 0.6547,
+   "size": 0.0251,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신규 환자 수(명)",
+   "x": 0.4412,
+   "y": 0.6547,
+   "size": 0.0251,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "누적 환자 수(명)",
+   "x": 0.7987,
+   "y": 0.6547,
+   "size": 0.0251,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1주",
+   "x": 0.1425,
+   "y": 0.714,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.4412,
+   "y": 0.714,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.7987,
+   "y": 0.714,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2주",
+   "x": 0.1425,
+   "y": 0.7733,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.4412,
+   "y": 0.7733,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.7987,
+   "y": 0.7733,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3주",
+   "x": 0.1425,
+   "y": 0.8326,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.4412,
+   "y": 0.8326,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "140",
+   "x": 0.7987,
+   "y": 0.8326,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4주",
+   "x": 0.1425,
+   "y": 0.8919,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.4412,
+   "y": 0.8919,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "200",
+   "x": 0.7987,
+   "y": 0.8919,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5주",
+   "x": 0.1425,
+   "y": 0.9512,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.4412,
+   "y": 0.9512,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "230",
+   "x": 0.7987,
+   "y": 0.9512,
+   "size": 0.0251,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

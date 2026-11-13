@@ -1,0 +1,308 @@
+{
+  "id": "H-GEO-09",
+  "grade": "high",
+  "sGradeSeconds": 9.0,
+  "defaultCount": 10,
+  "problems": [
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. π\n3. 2π\n4. π/3",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(x) 가 몇 번 반복되는가?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π) = 1 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. π\n3. 4π/2\n4. π/2",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(3x) 가 몇 번 반복되는가?\n1. 3\n2. 4\n3. 0\n4. 1",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/3) = 3 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 1\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. π/3\n3. 2π\n4. 4π/3",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(x) 가 몇 번 반복되는가?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π) = 1 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 4π/2\n3. 2π\n4. π/2",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(3x) 가 몇 번 반복되는가?\n1. 3\n2. 1\n3. 0\n4. 4",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/3) = 3 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 1\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 4π/3\n3. 2π\n4. π",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(x) 가 몇 번 반복되는가?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π) = 1 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 4π/2\n3. π\n4. π/2",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(3x) 가 몇 번 반복되는가?\n1. 3\n2. 4\n3. 2\n4. 0",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/3) = 3 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 0\n3. 1\n4. 3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 4π/3\n3. 2π\n4. π",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(x) 가 몇 번 반복되는가?\n1. 1\n2. 2\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π) = 1 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 4π/2\n3. π/2\n4. 2π",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(3x) 가 몇 번 반복되는가?\n1. 3\n2. 4\n3. 1\n4. 2",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/3) = 3 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 1\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. π\n4. π/3",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(x) 가 몇 번 반복되는가?\n1. 1\n2. 2\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π) = 1 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. 4π/2\n4. π",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(3x) 가 몇 번 반복되는가?\n1. 3\n2. 2\n3. 4\n4. 1",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/3) = 3 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 0\n3. 1\n4. 3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. π\n3. 4π/3\n4. 2π",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(x) 가 몇 번 반복되는가?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π) = 1 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. π/2\n3. π\n4. 2π",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(3x) 가 몇 번 반복되는가?\n1. 3\n2. 2\n3. 1\n4. 4",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/3) = 3 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 1\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. π/3\n4. 4π/3",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(x) 가 몇 번 반복되는가?\n1. 1\n2. 0\n3. 2\n4. -3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π) = 1 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. π/2\n3. 4π/2\n4. 2π",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(3x) 가 몇 번 반복되는가?\n1. 3\n2. 4\n3. 0\n4. 1",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/3) = 3 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 0\n3. 1\n4. 3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(3x) 의 주기는?\n1. 2π/3\n2. π\n3. 4π/3\n4. 2π",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(x) 가 몇 번 반복되는가?\n1. 1\n2. 2\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π) = 1 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. π\n4. π/2",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(3x) 가 몇 번 반복되는가?\n1. 3\n2. 2\n3. 1\n4. 0",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/3) = 3 회.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "y = sin(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "bx = 2π 일 때 x=2π/|b|. 주기 = 2π/|b|.",
+      "hint": "b는 주기를 결정합니다."
+    },
+    {
+      "question": "0 ≤ x ≤ 2π 에서 y = sin(2x) 가 몇 번 반복되는가?\n1. 2\n2. 1\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "구간 2π / 주기(2π/2) = 2 회.",
+      "hint": "b는 주기를 결정합니다."
+    }
+  ]
+}

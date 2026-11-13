@@ -1,0 +1,129 @@
+{
+ "figureId": "FG-ST-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "얼음",
+   "x": 0.1391,
+   "y": 0.08,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고체",
+   "x": 0.1388,
+   "y": 0.4667,
+   "size": 0.0467,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양과 부피가\n일정하다",
+   "x": 0.1388,
+   "y": 0.5833,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "컵 속의 물",
+   "x": 0.3828,
+   "y": 0.08,
+   "size": 0.0336,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액체",
+   "x": 0.3825,
+   "y": 0.4667,
+   "size": 0.0467,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모양은 그릇에 따라\n변하고 부피는\n일정하다",
+   "x": 0.3825,
+   "y": 0.5833,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍선 속 공기",
+   "x": 0.6266,
+   "y": 0.08,
+   "size": 0.0289,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체",
+   "x": 0.6262,
+   "y": 0.4667,
+   "size": 0.0467,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍선 안을 가득\n채우고 모양과\n부피가 일정하지 않다",
+   "x": 0.6262,
+   "y": 0.5833,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주전자의 하얀 김",
+   "x": 0.8703,
+   "y": 0.08,
+   "size": 0.0289,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액체",
+   "x": 0.87,
+   "y": 0.4667,
+   "size": 0.0467,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "눈에 보이는 것은\n수증기가 아니라\n작은 물방울이다",
+   "x": 0.87,
+   "y": 0.5833,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

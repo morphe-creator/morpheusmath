@@ -1,0 +1,1204 @@
+{
+  "description": "중등 counter- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "counter-",
+    "meaning_ko": "맞서서, 반대로, 대응하여",
+    "note_ko": "counter-는 'against / in return / opposite direction'의 뜻입니다. anti-(본질적으로 반대)와 달리 counter-는 상대 행동·방향·균형에 맞서는 느낌이 강합니다. attack→counterattack(맞받아 공격), act→counteract(작용을 상쇄), clockwise→counterclockwise(시계와 반대 방향)처럼 쓰입니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_counter",
+      "grade": "middle",
+      "name_ko": "counter- 접두어",
+      "name_en": "Prefix counter-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "counterattack",
+          "ko": "반격, 역습",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The team launched a quick counterattack after losing the ball.",
+          "example_ko": "그 팀은 공을 잃은 뒤 빠른 반격을 펼쳤다."
+        },
+        {
+          "en": "counterpart",
+          "ko": "상대편, 대응 인물·사물",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The mayor met her counterpart from the sister city abroad.",
+          "example_ko": "시장은 해외 자매 도시의 대응 인물을 만났다."
+        },
+        {
+          "en": "counterclockwise",
+          "ko": "시계 반대 방향의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Turn the knob counterclockwise to open the jar.",
+          "example_ko": "시계 반대 방향으로 손잡이를 돌려 병뚜껑을 연다."
+        },
+        {
+          "en": "counterbalance",
+          "ko": "균형을 맞추다, 상쇄하다",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Heavy weights counterbalance the crane on the construction site.",
+          "example_ko": "무거운 추가 공사장 크레인의 균형을 맞춘다."
+        },
+        {
+          "en": "counterfeit",
+          "ko": "위조의, 가짜의",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The shop returned a counterfeit bill to the bank.",
+          "example_ko": "그 가게는 위조 지폐를 은행에 돌려보냈다."
+        },
+        {
+          "en": "counteract",
+          "ko": "작용을 상쇄하다, 대항하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Fresh air can counteract the sleepy feeling in class.",
+          "example_ko": "신선한 공기는 수업 중 졸음을 상쇄할 수 있다."
+        },
+        {
+          "en": "counterproductive",
+          "ko": "역효과의, 오히려 해가 되는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Yelling at teammates is counterproductive during practice.",
+          "example_ko": "연습 중에 팀원에게 소리 지르는 것은 역효과이다."
+        },
+        {
+          "en": "countermeasure",
+          "ko": "대책, 대응 조치",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Schools added a countermeasure against online cheating.",
+          "example_ko": "학교들은 온라인 부정행위에 대한 대책을 추가했다."
+        },
+        {
+          "en": "counterargument",
+          "ko": "반론, 반박 논거",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "She wrote a counterargument with facts from the report.",
+          "example_ko": "그녀는 보고서의 사실로 반론을 썼다."
+        },
+        {
+          "en": "counterculture",
+          "ko": "반문화, 주류에 맞서는 문화",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The film explores counterculture music in the 1960s.",
+          "example_ko": "그 영화는 1960년대 반문화 음악을 다룬다."
+        },
+        {
+          "en": "counterpoint",
+          "ko": "대조, 대위(음악)",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The quiet scene is a counterpoint to the loud battle.",
+          "example_ko": "조용한 장면은 시끄러운 전투와 대조를 이룬다."
+        },
+        {
+          "en": "counterweight",
+          "ko": "균형추, 상쇄 무게",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A steel counterweight keeps the elevator cable steady.",
+          "example_ko": "강철 균형추가 엘리베이터 케이블을 안정시킨다."
+        },
+        {
+          "en": "counterintuitive",
+          "ko": "직관에 반하는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The puzzle answer was counterintuitive but correct.",
+          "example_ko": "그 퍼즐의 정답은 직관에 반했지만 맞았다."
+        },
+        {
+          "en": "counterexample",
+          "ko": "반례",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "One counterexample showed the rule was not always true.",
+          "example_ko": "한 반례가 그 규칙이 항상 맞지 않음을 보여 주었다."
+        },
+        {
+          "en": "counteroffensive",
+          "ko": "대공세, 역공",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The army planned a counteroffensive at dawn.",
+          "example_ko": "군대는 새벽에 대공세를 계획했다."
+        },
+        {
+          "en": "counterproposal",
+          "ko": "대안 제안, 반대 제안",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The club sent a counterproposal with a lower fee.",
+          "example_ko": "동아리는 더 낮은 회비가 담긴 대안 제안을 보냈다."
+        },
+        {
+          "en": "countercurrent",
+          "ko": "역류, 반대 흐름",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Swimmers felt a strong countercurrent near the rocks.",
+          "example_ko": "수영하는 사람들은 바위 근처에서 강한 역류를 느꼈다."
+        },
+        {
+          "en": "countermand",
+          "ko": "명령을 취소하다, 철회하다",
+          "pos": "verb",
+          "priority": 1,
+          "example_en": "The captain countermanded the earlier evacuation order.",
+          "example_ko": "선장은 앞서 내린 대피 명령을 취소했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "counterattack",
+            "ko": "반격, 역습",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + attack(공격) = 맞받아 치는 공격",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서, 역으로"
+              },
+              {
+                "form": "attack",
+                "role": "root",
+                "meaning_ko": "공격"
+              }
+            ]
+          },
+          "mainExample": "The team launched a quick counterattack after losing the ball.",
+          "example_ko": "그 팀은 공을 잃은 뒤 빠른 반격을 펼쳤다.",
+          "synonyms": [
+            {
+              "en": "retaliation",
+              "ko": "보복"
+            },
+            {
+              "en": "fight back",
+              "ko": "맞받아 싸움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "surrender",
+              "ko": "항복"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The team launched a quick _____ after losing the ball.",
+            "blank_form": "counterattack",
+            "example_ko": "그 팀은 공을 잃은 뒤 빠른 반격을 펼쳤다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterattack",
+              "past": "counterattack"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterpart",
+            "ko": "상대편, 대응 인물·사물",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서는) + part(부분) = 맞은편에 있는 대응물",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서는, 대응하는"
+              },
+              {
+                "form": "part",
+                "role": "root",
+                "meaning_ko": "부분, 역할"
+              }
+            ]
+          },
+          "mainExample": "The mayor met her counterpart from the sister city abroad.",
+          "example_ko": "시장은 해외 자매 도시의 대응 인물을 만났다.",
+          "synonyms": [
+            {
+              "en": "equivalent",
+              "ko": "대응물"
+            },
+            {
+              "en": "matching partner",
+              "ko": "짝이 되는 상대"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unrelated item",
+              "ko": "관련 없는 것"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The mayor met her _____ from the sister city abroad.",
+            "blank_form": "counterpart",
+            "example_ko": "시장은 해외 자매 도시의 대응 인물을 만났다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterpart",
+              "past": "counterpart"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterclockwise",
+            "ko": "시계 반대 방향의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "counter(반대로) + clockwise(시계 방향) = 시계와 반대",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "반대로"
+              },
+              {
+                "form": "clockwise",
+                "role": "root",
+                "meaning_ko": "시계 방향"
+              }
+            ]
+          },
+          "mainExample": "Turn the knob counterclockwise to open the jar.",
+          "example_ko": "시계 반대 방향으로 손잡이를 돌려 병뚜껑을 연다.",
+          "synonyms": [
+            {
+              "en": "anticlockwise",
+              "ko": "반시계 방향"
+            },
+            {
+              "en": "reverse rotation",
+              "ko": "역회전"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "clockwise",
+              "ko": "시계 방향"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Turn the knob _____ to open the jar.",
+            "blank_form": "counterclockwise",
+            "example_ko": "시계 반대 방향으로 손잡이를 돌려 병뚜껑을 연다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterclockwise",
+              "past": "counterclockwise"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterbalance",
+            "ko": "균형을 맞추다, 상쇄하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + balance(균형) = 반대 무게로 균형 맞춤",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "balance",
+                "role": "root",
+                "meaning_ko": "균형"
+              }
+            ]
+          },
+          "mainExample": "Heavy weights counterbalance the crane on the construction site.",
+          "example_ko": "무거운 추가 공사장 크레인의 균형을 맞춘다.",
+          "synonyms": [
+            {
+              "en": "offset",
+              "ko": "상쇄하다"
+            },
+            {
+              "en": "balance out",
+              "ko": "균형을 이루다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "tip over",
+              "ko": "넘어지게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Heavy weights _____ the crane on the construction site.",
+            "blank_form": "counterbalance",
+            "example_ko": "무거운 추가 공사장 크레인의 균형을 맞춘다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "counterbalance",
+              "past": "counterbalanced"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterfeit",
+            "ko": "위조의, 가짜의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서·대신) + feit(만들다) = 진짜를 흉내 낸 가짜",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "대신, 흉내"
+              },
+              {
+                "form": "feit",
+                "role": "root",
+                "meaning_ko": "만들다"
+              }
+            ]
+          },
+          "mainExample": "The shop returned a counterfeit bill to the bank.",
+          "example_ko": "그 가게는 위조 지폐를 은행에 돌려보냈다.",
+          "synonyms": [
+            {
+              "en": "fake",
+              "ko": "가짜의"
+            },
+            {
+              "en": "forged",
+              "ko": "위조된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "genuine",
+              "ko": "진짜의"
+            },
+            {
+              "en": "authentic",
+              "ko": "정품의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The shop returned a _____ bill to the bank.",
+            "blank_form": "counterfeit",
+            "example_ko": "그 가게는 위조 지폐를 은행에 돌려보냈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterfeit",
+              "past": "counterfeit"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counteract",
+            "ko": "작용을 상쇄하다, 대항하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + act(행동) = 반대 작용으로 막음",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "act",
+                "role": "root",
+                "meaning_ko": "행동, 작용"
+              }
+            ]
+          },
+          "mainExample": "Fresh air can counteract the sleepy feeling in class.",
+          "example_ko": "신선한 공기는 수업 중 졸음을 상쇄할 수 있다.",
+          "synonyms": [
+            {
+              "en": "neutralize",
+              "ko": "중화하다"
+            },
+            {
+              "en": "oppose",
+              "ko": "대항하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reinforce",
+              "ko": "강화하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fresh air can _____ the sleepy feeling in class.",
+            "blank_form": "counteract",
+            "example_ko": "신선한 공기는 수업 중 졸음을 상쇄할 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counteract",
+              "past": "counteracted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterproductive",
+            "ko": "역효과의, 오히려 해가 되는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(반대로) + productive(생산적인) = 목적과 반대 결과",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "반대로"
+              },
+              {
+                "form": "productive",
+                "role": "root",
+                "meaning_ko": "생산적인"
+              }
+            ]
+          },
+          "mainExample": "Yelling at teammates is counterproductive during practice.",
+          "example_ko": "연습 중에 팀원에게 소리 지르는 것은 역효과이다.",
+          "synonyms": [
+            {
+              "en": "harmful to goals",
+              "ko": "목표에 해로운"
+            },
+            {
+              "en": "self-defeating",
+              "ko": "자기 파괴적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "helpful",
+              "ko": "도움이 되는"
+            },
+            {
+              "en": "effective",
+              "ko": "효과적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Yelling at teammates is _____ during practice.",
+            "blank_form": "counterproductive",
+            "example_ko": "연습 중에 팀원에게 소리 지르는 것은 역효과이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterproductive",
+              "past": "counterproductive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "countermeasure",
+            "ko": "대책, 대응 조치",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + measure(조치) = 위협에 맞서는 조치",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "measure",
+                "role": "root",
+                "meaning_ko": "조치, 대책"
+              }
+            ]
+          },
+          "mainExample": "Schools added a countermeasure against online cheating.",
+          "example_ko": "학교들은 온라인 부정행위에 대한 대책을 추가했다.",
+          "synonyms": [
+            {
+              "en": "defensive step",
+              "ko": "방어 조치"
+            },
+            {
+              "en": "response plan",
+              "ko": "대응 계획"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "no response",
+              "ko": "무대응"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Schools added a _____ against online cheating.",
+            "blank_form": "countermeasure",
+            "example_ko": "학교들은 온라인 부정행위에 대한 대책을 추가했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "countermeasure",
+              "past": "countermeasure"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterargument",
+            "ko": "반론, 반박 논거",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + argument(논거) = 맞서는 논거",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "argument",
+                "role": "root",
+                "meaning_ko": "논거, 주장"
+              }
+            ]
+          },
+          "mainExample": "She wrote a counterargument with facts from the report.",
+          "example_ko": "그녀는 보고서의 사실로 반론을 썼다.",
+          "synonyms": [
+            {
+              "en": "rebuttal",
+              "ko": "반박"
+            },
+            {
+              "en": "opposing point",
+              "ko": "반대 견해"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "agreement",
+              "ko": "동의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She wrote a _____ with facts from the report.",
+            "blank_form": "counterargument",
+            "example_ko": "그녀는 보고서의 사실로 반론을 썼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterargument",
+              "past": "counterargument"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterculture",
+            "ko": "반문화, 주류에 맞서는 문화",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + culture(문화) = 주류 문화에 반대",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "culture",
+                "role": "root",
+                "meaning_ko": "문화"
+              }
+            ]
+          },
+          "mainExample": "The film explores counterculture music in the 1960s.",
+          "example_ko": "그 영화는 1960년대 반문화 음악을 다룬다.",
+          "synonyms": [
+            {
+              "en": "alternative culture",
+              "ko": "대안 문화"
+            },
+            {
+              "en": "rebel movement",
+              "ko": "반항 운동"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mainstream culture",
+              "ko": "주류 문화"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The film explores _____ music in the 1960s.",
+            "blank_form": "counterculture",
+            "example_ko": "그 영화는 1960년대 반문화 음악을 다룬다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterculture",
+              "past": "counterculture"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterpoint",
+            "ko": "대조, 대위(음악)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + point(점) = 맞선 선율·대비",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "point",
+                "role": "root",
+                "meaning_ko": "점, 선"
+              }
+            ]
+          },
+          "mainExample": "The quiet scene is a counterpoint to the loud battle.",
+          "example_ko": "조용한 장면은 시끄러운 전투와 대조를 이룬다.",
+          "synonyms": [
+            {
+              "en": "contrast",
+              "ko": "대조"
+            },
+            {
+              "en": "complementary melody",
+              "ko": "맞선 멜로디"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unison",
+              "ko": "한음"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The quiet scene is a _____ to the loud battle.",
+            "blank_form": "counterpoint",
+            "example_ko": "조용한 장면은 시끄러운 전투와 대조를 이룬다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterpoint",
+              "past": "counterpoint"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterweight",
+            "ko": "균형추, 상쇄 무게",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + weight(무게) = 반대편 무게로 균형",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "weight",
+                "role": "root",
+                "meaning_ko": "무게"
+              }
+            ]
+          },
+          "mainExample": "A steel counterweight keeps the elevator cable steady.",
+          "example_ko": "강철 균형추가 엘리베이터 케이블을 안정시킨다.",
+          "synonyms": [
+            {
+              "en": "balance weight",
+              "ko": "균형 무게"
+            },
+            {
+              "en": "offset load",
+              "ko": "상쇄 하중"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "imbalance",
+              "ko": "불균형"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A steel _____ keeps the elevator cable steady.",
+            "blank_form": "counterweight",
+            "example_ko": "강철 균형추가 엘리베이터 케이블을 안정시킨다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterweight",
+              "past": "counterweight"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterintuitive",
+            "ko": "직관에 반하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(반대로) + intuitive(직관적인) = 직감과 반대",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "반대로"
+              },
+              {
+                "form": "intuitive",
+                "role": "root",
+                "meaning_ko": "직관적인"
+              }
+            ]
+          },
+          "mainExample": "The puzzle answer was counterintuitive but correct.",
+          "example_ko": "그 퍼즐의 정답은 직관에 반했지만 맞았다.",
+          "synonyms": [
+            {
+              "en": "unexpected",
+              "ko": "예상 밖의"
+            },
+            {
+              "en": "against common sense",
+              "ko": "상식에 어긋나는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "intuitive",
+              "ko": "직관적인"
+            },
+            {
+              "en": "obvious",
+              "ko": "명백한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The puzzle answer was _____ but correct.",
+            "blank_form": "counterintuitive",
+            "example_ko": "그 퍼즐의 정답은 직관에 반했지만 맞았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterintuitive",
+              "past": "counterintuitive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterexample",
+            "ko": "반례",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + example(예) = 주장을 깨는 반대 예",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "example",
+                "role": "root",
+                "meaning_ko": "예, 사례"
+              }
+            ]
+          },
+          "mainExample": "One counterexample showed the rule was not always true.",
+          "example_ko": "한 반례가 그 규칙이 항상 맞지 않음을 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "disproving case",
+              "ko": "반증 사례"
+            },
+            {
+              "en": "exception",
+              "ko": "예외"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "supporting example",
+              "ko": "뒷받침 사례"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "One _____ showed the rule was not always true.",
+            "blank_form": "counterexample",
+            "example_ko": "한 반례가 그 규칙이 항상 맞지 않음을 보여 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterexample",
+              "past": "counterexample"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counteroffensive",
+            "ko": "대공세, 역공",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + offensive(공세) = 맞받아 치는 공세",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "offensive",
+                "role": "root",
+                "meaning_ko": "공세"
+              }
+            ]
+          },
+          "mainExample": "The army planned a counteroffensive at dawn.",
+          "example_ko": "군대는 새벽에 대공세를 계획했다.",
+          "synonyms": [
+            {
+              "en": "counterstrike",
+              "ko": "반격"
+            },
+            {
+              "en": "retaliatory push",
+              "ko": "보복 공세"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "retreat",
+              "ko": "후퇴"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The army planned a _____ at dawn.",
+            "blank_form": "counteroffensive",
+            "example_ko": "군대는 새벽에 대공세를 계획했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counteroffensive",
+              "past": "counteroffensive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "counterproposal",
+            "ko": "대안 제안, 반대 제안",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + proposal(제안) = 맞서는 다른 제안",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서"
+              },
+              {
+                "form": "proposal",
+                "role": "root",
+                "meaning_ko": "제안"
+              }
+            ]
+          },
+          "mainExample": "The club sent a counterproposal with a lower fee.",
+          "example_ko": "동아리는 더 낮은 회비가 담긴 대안 제안을 보냈다.",
+          "synonyms": [
+            {
+              "en": "alternative offer",
+              "ko": "대안 제안"
+            },
+            {
+              "en": "rival plan",
+              "ko": "경쟁 계획"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "original proposal",
+              "ko": "원래 제안"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The club sent a _____ with a lower fee.",
+            "blank_form": "counterproposal",
+            "example_ko": "동아리는 더 낮은 회비가 담긴 대안 제안을 보냈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "counterproposal",
+              "past": "counterproposal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "countercurrent",
+            "ko": "역류, 반대 흐름",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "counter(반대로) + current(흐름) = 반대 방향 흐름",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "반대로"
+              },
+              {
+                "form": "current",
+                "role": "root",
+                "meaning_ko": "흐름, 해류"
+              }
+            ]
+          },
+          "mainExample": "Swimmers felt a strong countercurrent near the rocks.",
+          "example_ko": "수영하는 사람들은 바위 근처에서 강한 역류를 느꼈다.",
+          "synonyms": [
+            {
+              "en": "reverse flow",
+              "ko": "역류"
+            },
+            {
+              "en": "opposing stream",
+              "ko": "반대 물줄기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "main current",
+              "ko": "주류"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Swimmers felt a strong _____ near the rocks.",
+            "blank_form": "countercurrent",
+            "example_ko": "수영하는 사람들은 바위 근처에서 강한 역류를 느꼈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "countercurrent",
+              "past": "countercurrent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "countermand",
+            "ko": "명령을 취소하다, 철회하다",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "counter(맞서서) + mand(명령) = 내려진 명령을 거꾸로",
+            "parts": [
+              {
+                "form": "counter",
+                "role": "prefix",
+                "meaning_ko": "맞서서, 거꾸로"
+              },
+              {
+                "form": "mand",
+                "role": "root",
+                "meaning_ko": "명령"
+              }
+            ]
+          },
+          "mainExample": "The captain countermanded the earlier evacuation order.",
+          "example_ko": "선장은 앞서 내린 대피 명령을 취소했다.",
+          "synonyms": [
+            {
+              "en": "revoke",
+              "ko": "철회하다"
+            },
+            {
+              "en": "cancel an order",
+              "ko": "명령을 취소하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "issue an order",
+              "ko": "명령을 내리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The captain _____ the earlier evacuation order.",
+            "blank_form": "countermanded",
+            "example_ko": "선장은 앞서 내린 대피 명령을 취소했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "countermand",
+              "past": "countermanded"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

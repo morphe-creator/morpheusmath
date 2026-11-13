@@ -25,6 +25,8 @@ String? solutionHintForProblem({
     return switch (kind) {
       FunctionQuizKind.slopeProportional =>
         proportionalSlopeFormulaHint(problemIndex),
+      FunctionQuizKind.slopeFromGraph =>
+        slopeFromGraphFormulaHint(problemIndex),
       FunctionQuizKind.interceptFromEquation =>
         interceptEquationFormulaHint(problemIndex),
       FunctionQuizKind.linearFromTwoPoints =>
@@ -33,6 +35,16 @@ String? solutionHintForProblem({
         slopeFromInterceptsFormulaHint(problemIndex),
       FunctionQuizKind.linearFromIntercepts =>
         functionMethodSummaryForLevel(levelId),
+      FunctionQuizKind.twoLineQuadArea =>
+        twoLineQuadAreaFormulaHint(problemIndex),
+      FunctionQuizKind.twoLineTriArea =>
+        twoLineTriAreaFormulaHint(problemIndex),
+      FunctionQuizKind.lineIntersection =>
+        lineIntersectionFormulaHint(problemIndex),
+      FunctionQuizKind.interceptTriangleArea =>
+        interceptTriangleAreaFormulaHint(problemIndex),
+      FunctionQuizKind.areaToIntercept =>
+        areaToInterceptFormulaHint(problemIndex),
       _ => null,
     };
   }

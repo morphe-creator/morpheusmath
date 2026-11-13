@@ -1,0 +1,1596 @@
+{
+  "id": "E-GR-D-52Q-T",
+  "familyId": "E-GR-D-52Q",
+  "titleKo": "68 관계대명사·관계부사 총정리",
+  "subtitleKo": "선행사를 관계절 안에 복원하다 · 명사 자리와 부사 관계를 한 번에 판단하기",
+  "goalKo": "관계절이 중심 문장의 명사를 설명하면서 관계절 안에서 하나의 문법적 관계를 만듦을 다시 확인합니다. 선행사를 관계절 안에 복원하여 명사 자리인지 장소·시간·이유의 부사 관계인지 판단합니다. who / which / that / whom / whose와 where / when / why, what / how, -ever를 한 체계 안에서 고릅니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "관계절이 중심 문장의 명사를 설명하면서도 관계절 안에서 하나의 문법적 관계를 만든다는 큰 구조를 다시 확인합니다.",
+        "선행사를 관계절 안에 복원하여 주어·목적어·전치사의 목적어 같은 명사 자리인지, 장소·시간·이유 같은 부사적 관계인지 판단합니다.",
+        "who / which / that / whom / whose를 선행사의 성격과 관계절 안의 역할에 따라 선택하고, 목적격 관계대명사의 생략까지 함께 정리합니다.",
+        "where / when / why를 단순한 장소·시간·이유의 뜻이 아니라 선행사가 원래 만들던 부사적 관계를 연결하는 관계부사로 정리합니다.",
+        "what / how와 -ever / no matter의 확장 표현을 일반 관계대명사·관계부사와 구분하여 전체 체계 안에서 연결합니다.",
+        "한 줄 정리 : 관계사를 고르는 출발점은 선행사가 관계절 안에 다시 넣었을 때 어떤 자리와 관계가 만들어지는지 확인하는 것입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이전 단원의 핵심",
+      "paragraphs": [
+        "관계대명사는 선행사와 관계절 안의 명사 자리(주어·목적어·전치사의 목적어 등)를 연결했습니다.",
+        "관계부사는 선행사가 전치사와 함께 만들던 장소·시간·이유 같은 부사 관계를 연결했습니다.",
+        "whose + 명사는 선행사와 뒤 명사의 소유·관련 관계를 연결했습니다.",
+        "what은 앞에 별도의 선행사를 두지 않고 대상 의미와 관계대명사 역할을 함께 나타냈습니다.",
+        "how는 방법 내용을 나타내며, the way와 같은 방법 기능을 한 구조 안에서 겹쳐 쓰지 않았습니다.",
+        "-ever 표현은 범위를 열어 두지만, no matter + 의문사와 모든 문맥에서 기계적으로 바꾸지는 않았습니다.",
+        "한 줄 정리 : 이번 총정리에서는 선행사를 관계절 안에 복원하여 명사 자리와 부사 관계를 한 번에 구별하고, 그 관계에 맞는 관계사를 선택합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 관계절의 큰 구조 · 중심 문장과 명사 설명을 먼저 나누기",
+      "paragraphs": [
+        "관계대명사와 관계부사를 판단하기 전에 문장 전체의 중심을 먼저 찾습니다. 관계절은 완전한 문장 안에서 앞의 명사를 설명하며, 중심 주어와 중심 동사는 관계절 밖에 따로 있을 수 있습니다.",
+        "<<The teacher who teaches science is very popular.>>  →  중심 문장은 The teacher is very popular.이고, who teaches science가 teacher를 설명합니다.",
+        "<<The book that I bought yesterday was expensive.>>  →  중심 문장은 The book was expensive.이고, that I bought yesterday가 book을 설명합니다.",
+        "The boy who called me is my cousin.  →  The boy called me. 선행사가 주어 → 관계대명사.",
+        "The movie that we watched was exciting.  →  We watched the movie. 선행사가 목적어 → 관계대명사.",
+        "This is the place where we first met.  →  We first met at this place. 장소 관계 → 관계부사.",
+        "I remember the day when school started.  →  School started on that day. 시간 관계 → 관계부사.",
+        "I know the reason why she left early.  →  She left early for that reason. 이유 관계 → 관계부사.",
+        "한 줄 정리 : 먼저 중심 문장과 관계절을 나누고, 관계절이 설명하는 선행사를 찾은 뒤 그 선행사를 관계절 안에 복원합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52q-a1",
+          "prompt": "중심 문장으로 가장 알맞은 것은?",
+          "sentence": "The teacher who teaches science is very popular.",
+          "options": [
+            "The teacher is very popular.",
+            "Who teaches science is very popular.",
+            "Science is very popular.",
+            "The teacher teaches very popular."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  The teacher is very popular.",
+          "explanation": "중심 문장은 The teacher is very popular.이고 who teaches science가 teacher를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a2",
+          "prompt": "선행사 the movie를 관계절 안에 복원한 문장으로 가장 알맞은 것은?",
+          "sentence": "The movie that we watched was exciting.",
+          "options": [
+            "The movie watched us.",
+            "We watched the movie.",
+            "We were the movie.",
+            "The movie was exciting us."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  We watched the movie.",
+          "explanation": "We watched the movie.로 복원되므로 the movie가 watched의 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a3",
+          "prompt": "where를 판단하는 가장 중요한 근거는?",
+          "sentence": "This is the place where we first met.",
+          "options": [
+            "앞에 있는 place라는 단어가 장소라는 뜻만으로 where가 바로 정해지기 때문이다",
+            "관계사 where 뒤에 과거형 met가 있다는 사실만으로 장소 관계가 되기 때문이다",
+            "We first met at this place.라는 장소 관계가 복원되기 때문이다",
+            "이 문장이 This is로 시작한다는 겉모습 때문에 단지 where를 고르기 때문이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  We first met at this place.라는 장소 관계가 복원되기 때문이다",
+          "explanation": "We first met at this place.라는 장소 관계가 where의 출발점입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 관계대명사 총정리 · 선행사가 명사 자리에 들어간다",
+      "paragraphs": [
+        "선행사를 관계절 안에 다시 넣었을 때 선행사 자체가 주어·목적어·전치사의 목적어 같은 명사 자리를 차지하면 관계대명사를 생각합니다. 그다음 사람인지 사물·대상인지, 관계절 안에서 어떤 역할을 하는지를 확인합니다.",
+        "who — 사람 선행사. <<The doctor who treated me was kind.>>",
+        "which — 사물·대상. <<The medicine which helped me was expensive.>>",
+        "that — 기본 관계절에서 사람·사물 모두와 널리 연결. <<The book that I bought was useful.>>",
+        "whom — 사람 선행사가 목적어이고 특히 전치사 뒤에 나타나는 형태. <<The person to whom I spoke was kind.>>",
+        "whose + 명사 — 선행사와 뒤 명사의 소유·관련 관계. <<The girl whose father is a doctor is my friend.>>",
+        "주격과 목적격은 관계대명사의 모양이 아니라 관계절 안의 역할로 결정됩니다.",
+        "<<The boy who called me is Tom.>>  →  The boy called me. who가 called의 주어.",
+        "<<The boy who I called yesterday is Tom.>>  →  I called the boy yesterday. who가 called의 목적어.",
+        "목적격 관계대명사는 생략할 수 있는 경우가 많습니다. <<The book that I bought was expensive.>>  ↔  <<The book I bought was expensive.>> 관계절 안의 주어 I와 동사 bought가 남아 구조가 유지됩니다.",
+        "whose는 선행사 자체가 아니라 “선행사의 + 명사” 관계를 연결합니다. <<The student whose name I forgot called me.>>  →  I forgot the student’s name.",
+        "전치사를 앞으로 옮긴 구조: to whom I spoke / in which I live. 전치사 바로 뒤에서는 일반적으로 that을 쓰지 않습니다. *to that I spoke. that은 완전한 대명사라기보다 연결·한정의 표지에 가까워, 전치사 바로 뒤에 두기 어렵습니다.",
+        "같은 이유로 콤마로 덧붙이는 비제한(계속적) 관계절에서도 that은 쓰지 않습니다. that은 선행사를 한정·식별하는 표지라 ‘어떤 N인지’를 가리는 느낌이고, 비제한 관계절은 이미 정해진 대상에 설명을 보태는 자리여서 그 덧붙임의 느낌과 잘 맞지 않습니다.",
+        "기본 제한적 관계절(<<The students who arrived late waited outside.>> / <<He has two sons who are doctors.>> — 늦게 온 학생들만, 의사인 아들이 둘이며 다른 아들도 있을 수 있음)에서는 that도 쓸 수 있습니다. 해석은 앞에서 꾸며 ‘~한 N’으로 이어 읽습니다.",
+        "이미 정해진 대상에 설명을 보태는 비제한 관계절(<<The students, who arrived late, waited outside.>> / <<He has two sons, who are doctors.>> — 그 학생들 전부가 늦었음, 아들은 둘이고 둘 다 의사)에서는 보통 who / which를 씁니다. 선행사에서 한번 끊고 ‘그런데/그리고 그 N은 ~’으로 읽습니다. 콤마 뒤에 that을 두는 형태는 기본적으로 쓰지 않습니다.",
+        "<<Mina's father, who lives in Busan, is a teacher.>>  →  미나의 아버지는 이미 한 사람으로 정해져 있고, who절은 부가 설명입니다.",
+        "비제한 which는 앞 명사뿐 아니라 앞 절 전체를 받아 ‘그런데 그 일은 ~’으로 이어 주기도 합니다. <<He arrived late, which surprised everyone.>>  →  그가 늦게 도착했는데, 그 일이 모두를 놀라게 했습니다.",
+        "한 줄 정리 : 제한은 ‘~한 N’으로, 비제한은 ‘그런데 그 N은 ~’으로 읽습니다. 콤마 뒤와 전치사 바로 뒤에서는 한정의 표지인 that을 쓰지 않습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52q-a4",
+          "prompt": "who의 역할을 가장 정확히 설명한 것은?",
+          "sentence": "The boy who called me is Tom.",
+          "options": [
+            "선행사 the boy와 called의 목적어 자리를 연결한다",
+            "선행사 the boy와 장소 관계를 연결한다",
+            "선행사 the boy와 시간 관계를 연결한다",
+            "선행사 the boy와 관계절 안의 called의 주어 자리를 연결한다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  선행사 the boy와 관계절 안의 called의 주어 자리를 연결한다",
+          "explanation": "The boy called me.로 복원되므로 who는 주어 자리를 연결합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a5",
+          "prompt": "who의 역할을 가장 정확히 설명한 것은?",
+          "sentence": "The boy who I called yesterday is Tom.",
+          "options": [
+            "선행사 the boy와 관계절 안의 called의 목적어 자리를 연결한다",
+            "선행사 the boy와 관계절 안에 있는 called의 주어 자리를 연결한다",
+            "who가 시간 부사인 yesterday를 꾸미는 부사의 역할을 대신 한다",
+            "관계대명사 who가 중심 문장의 보어인 Tom의 그 자리를 직접 연결한다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  선행사 the boy와 관계절 안의 called의 목적어 자리를 연결한다",
+          "explanation": "I called the boy yesterday.로 복원되므로 who는 목적어 자리를 연결합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a6",
+          "prompt": "whose name의 역할은?",
+          "sentence": "The student whose name I forgot called me.",
+          "options": [
+            "forgot의 주어",
+            "forgot의 목적어",
+            "중심 문장의 목적어",
+            "시간을 나타내는 부사어"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  forgot의 목적어",
+          "explanation": "I forgot the student’s name.에서 whose name이 forgot의 목적어 자리를 차지합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a7",
+          "prompt": "목적격 관계대명사를 생략한 자연스러운 문장은?",
+          "sentence": "목적격 생략",
+          "options": [
+            "The boy lives next door is my friend.",
+            "The student helped me was kind.",
+            "The book I bought was expensive.",
+            "The car stopped working is old."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  The book I bought was expensive.",
+          "explanation": "The book I bought was expensive.에서는 목적격 관계대명사가 생략되어도 I + bought라는 관계절 구조가 남습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a11",
+          "prompt": "비제한 관계절의 설명으로 가장 알맞은 것은?",
+          "sentence": "The students, who arrived late, waited outside.",
+          "options": [
+            "늦게 온 학생들만 밖에서 기다렸다",
+            "that을 쓰는 것이 기본이다",
+            "관계절이 없으면 선행사를 알 수 없다",
+            "그 학생들 전부가 늦었다는 부가 설명이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  그 학생들 전부가 늦었다는 부가 설명이다",
+          "explanation": "콤마가 있는 비제한 관계절은 이미 정해진 대상에 설명을 덧붙입니다. 이 문장에서는 그 학생들 전부가 늦은 것입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a12",
+          "prompt": "that을 기본적으로 쓰지 않는 자리는?",
+          "sentence": "to ___ I spoke / Mina's father, ___ lives in Busan",
+          "options": [
+            "전치사 바로 뒤와 콤마 뒤의 비제한 관계절",
+            "기본 제한적 관계절의 목적격",
+            "사람 선행사의 주격만",
+            "사물 선행사의 주격만"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  전치사 바로 뒤와 콤마 뒤의 비제한 관계절",
+          "explanation": "전치사 바로 뒤와 콤마로 덧붙이는 비제한 관계절에서는 일반적으로 that을 쓰지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a13",
+          "prompt": "이 문장에서 which가 받는 것은?",
+          "sentence": "He arrived late, which surprised everyone.",
+          "options": [
+            "late라는 형용사만 받는다",
+            "그가 늦게 도착했다는 앞 절 전체이다",
+            "he라는 사람 선행사만 받는다",
+            "surprised의 목적어 자리만 받는다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  그가 늦게 도착했다는 앞 절 전체이다",
+          "explanation": "비제한 which는 앞 절 전체의 내용을 받아 ‘그런데 그 일이 모두를 놀라게 했다’로 이어 줍니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a14",
+          "prompt": "두 문장의 의미 차이로 가장 알맞은 것은?",
+          "sentence": "He has two sons who are doctors. / He has two sons, who are doctors.",
+          "options": [
+            "두 문장 모두 아들이 둘뿐이고 둘 다 의사이다",
+            "앞은 아들이 둘뿐, 뒤는 다른 아들도 있다",
+            "앞은 의사인 아들이 둘(다른 아들도 있을 수 있음), 뒤는 아들이 둘이고 둘 다 의사이다",
+            "that을 쓰면 두 문장의 뜻이 같아진다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  앞은 의사인 아들이 둘(다른 아들도 있을 수 있음), 뒤는 아들이 둘이고 둘 다 의사이다",
+          "explanation": "제한은 ‘의사인 아들’을 가리고, 비제한은 아들이 둘이라는 사실을 전제한 뒤 둘 다 의사라는 설명을 덧붙입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 관계부사 총정리 · 선행사가 부사적 관계 속에 들어간다",
+      "paragraphs": [
+        "선행사가 관계절 안에서 전치사와 함께 장소·시간·이유의 정보를 만들고 있었다면 관계부사를 생각할 수 있습니다. 장소·시간을 뜻하는 선행사라고 해서 자동으로 where나 when을 고르는 것이 아니라, 원래 문장 속 관계를 복원해야 합니다.",
+        "<<The place which I visited was crowded.>>  →  I visited the place. 목적어 → which.",
+        "<<The place where I stayed was quiet.>>  →  I stayed at the place. 장소 관계 → where.",
+        "<<I remember the day that changed my life.>>  →  The day changed my life. 주어 → that.",
+        "<<I remember the day when I met her.>>  →  I met her on that day. 시간 관계 → when.",
+        "<<The reason that surprised everyone was simple.>>  →  The reason surprised everyone. 주어 → that.",
+        "<<I know the reason why he left early.>>  →  He left early for that reason. 이유 관계 → why.",
+        "전치사 + 관계대명사와 관계부사는 같은 출발 관계에서 만들어질 수 있습니다. the house in which I live ↔ the house where I live.",
+        "<<The tool with which he opened the box was old.>>  →  with the tool은 도구·수단 관계이지만, 이를 대신하는 일반적인 관계부사 하나가 따로 있는 것은 아닙니다.",
+        "한 줄 정리 : 관계부사는 특정 전치사 하나를 외워 바꾸는 표현이 아니라, 선행사가 원래 만들던 장소·시간·이유의 관계 전체를 연결합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52q-a8",
+          "prompt": "which가 필요한 이유는?",
+          "sentence": "The place which I visited was crowded.",
+          "options": [
+            "I visited at the place.에서 장소 관계가 있기 때문이다",
+            "place는 언제나 which만 쓰기 때문이다",
+            "visited가 과거형이기 때문이다",
+            "I visited the place.에서 the place가 목적어이기 때문이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  I visited the place.에서 the place가 목적어이기 때문이다",
+          "explanation": "I visited the place.에서 the place가 visited의 직접 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a9",
+          "prompt": "where가 필요한 이유는?",
+          "sentence": "The place where I stayed was quiet.",
+          "options": [
+            "I stayed at the place.에서 장소 관계가 복원되기 때문이다",
+            "the place가 관계절 안에서 stayed의 직접 목적어 자리이기 때문이다",
+            "이 문장의 where가 사물 the place를 대신하는 대명사이기 때문이다",
+            "was 뒤의 quiet가 형용사라서 where를 골라야 한다고 보기 때문이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  I stayed at the place.에서 장소 관계가 복원되기 때문이다",
+          "explanation": "I stayed at the place.에서 at the place가 장소 관계를 만듭니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-a10",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "The tool with which he opened the box was old.",
+          "options": [
+            "with which는 언제나 where로 바뀐다",
+            "도구·수단이라 대신할 관계부사가 없다",
+            "which가 이 문장의 중심 주어이다",
+            "tool은 사람이라 whom을 써야 한다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  도구·수단이라 대신할 관계부사가 없다",
+          "explanation": "with which는 도구·수단 관계를 연결하며, 이 관계를 대신하는 일반적인 관계부사 하나가 따로 있는 것은 아닙니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. what · how · -ever · 일반 관계사와 다른 점",
+      "paragraphs": [
+        "일반 관계대명사·관계부사는 앞의 선행사와 연결되는 경우가 중심이지만, what과 how는 앞에 별도의 선행사를 두지 않고 각각 대상과 방법의 내용을 만들 수 있습니다.",
+        "<<The thing that I bought was expensive.>>  →  선행사 the thing + that.",
+        "<<What I bought was expensive.>>  →  what은 별도의 선행사 없이 대상 의미와 관계대명사 역할을 함께 나타내며, What I bought 전체가 문장의 주어입니다.",
+        "<<This is how I solved the problem.>>  →  how절 자체가 방법을 나타냅니다.",
+        "<<This is the way I solved the problem.>>  →  the way라는 방법 명사를 뒤의 절이 설명합니다. how와 the way는 한 구조 안에서 겹쳐 쓰지 않습니다.",
+        "<<Whatever happens, stay calm.>>  =  No matter what happens, stay calm. 양보·무관계.",
+        "<<Eat whatever you want.>>  →  whatever you want 전체가 eat의 목적어이므로 no matter what으로 단어만 기계적으로 바꿀 수 없습니다.",
+        "<<No matter why he left, I will not change my decision.>>  →  “이유가 무엇이든 상관없이”. whyever는 주로 “도대체 왜”라는 의문 강조이므로 같은 의미로 생각하면 안 됩니다.",
+        "한 줄 정리 : what은 선행사 의미를 안에 포함하고, how는 방법을 나타내며, -ever는 범위를 열어 둡니다. 다만 문장에서 하는 일에 따라 no matter와 기계적으로 바꿀 수 없는 경우가 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 최종 판단 순서",
+      "paragraphs": [
+        "① 문장의 중심 주어와 중심 동사를 찾아 중심 서술을 확인합니다.",
+        "② 관계절이 설명하는 선행사가 앞에 있는지 찾습니다.",
+        "③ 선행사를 관계절 안에 다시 넣어 원래 문장을 복원합니다.",
+        "④ 선행사 자체가 주어·목적어·전치사의 목적어 같은 명사 자리라면 관계대명사를 생각합니다.",
+        "⑤ 선행사와 뒤 명사의 소유·관련 관계가 필요하다면 whose + 명사를 생각합니다.",
+        "⑥ 전치사 + 선행사 전체가 장소·시간·이유의 관계를 만든다면 where / when / why를 생각합니다.",
+        "⑦ 앞에 별도의 선행사가 없고 “~하는 것”이라는 명사 덩어리를 만든다면 what을 확인합니다.",
+        "⑧ 방법을 나타내는 구조라면 how와 the way의 관계를 확인하고 둘을 한 구조에 겹치지 않습니다.",
+        "⑨ 목적격 관계대명사나 when·where·why의 생략 가능성은 마지막에 문장 전체의 자연스러움을 보고 확인합니다.",
+        "⑩ -ever와 no matter를 비교할 때는 먼저 그 덩어리가 문장 속에서 직접 목적어·장소·방법 자리를 채우는지, 양보·무관계의 뜻을 만드는지 확인합니다.",
+        "한 줄 정리 : 선행사 찾기 → 관계절 안에 복원하기 → 명사 자리인지 부사 관계인지 판단하기 → 관계사의 종류와 생략 가능성을 확인하는 순서로 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52q-b1",
+          "prompt": "두 문장의 차이로 가장 알맞은 것은?",
+          "sentence": "The house that I bought is old. / The house where I live is old.",
+          "options": [
+            "첫 문장만 선행사가 있고 둘째에는 없다",
+            "that은 사물, where는 사람에만 쓴다",
+            "첫째의 house는 목적어, 둘째는 장소이다",
+            "두 문장은 관계사 역할이 같다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  첫째의 house는 목적어, 둘째는 장소이다",
+          "explanation": "같은 house라도 I bought the house에서는 목적어 자리, I live in the house에서는 장소 관계가 복원됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b2",
+          "prompt": "who가 주격인 이유는?",
+          "sentence": "The boy who called me is Tom.",
+          "options": [
+            "who 뒤에 me가 있기 때문이다",
+            "Tom이 사람 이름이기 때문이다",
+            "I called the boy.로 복원되기 때문이다",
+            "The boy called me.로 복원되기 때문이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  The boy called me.로 복원되기 때문이다",
+          "explanation": "The boy called me.로 복원되어 선행사 the boy가 주어 자리와 연결됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b3",
+          "prompt": "who가 목적격인 이유는?",
+          "sentence": "The boy who I called yesterday is Tom.",
+          "options": [
+            "I called the boy yesterday.로 복원되기 때문이다",
+            "The boy called me yesterday.로 복원되기 때문이다",
+            "who가 항상 목적격이기 때문이다",
+            "yesterday가 목적격을 만들기 때문이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  I called the boy yesterday.로 복원되기 때문이다",
+          "explanation": "I called the boy yesterday.로 복원되어 선행사 the boy가 목적어 자리와 연결됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b4",
+          "prompt": "whose products에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "The company whose products are popular is growing quickly.",
+          "options": [
+            "products가 the company를 소유한다는 뜻이다",
+            "the company의 products라는 소유·관련 관계를 나타낸다",
+            "whose는 장소 관계를 나타낸다",
+            "whose products는 중심 문장의 목적어이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  the company의 products라는 소유·관련 관계를 나타낸다",
+          "explanation": "whose products는 the company의 products라는 소유·관련 관계를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b5",
+          "prompt": "what에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "What I need is more time.",
+          "options": [
+            "what 바로 앞에는 반드시 명사 선행사 the thing이 따로 있어야 한다",
+            "이 문장의 what은 more time의 시간 관계만을 나타내는 관계부사이다",
+            "앞에 별도의 선행사를 두지 않고 대상 의미와 관계대명사 역할을 함께 나타낸다",
+            "이 문장의 what은 명사절 접속사 that과 언제나 완전히 똑같은 역할이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  앞에 별도의 선행사를 두지 않고 대상 의미와 관계대명사 역할을 함께 나타낸다",
+          "explanation": "what은 별도 선행사 없이 대상 의미와 관계대명사 역할을 함께 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b6",
+          "prompt": "두 문장에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "This is how I solved the problem. / This is the way I solved the problem.",
+          "options": [
+            "the way how I solved the problem이 가장 기본적인 결합이다",
+            "how는 사람 선행사에만 쓴다",
+            "the way는 이유를 나타낸다",
+            "두 문장은 방법을 나타내지만 how와 the way를 한 구조 안에서 겹쳐 쓰지 않는다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  두 문장은 방법을 나타내지만 how와 the way를 한 구조 안에서 겹쳐 쓰지 않는다",
+          "explanation": "how와 the way는 모두 방법을 나타낼 수 있지만 한 구조 안에서 the way how로 겹치지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b7",
+          "prompt": "두 문장의 차이로 가장 알맞은 것은?",
+          "sentence": "I remember the day that changed my life. / I remember the day when I met her.",
+          "options": [
+            "that절의 day는 주어이고, when절의 day는 시간이다",
+            "두 문장 모두에서 day가 changed와 met의 목적어 자리에 있다",
+            "day라는 선행사 뒤에는 역할과 상관없이 언제나 when만 쓴다",
+            "that과 when은 선행사 day 뒤에서 언제나 같은 역할이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  that절의 day는 주어이고, when절의 day는 시간이다",
+          "explanation": "day가 주어 자리인지 on that day라는 시간 관계인지에 따라 that과 when이 갈립니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b8",
+          "prompt": "관계부사 하나로 바꾸지 않는 이유는?",
+          "sentence": "The tool with which he opened the box was old.",
+          "options": [
+            "tool은 장소이므로 where를 반드시 쓴다",
+            "도구·수단이라 대신할 관계부사가 없다",
+            "which는 관계부사이기 때문이다",
+            "opened는 자동사이기 때문이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  도구·수단이라 대신할 관계부사가 없다",
+          "explanation": "with the tool은 도구·수단 관계이므로 이를 대신하는 일반 관계부사 하나가 따로 없습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b9",
+          "prompt": "두 표현의 관계로 가장 알맞은 것은?",
+          "sentence": "Whatever happens, stay calm. / No matter what happens, stay calm.",
+          "options": [
+            "whatever는 언제나 명사 목적어만 만든다",
+            "no matter what은 장소 관계를 만든다",
+            "양보·무관계의 문맥에서 매우 가까운 의미를 나타낸다",
+            "두 문장은 서로 반대 뜻이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  양보·무관계의 문맥에서 매우 가까운 의미를 나타낸다",
+          "explanation": "양보·무관계 문맥에서는 whatever와 no matter what이 매우 가까운 의미를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-b10",
+          "prompt": "why를 생략한 I know the reason he left early.도 가능한 이유는?",
+          "sentence": "I know the reason why he left early.",
+          "options": [
+            "reason이 목적격 관계대명사이기 때문이다",
+            "left가 자동사라 관계사가 필요 없기 때문이다",
+            "why는 어떤 문장에서든 항상 생략해야 하기 때문이다",
+            "이유 관계가 분명해 why 없이도 되기 때문이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  이유 관계가 분명해 why 없이도 되기 때문이다",
+          "explanation": "reason과 뒤 절의 이유 관계가 충분히 분명하면 why를 생략해도 자연스럽게 복원될 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "문법 종합 · 문장 전체에서 관계사 고르기",
+      "paragraphs": [
+        "관계사 바로 앞 단어만 보고 고르지 말고, 선행사를 관계절 안에 복원하여 판단합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52q-g1",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "The woman ___ lives next door is a doctor.",
+          "options": [
+            "who",
+            "where",
+            "what",
+            "when"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  who",
+          "explanation": "The woman이 lives의 주어 자리와 연결되므로 사람 주격 who가 필요합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g2",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "The book ___ I bought yesterday was expensive.",
+          "options": [
+            "where",
+            "which",
+            "why",
+            "when"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  which",
+          "explanation": "I bought the book.에서 the book이 목적어 자리와 연결되므로 which가 알맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g3",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "The student ___ father teaches English won the prize.",
+          "options": [
+            "who",
+            "where",
+            "whose",
+            "what"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  whose",
+          "explanation": "the student의 father라는 소유·관련 관계이므로 whose가 필요합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g4",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "This is the café ___ we met last year.",
+          "options": [
+            "which",
+            "who",
+            "what",
+            "where"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  where",
+          "explanation": "We met at the café.로 복원되므로 장소 관계를 나타내는 where가 알맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g5",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "I remember the day ___ I first met her.",
+          "options": [
+            "when",
+            "who",
+            "what",
+            "which"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  when",
+          "explanation": "I first met her on that day.로 복원되므로 시간 관계의 when이 알맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g6",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "I know the reason ___ he left early.",
+          "options": [
+            "where",
+            "why",
+            "who",
+            "which"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  why",
+          "explanation": "He left early for that reason.으로 복원되므로 이유 관계의 why가 알맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g7",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "___ I bought was more useful than I expected.",
+          "options": [
+            "Where",
+            "When",
+            "What",
+            "Who"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  What",
+          "explanation": "What I bought 전체가 문장의 주어이며 what은 별도 선행사를 두지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g8",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "This is ___ I solved the problem.",
+          "options": [
+            "who",
+            "which",
+            "when",
+            "how"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  how",
+          "explanation": "how절이 문제를 해결한 방법 내용을 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "문법 종합 · 전치사·생략·that의 두 역할",
+      "paragraphs": [
+        "전치사를 앞으로 둘 때, 목적격 생략, 관계부사, how와 the way, -ever, 명사절 that과 관계 that까지 문장 전체로 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52q-g9",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "The person to ___ I spoke was kind.",
+          "options": [
+            "whom",
+            "which",
+            "what",
+            "where"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  whom",
+          "explanation": "전치사 to가 앞에 있으므로 사람 목적어에는 whom이 알맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g10",
+          "prompt": "빈칸에 가장 알맞은 것은?",
+          "sentence": "The tool with ___ he opened the box was old.",
+          "options": [
+            "who",
+            "which",
+            "where",
+            "why"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  which",
+          "explanation": "전치사 with가 앞에 있으므로 사물·도구 선행사에는 which가 연결됩니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g11",
+          "prompt": "목적격 관계대명사가 생략된 문장은?",
+          "sentence": "목적격 생략",
+          "options": [
+            "The boy who lives next door is my friend.",
+            "The company whose products are popular is growing quickly.",
+            "The movie we watched last night was exciting.",
+            "This is the place where we first met."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  The movie we watched last night was exciting.",
+          "explanation": "The movie we watched ...에서는 watched의 목적어 관계대명사가 생략되었습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g12",
+          "prompt": "관계부사가 사용된 문장은?",
+          "sentence": "관계부사",
+          "options": [
+            "The book which I bought was expensive.",
+            "The girl whose father is a doctor is my friend.",
+            "What I need is more time.",
+            "This is the room where I study every evening."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  This is the room where I study every evening.",
+          "explanation": "where는 the room과 in the room이라는 장소 관계를 연결합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g13",
+          "prompt": "방법 표현을 자연스럽게 사용한 문장은?",
+          "sentence": "how / the way",
+          "options": [
+            "This is how I solved the problem.",
+            "This is the way how I solved the problem.",
+            "This is where I solved the way.",
+            "This is why I solved the way."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  This is how I solved the problem.",
+          "explanation": "how만으로 방법 내용을 나타낼 수 있으며 the way how는 사용하지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g14",
+          "prompt": "Whatever happens, stay calm.과 가장 가까운 의미의 문장은?",
+          "sentence": "Whatever happens, stay calm.",
+          "options": [
+            "No matter where happens, stay calm.",
+            "No matter what happens, stay calm.",
+            "Whenever happens, stay calm.",
+            "What happens is calm."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  No matter what happens, stay calm.",
+          "explanation": "양보·무관계 문맥에서 Whatever happens와 No matter what happens는 매우 가까운 의미입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52q-g15",
+          "prompt": "두 that을 비교한 설명으로 가장 알맞은 것은?",
+          "sentence": "I know that he is honest. / The boy that I know is honest.",
+          "options": [
+            "두 that은 모두 관계부사이다",
+            "첫 that만 boy를 설명하는 관계사이다",
+            "첫 that은 명사절, 둘째 that은 관계대명사이다",
+            "둘째 that 뒤의 절은 완전한 명사절이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  첫 that은 명사절, 둘째 that은 관계대명사이다",
+          "explanation": "첫 that은 명사절 접속사이고, 둘째 that은 선행사 boy와 관계절 안의 목적어 자리를 연결하는 관계대명사입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "관계사의 이름을 먼저 고르지 않습니다. 완전한 문장에서 선행사를 찾고 관계절 안에 다시 넣은 뒤, 명사 역할인지 부사 관계인지를 판단합니다. 작문에서는 앞서 배운 문법을 관계사 중심으로 하나씩 겹쳐 갑니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. 접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태. to-V, V-ing, p.p."
+    },
+    {
+      "term": "선행사",
+      "definition": "관계절의 설명을 받는 앞의 명사(또는 명사 덩어리)."
+    },
+    {
+      "term": "관계절",
+      "definition": "앞의 선행사를 설명하면서, 관계사와 함께 선행사의 원래 자리·관계를 연결하는 절."
+    },
+    {
+      "term": "복원",
+      "definition": "선행사를 관계절 안의 원래 위치에 다시 넣어, 어떤 자리와 관계였는지 확인하는 과정."
+    },
+    {
+      "term": "명사 자리",
+      "definition": "주어·목적어·전치사의 목적어처럼 명사가 직접 들어가는 자리. 관계대명사."
+    },
+    {
+      "term": "부사 관계",
+      "definition": "장소·시간·이유처럼 전치사 + 명사가 동작의 배경 관계를 만드는 경우. 관계부사."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52q-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "노래를 잘 부르는 그 소녀는 내 여동생이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "who",
+        "sings",
+        "well",
+        "is",
+        "my",
+        "sister"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who sings well이 girl을 설명합니다. who가 sings의 주어인 주격 관계대명사이며 that으로도 바꿀 수 있습니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "빨간 표지가 있는 그 책은 내 것이다.",
+      "correctWords": [
+        "The",
+        "book",
+        "which",
+        "has",
+        "a",
+        "red",
+        "cover",
+        "is",
+        "mine"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "which has a red cover가 book을 설명합니다. which가 has의 주어이고, 사물 선행사에는 that도 사용할 수 있습니다. 사물 선행사에는 which 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 어제 만난 그 학생은 친절했다.",
+      "correctWords": [
+        "The",
+        "student",
+        "who",
+        "I",
+        "met",
+        "yesterday",
+        "was",
+        "kind"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who I met yesterday가 student를 설명합니다. I met ___에서 student가 목적어이므로 목적격 관계대명사입니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 어젯밤 본 그 영화는 재미있었다.",
+      "correctWords": [
+        "The",
+        "movie",
+        "we",
+        "watched",
+        "last",
+        "night",
+        "was",
+        "exciting"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "we watched last night가 movie를 설명하고 movie는 watched의 목적어입니다. 목적격 관계대명사는 생략할 수 있습니다. 목적격은 생략하거나 which 또는 that을 쓸 수 있습니다."
+    },
+    {
+      "id": "d52q-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "제품이 인기 있는 그 회사는 빠르게 성장하고 있다.",
+      "correctWords": [
+        "The",
+        "company",
+        "whose",
+        "products",
+        "are",
+        "popular",
+        "is",
+        "growing",
+        "quickly"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "where"
+      ],
+      "explanation": "whose products가 company의 제품을 나타냅니다. products가 복수이므로 are를 쓰고, company에 맞춰 중심 동사는 is입니다."
+    },
+    {
+      "id": "d52q-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "여기가 우리가 처음 만난 장소이다.",
+      "correctWords": [
+        "This",
+        "is",
+        "the",
+        "place",
+        "where",
+        "we",
+        "first",
+        "met"
+      ],
+      "distractors": [
+        "which",
+        "who",
+        "when"
+      ],
+      "explanation": "where we first met가 place를 설명합니다. where는 ‘그 장소에서’라는 의미를 포함합니다."
+    },
+    {
+      "id": "d52q-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 학교생활을 시작한 날을 기억한다.",
+      "correctWords": [
+        "I",
+        "remember",
+        "the",
+        "day",
+        "when",
+        "I",
+        "started",
+        "school"
+      ],
+      "distractors": [
+        "where",
+        "which",
+        "why"
+      ],
+      "explanation": "when I started school이 the day를 설명합니다. when은 학교생활을 시작한 날이라는 시간 관계를 나타냅니다."
+    },
+    {
+      "id": "d52q-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 일찍 떠난 이유를 안다.",
+      "correctWords": [
+        "I",
+        "know",
+        "the",
+        "reason",
+        "why",
+        "he",
+        "left",
+        "early"
+      ],
+      "distractors": [
+        "where",
+        "when",
+        "which"
+      ],
+      "explanation": "why he left early가 the reason을 설명합니다. why는 그 이유로 떠났다는 의미를 연결합니다."
+    },
+    {
+      "id": "d52q-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 필요한 것은 더 많은 시간이다.",
+      "correctWords": [
+        "What",
+        "I",
+        "need",
+        "is",
+        "more",
+        "time"
+      ],
+      "distractors": [
+        "That",
+        "Which",
+        "Who"
+      ],
+      "explanation": "what I need 전체가 문장의 주어이며 ‘내가 필요한 것’을 뜻합니다. what은 선행사와 관계대명사의 의미를 함께 포함합니다."
+    },
+    {
+      "id": "d52q-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "이것이 내가 그 문제를 해결한 방법이다.",
+      "correctWords": [
+        "This",
+        "is",
+        "how",
+        "I",
+        "solved",
+        "the",
+        "problem"
+      ],
+      "distractors": [
+        "way",
+        "when",
+        "where"
+      ],
+      "explanation": "how I solved the problem 전체가 문제를 해결한 방법을 나타냅니다. how절 자체가 방법의 보어입니다."
+    },
+    {
+      "id": "d52q-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "영어책 읽기를 즐기는 그 학생은 매일 저녁 공부한다.",
+      "correctWords": [
+        "The",
+        "student",
+        "who",
+        "enjoys",
+        "reading",
+        "English",
+        "books",
+        "studies",
+        "every",
+        "evening"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who enjoys reading English books가 student를 설명합니다. who가 enjoys의 주어이고 reading English books는 enjoy의 목적어인 동명사구입니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "여기가 내가 방과 후에 공부하러 가는 도서관이다.",
+      "correctWords": [
+        "This",
+        "is",
+        "the",
+        "library",
+        "where",
+        "I",
+        "go",
+        "to",
+        "study",
+        "after",
+        "school"
+      ],
+      "distractors": [
+        "which",
+        "who",
+        "when"
+      ],
+      "explanation": "where I go to study가 library를 설명합니다. to study는 도서관에 가는 목적을 나타냅니다."
+    },
+    {
+      "id": "d52q-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 아팠기 때문에 집에 있었던 날을 기억한다.",
+      "correctWords": [
+        "I",
+        "remember",
+        "the",
+        "day",
+        "when",
+        "I",
+        "stayed",
+        "home",
+        "because",
+        "I",
+        "was",
+        "sick"
+      ],
+      "distractors": [
+        "where",
+        "which",
+        "why"
+      ],
+      "explanation": "when I stayed home이 the day를 설명하고, because I was sick가 집에 있었던 이유를 나타냅니다."
+    },
+    {
+      "id": "d52q-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리를 방과 후에 남게 한 그 선생님은 그 이유를 설명했다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "who",
+        "made",
+        "us",
+        "stay",
+        "after",
+        "school",
+        "explained",
+        "the",
+        "reason"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who made us stay after school이 teacher를 설명합니다. made us stay는 사역동사 make 뒤에 목적어 us와 원형 stay를 둔 구조입니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 공원에서 달리고 있는 것을 본 그 소년은 내 사촌이다.",
+      "correctWords": [
+        "The",
+        "boy",
+        "who",
+        "I",
+        "saw",
+        "running",
+        "in",
+        "the",
+        "park",
+        "is",
+        "my",
+        "cousin"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who I saw running in the park가 boy를 설명합니다. I saw the boy running에서 boy가 목적어이고 running은 지각동사의 목적격보어입니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내 이름이 불리는 것을 들었던 순간을 기억한다.",
+      "correctWords": [
+        "I",
+        "remember",
+        "the",
+        "moment",
+        "when",
+        "I",
+        "heard",
+        "my",
+        "name",
+        "called"
+      ],
+      "distractors": [
+        "where",
+        "which",
+        "why"
+      ],
+      "explanation": "when I heard my name called가 moment를 설명합니다. my name이 불린 대상이므로 called가 목적격보어로 쓰입니다."
+    },
+    {
+      "id": "d52q-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "목표가 의사가 되는 것인 그 학생은 매일 열심히 공부한다.",
+      "correctWords": [
+        "The",
+        "student",
+        "whose",
+        "goal",
+        "is",
+        "to",
+        "become",
+        "a",
+        "doctor",
+        "studies",
+        "hard",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "where"
+      ],
+      "explanation": "whose goal이 student의 목표를 나타냅니다. goal이 단수라 is를 쓰고, to become a doctor가 목표의 내용을 보어로 설명합니다."
+    },
+    {
+      "id": "d52q-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "여기가 내가 발음을 향상시키기 위해 영어 말하기를 연습하는 방이다.",
+      "correctWords": [
+        "This",
+        "is",
+        "the",
+        "room",
+        "where",
+        "I",
+        "practice",
+        "speaking",
+        "English",
+        "to",
+        "improve",
+        "my",
+        "pronunciation"
+      ],
+      "distractors": [
+        "which",
+        "who",
+        "when"
+      ],
+      "explanation": "where I practice speaking English가 room을 설명합니다. speaking English는 practice의 목적어인 동명사구이고 to improve는 목적을 나타냅니다."
+    },
+    {
+      "id": "d52q-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "네가 어디로 가더라도 네가 영어를 이해하도록 도와준 선생님을 기억해라.",
+      "correctWords": [
+        "Wherever",
+        "you",
+        "go",
+        "remember",
+        "the",
+        "teacher",
+        "who",
+        "helped",
+        "you",
+        "understand",
+        "English"
+      ],
+      "distractors": [
+        "Whenever",
+        "However",
+        "which"
+      ],
+      "explanation": "wherever you go가 장소의 범위를 열고, who helped you understand English가 teacher를 설명합니다. help 뒤에는 목적어 you와 동사원형 understand가 옵니다."
+    },
+    {
+      "id": "d52q-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 아이들이 놀고 있는 것을 본 장소는 내가 어릴 때 아버지가 나를 데려가 주었던 공원이었다.",
+      "correctWords": [
+        "The",
+        "place",
+        "where",
+        "I",
+        "saw",
+        "the",
+        "children",
+        "playing",
+        "was",
+        "the",
+        "park",
+        "that",
+        "my",
+        "father",
+        "took",
+        "me",
+        "to",
+        "when",
+        "I",
+        "was",
+        "young"
+      ],
+      "distractors": [
+        "who",
+        "why"
+      ],
+      "explanation": "where I saw the children playing이 place를 설명합니다. playing은 지각동사 saw의 목적격보어이고, that my father took me to가 park를 설명합니다."
+    },
+    {
+      "id": "d52q-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "경주에서 이긴 그 소녀는 내 사촌이다.",
+      "correctWords": [
+        "The",
+        "girl",
+        "who",
+        "won",
+        "the",
+        "race",
+        "is",
+        "my",
+        "cousin"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "explanation": "who won the race가 girl을 설명합니다. who가 won의 주어인 주격 관계대명사입니다. 사람 선행사에는 who 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 지난달에 산 그 전화기는 잘 작동한다.",
+      "correctWords": [
+        "The",
+        "phone",
+        "that",
+        "I",
+        "bought",
+        "last",
+        "month",
+        "works",
+        "well"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "explanation": "that I bought last month가 phone을 설명합니다. I bought ___에서 phone이 목적어이므로 that 또는 which를 쓸 수 있습니다. 사물 선행사에는 which 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 이메일을 보낸 그 사람은 빨리 답장했다.",
+      "correctWords": [
+        "The",
+        "person",
+        "to",
+        "whom",
+        "I",
+        "sent",
+        "the",
+        "email",
+        "replied",
+        "quickly"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "that"
+      ],
+      "explanation": "to whom I sent the email이 person을 설명합니다. 전치사 to를 앞에 둔 격식 있는 구조에서는 사람 목적어에 whom을 씁니다."
+    },
+    {
+      "id": "d52q-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 회의를 연 그 방은 작았다.",
+      "correctWords": [
+        "The",
+        "room",
+        "in",
+        "which",
+        "we",
+        "held",
+        "the",
+        "meeting",
+        "was",
+        "small"
+      ],
+      "distractors": [
+        "where",
+        "who",
+        "that"
+      ],
+      "explanation": "in which we held the meeting이 room을 설명합니다. 전치사 in과 관계대명사 which를 함께 쓴 장소 표현입니다."
+    },
+    {
+      "id": "d52q-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "여기가 우리가 어제 방문한 카페이다.",
+      "correctWords": [
+        "This",
+        "is",
+        "the",
+        "café",
+        "which",
+        "we",
+        "visited",
+        "yesterday"
+      ],
+      "distractors": [
+        "where",
+        "who"
+      ],
+      "explanation": "which we visited yesterday가 cafe를 설명합니다. we visited ___에서 cafe가 목적어이므로 which 또는 that을 씁니다. where는 목적어 자리를 대신하지 않습니다. 사물 선행사에는 which 또는 that을 씁니다."
+    },
+    {
+      "id": "d52q-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내 인생을 바꾼 그날을 기억한다.",
+      "correctWords": [
+        "I",
+        "remember",
+        "the",
+        "day",
+        "that",
+        "changed",
+        "my",
+        "life"
+      ],
+      "distractors": [
+        "when",
+        "where",
+        "why"
+      ],
+      "explanation": "that changed my life가 day를 설명합니다. the day가 changed의 주어이므로 관계대명사 that 또는 which를 쓰며, 시간이라고 해서 when을 쓰지 않습니다."
+    },
+    {
+      "id": "d52q-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "네가 원하는 것은 무엇이든 점심으로 먹어.",
+      "correctWords": [
+        "Eat",
+        "whatever",
+        "you",
+        "want",
+        "for",
+        "lunch"
+      ],
+      "distractors": [
+        "matter",
+        "where",
+        "when"
+      ],
+      "explanation": "whatever you want 전체가 eat의 목적어입니다. ‘원하는 것은 무엇이든’이라는 의미이므로 no matter what으로 바꾸지 않습니다."
+    },
+    {
+      "id": "d52q-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "네가 어디로 가더라도 나는 너를 지지할 것이다.",
+      "correctWords": [
+        "No",
+        "matter",
+        "where",
+        "you",
+        "go",
+        "I",
+        "will",
+        "support",
+        "you"
+      ],
+      "distractors": [
+        "Wherever",
+        "whenever",
+        "however"
+      ],
+      "explanation": "no matter where you go가 어디로 가더라도라는 양보 의미를 나타냅니다. 장소 범위를 열어 주는 표현입니다."
+    },
+    {
+      "id": "d52q-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아무리 주의 깊게 계획해도 실수는 생길 수 있다.",
+      "correctWords": [
+        "However",
+        "carefully",
+        "you",
+        "plan",
+        "mistakes",
+        "can",
+        "happen"
+      ],
+      "distractors": [
+        "Whenever",
+        "Wherever",
+        "Whatever"
+      ],
+      "explanation": "however carefully you plan이 아무리 주의 깊게 계획해도라는 양보 의미를 만듭니다. however 뒤에 부사 carefully가 옵니다."
+    },
+    {
+      "id": "d52q-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 아이들이 노는 것을 본 그 공원은 우리 집 근처이다.",
+      "correctWords": [
+        "The",
+        "park",
+        "where",
+        "I",
+        "saw",
+        "the",
+        "children",
+        "playing",
+        "is",
+        "near",
+        "my",
+        "house"
+      ],
+      "distractors": [
+        "which",
+        "who",
+        "when"
+      ],
+      "explanation": "where I saw the children playing이 park를 설명합니다. where는 장소 관계를 연결하고, playing은 saw의 목적격보어입니다."
+    },
+    {
+      "id": "d52q-w31",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그가 늦게 도착했는데, 그 일이 모두를 놀라게 했다.",
+      "correctWords": [
+        "He",
+        "arrived",
+        "late,",
+        "which",
+        "surprised",
+        "everyone"
+      ],
+      "distractors": [
+        "that",
+        "who",
+        "where"
+      ],
+      "explanation": "which는 앞의 사람 he가 아니라, 그가 늦게 도착했다는 앞 절 전체를 받습니다. ‘그런데 그 일이 모두를 놀라게 했다’로 이어 읽습니다. 이 자리에는 that을 쓰지 않습니다."
+    },
+    {
+      "id": "d52q-w32",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 버스를 놓쳤고, 그 일로 지각했다.",
+      "correctWords": [
+        "She",
+        "missed",
+        "the",
+        "bus,",
+        "which",
+        "made",
+        "her",
+        "late"
+      ],
+      "distractors": [
+        "that",
+        "who",
+        "where"
+      ],
+      "explanation": "which는 버스가 아니라 버스를 놓쳤다는 앞 내용 전체를 받아 ‘그 일로 지각했다’는 설명을 덧붙입니다. 비제한 which이므로 that을 쓰지 않습니다."
+    },
+    {
+      "id": "d52q-w33",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "제인의 차는 빨간색인데, 작년에 산 것이다.",
+      "correctWords": [
+        "Jane's",
+        "car,",
+        "which",
+        "she",
+        "bought",
+        "last",
+        "year,",
+        "is",
+        "red"
+      ],
+      "distractors": [
+        "that",
+        "who",
+        "where"
+      ],
+      "explanation": "Jane's car는 이미 정해진 대상입니다. 쉼표 뒤의 which절은 작년에 샀다는 부가 설명이며, 앞에서 끊고 ‘그런데 그 차는 작년에 샀다’로 읽습니다. that은 쓰지 않습니다."
+    }
+  ]
+}

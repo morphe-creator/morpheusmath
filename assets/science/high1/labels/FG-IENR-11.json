@@ -1,0 +1,340 @@
+{
+ "figureId": "FG-IENR-11",
+ "canvas": [
+  1600,
+  1333
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "햇빛",
+   "x": 0.18,
+   "y": 0.2086,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양광",
+   "x": 0.18,
+   "y": 0.2573,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바람",
+   "x": 0.5,
+   "y": 0.2086,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍력",
+   "x": 0.5,
+   "y": 0.2573,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흐르는 물",
+   "x": 0.82,
+   "y": 0.2086,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수력",
+   "x": 0.82,
+   "y": 0.2573,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "땅속의 열",
+   "x": 0.18,
+   "y": 0.4756,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지열",
+   "x": 0.18,
+   "y": 0.5244,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식물과 유기물",
+   "x": 0.5,
+   "y": 0.4756,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바이오",
+   "x": 0.5,
+   "y": 0.5244,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수소와 산소",
+   "x": 0.82,
+   "y": 0.4756,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연료 전지",
+   "x": 0.82,
+   "y": 0.5244,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종류",
+   "x": 0.1316,
+   "y": 0.6128,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지원",
+   "x": 0.3713,
+   "y": 0.6128,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주된 에너지 전환",
+   "x": 0.7397,
+   "y": 0.6128,
+   "size": 0.02401,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양광",
+   "x": 0.1316,
+   "y": 0.6695,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "햇빛",
+   "x": 0.3713,
+   "y": 0.6695,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지 → 전기 에너지",
+   "x": 0.7397,
+   "y": 0.6695,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍력",
+   "x": 0.1316,
+   "y": 0.7262,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바람",
+   "x": 0.3713,
+   "y": 0.7262,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동 에너지 → 전기 에너지",
+   "x": 0.7397,
+   "y": 0.7262,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수력",
+   "x": 0.1316,
+   "y": 0.7829,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흐르는 물",
+   "x": 0.3713,
+   "y": 0.7829,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위치·운동 에너지 → 전기 에너지",
+   "x": 0.7397,
+   "y": 0.7829,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지열",
+   "x": 0.1316,
+   "y": 0.8396,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "땅속의 열",
+   "x": 0.3713,
+   "y": 0.8396,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열에너지 → 열·전기 에너지",
+   "x": 0.7397,
+   "y": 0.8396,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바이오",
+   "x": 0.1316,
+   "y": 0.8963,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식물과 유기물",
+   "x": 0.3713,
+   "y": 0.8963,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화학 에너지 → 열·전기 에너지",
+   "x": 0.7397,
+   "y": 0.8963,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연료 전지",
+   "x": 0.1316,
+   "y": 0.953,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수소와 산소",
+   "x": 0.3713,
+   "y": 0.953,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화학 에너지 → 전기 에너지",
+   "x": 0.7397,
+   "y": 0.953,
+   "size": 0.02401,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

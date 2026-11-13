@@ -1,0 +1,269 @@
+{
+ "figureId": "FG-SUN-11",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "태양 빛",
+   "x": 0.0688,
+   "y": 0.3333,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "삭",
+   "x": 0.1187,
+   "y": 0.4417,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상현",
+   "x": 0.375,
+   "y": 0.7417,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "보름",
+   "x": 0.4813,
+   "y": 0.4417,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하현",
+   "x": 0.375,
+   "y": 0.2583,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "북극 위에서 본 모습",
+   "x": 0.3,
+   "y": 0.9083,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "삭",
+   "x": 0.6438,
+   "y": 0.0767,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음력 1일",
+   "x": 0.6438,
+   "y": 0.2875,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남쪽 하늘에",
+   "x": 0.6438,
+   "y": 0.3625,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높이 뜨는 때",
+   "x": 0.6438,
+   "y": 0.3975,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮(해와 함께)",
+   "x": 0.6438,
+   "y": 0.4508,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상현달",
+   "x": 0.8688,
+   "y": 0.0767,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음력 7일",
+   "x": 0.8688,
+   "y": 0.2875,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남쪽 하늘에",
+   "x": 0.8688,
+   "y": 0.3625,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높이 뜨는 때",
+   "x": 0.8688,
+   "y": 0.3975,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "저녁 6시 무렵",
+   "x": 0.8688,
+   "y": 0.4508,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "보름달",
+   "x": 0.6438,
+   "y": 0.5517,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음력 15일",
+   "x": 0.6438,
+   "y": 0.7625,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남쪽 하늘에",
+   "x": 0.6438,
+   "y": 0.8375,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높이 뜨는 때",
+   "x": 0.6438,
+   "y": 0.8725,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "한밤중",
+   "x": 0.6438,
+   "y": 0.9258,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하현달",
+   "x": 0.8688,
+   "y": 0.5517,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "음력 22일",
+   "x": 0.8688,
+   "y": 0.7625,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남쪽 하늘에",
+   "x": 0.8688,
+   "y": 0.8375,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높이 뜨는 때",
+   "x": 0.8688,
+   "y": 0.8725,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "새벽 6시 무렵",
+   "x": 0.8688,
+   "y": 0.9258,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

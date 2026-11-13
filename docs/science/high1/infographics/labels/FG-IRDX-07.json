@@ -1,0 +1,190 @@
+{
+ "figureId": "FG-IRDX-07",
+ "canvas": [
+  1600,
+  893
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "이산화 탄소 + 물",
+   "x": 0.2125,
+   "y": 0.2867,
+   "size": 0.04031,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포도당 + 산소",
+   "x": 0.7875,
+   "y": 0.2867,
+   "size": 0.04031,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성",
+   "x": 0.5,
+   "y": 0.0817,
+   "size": 0.04031,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포호흡",
+   "x": 0.5,
+   "y": 0.4961,
+   "size": 0.04031,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원되는 쪽",
+   "x": 0.1562,
+   "y": 0.4155,
+   "size": 0.03583,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화되는 쪽",
+   "x": 0.8438,
+   "y": 0.4155,
+   "size": 0.03583,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응",
+   "x": 0.0875,
+   "y": 0.6213,
+   "size": 0.03583,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식",
+   "x": 0.33,
+   "y": 0.6213,
+   "size": 0.03583,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지",
+   "x": 0.6225,
+   "y": 0.6213,
+   "size": 0.03583,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵심 변화",
+   "x": 0.8588,
+   "y": 0.6213,
+   "size": 0.03583,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포호흡",
+   "x": 0.0875,
+   "y": 0.7292,
+   "size": 0.03583,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+   "x": 0.33,
+   "y": 0.7292,
+   "size": 0.03583,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지를 방출한다.",
+   "x": 0.6225,
+   "y": 0.7292,
+   "size": 0.03583,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포도당이 산소를 얻어\n산화된다.",
+   "x": 0.8588,
+   "y": 0.7292,
+   "size": 0.03583,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성",
+   "x": 0.0875,
+   "y": 0.8838,
+   "size": 0.03583,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "x": 0.33,
+   "y": 0.8838,
+   "size": 0.03583,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지를 화학\n에너지로 저장한다.",
+   "x": 0.6225,
+   "y": 0.8838,
+   "size": 0.03583,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소가 산소를\n잃고 포도당이 되어\n환원된다.",
+   "x": 0.8588,
+   "y": 0.8838,
+   "size": 0.03583,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

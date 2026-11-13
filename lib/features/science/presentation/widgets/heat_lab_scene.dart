@@ -12,12 +12,12 @@ class HeatLabScene extends StatelessWidget {
 
   final HeatLabRun run;
 
-  static const heatSourceAsset = 'assets/science/heat_source_flame.png';
+  static const heatSourceAsset = 'assets/science/heat_source_flame.webp';
   static const flameFrames = [
-    'assets/science/heat_flame_0.png',
-    'assets/science/heat_flame_1.png',
-    'assets/science/heat_flame_2.png',
-    'assets/science/heat_flame_3.png',
+    'assets/science/heat_flame_0.webp',
+    'assets/science/heat_flame_1.webp',
+    'assets/science/heat_flame_2.webp',
+    'assets/science/heat_flame_3.webp',
   ];
 
   /// 잘린 불꽃 PNG에서 속불(열원)이 바닥에서 얼마나 위에 있는지.
@@ -65,26 +65,26 @@ class _HeatCastAssets {
   static String eunseol(HeatCastMood mood) {
     switch (mood) {
       case HeatCastMood.cool:
-        return 'assets/science/heat_cast/eunseol_cool.png';
+        return 'assets/science/heat_cast/eunseol_cool.webp';
       case HeatCastMood.mild:
-        return 'assets/science/heat_cast/eunseol_mild.png';
+        return 'assets/science/heat_cast/eunseol_mild.webp';
       case HeatCastMood.hot:
-        return 'assets/science/heat_cast/eunseol_hot.png';
+        return 'assets/science/heat_cast/eunseol_hot.webp';
       case HeatCastMood.faint:
-        return 'assets/science/heat_cast/eunseol_faint.png';
+        return 'assets/science/heat_cast/eunseol_faint.webp';
     }
   }
 
   static String heukseol(HeatCastMood mood) {
     switch (mood) {
       case HeatCastMood.cool:
-        return 'assets/science/heat_cast/heukseol_cool.png';
+        return 'assets/science/heat_cast/heukseol_cool.webp';
       case HeatCastMood.mild:
-        return 'assets/science/heat_cast/heukseol_mild.png';
+        return 'assets/science/heat_cast/heukseol_mild.webp';
       case HeatCastMood.hot:
-        return 'assets/science/heat_cast/heukseol_hot.png';
+        return 'assets/science/heat_cast/heukseol_hot.webp';
       case HeatCastMood.faint:
-        return 'assets/science/heat_cast/heukseol_faint.png';
+        return 'assets/science/heat_cast/heukseol_faint.webp';
     }
   }
 
@@ -92,13 +92,13 @@ class _HeatCastAssets {
   static String donghun(HeatCastMood mood) {
     switch (mood) {
       case HeatCastMood.cool:
-        return 'assets/science/heat_cast/donghun_cool.png';
+        return 'assets/science/heat_cast/donghun_cool.webp';
       case HeatCastMood.mild:
-        return 'assets/science/heat_cast/donghun_mild.png';
+        return 'assets/science/heat_cast/donghun_mild.webp';
       case HeatCastMood.hot:
-        return 'assets/science/heat_cast/donghun_hot.png';
+        return 'assets/science/heat_cast/donghun_hot.webp';
       case HeatCastMood.faint:
-        return 'assets/science/heat_cast/donghun_faint.png';
+        return 'assets/science/heat_cast/donghun_faint.webp';
     }
   }
 }

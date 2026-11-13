@@ -1,0 +1,390 @@
+{
+ "figureId": "FG-IACB-03",
+ "canvas": [
+  1600,
+  952
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "산",
+   "x": 0.1,
+   "y": 0.0767,
+   "size": 0.03782,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이온화 반응식",
+   "x": 0.3187,
+   "y": 0.0767,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl",
+   "x": 0.1094,
+   "y": 0.2216,
+   "size": 0.03992,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺",
+   "x": 0.2812,
+   "y": 0.2899,
+   "size": 0.03571,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cl⁻",
+   "x": 0.3969,
+   "y": 0.2899,
+   "size": 0.03571,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기",
+   "x": 0.5875,
+   "y": 0.0767,
+   "size": 0.03782,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이온화 반응식",
+   "x": 0.8063,
+   "y": 0.0767,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH",
+   "x": 0.5969,
+   "y": 0.2216,
+   "size": 0.03992,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Na⁺",
+   "x": 0.7688,
+   "y": 0.2899,
+   "size": 0.03571,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "OH⁻",
+   "x": 0.8844,
+   "y": 0.2899,
+   "size": 0.03571,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물질",
+   "x": 0.1156,
+   "y": 0.4366,
+   "size": 0.03361,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.2706,
+   "y": 0.4366,
+   "size": 0.03361,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이온화 반응식",
+   "x": 0.535,
+   "y": 0.4366,
+   "size": 0.03361,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화학식 1개가 내놓는 H⁺\n또는 OH⁻의 수",
+   "x": 0.8525,
+   "y": 0.4366,
+   "size": 0.03361,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl",
+   "x": 0.1156,
+   "y": 0.5378,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산",
+   "x": 0.2706,
+   "y": 0.5378,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HCl → H⁺ + Cl⁻",
+   "x": 0.535,
+   "y": 0.5378,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺ 1개",
+   "x": 0.8525,
+   "y": 0.5378,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HNO₃",
+   "x": 0.1156,
+   "y": 0.6172,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산",
+   "x": 0.2706,
+   "y": 0.6172,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "HNO₃ → H⁺ + NO₃⁻",
+   "x": 0.535,
+   "y": 0.6172,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺ 1개",
+   "x": 0.8525,
+   "y": 0.6172,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂SO₄",
+   "x": 0.1156,
+   "y": 0.6966,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산",
+   "x": 0.2706,
+   "y": 0.6966,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂SO₄ → 2H⁺ + SO₄²⁻",
+   "x": 0.535,
+   "y": 0.6966,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺ 2개",
+   "x": 0.8525,
+   "y": 0.6966,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CH₃COOH",
+   "x": 0.1156,
+   "y": 0.7761,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산",
+   "x": 0.2706,
+   "y": 0.7761,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CH₃COOH → CH₃COO⁻ + H⁺",
+   "x": 0.535,
+   "y": 0.7761,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H⁺ 1개",
+   "x": 0.8525,
+   "y": 0.7761,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH",
+   "x": 0.1156,
+   "y": 0.8555,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기",
+   "x": 0.2706,
+   "y": 0.8555,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "NaOH → Na⁺ + OH⁻",
+   "x": 0.535,
+   "y": 0.8555,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "OH⁻ 1개",
+   "x": 0.8525,
+   "y": 0.8555,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Ca(OH)₂",
+   "x": 0.1156,
+   "y": 0.9349,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기",
+   "x": 0.2706,
+   "y": 0.9349,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Ca(OH)₂ → Ca²⁺ + 2OH⁻",
+   "x": 0.535,
+   "y": 0.9349,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "OH⁻ 2개",
+   "x": 0.8525,
+   "y": 0.9349,
+   "size": 0.03361,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,1325 @@
+{
+  "description": "중등 inter- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "inter-",
+    "meaning_ko": "사이, 서로, 상호",
+    "note_ko": "inter-는 'between / among / mutual'의 뜻으로, national→international(국가들 사이), act→interact(서로 행동하다)처럼 둘 이상이 사이에서 일어나거나 서로에게 영향을 주는 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_inter",
+      "grade": "middle",
+      "name_ko": "inter- 접두어",
+      "name_en": "Prefix inter-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "international",
+          "ko": "국제적인",
+          "pos": "adjective",
+          "example_en": "Our school joined an international science competition.",
+          "example_ko": "우리 학교는 국제 과학 대회에 참가했다.",
+          "priority": 3
+        },
+        {
+          "en": "internet",
+          "ko": "인터넷",
+          "pos": "noun",
+          "example_en": "Students use the internet to research homework topics.",
+          "example_ko": "학생들은 숙제 주제를 조사하기 위해 인터넷을 사용한다.",
+          "priority": 3
+        },
+        {
+          "en": "interact",
+          "ko": "상호작용하다, 서로 영향을 주다",
+          "pos": "verb",
+          "example_en": "Dolphins interact with each other using sounds.",
+          "example_ko": "돌고래는 소리를 사용해 서로 상호작용한다.",
+          "priority": 3
+        },
+        {
+          "en": "interchange",
+          "ko": "교환하다 / 환승, 교차로",
+          "pos": "verb",
+          "example_en": "We interchange ideas during group discussions.",
+          "example_ko": "우리는 모둠 토론 중에 생각을 교환한다.",
+          "priority": 2
+        },
+        {
+          "en": "intercity",
+          "ko": "도시 간의, 시외의",
+          "pos": "adjective",
+          "example_en": "The intercity bus connects Seoul and Busan.",
+          "example_ko": "시외 버스는 서울과 부산을 연결한다.",
+          "priority": 3
+        },
+        {
+          "en": "intermission",
+          "ko": "막간, 휴식 시간",
+          "pos": "noun",
+          "example_en": "We bought snacks during the intermission at the theater.",
+          "example_ko": "우리는 극장 막간에 간식을 샀다.",
+          "priority": 2
+        },
+        {
+          "en": "interrelated",
+          "ko": "상호 관련된, 서로 연관된",
+          "pos": "adjective",
+          "example_en": "Weather and crop growth are interrelated factors.",
+          "example_ko": "날씨와 작물 성장은 서로 관련된 요인이다.",
+          "priority": 2
+        },
+        {
+          "en": "interdependent",
+          "ko": "상호 의존하는",
+          "pos": "adjective",
+          "example_en": "Plants and bees are interdependent in nature.",
+          "example_ko": "식물과 벌은 자연에서 상호 의존한다.",
+          "priority": 2
+        },
+        {
+          "en": "interconnect",
+          "ko": "서로 연결하다",
+          "pos": "verb",
+          "example_en": "Fiber cables interconnect cities across the country.",
+          "example_ko": "광케이블은 전국 도시들을 서로 연결한다.",
+          "priority": 2
+        },
+        {
+          "en": "interpersonal",
+          "ko": "대인 관계의, 사람 사이의",
+          "pos": "adjective",
+          "example_en": "Good interpersonal skills help you work in a team.",
+          "example_ko": "좋은 대인 관계 능력은 팀에서 일하는 데 도움이 된다.",
+          "priority": 2
+        },
+        {
+          "en": "intersect",
+          "ko": "교차하다, 교차점에서 만나다",
+          "pos": "verb",
+          "example_en": "The two roads intersect near the school gate.",
+          "example_ko": "두 도로는 학교 정문 근처에서 교차한다.",
+          "priority": 2
+        },
+        {
+          "en": "intervene",
+          "ko": "개입하다, 중재하다",
+          "pos": "verb",
+          "example_en": "The teacher had to intervene when the argument grew loud.",
+          "example_ko": "말다툼이 커지자 선생님이 개입해야 했다.",
+          "priority": 2
+        },
+        {
+          "en": "interview",
+          "ko": "면접, 인터뷰 / 면접하다",
+          "pos": "noun",
+          "example_en": "She had an interview for the school newspaper club.",
+          "example_ko": "그녀는 교내 신문 동아리 면접을 봤다.",
+          "priority": 3
+        },
+        {
+          "en": "intermediate",
+          "ko": "중급의, 중간의",
+          "pos": "adjective",
+          "example_en": "This textbook is for intermediate English learners.",
+          "example_ko": "이 교재는 중급 영어 학습자를 위한 것이다.",
+          "priority": 3
+        },
+        {
+          "en": "intercontinental",
+          "ko": "대륙 간의",
+          "pos": "adjective",
+          "example_en": "The intercontinental flight took more than twelve hours.",
+          "example_ko": "대륙 간 비행은 12시간 이상 걸렸다.",
+          "priority": 2
+        },
+        {
+          "en": "intercom",
+          "ko": "인터폰, 내부 통신기",
+          "pos": "noun",
+          "example_en": "The principal spoke to all classrooms through the intercom.",
+          "example_ko": "교장 선생님은 인터폰으로 모든 교실에 말씀하셨다.",
+          "priority": 3
+        },
+        {
+          "en": "interlude",
+          "ko": "막간, 삽입, 간주",
+          "pos": "noun",
+          "example_en": "A short piano interlude came between the two songs.",
+          "example_ko": "두 노래 사이에 짧은 피아노 간주가 있었다.",
+          "priority": 1
+        },
+        {
+          "en": "intercept",
+          "ko": "가로채다, 차단하다",
+          "pos": "verb",
+          "example_en": "The defender intercepted the pass before the goal.",
+          "example_ko": "수비수는 골대 앞에서 패스를 가로챘다.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "international",
+            "ko": "국제적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + national(국가의) = 국가들 사이의 = 국제적인",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "national",
+                "role": "root",
+                "meaning_ko": "국가의"
+              }
+            ]
+          },
+          "mainExample": "Our school joined an international science competition.",
+          "example_ko": "우리 학교는 국제 과학 대회에 참가했다.",
+          "synonyms": [
+            {
+              "en": "global",
+              "ko": "세계적인"
+            },
+            {
+              "en": "worldwide",
+              "ko": "전 세계의"
+            },
+            {
+              "en": "foreign",
+              "ko": "외국의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "domestic",
+              "ko": "국내의"
+            },
+            {
+              "en": "local",
+              "ko": "지역의"
+            },
+            {
+              "en": "national",
+              "ko": "국가의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our school joined an _____ science competition.",
+            "blank_form": "international",
+            "example_ko": "우리 학교는 국제 과학 대회에 참가했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "international",
+              "past": "international"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "internet",
+            "ko": "인터넷",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "inter(서로) + net(망) = 서로 연결된 망 = 인터넷",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "서로, 상호"
+              },
+              {
+                "form": "net",
+                "role": "root",
+                "meaning_ko": "망"
+              }
+            ]
+          },
+          "mainExample": "Students use the internet to research homework topics.",
+          "example_ko": "학생들은 숙제 주제를 조사하기 위해 인터넷을 사용한다.",
+          "synonyms": [
+            {
+              "en": "web",
+              "ko": "웹"
+            },
+            {
+              "en": "online network",
+              "ko": "온라인 망"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "offline",
+              "ko": "오프라인"
+            },
+            {
+              "en": "disconnected",
+              "ko": "연결 끊김"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students use the _____ to research homework topics.",
+            "blank_form": "internet",
+            "example_ko": "학생들은 숙제 주제를 조사하기 위해 인터넷을 사용한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "internet",
+              "past": "internet"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interact",
+            "ko": "상호작용하다, 서로 영향을 주다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "inter(서로) + act(행동하다) = 서로 행동하다 = 상호작용하다",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "서로"
+              },
+              {
+                "form": "act",
+                "role": "root",
+                "meaning_ko": "행동하다"
+              }
+            ]
+          },
+          "mainExample": "Dolphins interact with each other using sounds.",
+          "example_ko": "돌고래는 소리를 사용해 서로 상호작용한다.",
+          "synonyms": [
+            {
+              "en": "communicate",
+              "ko": "소통하다"
+            },
+            {
+              "en": "engage",
+              "ko": "관여하다"
+            },
+            {
+              "en": "cooperate",
+              "ko": "협력하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "avoid",
+              "ko": "피하다"
+            },
+            {
+              "en": "isolate",
+              "ko": "고립시키다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Dolphins _____ with each other using sounds.",
+            "blank_form": "interact",
+            "example_ko": "돌고래는 소리를 사용해 서로 상호작용한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "interact",
+              "third_singular": "interacts",
+              "past": "interacted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interchange",
+            "ko": "교환하다 / 환승, 교차로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(서로) + change(바꾸다) = 서로 바꾸다 = 교환하다",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "서로"
+              },
+              {
+                "form": "change",
+                "role": "root",
+                "meaning_ko": "바꾸다"
+              }
+            ]
+          },
+          "mainExample": "We interchange ideas during group discussions.",
+          "example_ko": "우리는 모둠 토론 중에 생각을 교환한다.",
+          "synonyms": [
+            {
+              "en": "exchange",
+              "ko": "교환하다"
+            },
+            {
+              "en": "swap",
+              "ko": "바꾸다"
+            },
+            {
+              "en": "transfer",
+              "ko": "이동하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            },
+            {
+              "en": "hold",
+              "ko": "보유하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ ideas during group discussions.",
+            "blank_form": "interchange",
+            "example_ko": "우리는 모둠 토론 중에 생각을 교환한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "interchange",
+              "third_singular": "interchanges",
+              "past": "interchanged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "intercity",
+            "ko": "도시 간의, 시외의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + city(도시) = 도시들 사이의 = 시외의",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "city",
+                "role": "root",
+                "meaning_ko": "도시"
+              }
+            ]
+          },
+          "mainExample": "The intercity bus connects Seoul and Busan.",
+          "example_ko": "시외 버스는 서울과 부산을 연결한다.",
+          "synonyms": [
+            {
+              "en": "between cities",
+              "ko": "도시 간"
+            },
+            {
+              "en": "long-distance",
+              "ko": "장거리의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "local",
+              "ko": "지역의"
+            },
+            {
+              "en": "inner-city",
+              "ko": "도심의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ bus connects Seoul and Busan.",
+            "blank_form": "intercity",
+            "example_ko": "시외 버스는 서울과 부산을 연결한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "intercity",
+              "past": "intercity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "intermission",
+            "ko": "막간, 휴식 시간",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + mission(보냄, 진행) = 진행 사이 = 막간",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "mission",
+                "role": "root",
+                "meaning_ko": "보냄, 진행"
+              }
+            ]
+          },
+          "mainExample": "We bought snacks during the intermission at the theater.",
+          "example_ko": "우리는 극장 막간에 간식을 샀다.",
+          "synonyms": [
+            {
+              "en": "break",
+              "ko": "휴식"
+            },
+            {
+              "en": "interval",
+              "ko": "간격"
+            },
+            {
+              "en": "pause",
+              "ko": "중단"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "continuous show",
+              "ko": "연속 공연"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We bought snacks during the _____ at the theater.",
+            "blank_form": "intermission",
+            "example_ko": "우리는 극장 막간에 간식을 샀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "intermission",
+              "past": "intermission"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interrelated",
+            "ko": "상호 관련된, 서로 연관된",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(서로) + related(관련된) = 서로 관련된",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "서로"
+              },
+              {
+                "form": "late",
+                "role": "root",
+                "meaning_ko": "연결하다"
+              },
+              {
+                "form": "ed",
+                "role": "suffix",
+                "meaning_ko": "~된"
+              }
+            ]
+          },
+          "mainExample": "Weather and crop growth are interrelated factors.",
+          "example_ko": "날씨와 작물 성장은 서로 관련된 요인이다.",
+          "synonyms": [
+            {
+              "en": "connected",
+              "ko": "연결된"
+            },
+            {
+              "en": "linked",
+              "ko": "연관된"
+            },
+            {
+              "en": "related",
+              "ko": "관련된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unrelated",
+              "ko": "무관한"
+            },
+            {
+              "en": "separate",
+              "ko": "별개의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Weather and crop growth are _____ factors.",
+            "blank_form": "interrelated",
+            "example_ko": "날씨와 작물 성장은 서로 관련된 요인이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "interrelated",
+              "past": "interrelated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interdependent",
+            "ko": "상호 의존하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(서로) + dependent(의존하는) = 서로 의존하는",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "서로"
+              },
+              {
+                "form": "depend",
+                "role": "root",
+                "meaning_ko": "의존하다"
+              },
+              {
+                "form": "ent",
+                "role": "suffix",
+                "meaning_ko": "~하는"
+              }
+            ]
+          },
+          "mainExample": "Plants and bees are interdependent in nature.",
+          "example_ko": "식물과 벌은 자연에서 상호 의존한다.",
+          "synonyms": [
+            {
+              "en": "mutually reliant",
+              "ko": "상호 의존"
+            },
+            {
+              "en": "connected",
+              "ko": "연결된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "independent",
+              "ko": "독립적인"
+            },
+            {
+              "en": "self-sufficient",
+              "ko": "자급자족하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Plants and bees are _____ in nature.",
+            "blank_form": "interdependent",
+            "example_ko": "식물과 벌은 자연에서 상호 의존한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "interdependent",
+              "past": "interdependent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interconnect",
+            "ko": "서로 연결하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(서로) + connect(연결하다) = 서로 연결하다",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "서로"
+              },
+              {
+                "form": "connect",
+                "role": "root",
+                "meaning_ko": "연결하다"
+              }
+            ]
+          },
+          "mainExample": "Fiber cables interconnect cities across the country.",
+          "example_ko": "광케이블은 전국 도시들을 서로 연결한다.",
+          "synonyms": [
+            {
+              "en": "link",
+              "ko": "연결하다"
+            },
+            {
+              "en": "join",
+              "ko": "잇다"
+            },
+            {
+              "en": "network",
+              "ko": "망으로 묶다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disconnect",
+              "ko": "연결을 끊다"
+            },
+            {
+              "en": "separate",
+              "ko": "분리하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fiber cables _____ cities across the country.",
+            "blank_form": "interconnect",
+            "example_ko": "광케이블은 전국 도시들을 서로 연결한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "interconnect",
+              "third_singular": "interconnects",
+              "past": "interconnected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interpersonal",
+            "ko": "대인 관계의, 사람 사이의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + personal(개인의) = 사람들 사이의 = 대인 관계의",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "personal",
+                "role": "root",
+                "meaning_ko": "개인의, 사람의"
+              }
+            ]
+          },
+          "mainExample": "Good interpersonal skills help you work in a team.",
+          "example_ko": "좋은 대인 관계 능력은 팀에서 일하는 데 도움이 된다.",
+          "synonyms": [
+            {
+              "en": "social",
+              "ko": "사회적인"
+            },
+            {
+              "en": "between people",
+              "ko": "사람 사이의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "private",
+              "ko": "사적인"
+            },
+            {
+              "en": "solitary",
+              "ko": "고독한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good _____ skills help you work in a team.",
+            "blank_form": "interpersonal",
+            "example_ko": "좋은 대인 관계 능력은 팀에서 일하는 데 도움이 된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "interpersonal",
+              "past": "interpersonal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "intersect",
+            "ko": "교차하다, 교차점에서 만나다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + sect(자르다) = 사이를 가로지르다 = 교차하다",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "sect",
+                "role": "root",
+                "meaning_ko": "자르다"
+              }
+            ]
+          },
+          "mainExample": "The two roads intersect near the school gate.",
+          "example_ko": "두 도로는 학교 정문 근처에서 교차한다.",
+          "synonyms": [
+            {
+              "en": "cross",
+              "ko": "가로지르다"
+            },
+            {
+              "en": "meet",
+              "ko": "만나다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "parallel",
+              "ko": "평행하다"
+            },
+            {
+              "en": "separate",
+              "ko": "갈라지다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The two roads _____ near the school gate.",
+            "blank_form": "intersect",
+            "example_ko": "두 도로는 학교 정문 근처에서 교차한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "intersect",
+              "third_singular": "intersects",
+              "past": "intersected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "intervene",
+            "ko": "개입하다, 중재하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + vene(오다) = 사이에 들어오다 = 개입하다",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "vene",
+                "role": "root",
+                "meaning_ko": "오다"
+              }
+            ]
+          },
+          "mainExample": "The teacher had to intervene when the argument grew loud.",
+          "example_ko": "말다툼이 커지자 선생님이 개입해야 했다.",
+          "synonyms": [
+            {
+              "en": "step in",
+              "ko": "끼어들다"
+            },
+            {
+              "en": "mediate",
+              "ko": "중재하다"
+            },
+            {
+              "en": "interfere",
+              "ko": "개입하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "stay out",
+              "ko": "관여하지 않다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher had to _____ when the argument grew loud.",
+            "blank_form": "intervene",
+            "example_ko": "말다툼이 커지자 선생님이 개입해야 했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "intervene",
+              "third_singular": "intervenes",
+              "past": "intervened"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interview",
+            "ko": "면접, 인터뷰 / 면접하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "inter(서로) + view(보다) = 서로 보고 묻다 = 면접, 인터뷰",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "서로"
+              },
+              {
+                "form": "view",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "She had an interview for the school newspaper club.",
+          "example_ko": "그녀는 교내 신문 동아리 면접을 봤다.",
+          "synonyms": [
+            {
+              "en": "meeting",
+              "ko": "면담"
+            },
+            {
+              "en": "conversation",
+              "ko": "대화"
+            },
+            {
+              "en": "questioning",
+              "ko": "질문"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monologue",
+              "ko": "독백"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She had an _____ for the school newspaper club.",
+            "blank_form": "interview",
+            "example_ko": "그녀는 교내 신문 동아리 면접을 봤다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "interview",
+              "past": "interview"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "intermediate",
+            "ko": "중급의, 중간의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + mediate(중간) = 중간에 있는 = 중급의",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "medi",
+                "role": "root",
+                "meaning_ko": "중간"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "This textbook is for intermediate English learners.",
+          "example_ko": "이 교재는 중급 영어 학습자를 위한 것이다.",
+          "synonyms": [
+            {
+              "en": "middle-level",
+              "ko": "중급의"
+            },
+            {
+              "en": "in-between",
+              "ko": "중간의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "beginner",
+              "ko": "초급의"
+            },
+            {
+              "en": "advanced",
+              "ko": "고급의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This textbook is for _____ English learners.",
+            "blank_form": "intermediate",
+            "example_ko": "이 교재는 중급 영어 학습자를 위한 것이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "intermediate",
+              "past": "intermediate"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "intercontinental",
+            "ko": "대륙 간의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + continental(대륙의) = 대륙들 사이의",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "continental",
+                "role": "root",
+                "meaning_ko": "대륙의"
+              }
+            ]
+          },
+          "mainExample": "The intercontinental flight took more than twelve hours.",
+          "example_ko": "대륙 간 비행은 12시간 이상 걸렸다.",
+          "synonyms": [
+            {
+              "en": "cross-continental",
+              "ko": "대륙 횡단의"
+            },
+            {
+              "en": "global",
+              "ko": "세계적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "domestic",
+              "ko": "국내의"
+            },
+            {
+              "en": "local",
+              "ko": "지역의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ flight took more than twelve hours.",
+            "blank_form": "intercontinental",
+            "example_ko": "대륙 간 비행은 12시간 이상 걸렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "intercontinental",
+              "past": "intercontinental"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "intercom",
+            "ko": "인터폰, 내부 통신기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "inter(서로) + com(말하다) = 서로 말하는 장치 = 인터폰",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "서로"
+              },
+              {
+                "form": "com",
+                "role": "root",
+                "meaning_ko": "말하다"
+              }
+            ]
+          },
+          "mainExample": "The principal spoke to all classrooms through the intercom.",
+          "example_ko": "교장 선생님은 인터폰으로 모든 교실에 말씀하셨다.",
+          "synonyms": [
+            {
+              "en": "speaker system",
+              "ko": "방송 장치"
+            },
+            {
+              "en": "PA system",
+              "ko": "공중 방송"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "phone",
+              "ko": "전화"
+            },
+            {
+              "en": "silence",
+              "ko": "침묵"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The principal spoke to all classrooms through the _____.",
+            "blank_form": "intercom",
+            "example_ko": "교장 선생님은 인터폰으로 모든 교실에 말씀하셨다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "intercom",
+              "past": "intercom"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "interlude",
+            "ko": "막간, 삽입, 간주",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + lude(놀다, 연주하다) = 사이에 끼운 것 = 막간",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "lude",
+                "role": "root",
+                "meaning_ko": "놀다, 연주하다"
+              }
+            ]
+          },
+          "mainExample": "A short piano interlude came between the two songs.",
+          "example_ko": "두 노래 사이에 짧은 피아노 간주가 있었다.",
+          "synonyms": [
+            {
+              "en": "break",
+              "ko": "휴식"
+            },
+            {
+              "en": "pause",
+              "ko": "중단"
+            },
+            {
+              "en": "interval",
+              "ko": "간격"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "main act",
+              "ko": "본 공연"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A short piano _____ came between the two songs.",
+            "blank_form": "interlude",
+            "example_ko": "두 노래 사이에 짧은 피아노 간주가 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "interlude",
+              "past": "interlude"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "intercept",
+            "ko": "가로채다, 차단하다",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "inter(사이) + cept(잡다) = 사이에서 잡다 = 가로채다",
+            "parts": [
+              {
+                "form": "inter",
+                "role": "prefix",
+                "meaning_ko": "사이"
+              },
+              {
+                "form": "cept",
+                "role": "root",
+                "meaning_ko": "잡다"
+              }
+            ]
+          },
+          "mainExample": "The defender intercepted the pass before the goal.",
+          "example_ko": "수비수는 골대 앞에서 패스를 가로챘다.",
+          "synonyms": [
+            {
+              "en": "catch",
+              "ko": "잡다"
+            },
+            {
+              "en": "block",
+              "ko": "막다"
+            },
+            {
+              "en": "stop",
+              "ko": "멈추다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "allow through",
+              "ko": "통과시키다"
+            },
+            {
+              "en": "miss",
+              "ko": "놓치다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The defender _____ the pass before the goal.",
+            "blank_form": "intercepted",
+            "example_ko": "수비수는 골대 앞에서 패스를 가로챘다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "intercept",
+              "third_singular": "intercepts",
+              "past": "intercepted"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

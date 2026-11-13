@@ -1,0 +1,295 @@
+{
+  "grammars": {
+    "tense": {"nameKo": "시제", "familyKo": "시제(현재·과거·미래·진행)"},
+    "modal": {"nameKo": "조동사", "familyKo": "조동사"},
+    "inf": {"nameKo": "to부정사", "familyKo": "to부정사"}
+  },
+  "levels": [
+    {
+      "id": "E-CW-A-01",
+      "number": 1,
+      "band": "combo2",
+      "titleKo": "시제 + 조동사",
+      "subtitleKo": "일어난 일 위에 마음·판단 얹기",
+      "goalKo": "앞 절은 시제로 언제의 일인지 세우고, 뒤 절은 조동사로 판단·의무·가능을 얹는다.",
+      "grammarIds": ["tense", "modal"],
+      "prereqLevelIds": ["E-GR-B-11-P", "E-GR-B-15-P"],
+      "items": [
+        {
+          "id": "E-CW-A-01-01",
+          "promptKo": "그는 밤을 새웠으니, 분명 피곤할 것이다.",
+          "correct": "He stayed up all night, so he must be tired.",
+          "accepted": [],
+          "chunks": [
+            {"id": "c1", "textKo": "밤을 새웠다", "grammar": "tense", "hintKo": "이미 끝난 지난밤의 일 → 과거형", "targets": [["stayed"]], "failKo": "밤을 새운 것은 끝난 일이라 stayed(과거)로 써야 한다."},
+            {"id": "c2", "textKo": "분명 피곤할 것이다", "grammar": "modal", "hintKo": "‘분명 ~일 것이다’라는 강한 추측 → must + 원형 be", "targets": [["must", "be"]], "failKo": "‘분명 ~일 것이다’는 확신에 가까운 추측이라 must be다. 조동사 뒤에는 is가 아니라 원형 be가 온다."}
+          ],
+          "traps": ["stays", "is", "will"],
+          "explanation": "앞부분은 이미 지나간 밤의 일이라 과거형 stayed up을 쓴다. 뒷부분은 그 일을 보고 내리는 판단이다. ‘분명 ~일 것이다’는 must be로 말한다. will be는 단순한 예상이라 ‘분명’의 확신이 약해진다."
+        },
+        {
+          "id": "E-CW-A-01-02",
+          "promptKo": "밖에 비가 오고 있으니, 너는 우산을 가져가야 한다.",
+          "correct": "It is raining outside, so you should take an umbrella.",
+          "accepted": [
+            "It is raining outside, so you must take an umbrella.",
+            "You should take an umbrella because it is raining outside.",
+            "You must take an umbrella because it is raining outside."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "비가 오고 있다", "grammar": "tense", "hintKo": "지금 눈앞에서 벌어지는 일 → 현재진행 be + -ing", "targets": [["is", "raining"]], "failKo": "지금 내리는 비는 현재진행 is raining이다. rains는 ‘평소에 비가 온다’로 읽힌다."},
+            {"id": "c2", "textKo": "가져가야 한다", "grammar": "modal", "hintKo": "해야 할 일 → should(또는 must) + 원형", "targets": [["should", "take"], ["must", "take"]], "failKo": "해야 할 일은 should나 must 뒤에 원형 take를 둔다. takes나 to take는 조동사 뒤에 올 수 없다."}
+          ],
+          "traps": ["rains", "takes", "rained"],
+          "explanation": "먼저 지금의 장면을 세운다. 비가 ‘지금’ 오고 있으니 is raining이다. 그다음 그 장면 때문에 해야 할 일을 조동사로 얹는다. should take 또는 must take 모두 뜻이 통한다. because로 순서를 바꿔 이어도 된다."
+        },
+        {
+          "id": "E-CW-A-01-03",
+          "promptKo": "우리는 내일 소풍을 갈 예정이니, 일찍 일어나야 한다.",
+          "correct": "We are going to go on a picnic tomorrow, so we must get up early.",
+          "accepted": [
+            "We are going to go on a picnic tomorrow, so we should get up early.",
+            "We are going to go on a picnic tomorrow, so we have to get up early."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "소풍을 갈 예정이다", "grammar": "tense", "hintKo": "이미 정해 둔 계획 → be going to + 원형", "targets": [["are", "going", "to", "go"]], "failKo": "미리 정해 둔 계획은 are going to go로 쓴다. are go처럼 be동사와 원형을 바로 붙이면 안 된다."},
+            {"id": "c2", "textKo": "일어나야 한다", "grammar": "modal", "hintKo": "꼭 해야 할 일 → must(또는 should, have to) + 원형", "targets": [["must", "get", "up"], ["should", "get", "up"], ["have", "to", "get", "up"]], "failKo": "해야 할 일은 must get up처럼 조동사 뒤에 원형을 둔다. gets up은 조동사 뒤에 올 수 없다."}
+          ],
+          "traps": ["goes", "gets", "will"],
+          "explanation": "내일 소풍은 이미 세워 둔 계획이라 be going to로 미래를 말한다. 주어가 we라서 are going to go다. 그 계획 때문에 해야 할 일은 must get up early다. should나 have to로 말해도 뜻이 통한다."
+        },
+        {
+          "id": "E-CW-A-01-04",
+          "promptKo": "그녀는 지금 숙제를 하고 있으니, 너는 그녀를 방해하면 안 된다.",
+          "correct": "She is doing her homework now, so you must not disturb her.",
+          "accepted": [
+            "She is doing her homework now, so you should not disturb her."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "숙제를 하고 있다", "grammar": "tense", "hintKo": "지금 하는 중인 일 → 현재진행 is + -ing", "targets": [["is", "doing"]], "failKo": "지금 하는 중이니 is doing이다. does는 ‘늘 한다’는 습관으로 읽힌다."},
+            {"id": "c2", "textKo": "방해하면 안 된다", "grammar": "modal", "hintKo": "하지 말아야 할 일 → must not(또는 should not) + 원형", "targets": [["must", "not", "disturb"], ["should", "not", "disturb"]], "failKo": "금지는 조동사 쪽에 not을 붙여 must not disturb로 쓴다. don't는 조동사와 함께 쓰지 않는다."}
+          ],
+          "traps": ["does", "disturbs", "don't"],
+          "explanation": "그녀가 지금 하고 있는 일은 현재진행 is doing으로 세운다. 그 장면 때문에 하지 말아야 할 일은 must not disturb다. 부정어 not은 조동사 바로 뒤에 붙고, 그 뒤에는 원형이 온다."
+        },
+        {
+          "id": "E-CW-A-01-05",
+          "promptKo": "나는 지난주에 이 책을 다 읽었으니, 너에게 빌려줄 수 있다.",
+          "correct": "I finished this book last week, so I can lend it to you.",
+          "accepted": [],
+          "chunks": [
+            {"id": "c1", "textKo": "다 읽었다", "grammar": "tense", "hintKo": "지난주에 끝난 일 → 과거형", "targets": [["finished"]], "failKo": "지난주에 끝낸 일이라 finished(과거)다. last week가 과거의 때를 알려 준다."},
+            {"id": "c2", "textKo": "빌려줄 수 있다", "grammar": "modal", "hintKo": "할 수 있는 일 → can + 원형", "targets": [["can", "lend"]], "failKo": "‘~할 수 있다’는 can lend다. will lend는 ‘빌려줄게’라는 약속으로 뜻이 바뀐다."}
+          ],
+          "traps": ["finish", "lends", "will"],
+          "explanation": "책을 다 읽은 것은 지난주에 끝난 일이니 finished다. 그 결과로 지금 할 수 있는 일을 can으로 얹는다. can 뒤에는 원형 lend가 오고, 빌려주는 물건 it을 바로 뒤에 둔다."
+        },
+        {
+          "id": "E-CW-A-01-06",
+          "promptKo": "내일 눈이 올 것이니, 버스가 늦을지도 모른다.",
+          "correct": "It will snow tomorrow, so the bus may be late.",
+          "accepted": [
+            "It will snow tomorrow, so the bus might be late."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "눈이 올 것이다", "grammar": "tense", "hintKo": "아직 오지 않은 내일의 일 → will + 원형", "targets": [["will", "snow"]], "failKo": "내일의 일은 will snow다. snows나 snowed로는 미래를 말할 수 없다."},
+            {"id": "c2", "textKo": "늦을지도 모른다", "grammar": "modal", "hintKo": "확실하지 않은 짐작 → may(might) + 원형 be", "targets": [["may", "be"], ["might", "be"]], "failKo": "‘~일지도 모른다’는 may be다. is late는 이미 확실한 사실처럼 들린다."}
+          ],
+          "traps": ["snows", "snowed", "is"],
+          "explanation": "내일의 날씨는 아직 오지 않은 일이라 will snow로 쓴다. 그 때문에 생길 수 있는 일은 확실하지 않으니 may be late로 말한다. might를 써도 같은 짐작이다."
+        },
+        {
+          "id": "E-CW-A-01-07",
+          "promptKo": "우리 팀은 지난 경기에서 실수를 많이 했으니, 이제 매일 연습해야 한다.",
+          "correct": "Our team made many mistakes in the last game, so we must practice every day now.",
+          "accepted": [
+            "Our team made many mistakes in the last game, so we should practice every day now.",
+            "Our team made many mistakes in the last game, so we have to practice every day now."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "실수를 많이 했다", "grammar": "tense", "hintKo": "지난 경기에서 끝난 일 → 과거형(불규칙)", "targets": [["made"]], "failKo": "make의 과거는 made다. maked라는 형태는 없다."},
+            {"id": "c2", "textKo": "연습해야 한다", "grammar": "modal", "hintKo": "앞으로 해야 할 일 → must(또는 should, have to) + 원형", "targets": [["must", "practice"], ["should", "practice"], ["have", "to", "practice"]], "failKo": "해야 할 일은 must practice처럼 조동사 뒤에 원형을 둔다. practices는 조동사 뒤에 올 수 없다."}
+          ],
+          "traps": ["makes", "maked", "practices"],
+          "explanation": "지난 경기의 실수는 이미 끝난 일이라 made다. make는 불규칙 동사라 maked가 아니다. 그 결과로 이제 해야 할 일은 must practice로 말한다. should, have to도 뜻이 통한다."
+        },
+        {
+          "id": "E-CW-A-01-08",
+          "promptKo": "엄마가 지금 요리하고 계시니, 우리는 곧 먹을 수 있다.",
+          "correct": "Mom is cooking now, so we can eat soon.",
+          "accepted": [],
+          "chunks": [
+            {"id": "c1", "textKo": "요리하고 계시다", "grammar": "tense", "hintKo": "지금 하는 중인 일 → 현재진행 is + -ing", "targets": [["is", "cooking"]], "failKo": "지금 요리하는 중이니 is cooking이다. cooks는 ‘평소에 요리한다’로 읽힌다."},
+            {"id": "c2", "textKo": "먹을 수 있다", "grammar": "modal", "hintKo": "가능한 일 → can + 원형", "targets": [["can", "eat"]], "failKo": "‘~할 수 있다’는 can eat이다. can 뒤에는 eats가 아니라 원형 eat이 온다."}
+          ],
+          "traps": ["cooks", "eats", "will"],
+          "explanation": "엄마가 지금 하고 있는 일은 현재진행 is cooking으로 세운다. 그 덕분에 곧 가능해지는 일은 can eat으로 얹는다. will eat이라고 하면 ‘먹을 것이다’라는 예정이 되어 ‘먹을 수 있다’의 뜻이 약해진다."
+        },
+        {
+          "id": "E-CW-A-01-09",
+          "promptKo": "나는 어제 지갑을 잃어버렸으니, 오늘은 버스를 탈 수 없다.",
+          "correct": "I lost my wallet yesterday, so I can't take the bus today.",
+          "accepted": [
+            "I lost my wallet yesterday, so I cannot take the bus today."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "지갑을 잃어버렸다", "grammar": "tense", "hintKo": "어제 끝난 일 → 과거형(불규칙)", "targets": [["lost"]], "failKo": "lose의 과거는 lost다. yesterday가 과거의 때를 알려 준다."},
+            {"id": "c2", "textKo": "탈 수 없다", "grammar": "modal", "hintKo": "할 수 없는 일 → can't(cannot) + 원형", "targets": [["can't", "take"], ["cannot", "take"]], "failKo": "‘~할 수 없다’는 can't take다. don't는 조동사 can과 함께 쓰지 않는다."}
+          ],
+          "traps": ["lose", "don't", "takes"],
+          "explanation": "지갑을 잃어버린 것은 어제 끝난 일이라 lost다. 그 때문에 오늘 할 수 없는 일은 can't take로 말한다. 부정은 조동사에 붙여 can't 또는 cannot으로 쓰고, 그 뒤에는 원형 take가 온다."
+        },
+        {
+          "id": "E-CW-A-01-10",
+          "promptKo": "손님들이 30분 뒤에 도착할 것이니, 너는 지금 방을 치워야 한다.",
+          "correct": "The guests will arrive in thirty minutes, so you should clean your room now.",
+          "accepted": [
+            "The guests will arrive in thirty minutes, so you must clean your room now.",
+            "The guests will arrive in thirty minutes, so you have to clean your room now."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "도착할 것이다", "grammar": "tense", "hintKo": "곧 올 미래의 일 → will + 원형", "targets": [["will", "arrive"]], "failKo": "30분 뒤의 일은 will arrive다. arrives나 arrived로는 앞으로의 일을 말할 수 없다."},
+            {"id": "c2", "textKo": "치워야 한다", "grammar": "modal", "hintKo": "해야 할 일 → should(또는 must, have to) + 원형", "targets": [["should", "clean"], ["must", "clean"], ["have", "to", "clean"]], "failKo": "해야 할 일은 should clean처럼 조동사 뒤에 원형을 둔다. cleans는 조동사 뒤에 올 수 없다."}
+          ],
+          "traps": ["arrives", "arrived", "cleans"],
+          "explanation": "손님이 오는 것은 30분 뒤의 일이라 will arrive로 쓴다. in thirty minutes는 ‘30분 뒤에’라는 뜻이다. 그 일을 앞두고 지금 해야 할 일은 should clean으로 얹는다. must, have to도 뜻이 통한다."
+        }
+      ]
+    },
+    {
+      "id": "E-CW-A-02",
+      "number": 2,
+      "band": "combo2",
+      "titleKo": "조동사 + to부정사",
+      "subtitleKo": "해야·할 수 있다 + 무엇을 하려고",
+      "goalKo": "조동사로 해야 할 일·할 수 있는 일을 세우고, to부정사로 그 일을 하는 목적을 뒤에 붙인다.",
+      "grammarIds": ["modal", "inf"],
+      "prereqLevelIds": ["E-GR-B-15-P", "E-GR-B-21-P"],
+      "items": [
+        {
+          "id": "E-CW-A-02-01",
+          "promptKo": "너는 제시간에 도착하려면 지금 출발해야 한다.",
+          "correct": "You should leave now to arrive on time.",
+          "accepted": [
+            "You must leave now to arrive on time.",
+            "You have to leave now to arrive on time."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "출발해야 한다", "grammar": "modal", "hintKo": "해야 할 일 → should(또는 must, have to) + 원형", "targets": [["should", "leave"], ["must", "leave"], ["have", "to", "leave"]], "failKo": "해야 할 일은 should leave처럼 조동사 뒤에 원형을 둔다. leaves는 조동사 뒤에 올 수 없다."},
+            {"id": "c2", "textKo": "제시간에 도착하려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "arrive"]], "failKo": "‘~하려고, ~하려면’이라는 목적은 to arrive로 붙인다. for arriving은 목적의 뜻으로 쓰지 않는다."}
+          ],
+          "traps": ["leaves", "for", "arriving"],
+          "explanation": "먼저 해야 할 일을 세운다. ‘출발해야 한다’는 should leave다. 그다음 왜 출발하는지, 그 목적을 to arrive on time으로 뒤에 붙인다. for arriving으로 쓰면 목적의 뜻이 서지 않는다."
+        },
+        {
+          "id": "E-CW-A-02-02",
+          "promptKo": "너는 영어 실력을 늘리려면 매일 영어책을 읽는 게 좋다.",
+          "correct": "You should read English books every day to improve your English.",
+          "accepted": [],
+          "chunks": [
+            {"id": "c1", "textKo": "읽는 게 좋다", "grammar": "modal", "hintKo": "권하는 말 → should + 원형", "targets": [["should", "read"]], "failKo": "‘~하는 게 좋다’는 권하는 말이라 should read다. must는 꼭 해야 하는 강한 의무라 뜻이 세진다."},
+            {"id": "c2", "textKo": "영어 실력을 늘리려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "improve"]], "failKo": "목적은 to improve로 붙인다. improving만 두면 목적의 뜻이 서지 않는다."}
+          ],
+          "traps": ["reads", "improving", "must"],
+          "explanation": "‘읽는 게 좋다’는 강제가 아니라 권하는 말이라 should read다. 매일 읽는 목적은 to improve your English로 뒤에 붙인다. must read라고 하면 ‘꼭 읽어야 한다’가 되어 한글 뜻보다 세진다."
+        },
+        {
+          "id": "E-CW-A-02-03",
+          "promptKo": "우리는 표를 사려면 일찍 가야 한다.",
+          "correct": "We must go early to buy the tickets.",
+          "accepted": [
+            "We should go early to buy the tickets.",
+            "We have to go early to buy the tickets."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "일찍 가야 한다", "grammar": "modal", "hintKo": "해야 할 일 → must(또는 should, have to) + 원형", "targets": [["must", "go"], ["should", "go"], ["have", "to", "go"]], "failKo": "해야 할 일은 must go처럼 조동사 뒤에 원형을 둔다. goes는 조동사 뒤에 올 수 없다."},
+            {"id": "c2", "textKo": "표를 사려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "buy"]], "failKo": "표를 사는 것은 일찍 가는 목적이라 to buy로 붙인다. for buying은 목적의 뜻으로 쓰지 않는다."}
+          ],
+          "traps": ["goes", "buying", "for"],
+          "explanation": "먼저 해야 할 일, must go early를 세운다. 일찍 가는 이유는 표를 사기 위해서이니 to buy the tickets를 뒤에 붙인다. 영어는 할 일을 먼저 말하고 목적을 뒤에 다는 순서가 자연스럽다."
+        },
+        {
+          "id": "E-CW-A-02-04",
+          "promptKo": "박물관에 가려면 너는 지하철을 타면 된다.",
+          "correct": "You can take the subway to go to the museum.",
+          "accepted": [
+            "You can take the subway to get to the museum."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "지하철을 타면 된다", "grammar": "modal", "hintKo": "그렇게 할 수 있다(방법·가능) → can + 원형", "targets": [["can", "take"]], "failKo": "‘~하면 된다’는 그렇게 할 수 있다는 뜻이라 can take다. can 뒤에는 원형 take가 온다."},
+            {"id": "c2", "textKo": "박물관에 가려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "go"], ["to", "get"]], "failKo": "박물관에 가는 것이 지하철을 타는 목적이라 to go로 붙인다. going만 두면 목적이 서지 않는다."}
+          ],
+          "traps": ["takes", "going", "for"],
+          "explanation": "할 수 있는 방법을 먼저 세운다. ‘타면 된다’는 can take다. 그 방법을 쓰는 목적이 박물관에 가는 것이니 to go to the museum을 뒤에 붙인다. to가 두 번 나오는데, 앞의 to는 목적의 to부정사, 뒤의 to는 ‘~로’라는 전치사다."
+        },
+        {
+          "id": "E-CW-A-02-05",
+          "promptKo": "너는 손을 씻으려면 이 화장실을 써도 된다.",
+          "correct": "You may use this bathroom to wash your hands.",
+          "accepted": [
+            "You can use this bathroom to wash your hands."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "써도 된다", "grammar": "modal", "hintKo": "허락 → may(또는 can) + 원형", "targets": [["may", "use"], ["can", "use"]], "failKo": "‘~해도 된다’는 허락이라 may use(또는 can use)다. uses는 조동사 뒤에 올 수 없다."},
+            {"id": "c2", "textKo": "손을 씻으려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "wash"]], "failKo": "손을 씻는 것이 화장실을 쓰는 목적이라 to wash로 붙인다."}
+          ],
+          "traps": ["uses", "washing", "for"],
+          "explanation": "‘써도 된다’는 허락이다. may use로 말하고, 조금 편하게는 can use라고도 한다. 화장실을 쓰는 목적은 손을 씻는 것이니 to wash your hands를 뒤에 붙인다."
+        },
+        {
+          "id": "E-CW-A-02-06",
+          "promptKo": "나는 숙제를 끝내기 위해 오늘 밤 늦게까지 깨어 있을 것이다.",
+          "correct": "I will stay up late tonight to finish my homework.",
+          "accepted": [],
+          "chunks": [
+            {"id": "c1", "textKo": "깨어 있을 것이다", "grammar": "modal", "hintKo": "앞으로의 뜻·의지 → will + 원형", "targets": [["will", "stay", "up"]], "failKo": "앞으로 그렇게 하겠다는 뜻은 will stay up이다. will 뒤에는 stays가 아니라 원형 stay가 온다."},
+            {"id": "c2", "textKo": "숙제를 끝내기 위해", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "finish"]], "failKo": "숙제를 끝내는 것이 늦게까지 깨어 있는 목적이라 to finish로 붙인다. for finishing은 목적의 뜻으로 쓰지 않는다."}
+          ],
+          "traps": ["stays", "finishing", "for"],
+          "explanation": "먼저 내가 하려는 일, will stay up late를 세운다. stay up은 ‘자지 않고 깨어 있다’는 구동사다. 그렇게 하는 목적은 숙제를 끝내기 위해서이니 to finish my homework를 뒤에 붙인다."
+        },
+        {
+          "id": "E-CW-A-02-07",
+          "promptKo": "너는 그 문을 열려면 이 열쇠를 써야 한다.",
+          "correct": "You must use this key to open the door.",
+          "accepted": [
+            "You have to use this key to open the door.",
+            "You should use this key to open the door."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "이 열쇠를 써야 한다", "grammar": "modal", "hintKo": "해야 할 일 → must(또는 have to, should) + 원형", "targets": [["must", "use"], ["have", "to", "use"], ["should", "use"]], "failKo": "해야 할 일은 must use처럼 조동사 뒤에 원형을 둔다. uses는 조동사 뒤에 올 수 없다."},
+            {"id": "c2", "textKo": "그 문을 열려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "open"]], "failKo": "문을 여는 것이 열쇠를 쓰는 목적이라 to open으로 붙인다. opening만 두면 목적이 서지 않는다."}
+          ],
+          "traps": ["uses", "opening", "for"],
+          "explanation": "해야 할 일 must use this key를 먼저 세운다. 그 열쇠를 쓰는 목적은 문을 여는 것이니 to open the door를 뒤에 붙인다. have to나 should로 말해도 뜻이 통한다."
+        },
+        {
+          "id": "E-CW-A-02-08",
+          "promptKo": "우리는 바다를 보려고 언덕 위로 올라갈 수 있다.",
+          "correct": "We can climb the hill to see the sea.",
+          "accepted": [],
+          "chunks": [
+            {"id": "c1", "textKo": "올라갈 수 있다", "grammar": "modal", "hintKo": "할 수 있는 일 → can + 원형", "targets": [["can", "climb"]], "failKo": "‘~할 수 있다’는 can climb이다. can 뒤에는 climbs가 아니라 원형 climb이 온다."},
+            {"id": "c2", "textKo": "바다를 보려고", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "see"]], "failKo": "바다를 보는 것이 언덕에 오르는 목적이라 to see로 붙인다. seeing만 두면 목적이 서지 않는다."}
+          ],
+          "traps": ["climbs", "seeing", "for"],
+          "explanation": "할 수 있는 일 can climb the hill을 먼저 세운다. 언덕에 오르는 목적은 바다를 보는 것이니 to see the sea를 뒤에 붙인다. 한글은 ‘보려고’가 앞에 오지만, 영어는 할 일 다음에 목적을 단다."
+        },
+        {
+          "id": "E-CW-A-02-09",
+          "promptKo": "나는 이번 주말에 할머니를 뵈러 부산에 갈 것이다.",
+          "correct": "I will go to Busan this weekend to visit my grandmother.",
+          "accepted": [
+            "I will go to Busan to visit my grandmother this weekend."
+          ],
+          "chunks": [
+            {"id": "c1", "textKo": "부산에 갈 것이다", "grammar": "modal", "hintKo": "앞으로의 뜻·계획 → will + 원형", "targets": [["will", "go"]], "failKo": "앞으로의 일은 will go다. will 뒤에는 goes가 아니라 원형 go가 온다."},
+            {"id": "c2", "textKo": "할머니를 뵈러", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "visit"]], "failKo": "할머니를 뵙는 것이 부산에 가는 목적이라 to visit으로 붙인다. visiting만 두면 목적이 서지 않는다."}
+          ],
+          "traps": ["goes", "visiting", "for"],
+          "explanation": "먼저 내가 할 일 will go to Busan을 세운다. 부산에 가는 목적은 할머니를 뵙기 위해서이니 to visit my grandmother를 붙인다. this weekend는 문장 중간이나 끝 어느 쪽에 두어도 된다."
+        }
+      ]
+    }
+  ]
+}

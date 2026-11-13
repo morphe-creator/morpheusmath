@@ -1,0 +1,119 @@
+{
+ "figureId": "FG-MOT-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "확산: 향수",
+   "x": 0.2562,
+   "y": 0.08,
+   "size": 0.0429,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "증발: 물",
+   "x": 0.7438,
+   "y": 0.08,
+   "size": 0.0429,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.2562,
+   "y": 0.7333,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.7438,
+   "y": 0.5333,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.7438,
+   "y": 0.6667,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "향수 입자",
+   "x": 0.1187,
+   "y": 0.7708,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공기 입자",
+   "x": 0.325,
+   "y": 0.7708,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물 입자",
+   "x": 0.6062,
+   "y": 0.7708,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공기 입자",
+   "x": 0.8125,
+   "y": 0.7708,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.2562,
+   "y": 0.6667,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자는 끊임없이 움직인다",
+   "x": 0.5,
+   "y": 0.9292,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

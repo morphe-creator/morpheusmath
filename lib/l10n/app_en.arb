@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "Morpheus Training Center",
+  "appTitle": "Morpheschool",
   "languageSelectionTitle": "Choose your language",
   "languageSelectionSubtitle": "You can change this later in Settings.",
   "languageKorean": "Korean",
@@ -8,12 +8,22 @@
   "languageJapanese": "Japanese",
   "languageChinese": "Chinese",
   "confirm": "Confirm",
-  "introTitle": "Morpheus Learning Training Center",
+  "introTitle": "Morpheschool",
   "start": "Start",
   "mainMathTraining": "Math Dojo",
+  "mainMathAdvanced": "Advanced Math Lab",
+  "mathAdvancedTitle": "Advanced Math Lab",
   "mainWordTraining": "Word Dojo",
+  "mainEnglishMaker": "Problem Studio",
   "mainGrammar": "Grammar Lab",
-  "mainPractice": "Battle Arena",
+  "mainPractice": "Science Training Center",
+  "mainKoreanTraining": "Korean Learning Lab",
+  "koreanGrammarStudio": "Korean Grammar Lab",
+  "koreanGrammarStudioDesc": "Phonology, words, sentences, and discourse explained kindly, with exam-style practice",
+  "koreanProblemStudio": "Nonfiction Lab",
+  "koreanProblemStudioDesc": "Generate & practice theme, content, reorder & insertion from nonfiction passages",
+  "koreanDataStudio": "Data Studio",
+  "koreanDataStudioDesc": "Input, OCR & AI extract for nonfiction passages",
   "settings": "Settings",
   "vibration": "Vibration",
   "comingSoonTitle": "Coming Soon!",
@@ -21,28 +31,35 @@
   "comingSoonOk": "OK",
   "mathTrainingTitle": "Math Dojo",
   "wordTrainingTitle": "Word Dojo",
-  "tabNumbersAndExpressions": "Numbers",
+  "tabNumbersAndExpressions": "Numbers & Operations",
   "tabEquations": "Equations",
   "tabFunctions": "Functions",
   "tabProbability": "Probability",
   "tabGeometry": "Geometry",
   "tabSequences": "Sequences",
+  "tabMatrices": "Matrices",
+  "tabSets": "Sets",
+  "tabCalculus": "Calculus",
   "elementary": "Elementary",
   "middle": "Middle School",
   "high": "High School",
   "back": "Back",
-  "wordTrainingPlaceholder": "800 elementary English words by theme\n(emotions, body, school, etc. — coming next)",
+  "wordTrainingPlaceholder": "Elementary words by part of speech\n(nouns, verbs, adjectives, etc.)",
   "problemCount": "Problems",
   "quizTotal": "Total",
   "cancel": "Cancel",
   "quizResult": "Results",
   "gradeLabel": "Grade",
   "gradeSelectionHint": "← Select grade",
+  "mathStarGradeNoConsumeHint": "S or A grade does not consume stars.",
+  "hideTutorial": "Hide tutorial",
   "scoreCheck": "Scores",
   "bestScoresTitle": "{grade} best scores",
   "@bestScoresTitle": {
     "placeholders": {
-      "grade": {"type": "String"}
+      "grade": {
+        "type": "String"
+      }
     }
   },
   "noScoreYet": "No record",
@@ -61,6 +78,9 @@
   "scratchPad": "Scratch",
   "scratchPadExpandHint": "Drag down for more space",
   "quizGraphTab": "Graph",
+  "quizDiagramTab": "Diagram",
+  "quizReferenceGraphTab": "Reference graph",
+  "quizReferenceDiagramTab": "Reference diagram",
   "penTool": "Pen",
   "eraserTool": "Eraser",
   "correct": "Correct!",
@@ -72,14 +92,20 @@
   "sGradeTime": "S {seconds}s · step {step}s",
   "@sGradeTime": {
     "placeholders": {
-      "seconds": {"type": "String"},
-      "step": {"type": "String"}
+      "seconds": {
+        "type": "String"
+      },
+      "step": {
+        "type": "String"
+      }
     }
   },
   "levelGradingStandard": "Time score 50: within {seconds}s per problem",
   "@levelGradingStandard": {
     "placeholders": {
-      "seconds": {"type": "String"}
+      "seconds": {
+        "type": "String"
+      }
     }
   },
   "levelGradingNextStep": "Grades: 100 S · 90–99 A · 80–89 B · below 80 C",
@@ -96,7 +122,9 @@
   "multipleChoiceHint": "Select choice (1–{count})",
   "@multipleChoiceHint": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "slopeRankTouchHint": "Tap a choice below",
@@ -110,31 +138,70 @@
   "answerInkRecognizing": "Recognizing…",
   "answerKeypadMode": "Ink mode",
   "wordSelectTheme": "Choose a theme",
+  "wordViewWordList": "View words",
   "wordThemeWordCount": "{count} words",
   "@wordThemeWordCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordModeStudy": "Study",
   "wordModeTest": "Test",
   "wordModeStudyHint": "Flash meaning/spelling, then pick the similar-looking choice",
   "wordModeTestHint": "See the Korean meaning and pick the English word",
+  "wordClozeStudyHint": "Study words with example sentences and meanings",
+  "wordClozeTestHint": "Write the missing word in the example sentence",
+  "wordVocabModeLabel": "Vocabulary scope",
+  "wordClozeQuizPrompt": "Write the word that fits the blank",
+  "wordClozeInkUnavailable": "Handwriting input is not available on this device",
+  "wordClozeCorrectAnswer": "Answer",
+  "wordClozeSubmitAnswer": "Submit",
+  "wordClozeShowTranslation": "Show translation",
+  "wordClozeHideTranslation": "Hide translation",
+  "wordAnswerLetterCount": "Answer: {count} letters",
+  "@wordAnswerLetterCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordTestFormatLabel": "Test format",
+  "wordTestSubjectiveHint": "Write the missing English word in the sentence",
+  "wordTestMcHint": "Pick the English word from four choices",
+  "wordMcChoicesShort": "Not enough words for four choices",
   "wordCountLabel": "Words",
+  "wordAllWordsChip": "All words",
+  "wordAllWordsTotal": "All {count} words",
+  "@wordAllWordsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "wordStudyLearnTitle": "Study — pick the meaning",
   "wordStudyRecallTitle": "Study — pick the English word",
   "wordStudyProgress": "Study {current}/{total}",
   "@wordStudyProgress": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordStudyComplete": "Study complete",
   "wordStudyFinishedMessage": "Finished studying {count} words",
   "@wordStudyFinishedMessage": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordStudyWaitChoices": "Choices appear after the flash",
@@ -147,8 +214,12 @@
   "wordCorrectCount": "Correct: {count}/{total}",
   "@wordCorrectCount": {
     "placeholders": {
-      "count": {"type": "int"},
-      "total": {"type": "int"}
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolTitle": "Wrong Answer Pool",
@@ -156,7 +227,9 @@
   "wordWrongPoolCount": "{count} wrong",
   "@wordWrongPoolCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolEmptyHint": "Words you miss in theme quizzes appear here",
@@ -168,22 +241,32 @@
   "wordWrongPoolStreakCount": "Streak {current}/{total}",
   "@wordWrongPoolStreakCount": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "wordWrongPoolRemoved": "Removed from pool",
   "wordWrongPoolProgress": "Wrong {current}/{total}",
   "@wordWrongPoolProgress": {
     "placeholders": {
-      "current": {"type": "int"},
-      "total": {"type": "int"}
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "mathWrongPoolButton": "Wrong notes ({count})",
   "@mathWrongPoolButton": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "mathWrongPoolTitle": "Wrong notes",
@@ -191,9 +274,24 @@
   "mathWrongPoolNeedMore": "Wrong notes unlock at {min} or more problems",
   "@mathWrongPoolNeedMore": {
     "placeholders": {
-      "min": {"type": "int"}
+      "min": {
+        "type": "int"
+      }
     }
   },
+  "mathWrongPoolStartConfirm": "Start reviewing {count} wrong-note items?",
+  "@mathWrongPoolStartConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mathWrongPoolStartAction": "Start",
+  "mathWrongPoolClearAction": "Clear wrong notes",
+  "mathWrongPoolClearConfirm": "Items already answered correctly 3 times in a row are removed automatically.\nDelete all remaining items anyway?",
+  "mathWrongPoolClearDone": "Wrong notes cleared.",
+  "mathWrongPoolStreakHint": "A problem is removed after 3 correct answers in a row.",
   "categoryAddition": "Addition",
   "categorySubtraction": "Subtraction",
   "categoryMultiplication": "Multiplication",
@@ -202,19 +300,21 @@
   "categoryBasicEquation": "Basic equations",
   "categoryDistributiveEquation": "Distributive",
   "categoryFractionEquation": "Fraction equations",
-  "categorySystemEquation": "Systems",
+  "categorySystemEquation": "Linear systems",
   "categoryCountingPrinciple": "Counting rules",
   "categoryPermutation": "Permutation",
+  "categoryCombination": "Combination",
   "categoryCoordinatePlane": "Coordinate plane",
   "categoryLinearFunction": "Linear functions",
+  "categoryQuadraticFunction": "Quadratic functions",
   "sequenceA1dHint": "Enter a₁, tap [Enter], then enter d",
   "sequenceA1dFieldA1": "a₁ (first term)",
   "sequenceA1dFieldD": "d (common difference)",
   "sequenceA1dConfirm": "Enter",
-  "sequenceSumEvenHint": "Enter ① first+last → ② pair count → ③ product (sum)",
+  "sequenceSumEvenHint": "Tap a box to select, fill all three, then check",
   "sequenceSumEvenFieldEnds": "first+last",
   "sequenceSumEvenFieldPairs": "pair count",
-  "sequenceSumEvenFieldTotal": "sum",
+  "sequenceSumEvenFieldTotal": "sequence sum",
   "categoryArithmeticSequence": "Arithmetic sequences",
   "categoryLineSegmentRay": "Segment, ray, line",
   "categorySegmentDistance": "Distance",
@@ -228,13 +328,907 @@
   "answerPrefixHint": "Answer: enter value after {prefix}",
   "@answerPrefixHint": {
     "placeholders": {
-      "prefix": {"type": "String"}
+      "prefix": {
+        "type": "String"
+      }
     }
   },
   "errorPageNotFound": "Page not found: {path}",
   "@errorPageNotFound": {
     "placeholders": {
-      "path": {"type": "String"}
+      "path": {
+        "type": "String"
+      }
     }
-  }
+  },
+  "on": "ON",
+  "off": "OFF",
+  "close": "Close",
+  "save": "Save",
+  "delete": "Delete",
+  "generate": "Generate",
+  "skip": "Skip",
+  "enter": "Enter",
+  "apply": "Apply",
+  "done": "Done",
+  "hint": "Hint",
+  "explanation": "Explanation",
+  "problem": "Problem",
+  "options": "Options",
+  "checkAnswer": "Check answer",
+  "backToStudio": "Back to studio",
+  "fontSize": "Font size",
+  "settingsBackgroundMusic": "Background music",
+  "settingsSoundEffects": "Sound effects (correct/wrong)",
+  "settingsGeminiNotConfigured": "Gemini: Not configured",
+  "settingsGeminiConfigured": "Gemini: ...{suffix}",
+  "@settingsGeminiConfigured": {
+    "placeholders": {
+      "suffix": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsCloudAiApiKeyTitle": "Cloud AI API keys (English Problem Studio)",
+  "settingsCloudAiApiKeySubtitle": "Gemini (default) / OpenAI (GPT) / xAI (Grok). Switch anytime.",
+  "settingsCloudAiManageButton": "Manage / test AI keys",
+  "settingsAboutTitle": "About",
+  "settingsAppVersion": "Version {version}",
+  "@settingsAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSupportEmail": "Support",
+  "settingsSupportEmailPending": "Coming soon (email not set)",
+  "settingsPrivacyPolicy": "Privacy policy",
+  "settingsTermsOfService": "Terms of service",
+  "settingsPolicyPending": "Document in preparation",
+  "settingsPolicyOpenFailed": "Could not open link",
+  "englishMakerTitle": "English Problem Studio",
+  "englishMakerProblemStudio": "Problem Studio",
+  "englishMakerProblemStudioDesc": "Create various problem types from saved passages",
+  "englishMakerDataStudio": "Data Studio",
+  "englishMakerDataStudioDesc": "Add new passages via input or OCR",
+  "englishMakerHint": "Create passages for problems, or add new passages.",
+  "problemProductionTitle": "Problem Studio",
+  "problemProductionMultiSelect": "Problem Studio ({count} selected)",
+  "@problemProductionMultiSelect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practicalExamPractice": "Practical exam practice",
+  "retryWrongOnly": "Retry wrong answers only",
+  "retryWrongButton": "Retry wrong ({count})",
+  "@retryWrongButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examSelectPassageRequired": "Select at least one passage for the exam.",
+  "examNoQuestionsAvailable": "No questions available. Check AI DB and sentence count per passage.",
+  "examPartialQuestionsIssued": "Requested {requested}, issued {actual}. (Per-passage type/DB limits)",
+  "@examPartialQuestionsIssued": {
+    "placeholders": {
+      "requested": {
+        "type": "int"
+      },
+      "actual": {
+        "type": "int"
+      }
+    }
+  },
+  "wrongNoteEmpty": "No wrong answers saved.",
+  "clearWrongNote": "Clear wrong note",
+  "clearWrongNoteTitle": "Clear wrong note",
+  "clearWrongNoteConfirm": "Delete all {count} saved wrong answers?",
+  "@clearWrongNoteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearWrongNoteDone": "Wrong note cleared.",
+  "examSheetCustomizeTitle": "Exam sheet (customize)",
+  "examSheetSelectedPassages": "{count} passages selected",
+  "@examSheetSelectedPassages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sentenceCount": "{count} sentences",
+  "@sentenceCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supplementaryLabel": "Supp.",
+  "examSheetLayoutTwoColumn": "Layout: exam style (2 columns)",
+  "examSheetLayoutTwoColumnDesc": "Two columns per page. Open in Word to preview.",
+  "generateWordExamSheet": "Generate Word exam sheet",
+  "examSheetGenerated": "Word exam sheet created: {filename}",
+  "@examSheetGenerated": {
+    "placeholders": {
+      "filename": {
+        "type": "String"
+      }
+    }
+  },
+  "examSheetGenerateFailed": "Failed to generate exam sheet: {error}",
+  "@examSheetGenerateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "passageDeleteTitle": "Delete passage",
+  "passageDeleteConfirm": "Delete \"{title}\"? This cannot be undone.",
+  "@passageDeleteConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "passageDeleted": "Passage \"{title}\" deleted.",
+  "@passageDeleted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "examSheetWordButton": "Exam sheet (Word)",
+  "multiSelectEnd": "Exit multi-select",
+  "multiSelectStart": "Multi-select (exam sheet)",
+  "clearSelection": "Clear selection",
+  "examSelectPassagesHint": "Select passages to include in the exam.",
+  "savedPassagesHeader": "Saved passages",
+  "noSavedPassages": "No saved passages yet.\nAdd passages in Data Studio.",
+  "selectionComplete": "Done selecting",
+  "practicalExam": "Practical exam",
+  "problemProductionFooter": "Multi-select → Word exam · Practical exam (bottom-right) · Retry wrong answers",
+  "passageProductionLaunchTitle": "Start passage production",
+  "passageProductionLaunchButton": "Produce",
+  "passageAiDataCount": "AI data: {count} types",
+  "@passageAiDataCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passageNoAiData": "No AI data",
+  "passageProductionLaunchDesc": "Create and save various English problems from this passage.",
+  "availableProductionTypes": "Available types",
+  "typeReorder": "Sentence reorder",
+  "typeWordArrangement": "Word arrangement",
+  "typeInsertion": "Sentence insertion",
+  "typeVocabReinforcement": "Vocabulary reinforcement",
+  "typeAiProblem": "AI problems",
+  "typePassageAnalysis": "Passage analysis",
+  "practicalExamCountTitle": "Number of questions",
+  "practicalExamCountSubtitle": "{passageCount} passages · max {max} ({perPassage} per passage)",
+  "@practicalExamCountSubtitle": {
+    "placeholders": {
+      "passageCount": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      },
+      "perPassage": {
+        "type": "int"
+      }
+    }
+  },
+  "practicalExamCountPrompt": "Select number of questions.",
+  "practicalExamCountOption": "{n} questions",
+  "@practicalExamCountOption": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeQuizLaunchTitle": "Composite quiz settings",
+  "compositeQuizLaunchBody": "Select types and counts.\nOnly selected types will be mixed.",
+  "compositeTypeAvailableWithAi": "{count} available · AI DB",
+  "@compositeTypeAvailableWithAi": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeTypeUnavailable": "No questions available",
+  "compositeQuizTotalQuestions": "Total {total} questions",
+  "@compositeQuizTotalQuestions": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "compositeQuizLaunchButton": "Start ({total} questions)",
+  "@compositeQuizLaunchButton": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "englishLearningSettingsTitle": "Learning settings",
+  "dataProductionTitle": "Data Studio",
+  "passageEnterContentRequired": "Please enter passage content.",
+  "passageSaveComplete": "Passage saved: {title}",
+  "@passageSaveComplete": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "passageSave": "Save passage",
+  "passageSaving": "Saving…",
+  "newPassageInputHeader": "New passage (title + content)",
+  "passageTitleLabel": "Passage title (optional)",
+  "passageContentLabel": "Passage content",
+  "passageContentHint": "Enter English passage or use OCR / AI extract",
+  "ocrRecognizing": "OCR recognizing…",
+  "ocrCompleteCheckAndSave": "OCR complete. Review and save.",
+  "ocrFailed": "OCR failed: {error}",
+  "@ocrFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "captureWithCamera": "Capture with camera",
+  "selectFromGallery": "Select from gallery",
+  "aiRequestAttemptProgress": "Attempt {attempt} / {maxAttempts}",
+  "@aiRequestAttemptProgress": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "maxAttempts": {
+        "type": "int"
+      }
+    }
+  },
+  "aiRequestPreparing": "Preparing…",
+  "aiRequestGenerationStatus": "Generation status",
+  "aiRequestRetryHint": "Retrying only missing items with AI.",
+  "cloudAiErrorRateLimitTitle": "Too many requests",
+  "cloudAiErrorRateLimitMessage": "{actionPrefix}{provider} paused due to too many requests.\n\nWait 30s–1min and retry.",
+  "@cloudAiErrorRateLimitMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorRateLimitHint": "Generate one type at a time per passage for stability.",
+  "cloudAiErrorQuotaTitle": "Usage limit exceeded",
+  "cloudAiErrorQuotaMessage": "{actionPrefix}{provider} free/daily quota reached.\n\nCheck dashboard or retry later.",
+  "@cloudAiErrorQuotaMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorQuotaHintGemini": "Check API key in Settings and usage at aistudio.google.com.",
+  "cloudAiErrorQuotaHintOther": "Check API key and billing/credits in Settings.",
+  "cloudAiErrorAuthTitle": "API key authentication failed",
+  "cloudAiErrorAuthMessage": "{actionPrefix}{provider} API key is invalid or unauthorized.\n\nRe-paste key in Settings and run Test.",
+  "@cloudAiErrorAuthMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorAuthHintGemini": "Use a personal Google AI Studio key (starts with AQ.), not Vertex AI.",
+  "cloudAiErrorModelNotFoundTitle": "AI model not found",
+  "cloudAiErrorModelNotFoundMessage": "{actionPrefix}Model (e.g. gemini-2.5-flash) unavailable on {provider}.\n\nApp update or temporary outage may apply.",
+  "@cloudAiErrorModelNotFoundMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorModelNotFoundHint": "Retry later or switch provider (OpenAI/Grok) in Settings.",
+  "cloudAiErrorNetworkTitle": "Network error",
+  "cloudAiErrorNetworkMessage": "{actionPrefix}Unstable internet or cannot reach {provider}.\n\nCheck Wi-Fi/mobile data and retry.",
+  "@cloudAiErrorNetworkMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorEmptyResponseTitle": "Empty AI response",
+  "cloudAiErrorEmptyResponseMessage": "{actionPrefix}{provider} returned no result.\n\nPassage may be too long. Retry later.",
+  "@cloudAiErrorEmptyResponseMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorServerTitle": "Temporary AI server error",
+  "cloudAiErrorServerMessage": "{actionPrefix}{provider} has a temporary issue.\n\nRetry later or try another provider.",
+  "@cloudAiErrorServerMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorGenericTitle": "AI request failed",
+  "cloudAiErrorGenericMessage": "{actionPrefix}{provider} request failed.\n\nCheck API key, internet, and usage limits.",
+  "@cloudAiErrorGenericMessage": {
+    "placeholders": {
+      "actionPrefix": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudAiErrorGenericHint": "If it persists, run key test in Settings → API key management.",
+  "questionProgress": "Question {current} / {total}",
+  "@questionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "presentedSentence": "Presented sentence",
+  "passageLabelDefault": "Passage",
+  "correctAnswerNumber": "Answer: {index}",
+  "@correctAnswerNumber": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "quizCompleteTitle": "{title} complete",
+  "@quizCompleteTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "quizCompleteMessage": "You reviewed all {total} questions with explanations.\n\nUse AI-generated problems to deepen understanding!",
+  "@quizCompleteMessage": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultTitle": "{subtitle} results",
+  "@examResultTitle": {
+    "placeholders": {
+      "subtitle": {
+        "type": "String"
+      }
+    }
+  },
+  "scorePoints": "{score} pts",
+  "@scorePoints": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "totalProblems": "Total",
+  "correctProblems": "Correct",
+  "accuracy": "Accuracy",
+  "elapsedTime": "Time",
+  "andMoreCount": "and {count} more…",
+  "@andMoreCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "correctColon": "Answer:",
+  "myChoiceColon": "Your choice:",
+  "resultReport": "Results",
+  "saveToWrongNote": "Save to wrong notes",
+  "savedToWrongNote": "Saved to wrong notes. Retry anytime.",
+  "passageProductionTitle": "Passage production — {title}",
+  "@passageProductionTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "autoTranslate": "Auto translate",
+  "saveTranslation": "Save translation",
+  "passageAndTranslation": "Passage & translation",
+  "selectProblemTypeDb": "Problem types",
+  "selectProblemTypeNotGenerated": "Problem types [Not generated]",
+  "passageAnalysisAiDb": "Passage analysis (AI)",
+  "passageAnalysisAiNotGenerated": "Passage analysis (AI) [Not generated]",
+  "analysisDifficulty": "Analysis difficulty",
+  "dbEdit": "Edit DB",
+  "problemTypeSelectTitle": "Select problem type",
+  "compositeType": "Composite",
+  "aiGenerate": "AI generate",
+  "aiGenerateConfirmTitle": "Confirm AI generation",
+  "translationSaved": "Translation saved.",
+  "autoTranslateComplete": "Auto translation complete and saved. Edit if needed.",
+  "autoTranslateFailed": "Auto translation failed: {error}",
+  "@autoTranslateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mlKitTranslating": "ML Kit translating…",
+  "aiTranslating": "AI translating…",
+  "reorderMinSentences": "Sentence reorder needs at least 4 sentences.",
+  "insertionMinSentences": "Sentence insertion needs at least 5 sentences.",
+  "noAiProblemData": "No AI problem data saved. Generate AI types first.",
+  "passageAnalysisTitle": "Passage analysis (AI)",
+  "passageMemorizationTitle": "Passage memorization",
+  "passageLearning": "Passage learning",
+  "passageMemorization": "Passage memorization",
+  "vocabReinforcementTitle": "Vocabulary reinforcement",
+  "englishTrainingTitle": "English training (production data)",
+  "aiGenerateConfirmMessage": "Generate \"{typeLabel}\" with AI?\n\nWhen complete, it will be saved to DB and shown with a green border.",
+  "@aiGenerateConfirmMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "enterConfirmTitle": "Enter confirmation",
+  "enterConfirmAnalysisScreen": "passage analysis screen",
+  "enterConfirmQuizScreen": "quiz screen",
+  "enterConfirmMessage": "Open {dest} with saved \"{typeLabel}\" data from DB?",
+  "@enterConfirmMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      },
+      "dest": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationCompleteTitle": "Generation complete",
+  "aiGenerationCompleteMessage": "\"{typeLabel}\" was generated by AI and saved to DB.\n\n{enterHint}",
+  "@aiGenerationCompleteMessage": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      },
+      "enterHint": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationCompleteHintAnalysis": "Tap the green-bordered [DB] on Passage analysis (AI) to choose learning or memorization.",
+  "aiGenerationCompleteHintProblem": "Tap a green-bordered [DB] item in problem type selection to enter.",
+  "aiGenerationCompleteEnterPrompt": "\"{typeLabel}\" is ready.\nStart the quiz now?",
+  "@aiGenerationCompleteEnterPrompt": {
+    "placeholders": {
+      "typeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGenerationEnterLater": "Later",
+  "aiGenerationEnterNow": "Start now",
+  "aiProblemTypeDialogTitle": "AI problem types",
+  "aiProblemTypeDialogBody": "Select an AI problem type.\n\n• Yellow border [Not generated]: tap to confirm, then AI creates problems.\n• Green border [DB]: tap to confirm, then open saved problems.",
+  "selectType": "Select type",
+  "passageAnalysisUsageTitle": "How to use passage analysis",
+  "passageAnalysisUsageBody": "How would you like to use the saved passage analysis DB?\n\n• Passage learning: view vocabulary, grammar, literal translation, summary in AI analysis\n• Passage memorization: memorization practice based on literal translation",
+  "noMemorizationSentences": "No sentences to memorize.",
+  "typeTitleFindingAi": "Title finding (AI)",
+  "typeGrammarErrorAi": "Grammar error finding (AI)",
+  "typeContentMatchKoAi": "Content match (Korean) (AI)",
+  "typeContentMatchEnAi": "Content match (English) (AI)",
+  "typeVocabTransformAi": "Vocabulary transformation (AI)",
+  "typeAiVocabReinforcement": "AI vocabulary reinforcement",
+  "statusDbSuffix": "  [DB]",
+  "statusNotGeneratedSuffix": "  [Not generated]",
+  "dbEditModeTitle": "Database edit mode",
+  "dbEditModeSubtitle": "When on, tapping saved AI DB (green) opens the edit screen after confirmation. (Max 50 items)",
+  "compositeTypeMixDesc": "Select types and counts to mix AI and basic types.",
+  "compositeTypeNoProblemsDesc": "No problems available. (Need 2+ sentences or AI DB)",
+  "aiProblemTypesHeader": "AI-generated problem types (DB status)",
+  "aiBulkGenerateButton": "Generate all AI types",
+  "aiBulkGenerateButtonPending": "Generate all AI types ({count})",
+  "@aiBulkGenerateButtonPending": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "aiBulkGenerateSubtitle": "Generate all missing AI problem types at once. (2 stars per type)",
+  "aiBulkGenerateAllDone": "All AI problem types are already generated.",
+  "aiBulkGenerateConfirmTitle": "Generate all AI types",
+  "aiBulkGenerateConfirmBody": "Generate the following {count} types.\nUses {stars} stars.\n\n{typeList}",
+  "@aiBulkGenerateConfirmBody": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "stars": { "type": "int" },
+      "typeList": { "type": "String" }
+    }
+  },
+  "aiBulkGenerateProgress": "{current}/{total} — generating {typeName}…",
+  "@aiBulkGenerateProgress": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" },
+      "typeName": { "type": "String" }
+    }
+  },
+  "aiBulkGenerateComplete": "Bulk generation done: {succeeded} succeeded, {failed} failed",
+  "@aiBulkGenerateComplete": {
+    "placeholders": {
+      "succeeded": { "type": "int" },
+      "failed": { "type": "int" }
+    }
+  },
+  "aiBulkGenerateActionLabel": "Bulk AI problem type generation",
+  "basicProblemTypesHeader": "Basic problem types",
+  "typeTitleFindingDesc": "Good/bad titles + reasons (good/bad). Reuse/edit when DB exists.",
+  "typeGrammarErrorDesc": "Select 5 long sentences → pool of 10 variants → continuous passage (max 10) + 5 choices (incorrect sentence).",
+  "typeContentMatchKoDesc": "Pick Korean sentences that match/mismatch the passage (correct/incorrect + explanation). Max 50.",
+  "typeContentMatchEnDesc": "Pick English sentences that match/mismatch the passage. Max 50.",
+  "typeVocabTransformDesc": "Per-sentence synonym/antonym transform DB → continuous passage (max 8) underline 5 choices (high school exam style).",
+  "typeAiVocabReinforcementDesc": "AI extracts words + synonyms/antonyms; save after selection (passage-linked wordbook).",
+  "typeReorderDesc": "4 sentences presented · 5-choice order selection (production data)",
+  "typeWordArrangementDesc": "Complete sentences by arranging word cards",
+  "typeInsertionDesc": "Given sentence → find insertion position (1)–(5)",
+  "typeVocabReinforcementDesc": "Select words by part of speech + ML Kit meanings (explicit ML button)",
+  "dbEditEntryTitle": "Open DB edit screen",
+  "dbEditEntryMessage": "Open saved \"{screenTitle}\" data in the edit screen?\n\nYou can edit, delete, and generate more. Changes are saved to the database.",
+  "@dbEditEntryMessage": {
+    "placeholders": {
+      "screenTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "openEditScreen": "Open edit screen",
+  "dbEditSaved": "{screenTitle} DB edits saved.",
+  "@dbEditSaved": {
+    "placeholders": {
+      "screenTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDataViewTitle": "View AI generated data\nPassage: {title}",
+  "@aiDataViewTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDataItemsSaved": "{count} items saved",
+  "@aiDataItemsSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiDataResetAll": "Reset all",
+  "aiDataResetComplete": "All AI data reset.",
+  "noCompositeProblems": "No problems for composite quiz. Generate AI types or check sentence count.",
+  "vocabTransformDbNeededTitle": "Vocabulary transform DB needed",
+  "vocabTransformDbNeededMessage": "No vocabulary transform problem DB.\nGenerate per-sentence transform data with AI first?",
+  "noProblemsForSelectedTypes": "No available problems for selected types.",
+  "aiVocabSelectTitle": "AI vocabulary reinforcement — word selection ({difficulty})",
+  "@aiVocabSelectTitle": {
+    "placeholders": {
+      "difficulty": {
+        "type": "String"
+      }
+    }
+  },
+  "essentialVocab": "Essential vocabulary",
+  "synonymLabel": "Synonym",
+  "antonymLabel": "Antonym",
+  "noneLabel": "None",
+  "aiVocabSaveCompleteTitle": "Save complete",
+  "aiVocabSaveCompleteMessage": "AI vocabulary saved.\nReturn to passage production or go to the generated wordbook?",
+  "backToPassageProduction": "Back to passage production",
+  "goToGeneratedWordbook": "Go to generated wordbook",
+  "saveWithCounts": "Save (essential {mainCount} + related {relatedCount})",
+  "@saveWithCounts": {
+    "placeholders": {
+      "mainCount": {
+        "type": "int"
+      },
+      "relatedCount": {
+        "type": "int"
+      }
+    }
+  },
+  "oneLineKoreanTranslation": "One-line Korean translation",
+  "oneLineKoreanHint": "Auto translate or enter manually",
+  "productionFooterHint": "Edit line-by-line translation · Select problem types in popup",
+  "problemPrintTesting": "Problem print (testing) — Word(.docx) 2-column exam sheet",
+  "passageLabelFallback": "Passage",
+  "wordbookSaveSuccess": "\"{themeTitle}\" saved to My Wordbook. (essential + selected syn/ant)",
+  "@wordbookSaveSuccess": {
+    "placeholders": {
+      "themeTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "wordbookSaveFailed": "Failed to save wordbook: {error}",
+  "@wordbookSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mlKitTranslateFailed": "ML Kit sentence translation failed: {error}",
+  "@mlKitTranslateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "exportNoAiData": "No AI problem data to export. Generate/save types first.",
+  "exportShareText": "English workbook: {title}",
+  "@exportShareText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "exportShareSubject": "English workbook — {title}",
+  "@exportShareSubject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWordReady": "Word file ready to share/save: {filename}",
+  "@exportWordReady": {
+    "placeholders": {
+      "filename": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWordFailed": "Word export failed: {error}",
+  "@exportWordFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "passageAnalysisPartialGenerate": "Passage analysis (AI-generate missing only)",
+  "passageAnalysisShort": "Passage analysis",
+  "optionsInsertionSentence": "Options (sentence to insert)",
+  "passageLabelGrammar": "Passage (up to 10 consecutive sentences)",
+  "passageLabelInsertion": "Passage (insertion position)",
+  "passageLabelVocabTransform": "Passage (underlined vocab transform · up to 8)",
+  "givenWords": "Given words",
+  "correctAnswerWithCaption": "Answer: {index} {caption}",
+  "@correctAnswerWithCaption": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "caption": {
+        "type": "String"
+      }
+    }
+  },
+  "questionNumberAndType": "#{index} · {type}",
+  "@questionNumberAndType": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "shopTab": "Shop",
+  "shopTitle": "Star Shop",
+  "shopMyStars": "My Stars",
+  "shopStarCount": "{count}",
+  "@shopStarCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shopBuyStars": "Buy Stars",
+  "shopWatchAd": "Earn Stars by Watching Ads",
+  "shopBuy": "Buy",
+  "shopPricePerStar": "About {price} KRW per star",
+  "@shopPricePerStar": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopPurchaseConfirmTitle": "Buy Stars",
+  "shopPurchaseConfirmBody": "Buy {stars} stars for {price}?\n(Store in-app purchase will open)",
+  "@shopPurchaseConfirmBody": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPurchaseSuccess": "{granted} stars added! (Balance: {balance})",
+  "@shopPurchaseSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "shopIapSectionHint": "Purchases use Google Play / App Store billing.",
+  "shopIapProcessing": "Processing payment…",
+  "shopIapReadyNotice": "In-app purchase is ready. Products must be registered in the store console.",
+  "shopIapUnavailable": "Store billing is unavailable on this device. Use test star charge instead.",
+  "shopIapProductNotFound": "Product not found in the store. Check product IDs in Play Console.",
+  "shopIapCanceled": "Purchase canceled.",
+  "shopIapFailed": "Purchase failed. Please try again.",
+  "shopStorePriceHint": "Store price",
+  "shopTestChargeTitle": "Test star charge",
+  "shopTestChargeHint": "Grants stars without payment. For development only; can be disabled for release builds.",
+  "shopTestChargeButton": "+{amount} test",
+  "@shopTestChargeButton": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "shopTestChargeLoading": "Test charging…",
+  "shopTestChargeSuccess": "Test: +{granted} stars! (Balance: {balance})",
+  "@shopTestChargeSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "shopTestChargeDisabled": "Test star charge is disabled.",
+  "shopAdDescription": "Watch a short ad to earn {stars} stars.",
+  "@shopAdDescription": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "shopAdRemaining": "Remaining today: {remaining}/{max}",
+  "@shopAdRemaining": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "shopWatchAdButton": "Watch Ad",
+  "shopAdDailyLimit": "You've used all ad watches for today. Try again tomorrow.",
+  "shopAdRewardSuccess": "Earned {granted} stars! (Balance: {balance}, {remaining} left today)",
+  "@shopAdRewardSuccess": {
+    "placeholders": {
+      "granted": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "shopFutureUseHint": "Stars will be used for premium features such as English passage analysis.",
+  "shopBetaPaymentNotice": "Star packs use store in-app purchase. Use the separate test charge section for free stars.",
+  "shopAdmobNotice": "Ad rewards use AdMob rewarded ads. (Currently using Google test ad IDs.)",
+  "shopAdSimulatedNotice": "AdMob is unavailable on this device; stars are granted via a dev simulation.",
+  "shopAdLoading": "Loading ad…",
+  "shopAdLoadFailed": "Could not load the ad. Check your network and try again.",
+  "shopAdDismissed": "Watch the full ad to earn stars.",
+  "shopAdNotSupported": "Rewarded ads are not supported on this device.",
+  "googleAccountTitle": "Google account",
+  "googleAccountNotLinked": "Not linked",
+  "googleAccountSettingsHint": "Link your account to use shop and ad rewards more securely.",
+  "googleSignIn": "Sign in with Google",
+  "googleSignOut": "Unlink",
+  "googleSignInLoading": "Signing in with Google…",
+  "googleSignInSuccess": "Linked as {name}.",
+  "@googleSignInSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "googleSignInFailed": "Google sign-in failed. Check network and Google Play services.",
+  "googleSignOutSuccess": "Google account unlinked."
 }

@@ -1,0 +1,308 @@
+{
+  "id": "H-GEO-16",
+  "grade": "high",
+  "sGradeSeconds": 9.0,
+  "defaultCount": 10,
+  "problems": [
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 3\n3. 0\n4. 5",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(3x) 의 주기는?\n1. 2π/3\n2. 4π/3\n3. π/3\n4. 2π",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(x) 의 최댓값은?\n1. 2\n2. 3\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(2x) 의 주기는?\n1. 2π/2\n2. 4π/2\n3. 2π\n4. π/2",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(3x) 의 최댓값은?\n1. 2\n2. 7\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 5\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. 4π/3\n4. π/3",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(x) 의 최댓값은?\n1. 2\n2. 3\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. 4π/2\n4. π/2",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(3x) 의 최댓값은?\n1. 2\n2. 0\n3. 3\n4. 7",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 0\n3. 3\n4. 5",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(3x) 의 주기는?\n1. 2π/3\n2. π/3\n3. 2π\n4. 4π/3",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(x) 의 최댓값은?\n1. 2\n2. 0\n3. 3\n4. -3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. 4π/2\n4. π/2",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(3x) 의 최댓값은?\n1. 2\n2. 0\n3. 7\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 5\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. π/3\n4. 4π/3",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(x) 의 최댓값은?\n1. 2\n2. 3\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(2x) 의 주기는?\n1. 2π/2\n2. 4π/2\n3. 2π\n4. π/2",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(3x) 의 최댓값은?\n1. 2\n2. 7\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 0\n3. 5\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. π/3\n4. 4π/3",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(x) 의 최댓값은?\n1. 2\n2. 3\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. 4π/2\n4. π/2",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(3x) 의 최댓값은?\n1. 2\n2. 0\n3. 3\n4. 7",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 5\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. π/3\n4. 4π/3",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(x) 의 최댓값은?\n1. 2\n2. 3\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(2x) 의 주기는?\n1. 2π/2\n2. π/2\n3. 4π/2\n4. 2π",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(3x) 의 최댓값은?\n1. 2\n2. 7\n3. 0\n4. 3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 3\n3. 5\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(3x) 의 주기는?\n1. 2π/3\n2. π/3\n3. 2π\n4. 4π/3",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(x) 의 최댓값은?\n1. 2\n2. 0\n3. 3\n4. -3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(2x) 의 주기는?\n1. 2π/2\n2. 2π\n3. 4π/2\n4. π/2",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(3x) 의 최댓값은?\n1. 2\n2. 0\n3. 3\n4. 7",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. 4π\n3. π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 5\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(3x) 의 주기는?\n1. 2π/3\n2. 2π\n3. π/3\n4. 4π/3",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(x) 의 최댓값은?\n1. 2\n2. 3\n3. 0\n4. -3",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(2x) 의 주기는?\n1. 2π/2\n2. 4π/2\n3. π/2\n4. 2π",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(3x) 의 최댓값은?\n1. 2\n2. 7\n3. 3\n4. 0",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = cos(x) 의 주기는?\n1. 2π\n2. π\n3. 4π\n4. 0",
+      "answer": "1",
+      "explanation": "주기 b만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    },
+    {
+      "question": "y = 2 cos(2x) 의 최댓값은?\n1. 2\n2. 3\n3. 0\n4. 5",
+      "answer": "1",
+      "explanation": "최댓값 a만.",
+      "hint": "a 진폭, b 주기 (cos)."
+    }
+  ]
+}

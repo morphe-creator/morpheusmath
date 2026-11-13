@@ -1,0 +1,229 @@
+{
+ "figureId": "FG-TH-11",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "전도",
+   "x": 0.175,
+   "y": 0.0675,
+   "size": 0.0411,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이어달리기",
+   "x": 0.175,
+   "y": 0.125,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대류",
+   "x": 0.5,
+   "y": 0.0675,
+   "size": 0.0411,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "짐을 든 배달원",
+   "x": 0.5,
+   "y": 0.125,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "복사",
+   "x": 0.825,
+   "y": 0.0675,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빈 공간을 건너는 빛",
+   "x": 0.825,
+   "y": 0.125,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바통",
+   "x": 0.075,
+   "y": 0.2542,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바통만 전해진다",
+   "x": 0.175,
+   "y": 0.4,
+   "size": 0.0299,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배달원이 직접 이동",
+   "x": 0.5,
+   "y": 0.4,
+   "size": 0.0299,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빈 공간",
+   "x": 0.8313,
+   "y": 0.375,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모형에서 움직이는 것",
+   "x": 0.175,
+   "y": 0.5083,
+   "size": 0.0271,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "바통(열)만 전해지고\n선수는 제자리에서\n달린다",
+   "x": 0.175,
+   "y": 0.575,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "실제와 다른 점",
+   "x": 0.175,
+   "y": 0.7292,
+   "size": 0.0317,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "실제 입자는 사방의\n이웃과 부딪친다",
+   "x": 0.175,
+   "y": 0.8417,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모형에서 움직이는 것",
+   "x": 0.5,
+   "y": 0.5083,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배달원(데워진 물질)이\n직접 이동한다",
+   "x": 0.5,
+   "y": 0.575,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "실제와 다른 점",
+   "x": 0.5,
+   "y": 0.7292,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "실제 물질은 위아래로\n순환한다",
+   "x": 0.5,
+   "y": 0.8417,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모형에서 움직이는 것",
+   "x": 0.825,
+   "y": 0.5083,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전달하는 입자 없이\n곧바로 전해진다",
+   "x": 0.825,
+   "y": 0.575,
+   "size": 0.028,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "실제와 다른 점",
+   "x": 0.825,
+   "y": 0.7292,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열은 눈에 보이는\n물체가 아니다",
+   "x": 0.825,
+   "y": 0.8417,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

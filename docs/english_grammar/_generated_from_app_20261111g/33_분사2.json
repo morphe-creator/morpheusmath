@@ -1,0 +1,980 @@
+{
+  "id": "E-GR-B-18-T",
+  "familyId": "E-GR-B-18",
+  "titleKo": "33 분사2",
+  "subtitleKo": "과거분사 · 받은 일과 결과 · 수동·과거형 구분",
+  "goalKo": "현재분사는 진행되는 쪽, 과거분사는 받은 일·완료된 결과 쪽임을 짝으로 읽습니다. 명사 수식·수동·과거형이 하는 일을 구분합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "현재분사는 명사가 행동·변화의 주체 쪽에 있는 이미지, 과거분사는 일을 받았거나 변화가 끝난 뒤의 상태·결과 이미지를 나타낼 수 있음을 짝으로 이해합니다.",
+        "과거분사의 ‘받은 일’ 이미지가 수동태(be + 과거분사)와 연결됨을 이해하고, 자동사의 과거분사처럼 완료된 변화·결과를 나타내는 경우도 함께 봅니다.",
+        "명확한 be + 과거분사 수동 구조와 명사 옆 과거분사 수식을 자리로 구분합니다. 일부 be + p.p.는 상태를 설명할 수도 있으므로 문맥을 함께 봅니다.",
+        "규칙 동사는 과거형과 과거분사가 둘 다 -ed여도, 핵심 동사 자리면 과거형, 명사 옆이면 과거분사임을 확인합니다.",
+        "제시어를 보고 현재분사·과거분사·수동·과거형 자리를 골라 짧은 문장을 만듭니다.",
+        "한 줄 정리 : 현재분사 = 행동·변화가 진행되는 쪽. 과거분사 = 받은 일 또는 완료된 변화의 결과 쪽. 형태가 같아도 하는 일을 먼저 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "분사1에서 현재분사는 명사가 행동·변화의 주체 쪽에 있는 이미지를 붙였습니다. 과거분사는 같은 수식 자리에서, 그 명사가 일을 받았거나 변화가 끝난 뒤 남은 상태·결과를 보여 줄 수 있습니다.",
+        "<<I saw a flying bird.>>  →  날고 있는 새 (새가 나는 일을 함)",
+        "<<I saw a broken window.>>  →  깨진 창문 (창문이 깨진 일을 받음)",
+        "<<The crying baby looked at me.>>  →  울고 있는 아기",
+        "<<The surprised boy looked at me.>>  →  놀란 소년",
+        "<<boiling water>>  →  끓고 있는 물  /  <<boiled water>>  →  끓인 물",
+        "한 줄 정리 : 같은 대비: boiling = 변화가 진행되는 쪽 / boiled = 끓이는 일을 받은 뒤의 결과."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 현재분사는 진행되는 쪽, 과거분사는 받은 일·완료된 결과 쪽",
+      "paragraphs": [
+        "둘 다 명사를 설명할 수 있습니다. 기초에서는 -ing를 행동·변화가 진행되는 쪽으로, p.p.를 일을 받았거나 변화가 끝난 뒤의 결과 쪽으로 비교합니다. 단, 모든 과거분사가 수동 의미만 가지는 것은 아닙니다.",
+        "<<I heard a crying baby.>>  →  나는 울고 있는 아기를 들었다. (아기가 우는 일을 함)",
+        "<<I saw a broken window.>>  →  나는 깨진 창문을 봤다. (창문이 깨진 일을 받음)",
+        "빈칸을 고를 때는 먼저 ‘그 명사가 행동·변화의 주체 쪽인가, 일을 받거나 변화가 끝난 결과 쪽인가’를 묻습니다. 창문은 깨는 쪽이 아니라 깨진 결과 쪽에 가깝습니다.",
+        "한 줄 정리 : 진행되는 행동·변화 쪽 → -ing. 받은 일·완료된 결과 쪽 → 과거분사."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 과거분사는 수동과 결과 이미지에 연결됩니다",
+      "paragraphs": [
+        "과거분사의 ‘받은 일’ 이미지는 수동태와 연결됩니다. 예를 들어 broken window의 창문은 깨는 쪽이 아니라 깨진 결과를 가진 대상입니다. 하지만 fallen leaves처럼 자동사 fall의 과거분사는 누군가에게 떨어짐을 ‘받은’ 것이 아니라, 떨어지는 변화가 완료된 결과를 나타냅니다. 따라서 과거분사를 수동 하나로만 외우지 않습니다.",
+        "<<The window was broken.>>  →  창문이 깨졌다. be + 과거분사. 한 덩어리인 수동태. broken이 빠지면 문장이 서지 않는다.",
+        "<<I saw a broken window.>>  →  나는 깨진 창문을 봤다. 명사 옆 수식어구. 없어도 I saw a window.는 성립한다.",
+        "하나의 절에서는 시제가 표시된 핵심 동사 자리가 정해져 있습니다. I saw a broken window.에서는 saw가 핵심 동사이고, broken은 또 하나의 시제 동사가 아니라 동사의 변형인 분사로 window를 설명합니다.",
+        "한 줄 정리 : 과거분사는 명사 옆에서는 수식이 되고, be와 결합하면 수동 사건이나 상태 표현을 만들 수 있으므로 문맥과 자리를 함께 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 동사의 과거형과 과거분사는 형태가 같아도 하는 일이 다릅니다",
+      "paragraphs": [
+        "규칙 동사는 과거형과 과거분사가 둘 다 -ed인 경우가 많습니다. 모양이 닮아서, 먼저 물을 것은 “이 단어가 주어의 일인가, 옆 명사를 꾸미는가?”입니다.",
+        "<<The news surprised me.>>  →  surprised는 과거형 동사. 핵심: The news – surprised",
+        "<<The surprised boy looked at me.>>  →  surprised는 과거분사. boy를 설명하는 수식어구",
+        "<<She opened the door.>>  →  opened는 과거형(핵심 동사)",
+        "<<I saw a closed door.>>  →  closed는 과거분사(명사 수식)",
+        "모양이 갈라지는 불규칙(broke / broken, wrote / written)은 다음 단원 분사3에서 3단변화로 정리합니다. 분사구문은 뒤 순환입니다.",
+        "한 줄 정리 : 형태가 같아 보여도, 중심 동사로 쓰이면 과거형, 명사 옆이면 과거분사입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 하는 일 / 받는 일",
+      "paragraphs": [
+        "crying / broken / boiled / fallen을 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b18-a1",
+          "prompt": "빈칸에 알맞은 것은? (깨진 창문)",
+          "sentence": "I saw a _____ window.",
+          "options": [
+            "broken",
+            "breaking",
+            "broke",
+            "breaks"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  broken",
+          "explanation": "창문이 깨진 일을 받으므로 과거분사입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-a2",
+          "prompt": "빈칸에 알맞은 것은? (울고 있는 아기)",
+          "sentence": "I heard a _____ baby.",
+          "options": [
+            "cried",
+            "crying",
+            "cry",
+            "cries"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  crying",
+          "explanation": "아기가 우는 일을 하므로 현재분사입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-a3",
+          "prompt": "빈칸에 알맞은 것은? (끓인 물)",
+          "sentence": "The _____ water is for tea.",
+          "options": [
+            "boiling",
+            "boils",
+            "boiled",
+            "boil"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  boiled",
+          "explanation": "물이 끓여진 일을 받습니다. boiling은 끓고 있는 물입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-a4",
+          "prompt": "해석으로 더 가까운 것은?",
+          "sentence": "boiled water",
+          "options": [
+            "끓고 있는 물 (물이 하는 일)",
+            "물을 끓이는 사람만",
+            "미래 시제",
+            "끓인 물 (물이 받은 일)"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  끓인 물 (물이 받은 일)",
+          "explanation": "과거분사 boiled = 이미 끓여진, 받은 일입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-a5",
+          "prompt": "떨어진 잎에 가까운 것은?",
+          "sentence": "잎",
+          "options": [
+            "fallen leaves",
+            "falling leaves",
+            "fall leaves as a tense",
+            "fell leaves가 명사 수식"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  fallen leaves",
+          "explanation": "fall은 여기서 자동사입니다. fallen은 떨어지는 변화가 이미 완료된 결과를 나타내고, falling은 떨어지는 중의 이미지를 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 수동과 수식",
+      "paragraphs": [
+        "was broken by Tom과 a broken window를 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b18-b1",
+          "prompt": "The window was broken by Tom.에서 broken은 A로 사용되었다. A는?",
+          "sentence": "The window was broken by Tom.",
+          "options": [
+            "동사의 과거형",
+            "be와 수동태",
+            "현재분사",
+            "조동사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  be와 수동태",
+          "explanation": "was broken by Tom에서 was broken은 명확한 수동태입니다. Tom은 by구의 행위자 정보입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-b2",
+          "prompt": "I saw a broken window.에서 broken에 대한 설명으로 올바른 것은?",
+          "sentence": "I saw a broken window.",
+          "options": [
+            "빠지면 문장으로 성립하지 않는다.",
+            "broken 대신 breaking을 사용해야 한다.",
+            "수식어구라 없어도 문장은 성립한다.",
+            "동사의 과거형으로 사용했다."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  수식어구라 없어도 문장은 성립한다.",
+          "explanation": "saw가 동사이고 broken은 window를 설명하는 수식어구입니다. I saw a window는 성립합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-b3",
+          "prompt": "역할 설명이 알맞은 것은?",
+          "sentence": "The window was broken by Tom. / a broken window",
+          "options": [
+            "앞뒤 모두 broken이 명사를 수식하는 역할만 한다",
+            "두 자리 모두 broken을 과거형 동사로만 쓴다",
+            "broken은 조동사라서 시제를 대신 표시한다",
+            "앞은 수동(핵심의 동사 자리), 뒤는 명사 수식"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  앞은 수동(핵심의 동사 자리), 뒤는 명사 수식",
+          "explanation": "앞은 by Tom이 있어 명확한 수동 사건이고, 뒤의 broken은 window를 설명하는 명사 수식입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-b4",
+          "prompt": "The cake was baked by Mina.에서 baked는?",
+          "sentence": "The cake was baked by Mina.",
+          "options": [
+            "be와 수동태이다",
+            "동사의 과거형만이다",
+            "현재분사이다",
+            "1형식만이다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  be와 수동태이다",
+          "explanation": "was baked by Mina는 명확한 수동 사건입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-b5",
+          "prompt": "The soup was made by the chef.에서 made에 대한 설명으로 알맞은 것은?",
+          "sentence": "The soup was made by the chef.",
+          "options": [
+            "by 뒤의 행위자가 없으면 수동 문장이 성립하지 않는다",
+            "be와 수동태라 행위자가 없어도 문장은 선다",
+            "made가 soup를 꾸미는 현재분사 수식이다",
+            "made는 be 없이 쓰인 과거형 동사일 뿐이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  be와 수동태라 행위자가 없어도 문장은 선다",
+          "explanation": "made는 be와 수동 구조를 이루고, by the chef는 행위자 정보입니다. by구가 없어도 수동문은 성립할 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 C · 과거형과 과거분사 자리",
+      "paragraphs": [
+        "opened / surprised / closed / written을 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b18-c1",
+          "prompt": "She opened the door.에서 opened에 대한 올바른 설명은?",
+          "sentence": "She opened the door.",
+          "options": [
+            "과거분사 수식",
+            "현재분사",
+            "과거형 동사",
+            "조동사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  과거형 동사",
+          "explanation": "opened가 동사 자리. 핵심은 She – opened입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-c2",
+          "prompt": "The surprised boy looked at me.에서 surprised에 대한 올바른 설명은?",
+          "sentence": "The surprised boy looked at me.",
+          "options": [
+            "핵심 동사로 사용됨",
+            "조동사로 사용됨",
+            "현재분사",
+            "boy를 설명하는 과거분사"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  boy를 설명하는 과거분사",
+          "explanation": "looked가 동사이고 surprised는 boy를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-c3",
+          "prompt": "The news surprised me.에서 surprised에 대한 올바른 설명은?",
+          "sentence": "The news surprised me.",
+          "options": [
+            "과거형 동사",
+            "boy를 설명하는 과거분사",
+            "현재분사",
+            "조동사"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  과거형 동사",
+          "explanation": "surprised가 동사 자리. 핵심은 The news – surprised입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-c4",
+          "prompt": "I saw a closed door.에서 closed에 대한 설명으로 올바른 것은?",
+          "sentence": "I saw a closed door.",
+          "options": [
+            "문장의 시제를 맡은 과거형 동사",
+            "door를 설명하는 과거분사",
+            "지금 닫히는 중인 진행형 동사",
+            "절을 압축해 문장 앞에 둔 분사구문"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  door를 설명하는 과거분사",
+          "explanation": "saw가 동사이고 closed는 door를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-c5",
+          "prompt": "깨진 컵을 수식하는 말은?",
+          "sentence": "a _____ cup",
+          "options": [
+            "broke",
+            "break",
+            "broken",
+            "breaking만 가능"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  broken",
+          "explanation": "과거분사 broken. broke는 과거형 동사 자리입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b18-c6",
+          "prompt": "빈칸에 알맞은 것은? (쓰여진 편지)",
+          "sentence": "a _____ letter",
+          "options": [
+            "wrote",
+            "write",
+            "writing만",
+            "written"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  written",
+          "explanation": "write – wrote – written. 명사 수식은 과거분사입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "현재분사는 행동·변화가 진행되는 쪽, 과거분사는 받은 일·완료된 결과 쪽의 모습입니다. 명사 옆이면 수식이고, 과거형은 시제가 있는 중심 동사입니다. be + p.p.는 수동 사건인지 상태인지를 문맥으로 확인합니다.",
+        "다음 단원 예고 · 분사3: 원형·과거·과거분사를 한 세트로. -ed와 불규칙, cutted 같은 함정."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "과거분사",
+      "definition": "받은 일 또는 완료된 변화의 결과 쪽 이미지입니다. broken window, fallen leaves"
+    },
+    {
+      "term": "받은 일",
+      "definition": "명사가 그 일의 대상 쪽에 있습니다. a broken window"
+    },
+    {
+      "term": "완료된 결과",
+      "definition": "자동사 변화의 끝. fallen leaves는 누군가에게 떨어짐을 받은 것이 아닙니다."
+    },
+    {
+      "term": "과거형 자리",
+      "definition": "시제가 있는 핵심 동사입니다. She opened the door"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b18-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 깨진 창문을 봤다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "a",
+        "broken",
+        "window"
+      ],
+      "distractors": [
+        "breaking",
+        "broke",
+        "breaks"
+      ],
+      "explanation": "broken은 window 수식. 받은 일."
+    },
+    {
+      "id": "b18-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 날고 있는 새를 봤다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "a",
+        "flying",
+        "bird"
+      ],
+      "distractors": [
+        "flown",
+        "flew",
+        "flies"
+      ],
+      "explanation": "flying은 bird 수식. 진행되는 쪽."
+    },
+    {
+      "id": "b18-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "창문이 깨졌다.",
+      "correctWords": [
+        "The",
+        "window",
+        "was",
+        "broken"
+      ],
+      "distractors": [
+        "breaking",
+        "broke",
+        "breaks"
+      ],
+      "explanation": "수동. was broken."
+    },
+    {
+      "id": "b18-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 문을 열었다.",
+      "correctWords": [
+        "She",
+        "opened",
+        "the",
+        "door"
+      ],
+      "distractors": [
+        "opening",
+        "opens",
+        "open"
+      ],
+      "explanation": "과거형 동사. 핵심 She – opened."
+    },
+    {
+      "id": "b18-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "놀란 소년이 나를 바라보았다.",
+      "correctWords": [
+        "The",
+        "surprised",
+        "boy",
+        "looked",
+        "at",
+        "me"
+      ],
+      "distractors": [
+        "surprising",
+        "surprises",
+        "surprise"
+      ],
+      "explanation": "surprised는 boy 수식. 과거분사."
+    },
+    {
+      "id": "b18-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 소식은 나를 놀라게 했다.",
+      "correctWords": [
+        "The",
+        "news",
+        "surprised",
+        "me"
+      ],
+      "distractors": [
+        "surprising",
+        "surprises",
+        "surprise"
+      ],
+      "explanation": "과거형 동사. 핵심 The news – surprised."
+    },
+    {
+      "id": "b18-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "끓인 물이 식었다.",
+      "correctWords": [
+        "The",
+        "boiled",
+        "water",
+        "is",
+        "cool"
+      ],
+      "distractors": [
+        "boiling",
+        "boils",
+        "boil"
+      ],
+      "explanation": "boiled = 받은 뒤의 결과."
+    },
+    {
+      "id": "b18-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "끓고 있는 물이 뜨겁다.",
+      "correctWords": [
+        "The",
+        "boiling",
+        "water",
+        "is",
+        "hot"
+      ],
+      "distractors": [
+        "boiled",
+        "boils",
+        "boil"
+      ],
+      "explanation": "boiling = 진행되는 쪽."
+    },
+    {
+      "id": "b18-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 닫힌 문을 봤다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "a",
+        "closed",
+        "door"
+      ],
+      "distractors": [
+        "closing",
+        "closes",
+        "close"
+      ],
+      "explanation": "closed는 door 수식. 과거분사."
+    },
+    {
+      "id": "b18-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 울고 있는 아기 소리를 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "a",
+        "crying",
+        "baby"
+      ],
+      "distractors": [
+        "cried",
+        "cries",
+        "cry"
+      ],
+      "explanation": "crying은 현재분사 수식."
+    },
+    {
+      "id": "b18-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "신이 난 아이들이 밖으로 뛰어나갔다.",
+      "correctWords": [
+        "The",
+        "excited",
+        "children",
+        "ran",
+        "outside"
+      ],
+      "distractors": [
+        "exciting",
+        "excites",
+        "excite"
+      ],
+      "explanation": "excited는 children 수식. 과거분사."
+    },
+    {
+      "id": "b18-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 게임은 아이들을 신나게 했다.",
+      "correctWords": [
+        "The",
+        "game",
+        "excited",
+        "the",
+        "children"
+      ],
+      "distractors": [
+        "exciting",
+        "excites",
+        "excite"
+      ],
+      "explanation": "과거형 동사."
+    },
+    {
+      "id": "b18-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "잠긴 상자가 무겁다.",
+      "correctWords": [
+        "The",
+        "locked",
+        "box",
+        "is",
+        "heavy"
+      ],
+      "distractors": [
+        "locking",
+        "locks",
+        "lock"
+      ],
+      "explanation": "locked는 box 수식."
+    },
+    {
+      "id": "b18-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "케이크가 구워졌다.",
+      "correctWords": [
+        "The",
+        "cake",
+        "was",
+        "baked"
+      ],
+      "distractors": [
+        "baking",
+        "bakes",
+        "bake"
+      ],
+      "explanation": "수동."
+    },
+    {
+      "id": "b18-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 깨진 컵을 봤다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "a",
+        "broken",
+        "cup"
+      ],
+      "distractors": [
+        "breaking",
+        "broke",
+        "breaks"
+      ],
+      "explanation": "broken은 cup 수식."
+    },
+    {
+      "id": "b18-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "달리는 개가 행복해 보인다.",
+      "correctWords": [
+        "The",
+        "running",
+        "dog",
+        "looks",
+        "happy"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "running은 현재분사."
+    },
+    {
+      "id": "b18-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "끝난 숙제가 책상 위에 있다.",
+      "correctWords": [
+        "The",
+        "finished",
+        "homework",
+        "is",
+        "on",
+        "the",
+        "desk"
+      ],
+      "distractors": [
+        "finishing",
+        "finishes",
+        "finish"
+      ],
+      "explanation": "finished는 homework 수식."
+    },
+    {
+      "id": "b18-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 숙제를 끝냈다.",
+      "correctWords": [
+        "She",
+        "finished",
+        "the",
+        "homework"
+      ],
+      "distractors": [
+        "finishing",
+        "finishes",
+        "finish"
+      ],
+      "explanation": "과거형 동사."
+    },
+    {
+      "id": "b18-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 잃어버린 열쇠를 찾았다.",
+      "correctWords": [
+        "I",
+        "found",
+        "a",
+        "lost",
+        "key"
+      ],
+      "distractors": [
+        "losing",
+        "loses",
+        "lose"
+      ],
+      "explanation": "lost는 key 수식. 과거분사."
+    },
+    {
+      "id": "b18-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 열쇠를 잃었다.",
+      "correctWords": [
+        "She",
+        "lost",
+        "the",
+        "key"
+      ],
+      "distractors": [
+        "losing",
+        "loses",
+        "lose"
+      ],
+      "explanation": "과거형 동사."
+    },
+    {
+      "id": "b18-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "숨겨진 문이 벽에 있다.",
+      "correctWords": [
+        "A",
+        "hidden",
+        "door",
+        "is",
+        "in",
+        "the",
+        "wall"
+      ],
+      "distractors": [
+        "hiding",
+        "hides",
+        "hide"
+      ],
+      "explanation": "hidden은 door 수식."
+    },
+    {
+      "id": "b18-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 문을 닫았다.",
+      "correctWords": [
+        "She",
+        "closed",
+        "the",
+        "door"
+      ],
+      "distractors": [
+        "closing",
+        "closes",
+        "close"
+      ],
+      "explanation": "과거형 동사."
+    },
+    {
+      "id": "b18-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "찢어진 종이가 바닥에 있다.",
+      "correctWords": [
+        "The",
+        "torn",
+        "paper",
+        "is",
+        "on",
+        "the",
+        "floor"
+      ],
+      "distractors": [
+        "tearing",
+        "tore",
+        "tears"
+      ],
+      "explanation": "torn은 paper 수식. tore가 아님."
+    },
+    {
+      "id": "b18-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "숙제가 끝났다.",
+      "correctWords": [
+        "The",
+        "homework",
+        "was",
+        "finished"
+      ],
+      "distractors": [
+        "finishing",
+        "finishes",
+        "finish"
+      ],
+      "explanation": "수동."
+    },
+    {
+      "id": "b18-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 닫힌 상자를 봤다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "a",
+        "closed",
+        "box"
+      ],
+      "distractors": [
+        "closing",
+        "closes",
+        "close"
+      ],
+      "explanation": "closed는 box 수식."
+    },
+    {
+      "id": "b18-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "깨진 유리창이 위험하다.",
+      "correctWords": [
+        "The",
+        "broken",
+        "window",
+        "is",
+        "dangerous"
+      ],
+      "distractors": [
+        "breaking",
+        "broke",
+        "breaks"
+      ],
+      "explanation": "broken은 window 수식."
+    },
+    {
+      "id": "b18-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아이들이 달리고 있는 중이다.",
+      "correctWords": [
+        "The",
+        "children",
+        "are",
+        "running"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "진행."
+    },
+    {
+      "id": "b18-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "쓰여진 편지가 책상 위에 있다.",
+      "correctWords": [
+        "The",
+        "written",
+        "letter",
+        "is",
+        "on",
+        "the",
+        "desk"
+      ],
+      "distractors": [
+        "writing",
+        "wrote",
+        "writes"
+      ],
+      "explanation": "written은 letter 수식. wrote가 아님."
+    },
+    {
+      "id": "b18-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 편지를 썼다.",
+      "correctWords": [
+        "He",
+        "wrote",
+        "a",
+        "letter"
+      ],
+      "distractors": [
+        "written",
+        "writing",
+        "writes"
+      ],
+      "explanation": "과거형 동사."
+    },
+    {
+      "id": "b18-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "잠긴 문이 열리지 않는다.",
+      "correctWords": [
+        "The",
+        "locked",
+        "door",
+        "does",
+        "not",
+        "open"
+      ],
+      "distractors": [
+        "locking",
+        "locks",
+        "lock"
+      ],
+      "explanation": "locked는 door 수식. open은 자동사."
+    }
+  ]
+}

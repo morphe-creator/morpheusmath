@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-DIV-01",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "아니오",
+   "x": 0.1938,
+   "y": 0.2042,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.4469,
+   "y": 0.1875,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.1062,
+   "y": 0.4167,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "아니오",
+   "x": 0.2313,
+   "y": 0.4167,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "아니오",
+   "x": 0.45,
+   "y": 0.375,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.6469,
+   "y": 0.375,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "아니오",
+   "x": 0.6094,
+   "y": 0.5583,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.7937,
+   "y": 0.5542,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "아니오",
+   "x": 0.7625,
+   "y": 0.7167,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.8844,
+   "y": 0.7167,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "① 스스로 움직여 이동하는가?",
+   "x": 0.2938,
+   "y": 0.0917,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "② 꽃이 피는가?",
+   "x": 0.1562,
+   "y": 0.3167,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "③ 다리가 있는가?",
+   "x": 0.5375,
+   "y": 0.2833,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "④ 날개가 있는가?",
+   "x": 0.7063,
+   "y": 0.4667,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "⑤ 깃털이 있는가?",
+   "x": 0.8313,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "장미",
+   "x": 0.0938,
+   "y": 0.6558,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이끼",
+   "x": 0.2687,
+   "y": 0.6558,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지렁이",
+   "x": 0.4125,
+   "y": 0.6058,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "거미",
+   "x": 0.5625,
+   "y": 0.7892,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나비",
+   "x": 0.7312,
+   "y": 0.9308,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "참새",
+   "x": 0.9,
+   "y": 0.9308,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

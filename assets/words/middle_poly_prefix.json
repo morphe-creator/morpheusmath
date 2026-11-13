@@ -1,0 +1,1175 @@
+{
+  "description": "중등 poly- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "poly-",
+    "meaning_ko": "많은, 여러의",
+    "note_ko": "poly-는 'many / several'의 뜻으로, mono-(하나)와 짝을 이룹니다. gon→polygon(여러 각),glot→polyglot(여러 언어), theism→polytheism(여러 신)처럼 수가 많음을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_poly",
+      "grade": "middle",
+      "name_ko": "poly- 접두어",
+      "name_en": "Prefix poly-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "polygon",
+          "ko": "다각형",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A stop sign is an eight-sided polygon.",
+          "example_ko": "정지 표지판은 팔각형 다각형이다."
+        },
+        {
+          "en": "polyglot",
+          "ko": "다국어 사용자, 여러 언어를 하는",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Our guide is a polyglot who speaks four languages.",
+          "example_ko": "우리 가이드는 네 언어를 하는 다국어 사용자이다."
+        },
+        {
+          "en": "polymer",
+          "ko": "고분자, 중합체",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Plastic bottles are made from a common polymer.",
+          "example_ko": "플라스틱 병은 흔한 고분자로 만들어진다."
+        },
+        {
+          "en": "polysyllable",
+          "ko": "다음절어",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Elephant is a polysyllable with three syllables.",
+          "example_ko": "elephant는 세 음절의 다음절어이다."
+        },
+        {
+          "en": "polychrome",
+          "ko": "다색의, 여러 색의",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The temple roof has polychrome tiles in bright colors.",
+          "example_ko": "사원 지붕에는 밝은 색의 다색 타일이 있다."
+        },
+        {
+          "en": "polyester",
+          "ko": "폴리에스터",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "My jacket is light because it uses polyester fabric.",
+          "example_ko": "내 재킷은 폴리에스터 원단이라 가볍다."
+        },
+        {
+          "en": "polygamy",
+          "ko": "다혼제, 여러 배우자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The history unit explained polygamy in ancient societies.",
+          "example_ko": "역사 단원은 고대 사회의 다혼제를 설명했다."
+        },
+        {
+          "en": "polytheism",
+          "ko": "다신교",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Greek myths reflect polytheism with many gods.",
+          "example_ko": "그리스 신화는 여러 신이 있는 다신교를 반영한다."
+        },
+        {
+          "en": "polygraph",
+          "ko": "거짓말 탐지기, 폴리그래프",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The detective story mentioned a polygraph test.",
+          "example_ko": "탐정 소설에는 거짓말 탐지기 검사가 언급된다."
+        },
+        {
+          "en": "polytechnic",
+          "ko": "공과 대학, 다기술 학교",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "She studies robotics at a local polytechnic.",
+          "example_ko": "그녀는 지역 공과 대학에서 로봇공학을 공부한다."
+        },
+        {
+          "en": "polyphonic",
+          "ko": "다성의, 여러 성부의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The choir sang a rich polyphonic hymn.",
+          "example_ko": "합창단은 풍부한 다성 찬송가를 불렀다."
+        },
+        {
+          "en": "polymath",
+          "ko": "박학다식한 사람, 다방면의 학자",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Leonardo da Vinci is often called a polymath.",
+          "example_ko": "레오나르도 다 빈치는 흔히 박학다식한 인물로 불린다."
+        },
+        {
+          "en": "polyhedron",
+          "ko": "다면체",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A dice is a polyhedron with six flat faces.",
+          "example_ko": "주사위는 여섯 면을 가진 다면체이다."
+        },
+        {
+          "en": "polyphony",
+          "ko": "다성음악, 여러 성부",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Music class introduced Renaissance polyphony.",
+          "example_ko": "음악 수업에서 르네상스 다성음악을 소개했다."
+        },
+        {
+          "en": "polynomial",
+          "ko": "다항식",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "We graphed a simple polynomial in algebra class.",
+          "example_ko": "대수 수업에서 간단한 다항식을 그래프로 그렸다."
+        },
+        {
+          "en": "polycentric",
+          "ko": "다중 중심의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "The city grew into a polycentric network of towns.",
+          "example_ko": "그 도시는 여러 중심을 가진 도시망으로 성장했다."
+        },
+        {
+          "en": "polyunsaturated",
+          "ko": "다불포화의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Olive oil contains polyunsaturated fats.",
+          "example_ko": "올리브 오일에는 다불포화 지방이 들어 있다."
+        },
+        {
+          "en": "polyglotism",
+          "ko": "다국어 능력, 여러 언어 구사",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "Travel rewards polyglotism in international teams.",
+          "example_ko": "여행은 국제 팀에서 다국어 능력을 돕는다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "polygon",
+            "ko": "다각형",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + gon(각) = 여러 각 = 다각형",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "gon",
+                "role": "root",
+                "meaning_ko": "각"
+              }
+            ]
+          },
+          "mainExample": "A stop sign is an eight-sided polygon.",
+          "example_ko": "정지 표지판은 팔각형 다각형이다.",
+          "synonyms": [
+            {
+              "en": "many-sided shape",
+              "ko": "여러 변 도형"
+            },
+            {
+              "en": "triangle plus",
+              "ko": "삼각형 이상"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "circle",
+              "ko": "원"
+            },
+            {
+              "en": "line",
+              "ko": "직선"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A stop sign is an eight-sided _____.",
+            "blank_form": "polygon",
+            "example_ko": "정지 표지판은 팔각형 다각형이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polygon",
+              "past": "polygon"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polyglot",
+            "ko": "다국어 사용자, 여러 언어를 하는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + glot(혀·언어) = 여러 언어 = 다국어 사용자",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "glot",
+                "role": "root",
+                "meaning_ko": "혀, 언어"
+              }
+            ]
+          },
+          "mainExample": "Our guide is a polyglot who speaks four languages.",
+          "example_ko": "우리 가이드는 네 언어를 하는 다국어 사용자이다.",
+          "synonyms": [
+            {
+              "en": "multilingual person",
+              "ko": "다국어 사용자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monolingual",
+              "ko": "단일 언어 사용자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our guide is a _____ who speaks four languages.",
+            "blank_form": "polyglot",
+            "example_ko": "우리 가이드는 네 언어를 하는 다국어 사용자이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polyglot",
+              "past": "polyglot"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polymer",
+            "ko": "고분자, 중합체",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + mer(부분) = 여러 부분이 합쳐진 = 고분자",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "mer",
+                "role": "root",
+                "meaning_ko": "부분"
+              }
+            ]
+          },
+          "mainExample": "Plastic bottles are made from a common polymer.",
+          "example_ko": "플라스틱 병은 흔한 고분자로 만들어진다.",
+          "synonyms": [
+            {
+              "en": "plastic material",
+              "ko": "플라스틱 재료"
+            },
+            {
+              "en": "chain molecule",
+              "ko": "사슬 분자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monomer",
+              "ko": "단량체"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Plastic bottles are made from a common _____.",
+            "blank_form": "polymer",
+            "example_ko": "플라스틱 병은 흔한 고분자로 만들어진다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polymer",
+              "past": "polymer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polysyllable",
+            "ko": "다음절어",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + syllable(음절) = 음절이 여럿 = 다음절어",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "syllable",
+                "role": "root",
+                "meaning_ko": "음절"
+              }
+            ]
+          },
+          "mainExample": "Elephant is a polysyllable with three syllables.",
+          "example_ko": "elephant는 세 음절의 다음절어이다.",
+          "synonyms": [
+            {
+              "en": "long word",
+              "ko": "긴 단어"
+            },
+            {
+              "en": "multi-syllable word",
+              "ko": "여러 음절 단어"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monosyllable",
+              "ko": "단음절어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Elephant is a _____ with three syllables.",
+            "blank_form": "polysyllable",
+            "example_ko": "elephant는 세 음절의 다음절어이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polysyllable",
+              "past": "polysyllable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polychrome",
+            "ko": "다색의, 여러 색의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + chrome(색) = 여러 색의",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "chrome",
+                "role": "root",
+                "meaning_ko": "색"
+              }
+            ]
+          },
+          "mainExample": "The temple roof has polychrome tiles in bright colors.",
+          "example_ko": "사원 지붕에는 밝은 색의 다색 타일이 있다.",
+          "synonyms": [
+            {
+              "en": "multicolor",
+              "ko": "다색"
+            },
+            {
+              "en": "colorful",
+              "ko": "다채로운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monochrome",
+              "ko": "단색의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The temple roof has _____ tiles in bright colors.",
+            "blank_form": "polychrome",
+            "example_ko": "사원 지붕에는 밝은 색의 다색 타일이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "polychrome",
+              "past": "polychrome"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polyester",
+            "ko": "폴리에스터",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + ester(에스터) = 중합 에스터 = 폴리에스터",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "ester",
+                "role": "root",
+                "meaning_ko": "에스터"
+              }
+            ]
+          },
+          "mainExample": "My jacket is light because it uses polyester fabric.",
+          "example_ko": "내 재킷은 폴리에스터 원단이라 가볍다.",
+          "synonyms": [
+            {
+              "en": "synthetic fabric",
+              "ko": "합성 섬유"
+            },
+            {
+              "en": "plastic fiber",
+              "ko": "플라스틱 섬유"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cotton",
+              "ko": "면"
+            },
+            {
+              "en": "wool",
+              "ko": "양모"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My jacket is light because it uses _____ fabric.",
+            "blank_form": "polyester",
+            "example_ko": "내 재킷은 폴리에스터 원단이라 가볍다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polyester",
+              "past": "polyester"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polygamy",
+            "ko": "다혼제, 여러 배우자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + gamy(결혼) = 여러 번 결혼 = 다혼",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "gamy",
+                "role": "root",
+                "meaning_ko": "결혼"
+              }
+            ]
+          },
+          "mainExample": "The history unit explained polygamy in ancient societies.",
+          "example_ko": "역사 단원은 고대 사회의 다혼제를 설명했다.",
+          "synonyms": [
+            {
+              "en": "multiple spouses",
+              "ko": "여러 배우자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monogamy",
+              "ko": "일부일처제"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The history unit explained _____ in ancient societies.",
+            "blank_form": "polygamy",
+            "example_ko": "역사 단원은 고대 사회의 다혼제를 설명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polygamy",
+              "past": "polygamy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polytheism",
+            "ko": "다신교",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + theism(신앙) = 여러 신을 믿음 = 다신교",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "theism",
+                "role": "root",
+                "meaning_ko": "신앙"
+              }
+            ]
+          },
+          "mainExample": "Greek myths reflect polytheism with many gods.",
+          "example_ko": "그리스 신화는 여러 신이 있는 다신교를 반영한다.",
+          "synonyms": [
+            {
+              "en": "many-god belief",
+              "ko": "여러 신 신앙"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monotheism",
+              "ko": "일신교"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Greek myths reflect _____ with many gods.",
+            "blank_form": "polytheism",
+            "example_ko": "그리스 신화는 여러 신이 있는 다신교를 반영한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polytheism",
+              "past": "polytheism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polygraph",
+            "ko": "거짓말 탐지기, 폴리그래프",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + graph(기록) = 여러 반응을 기록 = 거짓말 탐지기",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "graph",
+                "role": "root",
+                "meaning_ko": "기록"
+              }
+            ]
+          },
+          "mainExample": "The detective story mentioned a polygraph test.",
+          "example_ko": "탐정 소설에는 거짓말 탐지기 검사가 언급된다.",
+          "synonyms": [
+            {
+              "en": "lie detector",
+              "ko": "거짓말 탐지기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "honest answer",
+              "ko": "정직한 답"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The detective story mentioned a _____ test.",
+            "blank_form": "polygraph",
+            "example_ko": "탐정 소설에는 거짓말 탐지기 검사가 언급된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polygraph",
+              "past": "polygraph"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polytechnic",
+            "ko": "공과 대학, 다기술 학교",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + technic(기술) = 여러 기술을 가르치는 학교",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "technic",
+                "role": "root",
+                "meaning_ko": "기술"
+              }
+            ]
+          },
+          "mainExample": "She studies robotics at a local polytechnic.",
+          "example_ko": "그녀는 지역 공과 대학에서 로봇공학을 공부한다.",
+          "synonyms": [
+            {
+              "en": "tech institute",
+              "ko": "기술 대학"
+            },
+            {
+              "en": "engineering school",
+              "ko": "공학 학교"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "liberal arts college",
+              "ko": "인문대학"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She studies robotics at a local _____.",
+            "blank_form": "polytechnic",
+            "example_ko": "그녀는 지역 공과 대학에서 로봇공학을 공부한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polytechnic",
+              "past": "polytechnic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polyphonic",
+            "ko": "다성의, 여러 성부의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + phon(소리) + ic = 여러 소리의 = 다성의",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "phon",
+                "role": "root",
+                "meaning_ko": "소리"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The choir sang a rich polyphonic hymn.",
+          "example_ko": "합창단은 풍부한 다성 찬송가를 불렀다.",
+          "synonyms": [
+            {
+              "en": "many-voice music",
+              "ko": "여러 성부 음악"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monophonic",
+              "ko": "단성의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The choir sang a rich _____ hymn.",
+            "blank_form": "polyphonic",
+            "example_ko": "합창단은 풍부한 다성 찬송가를 불렀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polyphonic",
+              "past": "polyphonic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polymath",
+            "ko": "박학다식한 사람, 다방면의 학자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + math(배움) = 여러 분야를 배운 사람",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "math",
+                "role": "root",
+                "meaning_ko": "배움"
+              }
+            ]
+          },
+          "mainExample": "Leonardo da Vinci is often called a polymath.",
+          "example_ko": "레오나르도 다 빈치는 흔히 박학다식한 인물로 불린다.",
+          "synonyms": [
+            {
+              "en": "all-round scholar",
+              "ko": "다재다능 학자"
+            },
+            {
+              "en": "renaissance mind",
+              "ko": "르네상스형 인재"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "specialist only",
+              "ko": "한 분야 전문가만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Leonardo da Vinci is often called a _____.",
+            "blank_form": "polymath",
+            "example_ko": "레오나르도 다 빈치는 흔히 박학다식한 인물로 불린다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polymath",
+              "past": "polymath"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polyhedron",
+            "ko": "다면체",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + hedron(면) = 여러 면 = 다면체",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "hedron",
+                "role": "root",
+                "meaning_ko": "면, 면체"
+              }
+            ]
+          },
+          "mainExample": "A dice is a polyhedron with six flat faces.",
+          "example_ko": "주사위는 여섯 면을 가진 다면체이다.",
+          "synonyms": [
+            {
+              "en": "3D many-faced solid",
+              "ko": "여러 면 입체"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "plane shape",
+              "ko": "평면 도형"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A dice is a _____ with six flat faces.",
+            "blank_form": "polyhedron",
+            "example_ko": "주사위는 여섯 면을 가진 다면체이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polyhedron",
+              "past": "polyhedron"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polyphony",
+            "ko": "다성음악, 여러 성부",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + phon(소리) + y = 여러 소리 = 다성음악",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "phon",
+                "role": "root",
+                "meaning_ko": "소리"
+              },
+              {
+                "form": "y",
+                "role": "suffix",
+                "meaning_ko": "~음악, 상태"
+              }
+            ]
+          },
+          "mainExample": "Music class introduced Renaissance polyphony.",
+          "example_ko": "음악 수업에서 르네상스 다성음악을 소개했다.",
+          "synonyms": [
+            {
+              "en": "multi-part music",
+              "ko": "여러 파트 음악"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "solo melody",
+              "ko": "독주 멜로디"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Music class introduced Renaissance _____.",
+            "blank_form": "polyphony",
+            "example_ko": "음악 수업에서 르네상스 다성음악을 소개했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "polyphony",
+              "past": "polyphony"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polynomial",
+            "ko": "다항식",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + nomial(항) = 여러 항 = 다항식",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "nomial",
+                "role": "root",
+                "meaning_ko": "항"
+              }
+            ]
+          },
+          "mainExample": "We graphed a simple polynomial in algebra class.",
+          "example_ko": "대수 수업에서 간단한 다항식을 그래프로 그렸다.",
+          "synonyms": [
+            {
+              "en": "multi-term expression",
+              "ko": "여러 항 식"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monomial",
+              "ko": "단항식"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We graphed a simple _____ in algebra class.",
+            "blank_form": "polynomial",
+            "example_ko": "대수 수업에서 간단한 다항식을 그래프로 그렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "polynomial",
+              "past": "polynomial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polycentric",
+            "ko": "다중 중심의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + centric(중심의) = 중심이 여럿",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "centric",
+                "role": "root",
+                "meaning_ko": "중심의"
+              }
+            ]
+          },
+          "mainExample": "The city grew into a polycentric network of towns.",
+          "example_ko": "그 도시는 여러 중심을 가진 도시망으로 성장했다.",
+          "synonyms": [
+            {
+              "en": "many centers",
+              "ko": "여러 중심"
+            },
+            {
+              "en": "decentralized",
+              "ko": "분권화된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monocentric",
+              "ko": "단일 중심의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The city grew into a _____ network of towns.",
+            "blank_form": "polycentric",
+            "example_ko": "그 도시는 여러 중심을 가진 도시망으로 성장했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polycentric",
+              "past": "polycentric"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polyunsaturated",
+            "ko": "다불포화의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + unsaturated(불포화) = 여러 이중결합 = 다불포화",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "unsaturated",
+                "role": "root",
+                "meaning_ko": "불포화의"
+              }
+            ]
+          },
+          "mainExample": "Olive oil contains polyunsaturated fats.",
+          "example_ko": "올리브 오일에는 다불포화 지방이 들어 있다.",
+          "synonyms": [
+            {
+              "en": "healthy fat type",
+              "ko": "건강한 지방 종류"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "saturated fat",
+              "ko": "포화지방"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Olive oil contains _____ fats.",
+            "blank_form": "polyunsaturated",
+            "example_ko": "올리브 오일에는 다불포화 지방이 들어 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "polyunsaturated",
+              "past": "polyunsaturated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "polyglotism",
+            "ko": "다국어 능력, 여러 언어 구사",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "poly(여러) + glot(언어) + ism = 여러 언어 능력",
+            "parts": [
+              {
+                "form": "poly",
+                "role": "prefix",
+                "meaning_ko": "여러"
+              },
+              {
+                "form": "glot",
+                "role": "root",
+                "meaning_ko": "언어"
+              },
+              {
+                "form": "ism",
+                "role": "suffix",
+                "meaning_ko": "~능력, 상태"
+              }
+            ]
+          },
+          "mainExample": "Travel rewards polyglotism in international teams.",
+          "example_ko": "여행은 국제 팀에서 다국어 능력을 돕는다.",
+          "synonyms": [
+            {
+              "en": "multilingual skill",
+              "ko": "다국어 실력"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "monolingualism",
+              "ko": "단일 언어"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Travel rewards _____ in international teams.",
+            "blank_form": "polyglotism",
+            "example_ko": "여행은 국제 팀에서 다국어 능력을 돕는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "polyglotism",
+              "past": "polyglotism"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

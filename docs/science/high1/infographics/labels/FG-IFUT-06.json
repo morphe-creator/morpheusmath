@@ -1,0 +1,230 @@
+{
+ "figureId": "FG-IFUT-06",
+ "canvas": [
+  1600,
+  764
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "주의할 점",
+   "x": 0.1946,
+   "y": 0.3639,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "교통 혼잡 예측",
+   "x": 0.1821,
+   "y": 0.4673,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주의할 점",
+   "x": 0.5063,
+   "y": 0.3639,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "감염병 확산 예측",
+   "x": 0.4938,
+   "y": 0.4673,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주의할 점",
+   "x": 0.8179,
+   "y": 0.3639,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "맞춤 추천",
+   "x": 0.8054,
+   "y": 0.4673,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사례",
+   "x": 0.1394,
+   "y": 0.6215,
+   "size": 0.04188,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쓰는 자료",
+   "x": 0.3634,
+   "y": 0.6215,
+   "size": 0.04188,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이점",
+   "x": 0.5778,
+   "y": 0.6215,
+   "size": 0.04188,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주의할 점",
+   "x": 0.8313,
+   "y": 0.6215,
+   "size": 0.04188,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "교통 혼잡 예측",
+   "x": 0.1394,
+   "y": 0.7204,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "도로 이동 기록",
+   "x": 0.3634,
+   "y": 0.7204,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "막히는 길을 피해 안내",
+   "x": 0.5778,
+   "y": 0.7204,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위치 정보 보호",
+   "x": 0.8313,
+   "y": 0.7204,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "감염병 확산 예측",
+   "x": 0.1394,
+   "y": 0.8194,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환자 발생 자료",
+   "x": 0.3634,
+   "y": 0.8194,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미리 대비",
+   "x": 0.5778,
+   "y": 0.8194,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료의 오류와 지연",
+   "x": 0.8313,
+   "y": 0.8194,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "맞춤 추천",
+   "x": 0.1394,
+   "y": 0.9183,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구매 기록",
+   "x": 0.3634,
+   "y": 0.9183,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "편리한 선택",
+   "x": 0.5778,
+   "y": 0.9183,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개인정보 수집, 편향된 추천",
+   "x": 0.8313,
+   "y": 0.9183,
+   "size": 0.04188,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

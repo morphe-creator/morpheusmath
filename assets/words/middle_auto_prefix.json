@@ -1,0 +1,1286 @@
+{
+  "description": "중등 auto- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "auto-",
+    "meaning_ko": "스스로, 자동으로 / 자기 자신",
+    "note_ko": "auto-는 'self / by itself'의 뜻으로, mat→automatic(스스로 움직이는), mobile→automobile(스스로 움직이는 차), bio→autobiography(자신의 전기)처럼 사람이나 기계가 스스로 하는 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_auto",
+      "grade": "middle",
+      "name_ko": "auto- 접두어",
+      "name_en": "Prefix auto-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "automatic",
+          "ko": "자동의",
+          "pos": "adjective",
+          "example_en": "The automatic doors open when you approach.",
+          "example_ko": "자동문은 가까이 가면 열린다.",
+          "priority": 3
+        },
+        {
+          "en": "automobile",
+          "ko": "자동차",
+          "pos": "noun",
+          "example_en": "The automobile industry invests in electric cars.",
+          "example_ko": "자동차 산업은 전기차에 투자한다.",
+          "priority": 3
+        },
+        {
+          "en": "autobiography",
+          "ko": "자서전",
+          "pos": "noun",
+          "example_en": "She read an athlete's autobiography for book club.",
+          "example_ko": "그녀는 독서 모임을 위해 운동선수의 자서전을 읽었다.",
+          "priority": 2
+        },
+        {
+          "en": "autograph",
+          "ko": "자필 서명 / 사인하다",
+          "pos": "verb",
+          "example_en": "Fans asked the singer to autograph their posters.",
+          "example_ko": "팬들은 가수에게 포스터에 사인해 달라고 요청했다.",
+          "priority": 3
+        },
+        {
+          "en": "autonomy",
+          "ko": "자율, 자치",
+          "pos": "noun",
+          "example_en": "Students gain autonomy when they plan their own projects.",
+          "example_ko": "학생들은 스스로 프로젝트를 계획할 때 자율성을 얻는다.",
+          "priority": 2
+        },
+        {
+          "en": "automate",
+          "ko": "자동화하다",
+          "pos": "verb",
+          "example_en": "Factories automate repetitive tasks with robots.",
+          "example_ko": "공장들은 로봇으로 반복 작업을 자동화한다.",
+          "priority": 3
+        },
+        {
+          "en": "autonomous",
+          "ko": "자율적인, 독립적인",
+          "pos": "adjective",
+          "example_en": "Some drones can fly on autonomous routes.",
+          "example_ko": "일부 드론은 자율 경로로 비행할 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "autopilot",
+          "ko": "자동 조종 장치",
+          "pos": "noun",
+          "example_en": "The plane flew on autopilot for most of the trip.",
+          "example_ko": "그 비행기는 대부분의 구간을 자동 조종으로 비행했다.",
+          "priority": 3
+        },
+        {
+          "en": "autopsy",
+          "ko": "부검",
+          "pos": "noun",
+          "example_en": "Doctors performed an autopsy to find the cause of death.",
+          "example_ko": "의사들은 사망 원인을 찾기 위해 부검을 실시했다.",
+          "priority": 1
+        },
+        {
+          "en": "automotive",
+          "ko": "자동차의",
+          "pos": "adjective",
+          "example_en": "He wants a career in the automotive industry.",
+          "example_ko": "그는 자동차 산업에서 경력을 쌓고 싶어 한다.",
+          "priority": 2
+        },
+        {
+          "en": "autostart",
+          "ko": "자동 시작 / 자동으로 시작되다",
+          "pos": "verb",
+          "example_en": "Enable autostart so the app opens at login.",
+          "example_ko": "로그인 시 앱이 열리도록 자동 시작을 켜세요.",
+          "priority": 3
+        },
+        {
+          "en": "autoload",
+          "ko": "자동으로 불러오다",
+          "pos": "verb",
+          "example_en": "The page will autoload new messages every minute.",
+          "example_ko": "페이지는 매분 새 메시지를 자동으로 불러온다.",
+          "priority": 2
+        },
+        {
+          "en": "autofill",
+          "ko": "자동으로 채우다",
+          "pos": "verb",
+          "example_en": "Browsers autofill your address on order forms.",
+          "example_ko": "브라우저는 주문 양식에 주소를 자동으로 채운다.",
+          "priority": 2
+        },
+        {
+          "en": "autoplay",
+          "ko": "자동 재생 / 자동으로 재생되다",
+          "pos": "verb",
+          "example_en": "Turn off autoplay to save mobile data.",
+          "example_ko": "모바일 데이터를 아끼려면 자동 재생을 끄세요.",
+          "priority": 3
+        },
+        {
+          "en": "autocorrect",
+          "ko": "자동 수정 / 자동으로 고치다",
+          "pos": "verb",
+          "example_en": "Phones autocorrect common spelling mistakes.",
+          "example_ko": "휴대폰은 흔한 철자 실수를 자동으로 고친다.",
+          "priority": 3
+        },
+        {
+          "en": "autodetect",
+          "ko": "자동 감지 / 자동으로 감지하다",
+          "pos": "verb",
+          "example_en": "The camera autodetects faces in group photos.",
+          "example_ko": "카메라는 단체 사진에서 얼굴을 자동으로 감지한다.",
+          "priority": 2
+        },
+        {
+          "en": "autosave",
+          "ko": "자동 저장 / 자동으로 저장되다",
+          "pos": "verb",
+          "example_en": "The editor autosaves your essay every thirty seconds.",
+          "example_ko": "편집기는 30초마다 에세이를 자동 저장한다.",
+          "priority": 3
+        },
+        {
+          "en": "autoreply",
+          "ko": "자동 응답 / 자동으로 답장하다",
+          "pos": "verb",
+          "example_en": "Set an autoreply when you are on vacation.",
+          "example_ko": "휴가 중일 때 자동 응답을 설정하세요.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "automatic",
+            "ko": "자동의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(스스로) + mat(움직이다) + ic = 스스로 움직이는 = 자동의",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "스스로"
+              },
+              {
+                "form": "mat",
+                "role": "root",
+                "meaning_ko": "움직이다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The automatic doors open when you approach.",
+          "example_ko": "자동문은 가까이 가면 열린다.",
+          "synonyms": [
+            {
+              "en": "self-operating",
+              "ko": "자동 작동"
+            },
+            {
+              "en": "mechanical",
+              "ko": "기계적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual",
+              "ko": "수동의"
+            },
+            {
+              "en": "hand-operated",
+              "ko": "수작동의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ doors open when you approach.",
+            "blank_form": "automatic",
+            "example_ko": "자동문은 가까이 가면 열린다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "automatic",
+              "past": "automatic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "automobile",
+            "ko": "자동차",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(스스로) + mobile(움직이는) = 스스로 움직이는 것 = 자동차",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "스스로"
+              },
+              {
+                "form": "mobile",
+                "role": "root",
+                "meaning_ko": "움직이는"
+              }
+            ]
+          },
+          "mainExample": "The automobile industry invests in electric cars.",
+          "example_ko": "자동차 산업은 전기차에 투자한다.",
+          "synonyms": [
+            {
+              "en": "car",
+              "ko": "자동차"
+            },
+            {
+              "en": "vehicle",
+              "ko": "차량"
+            },
+            {
+              "en": "motorcar",
+              "ko": "승용차"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bicycle",
+              "ko": "자전거"
+            },
+            {
+              "en": "walk",
+              "ko": "도보"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ industry invests in electric cars.",
+            "blank_form": "automobile",
+            "example_ko": "자동차 산업은 전기차에 투자한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "automobile",
+              "past": "automobile"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autobiography",
+            "ko": "자서전",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "auto(자신) + bio(삶) + graphy(쓰다) = 자신의 삶을 쓴 것 = 자서전",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자신"
+              },
+              {
+                "form": "bio",
+                "role": "root",
+                "meaning_ko": "삶"
+              },
+              {
+                "form": "graphy",
+                "role": "suffix",
+                "meaning_ko": "쓰다, 기록"
+              }
+            ]
+          },
+          "mainExample": "She read an athlete's autobiography for book club.",
+          "example_ko": "그녀는 독서 모임을 위해 운동선수의 자서전을 읽었다.",
+          "synonyms": [
+            {
+              "en": "memoir",
+              "ko": "회고록"
+            },
+            {
+              "en": "life story",
+              "ko": "일대기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "biography",
+              "ko": "전기"
+            },
+            {
+              "en": "fiction",
+              "ko": "소설"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She read an athlete's _____ for book club.",
+            "blank_form": "autobiography",
+            "example_ko": "그녀는 독서 모임을 위해 운동선수의 자서전을 읽었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "autobiography",
+              "past": "autobiography"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autograph",
+            "ko": "자필 서명 / 사인하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(자신) + graph(쓰다) = 자신의 글씨 = 자필 서명",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자신"
+              },
+              {
+                "form": "graph",
+                "role": "root",
+                "meaning_ko": "쓰다"
+              }
+            ]
+          },
+          "mainExample": "Fans asked the singer to autograph their posters.",
+          "example_ko": "팬들은 가수에게 포스터에 사인해 달라고 요청했다.",
+          "synonyms": [
+            {
+              "en": "signature",
+              "ko": "서명"
+            },
+            {
+              "en": "sign",
+              "ko": "사인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "print",
+              "ko": "인쇄"
+            },
+            {
+              "en": "copy",
+              "ko": "복사"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fans asked the singer to _____ their posters.",
+            "blank_form": "autograph",
+            "example_ko": "팬들은 가수에게 포스터에 사인해 달라고 요청했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "autograph",
+              "third_singular": "autographs",
+              "past": "autographed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autonomy",
+            "ko": "자율, 자치",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "auto(자신) + nomy(법, 통치) = 자신이 스스로 다스림 = 자율",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자신"
+              },
+              {
+                "form": "nomy",
+                "role": "root",
+                "meaning_ko": "법, 통치"
+              }
+            ]
+          },
+          "mainExample": "Students gain autonomy when they plan their own projects.",
+          "example_ko": "학생들은 스스로 프로젝트를 계획할 때 자율성을 얻는다.",
+          "synonyms": [
+            {
+              "en": "independence",
+              "ko": "독립"
+            },
+            {
+              "en": "self-rule",
+              "ko": "자치"
+            },
+            {
+              "en": "freedom",
+              "ko": "자유"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dependence",
+              "ko": "의존"
+            },
+            {
+              "en": "control",
+              "ko": "통제"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students gain _____ when they plan their own projects.",
+            "blank_form": "autonomy",
+            "example_ko": "학생들은 스스로 프로젝트를 계획할 때 자율성을 얻는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "autonomy",
+              "past": "autonomy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "automate",
+            "ko": "자동화하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(스스로) + mate(움직이다) = 스스로 움직이게 하다 = 자동화하다",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "스스로"
+              },
+              {
+                "form": "mate",
+                "role": "root",
+                "meaning_ko": "움직이다"
+              }
+            ]
+          },
+          "mainExample": "Factories automate repetitive tasks with robots.",
+          "example_ko": "공장들은 로봇으로 반복 작업을 자동화한다.",
+          "synonyms": [
+            {
+              "en": "mechanize",
+              "ko": "기계화하다"
+            },
+            {
+              "en": "computerize",
+              "ko": "컴퓨터화하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manualize",
+              "ko": "수동화하다"
+            },
+            {
+              "en": "do by hand",
+              "ko": "수작업하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Factories _____ repetitive tasks with robots.",
+            "blank_form": "automate",
+            "example_ko": "공장들은 로봇으로 반복 작업을 자동화한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "automate",
+              "third_singular": "automates",
+              "past": "automated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autonomous",
+            "ko": "자율적인, 독립적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "auto(자신) + nom(법) + ous = 자신이 스스로 다스리는 = 자율적인",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자신"
+              },
+              {
+                "form": "nom",
+                "role": "root",
+                "meaning_ko": "법, 통치"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "Some drones can fly on autonomous routes.",
+          "example_ko": "일부 드론은 자율 경로로 비행할 수 있다.",
+          "synonyms": [
+            {
+              "en": "independent",
+              "ko": "독립적인"
+            },
+            {
+              "en": "self-governing",
+              "ko": "자치하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dependent",
+              "ko": "의존하는"
+            },
+            {
+              "en": "controlled",
+              "ko": "통제된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Some drones can fly on _____ routes.",
+            "blank_form": "autonomous",
+            "example_ko": "일부 드론은 자율 경로로 비행할 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "autonomous",
+              "past": "autonomous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autopilot",
+            "ko": "자동 조종 장치",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + pilot(조종) = 자동 조종 = 자동 조종 장치",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "pilot",
+                "role": "root",
+                "meaning_ko": "조종하다"
+              }
+            ]
+          },
+          "mainExample": "The plane flew on autopilot for most of the trip.",
+          "example_ko": "그 비행기는 대부분의 구간을 자동 조종으로 비행했다.",
+          "synonyms": [
+            {
+              "en": "auto steering",
+              "ko": "자동 조향"
+            },
+            {
+              "en": "cruise control",
+              "ko": "크루즈 컨트롤"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual control",
+              "ko": "수동 조종"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The plane flew on _____ for most of the trip.",
+            "blank_form": "autopilot",
+            "example_ko": "그 비행기는 대부분의 구간을 자동 조종으로 비행했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "autopilot",
+              "past": "autopilot"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autopsy",
+            "ko": "부검",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "auto(자신) + opsy(보다) = 직접 보는 검사 = 부검",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "직접, 자신"
+              },
+              {
+                "form": "opsy",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "Doctors performed an autopsy to find the cause of death.",
+          "example_ko": "의사들은 사망 원인을 찾기 위해 부검을 실시했다.",
+          "synonyms": [
+            {
+              "en": "postmortem",
+              "ko": "사후 검사"
+            },
+            {
+              "en": "examination",
+              "ko": "검사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "diagnosis alive",
+              "ko": "생전 진단"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Doctors performed an _____ to find the cause of death.",
+            "blank_form": "autopsy",
+            "example_ko": "의사들은 사망 원인을 찾기 위해 부검을 실시했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "autopsy",
+              "past": "autopsy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "automotive",
+            "ko": "자동차의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + mot(움직이다) + ive = 자동으로 움직이는 = 자동차의",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "mot",
+                "role": "root",
+                "meaning_ko": "움직이다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "He wants a career in the automotive industry.",
+          "example_ko": "그는 자동차 산업에서 경력을 쌓고 싶어 한다.",
+          "synonyms": [
+            {
+              "en": "car-related",
+              "ko": "자동차 관련"
+            },
+            {
+              "en": "vehicular",
+              "ko": "차량의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pedestrian",
+              "ko": "보행자의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He wants a career in the _____ industry.",
+            "blank_form": "automotive",
+            "example_ko": "그는 자동차 산업에서 경력을 쌓고 싶어 한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "automotive",
+              "past": "automotive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autostart",
+            "ko": "자동 시작 / 자동으로 시작되다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + start(시작) = 자동 시작",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "start",
+                "role": "root",
+                "meaning_ko": "시작"
+              }
+            ]
+          },
+          "mainExample": "Enable autostart so the app opens at login.",
+          "example_ko": "로그인 시 앱이 열리도록 자동 시작을 켜세요.",
+          "synonyms": [
+            {
+              "en": "auto launch",
+              "ko": "자동 실행"
+            },
+            {
+              "en": "boot up",
+              "ko": "부팅"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual start",
+              "ko": "수동 시작"
+            },
+            {
+              "en": "shutdown",
+              "ko": "종료"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Enable _____ so the app opens at login.",
+            "blank_form": "autostart",
+            "example_ko": "로그인 시 앱이 열리도록 자동 시작을 켜세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "autostart",
+              "third_singular": "autostarts",
+              "past": "autostarted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autoload",
+            "ko": "자동으로 불러오다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + load(불러오다) = 자동으로 불러오다",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "load",
+                "role": "root",
+                "meaning_ko": "불러오다, 싣다"
+              }
+            ]
+          },
+          "mainExample": "The page will autoload new messages every minute.",
+          "example_ko": "페이지는 매분 새 메시지를 자동으로 불러온다.",
+          "synonyms": [
+            {
+              "en": "auto import",
+              "ko": "자동 가져오기"
+            },
+            {
+              "en": "fetch",
+              "ko": "가져오다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual load",
+              "ko": "수동 불러오기"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The page will _____ new messages every minute.",
+            "blank_form": "autoload",
+            "example_ko": "페이지는 매분 새 메시지를 자동으로 불러온다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "autoload",
+              "third_singular": "autoloads",
+              "past": "autoloaded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autofill",
+            "ko": "자동으로 채우다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + fill(채우다) = 자동으로 채우다",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "fill",
+                "role": "root",
+                "meaning_ko": "채우다"
+              }
+            ]
+          },
+          "mainExample": "Browsers autofill your address on order forms.",
+          "example_ko": "브라우저는 주문 양식에 주소를 자동으로 채운다.",
+          "synonyms": [
+            {
+              "en": "auto complete",
+              "ko": "자동 완성"
+            },
+            {
+              "en": "populate",
+              "ko": "채우다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "clear",
+              "ko": "비우다"
+            },
+            {
+              "en": "erase",
+              "ko": "지우다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Browsers _____ your address on order forms.",
+            "blank_form": "autofill",
+            "example_ko": "브라우저는 주문 양식에 주소를 자동으로 채운다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "autofill",
+              "third_singular": "autofills",
+              "past": "autofilled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autoplay",
+            "ko": "자동 재생 / 자동으로 재생되다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + play(재생) = 자동 재생",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "play",
+                "role": "root",
+                "meaning_ko": "재생하다"
+              }
+            ]
+          },
+          "mainExample": "Turn off autoplay to save mobile data.",
+          "example_ko": "모바일 데이터를 아끼려면 자동 재생을 끄세요.",
+          "synonyms": [
+            {
+              "en": "auto run",
+              "ko": "자동 실행"
+            },
+            {
+              "en": "stream",
+              "ko": "스트리밍"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pause",
+              "ko": "일시 정지"
+            },
+            {
+              "en": "manual play",
+              "ko": "수동 재생"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Turn off _____ to save mobile data.",
+            "blank_form": "autoplay",
+            "example_ko": "모바일 데이터를 아끼려면 자동 재생을 끄세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "autoplay",
+              "third_singular": "autoplays",
+              "past": "autoplayed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autocorrect",
+            "ko": "자동 수정 / 자동으로 고치다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + correct(고치다) = 자동으로 고치다",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "correct",
+                "role": "root",
+                "meaning_ko": "고치다"
+              }
+            ]
+          },
+          "mainExample": "Phones autocorrect common spelling mistakes.",
+          "example_ko": "휴대폰은 흔한 철자 실수를 자동으로 고친다.",
+          "synonyms": [
+            {
+              "en": "fix",
+              "ko": "고치다"
+            },
+            {
+              "en": "spell-check",
+              "ko": "맞춤법 검사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore errors",
+              "ko": "오류 무시"
+            },
+            {
+              "en": "typo",
+              "ko": "오타"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Phones _____ common spelling mistakes.",
+            "blank_form": "autocorrect",
+            "example_ko": "휴대폰은 흔한 철자 실수를 자동으로 고친다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "autocorrect",
+              "third_singular": "autocorrects",
+              "past": "autocorrected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autodetect",
+            "ko": "자동 감지 / 자동으로 감지하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + detect(감지) = 자동으로 감지하다",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "detect",
+                "role": "root",
+                "meaning_ko": "감지하다"
+              }
+            ]
+          },
+          "mainExample": "The camera autodetects faces in group photos.",
+          "example_ko": "카메라는 단체 사진에서 얼굴을 자동으로 감지한다.",
+          "synonyms": [
+            {
+              "en": "sense",
+              "ko": "감지하다"
+            },
+            {
+              "en": "recognize",
+              "ko": "인식하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "miss",
+              "ko": "놓치다"
+            },
+            {
+              "en": "overlook",
+              "ko": "간과하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The camera _____ faces in group photos.",
+            "blank_form": "autodetects",
+            "example_ko": "카메라는 단체 사진에서 얼굴을 자동으로 감지한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "autodetect",
+              "third_singular": "autodetects",
+              "past": "autodetected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autosave",
+            "ko": "자동 저장 / 자동으로 저장되다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + save(저장) = 자동 저장",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "save",
+                "role": "root",
+                "meaning_ko": "저장하다"
+              }
+            ]
+          },
+          "mainExample": "The editor autosaves your essay every thirty seconds.",
+          "example_ko": "편집기는 30초마다 에세이를 자동 저장한다.",
+          "synonyms": [
+            {
+              "en": "backup",
+              "ko": "백업"
+            },
+            {
+              "en": "store",
+              "ko": "저장하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lose data",
+              "ko": "데이터 손실"
+            },
+            {
+              "en": "delete",
+              "ko": "삭제"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The editor _____ your essay every thirty seconds.",
+            "blank_form": "autosaves",
+            "example_ko": "편집기는 30초마다 에세이를 자동 저장한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "autosave",
+              "third_singular": "autosaves",
+              "past": "autosaved"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "autoreply",
+            "ko": "자동 응답 / 자동으로 답장하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "auto(자동) + reply(답장) = 자동 응답",
+            "parts": [
+              {
+                "form": "auto",
+                "role": "prefix",
+                "meaning_ko": "자동"
+              },
+              {
+                "form": "reply",
+                "role": "root",
+                "meaning_ko": "답장하다"
+              }
+            ]
+          },
+          "mainExample": "Set an autoreply when you are on vacation.",
+          "example_ko": "휴가 중일 때 자동 응답을 설정하세요.",
+          "synonyms": [
+            {
+              "en": "auto response",
+              "ko": "자동 응답"
+            },
+            {
+              "en": "out-of-office",
+              "ko": "부재중 답장"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual reply",
+              "ko": "직접 답장"
+            },
+            {
+              "en": "silence",
+              "ko": "묵답"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Set an _____ when you are on vacation.",
+            "blank_form": "autoreply",
+            "example_ko": "휴가 중일 때 자동 응답을 설정하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "autoreply",
+              "third_singular": "autoreplies",
+              "past": "autoreplied"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

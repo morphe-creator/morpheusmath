@@ -106,7 +106,7 @@ class _PermutationGapDiagramPainter extends CustomPainter {
     _drawFormula(
       canvas,
       size,
-      '${others}! × C($gapCount,2)×2!',
+      '$others! × C($gapCount,2)×2!',
     );
   }
 

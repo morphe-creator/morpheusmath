@@ -1,0 +1,330 @@
+{
+ "figureId": "FG-ICLM-02",
+ "canvas": [
+  1600,
+  1171
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "대기",
+   "x": 0.0688,
+   "y": 0.3177,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지표",
+   "x": 0.0688,
+   "y": 0.45,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양 복사",
+   "x": 0.2125,
+   "y": 0.1597,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.1781,
+   "y": 0.2143,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기가 흡수하는",
+   "x": 0.3969,
+   "y": 0.111,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양 복사",
+   "x": 0.3969,
+   "y": 0.152,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.3438,
+   "y": 0.2152,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90",
+   "x": 0.4406,
+   "y": 0.3407,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.5531,
+   "y": 0.1085,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구 복사",
+   "x": 0.3781,
+   "y": 0.4671,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.4813,
+   "y": 0.4671,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우주로 내보내는",
+   "x": 0.7688,
+   "y": 0.0854,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "복사",
+   "x": 0.7688,
+   "y": 0.1264,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.7094,
+   "y": 0.1939,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기 복사",
+   "x": 0.7969,
+   "y": 0.433,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.825,
+   "y": 0.3689,
+   "size": 0.02904,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "항목",
+   "x": 0.39,
+   "y": 0.5534,
+   "size": 0.02733,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지",
+   "x": 0.8675,
+   "y": 0.5534,
+   "size": 0.02733,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지표가 흡수하는 태양 복사",
+   "x": 0.39,
+   "y": 0.6123,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.8675,
+   "y": 0.6123,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기가 흡수하는 태양 복사",
+   "x": 0.39,
+   "y": 0.6687,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.8675,
+   "y": 0.6687,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지표가 방출하는 지구 복사",
+   "x": 0.39,
+   "y": 0.725,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.8675,
+   "y": 0.725,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구 복사 중 우주로 곧바로 나가는 양",
+   "x": 0.39,
+   "y": 0.7814,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.8675,
+   "y": 0.7814,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구 복사 중 대기가 흡수하는 양",
+   "x": 0.39,
+   "y": 0.8377,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90",
+   "x": 0.8675,
+   "y": 0.8377,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기가 지표로 되돌려 보내는 복사(대기 복사)",
+   "x": 0.39,
+   "y": 0.8941,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.8675,
+   "y": 0.8941,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기가 우주로 내보내는 복사",
+   "x": 0.39,
+   "y": 0.9505,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.8675,
+   "y": 0.9505,
+   "size": 0.02733,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

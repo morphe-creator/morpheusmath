@@ -1,0 +1,230 @@
+{
+ "figureId": "FG-IENR-06",
+ "canvas": [
+  1600,
+  930
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "화력 발전",
+   "x": 0.1156,
+   "y": 0.0742,
+   "size": 0.03656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화석 연료를 태운다",
+   "x": 0.1406,
+   "y": 0.2849,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고온 고압 증기",
+   "x": 0.4156,
+   "y": 0.2849,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "터빈",
+   "x": 0.6687,
+   "y": 0.2849,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발전기",
+   "x": 0.8969,
+   "y": 0.2849,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원자력 발전",
+   "x": 0.1156,
+   "y": 0.386,
+   "size": 0.03656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우라늄의 핵분열",
+   "x": 0.1406,
+   "y": 0.5968,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고온 고압 증기",
+   "x": 0.4156,
+   "y": 0.5968,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "터빈",
+   "x": 0.6687,
+   "y": 0.5968,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발전기",
+   "x": 0.8969,
+   "y": 0.5968,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.0897,
+   "y": 0.7256,
+   "size": 0.03441,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열을 얻는 방법",
+   "x": 0.2631,
+   "y": 0.7256,
+   "size": 0.03441,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지 전환",
+   "x": 0.4888,
+   "y": 0.7256,
+   "size": 0.03441,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주요 한계",
+   "x": 0.7928,
+   "y": 0.7256,
+   "size": 0.03441,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화력 발전",
+   "x": 0.0897,
+   "y": 0.8292,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화석 연료를 태운다",
+   "x": 0.2631,
+   "y": 0.8292,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화학 → 열 → 운동 →\n전기",
+   "x": 0.4888,
+   "y": 0.8292,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소와 대기 오염 물질 배출,\n연료가 줄어든다",
+   "x": 0.7928,
+   "y": 0.8292,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원자력 발전",
+   "x": 0.0897,
+   "y": 0.9329,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "우라늄의 핵분열",
+   "x": 0.2631,
+   "y": 0.9329,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵 → 열 → 운동 → 전기",
+   "x": 0.4888,
+   "y": 0.9329,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방사성 폐기물, 사고 위험",
+   "x": 0.7928,
+   "y": 0.9329,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "figureId": "FG-SUN-03",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "지구형 행성",
+   "x": 0.2562,
+   "y": 0.0842,
+   "size": 0.0448,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "목성\n크기",
+   "x": 0.1187,
+   "y": 0.275,
+   "size": 0.0299,
+   "color": "#7A8BA3",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수성",
+   "x": 0.2313,
+   "y": 0.3917,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "금성",
+   "x": 0.2969,
+   "y": 0.3917,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구",
+   "x": 0.3625,
+   "y": 0.3917,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화성",
+   "x": 0.4281,
+   "y": 0.3917,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "크기",
+   "x": 0.05,
+   "y": 0.5167,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작다",
+   "x": 0.4625,
+   "y": 0.5167,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "표면 상태",
+   "x": 0.05,
+   "y": 0.625,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단단한 암석 표면",
+   "x": 0.4625,
+   "y": 0.625,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고리",
+   "x": 0.05,
+   "y": 0.7333,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "없다",
+   "x": 0.4625,
+   "y": 0.7333,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위성 수",
+   "x": 0.05,
+   "y": 0.8417,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "적다",
+   "x": 0.4625,
+   "y": 0.8417,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.2562,
+   "y": 0.9458,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "목성형 행성",
+   "x": 0.7438,
+   "y": 0.0842,
+   "size": 0.0448,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "목성",
+   "x": 0.5988,
+   "y": 0.4083,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토성",
+   "x": 0.7388,
+   "y": 0.4083,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "천왕성",
+   "x": 0.8438,
+   "y": 0.4083,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해왕성",
+   "x": 0.9237,
+   "y": 0.4083,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "크기",
+   "x": 0.5375,
+   "y": 0.5167,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "크다",
+   "x": 0.95,
+   "y": 0.5167,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "표면 상태",
+   "x": 0.5375,
+   "y": 0.625,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체가 두껍게 둘러싼다",
+   "x": 0.95,
+   "y": 0.625,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고리",
+   "x": 0.5375,
+   "y": 0.7333,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "있다",
+   "x": 0.95,
+   "y": 0.7333,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위성 수",
+   "x": 0.5375,
+   "y": 0.8417,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "많다",
+   "x": 0.95,
+   "y": 0.8417,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.7438,
+   "y": 0.9458,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "figureId": "FG-ICLM-06",
+ "canvas": [
+  1600,
+  1090
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "평상시",
+   "x": 0.1875,
+   "y": 0.0725,
+   "size": 0.03119,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서태평양",
+   "x": 0.0994,
+   "y": 0.4156,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동태평양",
+   "x": 0.2756,
+   "y": 0.4156,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무역풍",
+   "x": 0.1875,
+   "y": 0.1294,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엘니뇨",
+   "x": 0.5062,
+   "y": 0.0725,
+   "size": 0.03119,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서태평양",
+   "x": 0.4181,
+   "y": 0.4156,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동태평양",
+   "x": 0.5944,
+   "y": 0.4156,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무역풍",
+   "x": 0.5062,
+   "y": 0.1294,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "따뜻한 해수",
+   "x": 0.0675,
+   "y": 0.4908,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "용승",
+   "x": 0.2675,
+   "y": 0.4908,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사막화",
+   "x": 0.8187,
+   "y": 0.0725,
+   "size": 0.03119,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1028,
+   "y": 0.5824,
+   "size": 0.02936,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원인",
+   "x": 0.3178,
+   "y": 0.5824,
+   "size": 0.02936,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나타나는 현상",
+   "x": 0.5794,
+   "y": 0.5824,
+   "size": 0.02936,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "영향",
+   "x": 0.8419,
+   "y": 0.5824,
+   "size": 0.02936,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엘니뇨",
+   "x": 0.1028,
+   "y": 0.6899,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무역풍이 약해져 따뜻한\n해수가 동쪽으로 이동한다",
+   "x": 0.3178,
+   "y": 0.6899,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동태평양 표층 수온이\n평년보다 높아진다",
+   "x": 0.5794,
+   "y": 0.6899,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동태평양은 강수가 늘고\n서태평양은 가무는 경향이\n있다",
+   "x": 0.8419,
+   "y": 0.6899,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "라니냐",
+   "x": 0.1028,
+   "y": 0.8165,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무역풍이 강해져 동태평양의\n용승이 활발해진다",
+   "x": 0.3178,
+   "y": 0.8165,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동태평양 표층 수온이\n평년보다 낮아진다",
+   "x": 0.5794,
+   "y": 0.8165,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서태평양은 강수가 늘어나는\n경향이 있다",
+   "x": 0.8419,
+   "y": 0.8165,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사막화",
+   "x": 0.1028,
+   "y": 0.924,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "강수 감소 같은 기후 변화,\n과도한 방목·경작·삼림 벌채",
+   "x": 0.3178,
+   "y": 0.924,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "토지가 황폐해져 식생이\n줄고 사막처럼 변한다",
+   "x": 0.5794,
+   "y": 0.924,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식량 생산이 줄고 황사가 늘\n수 있다",
+   "x": 0.8419,
+   "y": 0.924,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

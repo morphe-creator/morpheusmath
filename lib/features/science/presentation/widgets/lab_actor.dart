@@ -47,9 +47,9 @@ class LabActorLayer extends StatelessWidget {
 
   final LabActorPose pose;
 
-  static const idleAsset = 'assets/science/heukseol_lab_idle.png';
-  static const pressAsset = 'assets/science/heukseol_lab_press.png';
-  static const recoilAsset = 'assets/science/heukseol_lab_recoil.png';
+  static const idleAsset = 'assets/science/heukseol_lab_idle.webp';
+  static const pressAsset = 'assets/science/heukseol_lab_press.webp';
+  static const recoilAsset = 'assets/science/heukseol_lab_recoil.webp';
 
   static String assetFor(LabActorPose pose) => switch (pose) {
         LabActorPose.idle => idleAsset,

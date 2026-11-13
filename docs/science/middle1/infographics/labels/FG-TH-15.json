@@ -1,0 +1,179 @@
+{
+ "figureId": "FG-TH-15",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "감싸지 않음",
+   "x": 0.1388,
+   "y": 0.0833,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30분 뒤",
+   "x": 0.1388,
+   "y": 0.4917,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "56 °C",
+   "x": 0.1388,
+   "y": 0.7063,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음 80 °C",
+   "x": 0.0437,
+   "y": 0.545,
+   "size": 0.0299,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.1388,
+   "y": 0.9567,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "얇은 천",
+   "x": 0.3825,
+   "y": 0.0833,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30분 뒤",
+   "x": 0.3825,
+   "y": 0.4917,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "62 °C",
+   "x": 0.3825,
+   "y": 0.6793,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.3825,
+   "y": 0.9567,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "두꺼운 솜",
+   "x": 0.6262,
+   "y": 0.0833,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30분 뒤",
+   "x": 0.6262,
+   "y": 0.4917,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "70 °C",
+   "x": 0.6262,
+   "y": 0.6433,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.6262,
+   "y": 0.9567,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "스타이로폼",
+   "x": 0.87,
+   "y": 0.0833,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30분 뒤",
+   "x": 0.87,
+   "y": 0.4917,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "74 °C",
+   "x": 0.87,
+   "y": 0.6253,
+   "size": 0.0373,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.87,
+   "y": 0.9567,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "figureId": "FG-FL-05",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "압력 1기압",
+   "x": 0.175,
+   "y": 0.08,
+   "size": 0.0411,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.175,
+   "y": 0.3825,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.0406,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체의 부피",
+   "x": 0.175,
+   "y": 0.8417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 mL",
+   "x": 0.175,
+   "y": 0.8917,
+   "size": 0.0504,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력 2기압",
+   "x": 0.5,
+   "y": 0.08,
+   "size": 0.0411,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.5,
+   "y": 0.5158,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.5,
+   "y": 0.4775,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.3656,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체의 부피",
+   "x": 0.5,
+   "y": 0.8417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 mL",
+   "x": 0.5,
+   "y": 0.8917,
+   "size": 0.0504,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력 4기압",
+   "x": 0.825,
+   "y": 0.08,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.825,
+   "y": 0.5825,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.825,
+   "y": 0.5442,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.825,
+   "y": 0.5058,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "추",
+   "x": 0.825,
+   "y": 0.4675,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.6906,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체의 부피",
+   "x": 0.825,
+   "y": 0.8417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 mL",
+   "x": 0.825,
+   "y": 0.8917,
+   "size": 0.0504,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

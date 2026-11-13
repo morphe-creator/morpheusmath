@@ -1,0 +1,169 @@
+{
+ "figureId": "FG-LIFE-04",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "1",
+   "x": 0.1187,
+   "y": 0.1342,
+   "size": 0.0308,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쟁점 정하기",
+   "x": 0.1187,
+   "y": 0.2,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "플라스틱\n쓰레기,\n어떻게\n줄일까?",
+   "x": 0.1187,
+   "y": 0.7125,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.3106,
+   "y": 0.1342,
+   "size": 0.0308,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입장별 근거",
+   "x": 0.3106,
+   "y": 0.2,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "편리하다 ↔\n환경에\n오래 남는다",
+   "x": 0.3106,
+   "y": 0.7125,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.5025,
+   "y": 0.1342,
+   "size": 0.0308,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "근거 확인",
+   "x": 0.5025,
+   "y": 0.2,
+   "size": 0.0336,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료의 출처가\n믿을 만한지\n확인",
+   "x": 0.5025,
+   "y": 0.7125,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.6944,
+   "y": 0.1342,
+   "size": 0.0308,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "장·단점 비교",
+   "x": 0.6944,
+   "y": 0.2,
+   "size": 0.0336,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "장점과 단점을\n표로\n비교하기",
+   "x": 0.6944,
+   "y": 0.7125,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.8862,
+   "y": 0.1342,
+   "size": 0.0308,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "결정·실천",
+   "x": 0.8862,
+   "y": 0.2,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "분리배출,\n텀블러 사용을\n함께 실천",
+   "x": 0.8862,
+   "y": 0.7125,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개인의 실천 + 사회의 제도가 함께 필요해요",
+   "x": 0.5,
+   "y": 0.925,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

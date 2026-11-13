@@ -1,0 +1,190 @@
+{
+ "figureId": "FG-IECO-02",
+ "canvas": [
+  1600,
+  876
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "생산자",
+   "x": 0.2094,
+   "y": 0.3527,
+   "size": 0.03881,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소비자",
+   "x": 0.5,
+   "y": 0.3527,
+   "size": 0.03881,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "분해자",
+   "x": 0.8313,
+   "y": 0.3527,
+   "size": 0.03881,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유기물",
+   "x": 0.3406,
+   "y": 0.1792,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사체와 배설물",
+   "x": 0.6562,
+   "y": 0.1655,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무기물",
+   "x": 0.5094,
+   "y": 0.4954,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1153,
+   "y": 0.6219,
+   "size": 0.03653,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.4456,
+   "y": 0.6219,
+   "size": 0.03653,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.8303,
+   "y": 0.6219,
+   "size": 0.03653,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생산자",
+   "x": 0.1153,
+   "y": 0.7082,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지를 이용해 광합성으로 유기물을 만든다",
+   "x": 0.4456,
+   "y": 0.7082,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벼, 상추, 식물성 플랑크톤",
+   "x": 0.8303,
+   "y": 0.7082,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소비자",
+   "x": 0.1153,
+   "y": 0.8183,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "스스로 유기물을 만들지 못하고 다른 생물을 먹어\n얻는다",
+   "x": 0.4456,
+   "y": 0.8183,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "메뚜기, 개구리, 뱀, 매",
+   "x": 0.8303,
+   "y": 0.8183,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "분해자",
+   "x": 0.1153,
+   "y": 0.9283,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사체와 배설물을 분해하여 무기물로 되돌린다",
+   "x": 0.4456,
+   "y": 0.9283,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "곰팡이, 버섯, 세균",
+   "x": 0.8303,
+   "y": 0.9283,
+   "size": 0.03653,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

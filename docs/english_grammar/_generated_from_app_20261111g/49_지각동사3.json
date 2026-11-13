@@ -1,0 +1,947 @@
+{
+  "id": "E-GR-D-49C-T",
+  "familyId": "E-GR-D-49C",
+  "titleKo": "49 지각동사3",
+  "subtitleKo": "감각동사와 지각동사 · 2형식과 5형식 비교",
+  "goalKo": "look / sound / smell / taste / feel의 2형식 주격보어와 see / hear / watch / feel의 5형식 목적격보어를 역할로 구분합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "2형식의 감각동사와 5형식의 지각동사가 모두 감각과 관련되지만, 문장 안에서 만드는 구조가 다름을 이해합니다.",
+        "감각동사 뒤의 보어가 주어의 상태·성질을 설명하는 주격보어임을 이해합니다.",
+        "지각동사 뒤의 목적격보어가 목적어의 행동·상태를 설명함을 이해합니다.",
+        "look / sound / smell / taste / feel의 2형식 구조를 관계 중심으로 읽습니다.",
+        "see / hear / watch / feel의 5형식 구조를 목적어와 목적격보어의 관계로 읽습니다.",
+        "특히 feel처럼 같은 동사가 2형식과 5형식에서 모두 쓰일 수 있음을 문장 구조로 구분합니다.",
+        "한 줄 정리 : 감각동사는 주어를 설명하고, 지각동사는 목적어의 행동·상태를 지각합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "‘감각동사’와 ‘지각동사’는 이름이 비슷하지만, 학교 문법에서 주로 다루는 구조는 다릅니다.",
+        "감각동사는 2형식에서 주어가 어떤 상태로 보이거나 들리거나 느껴지는지를 설명합니다. 지각동사는 5형식에서 목적어가 무엇을 하거나 어떤 상태인지 지각한 내용을 나타냅니다.",
+        "<<The soup smells good.>>  →  good가 주어 The soup의 상태·성질을 설명합니다. The soup = good.",
+        "<<I saw him run.>>  →  run이 목적어 him이 하는 행동을 설명합니다. him → run.",
+        "두 문장을 비교할 때 가장 먼저 볼 것은 ‘보어가 누구를 설명하는가?’입니다.",
+        "한 줄 정리 : 2형식은 주어를 보충하고, 5형식은 목적어를 보충합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 복습 한 줄 · 감각동사에서 지각동사로",
+      "paragraphs": [
+        "2형식 감각동사는 앞 단원에서 배웠습니다. 여기서는 지각동사와 나란히 놓고 보어가 설명하는 대상이 바뀌는 순간을 찾습니다.",
+        "<<She looks tired.>>와 <<I saw her running.>>을 비교하면, 첫 문장은 She = tired이고 둘째 문장은 her → running입니다.",
+        "look / sound / smell / taste / feel 뒤의 형용사를 다시 외우는 게 목표가 아니야. 목적어가 생겼는지, 보어가 주어와 목적어 중 누구를 설명하는지 판별하는 게 목표야.",
+        "<<The fabric feels soft.>>와 <<I felt the ground shake.>>처럼 같은 feel도 실제 자리에 따라 2형식과 5형식으로 달라져.",
+        "복습 한 줄 : S = C인지 O와 C의 관계인지 먼저 표시합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d49c-a1",
+          "prompt": "tired가 설명하는 대상은?",
+          "sentence": "She looks tired.",
+          "options": [
+            "She",
+            "looks",
+            "별도의 목적어",
+            "tired 자신"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  She",
+          "explanation": "tired는 주어 She의 상태를 설명하는 주격보어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49c-a2",
+          "prompt": "이 문장의 형식으로 알맞은 것은?",
+          "sentence": "The cake tastes sweet.",
+          "options": [
+            "1형식",
+            "2형식",
+            "3형식",
+            "5형식"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  2형식",
+          "explanation": "sweet가 주어 The cake를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49c-a3",
+          "prompt": "핵심 관계로 알맞은 것은?",
+          "sentence": "The music sounds beautiful.",
+          "options": [
+            "music → beautiful을 행동함",
+            "beautiful이 목적어",
+            "The music = beautiful",
+            "sound가 목적격보어"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  The music = beautiful",
+          "explanation": "beautiful은 주어의 상태·인상을 설명합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 오답 진단 · 동사 이름만 보고 형식을 고르지 않기",
+      "paragraphs": [
+        "“feel은 감각동사니까 언제나 2형식”처럼 동사에 형식을 하나만 붙이면 심화 문제에서 틀려.",
+        "<<The music sounds strange.>>는 목적어가 없고 The music = strange야. 반면 <<I heard him shout.>>에는 목적어 him과 그 행동 shout가 있어.",
+        "형식을 고를 때는 동사 뜻보다 먼저 목적어 유무를 확인하고, 보어가 누구를 설명하는지 화살표로 표시합니다.",
+        "오답 보기에서 문장 길이나 동사 이름만 근거로 형식을 단정하면 제외해야 합니다.",
+        "진단 한 줄 : 실제 자리와 설명 관계가 형식을 결정해."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 5형식 지각동사 · 목적어가 무엇을 하는지 지각하다",
+      "paragraphs": [
+        "지각동사는 주어가 어떤 대상뿐 아니라 그 대상의 행동이나 상태까지 보고·듣고·느낀 내용을 5형식으로 나타낼 수 있습니다.",
+        "<<I saw him run.>>  →  바깥: I → saw → him / 안쪽: him → run",
+        "<<I heard her singing.>>  →  바깥: I → heard → her / 안쪽: her → singing",
+        "<<I felt the ground shake.>>  →  바깥: I → felt → the ground / 안쪽: the ground → shake",
+        "여기서는 보어가 주어 I를 설명하지 않습니다. 목적어 him / her / the ground가 무엇을 하는지를 설명합니다.",
+        "한 줄 정리 : 5형식 지각동사의 목적격보어는 목적어의 행동·상태를 설명합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d49c-b1",
+          "prompt": "run이 설명하는 대상은?",
+          "sentence": "I saw him run.",
+          "options": [
+            "I",
+            "saw",
+            "문장 전체",
+            "him"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  him",
+          "explanation": "him이 실제로 run합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49c-b2",
+          "prompt": "안쪽 관계로 알맞은 것은?",
+          "sentence": "I heard her singing.",
+          "options": [
+            "her → singing",
+            "I → singing",
+            "singing → her",
+            "heard = singing"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  her → singing",
+          "explanation": "her가 노래하고 있는 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49c-b3",
+          "prompt": "이 문장의 형식으로 알맞은 것은?",
+          "sentence": "I felt the ground shake.",
+          "options": [
+            "2형식",
+            "5형식",
+            "3형식",
+            "4형식"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  5형식",
+          "explanation": "the ground가 목적어이고 shake가 목적격보어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 2형식과 5형식의 핵심 비교",
+      "paragraphs": [
+        "2형식 감각동사: S + V + C. 보어가 주어 S를 설명. 대표 관계 S = C. <<She looks tired.>>",
+        "5형식 지각동사: S + V + O + C. 보어가 목적어 O를 설명. 대표 관계 O → V / O → V-ing / O ← p.p. <<I saw him run.>>",
+        "2형식의 핵심 질문: 주어가 어떤 상태인가? 5형식의 핵심 질문: 목적어가 무엇을 하거나 어떤 상태인가?",
+        "단어의 뜻만 보고 형식을 결정하지 않습니다. 목적어가 있는지, 보어가 누구를 설명하는지를 실제 문장에서 확인해야 합니다.",
+        "한 줄 정리 : 2형식은 S = C, 5형식은 O와 C의 관계를 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. feel · 같은 동사, 다른 문장형식",
+      "paragraphs": [
+        "feel은 감각동사와 지각동사 비교에 가장 좋은 동사입니다. 같은 feel이라도 뒤 구조가 달라지면 문장형식과 의미 관계가 달라집니다.",
+        "<<The fabric feels soft.>>  →  2형식: The fabric = soft",
+        "<<I feel tired.>>  →  2형식: I = tired",
+        "<<I felt the ground shake.>>  →  5형식: I → felt → the ground / the ground → shake",
+        "<<I felt someone touch my shoulder.>>  →  5형식: someone → touch → my shoulder",
+        "따라서 ‘feel은 2형식 동사’ 또는 ‘feel은 5형식 동사’라고 단어 자체에 하나의 형식만 붙이면 안 됩니다. 실제로 어떤 자리가 채워졌는지를 봐야 합니다.",
+        "한 줄 정리 : 같은 동사도 실제 문장 구조에 따라 2형식과 5형식으로 달라질 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d49c-c1",
+          "prompt": "soft의 역할은?",
+          "sentence": "The fabric feels soft.",
+          "options": [
+            "목적어",
+            "목적격보어",
+            "주격보어",
+            "핵심 동사"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  주격보어",
+          "explanation": "soft가 주어 the fabric을 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49c-c2",
+          "prompt": "someone의 역할은?",
+          "sentence": "I felt someone touch my shoulder.",
+          "options": [
+            "felt의 주어로만 쓰인다",
+            "touch의 보어로만 쓰인다",
+            "shoulder의 부사로 쓰인다",
+            "felt의 목적어이자 touch의 주어"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  felt의 목적어이자 touch의 주어",
+          "explanation": "바깥에서는 목적어, 안쪽에서는 touch의 행동 주체입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49c-c3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "feel은 항상 2형식으로만 쓰인다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "feel은 실제 구조에 따라 2형식과 5형식 모두 가능합니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "6. look과 see · sound와 hear를 비교하기",
+      "paragraphs": [
+        "감각동사와 지각동사는 감각의 종류가 비슷해 보여도, 정보의 방향이 다릅니다.",
+        "look ↔ see: <<She looks tired.>>  →  She가 어떤 상태로 보이는지. She = tired. <<I saw her crying.>>  →  I가 her의 행동을 봄. her → crying.",
+        "sound ↔ hear: <<The music sounds strange.>>  →  The music이 어떤 느낌으로 들리는지. The music = strange. <<I heard him shout.>>  →  I가 him의 행동을 들음. him → shout.",
+        "look / sound는 2형식에서 주어의 인상을 설명하는 대표 감각동사이고, see / hear는 목적어와 그 행동을 지각하는 5형식 구조를 만들 수 있는 대표 지각동사입니다.",
+        "한 줄 정리 : 감각동사는 주어가 어떻게 느껴지는지, 지각동사는 주어가 무엇을 지각했는지를 말합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 심화 판별 · 형용사와 부사를 구조로 검산하기",
+      "paragraphs": [
+        "감각동사 뒤에 형용사가 온다는 기본 규칙은 이미 배웠습니다. 심화에서는 같은 단어가 보어인지 동작을 꾸미는 부사인지 구조로 검산합니다.",
+        "<<The soup smells good.>>의 good은 soup의 상태를 설명하지만, <<She smelled the soup carefully.>>의 carefully는 smelled라는 동작 방식을 꾸며.",
+        "한국어 번역이 “좋게”처럼 보여도 S = C 관계라면 형용사를 쓰고, 실제 행동 방식을 꾸민다면 부사를 써.",
+        "<<She looks well.>>의 well은 ‘건강한’이라는 형용사 뜻이므로 예외처럼 외우지 말고 문맥의 품사를 확인합니다.",
+        "검산 한 줄 : 설명 대상이 명사면 보어 형용사, 행동 방식이면 부사인지 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 감각동사와 지각동사를 구조로 판별하기",
+      "paragraphs": [
+        "동사의 이름보다 문장 안의 자리를 보는 것이 가장 정확합니다.",
+        "2형식 감각동사: 목적어가 보통 없음. 보어가 주어를 설명. S = C. <<The cake tastes sweet.>>",
+        "5형식 지각동사: 목적어가 있음. 보어가 목적어를 설명. O가 V함 / O가 어떤 상태임. <<I saw him running.>>",
+        "feel을 봐도 목적어가 없고 뒤 형용사가 주어를 설명하면 2형식입니다. 목적어 뒤에 그 목적어의 행동을 설명하는 말이 있으면 5형식입니다.",
+        "한 줄 정리 : 동사 이름보다 ‘목적어가 있는가, 보어가 누구를 설명하는가’를 먼저 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "판단 순서",
+      "paragraphs": [
+        "① 문장의 핵심 동사를 찾습니다.",
+        "② 동사 뒤에 목적어가 있는지 확인합니다.",
+        "③ 목적어가 없고 뒤 말이 주어의 상태·성질을 설명하면 2형식인지 확인합니다. → S = C",
+        "④ 목적어가 있고 그 뒤 말이 목적어의 행동·상태를 설명하면 5형식인지 확인합니다. → O와 C의 관계",
+        "⑤ feel처럼 여러 형식에 쓰이는 동사는 단어 이름으로 결정하지 말고 실제 자리를 봅니다.",
+        "⑥ 2형식 감각동사 뒤에서는 한국어 번역이 ‘~하게’처럼 보여도 주어를 설명하는 형용사인지 확인합니다.",
+        "한 줄 정리 : 목적어 유무 → 보어가 설명하는 대상 → S = C인지 O-C 관계인지 순서로 판단합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 B · 형식 판별",
+      "paragraphs": [
+        "앞에서 본 자리를 한 번에 확인해 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d49c-d1",
+          "prompt": "두 문장의 가장 중요한 차이는?",
+          "sentence": "She looks happy. / I saw her crying.",
+          "options": [
+            "앞은 주어의 상태, 뒤는 목적어의 행동",
+            "둘 다 주어를 설명하는 2형식",
+            "둘 다 목적어가 없는 문장",
+            "둘 다 수동태로 된 문장"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  앞은 주어의 상태, 뒤는 목적어의 행동",
+          "explanation": "보어가 누구를 설명하는지가 다릅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49c-d2",
+          "prompt": "2형식 감각동사 뒤에 형용사가 오는 이유로 가장 알맞은 것은?",
+          "sentence": "The soup smells good.",
+          "options": [
+            "smell이라는 동사 자체를 꾸미기 위해",
+            "주어의 상태·성질을 설명하기 위해",
+            "없는 목적어 자리를 새로 만들기 위해",
+            "문장의 시제가 현재임을 표시하기 위해"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  주어의 상태·성질을 설명하기 위해",
+          "explanation": "보어가 주어를 설명하므로 형용사가 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d49c-d3",
+          "prompt": "문장형식을 가장 정확하게 판단하는 방법은?",
+          "sentence": "The fabric feels soft. / I felt the ground shake.",
+          "options": [
+            "사전 속 한국어 뜻만 외우고 형식을 정한다",
+            "feel이라는 동사 이름만 보고 형식을 정한다",
+            "실제 자리와 보어가 누구를 설명하는지 본다",
+            "문장이 길면 5형식, 짧으면 2형식으로 판단한다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  실제 자리와 보어가 누구를 설명하는지 본다",
+          "explanation": "형식은 실제 문장 구조로 판단합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "감각동사는 2형식에서 주어가 어떤 상태로 보이거나 들리거나 느껴지는지를 주격보어로 설명하고, 지각동사는 5형식에서 목적어의 행동이나 상태를 목적격보어로 나타냅니다. 동사의 이름보다 목적어의 유무와 보어가 누구를 설명하는지를 보면 두 구조를 정확하게 구분할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "감각동사",
+      "definition": "2형식에서 주어의 상태·성질을 주격보어로 설명합니다. look/sound/smell/taste/feel"
+    },
+    {
+      "term": "S = C",
+      "definition": "주격보어가 주어와 같은 대상을 설명합니다. She looks tired → She = tired"
+    },
+    {
+      "term": "O → C",
+      "definition": "목적격보어가 목적어의 행동·상태를 설명합니다. I saw him run → him → run"
+    }
+  ],
+  "practice": [
+    {
+      "id": "d49c-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 피곤해 보인다.",
+      "correctWords": [
+        "She",
+        "looks",
+        "tired"
+      ],
+      "distractors": [
+        "look",
+        "looking",
+        "looked"
+      ],
+      "explanation": "look 뒤의 tired는 She의 상태를 설명하는 주격보어입니다. 따라서 She = tired인 2형식입니다."
+    },
+    {
+      "id": "d49c-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 음악은 아름답게 들린다.",
+      "correctWords": [
+        "The",
+        "music",
+        "sounds",
+        "beautiful"
+      ],
+      "distractors": [
+        "sound",
+        "sounding",
+        "beautifully"
+      ],
+      "explanation": "sound 뒤의 beautiful은 음악의 상태를 설명하는 형용사 주격보어입니다. 부사 beautifully가 아닙니다."
+    },
+    {
+      "id": "d49c-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 수프는 좋은 냄새가 난다.",
+      "correctWords": [
+        "The",
+        "soup",
+        "smells",
+        "good"
+      ],
+      "distractors": [
+        "smell",
+        "smelling",
+        "well"
+      ],
+      "explanation": "smell 뒤의 good은 수프의 상태를 설명하는 주격보어입니다. ‘좋게 냄새를 맡는다’가 아니라 ‘좋은 냄새가 난다’는 뜻입니다."
+    },
+    {
+      "id": "d49c-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "이 케이크는 달콤한 맛이 난다.",
+      "correctWords": [
+        "This",
+        "cake",
+        "tastes",
+        "sweet"
+      ],
+      "distractors": [
+        "taste",
+        "tasting",
+        "sweetly"
+      ],
+      "explanation": "taste 뒤의 sweet은 케이크의 맛 상태를 설명하는 주격보어입니다. 감각동사 뒤에는 형용사를 씁니다."
+    },
+    {
+      "id": "d49c-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 천은 부드럽게 느껴진다.",
+      "correctWords": [
+        "The",
+        "fabric",
+        "feels",
+        "soft"
+      ],
+      "distractors": [
+        "feeling",
+        "softly",
+        "felt"
+      ],
+      "explanation": "feel 뒤의 soft는 천의 상태를 설명하는 주격보어입니다. 목적어가 없는 2형식이라 softly가 아니라 형용사 soft를 씁니다."
+    },
+    {
+      "id": "d49c-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 피곤하다.",
+      "correctWords": [
+        "I",
+        "feel",
+        "tired"
+      ],
+      "distractors": [
+        "feels",
+        "feeling",
+        "tiredly"
+      ],
+      "explanation": "feel 뒤의 tired는 I의 상태를 설명하는 주격보어입니다. I = tired인 2형식입니다."
+    },
+    {
+      "id": "d49c-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 뛰는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "him",
+        "run"
+      ],
+      "distractors": [
+        "runs",
+        "ran",
+        "running"
+      ],
+      "explanation": "him은 뛰는 동작의 주체이고 run은 목적격보어입니다. saw + 목적어 + 원형의 5형식입니다."
+    },
+    {
+      "id": "d49c-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 노래하고 있는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "her",
+        "singing"
+      ],
+      "distractors": [
+        "sing",
+        "sings",
+        "sang"
+      ],
+      "explanation": "her는 노래하는 주체이고 singing은 진행 중인 동작을 나타내는 목적격보어입니다."
+    },
+    {
+      "id": "d49c-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그들이 노는 것을 지켜보았다.",
+      "correctWords": [
+        "We",
+        "watched",
+        "them",
+        "play"
+      ],
+      "distractors": [
+        "they",
+        "plays",
+        "playing"
+      ],
+      "explanation": "them은 노는 동작의 주체이고 play는 원형 목적격보어입니다. watch + 목적어 + 원형 구조입니다."
+    },
+    {
+      "id": "d49c-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 땅이 흔들리는 것을 느꼈다.",
+      "correctWords": [
+        "I",
+        "felt",
+        "the",
+        "ground",
+        "shake"
+      ],
+      "distractors": [
+        "shakes",
+        "shook",
+        "shaking"
+      ],
+      "explanation": "the ground는 흔들리는 주체이고 shake는 원형 목적격보어입니다. I feel tired와 달리 목적어가 있는 5형식입니다."
+    },
+    {
+      "id": "d49c-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 행복해 보인다.",
+      "correctWords": [
+        "She",
+        "looks",
+        "happy"
+      ],
+      "distractors": [
+        "look",
+        "looking",
+        "happily"
+      ],
+      "explanation": "look 뒤의 happy는 She의 상태를 설명하는 형용사 주격보어입니다. happily가 아닙니다."
+    },
+    {
+      "id": "d49c-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 울고 있는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "her",
+        "crying"
+      ],
+      "distractors": [
+        "cry",
+        "cries",
+        "cried"
+      ],
+      "explanation": "her는 우는 동작의 주체이고 crying은 진행 중인 동작을 나타내는 목적격보어입니다."
+    },
+    {
+      "id": "d49c-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 음악은 이상하게 들린다.",
+      "correctWords": [
+        "The",
+        "music",
+        "sounds",
+        "strange"
+      ],
+      "distractors": [
+        "sound",
+        "sounding",
+        "strangely"
+      ],
+      "explanation": "sound 뒤의 strange는 음악의 상태를 설명하는 형용사 주격보어입니다. strangely가 아닙니다."
+    },
+    {
+      "id": "d49c-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 소리치는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "him",
+        "shout"
+      ],
+      "distractors": [
+        "shouts",
+        "shouted",
+        "shouting"
+      ],
+      "explanation": "him은 소리치는 주체이고 shout는 원형 목적격보어입니다. 감각동사 뒤에서 목적어와 보어가 능동 관계를 이룹니다."
+    },
+    {
+      "id": "d49c-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 누군가가 내 어깨를 만지는 것을 느꼈다.",
+      "correctWords": [
+        "I",
+        "felt",
+        "someone",
+        "touch",
+        "my",
+        "shoulder"
+      ],
+      "distractors": [
+        "touches",
+        "touched",
+        "touching"
+      ],
+      "explanation": "someone은 touch의 주체이고 my shoulder는 touch의 목적어입니다. felt + 목적어 + 원형의 5형식입니다."
+    },
+    {
+      "id": "d49c-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 졸려 보인다.",
+      "correctWords": [
+        "He",
+        "looks",
+        "sleepy"
+      ],
+      "distractors": [
+        "look",
+        "looking",
+        "looked"
+      ],
+      "explanation": "look 뒤의 sleepy는 He의 상태를 설명하는 주격보어입니다. 따라서 2형식입니다."
+    },
+    {
+      "id": "d49c-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 이야기는 흥미롭게 들린다.",
+      "correctWords": [
+        "The",
+        "story",
+        "sounds",
+        "interesting"
+      ],
+      "distractors": [
+        "sound",
+        "sounding",
+        "interestingly"
+      ],
+      "explanation": "sound 뒤의 interesting은 이야기가 어떤지 설명하는 형용사 주격보어입니다. 부사 interestingly가 아닙니다."
+    },
+    {
+      "id": "d49c-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 꽃은 좋은 냄새가 난다.",
+      "correctWords": [
+        "The",
+        "flower",
+        "smells",
+        "nice"
+      ],
+      "distractors": [
+        "smell",
+        "smelling",
+        "nicely"
+      ],
+      "explanation": "smell 뒤의 nice는 꽃의 냄새 상태를 설명하는 형용사 주격보어입니다."
+    },
+    {
+      "id": "d49c-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 수프는 짠맛이 난다.",
+      "correctWords": [
+        "The",
+        "soup",
+        "tastes",
+        "salty"
+      ],
+      "distractors": [
+        "taste",
+        "tasting",
+        "saltily"
+      ],
+      "explanation": "taste 뒤의 salty는 수프의 맛 상태를 설명하는 형용사 주격보어입니다."
+    },
+    {
+      "id": "d49c-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 물은 차갑게 느껴진다.",
+      "correctWords": [
+        "The",
+        "water",
+        "feels",
+        "cold"
+      ],
+      "distractors": [
+        "feeling",
+        "coldly",
+        "felt"
+      ],
+      "explanation": "feel 뒤의 cold는 물의 상태를 설명하는 주격보어입니다. 목적어가 없는 2형식입니다."
+    },
+    {
+      "id": "d49c-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 행복하다.",
+      "correctWords": [
+        "She",
+        "feels",
+        "happy"
+      ],
+      "distractors": [
+        "feel",
+        "feeling",
+        "happily"
+      ],
+      "explanation": "feel 뒤의 happy는 She의 상태를 설명하는 주격보어입니다. I felt the ground shake처럼 목적어를 동반한 5형식과 구별합니다."
+    },
+    {
+      "id": "d49c-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그들이 떠나는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "them",
+        "leave"
+      ],
+      "distractors": [
+        "they",
+        "leaves",
+        "left"
+      ],
+      "explanation": "them은 떠나는 주체이고 leave는 원형 목적격보어입니다. 목적어 자리에는 주격 they가 아니라 목적격 them을 씁니다."
+    },
+    {
+      "id": "d49c-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 아기가 울고 있는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "the",
+        "baby",
+        "crying"
+      ],
+      "distractors": [
+        "cry",
+        "cries",
+        "cried"
+      ],
+      "explanation": "the baby는 우는 주체이고 crying은 진행 중인 동작을 나타내는 목적격보어입니다."
+    },
+    {
+      "id": "d49c-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그가 춤추는 것을 지켜보았다.",
+      "correctWords": [
+        "We",
+        "watched",
+        "him",
+        "dance"
+      ],
+      "distractors": [
+        "dances",
+        "danced",
+        "dancing"
+      ],
+      "explanation": "him은 춤추는 주체이고 dance는 원형 목적격보어입니다. watched가 시제를 담당합니다."
+    },
+    {
+      "id": "d49c-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 바닥이 움직이는 것을 느꼈다.",
+      "correctWords": [
+        "I",
+        "felt",
+        "the",
+        "floor",
+        "move"
+      ],
+      "distractors": [
+        "moves",
+        "moved",
+        "moving"
+      ],
+      "explanation": "the floor는 움직이는 주체이고 move는 원형 목적격보어입니다. The water feels cold는 주어의 상태를 설명하는 2형식입니다."
+    },
+    {
+      "id": "d49c-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 피곤해 보인다.",
+      "correctWords": [
+        "They",
+        "look",
+        "tired"
+      ],
+      "distractors": [
+        "looks",
+        "looking",
+        "looked"
+      ],
+      "explanation": "They가 복수 주어이므로 look을 쓰며, tired는 They의 상태를 설명하는 주격보어입니다."
+    },
+    {
+      "id": "d49c-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그가 달리고 있는 것을 보았다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "him",
+        "running"
+      ],
+      "distractors": [
+        "run",
+        "runs",
+        "ran"
+      ],
+      "explanation": "him은 달리는 주체이고 running은 진행 중인 동작을 나타내는 목적격보어입니다."
+    },
+    {
+      "id": "d49c-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 계획은 좋게 들린다.",
+      "correctWords": [
+        "The",
+        "plan",
+        "sounds",
+        "good"
+      ],
+      "distractors": [
+        "sound",
+        "sounding",
+        "well"
+      ],
+      "explanation": "sound 뒤의 good은 계획의 상태를 설명하는 형용사 주격보어입니다. 부사 well이 아닙니다."
+    },
+    {
+      "id": "d49c-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그녀가 소리치는 것을 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "her",
+        "shout"
+      ],
+      "distractors": [
+        "shouts",
+        "shouted",
+        "shouting"
+      ],
+      "explanation": "her는 소리치는 주체이고 shout는 원형 목적격보어입니다. 감각동사 heard가 시제를 담당합니다."
+    },
+    {
+      "id": "d49c-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 바람이 부는 것을 느꼈다.",
+      "correctWords": [
+        "I",
+        "felt",
+        "the",
+        "wind",
+        "blow"
+      ],
+      "distractors": [
+        "blows",
+        "blew",
+        "blowing"
+      ],
+      "explanation": "the wind는 부는 주체이고 blow는 원형 목적격보어입니다. I feel tired와 달리 목적어가 있는 5형식입니다."
+    }
+  ]
+}

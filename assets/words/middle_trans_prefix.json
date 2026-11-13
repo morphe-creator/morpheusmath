@@ -1,0 +1,1326 @@
+{
+  "description": "중등 trans- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "trans-",
+    "meaning_ko": "가로질러, 넘어서 / 옮기다, 바꾸다",
+    "note_ko": "trans-는 'across / through / beyond'의 뜻으로, port→transport(나르다), late→translate(옮겨 말하다)처럼 한쪽에서 다른 쪽으로 넘어가거나 옮겨지는 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_trans",
+      "grade": "middle",
+      "name_ko": "trans- 접두어",
+      "name_en": "Prefix trans-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "transport",
+          "ko": "운송하다, 수송하다 / 교통수단",
+          "pos": "verb",
+          "example_en": "Trucks transport fresh food to the city every morning.",
+          "example_ko": "트럭은 매일 아침 신선한 식품을 도시로 운송한다.",
+          "priority": 3
+        },
+        {
+          "en": "translate",
+          "ko": "번역하다, 옮기다",
+          "pos": "verb",
+          "example_en": "Can you translate this Korean sentence into English?",
+          "example_ko": "이 한국어 문장을 영어로 번역할 수 있니?",
+          "priority": 3
+        },
+        {
+          "en": "transform",
+          "ko": "변형시키다, 바꾸다",
+          "pos": "verb",
+          "example_en": "Heat can transform ice into water.",
+          "example_ko": "열은 얼음을 물로 변형시킬 수 있다.",
+          "priority": 3
+        },
+        {
+          "en": "transfer",
+          "ko": "옮기다, 전학하다, 이전하다",
+          "pos": "verb",
+          "example_en": "She will transfer to another school next semester.",
+          "example_ko": "그녀는 다음 학기에 다른 학교로 전학할 것이다.",
+          "priority": 3
+        },
+        {
+          "en": "transaction",
+          "ko": "거래, 처리",
+          "pos": "noun",
+          "example_en": "The online transaction was completed in seconds.",
+          "example_ko": "온라인 거래는 몇 초 만에 완료되었다.",
+          "priority": 2
+        },
+        {
+          "en": "transparent",
+          "ko": "투명한, 속이 비치는",
+          "pos": "adjective",
+          "example_en": "The bottle is made of transparent plastic.",
+          "example_ko": "그 병은 투명한 플라스틱으로 만들어졌다.",
+          "priority": 3
+        },
+        {
+          "en": "transmit",
+          "ko": "전송하다, 전달하다",
+          "pos": "verb",
+          "example_en": "Satellites transmit weather data to scientists.",
+          "example_ko": "위성은 기상 데이터를 과학자들에게 전송한다.",
+          "priority": 3
+        },
+        {
+          "en": "transplant",
+          "ko": "이식하다, 옮겨 심다",
+          "pos": "verb",
+          "example_en": "Gardeners transplant seedlings into larger pots.",
+          "example_ko": "정원사들은 묘목을 더 큰 화분으로 옮겨 심는다.",
+          "priority": 2
+        },
+        {
+          "en": "transatlantic",
+          "ko": "대서양을 가로지르는",
+          "pos": "adjective",
+          "example_en": "A transatlantic cable connects Europe and North America.",
+          "example_ko": "대서양 횡단 케이블이 유럽과 북미를 연결한다.",
+          "priority": 2
+        },
+        {
+          "en": "transcend",
+          "ko": "뛰어넘다, 초월하다",
+          "pos": "verb",
+          "example_en": "Great art can transcend language barriers.",
+          "example_ko": "위대한 예술은 언어 장벽을 초월할 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "transcontinental",
+          "ko": "대륙 횡단의",
+          "pos": "adjective",
+          "example_en": "They took a transcontinental train across the country.",
+          "example_ko": "그들은 나라를 가로지르는 대륙 횡단 열차를 탔다.",
+          "priority": 2
+        },
+        {
+          "en": "transit",
+          "ko": "통과, 운송 / 대중교통",
+          "pos": "noun",
+          "example_en": "Use public transit to reduce traffic in the city.",
+          "example_ko": "도시의 교통 혼잡을 줄이려면 대중교통을 이용하세요.",
+          "priority": 3
+        },
+        {
+          "en": "transition",
+          "ko": "전환, 이행, 변화 과정",
+          "pos": "noun",
+          "example_en": "The transition from summer to fall brings cooler air.",
+          "example_ko": "여름에서 가을로의 전환은 더 서늘한 공기를 가져온다.",
+          "priority": 3
+        },
+        {
+          "en": "transpose",
+          "ko": "위치를 바꾸다, 전치하다",
+          "pos": "verb",
+          "example_en": "In music class we learned to transpose a simple melody.",
+          "example_ko": "음악 시간에 우리는 간단한 멜로디를 전조하는 법을 배웠다.",
+          "priority": 2
+        },
+        {
+          "en": "translucent",
+          "ko": "반투명한",
+          "pos": "adjective",
+          "example_en": "The translucent curtain softens the afternoon sunlight.",
+          "example_ko": "반투명 커튼이 오후 햇빛을 부드럽게 만든다.",
+          "priority": 2
+        },
+        {
+          "en": "transverse",
+          "ko": "가로의, 횡단의",
+          "pos": "adjective",
+          "example_en": "Draw a transverse line across the rectangle.",
+          "example_ko": "직사각형 가로지르는 선을 그으세요.",
+          "priority": 1
+        },
+        {
+          "en": "transgress",
+          "ko": "(규칙·법을) 위반하다",
+          "pos": "verb",
+          "example_en": "Do not transgress the school safety rules.",
+          "example_ko": "학교 안전 규칙을 위반하지 마라.",
+          "priority": 1
+        },
+        {
+          "en": "transcribe",
+          "ko": "받아 적다, 전사하다",
+          "pos": "verb",
+          "example_en": "Please transcribe the interview notes into a clean report.",
+          "example_ko": "인터뷰 메모를 깔끔한 보고서로 받아 적어 주세요.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "transport",
+            "ko": "운송하다, 수송하다 / 교통수단",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "trans(가로질러) + port(나르다) = 가로질러 나르다 = 운송하다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "가로질러, 넘어"
+              },
+              {
+                "form": "port",
+                "role": "root",
+                "meaning_ko": "나르다"
+              }
+            ]
+          },
+          "mainExample": "Trucks transport fresh food to the city every morning.",
+          "example_ko": "트럭은 매일 아침 신선한 식품을 도시로 운송한다.",
+          "synonyms": [
+            {
+              "en": "carry",
+              "ko": "나르다"
+            },
+            {
+              "en": "ship",
+              "ko": "배송하다"
+            },
+            {
+              "en": "move",
+              "ko": "이동시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "보관하다"
+            },
+            {
+              "en": "store",
+              "ko": "저장하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Trucks _____ fresh food to the city every morning.",
+            "blank_form": "transport",
+            "example_ko": "트럭은 매일 아침 신선한 식품을 도시로 운송한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "transport",
+              "third_singular": "transports",
+              "past": "transported"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "translate",
+            "ko": "번역하다, 옮기다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + late(나르다, 옮기다) = (말을) 넘겨 옮기다 = 번역하다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "late",
+                "role": "root",
+                "meaning_ko": "나르다, 옮기다"
+              }
+            ]
+          },
+          "mainExample": "Can you translate this Korean sentence into English?",
+          "example_ko": "이 한국어 문장을 영어로 번역할 수 있니?",
+          "synonyms": [
+            {
+              "en": "interpret",
+              "ko": "해석하다"
+            },
+            {
+              "en": "convert",
+              "ko": "변환하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mistranslate",
+              "ko": "잘못 번역하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Can you _____ this Korean sentence into English?",
+            "blank_form": "translate",
+            "example_ko": "이 한국어 문장을 영어로 번역할 수 있니?",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "translate",
+              "third_singular": "translates",
+              "past": "translated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transform",
+            "ko": "변형시키다, 바꾸다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + form(형태) = 형태를 바꾸다 = 변형시키다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어, 바꿈"
+              },
+              {
+                "form": "form",
+                "role": "root",
+                "meaning_ko": "형태"
+              }
+            ]
+          },
+          "mainExample": "Heat can transform ice into water.",
+          "example_ko": "열은 얼음을 물로 변형시킬 수 있다.",
+          "synonyms": [
+            {
+              "en": "change",
+              "ko": "바꾸다"
+            },
+            {
+              "en": "convert",
+              "ko": "전환하다"
+            },
+            {
+              "en": "reshape",
+              "ko": "모양을 바꾸다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "preserve",
+              "ko": "보존하다"
+            },
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Heat can _____ ice into water.",
+            "blank_form": "transform",
+            "example_ko": "열은 얼음을 물로 변형시킬 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transform",
+              "third_singular": "transforms",
+              "past": "transformed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transfer",
+            "ko": "옮기다, 전학하다, 이전하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + fer(나르다) = 넘겨 나르다 = 옮기다, 이전하다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "fer",
+                "role": "root",
+                "meaning_ko": "나르다"
+              }
+            ]
+          },
+          "mainExample": "She will transfer to another school next semester.",
+          "example_ko": "그녀는 다음 학기에 다른 학교로 전학할 것이다.",
+          "synonyms": [
+            {
+              "en": "move",
+              "ko": "옮기다"
+            },
+            {
+              "en": "shift",
+              "ko": "이동하다"
+            },
+            {
+              "en": "relocate",
+              "ko": "이전하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            },
+            {
+              "en": "retain",
+              "ko": "보유하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She will _____ to another school next semester.",
+            "blank_form": "transfer",
+            "example_ko": "그녀는 다음 학기에 다른 학교로 전학할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transfer",
+              "third_singular": "transfers",
+              "past": "transferred"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transaction",
+            "ko": "거래, 처리",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + action(행동) = 넘어가는 처리 = 거래",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어, 처리"
+              },
+              {
+                "form": "act",
+                "role": "root",
+                "meaning_ko": "행동하다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "행위, 결과"
+              }
+            ]
+          },
+          "mainExample": "The online transaction was completed in seconds.",
+          "example_ko": "온라인 거래는 몇 초 만에 완료되었다.",
+          "synonyms": [
+            {
+              "en": "deal",
+              "ko": "거래"
+            },
+            {
+              "en": "exchange",
+              "ko": "교환"
+            },
+            {
+              "en": "payment",
+              "ko": "지불"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "gift",
+              "ko": "선물"
+            },
+            {
+              "en": "donation",
+              "ko": "기부"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The online _____ was completed in seconds.",
+            "blank_form": "transaction",
+            "example_ko": "온라인 거래는 몇 초 만에 완료되었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transaction",
+              "past": "transaction"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transparent",
+            "ko": "투명한, 속이 비치는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "trans(통과) + parent(나타내다) = 빛이 통과해 보이다 = 투명한",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "통과하여"
+              },
+              {
+                "form": "par",
+                "role": "root",
+                "meaning_ko": "나타내다, 보이다"
+              },
+              {
+                "form": "ent",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "The bottle is made of transparent plastic.",
+          "example_ko": "그 병은 투명한 플라스틱으로 만들어졌다.",
+          "synonyms": [
+            {
+              "en": "clear",
+              "ko": "맑은"
+            },
+            {
+              "en": "see-through",
+              "ko": "속이 보이는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "opaque",
+              "ko": "불투명한"
+            },
+            {
+              "en": "cloudy",
+              "ko": "흐린"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The bottle is made of _____ plastic.",
+            "blank_form": "transparent",
+            "example_ko": "그 병은 투명한 플라스틱으로 만들어졌다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transparent",
+              "past": "transparent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transmit",
+            "ko": "전송하다, 전달하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + mit(보내다) = 넘겨 보내다 = 전송하다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "mit",
+                "role": "root",
+                "meaning_ko": "보내다"
+              }
+            ]
+          },
+          "mainExample": "Satellites transmit weather data to scientists.",
+          "example_ko": "위성은 기상 데이터를 과학자들에게 전송한다.",
+          "synonyms": [
+            {
+              "en": "send",
+              "ko": "보내다"
+            },
+            {
+              "en": "broadcast",
+              "ko": "방송하다"
+            },
+            {
+              "en": "relay",
+              "ko": "전달하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "receive",
+              "ko": "받다"
+            },
+            {
+              "en": "block",
+              "ko": "차단하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Satellites _____ weather data to scientists.",
+            "blank_form": "transmit",
+            "example_ko": "위성은 기상 데이터를 과학자들에게 전송한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "transmit",
+              "third_singular": "transmits",
+              "past": "transmitted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transplant",
+            "ko": "이식하다, 옮겨 심다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "trans(옮겨) + plant(심다) = 옮겨 심다 = 이식하다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "옮겨"
+              },
+              {
+                "form": "plant",
+                "role": "root",
+                "meaning_ko": "심다"
+              }
+            ]
+          },
+          "mainExample": "Gardeners transplant seedlings into larger pots.",
+          "example_ko": "정원사들은 묘목을 더 큰 화분으로 옮겨 심는다.",
+          "synonyms": [
+            {
+              "en": "relocate",
+              "ko": "옮기다"
+            },
+            {
+              "en": "graft",
+              "ko": "접목하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "remove",
+              "ko": "제거하다"
+            },
+            {
+              "en": "uproot",
+              "ko": "뿌리뽑다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Gardeners _____ seedlings into larger pots.",
+            "blank_form": "transplant",
+            "example_ko": "정원사들은 묘목을 더 큰 화분으로 옮겨 심는다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "transplant",
+              "third_singular": "transplants",
+              "past": "transplanted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transatlantic",
+            "ko": "대서양을 가로지르는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "trans(가로질러) + atlantic(대서양) = 대서양을 가로지르는",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "가로질러"
+              },
+              {
+                "form": "atlantic",
+                "role": "root",
+                "meaning_ko": "대서양"
+              }
+            ]
+          },
+          "mainExample": "A transatlantic cable connects Europe and North America.",
+          "example_ko": "대서양 횡단 케이블이 유럽과 북미를 연결한다.",
+          "synonyms": [
+            {
+              "en": "cross-Atlantic",
+              "ko": "대서양 횡단의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "domestic",
+              "ko": "국내의"
+            },
+            {
+              "en": "local",
+              "ko": "지역의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ cable connects Europe and North America.",
+            "blank_form": "transatlantic",
+            "example_ko": "대서양 횡단 케이블이 유럽과 북미를 연결한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transatlantic",
+              "past": "transatlantic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transcend",
+            "ko": "뛰어넘다, 초월하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + scend(오르다) = 넘어 올라가다 = 초월하다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "scend",
+                "role": "root",
+                "meaning_ko": "오르다"
+              }
+            ]
+          },
+          "mainExample": "Great art can transcend language barriers.",
+          "example_ko": "위대한 예술은 언어 장벽을 초월할 수 있다.",
+          "synonyms": [
+            {
+              "en": "surpass",
+              "ko": "뛰어넘다"
+            },
+            {
+              "en": "exceed",
+              "ko": "초과하다"
+            },
+            {
+              "en": "go beyond",
+              "ko": "넘어서다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fall short",
+              "ko": "미치지 못하다"
+            },
+            {
+              "en": "limit",
+              "ko": "제한하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Great art can _____ language barriers.",
+            "blank_form": "transcend",
+            "example_ko": "위대한 예술은 언어 장벽을 초월할 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transcend",
+              "third_singular": "transcends",
+              "past": "transcended"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transcontinental",
+            "ko": "대륙 횡단의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "trans(가로질러) + continental(대륙의) = 대륙을 가로지르는",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "가로질러"
+              },
+              {
+                "form": "continental",
+                "role": "root",
+                "meaning_ko": "대륙의"
+              }
+            ]
+          },
+          "mainExample": "They took a transcontinental train across the country.",
+          "example_ko": "그들은 나라를 가로지르는 대륙 횡단 열차를 탔다.",
+          "synonyms": [
+            {
+              "en": "cross-continental",
+              "ko": "대륙 횡단의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "regional",
+              "ko": "지역의"
+            },
+            {
+              "en": "local",
+              "ko": "지역의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They took a _____ train across the country.",
+            "blank_form": "transcontinental",
+            "example_ko": "그들은 나라를 가로지르는 대륙 횡단 열차를 탔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "transcontinental",
+              "past": "transcontinental"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transit",
+            "ko": "통과, 운송 / 대중교통",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + it(가다) = 넘어가는 것 = 통과, 운송",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "it",
+                "role": "root",
+                "meaning_ko": "가다"
+              }
+            ]
+          },
+          "mainExample": "Use public transit to reduce traffic in the city.",
+          "example_ko": "도시의 교통 혼잡을 줄이려면 대중교통을 이용하세요.",
+          "synonyms": [
+            {
+              "en": "passage",
+              "ko": "통과"
+            },
+            {
+              "en": "transport",
+              "ko": "운송"
+            },
+            {
+              "en": "commute",
+              "ko": "통근"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stay",
+              "ko": "머무름"
+            },
+            {
+              "en": "stop",
+              "ko": "정지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Use public _____ to reduce traffic in the city.",
+            "blank_form": "transit",
+            "example_ko": "도시의 교통 혼잡을 줄이려면 대중교통을 이용하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transit",
+              "past": "transit"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transition",
+            "ko": "전환, 이행, 변화 과정",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + ition(가는 것) = 넘어가는 과정 = 전환",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "it",
+                "role": "root",
+                "meaning_ko": "가다"
+              },
+              {
+                "form": "ion",
+                "role": "suffix",
+                "meaning_ko": "과정, 상태"
+              }
+            ]
+          },
+          "mainExample": "The transition from summer to fall brings cooler air.",
+          "example_ko": "여름에서 가을로의 전환은 더 서늘한 공기를 가져온다.",
+          "synonyms": [
+            {
+              "en": "change",
+              "ko": "변화"
+            },
+            {
+              "en": "shift",
+              "ko": "이동"
+            },
+            {
+              "en": "passage",
+              "ko": "이행"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stability",
+              "ko": "안정"
+            },
+            {
+              "en": "continuity",
+              "ko": "연속성"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ from summer to fall brings cooler air.",
+            "blank_form": "transition",
+            "example_ko": "여름에서 가을로의 전환은 더 서늘한 공기를 가져온다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transition",
+              "past": "transition"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transpose",
+            "ko": "위치를 바꾸다, 전치하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + pose(놓다) = 넘겨 놓다 = 위치를 바꾸다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어, 바꿈"
+              },
+              {
+                "form": "pose",
+                "role": "root",
+                "meaning_ko": "놓다"
+              }
+            ]
+          },
+          "mainExample": "In music class we learned to transpose a simple melody.",
+          "example_ko": "음악 시간에 우리는 간단한 멜로디를 전조하는 법을 배웠다.",
+          "synonyms": [
+            {
+              "en": "rearrange",
+              "ko": "재배열하다"
+            },
+            {
+              "en": "switch",
+              "ko": "바꾸다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep order",
+              "ko": "순서 유지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "In music class we learned to _____ a simple melody.",
+            "blank_form": "transpose",
+            "example_ko": "음악 시간에 우리는 간단한 멜로디를 전조하는 법을 배웠다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "transpose",
+              "third_singular": "transposes",
+              "past": "transposed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "translucent",
+            "ko": "반투명한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "trans(통과) + lucent(빛나다) = 빛이 통과하는 = 반투명한",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "통과하여"
+              },
+              {
+                "form": "luc",
+                "role": "root",
+                "meaning_ko": "빛"
+              },
+              {
+                "form": "ent",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "The translucent curtain softens the afternoon sunlight.",
+          "example_ko": "반투명 커튼이 오후 햇빛을 부드럽게 만든다.",
+          "synonyms": [
+            {
+              "en": "semi-transparent",
+              "ko": "반투명한"
+            },
+            {
+              "en": "cloudy clear",
+              "ko": "뿌옇게 비치는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "opaque",
+              "ko": "불투명한"
+            },
+            {
+              "en": "transparent",
+              "ko": "완전히 투명한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ curtain softens the afternoon sunlight.",
+            "blank_form": "translucent",
+            "example_ko": "반투명 커튼이 오후 햇빛을 부드럽게 만든다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "translucent",
+              "past": "translucent"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transverse",
+            "ko": "가로의, 횡단의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "trans(가로질러) + verse(돌다, 가다) = 가로로 지나가는 = 가로의",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "가로질러"
+              },
+              {
+                "form": "verse",
+                "role": "root",
+                "meaning_ko": "돌다, 가다"
+              }
+            ]
+          },
+          "mainExample": "Draw a transverse line across the rectangle.",
+          "example_ko": "직사각형 가로지르는 선을 그으세요.",
+          "synonyms": [
+            {
+              "en": "crosswise",
+              "ko": "가로로"
+            },
+            {
+              "en": "horizontal",
+              "ko": "수평의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "longitudinal",
+              "ko": "세로의"
+            },
+            {
+              "en": "vertical",
+              "ko": "수직의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Draw a _____ line across the rectangle.",
+            "blank_form": "transverse",
+            "example_ko": "직사각형 가로지르는 선을 그으세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transverse",
+              "past": "transverse"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transgress",
+            "ko": "(규칙·법을) 위반하다",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + gress(가다) = (경계를) 넘어가다 = 위반하다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "넘어"
+              },
+              {
+                "form": "gress",
+                "role": "root",
+                "meaning_ko": "가다"
+              }
+            ]
+          },
+          "mainExample": "Do not transgress the school safety rules.",
+          "example_ko": "학교 안전 규칙을 위반하지 마라.",
+          "synonyms": [
+            {
+              "en": "violate",
+              "ko": "위반하다"
+            },
+            {
+              "en": "break",
+              "ko": "어기다"
+            },
+            {
+              "en": "offend",
+              "ko": "위배하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "obey",
+              "ko": "따르다"
+            },
+            {
+              "en": "follow",
+              "ko": "준수하다"
+            },
+            {
+              "en": "comply",
+              "ko": "순응하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ the school safety rules.",
+            "blank_form": "transgress",
+            "example_ko": "학교 안전 규칙을 위반하지 마라.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transgress",
+              "third_singular": "transgresses",
+              "past": "transgressed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "transcribe",
+            "ko": "받아 적다, 전사하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "trans(넘어) + scribe(쓰다) = (말을 글로) 옮겨 쓰다 = 전사하다",
+            "parts": [
+              {
+                "form": "trans",
+                "role": "prefix",
+                "meaning_ko": "옮겨"
+              },
+              {
+                "form": "scribe",
+                "role": "root",
+                "meaning_ko": "쓰다"
+              }
+            ]
+          },
+          "mainExample": "Please transcribe the interview notes into a clean report.",
+          "example_ko": "인터뷰 메모를 깔끔한 보고서로 받아 적어 주세요.",
+          "synonyms": [
+            {
+              "en": "write down",
+              "ko": "적다"
+            },
+            {
+              "en": "record",
+              "ko": "기록하다"
+            },
+            {
+              "en": "copy",
+              "ko": "옮겨 적다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "improvise",
+              "ko": "즉흥하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ the interview notes into a clean report.",
+            "blank_form": "transcribe",
+            "example_ko": "인터뷰 메모를 깔끔한 보고서로 받아 적어 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "transcribe",
+              "third_singular": "transcribes",
+              "past": "transcribed"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

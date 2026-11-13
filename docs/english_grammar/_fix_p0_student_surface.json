@@ -1,0 +1,17 @@
+{
+  "summary": {
+    "apply": false,
+    "filesTouched": 0,
+    "dropFiles": 0,
+    "dropParas": 0,
+    "brand": 0,
+    "draft": 0,
+    "prep": false,
+    "b02": false,
+    "copy": {
+      "copied": 0,
+      "skipped": 0
+    }
+  },
+  "files": []
+}

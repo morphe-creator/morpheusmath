@@ -1,0 +1,1595 @@
+{
+  "description": "중등 접속사·접속부사 — 예문 빈칸·필기 입력 (등위 → 시간·조건 → 이유·양보 → 접속부사)",
+  "themes": [
+    {
+      "id": "middle_conjunction_coordinating",
+      "grade": "middle",
+      "pos": "conjunction",
+      "name_ko": "접속사 1",
+      "name_en": "Conjunctions 1",
+      "subtitle_ko": "등위 접속사 (and/but/or…)",
+      "subtitle_en": "Coordinating conjunctions",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "conjunction",
+      "words": [
+        {
+          "en": "and",
+          "ko": "그리고, ~와",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "I packed my homework and three secret snacks for the bus ride.",
+          "example_ko": "나는 숙제와 버스용 비밀 간식 세 개를 챙겼다."
+        },
+        {
+          "en": "but",
+          "ko": "그러나, 하지만",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "I studied all night, but I still missed the last question.",
+          "example_ko": "밤새 공부했지만, 그래도 마지막 문제를 틀렸다."
+        },
+        {
+          "en": "or",
+          "ko": "또는, 그렇지 않으면",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "Hurry up, or we will miss the bus.",
+          "example_ko": "서두르세요. 그렇지 않으면 버스를 놓칩니다."
+        },
+        {
+          "en": "so",
+          "ko": "그래서, 그러므로",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "The Wi-Fi died during the exam, so we wrote the answers on paper.",
+          "example_ko": "시험 중에 와이파이가 끊겨서, 우리는 답을 종이에 썼다."
+        },
+        {
+          "en": "yet",
+          "ko": "그런데도, 하지만",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "My dog can open the fridge, yet he pretends not to hear 'bath time.'",
+          "example_ko": "우리 개는 냉장고를 열 수 있는데도, '목욕 시간'은 못 들은 척한다."
+        },
+        {
+          "en": "nor",
+          "ko": "~도 아니다, 그리고 ~도 않다",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "I did not finish the novel, nor did I start the sequel.",
+          "example_ko": "나는 그 소설을 끝내지 않았고, 속편도 시작하지 않았다."
+        },
+        {
+          "en": "for",
+          "ko": "왜냐하면 (~이므로) [등위]",
+          "pos": "conjunction",
+          "priority": 1,
+          "example_en": "We stayed inside, for the rain was too heavy.",
+          "example_ko": "우리는 실내에 머물렀다. 비가 너무 많이 왔기 때문이다."
+        },
+        {
+          "en": "both",
+          "ko": "둘 다 (both A and B)",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "She can both solve the puzzle and explain the joke behind it.",
+          "example_ko": "그녀는 퍼즐을 풀 수도 있고, 그 뒤의 농담도 설명할 수 있다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "and",
+            "ko": "그리고, ~와",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "I packed my homework and three secret snacks for the bus ride.",
+          "example_ko": "나는 숙제와 버스용 비밀 간식 세 개를 챙겼다.",
+          "synonyms": [
+            { "en": "plus", "ko": "게다가", "example": "He brought pencils plus a lucky eraser." }
+          ],
+          "antonyms": [],
+          "difference": "등위 접속사 and는 같은 성격의 요소를 나란히 잇는다.",
+          "cloze": {
+            "sentence": "I packed my homework _____ three secret snacks for the bus ride.",
+            "blank_form": "and",
+            "example_ko": "나는 숙제와 버스용 비밀 간식 세 개를 챙겼다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "coordinating",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "and", "past": "and" }
+          }
+        },
+        {
+          "essential": {
+            "en": "but",
+            "ko": "그러나, 하지만",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "I studied all night, but I still missed the last question.",
+          "example_ko": "밤새 공부했지만, 그래도 마지막 문제를 틀렸다.",
+          "synonyms": [
+            { "en": "however", "ko": "그러나", "example": "I tried hard; however, the last question was still hard." }
+          ],
+          "antonyms": [
+            { "en": "and", "ko": "그리고", "example": "I studied hard and finished early." }
+          ],
+          "difference": "but은 앞 내용과 반대·대조를 잇는다. yet도 비슷하나 '그럼에도' 느낌이 강하다.",
+          "cloze": {
+            "sentence": "I studied all night, _____ I still missed the last question.",
+            "blank_form": "but",
+            "example_ko": "밤새 공부했지만, 그래도 마지막 문제를 틀렸다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "coordinating",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "but", "past": "but" }
+          }
+        },
+        {
+          "essential": {
+            "en": "or",
+            "ko": "또는, 그렇지 않으면",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "Hurry up, or we will miss the bus.",
+          "example_ko": "서두르세요. 그렇지 않으면 버스를 놓칩니다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "and", "ko": "그리고", "example": "I ordered pizza and salad." }
+          ],
+          "difference": "or는 선택·대안을 잇는다. 'A or B' / 'Do it, or …' 경고에도 쓰인다.",
+          "cloze": {
+            "sentence": "Hurry up, _____ we will miss the bus.",
+            "blank_form": "or",
+            "example_ko": "서두르세요. 그렇지 않으면 버스를 놓칩니다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "coordinating",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "or", "past": "or" }
+          }
+        },
+        {
+          "essential": {
+            "en": "so",
+            "ko": "그래서, 그러므로",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "The Wi-Fi died during the exam, so we wrote the answers on paper.",
+          "example_ko": "시험 중에 와이파이가 끊겨서, 우리는 답을 종이에 썼다.",
+          "colloquial_ko": "died는 여기서 ‘고장 나다, 끊기다’입니다. 와이파이가 멈췄다는 뜻입니다.",
+          "synonyms": [
+            { "en": "therefore", "ko": "그러므로", "example": "It rained; therefore, the match was delayed." }
+          ],
+          "antonyms": [],
+          "difference": "so는 앞 내용의 결과·결론을 이끈다. because(이유)와 방향이 반대다.",
+          "cloze": {
+            "sentence": "The Wi-Fi died during the exam, _____ we wrote the answers on paper.",
+            "blank_form": "so",
+            "example_ko": "시험 중에 와이파이가 끊겨서, 우리는 답을 종이에 썼다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "coordinating",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "so", "past": "so" }
+          }
+        },
+        {
+          "essential": {
+            "en": "yet",
+            "ko": "그런데도, 하지만",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "My dog can open the fridge, yet he pretends not to hear 'bath time.'",
+          "example_ko": "우리 개는 냉장고를 열 수 있는데도, '목욕 시간'은 못 들은 척한다.",
+          "colloquial_ko": "pretend not to hear는 ‘못 들은 척하다’입니다. bath time은 목욕할 시간입니다.",
+          "synonyms": [
+            { "en": "but", "ko": "하지만", "example": "He is small but surprisingly strong." },
+            { "en": "still", "ko": "그럼에도", "example": "It was hard; still, she smiled." }
+          ],
+          "antonyms": [],
+          "difference": "yet(등위)은 '그럼에도 불구하고'의 대조. 부사 yet(아직)과 구분.",
+          "cloze": {
+            "sentence": "My dog can open the fridge, _____ he pretends not to hear 'bath time.'",
+            "blank_form": "yet",
+            "example_ko": "우리 개는 냉장고를 열 수 있는데도, '목욕 시간'은 못 들은 척한다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "coordinating",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "yet", "past": "yet" }
+          }
+        },
+        {
+          "essential": {
+            "en": "nor",
+            "ko": "~도 아니다, 그리고 ~도 않다",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "I did not finish the novel, nor did I start the sequel.",
+          "example_ko": "나는 그 소설을 끝내지 않았고, 속편도 시작하지 않았다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "and", "ko": "그리고", "example": "I finished the novel and started the sequel." }
+          ],
+          "difference": "nor는 부정 내용을 이어 붙일 때 쓰이며, 뒤에 조동사·be 등이 도치되는 경우가 많다.",
+          "cloze": {
+            "sentence": "I did not finish the novel, _____ did I start the sequel.",
+            "blank_form": "nor",
+            "example_ko": "나는 그 소설을 끝내지 않았고, 속편도 시작하지 않았다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "coordinating",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "nor", "past": "nor" }
+          }
+        },
+        {
+          "essential": {
+            "en": "for",
+            "ko": "왜냐하면 (~이므로) [등위]",
+            "priority": 1,
+            "pos": "conjunction"
+          },
+          "mainExample": "We stayed inside, for the rain was too heavy.",
+          "example_ko": "우리는 실내에 머물렀다. 비가 너무 많이 왔기 때문이다.",
+          "synonyms": [
+            { "en": "because", "ko": "왜냐하면", "example": "We stayed inside because it was raining hard." }
+          ],
+          "antonyms": [],
+          "difference": "접속사 for는 '이유'를 덧붙이는 문어체 등위 접속사. 전치사 for(~을 위해)와 구분.",
+          "cloze": {
+            "sentence": "We stayed inside, _____ the rain was too heavy.",
+            "blank_form": "for",
+            "example_ko": "우리는 실내에 머물렀다. 비가 너무 많이 왔기 때문이다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "coordinating",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "for", "past": "for" }
+          }
+        },
+        {
+          "essential": {
+            "en": "both",
+            "ko": "둘 다 (both A and B)",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "She can both solve the puzzle and explain the joke behind it.",
+          "example_ko": "그녀는 퍼즐을 풀 수도 있고, 그 뒤의 농담도 설명할 수 있다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "neither", "ko": "둘 다 아닌", "example": "Neither pizza nor salad looked ready." }
+          ],
+          "difference": "both … and … 상관접속. 빈칸에는 both만 넣는다.",
+          "cloze": {
+            "sentence": "She can _____ solve the puzzle and explain the joke behind it.",
+            "blank_form": "both",
+            "example_ko": "그녀는 퍼즐을 풀 수도 있고, 그 뒤의 농담도 설명할 수 있다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "correlative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "both", "past": "both" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_conjunction_time_condition",
+      "grade": "middle",
+      "pos": "conjunction",
+      "name_ko": "접속사 2",
+      "name_en": "Conjunctions 2",
+      "subtitle_ko": "시간·조건 (when/if/until…)",
+      "subtitle_en": "Time and condition",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "conjunction",
+      "words": [
+        {
+          "en": "when",
+          "ko": "~할 때, ~하면",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "When the teacher looks away, the students start whispering.",
+          "example_ko": "선생님이 다른 곳을 보는 순간, 학생들이 속삭이기 시작한다."
+        },
+        {
+          "en": "while",
+          "ko": "~하는 동안, ~인 반면",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "While I was charging my phone, my sister finished her homework.",
+          "example_ko": "내가 휴대폰을 충전하는 동안, 여동생은 숙제를 끝냈다."
+        },
+        {
+          "en": "before",
+          "ko": "~하기 전에",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "Wash your hands before you eat lunch.",
+          "example_ko": "점심을 먹기 전에 손을 씻어라."
+        },
+        {
+          "en": "after",
+          "ko": "~한 후에",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "After the bell rang, the students ran to the door.",
+          "example_ko": "종이 울린 뒤에 학생들이 문으로 달려갔다."
+        },
+        {
+          "en": "until",
+          "ko": "~할 때까지",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "Keep stirring until the chocolate melts.",
+          "example_ko": "초콜릿이 녹을 때까지 계속 저으세요."
+        },
+        {
+          "en": "if",
+          "ko": "만약 ~라면",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "If you give the hamster one more snack, the teacher will notice.",
+          "example_ko": "햄스터에게 간식을 하나 더 주면, 선생님이 알아챌 것이다."
+        },
+        {
+          "en": "unless",
+          "ko": "~하지 않는 한, ~이 아니면",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "You cannot enter the club unless you know the password.",
+          "example_ko": "비밀번호를 모르면 그 동아리에 들어갈 수 없다."
+        },
+        {
+          "en": "once",
+          "ko": "일단 ~하면, ~하자마자",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "Once the cookies appear, polite conversation disappears.",
+          "example_ko": "쿠키가 나타나는 순간, 예의 바른 대화는 사라진다."
+        },
+        {
+          "en": "whenever",
+          "ko": "~할 때마다, 언제든지 ~하면",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "Whenever it rains, our PE class suddenly loves math indoors.",
+          "example_ko": "비가 올 때마다 체육 수업은 갑자기 실내 수학을 사랑한다."
+        },
+        {
+          "en": "as soon as",
+          "ko": "~하자마자",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "As soon as the quiz ended, Mina sighed with relief.",
+          "example_ko": "퀴즈가 끝나자마자 미나는 안도의 한숨을 쉬었다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "when",
+            "ko": "~할 때, ~하면",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "When the teacher looks away, the students start whispering.",
+          "example_ko": "선생님이 다른 곳을 보는 순간, 학생들이 속삭이기 시작한다.",
+          "colloquial_ko": "look away는 ‘다른 곳을 보다, 한눈팔다’입니다.",
+          "synonyms": [
+            { "en": "whenever", "ko": "~할 때마다", "example": "Whenever the bell rings, we pause for a second." }
+          ],
+          "antonyms": [],
+          "difference": "when은 시점·상황. while은 '하는 동안' 동시성이 더 강하다.",
+          "cloze": {
+            "sentence": "_____ the teacher looks away, the students start whispering.",
+            "blank_form": "When",
+            "example_ko": "선생님이 다른 곳을 보는 순간, 학생들이 속삭이기 시작한다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "when", "past": "when" }
+          }
+        },
+        {
+          "essential": {
+            "en": "while",
+            "ko": "~하는 동안, ~인 반면",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "While I was charging my phone, my sister finished her homework.",
+          "example_ko": "내가 휴대폰을 충전하는 동안, 여동생은 숙제를 끝냈다.",
+          "colloquial_ko": "charge는 여기서 ‘휴대폰을 충전하다’입니다.",
+          "synonyms": [
+            { "en": "as", "ko": "~하는 동안", "example": "As I waited, the queue grew longer." }
+          ],
+          "antonyms": [],
+          "difference": "while: 동시 진행 또는 대조('~인 반면').",
+          "cloze": {
+            "sentence": "_____ I was charging my phone, my sister finished her homework.",
+            "blank_form": "While",
+            "example_ko": "내가 휴대폰을 충전하는 동안, 여동생은 숙제를 끝냈다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "while", "past": "while" }
+          }
+        },
+        {
+          "essential": {
+            "en": "before",
+            "ko": "~하기 전에",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "Wash your hands before you eat lunch.",
+          "example_ko": "점심을 먹기 전에 손을 씻어라.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "after", "ko": "~한 후에", "example": "Wash your hands after you finish lunch." }
+          ],
+          "difference": "before / after는 시간 순서를 나타낸다. 전치사로도 쓰이므로 문장 구조를 본다.",
+          "cloze": {
+            "sentence": "Wash your hands _____ you eat lunch.",
+            "blank_form": "before",
+            "example_ko": "점심을 먹기 전에 손을 씻어라.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "before", "past": "before" }
+          }
+        },
+        {
+          "essential": {
+            "en": "after",
+            "ko": "~한 후에",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "After the bell rang, the students ran to the door.",
+          "example_ko": "종이 울린 뒤에 학생들이 문으로 달려갔다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "before", "ko": "~하기 전에", "example": "Before the bell rang, everyone was still." }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ the bell rang, the students ran to the door.",
+            "blank_form": "After",
+            "example_ko": "종이 울린 뒤에 학생들이 문으로 달려갔다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "after", "past": "after" }
+          }
+        },
+        {
+          "essential": {
+            "en": "until",
+            "ko": "~할 때까지",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "Keep stirring until the chocolate melts.",
+          "example_ko": "초콜릿이 녹을 때까지 계속 저으세요.",
+          "synonyms": [
+            { "en": "till", "ko": "~할 때까지", "example": "Wait till the light turns green." }
+          ],
+          "antonyms": [],
+          "difference": "until/till: 어떤 시점까지 계속. by(~까지 완료)와 혼동 주의.",
+          "cloze": {
+            "sentence": "Keep stirring _____ the chocolate melts.",
+            "blank_form": "until",
+            "example_ko": "초콜릿이 녹을 때까지 계속 저으세요.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "until", "past": "until" }
+          }
+        },
+        {
+          "essential": {
+            "en": "if",
+            "ko": "만약 ~라면",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "If you give the hamster one more snack, the teacher will notice.",
+          "example_ko": "햄스터에게 간식을 하나 더 주면, 선생님이 알아챌 것이다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "unless", "ko": "~하지 않으면", "example": "Unless you feed it, the hamster stays hungry." }
+          ],
+          "difference": "if = 조건. unless ≈ if not.",
+          "cloze": {
+            "sentence": "_____ you give the hamster one more snack, the teacher will notice.",
+            "blank_form": "If",
+            "example_ko": "햄스터에게 간식을 하나 더 주면, 선생님이 알아챌 것이다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "if", "past": "if" }
+          }
+        },
+        {
+          "essential": {
+            "en": "unless",
+            "ko": "~하지 않는 한, ~이 아니면",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "You cannot enter the club unless you know the password.",
+          "example_ko": "비밀번호를 모르면 그 동아리에 들어갈 수 없다.",
+          "synonyms": [
+            { "en": "if not", "ko": "만약 ~이 아니면", "example": "If you are not careful, you will spill the soup." }
+          ],
+          "antonyms": [
+            { "en": "if", "ko": "만약", "example": "If you know the password, you may enter." }
+          ],
+          "difference": "unless ≈ if … not. 이중 부정 실수에 주의.",
+          "cloze": {
+            "sentence": "You cannot enter the club _____ you know the password.",
+            "blank_form": "unless",
+            "example_ko": "비밀번호를 모르면 그 동아리에 들어갈 수 없다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "unless", "past": "unless" }
+          }
+        },
+        {
+          "essential": {
+            "en": "once",
+            "ko": "일단 ~하면, ~하자마자",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "Once the cookies appear, polite conversation disappears.",
+          "example_ko": "쿠키가 나타나는 순간, 예의 바른 대화는 사라진다.",
+          "colloquial_ko": "polite conversation disappears는 점잖게 이야기하던 것이 멈춘다는 말입니다. 쿠키가 나오자 대화보다 쿠키에 정신이 팔린다는 뜻입니다.",
+          "synonyms": [
+            { "en": "as soon as", "ko": "~하자마자", "example": "As soon as the cookies appear, we cheer." }
+          ],
+          "antonyms": [],
+          "difference": "접속사 once: '일단 ~하면'. 부사 once(한 번)와 구분.",
+          "cloze": {
+            "sentence": "_____ the cookies appear, polite conversation disappears.",
+            "blank_form": "Once",
+            "example_ko": "쿠키가 나타나는 순간, 예의 바른 대화는 사라진다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "once", "past": "once" }
+          }
+        },
+        {
+          "essential": {
+            "en": "whenever",
+            "ko": "~할 때마다, 언제든지 ~하면",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "Whenever it rains, our PE class suddenly loves math indoors.",
+          "example_ko": "비가 올 때마다 체육 수업은 갑자기 실내 수학을 사랑한다.",
+          "colloquial_ko": "loves math indoors는 비가 와서 체육 대신 교실에서 공부하게 되었다는 말입니다.",
+          "synonyms": [
+            { "en": "when", "ko": "~할 때", "example": "When it rains, PE moves indoors." }
+          ],
+          "antonyms": [],
+          "difference": "whenever는 '할 때마다' 반복·임의 시점 강조.",
+          "cloze": {
+            "sentence": "_____ it rains, our PE class suddenly loves math indoors.",
+            "blank_form": "Whenever",
+            "example_ko": "비가 올 때마다 체육 수업은 갑자기 실내 수학을 사랑한다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "whenever", "past": "whenever" }
+          }
+        },
+        {
+          "essential": {
+            "en": "as soon as",
+            "ko": "~하자마자",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "As soon as the quiz ended, Mina sighed with relief.",
+          "example_ko": "퀴즈가 끝나자마자 미나는 안도의 한숨을 쉬었다.",
+          "colloquial_ko": "sigh with relief는 ‘안도의 한숨을 쉬다’입니다.",
+          "synonyms": [
+            { "en": "once", "ko": "일단 ~하면", "example": "Once the quiz ended, everyone stretched." }
+          ],
+          "antonyms": [],
+          "difference": "as soon as = 바로 직후. 필기 시 세 단어를 모두 쓴다.",
+          "cloze": {
+            "sentence": "_____ the quiz ended, Mina sighed with relief.",
+            "blank_form": "As soon as",
+            "example_ko": "퀴즈가 끝나자마자 미나는 안도의 한숨을 쉬었다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "as soon as", "past": "as soon as" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_conjunction_reason_concession",
+      "grade": "middle",
+      "pos": "conjunction",
+      "name_ko": "접속사 3",
+      "name_en": "Conjunctions 3",
+      "subtitle_ko": "이유·양보·대조 (because/although…)",
+      "subtitle_en": "Reason, concession, contrast",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "conjunction",
+      "words": [
+        {
+          "en": "because",
+          "ko": "왜냐하면, ~때문에",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "I brought an extra eraser because I often make mistakes.",
+          "example_ko": "나는 실수를 자주 해서 지우개를 하나 더 가져왔다."
+        },
+        {
+          "en": "since",
+          "ko": "~때문에; ~이래로",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "Since the cafeteria ran out of fries, we ate rice instead.",
+          "example_ko": "급식에 감자튀김이 떨어졌기 때문에, 우리는 대신 밥을 먹었다."
+        },
+        {
+          "en": "as",
+          "ko": "~하므로; ~할 때; ~처럼",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "As the clock ticked louder, even the quiet student started whispering.",
+          "example_ko": "시계 초침이 더 크게 들릴수록, 조용한 학생조차 속삭이기 시작했다."
+        },
+        {
+          "en": "although",
+          "ko": "비록 ~이지만",
+          "pos": "conjunction",
+          "priority": 3,
+          "example_en": "Although the backpack looked tiny, it hid three textbooks and a banana.",
+          "example_ko": "배낭은 작아 보였지만, 교과서 세 권과 바나나를 숨기고 있었다."
+        },
+        {
+          "en": "though",
+          "ko": "~이지만, 그래도",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "The joke was old, though nobody could stop laughing.",
+          "example_ko": "농담은 낡았지만, 아무도 웃음을 멈출 수 없었다."
+        },
+        {
+          "en": "even though",
+          "ko": "비록 ~일지라도",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "Even though I set three alarms, I woke up late.",
+          "example_ko": "알람을 세 개나 맞춰 두었는데도 나는 늦게 일어났다."
+        },
+        {
+          "en": "whether",
+          "ko": "~인지 아닌지",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "I cannot decide whether the cat is sleeping or planning world domination.",
+          "example_ko": "고양이가 자는 건지 세계 정복을 계획 중인지 결정할 수 없다."
+        },
+        {
+          "en": "whereas",
+          "ko": "반면에, ~인데",
+          "pos": "conjunction",
+          "priority": 1,
+          "example_en": "I prefer quiet libraries, whereas my brother studies with drums in his headphones.",
+          "example_ko": "나는 조용한 도서관을 좋아하는데, 남동생은 헤드폰으로 드럼을 들으며 공부한다."
+        },
+        {
+          "en": "even if",
+          "ko": "설령 ~일지라도",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "Even if the answer looks perfect, check the units one more time.",
+          "example_ko": "답이 완벽해 보여도 단위를 한 번 더 확인하라."
+        },
+        {
+          "en": "so that",
+          "ko": "~하기 위해서, ~하도록",
+          "pos": "conjunction",
+          "priority": 2,
+          "example_en": "She spoke slowly so that everyone could catch the last joke.",
+          "example_ko": "모두가 마지막 농담을 알아들을 수 있도록 그녀는 천천히 말했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "because",
+            "ko": "왜냐하면, ~때문에",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "I brought an extra eraser because I often make mistakes.",
+          "example_ko": "나는 실수를 자주 해서 지우개를 하나 더 가져왔다.",
+          "synonyms": [
+            { "en": "since", "ko": "~때문에", "example": "I left early since the bus was full." },
+            { "en": "as", "ko": "~하므로", "example": "As it was late, we hurried home." }
+          ],
+          "antonyms": [],
+          "difference": "because는 이유를 분명히 제시. so(결과)와 방향이 반대.",
+          "cloze": {
+            "sentence": "I brought an extra eraser _____ I often make mistakes.",
+            "blank_form": "because",
+            "example_ko": "나는 실수를 자주 해서 지우개를 하나 더 가져왔다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "because", "past": "because" }
+          }
+        },
+        {
+          "essential": {
+            "en": "since",
+            "ko": "~때문에; ~이래로",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "Since the cafeteria ran out of fries, we ate rice instead.",
+          "example_ko": "급식에 감자튀김이 떨어졌기 때문에, 우리는 대신 밥을 먹었다.",
+          "colloquial_ko": "run out of는 ‘~이 다 떨어지다’입니다.",
+          "synonyms": [
+            { "en": "because", "ko": "왜냐하면", "example": "Because the fries were gone, we ate rice." }
+          ],
+          "antonyms": [],
+          "difference": "since: 이유 또는 '그때 이후로'의 시간. 문맥으로 구분.",
+          "cloze": {
+            "sentence": "_____ the cafeteria ran out of fries, we ate rice instead.",
+            "blank_form": "Since",
+            "example_ko": "급식에 감자튀김이 떨어졌기 때문에, 우리는 대신 밥을 먹었다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "since", "past": "since" }
+          }
+        },
+        {
+          "essential": {
+            "en": "as",
+            "ko": "~하므로; ~할 때; ~처럼",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "As the clock ticked louder, even the quiet student started whispering.",
+          "example_ko": "시계 초침이 더 크게 들릴수록, 조용한 학생조차 속삭이기 시작했다.",
+          "synonyms": [
+            { "en": "while", "ko": "~하는 동안", "example": "While the clock ticked, we waited." },
+            { "en": "because", "ko": "~때문에", "example": "Because time was short, we whispered." }
+          ],
+          "antonyms": [],
+          "difference": "as는 이유·동시·비교 등 뜻이 넓다. 예문은 동시 진행에 가깝다.",
+          "cloze": {
+            "sentence": "_____ the clock ticked louder, even the quiet student started whispering.",
+            "blank_form": "As",
+            "example_ko": "시계 초침이 더 크게 들릴수록, 조용한 학생조차 속삭이기 시작했다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "as", "past": "as" }
+          }
+        },
+        {
+          "essential": {
+            "en": "although",
+            "ko": "비록 ~이지만",
+            "priority": 3,
+            "pos": "conjunction"
+          },
+          "mainExample": "Although the backpack looked tiny, it hid three textbooks and a banana.",
+          "example_ko": "배낭은 작아 보였지만, 교과서 세 권과 바나나를 숨기고 있었다.",
+          "synonyms": [
+            { "en": "though", "ko": "~이지만", "example": "Though the bag looked tiny, it was heavy." },
+            { "en": "even though", "ko": "비록 ~일지라도", "example": "Even though it looked tiny, it was heavy." }
+          ],
+          "antonyms": [],
+          "difference": "although/though/even though: 양보. even though가 가장 강한 편.",
+          "cloze": {
+            "sentence": "_____ the backpack looked tiny, it hid three textbooks and a banana.",
+            "blank_form": "Although",
+            "example_ko": "배낭은 작아 보였지만, 교과서 세 권과 바나나를 숨기고 있었다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "although", "past": "although" }
+          }
+        },
+        {
+          "essential": {
+            "en": "though",
+            "ko": "~이지만, 그래도",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "The joke was old, though nobody could stop laughing.",
+          "example_ko": "농담은 낡았지만, 아무도 웃음을 멈출 수 없었다.",
+          "synonyms": [
+            { "en": "although", "ko": "비록 ~이지만", "example": "Although the joke was old, we laughed." }
+          ],
+          "antonyms": [],
+          "difference": "though는 문장 중간·끝에도 자주 온다. although보다 구어적.",
+          "cloze": {
+            "sentence": "The joke was old, _____ nobody could stop laughing.",
+            "blank_form": "though",
+            "example_ko": "농담은 낡았지만, 아무도 웃음을 멈출 수 없었다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "though", "past": "though" }
+          }
+        },
+        {
+          "essential": {
+            "en": "even though",
+            "ko": "비록 ~일지라도",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "Even though I set three alarms, I woke up late.",
+          "example_ko": "알람을 세 개나 맞춰 두었는데도 나는 늦게 일어났다.",
+          "synonyms": [
+            { "en": "although", "ko": "비록 ~이지만", "example": "Although I set three alarms, I was still late." }
+          ],
+          "antonyms": [],
+          "difference": "even though: 양보 강조. even if(가정)와 구분.",
+          "cloze": {
+            "sentence": "_____ I set three alarms, I woke up late.",
+            "blank_form": "Even though",
+            "example_ko": "알람을 세 개나 맞춰 두었는데도 나는 늦게 일어났다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "even though", "past": "even though" }
+          }
+        },
+        {
+          "essential": {
+            "en": "whether",
+            "ko": "~인지 아닌지",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "I cannot decide whether the cat is sleeping or planning world domination.",
+          "example_ko": "고양이가 자는 건지 세계 정복을 계획 중인지 결정할 수 없다.",
+          "colloquial_ko": "planning world domination은 ‘세계 정복을 계획하다’는 농담입니다. 고양이가 뭔가 꾀하는 것처럼 보인다는 뜻입니다.",
+          "synonyms": [
+            { "en": "if", "ko": "~인지", "example": "I wonder if the cat is sleeping." }
+          ],
+          "antonyms": [],
+          "difference": "whether … or … 선택·불확실. 전치사 뒤에는 whether를 선호하는 경우가 많다.",
+          "cloze": {
+            "sentence": "I cannot decide _____ the cat is sleeping or planning world domination.",
+            "blank_form": "whether",
+            "example_ko": "고양이가 자는 건지 세계 정복을 계획 중인지 결정할 수 없다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "whether", "past": "whether" }
+          }
+        },
+        {
+          "essential": {
+            "en": "whereas",
+            "ko": "반면에, ~인데",
+            "priority": 1,
+            "pos": "conjunction"
+          },
+          "mainExample": "I prefer quiet libraries, whereas my brother studies with drums in his headphones.",
+          "example_ko": "나는 조용한 도서관을 좋아하는데, 남동생은 헤드폰으로 드럼을 들으며 공부한다.",
+          "synonyms": [
+            { "en": "while", "ko": "~인 반면", "example": "I like quiet, while he likes drums." }
+          ],
+          "antonyms": [],
+          "difference": "whereas: 대조를 분명히 하는 문어체. while(대조)과 비슷.",
+          "cloze": {
+            "sentence": "I prefer quiet libraries, _____ my brother studies with drums in his headphones.",
+            "blank_form": "whereas",
+            "example_ko": "나는 조용한 도서관을 좋아하는데, 남동생은 헤드폰으로 드럼을 들으며 공부한다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "whereas", "past": "whereas" }
+          }
+        },
+        {
+          "essential": {
+            "en": "even if",
+            "ko": "설령 ~일지라도",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "Even if the answer looks perfect, check the units one more time.",
+          "example_ko": "답이 완벽해 보여도 단위를 한 번 더 확인하라.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "even if: 가정·양보. even though(사실 인정)와 구분.",
+          "cloze": {
+            "sentence": "_____ the answer looks perfect, check the units one more time.",
+            "blank_form": "Even if",
+            "example_ko": "답이 완벽해 보여도 단위를 한 번 더 확인하라.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "even if", "past": "even if" }
+          }
+        },
+        {
+          "essential": {
+            "en": "so that",
+            "ko": "~하기 위해서, ~하도록",
+            "priority": 2,
+            "pos": "conjunction"
+          },
+          "mainExample": "She spoke slowly so that everyone could catch the last joke.",
+          "example_ko": "모두가 마지막 농담을 알아들을 수 있도록 그녀는 천천히 말했다.",
+          "colloquial_ko": "catch는 여기서 ‘알아듣다, 이해하다’입니다.",
+          "synonyms": [
+            { "en": "in order that", "ko": "~하기 위하여", "example": "She spoke slowly in order that all could hear." }
+          ],
+          "antonyms": [],
+          "difference": "so that: 목적·결과. 등위 so(그래서)와 구분. 필기 시 두 단어.",
+          "cloze": {
+            "sentence": "She spoke slowly _____ everyone could catch the last joke.",
+            "blank_form": "so that",
+            "example_ko": "모두가 마지막 농담을 알아들을 수 있도록 그녀는 천천히 말했다.",
+            "agreement": {
+              "word_class": "conjunction",
+              "usage": "subordinating",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "so that", "past": "so that" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_conjunctive_adverb",
+      "grade": "middle",
+      "pos": "adverb",
+      "name_ko": "접속부사 1",
+      "name_en": "Conjunctive adverbs 1",
+      "subtitle_ko": "접속부사",
+      "subtitle_en": "Conjunctive adverbs",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adverb",
+      "words": [
+        {
+          "en": "however",
+          "ko": "그러나, 하지만",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "The test looked easy; however, the last question was a trap.",
+          "example_ko": "시험은 쉬워 보였다. 그러나 마지막 문제는 함정이었다."
+        },
+        {
+          "en": "therefore",
+          "ko": "그러므로, 그래서",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "She practiced every day; therefore, her scores improved.",
+          "example_ko": "그녀는 매일 연습했다. 그러므로 점수가 올랐다."
+        },
+        {
+          "en": "moreover",
+          "ko": "게다가, 더욱이",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "The library is quiet; moreover, the Wi-Fi is free.",
+          "example_ko": "도서관은 조용하다. 게다가 와이파이가 무료이다."
+        },
+        {
+          "en": "furthermore",
+          "ko": "게다가, 더 나아가",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "The app is free; furthermore, it works offline.",
+          "example_ko": "그 앱은 무료이다. 더 나아가 오프라인에서도 된다."
+        },
+        {
+          "en": "nevertheless",
+          "ko": "그럼에도 불구하고",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "It was raining hard; nevertheless, the game continued.",
+          "example_ko": "비가 세차게 왔다. 그럼에도 불구하고 경기는 계속되었다."
+        },
+        {
+          "en": "otherwise",
+          "ko": "그렇지 않으면",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "Save your work often; otherwise, you may lose it.",
+          "example_ko": "작업을 자주 저장하세요. 그렇지 않으면 잃을 수 있습니다."
+        },
+        {
+          "en": "meanwhile",
+          "ko": "그 동안에, 한편",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "Mom cooked dinner; meanwhile, I set the table.",
+          "example_ko": "엄마가 저녁을 요리하는 동안, 나는 상을 차렸다."
+        },
+        {
+          "en": "consequently",
+          "ko": "그 결과, 따라서",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "He skipped breakfast; consequently, he felt dizzy in class.",
+          "example_ko": "그는 아침을 걸렀다. 그 결과 수업 중 어지러웠다."
+        },
+        {
+          "en": "thus",
+          "ko": "따라서, 이렇게 하여",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "She saved money every week; thus, she bought a new bike.",
+          "example_ko": "그녀는 매주 돈을 모았다. 따라서 새 자전거를 샀다."
+        },
+        {
+          "en": "instead",
+          "ko": "대신에",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "I did not take the bus; instead, I walked home.",
+          "example_ko": "버스를 타지 않았다. 대신에 걸어서 집에 갔다."
+        },
+        {
+          "en": "besides",
+          "ko": "게다가, ~외에",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "The room is small; besides, it is too dark.",
+          "example_ko": "방이 작다. 게다가 너무 어둡다."
+        },
+        {
+          "en": "nonetheless",
+          "ko": "그럼에도 불구하고",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "The puzzle was hard; nonetheless, we finished it.",
+          "example_ko": "퍼즐이 어려웠다. 그럼에도 불구하고 우리는 끝냈다."
+        },
+        {
+          "en": "similarly",
+          "ko": "마찬가지로, 비슷하게",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "Cats clean themselves often; similarly, birds preen their feathers.",
+          "example_ko": "고양이는 자주 몸을 씻는다. 마찬가지로 새는 깃을 다듬는다."
+        },
+        {
+          "en": "hence",
+          "ko": "그러므로, 이런 이유로",
+          "pos": "adverb",
+          "priority": 1,
+          "example_en": "The road was closed; hence, we took another path.",
+          "example_ko": "길이 막혔다. 그러므로 우리는 다른 길을 택했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "however",
+            "ko": "그러나, 하지만",
+            "priority": 3,
+            "pos": "adverb"
+          },
+          "mainExample": "The test looked easy; however, the last question was a trap.",
+          "example_ko": "시험은 쉬워 보였다. 그러나 마지막 문제는 함정이었다.",
+          "synonyms": [
+            { "en": "nevertheless", "ko": "그럼에도", "example": "It rained; nevertheless, we went out." }
+          ],
+          "antonyms": [
+            { "en": "therefore", "ko": "그러므로", "example": "It rained; therefore, we stayed in." }
+          ],
+          "difference": "however는 앞 문장과 대조. 세미콜론 뒤·문장 앞에 두고 쉼표와 함께 쓰는 경우가 많다.",
+          "cloze": {
+            "sentence": "The test looked easy; _____, the last question was a trap.",
+            "blank_form": "however",
+            "example_ko": "시험은 쉬워 보였다. 그러나 마지막 문제는 함정이었다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "however", "past": "however" }
+          }
+        },
+        {
+          "essential": {
+            "en": "therefore",
+            "ko": "그러므로, 그래서",
+            "priority": 3,
+            "pos": "adverb"
+          },
+          "mainExample": "She practiced every day; therefore, her scores improved.",
+          "example_ko": "그녀는 매일 연습했다. 그러므로 점수가 올랐다.",
+          "synonyms": [
+            { "en": "thus", "ko": "따라서", "example": "She practiced; thus, she improved." }
+          ],
+          "antonyms": [],
+          "difference": "therefore는 앞 내용의 논리적 결과. so(등위)와 비슷하나 문어체·형식적이다.",
+          "cloze": {
+            "sentence": "She practiced every day; _____, her scores improved.",
+            "blank_form": "therefore",
+            "example_ko": "그녀는 매일 연습했다. 그러므로 점수가 올랐다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "therefore", "past": "therefore" }
+          }
+        },
+        {
+          "essential": {
+            "en": "moreover",
+            "ko": "게다가, 더욱이",
+            "priority": 3,
+            "pos": "adverb"
+          },
+          "mainExample": "The library is quiet; moreover, the Wi-Fi is free.",
+          "example_ko": "도서관은 조용하다. 게다가 와이파이가 무료이다.",
+          "synonyms": [
+            { "en": "furthermore", "ko": "더 나아가", "example": "It is free; furthermore, it is fast." }
+          ],
+          "antonyms": [],
+          "difference": "moreover는 정보를 덧붙인다. furthermore와 거의 같다.",
+          "cloze": {
+            "sentence": "The library is quiet; _____, the Wi-Fi is free.",
+            "blank_form": "moreover",
+            "example_ko": "도서관은 조용하다. 게다가 와이파이가 무료이다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "moreover", "past": "moreover" }
+          }
+        },
+        {
+          "essential": {
+            "en": "furthermore",
+            "ko": "게다가, 더 나아가",
+            "priority": 2,
+            "pos": "adverb"
+          },
+          "mainExample": "The app is free; furthermore, it works offline.",
+          "example_ko": "그 앱은 무료이다. 더 나아가 오프라인에서도 된다.",
+          "synonyms": [
+            { "en": "moreover", "ko": "게다가", "example": "It is free; moreover, it is simple." }
+          ],
+          "antonyms": [],
+          "difference": "furthermore: 추가 근거·이점. moreover와 호환되는 경우가 많다.",
+          "cloze": {
+            "sentence": "The app is free; _____, it works offline.",
+            "blank_form": "furthermore",
+            "example_ko": "그 앱은 무료이다. 더 나아가 오프라인에서도 된다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "furthermore", "past": "furthermore" }
+          }
+        },
+        {
+          "essential": {
+            "en": "nevertheless",
+            "ko": "그럼에도 불구하고",
+            "priority": 3,
+            "pos": "adverb"
+          },
+          "mainExample": "It was raining hard; nevertheless, the game continued.",
+          "example_ko": "비가 세차게 왔다. 그럼에도 불구하고 경기는 계속되었다.",
+          "synonyms": [
+            { "en": "nonetheless", "ko": "그럼에도", "example": "It was hard; nonetheless, we tried." }
+          ],
+          "antonyms": [],
+          "difference": "nevertheless: 앞 내용과 반대 결과를 이끈다. however보다 '불구하고' 느낌이 강하다.",
+          "cloze": {
+            "sentence": "It was raining hard; _____, the game continued.",
+            "blank_form": "nevertheless",
+            "example_ko": "비가 세차게 왔다. 그럼에도 불구하고 경기는 계속되었다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "nevertheless", "past": "nevertheless" }
+          }
+        },
+        {
+          "essential": {
+            "en": "otherwise",
+            "ko": "그렇지 않으면",
+            "priority": 3,
+            "pos": "adverb"
+          },
+          "mainExample": "Save your work often; otherwise, you may lose it.",
+          "example_ko": "작업을 자주 저장하세요. 그렇지 않으면 잃을 수 있습니다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "otherwise: 조건·경고의 '안 그러면'. or와 뜻이 겹칠 수 있다.",
+          "cloze": {
+            "sentence": "Save your work often; _____, you may lose it.",
+            "blank_form": "otherwise",
+            "example_ko": "작업을 자주 저장하세요. 그렇지 않으면 잃을 수 있습니다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "otherwise", "past": "otherwise" }
+          }
+        },
+        {
+          "essential": {
+            "en": "meanwhile",
+            "ko": "그 동안에, 한편",
+            "priority": 2,
+            "pos": "adverb"
+          },
+          "mainExample": "Mom cooked dinner; meanwhile, I set the table.",
+          "example_ko": "엄마가 저녁을 요리하는 동안, 나는 상을 차렸다.",
+          "synonyms": [
+            { "en": "in the meantime", "ko": "그동안에", "example": "Wait here; in the meantime, I will call." }
+          ],
+          "antonyms": [],
+          "difference": "meanwhile: 같은 시간에 일어나는 다른 일. while(접속사)과 구분.",
+          "cloze": {
+            "sentence": "Mom cooked dinner; _____, I set the table.",
+            "blank_form": "meanwhile",
+            "example_ko": "엄마가 저녁을 요리하는 동안, 나는 상을 차렸다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "meanwhile", "past": "meanwhile" }
+          }
+        },
+        {
+          "essential": {
+            "en": "consequently",
+            "ko": "그 결과, 따라서",
+            "priority": 2,
+            "pos": "adverb"
+          },
+          "mainExample": "He skipped breakfast; consequently, he felt dizzy in class.",
+          "example_ko": "그는 아침을 걸렀다. 그 결과 수업 중 어지러웠다.",
+          "synonyms": [
+            { "en": "therefore", "ko": "그러므로", "example": "He was late; therefore, he missed the bus." }
+          ],
+          "antonyms": [],
+          "difference": "consequently: 원인→결과. therefore와 비슷한 결과 표현.",
+          "cloze": {
+            "sentence": "He skipped breakfast; _____, he felt dizzy in class.",
+            "blank_form": "consequently",
+            "example_ko": "그는 아침을 걸렀다. 그 결과 수업 중 어지러웠다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "consequently", "past": "consequently" }
+          }
+        },
+        {
+          "essential": {
+            "en": "thus",
+            "ko": "따라서, 이렇게 하여",
+            "priority": 2,
+            "pos": "adverb"
+          },
+          "mainExample": "She saved money every week; thus, she bought a new bike.",
+          "example_ko": "그녀는 매주 돈을 모았다. 따라서 새 자전거를 샀다.",
+          "synonyms": [
+            { "en": "therefore", "ko": "그러므로", "example": "She saved; therefore, she could buy it." }
+          ],
+          "antonyms": [],
+          "difference": "thus: 결과·방식. 문어체에서 자주 쓰인다.",
+          "cloze": {
+            "sentence": "She saved money every week; _____, she bought a new bike.",
+            "blank_form": "thus",
+            "example_ko": "그녀는 매주 돈을 모았다. 따라서 새 자전거를 샀다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "thus", "past": "thus" }
+          }
+        },
+        {
+          "essential": {
+            "en": "instead",
+            "ko": "대신에",
+            "priority": 3,
+            "pos": "adverb"
+          },
+          "mainExample": "I did not take the bus; instead, I walked home.",
+          "example_ko": "버스를 타지 않았다. 대신에 걸어서 집에 갔다.",
+          "synonyms": [
+            { "en": "rather", "ko": "오히려", "example": "I did not take the bus; rather, I walked." }
+          ],
+          "antonyms": [],
+          "difference": "instead: 대안·대체. instead of + 명사와 구분.",
+          "cloze": {
+            "sentence": "I did not take the bus; _____, I walked home.",
+            "blank_form": "instead",
+            "example_ko": "버스를 타지 않았다. 대신에 걸어서 집에 갔다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "instead", "past": "instead" }
+          }
+        },
+        {
+          "essential": {
+            "en": "besides",
+            "ko": "게다가, ~외에",
+            "priority": 2,
+            "pos": "adverb"
+          },
+          "mainExample": "The room is small; besides, it is too dark.",
+          "example_ko": "방이 작다. 게다가 너무 어둡다.",
+          "synonyms": [
+            { "en": "moreover", "ko": "게다가", "example": "It is small; moreover, it is dark." }
+          ],
+          "antonyms": [],
+          "difference": "besides: 추가 정보. 전치사 besides(~외에)와 품사가 다를 수 있다.",
+          "cloze": {
+            "sentence": "The room is small; _____, it is too dark.",
+            "blank_form": "besides",
+            "example_ko": "방이 작다. 게다가 너무 어둡다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "besides", "past": "besides" }
+          }
+        },
+        {
+          "essential": {
+            "en": "nonetheless",
+            "ko": "그럼에도 불구하고",
+            "priority": 2,
+            "pos": "adverb"
+          },
+          "mainExample": "The puzzle was hard; nonetheless, we finished it.",
+          "example_ko": "퍼즐이 어려웠다. 그럼에도 불구하고 우리는 끝냈다.",
+          "synonyms": [
+            { "en": "nevertheless", "ko": "그럼에도", "example": "It was hard; nevertheless, we finished." }
+          ],
+          "antonyms": [],
+          "difference": "nonetheless ≈ nevertheless. 문장 연결 시 쉼표와 함께.",
+          "cloze": {
+            "sentence": "The puzzle was hard; _____, we finished it.",
+            "blank_form": "nonetheless",
+            "example_ko": "퍼즐이 어려웠다. 그럼에도 불구하고 우리는 끝냈다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "nonetheless", "past": "nonetheless" }
+          }
+        },
+        {
+          "essential": {
+            "en": "similarly",
+            "ko": "마찬가지로, 비슷하게",
+            "priority": 2,
+            "pos": "adverb"
+          },
+          "mainExample": "Cats clean themselves often; similarly, birds preen their feathers.",
+          "example_ko": "고양이는 자주 몸을 씻는다. 마찬가지로 새는 깃을 다듬는다.",
+          "synonyms": [
+            { "en": "likewise", "ko": "마찬가지로", "example": "Cats clean themselves; likewise, birds preen." }
+          ],
+          "antonyms": [
+            { "en": "however", "ko": "그러나", "example": "Cats sleep a lot; however, dogs run more." }
+          ],
+          "difference": "similarly: 유사점 연결. 대조인 however와 반대 방향.",
+          "cloze": {
+            "sentence": "Cats clean themselves often; _____, birds preen their feathers.",
+            "blank_form": "similarly",
+            "example_ko": "고양이는 자주 몸을 씻는다. 마찬가지로 새는 깃을 다듬는다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "similarly", "past": "similarly" }
+          }
+        },
+        {
+          "essential": {
+            "en": "hence",
+            "ko": "그러므로, 이런 이유로",
+            "priority": 1,
+            "pos": "adverb"
+          },
+          "mainExample": "The road was closed; hence, we took another path.",
+          "example_ko": "길이 막혔다. 그러므로 우리는 다른 길을 택했다.",
+          "synonyms": [
+            { "en": "therefore", "ko": "그러므로", "example": "The road was closed; therefore, we turned back." }
+          ],
+          "antonyms": [],
+          "difference": "hence: 결과·이유. therefore보다 짧고 문어체 느낌이 있다.",
+          "cloze": {
+            "sentence": "The road was closed; _____, we took another path.",
+            "blank_form": "hence",
+            "example_ko": "길이 막혔다. 그러므로 우리는 다른 길을 택했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "conjunctive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "hence", "past": "hence" }
+          }
+        }
+      ]
+    }
+  ]
+}

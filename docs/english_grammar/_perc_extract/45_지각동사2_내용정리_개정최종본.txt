@@ -1,0 +1,264 @@
+45 지각동사2
+목적어가 행동을 받는 경우 · V / V-ing / p.p.
+앱 맵 45 · E-GR-B-31
+이 단원의 목표
+1. 지각동사 뒤 목적격보어로 과거분사(p.p.)가 올 때, 목적어가 뒤 행동을 하는 쪽이 아니라 행동을 받거나 결과 상태에 놓인 쪽임을 이해합니다.
+2. O + V / O + V-ing / O + p.p.를 목적어와 뒤말의 관계로 비교합니다.
+3. 과거분사 목적격보어가 만드는 수동 관계와 문장 전체의 수동태를 구분합니다.
+4. 과거분사가 단순히 ‘받은 행동’만이 아니라, 그 행동 뒤의 결과·상태 이미지를 나타낼 수도 있음을 이해합니다.
+5. 지각동사와 일반 5형식에서 목적어-목적격보어 관계가 어떻게 공통적으로 읽히는지 확인합니다.
+6. 지각동사 문장 자체가 수동태가 될 때 원형부정사가 to부정사로 바뀌는 대표 구조를 이해합니다.
+한 줄 정리  지각동사 뒤의 목적격보어는 목적어가 행동하는지, 진행 중인지, 행동을 받는지를 보여 줍니다.
+이번 단원의 핵심
+지각동사1에서는 목적어가 뒤 행동의 의미상 주어가 되는 관계를 배웠습니다.
+I heard her sing.나는 그녀가 노래하는 것을 들었다.→ her → sing : her가 노래합니다.
+I heard her singing.나는 그녀가 노래하고 있는 것을 들었다.→ her → singing : her가 노래하는 중입니다.
+하지만 과거분사가 오면 관계의 방향이 달라질 수 있습니다.
+I heard my name called.나는 내 이름이 불리는 것을 들었다.→ my name ← called : my name은 부르는 주체가 아니라 불림을 받는 대상입니다.
+따라서 지각동사 뒤의 형태를 판단할 때는 단순히 V / V-ing / p.p.의 모양만 보는 것이 아니라, 목적어가 그 행동을 하는지 받는지를 먼저 봐야 합니다.
+한 줄 정리  O → V / V-ing인지, O ← p.p.인지 관계의 방향을 먼저 확인합니다.
+1. O + p.p. · 목적어가 행동을 받는 경우
+과거분사가 목적격보어로 오면 목적어는 그 행동의 주체가 아니라, 행동을 받는 대상이 되는 경우가 많습니다.
+I heard my name called.나는 내 이름이 불리는 것을 들었다.→ my name ← called
+We saw the man surrounded by reporters.우리는 그 남자가 기자들에게 둘러싸여 있는 것을 보았다.→ the man ← surrounded by reporters
+I felt my arm pulled.나는 내 팔이 잡아당겨지는 것을 느꼈다.→ my arm ← pulled
+이 구조에서도 문장의 핵심 동사는 heard / saw / felt입니다. called / surrounded / pulled는 목적어가 어떤 상태나 관계에 놓여 있는지를 설명하는 목적격보어입니다.
+한 줄 정리  O + p.p. = 목적어가 뒤 행동을 받거나 그 결과 상태에 놓인 관계.
+2. V / V-ing / p.p. 세 형태를 한 번에 비교
+구조
+목적어와 뒤말의 관계
+대표 이미지
+O + V
+O → V
+목적어가 하는 행동 전체
+O + V-ing
+O → V-ing
+목적어가 하고 있는 진행 중 행동
+O + p.p.
+O ← p.p.
+목적어가 받은 행동 또는 결과 상태
+I heard her sing.나는 그녀가 노래하는 것을 들었다.→ her → sing
+I heard her singing.나는 그녀가 노래하고 있는 것을 들었다.→ her → singing
+I heard my name called.나는 내 이름이 불리는 것을 들었다.→ my name ← called
+세 구조를 구분하는 가장 좋은 질문은 ‘목적어가 뒤 행동을 하는가, 아니면 그 행동을 받는가?’입니다. V와 V-ing는 목적어가 행동의 주체 쪽이고, p.p.는 목적어가 받은 일·결과 쪽인 경우가 많습니다.
+한 줄 정리  V / V-ing는 목적어가 행동하는 쪽, p.p.는 목적어가 행동을 받는 쪽의 대표 관계입니다.
+3. 수동 관계와 문장 전체의 수동태는 다릅니다
+과거분사가 보인다고 문장 전체가 수동태인 것은 아닙니다.
+I heard my name called.나는 내 이름이 불리는 것을 들었다.→ 문장의 핵심 동사는 heard이고, called는 my name과 수동 관계를 만드는 목적격보어입니다.
+My name was called.내 이름이 불렸다.→ was called가 문장의 핵심을 이루므로 문장 전체가 수동태입니다.
+문장
+핵심 동사
+판단
+I heard my name called.
+heard
+my name ← called라는 수동 관계
+My name was called.
+was called
+문장 전체가 수동태
+따라서 ‘수동 관계’와 ‘수동태 문장’을 구분해야 합니다. 목적어 + p.p.는 목적어와 과거분사의 관계를 말하고, be + p.p.가 문장의 핵심을 이룰 때 문장 전체를 수동태라고 합니다.
+한 줄 정리  수동 관계 ≠ 항상 수동태. 문장의 핵심이 be + p.p.인지 따로 확인합니다.
+4. 과거분사는 받은 행동과 결과 상태를 함께 보여 줄 수 있습니다
+과거분사는 단순히 ‘누군가에게 어떤 행동을 당함’만 나타내지 않습니다. 그 행동 뒤의 결과 상태를 보여 주는 경우도 있습니다.
+I saw the door closed.나는 문이 닫혀 있는 것을 보았다.→ closed는 문이 닫힌 결과 상태를 나타낼 수 있습니다.
+We saw the man surrounded by reporters.우리는 그 남자가 기자들에게 둘러싸여 있는 것을 보았다.→ surrounded는 둘러싸인 관계와 그 상태를 함께 보여 줍니다.
+I found the window broken.나는 창문이 깨져 있는 것을 발견했다.→ broken은 깨진 결과 상태를 설명합니다.
+문맥에 따라 ‘행동을 받는 순간’보다 ‘그 결과 어떤 상태인가’가 더 중요할 수 있습니다. 그래서 p.p.는 받은 일·완료된 변화·결과 상태의 이미지로 읽는 것이 정확합니다.
+한 줄 정리  p.p. = 받은 행동만이 아니라, 그 뒤의 결과·상태 이미지까지 나타낼 수 있습니다.
+5. 지각동사와 일반 5형식의 목적격보어 관계
+see / hear / watch / feel만 목적격보어를 사용하는 것은 아닙니다. 다른 5형식 동사에서도 목적어 뒤에 현재분사나 과거분사가 와서 목적어의 행동·상태를 설명할 수 있습니다.
+문장
+앞동사 분류
+O-C 관계
+I saw the dog running.나는 그 개가 달리고 있는 것을 보았다.
+지각동사
+the dog → running
+I heard my name called.나는 내 이름이 불리는 것을 들었다.
+지각동사
+my name ← called
+I found the door locked.나는 문이 잠겨 있는 것을 발견했다.
+일반 5형식 동사 find
+the door = locked 상태
+She kept the door closed.그녀는 문을 닫힌 상태로 두었다.
+일반 5형식 동사 keep
+the door = closed 상태
+find나 keep을 지각동사라고 부르는 것은 아닙니다. 다만 5형식에서는 앞동사의 종류와 관계없이 ‘목적어와 목적격보어 사이에 어떤 관계가 있는가’를 읽는 원리가 공통적으로 중요합니다.
+한 줄 정리  동사 이름보다 O와 C의 관계를 먼저 보면 5형식 구조가 더 쉽게 보입니다.
+6. 지각동사 문장 자체가 수동태가 되면
+지각동사 + 목적어 + 동사원형 구조가 문장 전체의 수동태가 되면, 목적어가 주어 자리로 올라가고 동사원형 앞에 to가 나타나는 대표 변화가 있습니다.
+People saw him enter the building.사람들은 그가 건물에 들어가는 것을 보았다.→ 능동: saw + him + enter
+He was seen to enter the building.그가 건물에 들어가는 것이 목격되었다.→ 수동: was seen + to enter
+They heard her sing.그들은 그녀가 노래하는 것을 들었다.→ 능동: heard + her + sing
+She was heard to sing.그녀가 노래하는 것이 들렸다.→ 수동: was heard + to sing
+능동
+수동
+see + O + 동사원형
+O + be seen + to V
+hear + O + 동사원형
+O + be heard + to V
+여기서 to V는 앞서 배운 ‘목적어 + p.p.’와 다른 구조입니다. I heard my name called.에서는 called가 목적격보어이고, She was heard to sing.에서는 heard 자체가 수동태의 핵심 동사입니다.
+한 줄 정리  능동의 지각동사 + O + 원형부정사는 수동에서 be seen/heard + to V 형태로 나타날 수 있습니다.
+7. 두 종류의 ‘수동’을 구분하기
+구조
+예문
+무엇이 수동인가
+지각동사 + O + p.p.
+I heard my name called.나는 내 이름이 불리는 것을 들었다.
+O와 p.p. 사이가 수동 관계
+지각동사 문장 자체의 수동태
+She was heard to sing.그녀가 노래하는 것이 들렸다.
+hear라는 문장 핵심 동사가 수동태
+두 구조는 겉으로 p.p.가 보인다는 점 때문에 혼동하기 쉽지만, 핵심 동사가 무엇인지 보면 구분할 수 있습니다. 첫 번째 문장의 핵심은 heard이고 called는 목적격보어입니다. 두 번째 문장의 핵심은 was heard이며 to sing이 뒤에 이어집니다.
+한 줄 정리  목적격보어의 p.p.인지, 핵심 동사의 be + p.p.인지 먼저 확인합니다.
+판단 순서
+① 문장의 핵심 지각동사를 찾습니다. → see / hear / watch / feel 또는 그 수동형인지 확인합니다.
+② 목적어가 있다면 그 목적어와 뒤 목적격보어를 묶습니다.
+③ 목적격보어가 V / V-ing / p.p. 중 무엇인지 확인합니다.
+④ V / V-ing라면 O가 행동의 주체인지, p.p.라면 O가 행동을 받거나 결과 상태에 놓이는지 봅니다.
+⑤ p.p.가 보여도 문장 전체의 핵심이 be + p.p.인지 따로 확인하여 수동태 여부를 판단합니다.
+⑥ 문장 자체가 지각동사의 수동태라면 be seen/heard + to V 구조인지 확인합니다.
+한 줄 정리  핵심 동사 → 목적어 → 목적격보어 형태 → O-C 관계 → 문장 전체의 수동태 여부 순서로 봅니다.
+개념확인 A · O + p.p.
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+A1  I heard my name called.에서 called의 역할은?
+① my name이 받은 행동을 나타내는 목적격보어
+② 문장의 핵심 동사
+③ 현재분사
+④ 접속사
+A2  위 문장에서 실제로 call의 행동을 받는 것은?
+① I
+② my name
+③ heard
+④ called
+A3  We saw the man surrounded by reporters.에서 관계로 알맞은 것은?
+① the man → surround
+② the man ← surrounded
+③ reporters ← the man
+④ saw → surrounded
+개념확인 B · 세 형태 비교
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+B1  I heard her singing.에서 her와 singing의 관계는?
+① her → singing
+② her ← singing
+③ singing → heard
+④ 수동태
+B2  I heard my name called.에서 my name과 called의 관계는?
+① my name → called
+② my name ← called
+③ called → heard
+④ 능동태
+B3  O + p.p.의 대표 이미지로 가장 가까운 것은?
+① O가 행동의 주체
+② O가 행동을 받거나 결과 상태에 놓임
+③ O가 항상 미래 행동을 함
+④ O가 문장의 주어
+개념확인 C · 수동 관계와 수동태
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+C1  I heard my name called.의 문장 전체 핵심 동사는?
+① heard
+② called
+③ my name
+④ was called
+C2  My name was called.가 문장 전체 수동태인 이유는?
+① my name 뒤에 p.p.가 있어서
+② was called가 문장의 핵심을 이루어서
+③ called가 목적격보어라서
+④ see가 생략되어서
+C3  다음 설명은 맞을까요? ‘목적어 + p.p.가 보이면 문장 전체는 항상 수동태이다.’
+① O
+② X
+개념확인 D · 지각동사의 수동태
+정답은 뒤의 「정답 · 해설」에서 확인합니다.
+D1  People saw him enter the building.의 자연스러운 수동형은?
+① He was seen enter the building.
+② He was seen to enter the building.
+③ He seen to enter the building.
+④ He was saw entering the building.
+D2  They heard her sing.의 수동형으로 알맞은 것은?
+① She was heard to sing.
+② She was heard sing.
+③ She heard to sing.
+④ She was hearing sing.
+D3  She was heard to sing.에서 수동태의 핵심 동사는?
+① was heard
+② to sing
+③ sing
+④ She
+작문
+한국어와 제시어를 보고 목적어와 목적격보어의 관계를 먼저 판단한 뒤 문장을 만듭니다.
+1. 나는 내 이름이 불리는 것을 들었다.
+제시어: I / heard / my name / called
+답: ________________________________________________
+2. 우리는 그 남자가 기자들에게 둘러싸여 있는 것을 보았다.
+제시어: We / saw / the man / surrounded by reporters
+답: ________________________________________________
+3. 나는 내 팔이 잡아당겨지는 것을 느꼈다.
+제시어: I / felt / my arm / pulled
+답: ________________________________________________
+4. 나는 그녀가 노래하는 것을 들었다.
+제시어: I / heard / her / sing
+답: ________________________________________________
+5. 나는 그녀가 노래하고 있는 것을 들었다.
+제시어: I / heard / her / singing
+답: ________________________________________________
+6. 나는 문이 닫혀 있는 것을 보았다.
+제시어: I / saw / the door / closed
+답: ________________________________________________
+7. 나는 문이 잠겨 있는 것을 발견했다.
+제시어: I / found / the door / locked
+답: ________________________________________________
+8. 그녀는 문을 닫힌 상태로 두었다.
+제시어: She / kept / the door / closed
+답: ________________________________________________
+9. 사람들은 그가 건물에 들어가는 것을 보았다.
+제시어: People / saw / him / enter the building
+답: ________________________________________________
+10. 그가 건물에 들어가는 것이 목격되었다.
+제시어: He / was seen / to enter the building
+답: ________________________________________________
+11. 그들은 그녀가 노래하는 것을 들었다.
+제시어: They / heard / her / sing
+답: ________________________________________________
+12. 그녀가 노래하는 것이 들렸다.
+제시어: She / was heard / to sing
+답: ________________________________________________
+정답 · 해설
+A · O + p.p.
+A1  ①  —  called는 my name과 수동 관계를 만듭니다.
+A2  ②  —  my name이 불림을 받는 대상입니다.
+A3  ②  —  the man은 둘러싸임을 받는 대상입니다.
+B · 세 형태 비교
+B1  ①  —  her가 노래하고 있는 주체입니다.
+B2  ②  —  my name은 불림을 받습니다.
+B3  ②  —  p.p.는 받은 일·결과 상태 쪽의 이미지입니다.
+C · 수동 관계와 수동태
+C1  ①  —  called는 목적격보어입니다.
+C2  ②  —  be + p.p.가 핵심 동사 구조입니다.
+C3  ②  —  목적어와 p.p.의 수동 관계일 수 있습니다.
+D · 지각동사의 수동태
+D1  ②  —  지각동사의 원형부정사는 수동에서 to V가 나타납니다.
+D2  ①  —  be heard + to V 형태입니다.
+D3  ①  —  hear 자체가 수동태가 되었습니다.
+작문
+1. I heard my name called.  —  my name ← called의 수동 관계입니다.
+2. We saw the man surrounded by reporters.  —  the man ← surrounded 관계입니다.
+3. I felt my arm pulled.  —  my arm이 pull을 받습니다.
+4. I heard her sing.  —  her → sing입니다.
+5. I heard her singing.  —  her → singing입니다.
+6. I saw the door closed.  —  closed는 결과 상태를 나타낼 수 있습니다.
+7. I found the door locked.  —  find의 5형식이며 the door = locked 상태입니다.
+8. She kept the door closed.  —  keep의 5형식이며 door의 상태를 설명합니다.
+9. People saw him enter the building.  —  능동의 지각동사 + O + 원형부정사입니다.
+10. He was seen to enter the building.  —  지각동사 문장 자체의 수동태입니다.
+11. They heard her sing.  —  능동 구조입니다.
+12. She was heard to sing.  —  be heard + to V입니다.
+앱 적용 지침
+표시 제목: 45 지각동사2
+부제: 목적어가 행동을 받는 경우 · V / V-ing / p.p.
+핵심 화면 1: her → sing / her → singing / my name ← called처럼 관계의 방향을 시각적으로 비교합니다.
+핵심 화면 2: I heard my name called. / My name was called.을 비교해 ‘수동 관계’와 ‘문장 전체 수동태’를 구분합니다.
+핵심 화면 3: People saw him enter. / He was seen to enter.를 비교해 능동의 원형부정사가 수동에서 to V로 나타나는 대표 변화를 보여 줍니다.
+p.p.를 단순히 ‘당함’으로만 설명하지 않고 받은 행동·완료된 변화·결과 상태의 이미지로 설명합니다.
+find / keep는 지각동사로 분류하지 않고, 목적어-목적격보어 관계를 비교하기 위한 일반 5형식 예로만 사용합니다.
+문제는 형태 암기보다 ‘O가 행동하는가 / 행동을 받는가 / 상태인가 / 문장 전체가 수동태인가’를 판단하게 합니다.
+마지막 한 줄
+지각동사 뒤에서 V와 V-ing는 목적어가 행동하는 쪽, p.p.는 목적어가 행동을 받거나 결과 상태에 놓인 쪽을 나타내는 경우가 많습니다. 목적격보어의 수동 관계와 문장 전체의 수동태는 구분하며, 지각동사 문장 자체가 수동태가 되면 be seen/heard + to V 형태가 나타날 수 있습니다.

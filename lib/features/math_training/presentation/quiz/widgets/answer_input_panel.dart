@@ -3,8 +3,8 @@ import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/digital_ink_service.dart';
 import 'package:morpheusmath/features/math_training/domain/remainder_answer.dart';
 import 'package:morpheusmath/features/math_training/domain/sequence_a1d_answer.dart';
-import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_pad.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_keypad.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/handwriting_answer_surface.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
 enum AnswerInputMode { ink, keypad }
@@ -28,6 +28,9 @@ class AnswerInputPanel extends StatelessWidget {
     this.sequenceA1dInput,
     this.onSequenceA1dChanged,
     this.onSequenceA1dConfirm,
+    this.showVariableKeys = false,
+    this.variableKeysAtTop = false,
+    this.trailingInkActions,
   });
 
   final String value;
@@ -46,6 +49,9 @@ class AnswerInputPanel extends StatelessWidget {
   final SequenceA1dAnswerInput? sequenceA1dInput;
   final ValueChanged<SequenceA1dAnswerInput>? onSequenceA1dChanged;
   final VoidCallback? onSequenceA1dConfirm;
+  final bool showVariableKeys;
+  final bool variableKeysAtTop;
+  final Widget? trailingInkActions;
 
   static const _toolbarHeightBase = 28.0;
 
@@ -79,57 +85,54 @@ class AnswerInputPanel extends StatelessWidget {
     onChanged(mergeInkRecognition(value, recognized));
   }
 
+  void _handleEnterPressed() {
+    if (sequentialRemainder &&
+        remainderInput != null &&
+        onRemainderChanged != null) {
+      final next = remainderInput!.copy();
+      next.advanceToRemainder();
+      onRemainderChanged!(next);
+    }
+  }
+
+  List<String> get _filteredInkSideSymbols {
+    if (sequentialRemainder) return const [];
+    return inkSideSymbols;
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final inkMode = inputMode == AnswerInputMode.ink;
-
     final toolbarHeight = quizSpacing(context, _toolbarHeightBase);
 
     if (inkMode && _inkAvailable) {
-      return Stack(
-          clipBehavior: Clip.none,
-          children: [
-            Positioned.fill(
-              child: AnswerInkPad(
-              key: ValueKey(problemIndex),
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _ModeToolbar(
+            height: toolbarHeight,
+            l10n: l10n,
+            inkMode: inkMode,
+            enabled: enabled,
+            inkAvailable: _inkAvailable,
+            onSelectInk: () => _selectMode(context, AnswerInputMode.ink),
+            onSelectKeypad: () =>
+                _selectMode(context, AnswerInputMode.keypad),
+          ),
+          Expanded(
+            child: HandwritingAnswerSurface(
+              problemKey: problemIndex,
               enabled: enabled,
-              expand: true,
-              hideHeaderBar: true,
-              sideSymbols: sequentialRemainder
-                  ? const ['R']
-                  : inkSideSymbols,
-              onSideSymbol: (symbol) {
-                if (sequentialRemainder &&
-                    symbol == 'R' &&
-                    remainderInput != null &&
-                    onRemainderChanged != null) {
-                  final next = remainderInput!.copy();
-                  next.advanceToRemainder();
-                  onRemainderChanged!(next);
-                  return;
-                }
-                onChanged(value + symbol);
-              },
+              sideSymbols: _filteredInkSideSymbols,
+              onSideSymbol: (symbol) => onChanged(value + symbol),
+              showEnterButton: sequentialRemainder,
+              onEnterPressed: _handleEnterPressed,
               onRecognized: _handleInkRecognized,
-              ),
+              trailingActions: trailingInkActions,
             ),
-            Positioned(
-              top: 6,
-              left: 6,
-              child: _ModeToolbar(
-                height: toolbarHeight,
-                l10n: l10n,
-                inkMode: inkMode,
-                enabled: enabled,
-                inkAvailable: _inkAvailable,
-                alignStart: true,
-                onSelectInk: () => _selectMode(context, AnswerInputMode.ink),
-                onSelectKeypad: () =>
-                    _selectMode(context, AnswerInputMode.keypad),
-              ),
-            ),
-          ],
+          ),
+        ],
       );
     }
 
@@ -153,6 +156,8 @@ class AnswerInputPanel extends StatelessWidget {
                 onChanged: onChanged,
                 showValueDisplay: false,
                 extraSymbols: extraSymbols,
+                showVariableKeys: showVariableKeys,
+                variableKeysAtTop: variableKeysAtTop,
                 showRemainderHint: showRemainderHint,
                 enabled: enabled,
                 maxHeight: constraints.maxHeight,
@@ -181,7 +186,6 @@ class _ModeToolbar extends StatelessWidget {
     required this.inkAvailable,
     required this.onSelectInk,
     required this.onSelectKeypad,
-    this.alignStart = false,
   });
 
   final double height;
@@ -191,16 +195,13 @@ class _ModeToolbar extends StatelessWidget {
   final bool inkAvailable;
   final VoidCallback onSelectInk;
   final VoidCallback onSelectKeypad;
-  final bool alignStart;
 
   @override
   Widget build(BuildContext context) {
-    final toolbar = SizedBox(
+    return SizedBox(
       height: height,
       child: Row(
-        mainAxisSize: MainAxisSize.min,
-        mainAxisAlignment:
-            alignStart ? MainAxisAlignment.start : MainAxisAlignment.end,
+        mainAxisAlignment: MainAxisAlignment.start,
         children: [
           _InputModeChip(
             label: l10n.answerHandwriting,
@@ -219,16 +220,6 @@ class _ModeToolbar extends StatelessWidget {
           ),
         ],
       ),
-    );
-
-    if (!alignStart) return toolbar;
-
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: Colors.black.withValues(alpha: 0.55),
-        borderRadius: BorderRadius.circular(6),
-      ),
-      child: toolbar,
     );
   }
 }

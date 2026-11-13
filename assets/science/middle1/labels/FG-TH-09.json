@@ -1,0 +1,129 @@
+{
+ "figureId": "FG-TH-09",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "바닥을 가열",
+   "x": 0.2562,
+   "y": 0.0675,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가열 장치",
+   "x": 0.2125,
+   "y": 0.7583,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물이 순환한다",
+   "x": 0.2125,
+   "y": 0.24,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위 46 °C",
+   "x": 0.4219,
+   "y": 0.355,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "아래 48 °C",
+   "x": 0.4219,
+   "y": 0.6417,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "윗부분을 가열",
+   "x": 0.7438,
+   "y": 0.0675,
+   "size": 0.0336,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가열 장치",
+   "x": 0.7,
+   "y": 0.2683,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "순환 없음",
+   "x": 0.7,
+   "y": 0.5833,
+   "size": 0.0317,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위 50 °C",
+   "x": 0.9094,
+   "y": 0.355,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "아래 22 °C",
+   "x": 0.9094,
+   "y": 0.6417,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "모든 물이 고르게 데워진다",
+   "x": 0.2125,
+   "y": 0.9167,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "윗부분만 뜨거워진다",
+   "x": 0.7,
+   "y": 0.9167,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

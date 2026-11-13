@@ -1,0 +1,169 @@
+{
+ "figureId": "FG-FL-04",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "풍선 속 기체 입자",
+   "x": 0.3063,
+   "y": 0.0875,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.3063,
+   "y": 0.9417,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.3063,
+   "y": 0.2,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자가 벽에 부딪쳐 벽을 미는 힘 = 압력",
+   "x": 0.3063,
+   "y": 0.9167,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 수가 늘어난다",
+   "x": 0.6312,
+   "y": 0.0792,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벽에 부딪치는 횟수 ↑",
+   "x": 0.6312,
+   "y": 0.1333,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력이 커진다 ↑",
+   "x": 0.7937,
+   "y": 0.1958,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도가 높아진다",
+   "x": 0.6312,
+   "y": 0.3167,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자가 활발히, 세게 부딪침",
+   "x": 0.6312,
+   "y": 0.3708,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력이 커진다 ↑",
+   "x": 0.7937,
+   "y": 0.4333,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피가 줄어든다",
+   "x": 0.6312,
+   "y": 0.5542,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자가 벽에 더 자주 부딪침",
+   "x": 0.6312,
+   "y": 0.6083,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력이 커진다 ↑",
+   "x": 0.7937,
+   "y": 0.6708,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피가 늘어난다",
+   "x": 0.6312,
+   "y": 0.7917,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벽에 부딪치는 횟수 ↓",
+   "x": 0.6312,
+   "y": 0.8458,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "압력이 작아진다 ↓",
+   "x": 0.7937,
+   "y": 0.9083,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

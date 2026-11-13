@@ -1,0 +1,490 @@
+{
+ "figureId": "FG-H1S2-02-SUM",
+ "canvas": [
+  1600,
+  1000
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "산화·환원",
+   "x": 0.5,
+   "y": 0.19,
+   "size": 0.046,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "= 전자의 이동",
+   "x": 0.5,
+   "y": 0.252,
+   "size": 0.042,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.4188,
+   "y": 0.326,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.5813,
+   "y": 0.326,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소 기준",
+   "x": 0.0892,
+   "y": 0.061,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.0688,
+   "y": 0.147,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 얻음",
+   "x": 0.125,
+   "y": 0.147,
+   "size": 0.038,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.0688,
+   "y": 0.219,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 잃음",
+   "x": 0.125,
+   "y": 0.219,
+   "size": 0.038,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2Mg + O₂ → 2MgO",
+   "x": 0.1719,
+   "y": 0.306,
+   "size": 0.038,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자 기준",
+   "x": 0.7455,
+   "y": 0.061,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.725,
+   "y": 0.147,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자를 잃음",
+   "x": 0.7812,
+   "y": 0.147,
+   "size": 0.038,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.725,
+   "y": 0.219,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자를 얻음",
+   "x": 0.7812,
+   "y": 0.219,
+   "size": 0.038,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Zn → Zn²⁺",
+   "x": 0.8281,
+   "y": 0.306,
+   "size": 0.038,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "금속 + 금속 이온",
+   "x": 0.124,
+   "y": 0.501,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+   "x": 0.1688,
+   "y": 0.567,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화  Zn",
+   "x": 0.0938,
+   "y": 0.624,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원  Cu²⁺",
+   "x": 0.2406,
+   "y": 0.624,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu + 2Ag⁺ → Cu²⁺ + 2Ag",
+   "x": 0.1688,
+   "y": 0.695,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화  Cu",
+   "x": 0.0938,
+   "y": 0.752,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원  Ag⁺",
+   "x": 0.2406,
+   "y": 0.752,
+   "size": 0.034,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu + Zn²⁺",
+   "x": 0.1688,
+   "y": 0.823,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응 없음",
+   "x": 0.1672,
+   "y": 0.88,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자를 잃으려는 정도  Zn > Cu",
+   "x": 0.1688,
+   "y": 0.946,
+   "size": 0.033,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "황산 구리 + 아연판",
+   "x": 0.4658,
+   "y": 0.501,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "푸른색",
+   "x": 0.4125,
+   "y": 0.748,
+   "size": 0.036,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "옅어짐",
+   "x": 0.5875,
+   "y": 0.748,
+   "size": 0.036,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉은 갈색 Cu",
+   "x": 0.5,
+   "y": 0.794,
+   "size": 0.034,
+   "color": "#B5622E",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu²⁺",
+   "x": 0.3719,
+   "y": 0.853,
+   "size": 0.034,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6 → 2",
+   "x": 0.6281,
+   "y": 0.853,
+   "size": 0.034,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Zn²⁺",
+   "x": 0.3719,
+   "y": 0.901,
+   "size": 0.034,
+   "color": "#E2650F",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0 → 4",
+   "x": 0.6281,
+   "y": 0.901,
+   "size": 0.034,
+   "color": "#E2650F",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "SO₄²⁻",
+   "x": 0.3719,
+   "y": 0.949,
+   "size": 0.034,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6 → 6",
+   "x": 0.6281,
+   "y": 0.949,
+   "size": 0.034,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생활 속",
+   "x": 0.7411,
+   "y": 0.501,
+   "size": 0.036,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO₂",
+   "x": 0.7219,
+   "y": 0.609,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C₆H₁₂O₆",
+   "x": 0.9156,
+   "y": 0.609,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성",
+   "x": 0.8063,
+   "y": 0.55,
+   "size": 0.034,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포호흡",
+   "x": 0.8063,
+   "y": 0.666,
+   "size": 0.034,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃",
+   "x": 0.7375,
+   "y": 0.773,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe",
+   "x": 0.9406,
+   "y": 0.773,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철 제련",
+   "x": 0.8469,
+   "y": 0.714,
+   "size": 0.034,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "녹슮",
+   "x": 0.8469,
+   "y": 0.83,
+   "size": 0.034,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CH₄",
+   "x": 0.725,
+   "y": 0.936,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO₂ + H₂O",
+   "x": 0.8938,
+   "y": 0.936,
+   "size": 0.034,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연소",
+   "x": 0.7875,
+   "y": 0.891,
+   "size": 0.034,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "figureId": "FG-IEVO-03",
+ "canvas": [
+  1600,
+  870
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "초록색 도화지",
+   "x": 0.1156,
+   "y": 0.1023,
+   "size": 0.03678,
+   "color": "#1F6B3B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배경 = 환경",
+   "x": 0.1375,
+   "y": 0.7195,
+   "size": 0.03908,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "색 = 변이",
+   "x": 0.375,
+   "y": 0.7195,
+   "size": 0.03908,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "집어 가는 사람 = 선택 요인",
+   "x": 0.2562,
+   "y": 0.823,
+   "size": 0.03908,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남은 것을 늘림 = 번식·유전",
+   "x": 0.2562,
+   "y": 0.9264,
+   "size": 0.03908,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세대",
+   "x": 0.5344,
+   "y": 0.1023,
+   "size": 0.03678,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "초록색\n색종이 수",
+   "x": 0.6222,
+   "y": 0.1023,
+   "size": 0.03678,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빨간색\n색종이 수",
+   "x": 0.7366,
+   "y": 0.1023,
+   "size": 0.03678,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전체",
+   "x": 0.8244,
+   "y": 0.1023,
+   "size": 0.03678,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "초록색의\n비율(%)",
+   "x": 0.9175,
+   "y": 0.1023,
+   "size": 0.03678,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.5344,
+   "y": 0.2483,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.6222,
+   "y": 0.2483,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "50",
+   "x": 0.7366,
+   "y": 0.2483,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.8244,
+   "y": 0.2483,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.5344,
+   "y": 0.4207,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "70",
+   "x": 0.6222,
+   "y": 0.4207,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.7366,
+   "y": 0.4207,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.8244,
+   "y": 0.4207,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.5344,
+   "y": 0.5931,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "85",
+   "x": 0.6222,
+   "y": 0.5931,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "15",
+   "x": 0.7366,
+   "y": 0.5931,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.8244,
+   "y": 0.5931,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.5344,
+   "y": 0.7655,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "95",
+   "x": 0.6222,
+   "y": 0.7655,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.7366,
+   "y": 0.7655,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.8244,
+   "y": 0.7655,
+   "size": 0.04138,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

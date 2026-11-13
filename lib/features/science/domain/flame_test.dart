@@ -149,12 +149,12 @@ class FlameTestRun {
   bool get showingColor => mix > 0.55;
 
   String idleAsset(FlameActor who) => who == FlameActor.heukseol
-      ? 'assets/science/flame_heuk_idle.jpg'
-      : 'assets/science/flame_eun_idle.jpg';
+      ? 'assets/science/flame_heuk_idle.webp'
+      : 'assets/science/flame_eun_idle.webp';
 
   String wowAsset(FlameActor who) {
     final prefix = who == FlameActor.heukseol ? 'heuk' : 'eun';
-    return 'assets/science/flame_${prefix}_${spec.sceneAsset}.jpg';
+    return 'assets/science/flame_${prefix}_${spec.sceneAsset}.webp';
   }
 
   void apply({FlameMetal? metal, FlameActor? actor}) {

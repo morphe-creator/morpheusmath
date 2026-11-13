@@ -1,0 +1,270 @@
+36 to부정사2
+같은 to V · 문장에서 맡는 세 가지 역할
+앱 맵 36 · E-GR-B-22
+이 단원의 목표
+1. 같은 to + 동사원형 덩어리가 문장에서 명사·형용사·부사와 비슷한 역할을 할 수 있음을 이해합니다.
+2. 명사적 용법은 to V 덩어리 자체가 주어·목적어·보어 자리를 차지한다는 점을 이해합니다.
+3. 형용사적 용법은 앞의 명사를 설명하며, 그 명사와 to V 안의 동사 사이의 관계를 찾는 것이 중요함을 이해합니다.
+4. 부사적 용법은 앞의 행동이나 상태에 목적·감정의 이유·판단의 근거 같은 정보를 더한다는 점을 이해합니다.
+5. 세 용법 모두 바깥에서 맡는 역할은 다르지만, to V 안쪽에는 동사의 성질이 남아 있음을 확인합니다.
+한 줄 정리  같은 to V라도 문장에서 어느 자리에 있고 무엇을 설명하는지에 따라 역할이 달라집니다.
+이번 단원의 핵심
+to부정사의 모양은 언제나 to + 동사원형이지만, 문장 속에서 맡는 역할은 하나가 아닙니다. 학교 문법에서는 이 역할을 명사적 용법, 형용사적 용법, 부사적 용법으로 나눕니다.
+용법
+판단 기준
+대표 예
+명사적 용법
+to V 덩어리 자체가 명사 자리
+To learn English takes time.
+형용사적 용법
+to V가 앞의 명사를 설명
+I have homework to do.
+부사적 용법
+to V가 행동·상태에 정보를 더함
+I went out to buy milk.
+중요한 것은 해석을 ‘~하는 것 / ~할 / ~하려고’로 기계적으로 외우는 것이 아니라, to V가 문장에서 어느 자리에서 무엇과 관계를 맺는지 보는 것입니다.
+한 줄 정리  용법의 이름보다 먼저 ‘자리와 관계’를 봅니다.
+1. 명사적 용법 · to V 덩어리 자체가 명사 자리
+to부정사 덩어리 전체가 주어·목적어·보어처럼 명사가 들어갈 수 있는 자리를 차지하면 학교 문법에서는 명사적 용법이라고 부릅니다.
+① 주어 자리
+To learn English takes time.영어를 배우는 데는 시간이 걸린다.→ 무엇이 시간이 걸리는가? → To learn English
+To exercise every day is healthy.매일 운동하는 것은 건강에 좋다.→ To exercise every day 전체가 주어입니다.
+② 목적어 자리
+I want to learn English.나는 영어를 배우고 싶다.→ 학교 문법에서는 to learn English가 want 뒤의 목적어 역할을 하는 명사적 용법으로 분류됩니다.
+She hopes to meet the teacher.그녀는 선생님을 만나기를 바란다.→ to meet the teacher가 hope의 내용이 되는 행동입니다.
+③ 보어 자리
+My dream is to travel the world.내 꿈은 세계를 여행하는 것이다.→ to travel the world가 dream의 내용을 설명합니다.
+Her goal is to become a doctor.그녀의 목표는 의사가 되는 것이다.→ to become a doctor가 goal이 무엇인지 설명합니다.
+명사적 용법에서는 to V가 하나의 큰 덩어리로 주어·목적어·보어 자리에 들어갑니다. 하지만 그 안의 동사는 여전히 목적어와 수식어를 가질 수 있습니다.
+To read English books carefully takes time.영어책을 주의 깊게 읽는 데는 시간이 걸린다.→ 전체는 주어이지만, 안쪽에서는 read → English books, carefully → read 관계가 남아 있습니다.
+한 줄 정리  명사적 용법 = to V 전체가 명사 자리를 차지합니다.
+2. 형용사적 용법 · 앞의 명사를 설명
+to부정사가 앞의 명사를 뒤에서 설명하면 형용사적 용법이라고 부릅니다. 이때는 단순히 ‘~할 + 명사’라고 번역하기보다, 앞 명사와 to V 안의 동사 사이에 어떤 관계가 있는지 찾는 것이 중요합니다.
+I have homework to do.나는 해야 할 숙제가 있다.→ do → homework 관계가 숨어 있습니다.
+I need something to drink.나는 마실 것이 필요하다.→ drink → something 관계가 숨어 있습니다.
+She needs a chair to sit on.그녀는 앉을 의자가 필요하다.→ sit on → a chair 관계가 숨어 있습니다.
+He has a friend to talk to.그에게는 이야기할 친구가 있다.→ talk to → a friend 관계가 숨어 있습니다.
+형용사적 용법의 핵심은 앞의 명사를 to V가 설명한다는 점입니다. 앞 명사가 to V의 목적어가 되기도 하고, 전치사의 대상이 되기도 하며, 관계는 문장마다 달라질 수 있습니다.
+표현
+관계 복원
+homework to do
+do homework
+something to drink
+drink something
+a chair to sit on
+sit on a chair
+a friend to talk to
+talk to a friend
+그래서 전치사가 필요한 동사는 to부정사 안에서도 그 전치사를 유지합니다. a chair to sit은 자연스럽지 않고, sit on a chair의 관계가 남아 있으므로 a chair to sit on이 됩니다.
+한 줄 정리  형용사적 용법 = 앞 명사를 설명하고, 그 명사와 to V 안의 동사 관계를 복원합니다.
+3. 부사적 용법 · 행동이나 상태에 정보를 더함
+to부정사가 명사 자리를 차지하거나 명사를 설명하는 것이 아니라, 앞의 행동이나 상태에 이유·목적·판단 같은 정보를 더하면 부사적 용법이라고 부릅니다.
+① 목적 · 왜 그 행동을 했는가
+I went out to buy milk.나는 우유를 사려고 밖에 나갔다.→ 왜 나갔는가? → 우유를 사려고
+She came to see me.그녀는 나를 만나려고 왔다.→ 왜 왔는가? → 나를 만나려고
+② 감정의 이유 · 왜 그런 감정을 느끼는가
+I am happy to see you.나는 너를 만나서 기쁘다.→ 왜 기쁜가? → 너를 만나서
+She was surprised to hear the news.그녀는 그 소식을 듣고 놀랐다.→ 왜 놀랐는가? → 그 소식을 들어서
+③ 판단의 근거 · 무엇을 보고 그렇게 판단하는가
+She must be brave to speak in front of so many people.그렇게 많은 사람 앞에서 말하다니 그녀는 용감한 게 틀림없다.→ to speak in front of so many people가 판단의 근거가 됩니다.
+판단의 근거는 목적보다 덜 자주 보일 수 있지만, 같은 원리입니다. to V가 앞의 판단이나 상태에 추가 정보를 더합니다.
+부사적 용법은 한 가지 뜻만 가지지 않습니다. 목적, 감정의 이유, 판단의 근거처럼 앞의 행동이나 상태와 어떤 관계를 만드는지에 따라 자연스러운 해석이 달라집니다.
+한 줄 정리  부사적 용법 = to V가 앞의 행동·상태에 목적·이유·판단 같은 정보를 더합니다.
+4. 세 용법을 자리로 구분하기
+문장
+to V의 역할
+판단 질문
+To read is useful. 읽는 것은 유용하다.
+명사적
+무엇이 유용한가?
+I have a book to read. 나는 읽을 책이 있다.
+형용사적
+어떤 book인가?
+I went home to rest. 나는 쉬려고 집에 갔다.
+부사적
+왜 집에 갔는가?
+같은 to read라도 문장 속 자리가 바뀌면 역할이 달라집니다.
+형태
+문장 속 관계
+To read is useful.
+to read 자체가 주어
+a book to read
+to read가 book을 설명
+I sat down to read.
+to read가 앉은 목적을 설명
+한 줄 정리  명사 자리인가 → 명사를 설명하는가 → 행동·상태에 정보를 더하는가 순서로 확인합니다.
+5. 바깥 역할은 달라도 안쪽의 동사 성질은 같습니다
+명사적·형용사적·부사적이라는 이름은 to V 덩어리가 바깥 문장에서 하는 역할을 말합니다. 하지만 to V 안쪽의 동사는 어느 용법에서도 동사의 성질을 유지합니다.
+바깥 역할
+예문
+안쪽 관계
+명사적
+To solve this problem quickly is difficult. 이 문제를 빨리 푸는 것은 어렵다.
+solve → this problem / quickly → solve
+형용사적
+I have a problem to solve quickly. 나는 빨리 풀어야 할 문제가 있다.
+solve → a problem / quickly → solve
+부사적
+I stayed late to solve this problem. 나는 이 문제를 풀려고 늦게까지 남았다.
+solve → this problem
+따라서 to부정사를 볼 때는 바깥에서 어떤 역할을 하는지와, 안쪽에서 동사가 어떤 관계를 만드는지를 따로 확인하는 습관이 중요합니다.
+한 줄 정리  바깥에서는 명사·형용사·부사 역할, 안쪽에서는 여전히 동사 관계.
+판단 순서
+① to + 동사원형 덩어리를 하나로 묶습니다.
+② to V 전체가 주어·목적어·보어 같은 명사 자리에 있는지 봅니다.
+③ 아니라면 앞의 명사를 설명하는지 봅니다.
+④ 둘 다 아니라면 앞의 행동·상태에 목적·이유·판단 등의 정보를 더하는지 봅니다.
+⑤ to V 안쪽에서 동사가 목적어·전치사·부사를 어떻게 데리고 있는지 확인합니다.
+⑥ 문장 전체를 자연스러운 한국어로 읽습니다.
+한 줄 정리  큰 자리 → 설명 대상 → 추가 정보 → 안쪽 동사 관계의 순서로 봅니다.
+개념확인 A · 명사적 용법
+정답은 뒤의 「정답·해설」에서 확인합니다.
+A1  To learn English takes time.에서 To learn English의 역할은?
+① 주어
+② English를 꾸미는 형용사
+③ 목적의 부사
+④ 전치사구
+A2  My dream is to travel the world.에서 to travel the world는?
+① dream의 내용을 설명하는 보어
+② 목적의 부사
+③ world를 꾸미는 현재분사
+④ 전치사구
+A3  I want to learn English.에서 to learn English는 학교 문법에서?
+① 명사적 용법
+② 형용사적 용법
+③ 부사적 용법
+④ 과거분사
+개념확인 B · 형용사적 용법
+정답은 뒤의 「정답·해설」에서 확인합니다.
+B1  I have homework to do.에서 to do는?
+① homework를 설명
+② have를 꾸미는 목적
+③ 문장의 주어
+④ 과거시제
+B2  something to drink의 숨은 관계로 알맞은 것은?
+① drink something
+② something drinks
+③ drink to something
+④ something is drinking
+B3  a chair to sit on에서 on이 필요한 이유는?
+① 원래 sit on a chair라는 관계가 있기 때문
+② to 다음에는 항상 전치사가 필요하기 때문
+③ chair가 동사이기 때문
+④ 수동태이기 때문
+개념확인 C · 부사적 용법
+정답은 뒤의 「정답·해설」에서 확인합니다.
+C1  I went out to buy milk.에서 to buy milk는?
+① 나간 목적
+② milk를 설명하는 형용사
+③ 문장의 주어
+④ 과거형
+C2  I am happy to see you.에서 to see you는?
+① 기쁜 이유
+② you를 꾸미는 형용사
+③ 주어
+④ 진행형
+C3  부사적 용법에 대한 설명으로 알맞은 것은?
+① to V가 행동·상태에 추가 정보를 더함
+② to V는 항상 명사만 꾸밈
+③ to V는 항상 주어
+④ to V는 미래시제
+개념확인 D · 세 용법 비교
+정답은 뒤의 「정답·해설」에서 확인합니다.
+D1  To read is useful.의 to read는?
+① 명사적
+② 형용사적
+③ 부사적
+④ 전치사
+D2  I have a book to read.의 to read는?
+① 명사적
+② 형용사적
+③ 부사적
+④ 조동사
+D3  I sat down to read.의 to read는?
+① 명사적
+② 형용사적
+③ 부사적
+④ 과거분사
+D4  다음 설명은 맞을까요? ‘용법이 달라지면 to V 안쪽의 동사 성질도 사라진다.’
+① O
+② X
+작문
+한국어와 제시어를 보고 to부정사의 역할과 관계를 생각하며 문장을 만듭니다.
+1. 영어를 배우는 데는 시간이 걸린다.
+제시어: to learn English / takes / time
+답: ________________________________________________
+2. 매일 운동하는 것은 건강에 좋다.
+제시어: to exercise every day / is / healthy
+답: ________________________________________________
+3. 내 꿈은 세계를 여행하는 것이다.
+제시어: my dream / is / to travel the world
+답: ________________________________________________
+4. 나는 해야 할 숙제가 있다.
+제시어: I / have / homework / to do
+답: ________________________________________________
+5. 나는 마실 것이 필요하다.
+제시어: I / need / something / to drink
+답: ________________________________________________
+6. 그녀는 앉을 의자가 필요하다.
+제시어: she / needs / a chair / to sit on
+답: ________________________________________________
+7. 그에게는 이야기할 친구가 있다.
+제시어: he / has / a friend / to talk to
+답: ________________________________________________
+8. 나는 우유를 사려고 밖에 나갔다.
+제시어: I / went out / to buy milk
+답: ________________________________________________
+9. 그녀는 나를 만나려고 왔다.
+제시어: she / came / to see me
+답: ________________________________________________
+10. 나는 너를 만나서 기쁘다.
+제시어: I / am happy / to see you
+답: ________________________________________________
+11. 그녀는 그 소식을 듣고 놀랐다.
+제시어: she / was surprised / to hear the news
+답: ________________________________________________
+12. 나는 빨리 풀어야 할 문제가 있다.
+제시어: I / have / a problem / to solve quickly
+답: ________________________________________________
+정답 · 해설
+A · 명사적 용법
+A1  ①  —  to V 전체가 문장의 주어입니다.
+A2  ①  —  dream이 무엇인지 설명합니다.
+A3  ①  —  want의 내용이 되는 목적어 역할로 분류합니다.
+B · 형용사적 용법
+B1  ①  —  어떤 homework인지 설명합니다.
+B2  ①  —  drink의 대상이 something입니다.
+B3  ①  —  원래 동사의 전치사 관계가 남습니다.
+C · 부사적 용법
+C1  ①  —  왜 나갔는가에 답합니다.
+C2  ①  —  왜 기쁜가에 답합니다.
+C3  ①  —  목적·감정의 이유·판단 등 여러 관계를 더할 수 있습니다.
+D · 세 용법 비교
+D1  ①  —  to read 자체가 주어입니다.
+D2  ②  —  book을 설명합니다.
+D3  ③  —  앉은 목적을 설명합니다.
+D4  ②  —  어느 용법이든 안쪽 동사는 목적어·부사·전치사 관계를 유지할 수 있습니다.
+작문
+1. To learn English takes time.  —  to learn English 전체가 주어입니다.
+2. To exercise every day is healthy.  —  to V 전체가 주어입니다.
+3. My dream is to travel the world.  —  to V가 dream의 내용을 설명하는 보어입니다.
+4. I have homework to do.  —  to do가 homework를 설명합니다.
+5. I need something to drink.  —  drink → something 관계가 있습니다.
+6. She needs a chair to sit on.  —  sit on → a chair 관계가 남습니다.
+7. He has a friend to talk to.  —  talk to → a friend 관계가 남습니다.
+8. I went out to buy milk.  —  목적의 부사적 용법입니다.
+9. She came to see me.  —  왜 왔는지 목적을 나타냅니다.
+10. I am happy to see you.  —  감정의 이유를 나타냅니다.
+11. She was surprised to hear the news.  —  감정의 이유를 나타냅니다.
+12. I have a problem to solve quickly.  —  to solve quickly가 problem을 설명합니다.
+앱 적용 지침
+표시 제목: 36 to부정사2
+부제: 같은 to V · 문장에서 맡는 세 가지 역할
+명사적·형용사적·부사적 용법의 이름보다 먼저 ‘자리와 관계’를 판단하게 합니다.
+명사적 용법: to V 전체가 주어·목적어·보어 자리.
+형용사적 용법: 앞 명사와 to V 안쪽 동사 관계를 복원하게 합니다.
+부사적 용법: 앞 행동·상태에 목적·감정의 이유·판단의 근거 등의 정보를 더하는 관계로 설명합니다.
+세 용법 모두 to V 안쪽의 동사 성질이 유지된다는 점을 반복합니다.
+해석 공식만 묻는 문제보다 자리 판단과 관계 복원 문제를 우선합니다.
+마지막 한 줄
+같은 to V라도 문장에서 명사 자리를 차지하면 명사적 용법, 앞 명사를 설명하면 형용사적 용법, 행동·상태에 목적·이유·판단 같은 정보를 더하면 부사적 용법입니다. 바깥 역할이 달라도 안쪽의 동사 성질은 그대로 남아 있습니다.

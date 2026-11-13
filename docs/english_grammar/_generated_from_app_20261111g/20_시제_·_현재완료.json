@@ -1,0 +1,1054 @@
+{
+  "id": "E-GR-B-11B-T",
+  "familyId": "E-GR-B-11B",
+  "titleKo": "20 시제 · 현재완료",
+  "subtitleKo": "과거와 지금을 연결해서 보는 표현",
+  "goalKo": "현재시제·과거시제와 비교하여 현재완료가 어떤 시간의 흐름을 바라보는 표현인지 이해합니다. 현재완료의 “현재”는 일이 지금 일어난다는 뜻이 아니라, 바라보는 기준점이 현재라는 뜻임을 이해합니다. 현재완료를 과거의 한 시점이 아니라 과거에서 지금까지 이어지는 시간의 범위로 읽습니다. 경험·완료·결과·계속을 네 개의 별도 규칙으로 외우기보다, 과거와 지금이 연결되는 대표 이미지로 이해합니다. 단순과거와 현재완료를 상황·시간 표현·의미를 함께 보고 구분합니다. have/has + p.p.의 기본 형태를 익히고 제시어로 짧은 문장을 만듭니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 먼저 이미 아는 현재와 과거부터 봅니다",
+      "paragraphs": [
+        "현재시제는 지금 성립하는 사실·상태나 반복되는 일을 말합니다. 과거시제는 이미 지나간 시간의 일을 말합니다. 현재완료는 이 둘과 달리, 과거의 일과 현재를 하나의 시간 흐름 안에서 연결해서 봅니다.",
+        "<<I live in Seoul.>>  →  나는 서울에 산다.\n→ 현재를 기준으로 지금 성립하는 사실을 말합니다.",
+        "<<I lived in Busan five years ago.>>  →  나는 5년 전에 부산에 살았다.\n→ 5년 전이라는 지나간 시간의 이야기를 합니다.",
+        "<<I have lived here for five years.>>  →  나는 이곳에서 5년 동안 살아왔다.\n→ 5년 전부터 지금까지 이어진 시간을 함께 봅니다.",
+        "현재와 과거는 “지금인가, 그때인가?”를 묻는 느낌이 강합니다. 완료는 여기에 한 가지 질문을 더합니다. “그 기준 시점까지 시간이 어떻게 이어져 왔는가?”를 보는 것입니다.",
+        "한 줄 정리  현재는 “지금”, 과거는 “그때”, 현재완료는 “과거에서 지금까지”의 시간 흐름을 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 현재완료는 한국어에서 조금 낯선 표현입니다",
+      "paragraphs": [
+        "한국어에도 완료·경험·계속 같은 의미는 있지만, 영어의 have/has + p.p.와 정확히 일대일로 대응하는 하나의 형태는 없습니다. 그래서 한국어 번역만 보면 서로 다른 표현처럼 느껴지는 문장들이 영어에서는 모두 현재완료가 될 수 있습니다.",
+        "<<I have been to Jeju.>>  →  나는 제주도에 가 본 적이 있다.",
+        "<<I have finished my homework.>>  →  나는 숙제를 다 했다.",
+        "<<I have lost my key.>>  →  나는 열쇠를 잃어버렸다.",
+        "<<I have lived here for three years.>>  →  나는 이곳에서 3년 동안 살아왔다.",
+        "한국어에서는 “가 본 적이 있다 / 다 했다 / 잃어버렸다 / 살아왔다”처럼 표현이 달라집니다. 영어에서는 네 문장 모두 과거의 어느 한 점만 말하는 것이 아니라, 과거의 일이 지금과 연결되어 있다는 공통 이미지로 볼 수 있습니다.",
+        "한 줄 정리  현재완료는 한국어 뜻 하나로 외우기보다 “과거와 지금의 연결”이라는 이미지로 이해합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 과거는 “그때”, 현재완료는 “지금까지”",
+      "paragraphs": [
+        "현재완료를 가장 쉽게 이해하는 방법은 같은 내용의 단순과거와 나란히 비교하는 것입니다.",
+        "<<I saw the movie yesterday.>>  →  나는 어제 그 영화를 봤다.\n→ 관심은 “어제”라는 끝난 과거 시점에 있습니다.",
+        "<<I have seen the movie.>>  →  나는 그 영화를 본 적이 있다.\n→ 정확히 언제 봤는지보다 지금까지의 경험 안에 그 일이 있다는 점이 중요합니다.",
+        "시간 이미지를 단순하게 그리면 다음과 같습니다.",
+        "단순과거 : 과거 ● ───────── 지금\n→ 과거의 한 지점에 초점을 둡니다.",
+        "현재완료 : 과거 ─────────▶ 지금\n→ 과거에서 지금까지 이어지는 시간 범위를 함께 봅니다.",
+        "여기서 “기간”은 반드시 어떤 행동이 계속되고 있다는 뜻만은 아닙니다. 그 기간 안에 경험이 있었을 수도 있고, 일이 끝났을 수도 있고, 과거의 결과가 지금까지 남아 있을 수도 있습니다.",
+        "한 줄 정리  단순과거는 과거의 한 점을 보고, 현재완료는 지금까지의 시간 범위를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 왜 이름이 “현재”완료일까요?",
+      "paragraphs": [
+        "현재완료의 일이 실제로는 과거에 일어났더라도, 이 표현이 바라보는 기준점은 현재입니다. 그래서 이름에 “현재”가 들어갑니다.",
+        "<<I have finished my homework.>>  →  나는 숙제를 다 했다.\n→ 숙제를 끝낸 순간은 과거지만, 지금 보니 숙제가 끝난 상태라는 점을 말합니다.",
+        "<<I have lost my key.>>  →  나는 열쇠를 잃어버렸다.\n→ 열쇠를 잃은 일은 과거지만, 보통 지금 열쇠가 없는 상황과 연결해서 말합니다.",
+        "따라서 현재완료의 “현재”는 행동이 지금 일어났다는 뜻이 아닙니다. 과거의 일을 현재라는 기준점에서 바라보고 있다는 뜻입니다.",
+        "한 줄 정리  현재완료의 “현재”는 행동의 시간이 아니라 바라보는 기준점입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 모양 — have/has + 과거분사(p.p.)",
+      "paragraphs": [
+        "현재완료의 기본 형태는 have/has + 과거분사(p.p.)입니다. have/has가 현재의 기준점을 만들고, 뒤의 p.p.가 그 이전의 일을 연결하는 형태로 먼저 익힙니다.",
+        "<<I have finished my homework.>>  →  나는 숙제를 다 했다.",
+        "<<We have seen the movie.>>  →  우리는 그 영화를 본 적이 있다.",
+        "<<She has lost her key.>>  →  그녀는 열쇠를 잃어버렸다.",
+        "<<Tom has lived here for five years.>>  →  Tom은 이곳에서 5년 동안 살아왔다.",
+        "주어에 따라 have와 has가 달라집니다.",
+        "I / you / we / they → have",
+        "he / she / it 또는 하나의 사람·사물 → has",
+        "뒤의 동사는 과거형이 아니라 과거분사(p.p.)를 사용합니다. 규칙동사는 과거형과 같은 모습인 경우가 많지만, 불규칙동사는 별도의 p.p. 형태가 있습니다.",
+        "대표 p.p. : finish → finished / visit → visited / see → seen / go → gone / be → been / eat → eaten / write → written",
+        "한 줄 정리  현재완료 = have/has + p.p."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 과거와 지금이 연결되는 네 가지 대표 이미지",
+      "paragraphs": [
+        "문법책에서는 현재완료를 경험·완료·결과·계속으로 나누어 설명합니다. 네 가지 이름을 먼저 외우기보다, 모두 “과거에서 지금까지”라는 같은 시간 범위 안에서 어떤 이미지가 보이는지 먼저 확인합니다.",
+        "① 지금까지 해 본 일이 있습니다 — 경험",
+        "<<I have been to Japan twice.>>  →  나는 일본에 두 번 가 본 적이 있다.\n→ 지금까지 살아온 시간 안에 일본에 간 경험이 두 번 있습니다.\n→ 문법책에서는 이런 이미지를 “경험”이라고 부릅니다.",
+        "② 지금까지 하던 일이 끝났습니다 — 완료",
+        "<<I have finished my homework.>>  →  나는 숙제를 다 했다.\n→ 지금까지 하던 숙제가 현재 기준으로 끝나 있습니다.\n→ 문법책에서는 이런 이미지를 “완료”라고 부릅니다.",
+        "③ 과거의 일이 지금 상태에 영향을 남겼습니다 — 결과",
+        "<<I have lost my key.>>  →  나는 열쇠를 잃어버렸다.\n→ 과거의 사건이 지금 열쇠가 없는 상황과 연결됩니다.\n→ 문법책에서는 이런 이미지를 “결과”라고 부릅니다.",
+        "④ 과거부터 지금까지 이어지고 있습니다 — 계속",
+        "<<I have lived here for five years.>>  →  나는 이곳에서 5년 동안 살아왔다.\n→ 5년 전에 시작된 상태가 지금까지 이어지고 있습니다.\n→ 문법책에서는 이런 이미지를 “계속”이라고 부릅니다.",
+        "네 가지는 서로 완전히 다른 문법이 아닙니다. 모두 과거의 일을 현재라는 기준점과 연결해서 바라본다는 공통 원리에서 나옵니다.",
+        "한 줄 정리  경험·완료·결과·계속은 모두 “과거 ─────▶ 지금”이라는 하나의 원리에서 나옵니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 단순과거와 현재완료를 가릅니다",
+      "paragraphs": [
+        "두 표현을 가를 때 가장 먼저 “과거의 정확한 시점 자체가 중요한가, 아니면 지금까지의 연결이 중요한가?”를 봅니다.",
+        "<<I visited Jeju last year.>>  →  나는 작년에 제주도를 방문했다.\n→ last year라는 끝난 과거 시간이 중요하므로 단순과거가 자연스럽습니다.",
+        "<<I have been to Jeju.>>  →  나는 제주도에 가 본 적이 있다.\n→ 정확히 언제였는지보다 지금까지의 경험이 중요하므로 현재완료가 자연스럽습니다.",
+        "<<She lost her key yesterday.>>  →  그녀는 어제 열쇠를 잃어버렸다.\n→ 어제 있었던 사건을 말합니다.",
+        "<<She has lost her key.>>  →  그녀는 열쇠를 잃어버렸다.\n→ 과거의 사건이 지금 상황과 연결된 이미지를 보여 줍니다.",
+        "판단 질문",
+        "• “그때 언제 무슨 일이 있었나?”가 중요한가? → 단순과거를 먼저 생각합니다.",
+        "• “지금까지 어떤 일이 있었고 지금과 어떻게 연결되는가?”가 중요한가? → 현재완료를 먼저 생각합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 끝난 과거 시간을 딱 찍으면 보통 단순과거를 씁니다",
+      "paragraphs": [
+        "현재완료는 지금까지의 시간 범위를 바라보기 때문에, 이미 끝난 과거 시간을 정확히 지정하는 표현과는 기본적으로 잘 어울리지 않습니다.",
+        "<<I saw Tom yesterday.>>  →  나는 어제 Tom을 봤다.\n→ yesterday는 끝난 과거 시간을 가리키므로 단순과거가 자연스럽습니다.",
+        "기초 단계에서는 다음과 같은 표현이 나오면 끝난 과거 구간인지 먼저 확인합니다.",
+        "yesterday / last week / last year",
+        "two days ago / an hour ago",
+        "in 2020 / when I was young",
+        "반대로 현재완료는 지금까지의 시간과 연결되는 표현과 자주 만납니다.",
+        "ever / never — 지금까지의 경험",
+        "already / just / yet — 지금을 기준으로 완료 여부",
+        "so far — 지금까지",
+        "for / since — 과거부터 지금까지 이어진 시간",
+        "다만 이런 표현은 자동 정답표가 아닙니다. 시간 표현에서 힌트를 얻고, 마지막에는 문장이 말하려는 시간 이미지를 확인합니다.",
+        "한 줄 정리  끝난 과거 시점을 말하면 단순과거, 지금까지의 시간을 보면 현재완료를 먼저 검토합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "9. for와 since — 지금까지 얼마나 이어졌는가",
+      "paragraphs": [
+        "계속의 이미지에서는 for와 since를 자주 만납니다. 둘 다 과거와 지금을 연결하지만, 바라보는 부분이 다릅니다.",
+        "for + 기간",
+        "<<I have lived here for five years.>>  →  나는 이곳에서 5년 동안 살아왔다.\n→ 얼마 동안 이어졌는지를 보여 줍니다.",
+        "<<She has studied English for three years.>>  →  그녀는 3년 동안 영어를 공부해 왔다.",
+        "since + 시작점",
+        "<<I have lived here since 2021.>>  →  나는 2021년부터 이곳에서 살아왔다.\n→ 언제부터 이어졌는지를 보여 줍니다.",
+        "<<She has known Tom since middle school.>>  →  그녀는 중학교 때부터 Tom을 알고 지냈다.",
+        "시간 이미지",
+        "for five years : [ 5년 동안의 기간 ] ─────▶ 지금",
+        "since 2021 : 2021년(시작점) ─────────────▶ 지금",
+        "한 줄 정리  for는 이어진 기간, since는 이어지기 시작한 시점을 보여 줍니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "10. 현재완료를 고르는 순서",
+      "paragraphs": [
+        "1. 먼저 문장이 과거의 한 시점을 말하는지, 현재와 연결된 시간을 말하는지 봅니다.",
+        "2. 과거 사건 하나만 말하는지, 과거에서 지금까지의 시간 범위를 함께 보는지 생각합니다.",
+        "3. yesterday / ago처럼 끝난 과거 시점이 있는지 확인합니다.",
+        "4. for / since / ever / already 같은 표현은 판단의 힌트로 활용합니다.",
+        "5. 현재완료라면 have/has + p.p. 형태가 맞는지 확인합니다.",
+        "6. 마지막으로 문장을 다시 읽고 “지금까지”의 이미지가 살아 있는지 확인합니다.",
+        "판단 순서  시간 확인 → 과거 한 점인가? 지금까지인가? → 단서 확인 → 형태 선택 → 의미 확인"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 과거와 현재완료의 시간 이미지를 가릅니다",
+      "paragraphs": [
+        "짧게 판단해 봅시다. 정답은 선택 후 해설에서 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11b-a1",
+          "prompt": "이 시제가 표현하려는 의미는?",
+          "sentence": "I visited Busan last year. / 나는 작년에 부산을 방문했다.",
+          "options": [
+            "작년이라는 과거 시점에 부산을 방문했다는 것",
+            "지금까지 부산에 간 경험이 있다는 것",
+            "지금 부산을 방문하고 있다는 것",
+            "앞으로 부산을 방문할 예정이라는 것"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  작년이라는 과거 시점에 부산을 방문했다는 것",
+          "explanation": "last year는 끝난 과거 시점을 가리킵니다. 지금까지의 경험보다 작년에 있었던 사건 자체에 초점이 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-a2",
+          "prompt": "현재완료를 사용해 전달하려는 내용은?",
+          "sentence": "I have been to Busan. / 나는 부산에 가 본 적이 있다.",
+          "options": [
+            "정확히 어제 부산을 방문했다",
+            "지금까지의 경험 안에 부산 방문이 있다",
+            "지금 부산을 방문하고 있다",
+            "부산에서 계속 살고 있다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  지금까지의 경험 안에 부산 방문이 있다",
+          "explanation": "현재완료는 정확한 과거 시점보다 지금까지의 경험 안에 그 일이 있다는 점을 보여 줍니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-a3",
+          "prompt": "현재완료가 전달하는 이미지로 가장 자연스러운 것은?",
+          "sentence": "She has lost her key. / 그녀는 열쇠를 잃어버렸다.",
+          "options": [
+            "열쇠를 잃은 정확한 과거 시각이 중요하다",
+            "앞으로 열쇠를 잃을 예정이다",
+            "과거에 열쇠를 잃은 일이 지금 상황과 연결되어 있다",
+            "지금 열쇠를 잃어버리는 중이다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  과거에 열쇠를 잃은 일이 지금 상황과 연결되어 있다",
+          "explanation": "열쇠를 잃은 일은 과거지만, 보통 그 결과가 지금 상황과 연결되어 있음을 말합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-a4",
+          "prompt": "이 문장의 시간 이미지는?",
+          "sentence": "I have lived here for five years. / 나는 이곳에서 5년 동안 살아왔다.",
+          "options": [
+            "5년 전에 살았지만 지금은 살지 않는다",
+            "정확히 5년 뒤에 살 예정이다",
+            "지금 막 이사 왔다",
+            "5년 전부터 지금까지 이어져 있다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  5년 전부터 지금까지 이어져 있다",
+          "explanation": "for five years는 5년 전부터 지금까지 이어진 기간을 보여 줍니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-a5",
+          "prompt": "현재완료라는 이름의 “현재”가 뜻하는 것은?",
+          "sentence": "현재완료의 “현재”는 무엇을 가리킬까요?",
+          "options": [
+            "바라보는 기준점이 현재라는 뜻",
+            "행동이 반드시 지금 일어나고 있다는 뜻",
+            "현재진행과 같은 뜻",
+            "과거와 관계가 없다는 뜻"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  바라보는 기준점이 현재라는 뜻",
+          "explanation": "현재완료의 “현재”는 행동이 지금 일어난다는 뜻이 아니라, 현재를 기준점으로 과거를 바라본다는 뜻입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 단순과거와 현재완료를 고릅니다",
+      "paragraphs": [
+        "다음 상황에서 가장 자연스러운 문장을 골라 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11b-b1",
+          "prompt": "“나는 어제 그 영화를 봤다.”에 가장 자연스러운 문장은?",
+          "sentence": "어제라는 끝난 과거 시점을 말합니다.",
+          "options": [
+            "I have seen the movie yesterday.",
+            "I saw the movie yesterday.",
+            "I see the movie yesterday.",
+            "I have seeing the movie yesterday."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  I saw the movie yesterday.",
+          "explanation": "yesterday는 끝난 과거 시점을 지정하므로 단순과거가 자연스럽습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-b2",
+          "prompt": "“나는 그 영화를 본 적이 있다.”에 가장 자연스러운 문장은?",
+          "sentence": "정확한 시점보다 지금까지의 경험을 말합니다.",
+          "options": [
+            "I saw the movie last night.",
+            "I am seeing the movie.",
+            "I have seen the movie.",
+            "I will see the movie."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  I have seen the movie.",
+          "explanation": "정확한 시점보다 지금까지의 경험을 말합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-b3",
+          "prompt": "“Tom은 2020년에 서울로 이사했다.”에 가장 자연스러운 문장은?",
+          "sentence": "in 2020이라는 끝난 과거 시점을 말합니다.",
+          "options": [
+            "Tom has moved to Seoul in 2020.",
+            "Tom moves to Seoul in 2020.",
+            "Tom has moving to Seoul in 2020.",
+            "Tom moved to Seoul in 2020."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  Tom moved to Seoul in 2020.",
+          "explanation": "in 2020은 끝난 과거 시점을 지정하므로 단순과거를 씁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-b4",
+          "prompt": "“나는 이곳에서 3년 동안 살아왔다.”에 가장 자연스러운 문장은?",
+          "sentence": "과거부터 지금까지 이어진 기간을 말합니다.",
+          "options": [
+            "I have lived here for three years.",
+            "I lived here three years ago.",
+            "I am living here yesterday.",
+            "I have live here for three years."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  I have lived here for three years.",
+          "explanation": "과거에 시작되어 지금까지 이어지는 기간을 말합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-b5",
+          "prompt": "다음 중 지금까지의 경험을 말하는 문장은?",
+          "sentence": "경험의 이미지를 고르세요.",
+          "options": [
+            "I went to Japan in 2024.",
+            "I have been to Japan twice.",
+            "I am going to Japan now.",
+            "I will go to Japan next year."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  I have been to Japan twice.",
+          "explanation": "twice는 지금까지의 경험 횟수를 나타내며, 특정한 끝난 과거 시점을 지정하지 않습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-b6",
+          "prompt": "다음 중 끝난 과거 시간을 말하므로 단순과거가 가장 자연스러운 문장은?",
+          "sentence": "끝난 과거 구간에 놓인 문장을 고르세요.",
+          "options": [
+            "I have met him before.",
+            "I have known him for years.",
+            "I met him yesterday.",
+            "I have just met him."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  I met him yesterday.",
+          "explanation": "yesterday가 사건을 끝난 과거 구간에 놓습니다. 다른 선택지는 지금까지의 경험·계속·방금 완료된 일과 연결됩니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 C · 지금과의 연결을 확인합니다",
+      "paragraphs": [
+        "단순과거와 현재완료의 연결 이미지, for/since를 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b11b-c1",
+          "prompt": "두 문장의 가장 중요한 차이는?",
+          "sentence": "I lost my key yesterday. / I have lost my key.\n나는 어제 열쇠를 잃어버렸다. / 나는 열쇠를 잃어버렸다.",
+          "options": [
+            "첫째만 과거를 말하고 둘째는 현재이다",
+            "첫째는 현재이고 둘째는 미래이다",
+            "두 문장의 시간 이미지는 같다",
+            "첫째는 끝난 과거, 둘째는 지금과 연결된 과거"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  첫째는 끝난 과거, 둘째는 지금과 연결된 과거",
+          "explanation": "첫 문장은 yesterday라는 과거 시점의 사건에 초점을 두고, 둘째는 과거의 사건을 현재 상황과 연결해 봅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-c2",
+          "prompt": "for와 since의 설명으로 가장 알맞은 것은?",
+          "sentence": "for / since를 고를 때",
+          "options": [
+            "for는 기간, since는 시작점",
+            "for는 시작점, since는 기간",
+            "둘 다 과거의 정확한 종료 시점",
+            "둘 다 미래 시간을 나타낸다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  for는 기간, since는 시작점",
+          "explanation": "for는 얼마나 오래 이어졌는지 기간을, since는 언제부터 이어졌는지 시작점을 보여 줍니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-c3",
+          "prompt": "다음 중 현재완료가 가장 자연스럽게 필요한 상황은?",
+          "sentence": "상황을 보고 고르세요.",
+          "options": [
+            "작년 3월에 있었던 사건의 날짜를 말함",
+            "지금까지 해 본 경험을 말함",
+            "어제 있었던 일을 시간 순서대로 이야기함",
+            "내일 할 일을 약속함"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  지금까지 해 본 경험을 말함",
+          "explanation": "지금까지 해 본 경험은 과거의 한 시점보다 현재까지의 시간 범위를 보는 대표적인 현재완료 이미지입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-c4",
+          "prompt": "“I have lived here since 2021.”에서 since 2021이 알려 주는 것은?",
+          "sentence": "I have lived here since 2021.",
+          "options": [
+            "2021년에 끝났다는 것",
+            "앞으로 2021년 동안 계속된다는 것",
+            "2021년부터 지금까지 이어지는 시작점",
+            "정확히 2021년 동안 살았다는 것"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  2021년부터 지금까지 이어지는 시작점",
+          "explanation": "since 2021은 2021년을 시작점으로 하여 지금까지 이어지는 시간을 보여 줍니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b11b-c5",
+          "prompt": "다음 중 설명이 가장 알맞은 것은?",
+          "sentence": "현재완료의 이미지",
+          "options": [
+            "현재완료는 언제나 계속되는 행동 하나만 나타낼 수 있는 시제다",
+            "현재완료는 yesterday라는 말과 반드시 함께 써야만 하는 시제다",
+            "현재완료는 과거의 정확한 한 시점만을 강조해서 말하는 시제다",
+            "현재완료는 과거와 지금이 연결되는 여러 이미지를 나타낼 수 있다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  현재완료는 과거와 지금이 연결되는 여러 이미지를 나타낼 수 있다",
+          "explanation": "경험·완료·결과·계속은 서로 다른 암기 규칙이 아니라 과거와 지금이 연결되는 대표적인 이미지들입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄 정리",
+      "paragraphs": [
+        "현재완료 = 과거의 한 점만 말하는 것이 아니라, 과거에서 지금까지의 시간을 연결해서 보는 표현.",
+        "판단 질문  “그때 무슨 일이 있었나?”를 말하는가, 아니면 “지금까지 어떻게 이어져 왔나?”를 말하는가?"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "현재완료",
+      "definition": "과거의 일을 현재 기준점과 연결해서 보는 표현(have/has + p.p.)입니다. 예: I have finished my homework. → 나는 숙제를 끝냈다. (지금 끝난 상태)"
+    },
+    {
+      "term": "have/has + p.p.",
+      "definition": "현재완료의 기본 형태. have/has가 현재 기준점을 만들고, 뒤의 과거분사가 그 이전의 일을 연결합니다. 예: She has visited London. → 그녀는 런던에 가 본 적이 있다."
+    },
+    {
+      "term": "단순과거",
+      "definition": "이미 지나간 시간의 한 시점·구간에 초점을 두고 사건·상태를 말하는 표현입니다. 예: I finished my homework yesterday. → 나는 어제 숙제를 끝냈다."
+    },
+    {
+      "term": "for / since",
+      "definition": "과거부터 지금까지 이어진 시간을 보여 주는 단서. for는 기간, since는 시작점입니다. 예: I have lived here for five years. / I have lived here since 2021. → 나는 5년 동안 / 2021년부터 여기에 살고 있다."
+    },
+    {
+      "term": "경험·완료·결과·계속",
+      "definition": "현재완료가 보여 주는 네 가지 대표 이미지. 서로 다른 규칙이 아니라 같은 원리에서 나오는 모습입니다. 예: I have been to Japan. (경험) / I have just finished. (완료) / I have lost my key. (결과) / I have lived here for five years. (계속)"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b11b-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 영화를 본 적이 있다.  〔경험〕",
+      "correctWords": [
+        "I",
+        "have",
+        "seen",
+        "the",
+        "movie"
+      ],
+      "distractors": [
+        "saw",
+        "has seen"
+      ],
+      "explanation": "정확한 시점 없이 지금까지의 경험을 말하므로 현재완료 have seen을 씁니다."
+    },
+    {
+      "id": "b11b-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 숙제를 다 했다.  〔완료〕",
+      "correctWords": [
+        "She",
+        "has",
+        "finished",
+        "her",
+        "homework"
+      ],
+      "distractors": [
+        "have finished"
+      ],
+      "explanation": "숙제를 끝낸 일이 현재의 완료 상태와 연결되므로 현재완료 has finished를 씁니다. She에 맞춰 has를 사용합니다."
+    },
+    {
+      "id": "b11b-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 이곳에서 5년 동안 살아왔다.  〔계속〕",
+      "correctWords": [
+        "I",
+        "have",
+        "lived",
+        "here",
+        "for",
+        "five",
+        "years"
+      ],
+      "distractors": [
+        "has lived"
+      ],
+      "explanation": "열쇠를 잃어버린 일이 지금도 열쇠가 없는 결과로 이어지므로 현재완료 have lost를 씁니다."
+    },
+    {
+      "id": "b11b-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 2020년부터 이곳에서 살아왔다.  〔계속〕",
+      "correctWords": [
+        "He",
+        "has",
+        "lived",
+        "here",
+        "since",
+        "2020"
+      ],
+      "distractors": [
+        "have lived"
+      ],
+      "explanation": "과거에 시작해 지금까지 이어지는 기간이므로 has studied와 for three years를 함께 씁니다."
+    },
+    {
+      "id": "b11b-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 그 영화를 봤다.  〔그때〕",
+      "correctWords": [
+        "I",
+        "saw",
+        "the",
+        "movie",
+        "yesterday"
+      ],
+      "distractors": [
+        "have seen",
+        "has seen"
+      ],
+      "explanation": "yesterday라는 끝난 과거 시점이 있으므로 현재완료가 아니라 단순과거 saw를 씁니다."
+    },
+    {
+      "id": "b11b-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 영화를 본 적이 있다.  〔경험〕",
+      "correctWords": [
+        "I",
+        "have",
+        "seen",
+        "the",
+        "movie"
+      ],
+      "distractors": [
+        "saw"
+      ],
+      "explanation": "정확한 시점보다 지금까지의 경험을 말하므로 현재완료 have seen을 씁니다."
+    },
+    {
+      "id": "b11b-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 열쇠를 잃어버렸다. 지금 열쇠가 없다.  〔결과〕",
+      "correctWords": [
+        "She",
+        "has",
+        "lost",
+        "her",
+        "key"
+      ],
+      "distractors": [
+        "have lost"
+      ],
+      "explanation": "열쇠를 잃은 과거의 일이 현재의 분실 상태와 연결되므로 has lost를 씁니다."
+    },
+    {
+      "id": "b11b-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 작년에 부산을 방문했다.  〔그때〕",
+      "correctWords": [
+        "We",
+        "visited",
+        "Busan",
+        "last",
+        "year"
+      ],
+      "distractors": [
+        "have visited",
+        "has visited"
+      ],
+      "explanation": "last year는 이미 끝난 과거 기간이므로 현재완료가 아니라 단순과거 visited를 씁니다."
+    },
+    {
+      "id": "b11b-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 중학교 때부터 Tom을 알고 지냈다.  〔계속〕",
+      "correctWords": [
+        "I",
+        "have",
+        "known",
+        "Tom",
+        "since",
+        "middle",
+        "school"
+      ],
+      "distractors": [
+        "knew",
+        "have knew"
+      ],
+      "explanation": "중학교 때라는 시작점부터 지금까지 아는 상태가 이어지므로 have known과 since를 씁니다."
+    },
+    {
+      "id": "b11b-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 지금까지 일본에 두 번 가 본 적이 있다.  〔경험〕",
+      "correctWords": [
+        "I",
+        "have",
+        "been",
+        "to",
+        "Japan",
+        "twice"
+      ],
+      "distractors": [
+        "went",
+        "have gone"
+      ],
+      "explanation": "지금까지 일본에 간 경험의 횟수를 말하므로 현재완료 have been을 씁니다."
+    },
+    {
+      "id": "b11b-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 제주도에 가 본 적이 있다.  〔경험〕",
+      "correctWords": [
+        "I",
+        "have",
+        "been",
+        "to",
+        "Jeju"
+      ],
+      "distractors": [
+        "went",
+        "was"
+      ],
+      "explanation": "가 본 시점을 밝히지 않고 지금까지의 경험을 말하므로 have been to를 씁니다."
+    },
+    {
+      "id": "b11b-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 숙제를 다 했다.  〔완료〕",
+      "correctWords": [
+        "He",
+        "has",
+        "finished",
+        "his",
+        "homework"
+      ],
+      "distractors": [
+        "have finished"
+      ],
+      "explanation": "숙제를 끝낸 결과가 현재와 이어지는 완료를 나타내므로 has finished를 씁니다."
+    },
+    {
+      "id": "b11b-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 열쇠를 잃어버렸다.  〔결과〕",
+      "correctWords": [
+        "I",
+        "have",
+        "lost",
+        "my",
+        "key"
+      ],
+      "distractors": [
+        "has lost"
+      ],
+      "explanation": "열쇠를 잃어 지금도 찾지 못하는 결과가 남아 있으므로 have lost를 씁니다."
+    },
+    {
+      "id": "b11b-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 3년 동안 영어를 공부해 왔다.  〔계속〕",
+      "correctWords": [
+        "She",
+        "has",
+        "studied",
+        "English",
+        "for",
+        "three",
+        "years"
+      ],
+      "distractors": [
+        "have studied"
+      ],
+      "explanation": "3년 전부터 지금까지 이어지는 기간이므로 has studied와 for three years를 씁니다."
+    },
+    {
+      "id": "b11b-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 Tom을 봤다.  〔그때〕",
+      "correctWords": [
+        "I",
+        "saw",
+        "Tom",
+        "yesterday"
+      ],
+      "distractors": [
+        "have seen",
+        "has seen"
+      ],
+      "explanation": "yesterday가 끝난 과거 시점을 명시하므로 단순과거 saw를 씁니다."
+    },
+    {
+      "id": "b11b-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 영화를 본 적이 있다.  〔경험〕",
+      "correctWords": [
+        "I",
+        "have",
+        "seen",
+        "the",
+        "movie"
+      ],
+      "distractors": [
+        "saw"
+      ],
+      "explanation": "언제 보았는지보다 지금까지 본 경험 자체가 중요하므로 have seen을 씁니다."
+    },
+    {
+      "id": "b11b-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "Tom은 2020년에 서울로 이사했다.  〔그때〕",
+      "correctWords": [
+        "Tom",
+        "moved",
+        "to",
+        "Seoul",
+        "in",
+        "2020"
+      ],
+      "distractors": [
+        "has moved",
+        "have moved"
+      ],
+      "explanation": "in 2020은 끝난 과거의 시점이므로 현재완료가 아니라 단순과거 moved를 씁니다."
+    },
+    {
+      "id": "b11b-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 이곳에서 3년 동안 살아왔다.  〔계속〕",
+      "correctWords": [
+        "I",
+        "have",
+        "lived",
+        "here",
+        "for",
+        "three",
+        "years"
+      ],
+      "distractors": [
+        "has lived"
+      ],
+      "explanation": "3년 전부터 지금까지 거주가 이어지고 있으므로 have lived와 for three years를 씁니다."
+    },
+    {
+      "id": "b11b-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 일본에 두 번 가 본 적이 있다.  〔경험〕",
+      "correctWords": [
+        "I",
+        "have",
+        "been",
+        "to",
+        "Japan",
+        "twice"
+      ],
+      "distractors": [
+        "went",
+        "have gone"
+      ],
+      "explanation": "일본에 간 경험의 횟수를 지금까지의 범위에서 말하므로 have been을 씁니다."
+    },
+    {
+      "id": "b11b-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 그를 만났다.  〔그때〕",
+      "correctWords": [
+        "I",
+        "met",
+        "him",
+        "yesterday"
+      ],
+      "distractors": [
+        "have met",
+        "has met"
+      ],
+      "explanation": "yesterday가 만남이 끝난 시점을 나타내므로 단순과거 met를 씁니다."
+    },
+    {
+      "id": "b11b-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그 영화를 본 적이 있다.  〔경험〕",
+      "correctWords": [
+        "We",
+        "have",
+        "seen",
+        "the",
+        "movie"
+      ],
+      "distractors": [
+        "saw",
+        "has seen"
+      ],
+      "explanation": "구체적인 과거 시점 없이 영화를 본 경험을 말하므로 have seen을 씁니다."
+    },
+    {
+      "id": "b11b-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 2021년부터 이곳에서 살아왔다.  〔계속〕",
+      "correctWords": [
+        "She",
+        "has",
+        "lived",
+        "here",
+        "since",
+        "2021"
+      ],
+      "distractors": [
+        "have lived"
+      ],
+      "explanation": "2021년부터 현재까지 거주가 이어지는 시작점과 기간이므로 has lived와 since를 씁니다."
+    },
+    {
+      "id": "b11b-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 작년에 제주도를 방문했다.  〔그때〕",
+      "correctWords": [
+        "He",
+        "visited",
+        "Jeju",
+        "last",
+        "year"
+      ],
+      "distractors": [
+        "has visited",
+        "have visited"
+      ],
+      "explanation": "last year는 끝난 과거 기간이므로 단순과거 visited를 씁니다."
+    },
+    {
+      "id": "b11b-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 이미 숙제를 다 했다.  〔완료〕",
+      "correctWords": [
+        "I",
+        "have",
+        "already",
+        "finished",
+        "my",
+        "homework"
+      ],
+      "distractors": [
+        "has finished"
+      ],
+      "explanation": "already가 지금 기준으로 숙제를 끝낸 완료를 강조하므로 have already finished를 씁니다."
+    },
+    {
+      "id": "b11b-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 열쇠를 어제 잃어버렸다.  〔그때〕",
+      "correctWords": [
+        "She",
+        "lost",
+        "her",
+        "key",
+        "yesterday"
+      ],
+      "distractors": [
+        "has lost",
+        "have lost"
+      ],
+      "explanation": "yesterday가 잃어버린 시점을 끝난 과거로 한정하므로 단순과거 lost를 씁니다."
+    },
+    {
+      "id": "b11b-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 열쇠를 잃어버렸다.  〔결과〕",
+      "correctWords": [
+        "She",
+        "has",
+        "lost",
+        "her",
+        "key"
+      ],
+      "distractors": [
+        "have lost"
+      ],
+      "explanation": "열쇠를 잃은 일이 현재의 분실 상태와 연결되므로 has lost를 씁니다."
+    },
+    {
+      "id": "b11b-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 지금까지 부산에 가 본 적이 있다.  〔지금까지〕",
+      "correctWords": [
+        "I",
+        "have",
+        "been",
+        "to",
+        "Busan"
+      ],
+      "distractors": [
+        "went",
+        "was"
+      ],
+      "explanation": "지금까지 부산에 간 경험을 말하고 특정 시점을 제시하지 않으므로 have been을 씁니다."
+    },
+    {
+      "id": "b11b-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 5년 동안 이곳에서 살아왔다.  〔계속〕",
+      "correctWords": [
+        "He",
+        "has",
+        "lived",
+        "here",
+        "for",
+        "five",
+        "years"
+      ],
+      "distractors": [
+        "have lived"
+      ],
+      "explanation": "5년 전부터 현재까지 이어지는 거주 기간이므로 has lived와 for five years를 씁니다."
+    },
+    {
+      "id": "b11b-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 작년에 그 영화를 봤다.  〔그때〕",
+      "correctWords": [
+        "We",
+        "saw",
+        "the",
+        "movie",
+        "last",
+        "year"
+      ],
+      "distractors": [
+        "have seen",
+        "has seen"
+      ],
+      "explanation": "last year가 끝난 과거 시점을 가리키므로 현재완료가 아닌 단순과거 saw를 씁니다."
+    },
+    {
+      "id": "b11b-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 중학교 때부터 그녀를 알고 지냈다.  〔계속〕",
+      "correctWords": [
+        "I",
+        "have",
+        "known",
+        "her",
+        "since",
+        "middle",
+        "school"
+      ],
+      "distractors": [
+        "knew",
+        "have knew"
+      ],
+      "explanation": "중학교 때부터 지금까지 아는 상태가 이어지므로 have known과 since를 씁니다."
+    }
+  ]
+}

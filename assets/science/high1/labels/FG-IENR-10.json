@@ -1,0 +1,190 @@
+{
+ "figureId": "FG-IENR-10",
+ "canvas": [
+  1600,
+  768
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "15 kWh",
+   "x": 0.1219,
+   "y": 0.1172,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "백열전구",
+   "x": 0.1219,
+   "y": 0.6172,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1.5 kWh",
+   "x": 0.2844,
+   "y": 0.4863,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "LED 전구",
+   "x": 0.2844,
+   "y": 0.6172,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이중창",
+   "x": 0.5563,
+   "y": 0.5039,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기 전력 차단 멀티탭",
+   "x": 0.825,
+   "y": 0.5039,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1525,
+   "y": 0.7224,
+   "size": 0.04167,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "소비 전력(W)",
+   "x": 0.3912,
+   "y": 0.7224,
+   "size": 0.04167,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사용 시간(h)",
+   "x": 0.6088,
+   "y": 0.7224,
+   "size": 0.04167,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전력 사용량(kWh)",
+   "x": 0.8475,
+   "y": 0.7224,
+   "size": 0.04167,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "백열전구",
+   "x": 0.1525,
+   "y": 0.8208,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3912,
+   "y": 0.8208,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "150",
+   "x": 0.6088,
+   "y": 0.8208,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "15",
+   "x": 0.8475,
+   "y": 0.8208,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "LED 전구",
+   "x": 0.1525,
+   "y": 0.9193,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.3912,
+   "y": 0.9193,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "150",
+   "x": 0.6088,
+   "y": 0.9193,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1.5",
+   "x": 0.8475,
+   "y": 0.9193,
+   "size": 0.04167,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

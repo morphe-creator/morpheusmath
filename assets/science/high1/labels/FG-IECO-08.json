@@ -1,0 +1,190 @@
+{
+ "figureId": "FG-IECO-08",
+ "canvas": [
+  1600,
+  926
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "평형 상태",
+   "x": 0.2031,
+   "y": 0.1091,
+   "size": 0.03888,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형이 깨진다",
+   "x": 0.5031,
+   "y": 0.1091,
+   "size": 0.03888,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화가 작으면",
+   "x": 0.2062,
+   "y": 0.3305,
+   "size": 0.03672,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화가 크면",
+   "x": 0.7469,
+   "y": 0.3305,
+   "size": 0.03672,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "회복된다",
+   "x": 0.2062,
+   "y": 0.5248,
+   "size": 0.03672,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "회복되기 어렵다",
+   "x": 0.7469,
+   "y": 0.5248,
+   "size": 0.03672,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1153,
+   "y": 0.6423,
+   "size": 0.03456,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.3731,
+   "y": 0.6423,
+   "size": 0.03456,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "결과",
+   "x": 0.7578,
+   "y": 0.6423,
+   "size": 0.03456,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자연재해",
+   "x": 0.1153,
+   "y": 0.724,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산불, 홍수, 가뭄",
+   "x": 0.3731,
+   "y": 0.724,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화가 작으면 시간이 지나 회복된다",
+   "x": 0.7578,
+   "y": 0.724,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "인간 활동",
+   "x": 0.1153,
+   "y": 0.8281,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서식지 파괴, 외래종 유입, 남획,\n오염",
+   "x": 0.3731,
+   "y": 0.8281,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화가 크면 회복되기 어렵다",
+   "x": 0.7578,
+   "y": 0.8281,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포식자 제거",
+   "x": 0.1153,
+   "y": 0.9322,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "늑대를 없앤다",
+   "x": 0.3731,
+   "y": 0.9322,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "피식자가 늘고 먹이(풀)가 줄어 평형이 깨진다",
+   "x": 0.7578,
+   "y": 0.9322,
+   "size": 0.03456,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

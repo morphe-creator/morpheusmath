@@ -69,10 +69,10 @@ class PhysicsAdvancedPages {
   static const List<ScienceDualPage> shm = [
     ScienceDualPage(title: '1. 되돌아오는 자리', points: '중심에서 멀면\n되돌리는 손이 커짐\n왔다 갔다\n단진동', story: '은설이 용수철에 매달린 추를 조금 당겼다 놓는다. 추는 중심을 지나 반대쪽으로 갔다가 돌아온다. 그게 단진동의 장면이다.'),
     ScienceDualPage(title: '2. 복원력', points: 'F = −kx\n변위에 비례해 반대\n관성 때문에 중심에서\n속력이 가장 크다', story: '흑설이 최대로 늘인 자리에서 속력은 0. 중심을 지날 때 위치에너지는 운동에너지로 옮긴다. 흔들림과 에너지 별이 만난다.'),
-    ScienceDualPage(title: '3. 주기', points: '용수철 T = 2π√(m/k)\n진자는 작게 흔들 때\nT = 2π√(l/g)\nω = 2π/T', story: '질량이 커지거나 용수철이 무르면 T가 길어진다. 진자는 길이가 길수록 느리다. g=10으로 센다.'),
+    ScienceDualPage(title: '3. 주기', points: '용수철 T = 2π × (m ÷ k의 제곱근)\n진자는 작게 흔들 때\nT = 2π × (l ÷ g의 제곱근)\nω = 2π ÷ T', story: '질량이 커지거나 용수철이 무르면 T가 길어진다. 진자는 길이가 길수록 느리다. g=10으로 센다.'),
     ScienceDualPage(title: '4. 한눈에', points: '복원력이 중심을 부름\n주기와 ω\n진폭은 에너지\n원 투영과 이웃', story: '단진동은 원운동의 그림자를 곧은 줄에 옮긴 느낌이다. ω=2π/T를 먼저 기억해.'),
     ScienceDualPage(title: '5. 숫자: ω=2π/T', points: 'T = 2 s\nω = 2π/2\n= π rad/s\n한 주기에 2π', story: '은설 추가 2초마다 왕복. 각진동수는 π. T를 그대로 ω라 쓰면 2π를 잊은 것이다.'),
-    ScienceDualPage(title: '6. 숫자: T=2π√(m/k)', points: 'm = 4 kg\nk = 100 N/m\n√(m/k) = 1/5\nT = 2π/5 s', story: '4/100=1/25, 제곱근 1/5. T=2π/5. 4/100을 그대로 T로 두면 2π와 제곱근을 빼먹은 것이다.'),
+    ScienceDualPage(title: '6. 숫자: 용수철의 주기', points: 'm = 4 kg\nk = 100 N/m\nm ÷ k = 0.04\n0.04의 제곱근 = 0.2\nT = 2π × 0.2 = 0.4π s', story: '4 ÷ 100 = 0.04, 제곱근은 0.2. T = 2π × 0.2 = 0.4π s. 0.04를 그대로 T로 두면 2π와 제곱근을 빼먹은 것이다.'),
   ];
 
   static const List<ScienceDualPage> gravity = [
@@ -108,7 +108,7 @@ class PhysicsAdvancedPages {
     ScienceDualPage(title: '3. 일과 전하', points: 'W = qV\n전하를 전위 차로 옮긴 일\n운동에너지로 바뀔 수 있다\n가속 장치 장면', story: '은설이 +q를 낮은 전위로 놓아주면, 장이 일을 해 운동에너지가 는다. W=qV.'),
     ScienceDualPage(title: '4. 한눈에', points: 'V = Ed (균일)\nW = qV\n단위 V = J/C\n장은 기울기', story: '전위는 전기장의 높이다. 숫자 별에서는 곱과 단위만 깨끗이.'),
     ScienceDualPage(title: '5. 숫자: V=Ed', points: 'E = 10 N/C\nd = 2 m\nV = 20 V\n균일 장 전제', story: '10×2=20. 더해서 12를 쓰면 틀린다.'),
-    ScienceDualPage(title: '6. 숫자: W=qV', points: 'q = 2 C\nV = 20 V\nW = 40 J\nK로 가면 ½mv²=40', story: '2×20=40 J. 정지에서 출발하면 운동에너지 40. m=2 kg면 v²=40, v는 √40이니 이 장에서는 W만 묻자.'),
+    ScienceDualPage(title: '6. 숫자: W=qV', points: 'q = 2 C\nV = 20 V\nW = 40 J\nK로 가면 ½mv²=40', story: '2×20=40 J. 정지에서 출발하면 운동에너지 40. m=2 kg면 v²=40, v는 40의 제곱근이니 이 장에서는 W만 묻자.'),
   ];
 
   static const List<ScienceDualPage> gauss = [
@@ -131,7 +131,7 @@ class PhysicsAdvancedPages {
 
   static const List<ScienceDualPage> ac = [
     ScienceDualPage(title: '1. 왕복하는 밀기', points: '직류는 한 방향\n교류는 밀고 당김이 박자\n콘센트 전압이 흔들림\n주기 T, 진동수 f', story: '은설이 건전지는 한쪽으로만 민다. 집 콘센트는 밀고 당기기를 반복한다. 그게 교류다.'),
-    ScienceDualPage(title: '2. 실효값', points: '최고값 V0\n실효값 V = V0/√2\n같은 일로 비교하는 높이\nI = V/R', story: '흑설이 최고 20 V인 교류를 직류처럼 비교하면 실효값이 쓰인다. 저항에서는 I=V/R로 센다.'),
+    ScienceDualPage(title: '2. 실효값', points: '최고값 V0\n실효값 V = V0 ÷ (2의 제곱근)\n같은 일로 비교하는 높이\nI = V/R', story: '흑설이 최고 20 V인 교류를 직류처럼 비교하면 실효값이 쓰인다. 저항에서는 I=V/R로 센다.'),
     ScienceDualPage(title: '3. 왜 교류인가', points: '변압이 쉽다\n멀리 보내기 좋다\n유도의 이웃\n박자가 핵심', story: '코일과 변하는 자속이 변압기를 만든다. 직류는 그 장면이 약하다. 유도 별과 이어진다.'),
     ScienceDualPage(title: '4. 한눈에', points: '왕복 전압\nI = V/R\n실효값으로 비교\nf = 1/T', story: '교류는 박자 있는 전압이다. 숫자 장에서는 옴의 법칙을 깨끗이.'),
     ScienceDualPage(title: '5. 숫자: I=V/R', points: 'V = 10 V\nR = 2 Ω\nI = 5 A\n실효값으로 셈', story: '10/2=5. 곱해서 20을 쓰면 틀린다.'),

@@ -28,11 +28,11 @@ class FreeFallScene extends StatelessWidget {
   final bool showBanner;
   final bool showGhosts;
 
-  static const eunSprite = 'assets/science/eunseol_sd_stand.png';
+  static const eunSprite = 'assets/science/eunseol_sd_stand.webp';
   /// Lab SD-B idle (no cat ears). Avoid magenta-key punch-through on hair/eyes.
-  static const heukSprite = 'assets/science/heukseol_lab_idle.png';
-  static const leftTower = 'assets/science/fall_dive_left.png';
-  static const rightTower = 'assets/science/fall_dive_right.png';
+  static const heukSprite = 'assets/science/heukseol_lab_idle.webp';
+  static const leftTower = 'assets/science/fall_dive_left.webp';
+  static const rightTower = 'assets/science/fall_dive_right.webp';
 
   static const heukBall = Color(0xFFFFB74D);
   static const eunBall = Color(0xFF4DB6AC);

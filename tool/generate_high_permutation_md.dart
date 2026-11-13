@@ -197,9 +197,9 @@ String _gapPairExplanation(int n) {
   final otherFact = _fact(others);
   final gapWays = _binom(gaps, 2) * 2;
   final ans = otherFact * gapWays;
-  return '${others}!×C($gaps,2)×2! = $ans\n'
+  return '$others!×C($gaps,2)×2! = $ans\n'
       '【간격 풀이】\n'
-      '① 나머지 $others명 배치: ${others}! = $otherFact\n'
+      '① 나머지 $others명 배치: $others! = $otherFact\n'
       '   ○ ○ … ($others명)\n'
       '② 간격 $gaps곳(_ ) 중 A·B 자리 2곳: C($gaps,2)×2! = $gapWays\n'
       '③ $otherFact × $gapWays = $ans';
@@ -312,11 +312,10 @@ List<_Problem> _pe02Problems() {
     for (var i = 0; i < data.length; i++)
       () {
         final (stem, n, r, tag) = data[i];
-        final ans = r == n ? _fact(n) : _perm(n, r);
         final expr = r == n ? _factExpr(n) : _permExpr(n, r);
         return _p(
           '$stem 경우의 수',
-          '$expr',
+          expr,
           '$tag = $expr',
           hint: i < 5 ? _hintPe02[i] : null,
         );
@@ -437,7 +436,7 @@ List<_Problem> _pe03Problems() {
     final n = 5 + _rng.nextInt(3);
     final ans = 2 * _fact(n - 1);
     out.add(_p(
-      '${n}명을 세울 때 A 또는 B가 맨 앞에 서는 경우의 수',
+      '$n명을 세울 때 A 또는 B가 맨 앞에 서는 경우의 수',
       '2×${n - 1}! = $ans',
       'A맨앞 + B맨앞 → 2×${_fact(n - 1)} = $ans',
     ));
@@ -489,7 +488,7 @@ List<_Problem> _pe04Problems() {
     final n = 4 + _rng.nextInt(3);
     final ans = _fact(n - 1) * 2;
     out.add(_p(
-      '${n}명을 세울 때 A·B가 이웃하는 경우의 수',
+      '$n명을 세울 때 A·B가 이웃하는 경우의 수',
       '${n - 1}!×2! = $ans',
       'AB블록 → ${_fact(n - 1)}×2 = $ans',
     ));
@@ -546,7 +545,7 @@ List<_Problem> _pe05Problems() {
   while (out.length < 20) {
     final n = 4 + _rng.nextInt(3);
     out.add(_p(
-      '${n}명을 세울 때 A·B가 이웃하지 않는 경우의 수',
+      '$n명을 세울 때 A·B가 이웃하지 않는 경우의 수',
       '${n - 2}!×C(${n - 1},2)×2! = ${_fact(n - 2) * _binom(n - 1, 2) * 2}',
       _gapPairExplanation(n),
       hint: _hintPe05[out.length % _hintPe05.length],
@@ -597,7 +596,7 @@ List<_Problem> _pe06Problems() {
     final k = 1 + _rng.nextInt(2);
     final ans = (n - k - 1) * 2 * _fact(n - 2);
     out.add(_p(
-      '${n}명을 세울 때 A·B 사이에 정확히 ${k}명이 서는 경우의 수',
+      '$n명을 세울 때 A·B 사이에 정확히 $k명이 서는 경우의 수',
       '${n - k - 1}×2×${n - 2}! = $ans',
       '($n−$k−1)×2×${_fact(n - 2)} = $ans',
     ));
@@ -637,7 +636,7 @@ List<_Problem> _pe07Problems() {
       'A·B 고정 → CD블록 2!×2! = 8',
       hint: _hintPe07[4],
     ),
-    _p('6명, C맨앞, A·B·C? skip', '48', ''),
+    _p('6명, C맨앞, A·B·C? skip', '48', 'expr'),
   ];
   out.removeLast();
 
@@ -645,7 +644,7 @@ List<_Problem> _pe07Problems() {
     final n = 5 + _rng.nextInt(2);
     final ans = _fact(n - 2) * 2;
     out.add(_p(
-      '${n}명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수',
+      '$n명을 세울 때 A가 맨 앞, B·C가 이웃하는 경우의 수',
       '${n - 2}!×2! = $ans',
       'A고정 → BC블록',
     ));
@@ -696,7 +695,7 @@ List<_Problem> _pe08Problems() {
     final both = _fact(n - 2) * 2 * 2;
     final ans = abAdj - both;
     out.add(_p(
-      '${n}명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수',
+      '$n명을 세울 때 A·B는 이웃, C·D는 이웃하지 않는 경우의 수',
       '$ans',
       'AB이웃 $abAdj − AB·CD이웃 $both = $ans',
     ));

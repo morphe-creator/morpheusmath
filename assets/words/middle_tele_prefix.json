@@ -1,0 +1,1299 @@
+{
+  "description": "중등 tele- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "tele-",
+    "meaning_ko": "멀리, 원거리의",
+    "note_ko": "tele-는 그리스어 tele(멀리)에서 왔으며 'far / distant'의 뜻으로, phone→telephone(멀리서 듣다), vision→television(멀리서 보다), scope→telescope(멀리를 보다)처럼 거리를 넘어 전달·관찰함을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_tele",
+      "grade": "middle",
+      "name_ko": "tele- 접두어",
+      "name_en": "Prefix tele-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "telephone",
+          "ko": "전화",
+          "pos": "noun",
+          "example_en": "Please answer the telephone before it rings twice.",
+          "example_ko": "전화가 두 번 울리기 전에 받으세요.",
+          "priority": 3
+        },
+        {
+          "en": "television",
+          "ko": "텔레비전, TV",
+          "pos": "noun",
+          "example_en": "We watched the news on television after dinner.",
+          "example_ko": "우리는 저녁 식사 후 텔레비전으로 뉴스를 봤다.",
+          "priority": 3
+        },
+        {
+          "en": "telescope",
+          "ko": "망원경",
+          "pos": "noun",
+          "example_en": "Astronomers aimed the telescope at Jupiter last night.",
+          "example_ko": "천문학자들은 어젯밤 망원경을 목성에 맞췄다.",
+          "priority": 3
+        },
+        {
+          "en": "telegram",
+          "ko": "전보",
+          "pos": "noun",
+          "example_en": "Grandpa once sent a telegram to announce his arrival.",
+          "example_ko": "할아버지는 도착 소식을 전보로 보내신 적이 있다.",
+          "priority": 3
+        },
+        {
+          "en": "telegraph",
+          "ko": "전신, 전신기",
+          "pos": "noun",
+          "example_en": "The museum shows an old telegraph that used Morse code.",
+          "example_ko": "박물관에는 모스 부호를 쓰던 옛 전신기가 전시되어 있다.",
+          "priority": 3
+        },
+        {
+          "en": "telepathy",
+          "ko": "텔레파시, 초감각적 전달",
+          "pos": "noun",
+          "example_en": "The fantasy novel describes telepathy between twin sisters.",
+          "example_ko": "그 판타지 소설은 쌍둥이 자매 사이의 텔레파시를 묘사한다.",
+          "priority": 1
+        },
+        {
+          "en": "teleportation",
+          "ko": "순간이동, 원거리 이동",
+          "pos": "noun",
+          "example_en": "Science fiction heroes use teleportation to escape danger.",
+          "example_ko": "SF 영웅들은 위험에서 벗어나기 위해 순간이동을 쓴다.",
+          "priority": 1
+        },
+        {
+          "en": "telemedicine",
+          "ko": "원격 의료, 텔레메디슨",
+          "pos": "noun",
+          "example_en": "Telemedicine lets patients talk with doctors by video.",
+          "example_ko": "원격 의료로 환자는 영상으로 의사와 상담할 수 있다.",
+          "priority": 3
+        },
+        {
+          "en": "teleconference",
+          "ko": "원격 회의, 화상 회의",
+          "pos": "noun",
+          "example_en": "Our team joined a teleconference with partners in Seoul.",
+          "example_ko": "우리 팀은 서울 파트너와 원격 회의에 참여했다.",
+          "priority": 3
+        },
+        {
+          "en": "telecommunication",
+          "ko": "원거리 통신, 텔레커뮤니케이션",
+          "pos": "noun",
+          "example_en": "Telecommunication satellites connect remote villages to the internet.",
+          "example_ko": "원거리 통신 위성이 외딴 마을을 인터넷에 연결한다.",
+          "priority": 3
+        },
+        {
+          "en": "telemetry",
+          "ko": "원격 측정, 텔레메트리",
+          "pos": "noun",
+          "example_en": "Spacecraft send telemetry about temperature and speed to Earth.",
+          "example_ko": "우주선은 온도와 속도 원격 측정 데이터를 지구로 보낸다.",
+          "priority": 1
+        },
+        {
+          "en": "teleprompter",
+          "ko": "텔레프롬프터, 대본 표시기",
+          "pos": "noun",
+          "example_en": "The anchor read the script from a teleprompter on camera.",
+          "example_ko": "앵커는 카메라 앞 텔레프롬프터에서 대본을 읽었다.",
+          "priority": 2
+        },
+        {
+          "en": "televised",
+          "ko": "TV로 방송된",
+          "pos": "adjective",
+          "example_en": "The televised debate reached millions of viewers nationwide.",
+          "example_ko": "TV로 방송된 토론은 전국 수백만 시청자에게 전달됐다.",
+          "priority": 2
+        },
+        {
+          "en": "telephonic",
+          "ko": "전화의, 전화로 하는",
+          "pos": "adjective",
+          "example_en": "We completed a telephonic interview before the onsite visit.",
+          "example_ko": "현장 방문 전에 전화 인터뷰를 마쳤다.",
+          "priority": 2
+        },
+        {
+          "en": "telescopic",
+          "ko": "망원경의, 신축식의",
+          "pos": "adjective",
+          "example_en": "A telescopic antenna can pull out for better reception.",
+          "example_ko": "신축식 안테나를 당기면 수신이 더 좋아진다.",
+          "priority": 2
+        },
+        {
+          "en": "telepathic",
+          "ko": "텔레파시의, 마음으로 전하는",
+          "pos": "adjective",
+          "example_en": "The comic hero has a telepathic link with his mentor.",
+          "example_ko": "그 만화 영웅은 멘토와 텔레파시적 연결을 갖고 있다.",
+          "priority": 1
+        },
+        {
+          "en": "telegraphic",
+          "ko": "전신의, 간결한",
+          "pos": "adjective",
+          "example_en": "Her telegraphic reply was only three short words.",
+          "example_ko": "그녀의 간결한 답장은 짧은 세 단어였다.",
+          "priority": 2
+        },
+        {
+          "en": "televisual",
+          "ko": "TV의, 텔레비전 방송의",
+          "pos": "adjective",
+          "example_en": "The director studied televisual framing for live sports.",
+          "example_ko": "그 감독은 생중계 스포츠의 TV 화면 구성을 연구했다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "telephone",
+            "ko": "전화",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + phone(소리) = 멀리서 소리를 전하는 = 전화",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "phone",
+                "role": "root",
+                "meaning_ko": "소리"
+              }
+            ]
+          },
+          "mainExample": "Please answer the telephone before it rings twice.",
+          "example_ko": "전화가 두 번 울리기 전에 받으세요.",
+          "synonyms": [
+            {
+              "en": "phone",
+              "ko": "전화"
+            },
+            {
+              "en": "call device",
+              "ko": "통화 기기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "face-to-face talk",
+              "ko": "대면 대화"
+            },
+            {
+              "en": "letter only",
+              "ko": "편지만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please answer the _____ before it rings twice.",
+            "blank_form": "telephone",
+            "example_ko": "전화가 두 번 울리기 전에 받으세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telephone",
+              "past": "telephone"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "television",
+            "ko": "텔레비전, TV",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + vision(보다) = 멀리서 보는 기기 = 텔레비전",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "vision",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "We watched the news on television after dinner.",
+          "example_ko": "우리는 저녁 식사 후 텔레비전으로 뉴스를 봤다.",
+          "synonyms": [
+            {
+              "en": "TV",
+              "ko": "TV"
+            },
+            {
+              "en": "broadcast screen",
+              "ko": "방송 화면"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "radio only",
+              "ko": "라디오만"
+            },
+            {
+              "en": "print media",
+              "ko": "인쇄 매체"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We watched the news on _____ after dinner.",
+            "blank_form": "television",
+            "example_ko": "우리는 저녁 식사 후 텔레비전으로 뉴스를 봤다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "television",
+              "past": "television"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telescope",
+            "ko": "망원경",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + scope(보다) = 멀리를 보는 기구 = 망원경",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "scope",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "Astronomers aimed the telescope at Jupiter last night.",
+          "example_ko": "천문학자들은 어젯밤 망원경을 목성에 맞췄다.",
+          "synonyms": [
+            {
+              "en": "stargazing tool",
+              "ko": "별 관측 기구"
+            },
+            {
+              "en": "optical instrument",
+              "ko": "광학 기구"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "microscope",
+              "ko": "현미경"
+            },
+            {
+              "en": "naked eye",
+              "ko": "육안"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Astronomers aimed the _____ at Jupiter last night.",
+            "blank_form": "telescope",
+            "example_ko": "천문학자들은 어젯밤 망원경을 목성에 맞췄다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "telescope",
+              "past": "telescope"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telegram",
+            "ko": "전보",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + gram(보내다, 글) = 멀리 보내는 글 = 전보",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "gram",
+                "role": "root",
+                "meaning_ko": "글, 보내다"
+              }
+            ]
+          },
+          "mainExample": "Grandpa once sent a telegram to announce his arrival.",
+          "example_ko": "할아버지는 도착 소식을 전보로 보내신 적이 있다.",
+          "synonyms": [
+            {
+              "en": "wire message",
+              "ko": "전신 메시지"
+            },
+            {
+              "en": "short dispatch",
+              "ko": "짧은 통신"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "long letter",
+              "ko": "긴 편지"
+            },
+            {
+              "en": "face-to-face note",
+              "ko": "대면 전달"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Grandpa once sent a _____ to announce his arrival.",
+            "blank_form": "telegram",
+            "example_ko": "할아버지는 도착 소식을 전보로 보내신 적이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telegram",
+              "past": "telegram"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telegraph",
+            "ko": "전신, 전신기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + graph(쓰다) = 멀리 글을 전하는 = 전신",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "graph",
+                "role": "root",
+                "meaning_ko": "쓰다, 기록"
+              }
+            ]
+          },
+          "mainExample": "The museum shows an old telegraph that used Morse code.",
+          "example_ko": "박물관에는 모스 부호를 쓰던 옛 전신기가 전시되어 있다.",
+          "synonyms": [
+            {
+              "en": "wire system",
+              "ko": "전신 체계"
+            },
+            {
+              "en": "Morse device",
+              "ko": "모스 전신기"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "modern internet",
+              "ko": "현대 인터넷"
+            },
+            {
+              "en": "oral message",
+              "ko": "구두 전달"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The museum shows an old _____ that used Morse code.",
+            "blank_form": "telegraph",
+            "example_ko": "박물관에는 모스 부호를 쓰던 옛 전신기가 전시되어 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telegraph",
+              "past": "telegraph"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telepathy",
+            "ko": "텔레파시, 초감각적 전달",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + pathy(느끼다) = 멀리서 마음을 느끼는 = 텔레파시",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "pathy",
+                "role": "root",
+                "meaning_ko": "느끼다, 감정"
+              }
+            ]
+          },
+          "mainExample": "The fantasy novel describes telepathy between twin sisters.",
+          "example_ko": "그 판타지 소설은 쌍둥이 자매 사이의 텔레파시를 묘사한다.",
+          "synonyms": [
+            {
+              "en": "mind reading",
+              "ko": "독심술"
+            },
+            {
+              "en": "thought transfer",
+              "ko": "생각 전달"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "spoken words",
+              "ko": "말로 전달"
+            },
+            {
+              "en": "written note",
+              "ko": "글로 전달"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The fantasy novel describes _____ between twin sisters.",
+            "blank_form": "telepathy",
+            "example_ko": "그 판타지 소설은 쌍둥이 자매 사이의 텔레파시를 묘사한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telepathy",
+              "past": "telepathy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "teleportation",
+            "ko": "순간이동, 원거리 이동",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + port(나르다) + ation = 멀리 순간 이동",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "port",
+                "role": "root",
+                "meaning_ko": "나르다, 옮기다"
+              },
+              {
+                "form": "ation",
+                "role": "suffix",
+                "meaning_ko": "~하는 것"
+              }
+            ]
+          },
+          "mainExample": "Science fiction heroes use teleportation to escape danger.",
+          "example_ko": "SF 영웅들은 위험에서 벗어나기 위해 순간이동을 쓴다.",
+          "synonyms": [
+            {
+              "en": "instant travel",
+              "ko": "즉시 이동"
+            },
+            {
+              "en": "beam transport",
+              "ko": "빔 이동"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "walking",
+              "ko": "걷기"
+            },
+            {
+              "en": "slow journey",
+              "ko": "느린 여행"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Science fiction heroes use _____ to escape danger.",
+            "blank_form": "teleportation",
+            "example_ko": "SF 영웅들은 위험에서 벗어나기 위해 순간이동을 쓴다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "teleportation",
+              "past": "teleportation"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telemedicine",
+            "ko": "원격 의료, 텔레메디슨",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + medicine(의학) = 멀리서 하는 의료",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "medicine",
+                "role": "root",
+                "meaning_ko": "의학, 치료"
+              }
+            ]
+          },
+          "mainExample": "Telemedicine lets patients talk with doctors by video.",
+          "example_ko": "원격 의료로 환자는 영상으로 의사와 상담할 수 있다.",
+          "synonyms": [
+            {
+              "en": "remote care",
+              "ko": "원격 진료"
+            },
+            {
+              "en": "online clinic",
+              "ko": "온라인 진료"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "in-person visit",
+              "ko": "대면 진료"
+            },
+            {
+              "en": "hospital only",
+              "ko": "병원만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ lets patients talk with doctors by video.",
+            "blank_form": "Telemedicine",
+            "example_ko": "원격 의료로 환자는 영상으로 의사와 상담할 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telemedicine",
+              "past": "telemedicine"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "teleconference",
+            "ko": "원격 회의, 화상 회의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + conference(회의) = 멀리서 하는 회의",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "conference",
+                "role": "root",
+                "meaning_ko": "회의"
+              }
+            ]
+          },
+          "mainExample": "Our team joined a teleconference with partners in Seoul.",
+          "example_ko": "우리 팀은 서울 파트너와 원격 회의에 참여했다.",
+          "synonyms": [
+            {
+              "en": "video meeting",
+              "ko": "화상 회의"
+            },
+            {
+              "en": "remote call",
+              "ko": "원격 통화"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "in-room meeting",
+              "ko": "대면 회의"
+            },
+            {
+              "en": "solo work",
+              "ko": "혼자 작업"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our team joined a _____ with partners in Seoul.",
+            "blank_form": "teleconference",
+            "example_ko": "우리 팀은 서울 파트너와 원격 회의에 참여했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "teleconference",
+              "past": "teleconference"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telecommunication",
+            "ko": "원거리 통신, 텔레커뮤니케이션",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + communication(통신) = 멀리 통신",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "communication",
+                "role": "root",
+                "meaning_ko": "통신, 소통"
+              }
+            ]
+          },
+          "mainExample": "Telecommunication satellites connect remote villages to the internet.",
+          "example_ko": "원거리 통신 위성이 외딴 마을을 인터넷에 연결한다.",
+          "synonyms": [
+            {
+              "en": "long-distance comms",
+              "ko": "장거리 통신"
+            },
+            {
+              "en": "network service",
+              "ko": "망 서비스"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "local chat",
+              "ko": "근거리 대화"
+            },
+            {
+              "en": "face-to-face only",
+              "ko": "대면만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ satellites connect remote villages to the internet.",
+            "blank_form": "Telecommunication",
+            "example_ko": "원거리 통신 위성이 외딴 마을을 인터넷에 연결한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telecommunication",
+              "past": "telecommunication"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telemetry",
+            "ko": "원격 측정, 텔레메트리",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + metry(측정) = 멀리서 데이터를 재는 것",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "metry",
+                "role": "root",
+                "meaning_ko": "측정"
+              }
+            ]
+          },
+          "mainExample": "Spacecraft send telemetry about temperature and speed to Earth.",
+          "example_ko": "우주선은 온도와 속도 원격 측정 데이터를 지구로 보낸다.",
+          "synonyms": [
+            {
+              "en": "remote sensing",
+              "ko": "원격 감지"
+            },
+            {
+              "en": "data transmission",
+              "ko": "데이터 전송"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "manual reading",
+              "ko": "직접 읽기"
+            },
+            {
+              "en": "local gauge",
+              "ko": "현장 계기"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Spacecraft send _____ about temperature and speed to Earth.",
+            "blank_form": "telemetry",
+            "example_ko": "우주선은 온도와 속도 원격 측정 데이터를 지구로 보낸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telemetry",
+              "past": "telemetry"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "teleprompter",
+            "ko": "텔레프롬프터, 대본 표시기",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + prompter(알려 주는) = 멀리서 글을 보여 주는 장치",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "prompter",
+                "role": "root",
+                "meaning_ko": "알려 주는 사람·장치"
+              }
+            ]
+          },
+          "mainExample": "The anchor read the script from a teleprompter on camera.",
+          "example_ko": "앵커는 카메라 앞 텔레프롬프터에서 대본을 읽었다.",
+          "synonyms": [
+            {
+              "en": "script display",
+              "ko": "대본 표시"
+            },
+            {
+              "en": "cue screen",
+              "ko": "큐 화면"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "memorized speech",
+              "ko": "암기 연설"
+            },
+            {
+              "en": "paper notes",
+              "ko": "종이 메모"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The anchor read the script from a _____ on camera.",
+            "blank_form": "teleprompter",
+            "example_ko": "앵커는 카메라 앞 텔레프롬프터에서 대본을 읽었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "teleprompter",
+              "past": "teleprompter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "televised",
+            "ko": "TV로 방송된",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + vis(보다) + ed = TV로 방송된",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "vis",
+                "role": "root",
+                "meaning_ko": "보다"
+              },
+              {
+                "form": "ed",
+                "role": "suffix",
+                "meaning_ko": "~된"
+              }
+            ]
+          },
+          "mainExample": "The televised debate reached millions of viewers nationwide.",
+          "example_ko": "TV로 방송된 토론은 전국 수백만 시청자에게 전달됐다.",
+          "synonyms": [
+            {
+              "en": "broadcast",
+              "ko": "방송된"
+            },
+            {
+              "en": "on air",
+              "ko": "방송 중인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unbroadcast",
+              "ko": "방송 안 된"
+            },
+            {
+              "en": "private only",
+              "ko": "비공개만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ debate reached millions of viewers nationwide.",
+            "blank_form": "televised",
+            "example_ko": "TV로 방송된 토론은 전국 수백만 시청자에게 전달됐다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "televised",
+              "past": "televised"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telephonic",
+            "ko": "전화의, 전화로 하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + phon(소리) + ic = 전화의",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "phon",
+                "role": "root",
+                "meaning_ko": "소리"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "We completed a telephonic interview before the onsite visit.",
+          "example_ko": "현장 방문 전에 전화 인터뷰를 마쳤다.",
+          "synonyms": [
+            {
+              "en": "phone-based",
+              "ko": "전화 기반"
+            },
+            {
+              "en": "call-related",
+              "ko": "통화 관련"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "in-person",
+              "ko": "대면의"
+            },
+            {
+              "en": "written only",
+              "ko": "서면 전용"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We completed a _____ interview before the onsite visit.",
+            "blank_form": "telephonic",
+            "example_ko": "현장 방문 전에 전화 인터뷰를 마쳤다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "telephonic",
+              "past": "telephonic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telescopic",
+            "ko": "망원경의, 신축식의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + scop(보다) + ic = 멀리 보는, 신축식의",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "scop",
+                "role": "root",
+                "meaning_ko": "보다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "A telescopic antenna can pull out for better reception.",
+          "example_ko": "신축식 안테나를 당기면 수신이 더 좋아진다.",
+          "synonyms": [
+            {
+              "en": "extendable",
+              "ko": "늘릴 수 있는"
+            },
+            {
+              "en": "long-range view",
+              "ko": "원거리 시야"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fixed-length",
+              "ko": "고정 길이"
+            },
+            {
+              "en": "microscopic",
+              "ko": "현미경의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ antenna can pull out for better reception.",
+            "blank_form": "telescopic",
+            "example_ko": "신축식 안테나를 당기면 수신이 더 좋아진다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telescopic",
+              "past": "telescopic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telepathic",
+            "ko": "텔레파시의, 마음으로 전하는",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + path(느끼다) + ic = 텔레파시의",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "path",
+                "role": "root",
+                "meaning_ko": "느끼다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The comic hero has a telepathic link with his mentor.",
+          "example_ko": "그 만화 영웅은 멘토와 텔레파시적 연결을 갖고 있다.",
+          "synonyms": [
+            {
+              "en": "mind-to-mind",
+              "ko": "마음 대 마음"
+            },
+            {
+              "en": "psychic",
+              "ko": "초능력의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "verbal",
+              "ko": "말로 하는"
+            },
+            {
+              "en": "visible signal",
+              "ko": "눈에 보이는 신호"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The comic hero has a _____ link with his mentor.",
+            "blank_form": "telepathic",
+            "example_ko": "그 만화 영웅은 멘토와 텔레파시적 연결을 갖고 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telepathic",
+              "past": "telepathic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "telegraphic",
+            "ko": "전신의, 간결한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + graph(쓰다) + ic = 전신의, 짧게 쓴",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "graph",
+                "role": "root",
+                "meaning_ko": "쓰다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Her telegraphic reply was only three short words.",
+          "example_ko": "그녀의 간결한 답장은 짧은 세 단어였다.",
+          "synonyms": [
+            {
+              "en": "brief",
+              "ko": "간결한"
+            },
+            {
+              "en": "wire-style",
+              "ko": "전신식의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "wordy",
+              "ko": "장황한"
+            },
+            {
+              "en": "lengthy",
+              "ko": "긴"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ reply was only three short words.",
+            "blank_form": "telegraphic",
+            "example_ko": "그녀의 간결한 답장은 짧은 세 단어였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "telegraphic",
+              "past": "telegraphic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "televisual",
+            "ko": "TV의, 텔레비전 방송의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tele(멀리) + vis(보다) + ual = TV의",
+            "parts": [
+              {
+                "form": "tele",
+                "role": "prefix",
+                "meaning_ko": "멀리"
+              },
+              {
+                "form": "vis",
+                "role": "root",
+                "meaning_ko": "보다"
+              },
+              {
+                "form": "ual",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "The director studied televisual framing for live sports.",
+          "example_ko": "그 감독은 생중계 스포츠의 TV 화면 구성을 연구했다.",
+          "synonyms": [
+            {
+              "en": "TV-related",
+              "ko": "TV 관련"
+            },
+            {
+              "en": "screen broadcast",
+              "ko": "화면 방송"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "audio-only",
+              "ko": "음성만"
+            },
+            {
+              "en": "print-based",
+              "ko": "인쇄 기반"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The director studied _____ framing for live sports.",
+            "blank_form": "televisual",
+            "example_ko": "그 감독은 생중계 스포츠의 TV 화면 구성을 연구했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "televisual",
+              "past": "televisual"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

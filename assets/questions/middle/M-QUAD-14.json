@@ -1,0 +1,264 @@
+{
+  "id": "M-QUAD-14",
+  "grade": "middle",
+  "title": "넓이 기본",
+  "sGradeSeconds": 10.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 12cm²야. 세로는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 12cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n세로를 x라 하면 x(x+1)=12이고 x=3이야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 24cm²야. 세로는?\n1. 3cm\n2. 4cm\n3. 6cm\n4. 24cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n세로를 x라 하면 x(x+2)=24이고 x=4야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 40cm²야. 세로는?\n1. 4cm\n2. 5cm\n3. 8cm\n4. 40cm",
+      "answer": "2",
+      "explanation": "정답: 5cm\n세로를 x라 하면 x(x+3)=40이고 x=5야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 60cm²야. 세로는?\n1. 5cm\n2. 6cm\n3. 10cm\n4. 60cm",
+      "answer": "2",
+      "explanation": "정답: 6cm\n세로를 x라 하면 x(x+4)=60이고 x=6이야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 84cm²야. 세로는?\n1. 6cm\n2. 7cm\n3. 12cm\n4. 84cm",
+      "answer": "2",
+      "explanation": "정답: 7cm\n세로를 x라 하면 x(x+5)=84이고 x=7이야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 72cm²야. 세로는?\n1. 7cm\n2. 8cm\n3. 9cm\n4. 72cm",
+      "answer": "2",
+      "explanation": "정답: 8cm\n세로를 x라 하면 x(x+1)=72이고 x=8이야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 99cm²야. 세로는?\n1. 8cm\n2. 9cm\n3. 11cm\n4. 99cm",
+      "answer": "2",
+      "explanation": "정답: 9cm\n세로를 x라 하면 x(x+2)=99이고 x=9야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 130cm²야. 세로는?\n1. 9cm\n2. 10cm\n3. 13cm\n4. 130cm",
+      "answer": "2",
+      "explanation": "정답: 10cm\n세로를 x라 하면 x(x+3)=130이고 x=10이야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 165cm²야. 세로는?\n1. 10cm\n2. 11cm\n3. 15cm\n4. 165cm",
+      "answer": "2",
+      "explanation": "정답: 11cm\n세로를 x라 하면 x(x+4)=165이고 x=11이야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 24cm²야. 세로는?\n1. 2cm\n2. 3cm\n3. 8cm\n4. 24cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n세로를 x라 하면 x(x+5)=24이고 x=3이야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 20cm²야. 세로는?\n1. 3cm\n2. 4cm\n3. 5cm\n4. 20cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n세로를 x라 하면 x(x+1)=20이고 x=4야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 35cm²야. 세로는?\n1. 4cm\n2. 5cm\n3. 7cm\n4. 35cm",
+      "answer": "2",
+      "explanation": "정답: 5cm\n세로를 x라 하면 x(x+2)=35이고 x=5야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 54cm²야. 세로는?\n1. 5cm\n2. 6cm\n3. 9cm\n4. 54cm",
+      "answer": "2",
+      "explanation": "정답: 6cm\n세로를 x라 하면 x(x+3)=54이고 x=6이야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 77cm²야. 세로는?\n1. 6cm\n2. 7cm\n3. 11cm\n4. 77cm",
+      "answer": "2",
+      "explanation": "정답: 7cm\n세로를 x라 하면 x(x+4)=77이고 x=7이야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 104cm²야. 세로는?\n1. 7cm\n2. 8cm\n3. 13cm\n4. 104cm",
+      "answer": "2",
+      "explanation": "정답: 8cm\n세로를 x라 하면 x(x+5)=104이고 x=8이야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 90cm²야. 세로는?\n1. 8cm\n2. 9cm\n3. 10cm\n4. 90cm",
+      "answer": "2",
+      "explanation": "정답: 9cm\n세로를 x라 하면 x(x+1)=90이고 x=9야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 120cm²야. 세로는?\n1. 9cm\n2. 10cm\n3. 12cm\n4. 120cm",
+      "answer": "2",
+      "explanation": "정답: 10cm\n세로를 x라 하면 x(x+2)=120이고 x=10이야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 154cm²야. 세로는?\n1. 10cm\n2. 11cm\n3. 14cm\n4. 154cm",
+      "answer": "2",
+      "explanation": "정답: 11cm\n세로를 x라 하면 x(x+3)=154이고 x=11이야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 21cm²야. 세로는?\n1. 2cm\n2. 3cm\n3. 7cm\n4. 21cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n세로를 x라 하면 x(x+4)=21이고 x=3이야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 36cm²야. 세로는?\n1. 3cm\n2. 4cm\n3. 9cm\n4. 36cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n세로를 x라 하면 x(x+5)=36이고 x=4야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 30cm²야. 세로는?\n1. 4cm\n2. 5cm\n3. 6cm\n4. 30cm",
+      "answer": "2",
+      "explanation": "정답: 5cm\n세로를 x라 하면 x(x+1)=30이고 x=5야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 48cm²야. 세로는?\n1. 5cm\n2. 6cm\n3. 8cm\n4. 48cm",
+      "answer": "2",
+      "explanation": "정답: 6cm\n세로를 x라 하면 x(x+2)=48이고 x=6이야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 70cm²야. 세로는?\n1. 6cm\n2. 7cm\n3. 10cm\n4. 70cm",
+      "answer": "2",
+      "explanation": "정답: 7cm\n세로를 x라 하면 x(x+3)=70이고 x=7이야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 96cm²야. 세로는?\n1. 7cm\n2. 8cm\n3. 12cm\n4. 96cm",
+      "answer": "2",
+      "explanation": "정답: 8cm\n세로를 x라 하면 x(x+4)=96이고 x=8이야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 126cm²야. 세로는?\n1. 8cm\n2. 9cm\n3. 14cm\n4. 126cm",
+      "answer": "2",
+      "explanation": "정답: 9cm\n세로를 x라 하면 x(x+5)=126이고 x=9야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 110cm²야. 세로는?\n1. 9cm\n2. 10cm\n3. 11cm\n4. 110cm",
+      "answer": "2",
+      "explanation": "정답: 10cm\n세로를 x라 하면 x(x+1)=110이고 x=10이야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 143cm²야. 세로는?\n1. 10cm\n2. 11cm\n3. 13cm\n4. 143cm",
+      "answer": "2",
+      "explanation": "정답: 11cm\n세로를 x라 하면 x(x+2)=143이고 x=11이야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 18cm²야. 세로는?\n1. 2cm\n2. 3cm\n3. 6cm\n4. 18cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n세로를 x라 하면 x(x+3)=18이고 x=3이야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 32cm²야. 세로는?\n1. 3cm\n2. 4cm\n3. 8cm\n4. 32cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n세로를 x라 하면 x(x+4)=32이고 x=4야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 50cm²야. 세로는?\n1. 4cm\n2. 5cm\n3. 10cm\n4. 50cm",
+      "answer": "2",
+      "explanation": "정답: 5cm\n세로를 x라 하면 x(x+5)=50이고 x=5야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 42cm²야. 세로는?\n1. 5cm\n2. 6cm\n3. 7cm\n4. 42cm",
+      "answer": "2",
+      "explanation": "정답: 6cm\n세로를 x라 하면 x(x+1)=42이고 x=6이야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 63cm²야. 세로는?\n1. 6cm\n2. 7cm\n3. 9cm\n4. 63cm",
+      "answer": "2",
+      "explanation": "정답: 7cm\n세로를 x라 하면 x(x+2)=63이고 x=7이야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 88cm²야. 세로는?\n1. 7cm\n2. 8cm\n3. 11cm\n4. 88cm",
+      "answer": "2",
+      "explanation": "정답: 8cm\n세로를 x라 하면 x(x+3)=88이고 x=8이야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 117cm²야. 세로는?\n1. 8cm\n2. 9cm\n3. 13cm\n4. 117cm",
+      "answer": "2",
+      "explanation": "정답: 9cm\n세로를 x라 하면 x(x+4)=117이고 x=9야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 150cm²야. 세로는?\n1. 9cm\n2. 10cm\n3. 15cm\n4. 150cm",
+      "answer": "2",
+      "explanation": "정답: 10cm\n세로를 x라 하면 x(x+5)=150이고 x=10이야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 132cm²야. 세로는?\n1. 10cm\n2. 11cm\n3. 12cm\n4. 132cm",
+      "answer": "2",
+      "explanation": "정답: 11cm\n세로를 x라 하면 x(x+1)=132이고 x=11이야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 15cm²야. 세로는?\n1. 2cm\n2. 3cm\n3. 5cm\n4. 15cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n세로를 x라 하면 x(x+2)=15이고 x=3이야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 28cm²야. 세로는?\n1. 3cm\n2. 4cm\n3. 7cm\n4. 28cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n세로를 x라 하면 x(x+3)=28이고 x=4야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 45cm²야. 세로는?\n1. 4cm\n2. 5cm\n3. 9cm\n4. 45cm",
+      "answer": "2",
+      "explanation": "정답: 5cm\n세로를 x라 하면 x(x+4)=45이고 x=5야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 66cm²야. 세로는?\n1. 5cm\n2. 6cm\n3. 11cm\n4. 66cm",
+      "answer": "2",
+      "explanation": "정답: 6cm\n세로를 x라 하면 x(x+5)=66이고 x=6이야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 56cm²야. 세로는?\n1. 6cm\n2. 7cm\n3. 8cm\n4. 56cm",
+      "answer": "2",
+      "explanation": "정답: 7cm\n세로를 x라 하면 x(x+1)=56이고 x=7이야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 80cm²야. 세로는?\n1. 7cm\n2. 8cm\n3. 10cm\n4. 80cm",
+      "answer": "2",
+      "explanation": "정답: 8cm\n세로를 x라 하면 x(x+2)=80이고 x=8이야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 108cm²야. 세로는?\n1. 8cm\n2. 9cm\n3. 12cm\n4. 108cm",
+      "answer": "2",
+      "explanation": "정답: 9cm\n세로를 x라 하면 x(x+3)=108이고 x=9야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 140cm²야. 세로는?\n1. 9cm\n2. 10cm\n3. 14cm\n4. 140cm",
+      "answer": "2",
+      "explanation": "정답: 10cm\n세로를 x라 하면 x(x+4)=140이고 x=10이야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 176cm²야. 세로는?\n1. 10cm\n2. 11cm\n3. 16cm\n4. 176cm",
+      "answer": "2",
+      "explanation": "정답: 11cm\n세로를 x라 하면 x(x+5)=176이고 x=11이야."
+    },
+    {
+      "question": "가로가 세로보다 1cm 긴 직사각형의 넓이가 12cm²야. 세로는?\n1. 2cm\n2. 3cm\n3. 4cm\n4. 12cm",
+      "answer": "2",
+      "explanation": "정답: 3cm\n세로를 x라 하면 x(x+1)=12이고 x=3이야."
+    },
+    {
+      "question": "가로가 세로보다 2cm 긴 직사각형의 넓이가 24cm²야. 세로는?\n1. 3cm\n2. 4cm\n3. 6cm\n4. 24cm",
+      "answer": "2",
+      "explanation": "정답: 4cm\n세로를 x라 하면 x(x+2)=24이고 x=4야."
+    },
+    {
+      "question": "가로가 세로보다 3cm 긴 직사각형의 넓이가 40cm²야. 세로는?\n1. 4cm\n2. 5cm\n3. 8cm\n4. 40cm",
+      "answer": "2",
+      "explanation": "정답: 5cm\n세로를 x라 하면 x(x+3)=40이고 x=5야."
+    },
+    {
+      "question": "가로가 세로보다 4cm 긴 직사각형의 넓이가 60cm²야. 세로는?\n1. 5cm\n2. 6cm\n3. 10cm\n4. 60cm",
+      "answer": "2",
+      "explanation": "정답: 6cm\n세로를 x라 하면 x(x+4)=60이고 x=6이야."
+    },
+    {
+      "question": "가로가 세로보다 5cm 긴 직사각형의 넓이가 84cm²야. 세로는?\n1. 6cm\n2. 7cm\n3. 12cm\n4. 84cm",
+      "answer": "2",
+      "explanation": "정답: 7cm\n세로를 x라 하면 x(x+5)=84이고 x=7이야."
+    }
+  ]
+}

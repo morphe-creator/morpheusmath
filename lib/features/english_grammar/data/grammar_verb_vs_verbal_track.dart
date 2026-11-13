@@ -1,0 +1,525 @@
+import 'package:morpheusmath/features/english_grammar/domain/grammar_models.dart';
+
+/// 준동사-심화2 · 동사인가 준동사인가
+/// 원고: Downloads/앱맵89__87_준동사-심화2_동사인가준동사인가_내용정리_개정초안.docx
+/// 맵 unitIndex 89 · IDs: E-GR-D-59B-T/P
+/// Word 헤더 앱 맵 89 · E-GR-S-05 는 쓰지 않음.
+
+const grammarVerbVsVerbalLevels = <GrammarLevel>[
+  GrammarLevel(
+    id: 'E-GR-D-59B-T',
+    unitIndex: 89,
+    kind: GrammarNodeKind.theory,
+    titleKo: '89 준동사-심화2 · 동사인가 준동사인가',
+    subtitleKo: '절의 경계와 문장의 중심을 먼저 읽습니다',
+    goalKo:
+        '동사처럼 보이는 말이 여러 개 있을 때, 문장의 중심동사(구)와 준동사를 먼저 구별합니다. '
+        '접속사·관계사 등 절을 연결하는 장치를 보고 문장의 절 경계를 파악합니다. '
+        'to V, V-ing, p.p.가 중심동사가 아니라, 어떤 역할로 정보를 덧붙이는지 판단합니다.',
+  ),
+  GrammarLevel(
+    id: 'E-GR-D-59B-P',
+    unitIndex: 89,
+    kind: GrammarNodeKind.practice,
+    titleKo: '89 연습문제',
+    subtitleKo: '절 경계 · 중심동사구 · 준동사 역할 작문',
+    goalKo: '먼저 절의 수와 중심동사구를 찾고, 남은 동사형이 어떤 역할로 정보를 덧붙이는지 보고 문장을 세웁니다.',
+  ),
+];
+
+const d59bGlossary = <GrammarGlossaryEntry>[
+  GrammarGlossaryEntry(
+    term: '절',
+    definition: '주어와 중심동사 관계를 바탕으로 하나의 사건·상태를 나타내는 문장 단위. 이 단원에서는 시제가 드러나는 절의 경계를 찾는 데 초점을 둡니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: '중심동사(구)',
+    definition: '한 절에서 주어와 연결되어 시제·수 일치·조동사 관계를 드러내는 동사 또는 동사구. has been studying처럼 여러 단어가 하나의 중심동사구를 만들 수도 있습니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: '준동사',
+    definition: '동사에서 출발하지만 독립적인 시제 중심동사로 쓰이지 않고, 명사·수식·보충 설명 등의 역할로 쓰이는 형태. to V, V-ing, p.p. 등입니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: '연결 장치',
+    definition: 'because, when, and 같은 접속사나 who, which, that 같은 관계사처럼 절과 절 또는 문장 요소를 연결하는 말입니다.',
+  ),
+  GrammarGlossaryEntry(
+    term: '문장의 중심',
+    definition: '주어와 중심동사, 그리고 목적어·보어처럼 문장을 세우는 핵심 관계입니다.',
+  ),
+];
+
+final d59bTheory = <GrammarTheoryPage>[
+  GrammarTheoryPage(
+    title: '이 단원의 목표',
+    paragraphs: [
+      '동사처럼 보이는 말이 여러 개 있을 때, 문장의 중심동사(구)와 준동사를 먼저 구별합니다.',
+      '접속사·관계사 등 절을 연결하는 장치를 보고 문장의 절 경계를 파악합니다.',
+      'to V, V-ing, p.p.가 중심동사가 아니라, 어떤 역할로 정보를 덧붙이는지 판단합니다.',
+      '실전 문장에서는 문법 이름이 제시되지 않아도, 문장의 중심과 의미를 보고 필요한 동사·준동사 구조를 선택합니다.',
+      '한 줄 정리 : 동사 모양의 단어 개수를 세지 않습니다. 먼저 절의 경계를 찾고, 각 절에서 시제와 주어에 연결되는 중심동사(구)가 무엇인지 확인합니다.',
+    ],
+    steps: [
+      GrammarTheorySteps(
+        steps: ['절의 경계', '중심동사구', '남은 동사형의 역할'],
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '도입 · 동사처럼 보이는 말이 여러 개라면 모두 동사일까',
+    paragraphs: [
+      '<<The students waiting outside are my classmates.>>  →  밖에서 기다리고 있는 학생들은 내 반 친구들이다.',
+      '이 문장에는 waiting과 are가 보입니다. 둘 다 동사에서 출발했지만 같은 역할을 하지 않습니다.',
+      'are는 주어 The students와 연결되어 문장의 시제를 세우는 중심동사이고, waiting은 The students가 어떤 학생들인지 덧붙여 설명하는 V-ing 형태입니다.',
+      '<<Mina has been studying English for two hours.>>  has, been, studying을 세 개의 중심동사로 세면 안 됩니다. 세 단어가 함께 has been studying이라는 하나의 중심동사구를 만듭니다.',
+      '한 줄 정리 : “동사처럼 생겼는가?”보다 “이 절을 실제로 세우는 중심동사구는 무엇인가?”를 먼저 묻습니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '이전 단원 · 어떤 준동사를 고르기 전에 더 큰 질문이 있다',
+    paragraphs: [
+      '앞 단원 준동사-심화1에서는 want to V, enjoy V-ing처럼 앞 동사가 요구하는 구조와 stop / try / remember처럼 의미에 따라 달라지는 to V와 V-ing를 비교했습니다.',
+      '하지만 실전 문제에서는 그보다 먼저 판단해야 할 때가 많습니다. 지금 빈칸에 to V와 V-ing 중 무엇을 넣을지가 핵심이 아닐 수 있습니다. 애초에 거기에 중심동사가 필요한지, 준동사가 필요한지를 먼저 확인합니다.',
+      '앞 단원은 “어떤 준동사를 고를까?”를 물었습니다. 이 단원은 그보다 앞선 “여기에 정말 준동사가 필요한가?”를 묻습니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '1. 동사 단어 수가 아니라 중심동사구를 찾는다',
+    paragraphs: [
+      '<<Mina works every day.>>  →  works가 중심동사입니다.',
+      '<<Mina is working now.>>  →  is working 전체가 하나의 중심동사구입니다.',
+      '<<Mina has been working since morning.>>  →  has been working 전체가 하나의 중심동사구입니다.',
+      '<<Mina will have been working for five hours by noon.>>  →  will have been working 전체를 하나의 중심동사구로 봅니다.',
+      '조동사·완료·진행이 겹치면 동사 모양의 단어가 여러 개 보이지만, 같은 절 안에서 하나의 동사구를 이루는지 먼저 확인합니다.',
+    ],
+    tables: [
+      GrammarTheoryTable(
+        caption: '여러 단어, 하나의 중심동사구',
+        afterParagraphIndex: 3,
+        headers: ['문장', '중심동사구'],
+        rows: [
+          ['Mina works every day.', 'works'],
+          ['Mina is working now.', 'is working'],
+          ['Mina has been working since morning.', 'has been working'],
+          ['Mina will have been working by noon.', 'will have been working'],
+        ],
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '2. 절이 새로 생겼는지 먼저 확인한다',
+    paragraphs: [
+      '<<The students waiting outside are my classmates.>>  →  주절의 중심동사: are. waiting은 The students를 설명하는 준동사입니다.',
+      '<<The students who are waiting outside are my classmates.>>  →  주절의 중심동사: are. 관계절 who are waiting outside의 중심동사구: are waiting.',
+      '두 문장은 비슷한 뜻을 나타내지만 두 번째 문장에서는 관계사 who가 새로운 절을 열기 때문에 그 절 안에 중심동사구가 하나 더 필요합니다.',
+      '<<Because Mina was tired, she went home.>>  →  because가 종속절을 열고, was와 went가 각각의 절에서 중심동사 역할을 합니다.',
+      '<<Mina opened the door and entered the room.>>  →  and가 같은 주어 Mina에 연결된 두 동작 opened와 entered를 병렬로 이어 줍니다.',
+      '“한 절에는 동사가 정확히 하나”라고 외우지 않습니다. 한 절 안에서 동사가 병렬될 수도 있고, 여러 단어가 하나의 동사구를 만들 수도 있습니다. 핵심은 연결 관계입니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd59b-a1',
+        prompt: '하나의 중심동사구는?',
+        sentence: 'Mina has been studying English since morning.',
+        options: ['has been studied', 'been', 'studying', 'has been studying'],
+        correctIndex: 3,
+        explanation: 'has been studying이 하나의 중심동사구입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-a2',
+        prompt: '문장의 중심동사는?',
+        sentence: 'The students waiting outside are my classmates.',
+        options: ['students', 'waiting', 'outside', 'are'],
+        correctIndex: 3,
+        explanation: 'are가 주어와 연결되어 시제를 세웁니다. waiting은 수식입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-a3',
+        prompt: '시제가 드러나는 동사구는 몇 묶음인가?',
+        sentence: 'The students who are waiting outside are my classmates.',
+        options: ['1묶음', '2묶음', '3묶음', '4묶음'],
+        correctIndex: 1,
+        explanation: '주절 are와 관계절 are waiting, 두 묶음입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-a4',
+        prompt: '설명으로 옳은 것은?',
+        sentence: 'Mina opened the door and entered the room.',
+        options: [
+          'entered는 반드시 준동사이다.',
+          'and가 두 동작을 병렬로 연결한다.',
+          'opened는 목적어이다.',
+          '중심동사는 없다.',
+        ],
+        correctIndex: 1,
+        explanation: 'and가 같은 주어 아래 두 중심동사를 병렬로 잇습니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '3–4. 남은 동사형의 역할 · 관계절과 준동사 수식',
+    paragraphs: [
+      '<<The man standing by the door is my uncle.>>  →  is가 중심동사입니다. standing by the door는 the man을 설명합니다.',
+      '<<The book written by Mina became popular.>>  →  became가 중심동사입니다. written by Mina는 the book을 설명합니다.',
+      '<<I want to leave early.>>  →  want가 중심동사입니다. to leave는 want 뒤에서 이어지는 행동을 나타냅니다.',
+      '<<I enjoy reading books.>>  →  enjoy가 중심동사입니다. reading books는 enjoy의 목적어로 쓰인 V-ing 덩어리입니다.',
+      '<<I saw Mina crossing the street.>>  →  saw가 중심동사입니다. crossing은 목적어 Mina가 어떤 행동을 하는지 보여 줍니다.',
+      '<<The teacher made Joon open the window.>>  →  made가 중심동사입니다. open은 사역동사의 목적격보어로 쓰인 동사원형입니다.',
+      '<<The students who are waiting outside are my classmates.>>  ↔  <<The students waiting outside are my classmates.>>',
+      '<<The book that was written by Mina became popular.>>  ↔  <<The book written by Mina became popular.>>',
+      '관계절은 주어와 중심동사를 갖춘 절로 정보를 붙이고, 준동사 수식은 더 압축된 형태로 같은 대상을 설명할 수 있습니다. 관계절을 언제나 기계적으로 V-ing나 p.p.로 줄일 수 있다고 생각하지 않습니다. 시간·태·의미 관계가 자연스럽게 유지되는지 확인해야 합니다.',
+    ],
+    tables: [
+      GrammarTheoryTable(
+        caption: '중심동사 다음, 남은 동사형의 역할',
+        afterParagraphIndex: 5,
+        headers: ['문장', '중심동사', '남은 동사형'],
+        rows: [
+          ['The man standing by the door is my uncle.', 'is', '명사 수식 V-ing'],
+          ['The book written by Mina became popular.', 'became', '명사 수식 p.p.'],
+          ['I want to leave early.', 'want', '이어지는 행동 to V'],
+          ['I enjoy reading books.', 'enjoy', '목적어 V-ing'],
+          ['I saw Mina crossing the street.', 'saw', '목적격보어 V-ing'],
+          ['The teacher made Joon open the window.', 'made', '목적격보어 원형'],
+        ],
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '5–6. 같은 V-ing · 같은 p.p., 다른 역할',
+    paragraphs: [
+      '<<Reading books helps me relax.>>  →  Reading books 전체가 주어입니다. 여기서 Reading은 동명사입니다. helps가 문장의 중심동사입니다.',
+      '<<The girl reading the book is Mina.>>  →  reading the book은 the girl을 설명합니다. 여기서 reading은 현재분사입니다. is가 문장의 중심동사입니다.',
+      '<<Mina is reading the book.>>  →  is reading 전체가 진행형 중심동사구입니다.',
+      '같은 reading이라도 문장에서 하는 일이 달라지면 역할도 달라집니다. 따라서 V-ing라는 모양만 보고 동명사·현재분사·진행형을 결정하지 않습니다.',
+      '<<The door was closed at nine.>>  →  was closed가 수동태 중심동사구입니다.',
+      '<<The door closed by the guard remained locked.>>  →  closed by the guard는 The door를 설명하는 p.p. 수식입니다. remained가 문장의 중심동사입니다.',
+      '<<The documents signed yesterday are on the desk.>>  →  signed yesterday는 documents를 설명하는 p.p. 수식입니다. are가 중심동사입니다.',
+      '<<The documents were signed yesterday.>>  →  were signed 전체가 수동태 중심동사구입니다.',
+      '한 줄 정리 : V-ing와 p.p.의 모양만 보지 말고, 앞에 be동사가 붙어 중심동사구를 만드는지, 아니면 명사를 설명하는 수식어로 쓰이는지 확인합니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd59b-a5',
+        prompt: '중심동사는?',
+        sentence: 'Reading books helps me relax.',
+        options: ['Reading', 'books', 'helps', 'relax'],
+        correctIndex: 2,
+        explanation: 'Reading books가 주어이고 helps가 중심동사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-a6',
+        prompt: 'reading의 역할은?',
+        sentence: 'The girl reading the book is Mina.',
+        options: ['문장의 중심동사', 'girl을 꾸미는 분사', '절을 잇는 접속사', '조동사처럼 쓰인 말'],
+        correctIndex: 1,
+        explanation: 'is가 중심동사이고 reading은 the girl을 수식합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-a7',
+        prompt: '중심동사구는?',
+        sentence: 'The documents were signed yesterday.',
+        options: ['documents', 'were', 'signed', 'were signed'],
+        correctIndex: 3,
+        explanation: 'were signed가 수동태 중심동사구입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-a8',
+        prompt: 'signed의 역할은?',
+        sentence: 'The documents signed yesterday are on the desk.',
+        options: ['꾸미는 과거분사', '주절의 중심동사', '문장을 잇는 접속사', 'desk의 목적어'],
+        correctIndex: 0,
+        explanation: 'are가 중심동사이고 signed는 documents를 수식합니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '7–9. 완료 모양 · 긴 문장 · 연결 장치',
+    paragraphs: [
+      '<<Having finished the report, Joon went home.>>  →  went가 중심동사입니다. Having finished는 주절 사건보다 앞선 일을 압축해서 보여 주는 완료형 분사구문입니다.',
+      '<<Joon has finished the report.>>  →  has finished가 현재완료 중심동사구입니다.',
+      '<<Mina seems to have finished the report.>>  →  seems가 중심동사이고, to have finished는 그보다 앞선 완료 관계를 나타내는 준동사 구조입니다.',
+      'have / having / p.p.가 보인다고 모두 완료시제라고 판단하지 않습니다. 독립적인 시제와 주어 관계를 어느 동사구가 담당하는지 먼저 봅니다.',
+      '<<What Mina wants to buy is expensive.>>  주절: What Mina wants to buy / is expensive → 중심동사 is. what절 내부: Mina wants to buy → 중심동사 wants. to buy는 wants 뒤의 준동사입니다.',
+      '<<The student who has been waiting outside wants to speak to you.>>  주절 중심동사: wants. 관계절 중심동사구: has been waiting. to speak는 wants 뒤의 준동사입니다.',
+      '<<Mina was tired, so she went home.>>  →  so가 두 절을 연결합니다.',
+      '<<Mina was tired and went home early.>>  →  같은 주어 아래 두 동작·상태가 and로 병렬됩니다.',
+      'Mina was tired, went home early.처럼 쉼표만으로 모든 중심동사를 자유롭게 이어 붙일 수는 없습니다. 중심동사가 여러 개라고 무조건 틀린 문장이 아닙니다. 접속사·관계사·병렬구조가 그 동사들을 어떻게 연결하는지 확인합니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '10. 동사인가 준동사인가? 최종 판단 순서',
+    paragraphs: [
+      '문장을 의미 덩어리로 읽고 접속사·관계사 등 절을 여는 장치를 찾습니다.',
+      '각 절에서 주어와 연결되어 시제를 나타내는 중심동사(구)를 찾습니다.',
+      '조동사·완료·진행·수동이 겹친 동사구는 여러 단어라도 하나의 중심동사구인지 확인합니다.',
+      '중심동사가 이미 있다면 남은 to V, V-ing, p.p., 동사원형이 어떤 역할로 정보를 덧붙이는지 봅니다.',
+      '관계절을 사용한 구조인지 준동사로 압축한 구조인지 확인합니다.',
+      '중심동사가 둘 이상이면 접속사·관계사·병렬구조가 연결을 만들어 주는지 확인합니다.',
+      '마지막에 의미와 자연스러움까지 확인하여 형태를 선택합니다.',
+      '한 줄 정리 : 빈칸 앞뒤의 단어만 보지 말고, 문장 전체에서 “절이 몇 개이고 그 절을 세우는 중심동사구가 무엇인가?”부터 확인합니다.',
+    ],
+    steps: [
+      GrammarTheorySteps(
+        steps: ['절을 여는 장치', '중심동사구', '동사구의 묶음', '남은 역할', '관계절/압축', '연결'],
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '직독직해 · 긴 문장은 중심동사부터 잡고 확장한다',
+    paragraphs: [
+      '<<The student waiting outside has been studying English for two hours.>>  →  그 학생은 / 밖에서 기다리고 있는 / 영어를 두 시간째 공부해 오고 있다.',
+      '먼저 has been studying을 중심으로 잡고, waiting outside가 The student를 꾸민다는 것을 확인하면 문장 구조가 훨씬 선명해집니다.',
+      '<<The book that Mina bought yesterday is what I wanted.>>  →  그 책은 / 미나가 어제 산 / ~이다 / 내가 원했던 것.',
+      '관계절 that Mina bought yesterday와 what절 what I wanted를 각각 나누고, 주절의 중심동사 is를 찾습니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '개념유형 B · 문장의 중심을 읽어 판단하기',
+    paragraphs: [
+      '빈칸 하나만 보고 답을 고르지 않습니다. 먼저 이미 중심동사구가 있는지, 새로운 절을 여는 연결 장치가 있는지, 빈칸이 명사를 수식하는지 목적어나 보어로 쓰이는지 확인합니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd59b-b1',
+        prompt: '문장의 중심동사는?',
+        sentence: 'Mina wants to leave early.',
+        options: ['to', 'wants', 'leave', 'early'],
+        correctIndex: 1,
+        explanation: 'wants가 중심동사이고 to leave는 이어지는 행동입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b2',
+        prompt: '시제가 드러나는 동사구는 몇 묶음인가?',
+        sentence: 'The girl who is singing is my sister.',
+        options: ['1묶음', '3묶음', '2묶음', '4묶음'],
+        correctIndex: 2,
+        explanation: '관계절 is singing과 주절 is, 두 묶음입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b3',
+        prompt: 'written의 역할은?',
+        sentence: 'The report written yesterday needs revision.',
+        options: ['주절의 중심동사', '문장의 조동사', 'report의 목적어', '꾸미는 과거분사'],
+        correctIndex: 3,
+        explanation: 'needs가 중심동사이고 written은 report를 수식합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b4',
+        prompt: '주절의 중심동사구는?',
+        sentence: 'The student studying outside has been working for two hours.',
+        options: ['has been working', 'studying outside', 'working', 'is studying outside'],
+        correctIndex: 0,
+        explanation: 'studying은 수식이고 has been working이 주절 중심동사구입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b5',
+        prompt: 'was와 went가 모두 중심동사가 될 수 있는 이유는?',
+        sentence: 'Because Mina was tired, she went home.',
+        options: [
+          'was와 went가 같은 목적어 하나를 같이 가지기 때문에',
+          'because가 종속절과 주절의 관계를 만들기 때문에',
+          'tired가 주어를 설명하는 형용사이기 때문에',
+          'went가 과거형이라서 새 절의 중심동사가 되기 때문에',
+        ],
+        correctIndex: 1,
+        explanation: 'because가 새 절을 열므로 각 절에 중심동사가 있습니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b6',
+        prompt: 'reading books의 역할은?',
+        sentence: 'I enjoy reading books.',
+        options: [
+          '주절의 중심동사',
+          '앞 명사를 꾸미는 절',
+          'enjoy의 동명사 목적어',
+          '문장의 조동사',
+        ],
+        correctIndex: 2,
+        explanation: 'enjoy가 중심동사이고 reading books가 목적어입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b7',
+        prompt: '문장의 중심동사는?',
+        sentence: 'To solve this problem takes time.',
+        options: ['To', 'solve', 'problem', 'takes'],
+        correctIndex: 3,
+        explanation: 'To solve this problem이 주어이고 takes가 중심동사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b8',
+        prompt: 'clean에 대한 설명으로 옳은 것은?',
+        sentence: 'Mina made Joon clean the room.',
+        options: [
+          '주절의 과거동사',
+          '사역의 동사원형 보어',
+          '절을 잇는 접속사',
+          '진행의 현재분사',
+        ],
+        correctIndex: 1,
+        explanation: 'made가 중심동사이고 clean은 목적격보어입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b9',
+        prompt: 'Having finished가 중심동사가 아닌 이유는?',
+        sentence: 'Having finished the work, Joon went home.',
+        options: [
+          '독립적인 시제·주어 관계를 세우는 중심동사구가 아니기 때문에',
+          'finish가 목적어를 받는 타동사이기 때문에 중심동사가 될 수 없어서',
+          'home이 장소 부사이기 때문에 중심동사 자리가 아니어서',
+          'went가 자동사라서 이 문장의 중심동사가 될 수 없어서',
+        ],
+        correctIndex: 0,
+        explanation: 'went가 중심동사이고 Having finished는 앞선 일을 압축한 준동사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-b10',
+        prompt: '중심동사구를 포함한 절의 핵심 동사는?',
+        sentence: 'What Mina wants to buy is expensive.',
+        options: [
+          'wants만',
+          'is만',
+          'wants와 is',
+          'wants, buy, is 모두 같은 중심동사',
+        ],
+        correctIndex: 2,
+        explanation: 'what절의 wants와 주절의 is가 각각 중심동사입니다. to buy는 준동사입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '문법 종합 · 절과 중심동사구를 먼저 읽고 형태를 고르기',
+    paragraphs: [
+      '빈칸 하나만 보고 답을 고르지 않습니다. 먼저 이미 중심동사구가 있는지, 새로운 절을 여는 연결 장치가 있는지, 빈칸이 명사를 수식하는지 목적어나 보어로 쓰이는지 확인합니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'd59b-g1',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The students ___ outside are my classmates.',
+        options: ['wait', 'waiting', 'waited', 'waits'],
+        correctIndex: 1,
+        explanation: 'are가 중심동사이므로 waiting은 명사 수식입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g2',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The students who ___ outside are my classmates.',
+        options: ['waiting', 'waited', 'are waiting', 'to wait'],
+        correctIndex: 2,
+        explanation: 'who가 새 절을 열므로 그 절에 중심동사구 are waiting이 필요합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g3',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The book ___ by Mina became popular.',
+        options: ['wrote', 'writing', 'writes', 'written'],
+        correctIndex: 3,
+        explanation: 'became가 중심동사이므로 written은 the book을 수식합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g4',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The book that Mina ___ became popular.',
+        options: ['wrote', 'written', 'writing', 'to write'],
+        correctIndex: 0,
+        explanation: 'that절 안에 중심동사 wrote가 필요합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g5',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'Mina wants ___ abroad next year.',
+        options: ['studying', 'studied', 'to study', 'study'],
+        correctIndex: 2,
+        explanation: 'wants가 중심동사이고 뒤에는 to V가 이어집니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g6',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: '___ the report, Joon went home.',
+        options: ['Has finished', 'Having finished', 'Finished has', 'To finishing'],
+        correctIndex: 1,
+        explanation: 'went가 중심동사이고 Having finished는 앞선 일을 압축합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g7',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The machine ___ yesterday is already being used.',
+        options: ['install', 'installing', 'installs', 'installed'],
+        correctIndex: 3,
+        explanation: 'is already being used가 중심동사구이므로 installed는 수식입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g8',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'Because Joon ___ tired, he went home early.',
+        options: ['was', 'feeling', 'to feel', 'felt being'],
+        correctIndex: 0,
+        explanation: 'because절에도 중심동사 was가 필요합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g9',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'Joon, ___ tired after work, went home early.',
+        options: ['felt', 'feels', 'feeling', 'to felt'],
+        correctIndex: 2,
+        explanation: 'went가 중심동사이므로 feeling은 Joon을 설명합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g10',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The teacher made Joon ___ the window.',
+        options: ['opened', 'open', 'opening', 'to opened'],
+        correctIndex: 1,
+        explanation: 'made가 중심동사이고 open은 목적격보어 원형입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g11',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'I saw the child ___ across the street.',
+        options: ['ran', 'to ran', 'runs', 'running'],
+        correctIndex: 3,
+        explanation: 'saw가 중심동사이고 running은 목적격보어입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g12',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The book that Mina ___ yesterday is on the desk.',
+        options: ['bought', 'buying', 'to buy', 'boughting'],
+        correctIndex: 0,
+        explanation: 'that절의 중심동사는 bought이고 주절 중심동사는 is입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g13',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: '___ English every day helps me improve.',
+        options: ['Studying', 'Studied', 'Study', 'To studied'],
+        correctIndex: 0,
+        explanation: 'Studying English every day가 주어이고 helps가 중심동사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g14',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'The student ___ next is Mina.',
+        options: ['spoke', 'to speak', 'speaking is', 'speaks to'],
+        correctIndex: 1,
+        explanation: 'is가 중심동사이고 to speak next는 다음에 말할 학생을 나타냅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'd59b-g15',
+        prompt: '빈칸에 알맞은 것은?',
+        sentence: 'Mina has been ___ English for three years.',
+        options: ['study', 'studied', 'studying', 'studies'],
+        correctIndex: 2,
+        explanation: 'has been studying이 하나의 중심동사구입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '마지막 한 줄',
+    paragraphs: [
+      '동사 모양의 단어 개수를 세지 않습니다. 먼저 절의 경계를 찾고, 각 절에서 시제와 주어에 연결되는 중심동사(구)가 무엇인지 확인한 뒤, 남은 동사형이 어떤 역할을 하는지 봅니다.',
+    ],
+  ),
+];

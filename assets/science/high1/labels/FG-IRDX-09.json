@@ -1,0 +1,170 @@
+{
+ "figureId": "FG-IRDX-09",
+ "canvas": [
+  1600,
+  852
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "Fe₂O₃(철광석)",
+   "x": 0.1812,
+   "y": 0.4472,
+   "size": 0.03991,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe(철)",
+   "x": 0.8031,
+   "y": 0.4472,
+   "size": 0.03991,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "제련: Fe₂O₃ 환원",
+   "x": 0.5062,
+   "y": 0.1479,
+   "size": 0.03991,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "녹스는 과정: 철 산화",
+   "x": 0.5062,
+   "y": 0.4941,
+   "size": 0.03991,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과정",
+   "x": 0.1031,
+   "y": 0.6512,
+   "size": 0.03756,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응식",
+   "x": 0.3331,
+   "y": 0.6512,
+   "size": 0.03756,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소의 이동",
+   "x": 0.6569,
+   "y": 0.6512,
+   "size": 0.03756,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.9056,
+   "y": 0.6512,
+   "size": 0.03756,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철의 제련",
+   "x": 0.1031,
+   "y": 0.7643,
+   "size": 0.03756,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+   "x": 0.3331,
+   "y": 0.7643,
+   "size": 0.03756,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃은 산소를 잃고 CO는 산소를\n얻는다.",
+   "x": 0.6569,
+   "y": 0.7643,
+   "size": 0.03756,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃ 환원,\nCO 산화",
+   "x": 0.9056,
+   "y": 0.7643,
+   "size": 0.03756,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철이 녹스는\n과정",
+   "x": 0.1031,
+   "y": 0.9019,
+   "size": 0.03756,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4Fe + 3O₂ → 2Fe₂O₃",
+   "x": 0.3331,
+   "y": 0.9019,
+   "size": 0.03756,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철이 산소를 얻는다.",
+   "x": 0.6569,
+   "y": 0.9019,
+   "size": 0.03756,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철 산화",
+   "x": 0.9056,
+   "y": 0.9019,
+   "size": 0.03756,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/constants/ad_config.dart';
+
+// google_mobile_ads 는 모바일 전용. Windows/Web 빌드 시 import 는 유지하되
+// 호출부는 [AdConfig.isMobileAdsSupported]로 가드한다.
+import 'package:google_mobile_ads/google_mobile_ads.dart';
+
+final adMobServiceProvider = Provider<AdMobService>((ref) {
+  final service = AdMobService();
+  ref.onDispose(service.dispose);
+  return service;
+});
+
+/// AdMob 리워드 광고 로드·표시.
+class AdMobService {
+  RewardedAd? _rewardedAd;
+  bool _initialized = false;
+  bool _loading = false;
+
+  bool get isSupported => AdConfig.isMobileAdsSupported;
+
+  bool get isReady => _rewardedAd != null;
+
+  Future<void> initialize() async {
+    if (_initialized || !isSupported) return;
+    try {
+      // 비공개테스트: 실유닛을 쓰더라도 테스트 기기로 등록해
+      // 무효 클릭·계정 제한을 피한다.
+      if (AdConfig.testDeviceIds.isNotEmpty) {
+        await MobileAds.instance.updateRequestConfiguration(
+          RequestConfiguration(
+            testDeviceIds: AdConfig.testDeviceIds,
+          ),
+        );
+        debugPrint(
+          'AdMob: testDeviceIds=${AdConfig.testDeviceIds.length} registered',
+        );
+      } else if (!AdConfig.preferTestAds) {
+        debugPrint(
+          'AdMob WARNING: 실유닛 빌드인데 testDeviceIds 가 비어 있습니다. '
+          'Logcat에서 setTestDeviceIds("…") 값을 AdConfig.testDeviceIds 에 넣으세요.',
+        );
+      }
+      await MobileAds.instance.initialize();
+      _initialized = true;
+      debugPrint(
+        'AdMob initialized · preferTestAds=${AdConfig.preferTestAds} '
+        'useTestAds=${AdConfig.useTestAds} '
+        'unit=${AdConfig.rewardedUnitId}',
+      );
+      // 비동기 프리로드 (실패해도 앱 기동은 계속)
+      unawaited(preloadRewarded());
+    } catch (e, st) {
+      debugPrint('AdMobService.initialize failed: $e\n$st');
+    }
+  }
+
+  Future<void> preloadRewarded() async {
+    if (!isSupported || _loading || _rewardedAd != null) return;
+    _loading = true;
+    try {
+      final completer = Completer<void>();
+      await RewardedAd.load(
+        adUnitId: AdConfig.rewardedUnitId,
+        request: const AdRequest(),
+        rewardedAdLoadCallback: RewardedAdLoadCallback(
+          onAdLoaded: (ad) {
+            _rewardedAd = ad;
+            _loading = false;
+            if (!completer.isCompleted) completer.complete();
+          },
+          onAdFailedToLoad: (error) {
+            debugPrint(
+              'AdMob rewarded load failed: ${error.code} ${error.message}',
+            );
+            _rewardedAd = null;
+            _loading = false;
+            if (!completer.isCompleted) completer.complete();
+          },
+        ),
+      );
+      await completer.future.timeout(
+        const Duration(seconds: 20),
+        onTimeout: () {
+          _loading = false;
+        },
+      );
+    } catch (e, st) {
+      _loading = false;
+      debugPrint('AdMobService.preloadRewarded: $e\n$st');
+    }
+  }
+
+  /// 리워드 광고를 보여 주고, 사용자가 보상을 획득하면 true.
+  ///
+  /// - 미지원 플랫폼: [AdShowResult.notSupported]
+  /// - 로드 실패: [AdShowResult.loadFailed]
+  /// - 닫힘(보상 없음): [AdShowResult.dismissedWithoutReward]
+  /// - 보상 획득: [AdShowResult.rewarded]
+  Future<AdShowResult> showRewardedAd() async {
+    if (!isSupported) {
+      return AdShowResult.notSupported;
+    }
+
+    if (!_initialized) {
+      await initialize();
+    }
+
+    if (_rewardedAd == null) {
+      await preloadRewarded();
+    }
+
+    final ad = _rewardedAd;
+    if (ad == null) {
+      return AdShowResult.loadFailed;
+    }
+
+    // 한 번 쓴 광고는 재사용 불가 → 즉시 비우고 다음 프리로드
+    _rewardedAd = null;
+
+    final completer = Completer<AdShowResult>();
+    var earned = false;
+
+    ad.fullScreenContentCallback = FullScreenContentCallback(
+      onAdDismissedFullScreenContent: (ad) {
+        ad.dispose();
+        if (!completer.isCompleted) {
+          completer.complete(
+            earned
+                ? AdShowResult.rewarded
+                : AdShowResult.dismissedWithoutReward,
+          );
+        }
+        unawaited(preloadRewarded());
+      },
+      onAdFailedToShowFullScreenContent: (ad, error) {
+        debugPrint('AdMob show failed: ${error.code} ${error.message}');
+        ad.dispose();
+        if (!completer.isCompleted) {
+          completer.complete(AdShowResult.showFailed);
+        }
+        unawaited(preloadRewarded());
+      },
+    );
+
+    await ad.show(
+      onUserEarnedReward: (ad, reward) {
+        earned = true;
+        debugPrint(
+          'AdMob reward earned: ${reward.amount} ${reward.type}',
+        );
+      },
+    );
+
+    return completer.future.timeout(
+      const Duration(minutes: 5),
+      onTimeout: () =>
+          earned ? AdShowResult.rewarded : AdShowResult.showFailed,
+    );
+  }
+
+  void dispose() {
+    _rewardedAd?.dispose();
+    _rewardedAd = null;
+  }
+}
+
+enum AdShowResult {
+  rewarded,
+  dismissedWithoutReward,
+  loadFailed,
+  showFailed,
+  notSupported,
+}

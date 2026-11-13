@@ -1,0 +1,1401 @@
+{
+  "description": "중등 co- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "co-",
+    "meaning_ko": "함께, 공동의",
+    "note_ko": "co-는 'together / jointly'의 뜻으로, worker→coworker(함께 일하는 동료), author→coauthor(공동 저자), operate→cooperate(함께 일하다)처럼 둘 이상이 함께 하거나 공동으로 이루는 관계·동작을 나타냅니다. com-/con-과 달리 co-는 주로 공동 참여·공동 역할을 강조합니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_co",
+      "grade": "middle",
+      "name_ko": "co- 접두어",
+      "name_en": "Prefix co-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "cooperate",
+          "ko": "협력하다, 공동으로 하다",
+          "pos": "verb",
+          "example_en": "Team members cooperate to finish the science fair project on time.",
+          "example_ko": "팀원들은 과학 박람회 과제를 제때 끝내기 위해 협력한다.",
+          "priority": 3
+        },
+        {
+          "en": "coordinate",
+          "ko": "조정하다, 맞추다",
+          "pos": "verb",
+          "example_en": "The teacher will coordinate the schedule for field trips.",
+          "example_ko": "선생님은 현장 학습 일정을 조정할 것이다.",
+          "priority": 3
+        },
+        {
+          "en": "coexist",
+          "ko": "공존하다",
+          "pos": "verb",
+          "example_en": "Wild birds and squirrels coexist peacefully in the city park.",
+          "example_ko": "야생 새와 다람쥐는 도시 공원에서 평화롭게 공존한다.",
+          "priority": 2
+        },
+        {
+          "en": "coproduce",
+          "ko": "공동 제작하다",
+          "pos": "verb",
+          "example_en": "Two classes will coproduce a short film for the assembly.",
+          "example_ko": "두 학급이 조회를 위해 짧은 영화를 공동 제작할 것이다.",
+          "priority": 2
+        },
+        {
+          "en": "coedit",
+          "ko": "공동 편집하다",
+          "pos": "verb",
+          "example_en": "The editors coedit the school newspaper each week.",
+          "example_ko": "편집자들은 매주 학교 신문을 공동 편집한다.",
+          "priority": 2
+        },
+        {
+          "en": "coworker",
+          "ko": "동료",
+          "pos": "noun",
+          "example_en": "My coworker helped me organize the supply closet.",
+          "example_ko": "내 동료가 비품 창고 정리를 도와주었다.",
+          "priority": 3
+        },
+        {
+          "en": "coauthor",
+          "ko": "공동 저자",
+          "pos": "noun",
+          "example_en": "She is the coauthor of a guide to local history.",
+          "example_ko": "그녀는 지역 역사 안내서의 공동 저자이다.",
+          "priority": 3
+        },
+        {
+          "en": "cofounder",
+          "ko": "공동 창업자",
+          "pos": "noun",
+          "example_en": "The cofounder spoke about the company's early days.",
+          "example_ko": "공동 창업자가 회사 초창기 이야기를 했다.",
+          "priority": 2
+        },
+        {
+          "en": "copilot",
+          "ko": "부조종사",
+          "pos": "noun",
+          "example_en": "The copilot checked the instruments before takeoff.",
+          "example_ko": "부조종사는 이륙 전에 계기를 점검했다.",
+          "priority": 3
+        },
+        {
+          "en": "cooperation",
+          "ko": "협력, 협동",
+          "pos": "noun",
+          "example_en": "Success depends on cooperation between students and teachers.",
+          "example_ko": "성공은 학생과 교사 사이의 협력에 달려 있다.",
+          "priority": 3
+        },
+        {
+          "en": "coalition",
+          "ko": "연합, 연립",
+          "pos": "noun",
+          "example_en": "A coalition of clubs planned the charity walk.",
+          "example_ko": "동아리 연합이 자선 걷기 행사를 계획했다.",
+          "priority": 2
+        },
+        {
+          "en": "coexistence",
+          "ko": "공존",
+          "pos": "noun",
+          "example_en": "The documentary explained peaceful coexistence between cultures.",
+          "example_ko": "그 다큐멘터리는 문화 간 평화로운 공존을 설명했다.",
+          "priority": 2
+        },
+        {
+          "en": "coefficient",
+          "ko": "계수",
+          "pos": "noun",
+          "example_en": "In algebra, the coefficient is the number before the variable.",
+          "example_ko": "대수에서 계수는 변수 앞에 오는 숫자이다.",
+          "priority": 1
+        },
+        {
+          "en": "cooperative",
+          "ko": "협력적인, 협동의",
+          "pos": "adjective",
+          "example_en": "Our class showed cooperative behavior during the group quiz.",
+          "example_ko": "우리 반은 모둠 퀴즈 중에 협력적인 태도를 보였다.",
+          "priority": 2
+        },
+        {
+          "en": "cohesive",
+          "ko": "결속력 있는, 응집된",
+          "pos": "adjective",
+          "example_en": "A cohesive team shares goals and supports one another.",
+          "example_ko": "결속력 있는 팀은 목표를 공유하고 서로를 돕는다.",
+          "priority": 1
+        },
+        {
+          "en": "coeducational",
+          "ko": "남녀 공학의",
+          "pos": "adjective",
+          "example_en": "They attend a coeducational middle school near the river.",
+          "example_ko": "그들은 강가 근처의 남녀 공학 중학교에 다닌다.",
+          "priority": 2
+        },
+        {
+          "en": "coordinated",
+          "ko": "조정된, 잘 맞춰진",
+          "pos": "adjective",
+          "example_en": "The dancers wore coordinated costumes in blue and white.",
+          "example_ko": "무용수들은 파란색과 흰색으로 맞춘 의상을 입었다.",
+          "priority": 2
+        },
+        {
+          "en": "coexisting",
+          "ko": "공존하는",
+          "pos": "adjective",
+          "example_en": "The exhibit shows coexisting traditions in the same neighborhood.",
+          "example_ko": "그 전시는 같은 동네에서 공존하는 전통들을 보여 준다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "cooperate",
+            "ko": "협력하다, 공동으로 하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + operate(일하다) = 함께 일하다 = 협력하다",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께, 공동으로"
+              },
+              {
+                "form": "operate",
+                "role": "root",
+                "meaning_ko": "일하다, 작동하다"
+              }
+            ]
+          },
+          "mainExample": "Team members cooperate to finish the science fair project on time.",
+          "example_ko": "팀원들은 과학 박람회 과제를 제때 끝내기 위해 협력한다.",
+          "synonyms": [
+            {
+              "en": "work together",
+              "ko": "함께 일하다"
+            },
+            {
+              "en": "collaborate",
+              "ko": "협업하다"
+            },
+            {
+              "en": "team up",
+              "ko": "팀을 이루다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "compete",
+              "ko": "경쟁하다"
+            },
+            {
+              "en": "oppose",
+              "ko": "반대하다"
+            },
+            {
+              "en": "work alone",
+              "ko": "혼자 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Team members _____ to finish the science fair project on time.",
+            "blank_form": "cooperate",
+            "example_ko": "팀원들은 과학 박람회 과제를 제때 끝내기 위해 협력한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "cooperate",
+              "third_singular": "cooperates",
+              "past": "cooperated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coordinate",
+            "ko": "조정하다, 맞추다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + ordinate(순서를 맞추다) = 함께 순서를 맞추다 = 조정하다",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "ordinate",
+                "role": "root",
+                "meaning_ko": "순서를 맞추다, 배열하다"
+              }
+            ]
+          },
+          "mainExample": "The teacher will coordinate the schedule for field trips.",
+          "example_ko": "선생님은 현장 학습 일정을 조정할 것이다.",
+          "synonyms": [
+            {
+              "en": "organize",
+              "ko": "조직하다"
+            },
+            {
+              "en": "arrange",
+              "ko": "배치하다"
+            },
+            {
+              "en": "harmonize",
+              "ko": "조화시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disrupt",
+              "ko": "방해하다"
+            },
+            {
+              "en": "scatter",
+              "ko": "흩뜨리다"
+            },
+            {
+              "en": "confuse",
+              "ko": "혼란스럽게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher will _____ the schedule for field trips.",
+            "blank_form": "coordinate",
+            "example_ko": "선생님은 현장 학습 일정을 조정할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "coordinate",
+              "third_singular": "coordinates",
+              "past": "coordinated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coexist",
+            "ko": "공존하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + exist(존재하다) = 함께 존재하다 = 공존하다",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "exist",
+                "role": "root",
+                "meaning_ko": "존재하다"
+              }
+            ]
+          },
+          "mainExample": "Wild birds and squirrels coexist peacefully in the city park.",
+          "example_ko": "야생 새와 다람쥐는 도시 공원에서 평화롭게 공존한다.",
+          "synonyms": [
+            {
+              "en": "live together",
+              "ko": "함께 살다"
+            },
+            {
+              "en": "share space",
+              "ko": "공간을 나누다"
+            },
+            {
+              "en": "tolerate",
+              "ko": "공존하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conflict",
+              "ko": "충돌하다"
+            },
+            {
+              "en": "exclude",
+              "ko": "배제하다"
+            },
+            {
+              "en": "drive out",
+              "ko": "몰아내다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Wild birds and squirrels _____ peacefully in the city park.",
+            "blank_form": "coexist",
+            "example_ko": "야생 새와 다람쥐는 도시 공원에서 평화롭게 공존한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "coexist",
+              "third_singular": "coexists",
+              "past": "coexisted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coproduce",
+            "ko": "공동 제작하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + produce(만들다) = 함께 만들다 = 공동 제작하다",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께, 공동으로"
+              },
+              {
+                "form": "produce",
+                "role": "root",
+                "meaning_ko": "만들다, 제작하다"
+              }
+            ]
+          },
+          "mainExample": "Two classes will coproduce a short film for the assembly.",
+          "example_ko": "두 학급이 조회를 위해 짧은 영화를 공동 제작할 것이다.",
+          "synonyms": [
+            {
+              "en": "make together",
+              "ko": "함께 만들다"
+            },
+            {
+              "en": "jointly create",
+              "ko": "공동 창작하다"
+            },
+            {
+              "en": "collaborate on",
+              "ko": "협력해 만들다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "produce alone",
+              "ko": "혼자 제작하다"
+            },
+            {
+              "en": "cancel",
+              "ko": "취소하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Two classes will _____ a short film for the assembly.",
+            "blank_form": "coproduce",
+            "example_ko": "두 학급이 조회를 위해 짧은 영화를 공동 제작할 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "coproduce",
+              "third_singular": "coproduces",
+              "past": "coproduced"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coedit",
+            "ko": "공동 편집하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + edit(편집하다) = 함께 편집하다 = 공동 편집하다",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께, 공동으로"
+              },
+              {
+                "form": "edit",
+                "role": "root",
+                "meaning_ko": "편집하다"
+              }
+            ]
+          },
+          "mainExample": "The editors coedit the school newspaper each week.",
+          "example_ko": "편집자들은 매주 학교 신문을 공동 편집한다.",
+          "synonyms": [
+            {
+              "en": "edit together",
+              "ko": "함께 편집하다"
+            },
+            {
+              "en": "jointly revise",
+              "ko": "공동 수정하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "edit alone",
+              "ko": "혼자 편집하다"
+            },
+            {
+              "en": "reject",
+              "ko": "거부하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The editors _____ the school newspaper each week.",
+            "blank_form": "coedit",
+            "example_ko": "편집자들은 매주 학교 신문을 공동 편집한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "coedit",
+              "third_singular": "coedits",
+              "past": "coedited"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coworker",
+            "ko": "동료",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + worker(일하는 사람) = 함께 일하는 사람 = 동료",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "worker",
+                "role": "root",
+                "meaning_ko": "일하는 사람"
+              }
+            ]
+          },
+          "mainExample": "My coworker helped me organize the supply closet.",
+          "example_ko": "내 동료가 비품 창고 정리를 도와주었다.",
+          "synonyms": [
+            {
+              "en": "colleague",
+              "ko": "동료"
+            },
+            {
+              "en": "teammate",
+              "ko": "팀 동료"
+            },
+            {
+              "en": "partner",
+              "ko": "파트너"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "rival",
+              "ko": "경쟁자"
+            },
+            {
+              "en": "stranger",
+              "ko": "낯선 사람"
+            },
+            {
+              "en": "boss",
+              "ko": "상사"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My _____ helped me organize the supply closet.",
+            "blank_form": "coworker",
+            "example_ko": "내 동료가 비품 창고 정리를 도와주었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "coworker",
+              "past": "coworker"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coauthor",
+            "ko": "공동 저자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + author(저자) = 함께 쓴 사람 = 공동 저자",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께, 공동으로"
+              },
+              {
+                "form": "author",
+                "role": "root",
+                "meaning_ko": "저자, 작가"
+              }
+            ]
+          },
+          "mainExample": "She is the coauthor of a guide to local history.",
+          "example_ko": "그녀는 지역 역사 안내서의 공동 저자이다.",
+          "synonyms": [
+            {
+              "en": "joint writer",
+              "ko": "공동 집필자"
+            },
+            {
+              "en": "collaborator",
+              "ko": "협력 저자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sole author",
+              "ko": "단독 저자"
+            },
+            {
+              "en": "reader",
+              "ko": "독자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She is the _____ of a guide to local history.",
+            "blank_form": "coauthor",
+            "example_ko": "그녀는 지역 역사 안내서의 공동 저자이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "coauthor",
+              "past": "coauthor"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "cofounder",
+            "ko": "공동 창업자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + founder(창업자) = 함께 세운 사람 = 공동 창업자",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께, 공동으로"
+              },
+              {
+                "form": "founder",
+                "role": "root",
+                "meaning_ko": "창업자, 설립자"
+              }
+            ]
+          },
+          "mainExample": "The cofounder spoke about the company's early days.",
+          "example_ko": "공동 창업자가 회사 초창기 이야기를 했다.",
+          "synonyms": [
+            {
+              "en": "partner",
+              "ko": "공동 창립자"
+            },
+            {
+              "en": "co-creator",
+              "ko": "공동 설립자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "employee",
+              "ko": "직원"
+            },
+            {
+              "en": "investor only",
+              "ko": "투자자만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ spoke about the company's early days.",
+            "blank_form": "cofounder",
+            "example_ko": "공동 창업자가 회사 초창기 이야기를 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "cofounder",
+              "past": "cofounder"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "copilot",
+            "ko": "부조종사",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + pilot(조종사) = 함께 조종하는 사람 = 부조종사",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "pilot",
+                "role": "root",
+                "meaning_ko": "조종사"
+              }
+            ]
+          },
+          "mainExample": "The copilot checked the instruments before takeoff.",
+          "example_ko": "부조종사는 이륙 전에 계기를 점검했다.",
+          "synonyms": [
+            {
+              "en": "assistant pilot",
+              "ko": "보조 조종사"
+            },
+            {
+              "en": "second pilot",
+              "ko": "제2 조종사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "passenger",
+              "ko": "승객"
+            },
+            {
+              "en": "solo pilot",
+              "ko": "단독 조종사"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ checked the instruments before takeoff.",
+            "blank_form": "copilot",
+            "example_ko": "부조종사는 이륙 전에 계기를 점검했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "copilot",
+              "past": "copilot"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "cooperation",
+            "ko": "협력, 협동",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + oper(일하다) + ation = 함께 일함 = 협력",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "oper",
+                "role": "root",
+                "meaning_ko": "일하다"
+              },
+              {
+                "form": "ation",
+                "role": "suffix",
+                "meaning_ko": "~하는 것, 행위"
+              }
+            ]
+          },
+          "mainExample": "Success depends on cooperation between students and teachers.",
+          "example_ko": "성공은 학생과 교사 사이의 협력에 달려 있다.",
+          "synonyms": [
+            {
+              "en": "teamwork",
+              "ko": "팀워크"
+            },
+            {
+              "en": "collaboration",
+              "ko": "협업"
+            },
+            {
+              "en": "help",
+              "ko": "도움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "competition",
+              "ko": "경쟁"
+            },
+            {
+              "en": "conflict",
+              "ko": "갈등"
+            },
+            {
+              "en": "selfishness",
+              "ko": "이기심"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Success depends on _____ between students and teachers.",
+            "blank_form": "cooperation",
+            "example_ko": "성공은 학생과 교사 사이의 협력에 달려 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "cooperation",
+              "past": "cooperation"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coalition",
+            "ko": "연합, 연립",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + al(하다) + ition = 함께 맺음 = 연합",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "al",
+                "role": "root",
+                "meaning_ko": "맺다, 하다"
+              },
+              {
+                "form": "ition",
+                "role": "suffix",
+                "meaning_ko": "~한 것, 집단"
+              }
+            ]
+          },
+          "mainExample": "A coalition of clubs planned the charity walk.",
+          "example_ko": "동아리 연합이 자선 걷기 행사를 계획했다.",
+          "synonyms": [
+            {
+              "en": "alliance",
+              "ko": "동맹"
+            },
+            {
+              "en": "union",
+              "ko": "연합"
+            },
+            {
+              "en": "partnership",
+              "ko": "파트너십"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "division",
+              "ko": "분열"
+            },
+            {
+              "en": "rivalry",
+              "ko": "대립"
+            },
+            {
+              "en": "isolation",
+              "ko": "고립"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ of clubs planned the charity walk.",
+            "blank_form": "coalition",
+            "example_ko": "동아리 연합이 자선 걷기 행사를 계획했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "coalition",
+              "past": "coalition"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coexistence",
+            "ko": "공존",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + exist(존재) + ence = 함께 존재함 = 공존",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "exist",
+                "role": "root",
+                "meaning_ko": "존재하다"
+              },
+              {
+                "form": "ence",
+                "role": "suffix",
+                "meaning_ko": "~하는 상태"
+              }
+            ]
+          },
+          "mainExample": "The documentary explained peaceful coexistence between cultures.",
+          "example_ko": "그 다큐멘터리는 문화 간 평화로운 공존을 설명했다.",
+          "synonyms": [
+            {
+              "en": "living together",
+              "ko": "함께 살기"
+            },
+            {
+              "en": "harmony",
+              "ko": "조화"
+            },
+            {
+              "en": "tolerance",
+              "ko": "관용"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conflict",
+              "ko": "갈등"
+            },
+            {
+              "en": "war",
+              "ko": "전쟁"
+            },
+            {
+              "en": "separation",
+              "ko": "분리"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The documentary explained peaceful _____ between cultures.",
+            "blank_form": "coexistence",
+            "example_ko": "그 다큐멘터리는 문화 간 평화로운 공존을 설명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "coexistence",
+              "past": "coexistence"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coefficient",
+            "ko": "계수",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + effic(효과, 작용) + ient = 함께 작용하는 수 = 계수",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "effic",
+                "role": "root",
+                "meaning_ko": "효과, 작용"
+              },
+              {
+                "form": "ient",
+                "role": "suffix",
+                "meaning_ko": "~하는 것"
+              }
+            ]
+          },
+          "mainExample": "In algebra, the coefficient is the number before the variable.",
+          "example_ko": "대수에서 계수는 변수 앞에 오는 숫자이다.",
+          "synonyms": [
+            {
+              "en": "factor",
+              "ko": "인수"
+            },
+            {
+              "en": "multiplier",
+              "ko": "곱하는 수"
+            },
+            {
+              "en": "constant",
+              "ko": "상수"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "variable alone",
+              "ko": "변수만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "In algebra, the _____ is the number before the variable.",
+            "blank_form": "coefficient",
+            "example_ko": "대수에서 계수는 변수 앞에 오는 숫자이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "coefficient",
+              "past": "coefficient"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "cooperative",
+            "ko": "협력적인, 협동의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + oper(일하다) + ative = 함께 일하는 = 협력적인",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "oper",
+                "role": "root",
+                "meaning_ko": "일하다"
+              },
+              {
+                "form": "ative",
+                "role": "suffix",
+                "meaning_ko": "~하는, ~적인"
+              }
+            ]
+          },
+          "mainExample": "Our class showed cooperative behavior during the group quiz.",
+          "example_ko": "우리 반은 모둠 퀴즈 중에 협력적인 태도를 보였다.",
+          "synonyms": [
+            {
+              "en": "helpful",
+              "ko": "도움이 되는"
+            },
+            {
+              "en": "team-minded",
+              "ko": "팀 정신의"
+            },
+            {
+              "en": "willing",
+              "ko": "기꺼이 하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uncooperative",
+              "ko": "비협조적인"
+            },
+            {
+              "en": "selfish",
+              "ko": "이기적인"
+            },
+            {
+              "en": "stubborn",
+              "ko": "고집 센"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class showed _____ behavior during the group quiz.",
+            "blank_form": "cooperative",
+            "example_ko": "우리 반은 모둠 퀴즈 중에 협력적인 태도를 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "cooperative",
+              "past": "cooperative"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "cohesive",
+            "ko": "결속력 있는, 응집된",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + hes(붙다) + ive = 함께 붙는 = 결속력 있는",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "hes",
+                "role": "root",
+                "meaning_ko": "붙다, 응집하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "A cohesive team shares goals and supports one another.",
+          "example_ko": "결속력 있는 팀은 목표를 공유하고 서로를 돕는다.",
+          "synonyms": [
+            {
+              "en": "unified",
+              "ko": "통합된"
+            },
+            {
+              "en": "close-knit",
+              "ko": "끈끈한"
+            },
+            {
+              "en": "connected",
+              "ko": "연결된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "divided",
+              "ko": "분열된"
+            },
+            {
+              "en": "scattered",
+              "ko": "흩어진"
+            },
+            {
+              "en": "loose",
+              "ko": "느슨한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ team shares goals and supports one another.",
+            "blank_form": "cohesive",
+            "example_ko": "결속력 있는 팀은 목표를 공유하고 서로를 돕는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "cohesive",
+              "past": "cohesive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coeducational",
+            "ko": "남녀 공학의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + educational(교육의) = 함께 교육받는 = 남녀 공학의",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "educational",
+                "role": "root",
+                "meaning_ko": "교육의"
+              }
+            ]
+          },
+          "mainExample": "They attend a coeducational middle school near the river.",
+          "example_ko": "그들은 강가 근처의 남녀 공학 중학교에 다닌다.",
+          "synonyms": [
+            {
+              "en": "mixed-gender",
+              "ko": "남녀 혼성의"
+            },
+            {
+              "en": "coed",
+              "ko": "공학의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "single-sex",
+              "ko": "단성별의"
+            },
+            {
+              "en": "segregated",
+              "ko": "분리된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They attend a _____ middle school near the river.",
+            "blank_form": "coeducational",
+            "example_ko": "그들은 강가 근처의 남녀 공학 중학교에 다닌다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "coeducational",
+              "past": "coeducational"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coordinated",
+            "ko": "조정된, 잘 맞춰진",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + ordin(순서) + ated = 함께 맞춘 = 조정된",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "ordin",
+                "role": "root",
+                "meaning_ko": "순서, 배열"
+              },
+              {
+                "form": "ated",
+                "role": "suffix",
+                "meaning_ko": "~된"
+              }
+            ]
+          },
+          "mainExample": "The dancers wore coordinated costumes in blue and white.",
+          "example_ko": "무용수들은 파란색과 흰색으로 맞춘 의상을 입었다.",
+          "synonyms": [
+            {
+              "en": "organized",
+              "ko": "정돈된"
+            },
+            {
+              "en": "matched",
+              "ko": "맞춰진"
+            },
+            {
+              "en": "harmonized",
+              "ko": "조화된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "messy",
+              "ko": "어수선한"
+            },
+            {
+              "en": "clashing",
+              "ko": "어울리지 않는"
+            },
+            {
+              "en": "random",
+              "ko": "무작위의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The dancers wore _____ costumes in blue and white.",
+            "blank_form": "coordinated",
+            "example_ko": "무용수들은 파란색과 흰색으로 맞춘 의상을 입었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "coordinated",
+              "past": "coordinated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coexisting",
+            "ko": "공존하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "co(함께) + exist(존재) + ing = 함께 존재하는 = 공존하는",
+            "parts": [
+              {
+                "form": "co",
+                "role": "prefix",
+                "meaning_ko": "함께"
+              },
+              {
+                "form": "exist",
+                "role": "root",
+                "meaning_ko": "존재하다"
+              },
+              {
+                "form": "ing",
+                "role": "suffix",
+                "meaning_ko": "~하는"
+              }
+            ]
+          },
+          "mainExample": "The exhibit shows coexisting traditions in the same neighborhood.",
+          "example_ko": "그 전시는 같은 동네에서 공존하는 전통들을 보여 준다.",
+          "synonyms": [
+            {
+              "en": "living together",
+              "ko": "함께 사는"
+            },
+            {
+              "en": "side by side",
+              "ko": "나란히 있는"
+            },
+            {
+              "en": "shared",
+              "ko": "공유하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "competing",
+              "ko": "경쟁하는"
+            },
+            {
+              "en": "separate",
+              "ko": "분리된"
+            },
+            {
+              "en": "hostile",
+              "ko": "적대적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The exhibit shows _____ traditions in the same neighborhood.",
+            "blank_form": "coexisting",
+            "example_ko": "그 전시는 같은 동네에서 공존하는 전통들을 보여 준다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "coexisting",
+              "past": "coexisting"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

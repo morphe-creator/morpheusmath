@@ -1,0 +1,1196 @@
+{
+  "description": "중등 -ment 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ment",
+    "meaning_ko": "결과·행위 명사",
+    "note_ko": "-ment는 동사 어간 뒤에 붙어 행위의 결과나 그 행위 자체를 나타내는 명사를 만듭니다. move→movement(움직임), agree→agreement(합의), pay→payment(지불)처럼 동사에서 구체적인 결과·행위 명사를 만들 때 씁니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ment",
+      "grade": "middle",
+      "name_ko": "-ment 접미어",
+      "name_en": "Suffix -ment",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "movement",
+          "ko": "움직임",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The slow movement of the glacier shaped the valley.",
+          "example_ko": "빙하의 느린 움직임이 계곡을 만들었다."
+        },
+        {
+          "en": "treatment",
+          "ko": "치료, 대우",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Warm treatment helped the sprained ankle heal faster.",
+          "example_ko": "따뜻한 치료가 삔 발목이 더 빨리 낫는 데 도움이 되었다."
+        },
+        {
+          "en": "agreement",
+          "ko": "합의",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Both sides signed an agreement to share the equipment.",
+          "example_ko": "양측은 장비를 공유하기로 하는 합의에 서명했다."
+        },
+        {
+          "en": "statement",
+          "ko": "진술, 성명",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The mayor released a statement about the new park project.",
+          "example_ko": "시장은 새 공원 사업에 대한 성명을 발표했다."
+        },
+        {
+          "en": "shipment",
+          "ko": "배송, 선적",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Our shipment of books arrived two days early.",
+          "example_ko": "우리 책 배송이 이틀 일찍 도착했다."
+        },
+        {
+          "en": "payment",
+          "ko": "지불, 결제",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Online payment made buying tickets much easier.",
+          "example_ko": "온라인 결제 덕분에 표 구매가 훨씬 쉬워졌다."
+        },
+        {
+          "en": "excitement",
+          "ko": "흥분, 설렘",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The team felt excitement before the championship game.",
+          "example_ko": "팀은 챔피언십 경기 전에 설렘을 느꼈다."
+        },
+        {
+          "en": "announcement",
+          "ko": "발표, 공고",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The principal made an announcement about the school festival.",
+          "example_ko": "교장은 학교 축제에 대한 발표를 했다."
+        },
+        {
+          "en": "achievement",
+          "ko": "성취, 업적",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Winning the science fair was her proudest achievement.",
+          "example_ko": "과학 박람회 우승이 그녀의 가장 자랑스러운 성취였다."
+        },
+        {
+          "en": "arrangement",
+          "ko": "준비, 배치, 합의",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The flower arrangement brightened the whole classroom.",
+          "example_ko": "꽃 배치가 교실 전체를 밝게 만들었다."
+        },
+        {
+          "en": "management",
+          "ko": "경영, 관리",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Good time management helped him finish the project on schedule.",
+          "example_ko": "좋은 시간 관리가 그가 프로젝트를 일정에 맞게 끝내는 데 도움이 되었다."
+        },
+        {
+          "en": "punishment",
+          "ko": "처벌",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The punishment for cheating was a zero on the test.",
+          "example_ko": "부정행위에 대한 처벌은 시험 0점이었다."
+        },
+        {
+          "en": "accomplishment",
+          "ko": "성과, 완수",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Climbing the mountain was a major accomplishment for the team.",
+          "example_ko": "산을 오른 것은 팀에게 큰 성과였다."
+        },
+        {
+          "en": "establishment",
+          "ko": "설립, 기관",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The establishment of the club took two months of planning.",
+          "example_ko": "동아리 설립에는 두 달간의 계획이 필요했다."
+        },
+        {
+          "en": "endorsement",
+          "ko": "지지, 승인",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The coach gave his endorsement to the new training plan.",
+          "example_ko": "코치는 새 훈련 계획에 대한 지지를 표명했다."
+        },
+        {
+          "en": "entertainment",
+          "ko": "오락, 즐거움",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Live music provided entertainment at the school dance.",
+          "example_ko": "라이브 음악이 학교 댄스 파티의 오락을 담당했다."
+        },
+        {
+          "en": "commitment",
+          "ko": "헌신, 약속",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Her commitment to practice earned her a spot on the team.",
+          "example_ko": "연습에 대한 그녀의 헌신이 팀 선발 자리를 얻게 했다."
+        },
+        {
+          "en": "astonishment",
+          "ko": "놀람",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "To our astonishment, the quiet student won the speech contest.",
+          "example_ko": "놀랍게도 조용한 학생이 연설 대회에서 우승했다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "movement",
+            "ko": "움직임",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "move(움직이다) + ment(결과) = 움직임",
+            "parts": [
+              {
+                "form": "move",
+                "role": "root",
+                "meaning_ko": "움직이다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "The slow movement of the glacier shaped the valley.",
+          "example_ko": "빙하의 느린 움직임이 계곡을 만들었다.",
+          "synonyms": [
+            {
+              "en": "motion",
+              "ko": "운동"
+            },
+            {
+              "en": "shift",
+              "ko": "이동"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stillness",
+              "ko": "정지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The slow _____ of the glacier shaped the valley.",
+            "blank_form": "movement",
+            "example_ko": "빙하의 느린 움직임이 계곡을 만들었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "movement",
+              "past": "movement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "treatment",
+            "ko": "치료, 대우",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "treat(다루다) + ment(결과) = 치료·대우",
+            "parts": [
+              {
+                "form": "treat",
+                "role": "root",
+                "meaning_ko": "다루다, 치료하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Warm treatment helped the sprained ankle heal faster.",
+          "example_ko": "따뜻한 치료가 삔 발목이 더 빨리 낫는 데 도움이 되었다.",
+          "synonyms": [
+            {
+              "en": "care",
+              "ko": "치료"
+            },
+            {
+              "en": "therapy",
+              "ko": "요법"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "neglect",
+              "ko": "방치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Warm _____ helped the sprained ankle heal faster.",
+            "blank_form": "treatment",
+            "example_ko": "따뜻한 치료가 삔 발목이 더 빨리 낫는 데 도움이 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "treatment",
+              "past": "treatment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "agreement",
+            "ko": "합의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "agree(동의하다) + ment(결과) = 합의",
+            "parts": [
+              {
+                "form": "agree",
+                "role": "root",
+                "meaning_ko": "동의하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Both sides signed an agreement to share the equipment.",
+          "example_ko": "양측은 장비를 공유하기로 하는 합의에 서명했다.",
+          "synonyms": [
+            {
+              "en": "deal",
+              "ko": "합의"
+            },
+            {
+              "en": "consensus",
+              "ko": "합의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disagreement",
+              "ko": "불일치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Both sides signed an _____ to share the equipment.",
+            "blank_form": "agreement",
+            "example_ko": "양측은 장비를 공유하기로 하는 합의에 서명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "agreement",
+              "past": "agreement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "statement",
+            "ko": "진술, 성명",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "state(말하다) + ment(결과) = 진술",
+            "parts": [
+              {
+                "form": "state",
+                "role": "root",
+                "meaning_ko": "말하다, 진술하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "The mayor released a statement about the new park project.",
+          "example_ko": "시장은 새 공원 사업에 대한 성명을 발표했다.",
+          "synonyms": [
+            {
+              "en": "declaration",
+              "ko": "선언"
+            },
+            {
+              "en": "remark",
+              "ko": "발언"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "silence",
+              "ko": "침묵"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The mayor released a _____ about the new park project.",
+            "blank_form": "statement",
+            "example_ko": "시장은 새 공원 사업에 대한 성명을 발표했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "statement",
+              "past": "statement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "shipment",
+            "ko": "배송, 선적",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ship(보내다) + ment(결과) = 배송",
+            "parts": [
+              {
+                "form": "ship",
+                "role": "root",
+                "meaning_ko": "보내다, 운송하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Our shipment of books arrived two days early.",
+          "example_ko": "우리 책 배송이 이틀 일찍 도착했다.",
+          "synonyms": [
+            {
+              "en": "delivery",
+              "ko": "배달"
+            },
+            {
+              "en": "freight",
+              "ko": "화물"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "return",
+              "ko": "반송"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our _____ of books arrived two days early.",
+            "blank_form": "shipment",
+            "example_ko": "우리 책 배송이 이틀 일찍 도착했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "shipment",
+              "past": "shipment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "payment",
+            "ko": "지불, 결제",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pay(지불하다) + ment(결과) = 지불",
+            "parts": [
+              {
+                "form": "pay",
+                "role": "root",
+                "meaning_ko": "지불하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Online payment made buying tickets much easier.",
+          "example_ko": "온라인 결제 덕분에 표 구매가 훨씬 쉬워졌다.",
+          "synonyms": [
+            {
+              "en": "fee",
+              "ko": "요금"
+            },
+            {
+              "en": "settlement",
+              "ko": "결제"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "debt",
+              "ko": "빚"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Online _____ made buying tickets much easier.",
+            "blank_form": "payment",
+            "example_ko": "온라인 결제 덕분에 표 구매가 훨씬 쉬워졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "payment",
+              "past": "payment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "excitement",
+            "ko": "흥분, 설렘",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "excite(흥분시키다) + ment(결과) = 흥분·설렘",
+            "parts": [
+              {
+                "form": "excite",
+                "role": "root",
+                "meaning_ko": "흥분시키다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "The team felt excitement before the championship game.",
+          "example_ko": "팀은 챔피언십 경기 전에 설렘을 느꼈다.",
+          "synonyms": [
+            {
+              "en": "thrill",
+              "ko": "스릴"
+            },
+            {
+              "en": "enthusiasm",
+              "ko": "열정"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "boredom",
+              "ko": "지루함"
+            },
+            {
+              "en": "calm",
+              "ko": "평온"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The team felt _____ before the championship game.",
+            "blank_form": "excitement",
+            "example_ko": "팀은 챔피언십 경기 전에 설렘을 느꼈다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "excitement",
+              "past": "excitement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "announcement",
+            "ko": "발표, 공고",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "announce(발표하다) + ment(결과) = 발표",
+            "parts": [
+              {
+                "form": "announce",
+                "role": "root",
+                "meaning_ko": "발표하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "The principal made an announcement about the school festival.",
+          "example_ko": "교장은 학교 축제에 대한 발표를 했다.",
+          "synonyms": [
+            {
+              "en": "notice",
+              "ko": "공지"
+            },
+            {
+              "en": "declaration",
+              "ko": "선언"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "secrecy",
+              "ko": "비밀"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The principal made an _____ about the school festival.",
+            "blank_form": "announcement",
+            "example_ko": "교장은 학교 축제에 대한 발표를 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "announcement",
+              "past": "announcement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "achievement",
+            "ko": "성취, 업적",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "achieve(성취하다) + ment(결과) = 성취",
+            "parts": [
+              {
+                "form": "achieve",
+                "role": "root",
+                "meaning_ko": "성취하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Winning the science fair was her proudest achievement.",
+          "example_ko": "과학 박람회 우승이 그녀의 가장 자랑스러운 성취였다.",
+          "synonyms": [
+            {
+              "en": "accomplishment",
+              "ko": "성과"
+            },
+            {
+              "en": "success",
+              "ko": "성공"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "failure",
+              "ko": "실패"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Winning the science fair was her proudest _____.",
+            "blank_form": "achievement",
+            "example_ko": "과학 박람회 우승이 그녀의 가장 자랑스러운 성취였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "achievement",
+              "past": "achievement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "arrangement",
+            "ko": "준비, 배치, 합의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "arrange(배치하다) + ment(결과) = 준비·배치",
+            "parts": [
+              {
+                "form": "arrange",
+                "role": "root",
+                "meaning_ko": "배치하다, 준비하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "The flower arrangement brightened the whole classroom.",
+          "example_ko": "꽃 배치가 교실 전체를 밝게 만들었다.",
+          "synonyms": [
+            {
+              "en": "plan",
+              "ko": "계획"
+            },
+            {
+              "en": "setup",
+              "ko": "배치"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disorder",
+              "ko": "무질서"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The flower _____ brightened the whole classroom.",
+            "blank_form": "arrangement",
+            "example_ko": "꽃 배치가 교실 전체를 밝게 만들었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "arrangement",
+              "past": "arrangement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "management",
+            "ko": "경영, 관리",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "manage(관리하다) + ment(결과) = 관리",
+            "parts": [
+              {
+                "form": "manage",
+                "role": "root",
+                "meaning_ko": "관리하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Good time management helped him finish the project on schedule.",
+          "example_ko": "좋은 시간 관리가 그가 프로젝트를 일정에 맞게 끝내는 데 도움이 되었다.",
+          "synonyms": [
+            {
+              "en": "administration",
+              "ko": "운영"
+            },
+            {
+              "en": "control",
+              "ko": "통제"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mismanagement",
+              "ko": "부실 관리"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Good time _____ helped him finish the project on schedule.",
+            "blank_form": "management",
+            "example_ko": "좋은 시간 관리가 그가 프로젝트를 일정에 맞게 끝내는 데 도움이 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "management",
+              "past": "management"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "punishment",
+            "ko": "처벌",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "punish(처벌하다) + ment(결과) = 처벌",
+            "parts": [
+              {
+                "form": "punish",
+                "role": "root",
+                "meaning_ko": "처벌하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "The punishment for cheating was a zero on the test.",
+          "example_ko": "부정행위에 대한 처벌은 시험 0점이었다.",
+          "synonyms": [
+            {
+              "en": "penalty",
+              "ko": "벌칙"
+            },
+            {
+              "en": "discipline",
+              "ko": "징계"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reward",
+              "ko": "보상"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ for cheating was a zero on the test.",
+            "blank_form": "punishment",
+            "example_ko": "부정행위에 대한 처벌은 시험 0점이었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "punishment",
+              "past": "punishment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "accomplishment",
+            "ko": "성과, 완수",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "accomplish(완수하다) + ment(결과) = 성과",
+            "parts": [
+              {
+                "form": "accomplish",
+                "role": "root",
+                "meaning_ko": "완수하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Climbing the mountain was a major accomplishment for the team.",
+          "example_ko": "산을 오른 것은 팀에게 큰 성과였다.",
+          "synonyms": [
+            {
+              "en": "achievement",
+              "ko": "성취"
+            },
+            {
+              "en": "feat",
+              "ko": "위업"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "setback",
+              "ko": "좌절"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Climbing the mountain was a major _____ for the team.",
+            "blank_form": "accomplishment",
+            "example_ko": "산을 오른 것은 팀에게 큰 성과였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "accomplishment",
+              "past": "accomplishment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "establishment",
+            "ko": "설립, 기관",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "establish(설립하다) + ment(결과) = 설립",
+            "parts": [
+              {
+                "form": "establish",
+                "role": "root",
+                "meaning_ko": "설립하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "The establishment of the club took two months of planning.",
+          "example_ko": "동아리 설립에는 두 달간의 계획이 필요했다.",
+          "synonyms": [
+            {
+              "en": "founding",
+              "ko": "창립"
+            },
+            {
+              "en": "institution",
+              "ko": "기관"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "closure",
+              "ko": "폐쇄"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ of the club took two months of planning.",
+            "blank_form": "establishment",
+            "example_ko": "동아리 설립에는 두 달간의 계획이 필요했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "establishment",
+              "past": "establishment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "endorsement",
+            "ko": "지지, 승인",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "endorse(지지하다) + ment(결과) = 지지",
+            "parts": [
+              {
+                "form": "endorse",
+                "role": "root",
+                "meaning_ko": "지지하다, 승인하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "The coach gave his endorsement to the new training plan.",
+          "example_ko": "코치는 새 훈련 계획에 대한 지지를 표명했다.",
+          "synonyms": [
+            {
+              "en": "approval",
+              "ko": "승인"
+            },
+            {
+              "en": "support",
+              "ko": "지지"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "opposition",
+              "ko": "반대"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The coach gave his _____ to the new training plan.",
+            "blank_form": "endorsement",
+            "example_ko": "코치는 새 훈련 계획에 대한 지지를 표명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "endorsement",
+              "past": "endorsement"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "entertainment",
+            "ko": "오락, 즐거움",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "entertain(즐겁게 하다) + ment(결과) = 오락",
+            "parts": [
+              {
+                "form": "entertain",
+                "role": "root",
+                "meaning_ko": "즐겁게 하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Live music provided entertainment at the school dance.",
+          "example_ko": "라이브 음악이 학교 댄스 파티의 오락을 담당했다.",
+          "synonyms": [
+            {
+              "en": "amusement",
+              "ko": "유희"
+            },
+            {
+              "en": "fun",
+              "ko": "재미"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "boredom",
+              "ko": "지루함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Live music provided _____ at the school dance.",
+            "blank_form": "entertainment",
+            "example_ko": "라이브 음악이 학교 댄스 파티의 오락을 담당했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "entertainment",
+              "past": "entertainment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "commitment",
+            "ko": "헌신, 약속",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "commit(맡기다) + ment(결과) = 헌신·약속",
+            "parts": [
+              {
+                "form": "commit",
+                "role": "root",
+                "meaning_ko": "맡기다, 전념하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "Her commitment to practice earned her a spot on the team.",
+          "example_ko": "연습에 대한 그녀의 헌신이 팀 선발 자리를 얻게 했다.",
+          "synonyms": [
+            {
+              "en": "dedication",
+              "ko": "헌신"
+            },
+            {
+              "en": "pledge",
+              "ko": "서약"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "indifference",
+              "ko": "무관심"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ to practice earned her a spot on the team.",
+            "blank_form": "commitment",
+            "example_ko": "연습에 대한 그녀의 헌신이 팀 선발 자리를 얻게 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "commitment",
+              "past": "commitment"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "astonishment",
+            "ko": "놀람",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "astonish(놀라게 하다) + ment(결과) = 놀람",
+            "parts": [
+              {
+                "form": "astonish",
+                "role": "root",
+                "meaning_ko": "놀라게 하다"
+              },
+              {
+                "form": "ment",
+                "role": "suffix",
+                "meaning_ko": "결과·행위"
+              }
+            ]
+          },
+          "mainExample": "To our astonishment, the quiet student won the speech contest.",
+          "example_ko": "놀랍게도 조용한 학생이 연설 대회에서 우승했다.",
+          "synonyms": [
+            {
+              "en": "amazement",
+              "ko": "경이"
+            },
+            {
+              "en": "surprise",
+              "ko": "놀람"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "평온"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "To our _____, the quiet student won the speech contest.",
+            "blank_form": "astonishment",
+            "example_ko": "놀랍게도 조용한 학생이 연설 대회에서 우승했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "astonishment",
+              "past": "astonishment"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

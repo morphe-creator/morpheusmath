@@ -1,0 +1,199 @@
+{
+ "figureId": "FG-INQ-01",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "1",
+   "x": 0.0938,
+   "y": 0.1125,
+   "size": 0.0349,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "문제 인식",
+   "x": 0.1344,
+   "y": 0.1117,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 날 심었는데 화분마다 키가 달라!",
+   "x": 0.4263,
+   "y": 0.1117,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.0938,
+   "y": 0.2592,
+   "size": 0.0349,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가설 설정",
+   "x": 0.1344,
+   "y": 0.2583,
+   "size": 0.0373,
+   "color": "#1E9AA0",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛을 오래 받을수록 더 잘 자랄 것이다",
+   "x": 0.4263,
+   "y": 0.2583,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.0938,
+   "y": 0.4058,
+   "size": 0.0349,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "탐구 설계와 수행",
+   "x": 0.1344,
+   "y": 0.405,
+   "size": 0.0317,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛 받는 시간만 다르게 하고 키를 잰다",
+   "x": 0.4263,
+   "y": 0.405,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.0938,
+   "y": 0.5525,
+   "size": 0.0349,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료 해석",
+   "x": 0.1344,
+   "y": 0.5517,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "표와 그래프로 정리하고 경향을 찾는다",
+   "x": 0.4263,
+   "y": 0.5517,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.0938,
+   "y": 0.6992,
+   "size": 0.0349,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "결론 도출",
+   "x": 0.1344,
+   "y": 0.6983,
+   "size": 0.0373,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가설이 맞는지 자료를 근거로 판단한다",
+   "x": 0.4263,
+   "y": 0.6983,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6",
+   "x": 0.0938,
+   "y": 0.8458,
+   "size": 0.0349,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "발표",
+   "x": 0.1344,
+   "y": 0.845,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과정과 결과를 친구들에게 설명한다",
+   "x": 0.4263,
+   "y": 0.845,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "결과에\n따라\n앞 단계로",
+   "x": 0.8688,
+   "y": 0.4783,
+   "size": 0.0271,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "figureId": "FG-CELL-05",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "뿌리털 세포",
+   "x": 0.1781,
+   "y": 0.0875,
+   "size": 0.0411,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뿌리 표면",
+   "x": 0.1781,
+   "y": 0.225,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.2281,
+   "y": 0.6083,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뿌리 표피 세포",
+   "x": 0.1781,
+   "y": 0.3292,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "있는 곳",
+   "x": 0.1781,
+   "y": 0.6792,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뿌리 끝 표면",
+   "x": 0.1781,
+   "y": 0.7183,
+   "size": 0.0299,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "표면적이 넓어\n물을 잘 흡수해요",
+   "x": 0.1781,
+   "y": 0.8517,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공변세포",
+   "x": 0.4938,
+   "y": 0.0875,
+   "size": 0.0411,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.4938,
+   "y": 0.5917,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가운데 틈이 기공",
+   "x": 0.4938,
+   "y": 0.6017,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "있는 곳",
+   "x": 0.4938,
+   "y": 0.6792,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "잎의 표피",
+   "x": 0.4938,
+   "y": 0.7183,
+   "size": 0.0299,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기공을 열고 닫아\n기체의 출입을 조절해요",
+   "x": 0.4938,
+   "y": 0.8517,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "울타리 조직 세포",
+   "x": 0.8094,
+   "y": 0.0875,
+   "size": 0.0411,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "잎의 앞면 (표피)",
+   "x": 0.8094,
+   "y": 0.1817,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엽록체가 많아요",
+   "x": 0.8094,
+   "y": 0.5417,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "있는 곳",
+   "x": 0.8094,
+   "y": 0.6792,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "잎의 앞면 쪽 안쪽",
+   "x": 0.8094,
+   "y": 0.7183,
+   "size": 0.0299,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "엽록체가 많아\n광합성이 활발해요",
+   "x": 0.8094,
+   "y": 0.8517,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

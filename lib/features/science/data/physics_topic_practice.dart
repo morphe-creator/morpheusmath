@@ -402,12 +402,12 @@ class PhysicsTopicPractice {
       why:
           '줄다리기처럼 반대 손은 뺀다. 같은 쪽으로 더하면 안 된다.\n'
           '12-4=8 N, 오른쪽. 16은 두 힘을 더한 함정이다.',
-      sceneAsset: 'assets/science/practice/sd_force_12_4.png',
+      sceneAsset: 'assets/science/practice/sd_force_12_4.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-P-G2',
       question:
-          '그림에서 옳은 것만을 고른 것은?\n'
+          '흑설이 상자를 오른쪽으로 12 N, 은설이 왼쪽으로 4 N으로 민다. 옳은 것만을 고른 것은?\n'
           'ㄱ. 알짜힘은 8 N 오른쪽이다.\n'
           'ㄴ. 두 힘을 그냥 더하면 알짜힘이다.\n'
           'ㄷ. 은설의 4 N이 더 크다.',
@@ -416,15 +416,13 @@ class PhysicsTopicPractice {
       why:
           '반대 방향은 빼야 한다. ㄴ은 16 N으로 가는 함정이고, ㄷ은 작은 손을 큰 손으로 본 것이다.\n'
           'ㄱ만 옳다. 12-4=8 N 오른쪽.',
-      sceneAsset: 'assets/science/practice/sd_force_12_4.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-P-1',
-      question: '그림에서 은설이 12 N, 흑설이 같은 쪽으로 5 N으로 상자를 민다. 상자에 작용하는 합성힘은?',
+      question: '은설이 12 N, 흑설이 같은 쪽으로 5 N으로 상자를 민다. 상자에 작용하는 합성힘은?',
       choices: ['17 N', '7 N', '12 N', '60 N'],
       correctIndex: 0,
       why: '같은 쪽은 더한다. 12+5=17 N. 빼면 7로 틀린다.',
-      sceneAsset: 'assets/science/practice/sd_force_12_5.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-P-2',
@@ -432,7 +430,6 @@ class PhysicsTopicPractice {
       choices: ['7 N', '17 N', '5 N', '60 N'],
       correctIndex: 0,
       why: '반대는 뺀다. 12−5=7 N, 흑설 쪽. 더하면 17로 틀린다.',
-      sceneAsset: 'assets/science/concept/sd_box_oppose.jpg',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-P-3',
@@ -440,7 +437,6 @@ class PhysicsTopicPractice {
       choices: ['0 N', '16 N', '8 N', '64 N'],
       correctIndex: 0,
       why: '세기가 같아 마주 보면 0 N. 더하면 16으로 틀린다.',
-      sceneAsset: 'assets/science/concept/tug_of_war.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-P-4',
@@ -780,7 +776,6 @@ class PhysicsTopicPractice {
           '가만히 놓으면 속력이 매 초 10씩 불어난다. 시각 3을 속력으로 적으면 안 된다.\n'
           'v=gt=10×3=30 m/s. 15는 5×3 함정이다.',
       imageAsset: 'assets/science/practice/vt_fall_g10.png',
-      sceneAsset: 'assets/science/concept/roof_eraser_drop.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-04-P-G2',
@@ -791,7 +786,6 @@ class PhysicsTopicPractice {
           '속력 그래프의 끝점 20을 거리로 읽으면 안 된다. 떨어진 칸은 넓이, h=5t²이다.\n'
           '5×2²=5×4=20 m. 40은 10×4, 10은 5×2만 곱한 함정이다.',
       imageAsset: 'assets/science/practice/vt_fall_g10.png',
-      sceneAsset: 'assets/science/concept/roof_eraser_drop.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-04-P-G3',
@@ -1106,7 +1100,7 @@ class PhysicsTopicPractice {
       question: '질량 2 kg인 책을 선반 5 m 높이에 두었다. g=10 N/kg일 때 위치E는?',
       choices: ['100 J', '10 J', '50 J', '20 J'],
       correctIndex: 0,
-      why: '은설: 위치E=mgh. 2×10×5=100 J. g를 빼면 10, ½을 끼우면 50으로 틀린다.',
+      why: '위치E=mgh. 2×10×5=100 J. g를 빼면 10, ½을 끼우면 50으로 틀린다.',
     ),
     SciencePredictItem(
       id: 'P-ME-EN-03-P-2',
@@ -1142,19 +1136,17 @@ class PhysicsTopicPractice {
     SciencePredictItem(
       id: 'P-ME-EN-04-P-G1',
       question:
-          '그림처럼 선반 A에 둔 책의 위치에너지가 100 J, 운동에너지가 0 J이다. 마찰 없이 바닥 C까지 미끄러질 때, C에서 운동에너지는?',
+          '선반 A에 둔 책의 위치에너지가 100 J, 운동에너지가 0 J이다. 마찰 없이 중간 B를 지나 바닥 C까지 미끄러질 때, C에서 운동에너지는?',
       choices: ['100 J', '50 J', '0 J', '150 J'],
       correctIndex: 0,
       why:
           '마찰이 없으면 역학적 에너지 합은 그대로다. A에서 위치에너지 100 J + 운동에너지 0 J = 100 J.\n'
           'C는 바닥이라 위치에너지 0 J, 그래서 운동에너지 100 J. 50 J은 중간 B만 본 함정이다.',
-      imageAsset: 'assets/science/practice/energy_bars.png',
-      sceneAsset: 'assets/science/concept/shelf_slide_abc.png',
     ),
     SciencePredictItem(
       id: 'P-ME-EN-04-P-G2',
       question:
-          '같은 책(A에서 위치에너지 100 J, 운동에너지 0 J, 마찰 없음). 옳은 것만을 고른 것은?\n'
+          '선반 A에서 중간 B를 지나 바닥 C까지 내려가는 책(A에서 위치에너지 100 J, 운동에너지 0 J, 마찰 없음). 옳은 것만을 고른 것은?\n'
           'ㄱ. A에서 운동에너지는 0 J이다.\n'
           'ㄴ. B에서 위치에너지+운동에너지 합은 50 J이다.\n'
           'ㄷ. C에서 운동에너지는 100 J이다.',
@@ -1163,15 +1155,13 @@ class PhysicsTopicPractice {
       why:
           '선반에서 막 떠나면 움직임은 아직 0이다. B는 50과 50이라 합이 100이다.\n'
           'ㄱ과 ㄷ만 옳다. ㄴ은 한쪽 막대만 합으로 본 함정이다.',
-      imageAsset: 'assets/science/practice/energy_bars.png',
-      sceneAsset: 'assets/science/concept/shelf_slide_abc.png',
     ),
     SciencePredictItem(
       id: 'P-ME-EN-04-P-1',
       question: '언덕 위에 둔 책의 위치E가 100 J, 운동E가 0 J이다. 마찰 없이 바닥에 닿을 때 운동E는?',
       choices: ['100 J', '50 J', '0 J', '200 J'],
       correctIndex: 0,
-      why: '흑설: 높이 칸이 0이 되면 움직임 칸이 100 J. 반만 남기면 50으로 틀린다.',
+      why: '높이 칸이 0이 되면 움직임 칸이 100 J. 반만 남기면 50으로 틀린다.',
     ),
     SciencePredictItem(
       id: 'P-ME-EN-04-P-2',
@@ -1207,38 +1197,309 @@ class PhysicsTopicPractice {
   static const List<SciencePredictItem> density = [
     SciencePredictItem(
       id: 'P-FL-01-P-1',
-      question: '질량 20 g인 조각을 부피 10 cm³ 칸에 담았다. 밀도는?',
-      choices: ['2 g/cm³', '200 g/cm³', '30 g/cm³', '10 g/cm³'],
-      correctIndex: 0,
-      why: 'ρ=m/V. 20÷10=2 g/cm³. 곱하면 200, 더하면 30으로 틀린다.',
+      question: '밀도를 가장 알맞게 설명한 것은?',
+      choices: [
+        '물체가 놓인 공간에서 차지하는 크기를 나타낸 값',
+        '같은 부피 안에 물질이 얼마나 많이 들어 있는지를 나타낸 값',
+        '부피를 질량으로 나누어 얻는, 1 g의 물질이 차지하는 크기',
+        '물질이 얼마나 단단하고 잘 부서지지 않는지 나타내는 정도의 값',
+      ],
+      correctIndex: 1,
+      why: '밀도는 크기를 똑같이 맞추고 비교하려고 만든 값이다. 질량을 부피로 나누므로 1 cm³ 안에 든 질량을 뜻한다. 이것은 부피다. 밀도에는 부피와 질량이 모두 쓰인다.',
     ),
     SciencePredictItem(
       id: 'P-FL-01-P-2',
-      question: '질량 36 g인 조각을 부피 12 cm³ 칸에 담았다. 밀도는?',
-      choices: ['3 g/cm³', '48 g/cm³', '24 g/cm³', '432 g/cm³'],
-      correctIndex: 0,
-      why: '36÷12=3 g/cm³. 더하면 48, 곱하면 432로 틀린다.',
+      question: '질량이 60 g이고 부피가 20 cm³인 조각의 밀도는?',
+      choices: [
+        '80 g/cm³',
+        '3 g/cm³',
+        '1200 g/cm³',
+        '약 0.33 g/cm³',
+      ],
+      correctIndex: 1,
+      why: '밀도는 1 cm³ 안의 질량이므로 질량을 부피로 나눈다. 60÷20=3이므로 3 g/cm³이다. 1 cm³마다 3 g씩 들어 있다는 뜻이다.',
     ),
     SciencePredictItem(
       id: 'P-FL-01-P-3',
-      question: '질량 15 g인 조각을 부피 5 cm³ 칸에 담았다. 밀도는?',
-      choices: ['3 g/cm³', '20 g/cm³', '10 g/cm³', '75 g/cm³'],
+      question: '울퉁불퉁한 돌의 밀도를 구하려고 한다. 질량과 부피를 재는 방법으로 알맞은 것은?',
+      choices: [
+        '질량은 윗접시저울로 재고, 부피는 물에 넣기 전후의 눈금 차이로 구한다',
+        '돌을 물에 넣어 눈금이 늘어난 만큼을 읽고 그 값을 돌의 질량으로 쓴다',
+        '저울에 올린 돌의 눈금을 g이 아닌 cm³ 단위로 바꿔 읽어 부피로 쓴다',
+        '돌을 넣기 전에 눈금실린더에 있던 물의 눈금을 돌의 부피로 쓴다',
+      ],
       correctIndex: 0,
-      why: '15÷5=3 g/cm³. 더하면 20으로 틀린다.',
+      why: '저울은 물질의 양(질량)을 재고, 울퉁불퉁한 돌의 부피는 밀려 오른 물의 양으로 구한다. 처음 눈금은 물만의 부피다. 돌과는 관계가 없다.',
     ),
     SciencePredictItem(
       id: 'P-FL-01-P-4',
-      question: '질량 8 g인 조각을 부피 4 cm³ 칸에 담았다. 밀도는?',
-      choices: ['2 g/cm³', '12 g/cm³', '4 g/cm³', '32 g/cm³'],
-      correctIndex: 0,
-      why: '8÷4=2 g/cm³. 곱하면 32로 틀린다.',
+      question: '물 2 L의 질량은 약 얼마인가? (물의 밀도 약 1 g/cm³, 1 L = 1000 cm³)',
+      choices: [
+        '약 2 g',
+        '약 0.2 kg',
+        '약 2 kg',
+        '약 20 kg',
+      ],
+      correctIndex: 2,
+      why: '물은 1 cm³마다 약 1 g이다. 2 L는 2000 cm³이므로 질량은 약 2000 g, 곧 약 2 kg이다. 물 1 L가 약 1 kg인 셈이다.',
     ),
     SciencePredictItem(
       id: 'P-FL-01-P-5',
-      question: '같은 부피 10 cm³ 칸에 질량이 20 g에서 40 g이 되었다. 밀도는?',
-      choices: ['4 g/cm³', '2 g/cm³', '40 g/cm³', '60 g/cm³'],
+      question: '밀도가 7.9 g/cm³인 철덩이를 똑같이 반으로 잘랐더니 한 조각의 밀도가 처음과 같았다. 그 까닭으로 알맞은 것은?',
+      choices: [
+        '철은 자른 뒤에도 겉의 색이 같아서 밀도도 같다고 하기 때문에',
+        '쪼갠 직후에만 같고 시간이 지나면 조금씩 달라지게 되어서',
+        '질량과 부피가 함께 반이 되어 질량÷부피의 값이 그대로여서',
+        '밀도는 질량과 부피 중에서 부피만 가지고 정해지기 때문에',
+      ],
+      correctIndex: 2,
+      why: '밀도는 질량÷부피인데 둘이 같은 비율로 줄었다. 나눈 값이 같으니 밀도도 그대로다. 시간이 지난다고 달라지지 않는다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-6',
+      question: '꿀(약 1.4 g/cm³), 물(1.0 g/cm³), 식용유(약 0.92 g/cm³)를 섞이지 않게 차례로 부어 병 속에 세 층을 만들었다. 아래부터 순서대로 알맞은 것은?',
+      choices: [
+        '꿀 – 물 – 식용유',
+        '물 – 꿀 – 식용유',
+        '식용유 – 물 – 꿀',
+        '꿀 – 식용유 – 물',
+      ],
       correctIndex: 0,
-      why: '40÷10=4 g/cm³. 질량 숫자만 남기면 40으로 틀린다.',
+      why: '같은 부피로 비교하면 무거운 쪽이 아래에 자리를 잡는다. 밀도가 1.4 > 1.0 > 0.92이므로 아래부터 꿀, 물, 식용유다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-7',
+      question: '철, 알루미늄, 금의 밀도는 서로 다르다. 물질마다 밀도가 다른 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '저울의 눈금이 물질에 따라 다르게 읽히기 때문에',
+        '물체의 크기가 클수록 입자 사이가 더 가까워지기 때문에',
+        '단단한 물질일수록 입자 하나가 항상 더 가벼워지기 때문에',
+        '같은 부피의 칸에 든 입자의 무게와 수가 물질마다 달라서',
+      ],
+      correctIndex: 3,
+      why: '밀도는 같은 부피 안의 질량이다. 입자가 무겁고 촘촘할수록 질량이 커 밀도가 크다. 단단하다고 입자가 가벼운 것은 아니다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-8',
+      question: '질량이 60 g인 돌을 눈금실린더의 물에 완전히 잠기게 넣었다. 표는 돌을 넣기 전과 넣은 뒤의 눈금이다. 이 돌의 밀도는?',
+      tables: [
+        ScienceTheoryTable(
+          headers: ['장면', '눈금(mL)'],
+          rows: [
+            ['물만 들어 있을 때', '50'],
+            ['돌을 넣은 뒤', '70'],
+          ],
+        ),
+      ],
+      choices: [
+        '약 0.33 g/cm³',
+        '약 0.86 g/cm³',
+        '3 g/cm³',
+        '1.2 g/cm³',
+      ],
+      correctIndex: 2,
+      why: '돌의 부피는 물이 밀려 오른 만큼이라 70−50=20 mL, 곧 20 cm³이다. 60÷20=3이므로 3 g/cm³이다. 눈금 전체가 아니라 오른 만큼이 부피다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-9',
+      question: '가로 4 cm, 세로 5 cm, 높이 2 cm인 직육면체 모양의 물체가 있다. 질량이 120 g일 때 이 물체의 밀도는?',
+      choices: [
+        '6 g/cm³',
+        '3 g/cm³',
+        '10.9 g/cm³',
+        '0.33 g/cm³',
+      ],
+      correctIndex: 1,
+      why: '밀도를 구하려면 부피가 먼저 필요하다. 부피는 4×5×2=40 cm³이고 120÷40=3이므로 3 g/cm³이다. 1 cm³마다 3 g이 든 셈이다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-10',
+      question: '얼음이 물 위에 뜨는 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '얼음은 고체여서 물속에서는 중력을 거의 받지 않기 때문에',
+        '물이 얼 때 질량은 같고 부피만 늘어나 밀도가 작아져서',
+        '얼음이 차가워서 물이 얼음을 위로 밀어 올려 주기 때문에',
+        '얼음의 넓적한 모양이 물의 표면 위에 걸쳐지기 때문에',
+      ],
+      correctIndex: 1,
+      why: '같은 질량을 더 큰 부피로 나누니 밀도가 작아진다. 그래서 얼음이 물에 뜬다. 얼음도 중력을 받는다. 물이 더 세게 받칠 뿐이다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-11',
+      question: '병에 물을 붓고 그 위에 식용유를 부었더니 식용유가 위에 층을 이루었다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '식용유가 물보다 항상 따뜻해서 위로 올라가는 성질이 있기 때문에',
+        '식용유는 물보다 끈적하게 흘러서 아래로 가라앉지 못하고 위에 머물러서',
+        '식용유가 눈에 잘 띄지 않아 위로 올라간 것처럼 보이기 때문에',
+        '같은 부피로 비교하면 식용유가 물보다 가벼워 위로 올라가서',
+      ],
+      correctIndex: 3,
+      why: '식용유(약 0.92)는 물(1.0)보다 밀도가 작다. 같은 부피에서 가벼운 쪽이 위에 자리를 잡는다. 온도가 같아도 식용유는 위에 뜬다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-12',
+      question: '질량 85 g, 부피 100 cm³인 물체를 물(밀도 1.0 g/cm³)에 조심스럽게 완전히 잠기게 넣었다가 가만히 놓았다. 물체는 어떻게 될까?',
+      choices: [
+        '액체 속 중간에 머문다',
+        '밀도만으로는 알 수 없다',
+        '바닥까지 가라앉는다',
+        '액체 위로 떠오른다',
+      ],
+      correctIndex: 3,
+      why: '뜨고 가라앉음은 밀도를 비교하여 안다. 물체의 밀도는 85÷100=0.85 g/cm³로, 물(1.0)보다 작아서 같은 부피의 물보다 가벼워 뜬다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-13',
+      question: '질량이 같은 철 덩어리(7.9 g/cm³)와 알루미늄 덩어리(2.7 g/cm³)가 있다. 부피가 더 큰 쪽은?',
+      choices: [
+        '알루미늄 덩어리',
+        '두 덩어리가 서로 같다',
+        '철 덩어리',
+        '밀도만으로는 비교할 수 없다',
+      ],
+      correctIndex: 0,
+      why: '부피=질량÷밀도라서 질량이 같으면 밀도가 작은 쪽의 부피가 크다. 알루미늄이 철보다 밀도가 작으므로 알루미늄 덩어리의 부피가 더 크다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-14',
+      question: '크고 가벼운 스티로폼 덩어리와 작은 납덩이를 비교한 설명으로 알맞은 것은?',
+      choices: [
+        '납덩이가 스티로폼 덩어리보다 훨씬 작으므로 밀도도 납이 더 작다',
+        '부피가 큰 쪽이 같은 부피 안에 든 질량도 더 많이 가지고 있다',
+        '납덩이가 작아도 1 cm³ 안에 든 질량은 스티로폼보다 훨씬 많다',
+        '스티로폼은 속에 공기가 많아 밀도를 말할 수 없고 납만 밀도를 가진다',
+      ],
+      correctIndex: 2,
+      why: '작은 납덩이도 같은 부피로 맞추면 납이 더 무겁다. 그래서 밀도는 납이 더 크다. 작아도 빽빽하면 밀도가 크다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-15',
+      question: '큰 통나무는 물에 뜨는데 작은 쇠못은 물에 가라앉는다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '질량이 아니라 같은 부피일 때의 질량인 밀도가 물보다 큰지 작은지가 정하므로',
+        '쇠못은 단단해서 물속으로 파고들고 통나무는 물렁해서 물이 받쳐 주어서',
+        '통나무는 크기가 커서 물을 많이 밀어내지만 쇠못은 너무 작아서 밀어내지 못해서',
+        '통나무는 가라앉는 속도가 아주 느려서 뜨는 것처럼 보이고 쇠못은 빨리 가라앉아서',
+      ],
+      correctIndex: 0,
+      why: '질량이 큰 통나무도 같은 부피의 물보다는 가볍고, 질량이 작은 쇠못도 같은 부피의 물보다는 무겁다. 밀도 비교가 결과를 정한다. 크기가 커도 밀도가 크면 가라앉는다. 작은 나무 조각도 물에 뜬다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-16',
+      question: '공기의 밀도(약 0.0012 g/cm³)는 물의 밀도(약 1 g/cm³)보다 훨씬 작다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '기체는 입자 사이가 아주 멀어 같은 크기에 든 입자가 적어서',
+        '공기는 눈에 보이지 않아서 공간을 차지하는 부피가 없다고 보아서',
+        '공기는 부피가 일정하지 않아서 질량을 재는 것이 불가능해서',
+        '공기는 지구가 거의 끌어당기지 않아서 가볍게 떠다니기 때문에',
+      ],
+      correctIndex: 0,
+      why: '입자가 듬성듬성해 같은 부피의 칸에 든 입자 수가 적다. 그래서 1 cm³당 질량이 아주 작다. 공기도 중력을 받는다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-17',
+      question: '물 100 mL와 식용유 100 mL를 각각 저울에 올렸다. 물의 밀도가 1.0 g/cm³, 식용유가 약 0.92 g/cm³일 때 알맞은 것은?',
+      choices: [
+        '물 약 100 g, 식용유 약 108.7 g',
+        '둘 다 약 100 g',
+        '물 약 92 g, 식용유 약 100 g',
+        '물 약 100 g, 식용유 약 92 g',
+      ],
+      correctIndex: 3,
+      why: '1 mL는 1 cm³이므로 질량은 밀도×부피다. 물은 1.0×100=100 g, 식용유는 0.92×100=92 g이다. 같은 부피에서 식용유가 더 가볍다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-18',
+      question: '네 조각의 질량과 부피를 재어 표에 적었다. 같은 물질로 만들어졌을 가능성이 가장 큰 두 조각은?',
+      tables: [
+        ScienceTheoryTable(
+          headers: ['조각', '질량(g)', '부피(cm³)'],
+          rows: [
+            ['조각(가)', '40', '10'],
+            ['조각(나)', '54', '20'],
+            ['조각(다)', '30', '30'],
+            ['조각(라)', '24', '6'],
+          ],
+        ),
+      ],
+      choices: [
+        '조각(다)와 조각(라)',
+        '조각(가)와 조각(라)',
+        '조각(가)와 조각(나)',
+        '조각(가)와 조각(다)',
+      ],
+      correctIndex: 1,
+      why: '같은 물질이면 밀도(질량÷부피)가 같다. 조각(가) 4, 조각(나) 2.7, 조각(다) 1, 조각(라) 4이므로 조각(가)와 조각(라)가 같아 같은 물질일 가능성이 가장 크다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-19',
+      question: '맹물에 가라앉아 있던 달걀이 소금을 충분히 녹이자 떠올랐다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '달걀이 소금을 흡수하면서 달걀의 질량이 줄어들었기 때문에',
+        '소금물의 밀도가 달걀보다 커져 달걀을 받치는 힘이 커져서',
+        '소금을 많이 녹이면 물의 부피가 크게 늘어나 달걀을 위로 밀어 올려서',
+        '소금 때문에 달걀이 가벼워져서 달걀의 밀도가 작아졌기 때문에',
+      ],
+      correctIndex: 1,
+      why: '소금물이 같은 부피의 달걀보다 무거워지면 위로 받치는 힘이 중력을 이겨 달걀이 뜬다. 달걀은 그대로다. 달라진 것은 액체다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-20',
+      question: '물속 100 cm³ 물덩이가 있던 자리에 같은 부피의 쇠구슬을 대신 넣었더니 쇠구슬이 가라앉았다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '쇠구슬은 모양이 둥글어서 물이 아래에서 받쳐 주는 면이 줄어들어서',
+        '받치는 힘은 같은데 쇠구슬이 더 무거워 당기는 힘이 커서',
+        '쇠구슬은 중력을 받지만 물덩이는 중력을 받지 않아서',
+        '쇠구슬이 있으면 받치는 힘이 두 배가 되어 눌려 내려가서',
+      ],
+      correctIndex: 1,
+      why: '같은 자리의 받치는 힘은 변함이 없다. 쇠구슬의 중력이 더 커서 아래로 내려간다. 물덩이도 중력을 받는다. 그래서 받치는 힘이 있는 것이다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-21',
+      question: '알루미늄(2.7 g/cm³) 조각의 질량이 135 g이다. 이 조각과 부피가 같은 구리(9.0 g/cm³) 조각의 질량은?',
+      choices: [
+        '40.5 g',
+        '364.5 g',
+        '1215 g',
+        '450 g',
+      ],
+      correctIndex: 3,
+      why: '같은 부피로 비교려면 먼저 부피부터 구한다. 알루미늄은 135÷2.7=50 cm³이고, 구리 50 cm³의 질량은 9.0×50=450 g이다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-22',
+      question: '어떤 금속 조각의 질량이 38.6 g, 부피가 2.0 cm³였다. 이 조각을 금(19.3 g/cm³)이라고 해도 되는지에 대한 설명으로 가장 알맞은 것은?',
+      choices: [
+        '밀도가 금과 같아 금일 가능성은 크지만 밀도만으로 단정하지는 못한다',
+        '밀도가 금과 같으므로 다른 확인 없이 반드시 금이라고 해도 된다',
+        '밀도는 조각의 크기에 따라 달라지므로 어떤 금속인지 가릴 수 없다',
+        '밀도가 19.3으로 너무 커서 금이 아닌 다른 금속이라고 보아야 한다',
+      ],
+      correctIndex: 0,
+      why: '38.6÷2.0=19.3 g/cm³로 금과 같다. 다만 텅스텐도 약 19.3이라 밀도가 같은 다른 물질이 있을 수 있어 다른 성질도 확인해야 한다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-P-23',
+      question: '어떤 물질로 만든 세 조각을 재어 표에 적었다. 이 물질에 대해 옳게 말한 것은?',
+      tables: [
+        ScienceTheoryTable(
+          headers: ['조각', '질량(g)', '부피(cm³)'],
+          rows: [
+            ['조각(가)', '8', '10'],
+            ['조각(나)', '16', '20'],
+            ['조각(다)', '24', '30'],
+          ],
+        ),
+      ],
+      choices: [
+        '부피가 커질수록 밀도도 함께 커진다',
+        '밀도가 0.8 g/cm³로 일정하며, 물에 넣으면 뜰 것이다',
+        '질량이 커질수록 밀도도 함께 커진다',
+        '밀도가 0.8 g/cm³로 일정하며, 물에 넣으면 가라앉을 것이다',
+      ],
+      correctIndex: 1,
+      why: '8÷10, 16÷20, 24÷30이 모두 0.8이므로 밀도는 0.8 g/cm³로 일정하다. 0.8은 물의 1.0보다 작아 같은 부피에서 물보다 가벼우니 뜬다.',
     ),
   ];
 
@@ -1468,12 +1729,12 @@ class PhysicsTopicPractice {
       question: '깊을수록 커지는 액체 압력을 기체 충돌과 한 말로 두면?',
       choices: [
         '정확한 요약이다',
-        '이웃을 끌어온 것이다. 오늘은 기체의 충돌을 먼저 남겨라',
+        '이웃을 끌어온 거야. 오늘은 기체가 벽에 부딪히는 일부터 봐',
         '보일 법칙의 정의다',
         '비열의 정의다',
       ],
       correctIndex: 1,
-      why: '액체의 깊이 압력은 이웃이다. 사방 충돌과 섞지 마라.',
+      why: '액체의 깊이 압력은 이웃이야. 사방 충돌이랑 한 말로 보면 안 돼.',
     ),
     SciencePredictItem(
       id: 'P-FL-02-P-22',
@@ -1513,7 +1774,7 @@ class PhysicsTopicPractice {
     ),
     SciencePredictItem(
       id: 'P-FL-02-P-25',
-      question: '그림에서 ①이 나무에 잘 들어가는 까닭은?',
+      question: '같은 힘으로 뾰족한 못 끝과 넓은 널빤지를 나무에 눌렀다. 못 끝이 나무에 잘 들어가는 까닭은?',
       choices: [
         '같은 힘을 좁은 끝에 모아 압력이 커서',
         '힘이 더 커서',
@@ -1521,15 +1782,14 @@ class PhysicsTopicPractice {
         '온도가 낮아서',
       ],
       correctIndex: 0,
-      why: '①은 못. 힘이 같아도 면적이 작으면 압력이 크다.',
-      imageAsset: 'assets/science/practice/pressure_area_numbers.png',
+      why: '못은 면적이 작다. 힘이 같아도 면적이 작으면 압력이 크다.',
       whyPoints:
-          '① 못: 면적 작음 → 압력 큼\n'
-          '② 널빤지: 면적 큼 → 압력 작음',
+          '못: 면적 작음 → 압력 큼\n'
+          '널빤지: 면적 큼 → 압력 작음',
     ),
     SciencePredictItem(
       id: 'P-FL-02-P-26',
-      question: '그림에서 ②가 잘 안 들어가는 까닭은?',
+      question: '같은 힘으로 눌렀을 때 넓은 널빤지가 나무에 잘 안 들어가는 까닭은?',
       choices: [
         '힘이 사라져서',
         '같은 힘을 넓은 면에 나눠 압력이 작아서',
@@ -1537,56 +1797,328 @@ class PhysicsTopicPractice {
         '온도가 낮아서',
       ],
       correctIndex: 1,
-      why: '②는 널빤지. 힘이 사라진 게 아니다.',
-      imageAsset: 'assets/science/practice/pressure_area_numbers.png',
+      why: '널빤지는 면적이 넓다. 힘이 사라진 게 아니다.',
       whyPoints:
-          '① 못: 면적 작음 → 압력 큼\n'
-          '② 널빤지: 면적 큼 → 압력 작음',
+          '못: 면적 작음 → 압력 큼\n'
+          '널빤지: 면적 큼 → 압력 작음',
     ),
   ];
 
   static const List<SciencePredictItem> buoyancy = [
     SciencePredictItem(
       id: 'P-FL-03-P-1',
-      question: '민물(ρ=1000 kg/m³)에 부피 0.002 m³인 통이 잠겼다. g=10일 때 부력은?',
-      choices: ['20 N', '2 N', '200 N', '10 N'],
-      correctIndex: 0,
-      why: 'Fb=ρVg. 1000×0.002×10=20 N. g를 빼면 2로 틀린다. 민물을 전제로 말한다.',
+      question: '부력을 가장 알맞게 설명한 것은?',
+      choices: [
+        '물속에서 물체가 지닌 질량을 줄여 가볍게 만드는 힘',
+        '지구가 물체를 물속의 아래쪽으로 끌어당기는 힘의 크기',
+        '물 같은 액체가 잠긴 물체를 위로 밀어 올리는 힘',
+        '공기가 물체를 위에서 아래로 눌러 물속에 밀어 넣는 힘',
+      ],
+      correctIndex: 2,
+      why: '물속에서 몸이 가벼워지는 것은 물이 위로 밀어 주는 힘 때문이다. 이 힘의 이름이 부력이다. 그것은 중력이다. 부력은 그에 맞서 위로 미는 힘이다.',
     ),
     SciencePredictItem(
       id: 'P-FL-03-P-2',
-      question: '같은 민물에 부피 0.005 m³인 통이 잠겼다. g=10일 때 부력은?',
-      choices: ['50 N', '5 N', '500 N', '15 N'],
-      correctIndex: 0,
-      why: '1000×0.005×10=50 N. g를 빼면 5로 틀린다.',
+      question: '수만 톤짜리 쇠배는 물에 뜨는데, 손톱만 한 쇠못은 물에 던지면 가라앉는다. 이 수수께끼에서 알 수 있는 것으로 가장 알맞은 것은?',
+      choices: [
+        '쇠못처럼 물에 가라앉는 물체는 물이 주는 부력을 조금도 받지 못한다',
+        '쇠못은 너무 작아서 물이 위로 밀어 올리는 힘이 거의 생기지 않는다',
+        '같은 쇠로 만든 물체는 크기와 모양이 달라도 늘 같은 결과가 나온다',
+        '무거워도 물에 뜨는 물체가 있고 가벼워도 가라앉는 물체가 있다',
+      ],
+      correctIndex: 3,
+      why: '쇠배는 무거워도 뜨고 쇠못은 가벼워도 가라앉는다. 이 두 사례로 무게와 결과가 곧바로 이어지지 않음을 알 수 있다. 가라앉는 물체도 부력을 받는다. 중력보다 작을 뿐이다.',
     ),
     SciencePredictItem(
       id: 'P-FL-03-P-3',
-      question: '같은 민물에 부피 0.001 m³인 통이 잠겼다. g=10일 때 부력은?',
-      choices: ['10 N', '1 N', '100 N', '11 N'],
-      correctIndex: 0,
-      why: '1000×0.001×10=10 N. 더하면 11로 틀린다.',
+      question: '가만히 있는 물에 잠긴 물체가 받는 부력의 방향은?',
+      choices: [
+        '가장 가까운 벽 쪽의 옆 방향',
+        '물체 둘레의 사방으로 향하는 방향',
+        '물체의 움직임과 상관없이 늘 위쪽',
+        '물체 크기에 따라 달라지는 방향',
+      ],
+      correctIndex: 2,
+      why: '가만히 있는 물에서 부력은 물체의 움직임과 상관없이 위쪽이다. 물이 아래 면을 더 세게 밀기 때문이다. 수평 방향 힘은 서로 상쇄되고 부력은 위쪽이다.',
     ),
     SciencePredictItem(
       id: 'P-FL-03-P-4',
-      question: '민물에 부피 0.003 m³인 통이 잠겼다. g=10일 때 부력은?',
-      choices: ['30 N', '3 N', '300 N', '13 N'],
-      correctIndex: 0,
-      why: '1000×0.003×10=30 N. g를 빼면 3으로 틀린다.',
+      question: '물속에서 몸이 가벼워진 느낌이 드는 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '물속에서는 몸을 이루는 물질의 질량이 줄어들어 가벼워진 것이어서',
+        '물이 몸을 사방에서 똑같이 눌러 모든 힘이 서로 상쇄되어서',
+        '물속에서는 몸을 느끼는 감각이 둔해져서 가볍다고 느낄 뿐이어서',
+        '중력은 그대로이지만 위쪽을 향한 부력이 몸을 받쳐 주고 있어서',
+      ],
+      correctIndex: 3,
+      why: '몸에 중력과 부력이 함께 작용해 아래로 남는 힘이 줄어든다. 그래서 가벼운 느낌이 든다. 질량은 변하지 않는다. 위로 미는 힘이 더해질 뿐이다.',
     ),
     SciencePredictItem(
       id: 'P-FL-03-P-5',
-      question: '민물에서 잠긴 부피가 0.002 m³일 때 부력이 20 N이었다. 잠긴 칸이 0.004 m³이면 부력은?',
-      choices: ['40 N', '20 N', '22 N', '8 N'],
-      correctIndex: 0,
-      why: '같은 물이면 부피가 두 배면 부력도 두 배. 1000×0.004×10=40 N.',
+      question: '용수철저울에 물체를 매달아 공기 중에서와 물속에 완전히 잠기게 담갔을 때의 눈금을 표에 나타냈다. 물이 물체를 위로 미는 힘(부력)은?',
+      tables: [
+        ScienceTheoryTable(
+          headers: ['장면', '저울 눈금(N)'],
+          rows: [
+            ['공기 중', '5'],
+            ['물속에 완전히 잠겼을 때', '3'],
+          ],
+        ),
+      ],
+      choices: [
+        '3 N',
+        '2 N',
+        '8 N',
+        '5 N',
+      ],
+      correctIndex: 1,
+      why: '물이 위로 받쳐 주는 만큼 저울 눈금이 줄어든다. 줄어든 값은 5−3=2이므로 부력은 2 N이다. 눈금이 줄어든 만큼이 부력이다.',
     ),
     SciencePredictItem(
       id: 'P-FL-03-P-6',
-      question: '배가 물에 뜨려면?',
-      choices: ['부력 ≥ 배의 무게', '부력 = 0', '밀도만 무한대', '중력만 보면 된다'],
+      question: '빈 페트병의 뚜껑을 닫고 물에 눌러 넣었다. 병이 물속으로 더 많이 잠길수록 손이 더 힘들어지는 까닭으로 알맞은 것은?',
+      choices: [
+        '병이 잠길수록 병 자체의 질량이 늘어나 중력이 점점 커지기 때문이다',
+        '잠기는 부분이 늘어 밀어낸 물이 많아져 부력이 커지기 때문이다',
+        '깊은 곳일수록 지구가 병을 더 세게 끌어당겨 아래로 누르기 때문이다',
+        '병 속의 공기가 물에 녹아들어 병이 점점 무거워지기 때문이다',
+      ],
+      correctIndex: 1,
+      why: '손은 부력에 맞서 병을 눌러야 한다. 잠긴 부분이 커질수록 밀어낸 물이 많아져 부력이 커지므로 더 큰 힘이 든다. 완전히 잠기면 부력은 더 커지지 않는다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-7',
+      question: '물속에 눈에 보이지 않는 경계로 둘러싼 물덩이를 생각하면, 이 물덩이는 가라앉지도 떠오르지도 않고 가만히 있다. 그 까닭으로 알맞은 것은?',
+      choices: [
+        '주변의 물이 물덩이를 위로 밀지 않고 옆에서만 눌러 잡고 있어서',
+        '물덩이가 가벼워서 주변의 물이 아래로 눌러도 못 움직여서',
+        '물덩이 주변의 물이 모두 정지해 있어서 아무 힘도 작용하지 않아서',
+        '아래로 당기는 중력과 주변 물이 위로 받치는 힘이 서로 맞서서',
+      ],
+      correctIndex: 3,
+      why: '두 힘의 크기가 같고 방향이 반대다. 합치면 0이라 물덩이는 움직이지 않는다. 가볍고 무거움이 아니라 두 힘의 균형이 이유다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-8',
+      question: '물속에 완전히 잠긴 물체가 받는 부력의 크기와 같은 것은?',
+      choices: [
+        '물체가 담긴 그릇 속 물 전체의 무게',
+        '물에 넣기 전 공기 중에서 잰 물체의 질량',
+        '물체의 무게에 밀어낸 물의 무게를 더한 값',
+        '물체의 부피와 같은 부피의 물덩이의 무게',
+      ],
+      correctIndex: 3,
+      why: '부력은 물체의 부피만큼의 물이 지닌 무게와 같다. 물체가 무거운지는 상관없다. 밀어낸 물만 본다. 그릇 전체가 아니다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-9',
+      question: '물속의 물체가 받는 두 힘을 표에 나타냈다. 이 순간 물체의 움직임과 두 힘을 합친 힘으로 알맞은 것은?',
+      tables: [
+        ScienceTheoryTable(
+          headers: ['힘', '방향', '크기(N)'],
+          rows: [
+            ['중력', '아래쪽', '5'],
+            ['부력', '위쪽', '3'],
+          ],
+        ),
+      ],
+      choices: [
+        '아래로 가라앉으며, 합친 힘은 아래쪽 8 N이다',
+        '그 자리에 머물며, 합친 힘은 0 N이다',
+        '위로 떠오르며, 합친 힘은 위쪽 2 N이다',
+        '아래로 가라앉으며, 합친 힘은 아래쪽 2 N이다',
+      ],
+      correctIndex: 3,
+      why: '중력과 부력은 방향이 반대라 서로 맞서서 큰 쪽에서 작은 쪽을 뺀 2 N만 남는다. 남는 힘이 아래쪽이라 물체는 아래로 가라앉는다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-10',
+      question: '물속에 잠긴 물체를 가만히 놓았더니 물 위로 떠올랐다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '물체의 모양이 길쭉해서 물이 아래에서만 받치기 때문에',
+        '같은 자리의 물덩이보다 물체가 가벼워 받치는 힘이 남아서',
+        '물체 안의 공기가 물을 아래로 밀어내서 가벼워져서',
+        '수면이 물체를 위에서 끌어당기는 힘이 작용해서',
+      ],
+      correctIndex: 1,
+      why: '같은 자리의 받치는 힘은 물덩이일 때와 같다. 물체가 가벼우니 위로 힘이 남아 뜬다. 물체의 밀도가 작은 것이 이유다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-11',
+      question: '코르크(0.2 g/cm³) 재질의 작은 물체를 물(1.0 g/cm³) 속에 완전히 잠기게 한 뒤 가만히 놓았다. 어떻게 될까?',
+      choices: [
+        '물 위로 떠오른다',
+        '질량을 알아야 판단할 수 있다',
+        '바닥까지 가라앉는다',
+        '물속 중간에 머문다',
+      ],
       correctIndex: 0,
-      why: '밀려난 물의 무게(부력)가 배의 무게 이상이면 뜬다. 무게가 누구의 무게인지를 빠뜨리면 조건이 비어 있다.',
+      why: '뜨고 가라앉음은 밀도를 비교하여 안다. 코르크의 밀도 0.2가 물의 1.0보다 작아 같은 부피의 물보다 가볍다. 부력이 중력보다 커서 뜬다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-12',
+      question: '물속 바닥에 가라앉아 있는 돌에 대한 설명으로 알맞은 것은?',
+      choices: [
+        '바닥이 돌을 받쳐 주는 힘이 곧 부력이므로 부력은 바닥이 주는 힘이다',
+        '물속에서 돌이 가볍게 느껴지는 것은 느낌일 뿐 위로 미는 힘은 없다',
+        '위로 미는 부력이 있지만 돌의 무게보다 작아서 가라앉은 것이다',
+        '돌이 무거워 물을 밀어내지 못하므로 부력이 생기지 않는다',
+      ],
+      correctIndex: 2,
+      why: '부력이 무게보다 작으면 가라앉는다. 부력이 없는 것이 아니라 작을 뿐이다. 돌이 있는 자리의 물은 밀려난다. 무게와 상관없다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-13',
+      question: '쇠로 만든 커다란 배가 물에 뜨는 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '배 속의 공기가 쇠를 위로 밀어 올려 주어 쇠가 가라앉지 않아서',
+        '배 속이 대부분 공기로 차 있어서 같은 부피의 물보다 가벼워서',
+        '배 밑바닥이 물을 빨아들이며 위로 끌어올리는 힘이 있어서',
+        '엔진이 물을 계속 아래로 밀어내며 배를 위로 띄우기 때문에',
+      ],
+      correctIndex: 1,
+      why: '쇠 벽 안쪽이 빈 공간이라 전체 질량에 비해 부피가 아주 크다. 그래서 평균 밀도가 물보다 작다. 배는 물을 빨아들이지 않는다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-14',
+      question: '알루미늄 호일 한 장을 꼭 뭉쳐 물에 넣으면 가라앉고, 같은 호일로 그릇 모양을 만들어 올리면 뜬다. 달라진 점으로 알맞은 것은?',
+      choices: [
+        '호일을 펼치면서 호일의 질량이 줄어들어 중력이 작아졌기 때문이다',
+        '그릇 모양이 되면서 호일이 물에 뜨는 다른 물질로 바뀌었기 때문이다',
+        '펼친 모양이 물을 더 많이 밀어내 부력이 호일의 무게와 같아졌다',
+        '그릇 모양이 되면 물이 호일을 위에서 누르는 힘이 모두 사라진다',
+      ],
+      correctIndex: 2,
+      why: '질량과 재질은 그대로다. 그릇 모양은 같은 호일로도 훨씬 많은 물을 밀어낼 수 있어 부력이 커지고, 그것이 호일의 무게와 같아지면 뜬다. 평균 밀도가 작아진 것이다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-15',
+      question: '잠수함이 물속으로 가라앉으려고 할 때 하는 일로 알맞은 것은?',
+      choices: [
+        '선체 전체를 부풀려 몸체의 부피를 크게 늘려 놓는다',
+        '탱크의 물을 압축 공기로 내보내 몸체를 가볍게 만든다',
+        '중력이 약한 더 깊은 곳으로 먼저 이동해 놓고 내려간다',
+        '물탱크를 채워 같은 부피의 바닷물보다 더 무겁게 만든다',
+      ],
+      correctIndex: 3,
+      why: '같은 부피의 바닷물보다 무거워지면 부력보다 중력이 커진다. 부피는 그대로이고 무게만 늘었다. 탱크를 비우면 가벼워져 떠오른다. 가라앉으려면 채워야 한다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-16',
+      question: '사해에서는 수영을 못 해도 몸이 물 위에 쉽게 뜬다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '사해 물의 밀도(약 1.2)가 몸보다 커서 몸이 가라앉지 않아서',
+        '소금이 피부를 통해 몸속으로 들어가 몸의 밀도가 크게 작아져서',
+        '사해에서는 지구의 중력이 약해서 몸이 가볍게 느껴져서',
+        '사해는 물이 얕아서 물 아래 바닥이 몸을 받쳐 주기 때문에',
+      ],
+      correctIndex: 0,
+      why: '몸의 밀도는 물과 비슷하다. 사해 물이 더 무거우니 부력이 몸의 무게를 넘어 떠오른다. 사해라고 중력이 약하지 않다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-17',
+      question: '물에 떠 있는 배에 짐을 더 실었더니 배가 조금 더 잠겼다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '짐이 늘어난 만큼 중력이 더 세져 부력을 이겨 버려서',
+        '배가 무거워지면 물이 배를 아래로 누르는 힘이 커지기 때문에',
+        '배가 이미 가라앉기 시작한 것이라 곧 완전히 잠기게 되어서',
+        '무게가 늘어난 만큼 부력도 커져야 해서 잠기는 부분이 늘어서',
+      ],
+      correctIndex: 3,
+      why: '부력은 밀어낸 물의 무게다. 잠기는 부분이 늘어야 부력이 커져 늘어난 무게와 같아진다. 물이 아래로 누르는 힘이 커지는 것이 아니다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-18',
+      question: '맹물에 소금을 조금씩 녹이자 바닥에 있던 달걀이 떠올라 컵 중간에 멈춰 떠 있다. 이때 달걀이 받는 힘에 대한 설명으로 알맞은 것은?',
+      choices: [
+        '달걀의 무게와 위로 받치는 부력이 같아 서로 맞서고 있다',
+        '부력은 사라지고 중력만 남아 달걀이 아주 천천히 가라앉는 중이다',
+        '부력이 중력보다 더 커서 달걀이 계속 위쪽으로 올라가는 중이다',
+        '소금물이 달걀을 옆에서 세게 눌러 달걀이 움직이지 못하고 있다',
+      ],
+      correctIndex: 0,
+      why: '움직이지 않으니 아래로 당기는 중력과 위로 미는 부력이 같다. 소금물의 밀도가 달걀과 같아졌다는 뜻이다. 소금을 더 녹이면 밀도가 커져 달걀이 위로 올라간다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-19',
+      question: '빙산은 바다에 떠 있지만 보이는 부분은 일부이고 대부분이 물속에 잠겨 있다. 그 까닭으로 알맞은 것은? (얼음 약 0.92 g/cm³, 바닷물 약 1.1 g/cm³)',
+      choices: [
+        '얼음은 물속에서 위로 밀려 올라가므로 위쪽 일부만 남기 때문이다',
+        '얼음은 바닷물보다 무거워 대부분 가라앉다가 위쪽만 남은 것이다',
+        '얼음은 바닷물과 밀도가 같아서 어느 깊이에서나 머물기 때문이다',
+        '얼음이 바닷물보다 조금만 가벼워서 대부분이 잠겨야 뜰 수 있기 때문이다',
+      ],
+      correctIndex: 3,
+      why: '뜬 얼음은 부력이 무게와 같아야 하고, 부력은 잠긴 부분이 밀어낸 물의 무게다. 얼음의 밀도가 바닷물의 밀도에 가까워서 부피의 대부분이 잠겨야 한다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-20',
+      question: '공을 물속에 완전히 잠기게 한 뒤 더 깊이 내려 보냈다. 공이 받는 부력은?',
+      choices: [
+        '깊어질수록 작아진다. 깊은 곳은 중력이 약해지기 때문이다',
+        '달라지지 않는다. 같은 부피의 물덩이 무게는 깊이가 달라도 같다',
+        '깊어질수록 작아진다. 위에서 눌러서 위로 밀지 못하기 때문이다',
+        '깊어질수록 사라진다. 공이 물속 깊이 들어가면 부력이 없어진다',
+      ],
+      correctIndex: 1,
+      why: '깊은 곳이든 얕은 곳이든 공의 부피만큼의 물이 지닌 무게는 같다. 그래서 부력도 같다. 깊이 몇 m로 중력은 달라지지 않는다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-21',
+      question: '물체 A, B를 같은 물에 완전히 잠기게 했다. 표를 보고 받는 부력이 더 큰 쪽을 고르면?',
+      tables: [
+        ScienceTheoryTable(
+          headers: ['물체', '부피(cm³)', '질량(g)'],
+          rows: [
+            ['A', '50', '400'],
+            ['B', '100', '100'],
+          ],
+        ),
+      ],
+      choices: [
+        '표만으로는 알 수 없다',
+        'A가 더 크다',
+        'B가 더 크다',
+        '두 물체가 같다',
+      ],
+      correctIndex: 2,
+      why: '부력은 밀어낸 물의 무게이고, 완전히 잠기면 밀어낸 물의 양은 부피로 정해진다. 부피가 큰 B의 부력이 더 크다. 질량은 상관없다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-22',
+      question: '얇은 철판으로 속이 빈 그릇을 만들었더니 전체 질량이 790 g, 속 빈 부분까지 합친 전체 부피가 1000 cm³이다. 이 그릇을 물(1.0 g/cm³)에 조용히 놓으면?',
+      choices: [
+        '바닥까지 가라앉는다',
+        '물속 중간에 머문다',
+        '물 위에 떠오른다',
+        '그릇 속을 알아야 판단할 수 있다',
+      ],
+      correctIndex: 2,
+      why: '속이 빈 그릇은 전체를 한 덩어리로 본 평균 밀도로 판단한다. 790÷1000=0.79 g/cm³이고 물의 1.0보다 작아 같은 부피의 물보다 가벼우니 뜬다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-23',
+      question: '같은 질량의 왕관과 순금 덩어리를 각각 물이 가득 찬 그릇에 넣어 넘친 물을 모았더니 왕관 쪽에서 물이 더 많이 넘쳤다. 이에 대한 설명으로 알맞은 것은?',
+      choices: [
+        '왕관의 밀도가 순금보다 커서 같은 질량인데도 물이 더 많이 넘쳤다',
+        '왕관의 부피가 더 커서 밀도가 작으니 다른 금속이 섞였을 수 있다',
+        '질량이 같으면 밀어내는 물의 양도 같아야 하므로 왕관은 순금이다',
+        '왕관 속에 물이 더 많이 스며들어 그릇에서 넘치는 물이 늘어났다',
+      ],
+      correctIndex: 1,
+      why: '넘친 물의 부피는 물체가 밀어낸 물, 곧 물체의 부피와 같다. 질량이 같은데 부피가 큰 왕관은 밀도(질량÷부피)가 순금보다 작으니 가벼운 금속이 섞였을 수 있다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-03-P-24',
+      question: '열기구가 하늘로 떠오르는 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '데운 공기가 퍼져 전체의 평균 밀도가 바깥 공기보다 작아져서',
+        '열을 받으면 풍선 속 공기에 작용하는 중력이 사라지기 때문에',
+        '데운 공기는 위로 올라가려는 성질이 있어 풍선을 끌고 올라가기 때문에',
+        '공기는 물과 달라서 물체를 위로 밀어 올리는 힘을 전혀 주지 않아서',
+      ],
+      correctIndex: 0,
+      why: '데운 공기는 같은 부피 안의 양이 줄어 가벼워진다. 열기구 전체가 바깥 공기보다 가벼워져 뜬다. 공기도 물체를 위로 밀지만, 보통은 작아서 느끼지 못한다.',
     ),
   ];
   static const List<SciencePredictItem> gas = [
@@ -1880,7 +2412,7 @@ class PhysicsTopicPractice {
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-25',
-      question: '그래프에서 가로축(입력 x)이 나타내는 것은?',
+      question: '압력을 세로축(결과 y)에 놓은 보일 법칙 그래프에서, 가로축(입력 x)이 나타내는 것은?',
       choices: [
         '부피',
         '온도',
@@ -1896,7 +2428,7 @@ class PhysicsTopicPractice {
           '② 그 자리에서 그래프까지 올라간다\n'
           '③ 세로축에서 결과를 읽는다 (출력 y)\n'
           '이 그래프 가로 = 부피, 세로 = 압력',
-      imageAsset: 'assets/science/practice/boyle_pv.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-26',
@@ -1911,7 +2443,7 @@ class PhysicsTopicPractice {
           '② 점선을 따라 점 A까지 올라간다\n'
           '③ 세로를 읽으면 4\n'
           '곱을 계산하는 일이 아니라 x를 넣고 y를 읽는 일이다',
-      imageAsset: 'assets/science/practice/boyle_pv.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-27',
@@ -1925,7 +2457,7 @@ class PhysicsTopicPractice {
           '① 가로에서 2를 고른다\n'
           '② 점 B까지 올라간다\n'
           '③ 세로를 읽으면 2',
-      imageAsset: 'assets/science/practice/boyle_pv.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-28',
@@ -1944,11 +2476,11 @@ class PhysicsTopicPractice {
           '① A의 가로 1을 넣고 세로 4를 읽는다\n'
           '② B의 가로 2를 넣고 세로 2를 읽는다\n'
           '③ 가로가 커지면 세로가 작아진다',
-      imageAsset: 'assets/science/practice/boyle_pv.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-29',
-      question: '이 그래프가 보일 장면인 까닭으로 알맞은 것은?',
+      question: '가로가 부피, 세로가 압력인 이 그래프가 보일 법칙 장면인 까닭으로 알맞은 것은?',
       choices: [
         '온도가 일정하고, 부피가 커지면 압력이 작아져서',
         '압력이 일정하고 온도와 부피가 같이 가서',
@@ -1957,13 +2489,13 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why:
-          '제목에 온도가 일정하다. 곡선이 오른쪽 아래로 내려간다. '
+          '온도를 붙잡아 두고 부피만 바꾼 장면이다. 곡선이 오른쪽 아래로 내려간다. '
           '샤를은 압력 일정, 오른쪽 위로 올라가는 직선이다.',
       whyPoints:
           '① 전제(무엇을 붙잡았나)를 먼저 읽는다\n'
           '② 가로에 무엇을 넣나 본다\n'
           '③ 세로가 반대로 가는지 같이 가는지 본다',
-      imageAsset: 'assets/science/practice/boyle_pv.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-30',
@@ -1982,7 +2514,7 @@ class PhysicsTopicPractice {
           '① 가로축 = 넣는 값 x\n'
           '② 세로축 = 나오는 값 y\n'
           '③ 점선은 그 둘을 잇는 읽기 길이다',
-      imageAsset: 'assets/science/practice/boyle_pv.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
     ),
   ];
 
@@ -2272,7 +2804,7 @@ class PhysicsTopicPractice {
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-25',
-      question: '그래프에서 가로축(입력 x)이 나타내는 것은?',
+      question: '부피를 세로축(결과 y)에 놓은 샤를 법칙 그래프에서, 가로축(입력 x)이 나타내는 것은?',
       choices: [
         '부피',
         '온도',
@@ -2288,7 +2820,7 @@ class PhysicsTopicPractice {
           '② 그 자리에서 그래프까지 올라간다\n'
           '③ 세로축에서 결과를 읽는다 (출력 y)\n'
           '이 그래프 가로 = 온도, 세로 = 부피',
-      imageAsset: 'assets/science/practice/charles_vt.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-26',
@@ -2302,7 +2834,7 @@ class PhysicsTopicPractice {
           '① 가로에서 1을 고른다\n'
           '② 점 C까지 올라간다\n'
           '③ 세로를 읽으면 1',
-      imageAsset: 'assets/science/practice/charles_vt.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-27',
@@ -2316,7 +2848,7 @@ class PhysicsTopicPractice {
           '① 가로에서 3을 고른다\n'
           '② 점 D까지 올라간다\n'
           '③ 세로를 읽으면 3',
-      imageAsset: 'assets/science/practice/charles_vt.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-28',
@@ -2335,11 +2867,11 @@ class PhysicsTopicPractice {
           '① C의 가로 1을 넣고 세로 1을 읽는다\n'
           '② D의 가로 3을 넣고 세로 3을 읽는다\n'
           '③ 가로가 커지면 세로도 커진다',
-      imageAsset: 'assets/science/practice/charles_vt.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-29',
-      question: '이 그래프가 샤를 장면인 까닭으로 알맞은 것은?',
+      question: '가로가 온도, 세로가 부피인 이 그래프가 샤를 법칙 장면인 까닭으로 알맞은 것은?',
       choices: [
         '온도가 일정하고 부피와 압력이 반대로 가서',
         '압력이 일정하고, 온도가 오르면 부피도 커져서',
@@ -2348,13 +2880,13 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 1,
       why:
-          '제목에 압력이 일정하다. 직선이 오른쪽 위로 올라간다. '
+          '압력을 붙잡아 두고 온도만 바꾼 장면이다. 직선이 오른쪽 위로 올라간다. '
           '보일은 온도 일정, 오른쪽 아래로 내려가는 곡선이다.',
       whyPoints:
           '① 전제(무엇을 붙잡았나)를 먼저 읽는다\n'
           '② 가로에 무엇을 넣나 본다\n'
           '③ 세로가 같이 가는지 반대로 가는지 본다',
-      imageAsset: 'assets/science/practice/charles_vt.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.png',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-30',
@@ -2368,7 +2900,7 @@ class PhysicsTopicPractice {
           '① 가로에서 2를 고른다\n'
           '② 직선까지 올라간다\n'
           '③ 세로를 읽으면 2',
-      imageAsset: 'assets/science/practice/charles_vt.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.png',
     ),
   ];
 
@@ -2636,7 +3168,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '온도가 오르면 움직임이 활발해져 사이가 보통 멀어진다.',
-      imageAsset: 'assets/science/practice/heat_particles.png',
+      imageAsset: 'assets/science/practice/heat_particles_plain.png',
     ),
     SciencePredictItem(
       id: 'P-TH-01-P-2',
@@ -3541,7 +4073,7 @@ class PhysicsTopicPractice {
     ),
     SciencePredictItem(
       id: 'P-TH-03-P-25',
-      question: '그림에서 더울 때 노란 쪽이 바깥으로 나가는 까닭은?',
+      question: '노란 금속과 회색 금속을 붙인 바이메탈을 가열하면 노란 쪽이 바깥으로 휜다. 그 까닭은?',
       choices: [
         '노란 쪽이 더 잘 늘어나서, 덜 늘어나는 회색 쪽으로 휘기 때문에',
         '회색 쪽이 사라져서',
@@ -3550,11 +4082,10 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '잘 늘어나는 쪽이 바깥이다. 덜 늘어나는 쪽으로 휜다.',
-      imageAsset: 'assets/science/practice/heat_bimetal.png',
     ),
     SciencePredictItem(
       id: 'P-TH-03-P-26',
-      question: '그림에서 차가운 바이메탈이 곧은 까닭은?',
+      question: '붙여 만든 바이메탈이 차가울 때 곧은 까닭은?',
       choices: [
         '두 금속의 길이가 아직 비슷해서',
         '열이 복사만 해서',
@@ -3563,7 +4094,6 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '붙어 있어도 늘어남 차이가 작으면 휘지 않는다. 더워져야 차이가 난다.',
-      imageAsset: 'assets/science/practice/heat_bimetal.png',
     ),
   ];
 }

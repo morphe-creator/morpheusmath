@@ -1,0 +1,120 @@
+{
+ "figureId": "FG-IEVO-01",
+ "canvas": [
+  1600,
+  1090
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "유전자의 차이",
+   "x": 0.1562,
+   "y": 0.0972,
+   "size": 0.03303,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유전됨",
+   "x": 0.375,
+   "y": 0.0972,
+   "size": 0.03303,
+   "color": "#2E8B4F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환경",
+   "x": 0.6344,
+   "y": 0.0972,
+   "size": 0.03303,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유전되지 않음",
+   "x": 0.8531,
+   "y": 0.0972,
+   "size": 0.03119,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "혈액형",
+   "x": 0.2562,
+   "y": 0.356,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무당벌레 딱지날개의 무늬",
+   "x": 0.2562,
+   "y": 0.622,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나팔꽃의 꽃 색\n(보라·분홍·흰색)",
+   "x": 0.2562,
+   "y": 0.8789,
+   "size": 0.02936,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동이라는 환경",
+   "x": 0.7438,
+   "y": 0.3725,
+   "size": 0.03119,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동으로 굵어진 팔 근육",
+   "x": 0.7438,
+   "y": 0.4734,
+   "size": 0.03119,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "햇빛이라는 환경",
+   "x": 0.7438,
+   "y": 0.7761,
+   "size": 0.03119,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "햇볕에 그을린 피부",
+   "x": 0.7438,
+   "y": 0.8771,
+   "size": 0.03119,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

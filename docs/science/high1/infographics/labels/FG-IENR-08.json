@@ -1,0 +1,300 @@
+{
+ "figureId": "FG-IENR-08",
+ "canvas": [
+  1600,
+  808
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "백열전구",
+   "x": 0.1125,
+   "y": 0.0854,
+   "size": 0.04208,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.1156,
+   "y": 0.1819,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100 J",
+   "x": 0.3563,
+   "y": 0.224,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 J",
+   "x": 0.65,
+   "y": 0.1275,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90 J",
+   "x": 0.65,
+   "y": 0.2611,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지",
+   "x": 0.775,
+   "y": 0.1275,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열에너지",
+   "x": 0.775,
+   "y": 0.2611,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "LED 전구",
+   "x": 0.1125,
+   "y": 0.4072,
+   "size": 0.04208,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 에너지",
+   "x": 0.1156,
+   "y": 0.5037,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100 J",
+   "x": 0.3563,
+   "y": 0.5458,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 J",
+   "x": 0.65,
+   "y": 0.4715,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 J",
+   "x": 0.65,
+   "y": 0.5953,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지",
+   "x": 0.775,
+   "y": 0.4715,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열에너지",
+   "x": 0.775,
+   "y": 0.5953,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1106,
+   "y": 0.7361,
+   "size": 0.0396,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공급한 전기 에너지(J)",
+   "x": 0.3156,
+   "y": 0.7361,
+   "size": 0.0396,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛에너지(J)",
+   "x": 0.5134,
+   "y": 0.7361,
+   "size": 0.0396,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열에너지(J)",
+   "x": 0.6753,
+   "y": 0.7361,
+   "size": 0.0396,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나온 에너지의 합(J)",
+   "x": 0.8669,
+   "y": 0.7361,
+   "size": 0.0396,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "백열전구",
+   "x": 0.1106,
+   "y": 0.8297,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3156,
+   "y": 0.8297,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.5134,
+   "y": 0.8297,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "90",
+   "x": 0.6753,
+   "y": 0.8297,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.8669,
+   "y": 0.8297,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "LED 전구",
+   "x": 0.1106,
+   "y": 0.9233,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.3156,
+   "y": 0.9233,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.5134,
+   "y": 0.9233,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.6753,
+   "y": 0.9233,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.8669,
+   "y": 0.9233,
+   "size": 0.0396,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

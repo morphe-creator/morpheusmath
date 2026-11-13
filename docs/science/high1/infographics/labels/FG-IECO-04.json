@@ -1,0 +1,330 @@
+{
+ "figureId": "FG-IECO-04",
+ "canvas": [
+  1600,
+  1205
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "먹이사슬",
+   "x": 0.1,
+   "y": 0.049,
+   "size": 0.02822,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벼",
+   "x": 0.2,
+   "y": 0.1884,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "메뚜기",
+   "x": 0.3625,
+   "y": 0.1884,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개구리",
+   "x": 0.525,
+   "y": 0.1884,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뱀",
+   "x": 0.6875,
+   "y": 0.1884,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매",
+   "x": 0.85,
+   "y": 0.1884,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "먹이그물",
+   "x": 0.1,
+   "y": 0.273,
+   "size": 0.02822,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벼",
+   "x": 0.125,
+   "y": 0.5452,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "메뚜기",
+   "x": 0.3,
+   "y": 0.5419,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "파리",
+   "x": 0.3,
+   "y": 0.3361,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개구리",
+   "x": 0.475,
+   "y": 0.4988,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쥐",
+   "x": 0.65,
+   "y": 0.3195,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뱀",
+   "x": 0.65,
+   "y": 0.5552,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매",
+   "x": 0.8625,
+   "y": 0.4871,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "영양 단계",
+   "x": 0.1631,
+   "y": 0.6347,
+   "size": 0.02656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물",
+   "x": 0.4444,
+   "y": 0.6347,
+   "size": 0.02656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "역할",
+   "x": 0.7812,
+   "y": 0.6347,
+   "size": 0.02656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1단계",
+   "x": 0.1631,
+   "y": 0.6974,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "벼",
+   "x": 0.4444,
+   "y": 0.6974,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생산자",
+   "x": 0.7812,
+   "y": 0.6974,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2단계",
+   "x": 0.1631,
+   "y": 0.7602,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "메뚜기",
+   "x": 0.4444,
+   "y": 0.7602,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1차 소비자",
+   "x": 0.7812,
+   "y": 0.7602,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3단계",
+   "x": 0.1631,
+   "y": 0.8229,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개구리",
+   "x": 0.4444,
+   "y": 0.8229,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2차 소비자",
+   "x": 0.7812,
+   "y": 0.8229,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4단계",
+   "x": 0.1631,
+   "y": 0.8856,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뱀",
+   "x": 0.4444,
+   "y": 0.8856,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3차 소비자",
+   "x": 0.7812,
+   "y": 0.8856,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5단계",
+   "x": 0.1631,
+   "y": 0.9484,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매",
+   "x": 0.4444,
+   "y": 0.9484,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4차 소비자",
+   "x": 0.7812,
+   "y": 0.9484,
+   "size": 0.02656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

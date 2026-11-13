@@ -1,0 +1,129 @@
+{
+ "figureId": "FG-TH-08",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "구리",
+   "x": 0.125,
+   "y": 0.1875,
+   "size": 0.0467,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "막대",
+   "x": 0.125,
+   "y": 0.2375,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60 °C",
+   "x": 0.6687,
+   "y": 0.1792,
+   "size": 0.0579,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열이 가장 잘 전해진다",
+   "x": 0.6687,
+   "y": 0.2358,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "철",
+   "x": 0.125,
+   "y": 0.5042,
+   "size": 0.0467,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "막대",
+   "x": 0.125,
+   "y": 0.5542,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 °C",
+   "x": 0.6687,
+   "y": 0.4958,
+   "size": 0.0579,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열이 보통으로 전해진다",
+   "x": 0.6687,
+   "y": 0.5525,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유리",
+   "x": 0.125,
+   "y": 0.8208,
+   "size": 0.0467,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "막대",
+   "x": 0.125,
+   "y": 0.8708,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25 °C",
+   "x": 0.6687,
+   "y": 0.8125,
+   "size": 0.0579,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열이 거의 안 전해진다",
+   "x": 0.6687,
+   "y": 0.8692,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

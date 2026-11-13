@@ -1,0 +1,522 @@
+{
+  "description": "2026년 6월 고1 전국연합학력평가 영어 문제지 기반 고1 필수 어휘 (18~45번 주요 지문, 지문당 18~22개 우선순위 어휘 + 유의어/반의어, H1.26.6.18 ~ H1.26.6.45)",
+  "themes": [
+    {
+      "id": "H1.26.6.18",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 18번 (도서 기부 행사)",
+      "name_en": "H1.26.6.18 Book Donation Drive",
+      "words": [
+        {"en": "director", "ko": "이사장"},
+        {"en": "community", "ko": "지역 사회"},
+        {"en": "center", "ko": "센터"},
+        {"en": "invite", "ko": "초대하다"},
+        {"en": "donation", "ko": "기부"},
+        {"en": "drive", "ko": "캠페인"},
+        {"en": "support", "ko": "지원"},
+        {"en": "reading", "ko": "독서"},
+        {"en": "programs", "ko": "프로그램"},
+        {"en": "teenagers", "ko": "청소년"},
+        {"en": "joy", "ko": "기쁨"},
+        {"en": "condition", "ko": "상태"},
+        {"en": "novels", "ko": "소설"},
+        {"en": "poetry", "ko": "시"},
+        {"en": "non-fiction", "ko": "논픽션"},
+        {"en": "grateful", "ko": "감사한"},
+        {"en": "meaningful", "ko": "의미 있는"},
+        {"en": "event", "ko": "행사"},
+        {"en": "collect", "ko": "수집하다"},
+        {"en": "accept", "ko": "받아들이다"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "donation", "ko": "기부"},
+          "synonyms": [{"en": "contribution", "ko": "기여", "example": "Your contribution helps many children."}],
+          "antonyms": [{"en": "withdrawal", "ko": "철회", "example": "The withdrawal of support was disappointing."}],
+          "mainExample": "We are collecting used books for a donation drive.",
+          "difference": "Donation is giving to help others; contribution can be broader support."
+        }
+      ]
+    },
+    {
+      "id": "H1.26.6.19",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 19번 (Daniel의 심경 변화)",
+      "name_en": "H1.26.6.19 Daniel's Mood Change",
+      "words": [
+        {"en": "nervous", "ko": "초조한"},
+        {"en": "missing", "ko": "놓치다"},
+        {"en": "taxi", "ko": "택시"},
+        {"en": "station", "ko": "역"},
+        {"en": "worrying", "ko": "걱정하는"},
+        {"en": "delayed", "ko": "지연된"},
+        {"en": "relief", "ko": "안도"},
+        {"en": "breath", "ko": "숨"},
+        {"en": "settled", "ko": "자리 잡은"},
+        {"en": "anxious", "ko": "불안한"},
+        {"en": "finally", "ko": "마침내"},
+        {"en": "reached", "ko": "도착했다"},
+        {"en": "mechanical", "ko": "기계적인"},
+        {"en": "problem", "ko": "문제"},
+        {"en": "hesitation", "ko": "망설임"},
+        {"en": "got off", "ko": "내려"},
+        {"en": "business", "ko": "사업"},
+        {"en": "trip", "ko": "여행"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "nervous", "ko": "초조한"},
+          "synonyms": [{"en": "anxious", "ko": "불안한", "example": "He felt anxious about the deadline."}],
+          "antonyms": [{"en": "calm", "ko": "차분한", "example": "She remained calm under pressure."}],
+          "mainExample": "Daniel grew nervous about missing his train.",
+          "difference": "Nervous is worried tension; calm is peaceful state."
+        },
+        {
+          "essential": {"en": "relief", "ko": "안도"},
+          "synonyms": [{"en": "comfort", "ko": "위안", "example": "The news brought him comfort."}],
+          "antonyms": [{"en": "anxiety", "ko": "불안", "example": "Anxiety kept him awake."}],
+          "mainExample": "He let out a long breath of relief.",
+          "difference": "Relief is release from worry; anxiety is ongoing fear."
+        }
+      ]
+    },
+    {
+      "id": "H1.26.6.20",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 20번 (자녀 가치 교육)",
+      "name_en": "H1.26.6.20 Coaching Children's Values",
+      "words": [
+        {"en": "coach", "ko": "코치"},
+        {"en": "values", "ko": "가치"},
+        {"en": "behavior", "ko": "행동"},
+        {"en": "praise", "ko": "칭찬"},
+        {"en": "encouragement", "ko": "격려"},
+        {"en": "reminders", "ko": "상기"},
+        {"en": "practice", "ko": "연습"},
+        {"en": "important", "ko": "중요한"},
+        {"en": "skills", "ko": "기술"},
+        {"en": "support", "ko": "지원"},
+        {"en": "media", "ko": "미디어"},
+        {"en": "peers", "ko": "또래"},
+        {"en": "guided", "ko": "이끌림"},
+        {"en": "learn", "ko": "배우다"},
+        {"en": "step by step", "ko": "단계적으로"},
+        {"en": "afraid", "ko": "두려운"},
+        {"en": "help", "ko": "도와주다"},
+        {"en": "good person", "ko": "좋은 사람"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "coach", "ko": "코치"},
+          "synonyms": [{"en": "guide", "ko": "안내자", "example": "A good guide helps you improve."}],
+          "antonyms": [{"en": "follower", "ko": "추종자", "example": "He was just a follower, not a leader."}],
+          "mainExample": "You, as coach, help focus their attention on what is important.",
+          "difference": "Coach actively teaches and supports; follower receives direction."
+        }
+      ]
+    },
+    {
+      "id": "H1.26.6.21",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 21번 (shop for words)",
+      "name_en": "H1.26.6.21 Shop for Words",
+      "words": [
+        {"en": "classical", "ko": "고전적인"},
+        {"en": "ideal", "ko": "이상"},
+        {"en": "truth", "ko": "진실"},
+        {"en": "knowledge", "ko": "지식"},
+        {"en": "concept", "ko": "개념"},
+        {"en": "market", "ko": "시장"},
+        {"en": "ideas", "ko": "아이디어"},
+        {"en": "thinking", "ko": "생각"},
+        {"en": "individuals", "ko": "개인"},
+        {"en": "encounter", "ko": "마주치다"},
+        {"en": "competing", "ko": "경쟁하는"},
+        {"en": "evaluate", "ko": "평가하다"},
+        {"en": "reality", "ko": "현실"},
+        {"en": "brightest", "ko": "가장 밝은"},
+        {"en": "facts", "ko": "사실"},
+        {"en": "basis", "ko": "기초"},
+        {"en": "beliefs", "ko": "믿음"},
+        {"en": "scientist", "ko": "과학자"},
+        {"en": "theory", "ko": "이론"},
+        {"en": "practice", "ko": "실제"},
+        {"en": "justifications", "ko": "정당화"},
+        {"en": "shop", "ko": "쇼핑하다"},
+        {"en": "words", "ko": "단어"},
+        {"en": "statements", "ko": "진술"},
+        {"en": "justify", "ko": "정당화하다"},
+        {"en": "lawyer", "ko": "변호사"},
+        {"en": "language", "ko": "언어"},
+        {"en": "function", "ko": "기능"},
+        {"en": "respect", "ko": "존중"},
+        {"en": "achieve", "ko": "달성하다"},
+        {"en": "self-defense", "ko": "자기 방어"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "ideal", "ko": "이상"},
+          "synonyms": [{"en": "perfect", "ko": "완벽한", "example": "The perfect solution."}],
+          "antonyms": [{"en": "flawed", "ko": "결함 있는", "example": "The flawed plan failed."}],
+          "mainExample": "A classical ideal of truth and knowledge.",
+          "difference": "Ideal means perfect model, flawed means imperfect."
+        },
+        {
+          "essential": {"en": "encounter", "ko": "마주치다"},
+          "synonyms": [{"en": "meet", "ko": "만나다", "example": "We meet new people every day."}],
+          "antonyms": [{"en": "avoid", "ko": "피하다", "example": "Avoid the crowd."}],
+          "mainExample": "We encounter competing ideas.",
+          "difference": "Encounter means to come across, avoid means to stay away."
+        },
+        {
+          "essential": {"en": "evaluate", "ko": "평가하다"},
+          "synonyms": [{"en": "assess", "ko": "평가하다", "example": "Assess the risks."}],
+          "antonyms": [{"en": "ignore", "ko": "무시하다", "example": "Don't ignore the facts."}],
+          "mainExample": "We evaluate them for their best fit to reality.",
+          "difference": "Evaluate means to judge value, ignore means to disregard."
+        },
+        {
+          "essential": {"en": "justify", "ko": "정당화하다"},
+          "synonyms": [{"en": "defend", "ko": "방어하다", "example": "Defend your position."}],
+          "antonyms": [{"en": "condemn", "ko": "비난하다", "example": "Condemn the action."}],
+          "mainExample": "Statements to justify those beliefs.",
+          "difference": "Justify means to show right, condemn means to criticize."
+        },
+        {
+          "essential": {"en": "respect", "ko": "존중"},
+          "synonyms": [{"en": "regard", "ko": "존경", "example": "High regard for the teacher."}],
+          "antonyms": [{"en": "disrespect", "ko": "무례", "example": "Disrespect is not tolerated."}],
+          "mainExample": "Treating language with greater respect.",
+          "difference": "Respect is esteem, disrespect is lack of it."
+        }
+      ]
+    },
+    {
+      "id": "H1.26.6.22",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 22번 (eureka moments)",
+      "name_en": "H1.26.6.22 Eureka Moments",
+      "words": [
+        {"en": "challenging", "ko": "도전적인"},
+        {"en": "technological", "ko": "기술적인"},
+        {"en": "problem", "ko": "문제"},
+        {"en": "years", "ko": "년"},
+        {"en": "paying", "ko": "지불하는"},
+        {"en": "attention", "ko": "주의"},
+        {"en": "encountered", "ko": "마주친"},
+        {"en": "related", "ko": "관련된"},
+        {"en": "chances", "ko": "기회"},
+        {"en": "creative", "ko": "창의적인"},
+        {"en": "solutions", "ko": "해결책"},
+        {"en": "suddenly", "ko": "갑자기"},
+        {"en": "pop", "ko": "나타나다"},
+        {"en": "relaxed", "ko": "편안한"},
+        {"en": "eureka", "ko": "유레카"},
+        {"en": "spontaneous", "ko": "자연 발생적인"},
+        {"en": "enhance", "ko": "향상시키다"},
+        {"en": "breadth", "ko": "폭"},
+        {"en": "experience", "ko": "경험"},
+        {"en": "scope", "ko": "범위"},
+        {"en": "imagination", "ko": "상상력"},
+        {"en": "narrow", "ko": "좁은"},
+        {"en": "harmful", "ko": "해로운"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "creative", "ko": "창의적인"},
+          "synonyms": [{"en": "innovative", "ko": "혁신적인", "example": "An innovative approach solved it."}],
+          "antonyms": [{"en": "conventional", "ko": "전통적인", "example": "A conventional method is safer."}],
+          "mainExample": "Creative solutions to the problem could suddenly pop up.",
+          "difference": "Creative is original thinking; conventional follows the usual way."
+        },
+        {
+          "essential": {"en": "breadth", "ko": "폭"},
+          "synonyms": [{"en": "width", "ko": "너비", "example": "The width of his knowledge was impressive."}],
+          "antonyms": [{"en": "narrowness", "ko": "좁음", "example": "Narrowness of view limits options."}],
+          "mainExample": "Breadth of experience is the key to creativity.",
+          "difference": "Breadth means wide range; narrowness is limited scope."
+        }
+      ]
+    },
+    {
+      "id": "H1.26.6.23",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 23번 (shame vs guilt)",
+      "name_en": "H1.26.6.23 Shame and Guilt",
+      "words": [
+        {"en": "shame", "ko": "수치심"},
+        {"en": "guilt", "ko": "죄책감"},
+        {"en": "behaviors", "ko": "행동"},
+        {"en": "uncomfortable", "ko": "불편한"},
+        {"en": "helpful", "ko": "도움이 되는"},
+        {"en": "apologize", "ko": "사과하다"},
+        {"en": "amends", "ko": "보상"},
+        {"en": "motivator", "ko": "동기"},
+        {"en": "positive", "ko": "긍정적인"},
+        {"en": "destructive", "ko": "파괴적인"},
+        {"en": "corrodes", "ko": "좀먹다"},
+        {"en": "believe", "ko": "믿다"},
+        {"en": "change", "ko": "변화"},
+        {"en": "better", "ko": "더 나은"},
+        {"en": "research", "ko": "연구"},
+        {"en": "effect", "ko": "효과"},
+        {"en": "powerful", "ko": "강력한"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "guilt", "ko": "죄책감"},
+          "synonyms": [{"en": "remorse", "ko": "후회", "example": "He felt remorse for his mistake."}],
+          "antonyms": [{"en": "pride", "ko": "자부심", "example": "She took pride in her work."}],
+          "mainExample": "Guilt is often the motivator to make amends.",
+          "difference": "Guilt motivates positive change; shame is more destructive to self-belief."
+        },
+        {
+          "essential": {"en": "destructive", "ko": "파괴적인"},
+          "synonyms": [{"en": "harmful", "ko": "해로운", "example": "Harmful habits should be stopped."}],
+          "antonyms": [{"en": "constructive", "ko": "건설적인", "example": "Constructive criticism helps growth."}],
+          "mainExample": "Shame often is destructive while guilt is helpful.",
+          "difference": "Destructive breaks down; constructive builds up."
+        }
+      ]
+    },
+    {
+      "id": "H1.26.6.24",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 24번 (도파민 시소)",
+      "name_en": "H1.26.6.24 Dopamine Seesaw",
+      "words": [
+        {"en": "scrolling", "ko": "스크롤"},
+        {"en": "dopamine", "ko": "도파민"},
+        {"en": "activity", "ko": "활동"},
+        {"en": "apps", "ko": "앱"},
+        {"en": "immediately", "ko": "즉시"},
+        {"en": "notice", "ko": "알아차리다"},
+        {"en": "pleasure", "ko": "쾌감"},
+        {"en": "brain", "ko": "뇌"},
+        {"en": "increase", "ko": "증가"},
+        {"en": "incredibly", "ko": "엄청나게"},
+        {"en": "fast", "ko": "빠른"},
+        {"en": "challenge", "ko": "도전"},
+        {"en": "universe", "ko": "우주"},
+        {"en": "physics", "ko": "물리학"},
+        {"en": "laws", "ko": "법칙"},
+        {"en": "homeostasis", "ko": "항상성"},
+        {"en": "balance", "ko": "균형"},
+        {"en": "drop", "ko": "떨어지다"},
+        {"en": "baseline", "ko": "기준선"},
+        {"en": "rebalance", "ko": "재균형"},
+        {"en": "worse", "ko": "더 나쁜"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "homeostasis", "ko": "항상성"},
+          "synonyms": [{"en": "balance", "ko": "균형", "example": "The body seeks balance."}],
+          "antonyms": [{"en": "imbalance", "ko": "불균형", "example": "Imbalance causes problems."}],
+          "mainExample": "Your brain and body are always seeking homeostasis.",
+          "difference": "Homeostasis is internal balance; imbalance is disruption of that state."
+        }
+      ]
+    },
+    {
+      "id": "H1.26.6.25",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 25번 (자율주행차 신뢰도)",
+      "name_en": "H1.26.6.25 Trust in Self-Driving Cars",
+      "words": [
+        {"en": "extent", "ko": "정도"},
+        {"en": "trust", "ko": "신뢰"},
+        {"en": "self-driving", "ko": "자율주행"},
+        {"en": "cars", "ko": "자동차"},
+        {"en": "survey", "ko": "설문조사"},
+        {"en": "respondents", "ko": "응답자"},
+        {"en": "selected", "ko": "선택된"},
+        {"en": "country", "ko": "국가"},
+        {"en": "percentage", "ko": "퍼센트"},
+        {"en": "great deal", "ko": "상당히"},
+        {"en": "lot", "ko": "많이"},
+        {"en": "little", "ko": "조금"},
+        {"en": "not at all", "ko": "전혀"},
+        {"en": "lowest", "ko": "가장 낮은"},
+        {"en": "among", "ko": "중에서"},
+        {"en": "over", "ko": "이상"},
+        {"en": "half", "ko": "절반"}
+      ],
+      "groups": []
+    },
+    {
+      "id": "H1.26.6.26",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 26번 (George Bird Grinnell)",
+      "name_en": "H1.26.6.26 George Bird Grinnell",
+      "words": [
+        {"en": "conservation", "ko": "보존"},
+        {"en": "leading", "ko": "주요한"},
+        {"en": "figures", "ko": "인물"},
+        {"en": "born", "ko": "태어나다"},
+        {"en": "developed", "ko": "발전시켰다"},
+        {"en": "interest", "ko": "관심"},
+        {"en": "birds", "ko": "새"},
+        {"en": "graduating", "ko": "졸업"},
+        {"en": "university", "ko": "대학"},
+        {"en": "joined", "ko": "가입했다"},
+        {"en": "scientific", "ko": "과학적인"},
+        {"en": "expedition", "ko": "탐사"},
+        {"en": "career", "ko": "경력"},
+        {"en": "articles", "ko": "기사"},
+        {"en": "wildlife", "ko": "야생동물"},
+        {"en": "founding", "ko": "창립"},
+        {"en": "organizations", "ko": "조직"},
+        {"en": "establishment", "ko": "설립"},
+        {"en": "national", "ko": "국립"},
+        {"en": "park", "ko": "공원"},
+        {"en": "influence", "ko": "영향"},
+        {"en": "protection", "ko": "보호"},
+        {"en": "laws", "ko": "법"},
+        {"en": "death", "ko": "사망"},
+        {"en": "continues", "ko": "계속되다"},
+        {"en": "inspire", "ko": "영감을 주다"}
+      ],
+      "groups": []
+    },
+    {
+      "id": "H1.26.6.27",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 27번 (Junior Coding Camp)",
+      "name_en": "H1.26.6.27 Junior Coding Camp",
+      "words": [
+        {"en": "explore", "ko": "탐험하다"},
+        {"en": "world", "ko": "세계"},
+        {"en": "coding", "ko": "코딩"},
+        {"en": "hands-on", "ko": "실습"},
+        {"en": "activities", "ko": "활동"},
+        {"en": "date", "ko": "날짜"},
+        {"en": "site", "ko": "장소"},
+        {"en": "ages", "ko": "연령"},
+        {"en": "level", "ko": "수준"},
+        {"en": "beginners", "ko": "초보자"},
+        {"en": "schedule", "ko": "일정"},
+        {"en": "basics", "ko": "기초"},
+        {"en": "game", "ko": "게임"},
+        {"en": "design", "ko": "디자인"},
+        {"en": "participation", "ko": "참가"},
+        {"en": "fee", "ko": "참가비"},
+        {"en": "lunch", "ko": "점심"},
+        {"en": "provided", "ko": "제공된"},
+        {"en": "limited", "ko": "제한된"},
+        {"en": "first-come", "ko": "선착순"},
+        {"en": "register", "ko": "등록하다"},
+        {"en": "on site", "ko": "현장에서"}
+      ],
+      "groups": []
+    },
+    {
+      "id": "H1.26.6.28",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 28번 (Food Truck Festival)",
+      "name_en": "H1.26.6.28 Food Truck Festival",
+      "words": [
+        {"en": "hungry", "ko": "배고픈"},
+        {"en": "leave", "ko": "떠나다"},
+        {"en": "happy", "ko": "행복한"},
+        {"en": "annual", "ko": "연례"},
+        {"en": "festival", "ko": "축제"},
+        {"en": "trucks", "ko": "트럭"},
+        {"en": "highlights", "ko": "하이라이트"},
+        {"en": "free", "ko": "무료"},
+        {"en": "sample", "ko": "시식"},
+        {"en": "tastings", "ko": "시음"},
+        {"en": "live", "ko": "라이브"},
+        {"en": "music", "ko": "음악"},
+        {"en": "performances", "ko": "공연"},
+        {"en": "cookie-making", "ko": "쿠키 만들기"},
+        {"en": "classes", "ko": "수업"},
+        {"en": "children", "ko": "어린이"},
+        {"en": "entry", "ko": "입장"},
+        {"en": "fee", "ko": "요금"},
+        {"en": "parking", "ko": "주차"},
+        {"en": "available", "ko": "이용 가능"},
+        {"en": "full", "ko": "전체"},
+        {"en": "schedule", "ko": "일정"},
+        {"en": "visit", "ko": "방문하다"}
+      ],
+      "groups": []
+    },
+    {
+      "id": "H1.26.6.31",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 31번 (변화하는 세계)",
+      "name_en": "H1.26.6.31 Ever-Changing World",
+      "words": [
+        {"en": "interconnected", "ko": "상호 연결된"},
+        {"en": "ever-changing", "ko": "끊임없이 변화하는"},
+        {"en": "sense", "ko": "감지하다"},
+        {"en": "aging", "ko": "노화"},
+        {"en": "neural", "ko": "신경의"},
+        {"en": "networks", "ko": "네트워크"},
+        {"en": "perceive", "ko": "지각하다"},
+        {"en": "crucially", "ko": "결정적으로"},
+        {"en": "seemingly", "ko": "겉보기에"},
+        {"en": "events", "ko": "사건"},
+        {"en": "taking", "ko": "일어나는"},
+        {"en": "place", "ko": "장소"},
+        {"en": "immediate", "ko": "즉각적인"},
+        {"en": "surroundings", "ko": "주변"},
+        {"en": "future", "ko": "미래"},
+        {"en": "realize", "ko": "깨닫다"},
+        {"en": "ancient", "ko": "고대의"},
+        {"en": "philosopher", "ko": "철학자"},
+        {"en": "river", "ko": "강"},
+        {"en": "steps", "ko": "발걸음"},
+        {"en": "imperceptibly", "ko": "감지할 수 없게"},
+        {"en": "microscopic", "ko": "미세한"},
+        {"en": "add", "ko": "더하다"},
+        {"en": "time", "ko": "시간"}
+      ],
+      "groups": []
+    },
+    {
+      "id": "H1.26.6.32",
+      "grade": "high",
+      "name_ko": "고1 26.6 모의 32번 (다양한 장소에서 공부)",
+      "name_en": "H1.26.6.32 Study in Different Places",
+      "words": [
+        {"en": "spot", "ko": "장소"},
+        {"en": "different", "ko": "다른"},
+        {"en": "places", "ko": "장소들"},
+        {"en": "variety", "ko": "다양성"},
+        {"en": "rich", "ko": "풍부한"},
+        {"en": "experience", "ko": "경험"},
+        {"en": "reinforce", "ko": "강화하다"},
+        {"en": "learning", "ko": "학습"},
+        {"en": "college", "ko": "대학"},
+        {"en": "students", "ko": "학생"},
+        {"en": "school", "ko": "학교"},
+        {"en": "work", "ko": "일"},
+        {"en": "favorite", "ko": "좋아하는"},
+        {"en": "nook", "ko": "구석"},
+        {"en": "habit", "ko": "습관"},
+        {"en": "reflected", "ko": "반영된"},
+        {"en": "research", "ko": "연구"},
+        {"en": "numerous", "ko": "수많은"},
+        {"en": "experiments", "ko": "실험"},
+        {"en": "learners", "ko": "학습자"},
+        {"en": "simply", "ko": "단순히"},
+        {"en": "locations", "ko": "위치"},
+        {"en": "recall", "ko": "기억하다"},
+        {"en": "material", "ko": "자료"},
+        {"en": "association", "ko": "연상"},
+        {"en": "background", "ko": "배경"},
+        {"en": "consciously", "ko": "의식적으로"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "reinforce", "ko": "강화하다"},
+          "synonyms": [{"en": "strengthen", "ko": "강화하다", "example": "Practice strengthens memory."}],
+          "antonyms": [{"en": "weaken", "ko": "약화하다", "example": "Stress can weaken focus."}],
+          "mainExample": "Rich experience can reinforce what you are learning.",
+          "difference": "Reinforce makes stronger; weaken makes less effective."
+        }
+      ]
+    }
+  ]
+}

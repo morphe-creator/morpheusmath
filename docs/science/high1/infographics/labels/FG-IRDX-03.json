@@ -1,0 +1,260 @@
+{
+ "figureId": "FG-IRDX-03",
+ "canvas": [
+  1600,
+  730
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "산화된 물질",
+   "x": 0.1187,
+   "y": 0.0781,
+   "size": 0.04658,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원된 물질",
+   "x": 0.3187,
+   "y": 0.0781,
+   "size": 0.04658,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CuO",
+   "x": 0.2469,
+   "y": 0.3274,
+   "size": 0.05479,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂",
+   "x": 0.4156,
+   "y": 0.3274,
+   "size": 0.05479,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu",
+   "x": 0.5906,
+   "y": 0.3274,
+   "size": 0.05479,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂O",
+   "x": 0.7406,
+   "y": 0.3274,
+   "size": 0.05479,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "+",
+   "x": 0.3375,
+   "y": 0.326,
+   "size": 0.06027,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "→",
+   "x": 0.5062,
+   "y": 0.326,
+   "size": 0.06027,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "+",
+   "x": 0.6562,
+   "y": 0.326,
+   "size": 0.06027,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소의 이동",
+   "x": 0.4688,
+   "y": 0.0767,
+   "size": 0.04384,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응식",
+   "x": 0.2,
+   "y": 0.4997,
+   "size": 0.04384,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 얻은 물질(산화)",
+   "x": 0.5269,
+   "y": 0.4997,
+   "size": 0.04384,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소를 잃은 물질(환원)",
+   "x": 0.8256,
+   "y": 0.4997,
+   "size": 0.04384,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CuO + H₂ → Cu + H₂O",
+   "x": 0.2,
+   "y": 0.6051,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂",
+   "x": 0.5269,
+   "y": 0.6051,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CuO",
+   "x": 0.8256,
+   "y": 0.6051,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2CuO + C → 2Cu + CO₂",
+   "x": 0.2,
+   "y": 0.7122,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C",
+   "x": 0.5269,
+   "y": 0.7122,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CuO",
+   "x": 0.8256,
+   "y": 0.7122,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2Mg + CO₂ → 2MgO + C",
+   "x": 0.2,
+   "y": 0.8193,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg",
+   "x": 0.5269,
+   "y": 0.8193,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO₂",
+   "x": 0.8256,
+   "y": 0.8193,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+   "x": 0.2,
+   "y": 0.9264,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO",
+   "x": 0.5269,
+   "y": 0.9264,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃",
+   "x": 0.8256,
+   "y": 0.9264,
+   "size": 0.04658,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

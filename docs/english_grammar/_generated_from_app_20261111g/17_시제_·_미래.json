@@ -1,0 +1,956 @@
+{
+  "id": "E-GR-B-10-T",
+  "familyId": "E-GR-B-10",
+  "titleKo": "17 시제 · 미래",
+  "subtitleKo": "아직 오지 않은 일을 여러 방식으로 말하기",
+  "goalKo": "미래의 일을 말할 때 will만 사용하는 것이 아님을 이해합니다. will, be going to, be about to, be to의 대표적인 쓰임과 느낌을 구분합니다. tomorrow, next week, soon 같은 시간 표현을 미래 판단의 단서로 활용합니다. 시간표·프로그램처럼 정해진 일정의 단순현재와, 의지·계획·예측으로 말하는 미래 표현을 구분합니다. 문장의 의미를 먼저 보고 알맞은 미래 표현을 선택해 짧은 문장을 만듭니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 미래를 말하는 방법은 하나가 아닙니다",
+      "paragraphs": [
+        "과거시제가 일을 이미 지나간 시간에 놓았다면, 미래 표현은 아직 오지 않은 일을 앞쪽 시간에 놓고 말합니다. 그런데 영어는 미래의 일을 한 가지 형태로만 표현하지 않습니다.",
+        "말하는 사람이 지금 결정하는지, 이미 계획한 일인지, 눈앞의 근거로 예상하는지, 곧 일어나기 직전인지, 공식적으로 정해진 일정인지에 따라 자주 쓰이는 표현이 달라집니다.",
+        "<<I will call you tonight.>>  →  나는 오늘 밤 너에게 전화할게.\n지금의 의지·약속을 나타내는 대표적인 will",
+        "<<I am going to visit my grandmother this weekend.>>  →  나는 이번 주말에 할머니를 방문할 예정이다.\n미리 세운 계획을 나타내는 대표적인 be going to",
+        "<<The movie is about to start.>>  →  영화가 곧 시작하려 한다.\n바로 시작되기 직전의 상황",
+        "한 줄 정리  미래 표현은 “언제 일어나는가”뿐 아니라 “그 미래를 어떤 태도로 말하는가”도 보여 줍니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. will — 그 자리의 결정·의지·약속·예측",
+      "paragraphs": [
+        "will은 미래를 말할 때 매우 자주 쓰입니다. 특히 말하는 순간의 결정, 의지나 약속, 그리고 화자의 판단에 따른 예측에서 대표적으로 만납니다.",
+        "① 말하는 순간의 결정",
+        "<<The phone is ringing. I will answer it.>>  →  전화가 울리고 있다. 내가 받을게.\n상황을 보고 지금 결정",
+        "② 의지·약속",
+        "<<I will help you.>>  →  내가 너를 도와줄게.\n도와주겠다는 의지·약속",
+        "③ 화자의 예측",
+        "<<I think it will rain tomorrow.>>  →  내 생각에는 내일 비가 올 것이다.\n화자의 판단에 따른 예측",
+        "will은 이 네 가지 의미로만 쓰인다는 뜻이 아닙니다. 이 단원에서는 초급 단계에서 가장 자주 만나는 대표적인 쓰임을 먼저 익힙니다.",
+        "한 줄 정리  will은 미래의 일을 나타내는데 나중에 할 일에 대한 결정·의지·약속·예측을 말할 때 자주 사용합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. be going to — 이미 가진 계획·눈앞의 조짐",
+      "paragraphs": [
+        "be going to는 미래의 일을 말하지만, will과 달리 이미 생각해 둔 계획이나 현재 보이는 근거를 바탕으로 한 예측에서 특히 자주 쓰입니다.",
+        "① 이미 세운 계획",
+        "<<I am going to study tonight.>>  →  나는 오늘 밤 공부할 예정이다.\n말하기 전에 이미 생각해 둔 계획",
+        "② 지금 보이는 근거가 있는 예측",
+        "<<Look at those dark clouds. It is going to rain.>>  →  저 먹구름을 봐. 비가 오려고 한다.\n현재 보이는 먹구름이 예측의 근거",
+        "실제 영어에서는 will과 be going to가 겹쳐 쓰일 수 있는 경우도 있습니다. 처음에는 “지금 결정·약속·판단 → will”, “이미 가진 계획·눈앞의 근거 → be going to”라는 대표적인 차이부터 익힙니다.",
+        "한 줄 정리  be going to는 미리 가진 계획이나 현재의 근거에서 이어지는 미래를 말할 때 자주 사용합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. be about to — 바로 일어나기 직전",
+      "paragraphs": [
+        "be about to는 미래 중에서도 매우 가까운 순간을 보여 줍니다. 어떤 일이 막 시작되거나 일어나기 직전이라는 느낌이 강합니다.",
+        "<<The movie is about to start.>>  →  영화가 곧 시작하려 한다.\n시작 직전",
+        "<<I am about to leave.>>  →  나는 막 떠나려 한다.\n떠나기 직전",
+        "그래서 be about to 자체에 “곧, 막 ~하려는” 느낌이 이미 들어 있습니다.",
+        "한 줄 정리  be about to = 바로 일어나기 직전의 미래."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. be to — 공식적으로 정해진 예정·지시를 가볍게 익힙니다",
+      "paragraphs": [
+        "be to + 동사원형은 일상적인 미래 표현의 중심은 아니지만, 공식적인 발표나 정해진 예정, 지시·의무처럼 개인의 즉석 선택보다 바깥에서 정해진 느낌을 줄 때 만날 수 있습니다.",
+        "<<The president is to visit the city next week.>>  →  대통령은 다음 주에 그 도시를 방문할 예정이다.\n공식적으로 예정된 일정",
+        "<<You are to remain here.>>  →  당신은 여기에 있어야 합니다.\n공식적인 지시·의무의 느낌",
+        "이 단원에서는 be to를 자유롭게 영작하는 것보다, 문장에서 만났을 때 “공식적으로 정해진 예정이나 지시의 느낌이구나”라고 알아보는 것을 우선합니다.",
+        "한 줄 정리  be to는 공식적으로 정해진 예정·지시를 나타내는 표현으로 가볍게 알아둡니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 시간 표현은 미래를 예측하게 해 주는 단서입니다",
+      "paragraphs": [
+        "tomorrow, next week, soon, in two days 같은 표현은 아직 오지 않은 시간을 가리키므로 미래 표현을 예상하게 해 주는 강한 단서입니다. 하지만 단서만 보고 will을 자동으로 고르면 안 됩니다.",
+        "<<tomorrow>>  —  내일  —  미래 표현을 먼저 검토",
+        "<<next week>> / <<next year>>  —  다음 주 / 내년  —  미래 표현을 먼저 검토",
+        "<<soon>>  —  곧  —  가까운 미래인지 확인",
+        "<<in two days>>  —  이틀 후에  —  지금부터 이틀 뒤의 미래",
+        "예를 들어 tomorrow가 있어도 이미 계획한 일이라면 be going to를 쓸 수 있고, 시간표에 정해진 일정이라면 단순현재를 쓸 수도 있습니다. 따라서 시간 표현은 정답이 아니라 힌트입니다.",
+        "한 줄 정리  시간 표현을 보면 미래를 예측할 수 있지만, 최종 형태는 문장의 의미와 상황을 보고 고릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 시간표 현재와 미래 표현을 가릅니다",
+      "paragraphs": [
+        "미래의 일이라고 해서 항상 will이나 be going to를 쓰는 것은 아닙니다. 시간표·프로그램·공식 일정처럼 미리 정해진 스케줄은 단순현재로 표현하는 경우가 많습니다.",
+        "<<The train leaves at 8:30 tomorrow.>>  →  기차는 내일 8시 30분에 출발한다.\n시간표에 정해진 일정 → 단순현재",
+        "<<I am going to take the 8:30 train tomorrow.>>  →  나는 내일 8시 30분 기차를 탈 예정이다.\n내가 이미 세운 계획 → be going to",
+        "<<I will take the next train.>>  →  나는 다음 기차를 탈게.\n지금 내린 결정 → will",
+        "세 문장 모두 미래와 관련 있지만 초점이 다릅니다. “기차 자체의 시간표”는 단순현재, “내가 이미 가진 계획”은 be going to, “지금 결정한 선택”은 will로 보는 것이 기본입니다.",
+        "<<The meeting starts at 10 tomorrow.>>  →  회의는 내일 10시에 시작한다.\n정해진 프로그램",
+        "<<We are going to meet at 10 tomorrow.>>  →  우리는 내일 10시에 만날 예정이다.\n우리가 세운 계획",
+        "한 줄 정리  시간표·프로그램 자체의 일정은 단순현재, 사람의 의지·계획·예측은 문맥에 따라 will이나 be going to 등을 사용합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 미래 표현을 고르는 순서",
+      "paragraphs": [
+        "1. 의미를 먼저 봅니다.  —  지금 결정인가, 이미 세운 계획인가, 예측인가, 바로 직전인가, 공식 예정인가?",
+        "2. 시간 단서를 확인합니다.  —  tomorrow, next week, soon 같은 말이 있는가?",
+        "3. 일정의 주체를 봅니다.  —  시간표·프로그램 자체인가, 사람의 계획·결정인가?",
+        "4. 알맞은 형태를 선택합니다.  —  will / be going to / be about to / be to / 시간표 단순현재",
+        "5. 문장을 다시 읽고 의미가 자연스러운지 확인합니다.",
+        "판단 순서  의미 → 시간 단서 → 시간표인지 사람의 태도인지 확인 → 미래 형태 선택 → 의미 확인"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 원리 이해하기",
+      "paragraphs": [
+        "짧게 판단해 봅시다. 정답은 선택 후 해설에서 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b10-a1",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "미래의 일은 언제나 will로만 표현한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "미래의 일은 will뿐 아니라 be going to, be about to, be to, 시간표 단순현재 등으로도 말할 수 있습니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b10-a2",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "이미 세운 계획을 말할 때 be going to를 사용할 수 있다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "이미 세운 계획은 be going to의 대표적인 쓰임입니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b10-a3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "be about to는 어떤 일이 바로 일어나기 직전이라는 느낌을 줄 수 있다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "be about to는 바로 일어나기 직전의 미래를 나타냅니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b10-a4",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "tomorrow가 있으면 반드시 will을 써야 한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "tomorrow는 미래의 단서이지만 will을 자동으로 결정하지는 않습니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b10-a5",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "시간표에 정해진 미래 일정은 단순현재로 표현할 수 있다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "시간표·프로그램처럼 정해진 미래 일정은 단순현재로 표현할 수 있습니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b10-a6",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "be to는 일상 대화에서 모든 미래 표현을 대신할 수 있다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "be to는 공식적인 예정·지시 등을 나타낼 때 쓰이며, 모든 미래 표현을 대신하지는 않습니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 어떤 미래 표현일까요?",
+      "paragraphs": [
+        "다음 문장이 어떤 미래 표현(또는 시간표 현재)인지 골라 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b10-b1",
+          "prompt": "이 문장의 미래 표현은?",
+          "sentence": "The phone is ringing. I will answer it.  →  전화가 울리고 있다. 내가 받을게.",
+          "options": [
+            "지금의 결정",
+            "미리 세운 계획",
+            "시간표 일정"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  지금의 결정",
+          "explanation": "전화가 울리는 상황에서 지금 “내가 받을게”라고 결정합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b10-b2",
+          "prompt": "이 문장의 미래 표현은?",
+          "sentence": "I am going to visit my grandmother this weekend.  →  나는 이번 주말에 할머니를 방문할 예정이다.",
+          "options": [
+            "바로 직전",
+            "이미 세운 계획",
+            "시간표 일정"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  이미 세운 계획",
+          "explanation": "이미 세운 방문 계획입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b10-b3",
+          "prompt": "이 문장의 미래 표현은?",
+          "sentence": "Look at those clouds. It is going to rain.  →  저 구름을 봐. 비가 오려고 한다.",
+          "options": [
+            "과거의 습관을 나타내는 표현",
+            "공식 지시나 명령을 나타내는 표현",
+            "현재의 근거로 미래를 예측하는 표현"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  현재의 근거로 미래를 예측하는 표현",
+          "explanation": "현재 보이는 먹구름이 미래 예측의 근거입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b10-b4",
+          "prompt": "이 문장의 미래 표현은?",
+          "sentence": "The movie is about to start.  →  영화가 곧 시작하려 한다.",
+          "options": [
+            "바로 일어나기 직전",
+            "매일 반복되는 일정",
+            "과거 사건"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  바로 일어나기 직전",
+          "explanation": "영화가 시작되기 바로 직전입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b10-b5",
+          "prompt": "이 문장의 표현은?",
+          "sentence": "The train leaves at 8:30 tomorrow.  →  기차는 내일 8시 30분에 출발한다.",
+          "options": [
+            "즉흥적인 will",
+            "시간표의 단순현재",
+            "임박한 be about to"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  시간표의 단순현재",
+          "explanation": "기차 자체의 시간표를 말하므로 단순현재입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b10-b6",
+          "prompt": "이 문장의 미래 표현은?",
+          "sentence": "I am going to take the 8:30 train tomorrow.  →  나는 내일 8시 30분 기차를 탈 예정이다.",
+          "options": [
+            "기차의 시간표 자체",
+            "과거의 사실",
+            "나의 계획"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  나의 계획",
+          "explanation": "기차 시간표가 아니라 화자의 개인 계획을 말합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b10-b7",
+          "prompt": "이 문장의 미래 표현은?",
+          "sentence": "The president is to visit the city next week.  →  대통령은 다음 주에 그 도시를 방문할 예정이다.",
+          "options": [
+            "공식적으로 정해진 예정이라는 표현",
+            "현재 반복되는 습관이라는 표현",
+            "과거에 진행 중이던 상황이라는 표현"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  공식적으로 정해진 예정이라는 표현",
+          "explanation": "공식적으로 예정된 방문을 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄 정리",
+      "paragraphs": [
+        "미래 표현을 고를 때는 시간만 보지 말고, 지금의 결정인지·이미 가진 계획인지·근거가 있는 예측인지·임박했는지·시간표인지까지 함께 봅니다.",
+        "한 줄 정리  미래는 아직 오지 않은 일을 말하지만, 어떤 형태를 고르느냐에 따라 의지·계획·예측·임박·공식 예정 같은 느낌이 달라집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "will",
+      "definition": "말하는 순간의 결정·의지·약속·화자의 예측으로 미래를 나타내는 대표 표현(will + 동사원형)입니다. 예: The phone is ringing. I will answer it. → 전화가 울리네. 내가 받을게."
+    },
+    {
+      "term": "be going to",
+      "definition": "이미 세운 계획이나 현재 보이는 근거에 따른 예측으로 미래를 말하는 표현(am/is/are going to + 동사원형)입니다. 예: I am going to study tonight. → 나는 오늘 밤 공부할 예정이다."
+    },
+    {
+      "term": "be about to",
+      "definition": "어떤 일이 바로 일어나기 직전임을 나타내는 표현(am/is/are about to + 동사원형)입니다. 예: The movie is about to start. → 영화가 곧 시작하려 한다."
+    },
+    {
+      "term": "be to",
+      "definition": "공식적으로 정해진 예정·지시·의무의 느낌을 주는 표현(am/is/are to + 동사원형)입니다. 예: The president is to visit the city next week. → 대통령은 다음 주 그 도시를 방문할 예정이다."
+    },
+    {
+      "term": "시간표 현재",
+      "definition": "기차·회의·프로그램처럼 미리 정해진 스케줄을 단순현재로 말하는 쓰임입니다. 예: The train leaves at 8:30 tomorrow. → 기차는 내일 8시 30분에 출발한다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b10-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 너를 도와줄게.  〔의지·약속〕",
+      "correctWords": [
+        "I",
+        "will",
+        "help",
+        "you"
+      ],
+      "distractors": [
+        "am going to help",
+        "helped"
+      ],
+      "explanation": "말하는 순간의 의지나 약속을 나타내므로 will help를 씁니다."
+    },
+    {
+      "id": "b10-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 오늘 밤 공부할 예정이다.  〔이미 세운 계획〕",
+      "correctWords": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "study",
+        "tonight"
+      ],
+      "distractors": [
+        "will study",
+        "studied"
+      ],
+      "explanation": "이미 세운 계획을 말하므로 am going to study를 씁니다. 단순한 즉석 결정과 구별합니다."
+    },
+    {
+      "id": "b10-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "영화가 곧 시작하려 한다.  〔임박〕",
+      "correctWords": [
+        "The",
+        "movie",
+        "is",
+        "about",
+        "to",
+        "start"
+      ],
+      "distractors": [
+        "will start",
+        "starts"
+      ],
+      "explanation": "is about to + 동사원형은 일이 곧 일어나려는 순간을 나타냅니다."
+    },
+    {
+      "id": "b10-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "회의는 내일 10시에 시작한다.  〔시간표〕",
+      "correctWords": [
+        "The",
+        "meeting",
+        "starts",
+        "at",
+        "ten",
+        "tomorrow"
+      ],
+      "distractors": [
+        "will start",
+        "is going to start"
+      ],
+      "explanation": "시간표에 정해진 일정은 미래의 일이어도 현재시제 starts로 나타낼 수 있습니다."
+    },
+    {
+      "id": "b10-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 전화를 받을게.  〔지금의 결정〕",
+      "correctWords": [
+        "I",
+        "will",
+        "answer",
+        "the",
+        "phone"
+      ],
+      "distractors": [
+        "am going to answer"
+      ],
+      "explanation": "전화를 받겠다는 결정을 지금 내리는 상황이므로 will answer가 알맞습니다."
+    },
+    {
+      "id": "b10-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 이번 주말에 할머니를 방문할 예정이다.  〔이미 세운 계획〕",
+      "correctWords": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "visit",
+        "my",
+        "grandmother",
+        "this",
+        "weekend"
+      ],
+      "distractors": [
+        "will visit"
+      ],
+      "explanation": "this weekend에 할 일을 미리 계획한 상황이므로 am going to visit를 씁니다."
+    },
+    {
+      "id": "b10-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "저 먹구름을 봐. 비가 오려고 한다.  〔근거 있는 예측〕",
+      "correctWords": [
+        "Look",
+        "at",
+        "those",
+        "dark",
+        "clouds",
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain"
+      ],
+      "distractors": [
+        "will rain",
+        "rains"
+      ],
+      "explanation": "눈앞의 먹구름이라는 현재의 근거를 보고 예측하므로 is going to rain을 씁니다."
+    },
+    {
+      "id": "b10-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기차는 내일 8시 30분에 출발한다.  〔시간표〕",
+      "correctWords": [
+        "The",
+        "train",
+        "leaves",
+        "at",
+        "8:30",
+        "tomorrow"
+      ],
+      "distractors": [
+        "will leave",
+        "is going to leave"
+      ],
+      "explanation": "기차 시간표에 정해진 출발은 미래라도 현재시제 leaves로 표현할 수 있습니다."
+    },
+    {
+      "id": "b10-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내일 8시 30분 기차를 탈 예정이다.  〔이미 세운 계획〕",
+      "correctWords": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "take",
+        "the",
+        "8:30",
+        "train",
+        "tomorrow"
+      ],
+      "distractors": [
+        "will take",
+        "takes"
+      ],
+      "explanation": "화자가 미리 세운 계획을 말하므로 am going to take를 씁니다."
+    },
+    {
+      "id": "b10-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "대통령은 다음 주에 그 도시를 방문할 예정이다.  〔공식 예정〕",
+      "correctWords": [
+        "The",
+        "president",
+        "is",
+        "to",
+        "visit",
+        "the",
+        "city",
+        "next",
+        "week"
+      ],
+      "distractors": [
+        "will visit",
+        "visits",
+        "is going to visit"
+      ],
+      "explanation": "is to + 동사원형은 공식적으로 정해진 예정이나 지시를 나타냅니다."
+    },
+    {
+      "id": "b10-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 오늘 밤 너에게 전화할게.  〔의지·약속〕",
+      "correctWords": [
+        "I",
+        "will",
+        "call",
+        "you",
+        "tonight"
+      ],
+      "distractors": [
+        "am going to call",
+        "called"
+      ],
+      "explanation": "오늘 밤 전화하겠다는 화자의 의지나 약속을 will call로 나타냅니다."
+    },
+    {
+      "id": "b10-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내 생각에는 내일 비가 올 것이다.  〔화자의 예측〕",
+      "correctWords": [
+        "I",
+        "think",
+        "it",
+        "will",
+        "rain",
+        "tomorrow"
+      ],
+      "distractors": [
+        "is going to rain",
+        "rained"
+      ],
+      "explanation": "I think로 드러난 화자의 판단·예측이므로 will rain을 씁니다."
+    },
+    {
+      "id": "b10-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 막 떠나려 한다.  〔임박〕",
+      "correctWords": [
+        "I",
+        "am",
+        "about",
+        "to",
+        "leave"
+      ],
+      "distractors": [
+        "will leave"
+      ],
+      "explanation": "am about to + 동사원형은 떠나기 바로 직전의 상황을 나타냅니다."
+    },
+    {
+      "id": "b10-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "당신은 여기에 있어야 합니다.  〔공식 지시〕",
+      "correctWords": [
+        "You",
+        "are",
+        "to",
+        "remain",
+        "here"
+      ],
+      "distractors": [
+        "will remain"
+      ],
+      "explanation": "are to + 동사원형은 공식적인 지시나 정해진 의무를 나타낼 수 있습니다."
+    },
+    {
+      "id": "b10-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 다음 기차를 탈게.  〔지금의 결정〕",
+      "correctWords": [
+        "I",
+        "will",
+        "take",
+        "the",
+        "next",
+        "train"
+      ],
+      "distractors": [
+        "am going to take",
+        "takes"
+      ],
+      "explanation": "다음 기차를 타겠다는 결정을 지금 내리는 상황이므로 will take를 씁니다."
+    },
+    {
+      "id": "b10-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 내일 10시에 만날 예정이다.  〔이미 세운 계획〕",
+      "correctWords": [
+        "We",
+        "are",
+        "going",
+        "to",
+        "meet",
+        "at",
+        "10",
+        "tomorrow"
+      ],
+      "distractors": [
+        "will meet",
+        "meets"
+      ],
+      "explanation": "이미 세운 만남의 계획을 are going to meet으로 나타냅니다."
+    },
+    {
+      "id": "b10-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 새 집을 살 예정이다.  〔이미 세운 계획〕",
+      "correctWords": [
+        "They",
+        "are",
+        "going",
+        "to",
+        "buy",
+        "a",
+        "house"
+      ],
+      "distractors": [
+        "will buy"
+      ],
+      "explanation": "새 집을 사기로 미리 정한 계획이므로 are going to buy를 씁니다."
+    },
+    {
+      "id": "b10-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 곧 출발하려 한다.  〔임박〕",
+      "correctWords": [
+        "She",
+        "is",
+        "about",
+        "to",
+        "leave"
+      ],
+      "distractors": [
+        "will leave",
+        "leaves"
+      ],
+      "explanation": "is about to leave는 출발이 곧 일어날 상황을 나타냅니다."
+    },
+    {
+      "id": "b10-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 곧 시작할 참이다.  〔임박〕",
+      "correctWords": [
+        "We",
+        "are",
+        "about",
+        "to",
+        "start"
+      ],
+      "distractors": [
+        "will start"
+      ],
+      "explanation": "are about to start는 시작이 바로 앞둔 상황을 나타냅니다."
+    },
+    {
+      "id": "b10-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비행기는 내일 여섯 시에 출발한다.  〔시간표〕",
+      "correctWords": [
+        "The",
+        "plane",
+        "leaves",
+        "at",
+        "six",
+        "tomorrow"
+      ],
+      "distractors": [
+        "will leave",
+        "is going to leave"
+      ],
+      "explanation": "비행기의 시간표에 정해진 출발이므로 현재시제 leaves를 씁니다."
+    },
+    {
+      "id": "b10-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학교는 다음 주 월요일에 시작한다.  〔시간표〕",
+      "correctWords": [
+        "School",
+        "begins",
+        "next",
+        "Monday"
+      ],
+      "distractors": [
+        "will begin",
+        "is going to begin"
+      ],
+      "explanation": "학교의 공식 일정으로 정해진 미래이므로 현재시제 begins를 사용할 수 있습니다. 개인의 계획과 구별합니다."
+    },
+    {
+      "id": "b10-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 새 차를 살 예정이다.  〔이미 세운 계획〕",
+      "correctWords": [
+        "He",
+        "is",
+        "going",
+        "to",
+        "buy",
+        "a",
+        "car"
+      ],
+      "distractors": [
+        "will buy",
+        "buys"
+      ],
+      "explanation": "새 차를 사기로 미리 정한 계획이므로 is going to buy를 씁니다."
+    },
+    {
+      "id": "b10-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 내일 일찍 일어날 것이다.  〔의지·약속〕",
+      "correctWords": [
+        "I",
+        "will",
+        "get",
+        "up",
+        "early",
+        "tomorrow"
+      ],
+      "distractors": [
+        "am going to get",
+        "got"
+      ],
+      "explanation": "내일 일찍 일어나겠다는 의지나 결심을 will get up으로 나타냅니다."
+    },
+    {
+      "id": "b10-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 너를 기다릴 것이다.  〔의지·약속〕",
+      "correctWords": [
+        "We",
+        "will",
+        "wait",
+        "for",
+        "you"
+      ],
+      "distractors": [
+        "are going to wait",
+        "waited"
+      ],
+      "explanation": "기다리겠다는 화자의 의지나 약속이므로 will wait를 씁니다."
+    },
+    {
+      "id": "b10-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 내년에 공부할 것이다.  〔화자의 예측〕",
+      "correctWords": [
+        "She",
+        "will",
+        "study",
+        "next",
+        "year"
+      ],
+      "distractors": [
+        "is going to study",
+        "studied"
+      ],
+      "explanation": "내년의 일을 예측하거나 그렇게 하겠다는 의지를 will study로 나타냅니다."
+    },
+    {
+      "id": "b10-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 의사를 만날 예정이다.  〔이미 세운 계획〕",
+      "correctWords": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "see",
+        "a",
+        "doctor"
+      ],
+      "distractors": [
+        "will see"
+      ],
+      "explanation": "의사를 만나기로 미리 정한 계획이므로 am going to see를 씁니다."
+    },
+    {
+      "id": "b10-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 곧 도착할 참이다.  〔임박〕",
+      "correctWords": [
+        "They",
+        "are",
+        "about",
+        "to",
+        "arrive"
+      ],
+      "distractors": [
+        "will arrive"
+      ],
+      "explanation": "are about to arrive는 도착이 곧 일어날 상황을 나타냅니다."
+    },
+    {
+      "id": "b10-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "시험은 월요일에 시작한다.  〔공식 예정〕",
+      "correctWords": [
+        "The",
+        "exam",
+        "is",
+        "to",
+        "begin",
+        "on",
+        "Monday"
+      ],
+      "distractors": [
+        "will begin",
+        "begins"
+      ],
+      "explanation": "is to begin은 시험처럼 공식적으로 정해진 예정에 쓰입니다."
+    },
+    {
+      "id": "b10-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "버스는 일곱 시에 도착한다.  〔시간표〕",
+      "correctWords": [
+        "The",
+        "bus",
+        "arrives",
+        "at",
+        "seven"
+      ],
+      "distractors": [
+        "will arrive",
+        "is going to arrive"
+      ],
+      "explanation": "버스 시간표에 정해진 도착이므로 현재시제 arrives를 씁니다."
+    },
+    {
+      "id": "b10-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 이번 주말에 공부할 예정이다.  〔이미 세운 계획〕",
+      "correctWords": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "study",
+        "this",
+        "weekend"
+      ],
+      "distractors": [
+        "will study",
+        "studied"
+      ],
+      "explanation": "이번 주말에 공부하기로 미리 정한 계획이므로 am going to study를 씁니다."
+    }
+  ]
+}

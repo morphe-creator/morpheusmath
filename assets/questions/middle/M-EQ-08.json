@@ -1,115 +1,265 @@
 {
-  "id": "M-EQ-08",
-  "grade": "middle",
-  "sGradeSeconds": 15.0,
-  "gradeStepSeconds": 0.5,
-  "defaultCount": 20,
-  "answerPrefix": "",
-  "symbols": [
-    "x",
-    "y",
-    "/"
-  ],
-  "problems": [
-    {
-      "question": "x + y = 7, x − y = 3",
-      "answer": "x:5,y:2",
-      "explanation": "x = 5, y = 2 → x = 5"
-    },
-    {
-      "question": "x + y = 9, x − y = 1",
-      "answer": "x:5,y:4",
-      "explanation": "x = 5, y = 4 → x = 5"
-    },
-    {
-      "question": "2x + y = 10, x + y = 6",
-      "answer": "x:4,y:2",
-      "explanation": "x = 4, y = 2 → x = 4"
-    },
-    {
-      "question": "x + 2y = 8, x + y = 5",
-      "answer": "x:2,y:3",
-      "explanation": "y = 3, x = 2 → x = 2"
-    },
-    {
-      "question": "3x + y = 11, 2x + y = 8",
-      "answer": "x:3,y:2",
-      "explanation": "x = 3, y = 2 → x = 3"
-    },
-    {
-      "question": "x + y = 6, 2x − y = 3",
-      "answer": "x:3,y:3",
-      "explanation": "x = 3, y = 3 → x = 3"
-    },
-    {
-      "question": "x + 3y = 10, x + y = 6",
-      "answer": "x:4,y:2",
-      "explanation": "y = 2, x = 4 → x = 4"
-    },
-    {
-      "question": "2x + 3y = 13, x + y = 5",
-      "answer": "x:2,y:3",
-      "explanation": "x = 2, y = 3 → x = 2"
-    },
-    {
-      "question": "3x + 2y = 12, x + y = 4",
-      "answer": "x:4,y:0",
-      "explanation": "x = 4, y = 0 → x = 4"
-    },
-    {
-      "question": "x + 4y = 14, x + 2y = 8",
-      "answer": "x:2,y:3",
-      "explanation": "y = 3, x = 2 → x = 2"
-    },
-    {
-      "question": "2x + y = 9, x − y = 3",
-      "answer": "x:4,y:1",
-      "explanation": "x = 4, y = 1 → x = 4"
-    },
-    {
-      "question": "x + y = 11, x − y = 5",
-      "answer": "x:8,y:3",
-      "explanation": "x = 8, y = 3 → x = 8"
-    },
-    {
-      "question": "4x + y = 14, 2x + y = 8",
-      "answer": "x:3,y:2",
-      "explanation": "x = 3, y = 2 → x = 3"
-    },
-    {
-      "question": "x + 2y = 7, 2x + y = 8",
-      "answer": "x:3,y:2",
-      "explanation": "x = 3, y = 2 → x = 3"
-    },
-    {
-      "question": "3x + y = 13, x + y = 5",
-      "answer": "x:4,y:1",
-      "explanation": "x = 4, y = 1 → x = 4"
-    },
-    {
-      "question": "x + y = 4, 3x − y = 8",
-      "answer": "x:3,y:1",
-      "explanation": "x = 3, y = 1 → x = 3"
-    },
-    {
-      "question": "2x + 5y = 19, x + 2y = 7",
-      "answer": "x:3,y:2",
-      "explanation": "x = 3, y = 2 → x = 3"
-    },
-    {
-      "question": "x + 3y = 11, 2x + y = 7",
-      "answer": "x:2,y:3",
-      "explanation": "x = 2, y = 3 → x = 2"
-    },
-    {
-      "question": "5x + y = 16, 3x + y = 10",
-      "answer": "x:3,y:1",
-      "explanation": "x = 3, y = 1 → x = 3"
-    },
-    {
-      "question": "x + y = 8, 4x − y = 7",
-      "answer": "x:3,y:5",
-      "explanation": "x = 3, y = 5 → x = 3"
-    }
-  ]
+    "id":  "M-EQ-08",
+    "grade":  "middle",
+    "sGradeSeconds":  15.0,
+    "gradeStepSeconds":  0.5,
+    "defaultCount":  20,
+    "answerPrefix":  "",
+    "symbols":  [
+                    "x",
+                    "y",
+                    "/"
+                ],
+    "problems":  [
+                     {
+                         "question":  "x + y = 7, x − y = 3",
+                         "answer":  "x:5,y:2",
+                         "explanation":  "x = 5, y = 2 → x = 5\n두 식을 더하면 2x = 10이므로 x = 5야.\nx + y = 7에 x = 5를 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + y = 9, x − y = 1",
+                         "answer":  "x:5,y:4",
+                         "explanation":  "x = 5, y = 4 → x = 5\n두 식을 더하면 2x = 10이므로 x = 5야.\nx + y = 9에 x = 5를 넣으면 y = 4야."
+                     },
+                     {
+                         "question":  "2x + y = 10, x + y = 6",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x = 4, y = 2 → x = 4\n첫째 식에서 둘째 식을 빼면 x = 4야.\nx + y = 6에 x = 4를 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + 2y = 8, x + y = 5",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "y = 3, x = 2 → x = 2\n첫째 식에서 둘째 식을 빼면 y = 3이야.\nx + y = 5에 y = 3을 넣으면 x = 2야."
+                     },
+                     {
+                         "question":  "3x + y = 11, 2x + y = 8",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n첫째 식에서 둘째 식을 빼면 x = 3이야.\n2x + y = 8에 x = 3을 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + y = 6, 2x − y = 3",
+                         "answer":  "x:3,y:3",
+                         "explanation":  "x = 3, y = 3 → x = 3\n두 식을 더하면 3x = 9이므로 x = 3이야.\nx + y = 6에 x = 3을 넣으면 y = 3이야."
+                     },
+                     {
+                         "question":  "x + 3y = 10, x + y = 6",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "y = 2, x = 4 → x = 4\n첫째 식에서 둘째 식을 빼면 2y = 4이므로 y = 2야.\nx + y = 6에 y = 2를 넣으면 x = 4야."
+                     },
+                     {
+                         "question":  "2x + 3y = 13, x + y = 5",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "x = 2, y = 3 → x = 2\n둘째 식을 2배 하면 2x + 2y = 10이야.\n첫째 식에서 빼면 y = 3이고, x + y = 5에서 x = 2야."
+                     },
+                     {
+                         "question":  "3x + 2y = 12, x + y = 4",
+                         "answer":  "x:4,y:0",
+                         "explanation":  "x = 4, y = 0 → x = 4\n둘째 식을 2배 하면 2x + 2y = 8이야.\n첫째 식에서 빼면 x = 4이고, x + y = 4에서 y = 0이야."
+                     },
+                     {
+                         "question":  "x + 4y = 14, x + 2y = 8",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "y = 3, x = 2 → x = 2\n첫째 식에서 둘째 식을 빼면 2y = 6이므로 y = 3이야.\nx + 2y = 8에 y = 3을 넣으면 x = 2야."
+                     },
+                     {
+                         "question":  "2x + y = 9, x − y = 3",
+                         "answer":  "x:4,y:1",
+                         "explanation":  "x = 4, y = 1 → x = 4\n두 식을 더하면 3x = 12이므로 x = 4야.\nx − y = 3에 x = 4를 넣으면 y = 1이야."
+                     },
+                     {
+                         "question":  "x + y = 11, x − y = 5",
+                         "answer":  "x:8,y:3",
+                         "explanation":  "x = 8, y = 3 → x = 8\n두 식을 더하면 2x = 16이므로 x = 8이야.\nx + y = 11에 x = 8을 넣으면 y = 3이야."
+                     },
+                     {
+                         "question":  "4x + y = 14, 2x + y = 8",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n첫째 식에서 둘째 식을 빼면 2x = 6이므로 x = 3이야.\n2x + y = 8에 x = 3을 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + 2y = 7, 2x + y = 8",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n첫째 식을 2배 하면 2x + 4y = 14야.\n여기서 둘째 식을 빼면 3y = 6이므로 y = 2이고, x + 2y = 7에서 x = 3이야."
+                     },
+                     {
+                         "question":  "3x + y = 13, x + y = 5",
+                         "answer":  "x:4,y:1",
+                         "explanation":  "x = 4, y = 1 → x = 4\n첫째 식에서 둘째 식을 빼면 2x = 8이므로 x = 4야.\nx + y = 5에 x = 4를 넣으면 y = 1이야."
+                     },
+                     {
+                         "question":  "x + y = 4, 3x − y = 8",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x = 3, y = 1 → x = 3\n두 식을 더하면 4x = 12이므로 x = 3이야.\nx + y = 4에 x = 3을 넣으면 y = 1이야."
+                     },
+                     {
+                         "question":  "2x + 5y = 16, x + 2y = 7",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n둘째 식을 2배 하면 2x + 4y = 14야.\n첫째 식에서 빼면 y = 2이고, x + 2y = 7에서 x = 3이야."
+                     },
+                     {
+                         "question":  "x + 3y = 11, 2x + y = 7",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "x = 2, y = 3 → x = 2\n첫째 식을 2배 하면 2x + 6y = 22야.\n여기서 둘째 식을 빼면 5y = 15이므로 y = 3이고, 2x + y = 7에서 x = 2야."
+                     },
+                     {
+                         "question":  "5x + y = 16, 3x + y = 10",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x = 3, y = 1 → x = 3\n첫째 식에서 둘째 식을 빼면 2x = 6이므로 x = 3이야.\n3x + y = 10에 x = 3을 넣으면 y = 1이야."
+                     },
+                     {
+                         "question":  "x + y = 8, 4x − y = 7",
+                         "answer":  "x:3,y:5",
+                         "explanation":  "x = 3, y = 5 → x = 3\n두 식을 더하면 5x = 15이므로 x = 3이야.\nx + y = 8에 x = 3을 넣으면 y = 5야."
+                     },
+                     {
+                         "question":  "x + y = 7, x − y = 3",
+                         "answer":  "x:5,y:2",
+                         "explanation":  "x = 5, y = 2 → x = 5\n두 식을 더하면 2x = 10이므로 x = 5야.\nx + y = 7에 x = 5를 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + y = 9, x − y = 1",
+                         "answer":  "x:5,y:4",
+                         "explanation":  "x = 5, y = 4 → x = 5\n두 식을 더하면 2x = 10이므로 x = 5야.\nx + y = 9에 x = 5를 넣으면 y = 4야."
+                     },
+                     {
+                         "question":  "2x + y = 10, x + y = 6",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x = 4, y = 2 → x = 4\n첫째 식에서 둘째 식을 빼면 x = 4야.\nx + y = 6에 x = 4를 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + 2y = 8, x + y = 5",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "y = 3, x = 2 → x = 2\n첫째 식에서 둘째 식을 빼면 y = 3이야.\nx + y = 5에 y = 3을 넣으면 x = 2야."
+                     },
+                     {
+                         "question":  "3x + y = 11, 2x + y = 8",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n첫째 식에서 둘째 식을 빼면 x = 3이야.\n2x + y = 8에 x = 3을 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + y = 6, 2x − y = 3",
+                         "answer":  "x:3,y:3",
+                         "explanation":  "x = 3, y = 3 → x = 3\n두 식을 더하면 3x = 9이므로 x = 3이야.\nx + y = 6에 x = 3을 넣으면 y = 3이야."
+                     },
+                     {
+                         "question":  "x + 3y = 10, x + y = 6",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "y = 2, x = 4 → x = 4\n첫째 식에서 둘째 식을 빼면 2y = 4이므로 y = 2야.\nx + y = 6에 y = 2를 넣으면 x = 4야."
+                     },
+                     {
+                         "question":  "2x + 3y = 13, x + y = 5",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "x = 2, y = 3 → x = 2\n둘째 식을 2배 하면 2x + 2y = 10이야.\n첫째 식에서 빼면 y = 3이고, x + y = 5에서 x = 2야."
+                     },
+                     {
+                         "question":  "3x + 2y = 12, x + y = 4",
+                         "answer":  "x:4,y:0",
+                         "explanation":  "x = 4, y = 0 → x = 4\n둘째 식을 2배 하면 2x + 2y = 8이야.\n첫째 식에서 빼면 x = 4이고, x + y = 4에서 y = 0이야."
+                     },
+                     {
+                         "question":  "x + 4y = 14, x + 2y = 8",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "y = 3, x = 2 → x = 2\n첫째 식에서 둘째 식을 빼면 2y = 6이므로 y = 3이야.\nx + 2y = 8에 y = 3을 넣으면 x = 2야."
+                     },
+                     {
+                         "question":  "2x + y = 9, x − y = 3",
+                         "answer":  "x:4,y:1",
+                         "explanation":  "x = 4, y = 1 → x = 4\n두 식을 더하면 3x = 12이므로 x = 4야.\nx − y = 3에 x = 4를 넣으면 y = 1이야."
+                     },
+                     {
+                         "question":  "x + y = 11, x − y = 5",
+                         "answer":  "x:8,y:3",
+                         "explanation":  "x = 8, y = 3 → x = 8\n두 식을 더하면 2x = 16이므로 x = 8이야.\nx + y = 11에 x = 8을 넣으면 y = 3이야."
+                     },
+                     {
+                         "question":  "4x + y = 14, 2x + y = 8",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n첫째 식에서 둘째 식을 빼면 2x = 6이므로 x = 3이야.\n2x + y = 8에 x = 3을 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + 2y = 7, 2x + y = 8",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n첫째 식을 2배 하면 2x + 4y = 14야.\n여기서 둘째 식을 빼면 3y = 6이므로 y = 2이고, x + 2y = 7에서 x = 3이야."
+                     },
+                     {
+                         "question":  "3x + y = 13, x + y = 5",
+                         "answer":  "x:4,y:1",
+                         "explanation":  "x = 4, y = 1 → x = 4\n첫째 식에서 둘째 식을 빼면 2x = 8이므로 x = 4야.\nx + y = 5에 x = 4를 넣으면 y = 1이야."
+                     },
+                     {
+                         "question":  "x + y = 4, 3x − y = 8",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x = 3, y = 1 → x = 3\n두 식을 더하면 4x = 12이므로 x = 3이야.\nx + y = 4에 x = 3을 넣으면 y = 1이야."
+                     },
+                     {
+                         "question":  "2x + 5y = 16, x + 2y = 7",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n둘째 식을 2배 하면 2x + 4y = 14야.\n첫째 식에서 빼면 y = 2이고, x + 2y = 7에서 x = 3이야."
+                     },
+                     {
+                         "question":  "x + 3y = 11, 2x + y = 7",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "x = 2, y = 3 → x = 2\n첫째 식을 2배 하면 2x + 6y = 22야.\n여기서 둘째 식을 빼면 5y = 15이므로 y = 3이고, 2x + y = 7에서 x = 2야."
+                     },
+                     {
+                         "question":  "5x + y = 16, 3x + y = 10",
+                         "answer":  "x:3,y:1",
+                         "explanation":  "x = 3, y = 1 → x = 3\n첫째 식에서 둘째 식을 빼면 2x = 6이므로 x = 3이야.\n3x + y = 10에 x = 3을 넣으면 y = 1이야."
+                     },
+                     {
+                         "question":  "x + y = 8, 4x − y = 7",
+                         "answer":  "x:3,y:5",
+                         "explanation":  "x = 3, y = 5 → x = 3\n두 식을 더하면 5x = 15이므로 x = 3이야.\nx + y = 8에 x = 3을 넣으면 y = 5야."
+                     },
+                     {
+                         "question":  "x + y = 7, x − y = 3",
+                         "answer":  "x:5,y:2",
+                         "explanation":  "x = 5, y = 2 → x = 5\n두 식을 더하면 2x = 10이므로 x = 5야.\nx + y = 7에 x = 5를 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + y = 9, x − y = 1",
+                         "answer":  "x:5,y:4",
+                         "explanation":  "x = 5, y = 4 → x = 5\n두 식을 더하면 2x = 10이므로 x = 5야.\nx + y = 9에 x = 5를 넣으면 y = 4야."
+                     },
+                     {
+                         "question":  "2x + y = 10, x + y = 6",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "x = 4, y = 2 → x = 4\n첫째 식에서 둘째 식을 빼면 x = 4야.\nx + y = 6에 x = 4를 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + 2y = 8, x + y = 5",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "y = 3, x = 2 → x = 2\n첫째 식에서 둘째 식을 빼면 y = 3이야.\nx + y = 5에 y = 3을 넣으면 x = 2야."
+                     },
+                     {
+                         "question":  "3x + y = 11, 2x + y = 8",
+                         "answer":  "x:3,y:2",
+                         "explanation":  "x = 3, y = 2 → x = 3\n첫째 식에서 둘째 식을 빼면 x = 3이야.\n2x + y = 8에 x = 3을 넣으면 y = 2야."
+                     },
+                     {
+                         "question":  "x + y = 6, 2x − y = 3",
+                         "answer":  "x:3,y:3",
+                         "explanation":  "x = 3, y = 3 → x = 3\n두 식을 더하면 3x = 9이므로 x = 3이야.\nx + y = 6에 x = 3을 넣으면 y = 3이야."
+                     },
+                     {
+                         "question":  "x + 3y = 10, x + y = 6",
+                         "answer":  "x:4,y:2",
+                         "explanation":  "y = 2, x = 4 → x = 4\n첫째 식에서 둘째 식을 빼면 2y = 4이므로 y = 2야.\nx + y = 6에 y = 2를 넣으면 x = 4야."
+                     },
+                     {
+                         "question":  "2x + 3y = 13, x + y = 5",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "x = 2, y = 3 → x = 2\n둘째 식을 2배 하면 2x + 2y = 10이야.\n첫째 식에서 빼면 y = 3이고, x + y = 5에서 x = 2야."
+                     },
+                     {
+                         "question":  "3x + 2y = 12, x + y = 4",
+                         "answer":  "x:4,y:0",
+                         "explanation":  "x = 4, y = 0 → x = 4\n둘째 식을 2배 하면 2x + 2y = 8이야.\n첫째 식에서 빼면 x = 4이고, x + y = 4에서 y = 0이야."
+                     },
+                     {
+                         "question":  "x + 4y = 14, x + 2y = 8",
+                         "answer":  "x:2,y:3",
+                         "explanation":  "y = 3, x = 2 → x = 2\n첫째 식에서 둘째 식을 빼면 2y = 6이므로 y = 3이야.\nx + 2y = 8에 y = 3을 넣으면 x = 2야."
+                     }
+                 ]
 }

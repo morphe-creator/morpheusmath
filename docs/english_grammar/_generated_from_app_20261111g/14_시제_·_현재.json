@@ -1,0 +1,881 @@
+{
+  "id": "E-GR-B-08-T",
+  "familyId": "E-GR-B-08",
+  "titleKo": "14 시제 · 현재",
+  "subtitleKo": "현재의 사실 · 습관 · 일반 사실 · 정해진 일정",
+  "goalKo": "현재시제가 단순히 “지금 이 순간”만을 나타내는 것이 아니라, 현재를 기준으로 성립하는 사실·상태, 반복되는 습관, 일반 사실·진리, 미리 정해진 일정 등을 나타낸다는 것을 이해합니다. 또한 빈도 표현과 일정 표현을 단서로 활용하고, 제시어를 이용해 현재시제 문장을 직접 만들 수 있습니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 시제는 무엇을 표시할까?",
+      "paragraphs": [
+        "시제는 동사의 꼬리표를 외우는 체계라기보다, 화자가 어떤 일을 어느 시간의 틀에 놓아 말하는지 보여 주는 장치입니다.",
+        "현재시제(단순 현재)는 “바로 지금 하는 동작”만을 뜻하지 않습니다. 현재를 기준으로 사실이라고 말할 수 있는 내용에 폭넓게 사용됩니다.",
+        "먼저 기억하기  현재시제의 핵심은 “지금 이 순간”이 아니라 “현재를 기준으로 성립하는 내용”입니다. 지금 이 순간 진행 중인 동작은 뒤에서 현재진행형으로 따로 배웁니다.",
+        "한 줄 정리  현재시제 = 현재를 기준으로 사실처럼 성립하는 일을 말합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 현재의 사실·상태",
+      "paragraphs": [
+        "가장 직관적인 쓰임은 현재 성립하는 사실이나 상태를 말하는 것입니다. 반드시 눈앞에서 움직이고 있는 동작일 필요는 없습니다.",
+        "<<She lives in Seoul.>>  →  그녀는 서울에 산다.\n현재 성립하는 거주지 사실을 말합니다.",
+        "<<I like this song.>>  →  나는 이 노래를 좋아한다.\n지금 성립하는 태도·상태를 말합니다.",
+        "<<He has a bicycle.>>  →  그는 자전거를 가지고 있다.\n현재의 소유 상태를 말합니다.",
+        "한 줄 정리  현재의 사실·상태 = 현재를 기준으로 “지금 그렇다”고 말할 수 있는 내용."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 반복되는 습관",
+      "paragraphs": [
+        "습관은 오늘 한 번만 하는 일이 아니라 반복되는 일입니다. 과거에도 했고 앞으로도 할 수 있지만, 현재를 기준으로 “평소에 이렇게 한다”라고 말할 때 현재시제를 사용합니다.",
+        "<<He walks to school.>>  →  그는 걸어서 학교에 간다.\n평소에 반복되는 행동을 나타냅니다.",
+        "<<She always drinks tea in the evening.>>  →  그녀는 저녁에 항상 차를 마신다.\n<<always>>가 반복되는 습관을 알아차리는 단서가 됩니다.",
+        "<<We usually get up at seven.>>  →  우리는 보통 7시에 일어난다.\n<<usually>>가 평소의 반복을 나타냅니다.",
+        "자주 만나는 단서  <<always>> · <<usually>> · <<often>> · <<sometimes>> · <<every day>> · <<every morning>> · <<on Mondays>> 등이 보이면 “반복되는 습관인가?”를 먼저 확인합니다. 단서 하나만 보고 시제를 정하지 말고 문장의 의미도 함께 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 일반 사실·진리",
+      "paragraphs": [
+        "시점에 따라 쉽게 바뀌지 않는 일반적인 사실이나 자연 법칙도 현재시제로 말합니다. “어제 한 번 일어난 사건”이 아니라 일반적으로 성립하는 사실로 제시하기 때문입니다.",
+        "<<The sun rises in the east.>>  →  태양은 동쪽에서 뜬다.\n일반적으로 성립하는 자연 사실입니다.",
+        "<<Water boils at 100°C.>>  →  물은 100°C에서 끓는다.\n특정한 한 번의 사건이 아니라 물의 일반적인 성질을 말합니다.",
+        "<<The Earth goes around the Sun.>>  →  지구는 태양 주위를 돈다.\n일반 사실·진리를 현재시제로 표현합니다.",
+        "한 줄 정리  일반 사실·진리 = 특정한 한 번의 사건이 아니라, 일반적으로 성립하는 내용을 현재형으로 말합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "5. 미래인데 현재형? — 정해진 일정",
+      "paragraphs": [
+        "미래의 일이어도 시간표·프로그램처럼 미리 정해진 일정은 현재시제로 표현할 수 있습니다. 중요한 것은 “절대 바뀌지 않는다”가 아니라, 개인의 즉석 계획이 아니라 일정표에 정해진 사건처럼 말한다는 점입니다.",
+        "<<The train leaves at 8:30 tomorrow.>>  →  기차는 내일 8시 30분에 출발한다.\n시간표에 정해진 출발 일정입니다.",
+        "<<The meeting starts at ten.>>  →  회의는 10시에 시작한다.\n미리 정해진 일정입니다.",
+        "<<School begins next Monday.>>  →  학교는 다음 주 월요일에 시작한다.\n정해진 학사 일정을 현재시제로 표현합니다.",
+        "주의  미래의 일이라고 해서 모두 현재형을 쓰는 것은 아닙니다. 이 단원에서는 시간표·프로그램처럼 미리 정해진 일정을 먼저 익힙니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "6. 현재시제를 알아채는 순서",
+      "paragraphs": [
+        "현재시제를 읽을 때는 특정 단어 하나를 암기해 정답을 고르기보다, 문장의 의미와 단서를 함께 확인합니다.",
+        "확인 순서",
+        "1. 핵심 의미  —  현재 사실인가? 반복인가? 일반 사실인가? 일정인가?",
+        "2. 동사 형태  —  현재형인지 확인",
+        "3. 시간·빈도 단서  —  <<always>>, <<often>>, <<every day>>, <<tomorrow>> + 일정 등",
+        "4. 최종 판단  —  단서와 문장의 의미가 서로 맞는지 확인",
+        "한 줄 정리  단서 → 정답이 아니라, 단서 → 의미 확인 → 현재시제 판단."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 현재형의 모양 — 주어의 수와 연결",
+      "paragraphs": [
+        "현재시제의 의미를 정한 뒤에는 주어에 맞는 동사 형태를 사용합니다. 앞에서 배운 주어의 수 규칙을 그대로 연결하면 됩니다.",
+        "<<I walk to school.>>  →  나는 걸어서 학교에 간다.",
+        "<<He walks to school.>>  →  그는 걸어서 학교에 간다.\n<<he>>처럼 3인칭 단수 주어이면 현재형 동사에 -s가 붙습니다.",
+        "<<They walk to school.>>  →  그들은 걸어서 학교에 간다.",
+        "연결하기  현재시제의 “용도”와 동사에 -s를 붙이는 “형태 규칙”은 다른 문제입니다. 먼저 왜 현재시제인지 판단하고, 그다음 주어에 맞는 형태를 고릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "8. 알아두기 — 설명·시범에서도 현재형을 씁니다",
+      "paragraphs": [
+        "방법이나 순서를 설명하면서 “일반적으로 이렇게 한다”는 흐름을 보여 줄 때도 현재형이 사용될 수 있습니다. 다만 이 용법은 이번 단원의 핵심 네 가지보다 가볍게 익혀도 충분합니다.",
+        "<<You mix the flour and then add the eggs.>>  →  밀가루를 섞은 다음 달걀을 넣습니다.\n방법·절차를 설명하는 현재형의 예입니다.",
+        "이번 단원의 중심  ① 현재의 사실·상태  ② 반복되는 습관  ③ 일반 사실·진리  ④ 미리 정해진 일정"
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 원리 이해하기",
+      "paragraphs": [
+        "짧게 판단해 봅시다. 정답은 선택 후 해설에서 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b08-a1",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "현재시제는 오직 지금 이 순간 진행되는 행동만 나타낸다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "단순 현재는 현재의 사실·상태, 습관, 일반 사실, 일정 등에도 사용됩니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b08-a2",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "She always drinks tea. 에서 always는 반복되는 습관인지 확인하게 해 주는 단서이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "always는 반복되는 습관인지 확인하게 해 주는 대표적인 단서입니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b08-a3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "The Earth goes around the Sun. 은 일반 사실·진리를 현재형으로 말한 것이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "지구의 공전은 일반 사실·진리로 제시됩니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b08-a4",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "미래의 일은 절대로 현재형으로 표현할 수 없다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "시간표처럼 미리 정해진 미래 일정은 현재형으로 표현할 수 있습니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b08-a5",
+          "prompt": "The train leaves at eight tomorrow. 에서 현재형을 쓴 이유로 가장 알맞은 것은?",
+          "sentence": "The train leaves at eight tomorrow.",
+          "options": [
+            "시간표에 정해진 일정이어서",
+            "지금 눈앞에서 출발 중이어서",
+            "과거에 출발해서",
+            "명령문이어서"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  시간표에 정해진 일정이어서",
+          "explanation": "시간표에 정해진 미래 일정이므로 현재형 leaves를 사용했습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 왜 현재형인지 판단하기",
+      "paragraphs": [
+        "다음 문장이 현재형인 이유를 골라 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b08-b1",
+          "prompt": "이 문장이 현재형인 이유는?",
+          "sentence": "I live near the station.  →  나는 역 근처에 산다.",
+          "options": [
+            "습관",
+            "현재의 사실·상태",
+            "일반 사실·진리",
+            "정해진 일정"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  현재의 사실·상태",
+          "explanation": "현재 성립하는 거주지 사실·상태입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b08-b2",
+          "prompt": "이 문장이 현재형인 이유는?",
+          "sentence": "She practices the piano every day.  →  그녀는 매일 피아노를 연습한다.",
+          "options": [
+            "현재의 사실·상태",
+            "일반 사실·진리",
+            "습관",
+            "정해진 일정"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  습관",
+          "explanation": "every day가 반복되는 습관을 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b08-b3",
+          "prompt": "이 문장이 현재형인 이유는?",
+          "sentence": "Water freezes at 0°C.  →  물은 0°C에서 언다.",
+          "options": [
+            "현재의 사실·상태",
+            "습관",
+            "정해진 일정",
+            "일반 사실·진리"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  일반 사실·진리",
+          "explanation": "물의 일반적인 성질·진리를 현재형으로 말합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b08-b4",
+          "prompt": "이 문장이 현재형인 이유는?",
+          "sentence": "Class starts at nine.  →  수업은 9시에 시작한다.",
+          "options": [
+            "정해진 일정",
+            "현재의 사실·상태",
+            "습관",
+            "일반 사실·진리"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  정해진 일정",
+          "explanation": "미리 정해진 시간표·일정입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b08-b5",
+          "prompt": "이 문장이 현재형인 이유는?",
+          "sentence": "He often walks to work.  →  그는 자주 걸어서 출근한다.",
+          "options": [
+            "현재의 사실·상태",
+            "습관",
+            "일반 사실·진리",
+            "정해진 일정"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  습관",
+          "explanation": "often이 반복되는 습관을 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄 정리",
+      "paragraphs": [
+        "핵심  현재시제는 “지금 이 순간”만 나타내는 시제가 아닙니다. 현재를 기준으로 성립하는 사실·상태, 반복되는 습관, 일반 사실·진리, 미리 정해진 일정 등을 나타냅니다.",
+        "판단 순서  문장의 의미 확인 → 빈도·시간 단서 확인 → 현재시제인지 판단 → 주어에 맞는 동사 형태 확인",
+        "현재시제 = 현재를 기준으로 사실처럼 성립하는 일을 말한다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [],
+  "practice": [
+    {
+      "id": "b08-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 저녁마다 차를 마신다.  〔현재 습관〕",
+      "correctWords": [
+        "She",
+        "drinks",
+        "tea",
+        "every",
+        "evening"
+      ],
+      "distractors": [
+        "drank",
+        "drinking"
+      ],
+      "explanation": "every evening은 반복되는 습관을 나타냅니다. 주어 She가 3인칭 단수이므로 drink에 -s를 붙여 drinks라고 씁니다."
+    },
+    {
+      "id": "b08-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "지구는 태양 주위를 돈다.  〔일반 사실〕",
+      "correctWords": [
+        "The",
+        "Earth",
+        "goes",
+        "around",
+        "the",
+        "Sun"
+      ],
+      "distractors": [
+        "went",
+        "is",
+        "going"
+      ],
+      "explanation": "지구의 공전처럼 일반적으로 성립하는 사실에는 현재시제를 씁니다. The Earth가 3인칭 단수이므로 go가 goes로 바뀝니다."
+    },
+    {
+      "id": "b08-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 역 근처에 산다.  〔현재 상태〕",
+      "correctWords": [
+        "I",
+        "live",
+        "near",
+        "the",
+        "station"
+      ],
+      "distractors": [
+        "lived",
+        "am",
+        "living"
+      ],
+      "explanation": "지금도 이어지는 거주 상태를 말하므로 현재시제 live를 씁니다. 주어 I에는 동사 원형이 옵니다."
+    },
+    {
+      "id": "b08-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 자주 걸어서 출근한다.  〔현재 습관〕",
+      "correctWords": [
+        "He",
+        "often",
+        "walks",
+        "to",
+        "work"
+      ],
+      "distractors": [
+        "walked",
+        "is",
+        "walking"
+      ],
+      "explanation": "often은 반복되는 습관을 알려 줍니다. 주어 He가 3인칭 단수이므로 walk가 walks가 됩니다."
+    },
+    {
+      "id": "b08-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 매일 피아노를 연습한다.  〔현재 습관〕",
+      "correctWords": [
+        "She",
+        "practices",
+        "the",
+        "piano",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "practiced",
+        "is",
+        "practicing"
+      ],
+      "explanation": "every day는 매일 반복되는 습관을 나타냅니다. She에 맞춰 practice에 -s를 붙여 practices라고 씁니다."
+    },
+    {
+      "id": "b08-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "물은 0°C에서 언다.  〔일반 사실〕",
+      "correctWords": [
+        "Water",
+        "freezes",
+        "at",
+        "0°C"
+      ],
+      "distractors": [
+        "froze",
+        "is",
+        "freezing"
+      ],
+      "explanation": "물의 어는점처럼 일반적으로 성립하는 사실은 현재시제로 말합니다. Water가 단수 주어이므로 freeze가 freezes가 됩니다."
+    },
+    {
+      "id": "b08-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기차는 내일 8시에 출발한다.  〔정해진 일정〕",
+      "correctWords": [
+        "The",
+        "train",
+        "leaves",
+        "at",
+        "eight",
+        "tomorrow"
+      ],
+      "distractors": [
+        "left",
+        "will",
+        "leave"
+      ],
+      "explanation": "내일의 일이지만 시간표에 정해진 출발이므로 현재시제 leaves를 쓸 수 있습니다. The train이 단수 주어라 leave에 -s가 붙습니다."
+    },
+    {
+      "id": "b08-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 보통 7시에 일어난다.  〔현재 습관〕",
+      "correctWords": [
+        "We",
+        "usually",
+        "get",
+        "up",
+        "at",
+        "seven"
+      ],
+      "distractors": [
+        "got",
+        "are",
+        "getting"
+      ],
+      "explanation": "usually는 반복되는 습관을 나타냅니다. 주어 We가 복수이므로 get up을 그대로 씁니다."
+    },
+    {
+      "id": "b08-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "태양은 동쪽에서 뜬다.  〔일반 사실〕",
+      "correctWords": [
+        "The",
+        "sun",
+        "rises",
+        "in",
+        "the",
+        "east"
+      ],
+      "distractors": [
+        "rose",
+        "is",
+        "rising"
+      ],
+      "explanation": "태양이 동쪽에서 뜨는 것은 일반적인 사실이므로 현재시제를 씁니다. The sun이 단수 주어라 rise가 rises가 됩니다."
+    },
+    {
+      "id": "b08-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "수업은 9시에 시작한다.  〔정해진 일정〕",
+      "correctWords": [
+        "Class",
+        "starts",
+        "at",
+        "nine"
+      ],
+      "distractors": [
+        "started",
+        "is",
+        "starting"
+      ],
+      "explanation": "수업 시간처럼 정해진 일정은 미래의 일이어도 현재시제로 나타낼 수 있습니다. Class가 단수 주어라 starts가 알맞습니다."
+    },
+    {
+      "id": "b08-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 서울에 산다.  〔현재 상태〕",
+      "correctWords": [
+        "I",
+        "live",
+        "in",
+        "Seoul"
+      ],
+      "distractors": [
+        "lived",
+        "am",
+        "living"
+      ],
+      "explanation": "지금도 이어지는 거주 상태를 말하므로 현재시제 live를 씁니다. 주어 I에는 동사 원형이 옵니다."
+    },
+    {
+      "id": "b08-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 자전거를 가지고 있다.  〔현재 상태〕",
+      "correctWords": [
+        "He",
+        "has",
+        "a",
+        "bicycle"
+      ],
+      "distractors": [
+        "had",
+        "is",
+        "having"
+      ],
+      "explanation": "가지고 있다는 현재의 소유 상태를 말합니다. 주어 He에 맞는 have의 형태는 has입니다."
+    },
+    {
+      "id": "b08-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 이 노래를 좋아한다.  〔현재 상태〕",
+      "correctWords": [
+        "She",
+        "likes",
+        "this",
+        "song"
+      ],
+      "distractors": [
+        "liked",
+        "is",
+        "liking"
+      ],
+      "explanation": "좋아한다는 태도·상태는 보통 단순 현재로 말합니다. She가 3인칭 단수이므로 like가 likes가 됩니다."
+    },
+    {
+      "id": "b08-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 걸어서 학교에 간다.  〔현재 습관〕",
+      "correctWords": [
+        "He",
+        "walks",
+        "to",
+        "school"
+      ],
+      "distractors": [
+        "walked",
+        "is",
+        "walking"
+      ],
+      "explanation": "평소의 반복 습관을 말하므로 현재시제 walks를 씁니다. He가 3인칭 단수라 walk에 -s가 붙습니다."
+    },
+    {
+      "id": "b08-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 매일 아침을 먹는다.  〔현재 습관〕",
+      "correctWords": [
+        "I",
+        "eat",
+        "breakfast",
+        "every",
+        "morning"
+      ],
+      "distractors": [
+        "ate",
+        "am",
+        "eating"
+      ],
+      "explanation": "every morning은 반복되는 습관을 나타냅니다. 주어 I에는 동사 원형 eat을 씁니다."
+    },
+    {
+      "id": "b08-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 가끔 영화를 본다.  〔현재 습관〕",
+      "correctWords": [
+        "They",
+        "sometimes",
+        "watch",
+        "movies"
+      ],
+      "distractors": [
+        "watched",
+        "are",
+        "watching"
+      ],
+      "explanation": "sometimes는 가끔 반복되는 일을 나타냅니다. 주어 They가 복수이므로 watch를 그대로 씁니다."
+    },
+    {
+      "id": "b08-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 항상 일찍 잔다.  〔현재 습관〕",
+      "correctWords": [
+        "She",
+        "always",
+        "sleeps",
+        "early"
+      ],
+      "distractors": [
+        "slept",
+        "is",
+        "sleeping"
+      ],
+      "explanation": "always는 반복되는 습관을 나타냅니다. 주어 She가 3인칭 단수이므로 sleep이 sleeps가 됩니다."
+    },
+    {
+      "id": "b08-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 월요일마다 수영한다.  〔현재 습관〕",
+      "correctWords": [
+        "We",
+        "swim",
+        "on",
+        "Mondays"
+      ],
+      "distractors": [
+        "swam",
+        "are",
+        "swimming"
+      ],
+      "explanation": "on Mondays는 매주 반복되는 습관을 나타냅니다. 주어 We가 복수라 swim을 그대로 씁니다."
+    },
+    {
+      "id": "b08-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "물은 100°C에서 끓는다.  〔일반 사실〕",
+      "correctWords": [
+        "Water",
+        "boils",
+        "at",
+        "100°C"
+      ],
+      "distractors": [
+        "boiled",
+        "is",
+        "boiling"
+      ],
+      "explanation": "일반 사실·진리: boils."
+    },
+    {
+      "id": "b08-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "달은 지구 주위를 돈다.  〔일반 사실〕",
+      "correctWords": [
+        "The",
+        "moon",
+        "goes",
+        "around",
+        "the",
+        "Earth"
+      ],
+      "distractors": [
+        "went",
+        "is",
+        "going"
+      ],
+      "explanation": "달의 공전처럼 일반적으로 성립하는 사실에는 현재시제를 씁니다. The moon이 단수 주어이므로 go가 goes가 됩니다."
+    },
+    {
+      "id": "b08-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "새들은 날개로 난다.  〔일반 사실〕",
+      "correctWords": [
+        "Birds",
+        "fly",
+        "with",
+        "wings"
+      ],
+      "distractors": [
+        "flew",
+        "are",
+        "flying"
+      ],
+      "explanation": "새의 비행처럼 일반적으로 성립하는 사실은 현재시제로 말합니다. Birds가 복수 주어이므로 fly를 씁니다."
+    },
+    {
+      "id": "b08-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "얼음은 물에서 뜬다.  〔일반 사실〕",
+      "correctWords": [
+        "Ice",
+        "floats",
+        "on",
+        "water"
+      ],
+      "distractors": [
+        "floated",
+        "is",
+        "floating"
+      ],
+      "explanation": "얼음이 물에 뜨는 것은 일반적인 사실이므로 현재시제를 씁니다. Ice가 단수 주어라 float이 floats가 됩니다."
+    },
+    {
+      "id": "b08-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "회의는 10시에 시작한다.  〔정해진 일정〕",
+      "correctWords": [
+        "The",
+        "meeting",
+        "starts",
+        "at",
+        "ten"
+      ],
+      "distractors": [
+        "started",
+        "will",
+        "start"
+      ],
+      "explanation": "회의 시간처럼 미리 정해진 일정은 미래의 일이어도 현재시제로 나타낼 수 있습니다. The meeting이 단수 주어라 starts가 알맞습니다."
+    },
+    {
+      "id": "b08-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학교는 다음 주 월요일에 시작한다.  〔정해진 일정〕",
+      "correctWords": [
+        "School",
+        "begins",
+        "next",
+        "Monday"
+      ],
+      "distractors": [
+        "began",
+        "will",
+        "begin"
+      ],
+      "explanation": "다음 주의 일이지만 학교 일정으로 정해져 있으므로 현재시제 begins를 쓸 수 있습니다."
+    },
+    {
+      "id": "b08-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "버스는 일곱 시에 도착한다.  〔정해진 일정〕",
+      "correctWords": [
+        "The",
+        "bus",
+        "arrives",
+        "at",
+        "seven"
+      ],
+      "distractors": [
+        "arrived",
+        "is",
+        "arriving"
+      ],
+      "explanation": "버스 시간표에 정해진 도착을 말하므로 현재시제 arrives를 씁니다. The bus가 단수 주어입니다."
+    },
+    {
+      "id": "b08-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비행기는 여섯 시에 착륙한다.  〔정해진 일정〕",
+      "correctWords": [
+        "The",
+        "plane",
+        "lands",
+        "at",
+        "six"
+      ],
+      "distractors": [
+        "landed",
+        "is",
+        "landing"
+      ],
+      "explanation": "비행 일정처럼 정해진 시간표의 일은 현재시제로 표현할 수 있습니다. The plane이 단수 주어라 lands가 됩니다."
+    },
+    {
+      "id": "b08-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 자주 책을 읽는다.  〔현재 습관〕",
+      "correctWords": [
+        "He",
+        "often",
+        "reads",
+        "books"
+      ],
+      "distractors": [
+        "read",
+        "is",
+        "reading"
+      ],
+      "explanation": "often은 반복되는 습관을 나타냅니다. He가 3인칭 단수이므로 read가 reads가 됩니다."
+    },
+    {
+      "id": "b08-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 공원 근처에 산다.  〔현재 상태〕",
+      "correctWords": [
+        "I",
+        "live",
+        "near",
+        "the",
+        "park"
+      ],
+      "distractors": [
+        "lived",
+        "am",
+        "living"
+      ],
+      "explanation": "지금도 이어지는 거주 상태를 말하므로 현재시제 live를 씁니다. 주어 I에는 동사 원형이 옵니다."
+    },
+    {
+      "id": "b08-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 매주 영어를 공부한다.  〔현재 습관〕",
+      "correctWords": [
+        "She",
+        "studies",
+        "English",
+        "every",
+        "week"
+      ],
+      "distractors": [
+        "studied",
+        "is",
+        "studying"
+      ],
+      "explanation": "every week는 반복되는 습관을 나타냅니다. study는 자음+y로 끝나므로 She에 맞춰 studies로 바뀝니다."
+    },
+    {
+      "id": "b08-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기차는 내일 여덟 시 삼십 분에 출발한다.  〔정해진 일정〕",
+      "correctWords": [
+        "The",
+        "train",
+        "leaves",
+        "at",
+        "8:30",
+        "tomorrow"
+      ],
+      "distractors": [
+        "left",
+        "will",
+        "leave"
+      ],
+      "explanation": "내일의 일이지만 시간표에 정해진 출발이므로 현재시제 leaves를 쓸 수 있습니다. The train이 단수 주어라 leave에 -s가 붙습니다."
+    }
+  ]
+}

@@ -1,18 +1,89 @@
+# Flutter / Dart
 *.iml
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Android / iOS local
+.gradle/
+**/.gradle/
+local.properties
+**/local.properties
 .externalNativeBuild
 .cxx
-local.properties
+/captures
+android/local.properties
+android/key.properties
+android/*.jks
+android/*.keystore
+*.jks
+*.keystore
+key.properties
+
+# Dummy native Android at repo root.
+# Android Studio USB 연결이 루트를 Gradle 앱으로 열면 이 파일들이 다시 생긴다.
+# 실제 앱 모듈은 android/ 뿐이다.
+/app/
+/settings.gradle.kts
+/build.gradle.kts
+/gradle.properties
+/gradlew
+/gradlew.bat
+/gradle/
+
+# IDE — USB 기기 선택·Gradle 링크는 작업 트리를 더럽힌다.
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/gradle.xml
+.idea/deploymentTargetSelector.xml
+.idea/misc.xml
+.idea/deviceManager.xml
+.idea/shelf/
+
+# google-services 백업 (살아 있는 json 은 유지)
+android/app/google-services.json.bak*
+android/app/_backup_google_services_*/
+
+# 작업 중 bak / 임시 덤프 / 로그
+_ai_proxy_bak_*/
+_backup_*/
+_pp_tmp_tracks/
+_kg/
+_eg_*
+_tmp_*
+_profile_analyze*
+_store_hits*
+_patch_analysis_font.py
+tmp_*
+tmp_*/
+da*.txt
+*.log
+*.bak
+*.bak_*
+**/*.bak
+**/*.bak_*
+firestore-debug.log
+audit_middle.log
+flutter_0*.log
+flutter_0*.png
+hill_ski_velocity_NOTES.txt
+PUBSPEC_ADD_cloud_functions.txt
+tool_lim9_check.dart
+
+# 작성용 Node (앱 번들에 안 실림)
+node_modules/
+docs/node_modules/
+docs/**/node_modules/
+functions/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

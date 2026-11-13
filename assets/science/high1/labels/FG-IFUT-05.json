@@ -1,0 +1,200 @@
+{
+ "figureId": "FG-IFUT-05",
+ "canvas": [
+  1600,
+  780
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "수집",
+   "x": 0.1305,
+   "y": 0.3808,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "저장",
+   "x": 0.3727,
+   "y": 0.3808,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "분석",
+   "x": 0.6148,
+   "y": 0.3808,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "활용",
+   "x": 0.857,
+   "y": 0.3808,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단계",
+   "x": 0.1091,
+   "y": 0.5318,
+   "size": 0.04103,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하는 일",
+   "x": 0.3666,
+   "y": 0.5318,
+   "size": 0.04103,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.7575,
+   "y": 0.5318,
+   "size": 0.04103,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수집",
+   "x": 0.1091,
+   "y": 0.6287,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "센서·앱·기록으로 자료를 모음",
+   "x": 0.3666,
+   "y": 0.6287,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "교통 카드 이용 기록",
+   "x": 0.7575,
+   "y": 0.6287,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "저장",
+   "x": 0.1091,
+   "y": 0.7256,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "많은 자료를 보관함",
+   "x": 0.3666,
+   "y": 0.7256,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료 저장 장치에 보관",
+   "x": 0.7575,
+   "y": 0.7256,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "분석",
+   "x": 0.1091,
+   "y": 0.8226,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "패턴과 관계를 찾음",
+   "x": 0.3666,
+   "y": 0.8226,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시간대별·정류장별 승객 수 비교",
+   "x": 0.7575,
+   "y": 0.8226,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "활용",
+   "x": 0.1091,
+   "y": 0.9195,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "결과로 결정을 내림",
+   "x": 0.3666,
+   "y": 0.9195,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "승객이 많은 시간에 버스를 늘림",
+   "x": 0.7575,
+   "y": 0.9195,
+   "size": 0.04103,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

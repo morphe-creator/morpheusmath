@@ -1,0 +1,264 @@
+{
+  "id": "M-INEQ-11",
+  "grade": "middle",
+  "title": "분수가 있는 부등식",
+  "sGradeSeconds": 10.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "/"
+  ],
+  "problems": [
+    {
+      "question": "(x + 2)/2 ≥ −4의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "3",
+      "explanation": "정답: x ≥ −5\n양변에 양수 2를 곱하면 x+2 ≥ −8, 따라서 x ≥ −5야."
+    },
+    {
+      "question": "(x + 6)/3 ≥ −2의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "3",
+      "explanation": "정답: x ≥ −4\n양변에 양수 3을 곱하면 x+6 ≥ −6, 따라서 x ≥ −4야."
+    },
+    {
+      "question": "(x + 6)/2 ≥ 0의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "3",
+      "explanation": "정답: x ≥ −3\n양변에 양수 2를 곱하면 x+6 ≥ 0, 따라서 x ≥ −3이야."
+    },
+    {
+      "question": "(x + 12)/3 ≥ 2의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "3",
+      "explanation": "정답: x ≥ −2\n양변에 양수 3을 곱하면 x+12 ≥ 6, 따라서 x ≥ −2야."
+    },
+    {
+      "question": "(x + 10)/2 ≥ 4의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "3",
+      "explanation": "정답: x ≥ −1\n양변에 양수 2를 곱하면 x+10 ≥ 8, 따라서 x ≥ −1이야."
+    },
+    {
+      "question": "(x + 3)/3 ≥ 1의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "3",
+      "explanation": "정답: x ≥ 0\n양변에 양수 3을 곱하면 x+3 ≥ 3, 따라서 x ≥ 0이야."
+    },
+    {
+      "question": "(x + 4)/2 ≥ 3의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "3",
+      "explanation": "정답: x ≥ 1\n양변에 양수 2를 곱하면 x+4 ≥ 6, 따라서 x ≥ 1이야."
+    },
+    {
+      "question": "(x + 9)/3 ≥ 5의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "3",
+      "explanation": "정답: x ≥ 2\n양변에 양수 3을 곱하면 x+9 ≥ 15, 따라서 x ≥ 2야."
+    },
+    {
+      "question": "(x + 8)/2 ≥ 7의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "3",
+      "explanation": "정답: x ≥ 3\n양변에 양수 2를 곱하면 x+8 ≥ 14, 따라서 x ≥ 3이야."
+    },
+    {
+      "question": "(x + 15)/3 ≥ 9의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "3",
+      "explanation": "정답: x ≥ 4\n양변에 양수 3을 곱하면 x+15 ≥ 27, 따라서 x ≥ 4야."
+    },
+    {
+      "question": "(x + 2)/2 ≥ 6의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "3",
+      "explanation": "정답: x ≥ 5\n양변에 양수 2를 곱하면 x+2 ≥ 12, 따라서 x ≥ 5야."
+    },
+    {
+      "question": "(x + 6)/3 ≥ −3의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "3",
+      "explanation": "정답: x ≥ −5\n양변에 양수 3을 곱하면 x+6 ≥ −9, 따라서 x ≥ −5야."
+    },
+    {
+      "question": "(x + 6)/2 ≥ −1의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "3",
+      "explanation": "정답: x ≥ −4\n양변에 양수 2를 곱하면 x+6 ≥ −2, 따라서 x ≥ −4야."
+    },
+    {
+      "question": "(x + 12)/3 ≥ 1의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "3",
+      "explanation": "정답: x ≥ −3\n양변에 양수 3을 곱하면 x+12 ≥ 3, 따라서 x ≥ −3이야."
+    },
+    {
+      "question": "(x + 10)/2 ≥ 3의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "3",
+      "explanation": "정답: x ≥ −2\n양변에 양수 2를 곱하면 x+10 ≥ 6, 따라서 x ≥ −2야."
+    },
+    {
+      "question": "(x + 3)/3 ≥ 0의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "3",
+      "explanation": "정답: x ≥ −1\n양변에 양수 3을 곱하면 x+3 ≥ 0, 따라서 x ≥ −1이야."
+    },
+    {
+      "question": "(x + 4)/2 ≥ 2의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "3",
+      "explanation": "정답: x ≥ 0\n양변에 양수 2를 곱하면 x+4 ≥ 4, 따라서 x ≥ 0이야."
+    },
+    {
+      "question": "(x + 9)/3 ≥ 4의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "3",
+      "explanation": "정답: x ≥ 1\n양변에 양수 3을 곱하면 x+9 ≥ 12, 따라서 x ≥ 1이야."
+    },
+    {
+      "question": "(x + 8)/2 ≥ 6의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "3",
+      "explanation": "정답: x ≥ 2\n양변에 양수 2를 곱하면 x+8 ≥ 12, 따라서 x ≥ 2야."
+    },
+    {
+      "question": "(x + 15)/3 ≥ 8의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "3",
+      "explanation": "정답: x ≥ 3\n양변에 양수 3을 곱하면 x+15 ≥ 24, 따라서 x ≥ 3이야."
+    },
+    {
+      "question": "(x + 2)/2 ≥ 5의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "3",
+      "explanation": "정답: x ≥ 4\n양변에 양수 2를 곱하면 x+2 ≥ 10, 따라서 x ≥ 4야."
+    },
+    {
+      "question": "(x + 6)/3 ≥ 7의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "3",
+      "explanation": "정답: x ≥ 5\n양변에 양수 3을 곱하면 x+6 ≥ 21, 따라서 x ≥ 5야."
+    },
+    {
+      "question": "(x + 6)/2 ≥ −2의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "3",
+      "explanation": "정답: x ≥ −5\n양변에 양수 2를 곱하면 x+6 ≥ −4, 따라서 x ≥ −5야."
+    },
+    {
+      "question": "(x + 12)/3 ≥ 0의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "3",
+      "explanation": "정답: x ≥ −4\n양변에 양수 3을 곱하면 x+12 ≥ 0, 따라서 x ≥ −4야."
+    },
+    {
+      "question": "(x + 10)/2 ≥ 2의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "3",
+      "explanation": "정답: x ≥ −3\n양변에 양수 2를 곱하면 x+10 ≥ 4, 따라서 x ≥ −3이야."
+    },
+    {
+      "question": "(x + 3)/3 ≥ −1의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "3",
+      "explanation": "정답: x ≥ −2\n양변에 양수 3을 곱하면 x+3 ≥ −3, 따라서 x ≥ −2야."
+    },
+    {
+      "question": "(x + 4)/2 ≥ 1의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "3",
+      "explanation": "정답: x ≥ −1\n양변에 양수 2를 곱하면 x+4 ≥ 2, 따라서 x ≥ −1이야."
+    },
+    {
+      "question": "(x + 9)/3 ≥ 3의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "3",
+      "explanation": "정답: x ≥ 0\n양변에 양수 3을 곱하면 x+9 ≥ 9, 따라서 x ≥ 0이야."
+    },
+    {
+      "question": "(x + 8)/2 ≥ 5의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "3",
+      "explanation": "정답: x ≥ 1\n양변에 양수 2를 곱하면 x+8 ≥ 10, 따라서 x ≥ 1이야."
+    },
+    {
+      "question": "(x + 15)/3 ≥ 7의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "3",
+      "explanation": "정답: x ≥ 2\n양변에 양수 3을 곱하면 x+15 ≥ 21, 따라서 x ≥ 2야."
+    },
+    {
+      "question": "(x + 2)/2 ≥ 4의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "3",
+      "explanation": "정답: x ≥ 3\n양변에 양수 2를 곱하면 x+2 ≥ 8, 따라서 x ≥ 3이야."
+    },
+    {
+      "question": "(x + 6)/3 ≥ 6의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "3",
+      "explanation": "정답: x ≥ 4\n양변에 양수 3을 곱하면 x+6 ≥ 18, 따라서 x ≥ 4야."
+    },
+    {
+      "question": "(x + 6)/2 ≥ 8의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "3",
+      "explanation": "정답: x ≥ 5\n양변에 양수 2를 곱하면 x+6 ≥ 16, 따라서 x ≥ 5야."
+    },
+    {
+      "question": "(x + 12)/3 ≥ −1의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "3",
+      "explanation": "정답: x ≥ −5\n양변에 양수 3을 곱하면 x+12 ≥ −3, 따라서 x ≥ −5야."
+    },
+    {
+      "question": "(x + 10)/2 ≥ 1의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "3",
+      "explanation": "정답: x ≥ −4\n양변에 양수 2를 곱하면 x+10 ≥ 2, 따라서 x ≥ −4야."
+    },
+    {
+      "question": "(x + 3)/3 ≥ −2의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "3",
+      "explanation": "정답: x ≥ −3\n양변에 양수 3을 곱하면 x+3 ≥ −6, 따라서 x ≥ −3이야."
+    },
+    {
+      "question": "(x + 4)/2 ≥ 0의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "3",
+      "explanation": "정답: x ≥ −2\n양변에 양수 2를 곱하면 x+4 ≥ 0, 따라서 x ≥ −2야."
+    },
+    {
+      "question": "(x + 9)/3 ≥ 2의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "3",
+      "explanation": "정답: x ≥ −1\n양변에 양수 3을 곱하면 x+9 ≥ 6, 따라서 x ≥ −1이야."
+    },
+    {
+      "question": "(x + 8)/2 ≥ 4의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "3",
+      "explanation": "정답: x ≥ 0\n양변에 양수 2를 곱하면 x+8 ≥ 8, 따라서 x ≥ 0이야."
+    },
+    {
+      "question": "(x + 15)/3 ≥ 6의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "3",
+      "explanation": "정답: x ≥ 1\n양변에 양수 3을 곱하면 x+15 ≥ 18, 따라서 x ≥ 1이야."
+    },
+    {
+      "question": "(x + 2)/2 ≥ 3의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "3",
+      "explanation": "정답: x ≥ 2\n양변에 양수 2를 곱하면 x+2 ≥ 6, 따라서 x ≥ 2야."
+    },
+    {
+      "question": "(x + 6)/3 ≥ 5의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "3",
+      "explanation": "정답: x ≥ 3\n양변에 양수 3을 곱하면 x+6 ≥ 15, 따라서 x ≥ 3이야."
+    },
+    {
+      "question": "(x + 6)/2 ≥ 7의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "3",
+      "explanation": "정답: x ≥ 4\n양변에 양수 2를 곱하면 x+6 ≥ 14, 따라서 x ≥ 4야."
+    },
+    {
+      "question": "(x + 12)/3 ≥ 9의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "3",
+      "explanation": "정답: x ≥ 5\n양변에 양수 3을 곱하면 x+12 ≥ 27, 따라서 x ≥ 5야."
+    },
+    {
+      "question": "(x + 10)/2 ≥ 0의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "3",
+      "explanation": "정답: x ≥ −5\n양변에 양수 2를 곱하면 x+10 ≥ 0, 따라서 x ≥ −5야."
+    },
+    {
+      "question": "(x + 3)/3 ≥ −3의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "3",
+      "explanation": "정답: x ≥ −4\n양변에 양수 3을 곱하면 x+3 ≥ −9, 따라서 x ≥ −4야."
+    },
+    {
+      "question": "(x + 4)/2 ≥ −1의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "3",
+      "explanation": "정답: x ≥ −3\n양변에 양수 2를 곱하면 x+4 ≥ −2, 따라서 x ≥ −3이야."
+    },
+    {
+      "question": "(x + 9)/3 ≥ 1의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "3",
+      "explanation": "정답: x ≥ −2\n양변에 양수 3을 곱하면 x+9 ≥ 3, 따라서 x ≥ −2야."
+    },
+    {
+      "question": "(x + 8)/2 ≥ 3의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "3",
+      "explanation": "정답: x ≥ −1\n양변에 양수 2를 곱하면 x+8 ≥ 6, 따라서 x ≥ −1이야."
+    },
+    {
+      "question": "(x + 15)/3 ≥ 5의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "3",
+      "explanation": "정답: x ≥ 0\n양변에 양수 3을 곱하면 x+15 ≥ 15, 따라서 x ≥ 0이야."
+    }
+  ]
+}

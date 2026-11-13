@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -age 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-age",
+    "meaning_ko": "행위·결과·모음·비용",
+    "note_ko": "-age는 동사·명사 어근 뒤에 붙어 '행위·결과·모음·비용'을 나타내는 명사를 만듭니다. pack→package(소포), store→storage(저장), marry→marriage(결혼), herit→heritage(유산)처럼 행위의 결과, 물건의 모음, 장소·비용·비율을 구체적인 명사로 바꿀 때 씁니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_age",
+      "grade": "middle",
+      "name_ko": "-age 접미어",
+      "name_en": "Suffix -age",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "package",
+          "ko": "소포, 꾸러미",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The mail carrier left a package on our front porch.",
+          "example_ko": "우편 배달원이 우리 현관 앞에 소포를 놓고 갔다."
+        },
+        {
+          "en": "village",
+          "ko": "마을",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The small village holds a harvest festival each autumn.",
+          "example_ko": "작은 마을은 매년 가을 수확 축제를 연다."
+        },
+        {
+          "en": "damage",
+          "ko": "손해, 피해",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Flood damage forced the school to close for repairs.",
+          "example_ko": "홍수 피해로 학교가 수리를 위해 문을 닫아야 했다."
+        },
+        {
+          "en": "storage",
+          "ko": "저장, 보관",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Cold storage keeps fresh fruit safe before market day.",
+          "example_ko": "냉장 보관이 시장 날 전까지 신선한 과일을 안전하게 보관한다."
+        },
+        {
+          "en": "marriage",
+          "ko": "결혼",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Their marriage was celebrated with a simple garden ceremony.",
+          "example_ko": "그들의 결혼은 소박한 정원 예식으로 축하되었다."
+        },
+        {
+          "en": "language",
+          "ko": "언어",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "English language class begins with ten minutes of reading.",
+          "example_ko": "영어 수업은 십 분간 읽기로 시작한다."
+        },
+        {
+          "en": "shortage",
+          "ko": "부족, 결핍",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A water shortage made everyone save every drop carefully.",
+          "example_ko": "물 부족으로 모두가 물 한 방울도 아껴 썼다."
+        },
+        {
+          "en": "passage",
+          "ko": "통로, 통과",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The underground passage connects the library to the metro.",
+          "example_ko": "지하 통로가 도서관과 지하철을 연결한다."
+        },
+        {
+          "en": "mileage",
+          "ko": "주행거리",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The car mileage shows we drove two hundred miles this week.",
+          "example_ko": "자동차 주행거리를 보면 이번 주에 이백 마일을 운전했다."
+        },
+        {
+          "en": "heritage",
+          "ko": "유산, 전통",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Local heritage includes old buildings and traditional crafts in our town.",
+          "example_ko": "지역 유산에는 우리 마을의 오래된 건물과 전통 공예가 포함된다."
+        },
+        {
+          "en": "garbage",
+          "ko": "쓰레기",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "City workers collect garbage from streets early every morning.",
+          "example_ko": "시청 직원들은 매일 이른 아침 거리에서 쓰레기를 수거한다."
+        },
+        {
+          "en": "carriage",
+          "ko": "마차",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The horse carriage rolled slowly through the historic town square.",
+          "example_ko": "마차가 역사적인 마을 광장을 천천히 지나갔다."
+        },
+        {
+          "en": "coverage",
+          "ko": "보도, 보장범위",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "News coverage of the science fair reached the local paper.",
+          "example_ko": "과학 박람회 뉴스 보도가 지역 신문에 실렸다."
+        },
+        {
+          "en": "percentage",
+          "ko": "백분율",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A high percentage of students passed the math quiz.",
+          "example_ko": "높은 비율의 학생들이 수학 퀴즈를 통과했다."
+        },
+        {
+          "en": "footage",
+          "ko": "영상, 길이",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Security footage showed who returned the lost wallet.",
+          "example_ko": "보안 영상이 분실된 지갑을 돌려준 사람을 보여 주었다."
+        },
+        {
+          "en": "bondage",
+          "ko": "속박, 노예 상태",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "History books describe bondage as part of a painful past era.",
+          "example_ko": "역사책은 속박을 고통스러운 과거 시대의 일부로 설명한다."
+        },
+        {
+          "en": "mortgage",
+          "ko": "주택담보대출",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Her parents signed a mortgage to buy their first house.",
+          "example_ko": "그녀의 부모는 첫 집을 사기 위해 주택담보대출 계약에 서명했다."
+        },
+        {
+          "en": "anchorage",
+          "ko": "정박지",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The ship found safe anchorage in the quiet northern bay.",
+          "example_ko": "그 배는 조용한 북부 만에서 안전한 정박지를 찾았다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "package",
+            "ko": "소포, 꾸러미",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pack(싸다) + age(결과) = 소포",
+            "parts": [
+              {
+                "form": "pack",
+                "role": "root",
+                "meaning_ko": "싸다"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "결과·모음"
+              }
+            ]
+          },
+          "mainExample": "The mail carrier left a package on our front porch.",
+          "example_ko": "우편 배달원이 우리 현관 앞에 소포를 놓고 갔다.",
+          "synonyms": [
+            {
+              "en": "parcel",
+              "ko": "소포"
+            },
+            {
+              "en": "bundle",
+              "ko": "묶음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "contents",
+              "ko": "내용물"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The mail carrier left a _____ on our front porch.",
+            "blank_form": "package",
+            "example_ko": "우편 배달원이 우리 현관 앞에 소포를 놓고 갔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "package",
+              "past": "package"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "village",
+            "ko": "마을",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "vill(촌락) + age(집합) = 마을",
+            "parts": [
+              {
+                "form": "vill",
+                "role": "root",
+                "meaning_ko": "촌락"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "집합·장소"
+              }
+            ]
+          },
+          "mainExample": "The small village holds a harvest festival each autumn.",
+          "example_ko": "작은 마을은 매년 가을 수확 축제를 연다.",
+          "synonyms": [
+            {
+              "en": "hamlet",
+              "ko": "작은마을"
+            },
+            {
+              "en": "town",
+              "ko": "읍내"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "metropolis",
+              "ko": "대도시"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The small _____ holds a harvest festival each autumn.",
+            "blank_form": "village",
+            "example_ko": "작은 마을은 매년 가을 수확 축제를 연다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "village",
+              "past": "village"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "damage",
+            "ko": "손해, 피해",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dam(해를 입히다) + age(결과) = 손해",
+            "parts": [
+              {
+                "form": "dam",
+                "role": "root",
+                "meaning_ko": "해를 입히다"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "결과·비용"
+              }
+            ]
+          },
+          "mainExample": "Flood damage forced the school to close for repairs.",
+          "example_ko": "홍수 피해로 학교가 수리를 위해 문을 닫아야 했다.",
+          "synonyms": [
+            {
+              "en": "harm",
+              "ko": "해"
+            },
+            {
+              "en": "injury",
+              "ko": "손상"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "benefit",
+              "ko": "이익"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Flood _____ forced the school to close for repairs.",
+            "blank_form": "damage",
+            "example_ko": "홍수 피해로 학교가 수리를 위해 문을 닫아야 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "damage",
+              "past": "damage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "storage",
+            "ko": "저장, 보관",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "store(보관하다) + age(장소) = 저장",
+            "parts": [
+              {
+                "form": "store",
+                "role": "root",
+                "meaning_ko": "보관하다"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "장소·행위"
+              }
+            ]
+          },
+          "mainExample": "Cold storage keeps fresh fruit safe before market day.",
+          "example_ko": "냉장 보관이 시장 날 전까지 신선한 과일을 안전하게 보관한다.",
+          "synonyms": [
+            {
+              "en": "warehouse",
+              "ko": "창고"
+            },
+            {
+              "en": "depot",
+              "ko": "저장소"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disposal",
+              "ko": "처분"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Cold _____ keeps fresh fruit safe before market day.",
+            "blank_form": "storage",
+            "example_ko": "냉장 보관이 시장 날 전까지 신선한 과일을 안전하게 보관한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "storage",
+              "past": "storage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "marriage",
+            "ko": "결혼",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "marry(결혼하다) + age(행위) = 결혼",
+            "parts": [
+              {
+                "form": "marry",
+                "role": "root",
+                "meaning_ko": "결혼하다"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "행위·상태"
+              }
+            ]
+          },
+          "mainExample": "Their marriage was celebrated with a simple garden ceremony.",
+          "example_ko": "그들의 결혼은 소박한 정원 예식으로 축하되었다.",
+          "synonyms": [
+            {
+              "en": "wedding",
+              "ko": "결혼식"
+            },
+            {
+              "en": "union",
+              "ko": "결합"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "divorce",
+              "ko": "이혼"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Their _____ was celebrated with a simple garden ceremony.",
+            "blank_form": "marriage",
+            "example_ko": "그들의 결혼은 소박한 정원 예식으로 축하되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "marriage",
+              "past": "marriage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "language",
+            "ko": "언어",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "langu(말) + age(체계) = 언어",
+            "parts": [
+              {
+                "form": "langu",
+                "role": "root",
+                "meaning_ko": "말"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "체계·모음"
+              }
+            ]
+          },
+          "mainExample": "English language class begins with ten minutes of reading.",
+          "example_ko": "영어 수업은 십 분간 읽기로 시작한다.",
+          "synonyms": [
+            {
+              "en": "speech",
+              "ko": "말"
+            },
+            {
+              "en": "tongue",
+              "ko": "언어"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "silence",
+              "ko": "침묵"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "English _____ class begins with ten minutes of reading.",
+            "blank_form": "language",
+            "example_ko": "영어 수업은 십 분간 읽기로 시작한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "language",
+              "past": "language"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "shortage",
+            "ko": "부족, 결핍",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "short(부족한) + age(상태) = 부족",
+            "parts": [
+              {
+                "form": "short",
+                "role": "root",
+                "meaning_ko": "부족한"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "상태·결과"
+              }
+            ]
+          },
+          "mainExample": "A water shortage made everyone save every drop carefully.",
+          "example_ko": "물 부족으로 모두가 물 한 방울도 아껴 썼다.",
+          "synonyms": [
+            {
+              "en": "scarcity",
+              "ko": "부족"
+            },
+            {
+              "en": "lack",
+              "ko": "결핍"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "surplus",
+              "ko": "잉여"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A water _____ made everyone save every drop carefully.",
+            "blank_form": "shortage",
+            "example_ko": "물 부족으로 모두가 물 한 방울도 아껴 썼다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "shortage",
+              "past": "shortage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "passage",
+            "ko": "통로, 통과",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pass(지나가다) + age(통로) = 통로",
+            "parts": [
+              {
+                "form": "pass",
+                "role": "root",
+                "meaning_ko": "지나가다"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "통로·행위"
+              }
+            ]
+          },
+          "mainExample": "The underground passage connects the library to the metro.",
+          "example_ko": "지하 통로가 도서관과 지하철을 연결한다.",
+          "synonyms": [
+            {
+              "en": "corridor",
+              "ko": "복도"
+            },
+            {
+              "en": "hallway",
+              "ko": "통로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "blockage",
+              "ko": "막힘"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The underground _____ connects the library to the metro.",
+            "blank_form": "passage",
+            "example_ko": "지하 통로가 도서관과 지하철을 연결한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "passage",
+              "past": "passage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mileage",
+            "ko": "주행거리",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mile(마일) + age(거리) = 주행거리",
+            "parts": [
+              {
+                "form": "mile",
+                "role": "root",
+                "meaning_ko": "마일"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "거리·비용"
+              }
+            ]
+          },
+          "mainExample": "The car mileage shows we drove two hundred miles this week.",
+          "example_ko": "자동차 주행거리를 보면 이번 주에 이백 마일을 운전했다.",
+          "synonyms": [
+            {
+              "en": "distance",
+              "ko": "거리"
+            },
+            {
+              "en": "travel",
+              "ko": "이동"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stillness",
+              "ko": "정지"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The car _____ shows we drove two hundred miles this week.",
+            "blank_form": "mileage",
+            "example_ko": "자동차 주행거리를 보면 이번 주에 이백 마일을 운전했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "mileage",
+              "past": "mileage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "heritage",
+            "ko": "유산, 전통",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "herit(물려받다) + age(모음) = 유산",
+            "parts": [
+              {
+                "form": "herit",
+                "role": "root",
+                "meaning_ko": "물려받다, 유산"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "모음·상태"
+              }
+            ]
+          },
+          "mainExample": "Local heritage includes old buildings and traditional crafts in our town.",
+          "example_ko": "지역 유산에는 우리 마을의 오래된 건물과 전통 공예가 포함된다.",
+          "synonyms": [
+            {
+              "en": "legacy",
+              "ko": "유산"
+            },
+            {
+              "en": "tradition",
+              "ko": "전통"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "novelty",
+              "ko": "새로움"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Local _____ includes old buildings and traditional crafts in our town.",
+            "blank_form": "heritage",
+            "example_ko": "지역 유산에는 우리 마을의 오래된 건물과 전통 공예가 포함된다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "heritage",
+              "past": "heritage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "garbage",
+            "ko": "쓰레기",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "garb(쓰레기) + age(모음) = 쓰레기",
+            "parts": [
+              {
+                "form": "garb",
+                "role": "root",
+                "meaning_ko": "쓰레기"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "모음·결과"
+              }
+            ]
+          },
+          "mainExample": "City workers collect garbage from streets early every morning.",
+          "example_ko": "시청 직원들은 매일 이른 아침 거리에서 쓰레기를 수거한다.",
+          "synonyms": [
+            {
+              "en": "trash",
+              "ko": "쓰레기"
+            },
+            {
+              "en": "waste",
+              "ko": "폐기물"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "treasure",
+              "ko": "보물"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "City workers collect _____ from streets early every morning.",
+            "blank_form": "garbage",
+            "example_ko": "시청 직원들은 매일 이른 아침 거리에서 쓰레기를 수거한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "garbage",
+              "past": "garbage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "carriage",
+            "ko": "마차",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "carry(나르다) + age(수단) = 마차",
+            "parts": [
+              {
+                "form": "carry",
+                "role": "root",
+                "meaning_ko": "나르다"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "수단·장소"
+              }
+            ]
+          },
+          "mainExample": "The horse carriage rolled slowly through the historic town square.",
+          "example_ko": "마차가 역사적인 마을 광장을 천천히 지나갔다.",
+          "synonyms": [
+            {
+              "en": "wagon",
+              "ko": "마차"
+            },
+            {
+              "en": "coach",
+              "ko": "객차"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sedan",
+              "ko": "승용차"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The horse _____ rolled slowly through the historic town square.",
+            "blank_form": "carriage",
+            "example_ko": "마차가 역사적인 마을 광장을 천천히 지나갔다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "carriage",
+              "past": "carriage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "coverage",
+            "ko": "보도, 보장범위",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "cover(덮다) + age(범위) = 보도",
+            "parts": [
+              {
+                "form": "cover",
+                "role": "root",
+                "meaning_ko": "덮다"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "범위·결과"
+              }
+            ]
+          },
+          "mainExample": "News coverage of the science fair reached the local paper.",
+          "example_ko": "과학 박람회 뉴스 보도가 지역 신문에 실렸다.",
+          "synonyms": [
+            {
+              "en": "reporting",
+              "ko": "보도"
+            },
+            {
+              "en": "scope",
+              "ko": "범위"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "omission",
+              "ko": "누락"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "News _____ of the science fair reached the local paper.",
+            "blank_form": "coverage",
+            "example_ko": "과학 박람회 뉴스 보도가 지역 신문에 실렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "coverage",
+              "past": "coverage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "percentage",
+            "ko": "백분율",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "percent(백분율) + age(비율) = 백분율",
+            "parts": [
+              {
+                "form": "percent",
+                "role": "root",
+                "meaning_ko": "백분율"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "비율·모음"
+              }
+            ]
+          },
+          "mainExample": "A high percentage of students passed the math quiz.",
+          "example_ko": "높은 비율의 학생들이 수학 퀴즈를 통과했다.",
+          "synonyms": [
+            {
+              "en": "ratio",
+              "ko": "비율"
+            },
+            {
+              "en": "proportion",
+              "ko": "비례"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "entirety",
+              "ko": "전체"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A high _____ of students passed the math quiz.",
+            "blank_form": "percentage",
+            "example_ko": "높은 비율의 학생들이 수학 퀴즈를 통과했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "percentage",
+              "past": "percentage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "footage",
+            "ko": "영상, 길이",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "foot(피트) + age(길이) = 영상",
+            "parts": [
+              {
+                "form": "foot",
+                "role": "root",
+                "meaning_ko": "피트"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "길이·기록"
+              }
+            ]
+          },
+          "mainExample": "Security footage showed who returned the lost wallet.",
+          "example_ko": "보안 영상이 분실된 지갑을 돌려준 사람을 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "recording",
+              "ko": "녹화"
+            },
+            {
+              "en": "clip",
+              "ko": "클립"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "snapshot",
+              "ko": "사진"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Security _____ showed who returned the lost wallet.",
+            "blank_form": "footage",
+            "example_ko": "보안 영상이 분실된 지갑을 돌려준 사람을 보여 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "footage",
+              "past": "footage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "bondage",
+            "ko": "속박, 노예 상태",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "bond(속박) + age(상태) = 속박",
+            "parts": [
+              {
+                "form": "bond",
+                "role": "root",
+                "meaning_ko": "속박"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "상태·결과"
+              }
+            ]
+          },
+          "mainExample": "History books describe bondage as part of a painful past era.",
+          "example_ko": "역사책은 속박을 고통스러운 과거 시대의 일부로 설명한다.",
+          "synonyms": [
+            {
+              "en": "slavery",
+              "ko": "노예제"
+            },
+            {
+              "en": "captivity",
+              "ko": "억류"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "freedom",
+              "ko": "자유"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "History books describe _____ as part of a painful past era.",
+            "blank_form": "bondage",
+            "example_ko": "역사책은 속박을 고통스러운 과거 시대의 일부로 설명한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "bondage",
+              "past": "bondage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mortgage",
+            "ko": "주택담보대출",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mort(담보) + age(비용) = 주택담보대출",
+            "parts": [
+              {
+                "form": "mort",
+                "role": "root",
+                "meaning_ko": "담보"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "비용·계약"
+              }
+            ]
+          },
+          "mainExample": "Her parents signed a mortgage to buy their first house.",
+          "example_ko": "그녀의 부모는 첫 집을 사기 위해 주택담보대출 계약에 서명했다.",
+          "synonyms": [
+            {
+              "en": "loan",
+              "ko": "대출"
+            },
+            {
+              "en": "debt",
+              "ko": "부채"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ownership",
+              "ko": "소유"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her parents signed a _____ to buy their first house.",
+            "blank_form": "mortgage",
+            "example_ko": "그녀의 부모는 첫 집을 사기 위해 주택담보대출 계약에 서명했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mortgage",
+              "past": "mortgage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "anchorage",
+            "ko": "정박지",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "anchor(닻) + age(장소) = 정박지",
+            "parts": [
+              {
+                "form": "anchor",
+                "role": "root",
+                "meaning_ko": "닻"
+              },
+              {
+                "form": "age",
+                "role": "suffix",
+                "meaning_ko": "장소·상태"
+              }
+            ]
+          },
+          "mainExample": "The ship found safe anchorage in the quiet northern bay.",
+          "example_ko": "그 배는 조용한 북부 만에서 안전한 정박지를 찾았다.",
+          "synonyms": [
+            {
+              "en": "harbor",
+              "ko": "항구"
+            },
+            {
+              "en": "port",
+              "ko": "항만"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "departure",
+              "ko": "출항"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The ship found safe _____ in the quiet northern bay.",
+            "blank_form": "anchorage",
+            "example_ko": "그 배는 조용한 북부 만에서 안전한 정박지를 찾았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "anchorage",
+              "past": "anchorage"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

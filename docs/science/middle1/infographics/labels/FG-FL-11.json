@@ -1,0 +1,289 @@
+{
+ "figureId": "FG-FL-11",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "탁구공\n뜨거운 물",
+   "x": 0.1388,
+   "y": 0.0917,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음",
+   "x": 0.0475,
+   "y": 0.1917,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나중",
+   "x": 0.0475,
+   "y": 0.425,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도",
+   "x": 0.0437,
+   "y": 0.65,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높아진다",
+   "x": 0.2344,
+   "y": 0.65,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.0437,
+   "y": 0.7333,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "커져서\n공이 펴진다",
+   "x": 0.1388,
+   "y": 0.8542,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍선\n냉동실",
+   "x": 0.3825,
+   "y": 0.0917,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음",
+   "x": 0.2913,
+   "y": 0.1917,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나중",
+   "x": 0.2913,
+   "y": 0.425,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도",
+   "x": 0.2875,
+   "y": 0.65,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮아진다",
+   "x": 0.4781,
+   "y": 0.65,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.2875,
+   "y": 0.7333,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작아져서\n풍선이\n쪼그라든다",
+   "x": 0.3825,
+   "y": 0.8542,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "페트병\n햇볕",
+   "x": 0.6262,
+   "y": 0.0917,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음",
+   "x": 0.535,
+   "y": 0.1917,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나중",
+   "x": 0.535,
+   "y": 0.425,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도",
+   "x": 0.5312,
+   "y": 0.65,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높아진다",
+   "x": 0.7219,
+   "y": 0.65,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.5312,
+   "y": 0.7333,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "커져서\n병이 팽팽해진다",
+   "x": 0.6262,
+   "y": 0.8542,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "풍선\n따뜻한 곳→찬 곳",
+   "x": 0.87,
+   "y": 0.0917,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "처음",
+   "x": 0.7788,
+   "y": 0.1917,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나중",
+   "x": 0.7788,
+   "y": 0.425,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도",
+   "x": 0.775,
+   "y": 0.65,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮아진다",
+   "x": 0.9656,
+   "y": 0.65,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부피",
+   "x": 0.775,
+   "y": 0.7333,
+   "size": 0.0299,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작아진다",
+   "x": 0.87,
+   "y": 0.8542,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

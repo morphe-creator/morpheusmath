@@ -1,0 +1,1396 @@
+{
+  "description": "중등 un- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "un-",
+    "meaning_ko": "아니다, 부정, 반대 / (동작을) 되돌림",
+    "note_ko": "un-는 'not'의 뜻으로 형용사·명사 앞에 붙어 부정을 나타내거나, 동사 앞에 붙어 pack→unpack처럼 행동을 거꾸로 되돌리는 뜻이 됩니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_un",
+      "grade": "middle",
+      "name_ko": "un- 접두어",
+      "name_en": "Prefix un-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "unhappy",
+          "ko": "불행한, 슬픈",
+          "pos": "adjective",
+          "example_en": "He looked unhappy after hearing the bad news.",
+          "example_ko": "그는 나쁜 소식을 듣고 슬퍼 보였다.",
+          "priority": 3
+        },
+        {
+          "en": "unfair",
+          "ko": "불공정한",
+          "pos": "adjective",
+          "example_en": "It is unfair to blame only one student for the mistake.",
+          "example_ko": "실수에 대해 한 학생만 탓하는 것은 불공정하다.",
+          "priority": 3
+        },
+        {
+          "en": "unable",
+          "ko": "할 수 없는",
+          "pos": "adjective",
+          "example_en": "I was unable to finish the homework on time.",
+          "example_ko": "나는 숙제를 제시간에 끝낼 수 없었다.",
+          "priority": 3
+        },
+        {
+          "en": "unknown",
+          "ko": "알려지지 않은",
+          "pos": "adjective",
+          "example_en": "The cause of the problem is still unknown.",
+          "example_ko": "그 문제의 원인은 아직 알려지지 않았다.",
+          "priority": 2
+        },
+        {
+          "en": "unusual",
+          "ko": "특이한, 드문",
+          "pos": "adjective",
+          "example_en": "We had unusual weather this spring.",
+          "example_ko": "우리는 이번 봄에 특이한 날씨를 겪었다.",
+          "priority": 3
+        },
+        {
+          "en": "uncomfortable",
+          "ko": "불편한",
+          "pos": "adjective",
+          "example_en": "These shoes feel uncomfortable after a long walk.",
+          "example_ko": "오래 걸은 뒤 이 신발은 불편하게 느껴진다.",
+          "priority": 2
+        },
+        {
+          "en": "unhealthy",
+          "ko": "건강하지 않은",
+          "pos": "adjective",
+          "example_en": "Eating too much candy is unhealthy.",
+          "example_ko": "사탕을 너무 많이 먹는 것은 건강에 좋지 않다.",
+          "priority": 2
+        },
+        {
+          "en": "unfriendly",
+          "ko": "불친절한",
+          "pos": "adjective",
+          "example_en": "The clerk was unfriendly to the customers.",
+          "example_ko": "그 점원은 고객들에게 불친절했다.",
+          "priority": 2
+        },
+        {
+          "en": "uncertain",
+          "ko": "확실하지 않은",
+          "pos": "adjective",
+          "example_en": "I am uncertain about the answer to this question.",
+          "example_ko": "나는 이 문제의 답이 확실하지 않다.",
+          "priority": 2
+        },
+        {
+          "en": "unnecessary",
+          "ko": "불필요한",
+          "pos": "adjective",
+          "example_en": "Please remove unnecessary details from your report.",
+          "example_ko": "보고서에서 불필요한 내용을 삭제해 주세요.",
+          "priority": 2
+        },
+        {
+          "en": "unbelievable",
+          "ko": "믿을 수 없는",
+          "pos": "adjective",
+          "example_en": "The magician performed an unbelievable trick.",
+          "example_ko": "그 마술사는 믿을 수 없는 마술을 보여 주었다.",
+          "priority": 2
+        },
+        {
+          "en": "unlucky",
+          "ko": "운이 없는",
+          "pos": "adjective",
+          "example_en": "He was unlucky to miss the school bus this morning.",
+          "example_ko": "그는 오늘 아침 학교 버스를 놓쳐 운이 없었다.",
+          "priority": 2
+        },
+        {
+          "en": "unlock",
+          "ko": "잠금을 풀다",
+          "pos": "verb",
+          "example_en": "She unlocked the door with a small key.",
+          "example_ko": "그녀는 작은 열쇠로 문 잠금을 풀었다.",
+          "priority": 3
+        },
+        {
+          "en": "unpack",
+          "ko": "(짐을) 풀다",
+          "pos": "verb",
+          "example_en": "We unpacked our bags after arriving at the hotel.",
+          "example_ko": "우리는 호텔에 도착한 뒤 가방을 풀었다.",
+          "priority": 3
+        },
+        {
+          "en": "untie",
+          "ko": "(끈을) 풀다",
+          "pos": "verb",
+          "example_en": "He untied his shoelaces before taking off his shoes.",
+          "example_ko": "그는 신발을 벗기 전에 신발끈을 풀었다.",
+          "priority": 3
+        },
+        {
+          "en": "unwrap",
+          "ko": "(포장을) 풀다",
+          "pos": "verb",
+          "example_en": "The children unwrapped their gifts eagerly.",
+          "example_ko": "아이들은 선물 포장을 기대에 차서 풀었다.",
+          "priority": 3
+        },
+        {
+          "en": "unload",
+          "ko": "(짐을) 내리다",
+          "pos": "verb",
+          "example_en": "Workers unloaded boxes from the truck.",
+          "example_ko": "일꾼들은 트럭에서 상자를 내렸다.",
+          "priority": 3
+        },
+        {
+          "en": "uncover",
+          "ko": "덮개를 벗기다, 발견하다",
+          "pos": "verb",
+          "example_en": "Scientists uncovered a new species in the forest.",
+          "example_ko": "과학자들은 숲에서 새로운 종을 발견했다.",
+          "priority": 3
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "unhappy",
+            "ko": "불행한, 슬픈",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + happy(행복한) = 행복하지 않은 = 불행한, 슬픈",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정, 아니다"
+              },
+              {
+                "form": "happy",
+                "role": "root",
+                "meaning_ko": "행복한"
+              }
+            ]
+          },
+          "mainExample": "He looked unhappy after hearing the bad news.",
+          "example_ko": "그는 나쁜 소식을 듣고 슬퍼 보였다.",
+          "synonyms": [
+            {
+              "en": "sad",
+              "ko": "슬픈"
+            },
+            {
+              "en": "miserable",
+              "ko": "비참한"
+            },
+            {
+              "en": "gloomy",
+              "ko": "우울한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "happy",
+              "ko": "행복한"
+            },
+            {
+              "en": "cheerful",
+              "ko": "쾌활한"
+            },
+            {
+              "en": "joyful",
+              "ko": "즐거운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He looked _____ after hearing the bad news.",
+            "blank_form": "unhappy",
+            "example_ko": "그는 나쁜 소식을 듣고 슬퍼 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unhappy",
+              "past": "unhappy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unfair",
+            "ko": "불공정한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + fair(공정한) = 공정하지 않은 = 불공정한",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "fair",
+                "role": "root",
+                "meaning_ko": "공정한"
+              }
+            ]
+          },
+          "mainExample": "It is unfair to blame only one student for the mistake.",
+          "example_ko": "실수에 대해 한 학생만 탓하는 것은 불공정하다.",
+          "synonyms": [
+            {
+              "en": "unjust",
+              "ko": "부당한"
+            },
+            {
+              "en": "biased",
+              "ko": "편파적인"
+            },
+            {
+              "en": "wrong",
+              "ko": "잘못된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fair",
+              "ko": "공정한"
+            },
+            {
+              "en": "just",
+              "ko": "정의로운"
+            },
+            {
+              "en": "equal",
+              "ko": "평등한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It is _____ to blame only one student for the mistake.",
+            "blank_form": "unfair",
+            "example_ko": "실수에 대해 한 학생만 탓하는 것은 불공정하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unfair",
+              "past": "unfair"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unable",
+            "ko": "할 수 없는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + able(할 수 있는) = 할 수 없는",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "able",
+                "role": "root",
+                "meaning_ko": "할 수 있는"
+              }
+            ]
+          },
+          "mainExample": "I was unable to finish the homework on time.",
+          "example_ko": "나는 숙제를 제시간에 끝낼 수 없었다.",
+          "synonyms": [
+            {
+              "en": "incapable",
+              "ko": "능력 없는"
+            },
+            {
+              "en": "powerless",
+              "ko": "무력한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "able",
+              "ko": "할 수 있는"
+            },
+            {
+              "en": "capable",
+              "ko": "유능한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I was _____ to finish the homework on time.",
+            "blank_form": "unable",
+            "example_ko": "나는 숙제를 제시간에 끝낼 수 없었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unable",
+              "past": "unable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unknown",
+            "ko": "알려지지 않은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + known(알려진) = 알려지지 않은",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "know",
+                "role": "root",
+                "meaning_ko": "알다"
+              },
+              {
+                "form": "n",
+                "role": "suffix",
+                "meaning_ko": "과거분사/형용사"
+              }
+            ]
+          },
+          "mainExample": "The cause of the problem is still unknown.",
+          "example_ko": "그 문제의 원인은 아직 알려지지 않았다.",
+          "synonyms": [
+            {
+              "en": "unfamiliar",
+              "ko": "낯선"
+            },
+            {
+              "en": "mysterious",
+              "ko": "신비한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "known",
+              "ko": "알려진"
+            },
+            {
+              "en": "familiar",
+              "ko": "익숙한"
+            },
+            {
+              "en": "famous",
+              "ko": "유명한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The cause of the problem is still _____.",
+            "blank_form": "unknown",
+            "example_ko": "그 문제의 원인은 아직 알려지지 않았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unknown",
+              "past": "unknown"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unusual",
+            "ko": "특이한, 드문",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + usual(보통의) = 보통이 아닌 = 특이한, 드문",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "usual",
+                "role": "root",
+                "meaning_ko": "보통의"
+              }
+            ]
+          },
+          "mainExample": "We had unusual weather this spring.",
+          "example_ko": "우리는 이번 봄에 특이한 날씨를 겪었다.",
+          "synonyms": [
+            {
+              "en": "rare",
+              "ko": "드문"
+            },
+            {
+              "en": "strange",
+              "ko": "이상한"
+            },
+            {
+              "en": "uncommon",
+              "ko": "흔하지 않은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "usual",
+              "ko": "보통의"
+            },
+            {
+              "en": "common",
+              "ko": "흔한"
+            },
+            {
+              "en": "normal",
+              "ko": "정상적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We had _____ weather this spring.",
+            "blank_form": "unusual",
+            "example_ko": "우리는 이번 봄에 특이한 날씨를 겪었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unusual",
+              "past": "unusual"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "uncomfortable",
+            "ko": "불편한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + comfortable(편안한) = 편하지 않은 = 불편한",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "comfort",
+                "role": "root",
+                "meaning_ko": "편안함"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "할 수 있는/~한"
+              }
+            ]
+          },
+          "mainExample": "These shoes feel uncomfortable after a long walk.",
+          "example_ko": "오래 걸은 뒤 이 신발은 불편하게 느껴진다.",
+          "synonyms": [
+            {
+              "en": "uneasy",
+              "ko": "불안한"
+            },
+            {
+              "en": "awkward",
+              "ko": "어색한"
+            },
+            {
+              "en": "painful",
+              "ko": "아픈"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "comfortable",
+              "ko": "편안한"
+            },
+            {
+              "en": "cozy",
+              "ko": "아늑한"
+            },
+            {
+              "en": "relaxed",
+              "ko": "편안한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "These shoes feel _____ after a long walk.",
+            "blank_form": "uncomfortable",
+            "example_ko": "오래 걸은 뒤 이 신발은 불편하게 느껴진다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "uncomfortable",
+              "past": "uncomfortable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unhealthy",
+            "ko": "건강하지 않은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + healthy(건강한) = 건강하지 않은",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "health",
+                "role": "root",
+                "meaning_ko": "건강"
+              },
+              {
+                "form": "y",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "Eating too much candy is unhealthy.",
+          "example_ko": "사탕을 너무 많이 먹는 것은 건강에 좋지 않다.",
+          "synonyms": [
+            {
+              "en": "harmful",
+              "ko": "해로운"
+            },
+            {
+              "en": "bad",
+              "ko": "나쁜"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "healthy",
+              "ko": "건강한"
+            },
+            {
+              "en": "nutritious",
+              "ko": "영양 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Eating too much candy is _____.",
+            "blank_form": "unhealthy",
+            "example_ko": "사탕을 너무 많이 먹는 것은 건강에 좋지 않다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unhealthy",
+              "past": "unhealthy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unfriendly",
+            "ko": "불친절한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + friendly(친절한) = 친절하지 않은 = 불친절한",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "friend",
+                "role": "root",
+                "meaning_ko": "친구"
+              },
+              {
+                "form": "ly",
+                "role": "suffix",
+                "meaning_ko": "~하게/~한"
+              }
+            ]
+          },
+          "mainExample": "The clerk was unfriendly to the customers.",
+          "example_ko": "그 점원은 고객들에게 불친절했다.",
+          "synonyms": [
+            {
+              "en": "cold",
+              "ko": "차가운"
+            },
+            {
+              "en": "rude",
+              "ko": "무례한"
+            },
+            {
+              "en": "hostile",
+              "ko": "적대적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "friendly",
+              "ko": "친절한"
+            },
+            {
+              "en": "kind",
+              "ko": "친절한"
+            },
+            {
+              "en": "welcoming",
+              "ko": "환영하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The clerk was _____ to the customers.",
+            "blank_form": "unfriendly",
+            "example_ko": "그 점원은 고객들에게 불친절했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unfriendly",
+              "past": "unfriendly"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "uncertain",
+            "ko": "확실하지 않은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + certain(확실한) = 확실하지 않은",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "certain",
+                "role": "root",
+                "meaning_ko": "확실한"
+              }
+            ]
+          },
+          "mainExample": "I am uncertain about the answer to this question.",
+          "example_ko": "나는 이 문제의 답이 확실하지 않다.",
+          "synonyms": [
+            {
+              "en": "unsure",
+              "ko": "확신 없는"
+            },
+            {
+              "en": "doubtful",
+              "ko": "의심스러운"
+            },
+            {
+              "en": "unclear",
+              "ko": "불분명한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "certain",
+              "ko": "확실한"
+            },
+            {
+              "en": "sure",
+              "ko": "확신하는"
+            },
+            {
+              "en": "confident",
+              "ko": "자신 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I am _____ about the answer to this question.",
+            "blank_form": "uncertain",
+            "example_ko": "나는 이 문제의 답이 확실하지 않다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "uncertain",
+              "past": "uncertain"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unnecessary",
+            "ko": "불필요한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + necessary(필요한) = 필요하지 않은 = 불필요한",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "necessary",
+                "role": "root",
+                "meaning_ko": "필요한"
+              }
+            ]
+          },
+          "mainExample": "Please remove unnecessary details from your report.",
+          "example_ko": "보고서에서 불필요한 내용을 삭제해 주세요.",
+          "synonyms": [
+            {
+              "en": "needless",
+              "ko": "불필요한"
+            },
+            {
+              "en": "extra",
+              "ko": "여분의"
+            },
+            {
+              "en": "redundant",
+              "ko": "중복된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "necessary",
+              "ko": "필요한"
+            },
+            {
+              "en": "essential",
+              "ko": "필수적인"
+            },
+            {
+              "en": "required",
+              "ko": "요구되는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please remove _____ details from your report.",
+            "blank_form": "unnecessary",
+            "example_ko": "보고서에서 불필요한 내용을 삭제해 주세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unnecessary",
+              "past": "unnecessary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unbelievable",
+            "ko": "믿을 수 없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + believe(믿다) + able(할 만한) = 믿을 수 없는",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "believe",
+                "role": "root",
+                "meaning_ko": "믿다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "할 만한"
+              }
+            ]
+          },
+          "mainExample": "The magician performed an unbelievable trick.",
+          "example_ko": "그 마술사는 믿을 수 없는 마술을 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "incredible",
+              "ko": "믿기 어려운"
+            },
+            {
+              "en": "amazing",
+              "ko": "놀라운"
+            },
+            {
+              "en": "astonishing",
+              "ko": "깜짝 놀라게 하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "believable",
+              "ko": "믿을 만한"
+            },
+            {
+              "en": "plausible",
+              "ko": "그럴듯한"
+            },
+            {
+              "en": "ordinary",
+              "ko": "평범한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The magician performed an _____ trick.",
+            "blank_form": "unbelievable",
+            "example_ko": "그 마술사는 믿을 수 없는 마술을 보여 주었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unbelievable",
+              "past": "unbelievable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unlucky",
+            "ko": "운이 없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "un(부정) + lucky(운이 좋은) = 운이 좋지 않은 = 운이 없는",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "부정"
+              },
+              {
+                "form": "luck",
+                "role": "root",
+                "meaning_ko": "운"
+              },
+              {
+                "form": "y",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "He was unlucky to miss the school bus this morning.",
+          "example_ko": "그는 오늘 아침 학교 버스를 놓쳐 운이 없었다.",
+          "synonyms": [
+            {
+              "en": "unfortunate",
+              "ko": "불운한"
+            },
+            {
+              "en": "hapless",
+              "ko": "불행한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lucky",
+              "ko": "운이 좋은"
+            },
+            {
+              "en": "fortunate",
+              "ko": "운이 좋은"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He was _____ to miss the school bus this morning.",
+            "blank_form": "unlucky",
+            "example_ko": "그는 오늘 아침 학교 버스를 놓쳐 운이 없었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unlucky",
+              "past": "unlucky"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unlock",
+            "ko": "잠금을 풀다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(되돌림) + lock(잠그다) = 잠금을 거꾸로 풀다 = 잠금을 풀다",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "되돌림, 반대"
+              },
+              {
+                "form": "lock",
+                "role": "root",
+                "meaning_ko": "잠그다"
+              }
+            ]
+          },
+          "mainExample": "She unlocked the door with a small key.",
+          "example_ko": "그녀는 작은 열쇠로 문 잠금을 풀었다.",
+          "synonyms": [
+            {
+              "en": "open",
+              "ko": "열다"
+            },
+            {
+              "en": "unbolt",
+              "ko": "빗장을 풀다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lock",
+              "ko": "잠그다"
+            },
+            {
+              "en": "shut",
+              "ko": "닫다"
+            },
+            {
+              "en": "secure",
+              "ko": "고정하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She _____ the door with a small key.",
+            "blank_form": "unlocked",
+            "example_ko": "그녀는 작은 열쇠로 문 잠금을 풀었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "unlock",
+              "third_singular": "unlocks",
+              "past": "unlocked"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unpack",
+            "ko": "(짐을) 풀다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(되돌림) + pack(싸다) = 싼 것을 거꾸로 풀다 = 짐을 풀다",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "되돌림"
+              },
+              {
+                "form": "pack",
+                "role": "root",
+                "meaning_ko": "싸다, 짐을 싸다"
+              }
+            ]
+          },
+          "mainExample": "We unpacked our bags after arriving at the hotel.",
+          "example_ko": "우리는 호텔에 도착한 뒤 가방을 풀었다.",
+          "synonyms": [
+            {
+              "en": "open",
+              "ko": "열다"
+            },
+            {
+              "en": "unload",
+              "ko": "내리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pack",
+              "ko": "싸다"
+            },
+            {
+              "en": "wrap",
+              "ko": "싸다"
+            },
+            {
+              "en": "store",
+              "ko": "보관하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ our bags after arriving at the hotel.",
+            "blank_form": "unpacked",
+            "example_ko": "우리는 호텔에 도착한 뒤 가방을 풀었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "unpack",
+              "third_singular": "unpacks",
+              "past": "unpacked"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "untie",
+            "ko": "(끈을) 풀다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(되돌림) + tie(묶다) = 묶은 것을 거꾸로 풀다 = 끈을 풀다",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "되돌림"
+              },
+              {
+                "form": "tie",
+                "role": "root",
+                "meaning_ko": "묶다"
+              }
+            ]
+          },
+          "mainExample": "He untied his shoelaces before taking off his shoes.",
+          "example_ko": "그는 신발을 벗기 전에 신발끈을 풀었다.",
+          "synonyms": [
+            {
+              "en": "loosen",
+              "ko": "느슨하게 하다"
+            },
+            {
+              "en": "unfasten",
+              "ko": "풀다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "tie",
+              "ko": "묶다"
+            },
+            {
+              "en": "fasten",
+              "ko": "고정하다"
+            },
+            {
+              "en": "bind",
+              "ko": "묶다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He _____ his shoelaces before taking off his shoes.",
+            "blank_form": "untied",
+            "example_ko": "그는 신발을 벗기 전에 신발끈을 풀었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "untie",
+              "third_singular": "unties",
+              "past": "untied"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unwrap",
+            "ko": "(포장을) 풀다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(되돌림) + wrap(싸다) = 싼 것을 거꾸로 풀다 = 포장을 풀다",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "되돌림"
+              },
+              {
+                "form": "wrap",
+                "role": "root",
+                "meaning_ko": "싸다"
+              }
+            ]
+          },
+          "mainExample": "The children unwrapped their gifts eagerly.",
+          "example_ko": "아이들은 선물 포장을 기대에 차서 풀었다.",
+          "synonyms": [
+            {
+              "en": "open",
+              "ko": "열다"
+            },
+            {
+              "en": "uncover",
+              "ko": "덮개를 벗기다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "wrap",
+              "ko": "싸다"
+            },
+            {
+              "en": "cover",
+              "ko": "덮다"
+            },
+            {
+              "en": "pack",
+              "ko": "싸다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The children _____ their gifts eagerly.",
+            "blank_form": "unwrapped",
+            "example_ko": "아이들은 선물 포장을 기대에 차서 풀었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "unwrap",
+              "third_singular": "unwraps",
+              "past": "unwrapped"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "unload",
+            "ko": "(짐을) 내리다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(되돌림) + load(싣다) = 싣은 것을 거꾸로 내리다 = 짐을 내리다",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "되돌림"
+              },
+              {
+                "form": "load",
+                "role": "root",
+                "meaning_ko": "싣다"
+              }
+            ]
+          },
+          "mainExample": "Workers unloaded boxes from the truck.",
+          "example_ko": "일꾼들은 트럭에서 상자를 내렸다.",
+          "synonyms": [
+            {
+              "en": "remove",
+              "ko": "제거하다"
+            },
+            {
+              "en": "take off",
+              "ko": "내리다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "load",
+              "ko": "싣다"
+            },
+            {
+              "en": "pack",
+              "ko": "싸다"
+            },
+            {
+              "en": "fill",
+              "ko": "채우다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Workers _____ boxes from the truck.",
+            "blank_form": "unloaded",
+            "example_ko": "일꾼들은 트럭에서 상자를 내렸다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "unload",
+              "third_singular": "unloads",
+              "past": "unloaded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "uncover",
+            "ko": "덮개를 벗기다, 발견하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "un(되돌림) + cover(덮다) = 덮은 것을 거꾸로 벗기다 = 발견하다",
+            "parts": [
+              {
+                "form": "un",
+                "role": "prefix",
+                "meaning_ko": "되돌림"
+              },
+              {
+                "form": "cover",
+                "role": "root",
+                "meaning_ko": "덮다"
+              }
+            ]
+          },
+          "mainExample": "Scientists uncovered a new species in the forest.",
+          "example_ko": "과학자들은 숲에서 새로운 종을 발견했다.",
+          "synonyms": [
+            {
+              "en": "reveal",
+              "ko": "드러내다"
+            },
+            {
+              "en": "discover",
+              "ko": "발견하다"
+            },
+            {
+              "en": "expose",
+              "ko": "노출시키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cover",
+              "ko": "덮다"
+            },
+            {
+              "en": "hide",
+              "ko": "숨기다"
+            },
+            {
+              "en": "conceal",
+              "ko": "감추다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists _____ a new species in the forest.",
+            "blank_form": "uncovered",
+            "example_ko": "과학자들은 숲에서 새로운 종을 발견했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "uncover",
+              "third_singular": "uncovers",
+              "past": "uncovered"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -77,12 +77,34 @@ class XYPairAnswerInput {
   }
 
   void applyInkRecognition(String text) {
-    final normalized = text.trim().replaceAll(' ', '');
+    var normalized = text.trim().replaceAll(' ', '');
+    normalized = normalized
+        .replaceAll('−', '-')
+        .replaceAll('–', '-')
+        .replaceAll('—', '-')
+        .replaceAll('－', '-')
+        .replaceAll('﹣', '-')
+        .replaceAll('‐', '-')
+        .replaceAll('‑', '-')
+        .replaceAll('‒', '-')
+        .replaceFirstMapped(RegExp(r'^[tT_~lI](?=\d)'), (_) => '-');
     final parsed = parseXYPairExpected(normalized);
     if (parsed != null) {
       x = parsed.x;
       y = parsed.y;
       active = XYPairField.y;
+      return;
+    }
+    if (normalized == '-') {
+      if (active == XYPairField.y) {
+        y = y.isEmpty || y == '-'
+            ? (y == '-' ? '' : '-')
+            : (y.startsWith('-') ? y.substring(1) : '-$y');
+      } else {
+        x = x.isEmpty || x == '-'
+            ? (x == '-' ? '' : '-')
+            : (x.startsWith('-') ? x.substring(1) : '-$x');
+      }
       return;
     }
     final fraction = RegExp(r'^-?\d+/-?\d+$').firstMatch(normalized);
@@ -139,7 +161,9 @@ bool xyPairAnswersEqual(String expected, String user) {
 bool needsXYPairSequentialInput(String levelId, String expectedAnswer) {
   if (levelId == 'M-EQ-08' ||
       levelId == 'M-EQ-09' ||
-      levelId == 'M-EQ-10') {
+      levelId == 'M-EQ-10' ||
+      levelId == 'M-EQ-16' ||
+      levelId == 'M-EQ-17') {
     return true;
   }
   return expectedAnswer.trim().startsWith('x:') &&

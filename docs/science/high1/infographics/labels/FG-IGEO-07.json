@@ -1,0 +1,150 @@
+{
+ "figureId": "FG-IGEO-07",
+ "canvas": [
+  1600,
+  1100
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "대멸종 전",
+   "x": 0.1875,
+   "y": 0.5255,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "직후",
+   "x": 0.4125,
+   "y": 0.5255,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "회복 후",
+   "x": 0.7188,
+   "y": 0.5255,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물의 종류 수",
+   "x": 0.1906,
+   "y": 0.1564,
+   "size": 0.02909,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대멸종",
+   "x": 0.4625,
+   "y": 0.1564,
+   "size": 0.03091,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대멸종",
+   "x": 0.1281,
+   "y": 0.6209,
+   "size": 0.03091,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "크게 줄어든 생물",
+   "x": 0.425,
+   "y": 0.6209,
+   "size": 0.03091,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이후 번성한 생물",
+   "x": 0.8187,
+   "y": 0.6209,
+   "size": 0.03091,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "페름기 말",
+   "x": 0.1281,
+   "y": 0.7373,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "삼엽충 등\n고생대의 해양 생물",
+   "x": 0.425,
+   "y": 0.7373,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "파충류(중생대)",
+   "x": 0.8125,
+   "y": 0.7373,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "백악기 말",
+   "x": 0.1281,
+   "y": 0.8918,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공룡, 암모나이트",
+   "x": 0.425,
+   "y": 0.8918,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포유류(신생대)",
+   "x": 0.8125,
+   "y": 0.8918,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

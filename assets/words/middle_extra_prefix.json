@@ -1,0 +1,1259 @@
+{
+  "description": "중등 extra- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "extra-",
+    "meaning_ko": "넘어서는, 추가의, 밖의",
+    "note_ko": "extra-는 라틴어 extra(밖, 넘어서)에서 왔으며 'beyond / in addition'의 뜻으로, ordinary→extraordinary(보통을 넘는), curricular→extracurricular(교과 밖의), terrestrial→extraterrestrial(지구 밖의)처럼 범위를 넘거나 더해짐을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_extra",
+      "grade": "middle",
+      "name_ko": "extra- 접두어",
+      "name_en": "Prefix extra-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "extraordinary",
+          "ko": "비범한, 놀라운",
+          "pos": "adjective",
+          "example_en": "She showed extraordinary courage during the rescue.",
+          "example_ko": "그녀는 구조 작업 중 비범한 용기를 보였다.",
+          "priority": 3
+        },
+        {
+          "en": "extracurricular",
+          "ko": "과외의, 정규 교과 밖의",
+          "pos": "adjective",
+          "example_en": "He joined an extracurricular robotics club after school.",
+          "example_ko": "그는 방과 후 과외 로봇 동아리에 들었다.",
+          "priority": 3
+        },
+        {
+          "en": "extraterrestrial",
+          "ko": "외계의 / 외계인",
+          "pos": "noun",
+          "example_en": "The movie imagines friendly extraterrestrial visitors.",
+          "example_ko": "그 영화는 우호적인 외계 방문자를 상상한다.",
+          "priority": 3
+        },
+        {
+          "en": "extraneous",
+          "ko": "불필요한, 관련 없는",
+          "pos": "adjective",
+          "example_en": "Remove extraneous details from your essay draft.",
+          "example_ko": "에세이 초안에서 불필요한 세부 내용을 빼세요.",
+          "priority": 2
+        },
+        {
+          "en": "extrinsic",
+          "ko": "외적인, 외부에서 오는",
+          "pos": "adjective",
+          "example_en": "Extrinsic rewards like prizes can motivate short-term effort.",
+          "example_ko": "상품 같은 외적 보상은 단기 노력을 이끌 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "extrasensory",
+          "ko": "초감각의",
+          "pos": "adjective",
+          "example_en": "The story mentions extrasensory perception in quiet dreams.",
+          "example_ko": "그 이야기는 고요한 꿈속 초감각 지각을 언급한다.",
+          "priority": 2
+        },
+        {
+          "en": "extralegal",
+          "ko": "법 밖의, 법적 절차를 벗어난",
+          "pos": "adjective",
+          "example_en": "Historians debated extralegal actions during the crisis.",
+          "example_ko": "역사가들은 위기 때 법 밖 조치를 논쟁했다.",
+          "priority": 2
+        },
+        {
+          "en": "extramarital",
+          "ko": "혼외의, 결혼 밖의",
+          "pos": "adjective",
+          "example_en": "The article discussed trust after extramarital conflict.",
+          "example_ko": "그 기사는 혼외 갈등 이후 신뢰에 대해 다뤘다.",
+          "priority": 2
+        },
+        {
+          "en": "extracellular",
+          "ko": "세포 밖의",
+          "pos": "adjective",
+          "example_en": "Water moves through extracellular spaces between cells.",
+          "example_ko": "물은 세포 사이의 세포 밖 공간을 통해 이동한다.",
+          "priority": 2
+        },
+        {
+          "en": "extracorporeal",
+          "ko": "체외의, 몸 밖의",
+          "pos": "adjective",
+          "example_en": "Doctors used extracorporeal circulation during heart surgery.",
+          "example_ko": "의사들은 심장 수술 중 체외 순환을 사용했다.",
+          "priority": 1
+        },
+        {
+          "en": "extrapolation",
+          "ko": "외삽, 추론(데이터를 넘어 확장)",
+          "pos": "noun",
+          "example_en": "The chart uses extrapolation to predict next year sales.",
+          "example_ko": "그 차트는 외삽으로 내년 매출을 예측한다.",
+          "priority": 1
+        },
+        {
+          "en": "extradition",
+          "ko": "범죄인 인도(타국으로 송환)",
+          "pos": "noun",
+          "example_en": "The court approved extradition of the suspect to Canada.",
+          "example_ko": "법원은 용의자의 캐나다 인도를 승인했다.",
+          "priority": 1
+        },
+        {
+          "en": "extras",
+          "ko": "엑스트라, 보조 출연자",
+          "pos": "noun",
+          "example_en": "Dozens of extras filled the stadium scene in the film.",
+          "example_ko": "수십 명의 엑스트라가 영화 경기장 장면을 채웠다.",
+          "priority": 3
+        },
+        {
+          "en": "extranet",
+          "ko": "익스트라넷(제한된 외부 네트워크)",
+          "pos": "noun",
+          "example_en": "Suppliers log into the company extranet to track orders.",
+          "example_ko": "공급업체는 주문을 확인하려고 회사 익스트라넷에 로그인한다.",
+          "priority": 3
+        },
+        {
+          "en": "extrusion",
+          "ko": "압출(밖으로 밀어 내어 만듦)",
+          "pos": "noun",
+          "example_en": "Plastic pipes are made by heated extrusion through a die.",
+          "example_ko": "플라스틱 파이프는 가열 압출로 금형을 통과해 만든다.",
+          "priority": 1
+        },
+        {
+          "en": "extravaganza",
+          "ko": "화려한 대규모 쇼, 장대한 행사",
+          "pos": "noun",
+          "example_en": "The holiday extravaganza featured lights, music, and dancers.",
+          "example_ko": "연말 대형 쇼에는 조명, 음악, 무용수가 함께했다.",
+          "priority": 1
+        },
+        {
+          "en": "extra",
+          "ko": "추가분, 여분 / 추가의",
+          "pos": "noun",
+          "example_en": "We paid a small extra for faster shipping.",
+          "example_ko": "우리는 더 빠른 배송을 위해 작은 추가 요금을 냈다.",
+          "priority": 3
+        },
+        {
+          "en": "extrajudicial",
+          "ko": "사법 절차 밖의, 법원 밖의",
+          "pos": "adjective",
+          "example_en": "The report examined extrajudicial settlements in rural towns.",
+          "example_ko": "그 보고서는 시골 마을의 사법 절차 밖 합의를 조사했다.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "extraordinary",
+            "ko": "비범한, 놀라운",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "extra(넘어서) + ordinary(보통의) = 보통을 넘는 = 비범한",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "ordinary",
+                "role": "root",
+                "meaning_ko": "보통의"
+              }
+            ]
+          },
+          "mainExample": "She showed extraordinary courage during the rescue.",
+          "example_ko": "그녀는 구조 작업 중 비범한 용기를 보였다.",
+          "synonyms": [
+            {
+              "en": "remarkable",
+              "ko": "놀라운"
+            },
+            {
+              "en": "exceptional",
+              "ko": "예외적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ordinary",
+              "ko": "보통의"
+            },
+            {
+              "en": "common",
+              "ko": "흔한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She showed _____ courage during the rescue.",
+            "blank_form": "extraordinary",
+            "example_ko": "그녀는 구조 작업 중 비범한 용기를 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extraordinary",
+              "past": "extraordinary"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extracurricular",
+            "ko": "과외의, 정규 교과 밖의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + curricular(교과의) = 교과 밖의 = 과외의",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖, 추가"
+              },
+              {
+                "form": "curricular",
+                "role": "root",
+                "meaning_ko": "교과의"
+              }
+            ]
+          },
+          "mainExample": "He joined an extracurricular robotics club after school.",
+          "example_ko": "그는 방과 후 과외 로봇 동아리에 들었다.",
+          "synonyms": [
+            {
+              "en": "after-school",
+              "ko": "방과 후"
+            },
+            {
+              "en": "non-class",
+              "ko": "수업 외"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "in-class",
+              "ko": "수업 중"
+            },
+            {
+              "en": "required course",
+              "ko": "필수 과목"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He joined an _____ robotics club after school.",
+            "blank_form": "extracurricular",
+            "example_ko": "그는 방과 후 과외 로봇 동아리에 들었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extracurricular",
+              "past": "extracurricular"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extraterrestrial",
+            "ko": "외계의 / 외계인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + terrestrial(지구의) = 지구 밖의 = 외계의",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "terrestrial",
+                "role": "root",
+                "meaning_ko": "지구의, 땅의"
+              }
+            ]
+          },
+          "mainExample": "The movie imagines friendly extraterrestrial visitors.",
+          "example_ko": "그 영화는 우호적인 외계 방문자를 상상한다.",
+          "synonyms": [
+            {
+              "en": "alien",
+              "ko": "외계 생명체"
+            },
+            {
+              "en": "from space",
+              "ko": "우주에서 온"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "earthly",
+              "ko": "지구의"
+            },
+            {
+              "en": "human",
+              "ko": "인간의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The movie imagines friendly _____ visitors.",
+            "blank_form": "extraterrestrial",
+            "example_ko": "그 영화는 우호적인 외계 방문자를 상상한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "extraterrestrial",
+              "past": "extraterrestrial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extraneous",
+            "ko": "불필요한, 관련 없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + neous(있는) = 밖에 떨어진 = 관련 없는",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "neous",
+                "role": "root",
+                "meaning_ko": "있는, 속한"
+              }
+            ]
+          },
+          "mainExample": "Remove extraneous details from your essay draft.",
+          "example_ko": "에세이 초안에서 불필요한 세부 내용을 빼세요.",
+          "synonyms": [
+            {
+              "en": "irrelevant",
+              "ko": "관련 없는"
+            },
+            {
+              "en": "unnecessary",
+              "ko": "불필요한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "essential",
+              "ko": "필수적인"
+            },
+            {
+              "en": "relevant",
+              "ko": "관련 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Remove _____ details from your essay draft.",
+            "blank_form": "extraneous",
+            "example_ko": "에세이 초안에서 불필요한 세부 내용을 빼세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extraneous",
+              "past": "extraneous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extrinsic",
+            "ko": "외적인, 외부에서 오는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + intrinsic(내재)의 반대 = 외부에서 오는",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "insic",
+                "role": "root",
+                "meaning_ko": "안쪽(대비)"
+              }
+            ]
+          },
+          "mainExample": "Extrinsic rewards like prizes can motivate short-term effort.",
+          "example_ko": "상품 같은 외적 보상은 단기 노력을 이끌 수 있다.",
+          "synonyms": [
+            {
+              "en": "external",
+              "ko": "외부의"
+            },
+            {
+              "en": "outside factor",
+              "ko": "외부 요인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "intrinsic",
+              "ko": "내재적인"
+            },
+            {
+              "en": "internal",
+              "ko": "내부의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ rewards like prizes can motivate short-term effort.",
+            "blank_form": "Extrinsic",
+            "example_ko": "상품 같은 외적 보상은 단기 노력을 이끌 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "extrinsic",
+              "past": "extrinsic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extrasensory",
+            "ko": "초감각의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "extra(넘어서) + sensory(감각의) = 감각을 넘는 = 초감각의",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "sensory",
+                "role": "root",
+                "meaning_ko": "감각의"
+              }
+            ]
+          },
+          "mainExample": "The story mentions extrasensory perception in quiet dreams.",
+          "example_ko": "그 이야기는 고요한 꿈속 초감각 지각을 언급한다.",
+          "synonyms": [
+            {
+              "en": "beyond senses",
+              "ko": "감각 너머"
+            },
+            {
+              "en": "psychic-like",
+              "ko": "초능력 같은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sensory only",
+              "ko": "감각만의"
+            },
+            {
+              "en": "physical",
+              "ko": "물리적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The story mentions _____ perception in quiet dreams.",
+            "blank_form": "extrasensory",
+            "example_ko": "그 이야기는 고요한 꿈속 초감각 지각을 언급한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extrasensory",
+              "past": "extrasensory"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extralegal",
+            "ko": "법 밖의, 법적 절차를 벗어난",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + legal(법의) = 법 밖의",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "legal",
+                "role": "root",
+                "meaning_ko": "법의"
+              }
+            ]
+          },
+          "mainExample": "Historians debated extralegal actions during the crisis.",
+          "example_ko": "역사가들은 위기 때 법 밖 조치를 논쟁했다.",
+          "synonyms": [
+            {
+              "en": "outside law",
+              "ko": "법 외"
+            },
+            {
+              "en": "unofficial force",
+              "ko": "비공식 힘"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "legal",
+              "ko": "합법적인"
+            },
+            {
+              "en": "lawful",
+              "ko": "법에 맞는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Historians debated _____ actions during the crisis.",
+            "blank_form": "extralegal",
+            "example_ko": "역사가들은 위기 때 법 밖 조치를 논쟁했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "extralegal",
+              "past": "extralegal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extramarital",
+            "ko": "혼외의, 결혼 밖의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + marital(결혼의) = 결혼 밖의",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "marital",
+                "role": "root",
+                "meaning_ko": "결혼의"
+              }
+            ]
+          },
+          "mainExample": "The article discussed trust after extramarital conflict.",
+          "example_ko": "그 기사는 혼외 갈등 이후 신뢰에 대해 다뤘다.",
+          "synonyms": [
+            {
+              "en": "outside marriage",
+              "ko": "혼외"
+            },
+            {
+              "en": "affair-related",
+              "ko": "불륜 관련"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "marital",
+              "ko": "혼인의"
+            },
+            {
+              "en": "faithful",
+              "ko": "충실한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The article discussed trust after _____ conflict.",
+            "blank_form": "extramarital",
+            "example_ko": "그 기사는 혼외 갈등 이후 신뢰에 대해 다뤘다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extramarital",
+              "past": "extramarital"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extracellular",
+            "ko": "세포 밖의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + cellular(세포의) = 세포 밖의",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "cellular",
+                "role": "root",
+                "meaning_ko": "세포의"
+              }
+            ]
+          },
+          "mainExample": "Water moves through extracellular spaces between cells.",
+          "example_ko": "물은 세포 사이의 세포 밖 공간을 통해 이동한다.",
+          "synonyms": [
+            {
+              "en": "outside cell",
+              "ko": "세포 외부"
+            },
+            {
+              "en": "intercellular space",
+              "ko": "세포 간 공간"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "intracellular",
+              "ko": "세포 내의"
+            },
+            {
+              "en": "inside cell",
+              "ko": "세포 안"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Water moves through _____ spaces between cells.",
+            "blank_form": "extracellular",
+            "example_ko": "물은 세포 사이의 세포 밖 공간을 통해 이동한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "extracellular",
+              "past": "extracellular"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extracorporeal",
+            "ko": "체외의, 몸 밖의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + corporeal(몸의) = 몸 밖의 = 체외의",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "corporeal",
+                "role": "root",
+                "meaning_ko": "몸의, 육체의"
+              }
+            ]
+          },
+          "mainExample": "Doctors used extracorporeal circulation during heart surgery.",
+          "example_ko": "의사들은 심장 수술 중 체외 순환을 사용했다.",
+          "synonyms": [
+            {
+              "en": "outside body",
+              "ko": "몸 밖"
+            },
+            {
+              "en": "external treatment",
+              "ko": "외부 치료"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "internal",
+              "ko": "내부의"
+            },
+            {
+              "en": "in-body",
+              "ko": "체내의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Doctors used _____ circulation during heart surgery.",
+            "blank_form": "extracorporeal",
+            "example_ko": "의사들은 심장 수술 중 체외 순환을 사용했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extracorporeal",
+              "past": "extracorporeal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extrapolation",
+            "ko": "외삽, 추론(데이터를 넘어 확장)",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "extra(넘어서) + polation(밀어 내다) = 범위를 넘어 확장 = 외삽",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "polation",
+                "role": "root",
+                "meaning_ko": "밀어 내다, 확장"
+              }
+            ]
+          },
+          "mainExample": "The chart uses extrapolation to predict next year sales.",
+          "example_ko": "그 차트는 외삽으로 내년 매출을 예측한다.",
+          "synonyms": [
+            {
+              "en": "projection",
+              "ko": "추정"
+            },
+            {
+              "en": "extension",
+              "ko": "확장"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "interpolation",
+              "ko": "내삽"
+            },
+            {
+              "en": "direct measure",
+              "ko": "직접 측정"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The chart uses _____ to predict next year sales.",
+            "blank_form": "extrapolation",
+            "example_ko": "그 차트는 외삽으로 내년 매출을 예측한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extrapolation",
+              "past": "extrapolation"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extradition",
+            "ko": "범죄인 인도(타국으로 송환)",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + dition(넘겨줌) = 나라 밖으로 넘겨줌 = 인도",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "dition",
+                "role": "root",
+                "meaning_ko": "넘겨줌, 인도"
+              }
+            ]
+          },
+          "mainExample": "The court approved extradition of the suspect to Canada.",
+          "example_ko": "법원은 용의자의 캐나다 인도를 승인했다.",
+          "synonyms": [
+            {
+              "en": "handover of suspect",
+              "ko": "용의자 인도"
+            },
+            {
+              "en": "legal transfer",
+              "ko": "법적 이송"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "asylum grant",
+              "ko": "망명 허가"
+            },
+            {
+              "en": "domestic trial",
+              "ko": "국내 재판"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The court approved _____ of the suspect to Canada.",
+            "blank_form": "extradition",
+            "example_ko": "법원은 용의자의 캐나다 인도를 승인했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extradition",
+              "past": "extradition"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extras",
+            "ko": "엑스트라, 보조 출연자",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "extra(추가) + s = 추가로 등장하는 사람 = 엑스트라",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "추가"
+              },
+              {
+                "form": "s",
+                "role": "suffix",
+                "meaning_ko": "복수"
+              }
+            ]
+          },
+          "mainExample": "Dozens of extras filled the stadium scene in the film.",
+          "example_ko": "수십 명의 엑스트라가 영화 경기장 장면을 채웠다.",
+          "synonyms": [
+            {
+              "en": "background actors",
+              "ko": "배경 배우"
+            },
+            {
+              "en": "bit players",
+              "ko": "단역"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lead actors",
+              "ko": "주연"
+            },
+            {
+              "en": "stars",
+              "ko": "스타"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Dozens of _____ filled the stadium scene in the film.",
+            "blank_form": "extras",
+            "example_ko": "수십 명의 엑스트라가 영화 경기장 장면을 채웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "extras",
+              "past": "extras"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extranet",
+            "ko": "익스트라넷(제한된 외부 네트워크)",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + net(망) = 조직 밖 파트너용 망 = 익스트라넷",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "net",
+                "role": "root",
+                "meaning_ko": "망, 네트워크"
+              }
+            ]
+          },
+          "mainExample": "Suppliers log into the company extranet to track orders.",
+          "example_ko": "공급업체는 주문을 확인하려고 회사 익스트라넷에 로그인한다.",
+          "synonyms": [
+            {
+              "en": "partner portal",
+              "ko": "파트너 포털"
+            },
+            {
+              "en": "private external web",
+              "ko": "외부 전용 웹"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "public internet",
+              "ko": "공개 인터넷"
+            },
+            {
+              "en": "intranet only",
+              "ko": "인트라넷만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Suppliers log into the company _____ to track orders.",
+            "blank_form": "extranet",
+            "example_ko": "공급업체는 주문을 확인하려고 회사 익스트라넷에 로그인한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extranet",
+              "past": "extranet"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extrusion",
+            "ko": "압출(밖으로 밀어 내어 만듦)",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + fusion(밀다) = 밖으로 밀어 내는 가공 = 압출",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "fusion",
+                "role": "root",
+                "meaning_ko": "밀다, 흐르게 하다"
+              }
+            ]
+          },
+          "mainExample": "Plastic pipes are made by heated extrusion through a die.",
+          "example_ko": "플라스틱 파이프는 가열 압출로 금형을 통과해 만든다.",
+          "synonyms": [
+            {
+              "en": "pressing out",
+              "ko": "밀어 내기"
+            },
+            {
+              "en": "molding process",
+              "ko": "성형 공정"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "intrusion",
+              "ko": "침입"
+            },
+            {
+              "en": "compression only",
+              "ko": "압축만"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Plastic pipes are made by heated _____ through a die.",
+            "blank_form": "extrusion",
+            "example_ko": "플라스틱 파이프는 가열 압출로 금형을 통과해 만든다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extrusion",
+              "past": "extrusion"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extravaganza",
+            "ko": "화려한 대규모 쇼, 장대한 행사",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "extra(넘어서) + vaganza(나아감) = 보통을 넘는 쇼 = 대규모 행사",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "넘어서"
+              },
+              {
+                "form": "vaganza",
+                "role": "root",
+                "meaning_ko": "행진, 쇼"
+              }
+            ]
+          },
+          "mainExample": "The holiday extravaganza featured lights, music, and dancers.",
+          "example_ko": "연말 대형 쇼에는 조명, 음악, 무용수가 함께했다.",
+          "synonyms": [
+            {
+              "en": "spectacular show",
+              "ko": "화려한 공연"
+            },
+            {
+              "en": "grand event",
+              "ko": "장대한 행사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "simple gathering",
+              "ko": "소박한 모임"
+            },
+            {
+              "en": "quiet meeting",
+              "ko": "조용한 모임"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The holiday _____ featured lights, music, and dancers.",
+            "blank_form": "extravaganza",
+            "example_ko": "연말 대형 쇼에는 조명, 음악, 무용수가 함께했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "extravaganza",
+              "past": "extravaganza"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extra",
+            "ko": "추가분, 여분 / 추가의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "extra(넘어서, 추가) = 기본에 더해지는 것",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "추가, 넘어서"
+              }
+            ]
+          },
+          "mainExample": "We paid a small extra for faster shipping.",
+          "example_ko": "우리는 더 빠른 배송을 위해 작은 추가 요금을 냈다.",
+          "synonyms": [
+            {
+              "en": "add-on",
+              "ko": "추가 항목"
+            },
+            {
+              "en": "bonus",
+              "ko": "보너스"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "basic only",
+              "ko": "기본만"
+            },
+            {
+              "en": "shortage",
+              "ko": "부족"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We paid a small _____ for faster shipping.",
+            "blank_form": "extra",
+            "example_ko": "우리는 더 빠른 배송을 위해 작은 추가 요금을 냈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "extra",
+              "past": "extra"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "extrajudicial",
+            "ko": "사법 절차 밖의, 법원 밖의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "extra(밖) + judicial(사법의) = 사법 절차 밖의",
+            "parts": [
+              {
+                "form": "extra",
+                "role": "prefix",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "judicial",
+                "role": "root",
+                "meaning_ko": "사법의"
+              }
+            ]
+          },
+          "mainExample": "The report examined extrajudicial settlements in rural towns.",
+          "example_ko": "그 보고서는 시골 마을의 사법 절차 밖 합의를 조사했다.",
+          "synonyms": [
+            {
+              "en": "outside court",
+              "ko": "법원 밖"
+            },
+            {
+              "en": "non-trial",
+              "ko": "재판 외"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "judicial",
+              "ko": "사법의"
+            },
+            {
+              "en": "in court",
+              "ko": "법정 내"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The report examined _____ settlements in rural towns.",
+            "blank_form": "extrajudicial",
+            "example_ko": "그 보고서는 시골 마을의 사법 절차 밖 합의를 조사했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "extrajudicial",
+              "past": "extrajudicial"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

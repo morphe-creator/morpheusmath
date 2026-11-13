@@ -7,7 +7,14 @@ class SequenceSumEvenAnswerInput {
   String sum = '';
   SequenceSumEvenField active = SequenceSumEvenField.ends;
 
-  bool get isComplete => ends.isNotEmpty && pairs.isNotEmpty && sum.isNotEmpty;
+  bool get isComplete {
+    if (ends.isEmpty || pairs.isEmpty || sum.isEmpty) return false;
+    // '-' 만 입력된 상태는 미완성
+    if (ends == '-' || pairs == '-' || sum == '-') return false;
+    return int.tryParse(ends) != null &&
+        int.tryParse(pairs) != null &&
+        int.tryParse(sum) != null;
+  }
 
   String get activeValue => switch (active) {
         SequenceSumEvenField.ends => ends,
@@ -15,17 +22,8 @@ class SequenceSumEvenAnswerInput {
         SequenceSumEvenField.sum => sum,
       };
 
-  void selectField(SequenceSumEvenField field, {required SumEvenExpected expected}) {
-    switch (field) {
-      case SequenceSumEvenField.ends:
-        active = SequenceSumEvenField.ends;
-      case SequenceSumEvenField.pairs:
-        if (ends == expected.ends) active = SequenceSumEvenField.pairs;
-      case SequenceSumEvenField.sum:
-        if (ends == expected.ends && pairs == expected.pairs) {
-          active = SequenceSumEvenField.sum;
-        }
-    }
+  void selectField(SequenceSumEvenField field) {
+    active = field;
   }
 
   void appendDigit(String digit) {
@@ -36,6 +34,29 @@ class SequenceSumEvenAnswerInput {
         pairs += digit;
       case SequenceSumEvenField.sum:
         sum += digit;
+    }
+  }
+
+  void replaceActiveValue(String value) {
+    switch (active) {
+      case SequenceSumEvenField.ends:
+        ends = value;
+      case SequenceSumEvenField.pairs:
+        pairs = value;
+      case SequenceSumEvenField.sum:
+        sum = value;
+    }
+  }
+
+  /// 활성 칸 부호 토글 (처음+마지막이 음수일 때)
+  void toggleSign() {
+    switch (active) {
+      case SequenceSumEvenField.ends:
+        ends = _toggleSigned(ends);
+      case SequenceSumEvenField.pairs:
+        pairs = _toggleSigned(pairs);
+      case SequenceSumEvenField.sum:
+        sum = _toggleSigned(sum);
     }
   }
 
@@ -57,23 +78,27 @@ class SequenceSumEvenAnswerInput {
     active = SequenceSumEvenField.ends;
   }
 
-  void advanceIfCorrect(SumEvenExpected expected) {
-    if (active == SequenceSumEvenField.ends && ends == expected.ends) {
-      active = SequenceSumEvenField.pairs;
-    } else if (active == SequenceSumEvenField.pairs &&
-        ends == expected.ends &&
-        pairs == expected.pairs) {
-      active = SequenceSumEvenField.sum;
-    }
-  }
-
   String get combined {
     if (!isComplete) return '';
-    return formatSumEvenAnswer(
-      ends: int.parse(ends),
-      pairs: int.parse(pairs),
-      sum: int.parse(sum),
-    );
+    final e = int.tryParse(ends);
+    final p = int.tryParse(pairs);
+    final s = int.tryParse(sum);
+    if (e == null || p == null || s == null) return '';
+    return formatSumEvenAnswer(ends: e, pairs: p, sum: s);
+  }
+
+  /// 미입력 안내 메시지 (null이면 모두 입력됨)
+  String? get incompleteWarningMessage {
+    if (ends.isEmpty || ends == '-' || int.tryParse(ends) == null) {
+      return '처음+마지막을 입력해 주세요.';
+    }
+    if (pairs.isEmpty || pairs == '-' || int.tryParse(pairs) == null) {
+      return '같은 합의 개수를 입력해 주세요.';
+    }
+    if (sum.isEmpty || sum == '-' || int.tryParse(sum) == null) {
+      return '수열의 합을 입력해 주세요.';
+    }
+    return null;
   }
 
   SequenceSumEvenAnswerInput copy() => SequenceSumEvenAnswerInput()
@@ -81,6 +106,13 @@ class SequenceSumEvenAnswerInput {
     ..pairs = pairs
     ..sum = sum
     ..active = active;
+
+  static String _toggleSigned(String value) {
+    if (value.isEmpty) return '-';
+    if (value == '-') return '';
+    if (value.startsWith('-')) return value.substring(1);
+    return '-$value';
+  }
 }
 
 class SumEvenExpected {

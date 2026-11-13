@@ -1,0 +1,130 @@
+{
+ "figureId": "FG-IGEO-02",
+ "canvas": [
+  1600,
+  1100
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "선캄브리아시대",
+   "x": 0.445,
+   "y": 0.1864,
+   "size": 0.03636,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "약 46억 년 전",
+   "x": 0.0375,
+   "y": 0.0909,
+   "size": 0.02909,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "현재",
+   "x": 0.9625,
+   "y": 0.0909,
+   "size": 0.02909,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고생대  5억 4000만 년 전",
+   "x": 0.5625,
+   "y": 0.31,
+   "size": 0.02909,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중생대  2억 5000만 년 전",
+   "x": 0.5625,
+   "y": 0.3827,
+   "size": 0.02909,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신생대  6600만 년 전",
+   "x": 0.5625,
+   "y": 0.4555,
+   "size": 0.02909,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "21시",
+   "x": 0.1041,
+   "y": 0.5372,
+   "size": 0.03091,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "24시",
+   "x": 0.25,
+   "y": 0.4927,
+   "size": 0.03091,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "선캄브리아시대",
+   "x": 0.5437,
+   "y": 0.6409,
+   "size": 0.03273,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "→ 21시가 넘어서 끝",
+   "x": 0.7375,
+   "y": 0.6409,
+   "size": 0.03273,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고생대·중생대·신생대",
+   "x": 0.5625,
+   "y": 0.7864,
+   "size": 0.03273,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "합쳐도 마지막 3시간이 안 됨",
+   "x": 0.5625,
+   "y": 0.8409,
+   "size": 0.03273,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

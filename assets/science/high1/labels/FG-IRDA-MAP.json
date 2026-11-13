@@ -1,0 +1,1340 @@
+{
+ "figureId": "FG-IRDA-MAP",
+ "canvas": [
+  1600,
+  3710
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "산화수로 보면",
+   "x": 0.1404,
+   "y": 0.0205,
+   "size": 0.01617,
+   "color": "#E2650F",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": ", 산화·환원은 어떻게 판단할까?",
+   "x": 0.3624,
+   "y": 0.0205,
+   "size": 0.01617,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자를 당기는 힘에서 산화제·환원제까지, 한 장으로 정리하기",
+   "x": 0.5,
+   "y": 0.0447,
+   "size": 0.0097,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "1. 전자를 당기는 힘이 다르다",
+   "x": 0.1892,
+   "y": 0.0677,
+   "size": 0.0097,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "MgO (이온 결합)",
+   "x": 0.1844,
+   "y": 0.0889,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg의 전자 2개가",
+   "x": 0.1844,
+   "y": 0.1288,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "O로 옮겨 감",
+   "x": 0.1844,
+   "y": 0.1402,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg → Mg²⁺, O → O²⁻",
+   "x": 0.1844,
+   "y": 0.1515,
+   "size": 0.00889,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "H₂O, CO₂ (공유 결합)",
+   "x": 0.5031,
+   "y": 0.0889,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공유 전자가",
+   "x": 0.5031,
+   "y": 0.1288,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "O 쪽으로 치우침",
+   "x": 0.5031,
+   "y": 0.1402,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전기 음성도  O > C > H",
+   "x": 0.5031,
+   "y": 0.1515,
+   "size": 0.00889,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "O₂ (공유 결합)",
+   "x": 0.8219,
+   "y": 0.0889,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 원자끼리라",
+   "x": 0.8219,
+   "y": 0.1288,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "당기는 힘이 같아",
+   "x": 0.8219,
+   "y": 0.1402,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "치우치지 않음",
+   "x": 0.8219,
+   "y": 0.1515,
+   "size": 0.00889,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "치우친 전자를 「완전히 넘어갔다」고 약속하고 센 전하 = 산화수",
+   "x": 0.5,
+   "y": 0.1717,
+   "size": 0.00916,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2. 산화수는 어떻게 정할까?",
+   "x": 0.1816,
+   "y": 0.2035,
+   "size": 0.0097,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화수 규칙",
+   "x": 0.2188,
+   "y": 0.2248,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.0575,
+   "y": 0.2456,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "홑원소물질의 원자: 0",
+   "x": 0.0838,
+   "y": 0.2453,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "2",
+   "x": 0.0575,
+   "y": 0.2628,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단원자 이온: 이온의 전하",
+   "x": 0.0838,
+   "y": 0.2625,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "3",
+   "x": 0.0575,
+   "y": 0.2801,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화합물에서 O는 −2, H는 +1",
+   "x": 0.0838,
+   "y": 0.2798,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.0575,
+   "y": 0.2973,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "합: 중성 0, 이온은 이온의 전하",
+   "x": 0.0838,
+   "y": 0.297,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "모르는 원자를 x로 두고 식을 세워 푼다",
+   "x": 0.2188,
+   "y": 0.3127,
+   "size": 0.00863,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "물질",
+   "x": 0.4656,
+   "y": 0.2248,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구하는 식",
+   "x": 0.6438,
+   "y": 0.2248,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화수",
+   "x": 0.8719,
+   "y": 0.2248,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂O",
+   "x": 0.4656,
+   "y": 0.2426,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2 × (+1) + (−2) = 0",
+   "x": 0.5288,
+   "y": 0.2426,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "H +1, O −2",
+   "x": 0.8719,
+   "y": 0.2426,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO₂",
+   "x": 0.4656,
+   "y": 0.2604,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "x + 2 × (−2) = 0",
+   "x": 0.5288,
+   "y": 0.2604,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "C +4",
+   "x": 0.8719,
+   "y": 0.2604,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CH₄",
+   "x": 0.4656,
+   "y": 0.2782,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "x + 4 × (+1) = 0",
+   "x": 0.5288,
+   "y": 0.2782,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "C −4",
+   "x": 0.8719,
+   "y": 0.2782,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃",
+   "x": 0.4656,
+   "y": 0.296,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2x + 3 × (−2) = 0",
+   "x": 0.5288,
+   "y": 0.296,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "Fe +3",
+   "x": 0.8719,
+   "y": 0.296,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "SO₄²⁻",
+   "x": 0.4656,
+   "y": 0.3137,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "x + 4 × (−2) = −2",
+   "x": 0.5288,
+   "y": 0.3137,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "S +6",
+   "x": 0.8719,
+   "y": 0.3137,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 탄소도 결합한 원자에 따라 산화수가 달라진다 (+4, −4)",
+   "x": 0.5,
+   "y": 0.3364,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3. 산화수가 늘면 산화, 줄면 환원",
+   "x": 0.2063,
+   "y": 0.3658,
+   "size": 0.0097,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "증가 = 산화",
+   "x": 0.0437,
+   "y": 0.3871,
+   "size": 0.0097,
+   "color": "#E2650F",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자를 잃음",
+   "x": 0.2062,
+   "y": 0.3871,
+   "size": 0.00916,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "감소 = 환원",
+   "x": 0.5188,
+   "y": 0.3871,
+   "size": 0.0097,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전자를 얻음",
+   "x": 0.6813,
+   "y": 0.3871,
+   "size": 0.00916,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응식",
+   "x": 0.225,
+   "y": 0.4054,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화",
+   "x": 0.5594,
+   "y": 0.4054,
+   "size": 0.00889,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원",
+   "x": 0.8344,
+   "y": 0.4054,
+   "size": 0.00889,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+   "x": 0.0437,
+   "y": 0.4221,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Zn  0 → +2",
+   "x": 0.5594,
+   "y": 0.4221,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu  +2 → 0",
+   "x": 0.8344,
+   "y": 0.4221,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2Mg + O₂ → 2MgO",
+   "x": 0.0437,
+   "y": 0.4399,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Mg  0 → +2",
+   "x": 0.5594,
+   "y": 0.4399,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "O  0 → −2",
+   "x": 0.8344,
+   "y": 0.4399,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CuO + H₂ → Cu + H₂O",
+   "x": 0.0437,
+   "y": 0.4577,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H  0 → +1",
+   "x": 0.5594,
+   "y": 0.4577,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu  +2 → 0",
+   "x": 0.8344,
+   "y": 0.4577,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+   "x": 0.0437,
+   "y": 0.4755,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C  −4 → +4",
+   "x": 0.5594,
+   "y": 0.4755,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "O  0 → −2",
+   "x": 0.8344,
+   "y": 0.4755,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "증가한 산화수의 합 = 감소한 산화수의 합",
+   "x": 0.5,
+   "y": 0.4943,
+   "size": 0.00916,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CH₄ + 2O₂ → CO₂ + 2H₂O:  C +8,  O 4개 × 2 = 8",
+   "x": 0.5,
+   "y": 0.5046,
+   "size": 0.00863,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "4. 산소가 양쪽에 있어도 판단할 수 있다",
+   "x": 0.2378,
+   "y": 0.5334,
+   "size": 0.0097,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO₂ + H₂O",
+   "x": 0.1094,
+   "y": 0.5674,
+   "size": 0.00916,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C₆H₁₂O₆ + O₂",
+   "x": 0.4156,
+   "y": 0.5674,
+   "size": 0.00916,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성",
+   "x": 0.2625,
+   "y": 0.5531,
+   "size": 0.00916,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포호흡",
+   "x": 0.2625,
+   "y": 0.5822,
+   "size": 0.00916,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성",
+   "x": 0.0413,
+   "y": 0.6005,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C  +4 → 0  환원",
+   "x": 0.1187,
+   "y": 0.6005,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광합성",
+   "x": 0.0413,
+   "y": 0.6178,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "O₂가 되는 O  −2 → 0  산화",
+   "x": 0.1187,
+   "y": 0.6178,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포호흡",
+   "x": 0.0413,
+   "y": 0.635,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C  0 → +4  산화",
+   "x": 0.1388,
+   "y": 0.635,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세포호흡",
+   "x": 0.0413,
+   "y": 0.6523,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "O₂의 O  0 → −2  환원",
+   "x": 0.1388,
+   "y": 0.6523,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물질",
+   "x": 0.5781,
+   "y": 0.5547,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C",
+   "x": 0.7063,
+   "y": 0.5547,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "O",
+   "x": 0.8125,
+   "y": 0.5547,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H",
+   "x": 0.9187,
+   "y": 0.5547,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO₂",
+   "x": 0.5781,
+   "y": 0.5733,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "+4",
+   "x": 0.7063,
+   "y": 0.5733,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "−2",
+   "x": 0.8125,
+   "y": 0.5733,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "—",
+   "x": 0.9187,
+   "y": 0.5733,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "H₂O",
+   "x": 0.5781,
+   "y": 0.5927,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "—",
+   "x": 0.7063,
+   "y": 0.5927,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "−2",
+   "x": 0.8125,
+   "y": 0.5927,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "+1",
+   "x": 0.9187,
+   "y": 0.5927,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "C₆H₁₂O₆",
+   "x": 0.5781,
+   "y": 0.6121,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0 (평균)",
+   "x": 0.7063,
+   "y": 0.6121,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "−2",
+   "x": 0.8125,
+   "y": 0.6121,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "+1",
+   "x": 0.9187,
+   "y": 0.6121,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "O₂",
+   "x": 0.5781,
+   "y": 0.6315,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "—",
+   "x": 0.7063,
+   "y": 0.6315,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "0",
+   "x": 0.8125,
+   "y": 0.6315,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "—",
+   "x": 0.9187,
+   "y": 0.6315,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "산소는 원자마다 따로 센다",
+   "x": 0.7375,
+   "y": 0.648,
+   "size": 0.00863,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "C 6개 +4 → 0: 감소 4 × 6 = 24   =   O 12개 −2 → 0: 증가 2 × 12 = 24",
+   "x": 0.5,
+   "y": 0.6739,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포도당의 C 0은 탄소 6개의 평균이다",
+   "x": 0.5,
+   "y": 0.6857,
+   "size": 0.00863,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": false
+  },
+  {
+   "text": "5. 산화제와 환원제",
+   "x": 0.1406,
+   "y": 0.7226,
+   "size": 0.0097,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응식",
+   "x": 0.2,
+   "y": 0.7439,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화제 (자신은 환원)",
+   "x": 0.5219,
+   "y": 0.7439,
+   "size": 0.00889,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원제 (자신은 산화)",
+   "x": 0.8219,
+   "y": 0.7439,
+   "size": 0.00889,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CuO + H₂ → Cu + H₂O",
+   "x": 0.0413,
+   "y": 0.7628,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CuO  Cu +2 → 0",
+   "x": 0.5219,
+   "y": 0.7628,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "H₂  H 0 → +1",
+   "x": 0.8219,
+   "y": 0.7628,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+   "x": 0.0413,
+   "y": 0.7827,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Cu²⁺  +2 → 0",
+   "x": 0.5219,
+   "y": 0.7827,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Zn  0 → +2",
+   "x": 0.8219,
+   "y": 0.7827,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+   "x": 0.0413,
+   "y": 0.8027,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "Fe₂O₃  Fe +3 → 0",
+   "x": 0.5219,
+   "y": 0.8027,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO  C +2 → +4",
+   "x": 0.8219,
+   "y": 0.8027,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+   "x": 0.0413,
+   "y": 0.8226,
+   "size": 0.00863,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "O₂  O 0 → −2",
+   "x": 0.5219,
+   "y": 0.8226,
+   "size": 0.00889,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포도당  C 0 → +4",
+   "x": 0.8219,
+   "y": 0.8226,
+   "size": 0.00889,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화제는 상대를 산화시키고 자신은 환원된다",
+   "x": 0.5,
+   "y": 0.8442,
+   "size": 0.00916,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "환원제는 상대를 환원시키고 자신은 산화된다",
+   "x": 0.5,
+   "y": 0.855,
+   "size": 0.00916,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.05,
+   "y": 0.9005,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원자마다 전자를 당기는 힘이 달라 공유 전자가 치우친다 (O > C > H)",
+   "x": 0.0813,
+   "y": 0.9005,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.05,
+   "y": 0.9194,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화수: 홑원소물질 0, 화합물에서 O −2, H +1, 합은 0",
+   "x": 0.0813,
+   "y": 0.9194,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.05,
+   "y": 0.9383,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화수가 늘면 산화, 줄면 환원, 늘어난 합 = 줄어든 합",
+   "x": 0.0813,
+   "y": 0.9383,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.05,
+   "y": 0.9571,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "CO₂의 C +4, 포도당의 C 평균 0: 광합성은 C 환원, 호흡은 C 산화",
+   "x": 0.0813,
+   "y": 0.9571,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.05,
+   "y": 0.976,
+   "size": 0.00916,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산화제는 자신이 환원, 환원제는 자신이 산화",
+   "x": 0.0813,
+   "y": 0.976,
+   "size": 0.00889,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

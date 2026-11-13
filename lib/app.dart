@@ -1,31 +1,98 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/constants/app_launch_config.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/theme/app_theme.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
-class MorpheusApp extends ConsumerWidget {
+class MorpheusApp extends ConsumerStatefulWidget {
   const MorpheusApp({super.key});
 
   static const supportedLocales = [
-    Locale('en'),
     Locale('ko'),
+    Locale('en'),
     Locale('ja'),
     Locale('zh'),
   ];
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<MorpheusApp> createState() => _MorpheusAppState();
+}
+
+class _MorpheusAppState extends ConsumerState<MorpheusApp>
+    with WidgetsBindingObserver {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+
+    // 앱 실행과 동시에 배경음 재생 시작 (전체 앱 세션 동안 유지)
+    Future.microtask(() async {
+      if (!mounted) return;
+      try {
+        final enabled = ref.read(backgroundMusicEnabledProvider);
+        if (enabled) {
+          await ref.read(quizSoundServiceProvider).startBackground();
+        }
+      } catch (e, st) {
+        debugPrint('MorpheusApp.startBackground: $e\n$st');
+      }
+    });
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    // 화면 꺼짐·홈·앱 전환·종료: 배경음 정지
+    // 복귀(resumed): 설정 ON 이면 재개
+    final soundService = ref.read(quizSoundServiceProvider);
+    unawaited(soundService.handleAppLifecycle(state));
+    // 설정이 꺼져 있으면 resume 시에도 재생되지 않도록 desired 동기화
+    if (state == AppLifecycleState.resumed) {
+      final enabled = ref.read(backgroundMusicEnabledProvider);
+      if (!enabled) {
+        unawaited(soundService.stopBackground());
+      }
+    }
+  }
+
+  @override
+  void dispose() {
+    // 앱 종료 시 배경음 확실히 중지
+    try {
+      unawaited(ref.read(quizSoundServiceProvider).stopBackground());
+    } catch (_) {}
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final router = ref.watch(routerProvider);
     final localeCode = ref.watch(localeCodeProvider);
 
     return MaterialApp.router(
-      title: 'Morpheus Training Center',
+      title: AppLaunchConfig.storeDisplayNameEn,
       theme: AppTheme.dark,
-      locale: localeCode != null ? Locale(localeCode) : const Locale('en'),
-      supportedLocales: supportedLocales,
+      locale: localeCode != null ? Locale(localeCode) : null,
+      localeListResolutionCallback: (locales, supported) {
+        if (localeCode != null) {
+          return Locale(localeCode);
+        }
+        for (final locale in locales ?? const <Locale>[]) {
+          for (final supported in MorpheusApp.supportedLocales) {
+            if (supported.languageCode == locale.languageCode) {
+              return supported;
+            }
+          }
+        }
+        return const Locale('ko');
+      },
+      supportedLocales: MorpheusApp.supportedLocales,
       localizationsDelegates: const [
         AppLocalizations.delegate,
         GlobalMaterialLocalizations.delegate,

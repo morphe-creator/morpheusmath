@@ -192,10 +192,10 @@ class PhysicsAdvancedPractice {
     ),
     SciencePredictItem(
       id: 'P-ME-P2-01-P-2',
-      question: '질량 4 kg, 용수철 상수 100 N/m인 진동자의 주기 T=2π√(m/k)는?',
-      choices: ['2π/5 s', '2π/25 s', '8π s', '2 s'],
+      question: '질량 4 kg, 용수철 상수 100 N/m인 진동자의 주기 T = 2π × (m ÷ k의 제곱근)는?',
+      choices: ['0.4π s', '0.08π s', '8π s', '2 s'],
       correctIndex: 0,
-      why: '√(4/100)=1/5, T=2π/5.',
+      why: '4 ÷ 100 = 0.04, 제곱근은 0.2. T = 2π × 0.2 = 0.4π.',
     ),
     SciencePredictItem(
       id: 'P-ME-P2-01-P-3',
@@ -206,17 +206,17 @@ class PhysicsAdvancedPractice {
     ),
     SciencePredictItem(
       id: 'P-ME-P2-01-P-4',
-      question: '실 길이 10 m, g=10인 단진자 주기 T=2π√(l/g)는?',
+      question: '실 길이 10 m, g=10인 단진자 주기 T = 2π × (l ÷ g의 제곱근)는?',
       choices: ['2π s', 'π s', '20π s', '1 s'],
       correctIndex: 0,
-      why: '√(10/10)=1, T=2π.',
+      why: '10 ÷ 10 = 1이고 1의 제곱근은 1. T=2π.',
     ),
     SciencePredictItem(
       id: 'P-ME-P2-01-P-5',
       question: '용수철 상수는 같고 질량만 4배가 되었다. 주기는 어떻게 되는가?',
       choices: ['2배', '4배', '½배', '그대로'],
       correctIndex: 0,
-      why: 'T∝√m이라 √4=2배.',
+      why: '주기는 질량의 제곱근에 비례한다. 4의 제곱근은 2이므로 2배.',
     ),
   ];
 
@@ -245,9 +245,9 @@ class PhysicsAdvancedPractice {
     SciencePredictItem(
       id: 'P-ME-P2-02-P-4',
       question: '원궤도에서 반지름 r만 4배로 키웠다. 속력 v는 어떻게 되는가?',
-      choices: ['½배', '4배', '2배', '1/16배'],
+      choices: ['½배', '4배', '2배', '16분의 1배'],
       correctIndex: 0,
-      why: 'v∝1/√r, √4=2이므로 ½배.',
+      why: '속력은 반지름의 제곱근에 반비례한다. 4의 제곱근은 2이므로 ½배.',
     ),
     SciencePredictItem(
       id: 'P-ME-P2-02-P-5',

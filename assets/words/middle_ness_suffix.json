@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -ness 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ness",
+    "meaning_ko": "상태·성질 명사",
+    "note_ko": "-ness는 형용사 뒤에 붙어 '그 성질·상태'를 나타내는 명사를 만듭니다. happy→happiness(행복), kind→kindness(친절), dark→darkness(어둠)처럼 감정·성질·상태를 구체적인 명사로 바꿀 때 씁니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ness",
+      "grade": "middle",
+      "name_ko": "-ness 접미어",
+      "name_en": "Suffix -ness",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "happiness",
+          "ko": "행복",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Sharing food brought happiness to the whole neighborhood.",
+          "example_ko": "음식을 나누는 것이 온 동네에 행복을 가져다주었다."
+        },
+        {
+          "en": "kindness",
+          "ko": "친절",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "A stranger showed kindness by returning the lost wallet.",
+          "example_ko": "낯선 사람이 잃어버린 지갑을 돌려주며 친절을 베풀었다."
+        },
+        {
+          "en": "darkness",
+          "ko": "어둠",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The hikers waited in darkness until the moon appeared.",
+          "example_ko": "등산객들은 달이 뜰 때까지 어둠 속에서 기다렸다."
+        },
+        {
+          "en": "illness",
+          "ko": "질병",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Her illness kept her home from school for three days.",
+          "example_ko": "그녀의 질병 때문에 사흘 동안 학교에 가지 못했다."
+        },
+        {
+          "en": "sadness",
+          "ko": "슬픔",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "There was sadness in the room when the team lost the final game.",
+          "example_ko": "팀이 결승전에서 졌을 때 방 안에 슬픔이 감돌았다."
+        },
+        {
+          "en": "weakness",
+          "ko": "약점, 허약",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Admitting a weakness helped him train more effectively.",
+          "example_ko": "약점을 인정하는 것이 그가 더 효과적으로 훈련하는 데 도움이 되었다."
+        },
+        {
+          "en": "willingness",
+          "ko": "기꺼이 함, 의지",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Her willingness to help made the project finish early.",
+          "example_ko": "그녀의 기꺼이 돕는 마음이 프로젝트를 일찍 끝내게 했다."
+        },
+        {
+          "en": "loneliness",
+          "ko": "외로움",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Moving to a new city brought feelings of loneliness at first.",
+          "example_ko": "새 도시로 이사한 뒤 처음에는 외로움이 느껴졌다."
+        },
+        {
+          "en": "brightness",
+          "ko": "밝기",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The brightness of the screen hurt his eyes after midnight.",
+          "example_ko": "자정이 지난 뒤 화면의 밝기가 그의 눈을 아프게 했다."
+        },
+        {
+          "en": "fairness",
+          "ko": "공정함",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Students asked for fairness in how exam grades were given.",
+          "example_ko": "학생들은 시험 성적 부여 방식의 공정함을 요구했다."
+        },
+        {
+          "en": "nervousness",
+          "ko": "불안함, 긴장",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Deep breaths reduced her nervousness before the piano recital.",
+          "example_ko": "깊게 숨 쉬기가 피아노 연주회 전 그녀의 불안함을 줄였다."
+        },
+        {
+          "en": "roughness",
+          "ko": "거칠기",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The roughness of the old rope cut into his hands.",
+          "example_ko": "낡은 밧줄의 거칠기가 그의 손에 박였다."
+        },
+        {
+          "en": "consciousness",
+          "ko": "의식",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "He slowly regained consciousness after hitting his head.",
+          "example_ko": "그는 머리를 부딪힌 뒤 천천히 의식을 되찾았다."
+        },
+        {
+          "en": "righteousness",
+          "ko": "정의로움",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The story praised the righteousness of the quiet hero.",
+          "example_ko": "그 이야기는 조용한 영웅의 정의로움을 칭찬했다."
+        },
+        {
+          "en": "tediousness",
+          "ko": "지루함",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The tediousness of copying data made the interns yawn.",
+          "example_ko": "데이터를 베껴 쓰는 지루함 때문에 인턴들이 하품을 했다."
+        },
+        {
+          "en": "aggressiveness",
+          "ko": "공격성",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The coach warned against aggressiveness that broke the rules.",
+          "example_ko": "코치는 규칙을 어기는 공격성에 대해 경고했다."
+        },
+        {
+          "en": "selfishness",
+          "ko": "이기심",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Selfishness at the buffet left nothing for late arrivals.",
+          "example_ko": "뷔페에서의 이기심 때문에 늦게 온 사람들에게 남은 것이 없었다."
+        },
+        {
+          "en": "forgiveness",
+          "ko": "용서",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Forgiveness healed the friendship after the harsh argument.",
+          "example_ko": "용서가 격한 말다툼 뒤 우정을 회복시켰다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "happiness",
+            "ko": "행복",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "happy(행복한) + ness(상태) = 행복",
+            "parts": [
+              {
+                "form": "happy",
+                "role": "root",
+                "meaning_ko": "행복한"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Sharing food brought happiness to the whole neighborhood.",
+          "example_ko": "음식을 나누는 것이 온 동네에 행복을 가져다주었다.",
+          "synonyms": [
+            {
+              "en": "joy",
+              "ko": "기쁨"
+            },
+            {
+              "en": "delight",
+              "ko": "즐거움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "sadness",
+              "ko": "슬픔"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Sharing food brought _____ to the whole neighborhood.",
+            "blank_form": "happiness",
+            "example_ko": "음식을 나누는 것이 온 동네에 행복을 가져다주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "happiness",
+              "past": "happiness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "kindness",
+            "ko": "친절",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "kind(친절한) + ness(상태) = 친절",
+            "parts": [
+              {
+                "form": "kind",
+                "role": "root",
+                "meaning_ko": "친절한"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "A stranger showed kindness by returning the lost wallet.",
+          "example_ko": "낯선 사람이 잃어버린 지갑을 돌려주며 친절을 베풀었다.",
+          "synonyms": [
+            {
+              "en": "gentleness",
+              "ko": "온유"
+            },
+            {
+              "en": "goodwill",
+              "ko": "선의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cruelty",
+              "ko": "잔인함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A stranger showed _____ by returning the lost wallet.",
+            "blank_form": "kindness",
+            "example_ko": "낯선 사람이 잃어버린 지갑을 돌려주며 친절을 베풀었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "kindness",
+              "past": "kindness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "darkness",
+            "ko": "어둠",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "dark(어두운) + ness(상태) = 어둠",
+            "parts": [
+              {
+                "form": "dark",
+                "role": "root",
+                "meaning_ko": "어두운"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The hikers waited in darkness until the moon appeared.",
+          "example_ko": "등산객들은 달이 뜰 때까지 어둠 속에서 기다렸다.",
+          "synonyms": [
+            {
+              "en": "night",
+              "ko": "밤"
+            },
+            {
+              "en": "gloom",
+              "ko": "어스름"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "light",
+              "ko": "빛"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The hikers waited in _____ until the moon appeared.",
+            "blank_form": "darkness",
+            "example_ko": "등산객들은 달이 뜰 때까지 어둠 속에서 기다렸다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "darkness",
+              "past": "darkness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "illness",
+            "ko": "질병",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "ill(아픈) + ness(상태) = 질병",
+            "parts": [
+              {
+                "form": "ill",
+                "role": "root",
+                "meaning_ko": "아픈"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Her illness kept her home from school for three days.",
+          "example_ko": "그녀의 질병 때문에 사흘 동안 학교에 가지 못했다.",
+          "synonyms": [
+            {
+              "en": "sickness",
+              "ko": "병"
+            },
+            {
+              "en": "disease",
+              "ko": "질환"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "health",
+              "ko": "건강"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ kept her home from school for three days.",
+            "blank_form": "illness",
+            "example_ko": "그녀의 질병 때문에 사흘 동안 학교에 가지 못했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "illness",
+              "past": "illness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sadness",
+            "ko": "슬픔",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "sad(슬픈) + ness(상태) = 슬픔",
+            "parts": [
+              {
+                "form": "sad",
+                "role": "root",
+                "meaning_ko": "슬픈"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "There was sadness in the room when the team lost the final game.",
+          "example_ko": "팀이 결승전에서 졌을 때 방 안에 슬픔이 감돌았다.",
+          "synonyms": [
+            {
+              "en": "sorrow",
+              "ko": "비애"
+            },
+            {
+              "en": "grief",
+              "ko": "슬픔"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "happiness",
+              "ko": "행복"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "There was _____ in the room when the team lost the final game.",
+            "blank_form": "sadness",
+            "example_ko": "팀이 결승전에서 졌을 때 방 안에 슬픔이 감돌았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sadness",
+              "past": "sadness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "weakness",
+            "ko": "약점, 허약",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "weak(약한) + ness(상태) = 약점·허약",
+            "parts": [
+              {
+                "form": "weak",
+                "role": "root",
+                "meaning_ko": "약한"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Admitting a weakness helped him train more effectively.",
+          "example_ko": "약점을 인정하는 것이 그가 더 효과적으로 훈련하는 데 도움이 되었다.",
+          "synonyms": [
+            {
+              "en": "frailty",
+              "ko": "허약"
+            },
+            {
+              "en": "flaw",
+              "ko": "약점"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "strength",
+              "ko": "강함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Admitting a _____ helped him train more effectively.",
+            "blank_form": "weakness",
+            "example_ko": "약점을 인정하는 것이 그가 더 효과적으로 훈련하는 데 도움이 되었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "weakness",
+              "past": "weakness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "willingness",
+            "ko": "기꺼이 함, 의지",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "willing(기꺼이 하는) + ness(상태) = 기꺼이 함",
+            "parts": [
+              {
+                "form": "willing",
+                "role": "root",
+                "meaning_ko": "기꺼이 하는"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Her willingness to help made the project finish early.",
+          "example_ko": "그녀의 기꺼이 돕는 마음이 프로젝트를 일찍 끝내게 했다.",
+          "synonyms": [
+            {
+              "en": "readiness",
+              "ko": "준비됨"
+            },
+            {
+              "en": "eagerness",
+              "ko": "열망"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "reluctance",
+              "ko": "꺼림"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ to help made the project finish early.",
+            "blank_form": "willingness",
+            "example_ko": "그녀의 기꺼이 돕는 마음이 프로젝트를 일찍 끝내게 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "willingness",
+              "past": "willingness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "loneliness",
+            "ko": "외로움",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "loneli(외로운) + ness(상태) = 외로움",
+            "parts": [
+              {
+                "form": "loneli",
+                "role": "root",
+                "meaning_ko": "외로운"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Moving to a new city brought feelings of loneliness at first.",
+          "example_ko": "새 도시로 이사한 뒤 처음에는 외로움이 느껴졌다.",
+          "synonyms": [
+            {
+              "en": "isolation",
+              "ko": "고립"
+            },
+            {
+              "en": "solitude",
+              "ko": "고독"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "companionship",
+              "ko": "동행"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Moving to a new city brought feelings of _____ at first.",
+            "blank_form": "loneliness",
+            "example_ko": "새 도시로 이사한 뒤 처음에는 외로움이 느껴졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "loneliness",
+              "past": "loneliness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "brightness",
+            "ko": "밝기",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "bright(밝은) + ness(상태) = 밝기",
+            "parts": [
+              {
+                "form": "bright",
+                "role": "root",
+                "meaning_ko": "밝은"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The brightness of the screen hurt his eyes after midnight.",
+          "example_ko": "자정이 지난 뒤 화면의 밝기가 그의 눈을 아프게 했다.",
+          "synonyms": [
+            {
+              "en": "brilliance",
+              "ko": "광채"
+            },
+            {
+              "en": "lightness",
+              "ko": "밝음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dimness",
+              "ko": "어두움"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ of the screen hurt his eyes after midnight.",
+            "blank_form": "brightness",
+            "example_ko": "자정이 지난 뒤 화면의 밝기가 그의 눈을 아프게 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "brightness",
+              "past": "brightness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fairness",
+            "ko": "공정함",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fair(공정한) + ness(상태) = 공정함",
+            "parts": [
+              {
+                "form": "fair",
+                "role": "root",
+                "meaning_ko": "공정한"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Students asked for fairness in how exam grades were given.",
+          "example_ko": "학생들은 시험 성적 부여 방식의 공정함을 요구했다.",
+          "synonyms": [
+            {
+              "en": "justice",
+              "ko": "정의"
+            },
+            {
+              "en": "impartiality",
+              "ko": "공평"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unfairness",
+              "ko": "불공정"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students asked for _____ in how exam grades were given.",
+            "blank_form": "fairness",
+            "example_ko": "학생들은 시험 성적 부여 방식의 공정함을 요구했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "fairness",
+              "past": "fairness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "nervousness",
+            "ko": "불안함, 긴장",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "nervous(긴장한) + ness(상태) = 불안함",
+            "parts": [
+              {
+                "form": "nervous",
+                "role": "root",
+                "meaning_ko": "긴장한"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Deep breaths reduced her nervousness before the piano recital.",
+          "example_ko": "깊게 숨 쉬기가 피아노 연주회 전 그녀의 불안함을 줄였다.",
+          "synonyms": [
+            {
+              "en": "anxiety",
+              "ko": "불안"
+            },
+            {
+              "en": "tension",
+              "ko": "긴장"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calmness",
+              "ko": "평온"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Deep breaths reduced her _____ before the piano recital.",
+            "blank_form": "nervousness",
+            "example_ko": "깊게 숨 쉬기가 피아노 연주회 전 그녀의 불안함을 줄였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "nervousness",
+              "past": "nervousness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "roughness",
+            "ko": "거칠기",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "rough(거친) + ness(상태) = 거칠기",
+            "parts": [
+              {
+                "form": "rough",
+                "role": "root",
+                "meaning_ko": "거친"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The roughness of the old rope cut into his hands.",
+          "example_ko": "낡은 밧줄의 거칠기가 그의 손에 박였다.",
+          "synonyms": [
+            {
+              "en": "coarseness",
+              "ko": "거침"
+            },
+            {
+              "en": "harshness",
+              "ko": "거칠음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "smoothness",
+              "ko": "매끄러움"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ of the old rope cut into his hands.",
+            "blank_form": "roughness",
+            "example_ko": "낡은 밧줄의 거칠기가 그의 손에 박였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "roughness",
+              "past": "roughness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "consciousness",
+            "ko": "의식",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "conscious(의식 있는) + ness(상태) = 의식",
+            "parts": [
+              {
+                "form": "conscious",
+                "role": "root",
+                "meaning_ko": "의식 있는"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "He slowly regained consciousness after hitting his head.",
+          "example_ko": "그는 머리를 부딪힌 뒤 천천히 의식을 되찾았다.",
+          "synonyms": [
+            {
+              "en": "awareness",
+              "ko": "인식"
+            },
+            {
+              "en": "mind",
+              "ko": "정신"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unconsciousness",
+              "ko": "무의식"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He slowly regained _____ after hitting his head.",
+            "blank_form": "consciousness",
+            "example_ko": "그는 머리를 부딪힌 뒤 천천히 의식을 되찾았다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "consciousness",
+              "past": "consciousness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "righteousness",
+            "ko": "정의로움",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "righteous(정의로운) + ness(상태) = 정의로움",
+            "parts": [
+              {
+                "form": "righteous",
+                "role": "root",
+                "meaning_ko": "정의로운"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The story praised the righteousness of the quiet hero.",
+          "example_ko": "그 이야기는 조용한 영웅의 정의로움을 칭찬했다.",
+          "synonyms": [
+            {
+              "en": "integrity",
+              "ko": "성실"
+            },
+            {
+              "en": "virtue",
+              "ko": "덕"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "wickedness",
+              "ko": "사악함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The story praised the _____ of the quiet hero.",
+            "blank_form": "righteousness",
+            "example_ko": "그 이야기는 조용한 영웅의 정의로움을 칭찬했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "righteousness",
+              "past": "righteousness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tediousness",
+            "ko": "지루함",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "tedious(지루한) + ness(상태) = 지루함",
+            "parts": [
+              {
+                "form": "tedious",
+                "role": "root",
+                "meaning_ko": "지루한"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The tediousness of copying data made the interns yawn.",
+          "example_ko": "데이터를 베껴 쓰는 지루함 때문에 인턴들이 하품을 했다.",
+          "synonyms": [
+            {
+              "en": "boredom",
+              "ko": "지루함"
+            },
+            {
+              "en": "monotony",
+              "ko": "단조로움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "excitement",
+              "ko": "흥분"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ of copying data made the interns yawn.",
+            "blank_form": "tediousness",
+            "example_ko": "데이터를 베껴 쓰는 지루함 때문에 인턴들이 하품을 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "tediousness",
+              "past": "tediousness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "aggressiveness",
+            "ko": "공격성",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "aggressive(공격적인) + ness(상태) = 공격성",
+            "parts": [
+              {
+                "form": "aggressive",
+                "role": "root",
+                "meaning_ko": "공격적인"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The coach warned against aggressiveness that broke the rules.",
+          "example_ko": "코치는 규칙을 어기는 공격성에 대해 경고했다.",
+          "synonyms": [
+            {
+              "en": "hostility",
+              "ko": "적대감"
+            },
+            {
+              "en": "boldness",
+              "ko": "대담함"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "passiveness",
+              "ko": "수동성"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The coach warned against _____ that broke the rules.",
+            "blank_form": "aggressiveness",
+            "example_ko": "코치는 규칙을 어기는 공격성에 대해 경고했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "aggressiveness",
+              "past": "aggressiveness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "selfishness",
+            "ko": "이기심",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "selfish(이기적인) + ness(상태) = 이기심",
+            "parts": [
+              {
+                "form": "selfish",
+                "role": "root",
+                "meaning_ko": "이기적인"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Selfishness at the buffet left nothing for late arrivals.",
+          "example_ko": "뷔페에서의 이기심 때문에 늦게 온 사람들에게 남은 것이 없었다.",
+          "synonyms": [
+            {
+              "en": "greed",
+              "ko": "탐욕"
+            },
+            {
+              "en": "self-interest",
+              "ko": "사사로움"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "generosity",
+              "ko": "관대함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ at the buffet left nothing for late arrivals.",
+            "blank_form": "selfishness",
+            "example_ko": "뷔페에서의 이기심 때문에 늦게 온 사람들에게 남은 것이 없었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "selfishness",
+              "past": "selfishness"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forgiveness",
+            "ko": "용서",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "forgive(용서하다) + ness(상태) = 용서",
+            "parts": [
+              {
+                "form": "forgive",
+                "role": "root",
+                "meaning_ko": "용서하다"
+              },
+              {
+                "form": "ness",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Forgiveness healed the friendship after the harsh argument.",
+          "example_ko": "용서가 격한 말다툼 뒤 우정을 회복시켰다.",
+          "synonyms": [
+            {
+              "en": "pardon",
+              "ko": "용서"
+            },
+            {
+              "en": "mercy",
+              "ko": "자비"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "resentment",
+              "ko": "원한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ healed the friendship after the harsh argument.",
+            "blank_form": "forgiveness",
+            "example_ko": "용서가 격한 말다툼 뒤 우정을 회복시켰다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forgiveness",
+              "past": "forgiveness"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

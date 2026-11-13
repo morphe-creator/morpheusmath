@@ -1,0 +1,1360 @@
+{
+  "description": "중등 -ize/-ise 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ize / -ise",
+    "meaning_ko": "~하게 만들다, ~화하다",
+    "note_ko": "-ize/-ise는 '~하게 만들다', '~화하다'의 뜻으로 동사를 만드는 접미어입니다. organ(조직) + ize→organize(조직하다), real(실제) + ize→realize(깨닫다), modern(현대적인) + ize→modernize(현대화하다)처럼 명사·형용사 어근 뒤에 붙습니다. 미국식 철자는 -ize, 영국식은 -ise로 쓰이기도 하며 뜻은 같습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ize",
+      "grade": "middle",
+      "name_ko": "-ize/-ise 접미어",
+      "name_en": "Suffix -ize/-ise",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "verb",
+      "words": [
+        {
+          "en": "organize",
+          "ko": "조직하다, 정리하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Students organize their notebooks before the science test.",
+          "example_ko": "학생들은 과학 시험 전에 공책을 정리한다."
+        },
+        {
+          "en": "realize",
+          "ko": "깨닫다, 실현하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "I realize the answer after reading the hint twice.",
+          "example_ko": "힌트를 두 번 읽은 뒤에야 답을 깨닫는다."
+        },
+        {
+          "en": "recognize",
+          "ko": "알아보다, 인식하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "We recognize the logo on the school banner.",
+          "example_ko": "우리는 학교 현수막에 있는 로고를 알아본다."
+        },
+        {
+          "en": "apologize",
+          "ko": "사과하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Please apologize to your teammate after the argument.",
+          "example_ko": "다툰 뒤에는 팀 동료에게 사과해 주세요."
+        },
+        {
+          "en": "analyze",
+          "ko": "분석하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Scientists analyze the water samples in the lab.",
+          "example_ko": "과학자들은 실험실에서 물 샘플을 분석한다."
+        },
+        {
+          "en": "modernize",
+          "ko": "현대화하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Schools modernize classrooms with digital boards.",
+          "example_ko": "학교들은 디지털 칠판으로 교실을 현대화한다."
+        },
+        {
+          "en": "summarize",
+          "ko": "요약하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Writers summarize the article in three sentences.",
+          "example_ko": "작가들은 그 기사를 세 문장으로 요약한다."
+        },
+        {
+          "en": "criticize",
+          "ko": "비판하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Reviewers criticize the movie for its weak ending.",
+          "example_ko": "평론가들은 약한 결말 때문에 그 영화를 비판한다."
+        },
+        {
+          "en": "specialize",
+          "ko": "전문화하다, 전공하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Doctors specialize in fields like cardiology or pediatrics.",
+          "example_ko": "의사들은 심장학이나 소아과 같은 분야를 전공한다."
+        },
+        {
+          "en": "finalize",
+          "ko": "마무리하다, 확정하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Teams finalize the project plan before the deadline.",
+          "example_ko": "팀들은 마감 전에 프로젝트 계획을 확정한다."
+        },
+        {
+          "en": "socialize",
+          "ko": "사교하다, 어울리다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Friends socialize at the club picnic after the game.",
+          "example_ko": "친구들은 경기 후 동아리 소풍에서 어울린다."
+        },
+        {
+          "en": "visualize",
+          "ko": "마음속에 그리다, 시각화하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Artists visualize the scene before they start painting.",
+          "example_ko": "예술가들은 그리기 전에 장면을 마음속에 그린다."
+        },
+        {
+          "en": "harmonize",
+          "ko": "조화시키다",
+          "pos": "verb",
+          "priority": 1,
+          "example_en": "Musicians harmonize their voices during the chorus.",
+          "example_ko": "음악가들은 후렴구에서 목소리를 조화시킨다."
+        },
+        {
+          "en": "memorize",
+          "ko": "암기하다",
+          "pos": "verb",
+          "priority": 3,
+          "example_en": "Students memorize key formulas before the math exam.",
+          "example_ko": "학생들은 수학 시험 전에 핵심 공식을 암기한다."
+        },
+        {
+          "en": "authorize",
+          "ko": "승인하다, 권한을 주다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Managers authorize the budget for the new lab equipment.",
+          "example_ko": "관리자들은 새 실험 장비 예산을 승인한다."
+        },
+        {
+          "en": "prioritize",
+          "ko": "우선순위를 정하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Leaders prioritize safety during the school trip.",
+          "example_ko": "지도자들은 학교 여행 중 안전을 우선한다."
+        },
+        {
+          "en": "stabilize",
+          "ko": "안정시키다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Engineers stabilize the bridge after the storm.",
+          "example_ko": "기술자들은 폭풍 뒤에 다리를 안정시킨다."
+        },
+        {
+          "en": "symbolize",
+          "ko": "상징하다",
+          "pos": "verb",
+          "priority": 2,
+          "example_en": "Poets symbolize hope with images of sunrise.",
+          "example_ko": "시인들은 일출의 이미지로 희망을 상징한다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "organize",
+            "ko": "조직하다, 정리하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "organ(조직) + ize(~하게 만들다) = 조직하다",
+            "parts": [
+              {
+                "form": "organ",
+                "role": "root",
+                "meaning_ko": "조직, 기관"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다, ~화하다"
+              }
+            ]
+          },
+          "mainExample": "Students organize their notebooks before the science test.",
+          "example_ko": "학생들은 과학 시험 전에 공책을 정리한다.",
+          "synonyms": [
+            {
+              "en": "arrange",
+              "ko": "정리하다"
+            },
+            {
+              "en": "sort",
+              "ko": "분류하다"
+            },
+            {
+              "en": "plan",
+              "ko": "계획하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disorganize",
+              "ko": "어지럽히다"
+            },
+            {
+              "en": "scatter",
+              "ko": "흩뜨리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students _____ their notebooks before the science test.",
+            "blank_form": "organize",
+            "example_ko": "학생들은 과학 시험 전에 공책을 정리한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "organize",
+              "third_singular": "organizes",
+              "past": "organized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "realize",
+            "ko": "깨닫다, 실현하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "real(실제의) + ize(~하게 만들다) = 깨닫다, 실현하다",
+            "parts": [
+              {
+                "form": "real",
+                "role": "root",
+                "meaning_ko": "실제의, 진짜의"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "I realize the answer after reading the hint twice.",
+          "example_ko": "힌트를 두 번 읽은 뒤에야 답을 깨닫는다.",
+          "synonyms": [
+            {
+              "en": "understand",
+              "ko": "이해하다"
+            },
+            {
+              "en": "recognize",
+              "ko": "알아차리다"
+            },
+            {
+              "en": "achieve",
+              "ko": "이루다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "miss",
+              "ko": "놓치다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ the answer after reading the hint twice.",
+            "blank_form": "realize",
+            "example_ko": "힌트를 두 번 읽은 뒤에야 답을 깨닫는다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "realize",
+              "third_singular": "realizes",
+              "past": "realized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "recognize",
+            "ko": "알아보다, 인식하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "recogn(알다) + ize(~하게 만들다) = 알아보다",
+            "parts": [
+              {
+                "form": "recogn",
+                "role": "root",
+                "meaning_ko": "알다, 인지하다"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "We recognize the logo on the school banner.",
+          "example_ko": "우리는 학교 현수막에 있는 로고를 알아본다.",
+          "synonyms": [
+            {
+              "en": "identify",
+              "ko": "식별하다"
+            },
+            {
+              "en": "notice",
+              "ko": "알아차리다"
+            },
+            {
+              "en": "know",
+              "ko": "알다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "overlook",
+              "ko": "간과하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ the logo on the school banner.",
+            "blank_form": "recognize",
+            "example_ko": "우리는 학교 현수막에 있는 로고를 알아본다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "recognize",
+              "third_singular": "recognizes",
+              "past": "recognized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "apologize",
+            "ko": "사과하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "apolog(사과) + ize(~하게 만들다) = 사과하다",
+            "parts": [
+              {
+                "form": "apolog",
+                "role": "root",
+                "meaning_ko": "사과, 변명"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Please apologize to your teammate after the argument.",
+          "example_ko": "다툰 뒤에는 팀 동료에게 사과해 주세요.",
+          "synonyms": [
+            {
+              "en": "regret",
+              "ko": "후회하다"
+            },
+            {
+              "en": "repent",
+              "ko": "뉘우치다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "blame",
+              "ko": "비난하다"
+            },
+            {
+              "en": "deny",
+              "ko": "부인하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ to your teammate after the argument.",
+            "blank_form": "apologize",
+            "example_ko": "다툰 뒤에는 팀 동료에게 사과해 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "apologize",
+              "third_singular": "apologizes",
+              "past": "apologized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "analyze",
+            "ko": "분석하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "analys(분해·분석) + ize(~하게 만들다) = 분석하다",
+            "parts": [
+              {
+                "form": "analys",
+                "role": "root",
+                "meaning_ko": "분해하다, 분석하다"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Scientists analyze the water samples in the lab.",
+          "example_ko": "과학자들은 실험실에서 물 샘플을 분석한다.",
+          "synonyms": [
+            {
+              "en": "examine",
+              "ko": "조사하다"
+            },
+            {
+              "en": "study",
+              "ko": "연구하다"
+            },
+            {
+              "en": "dissect",
+              "ko": "분해하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "guess",
+              "ko": "추측하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists _____ the water samples in the lab.",
+            "blank_form": "analyze",
+            "example_ko": "과학자들은 실험실에서 물 샘플을 분석한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "analyze",
+              "third_singular": "analyzes",
+              "past": "analyzed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "modernize",
+            "ko": "현대화하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "modern(현대적인) + ize(~하게 만들다) = 현대화하다",
+            "parts": [
+              {
+                "form": "modern",
+                "role": "root",
+                "meaning_ko": "현대적인"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~화하다"
+              }
+            ]
+          },
+          "mainExample": "Schools modernize classrooms with digital boards.",
+          "example_ko": "학교들은 디지털 칠판으로 교실을 현대화한다.",
+          "synonyms": [
+            {
+              "en": "update",
+              "ko": "현대화하다"
+            },
+            {
+              "en": "upgrade",
+              "ko": "개선하다"
+            },
+            {
+              "en": "renovate",
+              "ko": "혁신하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "preserve",
+              "ko": "보존하다"
+            },
+            {
+              "en": "outdate",
+              "ko": "구식으로 만들다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Schools _____ classrooms with digital boards.",
+            "blank_form": "modernize",
+            "example_ko": "학교들은 디지털 칠판으로 교실을 현대화한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "modernize",
+              "third_singular": "modernizes",
+              "past": "modernized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "summarize",
+            "ko": "요약하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "summar(요약) + ize(~하게 만들다) = 요약하다",
+            "parts": [
+              {
+                "form": "summar",
+                "role": "root",
+                "meaning_ko": "요약, 대략"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Writers summarize the article in three sentences.",
+          "example_ko": "작가들은 그 기사를 세 문장으로 요약한다.",
+          "synonyms": [
+            {
+              "en": "outline",
+              "ko": "개요를 말하다"
+            },
+            {
+              "en": "condense",
+              "ko": "압축하다"
+            },
+            {
+              "en": "recap",
+              "ko": "요약하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expand",
+              "ko": "확장하다"
+            },
+            {
+              "en": "detail",
+              "ko": "자세히 설명하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Writers _____ the article in three sentences.",
+            "blank_form": "summarize",
+            "example_ko": "작가들은 그 기사를 세 문장으로 요약한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "summarize",
+              "third_singular": "summarizes",
+              "past": "summarized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "criticize",
+            "ko": "비판하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "critic(비평) + ize(~하게 만들다) = 비판하다",
+            "parts": [
+              {
+                "form": "critic",
+                "role": "root",
+                "meaning_ko": "비평, 비판"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Reviewers criticize the movie for its weak ending.",
+          "example_ko": "평론가들은 약한 결말 때문에 그 영화를 비판한다.",
+          "synonyms": [
+            {
+              "en": "blame",
+              "ko": "비난하다"
+            },
+            {
+              "en": "judge",
+              "ko": "판단하다"
+            },
+            {
+              "en": "disapprove",
+              "ko": "못마땅해하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "praise",
+              "ko": "칭찬하다"
+            },
+            {
+              "en": "support",
+              "ko": "지지하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Reviewers _____ the movie for its weak ending.",
+            "blank_form": "criticize",
+            "example_ko": "평론가들은 약한 결말 때문에 그 영화를 비판한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "criticize",
+              "third_singular": "criticizes",
+              "past": "criticized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "specialize",
+            "ko": "전문화하다, 전공하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "special(특별한) + ize(~하게 만들다) = 전문화하다",
+            "parts": [
+              {
+                "form": "special",
+                "role": "root",
+                "meaning_ko": "특별한, 특수한"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~화하다"
+              }
+            ]
+          },
+          "mainExample": "Doctors specialize in fields like cardiology or pediatrics.",
+          "example_ko": "의사들은 심장학이나 소아과 같은 분야를 전공한다.",
+          "synonyms": [
+            {
+              "en": "focus",
+              "ko": "집중하다"
+            },
+            {
+              "en": "concentrate",
+              "ko": "전념하다"
+            },
+            {
+              "en": "dedicate",
+              "ko": "전념하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "generalize",
+              "ko": "일반화하다"
+            },
+            {
+              "en": "dabble",
+              "ko": "대충 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Doctors _____ in fields like cardiology or pediatrics.",
+            "blank_form": "specialize",
+            "example_ko": "의사들은 심장학이나 소아과 같은 분야를 전공한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "specialize",
+              "third_singular": "specializes",
+              "past": "specialized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "finalize",
+            "ko": "마무리하다, 확정하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "final(마지막) + ize(~하게 만들다) = 확정하다",
+            "parts": [
+              {
+                "form": "final",
+                "role": "root",
+                "meaning_ko": "마지막의, 최종의"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Teams finalize the project plan before the deadline.",
+          "example_ko": "팀들은 마감 전에 프로젝트 계획을 확정한다.",
+          "synonyms": [
+            {
+              "en": "complete",
+              "ko": "완료하다"
+            },
+            {
+              "en": "confirm",
+              "ko": "확정하다"
+            },
+            {
+              "en": "settle",
+              "ko": "결정하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "delay",
+              "ko": "미루다"
+            },
+            {
+              "en": "cancel",
+              "ko": "취소하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Teams _____ the project plan before the deadline.",
+            "blank_form": "finalize",
+            "example_ko": "팀들은 마감 전에 프로젝트 계획을 확정한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "finalize",
+              "third_singular": "finalizes",
+              "past": "finalized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "socialize",
+            "ko": "사교하다, 어울리다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "social(사회의) + ize(~하게 만들다) = 사교하다",
+            "parts": [
+              {
+                "form": "social",
+                "role": "root",
+                "meaning_ko": "사회의, 사교의"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Friends socialize at the club picnic after the game.",
+          "example_ko": "친구들은 경기 후 동아리 소풍에서 어울린다.",
+          "synonyms": [
+            {
+              "en": "mingle",
+              "ko": "어울리다"
+            },
+            {
+              "en": "mix",
+              "ko": "섞이다"
+            },
+            {
+              "en": "network",
+              "ko": "교류하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "isolate",
+              "ko": "고립시키다"
+            },
+            {
+              "en": "withdraw",
+              "ko": "물러나다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Friends _____ at the club picnic after the game.",
+            "blank_form": "socialize",
+            "example_ko": "친구들은 경기 후 동아리 소풍에서 어울린다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "socialize",
+              "third_singular": "socializes",
+              "past": "socialized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "visualize",
+            "ko": "마음속에 그리다, 시각화하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "visu(보다) + al + ize = 마음속에 그리다",
+            "parts": [
+              {
+                "form": "visu",
+                "role": "root",
+                "meaning_ko": "보다, 시각"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Artists visualize the scene before they start painting.",
+          "example_ko": "예술가들은 그리기 전에 장면을 마음속에 그린다.",
+          "synonyms": [
+            {
+              "en": "imagine",
+              "ko": "상상하다"
+            },
+            {
+              "en": "picture",
+              "ko": "그려 보다"
+            },
+            {
+              "en": "envision",
+              "ko": "상상하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "forget",
+              "ko": "잊다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Artists _____ the scene before they start painting.",
+            "blank_form": "visualize",
+            "example_ko": "예술가들은 그리기 전에 장면을 마음속에 그린다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "visualize",
+              "third_singular": "visualizes",
+              "past": "visualized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "harmonize",
+            "ko": "조화시키다",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "harmon(조화) + ize(~하게 만들다) = 조화시키다",
+            "parts": [
+              {
+                "form": "harmon",
+                "role": "root",
+                "meaning_ko": "조화, 화합"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~시키다"
+              }
+            ]
+          },
+          "mainExample": "Musicians harmonize their voices during the chorus.",
+          "example_ko": "음악가들은 후렴구에서 목소리를 조화시킨다.",
+          "synonyms": [
+            {
+              "en": "balance",
+              "ko": "균형을 맞추다"
+            },
+            {
+              "en": "blend",
+              "ko": "어울리게 하다"
+            },
+            {
+              "en": "coordinate",
+              "ko": "조정하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "clash",
+              "ko": "충돌하다"
+            },
+            {
+              "en": "conflict",
+              "ko": "갈등하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Musicians _____ their voices during the chorus.",
+            "blank_form": "harmonize",
+            "example_ko": "음악가들은 후렴구에서 목소리를 조화시킨다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "harmonize",
+              "third_singular": "harmonizes",
+              "past": "harmonized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "memorize",
+            "ko": "암기하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "memor(기억) + ize(~하게 만들다) = 암기하다",
+            "parts": [
+              {
+                "form": "memor",
+                "role": "root",
+                "meaning_ko": "기억, 메모"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Students memorize key formulas before the math exam.",
+          "example_ko": "학생들은 수학 시험 전에 핵심 공식을 암기한다.",
+          "synonyms": [
+            {
+              "en": "retain",
+              "ko": "기억하다"
+            },
+            {
+              "en": "remember",
+              "ko": "기억하다"
+            },
+            {
+              "en": "recite",
+              "ko": "암송하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "forget",
+              "ko": "잊다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students _____ key formulas before the math exam.",
+            "blank_form": "memorize",
+            "example_ko": "학생들은 수학 시험 전에 핵심 공식을 암기한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "memorize",
+              "third_singular": "memorizes",
+              "past": "memorized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "authorize",
+            "ko": "승인하다, 권한을 주다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "author(권한) + ize(~하게 만들다) = 승인하다",
+            "parts": [
+              {
+                "form": "author",
+                "role": "root",
+                "meaning_ko": "권한, 저자"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Managers authorize the budget for the new lab equipment.",
+          "example_ko": "관리자들은 새 실험 장비 예산을 승인한다.",
+          "synonyms": [
+            {
+              "en": "approve",
+              "ko": "승인하다"
+            },
+            {
+              "en": "permit",
+              "ko": "허가하다"
+            },
+            {
+              "en": "allow",
+              "ko": "허락하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "forbid",
+              "ko": "금지하다"
+            },
+            {
+              "en": "deny",
+              "ko": "거부하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Managers _____ the budget for the new lab equipment.",
+            "blank_form": "authorize",
+            "example_ko": "관리자들은 새 실험 장비 예산을 승인한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "authorize",
+              "third_singular": "authorizes",
+              "past": "authorized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "prioritize",
+            "ko": "우선순위를 정하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "prior(앞서는) + it + ize = 우선순위를 정하다",
+            "parts": [
+              {
+                "form": "prior",
+                "role": "root",
+                "meaning_ko": "앞서는, 우선의"
+              },
+              {
+                "form": "it",
+                "role": "suffix",
+                "meaning_ko": "~하는 것"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Leaders prioritize safety during the school trip.",
+          "example_ko": "지도자들은 학교 여행 중 안전을 우선한다.",
+          "synonyms": [
+            {
+              "en": "rank",
+              "ko": "순위를 매기다"
+            },
+            {
+              "en": "emphasize",
+              "ko": "우선하다"
+            },
+            {
+              "en": "stress",
+              "ko": "강조하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "neglect",
+              "ko": "소홀히 하다"
+            },
+            {
+              "en": "postpone",
+              "ko": "미루다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Leaders _____ safety during the school trip.",
+            "blank_form": "prioritize",
+            "example_ko": "지도자들은 학교 여행 중 안전을 우선한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "prioritize",
+              "third_singular": "prioritizes",
+              "past": "prioritized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "stabilize",
+            "ko": "안정시키다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "stabil(안정) + ize(~하게 만들다) = 안정시키다",
+            "parts": [
+              {
+                "form": "stabil",
+                "role": "root",
+                "meaning_ko": "안정, 견고함"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~시키다"
+              }
+            ]
+          },
+          "mainExample": "Engineers stabilize the bridge after the storm.",
+          "example_ko": "기술자들은 폭풍 뒤에 다리를 안정시킨다.",
+          "synonyms": [
+            {
+              "en": "steady",
+              "ko": "안정시키다"
+            },
+            {
+              "en": "balance",
+              "ko": "균형을 잡다"
+            },
+            {
+              "en": "secure",
+              "ko": "고정하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shake",
+              "ko": "흔들다"
+            },
+            {
+              "en": "destabilize",
+              "ko": "불안정하게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Engineers _____ the bridge after the storm.",
+            "blank_form": "stabilize",
+            "example_ko": "기술자들은 폭풍 뒤에 다리를 안정시킨다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "stabilize",
+              "third_singular": "stabilizes",
+              "past": "stabilized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "symbolize",
+            "ko": "상징하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "symbol(상징) + ize(~하게 만들다) = 상징하다",
+            "parts": [
+              {
+                "form": "symbol",
+                "role": "root",
+                "meaning_ko": "상징, 기호"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "~하게 만들다"
+              }
+            ]
+          },
+          "mainExample": "Poets symbolize hope with images of sunrise.",
+          "example_ko": "시인들은 일출의 이미지로 희망을 상징한다.",
+          "synonyms": [
+            {
+              "en": "represent",
+              "ko": "나타내다"
+            },
+            {
+              "en": "signify",
+              "ko": "상징하다"
+            },
+            {
+              "en": "mean",
+              "ko": "의미하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "contradict",
+              "ko": "모순되다"
+            },
+            {
+              "en": "misrepresent",
+              "ko": "잘못 나타내다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Poets _____ hope with images of sunrise.",
+            "blank_form": "symbolize",
+            "example_ko": "시인들은 일출의 이미지로 희망을 상징한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "symbolize",
+              "third_singular": "symbolizes",
+              "past": "symbolized"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

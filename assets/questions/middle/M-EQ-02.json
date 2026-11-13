@@ -1,113 +1,263 @@
 {
-  "id": "M-EQ-02",
-  "grade": "middle",
-  "sGradeSeconds": 6.0,
-  "gradeStepSeconds": 0.5,
-  "defaultCount": 20,
-  "answerPrefix": "x=",
-  "symbols": [
-    "x"
-  ],
-  "problems": [
-    {
-      "question": "5x + 2 = 17",
-      "answer": "x = 3",
-      "explanation": "5x = 15 → x = 3"
-    },
-    {
-      "question": "3x + 2 = 11",
-      "answer": "x = 3",
-      "explanation": "3x = 9 → x = 3"
-    },
-    {
-      "question": "2x − 1 = 5",
-      "answer": "x = 3",
-      "explanation": "2x = 6 → x = 3"
-    },
-    {
-      "question": "4x + 3 = 15",
-      "answer": "x = 3",
-      "explanation": "4x = 12 → x = 3"
-    },
-    {
-      "question": "6x − 5 = 13",
-      "answer": "x = 3",
-      "explanation": "6x = 18 → x = 3"
-    },
-    {
-      "question": "2x + 7 = 1",
-      "answer": "x = -3",
-      "explanation": "2x = −6 → x = -3"
-    },
-    {
-      "question": "5x − 3 = 12",
-      "answer": "x = 3",
-      "explanation": "5x = 15 → x = 3"
-    },
-    {
-      "question": "3x + 5 = 2",
-      "answer": "x = -1",
-      "explanation": "3x = −3 → x = -1"
-    },
-    {
-      "question": "4x − 8 = 0",
-      "answer": "x = 2",
-      "explanation": "4x = 8 → x = 2"
-    },
-    {
-      "question": "7x + 1 = 22",
-      "answer": "x = 3",
-      "explanation": "7x = 21 → x = 3"
-    },
-    {
-      "question": "2x + 3 = 9",
-      "answer": "x = 3",
-      "explanation": "2x = 6 → x = 3"
-    },
-    {
-      "question": "9x − 4 = 14",
-      "answer": "x = 2",
-      "explanation": "9x = 18 → x = 2"
-    },
-    {
-      "question": "3x − 6 = 9",
-      "answer": "x = 5",
-      "explanation": "3x = 15 → x = 5"
-    },
-    {
-      "question": "8x + 2 = 10",
-      "answer": "x = 1",
-      "explanation": "8x = 8 → x = 1"
-    },
-    {
-      "question": "5x + 10 = 25",
-      "answer": "x = 3",
-      "explanation": "5x = 15 → x = 3"
-    },
-    {
-      "question": "4x − 3 = 1",
-      "answer": "x = 1",
-      "explanation": "4x = 4 → x = 1"
-    },
-    {
-      "question": "6x + 5 = 23",
-      "answer": "x = 3",
-      "explanation": "6x = 18 → x = 3"
-    },
-    {
-      "question": "2x + 1 = 7",
-      "answer": "x = 3",
-      "explanation": "2x = 6 → x = 3"
-    },
-    {
-      "question": "3x − 2 = 10",
-      "answer": "x = 4",
-      "explanation": "3x = 12 → x = 4"
-    },
-    {
-      "question": "10x − 5 = 15",
-      "answer": "x = 2",
-      "explanation": "10x = 20 → x = 2"
-    }
-  ]
+    "id":  "M-EQ-02",
+    "grade":  "middle",
+    "sGradeSeconds":  6.0,
+    "gradeStepSeconds":  0.5,
+    "defaultCount":  20,
+    "answerPrefix":  "x=",
+    "symbols":  [
+                    "x"
+                ],
+    "problems":  [
+                     {
+                         "question":  "5x + 2 = 17",
+                         "answer":  "x = 3",
+                         "explanation":  "5x = 15 → x = 3"
+                     },
+                     {
+                         "question":  "3x + 2 = 11",
+                         "answer":  "x = 3",
+                         "explanation":  "3x = 9 → x = 3"
+                     },
+                     {
+                         "question":  "2x − 1 = 5",
+                         "answer":  "x = 3",
+                         "explanation":  "2x = 6 → x = 3"
+                     },
+                     {
+                         "question":  "4x + 3 = 15",
+                         "answer":  "x = 3",
+                         "explanation":  "4x = 12 → x = 3"
+                     },
+                     {
+                         "question":  "6x − 5 = 13",
+                         "answer":  "x = 3",
+                         "explanation":  "6x = 18 → x = 3"
+                     },
+                     {
+                         "question":  "2x + 7 = 1",
+                         "answer":  "x = -3",
+                         "explanation":  "2x = −6 → x = −3"
+                     },
+                     {
+                         "question":  "5x − 3 = 12",
+                         "answer":  "x = 3",
+                         "explanation":  "5x = 15 → x = 3"
+                     },
+                     {
+                         "question":  "3x + 5 = 2",
+                         "answer":  "x = -1",
+                         "explanation":  "3x = −3 → x = −1"
+                     },
+                     {
+                         "question":  "4x − 8 = 0",
+                         "answer":  "x = 2",
+                         "explanation":  "4x = 8 → x = 2"
+                     },
+                     {
+                         "question":  "7x + 1 = 22",
+                         "answer":  "x = 3",
+                         "explanation":  "7x = 21 → x = 3"
+                     },
+                     {
+                         "question":  "2x + 3 = 9",
+                         "answer":  "x = 3",
+                         "explanation":  "2x = 6 → x = 3"
+                     },
+                     {
+                         "question":  "9x − 4 = 14",
+                         "answer":  "x = 2",
+                         "explanation":  "9x = 18 → x = 2"
+                     },
+                     {
+                         "question":  "3x − 6 = 9",
+                         "answer":  "x = 5",
+                         "explanation":  "3x = 15 → x = 5"
+                     },
+                     {
+                         "question":  "8x + 2 = 10",
+                         "answer":  "x = 1",
+                         "explanation":  "8x = 8 → x = 1"
+                     },
+                     {
+                         "question":  "5x + 10 = 25",
+                         "answer":  "x = 3",
+                         "explanation":  "5x = 15 → x = 3"
+                     },
+                     {
+                         "question":  "4x − 3 = 1",
+                         "answer":  "x = 1",
+                         "explanation":  "4x = 4 → x = 1"
+                     },
+                     {
+                         "question":  "6x + 5 = 23",
+                         "answer":  "x = 3",
+                         "explanation":  "6x = 18 → x = 3"
+                     },
+                     {
+                         "question":  "2x + 1 = 7",
+                         "answer":  "x = 3",
+                         "explanation":  "2x = 6 → x = 3"
+                     },
+                     {
+                         "question":  "3x − 2 = 10",
+                         "answer":  "x = 4",
+                         "explanation":  "3x = 12 → x = 4"
+                     },
+                     {
+                         "question":  "10x − 5 = 15",
+                         "answer":  "x = 2",
+                         "explanation":  "10x = 20 → x = 2"
+                     },
+                     {
+                         "question":  "5x + 2 = 17",
+                         "answer":  "x = 3",
+                         "explanation":  "5x = 15 → x = 3"
+                     },
+                     {
+                         "question":  "3x + 2 = 11",
+                         "answer":  "x = 3",
+                         "explanation":  "3x = 9 → x = 3"
+                     },
+                     {
+                         "question":  "2x − 1 = 5",
+                         "answer":  "x = 3",
+                         "explanation":  "2x = 6 → x = 3"
+                     },
+                     {
+                         "question":  "4x + 3 = 15",
+                         "answer":  "x = 3",
+                         "explanation":  "4x = 12 → x = 3"
+                     },
+                     {
+                         "question":  "6x − 5 = 13",
+                         "answer":  "x = 3",
+                         "explanation":  "6x = 18 → x = 3"
+                     },
+                     {
+                         "question":  "2x + 7 = 1",
+                         "answer":  "x = -3",
+                         "explanation":  "2x = −6 → x = −3"
+                     },
+                     {
+                         "question":  "5x − 3 = 12",
+                         "answer":  "x = 3",
+                         "explanation":  "5x = 15 → x = 3"
+                     },
+                     {
+                         "question":  "3x + 5 = 2",
+                         "answer":  "x = -1",
+                         "explanation":  "3x = −3 → x = −1"
+                     },
+                     {
+                         "question":  "4x − 8 = 0",
+                         "answer":  "x = 2",
+                         "explanation":  "4x = 8 → x = 2"
+                     },
+                     {
+                         "question":  "7x + 1 = 22",
+                         "answer":  "x = 3",
+                         "explanation":  "7x = 21 → x = 3"
+                     },
+                     {
+                         "question":  "2x + 3 = 9",
+                         "answer":  "x = 3",
+                         "explanation":  "2x = 6 → x = 3"
+                     },
+                     {
+                         "question":  "9x − 4 = 14",
+                         "answer":  "x = 2",
+                         "explanation":  "9x = 18 → x = 2"
+                     },
+                     {
+                         "question":  "3x − 6 = 9",
+                         "answer":  "x = 5",
+                         "explanation":  "3x = 15 → x = 5"
+                     },
+                     {
+                         "question":  "8x + 2 = 10",
+                         "answer":  "x = 1",
+                         "explanation":  "8x = 8 → x = 1"
+                     },
+                     {
+                         "question":  "5x + 10 = 25",
+                         "answer":  "x = 3",
+                         "explanation":  "5x = 15 → x = 3"
+                     },
+                     {
+                         "question":  "4x − 3 = 1",
+                         "answer":  "x = 1",
+                         "explanation":  "4x = 4 → x = 1"
+                     },
+                     {
+                         "question":  "6x + 5 = 23",
+                         "answer":  "x = 3",
+                         "explanation":  "6x = 18 → x = 3"
+                     },
+                     {
+                         "question":  "2x + 1 = 7",
+                         "answer":  "x = 3",
+                         "explanation":  "2x = 6 → x = 3"
+                     },
+                     {
+                         "question":  "3x − 2 = 10",
+                         "answer":  "x = 4",
+                         "explanation":  "3x = 12 → x = 4"
+                     },
+                     {
+                         "question":  "10x − 5 = 15",
+                         "answer":  "x = 2",
+                         "explanation":  "10x = 20 → x = 2"
+                     },
+                     {
+                         "question":  "5x + 2 = 17",
+                         "answer":  "x = 3",
+                         "explanation":  "5x = 15 → x = 3"
+                     },
+                     {
+                         "question":  "3x + 2 = 11",
+                         "answer":  "x = 3",
+                         "explanation":  "3x = 9 → x = 3"
+                     },
+                     {
+                         "question":  "2x − 1 = 5",
+                         "answer":  "x = 3",
+                         "explanation":  "2x = 6 → x = 3"
+                     },
+                     {
+                         "question":  "4x + 3 = 15",
+                         "answer":  "x = 3",
+                         "explanation":  "4x = 12 → x = 3"
+                     },
+                     {
+                         "question":  "6x − 5 = 13",
+                         "answer":  "x = 3",
+                         "explanation":  "6x = 18 → x = 3"
+                     },
+                     {
+                         "question":  "2x + 7 = 1",
+                         "answer":  "x = -3",
+                         "explanation":  "2x = −6 → x = −3"
+                     },
+                     {
+                         "question":  "5x − 3 = 12",
+                         "answer":  "x = 3",
+                         "explanation":  "5x = 15 → x = 3"
+                     },
+                     {
+                         "question":  "3x + 5 = 2",
+                         "answer":  "x = -1",
+                         "explanation":  "3x = −3 → x = −1"
+                     },
+                     {
+                         "question":  "4x − 8 = 0",
+                         "answer":  "x = 2",
+                         "explanation":  "4x = 8 → x = 2"
+                     },
+                     {
+                         "question":  "7x + 1 = 22",
+                         "answer":  "x = 3",
+                         "explanation":  "7x = 21 → x = 3"
+                     }
+                 ]
 }

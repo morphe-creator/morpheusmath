@@ -1,0 +1,984 @@
+{
+  "id": "E-GR-B-17-T",
+  "familyId": "E-GR-B-17",
+  "titleKo": "32 분사1",
+  "subtitleKo": "현재분사 · 명사가 하는 일을 붙이다",
+  "goalKo": "현재분사(-ing)가 아는 동사로, 명사의 행동·변화가 진행되는 모습을 붙인다는 점을 이해합니다. be + -ing(진행)와 명사 옆 -ing(수식)가 하는 일을 구분합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "분사가 새 품사를 잔뜩 늘리는 말이 아니라, 이미 아는 동사로 명사를 설명하는 수식어구임을 이해합니다.",
+        "이 단원에서 분사는 형용사와 비슷한 자리(명사 옆)임을 가릅니다. 문장 전체를 꾸미는 분사구문은 뒤 순환에서 다룹니다.",
+        "현재분사(-ing)가 명사의 행동·변화가 진행되는 쪽이나, 어떤 성질을 만들어 내는 쪽의 이미지를 붙인다는 관계를 읽습니다.",
+        "be + -ing(진행형, 핵심)와 명사 옆 -ing(수식어구)는 형태가 같아도 자리가 다름을 확인합니다.",
+        "sleep / fly / run처럼 아는 동사로 명사 앞 자리를 넓혀 짧은 표현을 만듭니다.",
+        "한 줄 정리 : 현재분사(-ing)는 아는 동사로, 명사의 행동·변화가 진행되는 모습을 붙여 설명합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "앞에서 핵심문장은 주어–동사의 관계이고, 전치사구는 “어디서·누구와”처럼 이미지를 붙이는 수식어구였습니다. 분사는 그 수식어구 자리 중에서도 명사 바로 옆에서 “어떤 명사인가”를 설명합니다.",
+        "새 형용사를 많이 외우기보다, 이미 아는 동사의 성질을 명사에 붙이면 문법 틀을 크게 벗어나지 않고 표현이 넓어집니다.",
+        "<<Cats sleep.>>  →  고양이들이 잔다. (핵심: Cats – sleep)",
+        "<<The sleeping cat is on the sofa.>>  →  자고 있는 고양이가 소파에 있다.",
+        "같은 sleep입니다. 새 단어가 아니라, 동사가 자리만 바꿔 cat을 꾸민 것입니다.",
+        "현재분사와 과거분사는 둘 다 명사를 설명할 수 있습니다. 기초에서는 현재분사를 그 명사가 행동·변화의 주체 쪽에 있거나 그 성질을 만들어 내는 쪽의 이미지로 읽습니다. 다음 단원에서는 과거분사의 받은 일·결과 이미지를 비교합니다.",
+        "한 줄 정리 : 이 단원에서 분사 = 명사 옆의 수식어구. 현재분사 = 행동·변화가 진행되는 쪽의 대표 이미지."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 분사는 명사를 설명합니다",
+      "paragraphs": [
+        "영어 문장은 핵심(주어–동사)과 수식어구로 읽습니다. 전치사구가 이미지를 붙였다면, 분사는 명사 옆에서 그 명사를 더 자세히 보여 줍니다.",
+        "<<A bird is free.>>  →  새는 자유롭다. 핵심만 말한다. bird – is",
+        "<<A flying bird is free.>>  →  날고 있는 새는 자유롭다. flying이 bird를 설명한다. 핵심은 그대로 bird – is",
+        "이 단원에서 분사는 형용사와 비슷한 자리입니다. 부사처럼 문장 전체를 꾸미는 말(길을 걷다가…처럼 절을 접은 분사구문)은 나중에 봅니다. 지금은 명사 수식만 잡습니다.",
+        "한 줄 정리 : 분사는 주로 명사를 설명하는 수식어구입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "2. 현재분사: 그 명사가 하는 일",
+      "paragraphs": [
+        "현재분사는 동사에 -ing를 붙인 형태입니다. 기초에서는 그 명사가 행동·변화를 직접 하거나, 어떤 성질을 만들어 내는 쪽의 이미지를 명사에 붙인다고 이해합니다. 이것은 대표적인 이미지이며 모든 -ing 표현을 한 가지 뜻으로만 해석하지 않습니다.",
+        "주의할 점이 있습니다. be + -ing는 시제 줄에서 만난 현재진행입니다. “주어가 ~하는 중이다”처럼 be와 한 덩어리로 문장의 핵심이 됩니다. 명사 옆의 -ing는 그 명사를 설명하는 수식어구입니다. 형태는 같아도 성격이 다르므로, 자리를 먼저 봅니다.",
+        "<<A bird is flying.>>  →  새가 날고 있는 중이다. is flying = 진행형. 주어의 일. 핵심",
+        "<<A flying bird is free.>>  →  날고 있는 새는 자유롭다. flying = 명사 수식",
+        "<<The baby is crying.>>  →  아기가 울고 있는 중이다. is crying = 진행형. 핵심",
+        "<<I heard a crying baby.>>  →  울고 있는 아기가 들렸다. crying = baby를 설명하는 수식어구",
+        "<<The running dog looks happy.>>  →  달리는 개가 행복해 보인다.",
+        "<<A smiling girl waved at us.>>  →  웃고 있는 소녀가 우리에게 손을 흔들었다.",
+        "한 줄 정리 : 현재분사 = 그 명사가 행동·변화의 주체 쪽에 가깝습니다. 진행형 is -ing와 하는 일을 구분합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "3. 아는 동사로 자리를 넓힙니다",
+      "paragraphs": [
+        "새 형용사를 잔뜩 외우지 않아도, 이미 배운 동사로 명사를 설명할 수 있습니다. 이 단원에서 다루는 한 단어 현재분사는 보통 설명하는 명사의 앞에 놓이는 경우부터 익힙니다. 여러 단어가 이어진 분사구는 뒤에서 명사 뒤에 오는 자리도 배웁니다.",
+        "sleep  →  <<The sleeping cat is quiet.>>  자고 있는 고양이가 조용하다.",
+        "fly  →  <<Flying birds look happy.>>  날고 있는 새들이 행복해 보인다.",
+        "talk  →  <<The talking parrot surprised us.>>  말하는 앵무새가 우리를 놀라게 했다.",
+        "wait  →  <<Waiting passengers stood at the gate.>>  기다리는 승객들이 문 앞에 서 있었다.",
+        "shine  →  <<A shining star appeared.>>  빛나는 별이 나타났다.",
+        "Flying birds look happy.에서 핵심은 birds – look입니다. flying은 birds를 설명하는 수식어구입니다. Flying이 문장의 핵심 동사가 아닙니다.",
+        "한 줄 정리 : 이 단원에서 다루는 한 단어 현재분사는 보통 설명하는 명사의 앞자리에서 시작합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "4. 자리를 가리는 순서",
+      "paragraphs": [
+        "1. 문장의 핵심 동사 자리를 먼저 찾습니다. is flying이면 진행(핵심)입니다.",
+        "2. -ing가 명사 바로 앞에 있으면, 그 명사의 행동·변화나 성질을 붙인 현재분사인지 봅니다.",
+        "3. 핵심이 이미 다른 동사(looks, heard, waved)이면, -ing는 수식어구 쪽에 가깝습니다.",
+        "4. 이번 단원에서는 과거분사의 받은 일·결과 이미지와 분사구문을 깊게 다루지 않습니다. 다음 단원과 뒤 순환에서 잇습니다.",
+        "한 줄 정리 : 판단 순서 : 핵심 동사인가 → 명사 수식인가 → 그 명사가 행동·변화의 주체 쪽인가."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 A · 원리 이해하기",
+      "paragraphs": [
+        "분사 자리와 이번 단원의 범위를 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b17-a1",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "분사는 주로 명사를 설명하는 수식어구이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "분사는 명사 옆에서 “어떤 명사인가”를 붙이는 수식어구입니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b17-a2",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "이 단원에서 분사는 부사와 비슷한 역할이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "이 단원에서 분사는 형용사와 비슷한 자리입니다. 부사처럼 문장 전체를 꾸미는 분사구문은 뒤입니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b17-a3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "현재분사는 새 단어를 늘리기보다, 아는 동사의 성질을 명사에 붙인다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "아는 동사의 성질을 명사에 붙입니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b17-a4",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "분사구문은 이번 단원의 핵심 학습 내용이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "분사구문은 이번 단원의 핵심이 아닙니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b17-a5",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "이 단원에서 다루는 한 단어 현재분사는 보통 설명하는 명사의 앞자리에 위치한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "이 단원에서는 한 단어 현재분사의 명사 앞 자리를 기본으로 잡습니다. 긴 분사구의 뒤 자리 수식은 뒤 단원에서 다룹니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "개념확인 B · 진행형과 수식",
+      "paragraphs": [
+        "is flying과 a flying bird를 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b17-b1",
+          "prompt": "flying의 역할로 옳은 것은?",
+          "sentence": "Flying birds look happy.",
+          "options": [
+            "birds를 설명하는 수식어구",
+            "look 대신 시제를 맡는 핵심 동사",
+            "birds 앞에 놓인 전치사이다",
+            "look을 돕는 조동사로 쓰였다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  birds를 설명하는 수식어구",
+          "explanation": "핵심은 birds – look. flying은 수식어구입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-b2",
+          "prompt": "진행형(시제 자리)인 것은?",
+          "sentence": "같은 cry",
+          "options": [
+            "a crying baby",
+            "The baby is crying.",
+            "-ing이면 항상 수식",
+            "cry baby as a preposition"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  The baby is crying.",
+          "explanation": "is crying은 진행(핵심). a crying baby는 명사 수식입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-b3",
+          "prompt": "해석으로 더 가까운 것은?",
+          "sentence": "A flying bird is free.",
+          "options": [
+            "새가 날고 있는 중이다",
+            "날아간 새는 자유롭다",
+            "날고 있는 새는 자유롭다",
+            "새를 날리고 있다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  날고 있는 새는 자유롭다",
+          "explanation": "flying이 bird를 설명합니다. is flying이 아닙니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-b4",
+          "prompt": "해석으로 더 가까운 것은?",
+          "sentence": "A bird is flying.",
+          "options": [
+            "날고 있는 새는 자유롭다",
+            "날아간 새이다",
+            "새를 수식하는 분사만이다",
+            "새가 날고 있는 중이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  새가 날고 있는 중이다",
+          "explanation": "is flying = 진행형 자리입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-b5",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "The baby is crying.과 a crying baby는 -ing의 자리가 같다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "앞은 주어의 일(진행), 뒤는 명사 수식입니다. 형태는 같아도 하는 일이 다릅니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "개념확인 C · 명사 앞 현재분사",
+      "paragraphs": [
+        "sleeping / running / crying을 고릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b17-c1",
+          "prompt": "명사를 설명하는 현재분사는?",
+          "sentence": "The sleeping cat is on the sofa.",
+          "options": [
+            "sleeping",
+            "The",
+            "is",
+            "sofa"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  sleeping",
+          "explanation": "sleeping이 cat을 설명합니다. 핵심은 cat – is입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-c2",
+          "prompt": "해석으로 더 가까운 것은?",
+          "sentence": "running water",
+          "options": [
+            "달아난 물 (이미 끝난 일)",
+            "흐르는 물 (물이 하는 일)",
+            "물을 달린 사람",
+            "수동태의 be 자리"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  흐르는 물 (물이 하는 일)",
+          "explanation": "현재분사 running = 물이 흐르는(하는) 일입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-c3",
+          "prompt": "명사를 현재분사로 설명한 것은?",
+          "sentence": "울고 있는 아기",
+          "options": [
+            "The baby cries.",
+            "The baby is crying.",
+            "a crying baby",
+            "cry the baby"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  a crying baby",
+          "explanation": "a crying baby는 명사 수식. The baby is crying.은 진행형입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-c4",
+          "prompt": "빈칸에 알맞은 현재분사는?",
+          "sentence": "a _____ cat (자고 있는 고양이)",
+          "options": [
+            "sleep",
+            "sleeps",
+            "slept",
+            "sleeping"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  sleeping",
+          "explanation": "sleep + -ing로 명사를 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-c5",
+          "prompt": "이 문장의 핵심에 해당하는 것은?",
+          "sentence": "Flying birds look happy.",
+          "options": [
+            "birds look",
+            "Flying birds",
+            "look happy flying",
+            "Flying만"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  birds look",
+          "explanation": "Flying은 수식어구입니다. 핵심은 birds – look입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b17-c6",
+          "prompt": "분사를 쓰는 이유로 더 가까운 것은?",
+          "sentence": "a talking parrot",
+          "options": [
+            "새 형용사 목록을 잔뜩 외워야 명사를 설명할 수 있어서",
+            "아는 동사 talk의 성질로 명사를 설명하려고",
+            "조동사 자리에 -ing 형태가 꼭 필요하기 때문에",
+            "talking으로 그 앵무새의 과거 시제를 나타내려고"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  아는 동사 talk의 성질로 명사를 설명하려고",
+          "explanation": "새 형용사를 늘리기보다 아는 동사의 자리를 넓힙니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "현재분사(-ing)는 아는 동사로, 명사의 행동·변화가 진행되는 모습을 붙입니다. is flying은 진행(문장의 중심)이고, a flying bird는 수식입니다.",
+        "다음 단원 예고 · 분사2: 과거분사는 받은 일·완료된 변화의 결과를 나타냅니다. 수동태·과거형과 하는 일을 구분합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "현재분사",
+      "definition": "동사 + -ing. 명사의 행동·변화가 진행되는 모습을 붙여 설명합니다."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심(주어–동사) 옆에서 명사를 더 자세히 보여 주는 말. 이 단원의 한 단어 현재분사는 보통 명사 앞"
+    },
+    {
+      "term": "진행형",
+      "definition": "be + -ing가 한 덩어리로 주어의 일을 말하는 시제 자리. is flying"
+    },
+    {
+      "term": "핵심",
+      "definition": "주어–동사. Flying birds look happy에서 핵심은 birds – look"
+    }
+  ],
+  "practice": [
+    {
+      "id": "b17-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "자고 있는 고양이가 소파에 있다.",
+      "correctWords": [
+        "The",
+        "sleeping",
+        "cat",
+        "is",
+        "on",
+        "the",
+        "sofa"
+      ],
+      "distractors": [
+        "slept",
+        "sleeps",
+        "asleep"
+      ],
+      "explanation": "sleeping이 cat을 설명하는 수식. is sleeping이 아님."
+    },
+    {
+      "id": "b17-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날고 있는 새들이 행복해 보인다.",
+      "correctWords": [
+        "Flying",
+        "birds",
+        "look",
+        "happy"
+      ],
+      "distractors": [
+        "flew",
+        "flown",
+        "flies"
+      ],
+      "explanation": "Flying은 birds를 수식. 핵심은 birds – look."
+    },
+    {
+      "id": "b17-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "달리는 개가 행복해 보인다.",
+      "correctWords": [
+        "The",
+        "running",
+        "dog",
+        "looks",
+        "happy"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "running = 행동·변화가 진행되는 쪽."
+    },
+    {
+      "id": "b17-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "웃고 있는 소녀가 우리에게 손을 흔들었다.",
+      "correctWords": [
+        "A",
+        "smiling",
+        "girl",
+        "waved",
+        "at",
+        "us"
+      ],
+      "distractors": [
+        "smiled",
+        "smiles",
+        "smile"
+      ],
+      "explanation": "smiling이 girl을 설명."
+    },
+    {
+      "id": "b17-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 울고 있는 아기 소리를 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "a",
+        "crying",
+        "baby"
+      ],
+      "distractors": [
+        "cried",
+        "cries",
+        "cry"
+      ],
+      "explanation": "crying은 수식. is crying이 아님."
+    },
+    {
+      "id": "b17-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "말하는 앵무새가 우리를 놀라게 했다.",
+      "correctWords": [
+        "The",
+        "talking",
+        "parrot",
+        "surprised",
+        "us"
+      ],
+      "distractors": [
+        "talked",
+        "talks",
+        "talk"
+      ],
+      "explanation": "talking = 하는 일 이미지."
+    },
+    {
+      "id": "b17-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "빛나는 별이 나타났다.",
+      "correctWords": [
+        "A",
+        "shining",
+        "star",
+        "appeared"
+      ],
+      "distractors": [
+        "shone",
+        "shines",
+        "shine"
+      ],
+      "explanation": "shining이 star를 설명."
+    },
+    {
+      "id": "b17-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기다리는 승객들이 문 앞에 서 있었다.",
+      "correctWords": [
+        "Waiting",
+        "passengers",
+        "stood",
+        "at",
+        "the",
+        "gate"
+      ],
+      "distractors": [
+        "waited",
+        "waits",
+        "wait"
+      ],
+      "explanation": "Waiting = 하는 일. people이 아니라 passengers."
+    },
+    {
+      "id": "b17-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "자고 있는 고양이가 조용하다.",
+      "correctWords": [
+        "The",
+        "sleeping",
+        "cat",
+        "is",
+        "quiet"
+      ],
+      "distractors": [
+        "slept",
+        "sleeps",
+        "asleep"
+      ],
+      "explanation": "명사 앞 현재분사."
+    },
+    {
+      "id": "b17-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날고 있는 새는 자유롭다.",
+      "correctWords": [
+        "A",
+        "flying",
+        "bird",
+        "is",
+        "free"
+      ],
+      "distractors": [
+        "flew",
+        "flown",
+        "flies"
+      ],
+      "explanation": "flying bird ≠ a bird is flying."
+    },
+    {
+      "id": "b17-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "흐르는 물이 차갑다.",
+      "correctWords": [
+        "The",
+        "running",
+        "water",
+        "is",
+        "cold"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "running water = 흐르는 물."
+    },
+    {
+      "id": "b17-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "웃고 있는 아이가 노래한다.",
+      "correctWords": [
+        "The",
+        "smiling",
+        "child",
+        "sings"
+      ],
+      "distractors": [
+        "smiled",
+        "smiles",
+        "smile"
+      ],
+      "explanation": "smiling이 child를 수식."
+    },
+    {
+      "id": "b17-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "새가 날고 있는 중이다.",
+      "correctWords": [
+        "A",
+        "bird",
+        "is",
+        "flying"
+      ],
+      "distractors": [
+        "flew",
+        "flown",
+        "flies"
+      ],
+      "explanation": "진행(핵심). a flying bird가 아님."
+    },
+    {
+      "id": "b17-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아기가 울고 있는 중이다.",
+      "correctWords": [
+        "The",
+        "baby",
+        "is",
+        "crying"
+      ],
+      "distractors": [
+        "cried",
+        "cries",
+        "cry"
+      ],
+      "explanation": "진행."
+    },
+    {
+      "id": "b17-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 노래하는 새 소리를 들었다.",
+      "correctWords": [
+        "I",
+        "heard",
+        "a",
+        "singing",
+        "bird"
+      ],
+      "distractors": [
+        "sang",
+        "sung",
+        "sings"
+      ],
+      "explanation": "singing은 bird 수식."
+    },
+    {
+      "id": "b17-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "떨어지는 잎이 노랗다.",
+      "correctWords": [
+        "The",
+        "falling",
+        "leaf",
+        "is",
+        "yellow"
+      ],
+      "distractors": [
+        "fell",
+        "fallen",
+        "falls"
+      ],
+      "explanation": "falling이 leaf를 설명. fallen이 아님."
+    },
+    {
+      "id": "b17-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "개가 달리고 있는 중이다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "is",
+        "running"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "진행."
+    },
+    {
+      "id": "b17-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "춤추는 소녀가 웃는다.",
+      "correctWords": [
+        "The",
+        "dancing",
+        "girl",
+        "smiles"
+      ],
+      "distractors": [
+        "danced",
+        "dances",
+        "dance"
+      ],
+      "explanation": "dancing이 girl을 수식."
+    },
+    {
+      "id": "b17-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "지금 비가 오고 있다.",
+      "correctWords": [
+        "It",
+        "is",
+        "raining"
+      ],
+      "distractors": [
+        "rained",
+        "rains",
+        "rain"
+      ],
+      "explanation": "진행."
+    },
+    {
+      "id": "b17-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "끓고 있는 물이 뜨겁다.",
+      "correctWords": [
+        "The",
+        "boiling",
+        "water",
+        "is",
+        "hot"
+      ],
+      "distractors": [
+        "boiled",
+        "boils",
+        "boil"
+      ],
+      "explanation": "boiling = 하는 일, 명사 수식. boiled가 아님."
+    },
+    {
+      "id": "b17-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "웃고 있는 학생은 내 친구이다.",
+      "correctWords": [
+        "The",
+        "smiling",
+        "student",
+        "is",
+        "my",
+        "friend"
+      ],
+      "distractors": [
+        "smiled",
+        "smiles",
+        "smile"
+      ],
+      "explanation": "smiling이 student를 수식."
+    },
+    {
+      "id": "b17-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "뛰는 아이들이 공원에 있다.",
+      "correctWords": [
+        "Running",
+        "children",
+        "are",
+        "in",
+        "the",
+        "park"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "Running이 children을 수식."
+    },
+    {
+      "id": "b17-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "웃고 있는 아기가 행복하다.",
+      "correctWords": [
+        "The",
+        "smiling",
+        "baby",
+        "is",
+        "happy"
+      ],
+      "distractors": [
+        "smiled",
+        "smiles",
+        "smile"
+      ],
+      "explanation": "smiling 수식."
+    },
+    {
+      "id": "b17-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 웃고 있는 중이다.",
+      "correctWords": [
+        "She",
+        "is",
+        "smiling"
+      ],
+      "distractors": [
+        "smiled",
+        "smiles",
+        "smile"
+      ],
+      "explanation": "진행."
+    },
+    {
+      "id": "b17-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "물이 끓고 있는 중이다.",
+      "correctWords": [
+        "The",
+        "water",
+        "is",
+        "boiling"
+      ],
+      "distractors": [
+        "boiled",
+        "boils",
+        "boil"
+      ],
+      "explanation": "진행. boiling water(수식)와 가름."
+    },
+    {
+      "id": "b17-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "잠자는 개가 소파에 있다.",
+      "correctWords": [
+        "The",
+        "sleeping",
+        "dog",
+        "is",
+        "on",
+        "the",
+        "sofa"
+      ],
+      "distractors": [
+        "slept",
+        "sleeps",
+        "asleep"
+      ],
+      "explanation": "sleeping이 dog를 수식."
+    },
+    {
+      "id": "b17-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 달리는 말을 봤다.",
+      "correctWords": [
+        "I",
+        "saw",
+        "a",
+        "running",
+        "horse"
+      ],
+      "distractors": [
+        "ran",
+        "runs",
+        "run"
+      ],
+      "explanation": "running은 horse 수식."
+    },
+    {
+      "id": "b17-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "빛나는 달이 크다.",
+      "correctWords": [
+        "The",
+        "shining",
+        "moon",
+        "is",
+        "big"
+      ],
+      "distractors": [
+        "shone",
+        "shines",
+        "shine"
+      ],
+      "explanation": "shining이 moon을 수식."
+    },
+    {
+      "id": "b17-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "기다리는 승객들은 조용하다.",
+      "correctWords": [
+        "The",
+        "waiting",
+        "passengers",
+        "are",
+        "quiet"
+      ],
+      "distractors": [
+        "waited",
+        "waits",
+        "wait"
+      ],
+      "explanation": "waiting이 passengers를 수식."
+    },
+    {
+      "id": "b17-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "노래하는 새가 창가에 있다.",
+      "correctWords": [
+        "A",
+        "singing",
+        "bird",
+        "is",
+        "at",
+        "the",
+        "window"
+      ],
+      "distractors": [
+        "sang",
+        "sung",
+        "sings"
+      ],
+      "explanation": "singing이 bird를 수식."
+    }
+  ]
+}

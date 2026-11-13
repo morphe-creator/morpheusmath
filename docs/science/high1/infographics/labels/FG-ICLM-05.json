@@ -1,0 +1,190 @@
+{
+ "figureId": "FG-ICLM-05",
+ "canvas": [
+  1600,
+  1035
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "온실 기체 증가",
+   "x": 0.1406,
+   "y": 0.1942,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기온 상승",
+   "x": 0.3844,
+   "y": 0.1942,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빙하와 해빙 감소",
+   "x": 0.6281,
+   "y": 0.1942,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해수면 상승",
+   "x": 0.8719,
+   "y": 0.1942,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "극한 기상 증가",
+   "x": 0.3844,
+   "y": 0.4744,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생태계 변화",
+   "x": 0.6281,
+   "y": 0.4744,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화",
+   "x": 0.1406,
+   "y": 0.5747,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원인과 결과",
+   "x": 0.6181,
+   "y": 0.5747,
+   "size": 0.03092,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기온 상승",
+   "x": 0.1406,
+   "y": 0.6477,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온실 기체가 늘어 온실효과가 강화되면 지표와 해수의 온도가 오른다",
+   "x": 0.6181,
+   "y": 0.6477,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빙하와 해빙 감소",
+   "x": 0.1406,
+   "y": 0.7208,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기온이 오르면 육지의 빙하와 바다의 해빙이 녹는다",
+   "x": 0.6181,
+   "y": 0.7208,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해수면 상승",
+   "x": 0.1406,
+   "y": 0.7938,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해수의 열팽창과 육지 빙하가 녹은 물이 바다로 흘러드는 것이 원인이다",
+   "x": 0.6181,
+   "y": 0.7938,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "극한 기상 증가",
+   "x": 0.1406,
+   "y": 0.8669,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "폭염, 가뭄, 집중 호우 같은 극한 기상이 늘 수 있다",
+   "x": 0.6181,
+   "y": 0.8669,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생태계 변화",
+   "x": 0.1406,
+   "y": 0.9399,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생물의 서식지와 꽃 피는 시기가 달라지고 멸종 위기 종이 늘 수 있다",
+   "x": 0.6181,
+   "y": 0.9399,
+   "size": 0.03092,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

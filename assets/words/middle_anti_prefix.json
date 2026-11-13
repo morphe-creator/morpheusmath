@@ -1,0 +1,1291 @@
+{
+  "description": "중등 anti- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "anti-",
+    "meaning_ko": "반대, 대항 / 방지 / 앞서(일부)",
+    "note_ko": "anti-는 주로 'against / opposite / prevention'의 뜻입니다. social→antisocial(사회에 반대), virus→antivirus(바이러스 방지)처럼 맞서거나 막는 의미가 많습니다. anticipate(앞서 잡다), anticlockwise(시계 반대)처럼 「앞서·반대 방향」 뜻도 있습니다. antenna·antique처럼 anti- 접두어가 아닌 단어는 포함하지 않습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_anti",
+      "grade": "middle",
+      "name_ko": "anti- 접두어",
+      "name_en": "Prefix anti-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "antibiotic",
+          "ko": "항생제",
+          "pos": "noun",
+          "example_en": "The doctor prescribed an antibiotic for the infection.",
+          "example_ko": "의사는 감염에 항생제를 처방했다.",
+          "priority": 3
+        },
+        {
+          "en": "antidote",
+          "ko": "해독제",
+          "pos": "noun",
+          "example_en": "They kept an antidote ready in the lab.",
+          "example_ko": "그들은 실험실에 해독제를 준비해 두었다.",
+          "priority": 3
+        },
+        {
+          "en": "antibody",
+          "ko": "항체",
+          "pos": "noun",
+          "example_en": "Your body produces antibodies after a vaccine.",
+          "example_ko": "몸은 백신 접종 후 항체를 생성한다.",
+          "priority": 2
+        },
+        {
+          "en": "antisocial",
+          "ko": "반사회적인",
+          "pos": "adjective",
+          "example_en": "Antisocial behavior can hurt classroom trust.",
+          "example_ko": "반사회적 행동은 교실의 신뢰를 해칠 수 있다.",
+          "priority": 3
+        },
+        {
+          "en": "anticlockwise",
+          "ko": "시계 반대 방향의",
+          "pos": "adjective",
+          "example_en": "Turn the knob anticlockwise to open the lid.",
+          "example_ko": "뚜껑을 열려면 손잡이를 시계 반대 방향으로 돌리세요.",
+          "priority": 2
+        },
+        {
+          "en": "antibacterial",
+          "ko": "항균의, 세균을 막는",
+          "pos": "noun",
+          "example_en": "Use antibacterial soap before treating a small cut.",
+          "example_ko": "작은 상처를 치료하기 전에 항균 비누를 사용하세요.",
+          "priority": 3
+        },
+        {
+          "en": "antipollution",
+          "ko": "오염 방지의, 대기 오염에 맞서는",
+          "pos": "noun",
+          "example_en": "Students joined an antipollution campaign near the river.",
+          "example_ko": "학생들은 강가 오염 방지 캠페인에 참여했다.",
+          "priority": 3
+        },
+        {
+          "en": "anticipate",
+          "ko": "예상하다, 기대하다",
+          "pos": "verb",
+          "example_en": "We anticipate heavy traffic before the holiday.",
+          "example_ko": "우리는 연휴 전 교통 체증을 예상한다.",
+          "priority": 3
+        },
+        {
+          "en": "antivirus",
+          "ko": "바이러스 백신(프로그램)",
+          "pos": "noun",
+          "example_en": "Install antivirus software to protect your laptop.",
+          "example_ko": "노트북을 보호하려면 백신 프로그램을 설치하세요.",
+          "priority": 3
+        },
+        {
+          "en": "antipathy",
+          "ko": "반감, 혐오",
+          "pos": "noun",
+          "example_en": "He felt antipathy toward unfair rules.",
+          "example_ko": "그는 불공정한 규칙에 반감을 느꼈다.",
+          "priority": 2
+        },
+        {
+          "en": "antiseptic",
+          "ko": "소독의, 방부의",
+          "pos": "adjective",
+          "example_en": "Clean the cut with antiseptic liquid.",
+          "example_ko": "상처를 소독 액체로 깨끗이 씻으세요.",
+          "priority": 2
+        },
+        {
+          "en": "antithesis",
+          "ko": "정반대, 대조",
+          "pos": "noun",
+          "example_en": "Silence was the antithesis of the noisy parade.",
+          "example_ko": "침묵은 시끄러운 퍼레이드의 정반대였다.",
+          "priority": 1
+        },
+        {
+          "en": "antagonist",
+          "ko": "적대자, 반대 역할",
+          "pos": "noun",
+          "example_en": "The antagonist in the story tricks the hero.",
+          "example_ko": "이야기의 적대자는 영웅을 속인다.",
+          "priority": 2
+        },
+        {
+          "en": "antifreeze",
+          "ko": "부동액",
+          "pos": "noun",
+          "example_en": "Add antifreeze before driving in winter.",
+          "example_ko": "겨울에 운전하기 전에 부동액을 넣으세요.",
+          "priority": 2
+        },
+        {
+          "en": "antimatter",
+          "ko": "반물질",
+          "pos": "noun",
+          "example_en": "Scientists study antimatter in advanced physics labs.",
+          "example_ko": "과학자들은 고급 물리 실험실에서 반물질을 연구한다.",
+          "priority": 1
+        },
+        {
+          "en": "antiparticle",
+          "ko": "반입자",
+          "pos": "noun",
+          "example_en": "Each particle may have a matching antiparticle.",
+          "example_ko": "각 입자는 짝이 되는 반입자를 가질 수 있다.",
+          "priority": 1
+        },
+        {
+          "en": "antagonize",
+          "ko": "적대감을 불러일으키다",
+          "pos": "verb",
+          "example_en": "Rude comments antagonize people in online chats.",
+          "example_ko": "무례한 댓글은 온라인 채팅에서 사람들의 적대감을 불러일으킨다.",
+          "priority": 2
+        },
+        {
+          "en": "antipode",
+          "ko": "정반대편, 대척점",
+          "pos": "noun",
+          "example_en": "Australia is often called the antipode of Europe.",
+          "example_ko": "호주는 종종 유럽의 정반대편이라 불린다.",
+          "priority": 1
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "antibiotic",
+            "ko": "항생제",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "anti(대항) + bio(생명) + tic = 생명체에 대항하는 = 항생제",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "대항, 방지"
+              },
+              {
+                "form": "bio",
+                "role": "root",
+                "meaning_ko": "생명"
+              },
+              {
+                "form": "tic",
+                "role": "suffix",
+                "meaning_ko": "~제, ~적인"
+              }
+            ]
+          },
+          "mainExample": "The doctor prescribed an antibiotic for the infection.",
+          "example_ko": "의사는 감염에 항생제를 처방했다.",
+          "synonyms": [
+            {
+              "en": "medicine",
+              "ko": "약"
+            },
+            {
+              "en": "drug",
+              "ko": "약물"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "bacteria",
+              "ko": "세균"
+            },
+            {
+              "en": "infection",
+              "ko": "감염"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The doctor prescribed an _____ for the infection.",
+            "blank_form": "antibiotic",
+            "example_ko": "의사는 감염에 항생제를 처방했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antibiotic",
+              "past": "antibiotic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antidote",
+            "ko": "해독제",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "anti(대항) + dote(주다) = 독에 대항해 주는 것 = 해독제",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "대항"
+              },
+              {
+                "form": "dote",
+                "role": "root",
+                "meaning_ko": "주다"
+              }
+            ]
+          },
+          "mainExample": "They kept an antidote ready in the lab.",
+          "example_ko": "그들은 실험실에 해독제를 준비해 두었다.",
+          "synonyms": [
+            {
+              "en": "remedy",
+              "ko": "치료제"
+            },
+            {
+              "en": "cure",
+              "ko": "치료법"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "poison",
+              "ko": "독"
+            },
+            {
+              "en": "venom",
+              "ko": "독액"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They kept an _____ ready in the lab.",
+            "blank_form": "antidote",
+            "example_ko": "그들은 실험실에 해독제를 준비해 두었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antidote",
+              "past": "antidote"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antibody",
+            "ko": "항체",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "anti(대항) + body(몸) = 몸이 만든 대항 물질 = 항체",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "대항"
+              },
+              {
+                "form": "body",
+                "role": "root",
+                "meaning_ko": "몸, 물질"
+              }
+            ]
+          },
+          "mainExample": "Your body produces antibodies after a vaccine.",
+          "example_ko": "몸은 백신 접종 후 항체를 생성한다.",
+          "synonyms": [
+            {
+              "en": "defense protein",
+              "ko": "방어 단백질"
+            },
+            {
+              "en": "immune response",
+              "ko": "면역 반응"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "antigen",
+              "ko": "항원"
+            },
+            {
+              "en": "virus",
+              "ko": "바이러스"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Your body produces _____ after a vaccine.",
+            "blank_form": "antibodies",
+            "example_ko": "몸은 백신 접종 후 항체를 생성한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antibody",
+              "past": "antibody"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antisocial",
+            "ko": "반사회적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "anti(반대) + social(사회의) = 사회에 반대하는 = 반사회적인",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "반대"
+              },
+              {
+                "form": "social",
+                "role": "root",
+                "meaning_ko": "사회의"
+              }
+            ]
+          },
+          "mainExample": "Antisocial behavior can hurt classroom trust.",
+          "example_ko": "반사회적 행동은 교실의 신뢰를 해칠 수 있다.",
+          "synonyms": [
+            {
+              "en": "unfriendly",
+              "ko": "불친절한"
+            },
+            {
+              "en": "hostile",
+              "ko": "적대적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "friendly",
+              "ko": "친근한"
+            },
+            {
+              "en": "sociable",
+              "ko": "사교적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ behavior can hurt classroom trust.",
+            "blank_form": "Antisocial",
+            "example_ko": "반사회적 행동은 교실의 신뢰를 해칠 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antisocial",
+              "past": "antisocial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "anticlockwise",
+            "ko": "시계 반대 방향의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "anti(반대) + clockwise(시계 방향) = 시계 반대 = 반시계 방향",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "반대"
+              },
+              {
+                "form": "clockwise",
+                "role": "root",
+                "meaning_ko": "시계 방향"
+              }
+            ]
+          },
+          "mainExample": "Turn the knob anticlockwise to open the lid.",
+          "example_ko": "뚜껑을 열려면 손잡이를 시계 반대 방향으로 돌리세요.",
+          "synonyms": [
+            {
+              "en": "counterclockwise",
+              "ko": "반시계 방향"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "clockwise",
+              "ko": "시계 방향"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Turn the knob _____ to open the lid.",
+            "blank_form": "anticlockwise",
+            "example_ko": "뚜껑을 열려면 손잡이를 시계 반대 방향으로 돌리세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "anticlockwise",
+              "past": "anticlockwise"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antibacterial",
+            "ko": "항균의, 세균을 막는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "anti(대항) + bacterial(세균의) = 세균에 맞서는 = 항균의",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "대항, 방지"
+              },
+              {
+                "form": "bacterial",
+                "role": "root",
+                "meaning_ko": "세균의"
+              }
+            ]
+          },
+          "mainExample": "Use antibacterial soap before treating a small cut.",
+          "example_ko": "작은 상처를 치료하기 전에 항균 비누를 사용하세요.",
+          "synonyms": [
+            {
+              "en": "germ-fighting",
+              "ko": "균을 막는"
+            },
+            {
+              "en": "disinfecting",
+              "ko": "살균하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "germ-friendly",
+              "ko": "세균 친화적"
+            },
+            {
+              "en": "infected",
+              "ko": "감염된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Use _____ soap before treating a small cut.",
+            "blank_form": "antibacterial",
+            "example_ko": "작은 상처를 치료하기 전에 항균 비누를 사용하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antibacterial",
+              "past": "antibacterial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antipollution",
+            "ko": "오염 방지의, 대기 오염에 맞서는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "anti(대항) + pollution(오염) = 오염에 맞서는 = 오염 방지의",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "대항, 방지"
+              },
+              {
+                "form": "pollution",
+                "role": "root",
+                "meaning_ko": "오염"
+              }
+            ]
+          },
+          "mainExample": "Students joined an antipollution campaign near the river.",
+          "example_ko": "학생들은 강가 오염 방지 캠페인에 참여했다.",
+          "synonyms": [
+            {
+              "en": "eco-friendly policy",
+              "ko": "친환경 정책"
+            },
+            {
+              "en": "clean-air effort",
+              "ko": "대기 정화 노력"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "polluting",
+              "ko": "오염시키는"
+            },
+            {
+              "en": "harmful smoke",
+              "ko": "유해 연기"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students joined an _____ campaign near the river.",
+            "blank_form": "antipollution",
+            "example_ko": "학생들은 강가 오염 방지 캠페인에 참여했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "antipollution",
+              "past": "antipollution"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "anticipate",
+            "ko": "예상하다, 기대하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "anti(앞서) + cip(잡다) + ate = 앞서 잡다 = 예상하다",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "앞서"
+              },
+              {
+                "form": "cip",
+                "role": "root",
+                "meaning_ko": "잡다"
+              },
+              {
+                "form": "ate",
+                "role": "suffix",
+                "meaning_ko": "하다"
+              }
+            ]
+          },
+          "mainExample": "We anticipate heavy traffic before the holiday.",
+          "example_ko": "우리는 연휴 전 교통 체증을 예상한다.",
+          "synonyms": [
+            {
+              "en": "expect",
+              "ko": "기대하다"
+            },
+            {
+              "en": "foresee",
+              "ko": "예견하다"
+            },
+            {
+              "en": "predict",
+              "ko": "예측하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "overlook",
+              "ko": "간과하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ heavy traffic before the holiday.",
+            "blank_form": "anticipate",
+            "example_ko": "우리는 연휴 전 교통 체증을 예상한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "anticipate",
+              "third_singular": "anticipates",
+              "past": "anticipated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antivirus",
+            "ko": "바이러스 백신(프로그램)",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "anti(대항) + virus(바이러스) = 바이러스에 대항 = 백신",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "대항, 방지"
+              },
+              {
+                "form": "virus",
+                "role": "root",
+                "meaning_ko": "바이러스"
+              }
+            ]
+          },
+          "mainExample": "Install antivirus software to protect your laptop.",
+          "example_ko": "노트북을 보호하려면 백신 프로그램을 설치하세요.",
+          "synonyms": [
+            {
+              "en": "security software",
+              "ko": "보안 프로그램"
+            },
+            {
+              "en": "protection",
+              "ko": "보호"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "malware",
+              "ko": "악성 코드"
+            },
+            {
+              "en": "virus",
+              "ko": "바이러스"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Install _____ software to protect your laptop.",
+            "blank_form": "antivirus",
+            "example_ko": "노트북을 보호하려면 백신 프로그램을 설치하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antivirus",
+              "past": "antivirus"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antipathy",
+            "ko": "반감, 혐오",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "anti(반대) + pathy(감정) = 반대 감정 = 반감",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "반대"
+              },
+              {
+                "form": "pathy",
+                "role": "root",
+                "meaning_ko": "감정"
+              }
+            ]
+          },
+          "mainExample": "He felt antipathy toward unfair rules.",
+          "example_ko": "그는 불공정한 규칙에 반감을 느꼈다.",
+          "synonyms": [
+            {
+              "en": "dislike",
+              "ko": "싫어함"
+            },
+            {
+              "en": "hostility",
+              "ko": "적대감"
+            },
+            {
+              "en": "aversion",
+              "ko": "혐오"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "liking",
+              "ko": "호감"
+            },
+            {
+              "en": "affection",
+              "ko": "애정"
+            },
+            {
+              "en": "sympathy",
+              "ko": "동정"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He felt _____ toward unfair rules.",
+            "blank_form": "antipathy",
+            "example_ko": "그는 불공정한 규칙에 반감을 느꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antipathy",
+              "past": "antipathy"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antiseptic",
+            "ko": "소독의, 방부의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "anti(방지) + sept(썩다) + ic = 썩음을 막는 = 소독의",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "방지"
+              },
+              {
+                "form": "sept",
+                "role": "root",
+                "meaning_ko": "썩다"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Clean the cut with antiseptic liquid.",
+          "example_ko": "상처를 소독 액체로 깨끗이 씻으세요.",
+          "synonyms": [
+            {
+              "en": "disinfectant",
+              "ko": "소독제"
+            },
+            {
+              "en": "sterile",
+              "ko": "무균의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dirty",
+              "ko": "더러운"
+            },
+            {
+              "en": "infected",
+              "ko": "감염된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Clean the cut with _____ liquid.",
+            "blank_form": "antiseptic",
+            "example_ko": "상처를 소독 액체로 깨끗이 씻으세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antiseptic",
+              "past": "antiseptic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antithesis",
+            "ko": "정반대, 대조",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "anti(반대) + thesis(놓다) = 반대로 놓은 것 = 정반대",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "반대"
+              },
+              {
+                "form": "thesis",
+                "role": "root",
+                "meaning_ko": "놓다, 주장"
+              }
+            ]
+          },
+          "mainExample": "Silence was the antithesis of the noisy parade.",
+          "example_ko": "침묵은 시끄러운 퍼레이드의 정반대였다.",
+          "synonyms": [
+            {
+              "en": "opposite",
+              "ko": "반대"
+            },
+            {
+              "en": "contrast",
+              "ko": "대조"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "thesis",
+              "ko": "주장"
+            },
+            {
+              "en": "agreement",
+              "ko": "일치"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Silence was the _____ of the noisy parade.",
+            "blank_form": "antithesis",
+            "example_ko": "침묵은 시끄러운 퍼레이드의 정반대였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antithesis",
+              "past": "antithesis"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antagonist",
+            "ko": "적대자, 반대 역할",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "anti(대항) + agon(싸움) + ist = 싸움에 맞서는 사람 = 적대자",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "대항"
+              },
+              {
+                "form": "agon",
+                "role": "root",
+                "meaning_ko": "싸움"
+              },
+              {
+                "form": "ist",
+                "role": "suffix",
+                "meaning_ko": "~하는 사람"
+              }
+            ]
+          },
+          "mainExample": "The antagonist in the story tricks the hero.",
+          "example_ko": "이야기의 적대자는 영웅을 속인다.",
+          "synonyms": [
+            {
+              "en": "enemy",
+              "ko": "적"
+            },
+            {
+              "en": "opponent",
+              "ko": "상대"
+            },
+            {
+              "en": "rival",
+              "ko": "경쟁자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "protagonist",
+              "ko": "주인공"
+            },
+            {
+              "en": "ally",
+              "ko": "동맹"
+            },
+            {
+              "en": "friend",
+              "ko": "친구"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ in the story tricks the hero.",
+            "blank_form": "antagonist",
+            "example_ko": "이야기의 적대자는 영웅을 속인다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antagonist",
+              "past": "antagonist"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antifreeze",
+            "ko": "부동액",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "anti(방지) + freeze(얼다) = 얼음을 막는 = 부동액",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "방지"
+              },
+              {
+                "form": "freeze",
+                "role": "root",
+                "meaning_ko": "얼다"
+              }
+            ]
+          },
+          "mainExample": "Add antifreeze before driving in winter.",
+          "example_ko": "겨울에 운전하기 전에 부동액을 넣으세요.",
+          "synonyms": [
+            {
+              "en": "coolant",
+              "ko": "냉각수"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ice",
+              "ko": "얼음"
+            },
+            {
+              "en": "freezing",
+              "ko": "결빙"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Add _____ before driving in winter.",
+            "blank_form": "antifreeze",
+            "example_ko": "겨울에 운전하기 전에 부동액을 넣으세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antifreeze",
+              "past": "antifreeze"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antimatter",
+            "ko": "반물질",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "anti(반대) + matter(물질) = 반대 물질 = 반물질",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "반대"
+              },
+              {
+                "form": "matter",
+                "role": "root",
+                "meaning_ko": "물질"
+              }
+            ]
+          },
+          "mainExample": "Scientists study antimatter in advanced physics labs.",
+          "example_ko": "과학자들은 고급 물리 실험실에서 반물질을 연구한다.",
+          "synonyms": [
+            {
+              "en": "opposite matter",
+              "ko": "반대 물질"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "matter",
+              "ko": "물질"
+            },
+            {
+              "en": "normal particle",
+              "ko": "일반 입자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists study _____ in advanced physics labs.",
+            "blank_form": "antimatter",
+            "example_ko": "과학자들은 고급 물리 실험실에서 반물질을 연구한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "antimatter",
+              "past": "antimatter"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antiparticle",
+            "ko": "반입자",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "anti(반대) + particle(입자) = 반대 입자 = 반입자",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "반대"
+              },
+              {
+                "form": "particle",
+                "role": "root",
+                "meaning_ko": "입자"
+              }
+            ]
+          },
+          "mainExample": "Each particle may have a matching antiparticle.",
+          "example_ko": "각 입자는 짝이 되는 반입자를 가질 수 있다.",
+          "synonyms": [
+            {
+              "en": "opposite particle",
+              "ko": "반대 입자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "particle",
+              "ko": "입자"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Each particle may have a matching _____.",
+            "blank_form": "antiparticle",
+            "example_ko": "각 입자는 짝이 되는 반입자를 가질 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antiparticle",
+              "past": "antiparticle"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antagonize",
+            "ko": "적대감을 불러일으키다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "anti(대항) + agon(싸움) + ize = 싸움을 일으키다 = 적대감을 불러일으키다",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "대항"
+              },
+              {
+                "form": "agon",
+                "role": "root",
+                "meaning_ko": "싸움"
+              },
+              {
+                "form": "ize",
+                "role": "suffix",
+                "meaning_ko": "만들다, 하다"
+              }
+            ]
+          },
+          "mainExample": "Rude comments antagonize people in online chats.",
+          "example_ko": "무례한 댓글은 온라인 채팅에서 사람들의 적대감을 불러일으킨다.",
+          "synonyms": [
+            {
+              "en": "provoke",
+              "ko": "자극하다"
+            },
+            {
+              "en": "annoy",
+              "ko": "짜증나게 하다"
+            },
+            {
+              "en": "oppose",
+              "ko": "반대하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "please",
+              "ko": "기쁘게 하다"
+            },
+            {
+              "en": "calm",
+              "ko": "진정시키다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rude comments _____ people in online chats.",
+            "blank_form": "antagonize",
+            "example_ko": "무례한 댓글은 온라인 채팅에서 사람들의 적대감을 불러일으킨다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "antagonize",
+              "third_singular": "antagonizes",
+              "past": "antagonized"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "antipode",
+            "ko": "정반대편, 대척점",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "anti(반대) + pode(발) = 반대편 발밑 = 정반대편",
+            "parts": [
+              {
+                "form": "anti",
+                "role": "prefix",
+                "meaning_ko": "반대"
+              },
+              {
+                "form": "pode",
+                "role": "root",
+                "meaning_ko": "발, 발밑"
+              }
+            ]
+          },
+          "mainExample": "Australia is often called the antipode of Europe.",
+          "example_ko": "호주는 종종 유럽의 정반대편이라 불린다.",
+          "synonyms": [
+            {
+              "en": "opposite point",
+              "ko": "정반대편"
+            },
+            {
+              "en": "counterpart",
+              "ko": "대응물"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "same place",
+              "ko": "같은 곳"
+            },
+            {
+              "en": "neighbor",
+              "ko": "이웃"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Australia is often called the _____ of Europe.",
+            "blank_form": "antipode",
+            "example_ko": "호주는 종종 유럽의 정반대편이라 불린다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "antipode",
+              "past": "antipode"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

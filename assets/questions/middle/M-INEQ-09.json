@@ -1,0 +1,264 @@
+{
+  "id": "M-INEQ-09",
+  "grade": "middle",
+  "title": "ax+b>cx+d",
+  "sGradeSeconds": 9.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [
+    "x"
+  ],
+  "problems": [
+    {
+      "question": "4x − 3 > x − 18의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\nx항을 한쪽으로 모으면 3x > −15이고, 양수 3으로 나누면 x > −5야."
+    },
+    {
+      "question": "5x − 2 > 2x − 14의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\nx항을 한쪽으로 모으면 3x > −12이고, 양수 3으로 나누면 x > −4야."
+    },
+    {
+      "question": "6x − 1 > 3x − 10의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\nx항을 한쪽으로 모으면 3x > −9이고, 양수 3으로 나누면 x > −3이야."
+    },
+    {
+      "question": "7x > x − 12의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\nx항을 한쪽으로 모으면 6x > −12이고, 양수 6으로 나누면 x > −2야."
+    },
+    {
+      "question": "4x + 1 > 2x − 1의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\nx항을 한쪽으로 모으면 2x > −2이고, 양수 2로 나누면 x > −1이야."
+    },
+    {
+      "question": "5x + 2 > 3x + 2의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\nx항을 한쪽으로 모으면 2x > 0이고, 양수 2로 나누면 x > 0이야."
+    },
+    {
+      "question": "6x + 3 > x + 8의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\nx항을 한쪽으로 모으면 5x > 5이고, 양수 5로 나누면 x > 1이야."
+    },
+    {
+      "question": "7x − 3 > 2x + 7의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\nx항을 한쪽으로 모으면 5x > 10이고, 양수 5로 나누면 x > 2야."
+    },
+    {
+      "question": "4x − 2 > 3x + 1의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\nx항을 한쪽으로 모으면 x > 3이고, 양수 1로 나누면 x > 3이야."
+    },
+    {
+      "question": "5x − 1 > x + 15의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\nx항을 한쪽으로 모으면 4x > 16이고, 양수 4로 나누면 x > 4야."
+    },
+    {
+      "question": "6x > 2x + 20의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\nx항을 한쪽으로 모으면 4x > 20이고, 양수 4로 나누면 x > 5야."
+    },
+    {
+      "question": "7x + 1 > 3x − 19의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\nx항을 한쪽으로 모으면 4x > −20이고, 양수 4로 나누면 x > −5야."
+    },
+    {
+      "question": "4x + 2 > x − 10의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\nx항을 한쪽으로 모으면 3x > −12이고, 양수 3으로 나누면 x > −4야."
+    },
+    {
+      "question": "5x + 3 > 2x − 6의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\nx항을 한쪽으로 모으면 3x > −9이고, 양수 3으로 나누면 x > −3이야."
+    },
+    {
+      "question": "6x − 3 > 3x − 9의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\nx항을 한쪽으로 모으면 3x > −6이고, 양수 3으로 나누면 x > −2야."
+    },
+    {
+      "question": "7x − 2 > x − 8의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\nx항을 한쪽으로 모으면 6x > −6이고, 양수 6으로 나누면 x > −1이야."
+    },
+    {
+      "question": "4x − 1 > 2x − 1의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\nx항을 한쪽으로 모으면 2x > 0이고, 양수 2로 나누면 x > 0이야."
+    },
+    {
+      "question": "5x > 3x + 2의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\nx항을 한쪽으로 모으면 2x > 2이고, 양수 2로 나누면 x > 1이야."
+    },
+    {
+      "question": "6x + 1 > x + 11의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\nx항을 한쪽으로 모으면 5x > 10이고, 양수 5로 나누면 x > 2야."
+    },
+    {
+      "question": "7x + 2 > 2x + 17의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\nx항을 한쪽으로 모으면 5x > 15이고, 양수 5로 나누면 x > 3이야."
+    },
+    {
+      "question": "4x + 3 > 3x + 7의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\nx항을 한쪽으로 모으면 x > 4이고, 양수 1로 나누면 x > 4야."
+    },
+    {
+      "question": "5x − 3 > x + 17의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\nx항을 한쪽으로 모으면 4x > 20이고, 양수 4로 나누면 x > 5야."
+    },
+    {
+      "question": "6x − 2 > 2x − 22의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\nx항을 한쪽으로 모으면 4x > −20이고, 양수 4로 나누면 x > −5야."
+    },
+    {
+      "question": "7x − 1 > 3x − 17의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\nx항을 한쪽으로 모으면 4x > −16이고, 양수 4로 나누면 x > −4야."
+    },
+    {
+      "question": "4x > x − 9의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\nx항을 한쪽으로 모으면 3x > −9이고, 양수 3으로 나누면 x > −3이야."
+    },
+    {
+      "question": "5x + 1 > 2x − 5의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\nx항을 한쪽으로 모으면 3x > −6이고, 양수 3으로 나누면 x > −2야."
+    },
+    {
+      "question": "6x + 2 > 3x − 1의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\nx항을 한쪽으로 모으면 3x > −3이고, 양수 3으로 나누면 x > −1이야."
+    },
+    {
+      "question": "7x + 3 > x + 3의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\nx항을 한쪽으로 모으면 6x > 0이고, 양수 6으로 나누면 x > 0이야."
+    },
+    {
+      "question": "4x − 3 > 2x − 1의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\nx항을 한쪽으로 모으면 2x > 2이고, 양수 2로 나누면 x > 1이야."
+    },
+    {
+      "question": "5x − 2 > 3x + 2의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\nx항을 한쪽으로 모으면 2x > 4이고, 양수 2로 나누면 x > 2야."
+    },
+    {
+      "question": "6x − 1 > x + 14의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\nx항을 한쪽으로 모으면 5x > 15이고, 양수 5로 나누면 x > 3이야."
+    },
+    {
+      "question": "7x > 2x + 20의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\nx항을 한쪽으로 모으면 5x > 20이고, 양수 5로 나누면 x > 4야."
+    },
+    {
+      "question": "4x + 1 > 3x + 6의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\nx항을 한쪽으로 모으면 x > 5이고, 양수 1로 나누면 x > 5야."
+    },
+    {
+      "question": "5x + 2 > x − 18의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\nx항을 한쪽으로 모으면 4x > −20이고, 양수 4로 나누면 x > −5야."
+    },
+    {
+      "question": "6x + 3 > 2x − 13의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\nx항을 한쪽으로 모으면 4x > −16이고, 양수 4로 나누면 x > −4야."
+    },
+    {
+      "question": "7x − 3 > 3x − 15의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\nx항을 한쪽으로 모으면 4x > −12이고, 양수 4로 나누면 x > −3이야."
+    },
+    {
+      "question": "4x − 2 > x − 8의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\nx항을 한쪽으로 모으면 3x > −6이고, 양수 3으로 나누면 x > −2야."
+    },
+    {
+      "question": "5x − 1 > 2x − 4의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\nx항을 한쪽으로 모으면 3x > −3이고, 양수 3으로 나누면 x > −1이야."
+    },
+    {
+      "question": "6x > 3x의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\nx항을 한쪽으로 모으면 3x > 0이고, 양수 3으로 나누면 x > 0이야."
+    },
+    {
+      "question": "7x + 1 > x + 7의 해는?\n1. x > 1\n2. x < 1\n3. x ≥ 1\n4. x ≤ 1",
+      "answer": "1",
+      "explanation": "정답: x > 1\nx항을 한쪽으로 모으면 6x > 6이고, 양수 6으로 나누면 x > 1이야."
+    },
+    {
+      "question": "4x + 2 > 2x + 6의 해는?\n1. x > 2\n2. x < 2\n3. x ≥ 2\n4. x ≤ 2",
+      "answer": "1",
+      "explanation": "정답: x > 2\nx항을 한쪽으로 모으면 2x > 4이고, 양수 2로 나누면 x > 2야."
+    },
+    {
+      "question": "5x + 3 > 3x + 9의 해는?\n1. x > 3\n2. x < 3\n3. x ≥ 3\n4. x ≤ 3",
+      "answer": "1",
+      "explanation": "정답: x > 3\nx항을 한쪽으로 모으면 2x > 6이고, 양수 2로 나누면 x > 3이야."
+    },
+    {
+      "question": "6x − 3 > x + 17의 해는?\n1. x > 4\n2. x < 4\n3. x ≥ 4\n4. x ≤ 4",
+      "answer": "1",
+      "explanation": "정답: x > 4\nx항을 한쪽으로 모으면 5x > 20이고, 양수 5로 나누면 x > 4야."
+    },
+    {
+      "question": "7x − 2 > 2x + 23의 해는?\n1. x > 5\n2. x < 5\n3. x ≥ 5\n4. x ≤ 5",
+      "answer": "1",
+      "explanation": "정답: x > 5\nx항을 한쪽으로 모으면 5x > 25이고, 양수 5로 나누면 x > 5야."
+    },
+    {
+      "question": "4x − 1 > 3x − 6의 해는?\n1. x > −5\n2. x < −5\n3. x ≥ −5\n4. x ≤ −5",
+      "answer": "1",
+      "explanation": "정답: x > −5\nx항을 한쪽으로 모으면 x > −5이고, 양수 1로 나누면 x > −5야."
+    },
+    {
+      "question": "5x > x − 16의 해는?\n1. x > −4\n2. x < −4\n3. x ≥ −4\n4. x ≤ −4",
+      "answer": "1",
+      "explanation": "정답: x > −4\nx항을 한쪽으로 모으면 4x > −16이고, 양수 4로 나누면 x > −4야."
+    },
+    {
+      "question": "6x + 1 > 2x − 11의 해는?\n1. x > −3\n2. x < −3\n3. x ≥ −3\n4. x ≤ −3",
+      "answer": "1",
+      "explanation": "정답: x > −3\nx항을 한쪽으로 모으면 4x > −12이고, 양수 4로 나누면 x > −3이야."
+    },
+    {
+      "question": "7x + 2 > 3x − 6의 해는?\n1. x > −2\n2. x < −2\n3. x ≥ −2\n4. x ≤ −2",
+      "answer": "1",
+      "explanation": "정답: x > −2\nx항을 한쪽으로 모으면 4x > −8이고, 양수 4로 나누면 x > −2야."
+    },
+    {
+      "question": "4x + 3 > x의 해는?\n1. x > −1\n2. x < −1\n3. x ≥ −1\n4. x ≤ −1",
+      "answer": "1",
+      "explanation": "정답: x > −1\nx항을 한쪽으로 모으면 3x > −3이고, 양수 3으로 나누면 x > −1이야."
+    },
+    {
+      "question": "5x − 3 > 2x − 3의 해는?\n1. x > 0\n2. x < 0\n3. x ≥ 0\n4. x ≤ 0",
+      "answer": "1",
+      "explanation": "정답: x > 0\nx항을 한쪽으로 모으면 3x > 0이고, 양수 3으로 나누면 x > 0이야."
+    }
+  ]
+}

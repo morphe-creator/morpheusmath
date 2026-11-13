@@ -1,0 +1,1082 @@
+{
+  "id": "E-GR-D-52D-T",
+  "familyId": "E-GR-D-52D",
+  "titleKo": "55 접속사4",
+  "subtitleKo": "접속사와 전치사 · 뒤에 어떤 구조가 오는가?",
+  "goalKo": "접속사와 전치사를 뜻만으로 가리지 않고, 뒤에 어떤 구조가 오는지를 보고 판단합니다. 접속사 뒤에는 주어+동사 절, 전치사 뒤에는 명사 역할의 덩어리가 옵니다. because / because of, although / despite, while / during을 구조로 비교하고, before / after처럼 같은 단어가 두 역할로 쓰일 수 있음을 익힙니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "접속사와 전치사를 단어의 뜻만으로 구분하지 않고, 뒤에 어떤 구조가 오는지를 보고 판단합니다.",
+        "접속사 뒤에는 주어 + 동사를 가진 절이 올 수 있고, 전치사 뒤에는 명사·대명사·동명사처럼 명사 역할의 덩어리가 옵니다.",
+        "because / because of, although / despite, while / during의 차이를 같은 의미끼리 비교하며 구조로 이해합니다.",
+        "before / after처럼 같은 단어가 접속사로도 전치사로도 쓰일 수 있습니다. 실제 문장 속 역할을 보고 판단합니다.",
+        "전치사 뒤에 명사 한 단어만 오는 것이 아니라 명사 역할의 여러 형태가 올 수 있습니다.",
+        "한 줄 정리 : 연결어의 뜻보다 뒤에 무엇이 오는지를 보면 접속사와 전치사의 역할이 더 분명해집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "한국어에서는 ‘~때문에’, ‘~에도 불구하고’, ‘~동안’처럼 비슷하게 해석되는 표현이 많습니다. 영어에서는 뒤에 절이 오는지, 명사 역할의 덩어리가 오는지에 따라 다른 표현을 사용합니다.",
+        "<<I stayed home because it rained.>>  →  because 뒤에는 it + rained라는 주어와 동사가 있는 절이 옵니다.",
+        "<<I stayed home because of the rain.>>  →  because of 뒤에는 the rain이라는 명사 덩어리가 옵니다.",
+        "두 문장은 의미가 비슷하지만 구조는 다릅니다. 번역보다 뒤에 어떤 구조가 놓였는지를 먼저 봅니다.",
+        "한 줄 정리 : 접속사 + 절 / 전치사 + 명사 역할의 덩어리라는 구조 차이를 먼저 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 접속사와 전치사는 무엇이 다를까?",
+      "paragraphs": [
+        "접속사 뒤에는 주어 + 동사를 가진 절이 옵니다. <<because it rained>>",
+        "전치사 뒤에는 명사 역할의 덩어리가 옵니다. <<because of the rain>>",
+        "‘전치사 뒤에는 명사 한 단어만 온다’고 생각하면 안 됩니다. 대명사나 동명사처럼 명사 역할을 하는 덩어리도 올 수 있습니다.",
+        "<<After school, I went home.>>  →  school은 명사입니다.",
+        "<<After eating dinner, I studied.>>  →  eating dinner는 동명사구로 명사 역할을 합니다.",
+        "판단 기준은 단어의 길이가 아니라, 뒤 구조가 명사 역할인지 주어+동사를 가진 절인지입니다.",
+        "한 줄 정리 : 접속사는 절을, 전치사는 명사 역할의 덩어리를 연결하는 것이 기본입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52d-a1",
+          "prompt": "because 뒤의 구조는?",
+          "sentence": "because it rained",
+          "options": [
+            "주어 + 동사를 가진 절",
+            "명사 한 단어",
+            "전치사구",
+            "형용사구"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  주어 + 동사를 가진 절",
+          "explanation": "it이 주어, rained가 동사인 절이 옵니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-a2",
+          "prompt": "because of 뒤의 구조는?",
+          "sentence": "because of the rain",
+          "options": [
+            "절",
+            "명사 역할의 덩어리",
+            "주어 + 동사",
+            "동사원형"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  명사 역할의 덩어리",
+          "explanation": "the rain은 명사구입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-a3",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "전치사 뒤에는 반드시 명사 한 단어만 온다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "대명사·동명사 등 명사 역할의 덩어리도 올 수 있습니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "2. because와 because of · 이유를 연결하는 두 방식",
+      "paragraphs": [
+        "<<I stayed home because it rained.>>  →  because + it rained : 접속사 + 절",
+        "<<I stayed home because of the rain.>>  →  because of + the rain : 전치사 표현 + 명사",
+        "because she was sick / because of her illness 둘 다 이유지만 구조가 다릅니다.",
+        "because the rain처럼 명사만 바로 놓거나, because of it rained처럼 절을 바로 놓는 구조는 기본적으로 맞지 않습니다.",
+        "한 줄 정리 : because는 절을, because of는 명사 역할의 덩어리를 뒤에 둡니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52d-b1",
+          "prompt": "빈칸에 알맞은 것은?",
+          "sentence": "I stayed home ___ it rained.",
+          "options": [
+            "because",
+            "because of"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  because",
+          "explanation": "뒤에 it rained라는 절이 있으므로 because가 맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-b2",
+          "prompt": "빈칸에 알맞은 것은?",
+          "sentence": "I stayed home ___ the rain.",
+          "options": [
+            "because",
+            "because of"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  because of",
+          "explanation": "뒤에 the rain이라는 명사구가 있으므로 because of가 맞습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. although / though와 despite / in spite of",
+      "paragraphs": [
+        "<<Although it was raining, we went out.>>  →  although + it was raining : 접속사 + 절",
+        "<<Despite the rain, we went out.>>  →  despite + the rain : 전치사 + 명사",
+        "<<In spite of the rain, we went out.>>  →  in spite of + the rain : 전치사 표현 + 명사",
+        "한국어 의미가 비슷하더라도 영어에서는 뒤 구조에 따라 표현이 달라집니다.",
+        "한 줄 정리 : although / though는 절을, despite / in spite of는 명사 역할의 덩어리를 뒤에 둡니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52d-b3",
+          "prompt": "빈칸에 알맞은 것은?",
+          "sentence": "___ it was raining, we went out.",
+          "options": [
+            "Although",
+            "Despite"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  Although",
+          "explanation": "뒤에 it was raining이라는 절이 옵니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-b4",
+          "prompt": "빈칸에 알맞은 것은?",
+          "sentence": "___ the rain, we went out.",
+          "options": [
+            "Although",
+            "Despite"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  Despite",
+          "explanation": "뒤에 the rain이라는 명사구가 옵니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. while과 during · ‘동안’이라고 다 같은 구조는 아니다",
+      "paragraphs": [
+        "<<I slept while he was studying.>>  →  while + he was studying : 접속사 + 절",
+        "<<I slept during the class.>>  →  during + the class : 전치사 + 명사",
+        "한국어로는 둘 다 ‘~동안’이라고 번역될 수 있지만, 영어에서 뒤 구조는 다릅니다.",
+        "during I studied처럼 전치사 뒤에 완전한 절을 바로 두는 방식은 기본적으로 맞지 않습니다.",
+        "같은 while이라도 두 사건의 시간이 겹치지 않고, 두 내용을 대조할 때도 있습니다. <<Mina likes tea, while Joon prefers coffee.>>  →  미나는 차를 좋아하고, 준은 커피를 더 좋아합니다. ‘동안’이 아니라 ‘반면’에 가깝게 읽힙니다. while 뒤에 절이 온다는 구조는 같지만, 문맥에서 시간인지 대조인지를 가립니다.",
+        "한 줄 정리 : while은 절을 연결하고, during은 명사 역할의 덩어리 앞에 옵니다. 같은 while이 대조로 읽힐 때는 ‘반면’의 느낌입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52d-c1",
+          "prompt": "빈칸에 알맞은 것은?",
+          "sentence": "I slept ___ he was studying.",
+          "options": [
+            "while",
+            "during"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  while",
+          "explanation": "뒤에 he was studying이라는 절이 옵니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-c2",
+          "prompt": "빈칸에 알맞은 것은?",
+          "sentence": "I slept ___ the class.",
+          "options": [
+            "while",
+            "during"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  during",
+          "explanation": "뒤에 the class라는 명사구가 옵니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-c5",
+          "prompt": "이 문장에서 while의 역할은?",
+          "sentence": "Mina likes tea, while Joon prefers coffee.",
+          "options": [
+            "두 사건의 시간이 겹침을 나타낸다",
+            "이유를 제시한다",
+            "두 내용을 대조한다",
+            "목적을 제시한다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  두 내용을 대조한다",
+          "explanation": "이 while은 ‘동안’이 아니라 ‘반면’에 가깝게, 두 내용을 대조합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. before / after는 접속사도 되고 전치사도 된다",
+      "paragraphs": [
+        "모든 단어가 ‘접속사 전용’, ‘전치사 전용’으로 나뉘는 것은 아닙니다. before와 after는 뒤 구조에 따라 역할이 달라질 수 있습니다.",
+        "<<I went home after school.>>  →  after + school : 전치사 + 명사",
+        "<<I went home after school ended.>>  →  after + school ended : 접속사 + 절",
+        "<<Wash your hands before dinner.>>  →  before + dinner : 전치사 + 명사",
+        "<<Wash your hands before you eat dinner.>>  →  before + you eat dinner : 접속사 + 절",
+        "문법 용어를 단어에 고정해서 외우기보다, 실제 문장 속에서 어떤 구조를 연결하는지 봐야 합니다.",
+        "한 줄 정리 : 같은 단어도 뒤에 명사 덩어리가 오면 전치사, 절이 오면 접속사 역할을 할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52d-c3",
+          "prompt": "after의 역할로 가장 알맞은 것은?",
+          "sentence": "after school",
+          "options": [
+            "전치사",
+            "접속사"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  전치사",
+          "explanation": "뒤에 school이라는 명사만 있으므로 전치사 역할입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-c4",
+          "prompt": "after의 역할로 가장 알맞은 것은?",
+          "sentence": "after school ended",
+          "options": [
+            "전치사",
+            "접속사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  접속사",
+          "explanation": "뒤에 school + ended라는 절이 오므로 접속사 역할입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 전치사 뒤에는 명사 ‘한 단어’만 오는 것이 아니다",
+      "paragraphs": [
+        "명사: <<after school>>  대명사: <<with him>>  동명사: <<after eating dinner>>  명사구: <<because of the heavy rain>>",
+        "‘전치사 뒤에는 무조건 명사 한 단어’라고 외우면 실제 문장을 읽을 때 오히려 헷갈릴 수 있습니다. 핵심은 뒤 전체가 명사 역할을 하는가입니다.",
+        "한 줄 정리 : 전치사 뒤에는 명사·대명사·동명사처럼 명사 역할의 덩어리가 옵니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 뜻이 비슷해도 구조가 다르면 표현을 바꿔야 한다",
+      "paragraphs": [
+        "이유: because it rained / because of the rain",
+        "양보: although it rained / despite the rain",
+        "동안: while he studied / during the class",
+        "전/후: before you eat · after school ended / before dinner · after school",
+        "표를 외우는 것보다, 먼저 뒤 구조를 보고 접속사인지 전치사인지 판단하는 습관이 중요합니다. ‘비 때문에’를 만들 때 뒤에 it rained를 쓸지 the rain을 쓸지 정하면 표현도 자연스럽게 결정됩니다.",
+        "한 줄 정리 : 같은 뜻이라도 뒤 구조가 절인지 명사 덩어리인지에 따라 연결어가 달라집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52d-d1",
+          "prompt": "기본 구조가 자연스러운 것은?",
+          "sentence": "because / because of / during",
+          "options": [
+            "because the rain",
+            "because of it rained",
+            "during he studied",
+            "because it rained"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  because it rained",
+          "explanation": "because 뒤에는 절이 옵니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-d2",
+          "prompt": "기본 구조가 자연스러운 것은?",
+          "sentence": "during / while / despite / although",
+          "options": [
+            "during the class",
+            "while the class",
+            "despite it rained",
+            "although the rain"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  during the class",
+          "explanation": "during 뒤에는 명사 역할의 덩어리가 옵니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52d-d3",
+          "prompt": "before / after의 품사를 가장 정확하게 판단하는 방법은?",
+          "sentence": "before / after",
+          "options": [
+            "단어를 보면 무조건 외운 품사로 결정",
+            "뒤에 어떤 구조가 오는지 확인",
+            "한국어 뜻만 확인",
+            "문장 길이를 확인"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  뒤에 어떤 구조가 오는지 확인",
+          "explanation": "같은 단어가 접속사와 전치사 두 역할로 쓰일 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "접속사와 전치사는 뜻이 비슷해도 뒤에 연결하는 구조가 다릅니다.",
+        "접속사는 주어와 동사를 가진 절을 연결하고, 전치사는 명사·대명사·동명사처럼 명사 역할의 덩어리를 연결하는 것이 기본입니다.",
+        "before와 after처럼 같은 단어가 두 역할을 할 때는 실제 뒤 구조를 보고 판단합니다.",
+        "다음 단원 부사절접속사에서는 시간·조건·이유·양보·목적·결과를 가릅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. 접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태. to-V, V-ing, p.p."
+    },
+    {
+      "term": "접속사 뒤",
+      "definition": "주어 + 동사를 가진 절이 온다. because it rained."
+    },
+    {
+      "term": "전치사 뒤",
+      "definition": "명사·대명사·동명사처럼 명사 역할의 덩어리가 온다. because of the rain."
+    },
+    {
+      "term": "because / because of",
+      "definition": "because + 절, because of + 명사 덩어리. 둘 다 이유지만 구조가 다르다."
+    },
+    {
+      "term": "although / despite",
+      "definition": "although·though + 절, despite·in spite of + 명사 덩어리."
+    },
+    {
+      "term": "while / during",
+      "definition": "while + 절, during + 명사 덩어리. 둘 다 ‘동안’이지만 뒤 구조가 다르다."
+    },
+    {
+      "term": "before / after",
+      "definition": "뒤에 명사 덩어리가 오면 전치사, 절이 오면 접속사. 단어에 품사를 고정하지 않는다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52d-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비가 왔기 때문에 나는 집에 있었다.",
+      "correctWords": [
+        "I",
+        "stayed",
+        "home",
+        "because",
+        "it",
+        "rained"
+      ],
+      "distractors": [
+        "of",
+        "despite",
+        "during"
+      ],
+      "explanation": "because 뒤에 주어 it과 동사 rained가 있는 절이 옵니다. because of처럼 명사구를 뒤에 두지 않습니다."
+    },
+    {
+      "id": "d52d-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비 때문에 나는 집에 있었다.",
+      "correctWords": [
+        "I",
+        "stayed",
+        "home",
+        "because",
+        "of",
+        "the",
+        "rain"
+      ],
+      "distractors": [
+        "although",
+        "despite",
+        "while"
+      ],
+      "explanation": "because of 뒤에는 명사구 the rain이 옵니다. 뒤에 주어와 동사가 있는 절을 바로 붙이지 않습니다."
+    },
+    {
+      "id": "d52d-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비가 오고 있었지만 우리는 밖에 나갔다.",
+      "correctWords": [
+        "Although",
+        "it",
+        "was",
+        "raining",
+        "we",
+        "went",
+        "out"
+      ],
+      "distractors": [
+        "Despite",
+        "During",
+        "Because"
+      ],
+      "explanation": "Although 뒤에 it was raining이라는 완전한 절이 오므로 접속사로 쓰였습니다."
+    },
+    {
+      "id": "d52d-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비에도 불구하고 우리는 밖에 나갔다.",
+      "correctWords": [
+        "Despite",
+        "the",
+        "rain",
+        "we",
+        "went",
+        "out"
+      ],
+      "distractors": [
+        "Although",
+        "While",
+        "Because"
+      ],
+      "explanation": "Despite 뒤에는 명사구 the rain이 옵니다. 절을 쓰려면 although를 사용합니다."
+    },
+    {
+      "id": "d52d-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그가 공부하는 동안 나는 잤다.",
+      "correctWords": [
+        "I",
+        "slept",
+        "while",
+        "he",
+        "was",
+        "studying"
+      ],
+      "distractors": [
+        "during",
+        "despite",
+        "because"
+      ],
+      "explanation": "while 뒤에 he was studying이라는 절이 와서 두 행동이 겹친 시간을 나타냅니다."
+    },
+    {
+      "id": "d52d-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 수업 중에 잤다.",
+      "correctWords": [
+        "I",
+        "slept",
+        "during",
+        "the",
+        "class"
+      ],
+      "distractors": [
+        "while",
+        "although",
+        "because"
+      ],
+      "explanation": "during 뒤에는 명사구 the class가 옵니다. while처럼 주어와 동사가 있는 절을 바로 연결하지 않습니다."
+    },
+    {
+      "id": "d52d-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 학교가 끝난 후 집에 갔다.",
+      "correctWords": [
+        "I",
+        "went",
+        "home",
+        "after",
+        "school"
+      ],
+      "distractors": [
+        "while",
+        "during",
+        "because"
+      ],
+      "explanation": "after가 전치사로 쓰여 뒤에 명사 school이 옵니다. 학교가 끝난 후라는 시간 관계를 나타냅니다."
+    },
+    {
+      "id": "d52d-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학교가 끝난 후 나는 집에 갔다.",
+      "correctWords": [
+        "I",
+        "went",
+        "home",
+        "after",
+        "school",
+        "ended"
+      ],
+      "distractors": [
+        "during",
+        "despite",
+        "while"
+      ],
+      "explanation": "after가 접속사로 쓰여 뒤에 school ended라는 절이 옵니다."
+    },
+    {
+      "id": "d52d-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "저녁 식사 전에 손을 씻어라.",
+      "correctWords": [
+        "Wash",
+        "your",
+        "hands",
+        "before",
+        "dinner"
+      ],
+      "distractors": [
+        "while",
+        "during",
+        "although"
+      ],
+      "explanation": "before 뒤에 명사 dinner가 오므로 전치사 용법입니다."
+    },
+    {
+      "id": "d52d-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "저녁을 먹기 전에 손을 씻어라.",
+      "correctWords": [
+        "Wash",
+        "your",
+        "hands",
+        "before",
+        "you",
+        "eat",
+        "dinner"
+      ],
+      "distractors": [
+        "during",
+        "despite",
+        "while"
+      ],
+      "explanation": "before 뒤에 you eat dinner라는 절이 오므로 접속사 용법입니다."
+    },
+    {
+      "id": "d52d-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀가 아팠기 때문에 나는 집에 있었다.",
+      "correctWords": [
+        "I",
+        "stayed",
+        "home",
+        "because",
+        "she",
+        "was",
+        "sick"
+      ],
+      "distractors": [
+        "of",
+        "despite",
+        "during"
+      ],
+      "explanation": "because 뒤에 she was sick라는 완전한 절이 오므로 이유를 연결하는 접속사입니다."
+    },
+    {
+      "id": "d52d-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀의 병 때문에 나는 집에 있었다.",
+      "correctWords": [
+        "I",
+        "stayed",
+        "home",
+        "because",
+        "of",
+        "her",
+        "illness"
+      ],
+      "distractors": [
+        "although",
+        "while",
+        "despite"
+      ],
+      "explanation": "because of 뒤에 명사구 her illness가 오므로 전치사 표현입니다."
+    },
+    {
+      "id": "d52d-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비가 왔지만 우리는 밖에 나갔다.",
+      "correctWords": [
+        "Although",
+        "it",
+        "rained",
+        "we",
+        "went",
+        "out"
+      ],
+      "distractors": [
+        "Despite",
+        "During",
+        "While"
+      ],
+      "explanation": "Although 뒤에 it rained라는 절이 와서 비가 왔다는 양보 배경을 나타냅니다."
+    },
+    {
+      "id": "d52d-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비에도 불구하고 우리는 밖에 나갔다.",
+      "correctWords": [
+        "In",
+        "spite",
+        "of",
+        "the",
+        "rain",
+        "we",
+        "went",
+        "out"
+      ],
+      "distractors": [
+        "Although",
+        "While",
+        "Because"
+      ],
+      "explanation": "In spite of 뒤에 명사구 the rain이 옵니다. despite와 같은 양보 의미입니다."
+    },
+    {
+      "id": "d52d-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "저녁을 먹은 후 나는 공부했다.",
+      "correctWords": [
+        "After",
+        "eating",
+        "dinner",
+        "I",
+        "studied"
+      ],
+      "distractors": [
+        "While",
+        "Although",
+        "Because"
+      ],
+      "explanation": "after 뒤에 동명사구 eating dinner가 옵니다. 전치사 뒤에서 명사 역할을 하는 표현입니다."
+    },
+    {
+      "id": "d52d-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 좋은 소식 때문에 미소를 지었다.",
+      "correctWords": [
+        "She",
+        "smiled",
+        "because",
+        "of",
+        "the",
+        "good",
+        "news"
+      ],
+      "distractors": [
+        "although",
+        "while",
+        "despite"
+      ],
+      "explanation": "because of 뒤에 the good news라는 명사구가 와서 미소를 지은 원인을 나타냅니다."
+    },
+    {
+      "id": "d52d-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 행복했기 때문에 미소를 지었다.",
+      "correctWords": [
+        "She",
+        "smiled",
+        "because",
+        "she",
+        "was",
+        "happy"
+      ],
+      "distractors": [
+        "of",
+        "despite",
+        "during"
+      ],
+      "explanation": "because 뒤에 she was happy라는 절이 와서 미소를 지은 이유를 설명합니다."
+    },
+    {
+      "id": "d52d-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "추위에도 불구하고 우리는 밖에 나갔다.",
+      "correctWords": [
+        "Despite",
+        "the",
+        "cold",
+        "we",
+        "went",
+        "outside"
+      ],
+      "distractors": [
+        "Although",
+        "While",
+        "Because"
+      ],
+      "explanation": "Despite 뒤에 명사 the cold가 와서 추위에도 불구하고라는 양보를 나타냅니다."
+    },
+    {
+      "id": "d52d-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "추웠지만 우리는 밖에 나갔다.",
+      "correctWords": [
+        "Though",
+        "it",
+        "was",
+        "cold",
+        "we",
+        "went",
+        "outside"
+      ],
+      "distractors": [
+        "Despite",
+        "During",
+        "Because"
+      ],
+      "explanation": "Though 뒤에 it was cold라는 절이 오므로 접속사로 쓰였습니다."
+    },
+    {
+      "id": "d52d-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 회의 중에 기다렸다.",
+      "correctWords": [
+        "I",
+        "waited",
+        "during",
+        "the",
+        "meeting"
+      ],
+      "distractors": [
+        "while",
+        "although",
+        "because"
+      ],
+      "explanation": "during 뒤에 the meeting이라는 명사구가 와서 회의가 진행된 시간을 나타냅니다."
+    },
+    {
+      "id": "d52d-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀가 이야기하는 동안 나는 기다렸다.",
+      "correctWords": [
+        "I",
+        "waited",
+        "while",
+        "she",
+        "talked"
+      ],
+      "distractors": [
+        "during",
+        "despite",
+        "because"
+      ],
+      "explanation": "while 뒤에 she talked라는 절이 와서 그녀가 이야기하는 시간과 기다린 시간이 겹쳤음을 나타냅니다."
+    },
+    {
+      "id": "d52d-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "저녁 전에 손을 씻어라.",
+      "correctWords": [
+        "Before",
+        "dinner",
+        "wash",
+        "your",
+        "hands"
+      ],
+      "distractors": [
+        "While",
+        "During",
+        "Although"
+      ],
+      "explanation": "before 뒤에 명사 dinner가 오므로 전치사 용법입니다. 문장 앞에 와도 뒤에는 명사구가 옵니다."
+    },
+    {
+      "id": "d52d-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학교가 끝난 후 나는 집에 갔다.",
+      "correctWords": [
+        "After",
+        "school",
+        "ended",
+        "I",
+        "went",
+        "home"
+      ],
+      "distractors": [
+        "During",
+        "Despite",
+        "While"
+      ],
+      "explanation": "after 뒤에 school ended라는 절이 와서 학교가 끝난 뒤 집에 갔다는 시간 순서를 나타냅니다."
+    },
+    {
+      "id": "d52d-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 비 때문에 떠났다.",
+      "correctWords": [
+        "He",
+        "left",
+        "because",
+        "of",
+        "the",
+        "rain"
+      ],
+      "distractors": [
+        "although",
+        "while",
+        "despite"
+      ],
+      "explanation": "because of 뒤에 the rain이라는 명사구가 와서 떠난 이유를 나타냅니다."
+    },
+    {
+      "id": "d52d-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 비가 왔기 때문에 떠났다.",
+      "correctWords": [
+        "He",
+        "left",
+        "because",
+        "it",
+        "rained"
+      ],
+      "distractors": [
+        "of",
+        "despite",
+        "during"
+      ],
+      "explanation": "because 뒤에 it rained라는 절이 와서 비가 온 이유를 설명합니다."
+    },
+    {
+      "id": "d52d-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비에도 불구하고 우리는 놀았다.",
+      "correctWords": [
+        "We",
+        "played",
+        "despite",
+        "the",
+        "rain"
+      ],
+      "distractors": [
+        "although",
+        "while",
+        "because"
+      ],
+      "explanation": "despite 뒤에 the rain이라는 명사구가 와서 비에도 불구하고라는 양보를 나타냅니다."
+    },
+    {
+      "id": "d52d-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비가 오고 있었지만 우리는 놀았다.",
+      "correctWords": [
+        "We",
+        "played",
+        "although",
+        "it",
+        "was",
+        "raining"
+      ],
+      "distractors": [
+        "despite",
+        "during",
+        "because"
+      ],
+      "explanation": "although 뒤에 it was raining이라는 절이 와서 비가 오는 상황과 놀았다는 결과를 연결합니다."
+    },
+    {
+      "id": "d52d-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "폭우 때문에 우리는 집에 있었다.",
+      "correctWords": [
+        "We",
+        "stayed",
+        "home",
+        "because",
+        "of",
+        "the",
+        "heavy",
+        "rain"
+      ],
+      "distractors": [
+        "although",
+        "while",
+        "despite"
+      ],
+      "explanation": "because of 뒤에 the heavy rain이라는 명사구가 와서 집에 있었던 이유를 나타냅니다."
+    },
+    {
+      "id": "d52d-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그와 함께 나는 집에 갔다.",
+      "correctWords": [
+        "I",
+        "went",
+        "home",
+        "with",
+        "him"
+      ],
+      "distractors": [
+        "while",
+        "during",
+        "because"
+      ],
+      "explanation": "with 뒤에 목적격 대명사 him이 와서 함께 간 대상을 나타냅니다. 전치사 뒤에는 목적격을 씁니다."
+    },
+    {
+      "id": "d52d-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "수업이 끝난 후 나는 집에 갔다.",
+      "correctWords": [
+        "I",
+        "went",
+        "home",
+        "after",
+        "the",
+        "class",
+        "ended"
+      ],
+      "distractors": [
+        "during",
+        "despite",
+        "while"
+      ],
+      "explanation": "after 뒤에 the class ended라는 절이 와서 수업이 끝난 뒤 집에 갔다는 순서를 나타냅니다."
+    },
+    {
+      "id": "d52d-w31",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "미나는 차를 좋아하고, 준은 커피를 더 좋아한다.",
+      "correctWords": [
+        "Mina",
+        "likes",
+        "tea",
+        "while",
+        "Joon",
+        "prefers",
+        "coffee"
+      ],
+      "distractors": [
+        "during",
+        "despite",
+        "because"
+      ],
+      "explanation": "이 while은 시간이 겹침이 아니라 두 내용을 대조합니다. ‘동안’이 아니라 ‘반면’으로 읽습니다."
+    },
+    {
+      "id": "d52d-w32",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "형은 축구를 좋아하고, 나는 야구를 더 좋아한다.",
+      "correctWords": [
+        "My",
+        "brother",
+        "likes",
+        "soccer",
+        "while",
+        "I",
+        "prefer",
+        "baseball"
+      ],
+      "distractors": [
+        "during",
+        "despite",
+        "because"
+      ],
+      "explanation": "while이 두 사람의 취향을 나란히 대조합니다. 뒤에 절이 온다는 구조는 같지만, 문맥에서 ‘반면’으로 읽습니다."
+    }
+  ]
+}

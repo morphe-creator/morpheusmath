@@ -1,0 +1,6771 @@
+{
+  "description": "2025~2026년 공개된 고1·고2 모의고사 어휘장과 고3 평가원 모의평가 문제·해설에서 학습용 단어·뜻만 정리한 최근 기출어휘 목록. 원문 지문은 저장하지 않음.",
+  "source_note": "고1·고2 공개 어휘장과 2026년 9월 시행 2027학년도 고3 평가원 모의평가 공식 문제지를 기준으로 구성하고 공개 어휘 PDF로 누락을 교차 검증함. 회차 안의 영문 중복과 고유명사는 제거함.",
+  "themes": [
+    {
+      "id": "H1.RECENT.2025.03",
+      "grade": "high",
+      "name_ko": "고1 2025년 3월 모의고사 기출어휘",
+      "name_en": "High 1 2025 Mock Exam Vocabulary",
+      "subtitle_ko": "공개 어휘장 기반 핵심 단어",
+      "source_url": "https://www.teachersdayenglish.com/155/?bmode=view&idx=169820422",
+      "words": [
+        {
+          "en": "unique",
+          "ko": "독특한",
+          "priority": 1
+        },
+        {
+          "en": "involve",
+          "ko": "참여하다",
+          "priority": 1
+        },
+        {
+          "en": "organize",
+          "ko": "정리하다",
+          "priority": 1
+        },
+        {
+          "en": "plan",
+          "ko": "계획",
+          "priority": 1
+        },
+        {
+          "en": "inform",
+          "ko": "알리다",
+          "priority": 1
+        },
+        {
+          "en": "indicate",
+          "ko": "나타내다",
+          "priority": 1
+        },
+        {
+          "en": "collaboration",
+          "ko": "협력",
+          "priority": 1
+        },
+        {
+          "en": "engage",
+          "ko": "참여하다, 교류하다",
+          "priority": 1
+        },
+        {
+          "en": "make",
+          "ko": "만들다",
+          "priority": 1
+        },
+        {
+          "en": "assume",
+          "ko": "가정하다",
+          "priority": 1
+        },
+        {
+          "en": "transform",
+          "ko": "변화시키다",
+          "priority": 1
+        },
+        {
+          "en": "temptation",
+          "ko": "유혹",
+          "priority": 1
+        },
+        {
+          "en": "superior",
+          "ko": "우수한, 상급의 / 상사",
+          "priority": 1
+        },
+        {
+          "en": "enhance",
+          "ko": "향상시키다",
+          "priority": 1
+        },
+        {
+          "en": "school",
+          "ko": "학교",
+          "priority": 1
+        },
+        {
+          "en": "sense",
+          "ko": "감지하다",
+          "priority": 1
+        },
+        {
+          "en": "certainty",
+          "ko": "확실성",
+          "priority": 1
+        },
+        {
+          "en": "take",
+          "ko": "가져가다",
+          "priority": 1
+        },
+        {
+          "en": "carry",
+          "ko": "나르다",
+          "priority": 1
+        },
+        {
+          "en": "modern",
+          "ko": "현대의",
+          "priority": 1
+        },
+        {
+          "en": "organism",
+          "ko": "생물, 유기체",
+          "priority": 1
+        },
+        {
+          "en": "practice",
+          "ko": "연습",
+          "priority": 1
+        },
+        {
+          "en": "realize",
+          "ko": "깨닫다",
+          "priority": 1
+        },
+        {
+          "en": "light",
+          "ko": "밝은 색",
+          "priority": 1
+        },
+        {
+          "en": "associated with",
+          "ko": "~와 연관되다",
+          "priority": 1
+        },
+        {
+          "en": "process",
+          "ko": "과정",
+          "priority": 1
+        },
+        {
+          "en": "strengthen",
+          "ko": "강화하다, 강해지다",
+          "priority": 1
+        },
+        {
+          "en": "structure",
+          "ko": "구조",
+          "priority": 1
+        },
+        {
+          "en": "perceive",
+          "ko": "지각하다",
+          "priority": 1
+        },
+        {
+          "en": "public",
+          "ko": "공공의",
+          "priority": 1
+        },
+        {
+          "en": "skills",
+          "ko": "기술",
+          "priority": 1
+        },
+        {
+          "en": "encourage",
+          "ko": "격려하다",
+          "priority": 1
+        },
+        {
+          "en": "interest",
+          "ko": "관심",
+          "priority": 1
+        },
+        {
+          "en": "professor",
+          "ko": "교수",
+          "priority": 1
+        },
+        {
+          "en": "influence",
+          "ko": "영향",
+          "priority": 1
+        },
+        {
+          "en": "performance",
+          "ko": "수행",
+          "priority": 1
+        },
+        {
+          "en": "economic",
+          "ko": "경제의, 경제적인",
+          "priority": 1
+        },
+        {
+          "en": "achieve",
+          "ko": "달성하다",
+          "priority": 1
+        },
+        {
+          "en": "routine",
+          "ko": "일과, 규칙적인 절차",
+          "priority": 1
+        },
+        {
+          "en": "enable",
+          "ko": "가능하게 하다",
+          "priority": 1
+        },
+        {
+          "en": "athlete",
+          "ko": "운동선수",
+          "priority": 1
+        },
+        {
+          "en": "evaluate",
+          "ko": "평가하다",
+          "priority": 1
+        },
+        {
+          "en": "competition",
+          "ko": "경쟁",
+          "priority": 1
+        },
+        {
+          "en": "condition",
+          "ko": "상태",
+          "priority": 1
+        },
+        {
+          "en": "one",
+          "ko": "하나",
+          "priority": 1
+        },
+        {
+          "en": "supply",
+          "ko": "공급하다",
+          "priority": 1
+        },
+        {
+          "en": "provide",
+          "ko": "제공하다, 공급하다",
+          "priority": 1
+        },
+        {
+          "en": "prepare",
+          "ko": "준비하다",
+          "priority": 1
+        },
+        {
+          "en": "for",
+          "ko": "~을 위해",
+          "priority": 1
+        },
+        {
+          "en": "possibility",
+          "ko": "가능성",
+          "priority": 1
+        },
+        {
+          "en": "conversation",
+          "ko": "대화",
+          "priority": 1
+        },
+        {
+          "en": "long",
+          "ko": "긴",
+          "priority": 1
+        },
+        {
+          "en": "damage",
+          "ko": "손해, 피해",
+          "priority": 1
+        },
+        {
+          "en": "relate",
+          "ko": "관련되다, 이야기하다",
+          "priority": 1
+        },
+        {
+          "en": "experience",
+          "ko": "경험",
+          "priority": 1
+        },
+        {
+          "en": "identify",
+          "ko": "식별하다",
+          "priority": 1
+        },
+        {
+          "en": "appreciate",
+          "ko": "고맙게 여기다, 감사하다",
+          "priority": 1
+        },
+        {
+          "en": "explain",
+          "ko": "설명하다",
+          "priority": 1
+        },
+        {
+          "en": "reach",
+          "ko": "도착하다, 닿다",
+          "priority": 1
+        },
+        {
+          "en": "justify",
+          "ko": "정당화하다",
+          "priority": 1
+        },
+        {
+          "en": "notice",
+          "ko": "알아차리다",
+          "priority": 1
+        },
+        {
+          "en": "mention",
+          "ko": "언급하다",
+          "priority": 1
+        },
+        {
+          "en": "idea",
+          "ko": "아이디어",
+          "priority": 1
+        },
+        {
+          "en": "conduct",
+          "ko": "수행하다, 지휘하다 / 행동",
+          "priority": 1
+        },
+        {
+          "en": "and",
+          "ko": "그리고",
+          "priority": 1
+        },
+        {
+          "en": "emotional",
+          "ko": "감정의",
+          "priority": 1
+        },
+        {
+          "en": "drop",
+          "ko": "떨어지다",
+          "priority": 1
+        },
+        {
+          "en": "expert",
+          "ko": "전문가",
+          "priority": 1
+        },
+        {
+          "en": "conscious",
+          "ko": "의식하는, 깨어 있는",
+          "priority": 1
+        },
+        {
+          "en": "objective",
+          "ko": "목표",
+          "priority": 1
+        },
+        {
+          "en": "subconscious",
+          "ko": "잠재의식의, 무의식의",
+          "priority": 1
+        },
+        {
+          "en": "positive",
+          "ko": "긍정적인",
+          "priority": 1
+        },
+        {
+          "en": "audience",
+          "ko": "청중",
+          "priority": 1
+        },
+        {
+          "en": "transfer",
+          "ko": "옮기다, 전학하다, 이전하다",
+          "priority": 1
+        },
+        {
+          "en": "misfortune",
+          "ko": "불운, 불행",
+          "priority": 1
+        },
+        {
+          "en": "draw",
+          "ko": "그리다",
+          "priority": 1
+        },
+        {
+          "en": "communicate",
+          "ko": "의사소통하다, 전달하다",
+          "priority": 1
+        },
+        {
+          "en": "express",
+          "ko": "표현하다",
+          "priority": 1
+        },
+        {
+          "en": "documentary",
+          "ko": "다큐멘터리의, 기록의",
+          "priority": 1
+        },
+        {
+          "en": "researcher",
+          "ko": "연구자",
+          "priority": 1
+        },
+        {
+          "en": "experiment",
+          "ko": "실험",
+          "priority": 1
+        },
+        {
+          "en": "microphone",
+          "ko": "마이크, 마이크로폰",
+          "priority": 1
+        },
+        {
+          "en": "despite",
+          "ko": "~에도 불구하고",
+          "priority": 1
+        },
+        {
+          "en": "pressure",
+          "ko": "압력",
+          "priority": 1
+        },
+        {
+          "en": "release",
+          "ko": "배출",
+          "priority": 1
+        },
+        {
+          "en": "concept",
+          "ko": "개념",
+          "priority": 1
+        },
+        {
+          "en": "narrow",
+          "ko": "좁은",
+          "priority": 1
+        },
+        {
+          "en": "level",
+          "ko": "수준",
+          "priority": 1
+        },
+        {
+          "en": "specific",
+          "ko": "구체적인, 특정한",
+          "priority": 1
+        },
+        {
+          "en": "self",
+          "ko": "자아",
+          "priority": 1
+        },
+        {
+          "en": "fairness",
+          "ko": "공정함",
+          "priority": 1
+        },
+        {
+          "en": "bear",
+          "ko": "곰",
+          "priority": 1
+        },
+        {
+          "en": "air",
+          "ko": "공기",
+          "priority": 1
+        },
+        {
+          "en": "box",
+          "ko": "상자",
+          "priority": 1
+        },
+        {
+          "en": "respond",
+          "ko": "응답하다, 반응하다",
+          "priority": 1
+        },
+        {
+          "en": "comfort",
+          "ko": "편안함, 위로",
+          "priority": 1
+        },
+        {
+          "en": "put",
+          "ko": "놓다",
+          "priority": 1
+        },
+        {
+          "en": "invention",
+          "ko": "발명",
+          "priority": 1
+        },
+        {
+          "en": "encounter",
+          "ko": "마주치다",
+          "priority": 1
+        },
+        {
+          "en": "effective",
+          "ko": "효과적인",
+          "priority": 1
+        },
+        {
+          "en": "down",
+          "ko": "아래로",
+          "priority": 1
+        },
+        {
+          "en": "taking",
+          "ko": "일어나는",
+          "priority": 1
+        },
+        {
+          "en": "effect",
+          "ko": "효과",
+          "priority": 1
+        },
+        {
+          "en": "test",
+          "ko": "시험",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H1.RECENT.2025.06",
+      "grade": "high",
+      "name_ko": "고1 2025년 6월 모의고사 기출어휘",
+      "name_en": "High 1 2025 Mock Exam Vocabulary",
+      "subtitle_ko": "공개 어휘장 기반 핵심 단어",
+      "source_url": "https://www.teachersdayenglish.com/155/?bmode=view&idx=169820431",
+      "words": [
+        {
+          "en": "director",
+          "ko": "이사장",
+          "priority": 1
+        },
+        {
+          "en": "goal",
+          "ko": "목표",
+          "priority": 1
+        },
+        {
+          "en": "aim",
+          "ko": "목적",
+          "priority": 1
+        },
+        {
+          "en": "objective",
+          "ko": "목표",
+          "priority": 1
+        },
+        {
+          "en": "society",
+          "ko": "사회",
+          "priority": 1
+        },
+        {
+          "en": "design",
+          "ko": "디자인",
+          "priority": 1
+        },
+        {
+          "en": "plan",
+          "ko": "계획",
+          "priority": 1
+        },
+        {
+          "en": "create",
+          "ko": "만들다, 창조하다",
+          "priority": 1
+        },
+        {
+          "en": "develop",
+          "ko": "개발하다",
+          "priority": 1
+        },
+        {
+          "en": "provide",
+          "ko": "제공하다, 공급하다",
+          "priority": 1
+        },
+        {
+          "en": "supply",
+          "ko": "공급하다",
+          "priority": 1
+        },
+        {
+          "en": "offer",
+          "ko": "제안하다",
+          "priority": 1
+        },
+        {
+          "en": "miserable",
+          "ko": "비참한, 불행한",
+          "priority": 1
+        },
+        {
+          "en": "safety",
+          "ko": "안전",
+          "priority": 1
+        },
+        {
+          "en": "chair",
+          "ko": "의자",
+          "priority": 1
+        },
+        {
+          "en": "activity",
+          "ko": "활동",
+          "priority": 1
+        },
+        {
+          "en": "cool",
+          "ko": "시원한",
+          "priority": 1
+        },
+        {
+          "en": "warm",
+          "ko": "따뜻한",
+          "priority": 1
+        },
+        {
+          "en": "hot",
+          "ko": "뜨거운",
+          "priority": 1
+        },
+        {
+          "en": "wait",
+          "ko": "기다리다",
+          "priority": 1
+        },
+        {
+          "en": "depart",
+          "ko": "출발하다",
+          "priority": 1
+        },
+        {
+          "en": "disorder",
+          "ko": "무질서, 혼란",
+          "priority": 1
+        },
+        {
+          "en": "journey",
+          "ko": "여행, 여정",
+          "priority": 1
+        },
+        {
+          "en": "air",
+          "ko": "공기",
+          "priority": 1
+        },
+        {
+          "en": "plane",
+          "ko": "비행기",
+          "priority": 1
+        },
+        {
+          "en": "trip",
+          "ko": "여행",
+          "priority": 1
+        },
+        {
+          "en": "forward",
+          "ko": "앞쪽으로, 앞으로",
+          "priority": 1
+        },
+        {
+          "en": "anticipate",
+          "ko": "예상하다, 기대하다",
+          "priority": 1
+        },
+        {
+          "en": "visit",
+          "ko": "방문하다",
+          "priority": 1
+        },
+        {
+          "en": "tall",
+          "ko": "키 큰",
+          "priority": 1
+        },
+        {
+          "en": "structure",
+          "ko": "구조",
+          "priority": 1
+        },
+        {
+          "en": "night",
+          "ko": "밤",
+          "priority": 1
+        },
+        {
+          "en": "evening",
+          "ko": "저녁",
+          "priority": 1
+        },
+        {
+          "en": "withdraw",
+          "ko": "철수하다",
+          "priority": 1
+        },
+        {
+          "en": "desk",
+          "ko": "책상",
+          "priority": 1
+        },
+        {
+          "en": "staff",
+          "ko": "직원들",
+          "priority": 1
+        },
+        {
+          "en": "member",
+          "ko": "회원, 구성원",
+          "priority": 1
+        },
+        {
+          "en": "reach",
+          "ko": "도착하다, 닿다",
+          "priority": 1
+        },
+        {
+          "en": "small",
+          "ko": "작은",
+          "priority": 1
+        },
+        {
+          "en": "bag",
+          "ko": "가방",
+          "priority": 1
+        },
+        {
+          "en": "ask",
+          "ko": "묻다",
+          "priority": 1
+        },
+        {
+          "en": "question",
+          "ko": "질문",
+          "priority": 1
+        },
+        {
+          "en": "surprise",
+          "ko": "놀라게 하다",
+          "priority": 1
+        },
+        {
+          "en": "astonish",
+          "ko": "깜짝 놀라게 하다",
+          "priority": 1
+        },
+        {
+          "en": "extent",
+          "ko": "정도",
+          "priority": 1
+        },
+        {
+          "en": "level",
+          "ko": "수준",
+          "priority": 1
+        },
+        {
+          "en": "influence",
+          "ko": "영향",
+          "priority": 1
+        },
+        {
+          "en": "complete",
+          "ko": "완성하다, 완료하다",
+          "priority": 1
+        },
+        {
+          "en": "effort",
+          "ko": "노력",
+          "priority": 1
+        },
+        {
+          "en": "extraordinary",
+          "ko": "특별한",
+          "priority": 1
+        },
+        {
+          "en": "significant",
+          "ko": "상당한",
+          "priority": 1
+        },
+        {
+          "en": "scope",
+          "ko": "범위",
+          "priority": 1
+        },
+        {
+          "en": "practical",
+          "ko": "실용적인, 실제적인",
+          "priority": 1
+        },
+        {
+          "en": "inconvenient",
+          "ko": "불편한",
+          "priority": 1
+        },
+        {
+          "en": "action",
+          "ko": "행동, 조치",
+          "priority": 1
+        },
+        {
+          "en": "habit",
+          "ko": "습관",
+          "priority": 1
+        },
+        {
+          "en": "routine",
+          "ko": "일과, 규칙적인 절차",
+          "priority": 1
+        },
+        {
+          "en": "practice",
+          "ko": "연습",
+          "priority": 1
+        },
+        {
+          "en": "garbage",
+          "ko": "쓰레기",
+          "priority": 1
+        },
+        {
+          "en": "waste",
+          "ko": "낭비하다",
+          "priority": 1
+        },
+        {
+          "en": "common",
+          "ko": "공통의, 흔한",
+          "priority": 1
+        },
+        {
+          "en": "sense",
+          "ko": "감지하다",
+          "priority": 1
+        },
+        {
+          "en": "knowledge",
+          "ko": "지식",
+          "priority": 1
+        },
+        {
+          "en": "wisdom",
+          "ko": "지혜",
+          "priority": 1
+        },
+        {
+          "en": "inner",
+          "ko": "내면의",
+          "priority": 1
+        },
+        {
+          "en": "external",
+          "ko": "외부의, 바깥의",
+          "priority": 1
+        },
+        {
+          "en": "belief",
+          "ko": "믿음",
+          "priority": 1
+        },
+        {
+          "en": "faith",
+          "ko": "믿음",
+          "priority": 1
+        },
+        {
+          "en": "drive",
+          "ko": "캠페인",
+          "priority": 1
+        },
+        {
+          "en": "propel",
+          "ko": "추진하다, 밀어 나가다",
+          "priority": 1
+        },
+        {
+          "en": "attract",
+          "ko": "끌어들이다",
+          "priority": 1
+        },
+        {
+          "en": "draw",
+          "ko": "그리다",
+          "priority": 1
+        },
+        {
+          "en": "prefer",
+          "ko": "더 좋아하다, 선호하다",
+          "priority": 1
+        },
+        {
+          "en": "like",
+          "ko": "좋아하다",
+          "priority": 1
+        },
+        {
+          "en": "support",
+          "ko": "지원",
+          "priority": 1
+        },
+        {
+          "en": "make",
+          "ko": "만들다",
+          "priority": 1
+        },
+        {
+          "en": "opinion",
+          "ko": "의견",
+          "priority": 1
+        },
+        {
+          "en": "predict",
+          "ko": "예측하다",
+          "priority": 1
+        },
+        {
+          "en": "forecast",
+          "ko": "예보",
+          "priority": 1
+        },
+        {
+          "en": "foresee",
+          "ko": "예견하다, 미리 알다",
+          "priority": 1
+        },
+        {
+          "en": "public",
+          "ko": "공공의",
+          "priority": 1
+        },
+        {
+          "en": "open",
+          "ko": "열다",
+          "priority": 1
+        },
+        {
+          "en": "show",
+          "ko": "보여주다",
+          "priority": 1
+        },
+        {
+          "en": "indicate",
+          "ko": "나타내다",
+          "priority": 1
+        },
+        {
+          "en": "relate",
+          "ko": "관련되다, 이야기하다",
+          "priority": 1
+        },
+        {
+          "en": "connect",
+          "ko": "연결하다",
+          "priority": 1
+        },
+        {
+          "en": "impressive",
+          "ko": "인상적인",
+          "priority": 1
+        },
+        {
+          "en": "test",
+          "ko": "시험",
+          "priority": 1
+        },
+        {
+          "en": "watch",
+          "ko": "시계",
+          "priority": 1
+        },
+        {
+          "en": "overlook",
+          "ko": "간과하다, 놓치다",
+          "priority": 1
+        },
+        {
+          "en": "related",
+          "ko": "관련된",
+          "priority": 1
+        },
+        {
+          "en": "expert",
+          "ko": "전문가",
+          "priority": 1
+        },
+        {
+          "en": "specialist",
+          "ko": "전문가",
+          "priority": 1
+        },
+        {
+          "en": "treat",
+          "ko": "대하다, 치료하다",
+          "priority": 1
+        },
+        {
+          "en": "consider",
+          "ko": "고려하다, 생각하다",
+          "priority": 1
+        },
+        {
+          "en": "prepare",
+          "ko": "준비하다",
+          "priority": 1
+        },
+        {
+          "en": "include",
+          "ko": "포함하다",
+          "priority": 1
+        },
+        {
+          "en": "get",
+          "ko": "얻다",
+          "priority": 1
+        },
+        {
+          "en": "available",
+          "ko": "이용 가능",
+          "priority": 1
+        },
+        {
+          "en": "conceal",
+          "ko": "숨기다",
+          "priority": 1
+        },
+        {
+          "en": "hide",
+          "ko": "숨기다",
+          "priority": 1
+        },
+        {
+          "en": "communicate",
+          "ko": "의사소통하다, 전달하다",
+          "priority": 1
+        },
+        {
+          "en": "answer",
+          "ko": "답",
+          "priority": 1
+        },
+        {
+          "en": "uncover",
+          "ko": "덮개를 벗기다, 발견하다",
+          "priority": 1
+        },
+        {
+          "en": "realize",
+          "ko": "깨닫다",
+          "priority": 1
+        },
+        {
+          "en": "harmonize",
+          "ko": "조화시키다",
+          "priority": 1
+        },
+        {
+          "en": "concern",
+          "ko": "우려",
+          "priority": 1
+        },
+        {
+          "en": "collect",
+          "ko": "수집하다",
+          "priority": 1
+        },
+        {
+          "en": "monitoring",
+          "ko": "모니터링",
+          "priority": 1
+        },
+        {
+          "en": "material",
+          "ko": "자료",
+          "priority": 1
+        },
+        {
+          "en": "solve",
+          "ko": "해결하다",
+          "priority": 1
+        },
+        {
+          "en": "worsen",
+          "ko": "악화되다",
+          "priority": 1
+        },
+        {
+          "en": "collective",
+          "ko": "집단의",
+          "priority": 1
+        },
+        {
+          "en": "perform",
+          "ko": "공연하다, 수행하다",
+          "priority": 1
+        },
+        {
+          "en": "take",
+          "ko": "가져가다",
+          "priority": 1
+        },
+        {
+          "en": "passive",
+          "ko": "수동적인",
+          "priority": 1
+        },
+        {
+          "en": "hesitate",
+          "ko": "망설이다, 주저하다",
+          "priority": 1
+        },
+        {
+          "en": "physical",
+          "ko": "신체의, 물리적인",
+          "priority": 1
+        },
+        {
+          "en": "lower",
+          "ko": "낮추다",
+          "priority": 1
+        },
+        {
+          "en": "reduce",
+          "ko": "감소하다",
+          "priority": 1
+        },
+        {
+          "en": "decrease",
+          "ko": "감소",
+          "priority": 1
+        },
+        {
+          "en": "increase",
+          "ko": "증가",
+          "priority": 1
+        },
+        {
+          "en": "risk",
+          "ko": "위험",
+          "priority": 1
+        },
+        {
+          "en": "danger",
+          "ko": "위험",
+          "priority": 1
+        },
+        {
+          "en": "illness",
+          "ko": "질병",
+          "priority": 1
+        },
+        {
+          "en": "fact",
+          "ko": "사실",
+          "priority": 1
+        },
+        {
+          "en": "reality",
+          "ko": "현실",
+          "priority": 1
+        },
+        {
+          "en": "truth",
+          "ko": "진실",
+          "priority": 1
+        },
+        {
+          "en": "falsehood",
+          "ko": "거짓, 허위",
+          "priority": 1
+        },
+        {
+          "en": "individual",
+          "ko": "개인",
+          "priority": 1
+        },
+        {
+          "en": "health",
+          "ko": "건강",
+          "priority": 1
+        },
+        {
+          "en": "well",
+          "ko": "잘",
+          "priority": 1
+        },
+        {
+          "en": "article",
+          "ko": "기사, 글",
+          "priority": 1
+        },
+        {
+          "en": "schedule",
+          "ko": "일정",
+          "priority": 1
+        },
+        {
+          "en": "sensible",
+          "ko": "분별 있는, 합리적인",
+          "priority": 1
+        },
+        {
+          "en": "incorrect",
+          "ko": "틀린, 부정확한",
+          "priority": 1
+        },
+        {
+          "en": "dislike",
+          "ko": "싫어하다, 미워하다",
+          "priority": 1
+        },
+        {
+          "en": "fanciful",
+          "ko": "공상적인, 기발한",
+          "priority": 1
+        },
+        {
+          "en": "reading",
+          "ko": "독서",
+          "priority": 1
+        },
+        {
+          "en": "early",
+          "ko": "일찍",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H1.RECENT.2025.09",
+      "grade": "high",
+      "name_ko": "고1 2025년 9월 모의고사 기출어휘",
+      "name_en": "High 1 2025 Mock Exam Vocabulary",
+      "subtitle_ko": "공개 어휘장 기반 핵심 단어",
+      "source_url": "https://www.teachersdayenglish.com/155/?bmode=view&idx=169820435",
+      "words": [
+        {
+          "en": "reach",
+          "ko": "도착하다, 닿다",
+          "priority": 1
+        },
+        {
+          "en": "contact",
+          "ko": "연락, 접촉",
+          "priority": 1
+        },
+        {
+          "en": "communicate",
+          "ko": "의사소통하다, 전달하다",
+          "priority": 1
+        },
+        {
+          "en": "get",
+          "ko": "얻다",
+          "priority": 1
+        },
+        {
+          "en": "ignore",
+          "ko": "무시하다",
+          "priority": 1
+        },
+        {
+          "en": "discuss",
+          "ko": "토론하다, 논의하다",
+          "priority": 1
+        },
+        {
+          "en": "examine",
+          "ko": "검사하다, 시험하다",
+          "priority": 1
+        },
+        {
+          "en": "respect",
+          "ko": "존중",
+          "priority": 1
+        },
+        {
+          "en": "down",
+          "ko": "아래로",
+          "priority": 1
+        },
+        {
+          "en": "increase",
+          "ko": "증가",
+          "priority": 1
+        },
+        {
+          "en": "ability",
+          "ko": "능력",
+          "priority": 1
+        },
+        {
+          "en": "reference",
+          "ko": "참고, 언급",
+          "priority": 1
+        },
+        {
+          "en": "normal",
+          "ko": "정상적인, 보통의",
+          "priority": 1
+        },
+        {
+          "en": "help",
+          "ko": "돕다",
+          "priority": 1
+        },
+        {
+          "en": "organize",
+          "ko": "정리하다",
+          "priority": 1
+        },
+        {
+          "en": "entry",
+          "ko": "입장",
+          "priority": 1
+        },
+        {
+          "en": "departure",
+          "ko": "출발",
+          "priority": 1
+        },
+        {
+          "en": "test",
+          "ko": "시험",
+          "priority": 1
+        },
+        {
+          "en": "academic",
+          "ko": "학업의",
+          "priority": 1
+        },
+        {
+          "en": "assignment",
+          "ko": "과제",
+          "priority": 1
+        },
+        {
+          "en": "work",
+          "ko": "일하다",
+          "priority": 1
+        },
+        {
+          "en": "need",
+          "ko": "필요하다",
+          "priority": 1
+        },
+        {
+          "en": "call",
+          "ko": "부르다",
+          "priority": 1
+        },
+        {
+          "en": "for",
+          "ko": "~을 위해",
+          "priority": 1
+        },
+        {
+          "en": "supply",
+          "ko": "공급하다",
+          "priority": 1
+        },
+        {
+          "en": "provide",
+          "ko": "제공하다, 공급하다",
+          "priority": 1
+        },
+        {
+          "en": "quiet",
+          "ko": "조용한",
+          "priority": 1
+        },
+        {
+          "en": "peaceful",
+          "ko": "평화로운, 고요한",
+          "priority": 1
+        },
+        {
+          "en": "loud",
+          "ko": "시끄러운",
+          "priority": 1
+        },
+        {
+          "en": "surroundings",
+          "ko": "주변",
+          "priority": 1
+        },
+        {
+          "en": "lengthen",
+          "ko": "길게 하다, 길어지다",
+          "priority": 1
+        },
+        {
+          "en": "reduce",
+          "ko": "감소하다",
+          "priority": 1
+        },
+        {
+          "en": "benefit",
+          "ko": "이익",
+          "priority": 1
+        },
+        {
+          "en": "disadvantage",
+          "ko": "불리, 약점",
+          "priority": 1
+        },
+        {
+          "en": "offer",
+          "ko": "제안하다",
+          "priority": 1
+        },
+        {
+          "en": "concentrate",
+          "ko": "집중하다",
+          "priority": 1
+        },
+        {
+          "en": "center",
+          "ko": "센터",
+          "priority": 1
+        },
+        {
+          "en": "goal",
+          "ko": "목표",
+          "priority": 1
+        },
+        {
+          "en": "objective",
+          "ko": "목표",
+          "priority": 1
+        },
+        {
+          "en": "aim",
+          "ko": "목적",
+          "priority": 1
+        },
+        {
+          "en": "dismiss",
+          "ko": "묵살하다, 해고하다, 떠나보내다",
+          "priority": 1
+        },
+        {
+          "en": "better",
+          "ko": "더 나은",
+          "priority": 1
+        },
+        {
+          "en": "deteriorate",
+          "ko": "악화되다",
+          "priority": 1
+        },
+        {
+          "en": "support",
+          "ko": "지원",
+          "priority": 1
+        },
+        {
+          "en": "supervisor",
+          "ko": "감독자, 관리자",
+          "priority": 1
+        },
+        {
+          "en": "musical",
+          "ko": "음악의",
+          "priority": 1
+        },
+        {
+          "en": "show",
+          "ko": "보여주다",
+          "priority": 1
+        },
+        {
+          "en": "calm",
+          "ko": "차분한, 평온한",
+          "priority": 1
+        },
+        {
+          "en": "hide",
+          "ko": "숨기다",
+          "priority": 1
+        },
+        {
+          "en": "indifference",
+          "ko": "무관심",
+          "priority": 1
+        },
+        {
+          "en": "involve",
+          "ko": "참여하다",
+          "priority": 1
+        },
+        {
+          "en": "include",
+          "ko": "포함하다",
+          "priority": 1
+        },
+        {
+          "en": "performance",
+          "ko": "수행",
+          "priority": 1
+        },
+        {
+          "en": "observe",
+          "ko": "관찰하다",
+          "priority": 1
+        },
+        {
+          "en": "recognize",
+          "ko": "알아보다, 인식하다",
+          "priority": 1
+        },
+        {
+          "en": "compress",
+          "ko": "압축하다, 눌러 넣다",
+          "priority": 1
+        },
+        {
+          "en": "release",
+          "ko": "배출",
+          "priority": 1
+        },
+        {
+          "en": "understand",
+          "ko": "이해하다",
+          "priority": 1
+        },
+        {
+          "en": "reason",
+          "ko": "이유, 이성",
+          "priority": 1
+        },
+        {
+          "en": "cause",
+          "ko": "원인",
+          "priority": 1
+        },
+        {
+          "en": "effect",
+          "ko": "효과",
+          "priority": 1
+        },
+        {
+          "en": "consequence",
+          "ko": "결과",
+          "priority": 1
+        },
+        {
+          "en": "climate",
+          "ko": "기후",
+          "priority": 1
+        },
+        {
+          "en": "arrange",
+          "ko": "마련하다, 정리하다",
+          "priority": 1
+        },
+        {
+          "en": "routine",
+          "ko": "일과, 규칙적인 절차",
+          "priority": 1
+        },
+        {
+          "en": "habit",
+          "ko": "습관",
+          "priority": 1
+        },
+        {
+          "en": "disorder",
+          "ko": "무질서, 혼란",
+          "priority": 1
+        },
+        {
+          "en": "short",
+          "ko": "짧은",
+          "priority": 1
+        },
+        {
+          "en": "material",
+          "ko": "자료",
+          "priority": 1
+        },
+        {
+          "en": "related",
+          "ko": "관련된",
+          "priority": 1
+        },
+        {
+          "en": "data",
+          "ko": "자료",
+          "priority": 1
+        },
+        {
+          "en": "eliminate",
+          "ko": "제거하다, 없애다",
+          "priority": 1
+        },
+        {
+          "en": "worsen",
+          "ko": "악화되다",
+          "priority": 1
+        },
+        {
+          "en": "successful",
+          "ko": "성공한",
+          "priority": 1
+        },
+        {
+          "en": "useless",
+          "ko": "쓸모없는, 소용없는",
+          "priority": 1
+        },
+        {
+          "en": "breathe",
+          "ko": "숨 쉬다",
+          "priority": 1
+        },
+        {
+          "en": "borrow",
+          "ko": "빌리다",
+          "priority": 1
+        },
+        {
+          "en": "lend",
+          "ko": "빌려주다",
+          "priority": 1
+        },
+        {
+          "en": "reserve",
+          "ko": "예약하다",
+          "priority": 1
+        },
+        {
+          "en": "recycle",
+          "ko": "재활용하다",
+          "priority": 1
+        },
+        {
+          "en": "reuse",
+          "ko": "재사용하다",
+          "priority": 1
+        },
+        {
+          "en": "waste",
+          "ko": "낭비하다",
+          "priority": 1
+        },
+        {
+          "en": "extent",
+          "ko": "정도",
+          "priority": 1
+        },
+        {
+          "en": "heavy",
+          "ko": "무거운",
+          "priority": 1
+        },
+        {
+          "en": "live",
+          "ko": "살다",
+          "priority": 1
+        },
+        {
+          "en": "disappear",
+          "ko": "사라지다",
+          "priority": 1
+        },
+        {
+          "en": "across",
+          "ko": "~을 가로질러",
+          "priority": 1
+        },
+        {
+          "en": "structure",
+          "ko": "구조",
+          "priority": 1
+        },
+        {
+          "en": "present",
+          "ko": "현재",
+          "priority": 1
+        },
+        {
+          "en": "wonderful",
+          "ko": "멋진",
+          "priority": 1
+        },
+        {
+          "en": "physical",
+          "ko": "신체의, 물리적인",
+          "priority": 1
+        },
+        {
+          "en": "contain",
+          "ko": "포함하다, 담다",
+          "priority": 1
+        },
+        {
+          "en": "action",
+          "ko": "행동, 조치",
+          "priority": 1
+        },
+        {
+          "en": "remove",
+          "ko": "제거하다, 치우다",
+          "priority": 1
+        },
+        {
+          "en": "collect",
+          "ko": "수집하다",
+          "priority": 1
+        },
+        {
+          "en": "realize",
+          "ko": "깨닫다",
+          "priority": 1
+        },
+        {
+          "en": "overlook",
+          "ko": "간과하다, 놓치다",
+          "priority": 1
+        },
+        {
+          "en": "matter",
+          "ko": "물질",
+          "priority": 1
+        },
+        {
+          "en": "energy",
+          "ko": "활력",
+          "priority": 1
+        },
+        {
+          "en": "customary",
+          "ko": "관습적인, 관례적인",
+          "priority": 1
+        },
+        {
+          "en": "contemporary",
+          "ko": "현대의, 동시대의",
+          "priority": 1
+        },
+        {
+          "en": "impact",
+          "ko": "영향",
+          "priority": 1
+        },
+        {
+          "en": "influence",
+          "ko": "영향",
+          "priority": 1
+        },
+        {
+          "en": "skill",
+          "ko": "기술, 능력",
+          "priority": 1
+        },
+        {
+          "en": "future",
+          "ko": "미래",
+          "priority": 1
+        },
+        {
+          "en": "decrease",
+          "ko": "감소",
+          "priority": 1
+        },
+        {
+          "en": "nervousness",
+          "ko": "불안함, 긴장",
+          "priority": 1
+        },
+        {
+          "en": "peace",
+          "ko": "평화",
+          "priority": 1
+        },
+        {
+          "en": "bring",
+          "ko": "가져오다",
+          "priority": 1
+        },
+        {
+          "en": "stop",
+          "ko": "멈추다",
+          "priority": 1
+        },
+        {
+          "en": "consciousness",
+          "ko": "의식",
+          "priority": 1
+        },
+        {
+          "en": "attention",
+          "ko": "주의",
+          "priority": 1
+        },
+        {
+          "en": "similar",
+          "ko": "비슷한",
+          "priority": 1
+        },
+        {
+          "en": "elevate",
+          "ko": "높이다",
+          "priority": 1
+        },
+        {
+          "en": "raise",
+          "ko": "높이다",
+          "priority": 1
+        },
+        {
+          "en": "joy",
+          "ko": "기쁨",
+          "priority": 1
+        },
+        {
+          "en": "success",
+          "ko": "성공",
+          "priority": 1
+        },
+        {
+          "en": "defeat",
+          "ko": "패배 / 패배시키다",
+          "priority": 1
+        },
+        {
+          "en": "decline",
+          "ko": "쇠퇴",
+          "priority": 1
+        },
+        {
+          "en": "enhance",
+          "ko": "향상시키다",
+          "priority": 1
+        },
+        {
+          "en": "weaken",
+          "ko": "약하게 하다, 약해지다",
+          "priority": 1
+        },
+        {
+          "en": "complete",
+          "ko": "완성하다, 완료하다",
+          "priority": 1
+        },
+        {
+          "en": "specific",
+          "ko": "구체적인, 특정한",
+          "priority": 1
+        },
+        {
+          "en": "notice",
+          "ko": "알아차리다",
+          "priority": 1
+        },
+        {
+          "en": "diminish",
+          "ko": "감소하다",
+          "priority": 1
+        },
+        {
+          "en": "message",
+          "ko": "메시지",
+          "priority": 1
+        },
+        {
+          "en": "instrument",
+          "ko": "악기",
+          "priority": 1
+        },
+        {
+          "en": "device",
+          "ko": "장치",
+          "priority": 1
+        },
+        {
+          "en": "invisible",
+          "ko": "보이지 않는",
+          "priority": 1
+        },
+        {
+          "en": "light",
+          "ko": "밝은 색",
+          "priority": 1
+        },
+        {
+          "en": "different",
+          "ko": "다른",
+          "priority": 1
+        },
+        {
+          "en": "substitute",
+          "ko": "대체하다, 대리하다 / 대용품",
+          "priority": 1
+        },
+        {
+          "en": "assess",
+          "ko": "평가하다",
+          "priority": 1
+        },
+        {
+          "en": "evaluate",
+          "ko": "평가하다",
+          "priority": 1
+        },
+        {
+          "en": "quality",
+          "ko": "품질",
+          "priority": 1
+        },
+        {
+          "en": "broaden",
+          "ko": "넓히다, 넓어지다",
+          "priority": 1
+        },
+        {
+          "en": "visible",
+          "ko": "보이는, 눈에 띄는",
+          "priority": 1
+        },
+        {
+          "en": "research",
+          "ko": "연구",
+          "priority": 1
+        },
+        {
+          "en": "rate",
+          "ko": "비율",
+          "priority": 1
+        },
+        {
+          "en": "result",
+          "ko": "결과",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H1.RECENT.2025.10",
+      "grade": "high",
+      "name_ko": "고1 2025년 10월 모의고사 기출어휘",
+      "name_en": "High 1 2025 Mock Exam Vocabulary",
+      "subtitle_ko": "공개 어휘장 기반 핵심 단어",
+      "source_url": "https://www.teachersdayenglish.com/155/?bmode=view&idx=169820440",
+      "words": [
+        {
+          "en": "express",
+          "ko": "표현하다",
+          "priority": 1
+        },
+        {
+          "en": "communicate",
+          "ko": "의사소통하다, 전달하다",
+          "priority": 1
+        },
+        {
+          "en": "conceal",
+          "ko": "숨기다",
+          "priority": 1
+        },
+        {
+          "en": "dishonest",
+          "ko": "부정직한, 정직하지 않은",
+          "priority": 1
+        },
+        {
+          "en": "appreciation",
+          "ko": "감사, 고마움",
+          "priority": 1
+        },
+        {
+          "en": "gratitude",
+          "ko": "감사",
+          "priority": 1
+        },
+        {
+          "en": "thankfulness",
+          "ko": "감사",
+          "priority": 1
+        },
+        {
+          "en": "continue",
+          "ko": "계속하다",
+          "priority": 1
+        },
+        {
+          "en": "carry",
+          "ko": "나르다",
+          "priority": 1
+        },
+        {
+          "en": "stop",
+          "ko": "멈추다",
+          "priority": 1
+        },
+        {
+          "en": "trust",
+          "ko": "신뢰",
+          "priority": 1
+        },
+        {
+          "en": "confidence",
+          "ko": "자신감",
+          "priority": 1
+        },
+        {
+          "en": "faith",
+          "ko": "믿음",
+          "priority": 1
+        },
+        {
+          "en": "belief",
+          "ko": "믿음",
+          "priority": 1
+        },
+        {
+          "en": "loyalty",
+          "ko": "충성, 의리",
+          "priority": 1
+        },
+        {
+          "en": "betrayal",
+          "ko": "누설, (속마음을) 드러냄",
+          "priority": 1
+        },
+        {
+          "en": "drive",
+          "ko": "캠페인",
+          "priority": 1
+        },
+        {
+          "en": "effort",
+          "ko": "노력",
+          "priority": 1
+        },
+        {
+          "en": "air",
+          "ko": "공기",
+          "priority": 1
+        },
+        {
+          "en": "broadcast",
+          "ko": "방송하다, 방송",
+          "priority": 1
+        },
+        {
+          "en": "transmit",
+          "ko": "전송하다, 전달하다",
+          "priority": 1
+        },
+        {
+          "en": "show",
+          "ko": "보여주다",
+          "priority": 1
+        },
+        {
+          "en": "commercial",
+          "ko": "상업적인",
+          "priority": 1
+        },
+        {
+          "en": "plan",
+          "ko": "계획",
+          "priority": 1
+        },
+        {
+          "en": "arrange",
+          "ko": "마련하다, 정리하다",
+          "priority": 1
+        },
+        {
+          "en": "prepare",
+          "ko": "준비하다",
+          "priority": 1
+        },
+        {
+          "en": "include",
+          "ko": "포함하다",
+          "priority": 1
+        },
+        {
+          "en": "contain",
+          "ko": "포함하다, 담다",
+          "priority": 1
+        },
+        {
+          "en": "involve",
+          "ko": "참여하다",
+          "priority": 1
+        },
+        {
+          "en": "exclude",
+          "ko": "배제하다",
+          "priority": 1
+        },
+        {
+          "en": "leave",
+          "ko": "떠나다",
+          "priority": 1
+        },
+        {
+          "en": "experience",
+          "ko": "경험",
+          "priority": 1
+        },
+        {
+          "en": "encounter",
+          "ko": "마주치다",
+          "priority": 1
+        },
+        {
+          "en": "adventure",
+          "ko": "모험",
+          "priority": 1
+        },
+        {
+          "en": "event",
+          "ko": "행사",
+          "priority": 1
+        },
+        {
+          "en": "value",
+          "ko": "가치",
+          "priority": 1
+        },
+        {
+          "en": "appreciate",
+          "ko": "고맙게 여기다, 감사하다",
+          "priority": 1
+        },
+        {
+          "en": "undervalue",
+          "ko": "과소평가하다, 가치를 낮게 보다",
+          "priority": 1
+        },
+        {
+          "en": "journey",
+          "ko": "여행, 여정",
+          "priority": 1
+        },
+        {
+          "en": "visit",
+          "ko": "방문하다",
+          "priority": 1
+        },
+        {
+          "en": "eager",
+          "ko": "열망하는",
+          "priority": 1
+        },
+        {
+          "en": "exchange",
+          "ko": "교환하다",
+          "priority": 1
+        },
+        {
+          "en": "tell",
+          "ko": "말해주다",
+          "priority": 1
+        },
+        {
+          "en": "keep",
+          "ko": "유지하다",
+          "priority": 1
+        },
+        {
+          "en": "comment",
+          "ko": "의견, 논평",
+          "priority": 1
+        },
+        {
+          "en": "priceless",
+          "ko": "값을 매길 수 없는, 귀중한",
+          "priority": 1
+        },
+        {
+          "en": "extremely",
+          "ko": "극도로, 매우",
+          "priority": 1
+        },
+        {
+          "en": "valuable",
+          "ko": "가치 있는, 귀중한",
+          "priority": 1
+        },
+        {
+          "en": "promote",
+          "ko": "촉진하다, 승진시키다, 홍보하다",
+          "priority": 1
+        },
+        {
+          "en": "market",
+          "ko": "시장",
+          "priority": 1
+        },
+        {
+          "en": "discourage",
+          "ko": "낙담시키다, 의욕을 꺾다",
+          "priority": 1
+        },
+        {
+          "en": "help",
+          "ko": "돕다",
+          "priority": 1
+        },
+        {
+          "en": "support",
+          "ko": "지원",
+          "priority": 1
+        },
+        {
+          "en": "member",
+          "ko": "회원, 구성원",
+          "priority": 1
+        },
+        {
+          "en": "team",
+          "ko": "팀",
+          "priority": 1
+        },
+        {
+          "en": "crew",
+          "ko": "승무원, 팀원",
+          "priority": 1
+        },
+        {
+          "en": "staff",
+          "ko": "직원들",
+          "priority": 1
+        },
+        {
+          "en": "contact",
+          "ko": "연락, 접촉",
+          "priority": 1
+        },
+        {
+          "en": "reach",
+          "ko": "도착하다, 닿다",
+          "priority": 1
+        },
+        {
+          "en": "quickly",
+          "ko": "빠르게",
+          "priority": 1
+        },
+        {
+          "en": "time",
+          "ko": "시간",
+          "priority": 1
+        },
+        {
+          "en": "afterward",
+          "ko": "그 후에, 나중에",
+          "priority": 1
+        },
+        {
+          "en": "participation",
+          "ko": "참가",
+          "priority": 1
+        },
+        {
+          "en": "warm",
+          "ko": "따뜻한",
+          "priority": 1
+        },
+        {
+          "en": "respect",
+          "ko": "존중",
+          "priority": 1
+        },
+        {
+          "en": "supermarket",
+          "ko": "슈퍼마켓",
+          "priority": 1
+        },
+        {
+          "en": "food",
+          "ko": "음식",
+          "priority": 1
+        },
+        {
+          "en": "store",
+          "ko": "가게",
+          "priority": 1
+        },
+        {
+          "en": "head",
+          "ko": "머리",
+          "priority": 1
+        },
+        {
+          "en": "return",
+          "ko": "돌아오다, 돌려주다",
+          "priority": 1
+        },
+        {
+          "en": "spot",
+          "ko": "장소",
+          "priority": 1
+        },
+        {
+          "en": "place",
+          "ko": "장소",
+          "priority": 1
+        },
+        {
+          "en": "park",
+          "ko": "공원",
+          "priority": 1
+        },
+        {
+          "en": "collect",
+          "ko": "수집하다",
+          "priority": 1
+        },
+        {
+          "en": "missing",
+          "ko": "놓치다",
+          "priority": 1
+        },
+        {
+          "en": "present",
+          "ko": "현재",
+          "priority": 1
+        },
+        {
+          "en": "relief",
+          "ko": "안도",
+          "priority": 1
+        },
+        {
+          "en": "comfort",
+          "ko": "편안함, 위로",
+          "priority": 1
+        },
+        {
+          "en": "peace",
+          "ko": "평화",
+          "priority": 1
+        },
+        {
+          "en": "worry",
+          "ko": "걱정시키다",
+          "priority": 1
+        },
+        {
+          "en": "communication",
+          "ko": "의사소통",
+          "priority": 1
+        },
+        {
+          "en": "silence",
+          "ko": "고요, 침묵",
+          "priority": 1
+        },
+        {
+          "en": "connect",
+          "ko": "연결하다",
+          "priority": 1
+        },
+        {
+          "en": "disconnect",
+          "ko": "연결을 끊다",
+          "priority": 1
+        },
+        {
+          "en": "relationship",
+          "ko": "관계",
+          "priority": 1
+        },
+        {
+          "en": "association",
+          "ko": "연상",
+          "priority": 1
+        },
+        {
+          "en": "absence",
+          "ko": "부재, 결석",
+          "priority": 1
+        },
+        {
+          "en": "shortage",
+          "ko": "부족, 결핍",
+          "priority": 1
+        },
+        {
+          "en": "monitoring",
+          "ko": "모니터링",
+          "priority": 1
+        },
+        {
+          "en": "conscious",
+          "ko": "의식하는, 깨어 있는",
+          "priority": 1
+        },
+        {
+          "en": "try",
+          "ko": "시도하다",
+          "priority": 1
+        },
+        {
+          "en": "indifference",
+          "ko": "무관심",
+          "priority": 1
+        },
+        {
+          "en": "always",
+          "ko": "항상",
+          "priority": 1
+        },
+        {
+          "en": "never",
+          "ko": "결코 ~않다",
+          "priority": 1
+        },
+        {
+          "en": "get",
+          "ko": "얻다",
+          "priority": 1
+        },
+        {
+          "en": "withdraw",
+          "ko": "철수하다",
+          "priority": 1
+        },
+        {
+          "en": "ask",
+          "ko": "묻다",
+          "priority": 1
+        },
+        {
+          "en": "demand",
+          "ko": "요구하다",
+          "priority": 1
+        },
+        {
+          "en": "offer",
+          "ko": "제안하다",
+          "priority": 1
+        },
+        {
+          "en": "provide",
+          "ko": "제공하다, 공급하다",
+          "priority": 1
+        },
+        {
+          "en": "give",
+          "ko": "주다",
+          "priority": 1
+        },
+        {
+          "en": "inform",
+          "ko": "알리다",
+          "priority": 1
+        },
+        {
+          "en": "notify",
+          "ko": "알리다",
+          "priority": 1
+        },
+        {
+          "en": "hide",
+          "ko": "숨기다",
+          "priority": 1
+        },
+        {
+          "en": "destroy",
+          "ko": "파괴하다",
+          "priority": 1
+        },
+        {
+          "en": "irregular",
+          "ko": "불규칙한",
+          "priority": 1
+        },
+        {
+          "en": "reinforce",
+          "ko": "강화하다",
+          "priority": 1
+        },
+        {
+          "en": "strengthen",
+          "ko": "강화하다, 강해지다",
+          "priority": 1
+        },
+        {
+          "en": "weaken",
+          "ko": "약하게 하다, 약해지다",
+          "priority": 1
+        },
+        {
+          "en": "undermine",
+          "ko": "약화시키다, 손상시키다",
+          "priority": 1
+        },
+        {
+          "en": "diminish",
+          "ko": "감소하다",
+          "priority": 1
+        },
+        {
+          "en": "come",
+          "ko": "오다",
+          "priority": 1
+        },
+        {
+          "en": "across",
+          "ko": "~을 가로질러",
+          "priority": 1
+        },
+        {
+          "en": "find",
+          "ko": "찾다",
+          "priority": 1
+        },
+        {
+          "en": "discover",
+          "ko": "발견하다",
+          "priority": 1
+        },
+        {
+          "en": "overlook",
+          "ko": "간과하다, 놓치다",
+          "priority": 1
+        },
+        {
+          "en": "article",
+          "ko": "기사, 글",
+          "priority": 1
+        },
+        {
+          "en": "resource",
+          "ko": "자원",
+          "priority": 1
+        },
+        {
+          "en": "material",
+          "ko": "자료",
+          "priority": 1
+        },
+        {
+          "en": "reference",
+          "ko": "참고, 언급",
+          "priority": 1
+        },
+        {
+          "en": "waste",
+          "ko": "낭비하다",
+          "priority": 1
+        },
+        {
+          "en": "interest",
+          "ko": "관심",
+          "priority": 1
+        },
+        {
+          "en": "engage",
+          "ko": "참여하다, 교류하다",
+          "priority": 1
+        },
+        {
+          "en": "attract",
+          "ko": "끌어들이다",
+          "priority": 1
+        },
+        {
+          "en": "fascinate",
+          "ko": "매료시키다, 마음을 빼앗다",
+          "priority": 1
+        },
+        {
+          "en": "bore",
+          "ko": "지루하게 하다",
+          "priority": 1
+        },
+        {
+          "en": "put",
+          "ko": "놓다",
+          "priority": 1
+        },
+        {
+          "en": "concentrate",
+          "ko": "집중하다",
+          "priority": 1
+        },
+        {
+          "en": "center",
+          "ko": "센터",
+          "priority": 1
+        },
+        {
+          "en": "data",
+          "ko": "자료",
+          "priority": 1
+        },
+        {
+          "en": "worsen",
+          "ko": "악화되다",
+          "priority": 1
+        },
+        {
+          "en": "deteriorate",
+          "ko": "악화되다",
+          "priority": 1
+        },
+        {
+          "en": "improve",
+          "ko": "개선되다",
+          "priority": 1
+        },
+        {
+          "en": "enhance",
+          "ko": "향상시키다",
+          "priority": 1
+        },
+        {
+          "en": "encourage",
+          "ko": "격려하다",
+          "priority": 1
+        },
+        {
+          "en": "health",
+          "ko": "건강",
+          "priority": 1
+        },
+        {
+          "en": "prosperity",
+          "ko": "번영",
+          "priority": 1
+        },
+        {
+          "en": "justice",
+          "ko": "정의",
+          "priority": 1
+        },
+        {
+          "en": "fairness",
+          "ko": "공정함",
+          "priority": 1
+        },
+        {
+          "en": "cultural",
+          "ko": "문화의",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H1.RECENT.2026.09",
+      "grade": "high",
+      "name_ko": "고1 2026년 9월 모의고사 핵심어휘",
+      "name_en": "High 1 2026 Mock Exam Core Vocabulary",
+      "subtitle_ko": "최근 2년 공개 해설 핵심 단어",
+      "source_url": "https://mogo-storage.vercel.app/exam/2026/high1/09/english",
+      "words": [
+        {
+          "en": "forecast",
+          "ko": "예보",
+          "priority": 1
+        },
+        {
+          "en": "grip",
+          "ko": "꽉 붙잡다",
+          "priority": 1
+        },
+        {
+          "en": "temptation",
+          "ko": "유혹",
+          "priority": 1
+        },
+        {
+          "en": "extraordinary",
+          "ko": "특별한",
+          "priority": 1
+        },
+        {
+          "en": "attractor",
+          "ko": "끌어당기는 것",
+          "priority": 1
+        },
+        {
+          "en": "evolvability",
+          "ko": "진화 가능성",
+          "priority": 1
+        },
+        {
+          "en": "inflexible",
+          "ko": "경직된",
+          "priority": 1
+        },
+        {
+          "en": "forestry",
+          "ko": "임업",
+          "priority": 1
+        },
+        {
+          "en": "physician",
+          "ko": "의사",
+          "priority": 1
+        },
+        {
+          "en": "competition",
+          "ko": "대회",
+          "priority": 1
+        },
+        {
+          "en": "certificate",
+          "ko": "수료증",
+          "priority": 1
+        },
+        {
+          "en": "overload",
+          "ko": "과부하",
+          "priority": 1
+        },
+        {
+          "en": "outweigh",
+          "ko": "능가하다",
+          "priority": 1
+        },
+        {
+          "en": "trigger",
+          "ko": "일으키다",
+          "priority": 1
+        },
+        {
+          "en": "sculpture",
+          "ko": "조각",
+          "priority": 1
+        },
+        {
+          "en": "administer",
+          "ko": "처리하다",
+          "priority": 1
+        },
+        {
+          "en": "severe",
+          "ko": "심각한",
+          "priority": 1
+        },
+        {
+          "en": "digit",
+          "ko": "숫자",
+          "priority": 1
+        },
+        {
+          "en": "objection",
+          "ko": "반대",
+          "priority": 1
+        },
+        {
+          "en": "consistency",
+          "ko": "일관성",
+          "priority": 1
+        },
+        {
+          "en": "vegetation",
+          "ko": "식물",
+          "priority": 1
+        },
+        {
+          "en": "mobilize",
+          "ko": "동원하다",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H2.RECENT.2025.03",
+      "grade": "high",
+      "name_ko": "고2 2025년 3월 모의고사 기출어휘",
+      "name_en": "High 2 2025 Mock Exam Vocabulary",
+      "subtitle_ko": "공개 어휘장 기반 핵심 단어",
+      "source_url": "https://www.teachersdayenglish.com/152/?bmode=view&idx=169820708",
+      "words": [
+        {
+          "en": "resident",
+          "ko": "주민",
+          "priority": 1
+        },
+        {
+          "en": "train",
+          "ko": "기차",
+          "priority": 1
+        },
+        {
+          "en": "exchange",
+          "ko": "교환하다",
+          "priority": 1
+        },
+        {
+          "en": "critical",
+          "ko": "비판적인, 중요한",
+          "priority": 1
+        },
+        {
+          "en": "athlete",
+          "ko": "운동선수",
+          "priority": 1
+        },
+        {
+          "en": "risk",
+          "ko": "위험",
+          "priority": 1
+        },
+        {
+          "en": "appreciate",
+          "ko": "고맙게 여기다, 감사하다",
+          "priority": 1
+        },
+        {
+          "en": "put",
+          "ko": "놓다",
+          "priority": 1
+        },
+        {
+          "en": "cooperation",
+          "ko": "협력, 협동",
+          "priority": 1
+        },
+        {
+          "en": "one",
+          "ko": "하나",
+          "priority": 1
+        },
+        {
+          "en": "ecosystem",
+          "ko": "생태계",
+          "priority": 1
+        },
+        {
+          "en": "intervene",
+          "ko": "개입하다, 중재하다",
+          "priority": 1
+        },
+        {
+          "en": "transport",
+          "ko": "운송하다, 수송하다 / 교통수단",
+          "priority": 1
+        },
+        {
+          "en": "destination",
+          "ko": "목적지",
+          "priority": 1
+        },
+        {
+          "en": "credible",
+          "ko": "믿을 만한, 신뢰할 수 있는",
+          "priority": 1
+        },
+        {
+          "en": "take",
+          "ko": "가져가다",
+          "priority": 1
+        },
+        {
+          "en": "measure",
+          "ko": "측정하다",
+          "priority": 1
+        },
+        {
+          "en": "crowd",
+          "ko": "관중",
+          "priority": 1
+        },
+        {
+          "en": "wildlife",
+          "ko": "야생동물",
+          "priority": 1
+        },
+        {
+          "en": "question",
+          "ko": "질문",
+          "priority": 1
+        },
+        {
+          "en": "produce",
+          "ko": "생산하다, 만들어 내다",
+          "priority": 1
+        },
+        {
+          "en": "commitment",
+          "ko": "헌신, 약속",
+          "priority": 1
+        },
+        {
+          "en": "collaboration",
+          "ko": "협력",
+          "priority": 1
+        },
+        {
+          "en": "together",
+          "ko": "함께",
+          "priority": 1
+        },
+        {
+          "en": "two",
+          "ko": "둘",
+          "priority": 1
+        },
+        {
+          "en": "work",
+          "ko": "일하다",
+          "priority": 1
+        },
+        {
+          "en": "when",
+          "ko": "언제",
+          "priority": 1
+        },
+        {
+          "en": "give",
+          "ko": "주다",
+          "priority": 1
+        },
+        {
+          "en": "cut",
+          "ko": "자르다",
+          "priority": 1
+        },
+        {
+          "en": "down",
+          "ko": "아래로",
+          "priority": 1
+        },
+        {
+          "en": "effective",
+          "ko": "효과적인",
+          "priority": 1
+        },
+        {
+          "en": "recall",
+          "ko": "기억하다",
+          "priority": 1
+        },
+        {
+          "en": "physics",
+          "ko": "물리학",
+          "priority": 1
+        },
+        {
+          "en": "encounter",
+          "ko": "마주치다",
+          "priority": 1
+        },
+        {
+          "en": "chart",
+          "ko": "차트",
+          "priority": 1
+        },
+        {
+          "en": "right",
+          "ko": "옳은",
+          "priority": 1
+        },
+        {
+          "en": "multiculturalism",
+          "ko": "다문화주의",
+          "priority": 1
+        },
+        {
+          "en": "secondary",
+          "ko": "부차적인, 중등의",
+          "priority": 1
+        },
+        {
+          "en": "progressive",
+          "ko": "진보적인, 점진적인",
+          "priority": 1
+        },
+        {
+          "en": "wisdom",
+          "ko": "지혜",
+          "priority": 1
+        },
+        {
+          "en": "supply",
+          "ko": "공급하다",
+          "priority": 1
+        },
+        {
+          "en": "propel",
+          "ko": "추진하다, 밀어 나가다",
+          "priority": 1
+        },
+        {
+          "en": "professional",
+          "ko": "전문적인",
+          "priority": 1
+        },
+        {
+          "en": "hand",
+          "ko": "손",
+          "priority": 1
+        },
+        {
+          "en": "inclusive",
+          "ko": "포괄적인, 모두를 포함하는",
+          "priority": 1
+        },
+        {
+          "en": "ordinary",
+          "ko": "평범한",
+          "priority": 1
+        },
+        {
+          "en": "peer",
+          "ko": "또래",
+          "priority": 1
+        },
+        {
+          "en": "condition",
+          "ko": "상태",
+          "priority": 1
+        },
+        {
+          "en": "evaluate",
+          "ko": "평가하다",
+          "priority": 1
+        },
+        {
+          "en": "exclude",
+          "ko": "배제하다",
+          "priority": 1
+        },
+        {
+          "en": "perceive",
+          "ko": "지각하다",
+          "priority": 1
+        },
+        {
+          "en": "article",
+          "ko": "기사, 글",
+          "priority": 1
+        },
+        {
+          "en": "and",
+          "ko": "그리고",
+          "priority": 1
+        },
+        {
+          "en": "score",
+          "ko": "점수",
+          "priority": 1
+        },
+        {
+          "en": "cause",
+          "ko": "원인",
+          "priority": 1
+        },
+        {
+          "en": "illustrate",
+          "ko": "설명하다, 삽화로 보여주다",
+          "priority": 1
+        },
+        {
+          "en": "long",
+          "ko": "긴",
+          "priority": 1
+        },
+        {
+          "en": "contemporary",
+          "ko": "현대의, 동시대의",
+          "priority": 1
+        },
+        {
+          "en": "sequence",
+          "ko": "순서",
+          "priority": 1
+        },
+        {
+          "en": "define",
+          "ko": "정의하다, 규정하다",
+          "priority": 1
+        },
+        {
+          "en": "conscious",
+          "ko": "의식하는, 깨어 있는",
+          "priority": 1
+        },
+        {
+          "en": "often",
+          "ko": "자주",
+          "priority": 1
+        },
+        {
+          "en": "function",
+          "ko": "기능",
+          "priority": 1
+        },
+        {
+          "en": "along",
+          "ko": "~을 따라",
+          "priority": 1
+        },
+        {
+          "en": "cross",
+          "ko": "건너다",
+          "priority": 1
+        },
+        {
+          "en": "reference",
+          "ko": "참고, 언급",
+          "priority": 1
+        },
+        {
+          "en": "otherwise",
+          "ko": "그렇지 않으면",
+          "priority": 1
+        },
+        {
+          "en": "constant",
+          "ko": "끊임없는, 일정한",
+          "priority": 1
+        },
+        {
+          "en": "self",
+          "ko": "자아",
+          "priority": 1
+        },
+        {
+          "en": "sensitive",
+          "ko": "민감한, 예민한",
+          "priority": 1
+        },
+        {
+          "en": "demonstrate",
+          "ko": "보여주다, 시연하다",
+          "priority": 1
+        },
+        {
+          "en": "cook",
+          "ko": "요리하다",
+          "priority": 1
+        },
+        {
+          "en": "domestic",
+          "ko": "국내의, 가정의",
+          "priority": 1
+        },
+        {
+          "en": "productive",
+          "ko": "생산적인, 성과 있는",
+          "priority": 1
+        },
+        {
+          "en": "hypothesis",
+          "ko": "가설",
+          "priority": 1
+        },
+        {
+          "en": "eliminate",
+          "ko": "제거하다, 없애다",
+          "priority": 1
+        },
+        {
+          "en": "physical",
+          "ko": "신체의, 물리적인",
+          "priority": 1
+        },
+        {
+          "en": "statistician",
+          "ko": "통계학자",
+          "priority": 1
+        },
+        {
+          "en": "structure",
+          "ko": "구조",
+          "priority": 1
+        },
+        {
+          "en": "appropriate",
+          "ko": "적절한",
+          "priority": 1
+        },
+        {
+          "en": "affordable",
+          "ko": "감당할 수 있는, 저렴한",
+          "priority": 1
+        },
+        {
+          "en": "practice",
+          "ko": "연습",
+          "priority": 1
+        },
+        {
+          "en": "exotic",
+          "ko": "이국적인, 특이한",
+          "priority": 1
+        },
+        {
+          "en": "bring",
+          "ko": "가져오다",
+          "priority": 1
+        },
+        {
+          "en": "well",
+          "ko": "잘",
+          "priority": 1
+        },
+        {
+          "en": "private",
+          "ko": "사적인",
+          "priority": 1
+        },
+        {
+          "en": "electric",
+          "ko": "전기의",
+          "priority": 1
+        },
+        {
+          "en": "practical",
+          "ko": "실용적인, 실제적인",
+          "priority": 1
+        },
+        {
+          "en": "hesitate",
+          "ko": "망설이다, 주저하다",
+          "priority": 1
+        },
+        {
+          "en": "confidence",
+          "ko": "자신감",
+          "priority": 1
+        },
+        {
+          "en": "hard",
+          "ko": "딱딱한",
+          "priority": 1
+        },
+        {
+          "en": "suggest",
+          "ko": "제안하다",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H2.RECENT.2025.06",
+      "grade": "high",
+      "name_ko": "고2 2025년 6월 모의고사 기출어휘",
+      "name_en": "High 2 2025 Mock Exam Vocabulary",
+      "subtitle_ko": "공개 어휘장 기반 핵심 단어",
+      "source_url": "https://www.teachersdayenglish.com/152/?bmode=view&idx=169820714",
+      "words": [
+        {
+          "en": "communicate",
+          "ko": "의사소통하다, 전달하다",
+          "priority": 1
+        },
+        {
+          "en": "excellent",
+          "ko": "훌륭한, 뛰어난",
+          "priority": 1
+        },
+        {
+          "en": "deteriorate",
+          "ko": "악화되다",
+          "priority": 1
+        },
+        {
+          "en": "development",
+          "ko": "발달",
+          "priority": 1
+        },
+        {
+          "en": "decline",
+          "ko": "쇠퇴",
+          "priority": 1
+        },
+        {
+          "en": "consider",
+          "ko": "고려하다, 생각하다",
+          "priority": 1
+        },
+        {
+          "en": "examine",
+          "ko": "검사하다, 시험하다",
+          "priority": 1
+        },
+        {
+          "en": "arrangement",
+          "ko": "준비, 배치, 합의",
+          "priority": 1
+        },
+        {
+          "en": "impact",
+          "ko": "영향",
+          "priority": 1
+        },
+        {
+          "en": "effect",
+          "ko": "효과",
+          "priority": 1
+        },
+        {
+          "en": "influence",
+          "ko": "영향",
+          "priority": 1
+        },
+        {
+          "en": "consequence",
+          "ko": "결과",
+          "priority": 1
+        },
+        {
+          "en": "offer",
+          "ko": "제안하다",
+          "priority": 1
+        },
+        {
+          "en": "propose",
+          "ko": "제안하다, 청혼하다",
+          "priority": 1
+        },
+        {
+          "en": "suggest",
+          "ko": "제안하다",
+          "priority": 1
+        },
+        {
+          "en": "weaken",
+          "ko": "약하게 하다, 약해지다",
+          "priority": 1
+        },
+        {
+          "en": "defeat",
+          "ko": "패배 / 패배시키다",
+          "priority": 1
+        },
+        {
+          "en": "walk",
+          "ko": "걷다",
+          "priority": 1
+        },
+        {
+          "en": "stop",
+          "ko": "멈추다",
+          "priority": 1
+        },
+        {
+          "en": "hot",
+          "ko": "뜨거운",
+          "priority": 1
+        },
+        {
+          "en": "bright",
+          "ko": "밝은",
+          "priority": 1
+        },
+        {
+          "en": "dark",
+          "ko": "어두운 색",
+          "priority": 1
+        },
+        {
+          "en": "entrance",
+          "ko": "입구",
+          "priority": 1
+        },
+        {
+          "en": "carry",
+          "ko": "나르다",
+          "priority": 1
+        },
+        {
+          "en": "drop",
+          "ko": "떨어지다",
+          "priority": 1
+        },
+        {
+          "en": "severe",
+          "ko": "심각한",
+          "priority": 1
+        },
+        {
+          "en": "sick",
+          "ko": "아픈",
+          "priority": 1
+        },
+        {
+          "en": "well",
+          "ko": "잘",
+          "priority": 1
+        },
+        {
+          "en": "temperature",
+          "ko": "온도",
+          "priority": 1
+        },
+        {
+          "en": "unexpected",
+          "ko": "예상치 못한",
+          "priority": 1
+        },
+        {
+          "en": "slow",
+          "ko": "느린",
+          "priority": 1
+        },
+        {
+          "en": "increase",
+          "ko": "증가",
+          "priority": 1
+        },
+        {
+          "en": "diminish",
+          "ko": "감소하다",
+          "priority": 1
+        },
+        {
+          "en": "guide",
+          "ko": "안내하다, 안내자",
+          "priority": 1
+        },
+        {
+          "en": "frighten",
+          "ko": "겁먹게 하다, 놀라게 하다",
+          "priority": 1
+        },
+        {
+          "en": "overlook",
+          "ko": "간과하다, 놓치다",
+          "priority": 1
+        },
+        {
+          "en": "relaxed",
+          "ko": "편안한",
+          "priority": 1
+        },
+        {
+          "en": "flood",
+          "ko": "홍수",
+          "priority": 1
+        },
+        {
+          "en": "survive",
+          "ko": "살아남다",
+          "priority": 1
+        },
+        {
+          "en": "live",
+          "ko": "살다",
+          "priority": 1
+        },
+        {
+          "en": "reach",
+          "ko": "도착하다, 닿다",
+          "priority": 1
+        },
+        {
+          "en": "connect",
+          "ko": "연결하다",
+          "priority": 1
+        },
+        {
+          "en": "feel",
+          "ko": "느끼다",
+          "priority": 1
+        },
+        {
+          "en": "contact",
+          "ko": "연락, 접촉",
+          "priority": 1
+        },
+        {
+          "en": "distance",
+          "ko": "거리",
+          "priority": 1
+        },
+        {
+          "en": "combine",
+          "ko": "결합하다, 합치다",
+          "priority": 1
+        },
+        {
+          "en": "design",
+          "ko": "디자인",
+          "priority": 1
+        },
+        {
+          "en": "create",
+          "ko": "만들다, 창조하다",
+          "priority": 1
+        },
+        {
+          "en": "plan",
+          "ko": "계획",
+          "priority": 1
+        },
+        {
+          "en": "society",
+          "ko": "사회",
+          "priority": 1
+        },
+        {
+          "en": "community",
+          "ko": "지역 사회",
+          "priority": 1
+        },
+        {
+          "en": "public",
+          "ko": "공공의",
+          "priority": 1
+        },
+        {
+          "en": "hard",
+          "ko": "딱딱한",
+          "priority": 1
+        },
+        {
+          "en": "define",
+          "ko": "정의하다, 규정하다",
+          "priority": 1
+        },
+        {
+          "en": "explain",
+          "ko": "설명하다",
+          "priority": 1
+        },
+        {
+          "en": "specific",
+          "ko": "구체적인, 특정한",
+          "priority": 1
+        },
+        {
+          "en": "satisfy",
+          "ko": "만족시키다",
+          "priority": 1
+        },
+        {
+          "en": "please",
+          "ko": "기쁘게 하다",
+          "priority": 1
+        },
+        {
+          "en": "keep",
+          "ko": "유지하다",
+          "priority": 1
+        },
+        {
+          "en": "balance",
+          "ko": "균형",
+          "priority": 1
+        },
+        {
+          "en": "relationship",
+          "ko": "관계",
+          "priority": 1
+        },
+        {
+          "en": "evaluate",
+          "ko": "평가하다",
+          "priority": 1
+        },
+        {
+          "en": "assess",
+          "ko": "평가하다",
+          "priority": 1
+        },
+        {
+          "en": "sadness",
+          "ko": "슬픔",
+          "priority": 1
+        },
+        {
+          "en": "useless",
+          "ko": "쓸모없는, 소용없는",
+          "priority": 1
+        },
+        {
+          "en": "come",
+          "ko": "오다",
+          "priority": 1
+        },
+        {
+          "en": "unhappy",
+          "ko": "불행한, 슬픈",
+          "priority": 1
+        },
+        {
+          "en": "clear",
+          "ko": "명확한",
+          "priority": 1
+        },
+        {
+          "en": "common",
+          "ko": "공통의, 흔한",
+          "priority": 1
+        },
+        {
+          "en": "business",
+          "ko": "사업",
+          "priority": 1
+        },
+        {
+          "en": "self",
+          "ko": "자아",
+          "priority": 1
+        },
+        {
+          "en": "draw",
+          "ko": "그리다",
+          "priority": 1
+        },
+        {
+          "en": "attract",
+          "ko": "끌어들이다",
+          "priority": 1
+        },
+        {
+          "en": "drive",
+          "ko": "캠페인",
+          "priority": 1
+        },
+        {
+          "en": "sample",
+          "ko": "시식",
+          "priority": 1
+        },
+        {
+          "en": "try",
+          "ko": "시도하다",
+          "priority": 1
+        },
+        {
+          "en": "test",
+          "ko": "시험",
+          "priority": 1
+        },
+        {
+          "en": "presentation",
+          "ko": "발표",
+          "priority": 1
+        },
+        {
+          "en": "modest",
+          "ko": "소박한",
+          "priority": 1
+        },
+        {
+          "en": "market",
+          "ko": "시장",
+          "priority": 1
+        },
+        {
+          "en": "promote",
+          "ko": "촉진하다, 승진시키다, 홍보하다",
+          "priority": 1
+        },
+        {
+          "en": "mention",
+          "ko": "언급하다",
+          "priority": 1
+        },
+        {
+          "en": "visitor",
+          "ko": "방문객, 방문자",
+          "priority": 1
+        },
+        {
+          "en": "collection",
+          "ko": "수집, 모음",
+          "priority": 1
+        },
+        {
+          "en": "important",
+          "ko": "중요한",
+          "priority": 1
+        },
+        {
+          "en": "insignificant",
+          "ko": "중요하지 않은, 하찮은",
+          "priority": 1
+        },
+        {
+          "en": "reserve",
+          "ko": "예약하다",
+          "priority": 1
+        },
+        {
+          "en": "communication",
+          "ko": "의사소통",
+          "priority": 1
+        },
+        {
+          "en": "prefer",
+          "ko": "더 좋아하다, 선호하다",
+          "priority": 1
+        },
+        {
+          "en": "dislike",
+          "ko": "싫어하다, 미워하다",
+          "priority": 1
+        },
+        {
+          "en": "choose",
+          "ko": "선택하다",
+          "priority": 1
+        },
+        {
+          "en": "interest",
+          "ko": "관심",
+          "priority": 1
+        },
+        {
+          "en": "rate",
+          "ko": "비율",
+          "priority": 1
+        },
+        {
+          "en": "principal",
+          "ko": "교장",
+          "priority": 1
+        },
+        {
+          "en": "make",
+          "ko": "만들다",
+          "priority": 1
+        },
+        {
+          "en": "for",
+          "ko": "~을 위해",
+          "priority": 1
+        },
+        {
+          "en": "risk",
+          "ko": "위험",
+          "priority": 1
+        },
+        {
+          "en": "danger",
+          "ko": "위험",
+          "priority": 1
+        },
+        {
+          "en": "like",
+          "ko": "좋아하다",
+          "priority": 1
+        },
+        {
+          "en": "surprising",
+          "ko": "놀라운",
+          "priority": 1
+        },
+        {
+          "en": "think",
+          "ko": "생각하다",
+          "priority": 1
+        },
+        {
+          "en": "reason",
+          "ko": "이유, 이성",
+          "priority": 1
+        },
+        {
+          "en": "event",
+          "ko": "행사",
+          "priority": 1
+        },
+        {
+          "en": "primary",
+          "ko": "주요한, 기본의",
+          "priority": 1
+        },
+        {
+          "en": "progress",
+          "ko": "진보, 진행 / 진행하다",
+          "priority": 1
+        },
+        {
+          "en": "preference",
+          "ko": "선호",
+          "priority": 1
+        },
+        {
+          "en": "hand",
+          "ko": "손",
+          "priority": 1
+        },
+        {
+          "en": "basic",
+          "ko": "기본의, 기초적인",
+          "priority": 1
+        },
+        {
+          "en": "inaccurate",
+          "ko": "부정확한",
+          "priority": 1
+        },
+        {
+          "en": "accurate",
+          "ko": "정확한",
+          "priority": 1
+        },
+        {
+          "en": "evidence",
+          "ko": "증거",
+          "priority": 1
+        },
+        {
+          "en": "confirm",
+          "ko": "확인하다, 확증하다",
+          "priority": 1
+        },
+        {
+          "en": "undermine",
+          "ko": "약화시키다, 손상시키다",
+          "priority": 1
+        },
+        {
+          "en": "register",
+          "ko": "등록하다",
+          "priority": 1
+        },
+        {
+          "en": "analyze",
+          "ko": "분석하다",
+          "priority": 1
+        },
+        {
+          "en": "around",
+          "ko": "~주위에, 여기저기",
+          "priority": 1
+        },
+        {
+          "en": "precisely",
+          "ko": "신중하게",
+          "priority": 1
+        },
+        {
+          "en": "original",
+          "ko": "원래의, 독창적인",
+          "priority": 1
+        },
+        {
+          "en": "contemporary",
+          "ko": "현대의, 동시대의",
+          "priority": 1
+        },
+        {
+          "en": "mechanism",
+          "ko": "기계 장치, 작동 원리",
+          "priority": 1
+        },
+        {
+          "en": "result",
+          "ko": "결과",
+          "priority": 1
+        },
+        {
+          "en": "show",
+          "ko": "보여주다",
+          "priority": 1
+        },
+        {
+          "en": "performance",
+          "ko": "수행",
+          "priority": 1
+        },
+        {
+          "en": "structure",
+          "ko": "구조",
+          "priority": 1
+        },
+        {
+          "en": "level",
+          "ko": "수준",
+          "priority": 1
+        },
+        {
+          "en": "view",
+          "ko": "견해",
+          "priority": 1
+        },
+        {
+          "en": "observe",
+          "ko": "관찰하다",
+          "priority": 1
+        },
+        {
+          "en": "see",
+          "ko": "보다",
+          "priority": 1
+        },
+        {
+          "en": "perceive",
+          "ko": "지각하다",
+          "priority": 1
+        },
+        {
+          "en": "illustrate",
+          "ko": "설명하다, 삽화로 보여주다",
+          "priority": 1
+        },
+        {
+          "en": "fanciful",
+          "ko": "공상적인, 기발한",
+          "priority": 1
+        },
+        {
+          "en": "subject",
+          "ko": "과목",
+          "priority": 1
+        },
+        {
+          "en": "matter",
+          "ko": "물질",
+          "priority": 1
+        },
+        {
+          "en": "excite",
+          "ko": "흥분시키다, 들뜨게 하다",
+          "priority": 1
+        },
+        {
+          "en": "discourage",
+          "ko": "낙담시키다, 의욕을 꺾다",
+          "priority": 1
+        },
+        {
+          "en": "contract",
+          "ko": "계약 / 수축하다",
+          "priority": 1
+        },
+        {
+          "en": "reduce",
+          "ko": "감소하다",
+          "priority": 1
+        },
+        {
+          "en": "decrease",
+          "ko": "감소",
+          "priority": 1
+        },
+        {
+          "en": "validate",
+          "ko": "확인하다, 검증하다",
+          "priority": 1
+        },
+        {
+          "en": "idea",
+          "ko": "아이디어",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H2.RECENT.2025.09",
+      "grade": "high",
+      "name_ko": "고2 2025년 9월 모의고사 기출어휘",
+      "name_en": "High 2 2025 Mock Exam Vocabulary",
+      "subtitle_ko": "공개 어휘장 기반 핵심 단어",
+      "source_url": "https://www.teachersdayenglish.com/152/?bmode=view&idx=169820721",
+      "words": [
+        {
+          "en": "director",
+          "ko": "이사장",
+          "priority": 1
+        },
+        {
+          "en": "ideal",
+          "ko": "이상",
+          "priority": 1
+        },
+        {
+          "en": "make",
+          "ko": "만들다",
+          "priority": 1
+        },
+        {
+          "en": "safety",
+          "ko": "안전",
+          "priority": 1
+        },
+        {
+          "en": "risk",
+          "ko": "위험",
+          "priority": 1
+        },
+        {
+          "en": "visitor",
+          "ko": "방문객, 방문자",
+          "priority": 1
+        },
+        {
+          "en": "attention",
+          "ko": "주의",
+          "priority": 1
+        },
+        {
+          "en": "answer",
+          "ko": "답",
+          "priority": 1
+        },
+        {
+          "en": "notice",
+          "ko": "알아차리다",
+          "priority": 1
+        },
+        {
+          "en": "observe",
+          "ko": "관찰하다",
+          "priority": 1
+        },
+        {
+          "en": "spot",
+          "ko": "장소",
+          "priority": 1
+        },
+        {
+          "en": "ignore",
+          "ko": "무시하다",
+          "priority": 1
+        },
+        {
+          "en": "understand",
+          "ko": "이해하다",
+          "priority": 1
+        },
+        {
+          "en": "place",
+          "ko": "장소",
+          "priority": 1
+        },
+        {
+          "en": "site",
+          "ko": "장소",
+          "priority": 1
+        },
+        {
+          "en": "past",
+          "ko": "과거",
+          "priority": 1
+        },
+        {
+          "en": "clear",
+          "ko": "명확한",
+          "priority": 1
+        },
+        {
+          "en": "remove",
+          "ko": "제거하다, 치우다",
+          "priority": 1
+        },
+        {
+          "en": "clean",
+          "ko": "청소하다",
+          "priority": 1
+        },
+        {
+          "en": "indicate",
+          "ko": "나타내다",
+          "priority": 1
+        },
+        {
+          "en": "organize",
+          "ko": "정리하다",
+          "priority": 1
+        },
+        {
+          "en": "proud",
+          "ko": "자랑스러운, 뿌듯한",
+          "priority": 1
+        },
+        {
+          "en": "embarrassed",
+          "ko": "당황한, 부끄러운",
+          "priority": 1
+        },
+        {
+          "en": "joy",
+          "ko": "기쁨",
+          "priority": 1
+        },
+        {
+          "en": "happiness",
+          "ko": "행복",
+          "priority": 1
+        },
+        {
+          "en": "delight",
+          "ko": "기쁘게 하다",
+          "priority": 1
+        },
+        {
+          "en": "distant",
+          "ko": "먼",
+          "priority": 1
+        },
+        {
+          "en": "carry",
+          "ko": "나르다",
+          "priority": 1
+        },
+        {
+          "en": "keep",
+          "ko": "유지하다",
+          "priority": 1
+        },
+        {
+          "en": "visualize",
+          "ko": "마음속에 그리다, 시각화하다",
+          "priority": 1
+        },
+        {
+          "en": "decrease",
+          "ko": "감소",
+          "priority": 1
+        },
+        {
+          "en": "indifference",
+          "ko": "무관심",
+          "priority": 1
+        },
+        {
+          "en": "guide",
+          "ko": "안내하다, 안내자",
+          "priority": 1
+        },
+        {
+          "en": "army",
+          "ko": "군대",
+          "priority": 1
+        },
+        {
+          "en": "military",
+          "ko": "군사의",
+          "priority": 1
+        },
+        {
+          "en": "defend",
+          "ko": "방어하다, 지키다",
+          "priority": 1
+        },
+        {
+          "en": "circumstance",
+          "ko": "상황, 환경",
+          "priority": 1
+        },
+        {
+          "en": "earth",
+          "ko": "지구",
+          "priority": 1
+        },
+        {
+          "en": "culture",
+          "ko": "문화",
+          "priority": 1
+        },
+        {
+          "en": "society",
+          "ko": "사회",
+          "priority": 1
+        },
+        {
+          "en": "tradition",
+          "ko": "전통",
+          "priority": 1
+        },
+        {
+          "en": "control",
+          "ko": "통제하다, 조절하다",
+          "priority": 1
+        },
+        {
+          "en": "limited",
+          "ko": "제한된",
+          "priority": 1
+        },
+        {
+          "en": "nature",
+          "ko": "자연",
+          "priority": 1
+        },
+        {
+          "en": "quality",
+          "ko": "품질",
+          "priority": 1
+        },
+        {
+          "en": "get",
+          "ko": "얻다",
+          "priority": 1
+        },
+        {
+          "en": "educate",
+          "ko": "교육하다, 가르치다",
+          "priority": 1
+        },
+        {
+          "en": "innovation",
+          "ko": "혁신",
+          "priority": 1
+        },
+        {
+          "en": "inner",
+          "ko": "내면의",
+          "priority": 1
+        },
+        {
+          "en": "condition",
+          "ko": "상태",
+          "priority": 1
+        },
+        {
+          "en": "association",
+          "ko": "연상",
+          "priority": 1
+        },
+        {
+          "en": "brain",
+          "ko": "뇌",
+          "priority": 1
+        },
+        {
+          "en": "precisely",
+          "ko": "신중하게",
+          "priority": 1
+        },
+        {
+          "en": "stand",
+          "ko": "서다",
+          "priority": 1
+        },
+        {
+          "en": "test",
+          "ko": "시험",
+          "priority": 1
+        },
+        {
+          "en": "examine",
+          "ko": "검사하다, 시험하다",
+          "priority": 1
+        },
+        {
+          "en": "evaluate",
+          "ko": "평가하다",
+          "priority": 1
+        },
+        {
+          "en": "species",
+          "ko": "종",
+          "priority": 1
+        },
+        {
+          "en": "type",
+          "ko": "종류",
+          "priority": 1
+        },
+        {
+          "en": "kind",
+          "ko": "친절한",
+          "priority": 1
+        },
+        {
+          "en": "variety",
+          "ko": "다양성",
+          "priority": 1
+        },
+        {
+          "en": "anticipate",
+          "ko": "예상하다, 기대하다",
+          "priority": 1
+        },
+        {
+          "en": "predict",
+          "ko": "예측하다",
+          "priority": 1
+        },
+        {
+          "en": "herd",
+          "ko": "떼 (소·사슴)",
+          "priority": 1
+        },
+        {
+          "en": "flock",
+          "ko": "떼 (새·양)",
+          "priority": 1
+        },
+        {
+          "en": "pack",
+          "ko": "무리 (늑대·개)",
+          "priority": 1
+        },
+        {
+          "en": "similar",
+          "ko": "비슷한",
+          "priority": 1
+        },
+        {
+          "en": "process",
+          "ko": "과정",
+          "priority": 1
+        },
+        {
+          "en": "social",
+          "ko": "사회의, 사회적인",
+          "priority": 1
+        },
+        {
+          "en": "community",
+          "ko": "지역 사회",
+          "priority": 1
+        },
+        {
+          "en": "work",
+          "ko": "일하다",
+          "priority": 1
+        },
+        {
+          "en": "operate",
+          "ko": "작동하다, 운영하다",
+          "priority": 1
+        },
+        {
+          "en": "fish",
+          "ko": "물고기",
+          "priority": 1
+        },
+        {
+          "en": "journey",
+          "ko": "여행, 여정",
+          "priority": 1
+        },
+        {
+          "en": "close",
+          "ko": "닫다",
+          "priority": 1
+        },
+        {
+          "en": "recognize",
+          "ko": "알아보다, 인식하다",
+          "priority": 1
+        },
+        {
+          "en": "overlook",
+          "ko": "간과하다, 놓치다",
+          "priority": 1
+        },
+        {
+          "en": "independent",
+          "ko": "독립적인",
+          "priority": 1
+        },
+        {
+          "en": "helpful",
+          "ko": "도움이 되는",
+          "priority": 1
+        },
+        {
+          "en": "exchange",
+          "ko": "교환하다",
+          "priority": 1
+        },
+        {
+          "en": "complete",
+          "ko": "완성하다, 완료하다",
+          "priority": 1
+        },
+        {
+          "en": "antagonist",
+          "ko": "적대자, 반대 역할",
+          "priority": 1
+        },
+        {
+          "en": "same",
+          "ko": "같은",
+          "priority": 1
+        },
+        {
+          "en": "raise",
+          "ko": "높이다",
+          "priority": 1
+        },
+        {
+          "en": "increase",
+          "ko": "증가",
+          "priority": 1
+        },
+        {
+          "en": "elevate",
+          "ko": "높이다",
+          "priority": 1
+        },
+        {
+          "en": "reduce",
+          "ko": "감소하다",
+          "priority": 1
+        },
+        {
+          "en": "effort",
+          "ko": "노력",
+          "priority": 1
+        },
+        {
+          "en": "communication",
+          "ko": "의사소통",
+          "priority": 1
+        },
+        {
+          "en": "relationship",
+          "ko": "관계",
+          "priority": 1
+        },
+        {
+          "en": "explain",
+          "ko": "설명하다",
+          "priority": 1
+        },
+        {
+          "en": "describe",
+          "ko": "설명하다, 묘사하다",
+          "priority": 1
+        },
+        {
+          "en": "worry",
+          "ko": "걱정시키다",
+          "priority": 1
+        },
+        {
+          "en": "concern",
+          "ko": "우려",
+          "priority": 1
+        },
+        {
+          "en": "locate",
+          "ko": "위치를 찾다, 자리를 잡다",
+          "priority": 1
+        },
+        {
+          "en": "forecast",
+          "ko": "예보",
+          "priority": 1
+        },
+        {
+          "en": "foresee",
+          "ko": "예견하다, 미리 알다",
+          "priority": 1
+        },
+        {
+          "en": "demonstrate",
+          "ko": "보여주다, 시연하다",
+          "priority": 1
+        },
+        {
+          "en": "expert",
+          "ko": "전문가",
+          "priority": 1
+        },
+        {
+          "en": "economic",
+          "ko": "경제의, 경제적인",
+          "priority": 1
+        },
+        {
+          "en": "scientific",
+          "ko": "과학적인",
+          "priority": 1
+        },
+        {
+          "en": "strong",
+          "ko": "튼튼한",
+          "priority": 1
+        },
+        {
+          "en": "flexible",
+          "ko": "유연한",
+          "priority": 1
+        },
+        {
+          "en": "assignment",
+          "ko": "과제",
+          "priority": 1
+        },
+        {
+          "en": "decline",
+          "ko": "쇠퇴",
+          "priority": 1
+        },
+        {
+          "en": "human",
+          "ko": "인간의",
+          "priority": 1
+        },
+        {
+          "en": "individual",
+          "ko": "개인",
+          "priority": 1
+        },
+        {
+          "en": "possible",
+          "ko": "가능한",
+          "priority": 1
+        },
+        {
+          "en": "impossible",
+          "ko": "불가능한",
+          "priority": 1
+        },
+        {
+          "en": "failure",
+          "ko": "실패",
+          "priority": 1
+        },
+        {
+          "en": "rebuild",
+          "ko": "다시 짓다, 재건하다",
+          "priority": 1
+        },
+        {
+          "en": "environment",
+          "ko": "환경",
+          "priority": 1
+        },
+        {
+          "en": "question",
+          "ko": "질문",
+          "priority": 1
+        },
+        {
+          "en": "dramatic",
+          "ko": "극적인",
+          "priority": 1
+        },
+        {
+          "en": "send",
+          "ko": "보내다",
+          "priority": 1
+        },
+        {
+          "en": "propel",
+          "ko": "추진하다, 밀어 나가다",
+          "priority": 1
+        },
+        {
+          "en": "recall",
+          "ko": "기억하다",
+          "priority": 1
+        },
+        {
+          "en": "panel",
+          "ko": "위원단, 패널",
+          "priority": 1
+        },
+        {
+          "en": "sporadically",
+          "ko": "산발적으로, 때때로",
+          "priority": 1
+        },
+        {
+          "en": "extreme",
+          "ko": "극단적인, 지나친",
+          "priority": 1
+        },
+        {
+          "en": "severe",
+          "ko": "심각한",
+          "priority": 1
+        },
+        {
+          "en": "emission",
+          "ko": "배출",
+          "priority": 1
+        },
+        {
+          "en": "repair",
+          "ko": "수리하다",
+          "priority": 1
+        },
+        {
+          "en": "destroy",
+          "ko": "파괴하다",
+          "priority": 1
+        },
+        {
+          "en": "team",
+          "ko": "팀",
+          "priority": 1
+        },
+        {
+          "en": "modern",
+          "ko": "현대의",
+          "priority": 1
+        },
+        {
+          "en": "basic",
+          "ko": "기본의, 기초적인",
+          "priority": 1
+        },
+        {
+          "en": "machine",
+          "ko": "기계",
+          "priority": 1
+        },
+        {
+          "en": "sequence",
+          "ko": "순서",
+          "priority": 1
+        },
+        {
+          "en": "live",
+          "ko": "살다",
+          "priority": 1
+        },
+        {
+          "en": "present",
+          "ko": "현재",
+          "priority": 1
+        },
+        {
+          "en": "create",
+          "ko": "만들다, 창조하다",
+          "priority": 1
+        },
+        {
+          "en": "consciously",
+          "ko": "의식적으로",
+          "priority": 1
+        },
+        {
+          "en": "accept",
+          "ko": "받아들이다",
+          "priority": 1
+        },
+        {
+          "en": "embrace",
+          "ko": "껴안다, 받아들이다",
+          "priority": 1
+        },
+        {
+          "en": "take",
+          "ko": "가져가다",
+          "priority": 1
+        },
+        {
+          "en": "draw",
+          "ko": "그리다",
+          "priority": 1
+        },
+        {
+          "en": "class",
+          "ko": "수업",
+          "priority": 1
+        },
+        {
+          "en": "hide",
+          "ko": "숨기다",
+          "priority": 1
+        },
+        {
+          "en": "conceal",
+          "ko": "숨기다",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H2.RECENT.2025.10",
+      "grade": "high",
+      "name_ko": "고2 2025년 10월 모의고사 기출어휘",
+      "name_en": "High 2 2025 Mock Exam Vocabulary",
+      "subtitle_ko": "공개 어휘장 기반 핵심 단어",
+      "source_url": "https://www.teachersdayenglish.com/152/?bmode=view&idx=169820724",
+      "words": [
+        {
+          "en": "buy",
+          "ko": "사다",
+          "priority": 1
+        },
+        {
+          "en": "return",
+          "ko": "돌아오다, 돌려주다",
+          "priority": 1
+        },
+        {
+          "en": "conflict",
+          "ko": "갈등",
+          "priority": 1
+        },
+        {
+          "en": "shipment",
+          "ko": "배송, 선적",
+          "priority": 1
+        },
+        {
+          "en": "transport",
+          "ko": "운송하다, 수송하다 / 교통수단",
+          "priority": 1
+        },
+        {
+          "en": "make",
+          "ko": "만들다",
+          "priority": 1
+        },
+        {
+          "en": "ignore",
+          "ko": "무시하다",
+          "priority": 1
+        },
+        {
+          "en": "available",
+          "ko": "이용 가능",
+          "priority": 1
+        },
+        {
+          "en": "free",
+          "ko": "한가한",
+          "priority": 1
+        },
+        {
+          "en": "busy",
+          "ko": "바쁜",
+          "priority": 1
+        },
+        {
+          "en": "get",
+          "ko": "얻다",
+          "priority": 1
+        },
+        {
+          "en": "accept",
+          "ko": "받아들이다",
+          "priority": 1
+        },
+        {
+          "en": "give",
+          "ko": "주다",
+          "priority": 1
+        },
+        {
+          "en": "send",
+          "ko": "보내다",
+          "priority": 1
+        },
+        {
+          "en": "delay",
+          "ko": "지연, 연기",
+          "priority": 1
+        },
+        {
+          "en": "significant",
+          "ko": "상당한",
+          "priority": 1
+        },
+        {
+          "en": "insignificant",
+          "ko": "중요하지 않은, 하찮은",
+          "priority": 1
+        },
+        {
+          "en": "comfort",
+          "ko": "편안함, 위로",
+          "priority": 1
+        },
+        {
+          "en": "provide",
+          "ko": "제공하다, 공급하다",
+          "priority": 1
+        },
+        {
+          "en": "supply",
+          "ko": "공급하다",
+          "priority": 1
+        },
+        {
+          "en": "offer",
+          "ko": "제안하다",
+          "priority": 1
+        },
+        {
+          "en": "specific",
+          "ko": "구체적인, 특정한",
+          "priority": 1
+        },
+        {
+          "en": "anticipate",
+          "ko": "예상하다, 기대하다",
+          "priority": 1
+        },
+        {
+          "en": "hope",
+          "ko": "희망",
+          "priority": 1
+        },
+        {
+          "en": "for",
+          "ko": "~을 위해",
+          "priority": 1
+        },
+        {
+          "en": "address",
+          "ko": "주소",
+          "priority": 1
+        },
+        {
+          "en": "quickly",
+          "ko": "빠르게",
+          "priority": 1
+        },
+        {
+          "en": "immediately",
+          "ko": "즉시",
+          "priority": 1
+        },
+        {
+          "en": "without",
+          "ko": "~없이",
+          "priority": 1
+        },
+        {
+          "en": "slowly",
+          "ko": "천천히",
+          "priority": 1
+        },
+        {
+          "en": "late",
+          "ko": "늦게",
+          "priority": 1
+        },
+        {
+          "en": "disorganize",
+          "ko": "체계를 무너뜨리다, 어지럽히다",
+          "priority": 1
+        },
+        {
+          "en": "schedule",
+          "ko": "일정",
+          "priority": 1
+        },
+        {
+          "en": "plan",
+          "ko": "계획",
+          "priority": 1
+        },
+        {
+          "en": "disorder",
+          "ko": "무질서, 혼란",
+          "priority": 1
+        },
+        {
+          "en": "order",
+          "ko": "순서",
+          "priority": 1
+        },
+        {
+          "en": "direction",
+          "ko": "방향",
+          "priority": 1
+        },
+        {
+          "en": "forest",
+          "ko": "숲",
+          "priority": 1
+        },
+        {
+          "en": "suddenly",
+          "ko": "갑자기",
+          "priority": 1
+        },
+        {
+          "en": "gradually",
+          "ko": "점차, 서서히",
+          "priority": 1
+        },
+        {
+          "en": "trip",
+          "ko": "여행",
+          "priority": 1
+        },
+        {
+          "en": "support",
+          "ko": "지원",
+          "priority": 1
+        },
+        {
+          "en": "notice",
+          "ko": "알아차리다",
+          "priority": 1
+        },
+        {
+          "en": "observe",
+          "ko": "관찰하다",
+          "priority": 1
+        },
+        {
+          "en": "realize",
+          "ko": "깨닫다",
+          "priority": 1
+        },
+        {
+          "en": "strong",
+          "ko": "튼튼한",
+          "priority": 1
+        },
+        {
+          "en": "bright",
+          "ko": "밝은",
+          "priority": 1
+        },
+        {
+          "en": "grateful",
+          "ko": "감사한",
+          "priority": 1
+        },
+        {
+          "en": "hardship",
+          "ko": "고난, 어려움",
+          "priority": 1
+        },
+        {
+          "en": "create",
+          "ko": "만들다, 창조하다",
+          "priority": 1
+        },
+        {
+          "en": "eliminate",
+          "ko": "제거하다, 없애다",
+          "priority": 1
+        },
+        {
+          "en": "destroy",
+          "ko": "파괴하다",
+          "priority": 1
+        },
+        {
+          "en": "practical",
+          "ko": "실용적인, 실제적인",
+          "priority": 1
+        },
+        {
+          "en": "impossible",
+          "ko": "불가능한",
+          "priority": 1
+        },
+        {
+          "en": "protect",
+          "ko": "보호하다",
+          "priority": 1
+        },
+        {
+          "en": "defend",
+          "ko": "방어하다, 지키다",
+          "priority": 1
+        },
+        {
+          "en": "relationship",
+          "ko": "관계",
+          "priority": 1
+        },
+        {
+          "en": "association",
+          "ko": "연상",
+          "priority": 1
+        },
+        {
+          "en": "concentrate",
+          "ko": "집중하다",
+          "priority": 1
+        },
+        {
+          "en": "center",
+          "ko": "센터",
+          "priority": 1
+        },
+        {
+          "en": "common",
+          "ko": "공통의, 흔한",
+          "priority": 1
+        },
+        {
+          "en": "rare",
+          "ko": "희귀한",
+          "priority": 1
+        },
+        {
+          "en": "appropriate",
+          "ko": "적절한",
+          "priority": 1
+        },
+        {
+          "en": "shame",
+          "ko": "수치심",
+          "priority": 1
+        },
+        {
+          "en": "encourage",
+          "ko": "격려하다",
+          "priority": 1
+        },
+        {
+          "en": "professional",
+          "ko": "전문적인",
+          "priority": 1
+        },
+        {
+          "en": "expert",
+          "ko": "전문가",
+          "priority": 1
+        },
+        {
+          "en": "respect",
+          "ko": "존중",
+          "priority": 1
+        },
+        {
+          "en": "value",
+          "ko": "가치",
+          "priority": 1
+        },
+        {
+          "en": "treat",
+          "ko": "대하다, 치료하다",
+          "priority": 1
+        },
+        {
+          "en": "kind",
+          "ko": "친절한",
+          "priority": 1
+        },
+        {
+          "en": "warm",
+          "ko": "따뜻한",
+          "priority": 1
+        },
+        {
+          "en": "unfriendly",
+          "ko": "불친절한",
+          "priority": 1
+        },
+        {
+          "en": "cold",
+          "ko": "차가운",
+          "priority": 1
+        },
+        {
+          "en": "coat",
+          "ko": "코트",
+          "priority": 1
+        },
+        {
+          "en": "uncover",
+          "ko": "덮개를 벗기다, 발견하다",
+          "priority": 1
+        },
+        {
+          "en": "remove",
+          "ko": "제거하다, 치우다",
+          "priority": 1
+        },
+        {
+          "en": "cotton",
+          "ko": "면",
+          "priority": 1
+        },
+        {
+          "en": "carefully",
+          "ko": "주의 깊게",
+          "priority": 1
+        },
+        {
+          "en": "different",
+          "ko": "다른",
+          "priority": 1
+        },
+        {
+          "en": "same",
+          "ko": "같은",
+          "priority": 1
+        },
+        {
+          "en": "wash",
+          "ko": "씻다",
+          "priority": 1
+        },
+        {
+          "en": "reaction",
+          "ko": "반응",
+          "priority": 1
+        },
+        {
+          "en": "behavior",
+          "ko": "행동",
+          "priority": 1
+        },
+        {
+          "en": "show",
+          "ko": "보여주다",
+          "priority": 1
+        },
+        {
+          "en": "hide",
+          "ko": "숨기다",
+          "priority": 1
+        },
+        {
+          "en": "conceal",
+          "ko": "숨기다",
+          "priority": 1
+        },
+        {
+          "en": "preference",
+          "ko": "선호",
+          "priority": 1
+        },
+        {
+          "en": "choice",
+          "ko": "선택",
+          "priority": 1
+        },
+        {
+          "en": "dislike",
+          "ko": "싫어하다, 미워하다",
+          "priority": 1
+        },
+        {
+          "en": "old",
+          "ko": "늙은",
+          "priority": 1
+        },
+        {
+          "en": "past",
+          "ko": "과거",
+          "priority": 1
+        },
+        {
+          "en": "suggest",
+          "ko": "제안하다",
+          "priority": 1
+        },
+        {
+          "en": "propose",
+          "ko": "제안하다, 청혼하다",
+          "priority": 1
+        },
+        {
+          "en": "indicate",
+          "ko": "나타내다",
+          "priority": 1
+        },
+        {
+          "en": "condition",
+          "ko": "상태",
+          "priority": 1
+        },
+        {
+          "en": "conduct",
+          "ko": "수행하다, 지휘하다 / 행동",
+          "priority": 1
+        },
+        {
+          "en": "related",
+          "ko": "관련된",
+          "priority": 1
+        },
+        {
+          "en": "action",
+          "ko": "행동, 조치",
+          "priority": 1
+        },
+        {
+          "en": "problem",
+          "ko": "문제",
+          "priority": 1
+        },
+        {
+          "en": "similarly",
+          "ko": "마찬가지로, 비슷하게",
+          "priority": 1
+        },
+        {
+          "en": "nutritious",
+          "ko": "영양가 있는, 유익한",
+          "priority": 1
+        },
+        {
+          "en": "healthy",
+          "ko": "건강한",
+          "priority": 1
+        },
+        {
+          "en": "unhealthy",
+          "ko": "건강하지 않은",
+          "priority": 1
+        },
+        {
+          "en": "harmful",
+          "ko": "해로운",
+          "priority": 1
+        },
+        {
+          "en": "extremely",
+          "ko": "극도로, 매우",
+          "priority": 1
+        },
+        {
+          "en": "deprive",
+          "ko": "빼앗다",
+          "priority": 1
+        },
+        {
+          "en": "stable",
+          "ko": "안정적인",
+          "priority": 1
+        },
+        {
+          "en": "attractive",
+          "ko": "매력적인, 끌리는",
+          "priority": 1
+        },
+        {
+          "en": "sense",
+          "ko": "감지하다",
+          "priority": 1
+        },
+        {
+          "en": "attention",
+          "ko": "주의",
+          "priority": 1
+        },
+        {
+          "en": "indifference",
+          "ko": "무관심",
+          "priority": 1
+        },
+        {
+          "en": "chemical",
+          "ko": "화학의",
+          "priority": 1
+        },
+        {
+          "en": "process",
+          "ko": "과정",
+          "priority": 1
+        },
+        {
+          "en": "future",
+          "ko": "미래",
+          "priority": 1
+        },
+        {
+          "en": "confirm",
+          "ko": "확인하다, 확증하다",
+          "priority": 1
+        },
+        {
+          "en": "demonstrate",
+          "ko": "보여주다, 시연하다",
+          "priority": 1
+        },
+        {
+          "en": "embrace",
+          "ko": "껴안다, 받아들이다",
+          "priority": 1
+        },
+        {
+          "en": "knowledge",
+          "ko": "지식",
+          "priority": 1
+        },
+        {
+          "en": "probably",
+          "ko": "아마, ~일 것이다",
+          "priority": 1
+        },
+        {
+          "en": "likely",
+          "ko": "가능성이 큰",
+          "priority": 1
+        },
+        {
+          "en": "circumstance",
+          "ko": "상황, 환경",
+          "priority": 1
+        },
+        {
+          "en": "concern",
+          "ko": "우려",
+          "priority": 1
+        },
+        {
+          "en": "freedom",
+          "ko": "자유",
+          "priority": 1
+        },
+        {
+          "en": "release",
+          "ko": "배출",
+          "priority": 1
+        },
+        {
+          "en": "curiosity",
+          "ko": "호기심",
+          "priority": 1
+        },
+        {
+          "en": "interest",
+          "ko": "관심",
+          "priority": 1
+        },
+        {
+          "en": "characteristic",
+          "ko": "특징적인, 전형적인",
+          "priority": 1
+        },
+        {
+          "en": "quality",
+          "ko": "품질",
+          "priority": 1
+        },
+        {
+          "en": "assume",
+          "ko": "가정하다",
+          "priority": 1
+        },
+        {
+          "en": "believe",
+          "ko": "믿다",
+          "priority": 1
+        },
+        {
+          "en": "question",
+          "ko": "질문",
+          "priority": 1
+        },
+        {
+          "en": "structure",
+          "ko": "구조",
+          "priority": 1
+        },
+        {
+          "en": "authorize",
+          "ko": "승인하다, 권한을 주다",
+          "priority": 1
+        },
+        {
+          "en": "disapprove",
+          "ko": "찬성하지 않다, 반대하다",
+          "priority": 1
+        },
+        {
+          "en": "hypothesis",
+          "ko": "가설",
+          "priority": 1
+        },
+        {
+          "en": "theory",
+          "ko": "이론",
+          "priority": 1
+        },
+        {
+          "en": "carry",
+          "ko": "나르다",
+          "priority": 1
+        },
+        {
+          "en": "perform",
+          "ko": "공연하다, 수행하다",
+          "priority": 1
+        },
+        {
+          "en": "philosopher",
+          "ko": "철학자",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "H3.RECENT.2026.09",
+      "grade": "high",
+      "name_ko": "고3 2026년 9월 모의평가 기출어휘",
+      "name_en": "High 3 September 2026 Mock Exam Vocabulary",
+      "subtitle_ko": "2027학년도 9월 모의평가 18~45번 핵심·구문 어휘",
+      "source_url": "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?ans=Y&cookieGradeVal=high3&irecord=202609023&targetCd=D300",
+      "words": [
+        {
+          "en": "graduation ceremony",
+          "ko": "졸업식",
+          "priority": 1
+        },
+        {
+          "en": "extremely",
+          "ko": "대단히, 매우",
+          "priority": 1
+        },
+        {
+          "en": "honored",
+          "ko": "영광으로 생각하는",
+          "priority": 1
+        },
+        {
+          "en": "invitation",
+          "ko": "초대(장)",
+          "priority": 1
+        },
+        {
+          "en": "overseas business trip",
+          "ko": "해외 출장",
+          "priority": 1
+        },
+        {
+          "en": "decline",
+          "ko": "거절하다",
+          "priority": 1
+        },
+        {
+          "en": "memorable",
+          "ko": "기억에 남는",
+          "priority": 1
+        },
+        {
+          "en": "argument",
+          "ko": "다툼, 논쟁",
+          "priority": 1
+        },
+        {
+          "en": "wipe",
+          "ko": "닦다",
+          "priority": 1
+        },
+        {
+          "en": "overcome",
+          "ko": "극복하다",
+          "priority": 1
+        },
+        {
+          "en": "familiar",
+          "ko": "친숙한",
+          "priority": 1
+        },
+        {
+          "en": "hug",
+          "ko": "껴안다",
+          "priority": 1
+        },
+        {
+          "en": "tightly",
+          "ko": "꽉, 단단히",
+          "priority": 1
+        },
+        {
+          "en": "advancement",
+          "ko": "발전",
+          "priority": 1
+        },
+        {
+          "en": "fundamental",
+          "ko": "근본적인, 기본적인",
+          "priority": 1
+        },
+        {
+          "en": "lifelong learning",
+          "ko": "평생학습",
+          "priority": 1
+        },
+        {
+          "en": "essential",
+          "ko": "필수적인",
+          "priority": 1
+        },
+        {
+          "en": "evolving",
+          "ko": "변화하는, 진화하는",
+          "priority": 1
+        },
+        {
+          "en": "upskilling",
+          "ko": "기술 향상",
+          "priority": 1
+        },
+        {
+          "en": "initiative",
+          "ko": "계획, 제도, 주도권",
+          "priority": 1
+        },
+        {
+          "en": "integration",
+          "ko": "통합",
+          "priority": 1
+        },
+        {
+          "en": "necessity",
+          "ko": "필수 요소",
+          "priority": 1
+        },
+        {
+          "en": "prioritize",
+          "ko": "우선시하다",
+          "priority": 1
+        },
+        {
+          "en": "navigate",
+          "ko": "헤쳐 나가다, 항해하다",
+          "priority": 1
+        },
+        {
+          "en": "personalization",
+          "ko": "개인화",
+          "priority": 1
+        },
+        {
+          "en": "reflect",
+          "ko": "반영하다",
+          "priority": 1
+        },
+        {
+          "en": "maximize",
+          "ko": "최대화하다, 극대화하다",
+          "priority": 1
+        },
+        {
+          "en": "relevance",
+          "ko": "관련성",
+          "priority": 1
+        },
+        {
+          "en": "predictive",
+          "ko": "예측의",
+          "priority": 1
+        },
+        {
+          "en": "autocomplete",
+          "ko": "자동 완성",
+          "priority": 1
+        },
+        {
+          "en": "refinement",
+          "ko": "다듬기, 더 구체화한 검색어",
+          "priority": 1
+        },
+        {
+          "en": "accumulated",
+          "ko": "누적된",
+          "priority": 1
+        },
+        {
+          "en": "immensely",
+          "ko": "매우, 엄청나게",
+          "priority": 1
+        },
+        {
+          "en": "mine",
+          "ko": "채굴하다, 탐색하다",
+          "priority": 1
+        },
+        {
+          "en": "derive",
+          "ko": "도출하다, 얻다",
+          "priority": 1
+        },
+        {
+          "en": "hold a mirror up to",
+          "ko": "~을 거울에 비추다, ~을 그대로 반영하다",
+          "priority": 1
+        },
+        {
+          "en": "retain",
+          "ko": "기억하다, 보유하다",
+          "priority": 1
+        },
+        {
+          "en": "partially",
+          "ko": "부분적으로",
+          "priority": 1
+        },
+        {
+          "en": "eager",
+          "ko": "열망하는",
+          "priority": 1
+        },
+        {
+          "en": "attentive",
+          "ko": "집중하는, 주의를 기울이는",
+          "priority": 1
+        },
+        {
+          "en": "surround",
+          "ko": "둘러싸다",
+          "priority": 1
+        },
+        {
+          "en": "responsive",
+          "ko": "반응하는",
+          "priority": 1
+        },
+        {
+          "en": "intentionally",
+          "ko": "의도적으로",
+          "priority": 1
+        },
+        {
+          "en": "enthusiastic",
+          "ko": "열의가 있는, 열정적인",
+          "priority": 1
+        },
+        {
+          "en": "rear",
+          "ko": "뒤쪽",
+          "priority": 1
+        },
+        {
+          "en": "recall",
+          "ko": "기억, 회상",
+          "priority": 1
+        },
+        {
+          "en": "popular culture",
+          "ko": "대중문화",
+          "priority": 1
+        },
+        {
+          "en": "molecule",
+          "ko": "분자",
+          "priority": 1
+        },
+        {
+          "en": "nuanced",
+          "ko": "미묘한",
+          "priority": 1
+        },
+        {
+          "en": "anticipation",
+          "ko": "기대",
+          "priority": 1
+        },
+        {
+          "en": "energize",
+          "ko": "활력을 주다",
+          "priority": 1
+        },
+        {
+          "en": "orchestrate",
+          "ko": "조율하다, 세심히 조직하다",
+          "priority": 1
+        },
+        {
+          "en": "contentment",
+          "ko": "만족감",
+          "priority": 1
+        },
+        {
+          "en": "deliver",
+          "ko": "전달하다",
+          "priority": 1
+        },
+        {
+          "en": "attainable",
+          "ko": "달성이 가능한",
+          "priority": 1
+        },
+        {
+          "en": "propel",
+          "ko": "이끌다, 나아가게 하다",
+          "priority": 1
+        },
+        {
+          "en": "aspiration",
+          "ko": "열망",
+          "priority": 1
+        },
+        {
+          "en": "temptation",
+          "ko": "유혹",
+          "priority": 1
+        },
+        {
+          "en": "ordinary",
+          "ko": "평범한",
+          "priority": 1
+        },
+        {
+          "en": "potential",
+          "ko": "가능성, 잠재력",
+          "priority": 1
+        },
+        {
+          "en": "detect",
+          "ko": "감지하다",
+          "priority": 1
+        },
+        {
+          "en": "boundary",
+          "ko": "경계",
+          "priority": 1
+        },
+        {
+          "en": "expand",
+          "ko": "확장하다, 확대하다",
+          "priority": 1
+        },
+        {
+          "en": "relax",
+          "ko": "완화하다",
+          "priority": 1
+        },
+        {
+          "en": "arena",
+          "ko": "활동 무대, 경기장",
+          "priority": 1
+        },
+        {
+          "en": "fortysomething",
+          "ko": "40대",
+          "priority": 1
+        },
+        {
+          "en": "midlife",
+          "ko": "중년의",
+          "priority": 1
+        },
+        {
+          "en": "preconception",
+          "ko": "선입견",
+          "priority": 1
+        },
+        {
+          "en": "broaden",
+          "ko": "확장되다, 넓어지다",
+          "priority": 1
+        },
+        {
+          "en": "unofficial",
+          "ko": "비공식적인",
+          "priority": 1
+        },
+        {
+          "en": "lobby",
+          "ko": "(정치·사회적) 운동을 하다, 로비하다",
+          "priority": 1
+        },
+        {
+          "en": "self-reported",
+          "ko": "스스로 보고하는 형식의",
+          "priority": 1
+        },
+        {
+          "en": "dietary choice",
+          "ko": "식단 선택",
+          "priority": 1
+        },
+        {
+          "en": "vegetarian",
+          "ko": "채식주의자",
+          "priority": 1
+        },
+        {
+          "en": "flexitarian",
+          "ko": "플렉시테리언",
+          "priority": 1
+        },
+        {
+          "en": "occasionally",
+          "ko": "이따금",
+          "priority": 1
+        },
+        {
+          "en": "shellfish",
+          "ko": "조개류",
+          "priority": 1
+        },
+        {
+          "en": "release",
+          "ko": "발표하다",
+          "priority": 1
+        },
+        {
+          "en": "with respect to",
+          "ko": "~에 관하여, ~에 대하여",
+          "priority": 1
+        },
+        {
+          "en": "when it comes to",
+          "ko": "~에 있어서",
+          "priority": 1
+        },
+        {
+          "en": "influential",
+          "ko": "영향력 있는",
+          "priority": 1
+        },
+        {
+          "en": "shape",
+          "ko": "틀을 형성하다, 형태를 이루다",
+          "priority": 1
+        },
+        {
+          "en": "leftover",
+          "ko": "(쓰고) 남은",
+          "priority": 1
+        },
+        {
+          "en": "promote",
+          "ko": "승진시키다",
+          "priority": 1
+        },
+        {
+          "en": "direct",
+          "ko": "감독하다",
+          "priority": 1
+        },
+        {
+          "en": "contribution",
+          "ko": "공로, 기여",
+          "priority": 1
+        },
+        {
+          "en": "honorary academy award",
+          "ko": "아카데미 공로상",
+          "priority": 1
+        },
+        {
+          "en": "establish",
+          "ko": "설립하다",
+          "priority": 1
+        },
+        {
+          "en": "non-profit organization",
+          "ko": "비영리 기구",
+          "priority": 1
+        },
+        {
+          "en": "all shapes and sizes",
+          "ko": "각양각색",
+          "priority": 1
+        },
+        {
+          "en": "in common",
+          "ko": "공통적으로",
+          "priority": 1
+        },
+        {
+          "en": "empathy",
+          "ko": "공감",
+          "priority": 1
+        },
+        {
+          "en": "to some degree",
+          "ko": "어느 정도는",
+          "priority": 1
+        },
+        {
+          "en": "approachable",
+          "ko": "다가가기 쉬운",
+          "priority": 1
+        },
+        {
+          "en": "identify",
+          "ko": "파악하다",
+          "priority": 1
+        },
+        {
+          "en": "crucial",
+          "ko": "핵심적인",
+          "priority": 1
+        },
+        {
+          "en": "competent",
+          "ko": "유능한",
+          "priority": 1
+        },
+        {
+          "en": "replacement",
+          "ko": "대체자, 후임자",
+          "priority": 1
+        },
+        {
+          "en": "pest",
+          "ko": "해충",
+          "priority": 1
+        },
+        {
+          "en": "medicinal herb",
+          "ko": "약초",
+          "priority": 1
+        },
+        {
+          "en": "beneficial insect",
+          "ko": "익충",
+          "priority": 1
+        },
+        {
+          "en": "keep in check",
+          "ko": "~을 억제하다",
+          "priority": 1
+        },
+        {
+          "en": "destructive",
+          "ko": "파괴적인",
+          "priority": 1
+        },
+        {
+          "en": "alter",
+          "ko": "변화시키다",
+          "priority": 1
+        },
+        {
+          "en": "ecosystem",
+          "ko": "생태계",
+          "priority": 1
+        },
+        {
+          "en": "overtake",
+          "ko": "장악하다, 뒤덮다",
+          "priority": 1
+        },
+        {
+          "en": "cultivate",
+          "ko": "조성[경작]하다",
+          "priority": 1
+        },
+        {
+          "en": "balance out",
+          "ko": "균형을 이루다",
+          "priority": 1
+        },
+        {
+          "en": "imbalance",
+          "ko": "불균형",
+          "priority": 1
+        },
+        {
+          "en": "evolution",
+          "ko": "진화",
+          "priority": 1
+        },
+        {
+          "en": "exclude",
+          "ko": "배제하다",
+          "priority": 1
+        },
+        {
+          "en": "evaluate",
+          "ko": "평가하다",
+          "priority": 1
+        },
+        {
+          "en": "shame",
+          "ko": "망신시키다",
+          "priority": 1
+        },
+        {
+          "en": "alienate",
+          "ko": "소외시키다",
+          "priority": 1
+        },
+        {
+          "en": "fire up",
+          "ko": "작동시키다",
+          "priority": 1
+        },
+        {
+          "en": "sensitivity",
+          "ko": "민감성",
+          "priority": 1
+        },
+        {
+          "en": "sensory",
+          "ko": "감각의",
+          "priority": 1
+        },
+        {
+          "en": "be tuned to",
+          "ko": "~에 맞춰져 있다, ~에 민감하게 반응하다",
+          "priority": 1
+        },
+        {
+          "en": "stimulus",
+          "ko": "자극(복수형: stimuli)",
+          "priority": 1
+        },
+        {
+          "en": "sensation",
+          "ko": "감각",
+          "priority": 1
+        },
+        {
+          "en": "noticeable",
+          "ko": "두드러진",
+          "priority": 1
+        },
+        {
+          "en": "adaptive",
+          "ko": "적응의",
+          "priority": 1
+        },
+        {
+          "en": "significance",
+          "ko": "의미",
+          "priority": 1
+        },
+        {
+          "en": "diminish",
+          "ko": "감소하다",
+          "priority": 1
+        },
+        {
+          "en": "anticipate",
+          "ko": "예상하다",
+          "priority": 1
+        },
+        {
+          "en": "transport",
+          "ko": "~을 이동시키다, 데려가다",
+          "priority": 1
+        },
+        {
+          "en": "instantly",
+          "ko": "즉시",
+          "priority": 1
+        },
+        {
+          "en": "literary",
+          "ko": "문학의",
+          "priority": 1
+        },
+        {
+          "en": "capture",
+          "ko": "담아내다, 포착하다",
+          "priority": 1
+        },
+        {
+          "en": "atmosphere",
+          "ko": "분위기",
+          "priority": 1
+        },
+        {
+          "en": "descriptive",
+          "ko": "묘사의",
+          "priority": 1
+        },
+        {
+          "en": "portrayal",
+          "ko": "묘사",
+          "priority": 1
+        },
+        {
+          "en": "threaten",
+          "ko": "위협하다",
+          "priority": 1
+        },
+        {
+          "en": "sense of orientation",
+          "ko": "방향 감각",
+          "priority": 1
+        },
+        {
+          "en": "precise",
+          "ko": "정확한",
+          "priority": 1
+        },
+        {
+          "en": "path",
+          "ko": "경로",
+          "priority": 1
+        },
+        {
+          "en": "fictional",
+          "ko": "허구의",
+          "priority": 1
+        },
+        {
+          "en": "narrator",
+          "ko": "서술자",
+          "priority": 1
+        },
+        {
+          "en": "inspect",
+          "ko": "점검하다",
+          "priority": 1
+        },
+        {
+          "en": "systematic",
+          "ko": "체계적인",
+          "priority": 1
+        },
+        {
+          "en": "approach",
+          "ko": "다가가다",
+          "priority": 1
+        },
+        {
+          "en": "real estate agent",
+          "ko": "부동산 중개인",
+          "priority": 1
+        },
+        {
+          "en": "prospective",
+          "ko": "미래의, 장래의",
+          "priority": 1
+        },
+        {
+          "en": "resident",
+          "ko": "거주자",
+          "priority": 1
+        },
+        {
+          "en": "notion",
+          "ko": "개념, 생각",
+          "priority": 1
+        },
+        {
+          "en": "layout",
+          "ko": "배치, 구조",
+          "priority": 1
+        },
+        {
+          "en": "all the way down to",
+          "ko": "~에 이르기까지",
+          "priority": 1
+        },
+        {
+          "en": "floor plan",
+          "ko": "평면도",
+          "priority": 1
+        },
+        {
+          "en": "joke",
+          "ko": "농담",
+          "priority": 1
+        },
+        {
+          "en": "punch line",
+          "ko": "농담의 결정적인 구절",
+          "priority": 1
+        },
+        {
+          "en": "exactly",
+          "ko": "정확히",
+          "priority": 1
+        },
+        {
+          "en": "audience",
+          "ko": "청중, 관객, 관중",
+          "priority": 1
+        },
+        {
+          "en": "assumption",
+          "ko": "가정",
+          "priority": 1
+        },
+        {
+          "en": "reference point",
+          "ko": "기준점",
+          "priority": 1
+        },
+        {
+          "en": "relaxed",
+          "ko": "편안한",
+          "priority": 1
+        },
+        {
+          "en": "leap",
+          "ko": "뛰어넘다; 도약",
+          "priority": 1
+        },
+        {
+          "en": "metaphorical",
+          "ko": "은유적인",
+          "priority": 1
+        },
+        {
+          "en": "cliff",
+          "ko": "절벽",
+          "priority": 1
+        },
+        {
+          "en": "intense",
+          "ko": "강도 높은, 집중적인",
+          "priority": 1
+        },
+        {
+          "en": "short-term",
+          "ko": "단기간의",
+          "priority": 1
+        },
+        {
+          "en": "historical",
+          "ko": "역사적인",
+          "priority": 1
+        },
+        {
+          "en": "asset",
+          "ko": "자산",
+          "priority": 1
+        },
+        {
+          "en": "cultural attraction",
+          "ko": "문화 명소",
+          "priority": 1
+        },
+        {
+          "en": "material",
+          "ko": "물질적인",
+          "priority": 1
+        },
+        {
+          "en": "continuously",
+          "ko": "계속해서",
+          "priority": 1
+        },
+        {
+          "en": "selection",
+          "ko": "선별",
+          "priority": 1
+        },
+        {
+          "en": "social representation",
+          "ko": "사회적 표상",
+          "priority": 1
+        },
+        {
+          "en": "adapt",
+          "ko": "조정하다, 맞추다",
+          "priority": 1
+        },
+        {
+          "en": "engaging",
+          "ko": "매력적인",
+          "priority": 1
+        },
+        {
+          "en": "impressive",
+          "ko": "인상적인",
+          "priority": 1
+        },
+        {
+          "en": "unique",
+          "ko": "독특한, 고유한",
+          "priority": 1
+        },
+        {
+          "en": "regarding",
+          "ko": "~에 관하여",
+          "priority": 1
+        },
+        {
+          "en": "incentive",
+          "ko": "유인책, 장려책",
+          "priority": 1
+        },
+        {
+          "en": "at the expense of",
+          "ko": "~을 희생하여",
+          "priority": 1
+        },
+        {
+          "en": "mixed",
+          "ko": "엇갈리는",
+          "priority": 1
+        },
+        {
+          "en": "confused",
+          "ko": "혼란스러운",
+          "priority": 1
+        },
+        {
+          "en": "reward",
+          "ko": "보상하다",
+          "priority": 1
+        },
+        {
+          "en": "multidimensional",
+          "ko": "다차원적인",
+          "priority": 1
+        },
+        {
+          "en": "compensation",
+          "ko": "보상",
+          "priority": 1
+        },
+        {
+          "en": "aspect",
+          "ko": "측면",
+          "priority": 1
+        },
+        {
+          "en": "typically",
+          "ko": "일반적으로, 보통",
+          "priority": 1
+        },
+        {
+          "en": "concentrate on",
+          "ko": "~에 집중하다",
+          "priority": 1
+        },
+        {
+          "en": "ignore",
+          "ko": "무시하다",
+          "priority": 1
+        },
+        {
+          "en": "initial",
+          "ko": "초기의",
+          "priority": 1
+        },
+        {
+          "en": "farmed",
+          "ko": "양식된",
+          "priority": 1
+        },
+        {
+          "en": "Atlantic salmon",
+          "ko": "대서양 연어",
+          "priority": 1
+        },
+        {
+          "en": "take place",
+          "ko": "이루어지다, 발생하다",
+          "priority": 1
+        },
+        {
+          "en": "river system",
+          "ko": "수계",
+          "priority": 1
+        },
+        {
+          "en": "a set of",
+          "ko": "일련의",
+          "priority": 1
+        },
+        {
+          "en": "adapt to",
+          "ko": "~에 적응하다",
+          "priority": 1
+        },
+        {
+          "en": "require",
+          "ko": "필요로 하다",
+          "priority": 1
+        },
+        {
+          "en": "build up",
+          "ko": "축적하다",
+          "priority": 1
+        },
+        {
+          "en": "massive",
+          "ko": "막대한, 거대한",
+          "priority": 1
+        },
+        {
+          "en": "fat",
+          "ko": "지방",
+          "priority": 1
+        },
+        {
+          "en": "reserve",
+          "ko": "비축량",
+          "priority": 1
+        },
+        {
+          "en": "extended",
+          "ko": "길어진",
+          "priority": 1
+        },
+        {
+          "en": "particularly",
+          "ko": "특히",
+          "priority": 1
+        },
+        {
+          "en": "species",
+          "ko": "종",
+          "priority": 1
+        },
+        {
+          "en": "cross",
+          "ko": "교배시키다",
+          "priority": 1
+        },
+        {
+          "en": "specific",
+          "ko": "특정한",
+          "priority": 1
+        },
+        {
+          "en": "family",
+          "ko": "계통",
+          "priority": 1
+        },
+        {
+          "en": "cattle",
+          "ko": "소",
+          "priority": 1
+        },
+        {
+          "en": "basis",
+          "ko": "기반",
+          "priority": 1
+        },
+        {
+          "en": "productive",
+          "ko": "생산성이 높은",
+          "priority": 1
+        },
+        {
+          "en": "domestic",
+          "ko": "사육되는",
+          "priority": 1
+        },
+        {
+          "en": "population",
+          "ko": "집단",
+          "priority": 1
+        },
+        {
+          "en": "ancestor",
+          "ko": "조상",
+          "priority": 1
+        },
+        {
+          "en": "engagement",
+          "ko": "참여",
+          "priority": 1
+        },
+        {
+          "en": "coordinate",
+          "ko": "조정하다",
+          "priority": 1
+        },
+        {
+          "en": "instrumental",
+          "ko": "중요한 역할을 하는, 도움이 되는",
+          "priority": 1
+        },
+        {
+          "en": "geographical",
+          "ko": "지리적인",
+          "priority": 1
+        },
+        {
+          "en": "biodiversity",
+          "ko": "생물 다양성",
+          "priority": 1
+        },
+        {
+          "en": "astronomy",
+          "ko": "천문학",
+          "priority": 1
+        },
+        {
+          "en": "sequence",
+          "ko": "순서, 염기서열",
+          "priority": 1
+        },
+        {
+          "en": "policy",
+          "ko": "정책",
+          "priority": 1
+        },
+        {
+          "en": "disaster",
+          "ko": "재난",
+          "priority": 1
+        },
+        {
+          "en": "parameter",
+          "ko": "요소, 요인",
+          "priority": 1
+        },
+        {
+          "en": "accompany",
+          "ko": "동반하다",
+          "priority": 1
+        },
+        {
+          "en": "intention",
+          "ko": "의도",
+          "priority": 1
+        },
+        {
+          "en": "contrasting",
+          "ko": "대조되는",
+          "priority": 1
+        },
+        {
+          "en": "variation",
+          "ko": "변화",
+          "priority": 1
+        },
+        {
+          "en": "unfold",
+          "ko": "전개하다",
+          "priority": 1
+        },
+        {
+          "en": "distract",
+          "ko": "(주의를) 딴 데로 돌리다",
+          "priority": 1
+        },
+        {
+          "en": "pitch",
+          "ko": "음의 높낮이",
+          "priority": 1
+        },
+        {
+          "en": "composition",
+          "ko": "작곡",
+          "priority": 1
+        },
+        {
+          "en": "repetition",
+          "ko": "반복",
+          "priority": 1
+        },
+        {
+          "en": "diversity",
+          "ko": "다양성",
+          "priority": 1
+        },
+        {
+          "en": "attribute",
+          "ko": "속성",
+          "priority": 1
+        },
+        {
+          "en": "precede",
+          "ko": "선행하다",
+          "priority": 1
+        },
+        {
+          "en": "preparatory",
+          "ko": "준비의",
+          "priority": 1
+        },
+        {
+          "en": "lighting",
+          "ko": "조명",
+          "priority": 1
+        },
+        {
+          "en": "visibility",
+          "ko": "가시도",
+          "priority": 1
+        },
+        {
+          "en": "refer to as",
+          "ko": "~을 …라고 부르다",
+          "priority": 1
+        },
+        {
+          "en": "primary",
+          "ko": "주요한",
+          "priority": 1
+        },
+        {
+          "en": "reveal",
+          "ko": "드러내다",
+          "priority": 1
+        },
+        {
+          "en": "occupant",
+          "ko": "공간을 이용하는 사람, 점유자",
+          "priority": 1
+        },
+        {
+          "en": "footcandle",
+          "ko": "조도의 단위인 풋캔들",
+          "priority": 1
+        },
+        {
+          "en": "lumen",
+          "ko": "광속의 단위인 루멘",
+          "priority": 1
+        },
+        {
+          "en": "selective",
+          "ko": "선별적인",
+          "priority": 1
+        },
+        {
+          "en": "appropriate",
+          "ko": "적절한",
+          "priority": 1
+        },
+        {
+          "en": "intensity",
+          "ko": "강도",
+          "priority": 1
+        },
+        {
+          "en": "silhouette",
+          "ko": "실루엣",
+          "priority": 1
+        },
+        {
+          "en": "contrast",
+          "ko": "대비",
+          "priority": 1
+        },
+        {
+          "en": "propose",
+          "ko": "견해를 제시하다, 제안하다",
+          "priority": 1
+        },
+        {
+          "en": "disbelief",
+          "ko": "불신",
+          "priority": 1
+        },
+        {
+          "en": "encounter",
+          "ko": "접하다",
+          "priority": 1
+        },
+        {
+          "en": "exaggerated",
+          "ko": "과장된",
+          "priority": 1
+        },
+        {
+          "en": "conflict with",
+          "ko": "~과 충돌하다",
+          "priority": 1
+        },
+        {
+          "en": "existing",
+          "ko": "기존의",
+          "priority": 1
+        },
+        {
+          "en": "disagreement",
+          "ko": "불일치",
+          "priority": 1
+        },
+        {
+          "en": "resolve",
+          "ko": "해소하다",
+          "priority": 1
+        },
+        {
+          "en": "yield to",
+          "ko": "~을 받아들이다, ~에 굴복하다",
+          "priority": 1
+        },
+        {
+          "en": "try out",
+          "ko": "~을 시험 삼아 사용해 보다",
+          "priority": 1
+        },
+        {
+          "en": "readjust",
+          "ko": "재조정하다",
+          "priority": 1
+        },
+        {
+          "en": "concern",
+          "ko": "우려, 관심",
+          "priority": 1
+        },
+        {
+          "en": "effective",
+          "ko": "효과적인",
+          "priority": 1
+        },
+        {
+          "en": "convince",
+          "ko": "납득시키다",
+          "priority": 1
+        },
+        {
+          "en": "adopt",
+          "ko": "입양하다",
+          "priority": 1
+        },
+        {
+          "en": "lack",
+          "ko": "없다, 부족하다",
+          "priority": 1
+        },
+        {
+          "en": "sign up for",
+          "ko": "~에 등록하다",
+          "priority": 1
+        },
+        {
+          "en": "instructor",
+          "ko": "강사",
+          "priority": 1
+        },
+        {
+          "en": "emphasize",
+          "ko": "강조하다",
+          "priority": 1
+        },
+        {
+          "en": "regular",
+          "ko": "규칙적인",
+          "priority": 1
+        },
+        {
+          "en": "advice",
+          "ko": "조언",
+          "priority": 1
+        },
+        {
+          "en": "extra",
+          "ko": "추가적인",
+          "priority": 1
+        },
+        {
+          "en": "burden",
+          "ko": "부담",
+          "priority": 1
+        },
+        {
+          "en": "exhausted",
+          "ko": "지친",
+          "priority": 1
+        },
+        {
+          "en": "route",
+          "ko": "길, 경로",
+          "priority": 1
+        },
+        {
+          "en": "recommend",
+          "ko": "추천하다",
+          "priority": 1
+        },
+        {
+          "en": "dozens of",
+          "ko": "수십 개의, 아주 많은",
+          "priority": 1
+        },
+        {
+          "en": "unfamiliar",
+          "ko": "낯선",
+          "priority": 1
+        },
+        {
+          "en": "surroundings",
+          "ko": "주변 환경",
+          "priority": 1
+        },
+        {
+          "en": "courage",
+          "ko": "용기",
+          "priority": 1
+        },
+        {
+          "en": "have something in common",
+          "ko": "공통점이 있다",
+          "priority": 1
+        },
+        {
+          "en": "chat",
+          "ko": "이야기를 나누다",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}

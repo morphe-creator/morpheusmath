@@ -1,0 +1,1031 @@
+{
+  "id": "E-GR-D-50-T",
+  "familyId": "E-GR-D-50",
+  "titleKo": "50 총괄평가1",
+  "subtitleKo": "문장의 뼈대를 읽습니다 · 핵심 구조를 스스로 판단하기",
+  "goalKo": "수식어구에 흔들리지 않고 주어와 핵심 동사를 찾습니다. 동사가 필요로 하는 자리를 보고 목적어와 보어를 가릅니다. 1~5형식을 S / V / O / C의 관계로 판단하고, 시제·조동사·태를 핵심 동사부에서 읽습니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "몇 형식인지 외웠는가보다, 문장의 뼈대를 스스로 읽을 수 있는가를 확인합니다.",
+        "수식어구에 흔들리지 않고 주어의 중심어와 핵심 동사를 찾습니다.",
+        "동사가 필요로 하는 자리를 보고 목적어와 보어를 구분합니다.",
+        "같은 동사라도 실제 문장 구조에 따라 형식이 달라질 수 있음을 확인합니다.",
+        "시제·조동사·능동태·수동태의 정보를 핵심 동사부에서 읽습니다.",
+        "한 줄 정리 : 이름을 먼저 외우지 말고, 주어와 핵심 동사부터 찾습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "이번 단원의 핵심",
+      "paragraphs": [
+        "먼저 주어와 핵심 동사를 찾고, 그다음 동사가 꼭 필요로 하는 자리를 확인합니다.",
+        "전치사구·부사구 같은 수식어는 잠시 걷어 내고 뼈대를 먼저 보면 쉽습니다.",
+        "<<The dog in the yard barked loudly at night.>>  →  뼈대는 The dog barked.",
+        "형식은 동사 이름이 아니라, 실제로 어떤 자리가 채워졌는지로 판단합니다.",
+        "한 줄 정리 : 수식어를 걷어 내면 문장의 뼈대가 보입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 진단 · 수식어에 가려진 핵심",
+      "paragraphs": [
+        "핵심 찾기는 이미 배웠으니 여기서는 오답이 생기는 장면을 진단해 봅시다.",
+        "<<The students in the classroom study English every day.>>에서 classroom을 주어로 잡았다면, 전치사 in 뒤의 명사를 중심어로 착각한 것입니다.",
+        "<<The books on the desk are new.>>에서 desk와 are를 연결했다면, on the desk를 먼저 괄호로 묶어 보자. 뼈대는 The books are new야.",
+        "긴 문장에서도 전치사구와 시간·장소 표현을 잠시 걷어 낸 뒤 주어의 중심어와 시제를 가진 동사를 연결하면 돼.",
+        "진단 한 줄 : 가까이 있는 명사보다 수식어 바깥의 중심어를 먼저 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d50-a1",
+          "prompt": "주어의 중심어는?",
+          "sentence": "The students in the classroom study English every day.",
+          "options": [
+            "students",
+            "classroom",
+            "English",
+            "every day"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  students",
+          "explanation": "in the classroom은 students를 꾸미는 수식어구입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-a2",
+          "prompt": "핵심성분에 가장 가까운 것은?",
+          "sentence": "The dog in the yard barked loudly at night.",
+          "options": [
+            "The dog in the yard.",
+            "The dog barked.",
+            "in the yard loudly",
+            "barked at night loudly"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  The dog barked.",
+          "explanation": "수식어구를 걷어 내면 The dog barked.가 뼈대입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-a3",
+          "prompt": "주어와 핵심 동사의 연결로 알맞은 것은?",
+          "sentence": "The students near the teacher listened carefully.",
+          "options": [
+            "teacher → in",
+            "teacher → spoke",
+            "students → listened",
+            "students → carefully"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  students → listened",
+          "explanation": "주어의 중심어는 students, 핵심 동사는 listened입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 진단 · 목적어와 보어를 혼동할 때",
+      "paragraphs": [
+        "동사 뒤에 명사가 보인다는 이유만으로 목적어라고 고르면 총괄 문제에서 자주 틀려.",
+        "<<She became a teacher.>>와 <<She met a teacher.>>를 나란히 놓고, She = a teacher가 되는지 먼저 확인합니다.",
+        "<<He looks tired.>>는 He = tired이고, <<They elected him captain.>>은 him = captain입니다. 설명받는 대상이 누구인지가 핵심입니다.",
+        "동사의 뜻을 외운 뒤 형식을 고르는 게 아니라, 실제 문장에서 대상 관계인지 설명 관계인지 검증해야 합니다.",
+        "진단 한 줄 : O는 행동의 대상, C는 S 또는 O를 다시 설명하는 자리야."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d50-b1",
+          "prompt": "a teacher의 역할은?",
+          "sentence": "She became a teacher.",
+          "options": [
+            "목적어",
+            "목적격보어",
+            "부사어",
+            "주격보어"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  주격보어",
+          "explanation": "She = a teacher 관계이므로 주격보어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-b2",
+          "prompt": "a teacher의 역할은?",
+          "sentence": "She met a teacher.",
+          "options": [
+            "목적어",
+            "주격보어",
+            "목적격보어",
+            "주어"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  목적어",
+          "explanation": "a teacher는 met의 행동 대상이므로 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-b3",
+          "prompt": "tired의 역할을 가장 정확하게 설명한 것은?",
+          "sentence": "He looks tired.",
+          "options": [
+            "looks의 행동 대상",
+            "He의 상태를 설명하는 주격보어",
+            "목적격보어",
+            "부사"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  He의 상태를 설명하는 주격보어",
+          "explanation": "He = tired 관계이므로 tired는 주격보어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 통합 판별 · 같은 동사, 다른 형식",
+      "paragraphs": [
+        "1~5형식의 정의를 다시 외우기보다, 같은 동사가 문장마다 어떻게 달라지는지 판별해 봅시다.",
+        "<<The soup smells good.>>는 The soup = good이므로 2형식이고, <<She smelled the soup.>>는 soup가 행동의 대상이므로 3형식입니다.",
+        "<<My uncle gave me a camera.>>에서는 me와 a camera가 서로 다른 두 목적어이고, <<They painted the wall blue.>>에서는 the wall = blue 관계가 생겨.",
+        "보기에서 동사 이름만으로 형식을 단정하는 설명은 먼저 의심하고, 필요한 자리와 등식 관계를 직접 표시합니다.",
+        "진단 한 줄 : 형식 이름보다 S=C, 두 목적어, O=C 관계를 먼저 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d50-c1",
+          "prompt": "문장의 형식은?",
+          "sentence": "The baby cried.",
+          "options": [
+            "2형식",
+            "3형식",
+            "1형식",
+            "5형식"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  1형식",
+          "explanation": "주어+동사만으로 핵심 의미가 완성되는 1형식입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-c2",
+          "prompt": "문장의 형식은?",
+          "sentence": "My uncle gave me a camera.",
+          "options": [
+            "2형식",
+            "3형식",
+            "5형식",
+            "4형식"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  4형식",
+          "explanation": "me와 a camera 두 목적어가 있으므로 4형식입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-c3",
+          "prompt": "5형식인 가장 중요한 이유는?",
+          "sentence": "The news made me happy.",
+          "options": [
+            "me = happy라는 설명 관계가 있어서",
+            "made 뒤에 단어가 두 개라서",
+            "happy가 목적어라서",
+            "made는 언제나 5형식이라서"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  me = happy라는 설명 관계가 있어서",
+          "explanation": "happy가 me의 상태를 설명합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 통합 판별 · 핵심 동사부의 정보",
+      "paragraphs": [
+        "시제·조동사·태는 따로 배웠으니, 여기서는 한 문장 안에서 정보를 동시에 읽어 보자.",
+        "<<They visited the museum yesterday.>>에서 yesterday는 시간 단서이고, 실제 과거 표시는 visited에 있어.",
+        "<<He can swim well.>>은 can + 동사원형, <<The window was broken by Tom.>>은 be + p.p.라는 동사부를 한 덩어리로 읽어야 해.",
+        "문장을 고칠 때는 시간 부사만 바꾸지 말고, 주어와 핵심 동사부의 형태가 서로 맞는지 확인합니다.",
+        "진단 한 줄 : 시간·태도·능동/수동은 핵심 동사부에서 함께 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d50-d1",
+          "prompt": "과거 시제를 나타내는 핵심 동사는?",
+          "sentence": "They visited the museum yesterday.",
+          "options": [
+            "yesterday",
+            "visited",
+            "museum",
+            "They"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  visited",
+          "explanation": "visited가 과거형으로 시제를 표시합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-d2",
+          "prompt": "swim이 원형인 가장 중요한 이유는?",
+          "sentence": "He can swim well.",
+          "options": [
+            "주어가 He라는 이유만으로",
+            "swim은 언제나 원형이라는 이유로",
+            "can이 조동사라 뒤는 원형이라서",
+            "현재시제가 아니라는 이유만으로"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  can이 조동사라 뒤는 원형이라서",
+          "explanation": "조동사 can 뒤의 첫 동사는 원형을 씁니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-d3",
+          "prompt": "능동태와 수동태의 관계를 가장 정확하게 설명한 것은?",
+          "sentence": "Tom broke the window. / The window was broken by Tom.",
+          "options": [
+            "능동태와 수동태는 서로 완전히 다른 두 사건을 만든다",
+            "수동태는 항상 행위자를 숨겨서 by를 함께 쓸 수 없다",
+            "수동태는 과거시제로만 만들고 현재나 미래는 불가능하다",
+            "대체로 같은 사건을 서로 다른 출발점에서 보여 준다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  대체로 같은 사건을 서로 다른 출발점에서 보여 준다",
+          "explanation": "사건은 대체로 같고 초점과 정보 구조가 달라집니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 오류 판단·수정",
+      "paragraphs": [
+        "형태만 고르지 말고 왜 그 형태가 필요한지를 관계로 판단합니다.",
+        "<<She can sings well.>>  →  can 뒤의 첫 동사는 원형. sings → sing.",
+        "<<The cake tastes sweetly.>>  →  주격보어는 형용사 sweet.",
+        "<<He play soccer every day.>>  →  주어 He이므로 plays.",
+        "Mina cleaned the room.의 수동은 <<The room was cleaned by Mina.>> 입니다.",
+        "한 줄 정리 : 틀린 형태를 고칠 때도 구조의 이유를 말합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d50-e1",
+          "prompt": "고쳐야 할 부분은?",
+          "sentence": "She can sings well.",
+          "options": [
+            "sings",
+            "She",
+            "can",
+            "well"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  sings",
+          "explanation": "can 뒤의 첫 동사는 원형이므로 sings → sing입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-e2",
+          "prompt": "자연스럽게 고친 문장은?",
+          "sentence": "The cake tastes sweetly.",
+          "options": [
+            "The cake tastes sweetly.",
+            "The cake tastes sweet.",
+            "The cake taste sweetly.",
+            "The cake is taste sweet."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  The cake tastes sweet.",
+          "explanation": "sweet는 주어 The cake의 성질을 설명하는 주격보어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 구조를 문장에 적용하기",
+      "paragraphs": [
+        "분석한 뼈대를 그대로 영작에 옮깁니다. 연습문제는 이 적용을 무작위로 묻습니다.",
+        "<<She sent me a letter.>>  →  me와 a letter 두 목적어. 4형식.",
+        "<<They kept the room clean.>>  →  the room = clean. 5형식.",
+        "<<The movie made me sad.>>  →  me = sad. 목적격보어.",
+        "한 줄 정리 : 자리를 읽은 다음, 그 자리대로 문장을 세웁니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "판단 순서",
+      "paragraphs": [
+        "① 수식어구를 잠시 걷어 내고 주어의 중심어를 찾습니다.",
+        "② 시제를 가진 핵심 동사를 찾습니다.",
+        "③ 동사가 꼭 필요로 하는 자리가 있는지 봅니다.",
+        "④ 그 자리가 대상(O)인지 설명(C)인지, S = C인지 O = C인지 확인합니다.",
+        "⑤ 시제·조동사·태는 핵심 동사부에서 읽습니다.",
+        "한 줄 정리 : 중심어 → 핵심 동사 → 필요한 자리 → O/C 관계 순서로 읽습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "개념확인 B · 한 번에 보기",
+      "paragraphs": [
+        "앞에서 본 영역을 한 번에 확인해 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d50-f1",
+          "prompt": "두 문장을 비교한 설명으로 알맞은 것은?",
+          "sentence": "She gave me a book. / The news made me happy.",
+          "options": [
+            "a book과 happy는 둘 다 동사가 받는 같은 목적어이다",
+            "me는 앞 문장에서만 목적어이고 뒤 문장에서는 목적어가 아니다",
+            "me는 공통 목적어, book은 목적어, happy는 보어",
+            "두 문장은 모두 4형식 수여 문장이고 보어는 어디에도 없다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  me는 공통 목적어, book은 목적어, happy는 보어",
+          "explanation": "give는 두 목적어, make는 목적어+목적격보어 관계를 만듭니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-f2",
+          "prompt": "같은 동사라도 형식이 달라질 수 있음을 가장 잘 보여 주는 것은?",
+          "sentence": "",
+          "options": [
+            "She runs in the park. / He runs every morning.",
+            "I am happy at home. / You are happy there now.",
+            "He can swim very well. / She can swim very well.",
+            "The soup smells good. / She smelled the soup."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  The soup smells good. / She smelled the soup.",
+          "explanation": "smell이 첫 문장에서는 2형식, 둘째 문장에서는 3형식으로 쓰였습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d50-f3",
+          "prompt": "조동사 뒤 형태가 올바른 문장은?",
+          "sentence": "",
+          "options": [
+            "She can sing well.",
+            "She can sings well.",
+            "She can singing well.",
+            "She can sang well."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  She can sing well.",
+          "explanation": "can 뒤에는 동사원형 sing이 옵니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "문장의 형식을 판단할 때는 이름을 먼저 외우지 않습니다. 수식어를 잠시 걷어 내고 주어와 핵심 동사를 찾은 뒤, 동사가 어떤 자리를 필요로 하고 그 자리가 목적어인지 보어인지 관계를 확인하면 문장의 뼈대가 보입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "영역 진단",
+      "paragraphs": [
+        "앞에서 고른 답을 영역별로 모았습니다. 맞은 영역과 다시 볼 영역을 함께 봅니다.",
+        "연습문제에서는 같은 영역을 영작으로 무작위로 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "문장의 뼈대",
+      "definition": "수식어를 걷어 낸 주어와 핵심 동사, 그리고 동사가 꼭 필요로 하는 자리입니다."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심에 시간·장소·방법을 더하는 말. 형식 판단에서는 잠시 걷어 냅니다."
+    },
+    {
+      "term": "S = C / O = C",
+      "definition": "주격보어는 주어를, 목적격보어는 목적어를 설명하는 관계입니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d50-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "마당에 있는 개가 밤에 크게 짖었다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "barked",
+        "loudly",
+        "at",
+        "night"
+      ],
+      "distractors": [
+        "yard",
+        "dogs",
+        "barks"
+      ],
+      "explanation": "The dog가 주어이고 barked가 핵심 동사입니다. in the yard, loudly, at night는 장소·방식·시간을 덧붙이는 수식어구입니다."
+    },
+    {
+      "id": "d50-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나의 남동생은 방과 후에 축구를 한다.",
+      "correctWords": [
+        "My",
+        "brother",
+        "plays",
+        "soccer",
+        "after",
+        "school"
+      ],
+      "distractors": [
+        "play",
+        "playing",
+        "played"
+      ],
+      "explanation": "My brother가 주어이고 plays가 핵심 동사입니다. soccer는 목적어, after school은 시간을 나타내는 수식어구입니다."
+    },
+    {
+      "id": "d50-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "교실 안의 학생들은 매일 영어를 공부한다.",
+      "correctWords": [
+        "The",
+        "students",
+        "study",
+        "English",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "studies",
+        "classroom",
+        "studied"
+      ],
+      "explanation": "The students가 주어이고 study가 핵심 동사입니다. English는 목적어이며 in the classroom과 every day는 장소·빈도를 나타냅니다."
+    },
+    {
+      "id": "d50-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 저녁 식사 후에 숙제를 끝냈다.",
+      "correctWords": [
+        "She",
+        "finished",
+        "her",
+        "homework",
+        "after",
+        "dinner"
+      ],
+      "distractors": [
+        "finishes",
+        "finish",
+        "finishing"
+      ],
+      "explanation": "She가 주어이고 finished가 동사, her homework가 목적어입니다. after dinner는 동작이 일어난 시간을 설명합니다."
+    },
+    {
+      "id": "d50-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "책상 위의 책들은 새것이다.",
+      "correctWords": [
+        "The",
+        "books",
+        "are",
+        "new"
+      ],
+      "distractors": [
+        "is",
+        "desk",
+        "were"
+      ],
+      "explanation": "The books가 주어이고 are가 연결동사입니다. on the desk는 책의 위치를 설명하며 new는 주격보어입니다."
+    },
+    {
+      "id": "d50-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 선생님이 되었다.",
+      "correctWords": [
+        "She",
+        "became",
+        "a",
+        "teacher"
+      ],
+      "distractors": [
+        "met",
+        "become",
+        "teachers"
+      ],
+      "explanation": "became은 주어의 상태 변화를 이어 주는 연결동사이고 a teacher는 She가 된 상태를 설명하는 주격보어입니다."
+    },
+    {
+      "id": "d50-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 선생님 한 명을 만났다.",
+      "correctWords": [
+        "She",
+        "met",
+        "a",
+        "teacher"
+      ],
+      "distractors": [
+        "became",
+        "meet",
+        "becomes"
+      ],
+      "explanation": "met는 목적어를 필요로 하는 3형식 동사이고 a teacher는 만난 대상을 나타내는 목적어입니다. became a teacher와 구조가 다릅니다."
+    },
+    {
+      "id": "d50-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 음악을 좋아한다.",
+      "correctWords": [
+        "He",
+        "likes",
+        "music"
+      ],
+      "distractors": [
+        "like",
+        "liked",
+        "liking"
+      ],
+      "explanation": "likes가 동사이고 music은 좋아하는 대상인 목적어입니다. music은 He의 상태를 설명하는 보어가 아닙니다."
+    },
+    {
+      "id": "d50-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 피곤해 보인다.",
+      "correctWords": [
+        "He",
+        "looks",
+        "tired"
+      ],
+      "distractors": [
+        "look",
+        "tiredly",
+        "looking"
+      ],
+      "explanation": "looks는 연결동사이고 tired는 He의 상태를 설명하는 주격보어입니다. He = tired인 2형식입니다."
+    },
+    {
+      "id": "d50-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 그를 주장으로 선출했다.",
+      "correctWords": [
+        "They",
+        "elected",
+        "him",
+        "captain"
+      ],
+      "distractors": [
+        "he",
+        "elects",
+        "captains"
+      ],
+      "explanation": "elected는 him을 captain으로 만들었다는 의미의 5형식 동사입니다. him과 captain이 같은 대상을 가리킵니다."
+    },
+    {
+      "id": "d50-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아기가 울었다.",
+      "correctWords": [
+        "The",
+        "baby",
+        "cried"
+      ],
+      "distractors": [
+        "cries",
+        "crying",
+        "cry"
+      ],
+      "explanation": "The baby가 주어이고 cried가 동사입니다. 목적어 없이 주어와 동사만으로 의미가 완성되는 1형식입니다."
+    },
+    {
+      "id": "d50-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "하늘이 어두워졌다.",
+      "correctWords": [
+        "The",
+        "sky",
+        "became",
+        "dark"
+      ],
+      "distractors": [
+        "darkly",
+        "become",
+        "becomes"
+      ],
+      "explanation": "became은 상태 변화를 나타내는 연결동사이고 dark는 The sky의 상태를 설명하는 주격보어입니다."
+    },
+    {
+      "id": "d50-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 창문을 열었다.",
+      "correctWords": [
+        "She",
+        "opened",
+        "the",
+        "window"
+      ],
+      "distractors": [
+        "opens",
+        "opening",
+        "open"
+      ],
+      "explanation": "opened가 동사이고 the window가 열린 대상인 목적어입니다. 창문은 She의 상태를 설명하는 보어가 아닙니다."
+    },
+    {
+      "id": "d50-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "삼촌은 나에게 카메라를 주었다.",
+      "correctWords": [
+        "My",
+        "uncle",
+        "gave",
+        "me",
+        "a",
+        "camera"
+      ],
+      "distractors": [
+        "gives",
+        "happy",
+        "give"
+      ],
+      "explanation": "gave는 me와 a camera 두 목적어를 취하는 4형식입니다. me는 받는 사람이고 a camera는 주어진 물건입니다."
+    },
+    {
+      "id": "d50-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 벽을 파랗게 칠했다.",
+      "correctWords": [
+        "They",
+        "painted",
+        "the",
+        "wall",
+        "blue"
+      ],
+      "distractors": [
+        "paints",
+        "painting",
+        "bluely"
+      ],
+      "explanation": "painted는 the wall을 blue한 상태로 만들었다는 5형식입니다. the wall과 blue가 주어-보어 관계를 이룹니다."
+    },
+    {
+      "id": "d50-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 어제 박물관을 방문했다.",
+      "correctWords": [
+        "They",
+        "visited",
+        "the",
+        "museum",
+        "yesterday"
+      ],
+      "distractors": [
+        "visit",
+        "visiting",
+        "visits"
+      ],
+      "explanation": "yesterday가 끝난 과거 시점을 나타내므로 visited를 씁니다. the museum은 방문한 대상인 목적어입니다."
+    },
+    {
+      "id": "d50-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 이곳에서 5년 동안 살아왔다.",
+      "correctWords": [
+        "She",
+        "has",
+        "lived",
+        "here",
+        "for",
+        "five",
+        "years"
+      ],
+      "distractors": [
+        "lives",
+        "living",
+        "live"
+      ],
+      "explanation": "has lived는 과거에 시작해 현재까지 이어지는 거주를 나타냅니다. for five years는 그 기간을 설명합니다."
+    },
+    {
+      "id": "d50-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 수영을 잘할 수 있다.",
+      "correctWords": [
+        "He",
+        "can",
+        "swim",
+        "well"
+      ],
+      "distractors": [
+        "swims",
+        "swimming",
+        "swam"
+      ],
+      "explanation": "can 뒤에는 주어와 관계없이 동사원형 swim을 씁니다. can이 가능의 의미를 담당합니다."
+    },
+    {
+      "id": "d50-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 창문은 톰에 의해 깨졌다.",
+      "correctWords": [
+        "The",
+        "window",
+        "was",
+        "broken",
+        "by",
+        "Tom"
+      ],
+      "distractors": [
+        "broke",
+        "breaking",
+        "breaks"
+      ],
+      "explanation": "was broken은 be동사와 과거분사가 결합한 수동태입니다. the window가 깨지는 대상이고 by Tom은 행위자를 나타냅니다."
+    },
+    {
+      "id": "d50-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "너는 오늘 그 일을 끝내야 한다.",
+      "correctWords": [
+        "You",
+        "must",
+        "finish",
+        "the",
+        "work",
+        "today"
+      ],
+      "distractors": [
+        "finishes",
+        "finished",
+        "finishing"
+      ],
+      "explanation": "must 뒤에는 동사원형 finish를 씁니다. must가 의무를 나타내며 today는 시간을 덧붙입니다."
+    },
+    {
+      "id": "d50-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 노래를 잘할 수 있다.",
+      "correctWords": [
+        "She",
+        "can",
+        "sing",
+        "well"
+      ],
+      "distractors": [
+        "sings",
+        "singing",
+        "sang"
+      ],
+      "explanation": "can 뒤에는 주어와 관계없이 동사원형 sing을 씁니다. can이 노래할 수 있다는 가능을 나타냅니다."
+    },
+    {
+      "id": "d50-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 케이크는 달콤한 맛이 난다.",
+      "correctWords": [
+        "The",
+        "cake",
+        "tastes",
+        "sweet"
+      ],
+      "distractors": [
+        "sweetly",
+        "taste",
+        "tasting"
+      ],
+      "explanation": "taste 뒤의 sweet은 케이크의 맛을 설명하는 형용사 주격보어입니다. 부사 sweetly가 아닙니다."
+    },
+    {
+      "id": "d50-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나에게 책 한 권을 주었다.",
+      "correctWords": [
+        "She",
+        "gave",
+        "me",
+        "a",
+        "book"
+      ],
+      "distractors": [
+        "gives",
+        "books",
+        "happy"
+      ],
+      "explanation": "gave는 받는 사람 me와 주어진 물건 a book을 함께 취하는 4형식입니다. book 앞에는 부정관사 a가 필요합니다."
+    },
+    {
+      "id": "d50-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 매일 축구를 한다.",
+      "correctWords": [
+        "He",
+        "plays",
+        "soccer",
+        "every",
+        "day"
+      ],
+      "distractors": [
+        "play",
+        "playing",
+        "played"
+      ],
+      "explanation": "주어가 He이므로 현재시제 동사에 -s를 붙여 plays를 씁니다. every day는 반복을 나타내는 시간 수식어구입니다."
+    },
+    {
+      "id": "d50-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 방은 미나에 의해 청소되었다.",
+      "correctWords": [
+        "The",
+        "room",
+        "was",
+        "cleaned",
+        "by",
+        "Mina"
+      ],
+      "distractors": [
+        "clean",
+        "cleaning",
+        "cleans"
+      ],
+      "explanation": "was cleaned는 be동사와 과거분사가 결합한 수동태입니다. the room이 청소되는 대상이고 by Mina는 행위자입니다."
+    },
+    {
+      "id": "d50-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 나에게 편지 한 통을 보냈다.",
+      "correctWords": [
+        "She",
+        "sent",
+        "me",
+        "a",
+        "letter"
+      ],
+      "distractors": [
+        "sends",
+        "send",
+        "letters"
+      ],
+      "explanation": "sent는 me와 a letter 두 목적어를 취하는 4형식입니다. me는 받는 사람이고 a letter는 보내진 물건입니다."
+    },
+    {
+      "id": "d50-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 그 방을 깨끗하게 유지했다.",
+      "correctWords": [
+        "They",
+        "kept",
+        "the",
+        "room",
+        "clean"
+      ],
+      "distractors": [
+        "keep",
+        "keeps",
+        "cleanly"
+      ],
+      "explanation": "kept는 the room을 clean한 상태로 유지했다는 5형식입니다. clean은 목적격보어인 형용사입니다."
+    },
+    {
+      "id": "d50-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내 여동생은 매일 밤 영어책을 읽는다.",
+      "correctWords": [
+        "My",
+        "sister",
+        "reads",
+        "English",
+        "books",
+        "every",
+        "night"
+      ],
+      "distractors": [
+        "read",
+        "reading",
+        "nights"
+      ],
+      "explanation": "My sister가 주어이고 reads가 동사, English books가 목적어입니다. every night은 반복되는 시간을 나타냅니다."
+    },
+    {
+      "id": "d50-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 방은 조용해졌다.",
+      "correctWords": [
+        "The",
+        "room",
+        "became",
+        "quiet"
+      ],
+      "distractors": [
+        "quietly",
+        "become",
+        "becomes"
+      ],
+      "explanation": "became은 상태 변화를 나타내는 연결동사이고 quiet은 The room의 상태를 설명하는 주격보어입니다."
+    },
+    {
+      "id": "d50-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 영화는 나를 슬프게 만들었다.",
+      "correctWords": [
+        "The",
+        "movie",
+        "made",
+        "me",
+        "sad"
+      ],
+      "distractors": [
+        "makes",
+        "sadly",
+        "make"
+      ],
+      "explanation": "made는 me를 sad한 상태로 만들었다는 5형식입니다. me와 sad가 주어와 보어처럼 연결됩니다."
+    }
+  ]
+}

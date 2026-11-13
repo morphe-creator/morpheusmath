@@ -1,0 +1,239 @@
+{
+ "figureId": "FG-DIV-05",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "종",
+   "x": 0.175,
+   "y": 0.875,
+   "size": 0.0485,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "속",
+   "x": 0.175,
+   "y": 0.7533,
+   "size": 0.0485,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "과",
+   "x": 0.175,
+   "y": 0.6317,
+   "size": 0.0485,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "목",
+   "x": 0.175,
+   "y": 0.51,
+   "size": 0.0485,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "강",
+   "x": 0.175,
+   "y": 0.3883,
+   "size": 0.0485,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "문",
+   "x": 0.175,
+   "y": 0.2667,
+   "size": 0.0485,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "계",
+   "x": 0.175,
+   "y": 0.145,
+   "size": 0.0485,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종 → 계: 점점 큰 무리",
+   "x": 0.025,
+   "y": 0.0667,
+   "size": 0.028,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원핵생물계",
+   "x": 0.4675,
+   "y": 0.1333,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵막 없음",
+   "x": 0.6406,
+   "y": 0.1033,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "단세포",
+   "x": 0.6406,
+   "y": 0.1683,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "원생생물계",
+   "x": 0.4675,
+   "y": 0.3183,
+   "size": 0.0355,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵막 있음",
+   "x": 0.6406,
+   "y": 0.2883,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대부분 단세포",
+   "x": 0.6406,
+   "y": 0.3533,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "균계",
+   "x": 0.4675,
+   "y": 0.5033,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵막 있음",
+   "x": 0.6406,
+   "y": 0.4733,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대부분 다세포",
+   "x": 0.6406,
+   "y": 0.5383,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식물계",
+   "x": 0.4675,
+   "y": 0.6883,
+   "size": 0.0355,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵막 있음",
+   "x": 0.6406,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다세포",
+   "x": 0.6406,
+   "y": 0.7233,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "동물계",
+   "x": 0.4675,
+   "y": 0.8733,
+   "size": 0.0355,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "핵막 있음",
+   "x": 0.6406,
+   "y": 0.8433,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다세포",
+   "x": 0.6406,
+   "y": 0.9083,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "figureId": "FG-TH-07",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "실험 장면",
+   "x": 0.2,
+   "y": 0.0758,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물 40 °C",
+   "x": 0.2062,
+   "y": 0.775,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도계",
+   "x": 0.0437,
+   "y": 0.2333,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(처음 20 °C)",
+   "x": 0.0437,
+   "y": 0.275,
+   "size": 0.0299,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "0",
+   "x": 0.475,
+   "y": 0.74,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.5969,
+   "y": 0.74,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.7188,
+   "y": 0.74,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.8406,
+   "y": 0.74,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.9625,
+   "y": 0.74,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.4637,
+   "y": 0.6111,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "25",
+   "x": 0.4637,
+   "y": 0.5139,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30",
+   "x": 0.4637,
+   "y": 0.4167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "35",
+   "x": 0.4637,
+   "y": 0.3194,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.4637,
+   "y": 0.2222,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시간(초)",
+   "x": 0.9625,
+   "y": 0.785,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "온도계 눈금(°C)",
+   "x": 0.4713,
+   "y": 0.0933,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 온도 40 °C",
+   "x": 0.9625,
+   "y": 0.1939,
+   "size": 0.0299,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.5,
+   "y": 0.6228,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "32",
+   "x": 0.6206,
+   "y": 0.4011,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "38",
+   "x": 0.745,
+   "y": 0.2844,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.8406,
+   "y": 0.2722,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "눈금이 서서히 올라가다 40 °C에서 멈춘다",
+   "x": 0.7188,
+   "y": 0.85,
+   "size": 0.0299,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

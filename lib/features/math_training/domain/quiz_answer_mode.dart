@@ -9,26 +9,63 @@ int? multipleChoiceOptionCount(MathProblem problem) {
 
   final kind = problem.functionExtras?.kind;
   if (kind == FunctionQuizKind.linearIdentify) return 4;
-  if (kind == FunctionQuizKind.linearFromTwoPoints) return 5;
+  // 기울기 순위: 왼쪽 전용 보기 패널 (graphLines). 번호 보기 줄 형식과 다름.
   if (kind == FunctionQuizKind.slopeRank) return null;
 
   final q = problem.question;
   if (q.contains('(1:선분') && q.contains('3:직선')) return 3;
-  if (q.contains('(답: 번호 1~4)') || q.contains('(답:번호 1~4)')) {
-    return 4;
+  bool hasNumberedOptions(int count) {
+    for (var i = 1; i <= count; i++) {
+      if (!RegExp('(^|\\n)$i\\.').hasMatch(q)) return false;
+    }
+    return true;
   }
+
+  for (final count in const [5, 4, 3, 2]) {
+    if (q.contains('1~$count') && hasNumberedOptions(count)) {
+      return count;
+    }
+  }
+  for (final count in const [5, 4, 3, 2]) {
+    if (parsed <= count && hasNumberedOptions(count)) {
+      return count;
+    }
+  }
+  if (q.contains('(답: 번호만 1~5)')) return 5;
   if (q.contains('(답: 번호만 1~4)')) return 4;
   if (q.contains('(답: 번호만, 예:')) return 5;
   return null;
 }
 
-bool isSingleInterceptSequential(MathProblem problem) {
-  final kind = problem.functionExtras?.kind;
-  return kind == FunctionQuizKind.lineInterceptSingle ||
-      kind == FunctionQuizKind.interceptFromEquation;
+/// 객관식·OX·전용 보기 UI: 오른쪽 칠판에서 필기/키패드 탭을 숨긴다.
+///
+/// - 정답은 왼쪽 보기 버튼(또는 O/X)으로만 고름
+/// - 오른쪽은 **참고 그래프/도형**(있으면) + **연습장**만 활성
+bool hidesAnswerInputTabs(MathProblem problem) {
+  if (problem.isOxQuiz) return true;
+  if (multipleChoiceOptionCount(problem) != null) return true;
+  // 기울기 순위 등: 번호 줄 보기는 없지만 전용 객관식 UI
+  if (problem.functionExtras?.kind == FunctionQuizKind.slopeRank) return true;
+  return false;
 }
 
-bool isDualInterceptSequential(MathProblem problem) => false;
+bool isDualInterceptSequential(MathProblem problem) {
+  if (problem.functionExtras?.kind != FunctionQuizKind.interceptFromEquation) {
+    return false;
+  }
+  final parsed = parseInterceptAnswer(problem.answer);
+  return parsed.$1 != null && parsed.$2 != null;
+}
+
+bool isSingleInterceptSequential(MathProblem problem) {
+  if (multipleChoiceOptionCount(problem) != null) return false;
+  final kind = problem.functionExtras?.kind;
+  if (kind != FunctionQuizKind.lineInterceptSingle &&
+      kind != FunctionQuizKind.interceptFromEquation) {
+    return false;
+  }
+  return !isDualInterceptSequential(problem);
+}
 
 bool isXYPairSequential(MathProblem problem, String levelId) =>
     needsXYPairSequentialInput(levelId, problem.answer);
@@ -37,9 +74,10 @@ bool usesXYPairSequentialInput(MathProblem problem, String levelId) =>
     isXYPairSequential(problem, levelId);
 
 bool isLinearEquationSequential(MathProblem problem) {
+  if (multipleChoiceOptionCount(problem) != null) return false;
   final kind = problem.functionExtras?.kind;
   return kind == FunctionQuizKind.linearFromIntercepts;
 }
 
 bool usesInterceptSequentialInput(MathProblem problem) =>
-    isSingleInterceptSequential(problem);
+    isSingleInterceptSequential(problem) || isDualInterceptSequential(problem);

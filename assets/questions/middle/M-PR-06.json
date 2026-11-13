@@ -1,0 +1,262 @@
+{
+  "id": "M-PR-06",
+  "grade": "middle",
+  "title": "순서 없이 뽑기",
+  "sGradeSeconds": 7.0,
+  "gradeStepSeconds": 0.7,
+  "defaultCount": 20,
+  "answerPrefix": "",
+  "symbols": [],
+  "problems": [
+    {
+      "question": "5명 중 대표 2명을 뽑는 경우의 수는?",
+      "answer": "10",
+      "explanation": "순서를 생각하지 않으므로 5 × 4 ÷ 2 = 10"
+    },
+    {
+      "question": "4개의 공 A,B,C,D 중 2개를 고르는 경우의 수는?",
+      "answer": "6",
+      "explanation": "4 × 3 ÷ 2 = 6"
+    },
+    {
+      "question": "6명 중 청소 당번 2명을 뽑는 경우의 수는?",
+      "answer": "15",
+      "explanation": "6 × 5 ÷ 2 = 15"
+    },
+    {
+      "question": "7권 중 읽을 책 2권을 고르는 경우의 수는?",
+      "answer": "21",
+      "explanation": "7 × 6 ÷ 2 = 21"
+    },
+    {
+      "question": "5개의 점 중 두 점을 이어 선분을 만드는 경우의 수는?",
+      "answer": "10",
+      "explanation": "두 점 선택: 5 × 4 ÷ 2 = 10"
+    },
+    {
+      "question": "6팀 중 경기할 두 팀을 고르는 경우의 수는?",
+      "answer": "15",
+      "explanation": "6 × 5 ÷ 2 = 15"
+    },
+    {
+      "question": "5명 중 3명을 한 모둠으로 뽑는 경우의 수는?",
+      "answer": "10",
+      "explanation": "5명 중 제외할 2명을 고르는 것과 같아 10"
+    },
+    {
+      "question": "6개 메뉴 중 3개를 고르는 경우의 수는?",
+      "answer": "20",
+      "explanation": "6 × 5 × 4 ÷ (3 × 2 × 1) = 20"
+    },
+    {
+      "question": "4명 중 3명을 뽑는 경우의 수는?",
+      "answer": "4",
+      "explanation": "빠지는 1명을 고르면 되므로 4"
+    },
+    {
+      "question": "8명 중 대표 2명을 뽑는 경우의 수는?",
+      "answer": "28",
+      "explanation": "8 × 7 ÷ 2 = 28"
+    },
+    {
+      "question": "7개의 색 중 3색을 고르는 경우의 수는?",
+      "answer": "35",
+      "explanation": "7 × 6 × 5 ÷ 6 = 35"
+    },
+    {
+      "question": "서로 다른 카드 5장 중 2장을 동시에 뽑는 경우의 수는?",
+      "answer": "10",
+      "explanation": "5 × 4 ÷ 2 = 10"
+    },
+    {
+      "question": "6개의 꼭짓점 중 두 꼭짓점을 골라 대각선 또는 변을 만드는 경우의 수는?",
+      "answer": "15",
+      "explanation": "두 꼭짓점 선택: 6 × 5 ÷ 2 = 15"
+    },
+    {
+      "question": "9명 중 2명을 면담 대상으로 고르는 경우의 수는?",
+      "answer": "36",
+      "explanation": "9 × 8 ÷ 2 = 36"
+    },
+    {
+      "question": "5종류 간식 중 3종류를 고르는 경우의 수는?",
+      "answer": "10",
+      "explanation": "5명 중 3명 선택과 같아 10"
+    },
+    {
+      "question": "4개의 동아리 중 2개를 가입 후보로 고르는 경우의 수는?",
+      "answer": "6",
+      "explanation": "4 × 3 ÷ 2 = 6"
+    },
+    {
+      "question": "8개의 문제 중 3문제를 고르는 경우의 수는?",
+      "answer": "56",
+      "explanation": "8 × 7 × 6 ÷ 6 = 56"
+    },
+    {
+      "question": "7명 중 5명을 뽑는 경우의 수는?",
+      "answer": "21",
+      "explanation": "뽑지 않을 2명을 고르는 것과 같아 7 × 6 ÷ 2 = 21"
+    },
+    {
+      "question": "6명 중 4명을 뽑는 경우의 수는?",
+      "answer": "15",
+      "explanation": "뽑지 않을 2명을 고르는 것과 같아 15"
+    },
+    {
+      "question": "10개 중 2개를 고르는 경우의 수는?",
+      "answer": "45",
+      "explanation": "10 × 9 ÷ 2 = 45"
+    },
+    {
+      "question": "6명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "15",
+      "explanation": "순서가 없으므로 6C2 = 15"
+    },
+    {
+      "question": "7명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "35",
+      "explanation": "순서가 없으므로 7C3 = 35"
+    },
+    {
+      "question": "8명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "28",
+      "explanation": "순서가 없으므로 8C2 = 28"
+    },
+    {
+      "question": "9명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "84",
+      "explanation": "순서가 없으므로 9C3 = 84"
+    },
+    {
+      "question": "10명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "45",
+      "explanation": "순서가 없으므로 10C2 = 45"
+    },
+    {
+      "question": "11명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "165",
+      "explanation": "순서가 없으므로 11C3 = 165"
+    },
+    {
+      "question": "12명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "66",
+      "explanation": "순서가 없으므로 12C2 = 66"
+    },
+    {
+      "question": "6명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "20",
+      "explanation": "순서가 없으므로 6C3 = 20"
+    },
+    {
+      "question": "7명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "21",
+      "explanation": "순서가 없으므로 7C2 = 21"
+    },
+    {
+      "question": "8명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "56",
+      "explanation": "순서가 없으므로 8C3 = 56"
+    },
+    {
+      "question": "9명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "36",
+      "explanation": "순서가 없으므로 9C2 = 36"
+    },
+    {
+      "question": "10명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "120",
+      "explanation": "순서가 없으므로 10C3 = 120"
+    },
+    {
+      "question": "11명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "55",
+      "explanation": "순서가 없으므로 11C2 = 55"
+    },
+    {
+      "question": "12명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "220",
+      "explanation": "순서가 없으므로 12C3 = 220"
+    },
+    {
+      "question": "6명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "15",
+      "explanation": "순서가 없으므로 6C2 = 15"
+    },
+    {
+      "question": "7명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "35",
+      "explanation": "순서가 없으므로 7C3 = 35"
+    },
+    {
+      "question": "8명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "28",
+      "explanation": "순서가 없으므로 8C2 = 28"
+    },
+    {
+      "question": "9명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "84",
+      "explanation": "순서가 없으므로 9C3 = 84"
+    },
+    {
+      "question": "10명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "45",
+      "explanation": "순서가 없으므로 10C2 = 45"
+    },
+    {
+      "question": "11명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "165",
+      "explanation": "순서가 없으므로 11C3 = 165"
+    },
+    {
+      "question": "12명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "66",
+      "explanation": "순서가 없으므로 12C2 = 66"
+    },
+    {
+      "question": "6명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "20",
+      "explanation": "순서가 없으므로 6C3 = 20"
+    },
+    {
+      "question": "7명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "21",
+      "explanation": "순서가 없으므로 7C2 = 21"
+    },
+    {
+      "question": "8명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "56",
+      "explanation": "순서가 없으므로 8C3 = 56"
+    },
+    {
+      "question": "9명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "36",
+      "explanation": "순서가 없으므로 9C2 = 36"
+    },
+    {
+      "question": "10명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "120",
+      "explanation": "순서가 없으므로 10C3 = 120"
+    },
+    {
+      "question": "11명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "55",
+      "explanation": "순서가 없으므로 11C2 = 55"
+    },
+    {
+      "question": "12명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "220",
+      "explanation": "순서가 없으므로 12C3 = 220"
+    },
+    {
+      "question": "6명 중 2명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "15",
+      "explanation": "순서가 없으므로 6C2 = 15"
+    },
+    {
+      "question": "7명 중 3명을 순서 없이 뽑는 경우의 수는?",
+      "answer": "35",
+      "explanation": "순서가 없으므로 7C3 = 35"
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "b15": {
+    "code": "B-15",
+    "fileTag": "B15_조동사1",
+    "title": "조동사1 · 원형 · 의미 · be≠조동사 · will be",
+    "goal": "조동사+동사원형, 의미(유/무), 수동태의 be≠조동사, will be를 이해한다.",
+    "focus": "조동사+원형 · 의미 대비 · be≠조동사 · will is 금지",
+    "theory": [
+      {
+        "title": "1. 조동사가 하는 일",
+        "paragraphs": [
+          "시제가 “언제의 틀”이라면, 조동사는 동사를 보조해서 정확한 의미를 전달합니다.",
+          "구조: 조동사 + 동사원형 (can swim / must finish / should study)",
+          "I swim. (나는 수영한다.)",
+          "I can swim. (나는 수영할 수 있다.)",
+          "I must swim. (나는 수영해야만 한다.)",
+          "조동사 뒤에는 반드시 동사원형이 옵니다.",
+          "틀리기 쉬운 예: She can swims (X) → She can swim (O)",
+          "틀리기 쉬운 예: He must to go (X) → He must go (O)",
+          "시제(시간) 표현은 조동사 쪽으로 올리는 경우가 많습니다. 예) can / could — 자세한 과거는 조동사2.",
+          "You can ask your friend to go there. (물어볼 수 있다.)",
+          "You could ask your friend to go there. (물어볼 수 있었다.)"
+        ],
+        "miniChecks": [
+          {
+            "id": "b15-m1",
+            "prompt": "확인 · 조동사 뒤 형태",
+            "sentence": "She can _____ well.",
+            "options": [
+              "swims",
+              "swim",
+              "swimming",
+              "to swim"
+            ],
+            "correctIndex": 1,
+            "explanation": "조동사 + 동사원형."
+          }
+        ]
+      },
+      {
+        "title": "2. 기본 조동사들의 기본 의미",
+        "paragraphs": [
+          "각 조동사의 뜻은 “없을 때 / 있을 때”를 나란히 보면 더 잘 잡힙니다.",
+          "· can — 가능·능력 / 가벼운 허가 · 없음: I swim. → 있음: I can swim.",
+          "· may — 허가·가능성 · You leave now. → You may leave now.",
+          "· must — 강한 의무·필연 · You wear a seat belt. → You must wear a seat belt.",
+          "· should — 권고 · You sleep early. → You should sleep early.",
+          "· will — 의지·약속·예측 · I help you. → I will help you.",
+          "· would — will 의 과거·정중·가정 · I like some tea. → I would like some tea."
+        ],
+        "miniChecks": [
+          {
+            "id": "b15-m2",
+            "prompt": "확인 · 의미",
+            "sentence": "강한 의무 — “반드시 ~해야”",
+            "options": [
+              "can",
+              "should",
+              "must",
+              "may"
+            ],
+            "correctIndex": 2,
+            "explanation": "must ≈ 강한 의무."
+          }
+        ]
+      },
+      {
+        "title": "3. am / are / is 는 조동사가 아니다",
+        "paragraphs": [
+          "핵심: 수동태의 be 동사도 조동사가 아닙니다.",
+          "am / is / are 는 be 동사의 현재 인칭 형태입니다. 원형은 be.",
+          "조동사(can, must, will…)는 태도 표지, am/is/are 는 be 자체. 역할이 다릅니다.",
+          "수동태에서도 be 는 be + p.p. 자리에 옵니다. 이때도 be 는 조동사가 아니라 be 동사입니다.",
+          "예) The door is opened. — is(be 현재) + opened(p.p.)",
+          "예) She is a teacher. (be) vs She can teach. (조동사+원형)"
+        ],
+        "miniChecks": [
+          {
+            "id": "b15-m3",
+            "prompt": "확인 · be와 조동사",
+            "sentence": "She is a student. 에서 is 는?",
+            "options": [
+              "조동사 can 과 같은 태도 표지",
+              "be 동사의 현재형 (원형 be)",
+              "과거분사",
+              "will 과 같이 항상 원형만 쓰는 표지"
+            ],
+            "correctIndex": 1,
+            "explanation": "is = be 현재. 수동·일반 모두 조동사 아님."
+          }
+        ]
+      },
+      {
+        "title": "4. am / are / is — 원형은 be · will be",
+        "paragraphs": [
+          "am, are, is 는 현재형이지 동사원형이 아닙니다. 원형은 be.",
+          "현재: I am / you are / he·she·it is / we·they are · 과거: was / were",
+          "will 뒤에는 동사원형. be 가 필요하면 will be.",
+          "It will be fine. / The door will be opened. (O)",
+          "It will is fine. / will is opened. (X)"
+        ],
+        "miniChecks": [
+          {
+            "id": "b15-m4",
+            "prompt": "확인 · will be",
+            "sentence": "The room _____ clean tomorrow.",
+            "options": [
+              "will is",
+              "will be",
+              "will are",
+              "can is"
+            ],
+            "correctIndex": 1,
+            "explanation": "will + be."
+          }
+        ]
+      },
+      {
+        "title": "5. 조동사1 · 한 줄 기억",
+        "paragraphs": [
+          "조동사 = 태도 층 + 동사원형.",
+          "am/is/are = be 현재. 수동태의 be도 조동사가 아니다.",
+          "will is 금지 → will be.",
+          "다음(조동사2): 조동사+수동, 과거·주의."
+        ]
+      }
+    ],
+    "practiceTypes": [
+      {
+        "typeId": "Md1-A",
+        "typeTitle": "유형 A · 원형 · 구조",
+        "typeGoal": "조동사+원형",
+        "items": [
+          {
+            "id": "b15-1",
+            "prompt": "조동사 뒤 형태",
+            "sentence": "She can _____ well.",
+            "options": [
+              "swims",
+              "swim",
+              "swimming",
+              "to swim"
+            ],
+            "correctIndex": 1,
+            "explanation": "원형."
+          },
+          {
+            "id": "b15-2",
+            "prompt": "조동사(+원형)",
+            "sentence": "You must finish your homework.",
+            "options": [
+              "You",
+              "must finish",
+              "your homework 만",
+              "is finish"
+            ],
+            "correctIndex": 1,
+            "explanation": "must + finish."
+          },
+          {
+            "id": "b15-7",
+            "prompt": "틀린 문장",
+            "sentence": "고르세요.",
+            "options": [
+              "She can dance.",
+              "He must go.",
+              "It will be OK.",
+              "He can dances."
+            ],
+            "correctIndex": 3,
+            "explanation": "can dances (X)."
+          }
+        ]
+      },
+      {
+        "typeId": "Md1-B",
+        "typeTitle": "유형 B · 의미 · be · will be",
+        "typeGoal": "의미·be≠조동사·will be",
+        "items": [
+          {
+            "id": "b15-3",
+            "prompt": "유/무 대비",
+            "sentence": "I swim. → I can swim.",
+            "options": [
+              "의무",
+              "가능·능력",
+              "과거",
+              "수동"
+            ],
+            "correctIndex": 1,
+            "explanation": "can = 가능."
+          },
+          {
+            "id": "b15-4",
+            "prompt": "강한 의무",
+            "sentence": "반드시 ~해야",
+            "options": [
+              "can",
+              "should",
+              "must",
+              "may"
+            ],
+            "correctIndex": 2,
+            "explanation": "must."
+          },
+          {
+            "id": "b15-5",
+            "prompt": "수동에서 is",
+            "sentence": "The door is opened.",
+            "options": [
+              "is=조동사",
+              "is=be 현재. 수동 be도 조동사 아님",
+              "항상 원형만",
+              "과거분사"
+            ],
+            "correctIndex": 1,
+            "explanation": "be≠조동사."
+          },
+          {
+            "id": "b15-6",
+            "prompt": "미래",
+            "sentence": "The room _____ clean tomorrow.",
+            "options": [
+              "will is",
+              "will be",
+              "will are",
+              "can is"
+            ],
+            "correctIndex": 1,
+            "explanation": "will be."
+          },
+          {
+            "id": "b15-8",
+            "prompt": "옳지 않은 설명",
+            "sentence": "조동사1",
+            "options": [
+              "원형",
+              "am/is/are=be·조동사 아님",
+              "will is 정석",
+              "must≈강한 의무"
+            ],
+            "correctIndex": 2,
+            "explanation": "will is (X)."
+          }
+        ]
+      }
+    ]
+  },
+  "b16": {
+    "code": "B-16",
+    "fileTag": "B16_조동사2",
+    "title": "조동사2 · 조동사+수동 · 과거·주의",
+    "goal": "조동사+be+p.p., could/would/might, must→had to를 이해한다.",
+    "focus": "조동사+be+p.p. · could · had to · Why? 팝업",
+    "theory": [
+      {
+        "title": "1. 조동사와 수동태",
+        "paragraphs": [
+          "조동사1: 조동사+원형, 수동태의 be는 조동사가 아님.",
+          "조동사+수동: 조동사 + be + p.p. (여기 be도 원형)",
+          "능동: He can get a gold bar from pirates.",
+          "수동: A gold bar can be gotten from pirates.",
+          "You can ask your friend to go there. → Your friend can be asked to go there."
+        ],
+        "miniChecks": [
+          {
+            "id": "b16-m1",
+            "prompt": "확인 · 조동사+수동",
+            "sentence": "A gold bar _____ from pirates.",
+            "options": [
+              "can get",
+              "can be gotten",
+              "can is gotten",
+              "must getted"
+            ],
+            "correctIndex": 1,
+            "explanation": "조동사+be+p.p."
+          }
+        ]
+      },
+      {
+        "title": "2. 과거 시제의 조동사와 주의사항",
+        "paragraphs": [
+          "can → could / will → would / may → might",
+          "When I was young, I could swim fast.",
+          "① 시제는 조동사로 올리는 경우가 많지만, 과거형이 어려운 것도 있다. 예) must",
+          "② 과거만이 아니라 정중·약한 가능·가정도 있다. 예) could, might, would",
+          "조동사 뒤는 항상 원형. could swam (X) → could swim (O)"
+        ],
+        "whyNotes": [
+          {
+            "paragraphIndex": 2,
+            "title": "Why? · must 와 과거",
+            "body": "must 는 can→could처럼 한 칸으로 안 바뀝니다. 과거 의무는 had to + 원형. I musted… (X) / I had to… (O)"
+          },
+          {
+            "paragraphIndex": 3,
+            "title": "Why? · could / might / would",
+            "body": "과거만이 아님. 정중 Could you…? / 약한 가능 It might rain. / 가정 I would go if…"
+          }
+        ],
+        "miniChecks": [
+          {
+            "id": "b16-m2",
+            "prompt": "확인 · 과거 능력",
+            "sentence": "When I was five, I _____ ride a bike.",
+            "options": [
+              "can",
+              "could",
+              "musted",
+              "will is"
+            ],
+            "correctIndex": 1,
+            "explanation": "could + 원형."
+          },
+          {
+            "id": "b16-m3",
+            "prompt": "확인 · must 과거",
+            "sentence": "어제 보고서를 끝마쳐야 했다.",
+            "options": [
+              "I musted finish …",
+              "I had to finish …",
+              "I will is finish …",
+              "I am finish …"
+            ],
+            "correctIndex": 1,
+            "explanation": "had to."
+          }
+        ]
+      },
+      {
+        "title": "3. 조동사2 · 한 줄 기억",
+        "paragraphs": [
+          "조동사+수동 = 조동사 + be + p.p.",
+          "과거: could/would/might + 원형 · must 과거 의무는 had to",
+          "could/might/would 는 과거만이 아님."
+        ]
+      }
+    ],
+    "practiceTypes": [
+      {
+        "typeId": "Md2-A",
+        "typeTitle": "유형 A · 조동사 + 수동",
+        "typeGoal": "조동사+be+p.p. · will be",
+        "items": [
+          {
+            "id": "b16-1",
+            "prompt": "조동사+수동",
+            "sentence": "A gold bar _____ from pirates.",
+            "options": [
+              "can get",
+              "can be gotten",
+              "can is gotten",
+              "must getted"
+            ],
+            "correctIndex": 1,
+            "explanation": "can be gotten."
+          },
+          {
+            "id": "b16-2",
+            "prompt": "능동→수동",
+            "sentence": "Your friend _____.",
+            "options": [
+              "can ask",
+              "can be asked",
+              "can is asked",
+              "must asked"
+            ],
+            "correctIndex": 1,
+            "explanation": "can be asked."
+          },
+          {
+            "id": "b16-3",
+            "prompt": "틀린 형태",
+            "sentence": "문 열림",
+            "options": [
+              "will be opened",
+              "can be opened",
+              "will is opened",
+              "must be opened"
+            ],
+            "correctIndex": 2,
+            "explanation": "will is (X)."
+          },
+          {
+            "id": "b16-10",
+            "prompt": "will + 수동",
+            "sentence": "The letter _____ sent tomorrow.",
+            "options": [
+              "will is",
+              "will be",
+              "can is",
+              "musted be"
+            ],
+            "correctIndex": 1,
+            "explanation": "will be + sent."
+          }
+        ]
+      },
+      {
+        "typeId": "Md2-B",
+        "typeTitle": "유형 B · 과거·주의 · 혼합",
+        "typeGoal": "could / had to / 혼합",
+        "items": [
+          {
+            "id": "b16-4",
+            "prompt": "과거 능력",
+            "sentence": "When I was five, I _____ ride a bike.",
+            "options": [
+              "can",
+              "could",
+              "musted",
+              "will is"
+            ],
+            "correctIndex": 1,
+            "explanation": "could."
+          },
+          {
+            "id": "b16-5",
+            "prompt": "must 과거",
+            "sentence": "어제 끝마쳐야 했다.",
+            "options": [
+              "musted",
+              "had to",
+              "will is",
+              "am finish"
+            ],
+            "correctIndex": 1,
+            "explanation": "had to."
+          },
+          {
+            "id": "b16-6",
+            "prompt": "could 설명",
+            "sentence": "Could you help me?",
+            "options": [
+              "항상 과거만",
+              "정중·가능·가정도",
+              "뒤에 -ed",
+              "am/is/are와 같음"
+            ],
+            "correctIndex": 1,
+            "explanation": "과거만이 아님."
+          },
+          {
+            "id": "b16-7",
+            "prompt": "틀린 것",
+            "sentence": "고르세요.",
+            "options": [
+              "could swim",
+              "might rain",
+              "could swam",
+              "would help"
+            ],
+            "correctIndex": 2,
+            "explanation": "could swam (X)."
+          },
+          {
+            "id": "b16-8",
+            "prompt": "옳지 않은 설명",
+            "sentence": "총정리",
+            "options": [
+              "원형",
+              "수동 be=조동사",
+              "조동사+be+p.p.",
+              "had to 주의"
+            ],
+            "correctIndex": 1,
+            "explanation": "be≠조동사."
+          },
+          {
+            "id": "b16-9",
+            "prompt": "어긋난 짝",
+            "sentence": "고르세요.",
+            "options": [
+              "can dance",
+              "can be moved",
+              "will be ready",
+              "can dances 맞음"
+            ],
+            "correctIndex": 3,
+            "explanation": "can dances (X)."
+          }
+        ]
+      }
+    ]
+  }
+}

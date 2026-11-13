@@ -1,0 +1,120 @@
+{
+ "figureId": "FG-IACB-01",
+ "canvas": [
+  1600,
+  750
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "산 수용액",
+   "x": 0.1562,
+   "y": 0.0973,
+   "size": 0.048,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신맛",
+   "x": 0.1313,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신맛이 난다",
+   "x": 0.1313,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "푸른색\n리트머스 종이",
+   "x": 0.3187,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉게 변한다",
+   "x": 0.3187,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마그네슘 리본",
+   "x": 0.5062,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수소 기체가\n발생한다",
+   "x": 0.5062,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "탄산 칼슘\n(대리석)",
+   "x": 0.6937,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이산화 탄소가\n발생한다",
+   "x": 0.6937,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전류",
+   "x": 0.8812,
+   "y": 0.6107,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전류가 흐른다",
+   "x": 0.8812,
+   "y": 0.838,
+   "size": 0.04267,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

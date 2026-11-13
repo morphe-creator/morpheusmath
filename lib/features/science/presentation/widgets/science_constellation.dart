@@ -23,8 +23,10 @@ class ScienceMapHeader extends StatelessWidget {
   final VoidCallback onBack;
   final bool testerActive;
   final VoidCallback onTesterTap;
+
   /// Admin Google only.
   final bool showTester;
+
   /// 오른쪽 상단 만능별+소모 별 등.
   final Widget? trailing;
 
@@ -49,7 +51,7 @@ class ScienceMapHeader extends StatelessWidget {
                   title,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
+                  style: TextStyle(
                     color: Colors.white,
                     fontSize: 20,
                     fontWeight: FontWeight.w900,
@@ -109,7 +111,10 @@ class ScienceMapHeader extends StatelessWidget {
               style: TextButton.styleFrom(
                 minimumSize: Size.zero,
                 tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 7,
+                ),
                 foregroundColor: Colors.white,
                 backgroundColor: testerActive
                     ? const Color(0xFF5C6BC0)
@@ -128,10 +133,7 @@ class ScienceMapHeader extends StatelessWidget {
               ),
             ),
           ],
-          if (trailing != null) ...[
-            const SizedBox(width: 8),
-            trailing!,
-          ],
+          if (trailing != null) ...[const SizedBox(width: 8), trailing!],
         ],
       ),
     );
@@ -144,11 +146,17 @@ class ScienceZoneBanner extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.accent,
+    this.actionLabel,
+    this.onAction,
   });
 
   final String title;
   final String subtitle;
   final Color accent;
+
+  /// 배너 오른쪽에 붙는 작은 바로가기 버튼(예: 인포그래픽 모아보기). 둘 다 있어야 보인다.
+  final String? actionLabel;
+  final VoidCallback? onAction;
 
   @override
   Widget build(BuildContext context) {
@@ -156,10 +164,7 @@ class ScienceZoneBanner extends StatelessWidget {
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(14),
         gradient: LinearGradient(
-          colors: [
-            accent.withValues(alpha: 0.22),
-            Colors.transparent,
-          ],
+          colors: [accent.withValues(alpha: 0.22), Colors.transparent],
         ),
         border: Border.all(color: accent.withValues(alpha: 0.35)),
       ),
@@ -197,6 +202,52 @@ class ScienceZoneBanner extends StatelessWidget {
                 ],
               ),
             ),
+            if (actionLabel != null && onAction != null) ...[
+              const SizedBox(width: 8),
+              Semantics(
+                button: true,
+                label: actionLabel,
+                excludeSemantics: true,
+                child: Material(
+                  color: accent.withValues(alpha: 0.18),
+                  shape: StadiumBorder(
+                    side: BorderSide(color: accent.withValues(alpha: 0.6)),
+                  ),
+                  child: InkWell(
+                    key: const ValueKey('science-zone-gallery-button'),
+                    onTap: onAction,
+                    customBorder: const StadiumBorder(),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 6,
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            Icons.collections_outlined,
+                            color: accent,
+                            size: 14,
+                          ),
+                          const SizedBox(width: 4),
+                          Text(
+                            actionLabel!,
+                            maxLines: 1,
+                            style: TextStyle(
+                              color: accent,
+                              fontWeight: FontWeight.w900,
+                              fontSize: 11,
+                              height: 1.0,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
           ],
         ),
       ),
@@ -212,6 +263,7 @@ class ScienceLevelNode extends StatelessWidget {
     required this.isCurrent,
     required this.stars,
     required this.onTap,
+    required this.scale,
     this.letterGrade,
   });
 
@@ -220,6 +272,7 @@ class ScienceLevelNode extends StatelessWidget {
   final bool isCurrent;
   final int stars;
   final VoidCallback onTap;
+  final double scale;
 
   /// 연습·심화: S/A/B/C/D. 있으면 별 대신 글자를 보여 준다.
   final String? letterGrade;
@@ -232,19 +285,21 @@ class ScienceLevelNode extends StatelessWidget {
             ScienceNodeKind.theory => const Color(0xFF64B5F6),
             ScienceNodeKind.lab => const Color(0xFF4DB6AC),
             ScienceNodeKind.practice => const Color(0xFFFFB74D),
+            ScienceNodeKind.exam => const Color(0xFFFFCA28),
             ScienceNodeKind.advanced => const Color(0xFFE57373),
           };
-    const size = 72.0;
+    final size = 72 * scale;
     final icon = switch (level.kind) {
       ScienceNodeKind.theory => Icons.menu_book_rounded,
       ScienceNodeKind.lab => Icons.science_rounded,
       ScienceNodeKind.practice => Icons.edit_note_rounded,
+      ScienceNodeKind.exam => Icons.fact_check_rounded,
       ScienceNodeKind.advanced => Icons.bolt_rounded,
     };
 
     return SizedBox(
-      width: 80,
-      height: 108,
+      width: 80 * scale,
+      height: 108 * scale,
       child: Column(
         children: [
           Material(
@@ -265,13 +320,8 @@ class ScienceLevelNode extends StatelessWidget {
                             accent.withValues(alpha: 0.45),
                             const Color(0xFF0A1028),
                           ]
-                        : const [
-                            Color(0xFF263238),
-                            Color(0xFF111827),
-                          ],
-                    stops: unlocked
-                        ? const [0.0, 0.55, 1.0]
-                        : const [0.0, 1.0],
+                        : const [Color(0xFF263238), Color(0xFF111827)],
+                    stops: unlocked ? const [0.0, 0.55, 1.0] : const [0.0, 1.0],
                   ),
                   border: Border.all(
                     color: isCurrent
@@ -295,17 +345,17 @@ class ScienceLevelNode extends StatelessWidget {
                           Icon(
                             icon,
                             color: Colors.white.withValues(alpha: 0.92),
-                            size: 18,
+                            size: 18 * scale,
                           ),
-                          const SizedBox(height: 2),
+                          SizedBox(height: 2 * scale),
                           Text(
                             level.kindLabelKo,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             textAlign: TextAlign.center,
-                            style: const TextStyle(
+                            style: TextStyle(
                               color: Colors.white,
-                              fontSize: 11,
+                              fontSize: 11 * scale,
                               fontWeight: FontWeight.w900,
                               height: 1.1,
                             ),
@@ -315,13 +365,37 @@ class ScienceLevelNode extends StatelessWidget {
                     : Icon(
                         Icons.lock_rounded,
                         color: Colors.white.withValues(alpha: 0.42),
-                        size: 26,
+                        size: 26 * scale,
                       ),
               ),
             ),
           ),
-          const SizedBox(height: 4),
-          _NodeScoreRow(stars: stars, letterGrade: letterGrade),
+          SizedBox(height: 4 * scale),
+          if (level.isLab)
+            Container(
+              padding: EdgeInsets.symmetric(
+                horizontal: 9 * scale,
+                vertical: 3 * scale,
+              ),
+              decoration: BoxDecoration(
+                color: const Color(0xFF4DB6AC).withValues(alpha: 0.22),
+                borderRadius: BorderRadius.circular(999),
+                border: Border.all(
+                  color: const Color(0xFF80CBC4).withValues(alpha: 0.85),
+                ),
+              ),
+              child: Text(
+                '무료',
+                style: TextStyle(
+                  color: const Color(0xFFB2DFDB),
+                  fontSize: 10 * scale,
+                  fontWeight: FontWeight.w900,
+                  height: 1,
+                ),
+              ),
+            )
+          else
+            _NodeScoreRow(stars: stars, letterGrade: letterGrade),
         ],
       ),
     );
@@ -329,10 +403,7 @@ class ScienceLevelNode extends StatelessWidget {
 }
 
 class _NodeScoreRow extends StatelessWidget {
-  const _NodeScoreRow({
-    required this.stars,
-    this.letterGrade,
-  });
+  const _NodeScoreRow({required this.stars, this.letterGrade});
 
   final int stars;
   final String? letterGrade;
@@ -360,10 +431,7 @@ class _NodeScoreRow extends StatelessWidget {
           fontWeight: FontWeight.w900,
           height: 1.0,
           shadows: [
-            Shadow(
-              color: color.withValues(alpha: 0.45),
-              blurRadius: 6,
-            ),
+            Shadow(color: color.withValues(alpha: 0.45), blurRadius: 6),
           ],
         ),
       );
@@ -433,11 +501,7 @@ class SciencePathPainter extends CustomPainter {
         ..shader = const LinearGradient(
           begin: Alignment.centerLeft,
           end: Alignment.centerRight,
-          colors: [
-            Color(0xFF64B5F6),
-            Color(0xFF4DB6AC),
-            Color(0xFFFFD54F),
-          ],
+          colors: [Color(0xFF64B5F6), Color(0xFF4DB6AC), Color(0xFFFFD54F)],
         ).createShader(Rect.fromLTWH(0, 0, size.width, size.height)),
     );
   }
@@ -465,10 +529,7 @@ class CosmicMapBackdropPainter extends CustomPainter {
       rect,
       Paint()
         ..shader = RadialGradient(
-          center: Alignment(
-            math.sin(progress * math.pi * 2) * 0.15,
-            -0.35,
-          ),
+          center: Alignment(math.sin(progress * math.pi * 2) * 0.15, -0.35),
           radius: 1.35,
           colors: [
             Color.lerp(accent, const Color(0xFF0A1028), 0.45)!,
@@ -494,7 +555,8 @@ class CosmicMapBackdropPainter extends CustomPainter {
       final x = random.nextDouble() * size.width;
       final y = random.nextDouble() * size.height;
       final twinkle =
-          0.4 + math.sin(progress * math.pi * 2 + random.nextDouble() * 8) * 0.6;
+          0.4 +
+          math.sin(progress * math.pi * 2 + random.nextDouble() * 8) * 0.6;
       canvas.drawCircle(
         Offset(x, y),
         0.5 + random.nextDouble() * 1.8,
@@ -511,10 +573,7 @@ class CosmicMapBackdropPainter extends CustomPainter {
 
 /// 맵을 중1 / 이어서로 가르는 바탕과 세로선.
 class ScienceGradeBandPainter extends CustomPainter {
-  ScienceGradeBandPainter({
-    required this.cutX,
-    required this.accent,
-  });
+  ScienceGradeBandPainter({required this.cutX, required this.accent});
 
   final double cutX;
   final Color accent;
@@ -522,7 +581,12 @@ class ScienceGradeBandPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final left = Rect.fromLTWH(0, 0, cutX.clamp(0, size.width), size.height);
-    final right = Rect.fromLTWH(left.width, 0, size.width - left.width, size.height);
+    final right = Rect.fromLTWH(
+      left.width,
+      0,
+      size.width - left.width,
+      size.height,
+    );
     canvas.drawRect(
       left,
       Paint()
@@ -548,7 +612,11 @@ class ScienceGradeBandPainter extends CustomPainter {
     const gap = 10.0;
     var y = 8.0;
     while (y < size.height - 8) {
-      canvas.drawLine(Offset(x, y), Offset(x, math.min(y + dash, size.height - 8)), line);
+      canvas.drawLine(
+        Offset(x, y),
+        Offset(x, math.min(y + dash, size.height - 8)),
+        line,
+      );
       y += dash + gap;
     }
     canvas.drawCircle(

@@ -1,0 +1,1222 @@
+{
+  "description": "중등 micro- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "micro-",
+    "meaning_ko": "아주 작은, 미세한",
+    "note_ko": "micro-는 'small / tiny'의 뜻으로, scope→microscope(작은 것을 보는), phone→microphone(작은 소리), chip→microchip(아주 작은 칩)처럼 크기가 매우 작은 것을 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_micro",
+      "grade": "middle",
+      "name_ko": "micro- 접두어",
+      "name_en": "Prefix micro-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "microscope",
+          "ko": "현미경",
+          "pos": "noun",
+          "example_en": "We used a microscope to study plant cells.",
+          "example_ko": "우리는 식물 세포를 관찰하기 위해 현미경을 사용했다.",
+          "priority": 3
+        },
+        {
+          "en": "microphone",
+          "ko": "마이크, 마이크로폰",
+          "pos": "noun",
+          "example_en": "Speak clearly into the microphone during the recording.",
+          "example_ko": "녹음할 때 마이크에 대고 분명하게 말하세요.",
+          "priority": 3
+        },
+        {
+          "en": "microchip",
+          "ko": "마이크로칩, 소형 반도체 칩",
+          "pos": "noun",
+          "example_en": "A tiny microchip controls the smartwatch functions.",
+          "example_ko": "작은 마이크로칩이 스마트워치 기능을 제어한다.",
+          "priority": 3
+        },
+        {
+          "en": "microorganism",
+          "ko": "미생물",
+          "pos": "noun",
+          "example_en": "Some microorganisms help soil stay healthy.",
+          "example_ko": "일부 미생물은 토양을 건강하게 유지하는 데 도움이 된다.",
+          "priority": 3
+        },
+        {
+          "en": "microbe",
+          "ko": "미생물, 미세 생물",
+          "pos": "noun",
+          "example_en": "Wash your hands to remove harmful microbes.",
+          "example_ko": "손을 씻어 해로운 미생물을 제거하세요.",
+          "priority": 3
+        },
+        {
+          "en": "microwave",
+          "ko": "마이크로파 / 전자레인지",
+          "pos": "noun",
+          "example_en": "Heat the soup in the microwave for two minutes.",
+          "example_ko": "전자레인지에서 수프를 2분간 데우세요.",
+          "priority": 3
+        },
+        {
+          "en": "microfiber",
+          "ko": "초미세 섬유",
+          "pos": "noun",
+          "example_en": "Microfiber cloths clean screens without scratches.",
+          "example_ko": "초미세 섬유 천은 화면을 긁지 않고 닦아 준다.",
+          "priority": 2
+        },
+        {
+          "en": "micrometer",
+          "ko": "마이크로미터(백만분의 1미터)",
+          "pos": "noun",
+          "example_en": "A human hair is about 70 micrometers wide.",
+          "example_ko": "사람 머리카락 너비는 약 70마이크로미터이다.",
+          "priority": 2
+        },
+        {
+          "en": "microsecond",
+          "ko": "마이크로초(백만분의 1초)",
+          "pos": "noun",
+          "example_en": "The camera shutter opens for only a few microseconds.",
+          "example_ko": "카메라 셔터는 몇 마이크로초 동안만 열린다.",
+          "priority": 2
+        },
+        {
+          "en": "microclimate",
+          "ko": "국지 기후, 소규모 기후",
+          "pos": "noun",
+          "example_en": "The valley has a warm microclimate in winter.",
+          "example_ko": "그 계곡은 겨울에 따뜻한 국지 기후를 갖는다.",
+          "priority": 2
+        },
+        {
+          "en": "microplastics",
+          "ko": "미세 플라스틱",
+          "pos": "noun",
+          "example_en": "Volunteers collected microplastics from the beach sand.",
+          "example_ko": "자원봉사자들이 해변 모래에서 미세 플라스틱을 수거했다.",
+          "priority": 2
+        },
+        {
+          "en": "microfossil",
+          "ko": "미화석",
+          "pos": "noun",
+          "example_en": "Scientists study microfossils to learn about ancient seas.",
+          "example_ko": "과학자들은 고대 바다에 대해 알기 위해 미화석을 연구한다.",
+          "priority": 1
+        },
+        {
+          "en": "microsurgery",
+          "ko": "미세 수술",
+          "pos": "noun",
+          "example_en": "Microsurgery can repair very small blood vessels.",
+          "example_ko": "미세 수술은 아주 작은 혈관을 복구할 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "microscopic",
+          "ko": "현미경으로 보이는, 아주 작은",
+          "pos": "adjective",
+          "example_en": "Dust contains microscopic particles we cannot see.",
+          "example_ko": "먼지에는 우리가 볼 수 없는 미세한 입자가 들어 있다.",
+          "priority": 3
+        },
+        {
+          "en": "microbial",
+          "ko": "미생물의",
+          "pos": "adjective",
+          "example_en": "Microbial growth increases in warm, wet food.",
+          "example_ko": "미생물 증식은 따뜻하고 습한 음식에서 늘어난다.",
+          "priority": 2
+        },
+        {
+          "en": "microeconomic",
+          "ko": "미시경제의",
+          "pos": "adjective",
+          "example_en": "Our class discussed microeconomic choices of households.",
+          "example_ko": "우리 반은 가계의 미시경제적 선택을 논의했다.",
+          "priority": 2
+        },
+        {
+          "en": "microsurgical",
+          "ko": "미세 수술의",
+          "pos": "adjective",
+          "example_en": "Microsurgical tools require steady hands.",
+          "example_ko": "미세 수술 도구는 흔들리지 않는 손이 필요하다.",
+          "priority": 2
+        },
+        {
+          "en": "microscale",
+          "ko": "미세 규모의, 아주 작은 규모의",
+          "pos": "adjective",
+          "example_en": "Engineers design sensors at the microscale.",
+          "example_ko": "엔지니어들은 미세 규모로 센서를 설계한다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "microscope",
+            "ko": "현미경",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + scope(보다) = 작은 것을 보는 기구 = 현미경",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "scope",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "We used a microscope to study plant cells.",
+          "example_ko": "우리는 식물 세포를 관찰하기 위해 현미경을 사용했다.",
+          "synonyms": [
+            {
+              "en": "magnifier tool",
+              "ko": "확대 기구"
+            },
+            {
+              "en": "lab instrument",
+              "ko": "실험 기구"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "telescope",
+              "ko": "망원경"
+            },
+            {
+              "en": "naked eye",
+              "ko": "육안"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We used a _____ to study plant cells.",
+            "blank_form": "microscope",
+            "example_ko": "우리는 식물 세포를 관찰하기 위해 현미경을 사용했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microscope",
+              "past": "microscope"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microphone",
+            "ko": "마이크, 마이크로폰",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + phone(소리) = 작은 소리를 받는 = 마이크",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "phone",
+                "role": "root",
+                "meaning_ko": "소리"
+              }
+            ]
+          },
+          "mainExample": "Speak clearly into the microphone during the recording.",
+          "example_ko": "녹음할 때 마이크에 대고 분명하게 말하세요.",
+          "synonyms": [
+            {
+              "en": "mic",
+              "ko": "마이크"
+            },
+            {
+              "en": "audio input",
+              "ko": "음성 입력"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "speaker",
+              "ko": "스피커"
+            },
+            {
+              "en": "silence",
+              "ko": "침묵"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Speak clearly into the _____ during the recording.",
+            "blank_form": "microphone",
+            "example_ko": "녹음할 때 마이크에 대고 분명하게 말하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "microphone",
+              "past": "microphone"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microchip",
+            "ko": "마이크로칩, 소형 반도체 칩",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + chip(조각) = 아주 작은 칩 = 마이크로칩",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "chip",
+                "role": "root",
+                "meaning_ko": "조각, 칩"
+              }
+            ]
+          },
+          "mainExample": "A tiny microchip controls the smartwatch functions.",
+          "example_ko": "작은 마이크로칩이 스마트워치 기능을 제어한다.",
+          "synonyms": [
+            {
+              "en": "processor chip",
+              "ko": "처리 칩"
+            },
+            {
+              "en": "integrated circuit",
+              "ko": "집적 회로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "large board",
+              "ko": "큰 기판"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A tiny _____ controls the smartwatch functions.",
+            "blank_form": "microchip",
+            "example_ko": "작은 마이크로칩이 스마트워치 기능을 제어한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "microchip",
+              "past": "microchip"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microorganism",
+            "ko": "미생물",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + organism(생물) = 아주 작은 생물 = 미생물",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "organism",
+                "role": "root",
+                "meaning_ko": "생물"
+              }
+            ]
+          },
+          "mainExample": "Some microorganisms help soil stay healthy.",
+          "example_ko": "일부 미생물은 토양을 건강하게 유지하는 데 도움이 된다.",
+          "synonyms": [
+            {
+              "en": "microbe",
+              "ko": "미생물"
+            },
+            {
+              "en": "germ",
+              "ko": "세균"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "large animal",
+              "ko": "큰 동물"
+            },
+            {
+              "en": "plant",
+              "ko": "식물"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Some _____ help soil stay healthy.",
+            "blank_form": "microorganisms",
+            "example_ko": "일부 미생물은 토양을 건강하게 유지하는 데 도움이 된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microorganism",
+              "past": "microorganism"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microbe",
+            "ko": "미생물, 미세 생물",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + be(생물) = 작은 생물 = 미생물",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "be",
+                "role": "root",
+                "meaning_ko": "생물, 존재"
+              }
+            ]
+          },
+          "mainExample": "Wash your hands to remove harmful microbes.",
+          "example_ko": "손을 씻어 해로운 미생물을 제거하세요.",
+          "synonyms": [
+            {
+              "en": "bacterium",
+              "ko": "세균"
+            },
+            {
+              "en": "germ",
+              "ko": "균"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "macrobe",
+              "ko": "큰 생물"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Wash your hands to remove harmful _____.",
+            "blank_form": "microbes",
+            "example_ko": "손을 씻어 해로운 미생물을 제거하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "microbe",
+              "past": "microbe"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microwave",
+            "ko": "마이크로파 / 전자레인지",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + wave(파동) = 짧은 파동 = 마이크로파",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "wave",
+                "role": "root",
+                "meaning_ko": "파동"
+              }
+            ]
+          },
+          "mainExample": "Heat the soup in the microwave for two minutes.",
+          "example_ko": "전자레인지에서 수프를 2분간 데우세요.",
+          "synonyms": [
+            {
+              "en": "oven",
+              "ko": "전자레인지"
+            },
+            {
+              "en": "radio wave band",
+              "ko": "전파 대역"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "radio wave",
+              "ko": "라디오파"
+            },
+            {
+              "en": "visible light",
+              "ko": "가시광선"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Heat the soup in the _____ for two minutes.",
+            "blank_form": "microwave",
+            "example_ko": "전자레인지에서 수프를 2분간 데우세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "microwave",
+              "past": "microwave"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microfiber",
+            "ko": "초미세 섬유",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + fiber(섬유) = 아주 가는 섬유",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "fiber",
+                "role": "root",
+                "meaning_ko": "섬유"
+              }
+            ]
+          },
+          "mainExample": "Microfiber cloths clean screens without scratches.",
+          "example_ko": "초미세 섬유 천은 화면을 긁지 않고 닦아 준다.",
+          "synonyms": [
+            {
+              "en": "fine cloth",
+              "ko": "고운 천"
+            },
+            {
+              "en": "synthetic fiber",
+              "ko": "합성 섬유"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "coarse fiber",
+              "ko": "거친 섬유"
+            },
+            {
+              "en": "cotton rope",
+              "ko": "면 밧줄"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ cloths clean screens without scratches.",
+            "blank_form": "Microfiber",
+            "example_ko": "초미세 섬유 천은 화면을 긁지 않고 닦아 준다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microfiber",
+              "past": "microfiber"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "micrometer",
+            "ko": "마이크로미터(백만분의 1미터)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + meter(미터) = 백만분의 1미터",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "meter",
+                "role": "root",
+                "meaning_ko": "미터"
+              }
+            ]
+          },
+          "mainExample": "A human hair is about 70 micrometers wide.",
+          "example_ko": "사람 머리카락 너비는 약 70마이크로미터이다.",
+          "synonyms": [
+            {
+              "en": "micron",
+              "ko": "미크론"
+            },
+            {
+              "en": "tiny unit",
+              "ko": "아주 작은 단위"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "kilometer",
+              "ko": "킬로미터"
+            },
+            {
+              "en": "meter",
+              "ko": "미터"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A human hair is about 70 _____ wide.",
+            "blank_form": "micrometers",
+            "example_ko": "사람 머리카락 너비는 약 70마이크로미터이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "micrometer",
+              "past": "micrometer"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microsecond",
+            "ko": "마이크로초(백만분의 1초)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + second(초) = 백만분의 1초",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "second",
+                "role": "root",
+                "meaning_ko": "초"
+              }
+            ]
+          },
+          "mainExample": "The camera shutter opens for only a few microseconds.",
+          "example_ko": "카메라 셔터는 몇 마이크로초 동안만 열린다.",
+          "synonyms": [
+            {
+              "en": "tiny time unit",
+              "ko": "아주 짧은 시간"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "second",
+              "ko": "초"
+            },
+            {
+              "en": "minute",
+              "ko": "분"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The camera shutter opens for only a few _____.",
+            "blank_form": "microseconds",
+            "example_ko": "카메라 셔터는 몇 마이크로초 동안만 열린다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microsecond",
+              "past": "microsecond"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microclimate",
+            "ko": "국지 기후, 소규모 기후",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + climate(기후) = 작은 범위의 기후",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "climate",
+                "role": "root",
+                "meaning_ko": "기후"
+              }
+            ]
+          },
+          "mainExample": "The valley has a warm microclimate in winter.",
+          "example_ko": "그 계곡은 겨울에 따뜻한 국지 기후를 갖는다.",
+          "synonyms": [
+            {
+              "en": "local climate",
+              "ko": "지역 기후"
+            },
+            {
+              "en": "small environment",
+              "ko": "소규모 환경"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "global climate",
+              "ko": "전 지구 기후"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The valley has a warm _____ in winter.",
+            "blank_form": "microclimate",
+            "example_ko": "그 계곡은 겨울에 따뜻한 국지 기후를 갖는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "microclimate",
+              "past": "microclimate"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microplastics",
+            "ko": "미세 플라스틱",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + plastics(플라스틱) = 아주 작은 플라스틱 조각",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "plastics",
+                "role": "root",
+                "meaning_ko": "플라스틱"
+              }
+            ]
+          },
+          "mainExample": "Volunteers collected microplastics from the beach sand.",
+          "example_ko": "자원봉사자들이 해변 모래에서 미세 플라스틱을 수거했다.",
+          "synonyms": [
+            {
+              "en": "tiny plastic bits",
+              "ko": "작은 플라스틱 조각"
+            },
+            {
+              "en": "plastic particles",
+              "ko": "플라스틱 입자"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "large debris",
+              "ko": "큰 쓰레기"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Volunteers collected _____ from the beach sand.",
+            "blank_form": "microplastics",
+            "example_ko": "자원봉사자들이 해변 모래에서 미세 플라스틱을 수거했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microplastics",
+              "past": "microplastics"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microfossil",
+            "ko": "미화석",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + fossil(화석) = 아주 작은 화석",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "fossil",
+                "role": "root",
+                "meaning_ko": "화석"
+              }
+            ]
+          },
+          "mainExample": "Scientists study microfossils to learn about ancient seas.",
+          "example_ko": "과학자들은 고대 바다에 대해 알기 위해 미화석을 연구한다.",
+          "synonyms": [
+            {
+              "en": "tiny fossil",
+              "ko": "작은 화석"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "dinosaur bone",
+              "ko": "공룡 뼈"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Scientists study _____ to learn about ancient seas.",
+            "blank_form": "microfossils",
+            "example_ko": "과학자들은 고대 바다에 대해 알기 위해 미화석을 연구한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microfossil",
+              "past": "microfossil"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microsurgery",
+            "ko": "미세 수술",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + surgery(수술) = 아주 작은 규모의 수술",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은, 미세한"
+              },
+              {
+                "form": "surgery",
+                "role": "root",
+                "meaning_ko": "수술"
+              }
+            ]
+          },
+          "mainExample": "Microsurgery can repair very small blood vessels.",
+          "example_ko": "미세 수술은 아주 작은 혈관을 복구할 수 있다.",
+          "synonyms": [
+            {
+              "en": "precision surgery",
+              "ko": "정밀 수술"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "major surgery",
+              "ko": "대수술"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ can repair very small blood vessels.",
+            "blank_form": "Microsurgery",
+            "example_ko": "미세 수술은 아주 작은 혈관을 복구할 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "microsurgery",
+              "past": "microsurgery"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microscopic",
+            "ko": "현미경으로 보이는, 아주 작은",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + scopic(보는) + ic = 현미경으로 보이는",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "scopic",
+                "role": "root",
+                "meaning_ko": "보는"
+              },
+              {
+                "form": "ic",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Dust contains microscopic particles we cannot see.",
+          "example_ko": "먼지에는 우리가 볼 수 없는 미세한 입자가 들어 있다.",
+          "synonyms": [
+            {
+              "en": "tiny",
+              "ko": "아주 작은"
+            },
+            {
+              "en": "invisible to eye",
+              "ko": "눈에 안 보이는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "visible",
+              "ko": "보이는"
+            },
+            {
+              "en": "large",
+              "ko": "큰"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Dust contains _____ particles we cannot see.",
+            "blank_form": "microscopic",
+            "example_ko": "먼지에는 우리가 볼 수 없는 미세한 입자가 들어 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microscopic",
+              "past": "microscopic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microbial",
+            "ko": "미생물의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + bi(생명) + al = 미생물의",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "bi",
+                "role": "root",
+                "meaning_ko": "생명"
+              },
+              {
+                "form": "al",
+                "role": "suffix",
+                "meaning_ko": "~의"
+              }
+            ]
+          },
+          "mainExample": "Microbial growth increases in warm, wet food.",
+          "example_ko": "미생물 증식은 따뜻하고 습한 음식에서 늘어난다.",
+          "synonyms": [
+            {
+              "en": "germ-related",
+              "ko": "세균 관련"
+            },
+            {
+              "en": "bacterial",
+              "ko": "세균의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "viral only",
+              "ko": "바이러스만의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ growth increases in warm, wet food.",
+            "blank_form": "Microbial",
+            "example_ko": "미생물 증식은 따뜻하고 습한 음식에서 늘어난다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "microbial",
+              "past": "microbial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microeconomic",
+            "ko": "미시경제의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + economic(경제의) = 작은 단위 경제 = 미시경제의",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "economic",
+                "role": "root",
+                "meaning_ko": "경제의"
+              }
+            ]
+          },
+          "mainExample": "Our class discussed microeconomic choices of households.",
+          "example_ko": "우리 반은 가계의 미시경제적 선택을 논의했다.",
+          "synonyms": [
+            {
+              "en": "local economy",
+              "ko": "지역 경제"
+            },
+            {
+              "en": "individual market",
+              "ko": "개별 시장"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "macroeconomic",
+              "ko": "거시경제의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our class discussed _____ choices of households.",
+            "blank_form": "microeconomic",
+            "example_ko": "우리 반은 가계의 미시경제적 선택을 논의했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microeconomic",
+              "past": "microeconomic"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microsurgical",
+            "ko": "미세 수술의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(미세한) + surgical(수술의) = 미세 수술의",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "미세한"
+              },
+              {
+                "form": "surgical",
+                "role": "root",
+                "meaning_ko": "수술의"
+              }
+            ]
+          },
+          "mainExample": "Microsurgical tools require steady hands.",
+          "example_ko": "미세 수술 도구는 흔들리지 않는 손이 필요하다.",
+          "synonyms": [
+            {
+              "en": "precision medical",
+              "ko": "정밀 의료의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "general surgery",
+              "ko": "일반 수술의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ tools require steady hands.",
+            "blank_form": "Microsurgical",
+            "example_ko": "미세 수술 도구는 흔들리지 않는 손이 필요하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microsurgical",
+              "past": "microsurgical"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "microscale",
+            "ko": "미세 규모의, 아주 작은 규모의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "micro(작은) + scale(규모) = 아주 작은 규모의",
+            "parts": [
+              {
+                "form": "micro",
+                "role": "prefix",
+                "meaning_ko": "작은"
+              },
+              {
+                "form": "scale",
+                "role": "root",
+                "meaning_ko": "규모"
+              }
+            ]
+          },
+          "mainExample": "Engineers design sensors at the microscale.",
+          "example_ko": "엔지니어들은 미세 규모로 센서를 설계한다.",
+          "synonyms": [
+            {
+              "en": "tiny scale",
+              "ko": "미세 규모"
+            },
+            {
+              "en": "miniature level",
+              "ko": "소형 수준"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "large scale",
+              "ko": "대규모"
+            },
+            {
+              "en": "macroscale",
+              "ko": "거시 규모"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Engineers design sensors at the _____.",
+            "blank_form": "microscale",
+            "example_ko": "엔지니어들은 미세 규모로 센서를 설계한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "microscale",
+              "past": "microscale"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

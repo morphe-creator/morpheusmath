@@ -1,0 +1,280 @@
+{
+ "figureId": "FG-IACB-04",
+ "canvas": [
+  1600,
+  835
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "붉은 양배추 즙",
+   "x": 0.1812,
+   "y": 0.3521,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식초",
+   "x": 0.5,
+   "y": 0.3521,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "비눗물",
+   "x": 0.8187,
+   "y": 0.3521,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지시약",
+   "x": 0.1281,
+   "y": 0.4728,
+   "size": 0.03832,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산성",
+   "x": 0.3613,
+   "y": 0.4728,
+   "size": 0.03832,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중성",
+   "x": 0.6162,
+   "y": 0.4728,
+   "size": 0.03832,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "염기성",
+   "x": 0.8681,
+   "y": 0.4728,
+   "size": 0.03832,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "리트머스 종이",
+   "x": 0.1281,
+   "y": 0.5634,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "푸른 종이가 붉게 변함",
+   "x": 0.3613,
+   "y": 0.5634,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "변화 없음",
+   "x": 0.6162,
+   "y": 0.5634,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉은 종이가 푸르게 변함",
+   "x": 0.8681,
+   "y": 0.5634,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "BTB 용액",
+   "x": 0.1281,
+   "y": 0.6539,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "노란색",
+   "x": 0.3613,
+   "y": 0.6539,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "초록색",
+   "x": 0.6162,
+   "y": 0.6539,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "파란색",
+   "x": 0.8681,
+   "y": 0.6539,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "페놀프탈레인 용액",
+   "x": 0.1281,
+   "y": 0.7444,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무색",
+   "x": 0.3613,
+   "y": 0.7444,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "무색",
+   "x": 0.6162,
+   "y": 0.7444,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉은색",
+   "x": 0.8681,
+   "y": 0.7444,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "메틸 오렌지 용액",
+   "x": 0.1281,
+   "y": 0.835,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉은색",
+   "x": 0.3613,
+   "y": 0.835,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "(주황색)",
+   "x": 0.6162,
+   "y": 0.835,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "노란색",
+   "x": 0.8681,
+   "y": 0.835,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉은 양배추 즙",
+   "x": 0.1281,
+   "y": 0.9255,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉은색 계열",
+   "x": 0.3613,
+   "y": 0.9255,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "보라색",
+   "x": 0.6162,
+   "y": 0.9255,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "푸른색·초록색 계열",
+   "x": 0.8681,
+   "y": 0.9255,
+   "size": 0.03832,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

@@ -52,7 +52,7 @@ class PhysicsTopicPages {
       story:
           '은설이 상자를 밀 때도 지구는 아래로 당기고, 바닥은 붙잡는다. '
           '알짜힘은 ‘힘이 몇 개냐’가 아니라, 다 합쳐 마지막에 남는 한 손이다.',
-      illustAsset: 'assets/science/concept/hall_box_push.png',
+      illustAsset: 'assets/science/concept/hall_box_push.webp',
     ),
     ScienceDualPage(
       title: '2. 알짜힘이 0이면 왜 안 바뀌나',
@@ -123,13 +123,13 @@ class PhysicsTopicPages {
       title: '2. 같은 방향',
       points: '두 손이 같은 쪽\n세기가 더해짐\n방향은 그대로\n이야기가 커져',
       story: '은설과 흑설이 상자를 같이 밀면, 한 사람이 밀 때보다 이야기가 커져. 방향은 둘 다 앞이야.',
-      illustAsset: 'assets/science/concept/both_push.png',
+      illustAsset: 'assets/science/concept/both_push.webp',
     ),
     ScienceDualPage(
       title: '3. 반대 방향',
       points: '마주 보면 깎임\n더 센 쪽 방향이 남아\n세기가 같으면 0\n평형과 맞닿아',
       story: '줄다리기처럼 마주 당기면, 센 쪽으로 조금 남아. 똑같으면 남는 손이 없어.',
-      illustAsset: 'assets/science/concept/sd_box_oppose.jpg',
+      illustAsset: 'assets/science/concept/sd_box_oppose.webp',
     ),
     ScienceDualPage(
       title: '3-2. 평형이 되려면',
@@ -140,13 +140,13 @@ class PhysicsTopicPages {
           '그래서 평형의 조건은 셋이다. 같고, 반대고, 한 줄. '
           '공중에 멈춘 자석은 중력이 아래로, 아래 자석이 위로 미는 손이 같아서다. '
           '힘이 없어서 떠 있는 게 아니다.',
-      illustAsset: 'assets/science/concept/tug_of_war.png',
+      illustAsset: 'assets/science/concept/tug_of_war.webp',
     ),
     ScienceDualPage(
       title: '4. 숫자로만 잠깐',
       points: '4와 1이 같은 쪽\n합은 5\n4와 1이 반대면\n합은 3, 센 쪽',
       story: '숫자는 세기를 셀 때만. 제곱이나 어려운 식은 없어. 같은 줄에서 더하고 빼면 돼.',
-      illustAsset: 'assets/science/practice/sd_force_12_5.png',
+      illustAsset: 'assets/science/practice/sd_force_12_5.webp',
     ),
     ScienceDualPage(
       title: '5. 화살표로 다시',
@@ -158,20 +158,20 @@ class PhysicsTopicPages {
       title: '6. 같은 줄 정리',
       points: '① 같은 줄에서만 더하고 뺀다\n② 같은 쪽은 더하기\n③ 반대는 빼기, 센 쪽 방향\n④ 남으면 알짜힘, 0이면 평형',
       story: '비스듬한 합성은 뒤에서. 지금은 한 줄 화살표만.',
-      illustAsset: 'assets/science/practice/sd_force_12_4.png',
+      illustAsset: 'assets/science/practice/sd_force_12_4.webp',
     ),
     ScienceDualPage(
       title: '7. 숫자: 같은 방향',
       points: '같은 줄에서\n두 손이 같은 쪽이면\n세기를 더한다\n합성힘 = 12 N + 5 N',
       story: '은설이 12 N, 흑설이 같은 쪽으로 5 N. 남는 손은 17 N, 방향은 그대로 앞. 빼면 7이 나와 틀린다.',
-      illustAsset: 'assets/science/practice/sd_force_12_5.png',
+      illustAsset: 'assets/science/practice/sd_force_12_5.webp',
     ),
     ScienceDualPage(
       title: '8. 숫자: 반대 방향',
       points: '같은 줄에서\n두 손이 마주 보면\n센 쪽에서 약한 쪽을 뺀다\n합성힘 = 12 N − 4 N',
       story:
           '흑설 12 N 오른쪽, 은설 4 N 왼쪽. 남는 손은 8 N, 방향은 흑설 쪽. 더하면 16이 나와 틀린다. 세기가 같으면 0.',
-      illustAsset: 'assets/science/practice/sd_force_12_4.png',
+      illustAsset: 'assets/science/practice/sd_force_12_4.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -218,7 +218,7 @@ class PhysicsTopicPages {
       title: '요약',
       points: '① 위치 = 지금 어디\n② 이동 = 자리가 얼마나 바뀜\n③ 제자리로 돌아와도 걸은 길은 남음\n④ 빠르다는 말은 옆 별',
       story: '창밖 가로수가 스치면 위치가 바뀐 것이다.',
-      illustAsset: 'assets/science/lab_car_side.png',
+      illustAsset: 'assets/science/lab_car_side.webp',
     ),
   ];
 
@@ -250,9 +250,9 @@ class PhysicsTopicPages {
     ),
     ScienceDualPage(
       title: '요약',
-      points: '① 같은 빠르기 + 같은 방향\n② 남는 손이 없으면 고른 박자\n③ s = vt, v = s/t\n④ 길이 꺾이면 이 별의 등속가 아님',
+      points: '① 같은 빠르기 + 같은 방향\n② 남는 손이 없으면 고른 박자\n③ s = vt, v = s/t\n④ 길이 꺾이면 등속이 아님',
       story: '손을 떼도 미끄러운 바닥에서는 이야기가 남을 수 있다.',
-      illustAsset: 'assets/science/concept/eun_coast.png',
+      illustAsset: 'assets/science/concept/eun_coast.webp',
     ),
     ScienceDualPage(
       title: '7. 숫자: 빠르기',
@@ -276,7 +276,7 @@ class PhysicsTopicPages {
           '등속에서는 같은 시간 동안 같은 거리를 간다. '
           '빠르기·거리·시간 중 아는 두 값을 이용해 나머지 하나를 구한다.',
       glossary: '등속: 빠르기와 방향이 변하지 않는 운동.',
-      illustAsset: 'assets/science/lab_car_side.png',
+      illustAsset: 'assets/science/lab_car_side.webp',
     ),
   ];
 
@@ -285,7 +285,7 @@ class PhysicsTopicPages {
       title: '1. 놓는 순간',
       points: '손을 펴면\n자리가 아래로\n공도 지우개도\n같은 이야기',
       story: '흑설이 지우개를 놓으면 바닥으로 가. 누가 발로 찬 게 아니야. 중력 별의 손이 아래를 당겨.',
-      illustAsset: 'assets/science/concept/heuk_drop.png',
+      illustAsset: 'assets/science/concept/heuk_drop.webp',
     ),
     ScienceDualPage(
       title: '2. 아래로만',
@@ -598,7 +598,7 @@ class PhysicsTopicPages {
       title: '1. 밀며 옮길 때',
       points: '힘이 닿고\n자리가 그 쪽으로 옮으면\n일이 생겼다고 해\n밀기만으로는 부족',
       story: '은설이 상자를 밀어 한 뼘 옮기면, 그때 일이 생겨. 힘만 주고 꿈쩍도 안 하면, 일은 아직이야.',
-      illustAsset: 'assets/science/concept/hall_box_same.png',
+      illustAsset: 'assets/science/concept/hall_box_same.webp',
     ),
     ScienceDualPage(
       title: '2. 안 움직이면',
@@ -688,7 +688,7 @@ class PhysicsTopicPages {
       title: '1. 높이 둔 자리',
       points: '선반 위 상자\n아직 안 떨어져도\n떨어질 자리가 남음\n그걸 위치에너지라 해',
       story: '흑설이 책을 선반에 올리면, 책은 가만히 있어도 아래로 갈 자리가 남아 있어.',
-      illustAsset: 'assets/science/concept/shelf_book.png',
+      illustAsset: 'assets/science/concept/shelf_book.webp',
     ),
     ScienceDualPage(
       title: '2. 들어 올리는 일',
@@ -775,47 +775,247 @@ class PhysicsTopicPages {
   ];
   static const List<ScienceDualPage> density = [
     ScienceDualPage(
-      title: '1. 같은 칸, 다른 묵직함',
-      points: '같은 크기인데\n어떤 건 손에서 묵직하고\n어떤 건 가벼워\n그 느낌이 밀도',
-      story: '같은 컵에 물과 돌을 담근다고 상상해. 칸은 같은데 얼마나 빽빽한지가 달라. 그게 밀도야.',
+      title: '1. 나무토막을 쌓아 올릴수록 무거워지는데 왜 물에 가라앉지 않을까',
+      points: '밀도는 같은 크기(부피) 안에 물질이 얼마나 빽빽하게 들어 있는지를 나타낸 값이고, 물질마다 다르다.',
+      story: '나무토막을 하나씩 쌓아 올리면 더미가 점점 무거워져. 그런데 이 더미를 묶어 물에 띄우면 가라앉지 않고 둥둥 떠.\n\n반대로 손톱만 한 쇠못은 아주 가벼운데도 물에 던지면 곧바로 가라앉아. 무거울수록 가라앉는다면 나무더미가 가라앉아야 하는데, 현실은 반대지?\n\n무게만으로는 설명이 안 돼. 열쇠는 ‘같은 부피로 비교하여 보기’야. 그 비교를 숫자로 나타낸 것이 밀도야.\n\n스티로폼 공과 쇠구슬을 손에 하나씩 올려 봤다고 해 보자. 크기는 비슷한데 쇠구슬이 훨씬 무거워. 왜 그럴까?\n\n물질은 눈에 보이지 않을 만큼 작은 입자로 이루어져 있어. 같은 부피의 칸에 입자가 촘촘하고 입자도 무거운 물질(쇠)이 있고, 듬성듬성하고 입자도 가벼운 물질(스티로폼)이 있어.\n\n부피 안에 든 물질의 양은 쇠구슬 쪽이 훨씬 많아서 더 무거운 거야.\n\n‘무겁다’는 말은 두 가지 뜻으로 쓰여. 큰 바위가 무겁다고 할 때는 물체 전체의 양을 말해. 작은 납덩이가 큰 스티로폼 덩어리보다 ‘무겁다’고 느낄 때는 크기를 똑같이 놓고 비교한 느낌이야.\n\n과학에서는 앞의 것을 질량, 뒤의 느낌을 숫자로 만든 것을 밀도라고 불러. 나무더미와 쇠못의 수수께끼는 뒤쪽에서 풀어 볼 거야.\n\n「이걸 더 알고 싶다면」\n· 「세 상태와 이름」 — 상태마다 입자가 어떻게 놓여 있는지\n· 「중력」 — 질량과 무게가 어떻게 다른지',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/01_1.webp',
+          placeholder: '나무토막을 하나씩 쌓아 올려 묶은 더미가 물에 떠 있는 모습과, 손톱만 한 쇠못이 물속에서 바닥으로 가라앉는 모습을 한 화면에 나란히 그림',
+          caption: '나무토막 더미는 둥둥 떠 있고, 작은 쇠못은 바닥으로 가라앉아.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '나무토막 더미', '줄로 묶어도 물 위에 둥둥 떠 있어.'),
+            ScienceFigureNote(ScienceFigureMark.object, '쇠못', '아주 작고 가벼워도 바닥으로 가라앉아.'),
+            ScienceFigureNote(ScienceFigureMark.goldArrow, '노랑 화살표', '쇠못이 가라앉는 방향이야.'),
+          ],
+          takeaway: '작고 가벼워 보여도 밀도가 크면 물에 가라앉아. 같은 부피면 밀도가 큰 것이 더 무거워.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/01_2.webp',
+          placeholder: '같은 크기(부피)의 스티로폼 공, 나무 공, 쇠구슬을 윗접시저울 위에 하나씩 올려 눈금 차이를 보여 주는 세 장면',
+          caption: '크기가 같아도 저울 눈금은 쇠구슬이 가장 커.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.dashed, '점선 상자', '세 공의 크기(부피)는 같아.'),
+            ScienceFigureNote(ScienceFigureMark.object, '저울 바늘', '스티로폼은 조금, 나무는 중간, 쇠구슬은 가장 많이 돌아가. 같은 부피에서 질량이 클수록 많이 돌아가.'),
+          ],
+          takeaway: '크기가 같아도 재료에 따라 무게가 달라. 같은 부피면 밀도가 큰 것이 더 무거워.',
+        ),
+      ],
+      checkIds: [
+        'P-FL-01-K-1',
+        'P-FL-01-K-2',
+      ],
     ),
     ScienceDualPage(
-      title: '2. 같은 부피에서 질량',
-      points: '밀도는\n같은 부피에서\n질량이 얼마나인지\n빽빽함의 뜻',
-      story: '칸(부피)이 같으면, 들어 있는 질량이 큰 쪽이 밀도가 크다. 공식 이름보다 이 뜻이 먼저야.',
+      title: '2. 밀도를 측정하는 방법 = 질량/부피',
+      points: '밀도를 구하려면 질량(윗접시저울, g)과 부피(눈금실린더, cm³)를 먼저 잴 수 있어야 한다.',
+      story: '밀도를 만들려면 두 가지를 먼저 잴 수 있어야 해. 하나는 질량이야.\n\n질량은 물체를 이루는 물질의 양이야. 윗접시저울로 재고 g이나 kg으로 나타내고, 어디로 가져가도 달라지지 않아.\n\n다른 하나는 부피야. 물체가 차지하는 공간의 크기로, cm³나 mL, L로 나타내. 1 mL는 1 cm³와 같고, 1 L는 1000 mL야.\n\n상자처럼 반듯한 물체는 가로×세로×높이로 구하고, 돌처럼 울퉁불퉁한 물체는 물을 이용해.\n\n눈금실린더에 물 50 mL를 넣고 돌을 완전히 잠기게 넣었더니 눈금이 70 mL가 되었다고 해 보자. 돌이 있는 자리에는 물이 있을 수 없으니 물이 그만큼 밀려 올라간 거야.\n\n올라간 눈금 70−50=20 mL가 돌의 부피이고, 이건 20 cm³야.\n\n「이걸 더 알고 싶다면」\n· 「상태 변화와 열」 — 물이 얼거나 끓어도 질량은 그대로인데 부피만 달라지는 까닭. 뒤에서 밀도가 바뀌는 이유와 바로 이어져 있어.',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/02_1.webp',
+          placeholder: '눈금실린더에 물을 넣은 장면과, 돌을 넣어 눈금이 오른 장면(오른 부분을 돌의 부피로 강조)',
+          caption: '돌을 넣으면 물높이가 올라가. 오른 만큼이 돌의 부피야.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.waterBox, '파란 물', '왼쪽은 처음 물높이야. 오른쪽은 돌을 넣어서 물높이가 올라갔어.'),
+            ScienceFigureNote(ScienceFigureMark.goldLine, '노랑 점선', '돌을 넣기 전의 물높이야.'),
+            ScienceFigureNote(ScienceFigureMark.goldBox, '노랑 띠와 화살표', '물이 올라간 만큼이야. 이 크기가 돌의 부피야.'),
+          ],
+          takeaway: '물이 올라간 만큼이 돌의 부피야. 울퉁불퉁한 돌도 이렇게 부피를 잴 수 있어.',
+        ),
+      ],
+      tables: [
+        ScienceTheoryTable(
+          headers: ['구분', '뜻', '단위', '재는 도구'],
+          rows: [
+            ['질량', '물체를 이루는 물질의 양', 'g, kg', '윗접시저울'],
+            ['부피', '물체가 차지하는 공간의 크기', 'cm³, mL, L', '눈금실린더, 자(가로×세로×높이)'],
+          ],
+        ),
+      ],
+      checkIds: [
+        'P-FL-01-K-3',
+      ],
     ),
     ScienceDualPage(
-      title: '3. 물보다',
-      points: '물에 넣었을 때\n가라앉거나 뜨는 힌트\n부력 별의 이웃\n물질의 특성',
-      story: '코르크는 물에 뜨고 쇠구슬은 가라앉아. 같은 물 칸보다 빽빽한지가 힌트야.',
+      title: '3. 밀도는 질량을 부피로 나눈 값',
+      points: '밀도(g/cm³) = 질량(g) ÷ 부피(cm³).  g/cm³는 ‘1 cm³당 몇 g’이라는 뜻이다.',
+      story: '질량만 비교하면 공평하지 않아. 조각 A는 질량 30 g에 부피 10 cm³, 조각 B는 질량 40 g에 부피 20 cm³라고 해 보자.\n\nB가 더 무겁지만 크기도 두 배야. 그러니 크기를 똑같이 맞춰 비교하면 돼. 1 cm³ 크기의 칸 하나에 몇 g이 들어 있는지 구하는 거야.\n\nA는 10 cm³에 30 g이니 1 cm³에는 30÷10=3 g, B는 20 cm³에 40 g이니 1 cm³에는 40÷20=2 g이야.\n\n칸 하나로 보면 A가 더 빽빽해. 이 ‘1 cm³당 질량’이 밀도이고, 그래서 밀도는 질량을 부피로 나눈 값이야.\n\n물은 1 cm³의 질량이 약 1 g이라서 밀도가 약 1 g/cm³야. 그러니 200 cm³의 물은 약 200 g이야.\n\n거꾸로도 쓸 수 있어.\n· 질량 = 밀도 × 부피\n· 부피 = 질량 ÷ 밀도\n\n철은 1 cm³에 약 7.9 g이니까, 79 g의 철은 79÷7.9=10 cm³를 차지해.',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/03_1.webp',
+          placeholder: '같은 부피의 작은 칸으로 나눈 조각 A와 조각 B. 칸 하나에 든 질량을 점의 개수로 표시해, A는 칸마다 점이 더 많고 B는 칸마다 점이 더 적음을 비교',
+          caption: '같은 부피의 칸 하나에 든 질량을 비교하여 보자.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.goldBox, '노랑 테두리 칸', '1 cm³ 크기의 칸 하나야. 이 칸 하나에 든 양을 견줘.'),
+            ScienceFigureNote(ScienceFigureMark.coralDot, '코랄 점', '부피 안에 든 질량이야. 점이 많을수록 더 빽빽해.'),
+            ScienceFigureNote(ScienceFigureMark.object, '왼쪽과 오른쪽', '왼쪽 조각 A는 칸마다 점이 3개, 오른쪽 조각 B는 2개라서 A가 더 빽빽해.'),
+          ],
+          takeaway: '같은 부피 안에 질량이 더 많이 든 쪽이 밀도가 커. 밀도는 1 cm³당 질량이야.',
+        ),
+      ],
+      tables: [
+        ScienceTheoryTable(
+          headers: ['대상', '질량', '부피', '밀도(질량÷부피)'],
+          rows: [
+            ['조각 A', '30 g', '10 cm³', '30÷10 = 3 g/cm³'],
+            ['조각 B', '40 g', '20 cm³', '40÷20 = 2 g/cm³'],
+            ['물', '약 200 g', '200 cm³', '약 200÷200 = 1 g/cm³'],
+            ['철', '79 g', '10 cm³', '79÷10 = 7.9 g/cm³'],
+          ],
+        ),
+      ],
+      checkIds: [
+        'P-FL-01-K-4',
+        'P-FL-01-K-5',
+      ],
     ),
     ScienceDualPage(
-      title: '4. 민물과 바닷물',
-      points: '민물 ρ=1.0\n바닷물 ρ=1.1\n같은 부피면 바닷물 질량이 더\n어느 물에 띄웠는지 먼저',
-      story:
-          '흑설의 배 실험은 민물 1.0과 바닷물 1.1을 고른다. 같은 배가 두 물에서 다르게 뜨는 까닭은, 같은 부피의 물이 밀어 주는 무게가 달라서야. 물을 말하지 않으면 전제가 비어 있어.',
+      title: '4. 물질마다 밀도가 다른 까닭',
+      points: '밀도는 물질마다 다르다. 같은 부피의 칸에 든 입자의 무게와 촘촘함이 다르기 때문이다.',
+      story: '왼쪽 표는 여러 물질의 밀도야. 철은 1 cm³가 약 7.9 g, 알루미늄은 약 2.7 g이니까, 같은 부피의 철은 알루미늄보다 약 3배 무거워.\n\n※ 표의 값은 20 °C 근처에서 잰 값이야(얼음은 0 °C 근처). 종류에 따라 값이 조금씩 다른 물질은 대표값에 ‘약’을 붙였고, 값이 크게 달라지는 나무는 표에서 뺐어.\n\n왜 이렇게 다를까? 입자는 종류마다 무게가 달라. 금 입자는 알루미늄 입자보다 훨씬 무겁거든.\n\n입자가 얼마나 촘촘히 놓였는지도 물질마다 달라. 같은 부피의 칸에 무겁고 촘촘한 입자가 있으면 밀도가 크고, 가볍고 듬성듬성한 입자가 있으면 작아.\n\n기체는 이 차이가 가장 커. 입자 사이가 아주 멀어서 같은 부피의 칸에 든 입자가 아주 적거든. 그래서 공기의 밀도는 물의 약 800분의 1밖에 안 돼.\n\n같은 물질도 상태가 바뀌면 밀도가 달라져. 물이 얼 때는 입자 수가 그대로라서 질량은 같아.\n\n그런데 입자가 듬성듬성하게 자리를 잡아서 부피가 약 9 % 늘어. 같은 질량을 더 큰 부피로 나누니까 밀도는 1.0에서 약 0.92로 작아져.\n\n「이걸 더 알고 싶다면」\n· 「세 상태와 이름」 — 고체·액체·기체의 입자 사이 거리\n· 「상태 변화와 열」 — 상태가 바뀔 때 질량은 같고 부피가 달라지는 까닭\n· 표의 바닷물 약 1.1은 계산하기 쉽게 쓴 값이야. 실제 바닷물은 소금기에 따라 약 1.02~1.03이야.',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/04_1.webp',
+          placeholder: '같은 부피의 부피 안에 들어 있는 입자를 고체·액체·기체 순서로 보여 주는 입자 모형 세 장면(기체는 입자 수가 매우 적게)',
+          caption: '고체는 빽빽하고, 기체는 입자가 아주 드물어.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '세 상자', '왼쪽부터 고체, 액체, 기체야. 상자의 크기(부피)는 같아.'),
+            ScienceFigureNote(ScienceFigureMark.blueDot, '파란 동그라미', '입자야. 고체는 가지런히 촘촘하고, 액체는 촘촘하지만 흩어져 있어.'),
+            ScienceFigureNote(ScienceFigureMark.blueDot, '기체 상자', '입자가 몇 개뿐이야. 입자 사이가 아주 멀어서야.'),
+          ],
+          takeaway: '같은 부피라도 입자가 촘촘할수록 질량이 커서 밀도가 커. 그래서 보통 고체, 액체, 기체 순으로 밀도가 작아져.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/04_2.webp',
+          placeholder: '물이 얼 때의 입자 모형 두 장면(두 컷의 입자 수는 같게, 얼음 쪽 칸이 더 크고 입자 배열이 성김. 부피가 늘어난 것을 화살표로 표시)',
+          caption: '얼면 입자 수는 그대로인데 자리가 더 필요해져.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.blueDot, '입자 6개', '물일 때와 얼었을 때 입자 수가 같아. 그래서 질량도 같아.'),
+            ScienceFigureNote(ScienceFigureMark.object, '얼음 상자', '입자가 듬성듬성하게 자리를 잡아서 칸이 더 커졌어.'),
+            ScienceFigureNote(ScienceFigureMark.goldBox, '노랑 점선과 띠', '점선은 물일 때의 높이야. 띠와 화살표는 얼면서 늘어난 부피야.'),
+          ],
+          takeaway: '물이 얼면 질량은 그대로이고 부피만 늘어. 그래서 얼음은 물보다 밀도가 작아.',
+        ),
+      ],
+      tables: [
+        ScienceTheoryTable(
+          headers: ['물질', '상태', '밀도(g/cm³, 약)'],
+          rows: [
+            ['금', '고체', '19.3'],
+            ['수은', '액체', '13.6'],
+            ['납', '고체', '11.3'],
+            ['구리', '고체', '9.0'],
+            ['철', '고체', '7.9'],
+            ['알루미늄', '고체', '2.7'],
+            ['꿀', '액체', '1.4'],
+            ['바닷물', '액체', '1.1'],
+            ['물', '액체', '1.0'],
+            ['얼음', '고체', '0.92'],
+            ['식용유', '액체', '0.92'],
+            ['에탄올', '액체', '0.79'],
+            ['코르크', '고체', '0.2'],
+            ['공기', '기체', '0.0012'],
+          ],
+        ),
+      ],
+      checkIds: [
+        'P-FL-01-K-6',
+        'P-FL-01-K-7',
+      ],
     ),
     ScienceDualPage(
-      title: '5. 기체도',
-      points: '공기도 밀도가 있어\n같은 풍선에\n얼마나 넣었는지\n기체 별과 악수',
-      story: '바람이 빠진 공과 빵빵한 공. 칸은 비슷해 보여도 안의 빽빽함이 달라.',
+      title: '5. 밀도가 크면 왜 가라앉을까',
+      points: '물체의 밀도가 액체보다 크면 가라앉고, 작으면 뜨고, 같으면 그 자리에 머문다.',
+      story: '병에 꿀, 물, 식용유를 차례로 부으면 아래부터 꿀·물·식용유의 세 층이 생겨. 철못은 물에 가라앉고 나무토막은 뜨지.\n\n이런 결과는 밀도만 알면 미리 짐작할 수 있어. 물체의 밀도가 액체보다 크면 가라앉고, 작으면 뜨고, 같으면 그 자리에 머물러. 이제 ‘왜 그런지’를 따라가 보자.\n\n먼저 힘 두 가지만 짚고 가자. 지구가 모든 물체를 아래로 끌어당기는 힘이 중력이야. 질량이 클수록 중력도 커.\n\n책상 위의 책은 중력을 받는데도 떨어지지 않지? 책상이 위로 받쳐 주기 때문이야. 아래로 당기는 힘과 위로 받치는 힘이 같으면 물체는 가만히 있어.\n\n이제 물속에 100 cm³짜리 물덩이가 있다고 상상해 보자. 눈에 보이지 않는 가상의 물덩이야.\n\n이 물덩이는 가만히 있어. 중력을 받는데도 내려가지 않는다면 주변의 물이 위로 받쳐 주고 있다는 뜻이야. 그 받치는 힘은 물덩이가 받는 중력과 같아.\n\n이번에는 그 자리에 크기와 모양이 똑같은 쇠구슬을 넣어 보자. 주변의 물은 그대로니까 받치는 힘도 방금과 똑같아.\n\n쇠구슬은 같은 부피의 물덩이보다 질량이 커서 중력이 더 커. 나무토막은 더 가벼워서 중력이 더 작고. 같은 자리에서 비교하면 이래.\n· 물덩이: 중력 = 받치는 힘 → 가만히 있어\n· 쇠구슬: 중력이 더 커 → 가라앉아\n· 나무토막: 중력이 더 작아 → 떠올라\n\n결국 ‘같은 부피에서 어느 쪽이 더 무거운가’를 묻는 셈이고, 그게 밀도를 비교하는 일이야.\n\n액체가 층을 이루는 것도 같은 이유야. 무거운 꿀이 위에 있고 가벼운 물이 아래에 있으면, 같은 부피끼리 비교할 때 꿀이 더 무거워서 내려가고 물은 밀려 올라가 자리를 바꿔.\n\n이렇게 자리를 바꾸다가 밀도가 큰 액체가 아래(지구 중심 쪽)에, 작은 액체가 위에 놓이면 더는 움직이지 않아.\n\n물속에서 위로 받쳐 주는 이 힘의 이름은 ‘부력’이야. 자세한 건 부력 단원에서 따라가 볼 거고, 여기서는 ‘같은 부피끼리 무게를 겨룬다’는 생각만 가져가면 돼.\n\n「이걸 더 알고 싶다면」\n· 「중력」 — 질량이 클수록 지구가 더 세게 당기는 까닭과 무게\n· 「힘의 합성」 — 위로 향한 힘과 아래로 향한 힘을 비교하여 힘이 균형인지 따지는 방법\n· 「부력」 — 이 위로 받치는 힘의 정체와, 속이 빈 배가 뜨는 까닭',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/05_1.webp',
+          placeholder: '물속의 물덩이(점선), 같은 자리의 쇠구슬, 같은 자리의 나무토막 세 장면. 각 컷에 아래 화살표(중력)와 위 화살표(주변 물이 받치는 힘)를 그리고, 물덩이는 두 화살표 길이 같음 / 쇠구슬은 아래가 더 김 / 나무토막은 위가 더 김',
+          caption: '같은 자리에서 아래로 당기는 힘과 위로 받치는 힘을 비교하여 봐.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.dashed, '점선 동그라미', '세 그림 모두 같은 자리, 같은 크기야. 왼쪽은 물덩이, 가운데는 쇠구슬, 오른쪽은 나무토막이야.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '주변의 물이 위로 받치는 힘이야. 세 그림에서 길이가 같아.'),
+            ScienceFigureNote(ScienceFigureMark.coralDown, '코랄 화살표', '아래로 당기는 중력이야. 물덩이는 받치는 힘과 길이가 같고, 쇠구슬은 더 길고, 나무토막은 더 짧아.'),
+            ScienceFigureNote(ScienceFigureMark.object, '길이를 비교하면', '물덩이는 가만히 있고, 쇠구슬은 가라앉고, 나무토막은 떠올라.'),
+          ],
+          takeaway: '같은 부피로 견줘서 물보다 밀도가 크면 가라앉고 작으면 떠올라. 질량이 아니라 밀도가 뜨고 가라앉는 걸 정해.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/05_2.webp',
+          placeholder: '병 속에 아래부터 꿀·물·식용유 세 층이 쌓인 모습과, 처음에 꿀이 위에 있을 때 꿀이 내려가며 자리를 바꾸는 화살표 두 장면',
+          caption: '무거운 액체는 아래로, 가벼운 액체는 위로 자리를 잡아.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.honeyBox, '층의 색', '주황은 꿀, 연노랑은 식용유, 파랑은 물이야. 무거운 순서는 꿀, 물, 식용유야.'),
+            ScienceFigureNote(ScienceFigureMark.goldArrow, '노랑 화살표(왼쪽 병)', '무거운 꿀은 아래로, 가벼운 물은 위로 자리를 바꾸려고 해.'),
+            ScienceFigureNote(ScienceFigureMark.object, '오른쪽 병', '자리를 다 바꾸고 나면 가장 무거운 꿀이 맨 아래, 식용유가 맨 위에 있어.'),
+          ],
+          takeaway: '밀도가 큰 액체는 아래로, 작은 액체는 위로 가서 층을 이뤄. 층의 차례는 밀도 차례야.',
+        ),
+      ],
+      checkIds: [
+        'P-FL-01-K-8',
+        'P-FL-01-K-9',
+      ],
     ),
     ScienceDualPage(
-      title: '6. 한눈에',
-      points: '밀도 = 같은 부피에서 질량\n같은 칸, 다른 묵직함\n부력의 이웃\n물을 먼저 말하기',
-      story: '밀도는 같은 부피에 질량이 얼마나 들어 있는지의 뜻이야. 공식 나열보다 이 한 줄을 남겨.',
+      title: '6. 질량이 큰 것(무거운 것)이 가라앉는 것이 아니라 밀도가 큰 것이 가라앉는다',
+      points: '가라앉는 것은 질량이 큰 것이 아니라 밀도가 큰 것이다. 양을 늘려도 밀도는 그대로다.',
+      story: '큰 통나무는 사람 여럿이 들어도 힘겨울 만큼 무겁지만 물에 둥둥 떠. 작은 쇠못은 한 손가락으로 집을 만큼 가벼운데도 가라앉아. 질량이 큰 쪽이 뜨고 작은 쪽이 가라앉았으니, 정하는 건 질량이 아니라는 거야.\n\n쪽 5의 물덩이 논리로 다시 보자. 통나무가 차지한 자리에 같은 부피의 물덩이를 놓아 봐. 통나무는 그 물덩이보다 가벼워서 물이 받치는 힘이 중력을 이겨 떠올라.\n\n쇠못이 차지한 자리에 같은 부피의 물덩이를 놓으면 이번에는 쇠못이 더 무거워서 가라앉아.\n\n통나무는 아무리 커도, 쇠못은 아무리 작아도 ‘같은 부피의 물과 비교었을 때 어느 쪽이 무거운가’, 곧 밀도가 결과를 정해.\n\n그렇다면 양을 늘리면 어떨까? 나무토막 하나의 질량이 20 g, 부피가 40 cm³라고 해 보자. 밀도는 20÷40=0.5 g/cm³야.\n\n같은 토막을 열 개 쌓으면 질량은 200 g, 부피는 400 cm³야. 둘 다 열 배라서 200÷400=0.5로 밀도는 그대로야. 같은 물질을 더 모아도 늘어나는 건 크기와 질량뿐이고, ‘1 cm³ 안에 든 양’은 변하지 않아.\n\n물 쪽도 마찬가지야. 나무더미가 열 배 커지면 그 자리의 물덩이도 열 배 무거워져서, 비교한 결과는 처음과 같아.\n\n그래서 묶은 나무더미는 아무리 많이 묶어도 뜨고, 쇠못은 아무리 많이 묶어도 가라앉아. 쪽 1의 수수께끼의 답이 바로 여기에 있었어.\n\n「이걸 더 알고 싶다면」\n· 「중력」 — 질량이 커질수록 중력도 같은 비율로 커지는 까닭\n· 「부력」 — 물이 받치는 힘이 같은 부피의 물덩이의 무게라는 것',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/06_1.webp',
+          placeholder: '물에 뜬 큰 통나무와 가라앉은 작은 쇠못 두 장면. 각 장면에 같은 부피의 물덩이를 점선으로 겹쳐 그리고, 통나무는 물덩이보다 가벼운 쪽, 쇠못은 물덩이보다 무거운 쪽으로 저울 그림을 곁들임',
+          caption: '같은 부피의 물덩이보다 가벼우면 뜨고, 무거우면 가라앉아.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.dashed, '점선 상자', '통나무(왼쪽)와 쇠못(오른쪽)과 같은 부피의 물덩이 자리야.'),
+            ScienceFigureNote(ScienceFigureMark.object, '위쪽 양팔저울', '왼쪽 접시에는 물체를, 오른쪽 접시에는 같은 부피의 물덩이를 올렸어.'),
+            ScienceFigureNote(ScienceFigureMark.object, '저울 기울기', '통나무는 물덩이보다 가벼워서 올라가고, 쇠못은 더 무거워서 내려가.'),
+          ],
+          takeaway: '같은 부피의 물덩이와 비교하면 밀도를 알 수 있어. 물덩이보다 가벼우면 뜨고, 무거우면 가라앉아.',
+        ),
+      ],
+      tables: [
+        ScienceTheoryTable(
+          headers: ['물체', '질량', '밀도(물은 1.0)', '물에 넣으면'],
+          rows: [
+            ['큰 통나무', '매우 크다', '물보다 작다', '뜬다'],
+            ['작은 쇠못', '매우 작다', '7.9로 물보다 크다', '가라앉는다'],
+            ['나무더미(토막 열 개)', '토막 하나의 열 배', '토막 하나와 같다', '뜬다'],
+            ['쇠못 묶음(열 개)', '쇠못 하나의 열 배', '쇠못 하나와 같다', '가라앉는다'],
+          ],
+        ),
+      ],
+      checkIds: [
+        'P-FL-01-K-10',
+        'P-FL-01-K-11',
+      ],
     ),
     ScienceDualPage(
-      title: '7. 숫자: 밀도',
-      points: '밀도 = 질량 ÷ 부피\nρ = m/V\n단위를 맞춘 뒤 나눈다',
-      story:
-          '은설이 20 g을 10 cm³에 담으면 20 ÷ 10 = 2. 밀도는 2 g/cm³. 곱하면 200, 더하면 30으로 틀린다.',
+      title: '7. 조심할 점',
+      points: '밀도는 쪼개도 그대로이고, 뜨고 가라앉음은 어떤 액체인지부터 정해야 말할 수 있다.',
+      story: '밀도는 쪼갠다고 달라지지 않아. 철못을 반으로 자르면 질량도 부피도 반이 되어서 나눈 값은 그대로야. 그래서 밀도는 물질을 가려내는 단서로 쓰이기도 해.\n\n다만 표에서 얼음과 식용유가 둘 다 약 0.92인 것처럼 서로 다른 물질이 비슷한 값을 가질 수도 있어. 밀도 하나만으로 물질을 단정하지는 않아.\n\n조심할 점이 세 가지 더 있어.\n· 뜨는지 가라앉는지는 어떤 액체인지를 먼저 정해야 말할 수 있어. 철(7.9)은 물에서는 가라앉지만 수은(13.6)에서는 떠.\n· 밀도는 온도에 따라 조금씩 변해. 대부분의 물질은 온도가 오르면 부피가 조금 커져서 밀도가 조금 작아져. 표의 값은 20 °C 근처의 값이고, 여기서는 그대로 쓸 거야.\n· 여기서는 밀도를 구하고 비교하는 데까지만 가. 뜨게 하는 힘의 크기나 섞은 물질의 밀도를 구하는 일은 하지 않아.\n\n「이걸 더 알고 싶다면」\n· 「물질의 특성」 — 밀도처럼 물질마다 정해진 값(녹는점, 끓는점 등)으로 물질을 구별하는 방법',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-01/07_1.webp',
+          placeholder: '철못 한 개와 반으로 자른 철못 조각 한 개를 각각 저울과 눈금실린더로 재는 두 장면. 질량과 부피(물높이 상승)가 모두 반이 되지만, 같은 모양의 노란 표시로 나눈 값(밀도)은 같음을 보여 줌',
+          caption: '반으로 잘라도 나눈 값, 곧 밀도는 그대로야.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '저울 눈금', '철못이 반이 되면 질량도 반으로 줄어.'),
+            ScienceFigureNote(ScienceFigureMark.goldBox, '노랑 띠', '눈금실린더에서 물이 올라간 만큼이 부피야. 이것도 반이 돼.'),
+            ScienceFigureNote(ScienceFigureMark.goldBox, '노랑 부채꼴', '질량을 부피로 나눈 값, 곧 밀도를 나타내. 두 그림에서 똑같아.'),
+          ],
+          takeaway: '반으로 잘라도 질량과 부피가 같이 반이 돼서 밀도는 그대로야. 밀도는 물질의 성질이라 양에 상관없어.',
+        ),
+      ],
+      checkIds: [
+        'P-FL-01-K-12',
+        'P-FL-01-K-13',
+      ],
     ),
     ScienceDualPage(
-      title: '8. 숫자: 같은 칸',
-      points: '부피가 같으면\n질량이 두 배면 밀도도 두 배\nρ = m/V',
-      story:
-          '같은 10 cm³에 흑설이 40 g을 담으면 40 ÷ 10 = 4 g/cm³. 20 g일 때 2의 두 배. 부피를 빼먹고 40이라 쓰면 틀린다.',
+      title: '요약',
+      points: '짧은 점검\n① 질량 40 g, 부피 20 cm³인 조각의 밀도는?  → 2 g/cm³야. 1 cm³당 질량이니까 40÷20으로 구해.\n② 밀도가 7.9 g/cm³인 쇠못을 반으로 자르면 한 조각의 밀도는?  → 그대로 7.9 g/cm³야. 질량과 부피가 함께 반이 되어서 나눈 값이 같아.\n③ 밀도가 0.9 g/cm³인 물체를 물(약 1.0 g/cm³)에 넣으면?  → 뜬다고 해. 같은 부피의 물보다 가벼워서 위로 받치는 힘이 중력보다 커.',
+      story: '밀도는 같은 크기(부피) 안에 들어 있는 질량이고, 질량을 부피로 나누어 구해. 단위는 g/cm³이고 물은 약 1 g/cm³야.\n\n물질마다 값이 다른 건 입자의 무게와 촘촘한 정도가 다르기 때문이고, 같은 물질은 쪼개거나 더 모아도 밀도가 그대로야.\n\n그래서 가라앉는 건 질량이 큰 것이 아니라 밀도가 큰 것이야. 같은 부피끼리 중력과 위로 받치는 힘을 비교하면, 물체의 밀도가 액체보다 클 때 가라앉고 작을 때 떠.',
     ),
   ];
 
@@ -856,7 +1056,7 @@ class PhysicsTopicPages {
       story:
           '입자는 한 방향으로만 가지 않는다. 그래서 공은 사방으로 팽팽하다. '
           '물속 비닐봉지가 오므라드는 것도, 그 자리의 유체가 사방을 누르기 때문이다. '
-          '액체는 위가 눌러 깊을수록 커지는 이웃이 있다. 오늘은 기체의 충돌을 먼저 남겨라.',
+          '액체는 위가 눌러 깊을수록 커지는 이웃이 있어. 오늘은 기체가 벽에 부딪히는 일부터 보자.',
     ),
     ScienceDualPage(
       title: '5. 공기를 더 넣으면',
@@ -881,49 +1081,254 @@ class PhysicsTopicPages {
 
   static const List<ScienceDualPage> buoyancy = [
     ScienceDualPage(
-      title: '1. 물속에서 가벼워짐',
-      points: '몸을 담그면\n지구는 아래로 당기는데\n물이 위로 밀어\n그 위가 부력',
-      story: '흑설이 물에 들어가면 몸이 가벼워져. 중력이 사라진 게 아니야. 물이 위로 밀어 주는 거야.',
+      title: '1. 무거운 배는 왜 물에 뜰까',
+      points: '부력은 물 같은 액체가 물체를 위로 밀어 올리는 힘이다. 중력은 아래로, 부력은 위로 작용한다.',
+      story: '바다에는 수만 톤이나 되는 쇠로 만든 커다란 배가 떠 있어. 그런데 손톱만 한 쇠못은 물에 던지면 곧바로 가라앉아.\n\n같은 쇠인데 가벼운 쇠못은 가라앉고 훨씬 무거운 배는 뜨니 이상하지? 이 수수께끼를 풀려면 먼저 물속에서 어떤 일이 일어나는지부터 알아야 해.\n\n수영장에서 친구를 안아 올려 보면 땅 위에서보다 훨씬 쉽게 들려. 내 몸도 물속에서는 가벼워진 느낌이 들지. 정말 가벼워진 걸까? 그렇지는 않아.\n\n지구가 물체를 아래로 끌어당기는 힘이 중력인데, 중력은 물속에서도 똑같이 작용해. 물속의 우리 몸이 아래로 끌리는 것도 이 힘 때문이야.\n\n달라진 건 물이 몸을 위로 밀어 올려 준다는 점이야. 아래로 당기는 중력에 맞서 위로 미는 힘이 있으니 들어 올리기가 덜 힘든 거야. 이렇게 물 같은 액체가 물체를 위로 미는 힘을 부력이라고 해.\n\n부력은 뜨는 물체에만 있을까? 아니야. 가라앉는 물체도 물속에 있으면 부력을 받아. 물속의 돌을 들어 올릴 때 물 밖에서보다 가벼운 것이 그 증거야.\n\n부력과 중력, 이 두 힘의 겨루기가 뜨는지 가라앉는지를 정해. 무거운 배가 이 겨루기에서 어떻게 이기는지는 뒤쪽에서 따라가 보자.\n\n「이걸 더 알고 싶다면」\n· 「중력」 — 질량과 무게의 차이, 모든 물체가 아래로 끌리는 까닭\n· 「힘의 합성」 — 위로 미는 힘과 아래로 당기는 힘을 함께 놓고 결과를 읽는 방법',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/01_1.webp',
+          placeholder: '바다에 떠 있는 커다란 쇠배와, 물에 던져져 가라앉는 작은 쇠못을 한 화면에 나란히 그림',
+          caption: '커다란 쇠배는 뜨는데, 작은 쇠못은 가라앉아.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '쇠배(왼쪽)', '아주 크고 무거운 쇠배도 물 위에 떠 있어.'),
+            ScienceFigureNote(ScienceFigureMark.object, '쇠못(오른쪽)', '작고 가벼워도 바닥으로 가라앉아.'),
+            ScienceFigureNote(ScienceFigureMark.goldArrow, '노랑 화살표', '쇠못이 가라앉는 방향이야.'),
+          ],
+          takeaway: '크고 무거워도 뜰 수 있고, 작아도 가라앉을 수 있어. 뜨고 가라앉는 건 무게만으로는 알 수 없어.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/01_2.webp',
+          placeholder: '땅 위에서 줄에 매단 돌을 들어 올리는 장면과, 같은 돌을 물속에서 들어 올리는 장면. 두 장면에 같은 길이의 아래 화살표(중력)를 그리고, 물속 장면에는 위로 향한 부력 화살표를 더해 줄이 당기는 힘이 줄어든 것을 보여 줌',
+          caption: '땅 위에서보다 물속에서 돌을 들어 올리는 힘이 덜 들어.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.coralDown, '코랄 화살표', '돌이 받는 중력이야. 땅 위와 물속에서 길이가 같아.'),
+            ScienceFigureNote(ScienceFigureMark.goldArrow, '노랑 화살표', '줄이 돌을 위로 당기는 힘이야. 물속에서는 더 짧아졌어.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '물속에서 생긴 부력이야. 노랑과 청록을 이으면 코랄과 길이가 같아.'),
+          ],
+          takeaway: '물속에서 줄이 당기는 힘이 줄었어. 물이 위로 받쳐 주기 때문이고, 이 힘이 부력이야.',
+        ),
+      ],
+      checkIds: [
+        'P-FL-03-K-1',
+        'P-FL-03-K-2',
+      ],
     ),
     ScienceDualPage(
-      title: '2. 밀려난 물',
-      points: '배가 자리를 차지하면\n그 칸의 물이 밀려남\n밀려난 물의 무게가\n위로 미는 힘',
-      story: '욕조에 들어가면 물이 넘칠 듯 올라와. 네가 차지한 칸만큼 물이 밀려난 거야. 그 물의 무게가 부력이야.',
+      title: '2. 물이 위로 받쳐 주는 까닭',
+      points: '물속의 물체는 주변 물이 위로 받쳐 준다. 이 힘이 부력이고, 같은 자리라면 무엇을 넣어도 크기가 같다.',
+      story: '밀도를 배울 때 상상했던 물덩이를 다시 불러와 보자. 물속 한가운데에 눈에 보이지 않는 경계로 둘러싼 물덩이가 하나 있어. 이 물덩이는 가만히 있지.\n\n물덩이도 물이니까 중력을 받아. 그런데도 내려가지 않는다면 주변의 물이 아래에서 위로 받쳐 주고 있다는 뜻이야. 책상 위의 책이 떨어지지 않는 것과 같은 이치지. 가만히 있으니까 받치는 힘은 중력과 크기가 같아.\n\n이제 그 물덩이를 꺼내고, 같은 자리에 크기와 모양이 똑같은 돌을 넣어 보자. 주변의 물은 그대로니까 위로 받치는 힘도 방금과 똑같아. 이 힘이 바로 부력이야.\n\n돌이 무엇으로 만들어졌든, 그 자리에서 받는 부력은 원래 있던 물덩이가 받던 중력과 같아.\n\n그런데 물은 왜 위로 받쳐 줄까? 물속 깊이 잠수하면 귀가 아프잖아. 깊은 곳일수록 물이 더 세게 누르기 때문이야.\n\n물속의 돌도 위쪽 면보다 아래쪽 면이 더 깊어서, 아래에서 위로 미는 힘이 위에서 아래로 누르는 힘보다 커. 이 두 힘의 차이가 위로 향한 부력이야.\n\n「이걸 더 알고 싶다면」\n· 「압력」 — 깊이에 따라 물이 누르는 정도가 달라지는 까닭\n· 「밀도」 — 같은 부피끼리 무게를 비교는 생각',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/02_1.webp',
+          placeholder: '물속의 물덩이(점선)와 같은 자리에 넣은 돌 두 장면. 각 컷에 아래 화살표(중력)와 위 화살표(주변 물이 받치는 힘)를 그리고, 돌을 넣어도 위 화살표의 길이가 그대로임을 보여 줌',
+          caption: '돌로 바꿔도 위로 받치는 힘은 그대로야.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.dashed, '점선 경계', '왼쪽은 물덩이, 오른쪽은 같은 자리에 넣은 돌이야.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '부력이야. 주변의 물은 그대로라서 두 그림에서 길이가 같아.'),
+            ScienceFigureNote(ScienceFigureMark.coralDown, '코랄 화살표', '중력이야. 물덩이는 부력과 길이가 같아서 가만히 있고, 돌은 더 길어서 가라앉아.'),
+          ],
+          takeaway: '같은 자리에서는 무엇을 넣어도 부력이 같아. 중력이 부력보다 크면 가라앉아.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/02_2.webp',
+          placeholder: '물속에 잠긴 돌의 옆모습. 위쪽 면에는 짧은 아래 방향 화살표들, 아래쪽 면에는 긴 위 방향 화살표들을 그려 깊을수록 누르는 힘이 커짐을 표시',
+          caption: '아래쪽이 더 깊어서 위로 미는 힘이 더 커.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.blueArrow, '파랑 화살표', '물이 돌을 누르는 힘이야. 위쪽 면에서는 짧게, 아래쪽 면에서는 길게 눌러.'),
+            ScienceFigureNote(ScienceFigureMark.object, '왜 다를까', '아래쪽 면이 더 깊어서 물이 더 세게 누르기 때문이야.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '두 힘의 차이야. 위로 남는 이 힘이 부력이야.'),
+          ],
+          takeaway: '아래쪽 면이 더 깊어서 물이 위로 미는 힘이 더 커. 이 힘의 차이가 부력이야.',
+        ),
+      ],
+      checkIds: [
+        'P-FL-03-K-3',
+      ],
     ),
     ScienceDualPage(
-      title: '3. 뜨는 조건',
-      points:
-          '뜬다: 부력 ≥ 배의 무게\n가라앉는다: 다 잠겨도 부력 < 배의 무게\n이 배: 빈 배+짐 최대 3\ng=10, 민물 1.0 / 바닷물 1.1',
-      story:
-          '짐이 늘면 배가 더 잠기며 밀려난 물을 늘려. 그래도 부족하면 가라앉아. 같은 짐이라도 어느 물인지에 따라 뜰 수 있고 가라앉을 수 있어. 물을 먼저 말해.',
+      title: '3. 부력의 크기는 밀어낸 물의 무게',
+      points: '부력의 크기는 물체가 밀어낸 물의 무게와 같다. 물체가 무거운지는 상관없고, 잠긴 부분이 클수록 부력이 크다.',
+      story: '가득 찬 욕조에 들어가면 물이 넘쳐. 내 몸이 차지한 자리에 있던 물이 밖으로 밀려난 거야.\n\n앞 쪽에서 본 대로 몸이 받는 부력은 그 자리에 있던 물덩이가 받던 중력, 곧 그 물덩이의 무게와 같아. 몸이 밀어낸 물이 바로 그 물덩이거든. 그래서 부력의 크기는 물체가 밀어낸 물의 무게와 같아.\n\n이 말에서는 밀어낸 물만 봐. 크기가 같은 쇠공과 스티로폼 공을 눌러 물속에 완전히 잠기게 하면 둘 다 같은 양의 물을 밀어내니까 부력도 같아. 물체가 무거운지는 상관이 없어.\n\n같은 물체라도 잠긴 부분이 커질수록 밀어낸 물이 많아져서 부력이 커져. 빈 페트병을 눌러 넣을 때 깊이 잠길수록 손이 더 힘든 까닭이야. 다만 완전히 잠긴 뒤에는 더 깊이 넣어도 밀어낸 물의 양이 그대로라서 부력도 그대로야.\n\n부력은 용수철저울로 잴 수 있어. 물체를 매달면 저울은 물체가 아래로 당겨지는 힘, 곧 무게를 가리켜. 힘의 크기는 N(뉴턴)으로 나타내는데, 100 g쯤 되는 물체의 무게가 약 1 N이야.\n\n물체를 물속에 담그면 물이 위로 받쳐 주는 만큼 눈금이 줄어들어. 공기 중에서 5 N이던 눈금이 물속에서 3 N이 되었다면, 줄어든 2 N이 부력이야.\n\n한 손으로 다른 손바닥을 치면 치는 손도 아프잖아. 힘은 늘 두 물체가 서로 주고받기 때문이야.\n\n물이 돌을 위로 미는 동안 돌도 물을 같은 부피로 아래로 밀어. 그래서 저울에 올린 물그릇에 손가락을 담그면 눈금이 조금 늘어나.\n\n「이걸 더 알고 싶다면」\n· 부력을 숫자로 구하는 식 — 부력 = 액체의 밀도 × 잠긴 부피 × 중력의 세기(Fb=ρVg). 예를 들어 잠긴 부피가 100 cm³이면 밀려난 물 100 g이 받는 중력, 곧 약 1 N이 부력이야.\n· 「중력」 — 질량(g)과 무게(N)의 관계',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/03_1.webp',
+          placeholder: '물이 가득 찬 수조에 돌을 넣기 전과 넣은 뒤 두 장면. 넣은 뒤에는 돌이 밀어낸 물이 옆 주둥이로 넘쳐 통에 모이고, 돌의 둘레와 통 속 넘친 물을 같은 노란색으로 표시해 돌이 밀어낸 물임을 보여 줌',
+          caption: '돌이 밀어낸 만큼 물이 넘쳐 통에 모여. 노란색이 같은 부피야.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '수조와 통', '왼쪽은 돌을 넣기 전, 오른쪽은 넣은 뒤야. 넘친 물은 옆 주둥이로 흘러 통에 모여.'),
+            ScienceFigureNote(ScienceFigureMark.goldBox, '노란색', '돌 둘레의 노란 선과 통 속의 노란 물은 같은 부피야.'),
+            ScienceFigureNote(ScienceFigureMark.waterBox, '파란 물', '수조 안의 물이야. 돌을 넣은 만큼 옆으로 넘쳐.'),
+            ScienceFigureNote(ScienceFigureMark.object, '물의 무게', '통에 모인 물의 무게가 부력의 크기와 같아.'),
+          ],
+          takeaway: '넘친 물의 무게가 부력의 크기야. 물체가 밀어낸 물의 무게를 재면 부력을 알 수 있어.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/03_2.webp',
+          placeholder: '용수철저울에 물체를 매단 두 장면 — 공기 중일 때와 물속에 잠겼을 때. 물속에서 저울 바늘이 올라간 만큼을 청록색 화살표(부력)로 표시',
+          caption: '물속에서 저울 바늘이 올라간 만큼(청록 화살표)이 부력이야.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '용수철저울', '쇠 덩어리를 매달았어. 왼쪽은 공기 중, 오른쪽은 물속이야.'),
+            ScienceFigureNote(ScienceFigureMark.goldLine, '노랑 점선', '공기 중일 때 저울 바늘이 있던 높이야.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '물속에서 바늘이 올라간 만큼이야. 그만큼이 부력이야.'),
+          ],
+          takeaway: '공기 중에서 잰 값보다 물속에서 잰 값이 작아진 만큼이 부력이야.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/03_3.webp',
+          placeholder: '스프링을 사이에 둔 두 수레가 서로 미는 장면(같은 길이, 반대 방향의 화살표 둘)과, 저울 위 물그릇에 막대를 담근 장면. 막대가 물을 아래로 미는 화살표와 물이 막대를 위로 미는 같은 길이의 화살표를 표시',
+          caption: '서로 미는 힘은 크기가 같고 방향은 반대야.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.goldArrow, '노랑 화살표(수레)', '스프링이 두 수레를 서로 미는 힘이야. 길이가 같고 방향이 반대야.'),
+            ScienceFigureNote(ScienceFigureMark.purpleDown, '보라 화살표', '막대가 물을 아래로 미는 힘이야.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '물이 막대를 위로 미는 부력이야. 보라 화살표와 길이가 같고 방향이 반대야.'),
+            ScienceFigureNote(ScienceFigureMark.object, '저울', '막대가 물을 누른 만큼 눈금이 늘어나.'),
+          ],
+          takeaway: '물이 물체를 위로 밀면, 물체도 물을 아래로 같은 부피로 밀어. 힘은 늘 짝으로 생겨.',
+        ),
+      ],
+      checkIds: [
+        'P-FL-03-K-4',
+        'P-FL-03-K-5',
+      ],
     ),
     ScienceDualPage(
-      title: '4. 밀도와 바닷물',
-      points: '같은 부피에서\n바닷물 질량이 더 큼\n부력도 조금 더\n어느 물에 띄웠나',
-      story:
-          '바닷물 ρ=1.1, 민물 ρ=1.0. 같은 배가 바닷물에서 조금 더 잘 떠. ‘뜬다’고만 하고 물을 빼면 전제가 비어 있어.',
+      title: '4. 뜨고 가라앉는 조건은 밀도 비교',
+      points: '물체가 같은 부피의 물보다 무거우면 가라앉고, 가벼우면 뜨고, 같으면 그 자리에 머문다.',
+      story: '물속에 완전히 잠긴 물체에는 아래로 중력, 위로 부력이 작용해. 부력은 같은 부피의 물덩이가 받던 중력이었지.\n\n그러니까 이 겨루기는 결국 물체와 같은 부피의 물덩이 중 어느 쪽이 더 무거운지를 비교는 일이야. 그게 바로 밀도 비교야.\n\n물체를 같은 부피의 물과 비교하면 이래.\n· 물보다 무거우면(밀도가 물보다 크면) 중력이 부력보다 커서 가라앉아\n· 물보다 가벼우면(밀도가 작으면) 부력이 중력보다 커서 떠올라\n· 밀도가 같으면 두 힘이 같아서 물속 그 자리에 머물러\n\n떠오른 물체가 수면에 닿으면 일부가 물 밖으로 나와. 물 밖으로 나온 부분은 물을 밀어내지 않으니 부력이 줄어들어.\n\n올라오던 물체는 부력이 자기 무게와 같아지는 곳에서 멈춰 가만히 떠. 그래서 물에 뜬 물체가 받는 부력은 그 물체의 무게와 같아. 밀도가 작을수록 잠긴 부분이 작아도 부력이 무게와 같아져서, 물 위로 많이 나와서 떠.\n\n액체가 바뀌면 결과도 달라져. 맹물에서 가라앉던 달걀이 소금을 녹이면 떠올라. 소금물은 같은 부피에서 맹물보다 무거워(밀도가 커서) 달걀이 받는 부력이 커지기 때문이야.\n\n사해는 소금이 아주 많이 녹아 있어서 물의 밀도가 약 1.2 g/cm³로 보통 물(약 1.0)보다 커. 그래서 몸의 밀도가 물과 비슷한 사람도 쉽게 떠. 철은 물에서는 가라앉지만 수은(13.6) 속에서는 떠.\n\n「이걸 더 알고 싶다면」\n· 「힘의 합성」 — 위아래 두 힘이 같을 때 물체가 가만히 있는 까닭\n· 「물질의 특성」 — 밀도로 물질을 구별하는 방법',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/04_1.webp',
+          placeholder: '같은 부피의 물체가 물속에서 가라앉는 모습, 머무는 모습, 떠오르는 모습 세 장면. 각 장면에 아래 화살표(중력)와 위 화살표(부력)를 그리고, 부력 화살표는 세 장면 모두 같은 길이, 중력 화살표만 길이가 달라짐',
+          caption: '부력은 그대로, 중력이 클수록 가라앉아.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '세 공', '같은 부피의 공이야. 왼쪽부터 쇠, 점토, 나무야.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '부력이야. 같은 크기라서 세 공에서 길이가 같아.'),
+            ScienceFigureNote(ScienceFigureMark.coralDown, '코랄 화살표', '중력이야. 쇠는 부력보다 길어서 가라앉고, 점토는 같아서 머물고, 나무는 짧아서 떠올라.'),
+          ],
+          takeaway: '부피가 같으면 부력도 같아. 뜨는지 가라앉는지는 중력이 부력보다 큰지 작은지로 정해져.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/04_2.webp',
+          placeholder: '맹물이 든 컵 바닥에 가라앉은 달걀, 소금을 녹인 물에서 떠오른 달걀 두 장면',
+          caption: '소금을 녹이면 가라앉던 달걀이 떠올라.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.waterBox, '파란 물(왼쪽)', '맹물이야. 달걀이 바닥에 가라앉아 있어.'),
+            ScienceFigureNote(ScienceFigureMark.saltBox, '청록빛 물(오른쪽)', '소금을 녹인 물이야. 같은 달걀이 떠올랐어. 하얀 알갱이는 소금이야.'),
+            ScienceFigureNote(ScienceFigureMark.object, '달걀', '소금물은 같은 부피에서 더 무거워서 달걀이 받는 부력이 더 커.'),
+          ],
+          takeaway: '액체의 밀도가 클수록 같은 부피에서 부력이 커. 그래서 소금물에서는 달걀이 떠올라.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/04_3.webp',
+          placeholder: '같은 뗏목과 펼친 책을 보통 물과 소금이 많이 녹은 물에 띄운 두 장면. 소금이 많이 녹은 물에서는 뗏목이 더 높이 떠 덜 잠김',
+          caption: '소금이 많이 녹은 물에서는 같은 뗏목이 더 높이 떠.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '뗏목과 책', '두 그림에서 같은 뗏목, 같은 책이야.'),
+            ScienceFigureNote(ScienceFigureMark.inkBracket, '검은 괄호', '물에 잠긴 깊이야. 보통 물(왼쪽)이 소금물(오른쪽)보다 깊어.'),
+            ScienceFigureNote(ScienceFigureMark.saltBox, '청록빛 물(오른쪽)', '소금이 많이 녹은 물이야. 같은 부피에서 더 무거워서 적게 잠겨도 뗏목을 받쳐.'),
+          ],
+          takeaway: '밀도가 큰 액체일수록 적게 잠겨도 같은 무게를 받쳐 줘.',
+        ),
+      ],
+      tables: [
+        ScienceTheoryTable(
+          headers: ['물체의 밀도', '같은 부피의 액체와 비교하면', '두 힘', '결과'],
+          rows: [
+            ['액체보다 크다', '더 무겁다', '중력 > 부력', '가라앉는다'],
+            ['액체와 같다', '무게가 같다', '중력 = 부력', '물속 그 자리에 머문다'],
+            ['액체보다 작다', '더 가볍다', '부력 > 중력', '떠오른다'],
+          ],
+        ),
+      ],
+      checkIds: [
+        'P-FL-03-K-6',
+        'P-FL-03-K-7',
+        'P-FL-03-K-8',
+      ],
     ),
     ScienceDualPage(
-      title: '5. 중력 이웃',
-      points: '아래는 중력\n위는 부력\n남는 손이 아래면 가라앉음\n힘의 종류와 이어짐',
-      story: '알짜힘이 아래면 더 잠기고, 둘이 같으면 그 높이에 떠. 힘의 평형이 물 위에서 보이는 거야.',
+      title: '5. 속이 비면 뜰 수 있다: 배·잠수함·열기구',
+      points: '속이 빈 배는 전체의 평균 밀도가 물보다 작아서 뜬다. 잠수함은 탱크의 물을 넣고 빼서 무게를 바꾼다.',
+      story: '쇠못은 물에 가라앉는데 쇠로 만든 거대한 배는 뜨잖아. 쇠는 물보다 밀도가 훨씬 큰데 어떻게 가능할까?\n\n비밀은 속이 비어 있다는 데 있어. 배는 쇠로 꽉 찬 덩어리가 아니라 안쪽 대부분이 공기로 찬 커다란 그릇이야. 배 전체를 하나의 물체로 보고 전체 질량을 전체 부피로 나눈 값을 평균 밀도라고 해.\n\n속이 빈 배는 평균 밀도가 물보다 작아. 같은 부피의 물덩이보다 가벼우니까 뜨는 거야.\n\n알루미늄 호일을 꼭 뭉치면 가라앉지만, 같은 호일로 그릇 모양을 만들어 올리면 떠. 질량은 그대로인데 그릇 모양은 물에 잠기는 부분이 커서 밀어내는 물이 훨씬 많기 때문이야.\n\n배에 짐을 실으면 더 많은 물을 밀어내야 해서 더 깊이 잠겨. 짐을 너무 많이 실어서 배 전체가 잠겨도 부력이 배의 무게보다 작으면 가라앉아.\n\n잠수함은 탱크에 바닷물을 채우면 전체가 무거워져서 평균 밀도가 바닷물보다 커지고 가라앉아. 탱크의 물을 압축 공기로 밀어내면 가벼워져서 떠오르고, 평균 밀도가 바닷물과 같아지면 그 깊이에 머물러.\n\n이때 잠수함의 부피는 그대로니까 부력은 거의 변하지 않고, 바뀌는 건 무게야.\n\n공기도 물처럼 물체를 위로 밀어. 같은 부피의 공기 덩이가 받던 중력만큼 위로 받쳐 주는 거야. 보통은 너무 작은 힘이라 느끼지 못하지만 열기구처럼 아주 큰 물체에서는 달라.\n\n열기구는 풍선 속 공기를 데워. 데워진 공기는 퍼져서 같은 부피 안에 든 공기가 줄어들어. 그 결과 풍선과 바구니와 사람까지 합친 전체의 평균 밀도가 바깥 공기보다 작아지면 떠올라.\n\n「이걸 더 알고 싶다면」\n· 「밀도」 — 속이 빈 철공의 평균 밀도를 구하는 연습\n· 「비열과 열팽창」 — 데운 공기가 퍼지는 까닭',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/05_1.webp',
+          placeholder: '뭉친 알루미늄 호일 공이 물에 가라앉은 모습과, 그릇 모양으로 편 호일이 물에 뜬 모습 두 장면',
+          caption: '같은 호일도 그릇 모양이 되면 물에 떠.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '뭉친 호일(왼쪽)', '바닥으로 가라앉아.'),
+            ScienceFigureNote(ScienceFigureMark.object, '그릇 모양 호일(오른쪽)', '같은 호일인데 물에 떠.'),
+            ScienceFigureNote(ScienceFigureMark.object, '왜 다를까', '그릇 모양은 물에 잠기는 부분이 커서 밀어내는 물이 훨씬 많아.'),
+          ],
+          takeaway: '같은 호일도 모양을 바꿔 물을 많이 밀어내면 부력이 커져서 떠.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/05_2.webp',
+          placeholder: '속이 빈 배의 단면(얇은 쇠 벽과 안쪽의 큰 빈 공간)과, 같은 양의 쇠가 한 덩어리로 뭉쳐 바닥에 가라앉은 모습을 나란히 그림. 빈 공간은 공기 색으로 구분',
+          caption: '같은 쇠도 속이 비면 전체로 보아 물보다 가벼워.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.object, '속이 빈 쇠배(왼쪽)', '연한 노랑 속은 공기로 찬 빈 공간이야. 배 전체로 보면 물보다 가벼워서 떠.'),
+            ScienceFigureNote(ScienceFigureMark.object, '쇠 덩어리(오른쪽)', '배와 같은 양의 쇠를 한 덩어리로 뭉치면 가라앉아.'),
+          ],
+          takeaway: '속이 빈 배는 전체 평균 밀도가 물보다 작아서 쇠로 만들어도 떠.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/05_3.webp',
+          placeholder: '잠수함 단면 두 장면 — 탱크에 물을 채워 가라앉는 모습과 탱크의 물을 비워 떠오르는 모습',
+          caption: '탱크에 물을 채우면 가라앉고, 비우면 떠올라.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.waterBox, '파란 탱크(왼쪽)', '물이 가득 찼어. 잠수함이 무거워져서 가라앉아.'),
+            ScienceFigureNote(ScienceFigureMark.object, '하얀 탱크(오른쪽)', '물을 밀어내고 공기가 찼어. 가벼워져서 떠올라.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '부력이야. 잠수함의 부피가 그대로라서 두 그림에서 길이가 같아.'),
+            ScienceFigureNote(ScienceFigureMark.coralDown, '코랄 화살표', '중력이야. 왼쪽은 부력보다 길고, 오른쪽은 짧아.'),
+          ],
+          takeaway: '잠수함은 탱크에 물을 채우면 무거워져 가라앉고, 공기를 채우면 가벼워져 떠올라. 부력은 그대로이고 무게가 바뀌어.',
+        ),
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/05_4.webp',
+          placeholder: '열기구 한 대. 풍선 속의 데워진 공기 입자가 바깥 공기보다 듬성듬성하게 그려진 단면',
+          caption: '데운 공기는 퍼져서 열기구를 떠오르게 해.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.blueDot, '파란 점', '풍선 밖의 공기 입자야. 촘촘하게 모여 있어.'),
+            ScienceFigureNote(ScienceFigureMark.orangeDot, '주황 점', '풍선 속의 데운 공기 입자야. 퍼져서 같은 부피 안에 적게 들어 있어.'),
+            ScienceFigureNote(ScienceFigureMark.object, '열기구', '풍선과 바구니와 사람을 합친 평균 밀도가 바깥 공기보다 작아지면 떠올라.'),
+          ],
+          takeaway: '풍선 속 공기를 데우면 밀도가 작아져. 전체 평균 밀도가 바깥 공기보다 작으면 떠올라.',
+        ),
+      ],
+      checkIds: [
+        'P-FL-03-K-9',
+        'P-FL-03-K-10',
+        'P-FL-03-K-11',
+      ],
     ),
     ScienceDualPage(
-      title: '6. 한눈에',
-      points: '부력 = 밀려난 물의 무게\n뜨면 부력 ≥ 배의 무게\n배 실험에서 짐을 올리고 덜기\n제곱 기호 없음',
-      story: '부력은 마법이 아니야. 밀려난 물이 위로 밀어 주는 손이야. 배 실험으로 가 봐.',
+      title: '6. 조심할 점',
+      points: '뜨고 가라앉음은 질량이 아니라 밀도로 정해진다. 가라앉은 물체도 부력을 받는다.',
+      story: '‘무거우면 가라앉고 가벼우면 뜬다’는 말은 반쪽만 맞아. 작은 쇠못은 가라앉고 커다란 통나무는 떠. 뜨고 가라앉음은 질량이 아니라, 같은 부피일 때의 무게 곧 밀도로 정해져.\n\n이럴 때는 조심해.\n· 가라앉았다고 부력이 없는 건 아니야. 바닥에 가라앉은 돌도 부력을 받아. 다만 그 크기가 돌의 무게보다 작아서 가라앉은 거고, 모자란 만큼은 바닥이 받쳐 줘.\n· 깊이 내려갈수록 부력이 커지는 것도 아니야. 완전히 잠긴 물체가 밀어내는 물의 양은 깊이와 상관없어서 부력이 같아.\n· 가만히 떠 있는 물체의 부력은 물체의 무게와 같아. 부력이 더 크면 물체는 계속 위로 올라가.\n· 어떤 액체인지부터 정해야 해. 같은 쇠도 물에서는 가라앉고 수은에서는 떠.\n\n여기서는 부력을 ‘밀어낸 물의 무게’로 이해하는 데까지 갈 거야. 부력을 식으로 계산하는 방법은 더 알고 싶다면 상자에서 만날 수 있어.\n\n「이걸 더 알고 싶다면」\n· 「중력」 — 질량(g)과 무게(N)의 관계, 부력을 숫자로 바꿀 때 쓰는 힘의 단위(N)\n· 「물질의 특성」 — 밀도처럼 물질마다 정해진 값으로 물질을 구별하는 방법',
+      figures: [
+        ScienceFigure(
+          asset: 'assets/science/img/P-FL-03/06_1.webp',
+          placeholder: '바닥에 가라앉은 돌 한 장면. 아래로 긴 화살표(중력), 위로 짧은 화살표(부력), 위로 향한 화살표(바닥이 받치는 힘)를 함께 그려 세 힘의 균형을 보여 줌',
+          caption: '가라앉은 돌도 부력을 받고, 모자란 만큼은 바닥이 받쳐 줘.',
+          notes: [
+            ScienceFigureNote(ScienceFigureMark.coralDown, '코랄 화살표', '돌이 받는 중력이야.'),
+            ScienceFigureNote(ScienceFigureMark.tealUp, '청록 화살표', '돌이 받는 부력이야. 가라앉았어도 부력은 받고 있어.'),
+            ScienceFigureNote(ScienceFigureMark.goldArrow, '노랑 화살표', '바닥이 돌을 위로 받치는 힘이야. 부력이 모자란 만큼을 채워 줘.'),
+            ScienceFigureNote(ScienceFigureMark.object, '길이 관계', '청록과 노랑을 합치면 코랄과 길이가 같아.'),
+          ],
+          takeaway: '가라앉아도 부력은 받고 있어. 부력과 바닥이 받치는 힘을 합치면 중력과 같아.',
+        ),
+      ],
+      checkIds: [
+        'P-FL-03-K-12',
+        'P-FL-03-K-13',
+      ],
     ),
     ScienceDualPage(
-      title: '7. 숫자: 부력',
-      points: '민물을 전제로\n부력 = 밀도 × 부피 × 10\nFb = ρVg, ρ = 1000 kg/m³',
-      story:
-          '흑설이 민물에서 0.002 m³를 밀어내면 1000 × 0.002 × 10 = 20. 부력은 20 N. g를 빼면 2, 물을 빼면 전제가 비어 틀린다.',
-    ),
-    ScienceDualPage(
-      title: '8. 숫자: 부피만 늘리면',
-      points: '같은 민물이면\n밀어낸 칸이 두 배일 때\n부력도 두 배\nFb = ρVg',
-      story:
-          '같은 민물에서 0.004 m³면 1000 × 0.004 × 10 = 40 N. 0.002일 때 20의 두 배. 바닷물 숫자 1.1을 여기서 곱하면 전제가 바뀐다.',
+      title: '요약',
+      points: '짧은 점검\n① 물속에 가만히 있는 물체가 받는 부력의 방향은?  → 위쪽이야. 부력은 중력과 반대로 위로 밀어.\n② 물체가 밀어낸 물의 무게가 3 N이면 그 물체가 받는 부력은?  → 3 N이야. 부력은 밀어낸 물의 무게와 같아.\n③ 속이 빈 배의 평균 밀도가 0.8 g/cm³이면 물(약 1.0 g/cm³)에 넣었을 때?  → 뜬다고 해. 같은 부피의 물보다 가벼워서 부력이 중력보다 커.',
+      story: '부력은 물 같은 액체가 물체를 위로 미는 힘이야. 물속의 같은 크기 물덩이가 가만히 있다는 사실에서, 물체가 받는 부력은 그 물체가 밀어낸 물의 무게와 같다는 걸 알 수 있어.\n\n부력은 잠긴 부분이 클수록 크고, 완전히 잠기면 깊이와 상관없어.\n\n같은 부피끼리 견줘 물체가 물보다 무거우면(밀도가 크면) 가라앉고, 가벼우면 뜨며, 떠 있는 물체의 부력은 그 무게와 같아. 속이 빈 배는 평균 밀도가 물보다 작아서 뜨고, 잠수함은 탱크의 물로 평균 밀도를 바꿔.',
     ),
   ];
 
@@ -991,7 +1396,7 @@ class PhysicsTopicPages {
           '③ 산 봉지·기포·주사기\n'
           '④ 이름: 보일. 곱 계산은 안 함',
       story:
-          '쥐면 더 밀어 주는 기체. 숫자가 아니라 벽이 맞는 횟수를 남겨라.',
+          '쥐면 더 밀어 주는 기체야. 숫자보다, 벽이 맞는 횟수를 봐.',
     ),
   ];
 
@@ -1418,7 +1823,7 @@ class PhysicsTopicPages {
           '③ 열은 이동, 온도는 상태\n'
           '④ 열평형 = 온도가 같아짐',
       story:
-          '숫자의 공식 전에, 입자가 왜 그렇게 움직이는지를 남겨라.',
+          '공식의 숫자보다, 알갱이가 왜 그렇게 움직이는지를 먼저 봐.',
     ),
   ];
 
@@ -1544,7 +1949,7 @@ class PhysicsTopicPages {
           '③ 열팽창: 입자 사이가 멀어짐\n'
           '④ 바이메탈: 팽창 차이',
       story:
-          'Q=cmΔT 계산은 하지 않는다. 물이 느리고 철이 늘어나는 일만 남겨라.',
+          'Q=cmΔT로 계산하는 칸은 아니야. 물은 온도가 천천히 바뀌고, 철은 열을 받으면 늘어나.',
     ),
   ];
 }

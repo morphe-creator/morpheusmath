@@ -1,0 +1,160 @@
+{
+ "figureId": "FG-IFUT-12",
+ "canvas": [
+  1600,
+  766
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "연구 윤리",
+   "x": 0.1821,
+   "y": 0.4138,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료 윤리",
+   "x": 0.4938,
+   "y": 0.4138,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "인공지능 윤리",
+   "x": 0.8054,
+   "y": 0.4138,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "영역",
+   "x": 0.1281,
+   "y": 0.5676,
+   "size": 0.04178,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지켜야 할 것",
+   "x": 0.4194,
+   "y": 0.5676,
+   "size": 0.04178,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "어긴 예",
+   "x": 0.7913,
+   "y": 0.5676,
+   "size": 0.04178,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "연구 윤리",
+   "x": 0.1281,
+   "y": 0.6935,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료 위조·변조·표절 금지, 참여자 동의,\n생명 존중",
+   "x": 0.4194,
+   "y": 0.6935,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "결과에 맞게 자료를 고침",
+   "x": 0.7913,
+   "y": 0.6935,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료 윤리",
+   "x": 0.1281,
+   "y": 0.8193,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "출처 밝히기, 개인정보 보호",
+   "x": 0.4194,
+   "y": 0.8193,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남의 자료를 출처 없이 사용",
+   "x": 0.7913,
+   "y": 0.8193,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "인공지능 윤리",
+   "x": 0.1281,
+   "y": 0.918,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공정성, 투명성, 책임, 안전",
+   "x": 0.4194,
+   "y": 0.918,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "특정 집단에 불리한 판단",
+   "x": 0.7913,
+   "y": 0.918,
+   "size": 0.04178,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

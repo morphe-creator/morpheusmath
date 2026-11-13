@@ -1,0 +1,399 @@
+
+// ── B-11D 미래완료 ───────────────────────────────────────
+// 원고: docs/english_grammar/개념정리_수정본/23_시제_미래완료_내용정리_개정본.docx
+// 맵 번호 22 (unitIndex 22) · IDs: E-GR-B-11D-T / E-GR-B-11D-P
+// Word 파일명·표기 「23 시제 · 미래완료」; 앱 맵은 22 (21은 과거완료)
+
+const b11dGlossary = <GrammarGlossaryEntry>[
+  GrammarGlossaryEntry(
+    term: '미래완료',
+    definition: '미래의 한 시점을 기준으로, 그때까지 어떤 일이 이루어져 있을지를 바라보는 표현(will have + p.p.)',
+  ),
+  GrammarGlossaryEntry(
+    term: 'will have + p.p.',
+    definition: '미래완료의 기본 형태. 주어와 관계없이 will have를 쓰고, 뒤의 과거분사가 미래 기준점까지 이루어져 있을 일을 나타낸다',
+  ),
+  GrammarGlossaryEntry(
+    term: '미래 기준점',
+    definition: '미래완료가 바라보는 미래의 한 시점. by / by the time / before 등으로 나타날 수 있다',
+  ),
+  GrammarGlossaryEntry(
+    term: '단순미래',
+    definition: '미래에 일어날 행동이나 상태를 말하는 표현. “그때 무엇을 할까?”에 가깝다',
+  ),
+  GrammarGlossaryEntry(
+    term: 'by / by the time / before',
+    definition: '미래의 기한·기준점을 찾는 힌트. 미래완료를 자동으로 결정하는 정답 규칙은 아니다',
+  ),
+];
+
+const b11dTheory = <GrammarTheoryPage>[
+  GrammarTheoryPage(
+    title: '1. 완료의 기준점을 미래로 옮겨 봅니다',
+    paragraphs: [
+      '완료에서 가장 중요한 것은 “어느 시점을 기준으로 그 이전의 시간을 바라보는가?”였습니다. 현재완료와 과거완료에서 배운 기준점을 이번에는 미래로 옮겨 봅니다.',
+      '현재완료 : 과거 ─────────▶ 지금\n'
+          '→ 지금까지를 봅니다.',
+      '과거완료 : 더 이전 ─────▶ 과거 기준점 ─────▶ 지금\n'
+          '→ 그 과거 시점까지를 봅니다.',
+      '미래완료 : 지금 ─────────▶ 미래 기준점\n'
+          '→ 그 미래 시점까지를 봅니다.',
+      '<<I have finished my homework.>>  →  나는 숙제를 다 했다.\n'
+          '→ 지금을 기준으로 보니 숙제가 끝나 있습니다.',
+      '<<I had finished my homework before Mom came home.>>  →  엄마가 집에 오기 전에 나는 숙제를 다 끝낸 상태였다.\n'
+          '→ 엄마가 집에 온 과거 시점을 기준으로 보니 그보다 먼저 끝나 있었습니다.',
+      '<<I will have finished my homework by ten.>>  →  나는 열 시까지는 숙제를 다 끝내 놓았을 것이다.\n'
+          '→ 열 시라는 미래 시점을 기준으로 보면 그때까지 숙제가 끝나 있을 것으로 봅니다.',
+      '한 줄 정리  현재완료는 “지금까지”, 과거완료는 “그 과거 시점까지”, 미래완료는 “그 미래 시점까지”를 봅니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '2. 단순미래는 “할 일”, 미래완료는 “그때까지 이루어진 상태”를 봅니다',
+    paragraphs: [
+      '둘 다 미래의 이야기지만 질문이 다릅니다. 단순미래는 미래에 일어날 행동이나 상태를 말하고, 미래완료는 미래의 기준점에서 그때까지 무엇이 이루어져 있을지를 바라봅니다.',
+      '<<I will finish my homework tonight.>>  →  나는 오늘 밤 숙제를 끝낼 것이다.\n'
+          '→ 오늘 밤 일어날 미래 행동을 말합니다.',
+      '<<I will have finished my homework by ten.>>  →  나는 열 시까지는 숙제를 다 끝내 놓았을 것이다.\n'
+          '→ 열 시가 되었을 때 이미 숙제가 끝나 있을 것으로 바라봅니다.',
+      '판단할 때는 “미래인가?”에서 멈추지 않습니다. “그때 무엇을 할까?”를 말하는지, “그때가 되었을 때 무엇이 이미 이루어져 있을까?”를 말하는지 확인합니다.',
+      '한 줄 정리  단순미래는 미래의 일을 말하고, 미래완료는 미래의 기준점에서 “그때까지”를 봅니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '3. 미래완료의 핵심 이미지 — 미래의 기준점 + 그때까지',
+    paragraphs: [
+      '<<By next Friday, we will have finished the project.>>  →  다음 주 금요일까지 우리는 그 프로젝트를 끝내 놓았을 것이다.',
+      '시간 이미지는 다음과 같습니다.\n'
+          '지금 ───── 프로젝트 진행 ─────▶ 다음 주 금요일(미래 기준점)',
+      '다음 주 금요일이라는 미래의 기준점에서 바라보면, 프로젝트 완료가 그때까지 이루어져 있을 것으로 예상합니다.',
+      '<<She will have arrived by ten.>>  →  그녀는 열 시까지는 도착해 있을 것이다.\n'
+          '→ 열 시라는 기준점에서 보니 도착이 이미 이루어진 상태를 예상합니다.',
+      '한 줄 정리  미래완료의 핵심 질문은 “그 미래 시점까지 무엇이 이루어져 있을까?”입니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '4. 미래완료의 모양 — will have + 과거분사(p.p.)',
+    paragraphs: [
+      '미래완료의 기본 형태는 will have + 과거분사(p.p.)입니다.',
+      '<<I will have finished the work.>>  →  나는 그 일을 끝내 놓았을 것이다.',
+      '<<She will have left.>>  →  그녀는 이미 떠난 상태일 것이다.',
+      '<<They will have arrived.>>  →  그들은 도착해 있을 것이다.',
+      '주어가 누구든 will have는 그대로 사용합니다.\n'
+          '<<I will have seen it.>> / <<She will have seen it.>> / <<They will have seen it.>>',
+      '대표 형태\n'
+          'finish → will have finished\n'
+          'leave → will have left\n'
+          'eat → will have eaten\n'
+          'see → will have seen\n'
+          'go → will have gone\n'
+          'write → will have written',
+      '한 줄 정리  미래완료의 형태는 주어와 관계없이 will have + p.p.입니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '5. 미래완료는 “끝남”만 나타내는 형태가 아닙니다',
+    paragraphs: [
+      '완료라는 이름 때문에 “어떤 일이 끝났다”만 떠올리기 쉽지만, 핵심은 미래의 기준점까지의 시간을 함께 본다는 데 있습니다. 그 시간 안에서 여러 이미지가 나타날 수 있습니다.',
+      '① 미래 기준점까지 끝나 있을 일\n'
+          '<<By noon, I will have finished the report.>>  →  정오까지 나는 보고서를 끝내 놓았을 것이다.\n'
+          '→ 정오라는 기준점까지 일이 완료되어 있을 것으로 봅니다.',
+      '② 미래 기준점까지 쌓여 있을 경험\n'
+          '<<By next year, she will have visited ten countries.>>  →  내년이 되면 그녀는 열 개 나라를 방문한 경험이 쌓여 있을 것이다.\n'
+          '→ 내년이라는 기준점까지 방문 경험이 누적되어 있을 것으로 봅니다.',
+      '③ 미래 기준점까지 이어져 있을 기간\n'
+          '<<By next month, I will have lived here for ten years.>>  →  다음 달이 되면 나는 이곳에서 산 지 10년이 된다.\n'
+          '→ 살기 시작한 때부터 다음 달이라는 미래 기준점까지의 기간을 함께 봅니다.',
+      '이 세 가지를 각각 다른 공식으로 외우기보다 “미래의 기준점까지 무엇이 끝나고, 쌓이고, 이어져 있을까?”라는 하나의 질문으로 연결합니다.',
+      '한 줄 정리  미래완료는 미래의 기준점까지 이루어진 결과·경험·기간을 함께 바라볼 수 있습니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '6. 한국어에서는 미래완료가 어떻게 보일까요?',
+    paragraphs: [
+      '한국어에는 영어의 will have + p.p.와 정확히 일대일로 대응하는 하나의 형태가 없습니다. 상황에 따라 “~해 두었을 것이다”, “~했을 것이다”, “~하게 될 것이다”, “~째가 된다”처럼 자연스럽게 옮길 수 있습니다.',
+      '<<By six, I will have finished the work.>>  →  여섯 시까지는 일을 끝내 놓았을 것이다.',
+      '<<By next year, I will have lived here for five years.>>  →  내년이면 이곳에서 산 지 5년이 된다.',
+      '<<By then, she will have visited Paris twice.>>  →  그때가 되면 그녀는 파리를 두 번 방문한 경험이 있게 될 것이다.',
+      '한국어 해석의 모양이 서로 달라도 영어 문장이 공통으로 보는 것은 “미래의 기준점까지”입니다.',
+      '한 줄 정리  한국어 뜻 하나를 외우기보다 미래 기준점까지의 시간 이미지를 읽습니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '7. by — 미래의 기한·기준점을 보여 주는 강한 힌트',
+    paragraphs: [
+      'by는 “늦어도 ~까지”라는 기한을 나타내며 미래의 기준점을 만들 때 자주 사용됩니다. 그래서 미래완료와 자주 만나지만, by가 있다고 미래완료가 자동으로 결정되는 것은 아닙니다.',
+      '<<I will finish the work by ten.>>  →  나는 열 시까지 일을 끝낼 것이다.\n'
+          '→ 열 시까지 일을 끝내겠다는 미래의 계획·예상을 말할 수 있습니다.',
+      '<<By ten, I will have finished the work.>>  →  열 시가 되었을 때는 일을 이미 끝내 놓았을 것이다.\n'
+          '→ 열 시라는 미래 기준점에서 이미 완료된 상태를 바라보는 이미지가 더 분명합니다.',
+      '두 문장 모두 자연스러울 수 있습니다. 따라서 “by = 미래완료”로 외우지 않고, 미래 기준점에서 이미 이루어진 상태를 바라보는지를 확인합니다.',
+      '한 줄 정리  by는 미래완료의 정답표가 아니라 미래의 기한·기준점을 찾게 해 주는 힌트입니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '8. by the time — “그때가 되었을 때까지”를 읽습니다',
+    paragraphs: [
+      '<<By the time you arrive, I will have finished dinner.>>  →  네가 도착할 때쯤이면 나는 저녁을 다 먹었을 것이다.',
+      '시간 순서는 다음과 같습니다.\n'
+          '① 내가 저녁을 다 먹음 → ② 네가 도착함(미래 기준점)',
+      'by the time은 기준이 되는 시점을 분명하게 보여 주지만, 표현만 보고 자동으로 미래완료를 고르지 않습니다. 어떤 일이 미래 기준점보다 먼저 이루어져 있을지를 읽습니다.',
+      '또 하나의 연결 : by the time 뒤의 you arrive는 미래의 일이지만, 시간절에서는 이미 배운 규칙에 따라 보통 will arrive가 아니라 현재형 arrive를 사용합니다.',
+      '한 줄 정리  by the time을 보면 “어느 미래 시점이 기준인가?”와 “그때까지 무엇이 이루어지는가?”를 함께 봅니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '9. 단순미래와 미래완료를 나란히 비교합니다',
+    paragraphs: [
+      '<<She will arrive at ten.>>  →  그녀는 열 시에 도착할 것이다.\n'
+          '→ 열 시가 도착하는 시점입니다.',
+      '<<She will have arrived by ten.>>  →  그녀는 열 시까지는 도착해 있을 것이다.\n'
+          '→ 열 시를 기준으로 보면 도착이 이미 이루어져 있을 것입니다.',
+      '<<I will finish the report tomorrow.>>  →  나는 내일 보고서를 끝낼 것이다.\n'
+          '→ 내일 일어날 미래 행동에 초점을 둡니다.',
+      '<<By tomorrow evening, I will have finished the report.>>  →  내일 저녁까지는 보고서를 끝내 놓았을 것이다.\n'
+          '→ 내일 저녁이라는 미래 기준점에서 이미 완료된 상태를 봅니다.',
+      '한 줄 정리  “언제 할까?”와 “그때까지 되어 있을까?”를 구분하면 단순미래와 미래완료가 갈립니다.',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '10. 미래완료를 고르는 순서',
+    paragraphs: [
+      '1. 문장이나 앞뒤 문맥에 기준이 되는 미래 시점이 있는지 봅니다.',
+      '2. 단순히 미래에 일어날 행동·상태를 말하는지 확인합니다.',
+      '3. 미래의 기준점에서 “그때까지” 끝나거나 쌓이거나 이어져 있을 일을 바라보는지 확인합니다.',
+      '4. by / by the time / before 같은 표현은 기준점을 찾는 힌트로 활용합니다.',
+      '5. 미래완료라면 will have + p.p. 형태를 확인합니다.',
+      '6. 완성한 문장을 읽고 “그 미래 시점까지”라는 이미지가 실제 의미와 맞는지 확인합니다.',
+      '판단 순서  미래 기준점 찾기 → 그때까지를 보는가? → 단순미래와 비교 → will have + p.p. 검토 → 의미 확인',
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '개념확인 A · 미래의 기준점과 시간 이미지를 읽습니다',
+    paragraphs: [
+      '짧게 판단해 봅시다. 정답은 선택 후 해설에서 확인합니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'b11d-a1',
+        prompt: '미래의 기준점은 무엇인가?',
+        sentence: 'By ten, I will have finished my homework. / 열 시까지는 숙제를 끝내 놓았을 것이다.',
+        options: [
+          '숙제를 시작한 때',
+          '열 시',
+          '지금',
+          '어제',
+        ],
+        correctIndex: 1,
+        explanation: '열 시가 미래의 기준점이고, 그때까지 숙제가 끝나 있을 것으로 봅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-a2',
+        prompt: '이 문장이 표현하려는 의미로 가장 알맞은 것은?',
+        sentence: 'By next year, she will have visited ten countries. / 내년이 되면 그녀는 열 개 나라를 방문한 경험이 쌓여 있을 것이다.',
+        options: [
+          '지금 열 개 나라를 방문하고 있다.',
+          '작년에 열 개 나라를 방문했다.',
+          '내년이라는 미래 기준점까지 방문 경험이 쌓여 있을 것이다.',
+          '내년에 처음 여행을 시작한다.',
+        ],
+        correctIndex: 2,
+        explanation: '내년이라는 미래 기준점까지 방문 경험이 누적되어 있을 것으로 바라봅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-a3',
+        prompt: '이 문장의 이미지로 가장 알맞은 것은?',
+        sentence: 'She will have arrived by ten. / 그녀는 열 시까지는 도착해 있을 것이다.',
+        options: [
+          '열 시에 출발한다.',
+          '열 시라는 기준점에서 이미 도착이 이루어져 있다.',
+          '지금 도착 중이다.',
+          '어제 도착했다.',
+        ],
+        correctIndex: 1,
+        explanation: 'by ten은 열 시를 기준점으로 만들고, will have arrived는 그때까지 도착이 이루어진 상태를 보여 줍니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-a4',
+        prompt: '이 문장에서 함께 바라보는 시간은?',
+        sentence: 'By next month, I will have lived here for ten years. / 다음 달이면 나는 이곳에서 산 지 10년이 된다.',
+        options: [
+          '다음 달 하루만',
+          '과거의 시작점부터 다음 달이라는 미래 기준점까지',
+          '어제만',
+          '다음 달 이후만',
+        ],
+        correctIndex: 1,
+        explanation: '살기 시작한 때부터 다음 달이라는 미래 기준점까지의 기간을 함께 봅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-a5',
+        prompt: '미래완료의 “미래”가 뜻하는 것으로 가장 알맞은 것은?',
+        sentence: '미래완료의 “미래”',
+        options: [
+          '모든 행동이 미래에 시작된다는 뜻',
+          '바라보는 기준점이 미래에 있다는 뜻',
+          '미래 표현은 언제나 by와 함께 쓴다는 뜻',
+          '미래완료는 미래에 진행 중인 행동만 나타낸다는 뜻',
+        ],
+        correctIndex: 1,
+        explanation: '미래완료의 “미래”는 완료를 바라보는 기준점이 미래에 있다는 뜻입니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '개념확인 B · 단순미래와 미래완료를 가릅니다',
+    paragraphs: [
+      '다음 상황에서 가장 자연스러운 문장·의미를 골라 봅시다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'b11d-b1',
+        prompt: '이 문장이 가장 자연스럽게 전달하는 것은?',
+        sentence: 'I will finish the work at ten. / 나는 열 시에 일을 끝낼 것이다.',
+        options: [
+          '열 시라는 기준점까지 이미 완료된 상태',
+          '열 시에 일을 끝내는 미래 행동',
+          '과거에 끝낸 일',
+          '지금 끝내는 중인 일',
+        ],
+        correctIndex: 1,
+        explanation: 'at ten은 일을 끝내는 미래 시점을 말하며, 단순미래로 미래 행동을 나타냅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-b2',
+        prompt: '이 문장이 가장 자연스럽게 전달하는 것은?',
+        sentence: 'I will have finished the work by ten. / 나는 열 시까지는 일을 끝내 놓았을 것이다.',
+        options: [
+          '열 시가 되었을 때는 일이 이미 끝나 있을 것이다.',
+          '열 시에 일을 시작한다.',
+          '어제 일을 끝냈다.',
+          '지금 일을 하고 있다.',
+        ],
+        correctIndex: 0,
+        explanation: '열 시라는 미래 기준점에서 보면 일이 이미 끝나 있을 것으로 봅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-b3',
+        prompt: '그녀는 열 시에 도착할 예정이다. 가장 자연스러운 문장은?',
+        sentence: '열 시에 도착한다는 미래 사건의 시점을 말합니다.',
+        options: [
+          'She will arrive at ten.',
+          'She will have arrived at ten yesterday.',
+          'She arrived at ten tomorrow.',
+          'She has arrived at ten tomorrow.',
+        ],
+        correctIndex: 0,
+        explanation: 'She will arrive at ten. 열 시에 도착한다는 미래 사건의 시점을 말합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-b4',
+        prompt: '그녀는 열 시까지는 도착해 있을 것이다. 가장 자연스러운 문장은?',
+        sentence: '열 시라는 기준점까지 도착이 이루어져 있을 것으로 봅니다.',
+        options: [
+          'She will arrive yesterday.',
+          'She will have arrived by ten.',
+          'She has arrived by ten tomorrow.',
+          'She arrived by ten next week.',
+        ],
+        correctIndex: 1,
+        explanation: 'She will have arrived by ten. 열 시라는 기준점까지 도착이 이루어져 있을 것으로 봅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-b5',
+        prompt: '다음 중 미래완료를 먼저 검토할 상황은?',
+        sentence: '미래완료를 검토할 상황',
+        options: [
+          '내일 무엇을 할지 말함',
+          '열 시에 출발할 계획을 말함',
+          '다음 주 금요일이 되었을 때 프로젝트가 이미 끝나 있을 것이라고 예상함',
+          '어제 끝난 일을 말함',
+        ],
+        correctIndex: 2,
+        explanation: '미래의 기준점에서 이미 완료되어 있을 결과를 예상하므로 미래완료를 먼저 검토합니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '개념확인 C · 시간 표현까지 함께 판단합니다',
+    paragraphs: [
+      'by / by the time과 단순미래·미래완료를 함께 확인합니다.',
+    ],
+    miniChecks: [
+      GrammarMcProblem(
+        id: 'b11d-c1',
+        prompt: '다음 두 문장에 대한 설명으로 가장 알맞은 것은?',
+        sentence: 'A. I will finish the report by Friday.\nB. I will have finished the report by Friday.',
+        options: [
+          'A만 자연스럽다.',
+          'B만 자연스럽다.',
+          '둘 다 자연스러울 수 있지만 바라보는 이미지가 다르다.',
+          '둘 다 틀리다.',
+        ],
+        correctIndex: 2,
+        explanation: 'A는 금요일까지 끝내겠다는 미래의 행동·기한을 말할 수 있고, B는 금요일이라는 기준점에서 이미 끝난 상태를 바라봅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-c2',
+        prompt: '1번에서 두 문장이 모두 가능할 수 있는 이유는?',
+        sentence: 'by + 단순미래 / 미래완료',
+        options: [
+          'by가 미래완료를 금지하기 때문',
+          'by는 기한을 나타낼 수 있고, 단순미래도 그 기한 안에 행동을 완료하겠다는 뜻을 나타낼 수 있기 때문',
+          'will은 과거에만 쓰이기 때문',
+          'have는 미래에 쓸 수 없기 때문',
+        ],
+        correctIndex: 1,
+        explanation: 'by는 기한을 나타내므로 단순미래와도 자연스럽게 쓰일 수 있습니다. 미래완료 여부는 “그때까지 이루어진 상태”를 바라보는지로 판단합니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-c3',
+        prompt: '시간 순서로 가장 알맞은 것은?',
+        sentence: 'By the time you arrive, I will have eaten dinner. / 네가 도착할 때쯤이면 나는 저녁을 다 먹었을 것이다.',
+        options: [
+          '네가 도착함 → 내가 저녁을 먹음',
+          '내가 저녁을 먹음 → 네가 도착함',
+          '두 일 모두 과거',
+          '순서를 알 수 없음',
+        ],
+        correctIndex: 1,
+        explanation: '저녁 식사가 먼저 완료되고, 네가 도착하는 일이 미래의 기준점이 됩니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-c4',
+        prompt: 'By the time you arrive에서 arrive가 현재형인 이유로 가장 알맞은 것은?',
+        sentence: 'By the time you arrive',
+        options: [
+          '도착이 현재에 일어나기 때문',
+          '미래완료에는 현재형만 있기 때문',
+          '미래를 가리키는 시간절에서는 보통 will 대신 현재형을 사용하기 때문',
+          'arrive는 과거형이 없기 때문',
+        ],
+        correctIndex: 2,
+        explanation: 'by the time이 이끄는 미래 시간절에서는 보통 will 대신 현재형으로 미래를 나타냅니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b11d-c5',
+        prompt: '“by가 있으면 언제나 will have + p.p.를 쓴다.”라는 설명이 적절하지 않은 가장 큰 이유는?',
+        sentence: 'by와 미래완료',
+        options: [
+          'by는 영어에 없는 말이기 때문',
+          'I will finish it by Friday.처럼 단순미래도 자연스럽게 사용할 수 있기 때문',
+          '미래완료에는 p.p.를 쓰지 않기 때문',
+          'will은 주어가 I일 때만 쓰기 때문',
+        ],
+        correctIndex: 1,
+        explanation: 'by는 강한 힌트이지만 미래완료를 강제하지 않습니다. I will finish it by Friday.도 자연스럽습니다.',
+      ),
+    ],
+  ),
+  GrammarTheoryPage(
+    title: '마지막 한 줄 정리',
+    paragraphs: [
+      '미래완료 = 미래의 한 시점을 기준으로, 그때까지 어떤 일이 이루어져 있을지를 바라보는 표현.',
+      '판단 질문  “기준이 되는 미래 시점은 어디인가?” → “그때까지 무엇이 끝나거나 쌓이거나 이어져 있을까?”',
+    ],
+  ),
+];
+
+// 예전 practiceProblemsFor 호환용(미사용). 개념확인은 theory miniChecks로 이동.
+const b11dPractice = <GrammarMcProblem>[];

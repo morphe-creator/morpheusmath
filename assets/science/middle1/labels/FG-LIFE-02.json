@@ -1,0 +1,169 @@
+{
+ "figureId": "FG-LIFE-02",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "인공지능",
+   "x": 0.1875,
+   "y": 0.115,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "자료에서 규칙을 학습해\n판단·예측",
+   "x": 0.55,
+   "y": 0.115,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "의료 영상 분석\n음성 비서",
+   "x": 0.8413,
+   "y": 0.115,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빅데이터",
+   "x": 0.1875,
+   "y": 0.29,
+   "size": 0.0373,
+   "color": "#1E9AA0",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "매우 많은 자료를\n모아 분석",
+   "x": 0.55,
+   "y": 0.29,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "교통 혼잡 예측\n맞춤 추천",
+   "x": 0.8413,
+   "y": 0.29,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사물 인터넷",
+   "x": 0.1875,
+   "y": 0.465,
+   "size": 0.0373,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사물이 인터넷에 연결돼\n정보를 주고받음",
+   "x": 0.55,
+   "y": 0.465,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "외출 중 스마트폰으로\n보일러 켜기",
+   "x": 0.8413,
+   "y": 0.465,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3D 프린터",
+   "x": 0.1875,
+   "y": 0.64,
+   "size": 0.0373,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "설계도에 따라 재료를\n층층이 쌓아 제작",
+   "x": 0.55,
+   "y": 0.64,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "맞춤형 의족 제작",
+   "x": 0.8413,
+   "y": 0.64,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "로봇",
+   "x": 0.1875,
+   "y": 0.815,
+   "size": 0.0373,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위험하거나 반복되는\n일을 사람 대신 함",
+   "x": 0.55,
+   "y": 0.815,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공장 조립\n수술 보조",
+   "x": 0.8413,
+   "y": 0.815,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "",
+   "x": 0.55,
+   "y": 0.0333,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

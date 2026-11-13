@@ -1,0 +1,159 @@
+{
+ "figureId": "FG-SUN-05",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "홍염",
+   "x": 0.65,
+   "y": 0.0858,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "솟아오르는",
+   "x": 0.65,
+   "y": 0.1358,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "불꽃 모양의 가스",
+   "x": 0.65,
+   "y": 0.1725,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "플레어",
+   "x": 0.65,
+   "y": 0.2642,
+   "size": 0.0392,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흑점 부근의",
+   "x": 0.65,
+   "y": 0.3142,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "폭발적인 현상",
+   "x": 0.65,
+   "y": 0.3508,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "코로나",
+   "x": 0.65,
+   "y": 0.4425,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가장 바깥 대기",
+   "x": 0.65,
+   "y": 0.4925,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개기일식 때 볼 수 있다",
+   "x": 0.65,
+   "y": 0.5292,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "채층",
+   "x": 0.65,
+   "y": 0.6208,
+   "size": 0.0392,
+   "color": "#C23B30",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광구 바로 위의",
+   "x": 0.65,
+   "y": 0.6708,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "붉고 얇은 대기층",
+   "x": 0.65,
+   "y": 0.7075,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "광구",
+   "x": 0.65,
+   "y": 0.7992,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "밝게 빛나는",
+   "x": 0.65,
+   "y": 0.8492,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양의 둥근 표면",
+   "x": 0.65,
+   "y": 0.8858,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

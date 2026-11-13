@@ -1,0 +1,24 @@
+  const GrammarLevel(
+    id: 'E-GR-B-11D-T',
+    unitIndex: 22,
+    kind: GrammarNodeKind.theory,
+    titleKo: '22 시제 · 미래완료',
+    subtitleKo: '미래의 기준점까지 이루어져 있을 일',
+    goalKo:
+        '현재완료·과거완료에서 배운 “기준점까지의 시간 연결”을 미래의 기준점으로 옮겨 미래완료를 이해합니다. '
+        '단순미래와 미래완료를 “미래니까 will”이라는 형태 암기보다, 미래의 한 시점에서 그때까지를 바라보는 이미지로 구분합니다. '
+        'will have + p.p.의 기본 형태를 익히고, 주어와 관계없이 will have를 사용한다는 점을 확인합니다. '
+        '미래 기준점까지 끝나 있을 일, 쌓여 있을 경험, 이어져 있을 기간을 하나의 공통 원리로 이해합니다. '
+        'by / by the time / before 같은 표현은 미래 기준점을 찾는 힌트로 활용하되 자동 정답 규칙으로 외우지 않습니다. '
+        '제시어와 상황을 보고 단순미래 또는 미래완료를 선택해 문장을 만듭니다.',
+  ),
+  const GrammarLevel(
+    id: 'E-GR-B-11D-P',
+    unitIndex: 22,
+    kind: GrammarNodeKind.practice,
+    titleKo: '22 연습문제',
+    subtitleKo: '미래의 기준점까지 이루어져 있을 일',
+    goalKo:
+        '제시어로 단순미래와 미래완료 문장을 영작한다. '
+        '문항 은행 약 30개 중 매 회 10개를 임의로 푼다.',
+  ),

@@ -1,0 +1,249 @@
+{
+ "figureId": "FG-ST-11",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "풀잎의 이슬",
+   "x": 0.1391,
+   "y": 0.08,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상태 변화",
+   "x": 0.0413,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액화",
+   "x": 0.1388,
+   "y": 0.5,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열의 출입",
+   "x": 0.0413,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방열",
+   "x": 0.1388,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체 → 액체\n수증기가\n물방울이 된다",
+   "x": 0.1388,
+   "y": 0.8458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "찬 컵의 물방울",
+   "x": 0.3828,
+   "y": 0.08,
+   "size": 0.0289,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상태 변화",
+   "x": 0.285,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액화",
+   "x": 0.3825,
+   "y": 0.5,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열의 출입",
+   "x": 0.285,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방열",
+   "x": 0.3825,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체 → 액체\n수증기가\n물방울이 된다",
+   "x": 0.3825,
+   "y": 0.8458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "유리창의 서리",
+   "x": 0.6266,
+   "y": 0.08,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상태 변화",
+   "x": 0.5288,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "승화(기체 → 고체)",
+   "x": 0.6262,
+   "y": 0.5,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열의 출입",
+   "x": 0.5288,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방열",
+   "x": 0.6262,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체 → 고체\n수증기가\n바로 얼음이 된다",
+   "x": 0.6262,
+   "y": 0.8458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "얼음 입힌 귤",
+   "x": 0.8703,
+   "y": 0.08,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상태 변화",
+   "x": 0.7725,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "응고",
+   "x": 0.87,
+   "y": 0.5,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열의 출입",
+   "x": 0.7725,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방열",
+   "x": 0.87,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액체 → 고체\n물이 얼어\n얼음이 된다",
+   "x": 0.87,
+   "y": 0.8458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

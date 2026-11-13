@@ -1,0 +1,149 @@
+{
+ "figureId": "FG-FL-08",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "낮은 온도 (0 °C)",
+   "x": 0.2562,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자의 움직임",
+   "x": 0.05,
+   "y": 0.7417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "느리다",
+   "x": 0.4625,
+   "y": 0.7417,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 수·크기",
+   "x": 0.05,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같다",
+   "x": 0.4625,
+   "y": 0.8,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체의 부피",
+   "x": 0.05,
+   "y": 0.8583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "작다",
+   "x": 0.4625,
+   "y": 0.8583,
+   "size": 0.0411,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "높은 온도 (60 °C)",
+   "x": 0.7438,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자의 움직임",
+   "x": 0.5375,
+   "y": 0.7417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "활발하다",
+   "x": 0.95,
+   "y": 0.7417,
+   "size": 0.0373,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자 수·크기",
+   "x": 0.5375,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같다",
+   "x": 0.95,
+   "y": 0.8,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기체의 부피",
+   "x": 0.5375,
+   "y": 0.8583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "크다",
+   "x": 0.95,
+   "y": 0.8583,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

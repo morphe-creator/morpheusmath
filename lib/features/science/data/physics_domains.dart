@@ -31,6 +31,9 @@ extension PhysicsDomainX on PhysicsDomain {
   /// [PhysicsForest] 구역 id. 물리 안 구역은 나중에 학년 보기로도 가른다.
   List<String> get zoneIds => switch (this) {
         PhysicsDomain.physics => const [
+            'middle1-u03',
+            'middle1-u05',
+            'middle1-u06',
             'force-kinds',
             'heat',
             'fluid',
@@ -44,9 +47,19 @@ extension PhysicsDomainX on PhysicsDomain {
             'mech-p1',
             'mech-p2',
           ],
-        PhysicsDomain.chemistry => const ['matter'],
-        PhysicsDomain.biology => const ['life'],
-        PhysicsDomain.earth => const ['earth'],
-        PhysicsDomain.general => const ['society', 'integrated-science2-change'],
+        PhysicsDomain.chemistry => const ['middle1-u04', 'matter'],
+        PhysicsDomain.biology => const ['middle1-u02', 'life'],
+        PhysicsDomain.earth => const ['middle1-u07', 'earth'],
+        PhysicsDomain.general => const [
+            'middle1-u01',
+            'society',
+            'integrated-science2-u01',
+            'integrated-science2-u02',
+            'integrated-science2-u03',
+            'integrated-science2-u04',
+            'integrated-science2-u05',
+            'integrated-science2-u06',
+            'integrated-science2-u07',
+          ],
       };
 }

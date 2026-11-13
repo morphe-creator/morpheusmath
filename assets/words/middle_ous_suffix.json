@@ -1,0 +1,1264 @@
+{
+  "description": "중등 -ous 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ous",
+    "meaning_ko": "~의 성질을 가진, ~한",
+    "note_ko": "-ous는 '~의 성질을 가진(having the quality of)'는 뜻의 형용사 접미어입니다. danger→dangerous(위험한), fame→famous(유명한), nerve→nervous(불안한)처럼 명사·라틴어 어근 뒤에 붙어 성질이나 상태를 나타냅니다. 연속·종교·야망처럼 -ous로 끝나는 단어는 -ous를 떼고 어근을 보면 뜻을 유추하기 쉽습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ous",
+      "grade": "middle",
+      "name_ko": "-ous 접미어",
+      "name_en": "Suffix -ous",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adjective",
+      "words": [
+        {
+          "en": "dangerous",
+          "ko": "위험한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Swimming in the river is dangerous after heavy rain.",
+          "example_ko": "폭우 뒤 강에서 수영하는 것은 위험하다."
+        },
+        {
+          "en": "famous",
+          "ko": "유명한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The famous singer gave a concert in our city.",
+          "example_ko": "유명한 가수가 우리 도시에서 콘서트를 열었다."
+        },
+        {
+          "en": "generous",
+          "ko": "관대한, 너그러운",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "My generous neighbor shared fruit from her garden.",
+          "example_ko": "관대한 이웃이 정원의 과일을 나누어 주었다."
+        },
+        {
+          "en": "nervous",
+          "ko": "불안한, 초조한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "She felt nervous before her first speech.",
+          "example_ko": "그녀는 첫 연설 전에 불안함을 느꼈다."
+        },
+        {
+          "en": "curious",
+          "ko": "호기심 많은, 궁금한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The curious students asked many questions.",
+          "example_ko": "호기심 많은 학생들이 많은 질문을 했다."
+        },
+        {
+          "en": "serious",
+          "ko": "진지한, 심각한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The doctor said it was a serious problem.",
+          "example_ko": "의사는 그것이 심각한 문제라고 말했다."
+        },
+        {
+          "en": "enormous",
+          "ko": "거대한, 막대한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "An enormous whale appeared near the coast.",
+          "example_ko": "거대한 고래가 해안 근처에 나타났다."
+        },
+        {
+          "en": "fabulous",
+          "ko": "환상적인, 굉장한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "We had a fabulous vacation on Jeju Island.",
+          "example_ko": "우리는 제주도에서 환상적인 휴가를 보냈다."
+        },
+        {
+          "en": "poisonous",
+          "ko": "독이 있는, 유독한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Some mushrooms are poisonous, so do not pick them.",
+          "example_ko": "어떤 버섯은 독이 있으니 따지 마세요."
+        },
+        {
+          "en": "obvious",
+          "ko": "명백한, 뻔한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "It was obvious that he had studied hard.",
+          "example_ko": "그가 열심히 공부했다는 것은 명백했다."
+        },
+        {
+          "en": "religious",
+          "ko": "종교적인, 신앙심 깊은",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "They visited a religious temple during the trip.",
+          "example_ko": "그들은 여행 중 종교적인 사원을 방문했다."
+        },
+        {
+          "en": "continuous",
+          "ko": "연속적인, 끊임없는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The continuous rain flooded the streets.",
+          "example_ko": "끊임없는 비가 거리를 침수시켰다."
+        },
+        {
+          "en": "ambitious",
+          "ko": "야심 찬, 포부 있는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The ambitious student planned to become a scientist.",
+          "example_ko": "야심 찬 학생은 과학자가 되기로 계획했다."
+        },
+        {
+          "en": "cautious",
+          "ko": "조심스러운, 신중한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Be cautious when you walk on icy roads.",
+          "example_ko": "얼음길을 걸을 때는 조심하세요."
+        },
+        {
+          "en": "glorious",
+          "ko": "영광스러운, 찬란한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The team won a glorious victory in the final.",
+          "example_ko": "그 팀은 결승전에서 영광스러운 승리를 거두었다."
+        },
+        {
+          "en": "victorious",
+          "ko": "승리한, 이긴",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "The victorious team waved to the cheering crowd.",
+          "example_ko": "승리한 팀이 환호하는 관중에게 손을 흔들었다."
+        },
+        {
+          "en": "mysterious",
+          "ko": "신비로운, 불가사의한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "A mysterious light appeared over the mountain.",
+          "example_ko": "산 위에 신비로운 빛이 나타났다."
+        },
+        {
+          "en": "nutritious",
+          "ko": "영양가 있는, 유익한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "A nutritious breakfast helps students focus in class.",
+          "example_ko": "영양가 있는 아침 식사는 학생들이 수업에 집중하도록 돕는다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "dangerous",
+            "ko": "위험한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "danger(위험) + -ous(~의 성질을 가진) = 위험한",
+            "parts": [
+              {
+                "form": "danger",
+                "role": "root",
+                "meaning_ko": "위험"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "Swimming in the river is dangerous after heavy rain.",
+          "example_ko": "폭우 뒤 강에서 수영하는 것은 위험하다.",
+          "synonyms": [
+            {
+              "en": "risky",
+              "ko": "위험한"
+            },
+            {
+              "en": "hazardous",
+              "ko": "위험한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "safe",
+              "ko": "안전한"
+            },
+            {
+              "en": "harmless",
+              "ko": "해가 없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Swimming in the river is _____ after heavy rain.",
+            "blank_form": "dangerous",
+            "example_ko": "폭우 뒤 강에서 수영하는 것은 위험하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "dangerous",
+              "past": "dangerous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "famous",
+            "ko": "유명한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "fame(명성) + -ous(~의 성질을 가진) = 유명한",
+            "parts": [
+              {
+                "form": "fame",
+                "role": "root",
+                "meaning_ko": "명성, 이름"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "The famous singer gave a concert in our city.",
+          "example_ko": "유명한 가수가 우리 도시에서 콘서트를 열었다.",
+          "synonyms": [
+            {
+              "en": "well-known",
+              "ko": "잘 알려진"
+            },
+            {
+              "en": "renowned",
+              "ko": "저명한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unknown",
+              "ko": "알려지지 않은"
+            },
+            {
+              "en": "obscure",
+              "ko": "무명한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ singer gave a concert in our city.",
+            "blank_form": "famous",
+            "example_ko": "유명한 가수가 우리 도시에서 콘서트를 열었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "famous",
+              "past": "famous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "generous",
+            "ko": "관대한, 너그러운",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "gener(품격) + -ous(~의 성질을 가진) = 관대한",
+            "parts": [
+              {
+                "form": "gener",
+                "role": "root",
+                "meaning_ko": "품격, 태생"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "My generous neighbor shared fruit from her garden.",
+          "example_ko": "관대한 이웃이 정원의 과일을 나누어 주었다.",
+          "synonyms": [
+            {
+              "en": "kind",
+              "ko": "친절한"
+            },
+            {
+              "en": "giving",
+              "ko": "베푸는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "stingy",
+              "ko": "인색한"
+            },
+            {
+              "en": "selfish",
+              "ko": "이기적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My _____ neighbor shared fruit from her garden.",
+            "blank_form": "generous",
+            "example_ko": "관대한 이웃이 정원의 과일을 나누어 주었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "generous",
+              "past": "generous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "nervous",
+            "ko": "불안한, 초조한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "nerv(신경) + -ous(~의 성질을 가진) = 불안한",
+            "parts": [
+              {
+                "form": "nerv",
+                "role": "root",
+                "meaning_ko": "신경"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "She felt nervous before her first speech.",
+          "example_ko": "그녀는 첫 연설 전에 불안함을 느꼈다.",
+          "synonyms": [
+            {
+              "en": "anxious",
+              "ko": "불안한"
+            },
+            {
+              "en": "worried",
+              "ko": "걱정하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "relaxed",
+              "ko": "편안한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She felt _____ before her first speech.",
+            "blank_form": "nervous",
+            "example_ko": "그녀는 첫 연설 전에 불안함을 느꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "nervous",
+              "past": "nervous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "curious",
+            "ko": "호기심 많은, 궁금한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "curi(호기심) + -ous(~의 성질을 가진) = 호기심 많은",
+            "parts": [
+              {
+                "form": "curi",
+                "role": "root",
+                "meaning_ko": "호기심, 돌봄"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "The curious students asked many questions.",
+          "example_ko": "호기심 많은 학생들이 많은 질문을 했다.",
+          "synonyms": [
+            {
+              "en": "inquisitive",
+              "ko": "호기심 많은"
+            },
+            {
+              "en": "eager",
+              "ko": "열망하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "indifferent",
+              "ko": "무관심한"
+            },
+            {
+              "en": "apathetic",
+              "ko": "냉담한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ students asked many questions.",
+            "blank_form": "curious",
+            "example_ko": "호기심 많은 학생들이 많은 질문을 했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "curious",
+              "past": "curious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "serious",
+            "ko": "진지한, 심각한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "seri(진지함) + -ous(~의 성질을 가진) = 진지한",
+            "parts": [
+              {
+                "form": "seri",
+                "role": "root",
+                "meaning_ko": "진지함, 엄숙함"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "The doctor said it was a serious problem.",
+          "example_ko": "의사는 그것이 심각한 문제라고 말했다.",
+          "synonyms": [
+            {
+              "en": "grave",
+              "ko": "심각한"
+            },
+            {
+              "en": "earnest",
+              "ko": "진지한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "trivial",
+              "ko": "사소한"
+            },
+            {
+              "en": "playful",
+              "ko": "장난스러운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The doctor said it was a _____ problem.",
+            "blank_form": "serious",
+            "example_ko": "의사는 그것이 심각한 문제라고 말했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "serious",
+              "past": "serious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "enormous",
+            "ko": "거대한, 막대한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "enorm(거대함) + -ous(~의 성질을 가진) = 거대한",
+            "parts": [
+              {
+                "form": "enorm",
+                "role": "root",
+                "meaning_ko": "거대함, 이례적"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "An enormous whale appeared near the coast.",
+          "example_ko": "거대한 고래가 해안 근처에 나타났다.",
+          "synonyms": [
+            {
+              "en": "huge",
+              "ko": "거대한"
+            },
+            {
+              "en": "immense",
+              "ko": "막대한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "tiny",
+              "ko": "아주 작은"
+            },
+            {
+              "en": "small",
+              "ko": "작은"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "An _____ whale appeared near the coast.",
+            "blank_form": "enormous",
+            "example_ko": "거대한 고래가 해안 근처에 나타났다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "enormous",
+              "past": "enormous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fabulous",
+            "ko": "환상적인, 굉장한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fabul(신화, 이야기) + -ous(~의 성질을 가진) = 환상적인",
+            "parts": [
+              {
+                "form": "fabul",
+                "role": "root",
+                "meaning_ko": "신화, 이야기"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "We had a fabulous vacation on Jeju Island.",
+          "example_ko": "우리는 제주도에서 환상적인 휴가를 보냈다.",
+          "synonyms": [
+            {
+              "en": "wonderful",
+              "ko": "훌륭한"
+            },
+            {
+              "en": "marvelous",
+              "ko": "기막힌"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "awful",
+              "ko": "지독한"
+            },
+            {
+              "en": "terrible",
+              "ko": "끔찍한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We had a _____ vacation on Jeju Island.",
+            "blank_form": "fabulous",
+            "example_ko": "우리는 제주도에서 환상적인 휴가를 보냈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "fabulous",
+              "past": "fabulous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "poisonous",
+            "ko": "독이 있는, 유독한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "poison(독) + -ous(~의 성질을 가진) = 독이 있는",
+            "parts": [
+              {
+                "form": "poison",
+                "role": "root",
+                "meaning_ko": "독"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "Some mushrooms are poisonous, so do not pick them.",
+          "example_ko": "어떤 버섯은 독이 있으니 따지 마세요.",
+          "synonyms": [
+            {
+              "en": "toxic",
+              "ko": "유독한"
+            },
+            {
+              "en": "venomous",
+              "ko": "독이 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "harmless",
+              "ko": "해가 없는"
+            },
+            {
+              "en": "safe",
+              "ko": "안전한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Some mushrooms are _____, so do not pick them.",
+            "blank_form": "poisonous",
+            "example_ko": "어떤 버섯은 독이 있으니 따지 마세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "poisonous",
+              "past": "poisonous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "obvious",
+            "ko": "명백한, 뻔한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "obvi(길, 방해) + -ous(~의 성질을 가진) = 명백한",
+            "parts": [
+              {
+                "form": "obvi",
+                "role": "root",
+                "meaning_ko": "길, 방해, 눈앞"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "It was obvious that he had studied hard.",
+          "example_ko": "그가 열심히 공부했다는 것은 명백했다.",
+          "synonyms": [
+            {
+              "en": "clear",
+              "ko": "분명한"
+            },
+            {
+              "en": "evident",
+              "ko": "명백한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unclear",
+              "ko": "불분명한"
+            },
+            {
+              "en": "hidden",
+              "ko": "숨겨진"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It was _____ that he had studied hard.",
+            "blank_form": "obvious",
+            "example_ko": "그가 열심히 공부했다는 것은 명백했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "obvious",
+              "past": "obvious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "religious",
+            "ko": "종교적인, 신앙심 깊은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "religi(종교) + -ous(~의 성질을 가진) = 종교적인",
+            "parts": [
+              {
+                "form": "religi",
+                "role": "root",
+                "meaning_ko": "종교, 신앙"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "They visited a religious temple during the trip.",
+          "example_ko": "그들은 여행 중 종교적인 사원을 방문했다.",
+          "synonyms": [
+            {
+              "en": "devout",
+              "ko": "독실한"
+            },
+            {
+              "en": "spiritual",
+              "ko": "영적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "secular",
+              "ko": "세속적인"
+            },
+            {
+              "en": "irreligious",
+              "ko": "종교 없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They visited a _____ temple during the trip.",
+            "blank_form": "religious",
+            "example_ko": "그들은 여행 중 종교적인 사원을 방문했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "religious",
+              "past": "religious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "continuous",
+            "ko": "연속적인, 끊임없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "continu(연속) + -ous(~의 성질을 가진) = 연속적인",
+            "parts": [
+              {
+                "form": "continu",
+                "role": "root",
+                "meaning_ko": "연속, 이어짐"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "The continuous rain flooded the streets.",
+          "example_ko": "끊임없는 비가 거리를 침수시켰다.",
+          "synonyms": [
+            {
+              "en": "constant",
+              "ko": "끊임없는"
+            },
+            {
+              "en": "uninterrupted",
+              "ko": "끊기지 않는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "intermittent",
+              "ko": "간헐적인"
+            },
+            {
+              "en": "sporadic",
+              "ko": "산발적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ rain flooded the streets.",
+            "blank_form": "continuous",
+            "example_ko": "끊임없는 비가 거리를 침수시켰다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "continuous",
+              "past": "continuous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "ambitious",
+            "ko": "야심 찬, 포부 있는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "ambit(야망) + -ous(~의 성질을 가진) = 야심 찬",
+            "parts": [
+              {
+                "form": "ambit",
+                "role": "root",
+                "meaning_ko": "야망, 돌림"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "The ambitious student planned to become a scientist.",
+          "example_ko": "야심 찬 학생은 과학자가 되기로 계획했다.",
+          "synonyms": [
+            {
+              "en": "driven",
+              "ko": "의욕 있는"
+            },
+            {
+              "en": "determined",
+              "ko": "결단력 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unambitious",
+              "ko": "야망 없는"
+            },
+            {
+              "en": "lazy",
+              "ko": "게으른"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ student planned to become a scientist.",
+            "blank_form": "ambitious",
+            "example_ko": "야심 찬 학생은 과학자가 되기로 계획했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "ambitious",
+              "past": "ambitious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "cautious",
+            "ko": "조심스러운, 신중한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "caut(조심) + -ous(~의 성질을 가진) = 조심스러운",
+            "parts": [
+              {
+                "form": "caut",
+                "role": "root",
+                "meaning_ko": "조심, 경계"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "Be cautious when you walk on icy roads.",
+          "example_ko": "얼음길을 걸을 때는 조심하세요.",
+          "synonyms": [
+            {
+              "en": "careful",
+              "ko": "조심하는"
+            },
+            {
+              "en": "wary",
+              "ko": "경계하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "careless",
+              "ko": "부주의한"
+            },
+            {
+              "en": "reckless",
+              "ko": "무모한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Be _____ when you walk on icy roads.",
+            "blank_form": "cautious",
+            "example_ko": "얼음길을 걸을 때는 조심하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "cautious",
+              "past": "cautious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "glorious",
+            "ko": "영광스러운, 찬란한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "glor(영광) + -ous(~의 성질을 가진) = 영광스러운",
+            "parts": [
+              {
+                "form": "glor",
+                "role": "root",
+                "meaning_ko": "영광, 찬란함"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "The team won a glorious victory in the final.",
+          "example_ko": "그 팀은 결승전에서 영광스러운 승리를 거두었다.",
+          "synonyms": [
+            {
+              "en": "splendid",
+              "ko": "찬란한"
+            },
+            {
+              "en": "magnificent",
+              "ko": "웅장한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "shameful",
+              "ko": "수치스러운"
+            },
+            {
+              "en": "dull",
+              "ko": "칙칙한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The team won a _____ victory in the final.",
+            "blank_form": "glorious",
+            "example_ko": "그 팀은 결승전에서 영광스러운 승리를 거두었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "glorious",
+              "past": "glorious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "victorious",
+            "ko": "승리한, 이긴",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "victor(승리) + -ious(~의 성질을 가진) = 승리한",
+            "parts": [
+              {
+                "form": "victor",
+                "role": "root",
+                "meaning_ko": "승리"
+              },
+              {
+                "form": "ious",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "The victorious team waved to the cheering crowd.",
+          "example_ko": "승리한 팀이 환호하는 관중에게 손을 흔들었다.",
+          "synonyms": [
+            {
+              "en": "triumphant",
+              "ko": "의기양양한"
+            },
+            {
+              "en": "winning",
+              "ko": "이기는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "defeated",
+              "ko": "패배한"
+            },
+            {
+              "en": "losing",
+              "ko": "지는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ team waved to the cheering crowd.",
+            "blank_form": "victorious",
+            "example_ko": "승리한 팀이 환호하는 관중에게 손을 흔들었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "victorious",
+              "past": "victorious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mysterious",
+            "ko": "신비로운, 불가사의한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "myster(신비) + -ous(~의 성질을 가진) = 신비로운",
+            "parts": [
+              {
+                "form": "myster",
+                "role": "root",
+                "meaning_ko": "신비, 비밀"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "A mysterious light appeared over the mountain.",
+          "example_ko": "산 위에 신비로운 빛이 나타났다.",
+          "synonyms": [
+            {
+              "en": "puzzling",
+              "ko": "수수께끼 같은"
+            },
+            {
+              "en": "strange",
+              "ko": "이상한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "clear",
+              "ko": "분명한"
+            },
+            {
+              "en": "obvious",
+              "ko": "명백한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ light appeared over the mountain.",
+            "blank_form": "mysterious",
+            "example_ko": "산 위에 신비로운 빛이 나타났다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mysterious",
+              "past": "mysterious"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "nutritious",
+            "ko": "영양가 있는, 유익한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "nutrit(영양) + -ous(~의 성질을 가진) = 영양가 있는",
+            "parts": [
+              {
+                "form": "nutrit",
+                "role": "root",
+                "meaning_ko": "영양, 양육"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~의 성질을 가진"
+              }
+            ]
+          },
+          "mainExample": "A nutritious breakfast helps students focus in class.",
+          "example_ko": "영양가 있는 아침 식사는 학생들이 수업에 집중하도록 돕는다.",
+          "synonyms": [
+            {
+              "en": "healthy",
+              "ko": "건강한"
+            },
+            {
+              "en": "nourishing",
+              "ko": "영양을 주는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unhealthy",
+              "ko": "건강에 해로운"
+            },
+            {
+              "en": "unwholesome",
+              "ko": "영양가 없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ breakfast helps students focus in class.",
+            "blank_form": "nutritious",
+            "example_ko": "영양가 있는 아침 식사는 학생들이 수업에 집중하도록 돕는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "nutritious",
+              "past": "nutritious"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

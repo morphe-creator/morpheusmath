@@ -1,0 +1,647 @@
+{
+  "id": "E-GR-B-01-T",
+  "familyId": "E-GR-B-01",
+  "titleKo": "01 문장의 핵심",
+  "subtitleKo": "주어와 동사",
+  "goalKo": "영어 문장에서 핵심은 주어와 동사입니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "00 문법이란에서는 영어 문장을 핵심과 수식어구로 나누어 읽는 태도를 익혔습니다. 이 단원에서는 그 핵심이 주어와 동사가 만나는 자리임을 표시하는 방법을 봅니다.",
+        "누가(주어)와 무슨 일(동사)을 표시할 수 있으면, 뒤에 붙는 말은 핵심을 더 구체적으로 만들 수는 있어도 문장이 서기 위한 필수 조건은 아닙니다.",
+        "한 줄 정리 : 00은 읽는 태도, 01은 주어와 동사를 표시하는 단원입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 문장이 성립하려면",
+      "paragraphs": [
+        "언어의 목적은 누가 무엇을 하는지를 전달하는 것입니다. 영어 문장도 같습니다.",
+        "누가? 주어. 뭘 하지? 동사. 이 둘이 만나야 문장의 핵심이 섭니다.",
+        "<<I talk.>>\n→ 내가 말한다. [누가: I / 뭘 하지?: talk]",
+        "주어만 있으면 “나…”에서 이야기가 멈추고, 동사만 있으면 “누가?”가 비어 흔들립니다.",
+        "목적어처럼 대상을 적어 주는 말이 있으면 더 구체적이지만, 모든 영어 문장에 반드시 필요한 것은 아닙니다. 동사에 따라 뒤가 달라지는 이유는 뒤에서 하나씩 봅니다.",
+        "한 줄 정리: 문장의 핵심은 주어와 동사가 만나는 자리입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b01-p1-1",
+          "prompt": "이 설명이 맞으면 O, 틀리면 X",
+          "sentence": "영어 문장은 주어와 동사가 만나야 핵심이 선다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "누가(주어)와 무슨 일(동사)이 만나야 한 줄 이야기가 됩니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b01-p1-2",
+          "prompt": "I talk.에서 동사는?",
+          "sentence": "I talk.",
+          "options": [
+            "talk",
+            "I",
+            "I talk 전체",
+            "마침표"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  talk",
+          "explanation": "I는 주어, talk는 동사입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 문장의 핵심을 표시하는 법",
+      "paragraphs": [
+        "· 주어(S): 일이나 상태의 주인공 (사람, 사물, 대명사 등)",
+        "· 동사(V): 주어가 하는 일 또는 상태",
+        "<<I talk.>>\n→ 나는 말한다. (I 주어 / talk 동사)",
+        "<<I like soccer.>>\n→ 나는 축구를 좋아한다. (I 주어 / like 동사 / soccer는 like가 뜻을 완성하려고 필요로 하는 말)",
+        "영어 문장은 동사에 따라 뒤에 “무엇을”이 나올 때도 있고, 안 나올 때도 있습니다. 같은 ‘말하다’라도 동사마다 뒤에 무엇이 이어지는지가 조금 다릅니다. 자세한 자리는 5형식에서 다시 봅니다.",
+        "한 줄 정리: 핵심은 주어 + 동사. 동사에 따라 뒤가 달라질 수 있고, 그 자리는 뒤에서 하나씩 봅니다."
+      ],
+      "tables": [
+        {
+          "caption": "비슷한 뜻, 다른 뒤",
+          "headers": [
+            "동사",
+            "먼저 오는 일",
+            "예"
+          ],
+          "rows": [
+            [
+              "talk",
+              "말하고 있다는 일",
+              "I talk. / I talk with my mom."
+            ],
+            [
+              "speak",
+              "어떻게 말하는가",
+              "She speaks loudly."
+            ],
+            [
+              "say",
+              "무슨 말을 하는가",
+              "He says “hello”."
+            ],
+            [
+              "tell",
+              "누구에게 말하는가",
+              "I tell him a story."
+            ]
+          ],
+          "afterParagraphIndex": -1
+        }
+      ],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b01-p2-1",
+          "prompt": "I like soccer.에서 주어는?",
+          "sentence": "I like soccer.",
+          "options": [
+            "like",
+            "I",
+            "soccer",
+            "I like soccer 전체"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  I",
+          "explanation": "주어는 I, 동사는 like입니다. soccer는 like 뒤에 이어지는 말입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b01-p2-2",
+          "prompt": "이 설명이 맞으면 O, 틀리면 X",
+          "sentence": "영어 동사 중에는 뒤에 ‘무엇을’ 없이도 핵심을 이루는 동사가 있다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "I talk.처럼 주어와 동사만으로 핵심이 서는 경우도 있습니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "3. 영어문법의 기본은 핵심문장부터 익히기",
+      "paragraphs": [
+        "핵심문장을 설명할 때 수식어를 쓰게 됩니다. 한국어 수식어 어순은 영어와 다르므로, 영어에서는 핵심을 먼저 세운 뒤 수식어구를 붙이는 순서를 익힙니다.",
+        "<<My little brother cries.>>\n→ 어린 남동생이 운다. (핵심 문장)",
+        "<<My little brother always cries.>>\n→ 어린 남동생이 항상 운다. (always 수식어구)",
+        "<<My little brother always cries loudly.>>\n→ 어린 남동생이 항상 크게 운다. (loudly 수식어구)",
+        "<<My little brother always cries loudly in the morning.>>\n→ 어린 남동생이 아침마다 항상 크게 운다. (in the morning 수식어구)",
+        "핵심문장은 my little brother cries → 남동생이 운다. 수식어구는 항상(always), 크게(loudly), 아침에(in the morning)입니다.",
+        "수식어구는 상황에 따라 하나만 써도 되고, 여러 개를 섞어 써도 됩니다.",
+        "작문할 때에는 핵심을 먼저 정하고, 수식어구를 어떤 말로 붙일지를 고릅니다.",
+        "앞으로의 일은 핵심문장부터 이해하는 것입니다. 핵심이 서면 수식어구를 붙여 언제·어떻게·어디서인지를 더합니다.",
+        "한 줄 정리: 먼저 핵심, 그다음 수식어구."
+      ],
+      "tables": [],
+      "steps": [
+        {
+          "steps": [
+            "주어와 동사로 핵심을 세운다",
+            "언제·어떻게·어디서 수식어구를 붙인다"
+          ],
+          "afterParagraphIndex": -1
+        }
+      ],
+      "miniChecks": [
+        {
+          "id": "b01-p3-1",
+          "prompt": "My little brother always cries.에서 핵심은?",
+          "sentence": "My little brother always cries.",
+          "options": [
+            "always cries",
+            "always",
+            "My little brother cries",
+            "My little brother always"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  My little brother cries",
+          "explanation": "핵심은 남동생이 운다입니다. always는 수식어구입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b01-p3-2",
+          "prompt": "이 설명이 맞으면 O, 틀리면 X",
+          "sentence": "수식어구는 핵심 문장에 반드시 여러 개를 붙여야 한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "수식어구는 하나만 써도 되고, 없어도 핵심은 섭니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "4. 핵심어구와 수식어구 구분하기",
+      "paragraphs": [
+        "1) <<Cats sleep.>>\n→ 고양이들이 잔다. (S: Cats / V: sleep)",
+        "2) <<Time flies.>>\n→ 시간이 빨리 간다. (S: Time / V: flies)",
+        "3) <<We walked after lunch.>>\n→ 우리는 점심식사 후에 걸었다.\n핵심: we walked. (after lunch는 수식어구)",
+        "4) <<The teacher smiled at the students.>>\n→ 선생님이 학생들에게 웃었다.\n핵심: The teacher smiled / 수식어구: at the students",
+        "한 줄 정리: 핵심을 먼저 말하고, 장면(언제·어디서)은 수식어구로 붙입니다.",
+        "다음 연습에서 한글을 보고 영어 문장을 만들어 봅시다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b01-m1",
+          "prompt": "이 설명이 맞으면 O, 틀리면 X",
+          "sentence": "The dog barks. 의 핵심은 dog와 barks이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "O",
+          "explanation": "주어 the dog, 동사 barks.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b01-m2",
+          "prompt": "이 설명이 맞으면 O, 틀리면 X",
+          "sentence": "주어만 있어도 문장의 핵심이 성립한다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "주어와 동사가 만나야 핵심이 섭니다.",
+          "isOxQuiz": true
+        },
+        {
+          "id": "b01-m3",
+          "prompt": "이 설명이 맞으면 O, 틀리면 X",
+          "sentence": "We walked after lunch. 에서 after lunch는 핵심 동사이다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "핵심은 we–walked. after lunch는 수식어구.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "문장의 핵심은 주어와 동사가 만나는 자리입니다. 00에서 익힌 “핵심을 먼저 읽고 수식어구를 붙인다”는 태도를, 이 단원에서는 주어·동사 표시로 이어 갑니다.",
+        "목적어처럼 대상을 적어 주는 말이 있으면 더 구체적이지만, 모든 영어 문장에 반드시 필요한 것은 아닙니다. 동사에 따라 뒤 자리가 달라지는 모습은 뒤에서 하나씩 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "주어",
+      "definition": "일이나 상태의 주인공. 사람, 사물, 대명사 등이 이 자리에 옵니다."
+    },
+    {
+      "term": "동사",
+      "definition": "주어가 하는 일 또는 주어의 상태를 나타내는 말입니다."
+    },
+    {
+      "term": "핵심문장",
+      "definition": "주어와 동사가 만나 만드는 문장의 뼈대. 누가–무슨 일만으로도 이야기가 섭니다."
+    },
+    {
+      "term": "수식어구",
+      "definition": "언제·어디서·어떻게처럼 핵심에 장면을 더하는 말. 핵심이 선 뒤에 붙는 경우가 많습니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b01-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "고양이들이 잔다.",
+      "correctWords": [
+        "Cats",
+        "sleep"
+      ],
+      "distractors": [
+        "sleeps",
+        "sleeping",
+        "is"
+      ],
+      "explanation": "Cats가 주어이고 sleep이 동사입니다. 주어와 동사만으로 뜻이 완성되는 1형식 문장입니다."
+    },
+    {
+      "id": "b01-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "개가 짖는다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "barks"
+      ],
+      "distractors": [
+        "bark",
+        "barking",
+        "barked"
+      ],
+      "explanation": "The dog 전체가 주어이고 barks가 동사입니다. 주어가 한 단어가 아니어도 하나의 덩어리로 읽습니다."
+    },
+    {
+      "id": "b01-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "시간이 빨리 간다.",
+      "correctWords": [
+        "Time",
+        "flies"
+      ],
+      "distractors": [
+        "fly",
+        "flying",
+        "flew"
+      ],
+      "explanation": "Time이 주어이고 flies가 동사입니다. 수식어구 없이 주어와 동사만으로 문장이 완성됩니다."
+    },
+    {
+      "id": "b01-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 점심 후에 걸었다.",
+      "correctWords": [
+        "We",
+        "walked",
+        "after",
+        "lunch"
+      ],
+      "distractors": [
+        "walk",
+        "walking",
+        "walks"
+      ],
+      "explanation": "We walked가 핵심입니다. after lunch는 언제 걸었는지 설명하는 시간 정보입니다."
+    },
+    {
+      "id": "b01-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아기가 운다.",
+      "correctWords": [
+        "The",
+        "baby",
+        "cries"
+      ],
+      "distractors": [
+        "cry",
+        "crying",
+        "cried"
+      ],
+      "explanation": "The baby가 주어이고 cries가 동사입니다. 먼저 누구의 이야기인지와 그 주어의 일을 찾습니다."
+    },
+    {
+      "id": "b01-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "새들이 난다.",
+      "correctWords": [
+        "Birds",
+        "fly"
+      ],
+      "distractors": [
+        "flies",
+        "flying",
+        "flew"
+      ],
+      "explanation": "Birds가 주어이고 fly가 동사입니다. 여러 새를 가리키는 Birds와 동사 원형 fly가 맞습니다."
+    },
+    {
+      "id": "b01-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님이 미소 지었다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "smiled"
+      ],
+      "distractors": [
+        "smile",
+        "smiles",
+        "smiling"
+      ],
+      "explanation": "The teacher가 주어이고 smiled가 동사입니다. 과거의 일을 나타내므로 smile이 아니라 smiled를 씁니다."
+    },
+    {
+      "id": "b01-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "남동생이 아침에 운다.",
+      "correctWords": [
+        "My",
+        "brother",
+        "cries",
+        "in",
+        "the",
+        "morning"
+      ],
+      "distractors": [
+        "cry",
+        "crying",
+        "cried"
+      ],
+      "explanation": "My brother cries가 핵심입니다. in the morning은 언제 우는지 설명하는 시간 정보입니다."
+    },
+    {
+      "id": "b01-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 이야기했다.",
+      "correctWords": [
+        "We",
+        "talked"
+      ],
+      "distractors": [
+        "talk",
+        "talks",
+        "talking"
+      ],
+      "explanation": "We가 주어이고 talked가 동사입니다. talked는 talk의 과거형으로, 이미 끝난 일을 나타냅니다."
+    },
+    {
+      "id": "b01-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "고양이들이 소파 위에서 잔다.",
+      "correctWords": [
+        "Cats",
+        "sleep",
+        "on",
+        "the",
+        "sofa"
+      ],
+      "distractors": [
+        "sleeps",
+        "sleeping",
+        "is"
+      ],
+      "explanation": "Cats sleep이 핵심입니다. on the sofa는 고양이들이 어디서 자는지 설명하는 장소 정보입니다."
+    },
+    {
+      "id": "b01-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학생이 대답한다.",
+      "correctWords": [
+        "The",
+        "student",
+        "answers"
+      ],
+      "distractors": [
+        "answer",
+        "answering",
+        "answered"
+      ],
+      "explanation": "The student가 주어이고 answers가 동사입니다. 한 명의 학생이므로 현재형 동사에 -s가 붙습니다."
+    },
+    {
+      "id": "b01-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "아이들이 밖에서 논다.",
+      "correctWords": [
+        "The",
+        "children",
+        "play",
+        "outside"
+      ],
+      "distractors": [
+        "plays",
+        "playing",
+        "played"
+      ],
+      "explanation": "The children play가 핵심입니다. outside는 아이들이 어디에서 노는지 덧붙이는 장소 정보입니다."
+    },
+    {
+      "id": "b01-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "비가 온다.",
+      "correctWords": [
+        "It",
+        "rains"
+      ],
+      "distractors": [
+        "rain",
+        "raining",
+        "rained"
+      ],
+      "explanation": "It이 주어이고 rains가 동사입니다. 날씨를 말할 때 영어에서는 보통 주어 it을 함께 씁니다."
+    },
+    {
+      "id": "b01-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 공원에서 달린다.",
+      "correctWords": [
+        "She",
+        "runs",
+        "in",
+        "the",
+        "park"
+      ],
+      "distractors": [
+        "run",
+        "running",
+        "ran"
+      ],
+      "explanation": "She runs가 핵심입니다. 주어가 3인칭 단수 She이므로 run에 -s를 붙여 runs라고 합니다. in the park는 장소 정보입니다."
+    },
+    {
+      "id": "b01-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내 친구가 웃는다.",
+      "correctWords": [
+        "My",
+        "friend",
+        "laughs"
+      ],
+      "distractors": [
+        "laugh",
+        "laughing",
+        "laughed"
+      ],
+      "explanation": "My friend 전체가 주어이고 laughs가 동사입니다. friend가 한 명이므로 현재형 동사에 -s가 붙습니다."
+    },
+    {
+      "id": "b01-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "개가 밤에 짖는다.",
+      "correctWords": [
+        "The",
+        "dog",
+        "barks",
+        "at",
+        "night"
+      ],
+      "distractors": [
+        "bark",
+        "barking",
+        "barked"
+      ],
+      "explanation": "The dog barks가 핵심입니다. at night는 개가 언제 짖는지 설명하는 시간 정보입니다."
+    },
+    {
+      "id": "b01-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 도착했다.",
+      "correctWords": [
+        "We",
+        "arrived"
+      ],
+      "distractors": [
+        "arrives",
+        "arrive",
+        "arriving"
+      ],
+      "explanation": "We가 주어이고 arrived가 동사입니다. arrive는 목적어 없이도 뜻이 완성될 수 있습니다."
+    },
+    {
+      "id": "b01-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "학생들이 도서관에서 공부한다.",
+      "correctWords": [
+        "The",
+        "students",
+        "study",
+        "in",
+        "the",
+        "library"
+      ],
+      "distractors": [
+        "studies",
+        "studying",
+        "studied"
+      ],
+      "explanation": "The students study가 핵심입니다. in the library는 학생들이 어디서 공부하는지 설명하는 장소 정보입니다."
+    },
+    {
+      "id": "b01-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 잔다.",
+      "correctWords": [
+        "He",
+        "sleeps"
+      ],
+      "distractors": [
+        "sleep",
+        "sleeping",
+        "slept"
+      ],
+      "explanation": "He가 주어이고 sleeps가 동사입니다. 주어가 3인칭 단수 He이므로 sleep에 -s를 붙입니다."
+    },
+    {
+      "id": "b01-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "새들이 나무에서 노래한다.",
+      "correctWords": [
+        "Birds",
+        "sing",
+        "in",
+        "the",
+        "trees"
+      ],
+      "distractors": [
+        "sings",
+        "singing",
+        "sang"
+      ],
+      "explanation": "Birds sing이 핵심입니다. in the trees는 새들이 어디에서 노래하는지 덧붙이는 장소 정보입니다."
+    }
+  ]
+}

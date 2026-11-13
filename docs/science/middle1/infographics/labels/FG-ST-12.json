@@ -1,0 +1,249 @@
+{
+ "figureId": "FG-ST-12",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "얼음팩",
+   "x": 0.1391,
+   "y": 0.08,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상태 변화",
+   "x": 0.0413,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "융해",
+   "x": 0.1388,
+   "y": 0.5,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열의 출입",
+   "x": 0.0413,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.1388,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주위를\n차갑게 한다",
+   "x": 0.1388,
+   "y": 0.8458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "드라이아이스",
+   "x": 0.3828,
+   "y": 0.08,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상태 변화",
+   "x": 0.285,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "승화",
+   "x": 0.3825,
+   "y": 0.5,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열의 출입",
+   "x": 0.285,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.3825,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오래 차갑게\n지킨다",
+   "x": 0.3825,
+   "y": 0.8458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "냉장고 속 냉매",
+   "x": 0.6266,
+   "y": 0.08,
+   "size": 0.0289,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상태 변화",
+   "x": 0.5288,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "기화",
+   "x": 0.6262,
+   "y": 0.5,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열의 출입",
+   "x": 0.5288,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡열",
+   "x": 0.6262,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "냉장고 속을\n시원하게 한다",
+   "x": 0.6262,
+   "y": 0.8458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수증기 화상",
+   "x": 0.8703,
+   "y": 0.08,
+   "size": 0.0317,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상태 변화",
+   "x": 0.7725,
+   "y": 0.4417,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "액화",
+   "x": 0.87,
+   "y": 0.5,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열의 출입",
+   "x": 0.7725,
+   "y": 0.5833,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방열",
+   "x": 0.87,
+   "y": 0.6417,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "화상이\n더 심해진다",
+   "x": 0.87,
+   "y": 0.8458,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

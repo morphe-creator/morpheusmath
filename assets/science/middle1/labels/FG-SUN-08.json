@@ -1,0 +1,219 @@
+{
+ "figureId": "FG-SUN-08",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "태양 관측",
+   "x": 0.175,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알맞은 방법",
+   "x": 0.175,
+   "y": 0.575,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "투영판 또는",
+   "x": 0.175,
+   "y": 0.6458,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양 전용 필터",
+   "x": 0.175,
+   "y": 0.6817,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주의할 점",
+   "x": 0.175,
+   "y": 0.7625,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "맨눈이나 망원경으로",
+   "x": 0.175,
+   "y": 0.8375,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "직접 보지 않는다",
+   "x": 0.175,
+   "y": 0.8817,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달 관측",
+   "x": 0.5,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알맞은 방법",
+   "x": 0.5,
+   "y": 0.575,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "쌍안경이나",
+   "x": 0.5,
+   "y": 0.6458,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "망원경",
+   "x": 0.5,
+   "y": 0.6817,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주의할 점",
+   "x": 0.5,
+   "y": 0.7625,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "낮은 배율부터",
+   "x": 0.5,
+   "y": 0.8375,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시작한다",
+   "x": 0.5,
+   "y": 0.8817,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "별자리 관측",
+   "x": 0.825,
+   "y": 0.08,
+   "size": 0.0392,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알맞은 방법",
+   "x": 0.825,
+   "y": 0.575,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "맨눈과",
+   "x": 0.825,
+   "y": 0.6458,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "별자리 지도",
+   "x": 0.825,
+   "y": 0.6817,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "주의할 점",
+   "x": 0.825,
+   "y": 0.7625,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "밝은 불빛이 없는",
+   "x": 0.825,
+   "y": 0.8375,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "곳을 고른다",
+   "x": 0.825,
+   "y": 0.8817,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

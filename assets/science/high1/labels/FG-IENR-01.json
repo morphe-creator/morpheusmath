@@ -1,0 +1,170 @@
+{
+ "figureId": "FG-IENR-01",
+ "canvas": [
+  1600,
+  824
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "수소 원자핵 4개",
+   "x": 0.1437,
+   "y": 0.5182,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "헬륨 원자핵 1개",
+   "x": 0.6312,
+   "y": 0.5182,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "빛",
+   "x": 0.8187,
+   "y": 0.1784,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열",
+   "x": 0.8187,
+   "y": 0.2633,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1425,
+   "y": 0.649,
+   "size": 0.03883,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "입자",
+   "x": 0.4528,
+   "y": 0.649,
+   "size": 0.03883,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "질량(상댓값)",
+   "x": 0.8103,
+   "y": 0.649,
+   "size": 0.03883,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응 전",
+   "x": 0.1425,
+   "y": 0.7408,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수소 원자핵 4개",
+   "x": 0.4528,
+   "y": 0.7408,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1000",
+   "x": 0.8103,
+   "y": 0.7408,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "반응 후",
+   "x": 0.1425,
+   "y": 0.8325,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "헬륨 원자핵 1개",
+   "x": 0.4528,
+   "y": 0.8325,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "993",
+   "x": 0.8103,
+   "y": 0.8325,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "줄어든 질량",
+   "x": 0.1425,
+   "y": 0.9243,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "에너지로 바뀜",
+   "x": 0.4528,
+   "y": 0.9243,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "7",
+   "x": 0.8103,
+   "y": 0.9243,
+   "size": 0.03883,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

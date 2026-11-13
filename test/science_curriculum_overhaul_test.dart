@@ -5,6 +5,7 @@ import 'package:morpheusmath/features/science/data/physics_curriculum_pages.dart
 import 'package:morpheusmath/features/science/data/physics_curriculum_practice.dart';
 import 'package:morpheusmath/features/science/data/physics_domains.dart';
 import 'package:morpheusmath/features/science/data/physics_forest.dart';
+import 'package:morpheusmath/features/science/data/science_integrated2.dart';
 import 'package:morpheusmath/features/science/data/science_lab_forest.dart';
 import 'package:morpheusmath/features/science/data/science_memory_packs.dart';
 import 'package:morpheusmath/features/science/data/science_middle1.dart';
@@ -17,7 +18,18 @@ void main() {
     expect(PhysicsDomain.biology.titleKo, '생명');
     expect(PhysicsDomain.earth.titleKo, '지구과학');
     expect(PhysicsDomain.general.titleKo, '기타');
-    expect(PhysicsDomain.general.zoneIds, ['society']);
+    expect(PhysicsDomain.general.zoneIds, [
+      'middle1-u01',
+      'society',
+      for (var u = 1; u <= 7; u++) 'integrated-science2-u0$u',
+    ]);
+    // 고1 통합과학2 구역은 모두 큰 갈래에 걸려 있어야 지도(갈래 보기)에 나온다.
+    final domainZoneIds = {
+      for (final d in PhysicsDomain.values) ...d.zoneIds,
+    };
+    for (final zone in ScienceIntegrated2.zones) {
+      expect(domainZoneIds, contains(zone.id), reason: zone.id);
+    }
     expect(PhysicsDomain.physics.zoneIds, contains('force-kinds'));
     expect(PhysicsDomain.physics.zoneIds, contains('heat'));
     expect(PhysicsDomain.physics.zoneIds, contains('density'));
@@ -62,11 +74,11 @@ void main() {
     }
   });
 
-  test('개념 다음 별은 같은 주제 연습이다', () {
+  test('중1 주제는 개념 다음 연습, 그다음 실전으로 이어진다', () {
     expect(PhysicsForest.nextPlayableId('E-SUN-01-T'), 'E-SUN-01-P');
     expect(PhysicsForest.nextCtaLabel('E-SUN-01-T'), '연습하기');
-    expect(PhysicsForest.nextPlayableId('E-SUN-01-P'), 'E-SUN-02-T');
-    expect(PhysicsForest.nextCtaLabel('E-SUN-01-P'), '다음 개념');
+    expect(PhysicsForest.nextPlayableId('E-SUN-01-P'), 'E-SUN-01-X');
+    expect(PhysicsForest.nextCtaLabel('E-SUN-01-P'), '실전 풀기');
     expect(
       PhysicsCurriculumPractice.forLevelId('E-SUN-01-P').length,
       greaterThanOrEqualTo(20),
@@ -254,7 +266,7 @@ void main() {
       PhysicsCurriculumPractice.forTopic('B-CELL-01').any(
         (p) =>
             p.imageAsset ==
-            'assets/science/practice/cell_animal_plant_numbers.png',
+            'assets/science/practice/cell_animal_plant_numbers.webp',
       ),
       isTrue,
     );
@@ -289,7 +301,7 @@ void main() {
       PhysicsCurriculumPractice.forTopic('B-CONS-01').any(
         (p) => p.imageAsset == 'assets/science/practice/conservation_webs.png',
       ),
-      isTrue,
+      isFalse,
     );
     expect(
       PhysicsCurriculumPractice.forTopic('B-CONS-01').length,
@@ -304,7 +316,7 @@ void main() {
     expect(t.any((p) => p.points.contains('열평형')), isTrue);
     expect(
       PhysicsCurriculumPractice.forTopic('P-TH-01').any(
-        (p) => p.imageAsset == 'assets/science/practice/heat_particles.png',
+        (p) => p.imageAsset == 'assets/science/practice/heat_particles_plain.png',
       ),
       isTrue,
     );
@@ -338,7 +350,7 @@ void main() {
       PhysicsCurriculumPractice.forTopic(
         'P-TH-03',
       ).any((p) => p.imageAsset == 'assets/science/practice/heat_bimetal.png'),
-      isTrue,
+      isFalse,
     );
     expect(
       PhysicsCurriculumPractice.forTopic('P-TH-03').length,
@@ -363,7 +375,7 @@ void main() {
       PhysicsCurriculumPractice.forTopic('C-ST-01').any(
         (p) =>
             p.imageAsset ==
-            'assets/science/practice/state_particles_numbers.png',
+            'assets/science/practice/state_particles_plain_numbers.png',
       ),
       isTrue,
     );
@@ -397,7 +409,7 @@ void main() {
     expect(
       PhysicsCurriculumPractice.forTopic(
         'E-SUN-01',
-      ).any((p) => p.imageAsset == 'assets/science/practice/planet_types.png'),
+      ).any((p) => p.imageAsset == 'assets/science/practice/planet_types_plain.png'),
       isTrue,
     );
     expect(
@@ -472,7 +484,7 @@ void main() {
         (x) =>
             x.imageAsset == 'assets/science/practice/pressure_area_numbers.png',
       ),
-      isTrue,
+      isFalse,
     );
 
     final boyle = PhysicsCurriculumPages.forTopic('P-FL-04');
@@ -504,13 +516,13 @@ void main() {
     expect(
       PhysicsCurriculumPractice.forTopic(
         'P-FL-04',
-      ).any((x) => x.imageAsset == 'assets/science/practice/boyle_pv.png'),
+      ).any((x) => x.imageAsset == 'assets/science/practice/boyle_pv_plain.png'),
       isTrue,
     );
     expect(
       PhysicsCurriculumPractice.forTopic(
         'P-FL-05',
-      ).any((x) => x.imageAsset == 'assets/science/practice/charles_vt.png'),
+      ).any((x) => x.imageAsset == 'assets/science/practice/charles_vt_plain.png'),
       isTrue,
     );
 
@@ -561,7 +573,7 @@ void main() {
         (p) =>
             p.imageAsset == 'assets/science/practice/gravity_mass_weight.png',
       ),
-      isTrue,
+      isFalse,
     );
 
     final compose = PhysicsCurriculumPages.forTopic('P-ME-C1-07');
@@ -580,7 +592,7 @@ void main() {
     expect(pages.any((p) => p.story.contains('잠수')), isTrue);
     expect(pages.any((p) => p.story.contains('재결정')), isTrue);
     expect(pages.any((p) => p.story.contains('분별 깔때기')), isTrue);
-    expect(pages.any((p) => p.story.contains('2022')), isTrue);
+    expect(pages.any((p) => p.story.contains('그 물질만의 차이')), isTrue);
     expect(
       pages.any(
         (p) => p.illustAsset == 'assets/science/practice/prop_heat_curves.png',
@@ -628,7 +640,7 @@ void main() {
     expect(ps.every((p) => p.choices.length == 4), isTrue);
     expect(
       ps.any(
-        (p) => p.imageAsset == 'assets/science/practice/atom_flame_numbers.png',
+        (p) => p.imageAsset == 'assets/science/practice/atom_flame_numbers.webp',
       ),
       isTrue,
     );
@@ -697,7 +709,8 @@ void main() {
     expect(ScienceMiddle1.ofId('P-FL-05-T'), isTrue);
     expect(ScienceMiddle1.ofId('P-FL-03-T'), isTrue);
     expect(ScienceMiddle1.ofId('P-TH-P1-01-T'), isFalse);
-    expect(ScienceMiddle1.ofId('P-FL-01-T'), isFalse);
+    expect(ScienceMiddle1.ofId('P-FL-01-T'), isTrue);
+    expect(ScienceMiddle1.ofId('P-FL-01-A'), isTrue);
     expect(ScienceMiddle1.ofId('C-ST-02-P'), isTrue);
     expect(ScienceMiddle1.ofId('C-PROP-01-T'), isFalse);
     expect(ScienceMiddle1.ofId('B-CONS-01-P'), isTrue);

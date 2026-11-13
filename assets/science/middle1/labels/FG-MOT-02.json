@@ -1,0 +1,99 @@
+{
+ "figureId": "FG-MOT-02",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "A 좁은 컵",
+   "x": 0.1388,
+   "y": 0.0958,
+   "size": 0.0308,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "48시간",
+   "x": 0.1388,
+   "y": 0.567,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "B 넓은 접시",
+   "x": 0.3825,
+   "y": 0.0958,
+   "size": 0.0308,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "12시간",
+   "x": 0.3825,
+   "y": 0.783,
+   "size": 0.0392,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C 넓은 접시\n+ 햇볕",
+   "x": 0.6262,
+   "y": 0.0958,
+   "size": 0.0308,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6시간",
+   "x": 0.6262,
+   "y": 0.819,
+   "size": 0.0392,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "D 넓은 접시\n+ 선풍기",
+   "x": 0.87,
+   "y": 0.0958,
+   "size": 0.0308,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4시간",
+   "x": 0.87,
+   "y": 0.831,
+   "size": 0.0392,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같은 양(100 mL)의 물이 모두 증발할 때까지 걸린 시간",
+   "x": 0.5,
+   "y": 0.9708,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

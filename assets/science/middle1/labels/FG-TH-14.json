@@ -1,0 +1,209 @@
+{
+ "figureId": "FG-TH-14",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "마개",
+   "x": 0.275,
+   "y": 0.2125,
+   "size": 0.0336,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜨거운 물",
+   "x": 0.275,
+   "y": 0.5833,
+   "size": 0.0336,
+   "color": "#A04E12",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.0938,
+   "y": 0.4675,
+   "size": 0.0329,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.0938,
+   "y": 0.7175,
+   "size": 0.0329,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.0938,
+   "y": 0.2133,
+   "size": 0.0329,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.4875,
+   "y": 0.0967,
+   "size": 0.0329,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "이중 벽 사이의 진공",
+   "x": 0.525,
+   "y": 0.0958,
+   "size": 0.0373,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "막는 열 이동",
+   "x": 0.475,
+   "y": 0.175,
+   "size": 0.0289,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전도 · 대류",
+   "x": 0.6438,
+   "y": 0.175,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열을 전달할 입자가 거의 없다",
+   "x": 0.475,
+   "y": 0.2583,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.4875,
+   "y": 0.3967,
+   "size": 0.0329,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "은도금한 안쪽 벽",
+   "x": 0.525,
+   "y": 0.3958,
+   "size": 0.0373,
+   "color": "#1E9AA0",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "막는 열 이동",
+   "x": 0.475,
+   "y": 0.475,
+   "size": 0.0289,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "복사",
+   "x": 0.6438,
+   "y": 0.475,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "열을 반사한다",
+   "x": 0.475,
+   "y": 0.5583,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.4875,
+   "y": 0.6967,
+   "size": 0.0329,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마개",
+   "x": 0.525,
+   "y": 0.6958,
+   "size": 0.0373,
+   "color": "#6D4FA8",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "막는 열 이동",
+   "x": 0.475,
+   "y": 0.775,
+   "size": 0.0289,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대류",
+   "x": 0.6438,
+   "y": 0.775,
+   "size": 0.0411,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "병 속 공기가 드나드는 것을 막는다",
+   "x": 0.475,
+   "y": 0.8583,
+   "size": 0.0308,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

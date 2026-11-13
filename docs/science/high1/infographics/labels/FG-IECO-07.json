@@ -1,0 +1,470 @@
+{
+ "figureId": "FG-IECO-07",
+ "canvas": [
+  1600,
+  908
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "200",
+   "x": 0.0656,
+   "y": 0.5077,
+   "size": 0.03524,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.9563,
+   "y": 0.5077,
+   "size": 0.03524,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "400",
+   "x": 0.0656,
+   "y": 0.3756,
+   "size": 0.03524,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.9563,
+   "y": 0.3756,
+   "size": 0.03524,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600",
+   "x": 0.0656,
+   "y": 0.2434,
+   "size": 0.03524,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.9563,
+   "y": 0.2434,
+   "size": 0.03524,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "800",
+   "x": 0.0656,
+   "y": 0.1112,
+   "size": 0.03524,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.9563,
+   "y": 0.1112,
+   "size": 0.03524,
+   "color": "#E2650F",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.1625,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.2616,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.3607,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.4598,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.5589,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6",
+   "x": 0.658,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "7",
+   "x": 0.7571,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "8",
+   "x": 0.8562,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "피식자 A",
+   "x": 0.1031,
+   "y": 0.0518,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포식자 B",
+   "x": 0.2719,
+   "y": 0.0518,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시기",
+   "x": 0.9563,
+   "y": 0.6762,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "시기",
+   "x": 0.1231,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "1",
+   "x": 0.2706,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.3644,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "3",
+   "x": 0.4581,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.5519,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5",
+   "x": 0.6456,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6",
+   "x": 0.7394,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "7",
+   "x": 0.8331,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "8",
+   "x": 0.9287,
+   "y": 0.7652,
+   "size": 0.03524,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "피식자 A의 개체 수",
+   "x": 0.1231,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "400",
+   "x": 0.2706,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "800",
+   "x": 0.3644,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600",
+   "x": 0.4581,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "200",
+   "x": 0.5519,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "400",
+   "x": 0.6456,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "800",
+   "x": 0.7394,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600",
+   "x": 0.8331,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "200",
+   "x": 0.9287,
+   "y": 0.8485,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포식자 B의 개체 수",
+   "x": 0.1231,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.2706,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.3644,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.4581,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.5519,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.6456,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40",
+   "x": 0.7394,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.8331,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.9287,
+   "y": 0.9317,
+   "size": 0.03524,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

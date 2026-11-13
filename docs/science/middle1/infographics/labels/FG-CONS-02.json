@@ -1,0 +1,239 @@
+{
+ "figureId": "FG-CONS-02",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "보호 구역\n지정",
+   "x": 0.1187,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.1187,
+   "y": 0.4383,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "국립공원\n습지 보호\n지역",
+   "x": 0.1187,
+   "y": 0.5329,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "서식지를\n법으로 보호함",
+   "x": 0.1187,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "생태\n통로",
+   "x": 0.3075,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.3075,
+   "y": 0.4383,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "도로 위·아래\n동물 이동\n통로",
+   "x": 0.3075,
+   "y": 0.5329,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나뉜 서식지를\n이어 줌",
+   "x": 0.3075,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "멸종 위기종\n복원",
+   "x": 0.4963,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.4963,
+   "y": 0.4383,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지리산\n반달가슴곰\n복원",
+   "x": 0.4963,
+   "y": 0.5329,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위기종을\n키워 자연으로\n돌려보냄",
+   "x": 0.4963,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "종자\n은행",
+   "x": 0.685,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.685,
+   "y": 0.4383,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "국제 종자\n저장고",
+   "x": 0.685,
+   "y": 0.5158,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "식물의 씨앗을\n보관함",
+   "x": 0.685,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개인의\n실천",
+   "x": 0.8738,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "예",
+   "x": 0.8738,
+   "y": 0.4383,
+   "size": 0.0271,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "외래 생물\n방생 금지\n일회용품\n줄이기\n야생 동식물\n제품 안 사기",
+   "x": 0.8738,
+   "y": 0.5842,
+   "size": 0.0271,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "일상생활에서\n꾸준히 실천",
+   "x": 0.8738,
+   "y": 0.8,
+   "size": 0.0271,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "국가와 사회의 노력",
+   "x": 0.4019,
+   "y": 0.0625,
+   "size": 0.0336,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개인",
+   "x": 0.8738,
+   "y": 0.0625,
+   "size": 0.0336,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사회의 노력과 개인의 실천이 함께 필요해요",
+   "x": 0.5,
+   "y": 0.9417,
+   "size": 0.0355,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

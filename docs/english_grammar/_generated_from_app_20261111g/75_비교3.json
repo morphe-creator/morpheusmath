@@ -1,0 +1,1630 @@
+{
+  "id": "E-GR-D-52X-T",
+  "familyId": "E-GR-D-52X",
+  "titleKo": "75 비교3",
+  "subtitleKo": "익숙한 모양이 다른 뜻을 만들다 · 변화·조건·수량의 확장 비교 표현",
+  "goalKo": "비교급 and 비교급 / more and more가 한 대상의 점진 변화를 어떻게 나타내는지 이해합니다. the 비교급, the 비교급의 연동 변화와 as soon as / as long as / as ... as possible을 구별합니다. more than / at least와 no more than / not less than의 수량 범위·강조, more A than B의 성질 대조를 이해합니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "이 단원의 목표",
+      "paragraphs": [
+        "비교급 and 비교급 / more and more가 한 대상의 정도가 점점 변하는 모습을 어떻게 나타내는지 이해합니다.",
+        "the 비교급, the 비교급이 두 변화의 정도가 함께 움직이는 관계를 어떻게 나타내는지 이해합니다.",
+        "as soon as / as long as / as ... as possible처럼 as가 반복되어도 비교인지 접속사인지 문장 전체에서 구별합니다.",
+        "more than / less than / at least / at most, no more than / not more than / no less than / not less than의 수량 범위와 말하는 사람의 강조 차이를 구별합니다.",
+        "more A than B처럼 두 대상을 비교하지 않고 한 대상 안의 두 성질을 대조하는 표현을 이해합니다.",
+        "한 줄 정리 : 비교3에서는 겉모양이 익숙하다는 이유만으로 같은 해석을 적용하지 않고, 문장 전체에서 “점진 변화 · 연동 변화 · 시간/조건 · 수량 범위 · 성질 대조” 중 어떤 관계인지 확인합니다."
+      ],
+      "tables": [],
+      "steps": [
+        {
+          "steps": [
+            "점진 변화",
+            "연동 변화",
+            "시간 / 조건",
+            "수량 범위",
+            "성질 대조"
+          ],
+          "afterParagraphIndex": -1
+        }
+      ],
+      "miniChecks": []
+    },
+    {
+      "title": "이전 단원의 핵심",
+      "paragraphs": [
+        "비교1에서는 원급·비교급·최상급의 기본 체계를 배웠고, 비교2에서는 차이의 정도·수량·배수·생략·대용 표현·순위를 더 정확하게 나타냈습니다.",
+        "<<Mina is as tall as Jisu.>>  →  같은 정도를 비교합니다.",
+        "<<Mina is three years older than Jisu.>>  →  비교급 앞의 수량이 두 사람의 차이를 직접 나타냅니다.",
+        "<<Mina is one of the tallest students in her class.>>  →  최상급의 범위 안에서 여러 대상 중 하나를 나타냅니다.",
+        "한 줄 정리 : 비교3에서도 출발점은 같습니다. 모양을 먼저 외우기보다 “실제로 무엇을 비교하거나 연결하는가?”를 먼저 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "1. 한 대상의 정도가 계속 변할 때",
+      "paragraphs": [
+        "<<The days are getting longer and longer.>>  →  longer를 반복해 같은 대상의 길이가 계속 증가하는 모습을 나타냅니다.",
+        "<<The weather is getting colder and colder.>>  →  colder and colder는 두 날씨를 한 번 비교하는 것이 아니라, 한 대상의 정도가 계속 변하는 과정입니다.",
+        "<<The story is becoming more and more interesting.>>  →  more interesting처럼 more를 사용하는 비교급은 more and more + 원급 형태로 점진적인 변화를 나타낼 수 있습니다.",
+        "<<Mina is speaking more and more confidently.>>  →  형용사뿐 아니라 부사의 정도가 계속 커지는 상황에도 사용할 수 있습니다.",
+        "한 줄 정리 : 비교급 and 비교급 / more and more는 두 대상을 한 번 비교하는 표현이 아니라, 한 대상의 정도가 시간에 따라 점점 변하는 모습을 나타냅니다."
+      ],
+      "tables": [
+        {
+          "caption": "점진 변화",
+          "headers": [
+            "형태",
+            "하는 일",
+            "예문"
+          ],
+          "rows": [
+            [
+              "비교급 and 비교급",
+              "점점 더 ~해지다",
+              "The weather is getting colder and colder."
+            ],
+            [
+              "more and more + 원급",
+              "정도가 계속 커지다",
+              "The story is becoming more and more interesting."
+            ]
+          ],
+          "afterParagraphIndex": 0
+        }
+      ],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52x-a1",
+          "prompt": "longer and longer가 나타내는 것은?",
+          "sentence": "The days are getting longer and longer.",
+          "options": [
+            "낮의 길이가 점점 늘어난다",
+            "두 날의 길이가 완전히 같다",
+            "낮이 가장 길다",
+            "두 장소를 비교한다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  낮의 길이가 점점 늘어난다",
+          "explanation": "longer and longer는 낮의 길이가 점점 늘어나는 점진 변화를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-a2",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "The story is becoming more and more interesting.",
+          "options": [
+            "두 이야기가 같은 정도이다",
+            "이야기가 점점 더 흥미로워진다",
+            "interesting이 최상급이다",
+            "more and more가 수량을 나타낸다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  이야기가 점점 더 흥미로워진다",
+          "explanation": "more and more interesting은 흥미로운 정도가 계속 커지는 변화를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-a3",
+          "prompt": "confidently에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "Mina is speaking more and more confidently.",
+          "options": [
+            "Mina와 다른 사람의 키를 놓고 서로 비교한다고 본다",
+            "more and more가 speaking의 현재완료를 만든다",
+            "Mina의 말하는 방식이 점점 더 자신 있게 변한다",
+            "confidently가 뒤에 오는 명사를 꾸민다고 본다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  Mina의 말하는 방식이 점점 더 자신 있게 변한다",
+          "explanation": "more and more confidently는 말하는 방식의 정도가 점점 커지는 것을 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 두 변화가 함께 움직일 때",
+      "paragraphs": [
+        "<<The more you practice, the better you become.>>  →  연습의 정도가 커질수록 결과의 정도도 함께 변합니다.",
+        "<<The faster you walk, the sooner you will arrive.>>  →  걷는 속도와 도착 시점이 서로 연동됩니다.",
+        "<<The more carefully you read, the fewer mistakes you make.>>  →  앞 절의 정도 변화와 뒤 절의 결과 변화가 연결됩니다.",
+        "이 구조의 the를 일반적인 정관사 “그”라고 해석하면 문장이 잘 보이지 않습니다. 앞뒤 비교급의 정도가 서로 연동된다는 구조로 묶어서 읽습니다.",
+        "<<The sooner, the better.>>  →  문맥이 분명하면 주어와 동사가 줄어든 짧은 형태도 사용할 수 있습니다.",
+        "한 줄 정리 : the 비교급, the 비교급은 “더 ~할수록, 더 ~하다”처럼 두 변화의 정도가 함께 움직이는 관계를 나타냅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52x-a4",
+          "prompt": "의미로 가장 알맞은 것은?",
+          "sentence": "The more you practice, the better you become.",
+          "options": [
+            "연습과 결과가 서로 관계없다",
+            "두 사람이 같은 정도로 연습한다",
+            "가장 많이 연습한 사람을 고른다",
+            "더 연습할수록 더 나아진다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  더 연습할수록 더 나아진다",
+          "explanation": "the more..., the better...는 두 변화의 정도가 함께 움직이는 연동 관계입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-a5",
+          "prompt": "앞뒤 두 비교급의 관계는?",
+          "sentence": "The faster you walk, the sooner you will arrive.",
+          "options": [
+            "한쪽 변화와 다른 쪽 변화가 함께 움직인다",
+            "앞 절과 뒤 절이 서로 반대 시제라고 본다",
+            "같은 비교 대상을 앞뒤에서 반복한다고 본다",
+            "걷는 곳과 도착 장소 두 곳을 비교한다고 본다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  한쪽 변화와 다른 쪽 변화가 함께 움직인다",
+          "explanation": "걷는 속도가 빨라질수록 도착 시점도 함께 빨라집니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-a6",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "The sooner, the better.",
+          "options": [
+            "두 대상이 서로 같은 정도라는 원급 비교로만 이 문장을 읽어야 하는 구조이다",
+            "문맥이 분명해 주어와 동사가 줄어든 the 비교급, the 비교급 구조이다",
+            "범위 안에서 가장 이른 하나만 골라 내는 최상급으로 이 문장을 읽는 구조이다",
+            "as soon as처럼 앞뒤 두 사건의 시각을 잇는 접속사로만 읽는 구조이다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  문맥이 분명해 주어와 동사가 줄어든 the 비교급, the 비교급 구조이다",
+          "explanation": "The sooner, the better.는 문맥이 분명해 주어와 동사가 줄어든 연동 비교 표현입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. as가 반복되어도 모두 비교는 아니다",
+      "paragraphs": [
+        "56 부사절에서 만난 as soon as / as long as가 여기에 다시 나오는 이유는, 모양이 원급 비교 as ... as와 닮아 혼동되기 쉽기 때문입니다. 여기서는 이미 아는 접속사와 원급 비교를 가리는 데 초점을 둡니다.",
+        "<<This rope is as long as that one.>>  →  long이라는 길이 기준에서 두 대상을 같은 정도로 비교합니다.",
+        "<<I called my mother as soon as I arrived home.>>  →  여기서 as soon as는 두 정도를 비교하지 않고 두 사건을 “~하자마자”라는 시간 관계로 연결합니다.",
+        "<<You can use my laptop as long as you are careful.>>  →  여기서 as long as는 길이를 비교하지 않고 “~하는 한 / ~라는 조건이면”이라는 조건 관계를 나타냅니다.",
+        "<<Stay as long as you want.>>  →  이 문장에서는 long이라는 시간의 길이를 나타내어 “원하는 만큼 오래”라는 정도 관계로 읽습니다. 같은 as long as 모양이라도 문맥에 따라 기능이 달라질 수 있습니다.",
+        "<<Please call me as soon as possible.>>  →  as soon as possible은 “~하자마자”의 접속사 구조가 아니라, soon의 정도를 가능한 최대한으로 끌어올리는 “가능한 한 빨리”라는 표현입니다.",
+        "<<Try to finish the work as carefully as possible.>>  →  as + 원급 + as possible은 “가능한 한 ~하게”라는 정도를 나타냅니다.",
+        "한 줄 정리 : as가 반복되면 바로 원급 비교나 접속사라고 결정하지 않습니다. 뒤에 완전한 절이 이어지는지, 실제로 두 정도를 비교하는지, possible과 묶여 “가능한 한”을 나타내는지 확인합니다."
+      ],
+      "tables": [
+        {
+          "caption": "같은 as, 다른 기능",
+          "headers": [
+            "표현",
+            "기능",
+            "예문"
+          ],
+          "rows": [
+            [
+              "as + 원급 + as",
+              "같은 정도 비교",
+              "This rope is as long as that one."
+            ],
+            [
+              "as soon as + 절",
+              "~하자마자",
+              "I called my mother as soon as I arrived home."
+            ],
+            [
+              "as long as + 절",
+              "~하는 한 / 조건",
+              "You can stay here as long as you keep quiet."
+            ],
+            [
+              "as ... as possible",
+              "가능한 한",
+              "Please come as soon as possible."
+            ]
+          ],
+          "afterParagraphIndex": 1
+        }
+      ],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52x-a7",
+          "prompt": "as soon as의 역할은?",
+          "sentence": "I called Mina as soon as I arrived home.",
+          "options": [
+            "속도를 같은 정도로 비교한다",
+            "최상급을 만든다",
+            "두 사건을 시간 관계로 연결한다",
+            "수량의 상한을 나타낸다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  두 사건을 시간 관계로 연결한다",
+          "explanation": "as soon as는 이 문장에서 두 사건을 시간 관계로 연결합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-a8",
+          "prompt": "as long as의 의미는?",
+          "sentence": "You can stay here as long as you keep quiet.",
+          "options": [
+            "여기와 다른 곳의 길이가 서로 같다는 뜻이다",
+            "조건이 아니라 더 오래 머문다는 비교이다",
+            "조용히 있는 사람 중 가장 오래 머문다는 뜻이다",
+            "조용히 한다는 조건이면 머물 수 있다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  조용히 한다는 조건이면 머물 수 있다",
+          "explanation": "as long as는 이 문장에서 “조용히 한다는 조건이면”이라는 조건을 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-a9",
+          "prompt": "의미로 가장 알맞은 것은?",
+          "sentence": "Please finish the work as carefully as possible.",
+          "options": [
+            "가능한 한 주의 깊게 끝내라",
+            "끝내자마자 주의하라",
+            "다른 사람만큼 주의 깊다",
+            "가장 주의 깊은 사람을 고른다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  가능한 한 주의 깊게 끝내라",
+          "explanation": "as carefully as possible은 “가능한 한 주의 깊게”라는 정도를 나타냅니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4–5. 수량의 경계 · no / not의 강조",
+      "paragraphs": [
+        "<<More than 20 students joined the club.>>  →  more than 20은 20을 포함하지 않고 20보다 큰 수를 나타냅니다.",
+        "<<Less than 20 students joined the club.>>  →  less than 20은 20을 포함하지 않고 20보다 작은 수를 나타냅니다. 같은 자리에서 <<Fewer than 20 students joined the club.>>처럼, 셀 수 있는 명사에는 fewer than도 씁니다. less than 20 students도 실제 영어에서 자주 보이지만, 학교 문법에서는 가산 명사에 fewer를 익혀 두는 것이 기본입니다.",
+        "<<At least 20 students joined the club.>>  →  at least 20은 20을 포함하여 20 이상을 나타냅니다.",
+        "<<At most 20 students can enter the room.>>  →  at most 20은 20을 포함하여 20 이하를 나타냅니다.",
+        "<<No more than ten students came to the meeting.>>  →  no more than은 “10을 넘지 않는다”는 상한과 함께 수량이 적다는 느낌을 강조하는 경우가 많습니다.",
+        "<<Not more than ten students may enter at once.>>  →  not more than은 상한을 비교적 중립적으로 정해 “10을 넘지 않는다”는 뜻을 나타냅니다.",
+        "<<No less than ten students volunteered.>>  →  no less than은 “10보다 적지 않다”는 하한과 함께 수량이 많다는 느낌을 강조하는 경우가 많습니다.",
+        "<<Not less than ten students are required.>>  →  not less than은 하한을 비교적 중립적으로 정해 “10 이상”을 나타냅니다.",
+        "한 줄 정리 : more than / less than은 기준값을 포함하지 않고, at least / at most는 기준값을 포함합니다. 가산 명사에는 fewer than도 함께 익힙니다. no와 not의 차이는 수량 범위와 말하는 사람의 강조가 함께 달라질 수 있습니다."
+      ],
+      "tables": [
+        {
+          "caption": "수량 범위",
+          "headers": [
+            "표현",
+            "범위",
+            "느낌"
+          ],
+          "rows": [
+            [
+              "more than 20",
+              "20 초과",
+              "기준값 미포함"
+            ],
+            [
+              "fewer than 20",
+              "20 미만(가산)",
+              "students 등에도 사용"
+            ],
+            [
+              "at least 20",
+              "20 이상",
+              "기준값 포함"
+            ],
+            [
+              "at most 20",
+              "20 이하",
+              "기준값 포함"
+            ],
+            [
+              "no more than 10",
+              "10 이하",
+              "고작 · 적다는 강조"
+            ],
+            [
+              "no less than 50",
+              "50 이상",
+              "무려 · 많다는 강조"
+            ]
+          ],
+          "afterParagraphIndex": 3
+        }
+      ],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52x-a10",
+          "prompt": "more than 30의 범위로 알맞은 것은?",
+          "sentence": "More than 30 people attended the event.",
+          "options": [
+            "30 포함 30 이상",
+            "30보다 큼",
+            "정확히 30",
+            "30 이하"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  30보다 큼",
+          "explanation": "more than 30은 30을 포함하지 않고 30보다 큰 수를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-a11",
+          "prompt": "at least 30의 범위로 알맞은 것은?",
+          "sentence": "At least 30 people attended the event.",
+          "options": [
+            "30 미만",
+            "정확히 29",
+            "30을 포함한 30 이상",
+            "30을 넘지 않음"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  30을 포함한 30 이상",
+          "explanation": "at least 30은 30을 포함해 30 이상을 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-a12",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "No less than 50 people came.",
+          "options": [
+            "50보다 적은 사람만 왔다",
+            "정확히 50명만 왔다",
+            "50명 이하라는 뜻이다",
+            "50 이상이고 많다는 강조이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  50 이상이고 많다는 강조이다",
+          "explanation": "no less than은 50 이상이라는 하한과 함께 많은 수라는 강조가 느껴질 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 한 사람 안의 두 성질 · more A than B",
+      "paragraphs": [
+        "<<He is more careful than clever.>>  →  두 사람을 비교하는 것이 아니라 한 사람 안에서 careful과 clever라는 두 성질의 상대적인 정도를 비교합니다.",
+        "<<The movie was more moving than funny.>>  →  moving과 funny라는 두 성질 가운데 moving 쪽이 더 두드러졌다는 뜻입니다.",
+        "이 구조에서는 than 뒤에 새로운 비교 대상이 오는 것이 아니라, 같은 대상의 또 다른 성질이 옵니다. 따라서 “A보다 B”라는 단순 대상 비교 해석을 그대로 적용하면 뜻이 어색해질 수 있습니다.",
+        "한 줄 정리 : more A than B는 “B라기보다 A에 가깝다”처럼 한 대상 안의 두 성질을 대조하는 표현으로 사용할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 최종 판단 순서",
+      "paragraphs": [
+        "문장에 실제로 두 대상을 비교하는지, 한 대상의 변화나 두 변화의 연동을 나타내는지 먼저 확인합니다.",
+        "비교급이 반복되면 한 대상의 점진 변화인지, the 비교급, the 비교급이면 두 변화가 서로 연동되는지 확인합니다.",
+        "as가 반복되면 원급 비교인지, as soon as / as long as 같은 접속사인지, as ... as possible인지 문장 전체를 봅니다.",
+        "숫자 앞의 more than / less than / at least / at most에서 기준값을 포함하는지 확인합니다.",
+        "no more than / not more than / no less than / not less than은 수량 범위와 강조의 차이를 함께 보고, more A than B이면 한 대상 안의 두 성질을 대조하는지 확인합니다.",
+        "한 줄 정리 : 모양이 익숙해도 기능을 먼저 확인합니다. 점진 변화 → 연동 변화 → as의 기능 → 수량 범위 → 강조 → 성질 대조 순서로 읽으면 숙어적 비교 표현도 한 체계 안에서 이해할 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [
+        {
+          "steps": [
+            "점진 변화",
+            "연동 변화",
+            "as의 기능",
+            "수량 범위",
+            "강조",
+            "성질 대조"
+          ],
+          "afterParagraphIndex": -1
+        }
+      ],
+      "miniChecks": [
+        {
+          "id": "d52x-b1",
+          "prompt": "colder and colder가 나타내는 것은?",
+          "sentence": "The weather is getting colder and colder.",
+          "options": [
+            "한 대상의 점진적인 변화",
+            "두 장소의 기온 비교",
+            "최상급",
+            "조건"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  한 대상의 점진적인 변화",
+          "explanation": "비교급 반복은 한 대상의 점진적인 변화를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b2",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "The more you read, the more you learn.",
+          "options": [
+            "원급 비교이다",
+            "두 변화의 정도가 함께 움직인다",
+            "두 사람의 키를 비교한다",
+            "과거의 일을 가정한다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  두 변화의 정도가 함께 움직인다",
+          "explanation": "the more..., the more...는 두 변화의 정도가 함께 움직입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b3",
+          "prompt": "as soon as는?",
+          "sentence": "I left as soon as the meeting ended.",
+          "options": [
+            "같은 정도를 나타내는 원급 비교",
+            "가장 ~한 정도를 나타내는 최상급",
+            "시간 관계를 잇는 표현",
+            "몇 배인지를 나타내는 배수 비교"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  시간 관계를 잇는 표현",
+          "explanation": "as soon as는 “~하자마자”의 시간 관계를 연결합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b4",
+          "prompt": "as long as는?",
+          "sentence": "You may borrow the book as long as you return it tomorrow.",
+          "options": [
+            "책의 길이",
+            "점진 변화",
+            "수량의 하한",
+            "조건"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  조건",
+          "explanation": "조건 의미의 as long as는 “~하는 한 / ~라는 조건이면”입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b5",
+          "prompt": "의미로 가장 알맞은 것은?",
+          "sentence": "Please come as soon as possible.",
+          "options": [
+            "가능한 한 빨리 와라",
+            "도착하자마자 와라",
+            "다른 사람만큼 빨리 와라",
+            "가장 빠른 사람을 고른다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  가능한 한 빨리 와라",
+          "explanation": "as soon as possible은 “가능한 한 빨리”라는 뜻입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b6",
+          "prompt": "more than 20과 at least 20의 차이로 가장 알맞은 것은?",
+          "sentence": "수량 경계",
+          "options": [
+            "more than과 at least는 둘 다 20을 포함하지 않는다고 본다",
+            "more than은 20을 포함하지 않고 at least는 20을 포함한다",
+            "more than과 at least는 둘 다 정확히 20만을 뜻한다고 본다",
+            "at least만 20을 빼 두고 more than은 20을 포함한다고 본다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  more than은 20을 포함하지 않고 at least는 20을 포함한다",
+          "explanation": "more than은 기준값을 포함하지 않고, at least는 기준값을 포함합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b7",
+          "prompt": "not more than 10의 뜻으로 가장 알맞은 것은?",
+          "sentence": "Not more than ten students may enter.",
+          "options": [
+            "10 초과",
+            "정확히 10",
+            "10 이하라는 상한",
+            "10 이상"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  10 이하라는 상한",
+          "explanation": "not more than 10은 중립적으로 10 이하의 상한을 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b8",
+          "prompt": "no less than 50에 대한 설명으로 가장 알맞은 것은?",
+          "sentence": "No less than fifty people came.",
+          "options": [
+            "50을 넘지 못하는 뜻",
+            "50까지 포함해 적은 뜻",
+            "딱 50만 가능하다는 뜻",
+            "50 이상이면서 많다는 뜻"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  50 이상이면서 많다는 뜻",
+          "explanation": "no less than 50은 50 이상이라는 범위와 많은 수라는 강조가 함께 느껴질 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b9",
+          "prompt": "의미 관계는?",
+          "sentence": "He is more careful than clever.",
+          "options": [
+            "한 사람 안에서 careful과 clever 두 성질을 대조한다",
+            "한 사람 안이 아니라 그와 다른 사람의 조심성만 서로 비교한다고 본다",
+            "두 성질의 대조가 아니라 가장 조심한 사람을 고르는 최상급이라고 본다",
+            "성질 대조가 아니라 careful과 clever의 시간 관계를 나타낸다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  한 사람 안에서 careful과 clever 두 성질을 대조한다",
+          "explanation": "more careful than clever는 한 사람 안의 두 성질을 대조합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-b10",
+          "prompt": "비교3 표현을 읽는 가장 좋은 출발점은?",
+          "sentence": "출발점",
+          "options": [
+            "familiar한 모양을 바로 번역한다",
+            "문장 전체에서 실제 기능과 관계를 먼저 확인한다",
+            "more의 개수를 센다",
+            "숫자가 나오면 모두 배수로 읽는다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  문장 전체에서 실제 기능과 관계를 먼저 확인한다",
+          "explanation": "익숙한 형태보다 문장 전체의 실제 기능을 먼저 확인합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "문법 종합 · 점진 · 연동 · as",
+      "paragraphs": [
+        "점진 변화, 연동 변화, as soon as / as long as / as ... as possible을 문장 전체에서 구별합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52x-g1",
+          "prompt": "“점점 더 길어지고 있다”에 알맞은 것은?",
+          "sentence": "The days are getting ___.",
+          "options": [
+            "the longest",
+            "as long as",
+            "longer and longer",
+            "more than long"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  longer and longer",
+          "explanation": "비교급 반복으로 점진 변화를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g2",
+          "prompt": "“점점 더 흥미로워지고 있다”에 알맞은 것은?",
+          "sentence": "The story is becoming ___.",
+          "options": [
+            "the most interesting",
+            "as interesting as",
+            "interesting than",
+            "more and more interesting"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  more and more interesting",
+          "explanation": "more and more + 원급으로 정도가 계속 커지는 변화를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g3",
+          "prompt": "“더 연습할수록 더 나아진다”에 알맞은 것은?",
+          "sentence": "___ you practice, ___ you become.",
+          "options": [
+            "The more / the better",
+            "As / as",
+            "More / more",
+            "The most / the best"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  The more / the better",
+          "explanation": "the more..., the better...는 두 변화가 연동되는 구조입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g4",
+          "prompt": "“도착하자마자”에 알맞은 것은?",
+          "sentence": "I called Mina ___ I arrived home.",
+          "options": [
+            "as long as",
+            "as soon as",
+            "more than",
+            "no less than"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  as soon as",
+          "explanation": "as soon as는 시간 관계를 연결합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g5",
+          "prompt": "“조용히 한다는 조건이면”에 알맞은 것은?",
+          "sentence": "You can stay here ___ you keep quiet.",
+          "options": [
+            "as soon as",
+            "the longer",
+            "as long as",
+            "more and more"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  as long as",
+          "explanation": "조건 의미의 as long as가 알맞습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g6",
+          "prompt": "“가능한 한 주의 깊게”에 알맞은 것은?",
+          "sentence": "Please finish the work ___ possible.",
+          "options": [
+            "the most carefully",
+            "more carefully than",
+            "no more carefully",
+            "as carefully as"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  as carefully as",
+          "explanation": "as carefully as possible은 “가능한 한 주의 깊게”라는 뜻입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g7",
+          "prompt": "수량 범위는?",
+          "sentence": "More than 20 students came.",
+          "options": [
+            "20보다 큼",
+            "20 포함 20 이상",
+            "20 이하",
+            "정확히 20"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  20보다 큼",
+          "explanation": "more than 20은 20보다 큰 수를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g8",
+          "prompt": "수량 범위는?",
+          "sentence": "At most 20 students may enter.",
+          "options": [
+            "20 초과",
+            "20 포함 20 이하",
+            "20 미만",
+            "20 포함 20 이상"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  20 포함 20 이하",
+          "explanation": "at most 20은 20을 포함한 20 이하입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "문법 종합 · 수량 강조 · 성질 대조",
+      "paragraphs": [
+        "not less than / no more than / more A than B / The sooner, the better를 문장 전체에서 구별합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "d52x-g9",
+          "prompt": "가장 가까운 뜻은?",
+          "sentence": "Not less than ten people are required.",
+          "options": [
+            "10명 미만",
+            "많아야 10명",
+            "적어도 10명",
+            "정확히 10명"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  적어도 10명",
+          "explanation": "not less than ten은 적어도 10, 즉 10 이상입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g10",
+          "prompt": "다음 설명으로 가장 알맞은 것은?",
+          "sentence": "No more than five students answered correctly.",
+          "options": [
+            "5명보다 많아야 한다",
+            "반드시 정확히 5명이다",
+            "5명 이상이라는 뜻이다",
+            "5 이하이고 적다는 뜻이다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  5 이하이고 적다는 뜻이다",
+          "explanation": "no more than five는 5 이하의 상한과 함께 적은 수라는 느낌이 날 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g11",
+          "prompt": "no less than의 의미로 가장 알맞은 것은?",
+          "sentence": "No less than fifty people came.",
+          "options": [
+            "50 이상이면서 많다는 뜻",
+            "50을 넘지 못하는 뜻",
+            "많아야 50이라는 뜻",
+            "정확히 50이라는 뜻"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  50 이상이면서 많다는 뜻",
+          "explanation": "no less than fifty는 50 이상과 많은 수라는 강조를 나타낼 수 있습니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g12",
+          "prompt": "의미로 가장 알맞은 것은?",
+          "sentence": "He is more patient than clever.",
+          "options": [
+            "그는 다른 사람보다 더 인내심이 있다",
+            "그는 영리하다기보다 인내심이 있다",
+            "그는 가장 영리하다",
+            "그는 인내심이 없다"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  그는 영리하다기보다 인내심이 있다",
+          "explanation": "more patient than clever는 “영리하다기보다 인내심이 있다”는 성질 대조입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g13",
+          "prompt": "뜻으로 가장 알맞은 것은?",
+          "sentence": "The sooner, the better.",
+          "options": [
+            "빠른 것과 좋은 것은 관계없다",
+            "가장 빠른 것이 유일하다",
+            "빠를수록 좋다",
+            "도착하자마자 좋다"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  빠를수록 좋다",
+          "explanation": "The sooner, the better.는 “빠를수록 좋다”는 연동 표현입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g14",
+          "prompt": "as long as의 의미로 가장 알맞은 것은?",
+          "sentence": "Stay as long as you want.",
+          "options": [
+            "조용히 한다는 조건이면",
+            "가장 오래",
+            "오래 머물자마자",
+            "원하는 만큼 오래"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  원하는 만큼 오래",
+          "explanation": "이 문장의 as long as는 원하는 시간만큼 오래라는 정도를 나타냅니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "d52x-g15",
+          "prompt": "이 설명이 맞을까요?",
+          "sentence": "as가 두 번 보이면 항상 원급 비교이다.",
+          "options": [
+            "X. 접속사나 as ... as possible 같은 다른 구조도 있다",
+            "O. as가 두 번 보이면 다른 기능 없이 항상 원급 비교라고 보아야 한다",
+            "O. 숫자가 없는 as의 반복은 언제나 원급 비교로만 읽어야 한다고 본다",
+            "X. as는 원급 비교에는 쓰이지 않고 언제나 접속사로만 쓰인다고 본다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  X. 접속사나 as ... as possible 같은 다른 구조도 있다",
+          "explanation": "as가 반복되어도 접속사나 as ... as possible 등 다른 기능이 있을 수 있습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "마지막 한 줄",
+      "paragraphs": [
+        "익숙한 비교 모양을 바로 번역하지 않습니다. 문장 전체에서 점진 변화·연동 변화·시간/조건·수량 범위·강조·성질 대조 가운데 어떤 관계인지 먼저 판단합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "구",
+      "definition": "주어와 핵심 동사가 갖춰지지 않은 말의 덩어리. in the park, walking home, to see her."
+    },
+    {
+      "term": "절",
+      "definition": "주어와 동사가 들어 있어 하나의 관계를 이루는 문장 속 덩어리."
+    },
+    {
+      "term": "완전한 절",
+      "definition": "주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. 접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home."
+    },
+    {
+      "term": "수식어구",
+      "definition": "핵심 문장에 시간·장소·방법·설명 같은 추가 정보를 붙이는 말. 구일 수도 있고 절일 수도 있다."
+    },
+    {
+      "term": "준동사",
+      "definition": "동사의 뜻은 남아 있지만 문장의 시제를 직접 담당하는 핵심 동사는 아닌 형태. to-V, V-ing, p.p."
+    },
+    {
+      "term": "점진 변화",
+      "definition": "한 대상의 정도가 시간에 따라 점점 커지거나 작아지는 변화입니다. colder and colder."
+    },
+    {
+      "term": "연동 변화",
+      "definition": "한쪽 정도가 변할수록 다른 쪽 정도도 함께 변하는 관계입니다. The more you practice, the better you become."
+    },
+    {
+      "term": "접속사 덩어리",
+      "definition": "여러 단어가 함께 하나의 접속사처럼 절과 절을 잇는 표현. as soon as, 조건 의미의 as long as입니다."
+    },
+    {
+      "term": "기준값 포함",
+      "definition": "20 이상처럼 기준값 20을 포함하는지, 20 초과처럼 포함하지 않는지 구별하는 개념입니다."
+    },
+    {
+      "term": "한정·강조",
+      "definition": "수량의 상한·하한만 말하는지, “고작 / 무려”처럼 말하는 사람의 느낌까지 더하는지 구별입니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "d52x-w1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "날씨가 점점 더 추워지고 있다.",
+      "correctWords": [
+        "The",
+        "weather",
+        "is",
+        "getting",
+        "colder",
+        "and",
+        "colder"
+      ],
+      "distractors": [
+        "coldest",
+        "than",
+        "as"
+      ],
+      "explanation": "colder and colder는 날씨가 시간이 지날수록 점점 추워지는 변화를 나타냅니다."
+    },
+    {
+      "id": "d52x-w2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 이야기는 점점 더 흥미로워지고 있다.",
+      "correctWords": [
+        "The",
+        "story",
+        "is",
+        "becoming",
+        "more",
+        "and",
+        "more",
+        "interesting"
+      ],
+      "distractors": [
+        "most",
+        "than",
+        "as"
+      ],
+      "explanation": "more and more interesting은 이야기의 흥미로운 정도가 점점 커지는 변화를 나타냅니다."
+    },
+    {
+      "id": "d52x-w3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "더 많이 연습할수록 더 나아진다.",
+      "correctWords": [
+        "The",
+        "more",
+        "you",
+        "practice",
+        "the",
+        "better",
+        "you",
+        "become"
+      ],
+      "distractors": [
+        "most",
+        "as",
+        "than"
+      ],
+      "explanation": "the more you practice, the better you become은 연습량이 늘수록 실력이 함께 좋아지는 연동 구조입니다."
+    },
+    {
+      "id": "d52x-w4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 집에 도착하자마자 어머니께 전화했다.",
+      "correctWords": [
+        "I",
+        "called",
+        "my",
+        "mother",
+        "as",
+        "soon",
+        "as",
+        "I",
+        "arrived",
+        "home"
+      ],
+      "distractors": [
+        "long",
+        "possible",
+        "than"
+      ],
+      "explanation": "as soon as I arrived home은 집에 도착하자마자라는 시간 관계를 나타냅니다."
+    },
+    {
+      "id": "d52x-w5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "조용히 한다는 조건이면 여기 머물 수 있다.",
+      "correctWords": [
+        "You",
+        "can",
+        "stay",
+        "here",
+        "as",
+        "long",
+        "as",
+        "you",
+        "keep",
+        "quiet"
+      ],
+      "distractors": [
+        "soon",
+        "possible",
+        "than"
+      ],
+      "explanation": "as long as you keep quiet는 조용히 한다는 조건을 나타냅니다. 여기서 as long as는 시간의 길이가 아니라 조건입니다."
+    },
+    {
+      "id": "d52x-w6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "가능한 한 빨리 와라.",
+      "correctWords": [
+        "Please",
+        "come",
+        "as",
+        "soon",
+        "as",
+        "possible"
+      ],
+      "distractors": [
+        "long",
+        "than",
+        "most"
+      ],
+      "explanation": "as soon as possible은 가능한 한 빨리라는 의미의 관용 표현입니다."
+    },
+    {
+      "id": "d52x-w7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "20명이 넘는 학생들이 행사에 왔다.",
+      "correctWords": [
+        "More",
+        "than",
+        "20",
+        "students",
+        "came",
+        "to",
+        "the",
+        "event"
+      ],
+      "distractors": [
+        "least",
+        "most",
+        "as"
+      ],
+      "explanation": "more than 20은 20보다 많은 수를 뜻하므로 20 자체는 포함하지 않습니다."
+    },
+    {
+      "id": "d52x-w8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "최대 10명까지 들어갈 수 있다.",
+      "correctWords": [
+        "At",
+        "most",
+        "ten",
+        "people",
+        "can",
+        "enter"
+      ],
+      "distractors": [
+        "least",
+        "than",
+        "more"
+      ],
+      "explanation": "at most ten은 최대 10이라는 상한을 나타내며 10은 포함할 수 있습니다."
+    },
+    {
+      "id": "d52x-w9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "적어도 10명의 학생이 필요하다.",
+      "correctWords": [
+        "Not",
+        "less",
+        "than",
+        "ten",
+        "students",
+        "are",
+        "required"
+      ],
+      "distractors": [
+        "more",
+        "most",
+        "as"
+      ],
+      "explanation": "not less than ten은 10보다 적지 않다는 뜻으로, 10 이상을 중립적으로 나타냅니다."
+    },
+    {
+      "id": "d52x-w10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 영리하다기보다 조심스러운 편이다.",
+      "correctWords": [
+        "He",
+        "is",
+        "more",
+        "careful",
+        "than",
+        "clever"
+      ],
+      "distractors": [
+        "most",
+        "as",
+        "cleverer"
+      ],
+      "explanation": "more careful than clever는 한 사람이 영리하다기보다 조심스러운 성격에 가깝다는 대조를 나타냅니다."
+    },
+    {
+      "id": "d52x-w11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 사는 동네는 점점 더 조용해지고 있다.",
+      "correctWords": [
+        "The",
+        "neighborhood",
+        "where",
+        "I",
+        "live",
+        "is",
+        "becoming",
+        "quieter",
+        "and",
+        "quieter"
+      ],
+      "distractors": [
+        "quietest",
+        "than",
+        "as"
+      ],
+      "explanation": "where I live가 neighborhood를 설명하고, quieter and quieter가 동네가 점점 조용해지는 변화를 나타냅니다."
+    },
+    {
+      "id": "d52x-w12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 더 많이 읽을수록 우리가 모르는 단어를 더 많이 발견한다.",
+      "correctWords": [
+        "The",
+        "more",
+        "we",
+        "read",
+        "the",
+        "more",
+        "words",
+        "we",
+        "find",
+        "that",
+        "we",
+        "do",
+        "not",
+        "know"
+      ],
+      "distractors": [
+        "most",
+        "as",
+        "than"
+      ],
+      "explanation": "the more we read, the more words we find가 읽는 양과 발견하는 단어 수의 연동을 나타내고, that we do not know가 words를 설명합니다."
+    },
+    {
+      "id": "d52x-w13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 문을 열자마자 아이들이 밖으로 뛰어나가는 것을 보았다.",
+      "correctWords": [
+        "As",
+        "soon",
+        "as",
+        "I",
+        "opened",
+        "the",
+        "door",
+        "I",
+        "saw",
+        "the",
+        "children",
+        "running",
+        "outside"
+      ],
+      "distractors": [
+        "long",
+        "possible",
+        "than"
+      ],
+      "explanation": "as soon as I opened the door가 시간 관계를 나타내고, running outside는 children의 동작을 나타내는 지각동사의 목적격보어입니다."
+    },
+    {
+      "id": "d52x-w14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "조심해서 사용한다는 조건이면 내가 어제 산 노트북을 사용할 수 있다.",
+      "correctWords": [
+        "You",
+        "can",
+        "use",
+        "the",
+        "laptop",
+        "that",
+        "I",
+        "bought",
+        "yesterday",
+        "as",
+        "long",
+        "as",
+        "you",
+        "are",
+        "careful"
+      ],
+      "distractors": [
+        "soon",
+        "possible",
+        "than"
+      ],
+      "explanation": "that I bought yesterday가 laptop을 설명하고, as long as you are careful이 사용할 수 있는 조건을 나타냅니다."
+    },
+    {
+      "id": "d52x-w15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님은 학생들에게 가능한 한 주의 깊게 문제를 읽게 했다.",
+      "correctWords": [
+        "The",
+        "teacher",
+        "made",
+        "the",
+        "students",
+        "read",
+        "the",
+        "problem",
+        "as",
+        "carefully",
+        "as",
+        "possible"
+      ],
+      "distractors": [
+        "most",
+        "than",
+        "soon"
+      ],
+      "explanation": "make the students read가 사역 구조이고, as carefully as possible이 문제를 읽는 정도를 가능한 한 높게 나타냅니다."
+    },
+    {
+      "id": "d52x-w16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 읽은 책 중 20권이 넘는 책이 과학에 관한 것이었다.",
+      "correctWords": [
+        "More",
+        "than",
+        "twenty",
+        "books",
+        "that",
+        "I",
+        "read",
+        "were",
+        "about",
+        "science"
+      ],
+      "distractors": [
+        "least",
+        "most",
+        "as"
+      ],
+      "explanation": "more than twenty가 수량을 나타내고, that I read가 books를 설명합니다. more than twenty는 20을 포함하지 않습니다."
+    },
+    {
+      "id": "d52x-w17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리가 더 일찍 출발할수록 목적지에 더 빨리 도착할 수 있다.",
+      "correctWords": [
+        "The",
+        "sooner",
+        "we",
+        "leave",
+        "the",
+        "faster",
+        "we",
+        "can",
+        "reach",
+        "our",
+        "destination"
+      ],
+      "distractors": [
+        "soonest",
+        "as",
+        "than"
+      ],
+      "explanation": "the sooner we leave, the faster we can reach our destination은 출발이 빠를수록 목적지에도 더 빨리 도착한다는 뜻입니다."
+    },
+    {
+      "id": "d52x-w18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "내가 본 영화는 웃기다기보다 감동적이었다.",
+      "correctWords": [
+        "The",
+        "movie",
+        "that",
+        "I",
+        "watched",
+        "was",
+        "more",
+        "moving",
+        "than",
+        "funny"
+      ],
+      "distractors": [
+        "most",
+        "as",
+        "funnier"
+      ],
+      "explanation": "that I watched가 movie를 설명하고, more moving than funny가 영화의 두 성질을 대조합니다."
+    },
+    {
+      "id": "d52x-w19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "미나는 가능한 한 오래 영어로 말하는 것을 연습했다.",
+      "correctWords": [
+        "Mina",
+        "practiced",
+        "speaking",
+        "English",
+        "as",
+        "long",
+        "as",
+        "possible"
+      ],
+      "distractors": [
+        "soon",
+        "than",
+        "most"
+      ],
+      "explanation": "speaking English가 practiced의 목적어인 동명사구이고, as long as possible은 가능한 한 오래라는 뜻입니다."
+    },
+    {
+      "id": "d52x-w20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "선생님이 우리를 더 많이 연습하게 할수록 우리는 더 자신감이 생겼다.",
+      "correctWords": [
+        "The",
+        "more",
+        "the",
+        "teacher",
+        "made",
+        "us",
+        "practice",
+        "the",
+        "more",
+        "confident",
+        "we",
+        "became"
+      ],
+      "distractors": [
+        "most",
+        "as",
+        "than"
+      ],
+      "explanation": "the more the teacher made us practice, the more confident we became은 연습량과 자신감의 연동을 나타냅니다. made 뒤에는 목적어 us와 원형 practice가 옵니다."
+    },
+    {
+      "id": "d52x-w21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "낮이 점점 더 길어지고 있다.",
+      "correctWords": [
+        "The",
+        "days",
+        "are",
+        "getting",
+        "longer",
+        "and",
+        "longer"
+      ],
+      "distractors": [
+        "longest",
+        "than",
+        "as"
+      ],
+      "explanation": "longer and longer는 낮의 길이가 점점 길어지는 변화를 나타냅니다."
+    },
+    {
+      "id": "d52x-w22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "더 빨리 걸을수록 더 일찍 도착할 것이다.",
+      "correctWords": [
+        "The",
+        "faster",
+        "you",
+        "walk",
+        "the",
+        "sooner",
+        "you",
+        "will",
+        "arrive"
+      ],
+      "distractors": [
+        "fastest",
+        "as",
+        "than"
+      ],
+      "explanation": "the faster you walk, the sooner you will arrive는 걷는 속도가 빠를수록 도착 시점도 빨라진다는 뜻입니다."
+    },
+    {
+      "id": "d52x-w23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "회의가 끝나자마자 우리는 떠났다.",
+      "correctWords": [
+        "We",
+        "left",
+        "as",
+        "soon",
+        "as",
+        "the",
+        "meeting",
+        "ended"
+      ],
+      "distractors": [
+        "long",
+        "possible",
+        "than"
+      ],
+      "explanation": "as soon as the meeting ended가 회의가 끝나자마자라는 시간 관계를 나타냅니다."
+    },
+    {
+      "id": "d52x-w24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "원하는 만큼 오래 머물러라.",
+      "correctWords": [
+        "Stay",
+        "as",
+        "long",
+        "as",
+        "you",
+        "want"
+      ],
+      "distractors": [
+        "soon",
+        "than",
+        "most"
+      ],
+      "explanation": "as long as you want는 네가 원하는 만큼 오래라는 정도를 나타냅니다. 여기서는 조건이 아니라 시간의 길이입니다."
+    },
+    {
+      "id": "d52x-w25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "가능한 한 주의 깊게 일을 끝내라.",
+      "correctWords": [
+        "Finish",
+        "the",
+        "work",
+        "as",
+        "carefully",
+        "as",
+        "possible"
+      ],
+      "distractors": [
+        "most",
+        "than",
+        "soon"
+      ],
+      "explanation": "as carefully as possible은 가능한 한 주의 깊게라는 정도를 나타냅니다."
+    },
+    {
+      "id": "d52x-w26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "20명보다 적은 학생들이 결석했다.",
+      "correctWords": [
+        "Less",
+        "than",
+        "20",
+        "students",
+        "were",
+        "absent"
+      ],
+      "distractors": [
+        "least",
+        "most",
+        "as"
+      ],
+      "explanation": "less than 20은 20보다 적은 수를 뜻하므로 20 자체는 포함하지 않습니다."
+    },
+    {
+      "id": "d52x-w27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "적어도 20명의 학생들이 동아리에 가입했다.",
+      "correctWords": [
+        "At",
+        "least",
+        "20",
+        "students",
+        "joined",
+        "the",
+        "club"
+      ],
+      "distractors": [
+        "most",
+        "than",
+        "more"
+      ],
+      "explanation": "at least 20은 20 이상이라는 하한을 나타내며 20을 포함합니다."
+    },
+    {
+      "id": "d52x-w28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "회의에 온 학생은 많아야 열 명 정도였다.",
+      "correctWords": [
+        "No",
+        "more",
+        "than",
+        "ten",
+        "students",
+        "came"
+      ],
+      "distractors": [
+        "less",
+        "least",
+        "as"
+      ],
+      "explanation": "no more than ten은 많아야 10이라는 상한을 나타냅니다. 문맥에 따라 적다는 뉘앙스도 더해질 수 있습니다."
+    },
+    {
+      "id": "d52x-w29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "자원한 학생이 무려 50명이나 되었다.",
+      "correctWords": [
+        "No",
+        "less",
+        "than",
+        "fifty",
+        "people",
+        "volunteered"
+      ],
+      "distractors": [
+        "more",
+        "most",
+        "as"
+      ],
+      "explanation": "no less than fifty는 as many as fifty와 같은 뜻으로, 50이라는 수가 많다는 강조(\"무려 50명\")를 나타냅니다. 단순한 하한을 말하는 not less than/at least와 구별합니다."
+    },
+    {
+      "id": "d52x-w30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 영화는 웃기다기보다 감동적이었다.",
+      "correctWords": [
+        "The",
+        "movie",
+        "was",
+        "more",
+        "moving",
+        "than",
+        "funny"
+      ],
+      "distractors": [
+        "most",
+        "as",
+        "funnier"
+      ],
+      "explanation": "more moving than funny는 영화가 웃기다기보다 감동적인 성격에 가깝다는 대조를 나타냅니다."
+    },
+    {
+      "id": "d52x-w31",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "동아리에 가입한 학생은 20명이 되지 않았다.",
+      "correctWords": [
+        "Fewer",
+        "than",
+        "20",
+        "students",
+        "joined",
+        "the",
+        "club"
+      ],
+      "distractors": [
+        "Less",
+        "least",
+        "most"
+      ],
+      "explanation": "students처럼 셀 수 있는 명사에는 fewer than을 쓰는 것이 학교 문법의 기본입니다. 20은 포함하지 않습니다."
+    },
+    {
+      "id": "d52x-w32",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "모임에 온 학생이 열 명이 채 되지 않았다.",
+      "correctWords": [
+        "Fewer",
+        "than",
+        "ten",
+        "students",
+        "came",
+        "to",
+        "the",
+        "meeting"
+      ],
+      "distractors": [
+        "Less",
+        "least",
+        "most"
+      ],
+      "explanation": "fewer than ten은 열 명보다 적은 가산 수량을 나타냅니다. less than과 구별해 셀 수 있는 명사에는 fewer를 익혀 둡니다."
+    }
+  ]
+}

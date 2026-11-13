@@ -1,0 +1,169 @@
+{
+ "figureId": "FG-SUN-07",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "대물렌즈의 초점 거리: 600 mm",
+   "x": 0.3719,
+   "y": 0.3983,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대물렌즈",
+   "x": 0.2069,
+   "y": 0.085,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "접안렌즈",
+   "x": 0.6312,
+   "y": 0.085,
+   "size": 0.0317,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "초점",
+   "x": 0.5375,
+   "y": 0.285,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "접안렌즈 20 mm",
+   "x": 0.175,
+   "y": 0.505,
+   "size": 0.0392,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배율",
+   "x": 0.0437,
+   "y": 0.8208,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30배",
+   "x": 0.3063,
+   "y": 0.8208,
+   "size": 0.0579,
+   "color": "#1F63C4",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600 ÷ 20 = 30",
+   "x": 0.175,
+   "y": 0.9167,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "접안렌즈 10 mm",
+   "x": 0.5,
+   "y": 0.505,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배율",
+   "x": 0.3688,
+   "y": 0.8208,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60배",
+   "x": 0.6312,
+   "y": 0.8208,
+   "size": 0.0579,
+   "color": "#D8453B",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600 ÷ 10 = 60",
+   "x": 0.5,
+   "y": 0.9167,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "접안렌즈 25 mm",
+   "x": 0.825,
+   "y": 0.505,
+   "size": 0.0392,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배율",
+   "x": 0.6937,
+   "y": 0.8208,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "24배",
+   "x": 0.9563,
+   "y": 0.8208,
+   "size": 0.0579,
+   "color": "#2E9150",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "600 ÷ 25 = 24",
+   "x": 0.825,
+   "y": 0.9167,
+   "size": 0.0373,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

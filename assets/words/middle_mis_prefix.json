@@ -1,0 +1,1341 @@
+{
+  "description": "중등 mis- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "mis-",
+    "meaning_ko": "잘못, 틀리게, 나쁘게",
+    "note_ko": "mis-는 'wrongly / badly'의 뜻으로, 행동·판단·사용이 잘못되었음을 나타냅니다. spell→misspell, understand→misunderstand처럼 쓰입니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_mis",
+      "grade": "middle",
+      "name_ko": "mis- 접두어",
+      "name_en": "Prefix mis-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "mistake",
+          "ko": "실수, 잘못",
+          "pos": "noun",
+          "example_en": "Everyone makes a mistake from time to time.",
+          "example_ko": "누구나 때때로 실수를 한다.",
+          "priority": 3
+        },
+        {
+          "en": "misunderstand",
+          "ko": "오해하다",
+          "pos": "verb",
+          "example_en": "I misunderstood the homework instructions.",
+          "example_ko": "나는 숙제 지시 사항을 오해했다.",
+          "priority": 3
+        },
+        {
+          "en": "misbehave",
+          "ko": "버르장머리 없이 행동하다",
+          "pos": "verb",
+          "example_en": "The children misbehaved during the long assembly.",
+          "example_ko": "아이들은 긴 집회 시간 동안 버르장머리 없이 행동했다.",
+          "priority": 3
+        },
+        {
+          "en": "mislead",
+          "ko": "잘못 인도하다, 속이다",
+          "pos": "verb",
+          "example_en": "The false headline misled many readers online.",
+          "example_ko": "그 거짓 헤드라인은 온라인에서 많은 독자들을 속였다.",
+          "priority": 3
+        },
+        {
+          "en": "misplace",
+          "ko": "잘못 두다, 잃어버리다",
+          "pos": "verb",
+          "example_en": "I misplaced my student ID card yesterday.",
+          "example_ko": "나는 어제 학생증을 어디에 뒀는지 잊어버렸다.",
+          "priority": 3
+        },
+        {
+          "en": "misspell",
+          "ko": "철자를 틀리다",
+          "pos": "verb",
+          "example_en": "Please check the word so you do not misspell it.",
+          "example_ko": "철자를 틀리지 않도록 그 단어를 확인하세요.",
+          "priority": 3
+        },
+        {
+          "en": "misjudge",
+          "ko": "잘못 판단하다",
+          "pos": "verb",
+          "example_en": "Do not misjudge a book by its cover.",
+          "example_ko": "겉모습만 보고 책을 잘못 판단하지 마라.",
+          "priority": 2
+        },
+        {
+          "en": "misfortune",
+          "ko": "불운, 불행",
+          "pos": "noun",
+          "example_en": "He had the misfortune to lose his wallet on the bus.",
+          "example_ko": "그는 버스에서 지갑을 잃는 불운을 겪었다.",
+          "priority": 2
+        },
+        {
+          "en": "mischief",
+          "ko": "장난, 해롭게 굴기",
+          "pos": "noun",
+          "example_en": "The puppy got into mischief while we were away.",
+          "example_ko": "우리가 없는 사이 그 강아지는 장난을 쳤다.",
+          "priority": 2
+        },
+        {
+          "en": "misinform",
+          "ko": "잘못된 정보를 주다",
+          "pos": "verb",
+          "example_en": "False rumors can misinform the public.",
+          "example_ko": "거짓 소문은 대중에게 잘못된 정보를 줄 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "misread",
+          "ko": "잘못 읽다",
+          "pos": "verb",
+          "example_en": "I misread the schedule and arrived too early.",
+          "example_ko": "나는 일정을 잘못 읽고 너무 일찍 도착했다.",
+          "priority": 2
+        },
+        {
+          "en": "mishear",
+          "ko": "잘못 듣다",
+          "pos": "verb",
+          "example_en": "Sorry, I misheard your question in the noisy hallway.",
+          "example_ko": "미안해요, 시끄러운 복도에서 질문을 잘못 들었어요.",
+          "priority": 2
+        },
+        {
+          "en": "misuse",
+          "ko": "오용하다, 잘못 사용하다",
+          "pos": "verb",
+          "example_en": "Do not misuse school computers for games.",
+          "example_ko": "학교 컴퓨터를 게임용으로 오용하지 마라.",
+          "priority": 2
+        },
+        {
+          "en": "mistrust",
+          "ko": "불신하다, 의심하다",
+          "pos": "verb",
+          "example_en": "She began to mistrust the strange email message.",
+          "example_ko": "그녀는 그 이상한 이메일을 불신하기 시작했다.",
+          "priority": 2
+        },
+        {
+          "en": "misprint",
+          "ko": "인쇄 오류, 오자",
+          "pos": "noun",
+          "example_en": "There was a misprint in the math textbook.",
+          "example_ko": "수학 교과서에 인쇄 오류가 있었다.",
+          "priority": 2
+        },
+        {
+          "en": "misstep",
+          "ko": "실수, 헛발질",
+          "pos": "noun",
+          "example_en": "One misstep can ruin a careful science experiment.",
+          "example_ko": "한 번의 실수가 신중한 과학 실험을 망칠 수 있다.",
+          "priority": 1
+        },
+        {
+          "en": "misguide",
+          "ko": "잘못 안내하다",
+          "pos": "verb",
+          "example_en": "Wrong map data can misguide travelers.",
+          "example_ko": "잘못된 지도 정보는 여행자를 잘못 안내할 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "miscount",
+          "ko": "잘못 세다",
+          "pos": "verb",
+          "example_en": "The clerk miscounted the coins in the cash box.",
+          "example_ko": "점원은 금고 안의 동전을 잘못 세었다.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "mistake",
+            "ko": "실수, 잘못",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + take(잡다, 받다) = 잘못 잡음 = 실수",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "take",
+                "role": "root",
+                "meaning_ko": "잡다, 받다"
+              }
+            ]
+          },
+          "mainExample": "Everyone makes a mistake from time to time.",
+          "example_ko": "누구나 때때로 실수를 한다.",
+          "synonyms": [
+            {
+              "en": "error",
+              "ko": "오류"
+            },
+            {
+              "en": "fault",
+              "ko": "잘못"
+            },
+            {
+              "en": "slip",
+              "ko": "실수"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "success",
+              "ko": "성공"
+            },
+            {
+              "en": "accuracy",
+              "ko": "정확함"
+            },
+            {
+              "en": "correctness",
+              "ko": "옳음"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Everyone makes a _____ from time to time.",
+            "blank_form": "mistake",
+            "example_ko": "누구나 때때로 실수를 한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mistake",
+              "past": "mistake"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misunderstand",
+            "ko": "오해하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + understand(이해하다) = 잘못 이해하다 = 오해하다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "understand",
+                "role": "root",
+                "meaning_ko": "이해하다"
+              }
+            ]
+          },
+          "mainExample": "I misunderstood the homework instructions.",
+          "example_ko": "나는 숙제 지시 사항을 오해했다.",
+          "synonyms": [
+            {
+              "en": "misinterpret",
+              "ko": "잘못 해석하다"
+            },
+            {
+              "en": "confuse",
+              "ko": "혼동하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "understand",
+              "ko": "이해하다"
+            },
+            {
+              "en": "grasp",
+              "ko": "파악하다"
+            },
+            {
+              "en": "comprehend",
+              "ko": "이해하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ the homework instructions.",
+            "blank_form": "misunderstood",
+            "example_ko": "나는 숙제 지시 사항을 오해했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misunderstand",
+              "third_singular": "misunderstands",
+              "past": "misunderstood"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misbehave",
+            "ko": "버르장머리 없이 행동하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + behave(행동하다) = 잘못 행동하다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "behave",
+                "role": "root",
+                "meaning_ko": "행동하다"
+              }
+            ]
+          },
+          "mainExample": "The children misbehaved during the long assembly.",
+          "example_ko": "아이들은 긴 집회 시간 동안 버르장머리 없이 행동했다.",
+          "synonyms": [
+            {
+              "en": "act up",
+              "ko": "말썽을 부리다"
+            },
+            {
+              "en": "cause trouble",
+              "ko": "문제를 일으키다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "behave",
+              "ko": "행동하다"
+            },
+            {
+              "en": "obey",
+              "ko": "복종하다"
+            },
+            {
+              "en": "cooperate",
+              "ko": "협력하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The children _____ during the long assembly.",
+            "blank_form": "misbehaved",
+            "example_ko": "아이들은 긴 집회 시간 동안 버르장머리 없이 행동했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "misbehave",
+              "third_singular": "misbehaves",
+              "past": "misbehaved"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mislead",
+            "ko": "잘못 인도하다, 속이다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + lead(이끌다) = 잘못 이끌다 = 속이다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "lead",
+                "role": "root",
+                "meaning_ko": "이끌다"
+              }
+            ]
+          },
+          "mainExample": "The false headline misled many readers online.",
+          "example_ko": "그 거짓 헤드라인은 온라인에서 많은 독자들을 속였다.",
+          "synonyms": [
+            {
+              "en": "deceive",
+              "ko": "속이다"
+            },
+            {
+              "en": "trick",
+              "ko": "속이다"
+            },
+            {
+              "en": "fool",
+              "ko": "바보로 만들다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "guide",
+              "ko": "안내하다"
+            },
+            {
+              "en": "inform",
+              "ko": "알리다"
+            },
+            {
+              "en": "clarify",
+              "ko": "분명히 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The false headline _____ many readers online.",
+            "blank_form": "misled",
+            "example_ko": "그 거짓 헤드라인은 온라인에서 많은 독자들을 속였다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mislead",
+              "third_singular": "misleads",
+              "past": "misled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misplace",
+            "ko": "잘못 두다, 잃어버리다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + place(놓다) = 잘못 놓다 = 잃어버리다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "place",
+                "role": "root",
+                "meaning_ko": "놓다, 자리"
+              }
+            ]
+          },
+          "mainExample": "I misplaced my student ID card yesterday.",
+          "example_ko": "나는 어제 학생증을 어디에 뒀는지 잊어버렸다.",
+          "synonyms": [
+            {
+              "en": "lose",
+              "ko": "잃다"
+            },
+            {
+              "en": "mislay",
+              "ko": "잘못 두다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "find",
+              "ko": "찾다"
+            },
+            {
+              "en": "keep",
+              "ko": "보관하다"
+            },
+            {
+              "en": "organize",
+              "ko": "정리하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ my student ID card yesterday.",
+            "blank_form": "misplaced",
+            "example_ko": "나는 어제 학생증을 어디에 뒀는지 잊어버렸다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misplace",
+              "third_singular": "misplaces",
+              "past": "misplaced"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misspell",
+            "ko": "철자를 틀리다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + spell(철자를 쓰다) = 철자를 틀리다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "spell",
+                "role": "root",
+                "meaning_ko": "철자를 쓰다"
+              }
+            ]
+          },
+          "mainExample": "Please check the word so you do not misspell it.",
+          "example_ko": "철자를 틀리지 않도록 그 단어를 확인하세요.",
+          "synonyms": [
+            {
+              "en": "spell wrong",
+              "ko": "철자를 틀리다"
+            },
+            {
+              "en": "err",
+              "ko": "실수하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "spell correctly",
+              "ko": "올바르게 쓰다"
+            },
+            {
+              "en": "proofread",
+              "ko": "교정하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please check the word so you do not _____ it.",
+            "blank_form": "misspell",
+            "example_ko": "철자를 틀리지 않도록 그 단어를 확인하세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misspell",
+              "third_singular": "misspells",
+              "past": "misspelled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misjudge",
+            "ko": "잘못 판단하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + judge(판단하다) = 잘못 판단하다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "judge",
+                "role": "root",
+                "meaning_ko": "판단하다"
+              }
+            ]
+          },
+          "mainExample": "Do not misjudge a book by its cover.",
+          "example_ko": "겉모습만 보고 책을 잘못 판단하지 마라.",
+          "synonyms": [
+            {
+              "en": "underestimate",
+              "ko": "과소평가하다"
+            },
+            {
+              "en": "miscalculate",
+              "ko": "잘못 계산하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "judge fairly",
+              "ko": "공정히 판단하다"
+            },
+            {
+              "en": "assess",
+              "ko": "평가하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ a book by its cover.",
+            "blank_form": "misjudge",
+            "example_ko": "겉모습만 보고 책을 잘못 판단하지 마라.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misjudge",
+              "third_singular": "misjudges",
+              "past": "misjudged"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misfortune",
+            "ko": "불운, 불행",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + fortune(운, 행운) = 행운이 없음 = 불운",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못, 나쁜"
+              },
+              {
+                "form": "fortune",
+                "role": "root",
+                "meaning_ko": "운, 행운"
+              }
+            ]
+          },
+          "mainExample": "He had the misfortune to lose his wallet on the bus.",
+          "example_ko": "그는 버스에서 지갑을 잃는 불운을 겪었다.",
+          "synonyms": [
+            {
+              "en": "bad luck",
+              "ko": "불운"
+            },
+            {
+              "en": "trouble",
+              "ko": "곤란"
+            },
+            {
+              "en": "hardship",
+              "ko": "고난"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fortune",
+              "ko": "행운"
+            },
+            {
+              "en": "luck",
+              "ko": "운"
+            },
+            {
+              "en": "blessing",
+              "ko": "축복"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He had the _____ to lose his wallet on the bus.",
+            "blank_form": "misfortune",
+            "example_ko": "그는 버스에서 지갑을 잃는 불운을 겪었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misfortune",
+              "past": "misfortune"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mischief",
+            "ko": "장난, 해롭게 굴기",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(나쁜) + chief(일, 결과) = 나쁜 일 = 장난, 해악",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "나쁜, 잘못된"
+              },
+              {
+                "form": "chief",
+                "role": "root",
+                "meaning_ko": "일, 결과"
+              }
+            ]
+          },
+          "mainExample": "The puppy got into mischief while we were away.",
+          "example_ko": "우리가 없는 사이 그 강아지는 장난을 쳤다.",
+          "synonyms": [
+            {
+              "en": "trouble",
+              "ko": "문제"
+            },
+            {
+              "en": "prank",
+              "ko": "장난"
+            },
+            {
+              "en": "naughtiness",
+              "ko": "말썽"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "good behavior",
+              "ko": "바른 행동"
+            },
+            {
+              "en": "obedience",
+              "ko": "순종"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The puppy got into _____ while we were away.",
+            "blank_form": "mischief",
+            "example_ko": "우리가 없는 사이 그 강아지는 장난을 쳤다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mischief",
+              "past": "mischief"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misinform",
+            "ko": "잘못된 정보를 주다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + inform(알리다) = 잘못 알리다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "inform",
+                "role": "root",
+                "meaning_ko": "알리다"
+              }
+            ]
+          },
+          "mainExample": "False rumors can misinform the public.",
+          "example_ko": "거짓 소문은 대중에게 잘못된 정보를 줄 수 있다.",
+          "synonyms": [
+            {
+              "en": "mislead",
+              "ko": "속이다"
+            },
+            {
+              "en": "deceive",
+              "ko": "속이다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inform",
+              "ko": "알리다"
+            },
+            {
+              "en": "educate",
+              "ko": "교육하다"
+            },
+            {
+              "en": "clarify",
+              "ko": "분명히 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "False rumors can _____ the public.",
+            "blank_form": "misinform",
+            "example_ko": "거짓 소문은 대중에게 잘못된 정보를 줄 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misinform",
+              "third_singular": "misinforms",
+              "past": "misinformed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misread",
+            "ko": "잘못 읽다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + read(읽다) = 잘못 읽다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "read",
+                "role": "root",
+                "meaning_ko": "읽다"
+              }
+            ]
+          },
+          "mainExample": "I misread the schedule and arrived too early.",
+          "example_ko": "나는 일정을 잘못 읽고 너무 일찍 도착했다.",
+          "synonyms": [
+            {
+              "en": "misinterpret",
+              "ko": "잘못 해석하다"
+            },
+            {
+              "en": "skim wrongly",
+              "ko": "잘못 훑어보다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "read carefully",
+              "ko": "주의 깊게 읽다"
+            },
+            {
+              "en": "comprehend",
+              "ko": "이해하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ the schedule and arrived too early.",
+            "blank_form": "misread",
+            "example_ko": "나는 일정을 잘못 읽고 너무 일찍 도착했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misread",
+              "third_singular": "misreads",
+              "past": "misread"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mishear",
+            "ko": "잘못 듣다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + hear(듣다) = 잘못 듣다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "hear",
+                "role": "root",
+                "meaning_ko": "듣다"
+              }
+            ]
+          },
+          "mainExample": "Sorry, I misheard your question in the noisy hallway.",
+          "example_ko": "미안해요, 시끄러운 복도에서 질문을 잘못 들었어요.",
+          "synonyms": [
+            {
+              "en": "hear wrong",
+              "ko": "잘못 듣다"
+            },
+            {
+              "en": "misunderstand",
+              "ko": "오해하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hear clearly",
+              "ko": "똑똑히 듣다"
+            },
+            {
+              "en": "listen",
+              "ko": "경청하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Sorry, I _____ your question in the noisy hallway.",
+            "blank_form": "misheard",
+            "example_ko": "미안해요, 시끄러운 복도에서 질문을 잘못 들었어요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mishear",
+              "third_singular": "mishears",
+              "past": "misheard"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misuse",
+            "ko": "오용하다, 잘못 사용하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + use(사용하다) = 잘못 사용하다 = 오용하다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "use",
+                "role": "root",
+                "meaning_ko": "사용하다"
+              }
+            ]
+          },
+          "mainExample": "Do not misuse school computers for games.",
+          "example_ko": "학교 컴퓨터를 게임용으로 오용하지 마라.",
+          "synonyms": [
+            {
+              "en": "abuse",
+              "ko": "남용하다"
+            },
+            {
+              "en": "waste",
+              "ko": "낭비하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "use properly",
+              "ko": "올바르게 사용하다"
+            },
+            {
+              "en": "apply",
+              "ko": "적용하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ school computers for games.",
+            "blank_form": "misuse",
+            "example_ko": "학교 컴퓨터를 게임용으로 오용하지 마라.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misuse",
+              "third_singular": "misuses",
+              "past": "misused"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mistrust",
+            "ko": "불신하다, 의심하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + trust(믿다) = 잘못 믿다 = 불신하다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못, 나쁘게"
+              },
+              {
+                "form": "trust",
+                "role": "root",
+                "meaning_ko": "믿다, 신뢰"
+              }
+            ]
+          },
+          "mainExample": "She began to mistrust the strange email message.",
+          "example_ko": "그녀는 그 이상한 이메일을 불신하기 시작했다.",
+          "synonyms": [
+            {
+              "en": "distrust",
+              "ko": "불신하다"
+            },
+            {
+              "en": "doubt",
+              "ko": "의심하다"
+            },
+            {
+              "en": "suspect",
+              "ko": "의심하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "trust",
+              "ko": "믿다"
+            },
+            {
+              "en": "believe",
+              "ko": "믿다"
+            },
+            {
+              "en": "rely on",
+              "ko": "의지하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She began to _____ the strange email message.",
+            "blank_form": "mistrust",
+            "example_ko": "그녀는 그 이상한 이메일을 불신하기 시작했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mistrust",
+              "third_singular": "mistrusts",
+              "past": "mistrusted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misprint",
+            "ko": "인쇄 오류, 오자",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + print(인쇄하다) = 잘못 인쇄함 = 오자",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "print",
+                "role": "root",
+                "meaning_ko": "인쇄하다"
+              }
+            ]
+          },
+          "mainExample": "There was a misprint in the math textbook.",
+          "example_ko": "수학 교과서에 인쇄 오류가 있었다.",
+          "synonyms": [
+            {
+              "en": "typo",
+              "ko": "오타"
+            },
+            {
+              "en": "error",
+              "ko": "오류"
+            },
+            {
+              "en": "mistake",
+              "ko": "실수"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "correction",
+              "ko": "정정"
+            },
+            {
+              "en": "accuracy",
+              "ko": "정확함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "There was a _____ in the math textbook.",
+            "blank_form": "misprint",
+            "example_ko": "수학 교과서에 인쇄 오류가 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misprint",
+              "past": "misprint"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misstep",
+            "ko": "실수, 헛발질",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + step(걸음) = 잘못된 걸음 = 실수, 헛발질",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "step",
+                "role": "root",
+                "meaning_ko": "걸음"
+              }
+            ]
+          },
+          "mainExample": "One misstep can ruin a careful science experiment.",
+          "example_ko": "한 번의 실수가 신중한 과학 실험을 망칠 수 있다.",
+          "synonyms": [
+            {
+              "en": "mistake",
+              "ko": "실수"
+            },
+            {
+              "en": "slip",
+              "ko": "실수"
+            },
+            {
+              "en": "blunder",
+              "ko": "큰 실수"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "success",
+              "ko": "성공"
+            },
+            {
+              "en": "correct move",
+              "ko": "올바른 행동"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "One _____ can ruin a careful science experiment.",
+            "blank_form": "misstep",
+            "example_ko": "한 번의 실수가 신중한 과학 실험을 망칠 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misstep",
+              "past": "misstep"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "misguide",
+            "ko": "잘못 안내하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + guide(안내하다) = 잘못 안내하다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "guide",
+                "role": "root",
+                "meaning_ko": "안내하다"
+              }
+            ]
+          },
+          "mainExample": "Wrong map data can misguide travelers.",
+          "example_ko": "잘못된 지도 정보는 여행자를 잘못 안내할 수 있다.",
+          "synonyms": [
+            {
+              "en": "mislead",
+              "ko": "속이다"
+            },
+            {
+              "en": "confuse",
+              "ko": "혼란스럽게 하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "guide",
+              "ko": "안내하다"
+            },
+            {
+              "en": "direct",
+              "ko": "지도하다"
+            },
+            {
+              "en": "lead",
+              "ko": "이끌다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Wrong map data can _____ travelers.",
+            "blank_form": "misguide",
+            "example_ko": "잘못된 지도 정보는 여행자를 잘못 안내할 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "misguide",
+              "third_singular": "misguides",
+              "past": "misguided"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "miscount",
+            "ko": "잘못 세다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mis(잘못) + count(세다) = 잘못 세다",
+            "parts": [
+              {
+                "form": "mis",
+                "role": "prefix",
+                "meaning_ko": "잘못"
+              },
+              {
+                "form": "count",
+                "role": "root",
+                "meaning_ko": "세다"
+              }
+            ]
+          },
+          "mainExample": "The clerk miscounted the coins in the cash box.",
+          "example_ko": "점원은 금고 안의 동전을 잘못 세었다.",
+          "synonyms": [
+            {
+              "en": "count wrong",
+              "ko": "잘못 세다"
+            },
+            {
+              "en": "miscalculate",
+              "ko": "잘못 계산하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "count correctly",
+              "ko": "정확히 세다"
+            },
+            {
+              "en": "tally",
+              "ko": "집계하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The clerk _____ the coins in the cash box.",
+            "blank_form": "miscounted",
+            "example_ko": "점원은 금고 안의 동전을 잘못 세었다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "miscount",
+              "third_singular": "miscounts",
+              "past": "miscounted"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

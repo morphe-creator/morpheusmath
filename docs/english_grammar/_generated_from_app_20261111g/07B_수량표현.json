@@ -1,0 +1,321 @@
+{
+  "id": "E-GR-B-QTY-T",
+  "familyId": "E-GR-B-QTY",
+  "titleKo": "07B 수량표현",
+  "subtitleKo": "명사의 양을 붙이는 말 · many / much / a few / of",
+  "goalKo": "명사 뒤에 양을 붙이는 말을 셀 수 있는 명사와 세기 어려운 명사에 맞춰 고릅니다. many·a few는 셀 수 있는 쪽에, much·a little은 세기 어려운 쪽에 둡니다. a cup of tea처럼 전치사 of가 단위를 명사에 잇는 모습도 함께 익힙니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 목표: 명사에 양을 붙이다",
+      "paragraphs": [
+        "앞에서 명사의 여러 종류를 보았고, 전치사구는 전치사 + 명사 덩어리로 장면을 붙였습니다. 이번에는 그 명사가 “얼마나 있는지”를 붙이는 말을 봅니다.",
+        "수량표현은 새 형식이 아닙니다. 명사 덩어리 안에서 양을 알려 주는 수식입니다.",
+        "<<many books>>  →  많은 책들\n<<much water>>  →  많은 물\n<<a cup of tea>>  →  차 한 잔",
+        "한 줄 정리  수량표현은 명사의 양을 붙입니다. 셀 수 있느냐에 따라 짝이 달라집니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "bqty-a1",
+          "prompt": "수량표현이 하는 일로 가장 알맞은 것은?",
+          "sentence": "many books / much water",
+          "options": [
+            "명사가 얼마나 있는지 알려 준다",
+            "동사의 시제를 바꾼다",
+            "문장의 형식을 1형식으로 만든다",
+            "주어와 동사를 바꾼다"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  명사가 얼마나 있는지 알려 준다",
+          "explanation": "수량표현은 명사 덩어리 안에서 양을 알려 줍니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 셀 수 있을 때: many / a few",
+      "paragraphs": [
+        "하나·둘로 직접 셀 수 있는 명사 앞에는 <<many>>와 <<a few>>가 자연스럽습니다.",
+        "<<many books>>  →  많은 책들\n<<a few students>>  →  학생 몇 명",
+        "<<few>>만 쓰면 “거의 없다”에 가깝고, <<a few>>는 “조금 있다”입니다. 지금은 짝만 먼저 잡습니다.",
+        "한 줄 정리  셀 수 있는 명사 → many / a few."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "bqty-a2",
+          "prompt": "셀 수 있는 books 앞에 자연스러운 것은?",
+          "sentence": "_____ books",
+          "options": [
+            "much",
+            "many",
+            "a little",
+            "water"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  many",
+          "explanation": "books는 하나·둘로 셀 수 있으므로 many가 자연스럽습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 세기 어려울 때: much / a little",
+      "paragraphs": [
+        "물·공기·숙제처럼 기본 뜻에서 직접 세기 어려운 명사 앞에는 <<much>>와 <<a little>>이 자연스럽습니다.",
+        "<<much water>>  →  많은 물\n<<a little sugar>>  →  설탕 조금",
+        "앞에서 배운 물질명사·추상명사와 이어집니다. 단위로 나누면 셀 수 있게 바뀌기도 합니다.",
+        "<<little>>만 쓰면 “거의 없다”에 가깝고, <<a little>>는 “조금 있다”입니다. 앞에서 본 few / a few와 같은 짝입니다.",
+        "한 줄 정리  세기 어려운 명사 → much / a little. little은 거의 없고, a little은 조금 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "bqty-a3",
+          "prompt": "세기 어려운 water 앞에 자연스러운 것은?",
+          "sentence": "_____ water",
+          "options": [
+            "many",
+            "a few",
+            "much",
+            "students"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  much",
+          "explanation": "water는 기본 뜻에서 직접 세기 어려우므로 much가 자연스럽습니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 양쪽 모두: some / any / a lot of",
+      "paragraphs": [
+        "<<some>>, <<any>>, <<a lot of>>는 셀 수 있는 명사와 세기 어려운 명사 모두에 자주 붙습니다.",
+        "<<some books>> / <<some water>>\n<<a lot of students>> / <<a lot of time>>",
+        "<<any>>는 주로 부정문·의문문에서 만납니다. <<I do not have any money.>> / <<Do you have any questions?>>",
+        "한 줄 정리  some·any·a lot of는 양쪽 명사에 붙을 수 있습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "bqty-a4",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "a lot of는 셀 수 있는 명사에만 붙는다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "a lot of books, a lot of water처럼 양쪽 모두에 자주 붙습니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "5. 전치사 of로 단위를 잇는다",
+      "paragraphs": [
+        "전치사구 단원에서 전치사 + 명사 덩어리를 묶었습니다. 수량에서도 <<of>>가 단위와 명사를 잇습니다.",
+        "<<a cup of tea>>  →  차 한 잔\n<<a piece of cake>>  →  케이크 한 조각\n<<a pair of shoes>>  →  신발 한 켤레",
+        "세기 어려운 명사도 단위를 붙이면 “한 잔, 한 조각”처럼 셀 수 있게 읽힙니다. 앞의 명사 종류의 길과 같은 방향입니다.",
+        "한 줄 정리  a 단위 of 명사 = 전치사 of가 양을 명사에 잇습니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "bqty-a5",
+          "prompt": "a cup of tea에서 of가 하는 일은?",
+          "sentence": "a cup of tea",
+          "options": [
+            "of가 앞의 동사를 현재진행형으로 만든다",
+            "tea를 여러 개인 복수 주어로 만든다",
+            "이 덩어리를 동사가 있는 5형식으로 만든다",
+            "단위(cup)와 명사(tea)를 잇는다"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  단위(cup)와 명사(tea)를 잇는다",
+          "explanation": "of는 단위 cup과 명사 tea를 잇는 전치사입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 한 줄로 모아 읽기",
+      "paragraphs": [
+        "수량표현을 고를 때는 먼저 명사가 셀 수 있는지 봅니다. 그다음 짝을 붙입니다.",
+        "셀 수 있다  →  many / a few (few는 거의 없다)\n세기 어렵다  →  much / a little (little은 거의 없다)\n양쪽  →  some / any / a lot of\n단위  →  a cup of / a piece of / a pair of",
+        "전치사구가 뒤에 더 붙어도 양은 명사 쪽의 일입니다. <<many students in the room>>에서 many는 students의 양이고, in the room은 장소 전치사구입니다.",
+        "다음 연결  명사 가지의 수량표현을 익힌 뒤, 메인 길의 1형식에서 핵심문장(S+V)을 확장합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "bqty-a6",
+          "prompt": "many students in the room에서 many가 양을 붙이는 말은?",
+          "sentence": "many students in the room",
+          "options": [
+            "students",
+            "room",
+            "in",
+            "the"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  students",
+          "explanation": "many는 students의 양입니다. in the room은 장소 전치사구입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "수량표현",
+      "definition": "명사가 얼마나 있는지를 알려 주는 말입니다. many books, much water, a cup of tea."
+    },
+    {
+      "term": "many / a few",
+      "definition": "하나·둘로 셀 수 있는 명사 앞에 두는 양입니다. many books, a few students."
+    },
+    {
+      "term": "much / a little",
+      "definition": "기본 뜻에서 직접 세기 어려운 명사 앞에 두는 양입니다. much water, a little sugar."
+    },
+    {
+      "term": "a lot of / some",
+      "definition": "셀 수 있는 명사와 세기 어려운 명사 모두에 자주 붙는 양입니다. a lot of books, some water."
+    },
+    {
+      "term": "of 단위",
+      "definition": "전치사 of가 단위 명사와 물질·무리를 잇는 덩어리입니다. a cup of tea, a piece of cake, a pair of shoes."
+    }
+  ],
+  "practice": [
+    {
+      "id": "bqty-p1",
+      "kind": "interpret",
+      "prompt": "빈칸에 알맞은 수량표현은?",
+      "sentence": "_____ books",
+      "koreanGloss": "",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "books는 셀 수 있으므로 many가 자연스럽습니다."
+    },
+    {
+      "id": "bqty-p2",
+      "kind": "interpret",
+      "prompt": "빈칸에 알맞은 수량표현은?",
+      "sentence": "_____ water",
+      "koreanGloss": "",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "water는 세기 어려우므로 much가 자연스럽습니다."
+    },
+    {
+      "id": "bqty-p3",
+      "kind": "interpret",
+      "prompt": "빈칸에 알맞은 수량표현은?",
+      "sentence": "_____ students",
+      "koreanGloss": "",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "students는 셀 수 있으므로 a few가 자연스럽습니다."
+    },
+    {
+      "id": "bqty-p4",
+      "kind": "interpret",
+      "prompt": "빈칸에 알맞은 수량표현은?",
+      "sentence": "_____ sugar",
+      "koreanGloss": "",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "sugar는 세기 어려우므로 a little이 자연스럽습니다."
+    },
+    {
+      "id": "bqty-p5",
+      "kind": "interpret",
+      "prompt": "a lot of에 대한 설명으로 알맞은 것은?",
+      "sentence": "",
+      "koreanGloss": "",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "a lot of books, a lot of time처럼 양쪽 모두에 자주 붙습니다."
+    },
+    {
+      "id": "bqty-p6",
+      "kind": "interpret",
+      "prompt": "이 덩어리에서 of의 역할은?",
+      "sentence": "a cup of tea",
+      "koreanGloss": "차 한 잔",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "a cup of tea는 전치사 of가 단위와 명사를 잇는 수량 덩어리입니다."
+    },
+    {
+      "id": "bqty-p7",
+      "kind": "interpret",
+      "prompt": "케이크 한 조각을 바르게 쓴 것은?",
+      "sentence": "",
+      "koreanGloss": "",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "단위 + of + 명사 순서로 묶습니다."
+    },
+    {
+      "id": "bqty-p8",
+      "kind": "interpret",
+      "prompt": "many가 양을 붙이는 명사는?",
+      "sentence": "many students in the room",
+      "koreanGloss": "방에 있는 많은 학생들",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "many는 students의 양입니다. in the room은 장소 전치사구입니다."
+    },
+    {
+      "id": "bqty-p9",
+      "kind": "interpret",
+      "prompt": "이 문장에서 any에 대한 설명으로 알맞은 것은?",
+      "sentence": "I do not have any money.",
+      "koreanGloss": "나는 돈이 없다.",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "any는 주로 부정문·의문문에서 만납니다. money는 세기 어려운 명사입니다."
+    },
+    {
+      "id": "bqty-p10",
+      "kind": "interpret",
+      "prompt": "짝이 바른 것은?",
+      "sentence": "",
+      "koreanGloss": "",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "books는 셀 수 있으므로 a few books가 자연스럽습니다."
+    },
+    {
+      "id": "bqty-p11",
+      "kind": "interpret",
+      "prompt": "이 덩어리를 바르게 읽은 것은?",
+      "sentence": "a pair of shoes",
+      "koreanGloss": "신발 한 켤레",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "a pair of shoes = 단위 pair + 전치사 of + 명사 shoes."
+    },
+    {
+      "id": "bqty-p12",
+      "kind": "interpret",
+      "prompt": "수량표현을 고르는 순서로 알맞은 것은?",
+      "sentence": "",
+      "koreanGloss": "",
+      "correctWords": [],
+      "distractors": [],
+      "explanation": "먼저 명사의 셀 수 있는지를 보고, many/much 같은 짝을 붙입니다."
+    }
+  ]
+}

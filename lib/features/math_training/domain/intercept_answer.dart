@@ -1,3 +1,4 @@
+import 'package:morpheusmath/core/services/digital_ink_service.dart';
 import 'package:morpheusmath/features/math_training/domain/function_problem.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 
@@ -49,8 +50,34 @@ class InterceptAnswerInput {
     yActive = false;
   }
 
-  void applyInkRecognition(String text) {
-    final normalized = text.trim().replaceAll(' ', '');
+  /// [singleAskX]: 단일 절편 문항일 때 true=x절편, false=y절편 필드에 기록.
+  /// null 이면 이중 절편 모드(yActive 기준).
+  void applyInkRecognition(String text, {bool? singleAskX}) {
+    var normalized = text.trim().replaceAll(' ', '');
+    normalized = normalizeMathMinusChars(normalized);
+    normalized = normalizeInkRecognition(normalized); // 부호·숫자 후처리
+
+    // x:2 / y:-3 형태
+    final labeled = RegExp(
+      r'^(x|y)\s*[:=]\s*(-?\d+)$',
+      caseSensitive: false,
+    ).firstMatch(normalized);
+    if (labeled != null) {
+      final value = labeled.group(2)!;
+      final isX = labeled.group(1)!.toLowerCase() == 'x';
+      if (singleAskX != null) {
+        // 단일 문항: 라벨이 달라도 숫자만 해당 필드에 반영
+        _setSingle(singleAskX, value);
+      } else if (isX) {
+        x = value;
+        yActive = false;
+      } else {
+        y = value;
+        yActive = true;
+      }
+      return;
+    }
+
     final full = parseInterceptAnswer(normalized);
     if (full.$1 != null && full.$2 != null) {
       x = full.$1!;
@@ -58,15 +85,43 @@ class InterceptAnswerInput {
       yActive = true;
       return;
     }
+
+    // 순수 정수 (부호 포함). 단독 "-" 는 부호 토글 상태로 둠.
+    if (normalized == '-') {
+      if (singleAskX != null) {
+        _setSingle(singleAskX, _flipSign(_getSingle(singleAskX)));
+      } else {
+        toggleSign();
+      }
+      return;
+    }
+
     final signed = RegExp(r'^-?\d+$').firstMatch(normalized);
     if (signed == null) return;
     final value = signed.group(0)!;
+
+    if (singleAskX != null) {
+      _setSingle(singleAskX, value);
+      return;
+    }
     if (yActive) {
       y = value;
     } else {
       x = value;
     }
   }
+
+  void _setSingle(bool askX, String value) {
+    if (askX) {
+      x = value;
+      yActive = false;
+    } else {
+      y = value;
+      yActive = true;
+    }
+  }
+
+  String _getSingle(bool askX) => askX ? x : y;
 
   InterceptAnswerInput copy() => InterceptAnswerInput()
     ..x = x

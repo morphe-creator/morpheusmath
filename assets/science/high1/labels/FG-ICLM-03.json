@@ -1,0 +1,280 @@
+{
+ "figureId": "FG-ICLM-03",
+ "canvas": [
+  1600,
+  888
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "저위도",
+   "x": 0.2375,
+   "y": 0.3727,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고위도",
+   "x": 0.2375,
+   "y": 0.2354,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고위도",
+   "x": 0.2375,
+   "y": 0.5101,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대기 순환",
+   "x": 0.1062,
+   "y": 0.0755,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "해류",
+   "x": 0.1062,
+   "y": 0.1486,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "저위도",
+   "x": 0.5687,
+   "y": 0.0867,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "120",
+   "x": 0.5312,
+   "y": 0.2173,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.625,
+   "y": 0.2759,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고위도",
+   "x": 0.8063,
+   "y": 0.0867,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.7688,
+   "y": 0.393,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.8625,
+   "y": 0.3345,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡수하는 태양 복사",
+   "x": 0.5238,
+   "y": 0.6475,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방출하는 지구 복사",
+   "x": 0.7863,
+   "y": 0.6475,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 남는다",
+   "x": 0.5781,
+   "y": 0.143,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 부족하다",
+   "x": 0.8156,
+   "y": 0.143,
+   "size": 0.03829,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "구분",
+   "x": 0.1372,
+   "y": 0.7599,
+   "size": 0.03604,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "흡수하는 태양 복사",
+   "x": 0.385,
+   "y": 0.7599,
+   "size": 0.03604,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "방출하는 지구 복사",
+   "x": 0.6512,
+   "y": 0.7599,
+   "size": 0.03604,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "차이",
+   "x": 0.8809,
+   "y": 0.7599,
+   "size": 0.03604,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "저위도",
+   "x": 0.1372,
+   "y": 0.845,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "120",
+   "x": 0.385,
+   "y": 0.845,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "100",
+   "x": 0.6512,
+   "y": 0.845,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 남는다",
+   "x": 0.8809,
+   "y": 0.845,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고위도",
+   "x": 0.1372,
+   "y": 0.9302,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "60",
+   "x": 0.385,
+   "y": 0.9302,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "80",
+   "x": 0.6512,
+   "y": 0.9302,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 부족하다",
+   "x": 0.8809,
+   "y": 0.9302,
+   "size": 0.03604,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

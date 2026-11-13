@@ -1,0 +1,99 @@
+{
+ "figureId": "FG-SUN-13",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "태양",
+   "x": 0.1187,
+   "y": 0.4,
+   "size": 0.0355,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달 (삭)",
+   "x": 0.5375,
+   "y": 0.1833,
+   "size": 0.0355,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구",
+   "x": 0.8313,
+   "y": 0.4167,
+   "size": 0.0355,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "달의 그림자",
+   "x": 0.6562,
+   "y": 0.4,
+   "size": 0.0336,
+   "color": "#3C4658",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양 · 달 · 지구 순서로 일직선",
+   "x": 0.5,
+   "y": 0.4917,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "개기일식",
+   "x": 0.2562,
+   "y": 0.6375,
+   "size": 0.0411,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양 전체가 가려진다",
+   "x": 0.2562,
+   "y": 0.9167,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부분일식",
+   "x": 0.7438,
+   "y": 0.6375,
+   "size": 0.0411,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "태양 일부가 가려진다",
+   "x": 0.7438,
+   "y": 0.9167,
+   "size": 0.0336,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

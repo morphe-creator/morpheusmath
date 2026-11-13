@@ -1,0 +1,209 @@
+{
+ "figureId": "FG-ME-13",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "용수철저울",
+   "x": 0.1391,
+   "y": 0.08,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형을 이루는 두 힘",
+   "x": 0.0413,
+   "y": 0.4917,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물체의 무게와\n용수철의 탄성력",
+   "x": 0.1388,
+   "y": 0.6,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알 수 있는 것",
+   "x": 0.0413,
+   "y": 0.7208,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "탄성력의 크기는\n물체의 무게와 같다",
+   "x": 0.1388,
+   "y": 0.8417,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "양팔저울",
+   "x": 0.3828,
+   "y": 0.08,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형을 이루는 두 힘",
+   "x": 0.285,
+   "y": 0.4917,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "양쪽 접시에\n작용하는 중력",
+   "x": 0.3825,
+   "y": 0.6,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알 수 있는 것",
+   "x": 0.285,
+   "y": 0.7208,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수평이면 양쪽의\n질량이 같다",
+   "x": 0.3825,
+   "y": 0.8417,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "천장에 매단 전등",
+   "x": 0.6266,
+   "y": 0.08,
+   "size": 0.0289,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형을 이루는 두 힘",
+   "x": 0.5288,
+   "y": 0.4917,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전등의 무게와\n줄이 당기는 힘",
+   "x": 0.6262,
+   "y": 0.6,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알 수 있는 것",
+   "x": 0.5288,
+   "y": 0.7208,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "줄이 당기는 힘은\n전등의 무게와 같다",
+   "x": 0.6262,
+   "y": 0.8417,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물에 떠 있는 배",
+   "x": 0.8703,
+   "y": 0.08,
+   "size": 0.0289,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "평형을 이루는 두 힘",
+   "x": 0.7725,
+   "y": 0.4917,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "배의 무게와 부력",
+   "x": 0.87,
+   "y": 0.6,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알 수 있는 것",
+   "x": 0.7725,
+   "y": 0.7208,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "부력은 배의 무게와\n같다",
+   "x": 0.87,
+   "y": 0.8417,
+   "size": 0.0289,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

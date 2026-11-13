@@ -1,0 +1,289 @@
+{
+ "figureId": "FG-INQ-02",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "0",
+   "x": 0.1156,
+   "y": 0.7333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2",
+   "x": 0.1156,
+   "y": 0.6933,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4",
+   "x": 0.1156,
+   "y": 0.6533,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6",
+   "x": 0.1156,
+   "y": 0.6133,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "8",
+   "x": 0.1156,
+   "y": 0.5733,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10",
+   "x": 0.1156,
+   "y": 0.5333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "12",
+   "x": 0.1156,
+   "y": 0.4933,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "14",
+   "x": 0.1156,
+   "y": 0.4533,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "16",
+   "x": 0.1156,
+   "y": 0.4133,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "18",
+   "x": 0.1156,
+   "y": 0.3733,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20",
+   "x": 0.1156,
+   "y": 0.3333,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "right",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30일 뒤 키 (cm) = 종속 변인",
+   "x": 0.0688,
+   "y": 0.2917,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "A",
+   "x": 0.325,
+   "y": 0.7833,
+   "size": 0.0411,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6 cm",
+   "x": 0.325,
+   "y": 0.5617,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "2시간",
+   "x": 0.3438,
+   "y": 0.1708,
+   "size": 0.0411,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하루에 빛을 받는 시간",
+   "x": 0.325,
+   "y": 0.2458,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "B",
+   "x": 0.5625,
+   "y": 0.7833,
+   "size": 0.0411,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "12 cm",
+   "x": 0.5625,
+   "y": 0.4417,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "4시간",
+   "x": 0.5813,
+   "y": 0.1708,
+   "size": 0.0411,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하루에 빛을 받는 시간",
+   "x": 0.5625,
+   "y": 0.2458,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "C",
+   "x": 0.8,
+   "y": 0.7833,
+   "size": 0.0411,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "18 cm",
+   "x": 0.8,
+   "y": 0.3217,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "6시간",
+   "x": 0.8187,
+   "y": 0.1708,
+   "size": 0.0411,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하루에 빛을 받는 시간",
+   "x": 0.8,
+   "y": 0.2458,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "같게 한 것 (통제 변인)",
+   "x": 0.0813,
+   "y": 0.865,
+   "size": 0.028,
+   "color": "#2E9150",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "물의 양 · 흙의 양 · 콩의 종류 · 온도",
+   "x": 0.0813,
+   "y": 0.9133,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다르게 한 것 (조작 변인)",
+   "x": 0.5938,
+   "y": 0.865,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "하루에 빛을 받는 시간",
+   "x": 0.5938,
+   "y": 0.9133,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

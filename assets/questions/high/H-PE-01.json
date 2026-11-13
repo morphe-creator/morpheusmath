@@ -1,116 +1,278 @@
-{
-  "id": "H-PE-01",
-  "grade": "high",
-  "sGradeSeconds": 7.0,
-  "gradeStepSeconds": 0.5,
-  "defaultCount": 20,
-  "answerPrefix": "",
-  "symbols": [],
-  "problems": [
-    {
-      "question": "3!의 값 =",
-      "answer": "3! = 3×2×1 = 6",
-      "explanation": "3! = 3×2×1 = 6",
-      "hint": "① n! = n×(n−1)×…×1 로 차례로 곱합니다. ② 0! = 1 입니다."
-    },
-    {
-      "question": "4!의 값 =",
-      "answer": "4! = 4×3×2×1 = 24",
-      "explanation": "4! = 4×3×2×1 = 24",
-      "hint": "① nPr = n×(n−1)×…×(n−r+1) — r개를 순서대로 고릅니다."
-    },
-    {
-      "question": "5!의 값 =",
-      "answer": "5! = 5×4×3×2×1 = 120",
-      "explanation": "5! = 5×4×3×2×1 = 120",
-      "hint": "② nPr = n! ÷ (n−r)! 로 계산할 수 있습니다."
-    },
-    {
-      "question": "6!의 값 =",
-      "answer": "6! = 6×5×4×3×2×1 = 720",
-      "explanation": "6! = 6×5×4×3×2×1 = 720",
-      "hint": "③ 순열은 순서를 구분합니다. 조합과 혼동하지 마세요."
-    },
-    {
-      "question": "7!의 값 =",
-      "answer": "7! = 7×6×5×4×3×2×1 = 5040",
-      "explanation": "7! = 7×6×5×4×3×2×1 = 5040",
-      "hint": "④ 계산 순서: 괄호 → 곱셈·나눗셈 → 덧셈·뺄셈"
-    },
-    {
-      "question": "7P2의 값 =",
-      "answer": "7P2 = 7×6 = 42",
-      "explanation": "7P2 = 7×6 = 42"
-    },
-    {
-      "question": "8P3의 값 =",
-      "answer": "8P3 = 8×7×6 = 336",
-      "explanation": "8P3 = 8×7×6 = 336"
-    },
-    {
-      "question": "6P3의 값 =",
-      "answer": "6P3 = 6×5×4 = 120",
-      "explanation": "6P3 = 6×5×4 = 120"
-    },
-    {
-      "question": "10P2의 값 =",
-      "answer": "10P2 = 10×9 = 90",
-      "explanation": "10P2 = 10×9 = 90"
-    },
-    {
-      "question": "5P3의 값 =",
-      "answer": "5P3 = 5×4×3 = 60",
-      "explanation": "5P3 = 5×4×3 = 60"
-    },
-    {
-      "question": "7P3의 값 =",
-      "answer": "7P3 = 7×6×5 = 210",
-      "explanation": "7P3 = 7×6×5 = 210"
-    },
-    {
-      "question": "9P2의 값 =",
-      "answer": "9P2 = 9×8 = 72",
-      "explanation": "9P2 = 9×8 = 72"
-    },
-    {
-      "question": "6P2의 값 =",
-      "answer": "6P2 = 6×5 = 30",
-      "explanation": "6P2 = 6×5 = 30"
-    },
-    {
-      "question": "8P2의 값 =",
-      "answer": "8P2 = 8×7 = 56",
-      "explanation": "8P2 = 8×7 = 56"
-    },
-    {
-      "question": "5P2의 값 =",
-      "answer": "5P2 = 5×4 = 20",
-      "explanation": "5P2 = 5×4 = 20"
-    },
-    {
-      "question": "7P4의 값 =",
-      "answer": "7P4 = 7×6×5×4 = 840",
-      "explanation": "7P4 = 7×6×5×4 = 840"
-    },
-    {
-      "question": "6P4의 값 =",
-      "answer": "6P4 = 6×5×4×3 = 360",
-      "explanation": "6P4 = 6×5×4×3 = 360"
-    },
-    {
-      "question": "8P4의 값 =",
-      "answer": "8P4 = 8×7×6×5 = 1680",
-      "explanation": "8P4 = 8×7×6×5 = 1680"
-    },
-    {
-      "question": "6P1의 값 =",
-      "answer": "6P1 = 6 = 6",
-      "explanation": "6P1 = 6 = 6"
-    },
-    {
-      "question": "10P3의 값 =",
-      "answer": "10P3 = 10×9×8 = 720",
-      "explanation": "10P3 = 10×9×8 = 720"
-    }
-  ]
+﻿{
+    "id":  "H-PE-01",
+    "grade":  "high",
+    "sGradeSeconds":  7.0,
+    "gradeStepSeconds":  0.5,
+    "defaultCount":  20,
+    "answerPrefix":  "",
+    "symbols":  [
+
+                ],
+    "problems":  [
+                     {
+                         "question":  "3!의 값 =",
+                         "answer":  "3! = 3×2×1 = 6",
+                         "explanation":  "3! = 3×2×1 = 6",
+                         "hint":  "① n! = n×(n−1)×…×1 로 차례로 곱합니다. ② 0! = 1 입니다."
+                     },
+                     {
+                         "question":  "4!의 값 =",
+                         "answer":  "4! = 4×3×2×1 = 24",
+                         "explanation":  "4! = 4×3×2×1 = 24",
+                         "hint":  "① nPr = n×(n−1)×…×(n−r+1) — r개를 순서대로 고릅니다."
+                     },
+                     {
+                         "question":  "5!의 값 =",
+                         "answer":  "5! = 5×4×3×2×1 = 120",
+                         "explanation":  "5! = 5×4×3×2×1 = 120",
+                         "hint":  "② nPr = n! ÷ (n−r)! 로 계산할 수 있습니다."
+                     },
+                     {
+                         "question":  "6!의 값 =",
+                         "answer":  "6! = 6×5×4×3×2×1 = 720",
+                         "explanation":  "6! = 6×5×4×3×2×1 = 720",
+                         "hint":  "③ 순열은 순서를 구분합니다. 조합과 혼동하지 마세요."
+                     },
+                     {
+                         "question":  "7!의 값 =",
+                         "answer":  "7! = 7×6×5×4×3×2×1 = 5040",
+                         "explanation":  "7! = 7×6×5×4×3×2×1 = 5040",
+                         "hint":  "④ 계산 순서: 괄호 → 곱셈·나눗셈 → 덧셈·뺄셈"
+                     },
+                     {
+                         "question":  "7P2의 값 =",
+                         "answer":  "7P2 = 7×6 = 42",
+                         "explanation":  "7P2 = 7×6 = 42"
+                     },
+                     {
+                         "question":  "8P3의 값 =",
+                         "answer":  "8P3 = 8×7×6 = 336",
+                         "explanation":  "8P3 = 8×7×6 = 336"
+                     },
+                     {
+                         "question":  "6P3의 값 =",
+                         "answer":  "6P3 = 6×5×4 = 120",
+                         "explanation":  "6P3 = 6×5×4 = 120"
+                     },
+                     {
+                         "question":  "10P2의 값 =",
+                         "answer":  "10P2 = 10×9 = 90",
+                         "explanation":  "10P2 = 10×9 = 90"
+                     },
+                     {
+                         "question":  "5P3의 값 =",
+                         "answer":  "5P3 = 5×4×3 = 60",
+                         "explanation":  "5P3 = 5×4×3 = 60"
+                     },
+                     {
+                         "question":  "7P3의 값 =",
+                         "answer":  "7P3 = 7×6×5 = 210",
+                         "explanation":  "7P3 = 7×6×5 = 210"
+                     },
+                     {
+                         "question":  "9P2의 값 =",
+                         "answer":  "9P2 = 9×8 = 72",
+                         "explanation":  "9P2 = 9×8 = 72"
+                     },
+                     {
+                         "question":  "6P2의 값 =",
+                         "answer":  "6P2 = 6×5 = 30",
+                         "explanation":  "6P2 = 6×5 = 30"
+                     },
+                     {
+                         "question":  "8P2의 값 =",
+                         "answer":  "8P2 = 8×7 = 56",
+                         "explanation":  "8P2 = 8×7 = 56"
+                     },
+                     {
+                         "question":  "5P2의 값 =",
+                         "answer":  "5P2 = 5×4 = 20",
+                         "explanation":  "5P2 = 5×4 = 20"
+                     },
+                     {
+                         "question":  "7P4의 값 =",
+                         "answer":  "7P4 = 7×6×5×4 = 840",
+                         "explanation":  "7P4 = 7×6×5×4 = 840"
+                     },
+                     {
+                         "question":  "6P4의 값 =",
+                         "answer":  "6P4 = 6×5×4×3 = 360",
+                         "explanation":  "6P4 = 6×5×4×3 = 360"
+                     },
+                     {
+                         "question":  "8P4의 값 =",
+                         "answer":  "8P4 = 8×7×6×5 = 1680",
+                         "explanation":  "8P4 = 8×7×6×5 = 1680"
+                     },
+                     {
+                         "question":  "6P1의 값 =",
+                         "answer":  "6P1 = 6 = 6",
+                         "explanation":  "6P1 = 6 = 6"
+                     },
+                     {
+                         "question":  "10P3의 값 =",
+                         "answer":  "10P3 = 10×9×8 = 720",
+                         "explanation":  "10P3 = 10×9×8 = 720"
+                     },
+                     {
+                         "question":  "3!의 값 =",
+                         "answer":  "3! = 3×2×1 = 6",
+                         "explanation":  "3! = 3×2×1 = 6",
+                         "hint":  "① n! = n×(n−1)×…×1 로 차례로 곱합니다. ② 0! = 1 입니다."
+                     },
+                     {
+                         "question":  "4!의 값 =",
+                         "answer":  "4! = 4×3×2×1 = 24",
+                         "explanation":  "4! = 4×3×2×1 = 24",
+                         "hint":  "① nPr = n×(n−1)×…×(n−r+1) — r개를 순서대로 고릅니다."
+                     },
+                     {
+                         "question":  "5!의 값 =",
+                         "answer":  "5! = 5×4×3×2×1 = 120",
+                         "explanation":  "5! = 5×4×3×2×1 = 120",
+                         "hint":  "② nPr = n! ÷ (n−r)! 로 계산할 수 있습니다."
+                     },
+                     {
+                         "question":  "6!의 값 =",
+                         "answer":  "6! = 6×5×4×3×2×1 = 720",
+                         "explanation":  "6! = 6×5×4×3×2×1 = 720",
+                         "hint":  "③ 순열은 순서를 구분합니다. 조합과 혼동하지 마세요."
+                     },
+                     {
+                         "question":  "7!의 값 =",
+                         "answer":  "7! = 7×6×5×4×3×2×1 = 5040",
+                         "explanation":  "7! = 7×6×5×4×3×2×1 = 5040",
+                         "hint":  "④ 계산 순서: 괄호 → 곱셈·나눗셈 → 덧셈·뺄셈"
+                     },
+                     {
+                         "question":  "7P2의 값 =",
+                         "answer":  "7P2 = 7×6 = 42",
+                         "explanation":  "7P2 = 7×6 = 42"
+                     },
+                     {
+                         "question":  "8P3의 값 =",
+                         "answer":  "8P3 = 8×7×6 = 336",
+                         "explanation":  "8P3 = 8×7×6 = 336"
+                     },
+                     {
+                         "question":  "6P3의 값 =",
+                         "answer":  "6P3 = 6×5×4 = 120",
+                         "explanation":  "6P3 = 6×5×4 = 120"
+                     },
+                     {
+                         "question":  "10P2의 값 =",
+                         "answer":  "10P2 = 10×9 = 90",
+                         "explanation":  "10P2 = 10×9 = 90"
+                     },
+                     {
+                         "question":  "5P3의 값 =",
+                         "answer":  "5P3 = 5×4×3 = 60",
+                         "explanation":  "5P3 = 5×4×3 = 60"
+                     },
+                     {
+                         "question":  "7P3의 값 =",
+                         "answer":  "7P3 = 7×6×5 = 210",
+                         "explanation":  "7P3 = 7×6×5 = 210"
+                     },
+                     {
+                         "question":  "9P2의 값 =",
+                         "answer":  "9P2 = 9×8 = 72",
+                         "explanation":  "9P2 = 9×8 = 72"
+                     },
+                     {
+                         "question":  "6P2의 값 =",
+                         "answer":  "6P2 = 6×5 = 30",
+                         "explanation":  "6P2 = 6×5 = 30"
+                     },
+                     {
+                         "question":  "8P2의 값 =",
+                         "answer":  "8P2 = 8×7 = 56",
+                         "explanation":  "8P2 = 8×7 = 56"
+                     },
+                     {
+                         "question":  "5P2의 값 =",
+                         "answer":  "5P2 = 5×4 = 20",
+                         "explanation":  "5P2 = 5×4 = 20"
+                     },
+                     {
+                         "question":  "7P4의 값 =",
+                         "answer":  "7P4 = 7×6×5×4 = 840",
+                         "explanation":  "7P4 = 7×6×5×4 = 840"
+                     },
+                     {
+                         "question":  "6P4의 값 =",
+                         "answer":  "6P4 = 6×5×4×3 = 360",
+                         "explanation":  "6P4 = 6×5×4×3 = 360"
+                     },
+                     {
+                         "question":  "8P4의 값 =",
+                         "answer":  "8P4 = 8×7×6×5 = 1680",
+                         "explanation":  "8P4 = 8×7×6×5 = 1680"
+                     },
+                     {
+                         "question":  "6P1의 값 =",
+                         "answer":  "6P1 = 6 = 6",
+                         "explanation":  "6P1 = 6 = 6"
+                     },
+                     {
+                         "question":  "10P3의 값 =",
+                         "answer":  "10P3 = 10×9×8 = 720",
+                         "explanation":  "10P3 = 10×9×8 = 720"
+                     },
+                     {
+                         "question":  "3!의 값 =",
+                         "answer":  "3! = 3×2×1 = 6",
+                         "explanation":  "3! = 3×2×1 = 6",
+                         "hint":  "① n! = n×(n−1)×…×1 로 차례로 곱합니다. ② 0! = 1 입니다."
+                     },
+                     {
+                         "question":  "4!의 값 =",
+                         "answer":  "4! = 4×3×2×1 = 24",
+                         "explanation":  "4! = 4×3×2×1 = 24",
+                         "hint":  "① nPr = n×(n−1)×…×(n−r+1) — r개를 순서대로 고릅니다."
+                     },
+                     {
+                         "question":  "5!의 값 =",
+                         "answer":  "5! = 5×4×3×2×1 = 120",
+                         "explanation":  "5! = 5×4×3×2×1 = 120",
+                         "hint":  "② nPr = n! ÷ (n−r)! 로 계산할 수 있습니다."
+                     },
+                     {
+                         "question":  "6!의 값 =",
+                         "answer":  "6! = 6×5×4×3×2×1 = 720",
+                         "explanation":  "6! = 6×5×4×3×2×1 = 720",
+                         "hint":  "③ 순열은 순서를 구분합니다. 조합과 혼동하지 마세요."
+                     },
+                     {
+                         "question":  "7!의 값 =",
+                         "answer":  "7! = 7×6×5×4×3×2×1 = 5040",
+                         "explanation":  "7! = 7×6×5×4×3×2×1 = 5040",
+                         "hint":  "④ 계산 순서: 괄호 → 곱셈·나눗셈 → 덧셈·뺄셈"
+                     },
+                     {
+                         "question":  "7P2의 값 =",
+                         "answer":  "7P2 = 7×6 = 42",
+                         "explanation":  "7P2 = 7×6 = 42"
+                     },
+                     {
+                         "question":  "8P3의 값 =",
+                         "answer":  "8P3 = 8×7×6 = 336",
+                         "explanation":  "8P3 = 8×7×6 = 336"
+                     },
+                     {
+                         "question":  "6P3의 값 =",
+                         "answer":  "6P3 = 6×5×4 = 120",
+                         "explanation":  "6P3 = 6×5×4 = 120"
+                     },
+                     {
+                         "question":  "10P2의 값 =",
+                         "answer":  "10P2 = 10×9 = 90",
+                         "explanation":  "10P2 = 10×9 = 90"
+                     },
+                     {
+                         "question":  "5P3의 값 =",
+                         "answer":  "5P3 = 5×4×3 = 60",
+                         "explanation":  "5P3 = 5×4×3 = 60"
+                     }
+                 ]
 }

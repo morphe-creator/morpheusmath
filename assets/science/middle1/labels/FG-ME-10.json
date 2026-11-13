@@ -1,0 +1,279 @@
+{
+ "figureId": "FG-ME-10",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "가  정지한 수레",
+   "x": 0.1388,
+   "y": 0.0917,
+   "size": 0.0299,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30 N",
+   "x": 0.2219,
+   "y": 0.2583,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 N",
+   "x": 0.0844,
+   "y": 0.2583,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘",
+   "x": 0.1388,
+   "y": 0.4458,
+   "size": 0.0271,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘 오른쪽 20 N",
+   "x": 0.1388,
+   "y": 0.5625,
+   "size": 0.0289,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동의 변화",
+   "x": 0.0413,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오른쪽으로\n움직이기\n시작한다",
+   "x": 0.1388,
+   "y": 0.8125,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "나  오른쪽으로\n달리는 수레",
+   "x": 0.3825,
+   "y": 0.0917,
+   "size": 0.0299,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "5 N",
+   "x": 0.4344,
+   "y": 0.2583,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "15 N",
+   "x": 0.3219,
+   "y": 0.2583,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘",
+   "x": 0.3825,
+   "y": 0.4458,
+   "size": 0.0271,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘 왼쪽 10 N",
+   "x": 0.3825,
+   "y": 0.5625,
+   "size": 0.0289,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동의 변화",
+   "x": 0.285,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "속력이\n점점 줄어든다",
+   "x": 0.3825,
+   "y": 0.8125,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "다  오른쪽으로\n굴러가는 공",
+   "x": 0.6262,
+   "y": 0.0917,
+   "size": 0.0299,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "위로\n차 올림",
+   "x": 0.6062,
+   "y": 0.2183,
+   "size": 0.028,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘은 위쪽",
+   "x": 0.6262,
+   "y": 0.4458,
+   "size": 0.0271,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동 방향과\n다른 방향",
+   "x": 0.6262,
+   "y": 0.5625,
+   "size": 0.028,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동의 변화",
+   "x": 0.5288,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동 방향이\n바뀐다",
+   "x": 0.6262,
+   "y": 0.8125,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "라  오른쪽으로\n달리는 수레",
+   "x": 0.87,
+   "y": 0.0917,
+   "size": 0.0299,
+   "color": "#1E9AA0",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 N",
+   "x": 0.9281,
+   "y": 0.2583,
+   "size": 0.028,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 N",
+   "x": 0.8156,
+   "y": 0.2583,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘",
+   "x": 0.87,
+   "y": 0.4458,
+   "size": 0.0271,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "알짜힘 0 N",
+   "x": 0.87,
+   "y": 0.5625,
+   "size": 0.0289,
+   "color": "#6D4FA8",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "운동의 변화",
+   "x": 0.7725,
+   "y": 0.6583,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "속력이\n변하지 않는다",
+   "x": 0.87,
+   "y": 0.8125,
+   "size": 0.0317,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

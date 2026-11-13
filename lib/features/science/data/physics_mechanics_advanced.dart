@@ -82,7 +82,6 @@ class PhysicsMechanicsAdvanced {
       choices: ['거의 0 (평형·등속)', '앞으로 크다', '뒤로 크다', '질량과 같다'],
       correctIndex: 0,
       why: '이미 가던 이야기가 남는 장면이다. 고르게 가면 남는 힘이 없는 쪽에 가깝다.',
-      sceneAsset: 'assets/science/concept/eun_coast.png',
     ),
   ];
 
@@ -93,7 +92,6 @@ class PhysicsMechanicsAdvanced {
       choices: ['앞 6 N', '앞 14 N', '뒤 4 N', '앞 5 N'],
       correctIndex: 0,
       why: '앞 10 − 뒤 4 = 앞 6. 전부 더하면 14다.',
-      sceneAsset: 'assets/science/concept/sd_box_oppose.jpg',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-A-2',
@@ -101,7 +99,6 @@ class PhysicsMechanicsAdvanced {
       choices: ['남는 힘 0, 줄이 안 움직인다', '36 N으로 한쪽으로 간다', '은설이 이긴다', '질량이 사라진다'],
       correctIndex: 0,
       why: '반대이고 같으면 합성 0. 더하면 36으로 틀린다.',
-      sceneAsset: 'assets/science/concept/tug_of_war.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-A-3',
@@ -116,7 +113,6 @@ class PhysicsMechanicsAdvanced {
       choices: ['12 N 같은 쪽', '2 N 같은 쪽', '35 N 같은 쪽', '0 N 평형'],
       correctIndex: 0,
       why: '같은 쪽은 더한다. 5+7=12. 빼면 2다.',
-      sceneAsset: 'assets/science/concept/both_push.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-07-A-5',
@@ -158,7 +154,6 @@ class PhysicsMechanicsAdvanced {
       choices: ['위치가 바뀌는 이동', '질량이 바뀜', '온도가 바뀜', '전하가 흐름'],
       correctIndex: 0,
       why: '가로수가 스치면 차의 자리가 바뀐다. 그게 이동이다.',
-      sceneAsset: 'assets/science/lab_car_side.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-01-A-4',
@@ -195,7 +190,7 @@ class PhysicsMechanicsAdvanced {
     SciencePredictItem(
       id: 'P-ME-C2-02-A-4',
       question: '원을 돌며 속력 숫자는 같은데 방향이 계속 꺾인다. 등속(곧은 길)인가?',
-      choices: ['아니다. 방향이 바뀌면 이 별의 등속가 아니다', '맞다. 숫자만 같으면 된다', '낙하이다', '질량이 0 이다'],
+      choices: ['아니다. 방향이 바뀌면 등속이 아니다', '맞다. 숫자만 같으면 된다', '낙하이다', '질량이 0 이다'],
       correctIndex: 0,
       why: '이 별의 등속은 같은 빠르기+같은 방향이다. 원은 옆 별.',
     ),
@@ -205,7 +200,6 @@ class PhysicsMechanicsAdvanced {
       choices: ['거의 0', '미는 손과 같다', '중력만 남는다', '무한대'],
       correctIndex: 0,
       why: '고르게 가면 남는 힘이 없는 쪽에 가깝다. 손 뗀 뒤에도 이야기가 남을 수 있다.',
-      sceneAsset: 'assets/science/concept/eun_coast.png',
     ),
   ];
 
@@ -263,7 +257,6 @@ class PhysicsMechanicsAdvanced {
       correctIndex: 0,
       why: 'v=10×3=30. h=5×9=45. 속력을 거리로 읽으면 30 m가 된다.',
       imageAsset: 'assets/science/practice/vt_fall_g10.png',
-      sceneAsset: 'assets/science/concept/roof_eraser_drop.png',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-04-A-2',
@@ -498,7 +491,6 @@ class PhysicsMechanicsAdvanced {
       choices: ['0에 가깝다(기준 높이)', '질량이 사라진다', '운동에너지와 무조건 같다', '무한대'],
       correctIndex: 0,
       why: '높이를 어디로 두느냐가 기준이다. 바닥을 0으로 두면 바닥 책은 mgh=0.',
-      sceneAsset: 'assets/science/concept/shelf_book.png',
     ),
     SciencePredictItem(
       id: 'P-ME-EN-03-A-4',
@@ -516,8 +508,6 @@ class PhysicsMechanicsAdvanced {
       choices: ['서로 주고받아 합이 거의 같다', '둘 다 0', '위치만 늘고 운동은 줄지 않는다', '질량이 줄어든다'],
       correctIndex: 0,
       why: 'PE가 KE로 옮긴다. 합은 남는다.',
-      imageAsset: 'assets/science/practice/energy_bars.png',
-      sceneAsset: 'assets/science/concept/shelf_slide_abc.png',
     ),
     SciencePredictItem(
       id: 'P-ME-EN-04-A-2',
@@ -545,24 +535,61 @@ class PhysicsMechanicsAdvanced {
   static const density = [
     SciencePredictItem(
       id: 'P-FL-01-A-1',
-      question: '같은 부피 1 L에 질량이 더 큰 물은?',
-      choices: ['밀도가 더 크다', '부력이 0 이다', '질량이 부피이다', '온도만 다르다'],
-      correctIndex: 0,
-      why: '밀도는 같은 칸에 얼마나 있는지다.',
+      question: '밀도가 7.9 g/cm³인 철 79 g으로 속이 빈 공을 만들었더니 공 전체의 부피가 20 cm³였다. 속이 빈 부분의 부피와 공 전체의 평균 밀도를 바르게 짝지은 것은?',
+      choices: [
+        '빈 부분 20 cm³, 평균 밀도 7.9 g/cm³',
+        '빈 부분 10 cm³, 평균 밀도 7.9 g/cm³',
+        '빈 부분 10 cm³, 평균 밀도 3.95 g/cm³',
+        '빈 부분 20 cm³, 평균 밀도 3.95 g/cm³',
+      ],
+      correctIndex: 2,
+      why: '철이 차지하는 부피는 79÷7.9=10 cm³라 빈 부분은 20−10=10 cm³이다. 평균 밀도는 79÷20=3.95 g/cm³로 철의 밀도보다 작다. 속을 비우면 평균 밀도가 작아진다는 뜻이다.',
     ),
     SciencePredictItem(
       id: 'P-FL-01-A-2',
-      question: '질량 8, 부피 2일 때 밀도는? (같은 단위)',
-      choices: ['4', '16', '6', '10'],
+      question: '병에 꿀(약 1.4 g/cm³), 물(1.0 g/cm³), 식용유(약 0.92 g/cm³)를 차례로 부어 아래부터 꿀·물·식용유 세 층을 만들었다. 여기에 밀도가 1.2 g/cm³인 구슬을 조심스럽게 넣었다. 구슬은 어떻게 될까?',
+      choices: [
+        '물과 꿀의 경계에 멈춘다',
+        '식용유와 물의 경계에 멈춘다',
+        '식용유 위쪽 표면에 뜬다',
+        '병 맨 아래 바닥까지 가라앉는다',
+      ],
       correctIndex: 0,
-      why: '8÷2=4. 곱하면 16.',
+      why: '구슬(1.2)은 식용유(0.92)와 물(1.0)보다 밀도가 커서 두 층을 지나 가라앉지만, 꿀(1.4)보다는 작아 꿀 위에서 멈춘다. 그래서 물과 꿀의 경계에 머문다.',
     ),
     SciencePredictItem(
       id: 'P-FL-01-A-3',
-      question: '바닷물 밀도 1.1, 민물 1.0. 같은 배가 잠기는 높이는?',
-      choices: ['바닷물에서 더 얕다', '바닷물에서 더 깊다', '같다', '질량이 바뀐다'],
-      correctIndex: 0,
-      why: '같은 무게를 받치려면 밀도 큰 물은 밀려난 부피가 작아도 된다.',
+      question: '물을 가득 채운 유리병의 뚜껑을 닫아 냉동실에 넣었더니 병이 깨졌다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '물이 얼면서 질량이 늘어나 병이 그 무게를 견디지 못해서',
+        '얼음의 밀도가 물보다 커져서 병 속에서 아래로 가라앉아서',
+        '물이 얼면서 입자가 서로 끌어당겨 병을 안쪽으로 잡아당겨서',
+        '질량은 그대로인데 부피가 약 9 % 늘어 병 속 공간이 모자라서',
+      ],
+      correctIndex: 3,
+      why: '얼 때 입자 수는 그대로여서 질량은 같지만 부피가 약 9 % 늘어난다. 병 속 공간은 그대로라 늘어난 부피가 병 벽을 밀어 병이 깨진다.',
+    ),
+    SciencePredictItem(
+      id: 'P-FL-01-A-4',
+      question: '물이 든 눈금실린더에 쇠추만 넣고, 쇠추에 질량 21 g인 나무토막을 묶어 함께 가라앉히며 눈금을 읽어 표에 적었다. 이 나무토막의 밀도는?',
+      tables: [
+        ScienceTheoryTable(
+          headers: ['장면', '눈금(mL)'],
+          rows: [
+            ['물만 있을 때', '50'],
+            ['쇠추만 가라앉힌 때', '60'],
+            ['쇠추와 나무토막을 함께 가라앉힌 때', '90'],
+          ],
+        ),
+      ],
+      choices: [
+        '약 0.23 g/cm³',
+        '약 1 g/cm³',
+        '약 0.7 g/cm³',
+        '약 0.53 g/cm³',
+      ],
+      correctIndex: 2,
+      why: '나무토막의 부피는 쇠추만 있을 때와 함께 있을 때의 눈금 차 90−60=30 cm³이다. 21÷30=0.7이므로 0.7 g/cm³이고, 물보다 작아 물에 뜬다.',
     ),
   ];
 
@@ -593,31 +620,51 @@ class PhysicsMechanicsAdvanced {
   static const buoyancy = [
     SciencePredictItem(
       id: 'P-FL-03-A-1',
-      question: '배가 물에 뜨려면?',
-      choices: ['부력 ≥ 배의 무게', '부력 = 0', '밀도가 무한대', '질량만 보면 된다'],
-      correctIndex: 0,
-      why: '밀려난 물의 무게(부력)가 배의 무게 이상이면 뜬다. 무게가 누구의 무게인지를 빠뜨리면 조건이 비어 있다.',
+      question: '철 790 g으로 속이 빈 상자를 만들어 물(1.0 g/cm³)에 띄우려 한다. 상자 전체의 부피가 얼마보다 커야 물 위에 뜰까? (속 빈 부분까지 합친 부피)',
+      choices: [
+        '100 cm³보다 커야 한다',
+        '790 cm³보다 커야 한다',
+        '6241 cm³보다 커야 한다',
+        '624.1 cm³보다 커야 한다',
+      ],
+      correctIndex: 1,
+      why: '뜨려면 평균 밀도가 물의 1.0보다 작아야 한다. 평균 밀도=790÷부피<1이므로 부피는 790 cm³보다 커야 한다. 철 자체의 부피(100 cm³)만으로는 모자란다.',
     ),
     SciencePredictItem(
       id: 'P-FL-03-A-2',
-      question: '같은 배에 짐을 더 올리면 잠기는 높이는?',
-      choices: ['깊어진다', '얕아진다', '밀도 0', '부력이 줄어든다'],
-      correctIndex: 0,
-      why: '배의 무게가 늘면 같은 물을 더 많이 밀쳐야 한다.',
+      question: '같은 짐을 실은 배가 바다에서 강어귀의 민물로 들어왔더니 배가 더 깊이 잠겼다. 그 까닭으로 가장 알맞은 것은?',
+      choices: [
+        '민물은 소금이 없어 부력이 완전히 사라지기 때문에 배가 깊이 잠긴다',
+        '민물에서도 부력이 같으므로 잠기는 깊이가 같아야 하는데 착시일 뿐이다',
+        '민물은 밀도가 작아 같은 무게를 받치려면 더 많이 밀어내야 해서다',
+        '배가 민물에서는 가벼워져 짐을 더 싣는 것과 같은 효과가 나서다',
+      ],
+      correctIndex: 2,
+      why: '떠 있는 배의 부력은 배의 무게와 같다. 민물(약 1.0)은 바닷물(약 1.1)보다 같은 부피의 무게가 작아, 같은 무게를 받치려면 더 많은 부피를 밀어내야 해서 더 잠긴다.',
     ),
     SciencePredictItem(
       id: 'P-FL-03-A-3',
-      question: '민물보다 바닷물에서 같은 짐의 배가 더 잘 뜨는 까닭은?',
-      choices: ['바닷물 밀도가 커서 같은 부피의 부력이 크다', '중력이 꺼진다', '질량이 줄어든다', '부피가 0 이다'],
+      question: '물속에서 가만히 떠 있던 잠수함이 탱크에 바닷물을 더 채웠다. 이때 부력과 잠수함의 무게는 어떻게 되는가? (잠수함의 겉 부피는 그대로)',
+      choices: [
+        '부력은 거의 그대로이고 무게만 늘어 아래로 가라앉는다',
+        '부력은 커지고 무게는 그대로여서 위쪽으로 떠오르게 된다',
+        '무게와 부력이 똑같이 함께 늘어나 그 자리에 계속 머문다',
+        '무게는 그대로이고 부력만 줄어들어 아래로 가라앉는다',
+      ],
       correctIndex: 0,
-      why: '밀도 큰 물을 밀면 부력이 크다.',
+      why: '부력은 밀어낸 물의 무게인데 잠수함의 부피가 그대로라 부력은 거의 변하지 않는다. 탱크에 물이 들어와 무게가 늘어 중력이 부력보다 커지므로 가라앉는다.',
     ),
     SciencePredictItem(
       id: 'P-FL-03-A-4',
-      question: '물체를 물속에 완전히 넣었더니 가라앉는다. 이 말은?',
-      choices: ['부력 < 물체의 무게', '부력 > 물체의 무게', '부력만 있고 무게가 없다', '밀도 비교를 할 수 없다'],
-      correctIndex: 0,
-      why: '잠긴 뒤에도 물체의 무게가 부력보다 세면 가라앉는다.',
+      question: '순수한 물이 든 컵에 얼음 조각이 떠 있고 수면에 표시를 해 두었다. 얼음이 모두 녹으면 수면의 높이는 어떻게 될까?',
+      choices: [
+        '표시보다 올라간다. 얼음이 녹아 물의 양이 늘어나기 때문이다',
+        '표시보다 내려간다. 얼음이 녹으면서 부피가 줄어들기 때문이다',
+        '처음에는 조금 올라갔다가 얼음이 사라지면 원래대로 내려온다',
+        '처음과 같다. 얼음이 밀어낸 물의 무게가 얼음 무게와 같다',
+      ],
+      correctIndex: 3,
+      why: '뜬 얼음이 밀어낸 물의 무게는 얼음의 무게와 같다. 녹은 물의 무게도 얼음의 무게와 같으니 차지하는 부피가 같아 수면은 그대로다.',
     ),
   ];
 
@@ -827,24 +874,24 @@ class PhysicsMechanicsAdvanced {
     ),
     SciencePredictItem(
       id: 'P-ME-P2-01-A-2',
-      question: 'm=1 kg, k=16 N/m. T=2π√(m/k)는?',
-      choices: ['π/2 s', '2π s', '16 s', '4 s'],
+      question: 'm=1 kg, k=16 N/m. T = 2π × (m ÷ k의 제곱근)는?',
+      choices: ['½π s', '2π s', '16 s', '4 s'],
       correctIndex: 0,
-      why: '√(1/16)=1/4, T=2π/4=π/2.',
+      why: 'm ÷ k = 1 ÷ 16이고 그 제곱근은 ¼. T = 2π × ¼ = ½π.',
     ),
     SciencePredictItem(
       id: 'P-ME-P2-01-A-3',
       question: '질량만 9배. 용수철 주기는?',
       choices: ['3배', '9배', '⅓배', '그대로'],
       correctIndex: 0,
-      why: 'T∝√m, √9=3.',
+      why: '주기는 질량의 제곱근에 비례한다. 9의 제곱근은 3이므로 3배.',
     ),
     SciencePredictItem(
       id: 'P-ME-P2-01-A-4',
       question: '진자 길이만 4배, g 그대로. 작은 각 주기는?',
       choices: ['2배', '4배', '½배', '그대로'],
       correctIndex: 0,
-      why: 'T∝√l, √4=2.',
+      why: '주기는 길이의 제곱근에 비례한다. 4의 제곱근은 2이므로 2배.',
     ),
   ];
 
@@ -859,9 +906,9 @@ class PhysicsMechanicsAdvanced {
     SciencePredictItem(
       id: 'P-ME-P2-02-A-2',
       question: '원궤도 r만 9배. 속력 v는?',
-      choices: ['⅓배', '9배', '3배', '1/9배'],
+      choices: ['⅓배', '9배', '3배', '9분의 1배'],
       correctIndex: 0,
-      why: 'v∝1/√r, √9=3이므로 ⅓.',
+      why: '속력은 반지름의 제곱근에 반비례한다. 9의 제곱근은 3이므로 ⅓배.',
     ),
     SciencePredictItem(
       id: 'P-ME-P2-02-A-3',

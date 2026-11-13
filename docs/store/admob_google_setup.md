@@ -2,6 +2,10 @@
 
 앱에 **Google 로그인**과 **AdMob 리워드 광고 → 별 충전**이 연동되어 있습니다.
 
+> **비공개테스트 중이면** 먼저  
+> [`admob_closed_testing_checklist.md`](./admob_closed_testing_checklist.md)  
+> 를 보세요. (실유닛 + 테스트 기기 권장)
+
 ## 동작 요약
 
 | 기능 | 설명 |
@@ -79,6 +83,7 @@ keytool -list -v -alias androiddebugkey \
 
 - 상점 화면 **「테스트 별 충전」** 섹션 (+10 / +50 / +100 / +500)
 - 코드: `ShopService.grantTestStars` · 플래그 `IapConfig.allowTestStarChargeInRelease`
+- **관리자 계정에서만** 표시·지급. 일반 계정은 디버그 빌드에서도 숨김.
 - **스토어 출시 전** `allowTestStarChargeInRelease = false` 권장 (디버그 빌드만 테스트 충전)
 
 ### 코드

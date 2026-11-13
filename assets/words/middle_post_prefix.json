@@ -1,0 +1,1267 @@
+{
+  "description": "중등 post- 접두어 — 형태(접두어+어근+접미어) 유추 학습용",
+  "prefix_intro": {
+    "form": "post-",
+    "meaning_ko": "뒤, 이후 / 나중에",
+    "note_ko": "post-는 'after / behind'의 뜻으로, pone→postpone(뒤로 미루다), card→postcard(우편으로 보내는 카드), war→postwar(전쟁 이후)처럼 시간·순서상 뒤이거나 이후를 나타냅니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_post",
+      "grade": "middle",
+      "name_ko": "post- 접두어",
+      "name_en": "Prefix post-",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "mixed",
+      "words": [
+        {
+          "en": "postpone",
+          "ko": "연기하다, 미루다",
+          "pos": "verb",
+          "example_en": "Rain may postpone the outdoor concert.",
+          "example_ko": "비가 내리면 야외 콘서트가 연기될 수 있다.",
+          "priority": 3
+        },
+        {
+          "en": "postdate",
+          "ko": "날짜를 뒤로 적다",
+          "pos": "verb",
+          "example_en": "Do not postdate a check before you have enough money.",
+          "example_ko": "잔액이 충분하기 전에 수표에 미래 날짜를 적지 마세요.",
+          "priority": 2
+        },
+        {
+          "en": "postcard",
+          "ko": "엽서",
+          "pos": "noun",
+          "example_en": "She sent a postcard from Busan to her cousin.",
+          "example_ko": "그녀는 부산에서 사촌에게 엽서를 보냈다.",
+          "priority": 3
+        },
+        {
+          "en": "postwar",
+          "ko": "전후의",
+          "pos": "adjective",
+          "example_en": "Postwar cities rebuilt schools and hospitals quickly.",
+          "example_ko": "전후 도시들은 학교와 병원을 빠르게 재건했다.",
+          "priority": 3
+        },
+        {
+          "en": "postscript",
+          "ko": "추신(PS)",
+          "pos": "noun",
+          "example_en": "He added a short postscript to thank his teacher.",
+          "example_ko": "그는 선생님께 감사하는 짧은 추신을 덧붙였다.",
+          "priority": 2
+        },
+        {
+          "en": "postmark",
+          "ko": "소인(우편 소인)",
+          "pos": "noun",
+          "example_en": "The postmark shows the letter was sent on Monday.",
+          "example_ko": "소인을 보면 그 편지가 월요일에 발송된 것을 알 수 있다.",
+          "priority": 2
+        },
+        {
+          "en": "postage",
+          "ko": "우편 요금",
+          "pos": "noun",
+          "example_en": "Include enough postage so the package arrives safely.",
+          "example_ko": "소포가 안전하게 도착하도록 우편 요금을 충분히 붙이세요.",
+          "priority": 3
+        },
+        {
+          "en": "postgraduate",
+          "ko": "대학원의, 대학원생의",
+          "pos": "adjective",
+          "example_en": "She began postgraduate research in marine biology.",
+          "example_ko": "그녀는 해양 생물학 대학원 연구를 시작했다.",
+          "priority": 3
+        },
+        {
+          "en": "posthumous",
+          "ko": "사후의, 돌아가신 뒤의",
+          "pos": "adjective",
+          "example_en": "The poet received a posthumous award for her final book.",
+          "example_ko": "그 시인은 마지막 시집으로 사후 상을 받았다.",
+          "priority": 2
+        },
+        {
+          "en": "postnatal",
+          "ko": "출생 후의",
+          "pos": "adjective",
+          "example_en": "Postnatal classes teach basic baby care skills.",
+          "example_ko": "출생 후 수업은 기본 아기 돌봄 기술을 가르친다.",
+          "priority": 2
+        },
+        {
+          "en": "postmodern",
+          "ko": "포스트모던의, 현대 이후의",
+          "pos": "adjective",
+          "example_en": "The gallery features postmodern art from the 1980s.",
+          "example_ko": "그 갤러리는 1980년대 포스트모던 미술을 전시한다.",
+          "priority": 2
+        },
+        {
+          "en": "postseason",
+          "ko": "시즌 후의, 포스트시즌",
+          "pos": "adjective",
+          "example_en": "The team trained hard for the postseason tournament.",
+          "example_ko": "그 팀은 포스트시즌 토너먼트를 위해 열심히 훈련했다.",
+          "priority": 3
+        },
+        {
+          "en": "postgame",
+          "ko": "경기 후의",
+          "pos": "adjective",
+          "example_en": "Players shook hands during the postgame ceremony.",
+          "example_ko": "선수들은 경기 후 시상식에서 악수했다.",
+          "priority": 2
+        },
+        {
+          "en": "postelection",
+          "ko": "선거 후의",
+          "pos": "adjective",
+          "example_en": "Postelection analysis explained the close results.",
+          "example_ko": "선거 후 분석이 접전 결과를 설명했다.",
+          "priority": 2
+        },
+        {
+          "en": "postoperative",
+          "ko": "수술 후의",
+          "pos": "adjective",
+          "example_en": "Postoperative care includes rest and light meals.",
+          "example_ko": "수술 후 관리에는 휴식과 가벼운 식사가 포함된다.",
+          "priority": 1
+        },
+        {
+          "en": "postlude",
+          "ko": "후주곡, 뒤에 이어지는 곡",
+          "pos": "noun",
+          "example_en": "The organist played a gentle postlude after the service.",
+          "example_ko": "오르간 연주자가 예배 후 부드러운 후주곡을 연주했다.",
+          "priority": 1
+        },
+        {
+          "en": "postcolonial",
+          "ko": "탈식민지 시대의, 식민지 이후의",
+          "pos": "adjective",
+          "example_en": "Students studied postcolonial literature in world history class.",
+          "example_ko": "학생들은 세계사 수업에서 탈식민지 문학을 공부했다.",
+          "priority": 1
+        },
+        {
+          "en": "postpaid",
+          "ko": "선불의, 요금이 지불된",
+          "pos": "adjective",
+          "example_en": "Send the form in a postpaid return envelope.",
+          "example_ko": "양식을 우편료 선불 회신 봉투에 넣어 보내세요.",
+          "priority": 2
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "postpone",
+            "ko": "연기하다, 미루다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "post(뒤로) + pone(놓다) = 뒤로 놓다 = 연기하다",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "뒤로, 이후"
+              },
+              {
+                "form": "pone",
+                "role": "root",
+                "meaning_ko": "놓다"
+              }
+            ]
+          },
+          "mainExample": "Rain may postpone the outdoor concert.",
+          "example_ko": "비가 내리면 야외 콘서트가 연기될 수 있다.",
+          "synonyms": [
+            {
+              "en": "delay",
+              "ko": "미루다"
+            },
+            {
+              "en": "put off",
+              "ko": "연기하다"
+            },
+            {
+              "en": "defer",
+              "ko": "연기하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "advance",
+              "ko": "앞당기다"
+            },
+            {
+              "en": "hurry",
+              "ko": "서두르다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rain may _____ the outdoor concert.",
+            "blank_form": "postpone",
+            "example_ko": "비가 내리면 야외 콘서트가 연기될 수 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postpone",
+              "third_singular": "postpones",
+              "past": "postponed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postdate",
+            "ko": "날짜를 뒤로 적다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(뒤) + date(날짜) = 날짜를 뒤로 적다",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "뒤로"
+              },
+              {
+                "form": "date",
+                "role": "root",
+                "meaning_ko": "날짜"
+              }
+            ]
+          },
+          "mainExample": "Do not postdate a check before you have enough money.",
+          "example_ko": "잔액이 충분하기 전에 수표에 미래 날짜를 적지 마세요.",
+          "synonyms": [
+            {
+              "en": "backdate",
+              "ko": "소급 일자로 적다"
+            },
+            {
+              "en": "date later",
+              "ko": "나중 날짜로 적다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "antedate",
+              "ko": "날짜를 앞당겨 적다"
+            },
+            {
+              "en": "predate",
+              "ko": "앞날짜로 적다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Do not _____ a check before you have enough money.",
+            "blank_form": "postdate",
+            "example_ko": "잔액이 충분하기 전에 수표에 미래 날짜를 적지 마세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postdate",
+              "third_singular": "postdates",
+              "past": "postdated"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postcard",
+            "ko": "엽서",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "post(우편) + card(카드) = 우편 카드 = 엽서",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "우편, 보내다"
+              },
+              {
+                "form": "card",
+                "role": "root",
+                "meaning_ko": "카드"
+              }
+            ]
+          },
+          "mainExample": "She sent a postcard from Busan to her cousin.",
+          "example_ko": "그녀는 부산에서 사촌에게 엽서를 보냈다.",
+          "synonyms": [
+            {
+              "en": "mail card",
+              "ko": "우편 카드"
+            },
+            {
+              "en": "greeting card",
+              "ko": "인사 카드"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "letter",
+              "ko": "편지"
+            },
+            {
+              "en": "email",
+              "ko": "이메일"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She sent a _____ from Busan to her cousin.",
+            "blank_form": "postcard",
+            "example_ko": "그녀는 부산에서 사촌에게 엽서를 보냈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postcard",
+              "past": "postcard"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postwar",
+            "ko": "전후의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + war(전쟁) = 전쟁 이후 = 전후의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "war",
+                "role": "root",
+                "meaning_ko": "전쟁"
+              }
+            ]
+          },
+          "mainExample": "Postwar cities rebuilt schools and hospitals quickly.",
+          "example_ko": "전후 도시들은 학교와 병원을 빠르게 재건했다.",
+          "synonyms": [
+            {
+              "en": "after the war",
+              "ko": "전쟁 후"
+            },
+            {
+              "en": "peacetime",
+              "ko": "평화 시기의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "prewar",
+              "ko": "전전의"
+            },
+            {
+              "en": "wartime",
+              "ko": "전시의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ cities rebuilt schools and hospitals quickly.",
+            "blank_form": "Postwar",
+            "example_ko": "전후 도시들은 학교와 병원을 빠르게 재건했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "postwar",
+              "past": "postwar"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postscript",
+            "ko": "추신(PS)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(뒤) + script(쓰다) = 뒤에 덧붙여 쓴 글 = 추신",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "뒤에"
+              },
+              {
+                "form": "script",
+                "role": "root",
+                "meaning_ko": "쓰다"
+              }
+            ]
+          },
+          "mainExample": "He added a short postscript to thank his teacher.",
+          "example_ko": "그는 선생님께 감사하는 짧은 추신을 덧붙였다.",
+          "synonyms": [
+            {
+              "en": "P.S.",
+              "ko": "추신"
+            },
+            {
+              "en": "afterword",
+              "ko": "뒷말"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "preface",
+              "ko": "서문"
+            },
+            {
+              "en": "introduction",
+              "ko": "도입"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He added a short _____ to thank his teacher.",
+            "blank_form": "postscript",
+            "example_ko": "그는 선생님께 감사하는 짧은 추신을 덧붙였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postscript",
+              "past": "postscript"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postmark",
+            "ko": "소인(우편 소인)",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(우편) + mark(표시) = 우편 표시 = 소인",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "우편"
+              },
+              {
+                "form": "mark",
+                "role": "root",
+                "meaning_ko": "표시"
+              }
+            ]
+          },
+          "mainExample": "The postmark shows the letter was sent on Monday.",
+          "example_ko": "소인을 보면 그 편지가 월요일에 발송된 것을 알 수 있다.",
+          "synonyms": [
+            {
+              "en": "stamp mark",
+              "ko": "우편 도장"
+            },
+            {
+              "en": "mail stamp",
+              "ko": "우편 소인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "blank envelope",
+              "ko": "빈 봉투"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ shows the letter was sent on Monday.",
+            "blank_form": "postmark",
+            "example_ko": "소인을 보면 그 편지가 월요일에 발송된 것을 알 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postmark",
+              "past": "postmark"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postage",
+            "ko": "우편 요금",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "post(우편) + age(비용) = 우편 비용 = 우편 요금",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "우편"
+              },
+              {
+                "form": "age",
+                "role": "root",
+                "meaning_ko": "비용, 상태"
+              }
+            ]
+          },
+          "mainExample": "Include enough postage so the package arrives safely.",
+          "example_ko": "소포가 안전하게 도착하도록 우편 요금을 충분히 붙이세요.",
+          "synonyms": [
+            {
+              "en": "mail fee",
+              "ko": "우편 요금"
+            },
+            {
+              "en": "stamp cost",
+              "ko": "우표 비용"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "free shipping",
+              "ko": "무료 배송"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Include enough _____ so the package arrives safely.",
+            "blank_form": "postage",
+            "example_ko": "소포가 안전하게 도착하도록 우편 요금을 충분히 붙이세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postage",
+              "past": "postage"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postgraduate",
+            "ko": "대학원의, 대학원생의",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + graduate(졸업) = 학부 이후 = 대학원의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "graduate",
+                "role": "root",
+                "meaning_ko": "졸업하다"
+              }
+            ]
+          },
+          "mainExample": "She began postgraduate research in marine biology.",
+          "example_ko": "그녀는 해양 생물학 대학원 연구를 시작했다.",
+          "synonyms": [
+            {
+              "en": "graduate-level",
+              "ko": "대학원 수준의"
+            },
+            {
+              "en": "master's level",
+              "ko": "석사 수준의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "undergraduate",
+              "ko": "학부의"
+            },
+            {
+              "en": "high school",
+              "ko": "고등학교의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She began _____ research in marine biology.",
+            "blank_form": "postgraduate",
+            "example_ko": "그녀는 해양 생물학 대학원 연구를 시작했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postgraduate",
+              "past": "postgraduate"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "posthumous",
+            "ko": "사후의, 돌아가신 뒤의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + hum(땅, 묻다) + ous = 묻힌 뒤의 = 사후의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "hum",
+                "role": "root",
+                "meaning_ko": "땅, 묻다"
+              },
+              {
+                "form": "ous",
+                "role": "suffix",
+                "meaning_ko": "~한"
+              }
+            ]
+          },
+          "mainExample": "The poet received a posthumous award for her final book.",
+          "example_ko": "그 시인은 마지막 시집으로 사후 상을 받았다.",
+          "synonyms": [
+            {
+              "en": "after death",
+              "ko": "사후의"
+            },
+            {
+              "en": "postmortem fame",
+              "ko": "사후 명성"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "living",
+              "ko": "생전의"
+            },
+            {
+              "en": "lifetime",
+              "ko": "일생의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The poet received a _____ award for her final book.",
+            "blank_form": "posthumous",
+            "example_ko": "그 시인은 마지막 시집으로 사후 상을 받았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "posthumous",
+              "past": "posthumous"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postnatal",
+            "ko": "출생 후의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + natal(출생의) = 출생 이후 = 출생 후의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "natal",
+                "role": "root",
+                "meaning_ko": "출생의"
+              }
+            ]
+          },
+          "mainExample": "Postnatal classes teach basic baby care skills.",
+          "example_ko": "출생 후 수업은 기본 아기 돌봄 기술을 가르친다.",
+          "synonyms": [
+            {
+              "en": "after birth",
+              "ko": "출생 후"
+            },
+            {
+              "en": "newborn care",
+              "ko": "신생아 돌봄"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "prenatal",
+              "ko": "출생 전의"
+            },
+            {
+              "en": "antenatal",
+              "ko": "산전의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ classes teach basic baby care skills.",
+            "blank_form": "Postnatal",
+            "example_ko": "출생 후 수업은 기본 아기 돌봄 기술을 가르친다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "postnatal",
+              "past": "postnatal"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postmodern",
+            "ko": "포스트모던의, 현대 이후의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + modern(현대의) = 현대 이후 = 포스트모던의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "modern",
+                "role": "root",
+                "meaning_ko": "현대의"
+              }
+            ]
+          },
+          "mainExample": "The gallery features postmodern art from the 1980s.",
+          "example_ko": "그 갤러리는 1980년대 포스트모던 미술을 전시한다.",
+          "synonyms": [
+            {
+              "en": "after modernism",
+              "ko": "모더니즘 이후"
+            },
+            {
+              "en": "contemporary style",
+              "ko": "현대적 양식"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "modern",
+              "ko": "모던의"
+            },
+            {
+              "en": "classical",
+              "ko": "고전의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The gallery features _____ art from the 1980s.",
+            "blank_form": "postmodern",
+            "example_ko": "그 갤러리는 1980년대 포스트모던 미술을 전시한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postmodern",
+              "past": "postmodern"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postseason",
+            "ko": "시즌 후의, 포스트시즌",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + season(시즌) = 시즌 이후 = 포스트시즌",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "season",
+                "role": "root",
+                "meaning_ko": "시즌"
+              }
+            ]
+          },
+          "mainExample": "The team trained hard for the postseason tournament.",
+          "example_ko": "그 팀은 포스트시즌 토너먼트를 위해 열심히 훈련했다.",
+          "synonyms": [
+            {
+              "en": "playoffs",
+              "ko": "플레이오프"
+            },
+            {
+              "en": "after regular season",
+              "ko": "정규 시즌 후"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "preseason",
+              "ko": "프리시즌"
+            },
+            {
+              "en": "regular season",
+              "ko": "정규 시즌"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The team trained hard for the _____ tournament.",
+            "blank_form": "postseason",
+            "example_ko": "그 팀은 포스트시즌 토너먼트를 위해 열심히 훈련했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postseason",
+              "past": "postseason"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postgame",
+            "ko": "경기 후의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + game(경기) = 경기 이후 = 경기 후의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "game",
+                "role": "root",
+                "meaning_ko": "경기"
+              }
+            ]
+          },
+          "mainExample": "Players shook hands during the postgame ceremony.",
+          "example_ko": "선수들은 경기 후 시상식에서 악수했다.",
+          "synonyms": [
+            {
+              "en": "after the match",
+              "ko": "경기 후"
+            },
+            {
+              "en": "post-match",
+              "ko": "경기 후의"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "pregame",
+              "ko": "경기 전의"
+            },
+            {
+              "en": "halftime",
+              "ko": "하프타임"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Players shook hands during the _____ ceremony.",
+            "blank_form": "postgame",
+            "example_ko": "선수들은 경기 후 시상식에서 악수했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "postgame",
+              "past": "postgame"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postelection",
+            "ko": "선거 후의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + election(선거) = 선거 이후 = 선거 후의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "election",
+                "role": "root",
+                "meaning_ko": "선거"
+              }
+            ]
+          },
+          "mainExample": "Postelection analysis explained the close results.",
+          "example_ko": "선거 후 분석이 접전 결과를 설명했다.",
+          "synonyms": [
+            {
+              "en": "after voting",
+              "ko": "투표 후"
+            },
+            {
+              "en": "post-vote period",
+              "ko": "선거 이후 기간"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "preelection",
+              "ko": "선거 전의"
+            },
+            {
+              "en": "campaign",
+              "ko": "유세 기간"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ analysis explained the close results.",
+            "blank_form": "Postelection",
+            "example_ko": "선거 후 분석이 접전 결과를 설명했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postelection",
+              "past": "postelection"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postoperative",
+            "ko": "수술 후의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + operative(수술의) = 수술 이후 = 수술 후의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "operative",
+                "role": "root",
+                "meaning_ko": "수술의"
+              }
+            ]
+          },
+          "mainExample": "Postoperative care includes rest and light meals.",
+          "example_ko": "수술 후 관리에는 휴식과 가벼운 식사가 포함된다.",
+          "synonyms": [
+            {
+              "en": "after surgery",
+              "ko": "수술 후"
+            },
+            {
+              "en": "recovery phase",
+              "ko": "회복 단계"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "preoperative",
+              "ko": "수술 전의"
+            },
+            {
+              "en": "surgical prep",
+              "ko": "수술 준비"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "_____ care includes rest and light meals.",
+            "blank_form": "Postoperative",
+            "example_ko": "수술 후 관리에는 휴식과 가벼운 식사가 포함된다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postoperative",
+              "past": "postoperative"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postlude",
+            "ko": "후주곡, 뒤에 이어지는 곡",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "post(뒤) + lude(연주) = 뒤에 연주하는 = 후주곡",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "뒤에"
+              },
+              {
+                "form": "lude",
+                "role": "root",
+                "meaning_ko": "연주하다"
+              }
+            ]
+          },
+          "mainExample": "The organist played a gentle postlude after the service.",
+          "example_ko": "오르간 연주자가 예배 후 부드러운 후주곡을 연주했다.",
+          "synonyms": [
+            {
+              "en": "closing piece",
+              "ko": "맺음곡"
+            },
+            {
+              "en": "afterpiece",
+              "ko": "후반곡"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "prelude",
+              "ko": "전주곡"
+            },
+            {
+              "en": "overture",
+              "ko": "서곡"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The organist played a gentle _____ after the service.",
+            "blank_form": "postlude",
+            "example_ko": "오르간 연주자가 예배 후 부드러운 후주곡을 연주했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postlude",
+              "past": "postlude"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postcolonial",
+            "ko": "탈식민지 시대의, 식민지 이후의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "post(이후) + colonial(식민지의) = 식민지 이후 = 탈식민지의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "colonial",
+                "role": "root",
+                "meaning_ko": "식민지의"
+              }
+            ]
+          },
+          "mainExample": "Students studied postcolonial literature in world history class.",
+          "example_ko": "학생들은 세계사 수업에서 탈식민지 문학을 공부했다.",
+          "synonyms": [
+            {
+              "en": "after colonial rule",
+              "ko": "식민 통치 이후"
+            },
+            {
+              "en": "decolonized era",
+              "ko": "탈식민 시대"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "colonial",
+              "ko": "식민지의"
+            },
+            {
+              "en": "imperial",
+              "ko": "제국주의의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students studied _____ literature in world history class.",
+            "blank_form": "postcolonial",
+            "example_ko": "학생들은 세계사 수업에서 탈식민지 문학을 공부했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "postcolonial",
+              "past": "postcolonial"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "postpaid",
+            "ko": "선불의, 요금이 지불된",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "post(뒤, 나중에) + paid(지불된) = 나중에 지불된 = 선불의",
+            "parts": [
+              {
+                "form": "post",
+                "role": "prefix",
+                "meaning_ko": "나중에, 뒤"
+              },
+              {
+                "form": "paid",
+                "role": "root",
+                "meaning_ko": "지불된"
+              }
+            ]
+          },
+          "mainExample": "Send the form in a postpaid return envelope.",
+          "example_ko": "양식을 우편료 선불 회신 봉투에 넣어 보내세요.",
+          "synonyms": [
+            {
+              "en": "prepaid",
+              "ko": "선불의"
+            },
+            {
+              "en": "postage paid",
+              "ko": "우편료 지불"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "collect on delivery",
+              "ko": "착불"
+            },
+            {
+              "en": "unpaid",
+              "ko": "미지불의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Send the form in a _____ return envelope.",
+            "blank_form": "postpaid",
+            "example_ko": "양식을 우편료 선불 회신 봉투에 넣어 보내세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "postpaid",
+              "past": "postpaid"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

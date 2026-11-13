@@ -1,0 +1,260 @@
+{
+ "figureId": "FG-IGEO-03",
+ "canvas": [
+  1600,
+  930
+ ],
+ "font": "NanumGothic",
+ "labels": [
+  {
+   "text": "기후",
+   "x": 0.075,
+   "y": 0.2269,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "수륙\n분포",
+   "x": 0.075,
+   "y": 0.3935,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대표\n생물",
+   "x": 0.075,
+   "y": 0.6892,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "선캄브리아시대",
+   "x": 0.2391,
+   "y": 0.0968,
+   "size": 0.03441,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "뜨거웠다가\n점차 식음",
+   "x": 0.2391,
+   "y": 0.2151,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대륙이 만들어지고\n움직임",
+   "x": 0.2391,
+   "y": 0.5624,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "세균, 남세균",
+   "x": 0.2391,
+   "y": 0.6892,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "고생대",
+   "x": 0.4559,
+   "y": 0.0968,
+   "size": 0.03656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대체로 온난\n후기 남반구 빙하",
+   "x": 0.4559,
+   "y": 0.2151,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "판게아",
+   "x": 0.4559,
+   "y": 0.3968,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "말에 모든 대륙이\n모여 판게아 형성",
+   "x": 0.4559,
+   "y": 0.5624,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "삼엽충, 어류,\n양서류, 양치식물",
+   "x": 0.4559,
+   "y": 0.6892,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "중생대",
+   "x": 0.6728,
+   "y": 0.0968,
+   "size": 0.03656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대체로 온난\n극지방 빙하 거의 없음",
+   "x": 0.6728,
+   "y": 0.2151,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "대서양",
+   "x": 0.6728,
+   "y": 0.4591,
+   "size": 0.03441,
+   "color": "#0E8A8A",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "판게아가 갈라지며\n대서양이 생김",
+   "x": 0.6728,
+   "y": 0.5624,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "공룡, 암모나이트,\n겉씨식물",
+   "x": 0.6728,
+   "y": 0.6892,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "신생대",
+   "x": 0.8897,
+   "y": 0.0968,
+   "size": 0.03656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "점점 한랭\n후기 빙하기 반복",
+   "x": 0.8897,
+   "y": 0.2151,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "현재와 비슷한\n수륙 분포",
+   "x": 0.8897,
+   "y": 0.5624,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "포유류, 속씨식물,\n인류",
+   "x": 0.8897,
+   "y": 0.6892,
+   "size": 0.03441,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "남세균(광합성)",
+   "x": 0.1344,
+   "y": 0.8957,
+   "size": 0.03656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "산소 증가",
+   "x": 0.3831,
+   "y": 0.8957,
+   "size": 0.03656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오존층 형성",
+   "x": 0.6319,
+   "y": 0.8957,
+   "size": 0.03656,
+   "color": "#1F2937",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "육상 진출",
+   "x": 0.8806,
+   "y": 0.8957,
+   "size": 0.03656,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

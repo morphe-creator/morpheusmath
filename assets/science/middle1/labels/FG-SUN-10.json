@@ -1,0 +1,119 @@
+{
+ "figureId": "FG-SUN-10",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "태양",
+   "x": 0.5,
+   "y": 0.6125,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "사자자리",
+   "x": 0.1344,
+   "y": 0.5467,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "봄",
+   "x": 0.325,
+   "y": 0.4333,
+   "size": 0.0336,
+   "color": "#2E9150",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "전갈자리",
+   "x": 0.5,
+   "y": 0.9342,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "여름",
+   "x": 0.5687,
+   "y": 0.7417,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "페가수스자리",
+   "x": 0.8656,
+   "y": 0.5467,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "가을",
+   "x": 0.675,
+   "y": 0.4333,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "오리온자리",
+   "x": 0.5,
+   "y": 0.1383,
+   "size": 0.0317,
+   "color": "white",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "겨울",
+   "x": 0.5687,
+   "y": 0.275,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "지구의 공전 방향",
+   "x": 0.0938,
+   "y": 0.7333,
+   "size": 0.0317,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "한밤중 남쪽 하늘에\n보이는 별자리",
+   "x": 0.0375,
+   "y": 0.05,
+   "size": 0.0336,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "top",
+   "bold": true
+  }
+ ]
+}

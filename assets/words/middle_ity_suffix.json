@@ -1,0 +1,1192 @@
+{
+  "description": "중등 -ity/-ty 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ity / -ty",
+    "meaning_ko": "성질·상태 명사",
+    "note_ko": "-ity/-ty는 형용사·동사 어간 뒤에 붙어 '그 성질·상태'를 나타내는 명사를 만듭니다. active→activity(활동), able→ability(능력), popular→popularity(인기), liber→liberty(자유)처럼 추상적인 성질·상태를 명사로 바꿀 때 쓰이며, 철자는 -ity와 -ty 두 가지로 나뉩니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ity",
+      "grade": "middle",
+      "name_ko": "-ity/-ty 접미어",
+      "name_en": "Suffix -ity/-ty",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "noun",
+      "words": [
+        {
+          "en": "activity",
+          "ko": "활동",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "After-school activity clubs meet every Tuesday afternoon.",
+          "example_ko": "방과 후 활동 동아리는 매주 화요일 오후에 모인다."
+        },
+        {
+          "en": "ability",
+          "ko": "능력",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Her ability to solve puzzles impressed the whole class.",
+          "example_ko": "퍼즐을 푸는 그녀의 능력은 반 전체를 놀라게 했다."
+        },
+        {
+          "en": "quality",
+          "ko": "질, 품질",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "Teachers check the quality of each science project before grading.",
+          "example_ko": "선생님들은 채점 전에 각 과학 프로젝트의 품질을 확인한다."
+        },
+        {
+          "en": "reality",
+          "ko": "현실",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The documentary showed the harsh reality of life in the desert.",
+          "example_ko": "그 다큐멘터리는 사막에서의 삶의 가혹한 현실을 보여 주었다."
+        },
+        {
+          "en": "possibility",
+          "ko": "가능성",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "There is a real possibility that our team will reach the finals.",
+          "example_ko": "우리 팀이 결승에 갈 가능성은 충분히 있다."
+        },
+        {
+          "en": "popularity",
+          "ko": "인기",
+          "pos": "noun",
+          "priority": 3,
+          "example_en": "The singer gained popularity after her song went viral online.",
+          "example_ko": "그 가수는 노래가 온라인에서 퍼진 뒤 인기를 얻었다."
+        },
+        {
+          "en": "creativity",
+          "ko": "창의성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The art teacher praised the creativity shown in every poster.",
+          "example_ko": "미술 선생님은 모든 포스터에 드러난 창의성을 칭찬했다."
+        },
+        {
+          "en": "responsibility",
+          "ko": "책임",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Taking care of the class pet is a big responsibility for one student.",
+          "example_ko": "반 애완동물을 돌보는 것은 한 학생에게 큰 책임이다."
+        },
+        {
+          "en": "curiosity",
+          "ko": "호기심",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "His curiosity about space led him to join the astronomy club.",
+          "example_ko": "우주에 대한 그의 호기심은 천문 동아리 가입으로 이어졌다."
+        },
+        {
+          "en": "productivity",
+          "ko": "생산성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "A quiet study room improved the productivity of our group work.",
+          "example_ko": "조용한 스터디룸이 우리 모둠 과제의 생산성을 높였다."
+        },
+        {
+          "en": "liberty",
+          "ko": "자유",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The statue in the park stands for liberty and justice.",
+          "example_ko": "공원의 그 조각상은 자유와 정의를 상징한다."
+        },
+        {
+          "en": "equality",
+          "ko": "평등",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Students debated equality in school rules during civics class.",
+          "example_ko": "학생들은 시민 수업 시간에 학교 규칙의 평등에 대해 토론했다."
+        },
+        {
+          "en": "complexity",
+          "ko": "복잡성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "The complexity of the math problem made several students ask for help.",
+          "example_ko": "그 수학 문제의 복잡성 때문에 여러 학생이 도움을 요청했다."
+        },
+        {
+          "en": "diversity",
+          "ko": "다양성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Our school celebrates diversity through a cultural food festival.",
+          "example_ko": "우리 학교는 문화 음식 축제를 통해 다양성을 기린다."
+        },
+        {
+          "en": "sensitivity",
+          "ko": "민감성, 감수성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "She showed sensitivity when her friend talked about a hard day.",
+          "example_ko": "친구가 힘든 하루에 대해 말할 때 그녀는 감수성을 보였다."
+        },
+        {
+          "en": "mobility",
+          "ko": "이동성, 기동성",
+          "pos": "noun",
+          "priority": 1,
+          "example_en": "The ramp gave wheelchair users better mobility around campus.",
+          "example_ko": "경사로는 휠체어 사용자가 캠퍼스를 더 잘 이동할 수 있게 했다."
+        },
+        {
+          "en": "reliability",
+          "ko": "신뢰성",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "We tested the reliability of the weather app before our field trip.",
+          "example_ko": "현장 학습 전에 우리는 날씨 앱의 신뢰성을 검사했다."
+        },
+        {
+          "en": "authority",
+          "ko": "권위, 권한",
+          "pos": "noun",
+          "priority": 2,
+          "example_en": "Only staff with authority may approve late passes to class.",
+          "example_ko": "권한이 있는 직원만 수업 지각 허가를 승인할 수 있다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "activity",
+            "ko": "활동",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "active(활동적인) + ity(상태) = 활동",
+            "parts": [
+              {
+                "form": "activ",
+                "role": "root",
+                "meaning_ko": "활동적인"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "After-school activity clubs meet every Tuesday afternoon.",
+          "example_ko": "방과 후 활동 동아리는 매주 화요일 오후에 모인다.",
+          "synonyms": [
+            {
+              "en": "action",
+              "ko": "행동"
+            },
+            {
+              "en": "event",
+              "ko": "행사"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inactivity",
+              "ko": "무활동"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "After-school _____ clubs meet every Tuesday afternoon.",
+            "blank_form": "activity",
+            "example_ko": "방과 후 활동 동아리는 매주 화요일 오후에 모인다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "activity",
+              "past": "activity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "ability",
+            "ko": "능력",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "able(할 수 있는) + ity(상태) = 능력",
+            "parts": [
+              {
+                "form": "abil",
+                "role": "root",
+                "meaning_ko": "할 수 있는"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Her ability to solve puzzles impressed the whole class.",
+          "example_ko": "퍼즐을 푸는 그녀의 능력은 반 전체를 놀라게 했다.",
+          "synonyms": [
+            {
+              "en": "skill",
+              "ko": "기술"
+            },
+            {
+              "en": "talent",
+              "ko": "재능"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inability",
+              "ko": "무능력"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Her _____ to solve puzzles impressed the whole class.",
+            "blank_form": "ability",
+            "example_ko": "퍼즐을 푸는 그녀의 능력은 반 전체를 놀라게 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "ability",
+              "past": "ability"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "quality",
+            "ko": "질, 품질",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "qual(질) + ity(상태) = 품질",
+            "parts": [
+              {
+                "form": "qual",
+                "role": "root",
+                "meaning_ko": "질"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Teachers check the quality of each science project before grading.",
+          "example_ko": "선생님들은 채점 전에 각 과학 프로젝트의 품질을 확인한다.",
+          "synonyms": [
+            {
+              "en": "standard",
+              "ko": "기준"
+            },
+            {
+              "en": "excellence",
+              "ko": "우수함"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inferiority",
+              "ko": "열등"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Teachers check the _____ of each science project before grading.",
+            "blank_form": "quality",
+            "example_ko": "선생님들은 채점 전에 각 과학 프로젝트의 품질을 확인한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "quality",
+              "past": "quality"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "reality",
+            "ko": "현실",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "real(실제의) + ity(상태) = 현실",
+            "parts": [
+              {
+                "form": "real",
+                "role": "root",
+                "meaning_ko": "실제의"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The documentary showed the harsh reality of life in the desert.",
+          "example_ko": "그 다큐멘터리는 사막에서의 삶의 가혹한 현실을 보여 주었다.",
+          "synonyms": [
+            {
+              "en": "truth",
+              "ko": "진실"
+            },
+            {
+              "en": "fact",
+              "ko": "사실"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fantasy",
+              "ko": "환상"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The documentary showed the harsh _____ of life in the desert.",
+            "blank_form": "reality",
+            "example_ko": "그 다큐멘터리는 사막에서의 삶의 가혹한 현실을 보여 주었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "reality",
+              "past": "reality"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "possibility",
+            "ko": "가능성",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "possible(가능한) + ity(상태) = 가능성",
+            "parts": [
+              {
+                "form": "possibil",
+                "role": "root",
+                "meaning_ko": "가능한"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "There is a real possibility that our team will reach the finals.",
+          "example_ko": "우리 팀이 결승에 갈 가능성은 충분히 있다.",
+          "synonyms": [
+            {
+              "en": "chance",
+              "ko": "기회"
+            },
+            {
+              "en": "option",
+              "ko": "선택"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "impossibility",
+              "ko": "불가능"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "There is a real _____ that our team will reach the finals.",
+            "blank_form": "possibility",
+            "example_ko": "우리 팀이 결승에 갈 가능성은 충분히 있다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "possibility",
+              "past": "possibility"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "popularity",
+            "ko": "인기",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "popular(인기 있는) + ity(상태) = 인기",
+            "parts": [
+              {
+                "form": "popular",
+                "role": "root",
+                "meaning_ko": "인기 있는"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The singer gained popularity after her song went viral online.",
+          "example_ko": "그 가수는 노래가 온라인에서 퍼진 뒤 인기를 얻었다.",
+          "synonyms": [
+            {
+              "en": "fame",
+              "ko": "명성"
+            },
+            {
+              "en": "appeal",
+              "ko": "매력"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unpopularity",
+              "ko": "인기 없음"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The singer gained _____ after her song went viral online.",
+            "blank_form": "popularity",
+            "example_ko": "그 가수는 노래가 온라인에서 퍼진 뒤 인기를 얻었다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "popularity",
+              "past": "popularity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "creativity",
+            "ko": "창의성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "creative(창의적인) + ity(상태) = 창의성",
+            "parts": [
+              {
+                "form": "creativ",
+                "role": "root",
+                "meaning_ko": "창의적인"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The art teacher praised the creativity shown in every poster.",
+          "example_ko": "미술 선생님은 모든 포스터에 드러난 창의성을 칭찬했다.",
+          "synonyms": [
+            {
+              "en": "imagination",
+              "ko": "상상력"
+            },
+            {
+              "en": "originality",
+              "ko": "독창성"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "conventionality",
+              "ko": "전통적임"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The art teacher praised the _____ shown in every poster.",
+            "blank_form": "creativity",
+            "example_ko": "미술 선생님은 모든 포스터에 드러난 창의성을 칭찬했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "creativity",
+              "past": "creativity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "responsibility",
+            "ko": "책임",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "responsible(책임 있는) + ity(상태) = 책임",
+            "parts": [
+              {
+                "form": "responsibil",
+                "role": "root",
+                "meaning_ko": "책임 있는"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Taking care of the class pet is a big responsibility for one student.",
+          "example_ko": "반 애완동물을 돌보는 것은 한 학생에게 큰 책임이다.",
+          "synonyms": [
+            {
+              "en": "duty",
+              "ko": "의무"
+            },
+            {
+              "en": "obligation",
+              "ko": "의무"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "irresponsibility",
+              "ko": "무책임"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Taking care of the class pet is a big _____ for one student.",
+            "blank_form": "responsibility",
+            "example_ko": "반 애완동물을 돌보는 것은 한 학생에게 큰 책임이다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "responsibility",
+              "past": "responsibility"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "curiosity",
+            "ko": "호기심",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "curious(호기심 많은) + ity(상태) = 호기심",
+            "parts": [
+              {
+                "form": "curios",
+                "role": "root",
+                "meaning_ko": "호기심 많은"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "His curiosity about space led him to join the astronomy club.",
+          "example_ko": "우주에 대한 그의 호기심은 천문 동아리 가입으로 이어졌다.",
+          "synonyms": [
+            {
+              "en": "interest",
+              "ko": "흥미"
+            },
+            {
+              "en": "inquisitiveness",
+              "ko": "탐구심"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "apathy",
+              "ko": "무관심"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "His _____ about space led him to join the astronomy club.",
+            "blank_form": "curiosity",
+            "example_ko": "우주에 대한 그의 호기심은 천문 동아리 가입으로 이어졌다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "curiosity",
+              "past": "curiosity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "productivity",
+            "ko": "생산성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "productive(생산적인) + ity(상태) = 생산성",
+            "parts": [
+              {
+                "form": "productiv",
+                "role": "root",
+                "meaning_ko": "생산적인"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "A quiet study room improved the productivity of our group work.",
+          "example_ko": "조용한 스터디룸이 우리 모둠 과제의 생산성을 높였다.",
+          "synonyms": [
+            {
+              "en": "efficiency",
+              "ko": "효율"
+            },
+            {
+              "en": "output",
+              "ko": "산출"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unproductivity",
+              "ko": "비생산"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A quiet study room improved the _____ of our group work.",
+            "blank_form": "productivity",
+            "example_ko": "조용한 스터디룸이 우리 모둠 과제의 생산성을 높였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "productivity",
+              "past": "productivity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "liberty",
+            "ko": "자유",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "liber(자유로운) + ty(상태) = 자유",
+            "parts": [
+              {
+                "form": "liber",
+                "role": "root",
+                "meaning_ko": "자유로운"
+              },
+              {
+                "form": "ty",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The statue in the park stands for liberty and justice.",
+          "example_ko": "공원의 그 조각상은 자유와 정의를 상징한다.",
+          "synonyms": [
+            {
+              "en": "freedom",
+              "ko": "자유"
+            },
+            {
+              "en": "independence",
+              "ko": "독립"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "captivity",
+              "ko": "억류"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The statue in the park stands for _____ and justice.",
+            "blank_form": "liberty",
+            "example_ko": "공원의 그 조각상은 자유와 정의를 상징한다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "liberty",
+              "past": "liberty"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "equality",
+            "ko": "평등",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "equal(같은) + ity(상태) = 평등",
+            "parts": [
+              {
+                "form": "equal",
+                "role": "root",
+                "meaning_ko": "같은"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Students debated equality in school rules during civics class.",
+          "example_ko": "학생들은 시민 수업 시간에 학교 규칙의 평등에 대해 토론했다.",
+          "synonyms": [
+            {
+              "en": "fairness",
+              "ko": "공정"
+            },
+            {
+              "en": "parity",
+              "ko": "동등"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inequality",
+              "ko": "불평등"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students debated _____ in school rules during civics class.",
+            "blank_form": "equality",
+            "example_ko": "학생들은 시민 수업 시간에 학교 규칙의 평등에 대해 토론했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "equality",
+              "past": "equality"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "complexity",
+            "ko": "복잡성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "complex(복잡한) + ity(상태) = 복잡성",
+            "parts": [
+              {
+                "form": "complex",
+                "role": "root",
+                "meaning_ko": "복잡한"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The complexity of the math problem made several students ask for help.",
+          "example_ko": "그 수학 문제의 복잡성 때문에 여러 학생이 도움을 요청했다.",
+          "synonyms": [
+            {
+              "en": "intricacy",
+              "ko": "난해함"
+            },
+            {
+              "en": "complication",
+              "ko": "복잡함"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "simplicity",
+              "ko": "단순함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ of the math problem made several students ask for help.",
+            "blank_form": "complexity",
+            "example_ko": "그 수학 문제의 복잡성 때문에 여러 학생이 도움을 요청했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "complexity",
+              "past": "complexity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "diversity",
+            "ko": "다양성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "diverse(다양한) + ity(상태) = 다양성",
+            "parts": [
+              {
+                "form": "divers",
+                "role": "root",
+                "meaning_ko": "다양한"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Our school celebrates diversity through a cultural food festival.",
+          "example_ko": "우리 학교는 문화 음식 축제를 통해 다양성을 기린다.",
+          "synonyms": [
+            {
+              "en": "variety",
+              "ko": "다양함"
+            },
+            {
+              "en": "range",
+              "ko": "범위"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uniformity",
+              "ko": "균일함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our school celebrates _____ through a cultural food festival.",
+            "blank_form": "diversity",
+            "example_ko": "우리 학교는 문화 음식 축제를 통해 다양성을 기린다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "diversity",
+              "past": "diversity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sensitivity",
+            "ko": "민감성, 감수성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sensitive(민감한) + ity(상태) = 민감성",
+            "parts": [
+              {
+                "form": "sensitiv",
+                "role": "root",
+                "meaning_ko": "민감한"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "She showed sensitivity when her friend talked about a hard day.",
+          "example_ko": "친구가 힘든 하루에 대해 말할 때 그녀는 감수성을 보였다.",
+          "synonyms": [
+            {
+              "en": "awareness",
+              "ko": "인식"
+            },
+            {
+              "en": "responsiveness",
+              "ko": "반응성"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "insensitivity",
+              "ko": "둔감함"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She showed _____ when her friend talked about a hard day.",
+            "blank_form": "sensitivity",
+            "example_ko": "친구가 힘든 하루에 대해 말할 때 그녀는 감수성을 보였다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sensitivity",
+              "past": "sensitivity"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "mobility",
+            "ko": "이동성, 기동성",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "mobile(이동 가능한) + ity(상태) = 이동성",
+            "parts": [
+              {
+                "form": "mobil",
+                "role": "root",
+                "meaning_ko": "이동 가능한"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "The ramp gave wheelchair users better mobility around campus.",
+          "example_ko": "경사로는 휠체어 사용자가 캠퍼스를 더 잘 이동할 수 있게 했다.",
+          "synonyms": [
+            {
+              "en": "movement",
+              "ko": "이동"
+            },
+            {
+              "en": "flexibility",
+              "ko": "유연성"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "immobility",
+              "ko": "부동"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The ramp gave wheelchair users better _____ around campus.",
+            "blank_form": "mobility",
+            "example_ko": "경사로는 휠체어 사용자가 캠퍼스를 더 잘 이동할 수 있게 했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "mobility",
+              "past": "mobility"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "reliability",
+            "ko": "신뢰성",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "reliable(믿을 수 있는) + ity(상태) = 신뢰성",
+            "parts": [
+              {
+                "form": "reliabil",
+                "role": "root",
+                "meaning_ko": "믿을 수 있는"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "We tested the reliability of the weather app before our field trip.",
+          "example_ko": "현장 학습 전에 우리는 날씨 앱의 신뢰성을 검사했다.",
+          "synonyms": [
+            {
+              "en": "dependability",
+              "ko": "믿음직함"
+            },
+            {
+              "en": "trustworthiness",
+              "ko": "신뢰할 수 있음"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unreliability",
+              "ko": "불안정"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We tested the _____ of the weather app before our field trip.",
+            "blank_form": "reliability",
+            "example_ko": "현장 학습 전에 우리는 날씨 앱의 신뢰성을 검사했다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "reliability",
+              "past": "reliability"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "authority",
+            "ko": "권위, 권한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "author(권위자) + ity(상태) = 권한",
+            "parts": [
+              {
+                "form": "author",
+                "role": "root",
+                "meaning_ko": "권위자"
+              },
+              {
+                "form": "ity",
+                "role": "suffix",
+                "meaning_ko": "상태·성질"
+              }
+            ]
+          },
+          "mainExample": "Only staff with authority may approve late passes to class.",
+          "example_ko": "권한이 있는 직원만 수업 지각 허가를 승인할 수 있다.",
+          "synonyms": [
+            {
+              "en": "power",
+              "ko": "권력"
+            },
+            {
+              "en": "command",
+              "ko": "지휘"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "submission",
+              "ko": "복종"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Only staff with _____ may approve late passes to class.",
+            "blank_form": "authority",
+            "example_ko": "권한이 있는 직원만 수업 지각 허가를 승인할 수 있다.",
+            "agreement": {
+              "word_class": "noun",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "authority",
+              "past": "authority"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,915 @@
+{
+  "id": "E-GR-B-06-T",
+  "familyId": "E-GR-B-06",
+  "titleKo": "12 5형식",
+  "subtitleKo": "목적어 뒤에 “그 목적어를 설명하는 말”이 더 필요한 핵심문장",
+  "goalKo": "5형식의 핵심 구조가 주어(S) + 동사(V) + 목적어(O) + 목적격보어(OC)임을 이해합니다. 목적어(O)와 목적격보어(OC)의 관계를 이해합니다.. 4형식의 두 목적어와 5형식의 목적어 + 목적격보어를 구분합니다. 2형식의 주격보어와 5형식의 목적격보어를 비교합니다. 5형식으로 자주 쓰이는 동사를 뜻의 무리로 가볍게 익힙니다. 마지막에는 제시어를 이용해 5형식 문장을 직접 만듭니다.",
+  "source": "theoryPagesFor + practiceBankFor (앱 표시와 같은 정답 위치 재배치)",
+  "pages": [
+    {
+      "title": "1. 4형식과 비슷해 보이지만 관계가 다르다",
+      "paragraphs": [
+        "4형식과 5형식은 모두 동사 뒤에 두 자리가 이어질 수 있습니다. 하지만 두 자리의 관계가 다릅니다.",
+        "<<She gave me a gift.>>  →  그녀는 나에게 선물을 주었다.\n동사 뒤  me / a gift\n관계  me ≠ a gift  ·  두 목적어 → 4형식",
+        "<<They made me happy.>>  →  그들은 나를 행복하게 만들었다.\n동사 뒤  me / happy\n관계  me → happy  ·  happy가 me를 설명 → 5형식",
+        "<<We call him Tom.>>  →  우리는 그를 Tom이라고 부른다.\n동사 뒤  him / Tom\n관계  him = Tom  ·  Tom이 him의 이름을 설명 → 5형식",
+        "이번 단원의 핵심  5형식은 동사 뒤에 말이 두 개 온다고 외우는 구조가 아닙니다. 먼저 목적어가 있고, 그 다음 말이 그 목적어의 상태·이름·모습을 설명합니다. 핵심은 O와 OC가 서로 관계를 이해하는 것입니다.",
+        "한 줄 정리  4형식은 “누구에게 + 무엇을”, 5형식은 “목적어 + 그 목적어에 대한 설명”입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b06-a1",
+          "prompt": "5형식의 핵심 구조로 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "S + V + O + OC",
+            "S + V",
+            "S + V + SC",
+            "S + V + IO + DO"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  S + V + O + OC",
+          "explanation": "5형식의 핵심 구조는 S + V + O + OC입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "2. 5형식의 기본 모습",
+      "paragraphs": [
+        "다음 문장을 읽어 봅시다.",
+        "<<They / made / me / happy>>를 역할 순서대로 보면 “그들은 / 만들었다 / 나를 / 행복한 상태가 되게”라는 구조가 보입니다.",
+        "S  →  누가?  →  <<They>>\nV  →  무엇을 했나?  →  <<made>>\nO  →  누구를?  →  <<me>>\nOC  →  그 목적어가 어떤 상태가 되게?  →  <<happy>>",
+        "한 줄 정리  5형식 = S + V + O + OC. 목적격보어(OC)는 목적어(O)를 설명합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b06-a2",
+          "prompt": "They made me happy.에서 me의 역할은?",
+          "sentence": "They made me happy.",
+          "options": [
+            "주어",
+            "목적어",
+            "목적격보어",
+            "수식어구"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  목적어",
+          "explanation": "me는 made의 대상이므로 목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-a3",
+          "prompt": "They made me happy.에서 happy의 역할은?",
+          "sentence": "They made me happy.",
+          "options": [
+            "동사",
+            "목적어",
+            "목적격보어",
+            "수식어구"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  목적격보어",
+          "explanation": "happy는 me의 상태를 설명하므로 목적격보어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "3. 목적어(O)는 동사의 대상",
+      "paragraphs": [
+        "3형식에서 배운 목적어와 같은 자리입니다. 동사가 필요로 하는 대상이 먼저 옵니다.",
+        "<<They made me happy.>>  →  목적어 <<me>>  ·  누구를 행복하게 만들었나? → 나를",
+        "<<We call him Tom.>>  →  목적어 <<him>>  ·  누구를 Tom이라고 부르나? → 그를",
+        "<<She kept the door open.>>  →  목적어 <<the door>>  ·  무엇을 열린 상태로 두었나? → 문을",
+        "한 줄 정리  목적어(O)는 동사의 대상이고, 그 뒤의 목적격보어(OC)가 그 목적어를 다시 설명합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b06-a5",
+          "prompt": "다음 중 5형식 문장은?",
+          "sentence": "",
+          "options": [
+            "Birds fly.",
+            "She is happy.",
+            "I like music.",
+            "They made me happy."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  They made me happy.",
+          "explanation": "me가 목적어이고 happy가 me를 설명합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "4. 목적격보어(OC)는 목적어를 설명한다",
+      "paragraphs": [
+        "목적격보어는 목적어가 “어떤 상태인지”, “무엇이라고 불리는지”, “무엇이 되었는지” 등을 설명하는 자리입니다.",
+        "<<They made me happy.>>  →  me → happy  ·  나를 → 행복하게",
+        "<<She kept the room clean.>>  →  the room → clean  ·  방을 → 깨끗한 상태로",
+        "<<We call him Tom.>>  →  him = Tom  ·  그를 → Tom이라고",
+        "<<They named the dog Coco.>>  →  the dog = Coco  ·  그 개를 → Coco라고",
+        "한 줄 정리  목적격보어를 찾을 때는 “이 말이 바로 앞 목적어를 설명하고 있는가?”를 확인합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b06-a4",
+          "prompt": "목적격보어를 찾을 때 가장 중요한 확인은?",
+          "sentence": "",
+          "options": [
+            "목적어 다음 말이 목적어를 설명하는가?",
+            "문장의 주어가 복수인지부터 확인하는가?",
+            "문장 안에 전치사가 하나라도 들어 있는가?",
+            "전체 문장이 길게 이어져 있는지 보는가?"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  목적어 다음 말이 목적어를 설명하는가?",
+          "explanation": "목적어 다음 말이 바로 그 목적어를 설명하는지 확인합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-a7",
+          "prompt": "We call him Tom.에서 him과 Tom의 관계는?",
+          "sentence": "We call him Tom.",
+          "options": [
+            "서로 관계가 없다.",
+            "him = Tom이라는 설명 관계이다.",
+            "둘 다 수식어구이다.",
+            "him은 주어이고 Tom은 동사이다."
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  him = Tom이라는 설명 관계이다.",
+          "explanation": "him과 Tom은 같은 대상을 가리키는 설명 관계입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "5. 2형식과 5형식을 비교하기",
+      "paragraphs": [
+        "보어는 앞의 대상을 설명한다는 점이 같습니다. 차이는 무엇을 설명하느냐입니다.",
+        "2형식  <<She is happy.>>  →  She → happy  ·  주어를 설명 → 주격보어(SC)",
+        "5형식  <<They made her happy.>>  →  her → happy  ·  목적어를 설명 → 목적격보어(OC)",
+        "2형식  <<Tom is a student.>>  →  Tom = a student",
+        "5형식  <<We call Tom a genius.>>  →  Tom = a genius",
+        "한 줄 정리  2형식의 보어는 주어를 설명하고, 5형식의 보어는 목적어를 설명합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b06-a6",
+          "prompt": "2형식과 5형식의 차이로 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "2형식 문장에는 동사 자리가 전혀 들어 있지 않다.",
+            "5형식 문장에는 목적어 자리가 전혀 들어 있지 않다.",
+            "2형식은 주어를 설명하고 5형식은 목적어를 설명한다.",
+            "2형식과 5형식은 자리의 구조가 완전히 똑같다."
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  2형식은 주어를 설명하고 5형식은 목적어를 설명한다.",
+          "explanation": "2형식은 주어를, 5형식은 목적어를 보어가 설명합니다.",
+          "isOxQuiz": false
+        }
+      ]
+    },
+    {
+      "title": "6. 형용사가 목적격보어가 되는 경우",
+      "paragraphs": [
+        "기초 5형식에서 가장 먼저 익힐 모습입니다. 형용사가 목적어의 상태를 설명합니다.",
+        "<<The news made me happy.>>  →  O <<me>> / OC <<happy>>  ·  그 소식은 나를 행복하게 만들었다.",
+        "<<Keep the door open.>>  →  O <<the door>> / OC <<open>>  ·  문을 열린 상태로 두어라.",
+        "<<I found the book interesting.>>  →  O <<the book>> / OC <<interesting>>  ·  나는 그 책이 흥미롭다고 느꼈다.",
+        "여기서 <<happy>>, <<open>>, <<interesting>>은 동사의 대상 자체가 아니라 목적어가 어떤 상태인지 설명합니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "7. 명사가 목적격보어가 되는 경우",
+      "paragraphs": [
+        "명사가 목적어의 이름, 지위, 역할 등을 설명할 수도 있습니다.",
+        "<<We call him Tom.>>  →  O <<him>> / OC <<Tom>>  ·  him = Tom",
+        "<<They named the dog Coco.>>  →  O <<the dog>> / OC <<Coco>>  ·  the dog = Coco",
+        "<<They elected Mina president.>>  →  O <<Mina>> / OC <<president>>  ·  Mina = president",
+        "이번 단원에서는 형용사와 명사 목적격보어를 중심으로 익힙니다. 뒤에서는 to부정사, 동사원형, 분사 등이 목적격보어 자리에 오는 경우도 별도로 배웁니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b06-a8",
+          "prompt": "다음 설명은 맞을까요?",
+          "sentence": "5형식은 동사 뒤에 단어가 두 개만 오면 된다.",
+          "options": [
+            "O",
+            "X"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "X",
+          "explanation": "중요한 것은 단어 수가 아니라 O와 OC의 설명 관계입니다.",
+          "isOxQuiz": true
+        }
+      ]
+    },
+    {
+      "title": "8. 수식어구가 붙어도 핵심 구조는 그대로",
+      "paragraphs": [
+        "5형식 문장에도 시간·장소·방법을 더하는 수식어구가 붙을 수 있습니다.",
+        "<<They made me happy yesterday.>>  →  핵심 <<They made me happy.>>  /  <<yesterday>>",
+        "<<We called him Tom at school.>>  →  핵심 <<We called him Tom.>>  /  <<at school>>",
+        "<<She kept the room clean all day.>>  →  핵심 <<She kept the room clean.>>  /  <<all day>>",
+        "한 줄 정리  수식어구를 걷어 냈을 때 S + V + O + OC가 남으면 핵심 구조는 5형식입니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "9. 5형식을 읽는 순서 · 세 단계만",
+      "paragraphs": [
+        "예문  <<They made me happy.>>",
+        "①  동사를 찾는다.  →  <<made>>",
+        "②  동사의 대상을 찾는다.  →  <<me>> → 목적어(O)",
+        "③  그 다음 말이 목적어를 설명하는지 본다.  →  <<happy>> → me의 상태를 설명 → OC",
+        "특히 ③번이 5형식의 핵심입니다. “목적어 다음에 말이 하나 더 있다”가 아니라 “그 말이 목적어와 연결되는가?”를 봅니다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": []
+    },
+    {
+      "title": "10. 5형식으로 자주 쓰이는 동사 · 마지막 한 줄 정리",
+      "paragraphs": [
+        "지금은 아래 동사들의 대표적인 5형식 쓰임을 먼저 익힙니다. 한 동사가 하나의 형식으로만 쓰이는 것은 아니며, 여러 형식으로 쓰이는 동사는 1~5형식을 모두 배운 뒤 따로 비교합니다.",
+        "상태를 만들거나 유지  <<make>>, <<keep>>, <<leave>>  ·  O를 ~하게 / ~한 상태로  ·  예: <<They made me happy.>>  /  <<Keep the door open.>>",
+        "이름을 붙이거나 부름  <<call>>, <<name>>  ·  O를 ~라고 부르다  ·  예: <<We call him Tom.>>  /  <<They named the dog Coco.>>",
+        "판단·발견  <<find>>, <<consider>>  ·  O가 ~하다고 여기다  ·  예: <<I found the book interesting.>>",
+        "선택·임명  <<elect>>  ·  O를 ~로 뽑다  ·  예: <<They elected Mina president.>>",
+        "동사 이름만 보고 형식을 정하기보다, 지금은 “5형식에서 이런 뜻으로 자주 만나는구나” 정도로 익히면 충분합니다.",
+        "마지막 한 줄 정리  5형식 = S + V + O + OC. 목적격보어(OC)는 목적어(O)의 상태·이름·역할 등을 설명합니다.",
+        "해석 : 주어는 목적어를 목적격보어로/하게 동사한다.",
+        "예) <<They made me happy.>> → 그들은 나를 행복하게 만들었다. / <<We call him Tom.>> → 우리는 그를 Tom이라고 부른다."
+      ],
+      "tables": [],
+      "steps": [],
+      "miniChecks": [
+        {
+          "id": "b06-b1",
+          "prompt": "She kept the door open.에서 목적어는?",
+          "sentence": "She kept the door open.",
+          "options": [
+            "She",
+            "kept",
+            "open",
+            "the door"
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  the door",
+          "explanation": "the door — kept의 대상입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-b2",
+          "prompt": "She kept the door open.에서 목적격보어는?",
+          "sentence": "She kept the door open.",
+          "options": [
+            "open",
+            "She",
+            "kept",
+            "the door"
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  open",
+          "explanation": "open — the door가 어떤 상태인지 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-b3",
+          "prompt": "We named the dog Coco.의 구조는?",
+          "sentence": "We named the dog Coco.",
+          "options": [
+            "S + V",
+            "S + V + O + OC",
+            "S + V + O",
+            "S + V + IO + DO"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  S + V + O + OC",
+          "explanation": "the dog(O) + Coco(OC)의 구조입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-b4",
+          "prompt": "I found the book interesting.에서 interesting이 설명하는 것은?",
+          "sentence": "I found the book interesting.",
+          "options": [
+            "I",
+            "found",
+            "the book",
+            "문장 전체"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  the book",
+          "explanation": "the book — interesting이 the book을 설명합니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-b5",
+          "prompt": "다음 중 4형식 문장은?",
+          "sentence": "",
+          "options": [
+            "They made me happy.",
+            "We call him Tom.",
+            "Keep the door open.",
+            "She gave me a gift."
+          ],
+          "correctIndex": 3,
+          "correctLabel": "④  She gave me a gift.",
+          "explanation": "me와 a gift는 각각 간접목적어와 직접목적어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-b6",
+          "prompt": "Tom is kind.와 They made Tom kind.의 차이로 알맞은 것은?",
+          "sentence": "",
+          "options": [
+            "앞은 주격보어, 뒤는 목적격보어이다.",
+            "두 kind 모두 주격보어이다.",
+            "두 kind 모두 목적어이다.",
+            "두 kind 모두 4형식 보어이다."
+          ],
+          "correctIndex": 0,
+          "correctLabel": "①  앞은 주격보어, 뒤는 목적격보어이다.",
+          "explanation": "Tom is kind에서는 kind가 SC, made Tom kind에서는 kind가 OC입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-b7",
+          "prompt": "They made me happy yesterday.에서 수식어구는?",
+          "sentence": "They made me happy yesterday.",
+          "options": [
+            "They",
+            "yesterday",
+            "me",
+            "happy"
+          ],
+          "correctIndex": 1,
+          "correctLabel": "②  yesterday",
+          "explanation": "yesterday — 시간 정보를 더하는 수식어입니다.",
+          "isOxQuiz": false
+        },
+        {
+          "id": "b06-b8",
+          "prompt": "They elected Mina president.에서 president의 역할은?",
+          "sentence": "They elected Mina president.",
+          "options": [
+            "목적어",
+            "간접목적어",
+            "목적격보어",
+            "수식어구"
+          ],
+          "correctIndex": 2,
+          "correctLabel": "③  목적격보어",
+          "explanation": "president는 Mina의 지위·역할을 설명하는 목적격보어입니다.",
+          "isOxQuiz": false
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "5형식",
+      "definition": "주어 + 동사 + 목적어 + 목적격보어로 핵심문장이 이루어지는 형식입니다."
+    },
+    {
+      "term": "목적어(O)",
+      "definition": "동사가 필요로 하는 대상입니다."
+    },
+    {
+      "term": "목적격보어(OC)",
+      "definition": "목적어의 상태·이름·역할 등을 설명하는 자리입니다."
+    },
+    {
+      "term": "주격보어(SC)",
+      "definition": "2형식에서 주어를 설명하는 자리입니다."
+    },
+    {
+      "term": "수식어구",
+      "definition": "완성된 핵심문장에 시간·장소·방법 등의 정보를 더하는 말입니다."
+    }
+  ],
+  "practice": [
+    {
+      "id": "b06-c1",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 소식은 나를 행복하게 만들었다.",
+      "correctWords": [
+        "The",
+        "news",
+        "made",
+        "me",
+        "happy"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The news–made–me–happy입니다. me가 목적어(O), happy가 me의 상태를 설명하는 목적격보어(OC)입니다. S + V + O + OC 5형식입니다."
+    },
+    {
+      "id": "b06-c2",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 문을 열어 둔다.",
+      "correctWords": [
+        "She",
+        "keeps",
+        "the",
+        "door",
+        "open"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–keeps–the door–open입니다. the door가 목적어, open이 그 상태를 설명하는 OC입니다. keep + O + OC 5형식입니다."
+    },
+    {
+      "id": "b06-c3",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그를 Tom이라고 부른다.",
+      "correctWords": [
+        "We",
+        "call",
+        "him",
+        "Tom"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–call–him–Tom입니다. him이 목적어, Tom이 him의 이름을 설명하는 OC입니다. him = Tom 설명 관계의 5형식입니다."
+    },
+    {
+      "id": "b06-c4",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 그 개의 이름을 Coco라고 지었다.",
+      "correctWords": [
+        "They",
+        "named",
+        "the",
+        "dog",
+        "Coco"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–named–the dog–Coco입니다. the dog가 목적어, Coco가 그 이름을 설명하는 OC입니다. the dog = Coco 5형식입니다."
+    },
+    {
+      "id": "b06-c5",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 책이 흥미롭다고 느꼈다.",
+      "correctWords": [
+        "I",
+        "found",
+        "the",
+        "book",
+        "interesting"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–found–the book–interesting입니다. the book이 목적어, interesting이 그 상태를 설명하는 OC입니다. O → OC 관계의 5형식입니다."
+    },
+    {
+      "id": "b06-c6",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 음악은 나를 편안하게 만든다.",
+      "correctWords": [
+        "The",
+        "music",
+        "makes",
+        "me",
+        "relaxed"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The music–makes–me–relaxed입니다. me가 목적어, relaxed가 me의 상태를 설명하는 OC입니다. S + V + O + OC 5형식입니다."
+    },
+    {
+      "id": "b06-c7",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 방을 깨끗하게 유지했다.",
+      "correctWords": [
+        "She",
+        "kept",
+        "the",
+        "room",
+        "clean"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–kept–the room–clean입니다. the room이 목적어, clean이 그 상태를 설명하는 OC입니다. keep + O + OC 5형식입니다."
+    },
+    {
+      "id": "b06-c8",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그 아기를 Mina라고 불렀다.",
+      "correctWords": [
+        "We",
+        "called",
+        "the",
+        "baby",
+        "Mina"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–called–the baby–Mina입니다. the baby가 목적어, Mina가 그 이름을 설명하는 OC입니다. the baby = Mina 5형식입니다."
+    },
+    {
+      "id": "b06-c9",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 Mina를 회장으로 선출했다.",
+      "correctWords": [
+        "They",
+        "elected",
+        "Mina",
+        "president"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–elected–Mina–president입니다. Mina가 목적어, president가 지위·역할을 설명하는 OC입니다. Mina = president 5형식입니다."
+    },
+    {
+      "id": "b06-c10",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 창문을 열린 채로 두었다.",
+      "correctWords": [
+        "He",
+        "left",
+        "the",
+        "window",
+        "open"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–left–the window–open입니다. the window가 목적어, open이 그 상태를 설명하는 OC입니다. leave + O + OC 5형식입니다."
+    },
+    {
+      "id": "b06-c11",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 그를 주장으로 만들었다.",
+      "correctWords": [
+        "They",
+        "made",
+        "him",
+        "captain"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–made–him–captain입니다. him이 목적어, captain이 역할·지위를 설명하는 OC입니다. him = captain 5형식입니다."
+    },
+    {
+      "id": "b06-c12",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 그녀를 정직하다고 여긴다.",
+      "correctWords": [
+        "We",
+        "consider",
+        "her",
+        "honest"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–consider–her–honest입니다. her가 목적어, honest가 그 상태를 설명하는 OC입니다. 판단·발견 동사의 5형식입니다."
+    },
+    {
+      "id": "b06-c13",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 문을 닫힌 채로 두었다.",
+      "correctWords": [
+        "She",
+        "left",
+        "the",
+        "door",
+        "closed"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–left–the door–closed입니다. the door가 목적어, closed가 그 상태를 설명하는 OC입니다. leave + O + OC 5형식입니다."
+    },
+    {
+      "id": "b06-c14",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 그 고양이를 Momo라고 부른다.",
+      "correctWords": [
+        "They",
+        "call",
+        "the",
+        "cat",
+        "Momo"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–call–the cat–Momo입니다. the cat이 목적어, Momo가 그 이름을 설명하는 OC입니다. the cat = Momo 5형식입니다."
+    },
+    {
+      "id": "b06-c15",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 그 영화가 지루하다고 느꼈다.",
+      "correctWords": [
+        "I",
+        "found",
+        "the",
+        "movie",
+        "boring"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–found–the movie–boring입니다. the movie가 목적어, boring이 그 상태를 설명하는 OC입니다. O → OC 관계의 5형식입니다."
+    },
+    {
+      "id": "b06-c16",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 어제 나를 행복하게 만들었다.",
+      "correctWords": [
+        "They",
+        "made",
+        "me",
+        "happy",
+        "yesterday"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–made–me–happy입니다. me(O) → happy(OC) 설명 관계입니다. yesterday는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c17",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 학교에서 그를 Tom이라고 불렀다.",
+      "correctWords": [
+        "We",
+        "called",
+        "him",
+        "Tom",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–called–him–Tom입니다. him(O) = Tom(OC) 이름 설명 관계입니다. at school은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c18",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 하루 종일 방을 깨끗하게 유지했다.",
+      "correctWords": [
+        "She",
+        "kept",
+        "the",
+        "room",
+        "clean",
+        "all",
+        "day"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–kept–the room–clean입니다. the room(O) → clean(OC) 상태 설명입니다. all day는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c19",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 소식은 아침에 나를 행복하게 만들었다.",
+      "correctWords": [
+        "The",
+        "news",
+        "made",
+        "me",
+        "happy",
+        "in",
+        "the",
+        "morning"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The news–made–me–happy입니다. me(O) → happy(OC)입니다. in the morning은 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c20",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 집에서 창문을 열린 채로 두었다.",
+      "correctWords": [
+        "He",
+        "left",
+        "the",
+        "window",
+        "open",
+        "at",
+        "home"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–left–the window–open입니다. the window(O) → open(OC)입니다. at home은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c21",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 방과 후에 그 개의 이름을 Coco라고 지었다.",
+      "correctWords": [
+        "They",
+        "named",
+        "the",
+        "dog",
+        "Coco",
+        "after",
+        "class"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–named–the dog–Coco입니다. the dog(O) = Coco(OC)입니다. after class는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c22",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "나는 어제 그 책이 흥미롭다고 느꼈다.",
+      "correctWords": [
+        "I",
+        "found",
+        "the",
+        "book",
+        "interesting",
+        "yesterday"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 I–found–the book–interesting입니다. the book(O) → interesting(OC)입니다. yesterday는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c23",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 하루 종일 문을 열어 둔다.",
+      "correctWords": [
+        "She",
+        "keeps",
+        "the",
+        "door",
+        "open",
+        "all",
+        "day"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–keeps–the door–open입니다. the door(O) → open(OC)입니다. all day는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c24",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 집에서 그를 Tom이라고 부른다.",
+      "correctWords": [
+        "We",
+        "call",
+        "him",
+        "Tom",
+        "at",
+        "home"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–call–him–Tom입니다. him(O) = Tom(OC)입니다. at home은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c25",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 학교에서 Mina를 회장으로 선출했다.",
+      "correctWords": [
+        "They",
+        "elected",
+        "Mina",
+        "president",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–elected–Mina–president입니다. Mina(O) = president(OC)입니다. at school은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c26",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그 음악은 아침에 나를 편안하게 만든다.",
+      "correctWords": [
+        "The",
+        "music",
+        "makes",
+        "me",
+        "relaxed",
+        "in",
+        "the",
+        "morning"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 The music–makes–me–relaxed입니다. me(O) → relaxed(OC)입니다. in the morning은 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c27",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그녀는 집에서 방을 깨끗하게 유지했다.",
+      "correctWords": [
+        "She",
+        "kept",
+        "the",
+        "room",
+        "clean",
+        "at",
+        "home"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 She–kept–the room–clean입니다. the room(O) → clean(OC)입니다. at home은 장소를 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c28",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "우리는 어제 그 아기를 Mina라고 불렀다.",
+      "correctWords": [
+        "We",
+        "called",
+        "the",
+        "baby",
+        "Mina",
+        "yesterday"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 We–called–the baby–Mina입니다. the baby(O) = Mina(OC)입니다. yesterday는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c29",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그는 방과 후에 문을 열린 채로 두었다.",
+      "correctWords": [
+        "He",
+        "left",
+        "the",
+        "door",
+        "open",
+        "after",
+        "class"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 He–left–the door–open입니다. the door(O) → open(OC)입니다. after class는 시간을 더하는 수식어구입니다."
+    },
+    {
+      "id": "b06-c30",
+      "kind": "compose",
+      "prompt": "한글로 주어진 말을 영어 문장으로 만드세요.",
+      "sentence": "",
+      "koreanGloss": "그들은 학교에서 그를 주장으로 만들었다.",
+      "correctWords": [
+        "They",
+        "made",
+        "him",
+        "captain",
+        "at",
+        "school"
+      ],
+      "distractors": [],
+      "explanation": "핵심은 They–made–him–captain입니다. him(O) = captain(OC)입니다. at school은 장소를 더하는 수식어구입니다."
+    }
+  ]
+}

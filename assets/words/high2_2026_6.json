@@ -1,0 +1,350 @@
+{
+  "description": "2026년 6월 고2 전국연합학력평가 영어 문제지 기반 고2 필수 어휘 (18~45번 주요 지문, 지문당 18~22개 우선순위 어휘 + 유의어/반의어, H2.26.6.18 ~ H2.26.6.45)",
+  "themes": [
+    {
+      "id": "H2.26.6.18",
+      "grade": "high",
+      "name_ko": "고2 26.6 모의 18번 (목적)",
+      "name_en": "H2.26.6.18 Purpose of the Text",
+      "words": [
+        {"en": "purpose", "ko": "목적"},
+        {"en": "appropriate", "ko": "적절한"},
+        {"en": "text", "ko": "글"},
+        {"en": "announce", "ko": "발표하다"},
+        {"en": "change", "ko": "변경"},
+        {"en": "schedule", "ko": "일정"},
+        {"en": "encourage", "ko": "격려하다"},
+        {"en": "participation", "ko": "참여"},
+        {"en": "donate", "ko": "기부하다"},
+        {"en": "support", "ko": "지원"},
+        {"en": "community", "ko": "지역사회"}
+      ],
+      "groups": []
+    },
+    {
+      "id": "H2.26.6.21",
+      "grade": "high",
+      "name_ko": "고2 26.6 모의 21번 (황금시대)",
+      "name_en": "H2.26.6.21 Golden Ages",
+      "words": [
+        {"en": "golden", "ko": "황금의"},
+        {"en": "age", "ko": "시대"},
+        {"en": "era", "ko": "시대"},
+        {"en": "peak", "ko": "절정"},
+        {"en": "explosive", "ko": "폭발적인"},
+        {"en": "growth", "ko": "성장"},
+        {"en": "innovation", "ko": "혁신"},
+        {"en": "pioneer", "ko": "선구자"},
+        {"en": "achievement", "ko": "업적"},
+        {"en": "decline", "ko": "쇠퇴"},
+        {"en": "post", "ko": "이후의"},
+        {"en": "rapid", "ko": "급속한"},
+        {"en": "impact", "ko": "영향"},
+        {"en": "society", "ko": "사회"},
+        {"en": "sustainable", "ko": "지속 가능한"},
+        {"en": "trend", "ko": "경향"},
+        {"en": "adoption", "ko": "채택"},
+        {"en": "creative", "ko": "창의적인"},
+        {"en": "transform", "ko": "변화시키다"},
+        {"en": "revolution", "ko": "혁명"},
+        {"en": "prosperity", "ko": "번영"},
+        {"en": "stagnation", "ko": "정체"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "golden", "ko": "황금의"},
+          "synonyms": [{"en": "peak", "ko": "절정의", "example": "The peak of creativity."}],
+          "antonyms": [{"en": "dark", "ko": "암흑의", "example": "A dark period followed."}],
+          "mainExample": "The golden age of innovation brought explosive growth.",
+          "difference": "Golden age emphasizes the best and most prosperous time; dark age means a period of decline."
+        },
+        {
+          "essential": {"en": "explosive", "ko": "폭발적인"},
+          "synonyms": [{"en": "rapid", "ko": "급속한", "example": "Rapid adoption changed everything."}],
+          "antonyms": [{"en": "gradual", "ko": "점진적인", "example": "Gradual change is safer."}],
+          "mainExample": "Explosive growth followed the new era.",
+          "difference": "Explosive means sudden and dramatic; gradual means slow and steady."
+        },
+        {
+          "essential": {"en": "decline", "ko": "쇠퇴"},
+          "synonyms": [{"en": "stagnation", "ko": "정체", "example": "Economic stagnation lasted years."}],
+          "antonyms": [{"en": "prosperity", "ko": "번영", "example": "The era of prosperity."}],
+          "mainExample": "After the peak came a long period of decline.",
+          "difference": "Decline is a downward trend; prosperity is success and growth."
+        },
+        {
+          "essential": {"en": "pioneer", "ko": "선구자"},
+          "synonyms": [{"en": "innovator", "ko": "혁신가", "example": "Innovators drove the change."}],
+          "antonyms": [{"en": "follower", "ko": "추종자", "example": "Followers copied later."}],
+          "mainExample": "Pioneers of the golden age transformed society.",
+          "difference": "Pioneer is the first to explore or create; follower adopts later."
+        }
+      ]
+    },
+    {
+      "id": "H2.26.6.22",
+      "grade": "high",
+      "name_ko": "고2 26.6 모의 22번 (인공지능과 정체성)",
+      "name_en": "H2.26.6.22 AI and Identity",
+      "words": [
+        {"en": "artificial", "ko": "인공의"},
+        {"en": "intelligence", "ko": "지능"},
+        {"en": "identity", "ko": "정체성"},
+        {"en": "development", "ko": "발달"},
+        {"en": "perspective", "ko": "관점"},
+        {"en": "past", "ko": "과거"},
+        {"en": "present", "ko": "현재"},
+        {"en": "community", "ko": "공동체"},
+        {"en": "communication", "ko": "의사소통"},
+        {"en": "teenager", "ko": "청소년"},
+        {"en": "founder", "ko": "창립자"},
+        {"en": "impact", "ko": "영향"},
+        {"en": "rapid", "ko": "급속한"},
+        {"en": "transform", "ko": "변화시키다"},
+        {"en": "challenge", "ko": "도전"},
+        {"en": "opportunity", "ko": "기회"},
+        {"en": "ethical", "ko": "윤리적인"},
+        {"en": "concern", "ko": "우려"},
+        {"en": "benefit", "ko": "이익"},
+        {"en": "risk", "ko": "위험"},
+        {"en": "society", "ko": "사회"},
+        {"en": "human", "ko": "인간의"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "artificial", "ko": "인공의"},
+          "synonyms": [{"en": "synthetic", "ko": "합성의", "example": "Synthetic materials replaced natural ones."}],
+          "antonyms": [{"en": "natural", "ko": "자연의", "example": "Natural intelligence is unique."}],
+          "mainExample": "Artificial intelligence is reshaping identity.",
+          "difference": "Artificial is man-made; natural exists without human design."
+        },
+        {
+          "essential": {"en": "identity", "ko": "정체성"},
+          "synonyms": [{"en": "self", "ko": "자아", "example": "The search for self in the digital age."}],
+          "antonyms": [{"en": "anonymity", "ko": "익명성", "example": "Anonymity online can be risky."}],
+          "mainExample": "Teenagers explore identity through new communication tools.",
+          "difference": "Identity is who you are; anonymity hides identity."
+        },
+        {
+          "essential": {"en": "challenge", "ko": "도전"},
+          "synonyms": [{"en": "threat", "ko": "위협", "example": "A threat to traditional values."}],
+          "antonyms": [{"en": "opportunity", "ko": "기회", "example": "An opportunity for growth."}],
+          "mainExample": "AI presents both challenge and opportunity for society.",
+          "difference": "Challenge tests us; opportunity offers positive possibility."
+        }
+      ]
+    },
+    {
+      "id": "H2.26.6.31",
+      "grade": "high",
+      "name_ko": "고2 26.6 모의 31번 (과거와 현재의 영향)",
+      "name_en": "H2.26.6.31 Past vs Present Effects",
+      "words": [
+        {"en": "effect", "ko": "영향"},
+        {"en": "positive", "ko": "긍정적인"},
+        {"en": "negative", "ko": "부정적인"},
+        {"en": "chart", "ko": "차트"},
+        {"en": "data", "ko": "자료"},
+        {"en": "trend", "ko": "경향"},
+        {"en": "increase", "ko": "증가"},
+        {"en": "decrease", "ko": "감소"},
+        {"en": "adoption", "ko": "채택"},
+        {"en": "rate", "ko": "비율"},
+        {"en": "survey", "ko": "조사"},
+        {"en": "population", "ko": "인구"},
+        {"en": "percent", "ko": "퍼센트"},
+        {"en": "past", "ko": "과거"},
+        {"en": "present", "ko": "현재"},
+        {"en": "compare", "ko": "비교하다"},
+        {"en": "significant", "ko": "상당한"},
+        {"en": "gradual", "ko": "점진적인"},
+        {"en": "dramatic", "ko": "극적인"},
+        {"en": "stable", "ko": "안정적인"},
+        {"en": "fluctuate", "ko": "변동하다"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "positive", "ko": "긍정적인"},
+          "synonyms": [{"en": "beneficial", "ko": "유익한", "example": "Beneficial effects on health."}],
+          "antonyms": [{"en": "negative", "ko": "부정적인", "example": "Negative impact on the environment."}],
+          "mainExample": "The chart shows both positive and negative effects over time.",
+          "difference": "Positive brings advantage; negative causes harm or loss."
+        },
+        {
+          "essential": {"en": "dramatic", "ko": "극적인"},
+          "synonyms": [{"en": "significant", "ko": "상당한", "example": "A significant rise in adoption."}],
+          "antonyms": [{"en": "gradual", "ko": "점진적인", "example": "Gradual improvement is sustainable."}],
+          "mainExample": "Dramatic changes appeared after 2015.",
+          "difference": "Dramatic is sudden and striking; gradual happens slowly."
+        }
+      ]
+    },
+    {
+      "id": "H2.26.6.36",
+      "grade": "high",
+      "name_ko": "고2 26.6 모의 36번 (전문가와 발명)",
+      "name_en": "H2.26.6.36 Experts and Inventions",
+      "words": [
+        {"en": "expert", "ko": "전문가"},
+        {"en": "invention", "ko": "발명"},
+        {"en": "presentation", "ko": "발표"},
+        {"en": "order", "ko": "순서"},
+        {"en": "sequence", "ko": "순서"},
+        {"en": "creative", "ko": "창의적인"},
+        {"en": "process", "ko": "과정"},
+        {"en": "idea", "ko": "아이디어"},
+        {"en": "develop", "ko": "개발하다"},
+        {"en": "prototype", "ko": "시제품"},
+        {"en": "patent", "ko": "특허"},
+        {"en": "market", "ko": "시장"},
+        {"en": "impact", "ko": "영향"},
+        {"en": "society", "ko": "사회"},
+        {"en": "technology", "ko": "기술"},
+        {"en": "breakthrough", "ko": "획기적 발전"},
+        {"en": "research", "ko": "연구"},
+        {"en": "collaboration", "ko": "협력"},
+        {"en": "failure", "ko": "실패"},
+        {"en": "success", "ko": "성공"},
+        {"en": "iteration", "ko": "반복"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "invention", "ko": "발명"},
+          "synonyms": [{"en": "breakthrough", "ko": "획기적 발전", "example": "A major breakthrough in medicine."}],
+          "antonyms": [{"en": "imitation", "ko": "모방", "example": "Imitation is easier than invention."}],
+          "mainExample": "The invention changed how people communicate.",
+          "difference": "Invention creates something new; imitation copies existing things."
+        },
+        {
+          "essential": {"en": "collaboration", "ko": "협력"},
+          "synonyms": [{"en": "cooperation", "ko": "협조", "example": "International cooperation sped up research."}],
+          "antonyms": [{"en": "competition", "ko": "경쟁", "example": "Competition can drive innovation too."}],
+          "mainExample": "Collaboration among experts led to faster success.",
+          "difference": "Collaboration is working together; competition is rivaling."
+        }
+      ]
+    },
+    {
+      "id": "H2.26.6.38",
+      "grade": "high",
+      "name_ko": "고2 26.6 모의 38번 (공동체와 관점)",
+      "name_en": "H2.26.6.38 Community and Perspectives",
+      "words": [
+        {"en": "community", "ko": "공동체"},
+        {"en": "perspective", "ko": "관점"},
+        {"en": "past", "ko": "과거"},
+        {"en": "view", "ko": "견해"},
+        {"en": "change", "ko": "변화"},
+        {"en": "tradition", "ko": "전통"},
+        {"en": "modern", "ko": "현대의"},
+        {"en": "value", "ko": "가치"},
+        {"en": "belief", "ko": "믿음"},
+        {"en": "individual", "ko": "개인"},
+        {"en": "collective", "ko": "집단의"},
+        {"en": "identity", "ko": "정체성"},
+        {"en": "belong", "ko": "소속되다"},
+        {"en": "exclude", "ko": "배제하다"},
+        {"en": "include", "ko": "포함하다"},
+        {"en": "diverse", "ko": "다양한"},
+        {"en": "unity", "ko": "통일"},
+        {"en": "conflict", "ko": "갈등"},
+        {"en": "harmony", "ko": "조화"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "community", "ko": "공동체"},
+          "synonyms": [{"en": "society", "ko": "사회", "example": "A society that values diversity."}],
+          "antonyms": [{"en": "isolation", "ko": "고립", "example": "Isolation harms mental health."}],
+          "mainExample": "The community struggled with changing traditions.",
+          "difference": "Community is a group with shared bonds; isolation is being alone."
+        },
+        {
+          "essential": {"en": "harmony", "ko": "조화"},
+          "synonyms": [{"en": "unity", "ko": "통일", "example": "Unity brought strength to the group."}],
+          "antonyms": [{"en": "conflict", "ko": "갈등", "example": "Conflict arose from different beliefs."}],
+          "mainExample": "They sought harmony between tradition and modern values.",
+          "difference": "Harmony is peaceful agreement; conflict is disagreement or clash."
+        }
+      ]
+    },
+    {
+      "id": "H2.26.6.41",
+      "grade": "high",
+      "name_ko": "고2 26.6 모의 41번 (저자 관점)",
+      "name_en": "H2.26.6.41 Author's View",
+      "words": [
+        {"en": "author", "ko": "저자"},
+        {"en": "view", "ko": "관점"},
+        {"en": "perspective", "ko": "관점"},
+        {"en": "commercial", "ko": "상업적인"},
+        {"en": "business", "ko": "사업"},
+        {"en": "predictability", "ko": "예측 가능성"},
+        {"en": "certainty", "ko": "확실성"},
+        {"en": "quality", "ko": "품질"},
+        {"en": "sport", "ko": "스포츠"},
+        {"en": "competition", "ko": "경쟁"},
+        {"en": "unpredictable", "ko": "예측 불가능한"},
+        {"en": "attract", "ko": "끌어들이다"},
+        {"en": "attendance", "ko": "관중"},
+        {"en": "profit", "ko": "이익"},
+        {"en": "league", "ko": "리그"},
+        {"en": "variability", "ko": "변동성"},
+        {"en": "performance", "ko": "수행"},
+        {"en": "injury", "ko": "부상"},
+        {"en": "weather", "ko": "날씨"},
+        {"en": "opponent", "ko": "상대"},
+        {"en": "score", "ko": "점수"},
+        {"en": "crowd", "ko": "관중"},
+        {"en": "exhilarating", "ko": "짜릿한"},
+        {"en": "financial", "ko": "재정적인"},
+        {"en": "success", "ko": "성공"}
+      ],
+      "groups": []
+    },
+    {
+      "id": "H2.26.6.43",
+      "grade": "high",
+      "name_ko": "고2 26.6 모의 43번 (연구자와 정체성)",
+      "name_en": "H2.26.6.43 Researcher and Identity",
+      "words": [
+        {"en": "researcher", "ko": "연구자"},
+        {"en": "founder", "ko": "창립자"},
+        {"en": "teenager", "ko": "청소년"},
+        {"en": "identity", "ko": "정체성"},
+        {"en": "community", "ko": "공동체"},
+        {"en": "communication", "ko": "의사소통"},
+        {"en": "development", "ko": "발달"},
+        {"en": "influence", "ko": "영향"},
+        {"en": "digital", "ko": "디지털의"},
+        {"en": "online", "ko": "온라인"},
+        {"en": "offline", "ko": "오프라인"},
+        {"en": "belong", "ko": "소속감"},
+        {"en": "pressure", "ko": "압력"},
+        {"en": "support", "ko": "지원"},
+        {"en": "self", "ko": "자아"},
+        {"en": "expression", "ko": "표현"},
+        {"en": "peer", "ko": "또래"},
+        {"en": "role", "ko": "역할"},
+        {"en": "model", "ko": "모델"},
+        {"en": "challenge", "ko": "도전"},
+        {"en": "resilience", "ko": "회복력"}
+      ],
+      "groups": [
+        {
+          "essential": {"en": "identity", "ko": "정체성"},
+          "synonyms": [{"en": "self", "ko": "자아", "example": "The search for self during teenage years."}],
+          "antonyms": [{"en": "conformity", "ko": "동조", "example": "Conformity can suppress individual identity."}],
+          "mainExample": "Teenagers form identity through online and offline communication.",
+          "difference": "Identity is personal sense of self; conformity is following the group."
+        },
+        {
+          "essential": {"en": "resilience", "ko": "회복력"},
+          "synonyms": [{"en": "strength", "ko": "강인함", "example": "Inner strength helped her recover."}],
+          "antonyms": [{"en": "fragility", "ko": "취약함", "example": "Fragility made coping harder."}],
+          "mainExample": "The researcher studied resilience in digital communities.",
+          "difference": "Resilience is the ability to recover; fragility is easy to break."
+        }
+      ]
+    }
+  ]
+}

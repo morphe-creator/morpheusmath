@@ -1,0 +1,289 @@
+{
+ "figureId": "FG-ME-08",
+ "canvas": [
+  1600,
+  1200
+ ],
+ "labels": [
+  {
+   "text": "미는 힘 10 N",
+   "x": 0.1391,
+   "y": 0.0675,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미는 힘",
+   "x": 0.0437,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력",
+   "x": 0.0437,
+   "y": 0.2083,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상자의 상태",
+   "x": 0.0437,
+   "y": 0.5167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "정지",
+   "x": 0.1388,
+   "y": 0.6042,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력",
+   "x": 0.0437,
+   "y": 0.7083,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "10 N",
+   "x": 0.1388,
+   "y": 0.825,
+   "size": 0.0485,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미는 힘 20 N",
+   "x": 0.3828,
+   "y": 0.0675,
+   "size": 0.0336,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미는 힘",
+   "x": 0.2875,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력",
+   "x": 0.2875,
+   "y": 0.2083,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상자의 상태",
+   "x": 0.2875,
+   "y": 0.5167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "정지",
+   "x": 0.3825,
+   "y": 0.6042,
+   "size": 0.0317,
+   "color": "#1F63C4",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력",
+   "x": 0.2875,
+   "y": 0.7083,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "20 N",
+   "x": 0.3825,
+   "y": 0.825,
+   "size": 0.0485,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미는 힘 30 N",
+   "x": 0.6266,
+   "y": 0.0675,
+   "size": 0.0336,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미는 힘",
+   "x": 0.5312,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력",
+   "x": 0.5312,
+   "y": 0.2083,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상자의 상태",
+   "x": 0.5312,
+   "y": 0.5167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "정지\n(움직이기 직전)",
+   "x": 0.6262,
+   "y": 0.6042,
+   "size": 0.028,
+   "color": "#F2872C",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력",
+   "x": 0.5312,
+   "y": 0.7083,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "30 N",
+   "x": 0.6262,
+   "y": 0.825,
+   "size": 0.0485,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미는 힘 40 N",
+   "x": 0.8703,
+   "y": 0.0675,
+   "size": 0.0336,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "미는 힘",
+   "x": 0.775,
+   "y": 0.1667,
+   "size": 0.0271,
+   "color": "#1F63C4",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력",
+   "x": 0.775,
+   "y": 0.2083,
+   "size": 0.0271,
+   "color": "#D8453B",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "상자의 상태",
+   "x": 0.775,
+   "y": 0.5167,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "움직이기 시작",
+   "x": 0.87,
+   "y": 0.6042,
+   "size": 0.0317,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "마찰력",
+   "x": 0.775,
+   "y": 0.7083,
+   "size": 0.0271,
+   "color": "#4A5568",
+   "ha": "left",
+   "va": "center",
+   "bold": true
+  },
+  {
+   "text": "40 N보다\n작다",
+   "x": 0.87,
+   "y": 0.825,
+   "size": 0.0392,
+   "color": "#D8453B",
+   "ha": "center",
+   "va": "center",
+   "bold": true
+  }
+ ]
+}

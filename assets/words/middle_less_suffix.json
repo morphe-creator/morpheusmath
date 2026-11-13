@@ -1,0 +1,1260 @@
+{
+  "description": "중등 -less 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-less",
+    "meaning_ko": "~이 없는, ~이 결여된",
+    "note_ko": "-less는 '~이 없다(without)'는 뜻의 형용사 접미어입니다. home→homeless(집 없는), harm→harmless(해가 없는), use→useless(쓸모 없는)처럼 명사·동사 어근 뒤에 붙습니다. -ful(가득한)과 짝을 이루어 반대 뜻이 되는 경우가 많습니다: careful(조심하는)↔careless(부주의한), helpful(도움이 되는)↔helpless(무력한)."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_less",
+      "grade": "middle",
+      "name_ko": "-less 접미어",
+      "name_en": "Suffix -less",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adjective",
+      "words": [
+        {
+          "en": "careless",
+          "ko": "부주의한, 조심성 없는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "A careless mistake cost the team the game.",
+          "example_ko": "부주의한 실수가 팀의 경기 패배를 초래했다."
+        },
+        {
+          "en": "homeless",
+          "ko": "집 없는, 노숙하는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The charity helps homeless people find warm shelter.",
+          "example_ko": "그 자선단체는 노숙인들이 따뜻한 쉼터를 찾도록 돕는다."
+        },
+        {
+          "en": "harmless",
+          "ko": "해가 없는, 무해한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The spider in the corner is harmless, so do not worry.",
+          "example_ko": "구석의 거미는 해가 없으니 걱정하지 마라."
+        },
+        {
+          "en": "endless",
+          "ko": "끝없는, 무한한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The students faced endless homework during exam week.",
+          "example_ko": "학생들은 시험 주간에 끝없는 숙제에 직면했다."
+        },
+        {
+          "en": "useless",
+          "ko": "쓸모없는, 소용없는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The broken pen was useless for the writing test.",
+          "example_ko": "고장 난 펜은 쓰기 시험에 쓸모없었다."
+        },
+        {
+          "en": "toothless",
+          "ko": "이빨 없는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The old dog smiled with a toothless grin.",
+          "example_ko": "늙은 개가 이빨 없는 미소로 웃었다."
+        },
+        {
+          "en": "fearless",
+          "ko": "겁 없는, 대담한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The fearless firefighter ran into the burning building.",
+          "example_ko": "겁 없는 소방관이 불타는 건물 안으로 달려 들어갔다."
+        },
+        {
+          "en": "hopeless",
+          "ko": "희망 없는, 가망 없는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The team felt hopeless after losing three games in a row.",
+          "example_ko": "팀은 연속 세 경기를 진 뒤 희망이 없다고 느꼈다."
+        },
+        {
+          "en": "restless",
+          "ko": "안절부절못하는, 불안한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The restless child could not sit still during the movie.",
+          "example_ko": "안절부절못하는 아이는 영화 내내 가만히 앉아 있지 못했다."
+        },
+        {
+          "en": "meaningless",
+          "ko": "의미 없는, 무가치한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Copying answers makes the test feel meaningless.",
+          "example_ko": "답을 베끼면 시험이 의미 없게 느껴진다."
+        },
+        {
+          "en": "helpless",
+          "ko": "무력한, 도울 수 없는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The kitten looked helpless in the cold rain.",
+          "example_ko": "새끼 고양이는 차가운 비 속에서 무력해 보였다."
+        },
+        {
+          "en": "breathless",
+          "ko": "숨이 찬, 숨 막히는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "We were breathless after running up the steep hill.",
+          "example_ko": "우리는 가파른 언덕을 뛰어 올라 숨이 찼다."
+        },
+        {
+          "en": "reckless",
+          "ko": "무모한, 난폭한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Reckless driving on icy roads is very dangerous.",
+          "example_ko": "얼음길에서 무모하게 운전하는 것은 매우 위험하다."
+        },
+        {
+          "en": "fruitless",
+          "ko": "열매 없는, 소용없는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Their fruitless search ended when a friend found the keys.",
+          "example_ko": "친구가 열쇠를 찾아 주자 소용없던 수색이 끝났다."
+        },
+        {
+          "en": "tireless",
+          "ko": "지치지 않는, 끊임없는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The tireless coach practiced with the team every evening.",
+          "example_ko": "지치지 않는 코치는 매일 저녁 팀과 연습했다."
+        },
+        {
+          "en": "priceless",
+          "ko": "값을 매길 수 없는, 귀중한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The old photo album is priceless to our family.",
+          "example_ko": "오래된 사진 앨범은 우리 가족에게 값을 매길 수 없다."
+        },
+        {
+          "en": "penniless",
+          "ko": "한 푼 없는, 무일톤의",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "After losing his wallet, he was completely penniless.",
+          "example_ko": "지갑을 잃은 뒤 그는 완전히 한 푼 없었다."
+        },
+        {
+          "en": "motionless",
+          "ko": "움직이지 않는, 정지한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The deer stood motionless when it heard our footsteps.",
+          "example_ko": "사슴은 우리 발소리를 듣고 움직이지 않고 서 있었다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "careless",
+            "ko": "부주의한, 조심성 없는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "care(조심) + -less(~이 없는) = 조심이 없는",
+            "parts": [
+              {
+                "form": "care",
+                "role": "root",
+                "meaning_ko": "조심, 돌봄"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "A careless mistake cost the team the game.",
+          "example_ko": "부주의한 실수가 팀의 경기 패배를 초래했다.",
+          "synonyms": [
+            {
+              "en": "negligent",
+              "ko": "부주의한"
+            },
+            {
+              "en": "reckless",
+              "ko": "무모한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "careful",
+              "ko": "조심하는"
+            },
+            {
+              "en": "cautious",
+              "ko": "신중한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "A _____ mistake cost the team the game.",
+            "blank_form": "careless",
+            "example_ko": "부주의한 실수가 팀의 경기 패배를 초래했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "careless",
+              "past": "careless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "homeless",
+            "ko": "집 없는, 노숙하는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "home(집) + -less(~이 없는) = 집이 없는",
+            "parts": [
+              {
+                "form": "home",
+                "role": "root",
+                "meaning_ko": "집"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The charity helps homeless people find warm shelter.",
+          "example_ko": "그 자선단체는 노숙인들이 따뜻한 쉼터를 찾도록 돕는다.",
+          "synonyms": [
+            {
+              "en": "unhoused",
+              "ko": "주거 없는"
+            },
+            {
+              "en": "shelterless",
+              "ko": "거처 없는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "housed",
+              "ko": "집 있는"
+            },
+            {
+              "en": "settled",
+              "ko": "정착한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The charity helps _____ people find warm shelter.",
+            "blank_form": "homeless",
+            "example_ko": "그 자선단체는 노숙인들이 따뜻한 쉼터를 찾도록 돕는다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "homeless",
+              "past": "homeless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "harmless",
+            "ko": "해가 없는, 무해한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "harm(해) + -less(~이 없는) = 해가 없는",
+            "parts": [
+              {
+                "form": "harm",
+                "role": "root",
+                "meaning_ko": "해, 손해"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The spider in the corner is harmless, so do not worry.",
+          "example_ko": "구석의 거미는 해가 없으니 걱정하지 마라.",
+          "synonyms": [
+            {
+              "en": "safe",
+              "ko": "안전한"
+            },
+            {
+              "en": "innocuous",
+              "ko": "무해한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "harmful",
+              "ko": "해로운"
+            },
+            {
+              "en": "dangerous",
+              "ko": "위험한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The spider in the corner is _____, so do not worry.",
+            "blank_form": "harmless",
+            "example_ko": "구석의 거미는 해가 없으니 걱정하지 마라.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "harmless",
+              "past": "harmless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "endless",
+            "ko": "끝없는, 무한한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "end(끝) + -less(~이 없는) = 끝이 없는",
+            "parts": [
+              {
+                "form": "end",
+                "role": "root",
+                "meaning_ko": "끝"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The students faced endless homework during exam week.",
+          "example_ko": "학생들은 시험 주간에 끝없는 숙제에 직면했다.",
+          "synonyms": [
+            {
+              "en": "infinite",
+              "ko": "무한한"
+            },
+            {
+              "en": "never-ending",
+              "ko": "끝나지 않는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "finite",
+              "ko": "한정된"
+            },
+            {
+              "en": "limited",
+              "ko": "제한된"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The students faced _____ homework during exam week.",
+            "blank_form": "endless",
+            "example_ko": "학생들은 시험 주간에 끝없는 숙제에 직면했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "endless",
+              "past": "endless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "useless",
+            "ko": "쓸모없는, 소용없는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "use(쓰다) + -less(~이 없는) = 쓸모가 없는",
+            "parts": [
+              {
+                "form": "use",
+                "role": "root",
+                "meaning_ko": "쓰다, 사용"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The broken pen was useless for the writing test.",
+          "example_ko": "고장 난 펜은 쓰기 시험에 쓸모없었다.",
+          "synonyms": [
+            {
+              "en": "worthless",
+              "ko": "쓸모없는"
+            },
+            {
+              "en": "pointless",
+              "ko": "무의미한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "useful",
+              "ko": "유용한"
+            },
+            {
+              "en": "helpful",
+              "ko": "도움이 되는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The broken pen was _____ for the writing test.",
+            "blank_form": "useless",
+            "example_ko": "고장 난 펜은 쓰기 시험에 쓸모없었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "useless",
+              "past": "useless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "toothless",
+            "ko": "이빨 없는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "tooth(이) + -less(~이 없는) = 이빨이 없는",
+            "parts": [
+              {
+                "form": "tooth",
+                "role": "root",
+                "meaning_ko": "이"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The old dog smiled with a toothless grin.",
+          "example_ko": "늙은 개가 이빨 없는 미소로 웃었다.",
+          "synonyms": [
+            {
+              "en": "edentulous",
+              "ko": "이빨 없는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "toothy",
+              "ko": "이빨 드러낸"
+            },
+            {
+              "en": "dentate",
+              "ko": "이빨 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The old dog smiled with a _____ grin.",
+            "blank_form": "toothless",
+            "example_ko": "늙은 개가 이빨 없는 미소로 웃었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "toothless",
+              "past": "toothless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fearless",
+            "ko": "겁 없는, 대담한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fear(두려움) + -less(~이 없는) = 두려움이 없는",
+            "parts": [
+              {
+                "form": "fear",
+                "role": "root",
+                "meaning_ko": "두려움, 겁"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The fearless firefighter ran into the burning building.",
+          "example_ko": "겁 없는 소방관이 불타는 건물 안으로 달려 들어갔다.",
+          "synonyms": [
+            {
+              "en": "brave",
+              "ko": "용감한"
+            },
+            {
+              "en": "bold",
+              "ko": "대담한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fearful",
+              "ko": "두려운"
+            },
+            {
+              "en": "timid",
+              "ko": "소심한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ firefighter ran into the burning building.",
+            "blank_form": "fearless",
+            "example_ko": "겁 없는 소방관이 불타는 건물 안으로 달려 들어갔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fearless",
+              "past": "fearless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "hopeless",
+            "ko": "희망 없는, 가망 없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "hope(희망) + -less(~이 없는) = 희망이 없는",
+            "parts": [
+              {
+                "form": "hope",
+                "role": "root",
+                "meaning_ko": "희망"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The team felt hopeless after losing three games in a row.",
+          "example_ko": "팀은 연속 세 경기를 진 뒤 희망이 없다고 느꼈다.",
+          "synonyms": [
+            {
+              "en": "desperate",
+              "ko": "절망적인"
+            },
+            {
+              "en": "despairing",
+              "ko": "낙담한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hopeful",
+              "ko": "희망적인"
+            },
+            {
+              "en": "optimistic",
+              "ko": "낙관적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The team felt _____ after losing three games in a row.",
+            "blank_form": "hopeless",
+            "example_ko": "팀은 연속 세 경기를 진 뒤 희망이 없다고 느꼈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "hopeless",
+              "past": "hopeless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "restless",
+            "ko": "안절부절못하는, 불안한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "rest(쉼) + -less(~이 없는) = 쉼이 없는",
+            "parts": [
+              {
+                "form": "rest",
+                "role": "root",
+                "meaning_ko": "쉼, 휴식"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The restless child could not sit still during the movie.",
+          "example_ko": "안절부절못하는 아이는 영화 내내 가만히 앉아 있지 못했다.",
+          "synonyms": [
+            {
+              "en": "uneasy",
+              "ko": "불안한"
+            },
+            {
+              "en": "fidgety",
+              "ko": "안절부절한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "peaceful",
+              "ko": "평온한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ child could not sit still during the movie.",
+            "blank_form": "restless",
+            "example_ko": "안절부절못하는 아이는 영화 내내 가만히 앉아 있지 못했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "restless",
+              "past": "restless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "meaningless",
+            "ko": "의미 없는, 무가치한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meaning(의미) + -less(~이 없는) = 의미가 없는",
+            "parts": [
+              {
+                "form": "meaning",
+                "role": "root",
+                "meaning_ko": "의미"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "Copying answers makes the test feel meaningless.",
+          "example_ko": "답을 베끼면 시험이 의미 없게 느껴진다.",
+          "synonyms": [
+            {
+              "en": "pointless",
+              "ko": "무의미한"
+            },
+            {
+              "en": "empty",
+              "ko": "공허한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "meaningful",
+              "ko": "의미 있는"
+            },
+            {
+              "en": "significant",
+              "ko": "중요한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Copying answers makes the test feel _____.",
+            "blank_form": "meaningless",
+            "example_ko": "답을 베끼면 시험이 의미 없게 느껴진다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "meaningless",
+              "past": "meaningless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "helpless",
+            "ko": "무력한, 도울 수 없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "help(도움) + -less(~이 없는) = 도움이 없는",
+            "parts": [
+              {
+                "form": "help",
+                "role": "root",
+                "meaning_ko": "도움, 돕다"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The kitten looked helpless in the cold rain.",
+          "example_ko": "새끼 고양이는 차가운 비 속에서 무력해 보였다.",
+          "synonyms": [
+            {
+              "en": "powerless",
+              "ko": "무력한"
+            },
+            {
+              "en": "defenseless",
+              "ko": "무방비한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "helpful",
+              "ko": "도움이 되는"
+            },
+            {
+              "en": "capable",
+              "ko": "능력 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The kitten looked _____ in the cold rain.",
+            "blank_form": "helpless",
+            "example_ko": "새끼 고양이는 차가운 비 속에서 무력해 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "helpless",
+              "past": "helpless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "breathless",
+            "ko": "숨이 찬, 숨 막히는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "breath(숨) + -less(~이 없는) = 숨이 거의 없는",
+            "parts": [
+              {
+                "form": "breath",
+                "role": "root",
+                "meaning_ko": "숨, 호흡"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "We were breathless after running up the steep hill.",
+          "example_ko": "우리는 가파른 언덕을 뛰어 올라 숨이 찼다.",
+          "synonyms": [
+            {
+              "en": "panting",
+              "ko": "헐떡이는"
+            },
+            {
+              "en": "gasping",
+              "ko": "숨 가쁜"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "relaxed",
+              "ko": "편안한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We were _____ after running up the steep hill.",
+            "blank_form": "breathless",
+            "example_ko": "우리는 가파른 언덕을 뛰어 올라 숨이 찼다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "breathless",
+              "past": "breathless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "reckless",
+            "ko": "무모한, 난폭한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "reck(조심) + -less(~이 없는) = 조심이 없는",
+            "parts": [
+              {
+                "form": "reck",
+                "role": "root",
+                "meaning_ko": "조심, 돌봄"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "Reckless driving on icy roads is very dangerous.",
+          "example_ko": "얼음길에서 무모하게 운전하는 것은 매우 위험하다.",
+          "synonyms": [
+            {
+              "en": "rash",
+              "ko": "성급한"
+            },
+            {
+              "en": "careless",
+              "ko": "부주의한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cautious",
+              "ko": "신중한"
+            },
+            {
+              "en": "careful",
+              "ko": "조심하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Reckless driving on icy roads is very dangerous. _____",
+            "blank_form": "reckless",
+            "example_ko": "얼음길에서 무모하게 운전하는 것은 매우 위험하다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "reckless",
+              "past": "reckless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fruitless",
+            "ko": "열매 없는, 소용없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "fruit(열매) + -less(~이 없는) = 열매가 없는",
+            "parts": [
+              {
+                "form": "fruit",
+                "role": "root",
+                "meaning_ko": "열매, 성과"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "Their fruitless search ended when a friend found the keys.",
+          "example_ko": "친구가 열쇠를 찾아 주자 소용없던 수색이 끝났다.",
+          "synonyms": [
+            {
+              "en": "futile",
+              "ko": "헛된"
+            },
+            {
+              "en": "unproductive",
+              "ko": "성과 없는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "fruitful",
+              "ko": "결실 있는"
+            },
+            {
+              "en": "productive",
+              "ko": "생산적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Their _____ search ended when a friend found the keys.",
+            "blank_form": "fruitless",
+            "example_ko": "친구가 열쇠를 찾아 주자 소용없던 수색이 끝났다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "fruitless",
+              "past": "fruitless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "tireless",
+            "ko": "지치지 않는, 끊임없는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "tire(지치다) + -less(~이 없는) = 지침이 없는",
+            "parts": [
+              {
+                "form": "tire",
+                "role": "root",
+                "meaning_ko": "지치다"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The tireless coach practiced with the team every evening.",
+          "example_ko": "지치지 않는 코치는 매일 저녁 팀과 연습했다.",
+          "synonyms": [
+            {
+              "en": "energetic",
+              "ko": "활기찬"
+            },
+            {
+              "en": "untiring",
+              "ko": "지치지 않는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "lazy",
+              "ko": "게으른"
+            },
+            {
+              "en": "exhausted",
+              "ko": "지친"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ coach practiced with the team every evening.",
+            "blank_form": "tireless",
+            "example_ko": "지치지 않는 코치는 매일 저녁 팀과 연습했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "tireless",
+              "past": "tireless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "priceless",
+            "ko": "값을 매길 수 없는, 귀중한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "price(값) + -less(~이 없는) = 값을 매길 수 없는",
+            "parts": [
+              {
+                "form": "price",
+                "role": "root",
+                "meaning_ko": "값, 가격"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The old photo album is priceless to our family.",
+          "example_ko": "오래된 사진 앨범은 우리 가족에게 값을 매길 수 없다.",
+          "synonyms": [
+            {
+              "en": "invaluable",
+              "ko": "귀중한"
+            },
+            {
+              "en": "precious",
+              "ko": "소중한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "worthless",
+              "ko": "쓸모없는"
+            },
+            {
+              "en": "cheap",
+              "ko": "값싼"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The old photo album is _____ to our family.",
+            "blank_form": "priceless",
+            "example_ko": "오래된 사진 앨범은 우리 가족에게 값을 매길 수 없다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "priceless",
+              "past": "priceless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "penniless",
+            "ko": "한 푼 없는, 무일톤의",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "penny(동전) + -less(~이 없는) = 돈이 없는",
+            "parts": [
+              {
+                "form": "penny",
+                "role": "root",
+                "meaning_ko": "동전, 돈"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "After losing his wallet, he was completely penniless.",
+          "example_ko": "지갑을 잃은 뒤 그는 완전히 한 푼 없었다.",
+          "synonyms": [
+            {
+              "en": "broke",
+              "ko": "무일톤의"
+            },
+            {
+              "en": "poor",
+              "ko": "가난한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "wealthy",
+              "ko": "부유한"
+            },
+            {
+              "en": "rich",
+              "ko": "부자인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "After losing his wallet, he was completely _____.",
+            "blank_form": "penniless",
+            "example_ko": "지갑을 잃은 뒤 그는 완전히 한 푼 없었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "penniless",
+              "past": "penniless"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "motionless",
+            "ko": "움직이지 않는, 정지한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "motion(움직임) + -less(~이 없는) = 움직임이 없는",
+            "parts": [
+              {
+                "form": "motion",
+                "role": "root",
+                "meaning_ko": "움직임"
+              },
+              {
+                "form": "less",
+                "role": "suffix",
+                "meaning_ko": "~이 없는"
+              }
+            ]
+          },
+          "mainExample": "The deer stood motionless when it heard our footsteps.",
+          "example_ko": "사슴은 우리 발소리를 듣고 움직이지 않고 서 있었다.",
+          "synonyms": [
+            {
+              "en": "still",
+              "ko": "가만히 있는"
+            },
+            {
+              "en": "stationary",
+              "ko": "정지한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "moving",
+              "ko": "움직이는"
+            },
+            {
+              "en": "active",
+              "ko": "활동적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The deer stood _____ when it heard our footsteps.",
+            "blank_form": "motionless",
+            "example_ko": "사슴은 우리 발소리를 듣고 움직이지 않고 서 있었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "motionless",
+              "past": "motionless"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

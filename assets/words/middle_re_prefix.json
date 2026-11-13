@@ -1,0 +1,1390 @@
+{
+  "description": "중등 re- 접두어 — 형태(접두어+어근+접미어) 유추 학습용 초안 (검토용)",
+  "prefix_intro": {
+    "form": "re-",
+    "meaning_ko": "다시, 되돌아, 거슬러",
+    "note_ko": "re-는 'again / back'의 뜻으로, 어근과 합쳐져 단어 의미를 유추하는 데 도움이 됩니다."
+  },
+  "themes": [
+    {
+      "id": "middle_prefix_re",
+      "grade": "middle",
+      "name_ko": "re- 접두어",
+      "name_en": "Prefix re-",
+      "quiz_type": "cloze_handwriting",
+      "words": [
+        {
+          "en": "remarkable",
+          "ko": "주목할 만한, 현저한",
+          "pos": "adjective",
+          "example_en": "The student made remarkable progress in math this term.",
+          "example_ko": "그 학생은 이번 학기 수학에서 현저한 진전을 보였다.",
+          "priority": 2
+        },
+        {
+          "en": "return",
+          "ko": "돌아오다, 돌려주다",
+          "pos": "verb",
+          "example_en": "He will return home after the school festival ends.",
+          "example_ko": "그는 학교 축제가 끝난 후 집으로 돌아올 것이다.",
+          "priority": 3
+        },
+        {
+          "en": "rebuild",
+          "ko": "다시 짓다, 재건하다",
+          "pos": "verb",
+          "example_en": "The town decided to rebuild the bridge after the flood.",
+          "example_ko": "그 마을은 홍수 이후 다리를 다시 짓기로 결정했다.",
+          "priority": 2
+        },
+        {
+          "en": "review",
+          "ko": "복습하다, 검토하다",
+          "pos": "verb",
+          "example_en": "I review my notes every night before the test.",
+          "example_ko": "나는 시험 전 매일 밤 노트를 복습한다.",
+          "priority": 3
+        },
+        {
+          "en": "rewrite",
+          "ko": "다시 쓰다, 고쳐 쓰다",
+          "pos": "verb",
+          "example_en": "The teacher asked me to rewrite the last paragraph.",
+          "example_ko": "선생님은 마지막 문단을 다시 쓰라고 하셨다.",
+          "priority": 3
+        },
+        {
+          "en": "replace",
+          "ko": "대체하다, 바꾸다",
+          "pos": "verb",
+          "example_en": "They replaced the old windows with new ones.",
+          "example_ko": "그들은 낡은 창문을 새 것으로 교체했다.",
+          "priority": 3
+        },
+        {
+          "en": "remove",
+          "ko": "제거하다, 치우다",
+          "pos": "verb",
+          "example_en": "Please remove your shoes before entering the room.",
+          "example_ko": "방에 들어가기 전에 신발을 벗어 주세요.",
+          "priority": 3
+        },
+        {
+          "en": "recover",
+          "ko": "회복하다, 되찾다",
+          "pos": "verb",
+          "example_en": "It took him two weeks to recover from the flu.",
+          "example_ko": "그가 독감에서 회복하는 데 2주가 걸렸다.",
+          "priority": 2
+        },
+        {
+          "en": "react",
+          "ko": "반응하다",
+          "pos": "verb",
+          "example_en": "How did she react to the surprising news?",
+          "example_ko": "그녀는 그 놀라운 소식에 어떻게 반응했니?",
+          "priority": 2
+        },
+        {
+          "en": "respond",
+          "ko": "응답하다, 반응하다",
+          "pos": "verb",
+          "example_en": "She did not respond to my message until noon.",
+          "example_ko": "그녀는 정오까지 내 메시지에 응답하지 않았다.",
+          "priority": 2
+        },
+        {
+          "en": "respect",
+          "ko": "존경하다, 존중하다",
+          "pos": "verb",
+          "example_en": "Students should respect their teachers and classmates.",
+          "example_ko": "학생들은 선생님과 급우들을 존중해야 한다.",
+          "priority": 2
+        },
+        {
+          "en": "remember",
+          "ko": "기억하다",
+          "pos": "verb",
+          "example_en": "Please remember to bring your student ID tomorrow.",
+          "example_ko": "내일 학생증을 가져오는 것을 잊지 마세요.",
+          "priority": 3
+        },
+        {
+          "en": "remind",
+          "ko": "상기시키다, 생각나게 하다",
+          "pos": "verb",
+          "example_en": "This photo reminds me of our school trip.",
+          "example_ko": "이 사진은 나에게 우리 수학여행을 떠올리게 한다.",
+          "priority": 2
+        },
+        {
+          "en": "reuse",
+          "ko": "재사용하다",
+          "pos": "verb",
+          "example_en": "We reuse boxes to save paper and plastic.",
+          "example_ko": "우리는 종이와 플라스틱을 아끼기 위해 상자를 재사용한다.",
+          "priority": 3
+        },
+        {
+          "en": "recycle",
+          "ko": "재활용하다",
+          "pos": "verb",
+          "example_en": "Our school encourages students to recycle paper and bottles.",
+          "example_ko": "우리 학교는 학생들이 종이와 병을 재활용하도록 장려한다.",
+          "priority": 3
+        },
+        {
+          "en": "renew",
+          "ko": "새롭게 하다, 갱신하다",
+          "pos": "verb",
+          "example_en": "I need to renew my library card this month.",
+          "example_ko": "이번 달에 도서관 카드를 갱신해야 한다.",
+          "priority": 2
+        },
+        {
+          "en": "relate",
+          "ko": "관련되다, 이야기하다",
+          "pos": "verb",
+          "example_en": "This story relates to our lesson about friendship.",
+          "example_ko": "이 이야기는 우리 우정 수업과 관련이 있다.",
+          "priority": 3
+        },
+        {
+          "en": "related",
+          "ko": "관련된",
+          "pos": "adjective",
+          "example_en": "This question is closely related to yesterday's lesson.",
+          "example_ko": "이 문제는 어제 수업과 밀접하게 관련되어 있다.",
+          "priority": 3
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "remarkable",
+            "ko": "주목할 만한, 현저한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + mark(표시) + able(할 만한) = 다시 표시할 만한 = 주목할 만한, 현저한",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "mark",
+                "role": "root",
+                "meaning_ko": "표시하다"
+              },
+              {
+                "form": "able",
+                "role": "suffix",
+                "meaning_ko": "할 만한"
+              }
+            ]
+          },
+          "mainExample": "The student made remarkable progress in math this term.",
+          "example_ko": "그 학생은 이번 학기 수학에서 현저한 진전을 보였다.",
+          "synonyms": [
+            {
+              "en": "amazing",
+              "ko": "놀라운"
+            },
+            {
+              "en": "impressive",
+              "ko": "인상적인"
+            },
+            {
+              "en": "outstanding",
+              "ko": "뛰어난"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ordinary",
+              "ko": "평범한"
+            },
+            {
+              "en": "common",
+              "ko": "흔한"
+            },
+            {
+              "en": "unremarkable",
+              "ko": "특별하지 않은"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The student made _____ progress in math this term.",
+            "blank_form": "remarkable",
+            "example_ko": "그 학생은 이번 학기 수학에서 현저한 진전을 보였다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "remarkable",
+              "past": "remarkable"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "return",
+            "ko": "돌아오다, 돌려주다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(되돌아) + turn(돌다) = 되돌아 돌다 = 돌아오다, 돌려주다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "되돌아"
+              },
+              {
+                "form": "turn",
+                "role": "root",
+                "meaning_ko": "돌다"
+              }
+            ]
+          },
+          "mainExample": "He will return home after the school festival ends.",
+          "example_ko": "그는 학교 축제가 끝난 후 집으로 돌아올 것이다.",
+          "synonyms": [
+            {
+              "en": "come back",
+              "ko": "돌아오다"
+            },
+            {
+              "en": "go back",
+              "ko": "되돌아가다"
+            },
+            {
+              "en": "give back",
+              "ko": "돌려주다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "leave",
+              "ko": "떠나다"
+            },
+            {
+              "en": "depart",
+              "ko": "출발하다"
+            },
+            {
+              "en": "keep",
+              "ko": "가지고 있다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He will _____ home after the school festival ends.",
+            "blank_form": "return",
+            "example_ko": "그는 학교 축제가 끝난 후 집으로 돌아올 것이다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "return",
+              "third_singular": "returns",
+              "past": "returned"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "rebuild",
+            "ko": "다시 짓다, 재건하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + build(짓다) = 다시 짓다 = 재건하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "build",
+                "role": "root",
+                "meaning_ko": "짓다"
+              }
+            ]
+          },
+          "mainExample": "The town decided to rebuild the bridge after the flood.",
+          "example_ko": "그 마을은 홍수 이후 다리를 다시 짓기로 결정했다.",
+          "synonyms": [
+            {
+              "en": "reconstruct",
+              "ko": "재건하다"
+            },
+            {
+              "en": "restore",
+              "ko": "복원하다"
+            },
+            {
+              "en": "repair",
+              "ko": "수리하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "destroy",
+              "ko": "파괴하다"
+            },
+            {
+              "en": "demolish",
+              "ko": "철거하다"
+            },
+            {
+              "en": "ruin",
+              "ko": "망가뜨리다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The town decided to _____ the bridge after the flood.",
+            "blank_form": "rebuild",
+            "example_ko": "그 마을은 홍수 이후 다리를 다시 짓기로 결정했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "rebuild",
+              "third_singular": "rebuilds",
+              "past": "rebuilt"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "review",
+            "ko": "복습하다, 검토하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + view(보다) = 다시 보다 = 복습하다, 검토하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "view",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "I review my notes every night before the test.",
+          "example_ko": "나는 시험 전 매일 밤 노트를 복습한다.",
+          "synonyms": [
+            {
+              "en": "revise",
+              "ko": "복습하다"
+            },
+            {
+              "en": "go over",
+              "ko": "다시 보다"
+            },
+            {
+              "en": "check",
+              "ko": "점검하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "skip",
+              "ko": "건너뛰다"
+            },
+            {
+              "en": "forget",
+              "ko": "잊다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I _____ my notes every night before the test.",
+            "blank_form": "review",
+            "example_ko": "나는 시험 전 매일 밤 노트를 복습한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "review",
+              "third_singular": "reviews",
+              "past": "reviewed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "rewrite",
+            "ko": "다시 쓰다, 고쳐 쓰다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + write(쓰다) = 다시 쓰다 = 고쳐 쓰다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "write",
+                "role": "root",
+                "meaning_ko": "쓰다"
+              }
+            ]
+          },
+          "mainExample": "The teacher asked me to rewrite the last paragraph.",
+          "example_ko": "선생님은 마지막 문단을 다시 쓰라고 하셨다.",
+          "synonyms": [
+            {
+              "en": "revise",
+              "ko": "수정하다"
+            },
+            {
+              "en": "edit",
+              "ko": "고치다"
+            },
+            {
+              "en": "correct",
+              "ko": "바로잡다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "copy",
+              "ko": "그대로 베끼다"
+            },
+            {
+              "en": "keep",
+              "ko": "그대로 두다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The teacher asked me to _____ the last paragraph.",
+            "blank_form": "rewrite",
+            "example_ko": "선생님은 마지막 문단을 다시 쓰라고 하셨다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "rewrite",
+              "third_singular": "rewrites",
+              "past": "rewrote"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "replace",
+            "ko": "대체하다, 바꾸다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + place(놓다) = 다시 놓다 = (자리를) 바꾸다, 대체하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "place",
+                "role": "root",
+                "meaning_ko": "놓다"
+              }
+            ]
+          },
+          "mainExample": "They replaced the old windows with new ones.",
+          "example_ko": "그들은 낡은 창문을 새 것으로 교체했다.",
+          "synonyms": [
+            {
+              "en": "change",
+              "ko": "바꾸다"
+            },
+            {
+              "en": "substitute",
+              "ko": "대신하다"
+            },
+            {
+              "en": "switch",
+              "ko": "교체하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            },
+            {
+              "en": "retain",
+              "ko": "보유하다"
+            },
+            {
+              "en": "maintain",
+              "ko": "유지하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They _____ the old windows with new ones.",
+            "blank_form": "replaced",
+            "example_ko": "그들은 낡은 창문을 새 것으로 교체했다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "replace",
+              "third_singular": "replaces",
+              "past": "replaced"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "remove",
+            "ko": "제거하다, 치우다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(떨어져) + move(움직이다) = 옮겨 치우다 = 제거하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "떨어져, 되돌려"
+              },
+              {
+                "form": "move",
+                "role": "root",
+                "meaning_ko": "움직이다"
+              }
+            ]
+          },
+          "mainExample": "Please remove your shoes before entering the room.",
+          "example_ko": "방에 들어가기 전에 신발을 벗어 주세요.",
+          "synonyms": [
+            {
+              "en": "take away",
+              "ko": "치우다"
+            },
+            {
+              "en": "eliminate",
+              "ko": "없애다"
+            },
+            {
+              "en": "delete",
+              "ko": "삭제하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "add",
+              "ko": "더하다"
+            },
+            {
+              "en": "insert",
+              "ko": "넣다"
+            },
+            {
+              "en": "keep",
+              "ko": "유지하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ your shoes before entering the room.",
+            "blank_form": "remove",
+            "example_ko": "방에 들어가기 전에 신발을 벗어 주세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "remove",
+              "third_singular": "removes",
+              "past": "removed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "recover",
+            "ko": "회복하다, 되찾다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + cover(덮다, 가리다) = 다시 덮어 회복하다 = 회복하다, 되찾다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "cover",
+                "role": "root",
+                "meaning_ko": "덮다, 가리다"
+              }
+            ]
+          },
+          "mainExample": "It took him two weeks to recover from the flu.",
+          "example_ko": "그가 독감에서 회복하는 데 2주가 걸렸다.",
+          "synonyms": [
+            {
+              "en": "heal",
+              "ko": "치유되다"
+            },
+            {
+              "en": "regain",
+              "ko": "되찾다"
+            },
+            {
+              "en": "improve",
+              "ko": "나아지다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "worsen",
+              "ko": "악화되다"
+            },
+            {
+              "en": "decline",
+              "ko": "나빠지다"
+            },
+            {
+              "en": "lose",
+              "ko": "잃다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "It took him two weeks to _____ from the flu.",
+            "blank_form": "recover",
+            "example_ko": "그가 독감에서 회복하는 데 2주가 걸렸다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "recover",
+              "third_singular": "recovers",
+              "past": "recovered"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "react",
+            "ko": "반응하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "re(되돌아) + act(행동하다) = 되돌아 행동하다 = (자극에) 반응하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "되돌아"
+              },
+              {
+                "form": "act",
+                "role": "root",
+                "meaning_ko": "행동하다"
+              }
+            ]
+          },
+          "mainExample": "How did she react to the surprising news?",
+          "example_ko": "그녀는 그 놀라운 소식에 어떻게 반응했니?",
+          "synonyms": [
+            {
+              "en": "respond",
+              "ko": "반응하다"
+            },
+            {
+              "en": "reply",
+              "ko": "대답하다"
+            },
+            {
+              "en": "answer",
+              "ko": "응답하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "overlook",
+              "ko": "간과하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "How did she _____ to the surprising news?",
+            "blank_form": "react",
+            "example_ko": "그녀는 그 놀라운 소식에 어떻게 반응했니?",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "react",
+              "third_singular": "reacts",
+              "past": "reacted"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "respond",
+            "ko": "응답하다, 반응하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "re(되돌아) + spond(약속하다, 대답하다) = 되돌아 대답하다 = 응답하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "되돌아"
+              },
+              {
+                "form": "spond",
+                "role": "root",
+                "meaning_ko": "대답하다, 약속하다"
+              }
+            ]
+          },
+          "mainExample": "She did not respond to my message until noon.",
+          "example_ko": "그녀는 정오까지 내 메시지에 응답하지 않았다.",
+          "synonyms": [
+            {
+              "en": "reply",
+              "ko": "대답하다"
+            },
+            {
+              "en": "answer",
+              "ko": "응답하다"
+            },
+            {
+              "en": "react",
+              "ko": "반응하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            },
+            {
+              "en": "remain silent",
+              "ko": "침묵하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She did not _____ to my message until noon.",
+            "blank_form": "respond",
+            "example_ko": "그녀는 정오까지 내 메시지에 응답하지 않았다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "respond",
+              "third_singular": "responds",
+              "past": "responded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "respect",
+            "ko": "존경하다, 존중하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "re(되돌아) + spect(보다) = 되돌아 보다 = 존경하다, 존중하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "되돌아"
+              },
+              {
+                "form": "spect",
+                "role": "root",
+                "meaning_ko": "보다"
+              }
+            ]
+          },
+          "mainExample": "Students should respect their teachers and classmates.",
+          "example_ko": "학생들은 선생님과 급우들을 존중해야 한다.",
+          "synonyms": [
+            {
+              "en": "honor",
+              "ko": "존경하다"
+            },
+            {
+              "en": "admire",
+              "ko": "존경하다"
+            },
+            {
+              "en": "value",
+              "ko": "소중히 여기다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "disrespect",
+              "ko": "무시하다"
+            },
+            {
+              "en": "insult",
+              "ko": "모욕하다"
+            },
+            {
+              "en": "ignore",
+              "ko": "무시하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Students should _____ their teachers and classmates.",
+            "blank_form": "respect",
+            "example_ko": "학생들은 선생님과 급우들을 존중해야 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "respect",
+              "third_singular": "respects",
+              "past": "respected"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "remember",
+            "ko": "기억하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + member(마음에 넣다) = 다시 마음에 넣다 = 기억하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "member",
+                "role": "root",
+                "meaning_ko": "마음에 넣다, 기억하다"
+              }
+            ]
+          },
+          "mainExample": "Please remember to bring your student ID tomorrow.",
+          "example_ko": "내일 학생증을 가져오는 것을 잊지 마세요.",
+          "synonyms": [
+            {
+              "en": "recall",
+              "ko": "상기하다"
+            },
+            {
+              "en": "memorize",
+              "ko": "암기하다"
+            },
+            {
+              "en": "keep in mind",
+              "ko": "기억하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "forget",
+              "ko": "잊다"
+            },
+            {
+              "en": "overlook",
+              "ko": "잊다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please _____ to bring your student ID tomorrow.",
+            "blank_form": "remember",
+            "example_ko": "내일 학생증을 가져오는 것을 잊지 마세요.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "bare_infinitive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "remember",
+              "third_singular": "remembers",
+              "past": "remembered"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "remind",
+            "ko": "상기시키다, 생각나게 하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + mind(마음, 생각) = 다시 생각나게 하다 = 상기시키다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "mind",
+                "role": "root",
+                "meaning_ko": "마음, 생각"
+              }
+            ]
+          },
+          "mainExample": "This photo reminds me of our school trip.",
+          "example_ko": "이 사진은 나에게 우리 수학여행을 떠올리게 한다.",
+          "synonyms": [
+            {
+              "en": "prompt",
+              "ko": "상기시키다"
+            },
+            {
+              "en": "notify",
+              "ko": "알리다"
+            },
+            {
+              "en": "warn",
+              "ko": "경고하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "forget",
+              "ko": "잊게 하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This photo _____ me of our school trip.",
+            "blank_form": "reminds",
+            "example_ko": "이 사진은 나에게 우리 수학여행을 떠올리게 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "remind",
+              "third_singular": "reminds",
+              "past": "reminded"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "reuse",
+            "ko": "재사용하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + use(쓰다) = 다시 쓰다 = 재사용하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "use",
+                "role": "root",
+                "meaning_ko": "쓰다"
+              }
+            ]
+          },
+          "mainExample": "We reuse boxes to save paper and plastic.",
+          "example_ko": "우리는 종이와 플라스틱을 아끼기 위해 상자를 재사용한다.",
+          "synonyms": [
+            {
+              "en": "recycle",
+              "ko": "재활용하다"
+            },
+            {
+              "en": "use again",
+              "ko": "다시 사용하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "waste",
+              "ko": "낭비하다"
+            },
+            {
+              "en": "throw away",
+              "ko": "버리다"
+            },
+            {
+              "en": "discard",
+              "ko": "폐기하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We _____ boxes to save paper and plastic.",
+            "blank_form": "reuse",
+            "example_ko": "우리는 종이와 플라스틱을 아끼기 위해 상자를 재사용한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "reuse",
+              "third_singular": "reuses",
+              "past": "reused"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "recycle",
+            "ko": "재활용하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + cycle(순환) = 다시 순환시키다 = 재활용하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "cycle",
+                "role": "root",
+                "meaning_ko": "순환"
+              }
+            ]
+          },
+          "mainExample": "Our school encourages students to recycle paper and bottles.",
+          "example_ko": "우리 학교는 학생들이 종이와 병을 재활용하도록 장려한다.",
+          "synonyms": [
+            {
+              "en": "reuse",
+              "ko": "재사용하다"
+            },
+            {
+              "en": "process again",
+              "ko": "다시 처리하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "waste",
+              "ko": "낭비하다"
+            },
+            {
+              "en": "throw away",
+              "ko": "버리다"
+            },
+            {
+              "en": "pollute",
+              "ko": "오염시키다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our school encourages students to _____ paper and bottles.",
+            "blank_form": "recycle",
+            "example_ko": "우리 학교는 학생들이 종이와 병을 재활용하도록 장려한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "recycle",
+              "third_singular": "recycles",
+              "past": "recycled"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "renew",
+            "ko": "새롭게 하다, 갱신하다",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "re(다시) + new(새로운) = 다시 새롭게 하다 = 갱신하다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "다시"
+              },
+              {
+                "form": "new",
+                "role": "root",
+                "meaning_ko": "새로운"
+              }
+            ]
+          },
+          "mainExample": "I need to renew my library card this month.",
+          "example_ko": "이번 달에 도서관 카드를 갱신해야 한다.",
+          "synonyms": [
+            {
+              "en": "refresh",
+              "ko": "새롭게 하다"
+            },
+            {
+              "en": "restore",
+              "ko": "되살리다"
+            },
+            {
+              "en": "update",
+              "ko": "업데이트하다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "expire",
+              "ko": "만료되다"
+            },
+            {
+              "en": "cancel",
+              "ko": "취소하다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I need to _____ my library card this month.",
+            "blank_form": "renew",
+            "example_ko": "이번 달에 도서관 카드를 갱신해야 한다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "infinitive",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "renew",
+              "third_singular": "renews",
+              "past": "renewed"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "relate",
+            "ko": "관련되다, 이야기하다",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "re(되돌아) + late(가져오다, 연결하다) = 서로 연결되다 = 관련되다",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "되돌아, 서로"
+              },
+              {
+                "form": "late",
+                "role": "root",
+                "meaning_ko": "연결하다, 가져오다"
+              }
+            ]
+          },
+          "mainExample": "This story relates to our lesson about friendship.",
+          "example_ko": "이 이야기는 우리 우정 수업과 관련이 있다.",
+          "synonyms": [
+            {
+              "en": "connect",
+              "ko": "연결되다"
+            },
+            {
+              "en": "link",
+              "ko": "연관되다"
+            },
+            {
+              "en": "associate",
+              "ko": "연관 짓다"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "separate",
+              "ko": "분리되다"
+            },
+            {
+              "en": "differ",
+              "ko": "다르다"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This story _____ to our lesson about friendship.",
+            "blank_form": "relates",
+            "example_ko": "이 이야기는 우리 우정 수업과 관련이 있다.",
+            "agreement": {
+              "word_class": "verb",
+              "usage": "finite",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "relate",
+              "third_singular": "relates",
+              "past": "related"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "related",
+            "ko": "관련된",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "relate(관련되다) + ed(형용사) = 관련된",
+            "parts": [
+              {
+                "form": "re",
+                "role": "prefix",
+                "meaning_ko": "되돌아, 서로"
+              },
+              {
+                "form": "late",
+                "role": "root",
+                "meaning_ko": "연결하다"
+              },
+              {
+                "form": "ed",
+                "role": "suffix",
+                "meaning_ko": "~된"
+              }
+            ]
+          },
+          "mainExample": "This question is closely related to yesterday's lesson.",
+          "example_ko": "이 문제는 어제 수업과 밀접하게 관련되어 있다.",
+          "synonyms": [
+            {
+              "en": "connected",
+              "ko": "연결된"
+            },
+            {
+              "en": "linked",
+              "ko": "연관된"
+            },
+            {
+              "en": "associated",
+              "ko": "관련된"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unrelated",
+              "ko": "관련 없는"
+            },
+            {
+              "en": "separate",
+              "ko": "별개의"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "This question is closely _____ to yesterday's lesson.",
+            "blank_form": "related",
+            "example_ko": "이 문제는 어제 수업과 밀접하게 관련되어 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "participle",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "related",
+              "past": "related"
+            }
+          }
+        }
+      ],
+      "default_pos": "mixed"
+    }
+  ]
+}

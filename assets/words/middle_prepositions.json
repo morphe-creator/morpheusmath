@@ -1,0 +1,1197 @@
+{
+  "description": "중등 전치사 — 예문 빈칸·필기 입력 (위치 → 이동·방향 → 시간·관계)",
+  "themes": [
+    {
+      "id": "middle_preposition_place",
+      "grade": "middle",
+      "pos": "preposition",
+      "name_ko": "전치사 1",
+      "name_en": "Prepositions 1",
+      "subtitle_ko": "위치·장소 (in/on/at…)",
+      "subtitle_en": "Place and position",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "preposition",
+      "words": [
+        {
+          "en": "in",
+          "ko": "~안에, ~속에",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "My lost earbud was hiding in the sofa like a shy ninja.",
+          "example_ko": "잃어버린 이어폰이 소파 안에서 수줍은 닌자처럼 숨어 있었다."
+        },
+        {
+          "en": "on",
+          "ko": "~위에 (접촉)",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "Do not leave your phone on the edge of the desk during PE.",
+          "example_ko": "체육 시간에 책상 가장자리에 폰을 두지 마라."
+        },
+        {
+          "en": "at",
+          "ko": "~에 (지점·시각)",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "Meet me at the front gate before the last bus escapes.",
+          "example_ko": "마지막 버스가 도망가기 전에 정문에서 만나자."
+        },
+        {
+          "en": "under",
+          "ko": "~아래에",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "The cat waited under the table for falling crumbs of justice.",
+          "example_ko": "고양이는 떨어지는 정의의 부스러기를 기다리며 탁자 아래에 있었다."
+        },
+        {
+          "en": "over",
+          "ko": "~위에, ~너머에",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "A paper plane flew over our heads during the quiet quiz.",
+          "example_ko": "조용한 퀴즈 중 종이비행기가 우리 머리 위로 날아갔다."
+        },
+        {
+          "en": "above",
+          "ko": "~보다 위에 (높이)",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "The scoreboard hung above the court like a strict judge.",
+          "example_ko": "전광판이 엄한 심판처럼 코트 위에 걸려 있었다."
+        },
+        {
+          "en": "below",
+          "ko": "~보다 아래에",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "Temperatures fell below zero, so mittens became fashion.",
+          "example_ko": "기온이 영하 아래로 떨어져 장갑이 패션이 되었다."
+        },
+        {
+          "en": "behind",
+          "ko": "~뒤에",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "Someone giggled behind the curtain during the school play.",
+          "example_ko": "학예회 중 커튼 뒤에서 누군가 킥킥거렸다."
+        },
+        {
+          "en": "between",
+          "ko": "~사이에 (둘)",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "I sat between two friends who both wanted the window seat.",
+          "example_ko": "둘 다 창가 자리를 원하는 친구 둘 사이에 앉았다."
+        },
+        {
+          "en": "among",
+          "ko": "~사이에, ~중에 (셋 이상)",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "Among all the snacks, the cookies won the election.",
+          "example_ko": "모든 간식 중에서 쿠키가 선거에서 이겼다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "in",
+            "ko": "~안에, ~속에",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "My lost earbud was hiding in the sofa like a shy ninja.",
+          "example_ko": "잃어버린 이어폰이 소파 안에서 수줍은 닌자처럼 숨어 있었다.",
+          "synonyms": [
+            { "en": "inside", "ko": "~안쪽에", "example": "The key was inside the drawer." }
+          ],
+          "antonyms": [
+            { "en": "out of", "ko": "~밖으로", "example": "He ran out of the room." }
+          ],
+          "difference": "in: 공간 안. on: 표면 위. at: 지점·장소 이름.",
+          "cloze": {
+            "sentence": "My lost earbud was hiding _____ the sofa like a shy ninja.",
+            "blank_form": "in",
+            "example_ko": "잃어버린 이어폰이 소파 안에서 수줍은 닌자처럼 숨어 있었다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "in", "past": "in" }
+          }
+        },
+        {
+          "essential": {
+            "en": "on",
+            "ko": "~위에 (접촉)",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "Do not leave your phone on the edge of the desk during PE.",
+          "example_ko": "체육 시간에 책상 가장자리에 폰을 두지 마라.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "under", "ko": "~아래에", "example": "The phone fell under the desk." }
+          ],
+          "difference": "on: 표면에 닿아 있음. above: 접촉 없이 위.",
+          "cloze": {
+            "sentence": "Do not leave your phone _____ the edge of the desk during PE.",
+            "blank_form": "on",
+            "example_ko": "체육 시간에 책상 가장자리에 폰을 두지 마라.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "on", "past": "on" }
+          }
+        },
+        {
+          "essential": {
+            "en": "at",
+            "ko": "~에 (지점·시각)",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "Meet me at the front gate before the last bus escapes.",
+          "example_ko": "마지막 버스가 도망가기 전에 정문에서 만나자.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "at the station / at 3 o'clock. 넓은 공간은 in(in Seoul).",
+          "cloze": {
+            "sentence": "Meet me _____ the front gate before the last bus escapes.",
+            "blank_form": "at",
+            "example_ko": "마지막 버스가 도망가기 전에 정문에서 만나자.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "at", "past": "at" }
+          }
+        },
+        {
+          "essential": {
+            "en": "under",
+            "ko": "~아래에",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "The cat waited under the table for falling crumbs of justice.",
+          "example_ko": "고양이는 떨어지는 정의의 부스러기를 기다리며 탁자 아래에 있었다.",
+          "synonyms": [
+            { "en": "below", "ko": "~보다 아래에", "example": "The temperature is below zero." },
+            { "en": "beneath", "ko": "~아래에", "example": "The treasure lay beneath the floor." }
+          ],
+          "antonyms": [
+            { "en": "over", "ko": "~위에", "example": "A lamp hung over the table." }
+          ],
+          "difference": "under: 바로 아래·덮임. below: 기준선보다 낮음.",
+          "cloze": {
+            "sentence": "The cat waited _____ the table for falling crumbs of justice.",
+            "blank_form": "under",
+            "example_ko": "고양이는 떨어지는 정의의 부스러기를 기다리며 탁자 아래에 있었다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "under", "past": "under" }
+          }
+        },
+        {
+          "essential": {
+            "en": "over",
+            "ko": "~위에, ~너머에",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "A paper plane flew over our heads during the quiet quiz.",
+          "example_ko": "조용한 퀴즈 중 종이비행기가 우리 머리 위로 날아갔다.",
+          "synonyms": [
+            { "en": "above", "ko": "~보다 위에", "example": "Clouds floated above the hills." }
+          ],
+          "antonyms": [
+            { "en": "under", "ko": "~아래에", "example": "The ball rolled under the chair." }
+          ],
+          "difference": "over: 가로질러·너머·덮음. above: 높이 비교에 자주.",
+          "cloze": {
+            "sentence": "A paper plane flew _____ our heads during the quiet quiz.",
+            "blank_form": "over",
+            "example_ko": "조용한 퀴즈 중 종이비행기가 우리 머리 위로 날아갔다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "over", "past": "over" }
+          }
+        },
+        {
+          "essential": {
+            "en": "above",
+            "ko": "~보다 위에 (높이)",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "The scoreboard hung above the court like a strict judge.",
+          "example_ko": "전광판이 엄한 심판처럼 코트 위에 걸려 있었다.",
+          "synonyms": [
+            { "en": "over", "ko": "~위에", "example": "The light hung over the desk." }
+          ],
+          "antonyms": [
+            { "en": "below", "ko": "~보다 아래에", "example": "The basement is below us." }
+          ],
+          "difference": "above/below는 높이 기준 비교에 자주 쓰인다.",
+          "cloze": {
+            "sentence": "The scoreboard hung _____ the court like a strict judge.",
+            "blank_form": "above",
+            "example_ko": "전광판이 엄한 심판처럼 코트 위에 걸려 있었다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "above", "past": "above" }
+          }
+        },
+        {
+          "essential": {
+            "en": "below",
+            "ko": "~보다 아래에",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "Temperatures fell below zero, so mittens became fashion.",
+          "example_ko": "기온이 영하 아래로 떨어져 장갑이 패션이 되었다.",
+          "synonyms": [
+            { "en": "under", "ko": "~아래에", "example": "Keep the number under ten." }
+          ],
+          "antonyms": [
+            { "en": "above", "ko": "~보다 위에", "example": "Temperatures rose above zero." }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Temperatures fell _____ zero, so mittens became fashion.",
+            "blank_form": "below",
+            "example_ko": "기온이 영하 아래로 떨어져 장갑이 패션이 되었다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "below", "past": "below" }
+          }
+        },
+        {
+          "essential": {
+            "en": "behind",
+            "ko": "~뒤에",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "Someone giggled behind the curtain during the school play.",
+          "example_ko": "학예회 중 커튼 뒤에서 누군가 킥킥거렸다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "in front of", "ko": "~앞에", "example": "Stand in front of the class." }
+          ],
+          "difference": "behind(뒤) ↔ in front of(앞).",
+          "cloze": {
+            "sentence": "Someone giggled _____ the curtain during the school play.",
+            "blank_form": "behind",
+            "example_ko": "학예회 중 커튼 뒤에서 누군가 킥킥거렸다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "behind", "past": "behind" }
+          }
+        },
+        {
+          "essential": {
+            "en": "between",
+            "ko": "~사이에 (둘)",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "I sat between two friends who both wanted the window seat.",
+          "example_ko": "둘 다 창가 자리를 원하는 친구 둘 사이에 앉았다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "between: 보통 둘. among: 셋 이상·무리 안.",
+          "cloze": {
+            "sentence": "I sat _____ two friends who both wanted the window seat.",
+            "blank_form": "between",
+            "example_ko": "둘 다 창가 자리를 원하는 친구 둘 사이에 앉았다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "between", "past": "between" }
+          }
+        },
+        {
+          "essential": {
+            "en": "among",
+            "ko": "~사이에, ~중에 (셋 이상)",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "Among all the snacks, the cookies won the election.",
+          "example_ko": "모든 간식 중에서 쿠키가 선거에서 이겼다.",
+          "synonyms": [
+            { "en": "amidst", "ko": "~한가운데에", "example": "He stood amidst the crowd." }
+          ],
+          "antonyms": [],
+          "difference": "among A, B, and C / among friends.",
+          "cloze": {
+            "sentence": "_____ all the snacks, the cookies won the election.",
+            "blank_form": "Among",
+            "example_ko": "모든 간식 중에서 쿠키가 선거에서 이겼다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "place",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "among", "past": "among" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_preposition_movement",
+      "grade": "middle",
+      "pos": "preposition",
+      "name_ko": "전치사 2",
+      "name_en": "Prepositions 2",
+      "subtitle_ko": "이동·방향 (to/into/through…)",
+      "subtitle_en": "Movement and direction",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "preposition",
+      "words": [
+        {
+          "en": "to",
+          "ko": "~로, ~에게",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "I ran to the bus stop with one sock still negotiating with my foot.",
+          "example_ko": "양말 한쪽이 발과 협상 중인데도 버스 정류장으로 달렸다."
+        },
+        {
+          "en": "from",
+          "ko": "~로부터, ~에서",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "A mysterious note arrived from the future—or maybe from next period.",
+          "example_ko": "미래에서—아니면 다음 교시에서—온 수수께끼 쪽지가 도착했다."
+        },
+        {
+          "en": "into",
+          "ko": "~안으로 (들어감)",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "The basketball rolled into the locker room like it needed a break.",
+          "example_ko": "농구공이 휴식이 필요하단 듯 락커룸 안으로 굴러 들어갔다."
+        },
+        {
+          "en": "onto",
+          "ko": "~위로 (올라감)",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "The frog jumped onto the science notebook and claimed the page.",
+          "example_ko": "개구리가 과학 공책 위로 뛰어올라 그 페이지를 점령했다."
+        },
+        {
+          "en": "through",
+          "ko": "~을 통과하여",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "We walked through the hallway of whispers before the test.",
+          "example_ko": "시험 전 속삭임의 복도를 지나 걸어갔다."
+        },
+        {
+          "en": "across",
+          "ko": "~을 가로질러",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "A brave ant marched across my desk during the essay.",
+          "example_ko": "작문 시간, 용감한 개미가 내 책상을 가로질러 행진했다."
+        },
+        {
+          "en": "along",
+          "ko": "~을 따라",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "We cycled along the river until our legs filed a complaint.",
+          "example_ko": "다리가 불만을 제기할 때까지 강을 따라 자전거를 탔다."
+        },
+        {
+          "en": "around",
+          "ko": "~주위에, 여기저기",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "Tourists walked around the museum like lost Wi-Fi signals.",
+          "example_ko": "관광객들이 끊긴 와이파이 신호처럼 박물관 주위를 걸었다."
+        },
+        {
+          "en": "toward",
+          "ko": "~쪽으로",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "The whole class leaned toward the window when the rainbow appeared.",
+          "example_ko": "무지개가 나타나자 반 전체가 창쪽으로 기울었다."
+        },
+        {
+          "en": "past",
+          "ko": "~을 지나서",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "He hurried past the vending machine without making eye contact.",
+          "example_ko": "그는 자판기와 눈도 마주치지 않고 지나쳐 서둘렀다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "to",
+            "ko": "~로, ~에게",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "I ran to the bus stop with one sock still negotiating with my foot.",
+          "example_ko": "양말 한쪽이 발과 협상 중인데도 버스 정류장으로 달렸다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "from", "ko": "~로부터", "example": "I ran from the bus stop." }
+          ],
+          "difference": "to: 도착 방향. for: 목적·수신자(~을 위해)와 혼동 주의.",
+          "cloze": {
+            "sentence": "I ran _____ the bus stop with one sock still negotiating with my foot.",
+            "blank_form": "to",
+            "example_ko": "양말 한쪽이 발과 협상 중인데도 버스 정류장으로 달렸다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "to", "past": "to" }
+          }
+        },
+        {
+          "essential": {
+            "en": "from",
+            "ko": "~로부터, ~에서",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "A mysterious note arrived from the future—or maybe from next period.",
+          "example_ko": "미래에서—아니면 다음 교시에서—온 수수께끼 쪽지가 도착했다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "to", "ko": "~로", "example": "A note went to the future." }
+          ],
+          "difference": "from A to B. 출발점·출처.",
+          "cloze": {
+            "sentence": "A mysterious note arrived _____ the future—or maybe from next period.",
+            "blank_form": "from",
+            "example_ko": "미래에서—아니면 다음 교시에서—온 수수께끼 쪽지가 도착했다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "from", "past": "from" }
+          }
+        },
+        {
+          "essential": {
+            "en": "into",
+            "ko": "~안으로 (들어감)",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "The basketball rolled into the locker room like it needed a break.",
+          "example_ko": "농구공이 휴식이 필요하단 듯 락커룸 안으로 굴러 들어갔다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "out of", "ko": "~밖으로", "example": "He walked out of the room." }
+          ],
+          "difference": "into: 안쪽으로 이동. in: 이미 안(상태).",
+          "cloze": {
+            "sentence": "The basketball rolled _____ the locker room like it needed a break.",
+            "blank_form": "into",
+            "example_ko": "농구공이 휴식이 필요하단 듯 락커룸 안으로 굴러 들어갔다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "into", "past": "into" }
+          }
+        },
+        {
+          "essential": {
+            "en": "onto",
+            "ko": "~위로 (올라감)",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "The frog jumped onto the science notebook and claimed the page.",
+          "example_ko": "개구리가 과학 공책 위로 뛰어올라 그 페이지를 점령했다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "off", "ko": "~에서 떨어져", "example": "The frog jumped off the book." }
+          ],
+          "difference": "onto: 표면 위로 이동. on: 이미 위에 있음.",
+          "cloze": {
+            "sentence": "The frog jumped _____ the science notebook and claimed the page.",
+            "blank_form": "onto",
+            "example_ko": "개구리가 과학 공책 위로 뛰어올라 그 페이지를 점령했다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "onto", "past": "onto" }
+          }
+        },
+        {
+          "essential": {
+            "en": "through",
+            "ko": "~을 통과하여",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "We walked through the hallway of whispers before the test.",
+          "example_ko": "시험 전 속삭임의 복도를 지나 걸어갔다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "through: 내부·공간을 통과. across: 표면을 가로지름.",
+          "cloze": {
+            "sentence": "We walked _____ the hallway of whispers before the test.",
+            "blank_form": "through",
+            "example_ko": "시험 전 속삭임의 복도를 지나 걸어갔다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "through", "past": "through" }
+          }
+        },
+        {
+          "essential": {
+            "en": "across",
+            "ko": "~을 가로질러",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "A brave ant marched across my desk during the essay.",
+          "example_ko": "작문 시간, 용감한 개미가 내 책상을 가로질러 행진했다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "across the street / across the page.",
+          "cloze": {
+            "sentence": "A brave ant marched _____ my desk during the essay.",
+            "blank_form": "across",
+            "example_ko": "작문 시간, 용감한 개미가 내 책상을 가로질러 행진했다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "across", "past": "across" }
+          }
+        },
+        {
+          "essential": {
+            "en": "along",
+            "ko": "~을 따라",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "We cycled along the river until our legs filed a complaint.",
+          "example_ko": "다리가 불만을 제기할 때까지 강을 따라 자전거를 탔다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "along a road/river: 길·물길을 따라.",
+          "cloze": {
+            "sentence": "We cycled _____ the river until our legs filed a complaint.",
+            "blank_form": "along",
+            "example_ko": "다리가 불만을 제기할 때까지 강을 따라 자전거를 탔다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "along", "past": "along" }
+          }
+        },
+        {
+          "essential": {
+            "en": "around",
+            "ko": "~주위에, 여기저기",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "Tourists walked around the museum like lost Wi-Fi signals.",
+          "example_ko": "관광객들이 끊긴 와이파이 신호처럼 박물관 주위를 걸었다.",
+          "synonyms": [
+            { "en": "about", "ko": "~주위에", "example": "He walked about the park." }
+          ],
+          "antonyms": [],
+          "difference": "around: 둘레·여기저기. round(BrE)와 비슷.",
+          "cloze": {
+            "sentence": "Tourists walked _____ the museum like lost Wi-Fi signals.",
+            "blank_form": "around",
+            "example_ko": "관광객들이 끊긴 와이파이 신호처럼 박물관 주위를 걸었다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "around", "past": "around" }
+          }
+        },
+        {
+          "essential": {
+            "en": "toward",
+            "ko": "~쪽으로",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "The whole class leaned toward the window when the rainbow appeared.",
+          "example_ko": "무지개가 나타나자 반 전체가 창쪽으로 기울었다.",
+          "synonyms": [
+            { "en": "towards", "ko": "~쪽으로", "example": "She walked towards the exit." }
+          ],
+          "antonyms": [
+            { "en": "away from", "ko": "~로부터 멀리", "example": "He stepped away from the edge." }
+          ],
+          "difference": "toward(AmE) / towards(BrE). 방향만, 도착은 아님.",
+          "cloze": {
+            "sentence": "The whole class leaned _____ the window when the rainbow appeared.",
+            "blank_form": "toward",
+            "example_ko": "무지개가 나타나자 반 전체가 창쪽으로 기울었다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "toward", "past": "toward" }
+          }
+        },
+        {
+          "essential": {
+            "en": "past",
+            "ko": "~을 지나서",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "He hurried past the vending machine without making eye contact.",
+          "example_ko": "그는 자판기와 눈도 마주치지 않고 지나쳐 서둘렀다.",
+          "synonyms": [
+            { "en": "by", "ko": "~을 지나", "example": "She walked by the shop." }
+          ],
+          "antonyms": [],
+          "difference": "전치사 past: 옆을 지나. 명사 past(과거)와 구분.",
+          "cloze": {
+            "sentence": "He hurried _____ the vending machine without making eye contact.",
+            "blank_form": "past",
+            "example_ko": "그는 자판기와 눈도 마주치지 않고 지나쳐 서둘렀다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "movement",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "past", "past": "past" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "middle_preposition_time_relation",
+      "grade": "middle",
+      "pos": "preposition",
+      "name_ko": "전치사 3",
+      "name_en": "Prepositions 3",
+      "subtitle_ko": "시간·관계 (for/with/about…)",
+      "subtitle_en": "Time and other relations",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "preposition",
+      "words": [
+        {
+          "en": "for",
+          "ko": "~동안; ~을 위해",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "I waited for twenty minutes while the printer thought about life.",
+          "example_ko": "프린터가 인생에 대해 생각하는 동안 이십 분을 기다렸다."
+        },
+        {
+          "en": "during",
+          "ko": "~하는 동안에",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "Please do not open snacks during the national anthem of the assembly.",
+          "example_ko": "조례 애국가 중에는 과자 봉지를 열지 마세요."
+        },
+        {
+          "en": "since",
+          "ko": "~이래로 (시점부터)",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "I have not seen my umbrella since last Tuesday's storm.",
+          "example_ko": "지난 화요일 폭풍 이후로 우산을 본 적이 없다."
+        },
+        {
+          "en": "until",
+          "ko": "~까지 (계속)",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "The library stays open until six, unless the books revolt.",
+          "example_ko": "책이 반란을 일으키지 않는 한 도서관은 6시까지 연다."
+        },
+        {
+          "en": "by",
+          "ko": "~까지 (기한); ~옆에; ~에 의해",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "Submit the form by Friday, or the form will submit you.",
+          "example_ko": "금요일까지 양식을 제출하라. 안 그러면 양식이 당신을 제출할 것이다."
+        },
+        {
+          "en": "with",
+          "ko": "~와 함께; ~을 가지고",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "She solved the puzzle with a calm smile and three erasers.",
+          "example_ko": "그녀는 차분한 미소와 지우개 세 개로 퍼즐을 풀었다."
+        },
+        {
+          "en": "without",
+          "ko": "~없이",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "Life without free Wi-Fi feels like a historical documentary.",
+          "example_ko": "무료 와이파이 없는 삶은 역사 다큐멘터리처럼 느껴진다."
+        },
+        {
+          "en": "about",
+          "ko": "~에 대해; 대략",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "We talked about the test until even the chalk looked tired.",
+          "example_ko": "분필조차 지쳐 보일 때까지 시험에 대해 이야기했다."
+        },
+        {
+          "en": "of",
+          "ko": "~의; ~중에서",
+          "pos": "preposition",
+          "priority": 3,
+          "example_en": "A cup of hot chocolate cured my Monday morning theory.",
+          "example_ko": "핫초코 한 잔이 월요일 아침 이론을 치유해 주었다."
+        },
+        {
+          "en": "against",
+          "ko": "~에 반대하여; ~에 기대어",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "He leaned against the wall and practiced looking mysterious.",
+          "example_ko": "그는 벽에 기대어 신비로운 표정을 연습했다."
+        },
+        {
+          "en": "despite",
+          "ko": "~에도 불구하고",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "Despite the rain, the PE class still invented outdoor math.",
+          "example_ko": "비에도 불구하고 체육 수업은 여전히 야외 수학을 발명했다."
+        },
+        {
+          "en": "instead of",
+          "ko": "~ 대신에",
+          "pos": "preposition",
+          "priority": 2,
+          "example_en": "Instead of complaining, she brought extra pencils for the whole row.",
+          "example_ko": "불평하는 대신 그녀는 줄 전체에 연필을 더 가져왔다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "for",
+            "ko": "~동안; ~을 위해",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "I waited for twenty minutes while the printer thought about life.",
+          "example_ko": "프린터가 인생에 대해 생각하는 동안 이십 분을 기다렸다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "for + 기간(for two hours). since + 시점(since 2010). 접속사 for(왜냐하면)와 구분.",
+          "cloze": {
+            "sentence": "I waited _____ twenty minutes while the printer thought about life.",
+            "blank_form": "for",
+            "example_ko": "프린터가 인생에 대해 생각하는 동안 이십 분을 기다렸다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "time",
+              "tense": "past",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "for", "past": "for" }
+          }
+        },
+        {
+          "essential": {
+            "en": "during",
+            "ko": "~하는 동안에",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "Please do not open snacks during the national anthem of the assembly.",
+          "example_ko": "조례 애국가 중에는 과자 봉지를 열지 마세요.",
+          "synonyms": [
+            { "en": "throughout", "ko": "~하는 내내", "example": "It rained throughout the game." }
+          ],
+          "antonyms": [],
+          "difference": "during + 명사(during the class). while + 절(while we studied).",
+          "cloze": {
+            "sentence": "Please do not open snacks _____ the national anthem of the assembly.",
+            "blank_form": "during",
+            "example_ko": "조례 애국가 중에는 과자 봉지를 열지 마세요.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "time",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "during", "past": "during" }
+          }
+        },
+        {
+          "essential": {
+            "en": "since",
+            "ko": "~이래로 (시점부터)",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "I have not seen my umbrella since last Tuesday's storm.",
+          "example_ko": "지난 화요일 폭풍 이후로 우산을 본 적이 없다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "전치사 since + 시점. 접속사 since(~때문에/~이래)와 구분.",
+          "cloze": {
+            "sentence": "I have not seen my umbrella _____ last Tuesday's storm.",
+            "blank_form": "since",
+            "example_ko": "지난 화요일 폭풍 이후로 우산을 본 적이 없다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "time",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "since", "past": "since" }
+          }
+        },
+        {
+          "essential": {
+            "en": "until",
+            "ko": "~까지 (계속)",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "The library stays open until six, unless the books revolt.",
+          "example_ko": "책이 반란을 일으키지 않는 한 도서관은 6시까지 연다.",
+          "synonyms": [
+            { "en": "till", "ko": "~까지", "example": "Wait till noon." }
+          ],
+          "antonyms": [],
+          "difference": "until: 그 시점까지 지속. by: 그 시점까지 완료.",
+          "cloze": {
+            "sentence": "The library stays open _____ six, unless the books revolt.",
+            "blank_form": "until",
+            "example_ko": "책이 반란을 일으키지 않는 한 도서관은 6시까지 연다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "time",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "until", "past": "until" }
+          }
+        },
+        {
+          "essential": {
+            "en": "by",
+            "ko": "~까지 (기한); ~옆에; ~에 의해",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "Submit the form by Friday, or the form will submit you.",
+          "example_ko": "금요일까지 양식을 제출하라. 안 그러면 양식이 당신을 제출할 것이다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "by Friday = 금요일까지(완료 기한). 수동 by(에 의해)도 있음.",
+          "cloze": {
+            "sentence": "Submit the form _____ Friday, or the form will submit you.",
+            "blank_form": "by",
+            "example_ko": "금요일까지 양식을 제출하라. 안 그러면 양식이 당신을 제출할 것이다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "time",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "by", "past": "by" }
+          }
+        },
+        {
+          "essential": {
+            "en": "with",
+            "ko": "~와 함께; ~을 가지고",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "She solved the puzzle with a calm smile and three erasers.",
+          "example_ko": "그녀는 차분한 미소와 지우개 세 개로 퍼즐을 풀었다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "without", "ko": "~없이", "example": "She solved it without help." }
+          ],
+          "difference": "with / without 짝.",
+          "cloze": {
+            "sentence": "She solved the puzzle _____ a calm smile and three erasers.",
+            "blank_form": "with",
+            "example_ko": "그녀는 차분한 미소와 지우개 세 개로 퍼즐을 풀었다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "relation",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "with", "past": "with" }
+          }
+        },
+        {
+          "essential": {
+            "en": "without",
+            "ko": "~없이",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "Life without free Wi-Fi feels like a historical documentary.",
+          "example_ko": "무료 와이파이 없는 삶은 역사 다큐멘터리처럼 느껴진다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "with", "ko": "~와 함께", "example": "Life with free Wi-Fi is easier." }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Life _____ free Wi-Fi feels like a historical documentary.",
+            "blank_form": "without",
+            "example_ko": "무료 와이파이 없는 삶은 역사 다큐멘터리처럼 느껴진다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "relation",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "without", "past": "without" }
+          }
+        },
+        {
+          "essential": {
+            "en": "about",
+            "ko": "~에 대해; 대략",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "We talked about the test until even the chalk looked tired.",
+          "example_ko": "분필조차 지쳐 보일 때까지 시험에 대해 이야기했다.",
+          "synonyms": [
+            { "en": "regarding", "ko": "~에 관하여", "example": "Questions regarding the test are welcome." }
+          ],
+          "antonyms": [],
+          "difference": "talk about / think about. 부사 about(대략)도 있음.",
+          "cloze": {
+            "sentence": "We talked _____ the test until even the chalk looked tired.",
+            "blank_form": "about",
+            "example_ko": "분필조차 지쳐 보일 때까지 시험에 대해 이야기했다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "relation",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": { "base": "about", "past": "about" }
+          }
+        },
+        {
+          "essential": {
+            "en": "of",
+            "ko": "~의; ~중에서",
+            "priority": 3,
+            "pos": "preposition"
+          },
+          "mainExample": "A cup of hot chocolate cured my Monday morning theory.",
+          "example_ko": "핫초코 한 잔이 월요일 아침 이론을 치유해 주었다.",
+          "synonyms": [],
+          "antonyms": [],
+          "difference": "a cup of tea / the capital of Korea. 소유·구성·부분.",
+          "cloze": {
+            "sentence": "A cup _____ hot chocolate cured my Monday morning theory.",
+            "blank_form": "of",
+            "example_ko": "핫초코 한 잔이 월요일 아침 이론을 치유해 주었다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "relation",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "of", "past": "of" }
+          }
+        },
+        {
+          "essential": {
+            "en": "against",
+            "ko": "~에 반대하여; ~에 기대어",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "He leaned against the wall and practiced looking mysterious.",
+          "example_ko": "그는 벽에 기대어 신비로운 표정을 연습했다.",
+          "synonyms": [],
+          "antonyms": [
+            { "en": "for", "ko": "~을 위해/찬성하여", "example": "She voted for the plan." }
+          ],
+          "difference": "against: 반대·맞댐·기댐.",
+          "cloze": {
+            "sentence": "He leaned _____ the wall and practiced looking mysterious.",
+            "blank_form": "against",
+            "example_ko": "그는 벽에 기대어 신비로운 표정을 연습했다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "relation",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "against", "past": "against" }
+          }
+        },
+        {
+          "essential": {
+            "en": "despite",
+            "ko": "~에도 불구하고",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "Despite the rain, the PE class still invented outdoor math.",
+          "example_ko": "비에도 불구하고 체육 수업은 여전히 야외 수학을 발명했다.",
+          "synonyms": [
+            { "en": "in spite of", "ko": "~에도 불구하고", "example": "In spite of the rain, we played." }
+          ],
+          "antonyms": [],
+          "difference": "despite + 명사. although + 절. in spite of 와 동의.",
+          "cloze": {
+            "sentence": "_____ the rain, the PE class still invented outdoor math.",
+            "blank_form": "Despite",
+            "example_ko": "비에도 불구하고 체육 수업은 여전히 야외 수학을 발명했다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "relation",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "despite", "past": "despite" }
+          }
+        },
+        {
+          "essential": {
+            "en": "instead of",
+            "ko": "~ 대신에",
+            "priority": 2,
+            "pos": "preposition"
+          },
+          "mainExample": "Instead of complaining, she brought extra pencils for the whole row.",
+          "example_ko": "불평하는 대신 그녀는 줄 전체에 연필을 더 가져왔다.",
+          "synonyms": [
+            { "en": "rather than", "ko": "~보다는", "example": "Rather than complaining, she helped." }
+          ],
+          "antonyms": [],
+          "difference": "instead of + 명사/동명사. 필기 시 두 단어.",
+          "cloze": {
+            "sentence": "_____ complaining, she brought extra pencils for the whole row.",
+            "blank_form": "Instead of",
+            "example_ko": "불평하는 대신 그녀는 줄 전체에 연필을 더 가져왔다.",
+            "agreement": {
+              "word_class": "preposition",
+              "usage": "relation",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": { "base": "instead of", "past": "instead of" }
+          }
+        }
+      ]
+    }
+  ]
+}

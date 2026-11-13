@@ -1,0 +1,1264 @@
+{
+  "description": "중등 -ful 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ful",
+    "meaning_ko": "~이 가득한, ~이 많은",
+    "note_ko": "-ful은 '~이 가득하다(full of)'는 뜻의 형용사 접미어입니다. care→careful(조심이 가득한), beauty→beautiful(아름다움이 가득한), help→helpful(도움이 가득한)처럼 명사·동사 어근 뒤에 붙습니다. 같은 어근에 -less를 붙이면 반대 뜻이 되는 경우가 많습니다(careful↔careless)."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ful",
+      "grade": "middle",
+      "name_ko": "-ful 접미어",
+      "name_en": "Suffix -ful",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adjective",
+      "words": [
+        {
+          "en": "beautiful",
+          "ko": "아름다운",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The beautiful night view of Seoul fascinated the tourists.",
+          "example_ko": "서울의 아름다운 야경이 관광객들을 매료시켰다."
+        },
+        {
+          "en": "careful",
+          "ko": "조심스러운, 신중한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Be careful when you cross the busy street.",
+          "example_ko": "붐비는 길을 건널 때 조심하세요."
+        },
+        {
+          "en": "helpful",
+          "ko": "도움이 되는, 유용한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The librarian gave us helpful advice on research.",
+          "example_ko": "사서는 연구에 도움이 되는 조언을 해 주었다."
+        },
+        {
+          "en": "wonderful",
+          "ko": "훌륭한, 멋진",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "We had a wonderful time at the school festival.",
+          "example_ko": "우리는 학교 축제에서 멋진 시간을 보냈다."
+        },
+        {
+          "en": "painful",
+          "ko": "아픈, 고통스러운",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The painful cut on his knee needed a bandage.",
+          "example_ko": "무릎의 아픈 상처에는 붕대가 필요했다."
+        },
+        {
+          "en": "colorful",
+          "ko": "다채로운, 색이 풍부한",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Colorful balloons decorated the gym for the party.",
+          "example_ko": "다채로운 풍선이 파티를 위해 체육관을 장식했다."
+        },
+        {
+          "en": "meaningful",
+          "ko": "의미 있는, 뜻 깊은",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Volunteering can be a meaningful way to spend summer.",
+          "example_ko": "봉사 활동은 여름을 보내는 의미 있는 방법이 될 수 있다."
+        },
+        {
+          "en": "peaceful",
+          "ko": "평화로운, 고요한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "We walked through the peaceful park after school.",
+          "example_ko": "우리는 방과 후 평화로운 공원을 걸었다."
+        },
+        {
+          "en": "powerful",
+          "ko": "강력한, 힘센",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The powerful storm knocked down several trees.",
+          "example_ko": "강력한 폭풍이 여러 나무를 쓰러뜨렸다."
+        },
+        {
+          "en": "thoughtful",
+          "ko": "사려 깊은, 배려하는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "She wrote a thoughtful thank-you note to her teacher.",
+          "example_ko": "그녀는 선생님께 사려 깊은 감사 편지를 썼다."
+        },
+        {
+          "en": "grateful",
+          "ko": "감사하는, 고마워하는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "I am grateful for my friends' support during exams.",
+          "example_ko": "나는 시험 기간 동안 친구들의 도움에 감사한다."
+        },
+        {
+          "en": "skillful",
+          "ko": "솜씨 좋은, 능숙한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The skillful chef cut the vegetables in seconds.",
+          "example_ko": "솜씨 좋은 요리사가 몇 초 만에 채소를 썰었다."
+        },
+        {
+          "en": "merciful",
+          "ko": "자비로운, 관대한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The judge was merciful and gave a lighter sentence.",
+          "example_ko": "판사는 자비로워서 더 가벼운 형을 선고했다."
+        },
+        {
+          "en": "pitiful",
+          "ko": "불쌍한, 가엾은",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The pitiful puppy waited alone in the rain.",
+          "example_ko": "불쌍한 강아지가 비 오는 날 홀로 기다렸다."
+        },
+        {
+          "en": "plentiful",
+          "ko": "풍부한, 많은",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Fresh fruit was plentiful at the farmers market.",
+          "example_ko": "농산물 시장에는 신선한 과일이 풍부했다."
+        },
+        {
+          "en": "fanciful",
+          "ko": "공상적인, 기발한",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "The child drew a fanciful castle in the clouds.",
+          "example_ko": "아이는 구름 위의 공상적인 성을 그렸다."
+        },
+        {
+          "en": "forgetful",
+          "ko": "건망증 있는, 자주 잊는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "My forgetful brother left his lunch at home again.",
+          "example_ko": "건망증 있는 남동생이 또 도시락을 집에 두고 왔다."
+        },
+        {
+          "en": "wrathful",
+          "ko": "분노에 찬, 노여운",
+          "pos": "adjective",
+          "priority": 1,
+          "example_en": "The wrathful king shouted at the careless guard.",
+          "example_ko": "분노에 찬 왕이 부주의한 경비병에게 소리쳤다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "beautiful",
+            "ko": "아름다운",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "beaut(아름다움) + -ful(~이 가득한) = 아름다움이 가득한",
+            "parts": [
+              {
+                "form": "beaut",
+                "role": "root",
+                "meaning_ko": "아름다움"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The beautiful night view of Seoul fascinated the tourists.",
+          "example_ko": "서울의 아름다운 야경이 관광객들을 매료시켰다.",
+          "synonyms": [
+            {
+              "en": "pretty",
+              "ko": "예쁜"
+            },
+            {
+              "en": "lovely",
+              "ko": "사랑스러운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ugly",
+              "ko": "못생긴"
+            },
+            {
+              "en": "plain",
+              "ko": "평범한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ night view of Seoul fascinated the tourists.",
+            "blank_form": "beautiful",
+            "example_ko": "서울의 아름다운 야경이 관광객들을 매료시켰다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "beautiful",
+              "past": "beautiful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "careful",
+            "ko": "조심스러운, 신중한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "care(조심) + -ful(~이 가득한) = 조심이 가득한",
+            "parts": [
+              {
+                "form": "care",
+                "role": "root",
+                "meaning_ko": "조심, 돌봄"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "Be careful when you cross the busy street.",
+          "example_ko": "붐비는 길을 건널 때 조심하세요.",
+          "synonyms": [
+            {
+              "en": "cautious",
+              "ko": "신중한"
+            },
+            {
+              "en": "attentive",
+              "ko": "주의 깊은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "careless",
+              "ko": "부주의한"
+            },
+            {
+              "en": "reckless",
+              "ko": "무모한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Be _____ when you cross the busy street.",
+            "blank_form": "careful",
+            "example_ko": "붐비는 길을 건널 때 조심하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "careful",
+              "past": "careful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "helpful",
+            "ko": "도움이 되는, 유용한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "help(도움) + -ful(~이 가득한) = 도움이 가득한",
+            "parts": [
+              {
+                "form": "help",
+                "role": "root",
+                "meaning_ko": "도움, 돕다"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The librarian gave us helpful advice on research.",
+          "example_ko": "사서는 연구에 도움이 되는 조언을 해 주었다.",
+          "synonyms": [
+            {
+              "en": "useful",
+              "ko": "유용한"
+            },
+            {
+              "en": "supportive",
+              "ko": "도움이 되는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "helpless",
+              "ko": "무력한"
+            },
+            {
+              "en": "unhelpful",
+              "ko": "도움이 안 되는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The librarian gave us _____ advice on research.",
+            "blank_form": "helpful",
+            "example_ko": "사서는 연구에 도움이 되는 조언을 해 주었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "helpful",
+              "past": "helpful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "wonderful",
+            "ko": "훌륭한, 멋진",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "wonder(경이) + -ful(~이 가득한) = 경이로움이 가득한",
+            "parts": [
+              {
+                "form": "wonder",
+                "role": "root",
+                "meaning_ko": "경이, 놀라움"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "We had a wonderful time at the school festival.",
+          "example_ko": "우리는 학교 축제에서 멋진 시간을 보냈다.",
+          "synonyms": [
+            {
+              "en": "marvelous",
+              "ko": "기막힌"
+            },
+            {
+              "en": "fantastic",
+              "ko": "환상적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "terrible",
+              "ko": "끔찍한"
+            },
+            {
+              "en": "awful",
+              "ko": "지독한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We had a _____ time at the school festival.",
+            "blank_form": "wonderful",
+            "example_ko": "우리는 학교 축제에서 멋진 시간을 보냈다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "wonderful",
+              "past": "wonderful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "painful",
+            "ko": "아픈, 고통스러운",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "pain(고통) + -ful(~이 가득한) = 고통이 가득한",
+            "parts": [
+              {
+                "form": "pain",
+                "role": "root",
+                "meaning_ko": "고통, 아픔"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The painful cut on his knee needed a bandage.",
+          "example_ko": "무릎의 아픈 상처에는 붕대가 필요했다.",
+          "synonyms": [
+            {
+              "en": "sore",
+              "ko": "아픈"
+            },
+            {
+              "en": "hurtful",
+              "ko": "상처 주는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "painless",
+              "ko": "아프지 않은"
+            },
+            {
+              "en": "pleasant",
+              "ko": "유쾌한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ cut on his knee needed a bandage.",
+            "blank_form": "painful",
+            "example_ko": "무릎의 아픈 상처에는 붕대가 필요했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "painful",
+              "past": "painful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "colorful",
+            "ko": "다채로운, 색이 풍부한",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "color(색) + -ful(~이 가득한) = 색이 가득한",
+            "parts": [
+              {
+                "form": "color",
+                "role": "root",
+                "meaning_ko": "색"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "Colorful balloons decorated the gym for the party.",
+          "example_ko": "다채로운 풍선이 파티를 위해 체육관을 장식했다.",
+          "synonyms": [
+            {
+              "en": "vivid",
+              "ko": "선명한"
+            },
+            {
+              "en": "bright",
+              "ko": "밝은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "colorless",
+              "ko": "무색의"
+            },
+            {
+              "en": "dull",
+              "ko": "칙칙한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Colorful balloons decorated the gym for the party. _____",
+            "blank_form": "colorful",
+            "example_ko": "다채로운 풍선이 파티를 위해 체육관을 장식했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "colorful",
+              "past": "colorful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "meaningful",
+            "ko": "의미 있는, 뜻 깊은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "meaning(의미) + -ful(~이 가득한) = 의미가 가득한",
+            "parts": [
+              {
+                "form": "meaning",
+                "role": "root",
+                "meaning_ko": "의미"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "Volunteering can be a meaningful way to spend summer.",
+          "example_ko": "봉사 활동은 여름을 보내는 의미 있는 방법이 될 수 있다.",
+          "synonyms": [
+            {
+              "en": "significant",
+              "ko": "중요한"
+            },
+            {
+              "en": "purposeful",
+              "ko": "목적 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "meaningless",
+              "ko": "무의미한"
+            },
+            {
+              "en": "empty",
+              "ko": "공허한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Volunteering can be a _____ way to spend summer.",
+            "blank_form": "meaningful",
+            "example_ko": "봉사 활동은 여름을 보내는 의미 있는 방법이 될 수 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "meaningful",
+              "past": "meaningful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "peaceful",
+            "ko": "평화로운, 고요한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "peace(평화) + -ful(~이 가득한) = 평화가 가득한",
+            "parts": [
+              {
+                "form": "peace",
+                "role": "root",
+                "meaning_ko": "평화"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "We walked through the peaceful park after school.",
+          "example_ko": "우리는 방과 후 평화로운 공원을 걸었다.",
+          "synonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "quiet",
+              "ko": "조용한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "noisy",
+              "ko": "시끄러운"
+            },
+            {
+              "en": "violent",
+              "ko": "폭력적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We walked through the _____ park after school.",
+            "blank_form": "peaceful",
+            "example_ko": "우리는 방과 후 평화로운 공원을 걸었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "peaceful",
+              "past": "peaceful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "powerful",
+            "ko": "강력한, 힘센",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "power(힘) + -ful(~이 가득한) = 힘이 가득한",
+            "parts": [
+              {
+                "form": "power",
+                "role": "root",
+                "meaning_ko": "힘, 권력"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The powerful storm knocked down several trees.",
+          "example_ko": "강력한 폭풍이 여러 나무를 쓰러뜨렸다.",
+          "synonyms": [
+            {
+              "en": "strong",
+              "ko": "강한"
+            },
+            {
+              "en": "mighty",
+              "ko": "위대한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "weak",
+              "ko": "약한"
+            },
+            {
+              "en": "powerless",
+              "ko": "무력한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ storm knocked down several trees.",
+            "blank_form": "powerful",
+            "example_ko": "강력한 폭풍이 여러 나무를 쓰러뜨렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "powerful",
+              "past": "powerful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "thoughtful",
+            "ko": "사려 깊은, 배려하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "thought(생각) + -ful(~이 가득한) = 생각이 가득한",
+            "parts": [
+              {
+                "form": "thought",
+                "role": "root",
+                "meaning_ko": "생각"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "She wrote a thoughtful thank-you note to her teacher.",
+          "example_ko": "그녀는 선생님께 사려 깊은 감사 편지를 썼다.",
+          "synonyms": [
+            {
+              "en": "considerate",
+              "ko": "배려하는"
+            },
+            {
+              "en": "kind",
+              "ko": "친절한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "thoughtless",
+              "ko": "생각 없는"
+            },
+            {
+              "en": "rude",
+              "ko": "무례한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She wrote a _____ thank-you note to her teacher.",
+            "blank_form": "thoughtful",
+            "example_ko": "그녀는 선생님께 사려 깊은 감사 편지를 썼다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "thoughtful",
+              "past": "thoughtful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "grateful",
+            "ko": "감사하는, 고마워하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "grate(감사) + -ful(~이 가득한) = 감사가 가득한",
+            "parts": [
+              {
+                "form": "grate",
+                "role": "root",
+                "meaning_ko": "감사하다"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "I am grateful for my friends' support during exams.",
+          "example_ko": "나는 시험 기간 동안 친구들의 도움에 감사한다.",
+          "synonyms": [
+            {
+              "en": "thankful",
+              "ko": "고마운"
+            },
+            {
+              "en": "appreciative",
+              "ko": "감사하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ungrateful",
+              "ko": "배은망덕한"
+            },
+            {
+              "en": "unthankful",
+              "ko": "고마워하지 않는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "I am _____ for my friends' support during exams.",
+            "blank_form": "grateful",
+            "example_ko": "나는 시험 기간 동안 친구들의 도움에 감사한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "grateful",
+              "past": "grateful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "skillful",
+            "ko": "솜씨 좋은, 능숙한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "skill(기술) + -ful(~이 가득한) = 기술이 가득한",
+            "parts": [
+              {
+                "form": "skill",
+                "role": "root",
+                "meaning_ko": "기술, 솜씨"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The skillful chef cut the vegetables in seconds.",
+          "example_ko": "솜씨 좋은 요리사가 몇 초 만에 채소를 썰었다.",
+          "synonyms": [
+            {
+              "en": "adept",
+              "ko": "능숙한"
+            },
+            {
+              "en": "talented",
+              "ko": "재능 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "clumsy",
+              "ko": "서투른"
+            },
+            {
+              "en": "unskilled",
+              "ko": "미숙한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ chef cut the vegetables in seconds.",
+            "blank_form": "skillful",
+            "example_ko": "솜씨 좋은 요리사가 몇 초 만에 채소를 썰었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "skillful",
+              "past": "skillful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "merciful",
+            "ko": "자비로운, 관대한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "mercy(자비) + -ful(~이 가득한) = 자비가 가득한",
+            "parts": [
+              {
+                "form": "mercy",
+                "role": "root",
+                "meaning_ko": "자비"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The judge was merciful and gave a lighter sentence.",
+          "example_ko": "판사는 자비로워서 더 가벼운 형을 선고했다.",
+          "synonyms": [
+            {
+              "en": "compassionate",
+              "ko": "자비로운"
+            },
+            {
+              "en": "lenient",
+              "ko": "관대한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cruel",
+              "ko": "잔인한"
+            },
+            {
+              "en": "harsh",
+              "ko": "가혹한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The judge was _____ and gave a lighter sentence.",
+            "blank_form": "merciful",
+            "example_ko": "판사는 자비로워서 더 가벼운 형을 선고했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "merciful",
+              "past": "merciful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "pitiful",
+            "ko": "불쌍한, 가엾은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "pity(동정) + -ful(~이 가득한) = 동정이 가득한",
+            "parts": [
+              {
+                "form": "pity",
+                "role": "root",
+                "meaning_ko": "동정, 불쌍함"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The pitiful puppy waited alone in the rain.",
+          "example_ko": "불쌍한 강아지가 비 오는 날 홀로 기다렸다.",
+          "synonyms": [
+            {
+              "en": "pathetic",
+              "ko": "불쌍한"
+            },
+            {
+              "en": "sad",
+              "ko": "슬픈"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "admirable",
+              "ko": "존경할 만한"
+            },
+            {
+              "en": "impressive",
+              "ko": "인상적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ puppy waited alone in the rain.",
+            "blank_form": "pitiful",
+            "example_ko": "불쌍한 강아지가 비 오는 날 홀로 기다렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "pitiful",
+              "past": "pitiful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "plentiful",
+            "ko": "풍부한, 많은",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "plenty(풍부) + -ful(~이 가득한) = 풍부함이 가득한",
+            "parts": [
+              {
+                "form": "plenty",
+                "role": "root",
+                "meaning_ko": "풍부, 많음"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "Fresh fruit was plentiful at the farmers market.",
+          "example_ko": "농산물 시장에는 신선한 과일이 풍부했다.",
+          "synonyms": [
+            {
+              "en": "abundant",
+              "ko": "풍부한"
+            },
+            {
+              "en": "ample",
+              "ko": "충분한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "scarce",
+              "ko": "부족한"
+            },
+            {
+              "en": "sparse",
+              "ko": "드문"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fresh fruit was _____ at the farmers market.",
+            "blank_form": "plentiful",
+            "example_ko": "농산물 시장에는 신선한 과일이 풍부했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "plentiful",
+              "past": "plentiful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "fanciful",
+            "ko": "공상적인, 기발한",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "fancy(상상) + -ful(~이 가득한) = 상상이 가득한",
+            "parts": [
+              {
+                "form": "fancy",
+                "role": "root",
+                "meaning_ko": "상상, 공상"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The child drew a fanciful castle in the clouds.",
+          "example_ko": "아이는 구름 위의 공상적인 성을 그렸다.",
+          "synonyms": [
+            {
+              "en": "imaginative",
+              "ko": "상상력 있는"
+            },
+            {
+              "en": "whimsical",
+              "ko": "기발한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "realistic",
+              "ko": "현실적인"
+            },
+            {
+              "en": "plain",
+              "ko": "단순한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The child drew a _____ castle in the clouds.",
+            "blank_form": "fanciful",
+            "example_ko": "아이는 구름 위의 공상적인 성을 그렸다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "fanciful",
+              "past": "fanciful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "forgetful",
+            "ko": "건망증 있는, 자주 잊는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "forget(잊다) + -ful(~이 가득한) = 잊음이 가득한",
+            "parts": [
+              {
+                "form": "forget",
+                "role": "root",
+                "meaning_ko": "잊다"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "My forgetful brother left his lunch at home again.",
+          "example_ko": "건망증 있는 남동생이 또 도시락을 집에 두고 왔다.",
+          "synonyms": [
+            {
+              "en": "absent-minded",
+              "ko": "건망증 있는"
+            },
+            {
+              "en": "inattentive",
+              "ko": "부주의한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "mindful",
+              "ko": "주의 깊은"
+            },
+            {
+              "en": "attentive",
+              "ko": "기억 잘 하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "My _____ brother left his lunch at home again.",
+            "blank_form": "forgetful",
+            "example_ko": "건망증 있는 남동생이 또 도시락을 집에 두고 왔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "first",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forgetful",
+              "past": "forgetful"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "wrathful",
+            "ko": "분노에 찬, 노여운",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "wrath(분노) + -ful(~이 가득한) = 분노가 가득한",
+            "parts": [
+              {
+                "form": "wrath",
+                "role": "root",
+                "meaning_ko": "분노"
+              },
+              {
+                "form": "ful",
+                "role": "suffix",
+                "meaning_ko": "~이 가득한"
+              }
+            ]
+          },
+          "mainExample": "The wrathful king shouted at the careless guard.",
+          "example_ko": "분노에 찬 왕이 부주의한 경비병에게 소리쳤다.",
+          "synonyms": [
+            {
+              "en": "furious",
+              "ko": "몹시 화난"
+            },
+            {
+              "en": "angry",
+              "ko": "화난"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "calm",
+              "ko": "차분한"
+            },
+            {
+              "en": "peaceful",
+              "ko": "평화로운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ king shouted at the careless guard.",
+            "blank_form": "wrathful",
+            "example_ko": "분노에 찬 왕이 부주의한 경비병에게 소리쳤다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "wrathful",
+              "past": "wrathful"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

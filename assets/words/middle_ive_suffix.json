@@ -1,0 +1,1264 @@
+{
+  "description": "중등 -ive 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ive",
+    "meaning_ko": "~하는 성질의, ~하는 경향이 있는",
+    "note_ko": "-ive는 '~하는 성질의', '~하는 경향이 있는' 뜻의 형용사 접미어입니다. act→active(활동적인), create→creative(창의적인), attract→attractive(매력적인)처럼 동사·명사 어근 뒤에 붙습니다. -ative, -itive 형태로 철자가 달라지는 경우도 있으나 뜻은 같습니다. -ion(명사), -ive(형용사), -ity(명사)가 함께 쓰이는 경우도 많습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ive",
+      "grade": "middle",
+      "name_ko": "-ive 접미어",
+      "name_en": "Suffix -ive",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adjective",
+      "words": [
+        {
+          "en": "active",
+          "ko": "활동적인, 적극적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "She leads an active lifestyle with daily exercise.",
+          "example_ko": "그녀는 매일 운동하며 활동적인 생활 방식을 유지한다."
+        },
+        {
+          "en": "creative",
+          "ko": "창의적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The creative student designed a unique science project.",
+          "example_ko": "창의적인 학생이 독특한 과학 프로젝트를 설계했다."
+        },
+        {
+          "en": "attractive",
+          "ko": "매력적인, 끌리는",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The attractive poster caught everyone's attention.",
+          "example_ko": "매력적인 포스터가 모두의 관심을 끌었다."
+        },
+        {
+          "en": "expensive",
+          "ko": "비싼, 값비싼",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "The expensive laptop was beyond our budget.",
+          "example_ko": "비싼 노트북은 우리 예산을 넘었다."
+        },
+        {
+          "en": "effective",
+          "ko": "효과적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Hand washing is an effective way to prevent illness.",
+          "example_ko": "손 씻기는 질병을 예방하는 효과적인 방법이다."
+        },
+        {
+          "en": "positive",
+          "ko": "긍정적인",
+          "pos": "adjective",
+          "priority": 3,
+          "example_en": "Try to keep a positive attitude during difficult times.",
+          "example_ko": "어려운 시기에 긍정적인 태도를 유지하려고 노력하세요."
+        },
+        {
+          "en": "sensitive",
+          "ko": "민감한, 예민한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "She has sensitive skin that reacts to strong soap.",
+          "example_ko": "그녀는 강한 비누에 반응하는 민감한 피부를 가지고 있다."
+        },
+        {
+          "en": "productive",
+          "ko": "생산적인, 성과 있는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "We had a productive meeting and finished the plan.",
+          "example_ko": "우리는 생산적인 회의를 하고 계획을 마쳤다."
+        },
+        {
+          "en": "protective",
+          "ko": "보호하는, 보호용의",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Wear protective gloves when handling chemicals.",
+          "example_ko": "화학 물질을 다룰 때 보호용 장갑을 착용하세요."
+        },
+        {
+          "en": "competitive",
+          "ko": "경쟁적인, 경쟁력 있는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Our school has a competitive sports team.",
+          "example_ko": "우리 학교에는 경쟁력 있는 운동팀이 있다."
+        },
+        {
+          "en": "informative",
+          "ko": "유익한, 정보를 주는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The documentary was informative and easy to understand.",
+          "example_ko": "그 다큐멘터리는 유익하고 이해하기 쉬웠다."
+        },
+        {
+          "en": "impressive",
+          "ko": "인상적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "His impressive speech won first prize.",
+          "example_ko": "그의 인상적인 연설이 일등상을 받았다."
+        },
+        {
+          "en": "exclusive",
+          "ko": "독점적인, 배타적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The club offers exclusive access to special events.",
+          "example_ko": "그 클럽은 특별 행사에 독점적인 접근을 제공한다."
+        },
+        {
+          "en": "inclusive",
+          "ko": "포괄적인, 모두를 포함하는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "Our school promotes an inclusive community for all students.",
+          "example_ko": "우리 학교는 모든 학생을 위한 포괄적인 공동체를 장려한다."
+        },
+        {
+          "en": "persuasive",
+          "ko": "설득력 있는",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "She gave a persuasive argument during the debate.",
+          "example_ko": "그녀는 토론 중 설득력 있는 주장을 펼쳤다."
+        },
+        {
+          "en": "decisive",
+          "ko": "결단력 있는, 단호한",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The captain made a decisive move in the final minute.",
+          "example_ko": "주장이 마지막 1분에 결단력 있는 수를 뒀다."
+        },
+        {
+          "en": "repetitive",
+          "ko": "반복적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The repetitive exercises helped students memorize formulas.",
+          "example_ko": "반복적인 연습이 학생들의 공식 암기를 도왔다."
+        },
+        {
+          "en": "destructive",
+          "ko": "파괴적인",
+          "pos": "adjective",
+          "priority": 2,
+          "example_en": "The destructive hurricane damaged many coastal homes.",
+          "example_ko": "파괴적인 허리케인이 해안 지역의 많은 집을 손상시켰다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "active",
+            "ko": "활동적인, 적극적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "act(행동) + -ive(~하는 성질의) = 활동적인",
+            "parts": [
+              {
+                "form": "act",
+                "role": "root",
+                "meaning_ko": "행동, 움직이다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "She leads an active lifestyle with daily exercise.",
+          "example_ko": "그녀는 매일 운동하며 활동적인 생활 방식을 유지한다.",
+          "synonyms": [
+            {
+              "en": "energetic",
+              "ko": "활기찬"
+            },
+            {
+              "en": "lively",
+              "ko": "생기 있는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inactive",
+              "ko": "비활동적인"
+            },
+            {
+              "en": "lazy",
+              "ko": "게으른"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She leads an _____ lifestyle with daily exercise.",
+            "blank_form": "active",
+            "example_ko": "그녀는 매일 운동하며 활동적인 생활 방식을 유지한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "active",
+              "past": "active"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "creative",
+            "ko": "창의적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "creat(창조) + -ive(~하는 성질의) = 창의적인",
+            "parts": [
+              {
+                "form": "creat",
+                "role": "root",
+                "meaning_ko": "창조하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "The creative student designed a unique science project.",
+          "example_ko": "창의적인 학생이 독특한 과학 프로젝트를 설계했다.",
+          "synonyms": [
+            {
+              "en": "imaginative",
+              "ko": "상상력 있는"
+            },
+            {
+              "en": "innovative",
+              "ko": "혁신적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uncreative",
+              "ko": "창의적이지 않은"
+            },
+            {
+              "en": "conventional",
+              "ko": "전통적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ student designed a unique science project.",
+            "blank_form": "creative",
+            "example_ko": "창의적인 학생이 독특한 과학 프로젝트를 설계했다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "creative",
+              "past": "creative"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "attractive",
+            "ko": "매력적인, 끌리는",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "attract(끌다) + -ive(~하는 성질의) = 매력적인",
+            "parts": [
+              {
+                "form": "attract",
+                "role": "root",
+                "meaning_ko": "끌다, 매혹하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "The attractive poster caught everyone's attention.",
+          "example_ko": "매력적인 포스터가 모두의 관심을 끌었다.",
+          "synonyms": [
+            {
+              "en": "appealing",
+              "ko": "매력적인"
+            },
+            {
+              "en": "charming",
+              "ko": "매혹적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unattractive",
+              "ko": "매력 없는"
+            },
+            {
+              "en": "plain",
+              "ko": "평범한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ poster caught everyone's attention.",
+            "blank_form": "attractive",
+            "example_ko": "매력적인 포스터가 모두의 관심을 끌었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "attractive",
+              "past": "attractive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "expensive",
+            "ko": "비싼, 값비싼",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "expens(비용) + -ive(~하는 성질의) = 비용이 많이 드는",
+            "parts": [
+              {
+                "form": "expens",
+                "role": "root",
+                "meaning_ko": "비용, 지출"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "The expensive laptop was beyond our budget.",
+          "example_ko": "비싼 노트북은 우리 예산을 넘었다.",
+          "synonyms": [
+            {
+              "en": "costly",
+              "ko": "값비싼"
+            },
+            {
+              "en": "pricey",
+              "ko": "비싼"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "cheap",
+              "ko": "싼"
+            },
+            {
+              "en": "affordable",
+              "ko": "감당할 수 있는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ laptop was beyond our budget.",
+            "blank_form": "expensive",
+            "example_ko": "비싼 노트북은 우리 예산을 넘었다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "expensive",
+              "past": "expensive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "effective",
+            "ko": "효과적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "effect(효과) + -ive(~하는 성질의) = 효과적인",
+            "parts": [
+              {
+                "form": "effect",
+                "role": "root",
+                "meaning_ko": "효과, 결과"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "Hand washing is an effective way to prevent illness.",
+          "example_ko": "손 씻기는 질병을 예방하는 효과적인 방법이다.",
+          "synonyms": [
+            {
+              "en": "efficient",
+              "ko": "효율적인"
+            },
+            {
+              "en": "successful",
+              "ko": "성공적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "ineffective",
+              "ko": "효과 없는"
+            },
+            {
+              "en": "useless",
+              "ko": "쓸모없는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Hand washing is an _____ way to prevent illness.",
+            "blank_form": "effective",
+            "example_ko": "손 씻기는 질병을 예방하는 효과적인 방법이다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "effective",
+              "past": "effective"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "positive",
+            "ko": "긍정적인",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "posit(긍정) + -ive(~하는 성질의) = 긍정적인",
+            "parts": [
+              {
+                "form": "posit",
+                "role": "root",
+                "meaning_ko": "긍정, 확정하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "Try to keep a positive attitude during difficult times.",
+          "example_ko": "어려운 시기에 긍정적인 태도를 유지하려고 노력하세요.",
+          "synonyms": [
+            {
+              "en": "optimistic",
+              "ko": "낙관적인"
+            },
+            {
+              "en": "hopeful",
+              "ko": "희망적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "negative",
+              "ko": "부정적인"
+            },
+            {
+              "en": "pessimistic",
+              "ko": "비관적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Try to keep a _____ attitude during difficult times.",
+            "blank_form": "positive",
+            "example_ko": "어려운 시기에 긍정적인 태도를 유지하려고 노력하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "positive",
+              "past": "positive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "sensitive",
+            "ko": "민감한, 예민한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sens(감각) + -itive(~하는 성질의) = 민감한",
+            "parts": [
+              {
+                "form": "sens",
+                "role": "root",
+                "meaning_ko": "감각, 느끼다"
+              },
+              {
+                "form": "itive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "She has sensitive skin that reacts to strong soap.",
+          "example_ko": "그녀는 강한 비누에 반응하는 민감한 피부를 가지고 있다.",
+          "synonyms": [
+            {
+              "en": "delicate",
+              "ko": "섬세한"
+            },
+            {
+              "en": "responsive",
+              "ko": "반응하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "insensitive",
+              "ko": "둔감한"
+            },
+            {
+              "en": "tough",
+              "ko": "강한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She has _____ skin that reacts to strong soap.",
+            "blank_form": "sensitive",
+            "example_ko": "그녀는 강한 비누에 반응하는 민감한 피부를 가지고 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "sensitive",
+              "past": "sensitive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "productive",
+            "ko": "생산적인, 성과 있는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "product(생산) + -ive(~하는 성질의) = 생산적인",
+            "parts": [
+              {
+                "form": "product",
+                "role": "root",
+                "meaning_ko": "생산, 만들다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "We had a productive meeting and finished the plan.",
+          "example_ko": "우리는 생산적인 회의를 하고 계획을 마쳤다.",
+          "synonyms": [
+            {
+              "en": "fruitful",
+              "ko": "결실 있는"
+            },
+            {
+              "en": "efficient",
+              "ko": "효율적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unproductive",
+              "ko": "비생산적인"
+            },
+            {
+              "en": "wasteful",
+              "ko": "낭비하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We had a _____ meeting and finished the plan.",
+            "blank_form": "productive",
+            "example_ko": "우리는 생산적인 회의를 하고 계획을 마쳤다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "productive",
+              "past": "productive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "protective",
+            "ko": "보호하는, 보호용의",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "protect(보호) + -ive(~하는 성질의) = 보호하는",
+            "parts": [
+              {
+                "form": "protect",
+                "role": "root",
+                "meaning_ko": "보호하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "Wear protective gloves when handling chemicals.",
+          "example_ko": "화학 물질을 다룰 때 보호용 장갑을 착용하세요.",
+          "synonyms": [
+            {
+              "en": "defensive",
+              "ko": "방어적인"
+            },
+            {
+              "en": "safeguarding",
+              "ko": "보호하는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "harmful",
+              "ko": "해로운"
+            },
+            {
+              "en": "dangerous",
+              "ko": "위험한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Wear _____ gloves when handling chemicals.",
+            "blank_form": "protective",
+            "example_ko": "화학 물질을 다룰 때 보호용 장갑을 착용하세요.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "protective",
+              "past": "protective"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "competitive",
+            "ko": "경쟁적인, 경쟁력 있는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "compet(경쟁) + -itive(~하는 성질의) = 경쟁적인",
+            "parts": [
+              {
+                "form": "compet",
+                "role": "root",
+                "meaning_ko": "경쟁하다"
+              },
+              {
+                "form": "itive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "Our school has a competitive sports team.",
+          "example_ko": "우리 학교에는 경쟁력 있는 운동팀이 있다.",
+          "synonyms": [
+            {
+              "en": "ambitious",
+              "ko": "야심 있는"
+            },
+            {
+              "en": "aggressive",
+              "ko": "적극적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uncompetitive",
+              "ko": "경쟁력 없는"
+            },
+            {
+              "en": "passive",
+              "ko": "수동적인"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our school has a _____ sports team.",
+            "blank_form": "competitive",
+            "example_ko": "우리 학교에는 경쟁력 있는 운동팀이 있다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "competitive",
+              "past": "competitive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "informative",
+            "ko": "유익한, 정보를 주는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inform(정보) + -ative(~하는 성질의) = 정보를 주는",
+            "parts": [
+              {
+                "form": "inform",
+                "role": "root",
+                "meaning_ko": "알리다, 정보"
+              },
+              {
+                "form": "ative",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "The documentary was informative and easy to understand.",
+          "example_ko": "그 다큐멘터리는 유익하고 이해하기 쉬웠다.",
+          "synonyms": [
+            {
+              "en": "educational",
+              "ko": "교육적인"
+            },
+            {
+              "en": "enlightening",
+              "ko": "깨우치는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "uninformative",
+              "ko": "정보가 없는"
+            },
+            {
+              "en": "misleading",
+              "ko": "오해를 불러일으키는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The documentary was _____ and easy to understand.",
+            "blank_form": "informative",
+            "example_ko": "그 다큐멘터리는 유익하고 이해하기 쉬웠다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "predicative",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "informative",
+              "past": "informative"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "impressive",
+            "ko": "인상적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "impress(인상) + -ive(~하는 성질의) = 인상적인",
+            "parts": [
+              {
+                "form": "impress",
+                "role": "root",
+                "meaning_ko": "인상을 주다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "His impressive speech won first prize.",
+          "example_ko": "그의 인상적인 연설이 일등상을 받았다.",
+          "synonyms": [
+            {
+              "en": "remarkable",
+              "ko": "놀라운"
+            },
+            {
+              "en": "striking",
+              "ko": "두드러진"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unimpressive",
+              "ko": "인상적이지 않은"
+            },
+            {
+              "en": "ordinary",
+              "ko": "평범한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "His _____ speech won first prize.",
+            "blank_form": "impressive",
+            "example_ko": "그의 인상적인 연설이 일등상을 받았다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "impressive",
+              "past": "impressive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "exclusive",
+            "ko": "독점적인, 배타적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "exclus(배제) + -ive(~하는 성질의) = 배타적인",
+            "parts": [
+              {
+                "form": "exclus",
+                "role": "root",
+                "meaning_ko": "배제하다, 독점하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "The club offers exclusive access to special events.",
+          "example_ko": "그 클럽은 특별 행사에 독점적인 접근을 제공한다.",
+          "synonyms": [
+            {
+              "en": "private",
+              "ko": "비공개의"
+            },
+            {
+              "en": "selective",
+              "ko": "선별적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inclusive",
+              "ko": "포괄적인"
+            },
+            {
+              "en": "open",
+              "ko": "열린"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The club offers _____ access to special events.",
+            "blank_form": "exclusive",
+            "example_ko": "그 클럽은 특별 행사에 독점적인 접근을 제공한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "exclusive",
+              "past": "exclusive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inclusive",
+            "ko": "포괄적인, 모두를 포함하는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "inclus(포함) + -ive(~하는 성질의) = 포괄적인",
+            "parts": [
+              {
+                "form": "inclus",
+                "role": "root",
+                "meaning_ko": "포함하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "Our school promotes an inclusive community for all students.",
+          "example_ko": "우리 학교는 모든 학생을 위한 포괄적인 공동체를 장려한다.",
+          "synonyms": [
+            {
+              "en": "welcoming",
+              "ko": "환영하는"
+            },
+            {
+              "en": "comprehensive",
+              "ko": "포괄적인"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "exclusive",
+              "ko": "배타적인"
+            },
+            {
+              "en": "excluding",
+              "ko": "배제하는"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Our school promotes an _____ community for all students.",
+            "blank_form": "inclusive",
+            "example_ko": "우리 학교는 모든 학생을 위한 포괄적인 공동체를 장려한다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "present",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "inclusive",
+              "past": "inclusive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "persuasive",
+            "ko": "설득력 있는",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "persuas(설득) + -ive(~하는 성질의) = 설득력 있는",
+            "parts": [
+              {
+                "form": "persuas",
+                "role": "root",
+                "meaning_ko": "설득하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "She gave a persuasive argument during the debate.",
+          "example_ko": "그녀는 토론 중 설득력 있는 주장을 펼쳤다.",
+          "synonyms": [
+            {
+              "en": "convincing",
+              "ko": "설득력 있는"
+            },
+            {
+              "en": "compelling",
+              "ko": "강력한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "unconvincing",
+              "ko": "설득력 없는"
+            },
+            {
+              "en": "weak",
+              "ko": "약한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She gave a _____ argument during the debate.",
+            "blank_form": "persuasive",
+            "example_ko": "그녀는 토론 중 설득력 있는 주장을 펼쳤다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "persuasive",
+              "past": "persuasive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "decisive",
+            "ko": "결단력 있는, 단호한",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "decis(결정) + -ive(~하는 성질의) = 결단력 있는",
+            "parts": [
+              {
+                "form": "decis",
+                "role": "root",
+                "meaning_ko": "결정하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "The captain made a decisive move in the final minute.",
+          "example_ko": "주장이 마지막 1분에 결단력 있는 수를 뒀다.",
+          "synonyms": [
+            {
+              "en": "resolute",
+              "ko": "단호한"
+            },
+            {
+              "en": "firm",
+              "ko": "확고한"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "hesitant",
+              "ko": "주저하는"
+            },
+            {
+              "en": "indecisive",
+              "ko": "우유부단한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The captain made a _____ move in the final minute.",
+            "blank_form": "decisive",
+            "example_ko": "주장이 마지막 1분에 결단력 있는 수를 뒀다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "decisive",
+              "past": "decisive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "repetitive",
+            "ko": "반복적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "repet(반복) + -itive(~하는 성질의) = 반복적인",
+            "parts": [
+              {
+                "form": "repet",
+                "role": "root",
+                "meaning_ko": "반복하다"
+              },
+              {
+                "form": "itive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "The repetitive exercises helped students memorize formulas.",
+          "example_ko": "반복적인 연습이 학생들의 공식 암기를 도왔다.",
+          "synonyms": [
+            {
+              "en": "monotonous",
+              "ko": "단조로운"
+            },
+            {
+              "en": "recurring",
+              "ko": "되풀이되는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "varied",
+              "ko": "다양한"
+            },
+            {
+              "en": "diverse",
+              "ko": "다채로운"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ exercises helped students memorize formulas.",
+            "blank_form": "repetitive",
+            "example_ko": "반복적인 연습이 학생들의 공식 암기를 도왔다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "repetitive",
+              "past": "repetitive"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "destructive",
+            "ko": "파괴적인",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "destruct(파괴) + -ive(~하는 성질의) = 파괴적인",
+            "parts": [
+              {
+                "form": "destruct",
+                "role": "root",
+                "meaning_ko": "파괴하다"
+              },
+              {
+                "form": "ive",
+                "role": "suffix",
+                "meaning_ko": "~하는 성질의"
+              }
+            ]
+          },
+          "mainExample": "The destructive hurricane damaged many coastal homes.",
+          "example_ko": "파괴적인 허리케인이 해안 지역의 많은 집을 손상시켰다.",
+          "synonyms": [
+            {
+              "en": "devastating",
+              "ko": "파괴적인"
+            },
+            {
+              "en": "harmful",
+              "ko": "해로운"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "constructive",
+              "ko": "건설적인"
+            },
+            {
+              "en": "beneficial",
+              "ko": "유익한"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The _____ hurricane damaged many coastal homes.",
+            "blank_form": "destructive",
+            "example_ko": "파괴적인 허리케인이 해안 지역의 많은 집을 손상시켰다.",
+            "agreement": {
+              "word_class": "adjective",
+              "usage": "attributive",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "destructive",
+              "past": "destructive"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1260 @@
+{
+  "description": "중등 -ward 접미어 — 형태(어근+접미어) 유추 학습용",
+  "suffix_intro": {
+    "form": "-ward",
+    "meaning_ko": "~쪽으로, ~을 향하여 (방향)",
+    "note_ko": "-ward는 어근 뒤에 붙어 방향을 나타내는 부사·형용사를 만드는 접미어입니다. forward(앞쪽으로), upward(위쪽으로), homeward(집 방향으로)처럼 「어느 방향으로」 이동·향함을 꾸밉니다. eastward·westward처럼 동서남북 방향을 나타내기도 하고, afterward처럼 시간상 「이후에」의 뜻을 갖는 경우도 있습니다. leeward·windward처럼 바람 방향을 나타내는 항해·기상 용어도 있습니다."
+  },
+  "themes": [
+    {
+      "id": "middle_suffix_ward",
+      "grade": "middle",
+      "name_ko": "-ward 접미어",
+      "name_en": "Suffix -ward",
+      "quiz_type": "cloze_handwriting",
+      "default_pos": "adverb",
+      "words": [
+        {
+          "en": "forward",
+          "ko": "앞쪽으로, 앞으로",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "Please step forward when your name is called.",
+          "example_ko": "이름이 불리면 앞으로 한 걸음 나오세요."
+        },
+        {
+          "en": "backward",
+          "ko": "뒤쪽으로, 뒤로",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "He glanced backward before crossing the narrow bridge.",
+          "example_ko": "그는 좁은 다리를 건너기 전에 뒤를 돌아보았다."
+        },
+        {
+          "en": "upward",
+          "ko": "위쪽으로, 위로",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "Balloons drifted upward into the clear afternoon sky.",
+          "example_ko": "풍선이 맑은 오후 하늘 쪽으로 천천히 떠올랐다."
+        },
+        {
+          "en": "downward",
+          "ko": "아래쪽으로, 아래로",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "Rain ran downward along the classroom window glass.",
+          "example_ko": "비가 교실 창문 유리를 따라 아래쪽으로 흘러내렸다."
+        },
+        {
+          "en": "onward",
+          "ko": "앞으로 (계속), 나아가며",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "They marched onward despite the cold mountain wind.",
+          "example_ko": "그들은 차가운 산바람에도 앞으로 계속 행진했다."
+        },
+        {
+          "en": "outward",
+          "ko": "밖쪽으로, 외부로",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "The doors swung outward into the sunny school courtyard.",
+          "example_ko": "문이 햇살 가득한 학교 마당 쪽으로 밖으로 열렸다."
+        },
+        {
+          "en": "inward",
+          "ko": "안쪽으로, 내부로",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "She turned inward to reflect after the debate ended.",
+          "example_ko": "그녀는 토론이 끝난 뒤 내면을 돌아보며 생각했다."
+        },
+        {
+          "en": "homeward",
+          "ko": "집 방향으로, 고향으로",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "The hikers started homeward before the trail grew dark.",
+          "example_ko": "등산객들은 길이 어두워지기 전에 집 방향으로 출발했다."
+        },
+        {
+          "en": "eastward",
+          "ko": "동쪽으로",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "The train headed eastward across the wide river bridge.",
+          "example_ko": "기차가 넓은 강 다리를 건너 동쪽으로 향했다."
+        },
+        {
+          "en": "westward",
+          "ko": "서쪽으로",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "Migrating birds flew westward as the seasons slowly changed.",
+          "example_ko": "철새들이 계절이 바뀌며 서쪽으로 날아갔다."
+        },
+        {
+          "en": "northward",
+          "ko": "북쪽으로",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "Explorers moved northward through forests of tall pine trees.",
+          "example_ko": "탐험가들이 키 큰 소나무 숲을 지나 북쪽으로 나아갔다."
+        },
+        {
+          "en": "southward",
+          "ko": "남쪽으로",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "Warm winds blew southward across the open coastal plain.",
+          "example_ko": "따뜻한 바람이 열린 해안 평원을 가로질러 남쪽으로 불었다."
+        },
+        {
+          "en": "afterward",
+          "ko": "그 후에, 나중에",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "We shared pizza afterward and talked about the game.",
+          "example_ko": "우리는 그 후에 피자를 나눠 먹으며 경기 이야기를 했다."
+        },
+        {
+          "en": "skyward",
+          "ko": "하늘 쪽으로, 하늘을 향해",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "Fireworks shot skyward above the cheering festival crowd.",
+          "example_ko": "불꽃놀이가 환호하는 축제 인파 위로 하늘 쪽으로 솟았다."
+        },
+        {
+          "en": "seaward",
+          "ko": "바다 쪽으로, 바다를 향해",
+          "pos": "adverb",
+          "priority": 2,
+          "example_en": "Fishing boats sailed seaward at dawn from the quiet harbor.",
+          "example_ko": "고기잡이 배들이 새벽에 조용한 항구에서 바다 쪽으로 출항했다."
+        },
+        {
+          "en": "toward",
+          "ko": "~쪽으로, ~을 향해",
+          "pos": "adverb",
+          "priority": 3,
+          "example_en": "Walk toward the main gate and turn left at the library.",
+          "example_ko": "정문 쪽으로 걸어가서 도서관에서 왼쪽으로 도세요."
+        },
+        {
+          "en": "leeward",
+          "ko": "바람을 피한 쪽으로, 바람 막이 쪽",
+          "pos": "adverb",
+          "priority": 1,
+          "example_en": "Campers rested on the leeward side of the rocky hill.",
+          "example_ko": "캠퍼들이 바위 언덕의 바람을 피한 쪽에서 쉬었다."
+        },
+        {
+          "en": "windward",
+          "ko": "바람 맞는 쪽으로, 풍상 쪽",
+          "pos": "adverb",
+          "priority": 1,
+          "example_en": "Strong gusts struck the windward face of the lighthouse.",
+          "example_ko": "강한 돌풍이 등대의 바람 맞는 면을 세게 때렸다."
+        }
+      ],
+      "groups": [
+        {
+          "essential": {
+            "en": "forward",
+            "ko": "앞쪽으로, 앞으로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "for(앞) + ward(～쪽으로) = 앞쪽으로",
+            "parts": [
+              {
+                "form": "for",
+                "role": "root",
+                "meaning_ko": "앞"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Please step forward when your name is called.",
+          "example_ko": "이름이 불리면 앞으로 한 걸음 나오세요.",
+          "synonyms": [
+            {
+              "en": "ahead",
+              "ko": "앞으로"
+            },
+            {
+              "en": "onward",
+              "ko": "나아가며"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "backward",
+              "ko": "뒤쪽으로"
+            },
+            {
+              "en": "back",
+              "ko": "뒤로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Please step _____ when your name is called.",
+            "blank_form": "forward",
+            "example_ko": "이름이 불리면 앞으로 한 걸음 나오세요.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "forward",
+              "past": "forward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "backward",
+            "ko": "뒤쪽으로, 뒤로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "back(뒤) + ward(～쪽으로) = 뒤쪽으로",
+            "parts": [
+              {
+                "form": "back",
+                "role": "root",
+                "meaning_ko": "뒤"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "He glanced backward before crossing the narrow bridge.",
+          "example_ko": "그는 좁은 다리를 건너기 전에 뒤를 돌아보았다.",
+          "synonyms": [
+            {
+              "en": "back",
+              "ko": "뒤로"
+            },
+            {
+              "en": "rearward",
+              "ko": "뒤쪽으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "forward",
+              "ko": "앞쪽으로"
+            },
+            {
+              "en": "ahead",
+              "ko": "앞으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "He glanced _____ before crossing the narrow bridge.",
+            "blank_form": "backward",
+            "example_ko": "그는 좁은 다리를 건너기 전에 뒤를 돌아보았다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "backward",
+              "past": "backward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "upward",
+            "ko": "위쪽으로, 위로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "up(위) + ward(～쪽으로) = 위쪽으로",
+            "parts": [
+              {
+                "form": "up",
+                "role": "root",
+                "meaning_ko": "위"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Balloons drifted upward into the clear afternoon sky.",
+          "example_ko": "풍선이 맑은 오후 하늘 쪽으로 천천히 떠올랐다.",
+          "synonyms": [
+            {
+              "en": "up",
+              "ko": "위로"
+            },
+            {
+              "en": "aloft",
+              "ko": "공중으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "downward",
+              "ko": "아래쪽으로"
+            },
+            {
+              "en": "down",
+              "ko": "아래로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Balloons drifted _____ into the clear afternoon sky.",
+            "blank_form": "upward",
+            "example_ko": "풍선이 맑은 오후 하늘 쪽으로 천천히 떠올랐다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "upward",
+              "past": "upward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "downward",
+            "ko": "아래쪽으로, 아래로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "down(아래) + ward(～쪽으로) = 아래쪽으로",
+            "parts": [
+              {
+                "form": "down",
+                "role": "root",
+                "meaning_ko": "아래"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Rain ran downward along the classroom window glass.",
+          "example_ko": "비가 교실 창문 유리를 따라 아래쪽으로 흘러내렸다.",
+          "synonyms": [
+            {
+              "en": "down",
+              "ko": "아래로"
+            },
+            {
+              "en": "downhill",
+              "ko": "내리막으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "upward",
+              "ko": "위쪽으로"
+            },
+            {
+              "en": "up",
+              "ko": "위로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Rain ran _____ along the classroom window glass.",
+            "blank_form": "downward",
+            "example_ko": "비가 교실 창문 유리를 따라 아래쪽으로 흘러내렸다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "downward",
+              "past": "downward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "onward",
+            "ko": "앞으로 (계속), 나아가며",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "on(앞으로) + ward(～쪽으로) = 앞으로 계속",
+            "parts": [
+              {
+                "form": "on",
+                "role": "root",
+                "meaning_ko": "앞으로"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "They marched onward despite the cold mountain wind.",
+          "example_ko": "그들은 차가운 산바람에도 앞으로 계속 행진했다.",
+          "synonyms": [
+            {
+              "en": "forward",
+              "ko": "앞으로"
+            },
+            {
+              "en": "ahead",
+              "ko": "나아가며"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "backward",
+              "ko": "뒤쪽으로"
+            },
+            {
+              "en": "back",
+              "ko": "뒤로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "They marched _____ despite the cold mountain wind.",
+            "blank_form": "onward",
+            "example_ko": "그들은 차가운 산바람에도 앞으로 계속 행진했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "onward",
+              "past": "onward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "outward",
+            "ko": "밖쪽으로, 외부로",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "out(밖) + ward(～쪽으로) = 밖쪽으로",
+            "parts": [
+              {
+                "form": "out",
+                "role": "root",
+                "meaning_ko": "밖"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "The doors swung outward into the sunny school courtyard.",
+          "example_ko": "문이 햇살 가득한 학교 마당 쪽으로 밖으로 열렸다.",
+          "synonyms": [
+            {
+              "en": "outside",
+              "ko": "밖으로"
+            },
+            {
+              "en": "externally",
+              "ko": "외부로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "inward",
+              "ko": "안쪽으로"
+            },
+            {
+              "en": "inside",
+              "ko": "안으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The doors swung _____ into the sunny school courtyard.",
+            "blank_form": "outward",
+            "example_ko": "문이 햇살 가득한 학교 마당 쪽으로 밖으로 열렸다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "outward",
+              "past": "outward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "inward",
+            "ko": "안쪽으로, 내부로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "in(안) + ward(～쪽으로) = 안쪽으로",
+            "parts": [
+              {
+                "form": "in",
+                "role": "root",
+                "meaning_ko": "안"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "She turned inward to reflect after the debate ended.",
+          "example_ko": "그녀는 토론이 끝난 뒤 내면을 돌아보며 생각했다.",
+          "synonyms": [
+            {
+              "en": "inside",
+              "ko": "안으로"
+            },
+            {
+              "en": "internally",
+              "ko": "내부로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "outward",
+              "ko": "밖쪽으로"
+            },
+            {
+              "en": "outside",
+              "ko": "밖으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "She turned _____ to reflect after the debate ended.",
+            "blank_form": "inward",
+            "example_ko": "그녀는 토론이 끝난 뒤 내면을 돌아보며 생각했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "inward",
+              "past": "inward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "homeward",
+            "ko": "집 방향으로, 고향으로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "home(집) + ward(～쪽으로) = 집 방향으로",
+            "parts": [
+              {
+                "form": "home",
+                "role": "root",
+                "meaning_ko": "집"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "The hikers started homeward before the trail grew dark.",
+          "example_ko": "등산객들은 길이 어두워지기 전에 집 방향으로 출발했다.",
+          "synonyms": [
+            {
+              "en": "homewards",
+              "ko": "집으로"
+            },
+            {
+              "en": "home",
+              "ko": "집으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "away",
+              "ko": "멀리"
+            },
+            {
+              "en": "outward",
+              "ko": "밖으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The hikers started _____ before the trail grew dark.",
+            "blank_form": "homeward",
+            "example_ko": "등산객들은 길이 어두워지기 전에 집 방향으로 출발했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "homeward",
+              "past": "homeward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "eastward",
+            "ko": "동쪽으로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "east(동쪽) + ward(～쪽으로) = 동쪽으로",
+            "parts": [
+              {
+                "form": "east",
+                "role": "root",
+                "meaning_ko": "동쪽"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "The train headed eastward across the wide river bridge.",
+          "example_ko": "기차가 넓은 강 다리를 건너 동쪽으로 향했다.",
+          "synonyms": [
+            {
+              "en": "east",
+              "ko": "동쪽으로"
+            },
+            {
+              "en": "eastwards",
+              "ko": "동쪽으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "westward",
+              "ko": "서쪽으로"
+            },
+            {
+              "en": "west",
+              "ko": "서쪽으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "The train headed _____ across the wide river bridge.",
+            "blank_form": "eastward",
+            "example_ko": "기차가 넓은 강 다리를 건너 동쪽으로 향했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "eastward",
+              "past": "eastward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "westward",
+            "ko": "서쪽으로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "west(서쪽) + ward(～쪽으로) = 서쪽으로",
+            "parts": [
+              {
+                "form": "west",
+                "role": "root",
+                "meaning_ko": "서쪽"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Migrating birds flew westward as the seasons slowly changed.",
+          "example_ko": "철새들이 계절이 바뀌며 서쪽으로 날아갔다.",
+          "synonyms": [
+            {
+              "en": "west",
+              "ko": "서쪽으로"
+            },
+            {
+              "en": "westwards",
+              "ko": "서쪽으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "eastward",
+              "ko": "동쪽으로"
+            },
+            {
+              "en": "east",
+              "ko": "동쪽으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Migrating birds flew _____ as the seasons slowly changed.",
+            "blank_form": "westward",
+            "example_ko": "철새들이 계절이 바뀌며 서쪽으로 날아갔다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "westward",
+              "past": "westward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "northward",
+            "ko": "북쪽으로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "north(북쪽) + ward(～쪽으로) = 북쪽으로",
+            "parts": [
+              {
+                "form": "north",
+                "role": "root",
+                "meaning_ko": "북쪽"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Explorers moved northward through forests of tall pine trees.",
+          "example_ko": "탐험가들이 키 큰 소나무 숲을 지나 북쪽으로 나아갔다.",
+          "synonyms": [
+            {
+              "en": "north",
+              "ko": "북쪽으로"
+            },
+            {
+              "en": "northwards",
+              "ko": "북쪽으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "southward",
+              "ko": "남쪽으로"
+            },
+            {
+              "en": "south",
+              "ko": "남쪽으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Explorers moved _____ through forests of tall pine trees.",
+            "blank_form": "northward",
+            "example_ko": "탐험가들이 키 큰 소나무 숲을 지나 북쪽으로 나아갔다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "northward",
+              "past": "northward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "southward",
+            "ko": "남쪽으로",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "south(남쪽) + ward(～쪽으로) = 남쪽으로",
+            "parts": [
+              {
+                "form": "south",
+                "role": "root",
+                "meaning_ko": "남쪽"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Warm winds blew southward across the open coastal plain.",
+          "example_ko": "따뜻한 바람이 열린 해안 평원을 가로질러 남쪽으로 불었다.",
+          "synonyms": [
+            {
+              "en": "south",
+              "ko": "남쪽으로"
+            },
+            {
+              "en": "southwards",
+              "ko": "남쪽으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "northward",
+              "ko": "북쪽으로"
+            },
+            {
+              "en": "north",
+              "ko": "북쪽으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Warm winds blew _____ across the open coastal plain.",
+            "blank_form": "southward",
+            "example_ko": "따뜻한 바람이 열린 해안 평원을 가로질러 남쪽으로 불었다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "southward",
+              "past": "southward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "afterward",
+            "ko": "그 후에, 나중에",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "after(이후) + ward(～쪽으로) = 그 후에",
+            "parts": [
+              {
+                "form": "after",
+                "role": "root",
+                "meaning_ko": "이후"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "We shared pizza afterward and talked about the game.",
+          "example_ko": "우리는 그 후에 피자를 나눠 먹으며 경기 이야기를 했다.",
+          "synonyms": [
+            {
+              "en": "afterwards",
+              "ko": "그 후에"
+            },
+            {
+              "en": "later",
+              "ko": "나중에"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "before",
+              "ko": "전에"
+            },
+            {
+              "en": "previously",
+              "ko": "이전에"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "We shared pizza _____ and talked about the game.",
+            "blank_form": "afterward",
+            "example_ko": "우리는 그 후에 피자를 나눠 먹으며 경기 이야기를 했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "first",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "afterward",
+              "past": "afterward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "skyward",
+            "ko": "하늘 쪽으로, 하늘을 향해",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sky(하늘) + ward(～쪽으로) = 하늘 쪽으로",
+            "parts": [
+              {
+                "form": "sky",
+                "role": "root",
+                "meaning_ko": "하늘"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Fireworks shot skyward above the cheering festival crowd.",
+          "example_ko": "불꽃놀이가 환호하는 축제 인파 위로 하늘 쪽으로 솟았다.",
+          "synonyms": [
+            {
+              "en": "upward",
+              "ko": "위쪽으로"
+            },
+            {
+              "en": "aloft",
+              "ko": "공중으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "downward",
+              "ko": "아래쪽으로"
+            },
+            {
+              "en": "groundward",
+              "ko": "땅 쪽으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fireworks shot _____ above the cheering festival crowd.",
+            "blank_form": "skyward",
+            "example_ko": "불꽃놀이가 환호하는 축제 인파 위로 하늘 쪽으로 솟았다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "skyward",
+              "past": "skyward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "seaward",
+            "ko": "바다 쪽으로, 바다를 향해",
+            "priority": 2
+          },
+          "morpheme": {
+            "structure_ko": "sea(바다) + ward(～쪽으로) = 바다 쪽으로",
+            "parts": [
+              {
+                "form": "sea",
+                "role": "root",
+                "meaning_ko": "바다"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Fishing boats sailed seaward at dawn from the quiet harbor.",
+          "example_ko": "고기잡이 배들이 새벽에 조용한 항구에서 바다 쪽으로 출항했다.",
+          "synonyms": [
+            {
+              "en": "seawards",
+              "ko": "바다 쪽으로"
+            },
+            {
+              "en": "offshore",
+              "ko": "해상으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "landward",
+              "ko": "육지 쪽으로"
+            },
+            {
+              "en": "shoreward",
+              "ko": "해안 쪽으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Fishing boats sailed _____ at dawn from the quiet harbor.",
+            "blank_form": "seaward",
+            "example_ko": "고기잡이 배들이 새벽에 조용한 항구에서 바다 쪽으로 출항했다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "seaward",
+              "past": "seaward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "toward",
+            "ko": "~쪽으로, ~을 향해",
+            "priority": 3
+          },
+          "morpheme": {
+            "structure_ko": "to(～로) + ward(～쪽으로) = ~쪽으로",
+            "parts": [
+              {
+                "form": "to",
+                "role": "root",
+                "meaning_ko": "～로"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Walk toward the main gate and turn left at the library.",
+          "example_ko": "정문 쪽으로 걸어가서 도서관에서 왼쪽으로 도세요.",
+          "synonyms": [
+            {
+              "en": "towards",
+              "ko": "~쪽으로"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "away",
+              "ko": "멀리"
+            },
+            {
+              "en": "from",
+              "ko": "~에서"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Walk _____ the main gate and turn left at the library.",
+            "blank_form": "toward",
+            "example_ko": "정문 쪽으로 걸어가서 도서관에서 왼쪽으로 도세요.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "present",
+              "person": "second",
+              "number": "singular"
+            },
+            "verb_forms": {
+              "base": "toward",
+              "past": "toward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "leeward",
+            "ko": "바람을 피한 쪽으로, 바람 막이 쪽",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "lee(바람막이) + ward(～쪽으로) = 바람을 피한 쪽",
+            "parts": [
+              {
+                "form": "lee",
+                "role": "root",
+                "meaning_ko": "바람막이"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Campers rested on the leeward side of the rocky hill.",
+          "example_ko": "캠퍼들이 바위 언덕의 바람을 피한 쪽에서 쉬었다.",
+          "synonyms": [
+            {
+              "en": "downwind",
+              "ko": "풍하 쪽으로"
+            },
+            {
+              "en": "sheltered",
+              "ko": "바람 막은"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "windward",
+              "ko": "바람 맞는 쪽"
+            },
+            {
+              "en": "upwind",
+              "ko": "풍상 쪽으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Campers rested on the _____ side of the rocky hill.",
+            "blank_form": "leeward",
+            "example_ko": "캠퍼들이 바위 언덕의 바람을 피한 쪽에서 쉬었다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "leeward",
+              "past": "leeward"
+            }
+          }
+        },
+        {
+          "essential": {
+            "en": "windward",
+            "ko": "바람 맞는 쪽으로, 풍상 쪽",
+            "priority": 1
+          },
+          "morpheme": {
+            "structure_ko": "wind(바람) + ward(～쪽으로) = 바람 맞는 쪽",
+            "parts": [
+              {
+                "form": "wind",
+                "role": "root",
+                "meaning_ko": "바람"
+              },
+              {
+                "form": "ward",
+                "role": "suffix",
+                "meaning_ko": "～쪽으로"
+              }
+            ]
+          },
+          "mainExample": "Strong gusts struck the windward face of the lighthouse.",
+          "example_ko": "강한 돌풍이 등대의 바람 맞는 면을 세게 때렸다.",
+          "synonyms": [
+            {
+              "en": "upwind",
+              "ko": "풍상 쪽으로"
+            },
+            {
+              "en": "exposed",
+              "ko": "바람 드는"
+            }
+          ],
+          "antonyms": [
+            {
+              "en": "leeward",
+              "ko": "바람 피한 쪽"
+            },
+            {
+              "en": "downwind",
+              "ko": "풍하 쪽으로"
+            }
+          ],
+          "difference": "",
+          "cloze": {
+            "sentence": "Strong gusts struck the _____ face of the lighthouse.",
+            "blank_form": "windward",
+            "example_ko": "강한 돌풍이 등대의 바람 맞는 면을 세게 때렸다.",
+            "agreement": {
+              "word_class": "adverb",
+              "usage": "modifier",
+              "tense": "past",
+              "person": "third",
+              "number": "plural"
+            },
+            "verb_forms": {
+              "base": "windward",
+              "past": "windward"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

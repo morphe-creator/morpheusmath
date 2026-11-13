@@ -18,11 +18,11 @@ class PileLabScene extends StatelessWidget {
   final PileWorkRun run;
   final double flashT;
 
-  static const eunDrop = 'assets/science/eunseol_sd_drop.png';
-  static const heukDrop = 'assets/science/heukseol_sd_drop.png';
-  static const eunFrustrated = 'assets/science/eunseol_sd_frustrated.png';
-  static const heukFrustrated = 'assets/science/heukseol_sd_frustrated.png';
-  static const pileAsset = 'assets/science/lab_pile.png';
+  static const eunDrop = 'assets/science/eunseol_sd_drop.webp';
+  static const heukDrop = 'assets/science/heukseol_sd_drop.webp';
+  static const eunFrustrated = 'assets/science/eunseol_sd_frustrated.webp';
+  static const heukFrustrated = 'assets/science/heukseol_sd_frustrated.webp';
+  static const pileAsset = 'assets/science/lab_pile.webp';
 
   static const _boardMs = Duration(milliseconds: 280);
 
