@@ -1,0 +1,45 @@
+{
+  "id": "M2-07",
+  "printed_label": "7",
+  "goal": "이상 기체 상태 방정식",
+  "stem": "온도가 같은 두 용기 A, B에 이상 기체가 들어 있다. A는 압력 $2$기압, 부피 $3\\,\\mathrm{L}$이고, B는 압력 $1$기압, 부피 $2\\,\\mathrm{L}$이다. A 속 기체의 몰수는 B 속 기체의 몇 배인가?",
+  "options": [
+    "$2$",
+    "$1.5$",
+    "$\\dfrac{1}{3}$",
+    "$3$",
+    "$\\dfrac{4}{3}$"
+  ],
+  "answer": "④",
+  "solution": "$PV=nRT$에서 온도가 같으면 $n\\propto PV$이므로 $\\dfrac{n_{A}}{n_{B}}=\\dfrac{2\\times 3}{1\\times 2}=3$이다. $n$은 몰수, $R$은 기체 상수이다.",
+  "distractor_reasons": "①부피를 고려하지 않았다. ②압력을 고려하지 않았다. ③비를 거꾸로 구하였다. ⑤부피의 비를 거꾸로 넣었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "온도가 같은 두 용기 A, B에 이상 기체가 들어 있다. A는 압력 $2$기압, 부피 $3\\,\\mathrm{L}$이고, B는 압력 $1$기압, 부피 $2\\,\\mathrm{L}$이다. A 속 기체의 몰수는 B 속 기체의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부피를 고려하지 않았다.",
+    "압력을 고려하지 않았다.",
+    "비를 거꾸로 구하였다.",
+    "부피의 비를 거꾸로 넣었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

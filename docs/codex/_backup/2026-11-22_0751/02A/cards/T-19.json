@@ -1,0 +1,58 @@
+{
+  "id": "T-19",
+  "printed_label": "T-19",
+  "goal": "보강 유형",
+  "stem": "지면과 $45^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 떨어지는 순간, 속력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$10\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\,\\mathrm{m\\,s^{-1}}$",
+    "$40\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "③",
+  "solution": "같은 높이에서는 $v_{x}=v_{0x}$, $|v_{y}|=v_{0y}$이다. $45^{\\circ}$이면 두 성분의 크기가 같아 $v=\\sqrt{(10\\sqrt{2})^{2}+(10\\sqrt{2})^{2}}=20\\,\\mathrm{m\\,s^{-1}}$로, 처음 속력과 같다.",
+  "distractor_reasons": "①땅에 닿으면 속력이 $0$이라고 보았다. ②한 성분만 남았다고 보았다. ④성분을 반으로 나누었다. ⑤두 성분을 더했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $45^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 떨어지는 순간, 속력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "땅에 닿으면 속력이 $0$이라고 보았다.",
+    "한 성분만 남았다고 보았다.",
+    "성분을 반으로 나누었다.",
+    "두 성분을 더했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 45
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30,
+        45,
+        60
+      ]
+    },
+    "answer_rule": "landing speed on level ground = v0"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

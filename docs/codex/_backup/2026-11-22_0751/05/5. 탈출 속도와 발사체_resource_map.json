@@ -1,0 +1,373 @@
+{
+  "temporary_filename": "5. 탈출 속도와 발사체.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-05 · [12역학01-05]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "높이 변화가 행성 반지름보다 훨씬 작을 때는 $mgh$를 쓸 수 있어요. 거리가 행성 크기만큼 달라지면 $g$가 달라지므로, 기준점을 무한대에 둔 위치 에너지 $E_{p}=-G\\dfrac{Mm}{r}$을 써야 해요.",
+      "given_conditions": "왼쪽은 낮은 높이에서 mgh, 오른쪽은 행성 중심에서 거리 r인 위치의 -GMm/r.",
+      "construction_only": {},
+      "sha256": "10cd8e0ac7007f165cc213bc2d6a6a43e09fdbf55b7d8ef6c0789d40033fdb08",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "왼쪽은 낮은 높이에서 mgh, 오른쪽은 행성 중심에서 거리 r인 위치의 -GMm/r.",
+        "caption": "높이 변화가 행성 반지름보다 훨씬 작을 때는 $mgh$를 쓸 수 있어요. 거리가 행성 크기만큼 달라지면 $g$가 달라지므로, 기준점을 무한대에 둔 위치 에너지 $E_{p}=-G\\dfrac{Mm}{r}$을 써야 해요.",
+        "sha256": "10cd8e0ac7007f165cc213bc2d6a6a43e09fdbf55b7d8ef6c0789d40033fdb08",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "기준점을 무한대에서 $E_{p}=0$으로 두면, 유한한 거리에서는 $E_{p}=-G\\dfrac{Mm}{r}<0$이에요. $r$이 커질수록 $E_{p}$는 아래쪽에서 $0$에 가까워져요. 표면을 기준으로 $0$을 두는 $mgh$와 기준점이 달라요.",
+      "given_conditions": "위치 에너지 대 거리 그래프, r=R와 r=2R 표시, 무한대에서 0.",
+      "construction_only": {},
+      "sha256": "4f8cf38ab9900ad30b0f5460ccfad643b3e45bcaf9eb9379f293cb885153a62c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "위치 에너지 대 거리 그래프, r=R와 r=2R 표시, 무한대에서 0.",
+        "caption": "기준점을 무한대에서 $E_{p}=0$으로 두면, 유한한 거리에서는 $E_{p}=-G\\dfrac{Mm}{r}<0$이에요. $r$이 커질수록 $E_{p}$는 아래쪽에서 $0$에 가까워져요. 표면을 기준으로 $0$을 두는 $mgh$와 기준점이 달라요.",
+        "sha256": "4f8cf38ab9900ad30b0f5460ccfad643b3e45bcaf9eb9379f293cb885153a62c",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "역학적 에너지 $E=E_{k}+E_{p}$가 $0$보다 작으면 중력에 속박돼요. 연직 위로 발사한 경우에는 유한한 높이까지 올라갔다가 되돌아와요. $E=0$이면 무한대까지 가고 그곳에서 속력이 $0$이 돼요. $E>0$이면 무한대에서도 속력이 남아요. 표면에서 $E=0$이 되는 속력이 탈출 속력 $v_{\\text{탈출}}$이에요.",
+      "given_conditions": "행성 표면에서 연직으로 출발하는 세 경로: E<0 속박(왕복), E=0 탈출 경계, E>0 탈출.",
+      "construction_only": {},
+      "sha256": "61dbdae555f27f47817b004c9e9d5ad76c287eb52b5f77f883b7a5ac079e1e0a",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "행성 표면에서 연직으로 출발하는 세 경로: E<0 속박(왕복), E=0 탈출 경계, E>0 탈출.",
+        "caption": "역학적 에너지 $E=E_{k}+E_{p}$가 $0$보다 작으면 중력에 속박돼요. 연직 위로 발사한 경우에는 유한한 높이까지 올라갔다가 되돌아와요. $E=0$이면 무한대까지 가고 그곳에서 속력이 $0$이 돼요. $E>0$이면 무한대에서도 속력이 남아요. 표면에서 $E=0$이 되는 속력이 탈출 속력 $v_{\\text{탈출}}$이에요.",
+        "sha256": "61dbdae555f27f47817b004c9e9d5ad76c287eb52b5f77f883b7a5ac079e1e0a",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "원 궤도에서는 $E_{k}=G\\dfrac{Mm}{2r}$, $E_{p}=-G\\dfrac{Mm}{r}$, $E=-G\\dfrac{Mm}{2r}$이에요. 비는 $1:(-2):(-1)$이에요. 탈출하려면 운동 에너지를 $E_{0}$만큼 더해 $E=0$으로 만들면 되고, 속력은 $\\sqrt{2}$배가 돼요. 타원 궤도의 에너지 식은 다루지 않아요.",
+      "given_conditions": "원 궤도에서 운동·위치·역학적 에너지 막대, 탈출에 필요한 추가 에너지 E0.",
+      "construction_only": {},
+      "sha256": "ae56bbc15da055706aa11dbd897924f20c1d6a37b6916fa660ba0b160cd9a6fd",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "원 궤도에서 운동·위치·역학적 에너지 막대, 탈출에 필요한 추가 에너지 E0.",
+        "caption": "원 궤도에서는 $E_{k}=G\\dfrac{Mm}{2r}$, $E_{p}=-G\\dfrac{Mm}{r}$, $E=-G\\dfrac{Mm}{2r}$이에요. 비는 $1:(-2):(-1)$이에요. 탈출하려면 운동 에너지를 $E_{0}$만큼 더해 $E=0$으로 만들면 되고, 속력은 $\\sqrt{2}$배가 돼요. 타원 궤도의 에너지 식은 다루지 않아요.",
+        "sha256": "ae56bbc15da055706aa11dbd897924f20c1d6a37b6916fa660ba0b160cd9a6fd",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "표면에서 $v_{\\text{탈출}}=\\sqrt{2gR}$이에요. $g$가 같고 반지름이 $4$배이면 탈출 속력은 $2$배가 돼요. 같은 행성에서는 $r$이 $4$배가 되면 그 지점의 탈출 속력은 $\\dfrac{1}{2}$가 돼요. 가상 행성 표면에서는 $v_{\\text{탈출}}=1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$이에요.",
+      "given_conditions": "같은 g, 반지름 R과 4R인 두 행성, 표면 탈출 속력 화살표 길이 1:2.",
+      "construction_only": {},
+      "sha256": "3a2af7ce8c906a52ea99471eba7aadd40ada59ada7e9e2e6ce867525672ee03e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "같은 g, 반지름 R과 4R인 두 행성, 표면 탈출 속력 화살표 길이 1:2.",
+        "caption": "표면에서 $v_{\\text{탈출}}=\\sqrt{2gR}$이에요. $g$가 같고 반지름이 $4$배이면 탈출 속력은 $2$배가 돼요. 같은 행성에서는 $r$이 $4$배가 되면 그 지점의 탈출 속력은 $\\dfrac{1}{2}$가 돼요. 가상 행성 표면에서는 $v_{\\text{탈출}}=1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$이에요.",
+        "sha256": "3a2af7ce8c906a52ea99471eba7aadd40ada59ada7e9e2e6ce867525672ee03e",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "로켓은 기체를 뒤로 밀어 내는 작용의 반작용으로 앞으로 가속해요. 공기가 없는 우주에서도 추진할 수 있어요. 외력이 없으면 운동량의 합이 보존돼요. $1\\,\\mathrm{kg}$을 $20\\,\\mathrm{m\\,s^{-1}}$로 밀어 내면, 남은 $4\\,\\mathrm{kg}$은 $5\\,\\mathrm{m\\,s^{-1}}$로 가요. 질량이 줄어든다는 점만 기억하고, 미적분은 쓰지 않아요.",
+      "given_conditions": "정지한 발사체, 기체 1 kg을 20 m s^{-1}로 보낸 뒤 남은 4 kg이 5 m s^{-1}.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              0.29999999999999993,
+              1.32
+            ],
+            "tip": [
+              -0.66,
+              1.3200000000000003
+            ],
+            "mag": 8.0,
+            "deg": 180.0,
+            "scale": 0.12,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              3.4499999999999997,
+              1.32
+            ],
+            "tip": [
+              4.41,
+              1.32
+            ],
+            "mag": 8.0,
+            "deg": 0.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "ab26bd6d8daa8e56b5b8d296169851c5687067170ac62db40c22bf42c923f2c9",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "정지한 발사체, 기체 1 kg을 20 m s^{-1}로 보낸 뒤 남은 4 kg이 5 m s^{-1}.",
+        "caption": "로켓은 기체를 뒤로 밀어 내는 작용의 반작용으로 앞으로 가속해요. 공기가 없는 우주에서도 추진할 수 있어요. 외력이 없으면 운동량의 합이 보존돼요. $1\\,\\mathrm{kg}$을 $20\\,\\mathrm{m\\,s^{-1}}$로 밀어 내면, 남은 $4\\,\\mathrm{kg}$은 $5\\,\\mathrm{m\\,s^{-1}}$로 가요. 질량이 줄어든다는 점만 기억하고, 미적분은 쓰지 않아요.",
+        "sha256": "ab26bd6d8daa8e56b5b8d296169851c5687067170ac62db40c22bf42c923f2c9",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-19",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    }
+  ]
+}

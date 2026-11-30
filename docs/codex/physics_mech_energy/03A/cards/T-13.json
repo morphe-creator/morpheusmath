@@ -1,0 +1,50 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "등속 원운동에서 알짜힘이 $0$이라고 한 학생의 생각으로 가장 가까운 것은?",
+  "options": [
+    "구심력이 새로운 힘이라서 알짜힘에 넣지 않은 것이다",
+    "속력이 일정하면 가속도가 $0$이라고 본 것이다",
+    "질량이 $0$이라고 본 것이다",
+    "주기가 $0$이라고 본 것이다",
+    "반지름이 무한대라고 본 것이다"
+  ],
+  "answer": "②",
+  "solution": "한 직선 위의 등속 운동에서는 알짜힘이 $0$이다. 원운동에서는 방향이 바뀌므로 가속도가 있고, 알짜힘도 $0$이 아니다.",
+  "distractor_reasons": "①구심력은 알짜힘의 이름이다. 다만 이 오개념의 핵심은 속력과 가속도의 혼동이다. ③질량과 무관한 오개념이다. ④주기와 무관하다. ⑤주어진 원에서는 반지름이 유한하다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등속 원운동에서 알짜힘이 $0$이라고 한 학생의 생각으로 가장 가까운 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "구심력은 알짜힘의 이름이다. 다만 이 오개념의 핵심은 속력과 가속도의 혼동이다.",
+    "질량과 무관한 오개념이다.",
+    "주기와 무관하다.",
+    "주어진 원에서는 반지름이 유한하다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "miscon": "F=0"
+    },
+    "params": {
+      "miscon": "F=0"
+    },
+    "answer_rule": "F=0 misconception from constant speed"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

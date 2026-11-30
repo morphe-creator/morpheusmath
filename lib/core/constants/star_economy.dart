@@ -107,6 +107,11 @@ abstract final class StarEconomy {
   /// 개념학습 진입 비용 (과학 등 하늘별 학습).
   static const conceptLessonCost = 3;
 
+  /// 철학 단계별 독해 학습 진입 비용 (파랑별/하늘별).
+  static const stagedReadingStage1To3BlueCost = 5;
+  static const stagedReadingMiddleBlueCost = 7;
+  static const nonfictionHighBlueCost = 9;
+
   /// 연습문제 진입 비용 (과학 등 하늘별 학습).
   static const practiceLessonCost = 3;
 
@@ -128,6 +133,8 @@ abstract final class StarEconomy {
   /// 연 책의 문제를 이용할 때 하늘 별을 빼지 않고, 그 책에 연결된 학습 PDF와 Word를 받는다.
   /// 1단원과 2단원 파일은 이용권 없이도 받는다.
   static const socialTreePassRedCost = 500;
+
+  static const nonfictionTreePassRedCost = socialTreePassRedCost;
 
   /// 수학 스킬트리 전체를 구매한다고 가정할 때의 가격 기준.
   /// 현재 수학에는 전체 트리 이용권 버튼이 없지만, 개별 레벨 해금가를
@@ -157,6 +164,24 @@ abstract final class StarEconomy {
   static const koreanVocabularyHigh1TreeRedCost = 300;
   static const koreanVocabularyHigh2TreeRedCost = 330;
   static const koreanVocabularyHigh3TreeRedCost = 350;
+
+  /// 초등 학습소·중등 수학학습소 개념 보기 1회 (하늘 별).
+  /// 해당 소단원 트리 이용권이 있거나, 이미 본 개념을 다시 보면 면제.
+  static const elemLabConceptBlueCost = 5;
+
+  /// 같은 학습소의 연습·연산 연습·총괄평가 1회 (하늘 별).
+  /// 해당 소단원 트리 이용권이 있으면 면제. 이미 통과한 연습·총괄평가는 다시 풀 때도 면제.
+  static const elemLabPracticeBlueCost = 3;
+
+  /// 수학학습소 소단원(ElemTree) 트리 이용권 (만능별).
+  /// 그 소단원의 개념·연습·연산 연습·총괄평가에서 하늘 별을 빼지 않는다.
+  /// 학년 전체 이용권(어휘 150~350, 사회 500)보다 작은 단위라 값을 낮췄다.
+  static int elemLabTreePassRedCost(int grade) {
+    if (grade <= 2) return 20;
+    if (grade <= 4) return 25;
+    if (grade <= 6) return 30;
+    return 40;
+  }
 
   /// 영어 지문 한 문장의 어휘만 다시 만들 때 (노랑 별). 실패하면 돌려준다.
   static const vocabReanalysisYellowCost = 1;
@@ -212,6 +237,11 @@ abstract final class StarEconomy {
   static const aiVocabExtract = 2;
   static const examAttempt = 1;
 
+  /// 영어 AI 문제 세트 1회(이미 만든 DB로 푸는 문제·종합·실전·오답 재풀이) 하늘 별 비용.
+  /// 노랑 별은 지문 DB를 처음 받아올 때(첫 생성) 한 번만 쓰고, 이후 세트는 하늘 별을 쓴다.
+  /// 만점이면 같은 수를 환급한다. 값만 바꾸면 전체에 반영된다.
+  static const englishAiSetBlueCost = lessonAttemptCost;
+
   /// 범위 종합 모의시험 노랑별. 문항 2개당 1개 (10→5, 20→10, 30→15).
   static const rangeExamQuestionsPerYellow = 2;
 
@@ -238,4 +268,7 @@ abstract final class StarEconomy {
 
   /// 상점 패키지 별(만능) 충전량 배율.
   static const shopStarMultiplier = 1.5;
+
+  /// 학습계획 마법사 단원 진단. 과목별 최초 1회 무료, 그다음 노랑별.
+  static const studyPlanUnitDiagnosticYellowCost = 10;
 }

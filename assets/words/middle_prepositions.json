@@ -1,5 +1,10 @@
 {
   "description": "중등 전치사 — 예문 빈칸·필기 입력 (위치 → 이동·방향 → 시간·관계)",
+  "concept_intro": {
+    "form": "전치사와 부사의 차이",
+    "meaning_ko": "뜻이 비슷해도, 뒤에 명사(목적어)가 있으면 전치사, 없으면 부사예요.",
+    "note_ko": "전치사는 뒤에 반드시 명사(목적어)가 따라와 '상자 안에', '책상 위에'처럼 명사와 짝을 이룹니다.\n부사는 뒤에 명사 없이 혼자 쓰여 동사나 문장을 꾸미고 '안으로', '위로', '전에'처럼 방향·상태를 나타냅니다.\n예) 전치사: The cat is in the box. (고양이가 상자 안에 있어요.)\n예) 부사: Please come in. (들어와요.)\n이 단원의 in, on, up, down처럼 부사로도 쓰이는 단어는, 예문에서 뒤에 명사가 있는지부터 확인하세요."
+  },
   "themes": [
     {
       "id": "middle_preposition_place",
@@ -452,7 +457,7 @@
         },
         {
           "en": "around",
-          "ko": "~주위에, 여기저기",
+          "ko": "~주위에",
           "pos": "preposition",
           "priority": 2,
           "example_en": "Tourists walked around the museum like lost Wi-Fi signals.",
@@ -669,7 +674,7 @@
         {
           "essential": {
             "en": "around",
-            "ko": "~주위에, 여기저기",
+            "ko": "~주위에",
             "priority": 2,
             "pos": "preposition"
           },
@@ -679,7 +684,7 @@
             { "en": "about", "ko": "~주위에", "example": "He walked about the park." }
           ],
           "antonyms": [],
-          "difference": "around: 둘레·여기저기. round(BrE)와 비슷.",
+          "difference": "around: 전치사는 '~주위에'(뒤에 명사). '여기저기'는 부사로 혼자 씁니다.",
           "cloze": {
             "sentence": "Tourists walked _____ the museum like lost Wi-Fi signals.",
             "blank_form": "around",
@@ -823,7 +828,7 @@
         },
         {
           "en": "about",
-          "ko": "~에 대해; 대략",
+          "ko": "~에 대해",
           "pos": "preposition",
           "priority": 3,
           "example_en": "We talked about the test until even the chalk looked tired.",
@@ -1056,7 +1061,7 @@
         {
           "essential": {
             "en": "about",
-            "ko": "~에 대해; 대략",
+            "ko": "~에 대해",
             "priority": 3,
             "pos": "preposition"
           },

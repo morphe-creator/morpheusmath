@@ -1,0 +1,56 @@
+{
+  "id": "T-18",
+  "printed_label": "T-18",
+  "goal": "보강 유형",
+  "stem": "크기가 $4\\,\\mathrm{N}$으로 같은 두 힘이 $60^{\\circ}$를 이룰 때, 합력의 크기를 구하는 과정으로 옳은 것은?",
+  "options": [
+    "$R=\\sqrt{4^{2}+4^{2}+2\\cdot 4\\cdot 4\\cdot\\cos 60^{\\circ}}=4\\sqrt{3}\\,\\mathrm{N}$",
+    "같은 방향이므로 $R=4+4=8\\,\\mathrm{N}$이다.",
+    "$R=\\sqrt{4^{2}+4^{2}}=4\\sqrt{2}\\,\\mathrm{N}$이다.",
+    "$R=4-4=0$이다.",
+    "$R=\\sqrt{4^{2}+4^{2}+2\\cdot 4\\cdot 4\\cdot\\cos 120^{\\circ}}=4\\,\\mathrm{N}$이다."
+  ],
+  "answer": "①",
+  "solution": "나란하지 않은 두 힘의 합력은 $R=\\sqrt{F_{1}^{2}+F_{2}^{2}+2F_{1}F_{2}\\cos\\theta}$이다. $\\cos 60^{\\circ}=\\dfrac{1}{2}$이므로 $R=\\sqrt{16+16+16}=\\sqrt{48}=4\\sqrt{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기가 $4\\,\\mathrm{N}$으로 같은 두 힘이 $60^{\\circ}$를 이룰 때, 합력의 크기를 구하는 과정으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "각 $60^{\\circ}$를 무시했다.",
+    "직각일 때의 식을 썼다.",
+    "각이 있으면 상쇄된다고 보았다.",
+    "각을 $120^{\\circ}$로 넣었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F": 4,
+      "theta": 60
+    },
+    "params": {
+      "F": {
+        "values": [
+          4,
+          6,
+          8
+        ]
+      },
+      "theta": {
+        "values": [
+          60
+        ]
+      }
+    },
+    "answer_rule": "R=F*sqrt(3) at 60°"
+  },
+  "resource": null,
+  "app_import_or_render_verified": false
+}

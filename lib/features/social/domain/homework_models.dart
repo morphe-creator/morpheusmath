@@ -8,6 +8,7 @@ enum HomeworkSubject {
   koreanVocab,
   history,
   social,
+  nonfiction,
 }
 
 extension HomeworkSubjectX on HomeworkSubject {
@@ -22,6 +23,7 @@ extension HomeworkSubjectX on HomeworkSubject {
     HomeworkSubject.koreanVocab => '국어 어휘',
     HomeworkSubject.history => '역사',
     HomeworkSubject.social => '통합사회2',
+    HomeworkSubject.nonfiction => '비문학',
   };
 
   static HomeworkSubject fromWire(String? raw) {
@@ -33,6 +35,7 @@ extension HomeworkSubjectX on HomeworkSubject {
       'koreanVocab' => HomeworkSubject.koreanVocab,
       'history' => HomeworkSubject.history,
       'social' => HomeworkSubject.social,
+      'nonfiction' => HomeworkSubject.nonfiction,
       _ => HomeworkSubject.math,
     };
   }

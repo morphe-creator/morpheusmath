@@ -1,0 +1,45 @@
+{
+  "id": "M1-20",
+  "printed_label": "20",
+  "goal": "경우의 수와 확률",
+  "stem": "서로 구별되는 분자 $4$개가 있고, 각 분자는 상자의 왼쪽과 오른쪽에 같은 확률로 따로따로 있다. 왼쪽에 $4$개가 있을 확률은?",
+  "options": [
+    "$\\dfrac{1}{4}$",
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{3}{8}$",
+    "$\\dfrac{1}{8}$",
+    "$\\dfrac{1}{16}$"
+  ],
+  "answer": "⑤",
+  "solution": "전체 $2^{4}=16$가지 중 1가지이다.",
+  "distractor_reasons": "①분자 수로 나누었다. ②한 분자의 확률만 구하였다. ③2개씩 나뉠 확률을 구하였다. ④전체 경우의 수를 잘못 세었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 구별되는 분자 $4$개가 있고, 각 분자는 상자의 왼쪽과 오른쪽에 같은 확률로 따로따로 있다. 왼쪽에 $4$개가 있을 확률은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "분자 수로 나누었다.",
+    "한 분자의 확률만 구하였다.",
+    "2개씩 나뉠 확률을 구하였다.",
+    "전체 경우의 수를 잘못 세었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "11"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

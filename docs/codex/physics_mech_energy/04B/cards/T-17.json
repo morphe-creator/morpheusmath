@@ -1,0 +1,52 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m/s^{2}}$인 행성에서 $r=2R$인 원 궤도 속력 $v$와 $r=8R$인 원 궤도 속력의 비는?",
+  "options": [
+    "$1:2$",
+    "$4:1$",
+    "$1:4$",
+    "$2:1$",
+    "$8:1$"
+  ],
+  "answer": "④",
+  "solution": "$v=\\sqrt{\\dfrac{GM}{r}}$이므로 $r=2R$에서 $5.0\\times 10^{3}\\,\\mathrm{m/s}$, $r=8R$에서 $2.5\\times 10^{3}\\,\\mathrm{m/s}$이다. 비는 $2:1$이다.",
+  "distractor_reasons": "①비를 거꾸로 적었다. ②$v\\propto 1/r$로 보았다. 반지름 비가 $1:4$이다. ③$v\\propto r$로 보았다. ⑤반지름 비를 속력 비로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m/s^{2}}$인 행성에서 $r=2R$인 원 궤도 속력 $v$와 $r=8R$인 원 궤도 속력의 비는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "비를 거꾸로 적었다.",
+    "$v\\propto 1/r$로 보았다. 반지름 비가 $1:4$이다.",
+    "$v\\propto r$로 보았다.",
+    "반지름 비를 속력 비로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r1": "2R",
+      "r2": "8R"
+    },
+    "params": {
+      "r1": "2R",
+      "r2": "8R"
+    },
+    "answer_rule": "5000:2500 = 2:1"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

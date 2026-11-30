@@ -1,0 +1,45 @@
+{
+  "id": "M1-18",
+  "printed_label": "18",
+  "goal": "줄의 정상파 진동수",
+  "stem": "양 끝이 고정된 줄의 기본 진동수가 $100\\,\\mathrm{Hz}$이다. 배가 $3$개인 정상파의 진동수는?",
+  "options": [
+    "$200\\,\\mathrm{Hz}$",
+    "$300\\,\\mathrm{Hz}$",
+    "$900\\,\\mathrm{Hz}$",
+    "$400\\,\\mathrm{Hz}$",
+    "$600\\,\\mathrm{Hz}$"
+  ],
+  "answer": "②",
+  "solution": "배가 $n$개이면 진동수는 기본 진동수의 $n$배이므로 $3\\times 100=300\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①배의 수보다 하나 작게 곱하였다. ③배의 수를 제곱하였다. ④배의 수보다 하나 크게 곱하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "양 끝이 고정된 줄의 기본 진동수가 $100\\,\\mathrm{Hz}$이다. 배가 $3$개인 정상파의 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "배의 수보다 하나 작게 곱하였다.",
+    "배의 수를 제곱하였다.",
+    "배의 수보다 하나 크게 곱하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "16"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

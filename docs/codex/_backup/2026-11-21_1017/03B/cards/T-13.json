@@ -1,0 +1,60 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$, 실의 길이 $5\\,\\mathrm{m}$인 추가 최하점을 $5\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$로 지날 때 장력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$20\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$40\\,\\mathrm{N}$",
+    "$60\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "③",
+  "solution": "$F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{L}$에서 $F_{\\text{장력}}=40\\,\\mathrm{N}$이다. 자유물체도에서 장력은 위, 중력은 아래이다.",
+  "distractor_reasons": "①$mg$ 또는 $\\dfrac{mv^{2}}{L}$만 적었다. ②양 끝의 장력을 적었다. ④$v=10\\,\\mathrm{m\\,s^{-1}}$인 값을 적었다. ⑤복원력이 $0$이므로 장력도 $0$이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$, 실의 길이 $5\\,\\mathrm{m}$인 추가 최하점을 $5\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$로 지날 때 장력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$mg$ 또는 $\\dfrac{mv^{2}}{L}$만 적었다.",
+    "양 끝의 장력을 적었다.",
+    "$v=10\\,\\mathrm{m\\,s^{-1}}$인 값을 적었다.",
+    "복원력이 $0$이므로 장력도 $0$이라고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "L": 5,
+      "v2": 50
+    },
+    "params": {
+      "m": [
+        2
+      ],
+      "L": [
+        5
+      ],
+      "v2": [
+        50
+      ]
+    },
+    "answer_rule": "F_{\text{장력}}=mg+mv^2/L at bottom"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

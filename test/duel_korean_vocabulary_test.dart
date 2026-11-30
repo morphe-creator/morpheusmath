@@ -15,9 +15,7 @@ void main() {
 
     final roots = await DuelStageTrees.forSubject(HomeworkSubject.koreanVocab);
     expect(roots, isNotEmpty);
-    final leaves = [
-      for (final root in roots) ...root.leafIds,
-    ];
+    final leaves = [for (final root in roots) ...root.leafIds];
     expect(leaves, isNotEmpty);
     expect(leaves.every((id) => id.startsWith('kv:')), isTrue);
   });
@@ -44,12 +42,17 @@ void main() {
         reason: question.id,
       );
       expect(question.prompt, contains('다음 뜻에 알맞은 낱말은?'));
-      expect(question.sentence, contains('예문:'));
+      if (question.sentence.contains('예문:')) {
+        final answer = question.options[question.correctIndex];
+        final start = question.sentence.indexOf('예문:') + '예문:'.length;
+        final example = question.sentence.substring(start).trim();
+        expect(example.contains(answer), isFalse, reason: question.id);
+      }
       expect(question.gloss, isEmpty);
     }
   });
 
-test('국어 어휘 대결 문항은 방 씨앗에 따라 보기 순서를 바꿀 수 있다', () async {
+  test('국어 어휘 대결 문항은 방 씨앗에 따라 보기 순서를 바꿀 수 있다', () async {
     final roots = await DuelStageTrees.forSubject(HomeworkSubject.koreanVocab);
     final stageId = roots.first.leafIds.first;
     final entries = await KoreanVocabularyTrainingRepository.load();

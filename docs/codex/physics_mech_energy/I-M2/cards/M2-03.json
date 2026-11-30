@@ -1,0 +1,46 @@
+{
+  "id": "M2-03",
+  "printed_label": "3",
+  "goal": "포물선 최고점의 운동 에너지(수평 성분만 남음)",
+  "stem": "질량 $4\\,\\mathrm{kg}$인 물체를 지면에서 속력 $20\\,\\mathrm{m/s}$, 각 $60^{\\circ}$로 던졌다. 최고점에서 운동 에너지는? (공기 저항 없음, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$800\\,\\mathrm{J}$",
+    "$0$",
+    "$200\\,\\mathrm{J}$",
+    "$600\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "최고점에서 $v_{y}=0$, $v_{x}=v_{0}\\cos 60^{\\circ}=10\\,\\mathrm{m/s}$이므로 $E_{k}=\\dfrac{1}{2}\\times 4\\times 100=200\\,\\mathrm{J}$이다. 처음 $E_{k}=800\\,\\mathrm{J}$ 중 나머지가 위치 에너지이다.",
+  "distractor_reasons": "①처음 운동 에너지 $\\dfrac{1}{2}mv_{0}^{2}$이다. 최고점에서는 수평 성분만 남는다. ②최고점에서 속력이 $0$이라고 보았다. 수평 속도 $v_{0}\\cos 60^{\\circ}=10\\,\\mathrm{m/s}$가 남는다. ④최고점의 위치 에너지이다. ⑤$\\dfrac{1}{2}mv_{0}v_{x}$처럼 잘못 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $4\\,\\mathrm{kg}$인 물체를 지면에서 속력 $20\\,\\mathrm{m/s}$, 각 $60^{\\circ}$로 던졌다. 최고점에서 운동 에너지는? (공기 저항 없음, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "처음 운동 에너지 $\\dfrac{1}{2}mv_{0}^{2}$이다. 최고점에서는 수평 성분만 남는다.",
+    "최고점에서 속력이 $0$이라고 보았다. 수평 속도 $v_{0}\\cos 60^{\\circ}=10\\,\\mathrm{m/s}$가 남는다.",
+    "최고점의 위치 에너지이다.",
+    "$\\dfrac{1}{2}mv_{0}v_{x}$처럼 잘못 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "02A",
+    "02B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

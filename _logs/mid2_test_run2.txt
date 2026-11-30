@@ -1,0 +1,98 @@
+﻿00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart
+00:00 +0: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 과정 구조: grade 8, 중2-… ID, 초등·중1 ID와 겹치지 않음
+00:00 +1: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 기존 레벨 연결은 실제 구현된 M-* 레벨만
+00:00 +2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 아랫단계 연결: 중1 정수와 유리수 · 소인수분해
+00:00 +3: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 모든 단계가 10·20·30문제를 같은 문항 없이 만든다
+00:00 +4: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 정답을 긴 나눗셈·전수 조사로 다시 계산해 대조한다
+00:00 +5: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 문항 글: 수는 깔끔하고, 분수는 쌓는 표기, 지수는 위첨자 표기
+00:00 +6: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기: 문제와 보기를 어색한 기호 없이 읽는다
+00:01 +7: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 0.3\dot{45}
+00:01 +8: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 1.\dot{6}
+00:01 +9: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 12.\dot{285714}
+00:01 +10: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 0.\dot{36}을 기약분수로 나타내면?
+00:01 +11: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 순환소수 0.\dot{427}에서 소수점 아래 20번째 자리의 숫자는?
+00:01 +12: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 순환소수 0.272727…의 순환마디는?
+00:01 +13: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 2.1454545…를 순환마디에 점을 찍어 바르게 나타낸 것은?
+00:01 +14: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 {a/60}를 소수로 나타내면 유한소수예요. a에 알맞은 가장 작은 자연수는?
+00:01 +15: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 {3/25} = {□/100}에서 □에 알맞은 수는?
+00:01 +16: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 100x − 10x
+00:01 +17: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 0.\dot{4} + 0.\dot{2} = ? (기약분수)
+00:01 +18: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 기약분수 {p/q}를 소수로 나타내면 0.1\dot{6}이에요. q의 값은?
+00:01 +19: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기 예시 기존 읽기(말줄임 · 나머지)는 그대로
+00:01 +20: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 순환소수 점 표기: 마디 양 끝 숫자 위에 점
+00:02 +21: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 순환소수 점 표기: 마디 양 끝 숫자 위에 점
+00:02 +22: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 순환소수 점 표기: 마디 양 끝 숫자 위에 점
+00:02 +23: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:02 +24: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:03 +25: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:03 +26: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_course_test.dart: 위첨자·근호·분수를 한 줄에 그린다
+00:03 +27: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:03 +28: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:03 +29: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:04 +30: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:04 +31: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:04 +32: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:04 +33: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:05 +34: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:05 +35: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:05 +36: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:05 +37: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +38: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +39: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +40: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +41: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +42: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +43: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +44: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +45: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +46: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +47: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +48: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +49: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +50: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +51: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +52: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +53: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +54: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +55: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +56: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +57: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +58: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +59: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +60: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +61: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +62: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +63: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +64: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +65: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +66: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +67: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +68: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +69: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +70: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +71: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +72: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +73: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +74: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +75: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +76: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +77: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +78: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +79: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:06 +80: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:07 +81: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:07 +82: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:08 +83: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:08 +84: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 중2-순환-01: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:10 +85: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 모든 개념 화면이 넘치지 않는다
+00:12 +86: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 모든 개념 화면이 넘치지 않는다
+00:19 +87: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 그림이 모두 오류 없이 그려진다
+00:19 +88: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 중1-소인-03: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:21 +89: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 중1-정유-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:21 +90: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 중1-정유-03: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:22 +91: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 중1-일방-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:23 +92: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 중1-좌표-01: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:24 +93: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 중1-도형-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:25 +94: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 중1-평면-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:25 +95: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 중1-통계-03: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:26 +96: All tests passed!

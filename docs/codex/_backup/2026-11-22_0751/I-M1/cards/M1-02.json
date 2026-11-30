@@ -1,0 +1,66 @@
+{
+  "id": "M1-02",
+  "printed_label": "2",
+  "goal": "직각인 두 힘의 합력",
+  "stem": "서로 직각으로 작용하는 크기 $6\\,\\mathrm{N}$과 $8\\,\\mathrm{N}$인 두 힘의 합력의 크기는?",
+  "options": [
+    "$14\\,\\mathrm{N}$",
+    "$2\\,\\mathrm{N}$",
+    "$48\\,\\mathrm{N}$",
+    "$7\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "직각인 두 힘의 합력 크기는 $\\sqrt{6^{2}+8^{2}}=\\sqrt{36+64}=\\sqrt{100}=10\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①같은 직선에 있는 것처럼 더하였다. 직각이면 피타고라스 정리를 쓴다. ②크기 차를 구하였다. ③두 힘을 곱하였다. ④산술평균을 합력으로 두었다.",
+  "kind": "선택",
+  "resource_id": "P-M1-02",
+  "function_domain": "",
+  "given_conditions": "서로 직각으로 작용하는 크기 $6\\,\\mathrm{N}$과 $8\\,\\mathrm{N}$인 두 힘의 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 직선에 있는 것처럼 더하였다. 직각이면 피타고라스 정리를 쓴다.",
+    "크기 차를 구하였다.",
+    "두 힘을 곱하였다.",
+    "산술평균을 합력으로 두었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "01A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-M1-02.png",
+      "alt_text": "서로 직각인 두 힘과 그 합력",
+      "caption": "서로 직각인 두 힘 $\\vec{F}_{1}$, $\\vec{F}_{2}$와 합력 $\\vec{F}$이다. 합력의 크기는 피타고라스 정리로 구한다.",
+      "sha256": "bd643a662d05a3607aff6da575e11ca0559d9099eb5afe55dbeb84aeb64a6031",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-02.png",
+      "description": "서로 직각인 두 힘 $\\vec{F}_{1}$, $\\vec{F}_{2}$와 합력 $\\vec{F}$이다. 합력의 크기는 피타고라스 정리로 구한다.",
+      "given_conditions": "직각인 두 힘과 합력. 크기는 문항에 주어진 값을 쓴다.",
+      "construction_only": {},
+      "sha256": "bd643a662d05a3607aff6da575e11ca0559d9099eb5afe55dbeb84aeb64a6031",
+      "question_refs": [
+        "P-M1-02"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

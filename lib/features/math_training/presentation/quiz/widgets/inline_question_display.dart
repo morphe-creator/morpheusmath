@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/widgets/box_aware_math_text.dart';
 import 'package:morpheusmath/core/widgets/math_expression_display.dart';
+import 'package:morpheusmath/features/math_training/domain/special_equation_answer.dart';
 
 /// 문제 문자열의 등호(또는 등호 자리) 옆에 입력 중인 답을 표시합니다.
 /// 주관식 정답 칸은 **문제 아래**에 사각형 박스로 배치합니다.
@@ -303,7 +304,10 @@ class TrailingAnswerPreview extends StatelessWidget {
           alignment: Alignment.center,
           child: empty
               ? Text('?', style: style)
-              : MathExpressionDisplay(expression: answer, style: style),
+              : MathExpressionDisplay(
+                  expression: formatSpecialEquationAnswer(answer),
+                  style: style,
+                ),
         ),
       ),
     );
@@ -439,7 +443,10 @@ class _AnswerSlot extends StatelessWidget {
 
     Widget inner = empty
         ? Text('?', style: style)
-        : MathExpressionDisplay(expression: value, style: style);
+        : MathExpressionDisplay(
+            expression: formatSpecialEquationAnswer(value),
+            style: style,
+          );
 
     Widget content = ConstrainedBox(
       constraints: BoxConstraints(

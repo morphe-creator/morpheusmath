@@ -45,12 +45,23 @@ class MathDiagnosticLane {
 
 List<MathDiagnosticLane> mathDiagnosticLanesFromTree() {
   return [
-    for (final tab in CurriculumProgressTab.values)
-      for (final lane in CurriculumProgressTree.lanesFor(tab))
+    // 초등은 학년 탭(초1~초6) 대신 예전 「초등」 영역 줄 다섯 개를 한 묶음으로 쓴다.
+    // 영역 제목(수와 연산·도형 …)으로 중1 단원의 선수 단원을 잇고,
+    // 줄 위치로 난이도를 매기는 기존 진단 규칙을 그대로 유지한다.
+    for (final lane in elementaryAreaLanes)
+      if (lane.levels.isNotEmpty)
         MathDiagnosticLane(
-          tab: tab,
+          tab: elementaryDiagnosticTab,
           title: lane.title,
           levelIds: List<String>.from(lane.levelIds),
         ),
+    for (final tab in CurriculumProgressTab.values)
+      if (!tab.isElementary)
+        for (final lane in CurriculumProgressTree.lanesFor(tab))
+          MathDiagnosticLane(
+            tab: tab,
+            title: lane.title,
+            levelIds: List<String>.from(lane.levelIds),
+          ),
   ];
 }

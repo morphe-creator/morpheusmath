@@ -1,0 +1,52 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "T-05의 두 열원 사이에서 작동하는 열기관에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 열효율은 $0.5$보다 클 수 없다.\nㄴ. 저온 열원의 온도를 낮추면 최대 열효율이 커진다.\nㄷ. 마찰을 줄이면 열효율이 $0.6$인 열기관을 만들 수 있다.",
+  "options": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "③",
+  "solution": "ㄱ. 최대 열효율이 $0.5$이다. ㄴ. $T_{\\text{저}}$가 작아지면 $1-\\dfrac{T_{\\text{저}}}{T_{\\text{고}}}$가 커진다. ㄷ. 어떤 열기관도 최대 열효율을 넘을 수 없다.",
+  "distractor_reasons": "①ㄴ도 옳다. ②최대 열효율은 $0.5$이다. ④ㄷ은 옳지 않다. ⑤ㄷ은 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "T-05의 두 열원 사이에서 작동하는 열기관에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 열효율은 $0.5$보다 클 수 없다.\\nㄴ. 저온 열원의 온도를 낮추면 최대 열효율이 커진다.\\nㄷ. 마찰을 줄이면 열효율이 $0.6$인 열기관을 만들 수 있다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다.",
+    "최대 열효율은 $0.5$이다.",
+    "ㄷ은 옳지 않다.",
+    "ㄷ은 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "TH": 600,
+      "TL": 300
+    },
+    "params": {
+      "TH": 600,
+      "TL": 300
+    },
+    "answer_rule": "Carnot limit"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

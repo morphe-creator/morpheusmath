@@ -1,0 +1,150 @@
+{
+  "temporary_filename": "Ⅲ-M1. 탄성파와 소리 통합 모의 1.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-III-M1 · [12역학03-01]~[12역학03-05]",
+  "resources": {
+    "IIIM-wave": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/IIIM-wave.png",
+      "description": "오른쪽(+x)으로 진행하는 사인 모양 파동의 어느 순간 변위 y-위치 x 그래프. 진폭 0.1 m, x = 0에서 8 m까지 같은 모양이 두 번 반복되어 파장은 4 m.",
+      "given_conditions": "파형 그래프: 진폭 0.1 m, 파장 4 m, 오른쪽으로 진행",
+      "construction_only": {},
+      "sha256": "2d29715d4511fe4293d04bf3910a1869f7758a9fe8a30cb746d153bc8b604565",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/IIIM-wave.png",
+        "alt_text": "파형 그래프: 진폭 0.1 m, 파장 4 m, 오른쪽으로 진행",
+        "caption": "오른쪽(+x)으로 진행하는 사인 모양 파동의 어느 순간 변위 y-위치 x 그래프. 진폭 0.1 m, x = 0에서 8 m까지 같은 모양이 두 번 반복되어 파장은 4 m.",
+        "sha256": "2d29715d4511fe4293d04bf3910a1869f7758a9fe8a30cb746d153bc8b604565",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "M1-01",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M1-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M1-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M1-04",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M1-05",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M1-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "IIIM-wave"
+    },
+    {
+      "id": "M1-07",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M1-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M1-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M1-10",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M1-11",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M1-12",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M1-13",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M1-14",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M1-15",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M1-16",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M1-17",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M1-18",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M1-19",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M1-20",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    }
+  ]
+}

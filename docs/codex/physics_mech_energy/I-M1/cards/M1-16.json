@@ -1,0 +1,45 @@
+{
+  "id": "M1-16",
+  "printed_label": "16",
+  "goal": "궤도 반지름 $r=R+h$, 높이 $2R$이면 $r=3R$",
+  "stem": "반지름 $R$인 행성 표면에서 높이 $2R$인 곳을 원 궤도로 도는 위성에 대한 설명으로 옳은 것은?",
+  "options": [
+    "궤도 반지름은 $2R$이다",
+    "궤도 반지름은 $3R$이다",
+    "궤도 속력은 표면 바로 위 궤도 속력과 같다",
+    "주기는 $r=2R$ 원 궤도와 같다",
+    "만유인력의 크기는 표면에서와 같다"
+  ],
+  "answer": "②",
+  "solution": "궤도 반지름은 행성 중심에서 위성까지이므로 $r=R+h=3R$이다. 높이 $2R$을 $r=2R$로 두면 안 된다.",
+  "distractor_reasons": "①높이를 궤도 반지름으로 두었다. $r=R+h=R+2R=3R$이다. ③$r$이 커지면 궤도 속력은 작아진다. ④주기는 $r^{3/2}$에 비례하므로 $r$이 다르면 주기도 다르다. ⑤거리는 $3R$이므로 힘의 크기는 $1/9$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R$인 행성 표면에서 높이 $2R$인 곳을 원 궤도로 도는 위성에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "높이를 궤도 반지름으로 두었다. $r=R+h=R+2R=3R$이다.",
+    "$r$이 커지면 궤도 속력은 작아진다.",
+    "주기는 $r^{3/2}$에 비례하므로 $r$이 다르면 주기도 다르다.",
+    "거리는 $3R$이므로 힘의 크기는 $1/9$이다."
+  ],
+  "_fresh": true,
+  "units": [
+    "04B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

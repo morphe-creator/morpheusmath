@@ -1,0 +1,54 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "진동수 $2\\,\\mathrm{Hz}$인 파동이 줄 A(진행 속력 $4\\,\\mathrm{m/s}$)에서 줄 B(진행 속력 $2\\,\\mathrm{m/s}$)로 진행한다. 줄 B에서 파장은?",
+  "options": [
+    "$2\\,\\mathrm{m}$",
+    "$4\\,\\mathrm{m}$",
+    "$1\\,\\mathrm{m}$",
+    "$0.5\\,\\mathrm{m}$",
+    "$8\\,\\mathrm{m}$"
+  ],
+  "answer": "③",
+  "solution": "진동수는 그대로 $2\\,\\mathrm{Hz}$이므로 $\\lambda_{\\mathrm{B}}=\\dfrac{2}{2}=1\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①줄 A에서의 파장이다. ②진동수가 반이 된다고 보았다. ④파장이 속력에 반비례한다고 보았다. ⑤곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $2\\,\\mathrm{Hz}$인 파동이 줄 A(진행 속력 $4\\,\\mathrm{m/s}$)에서 줄 B(진행 속력 $2\\,\\mathrm{m/s}$)로 진행한다. 줄 B에서 파장은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "줄 A에서의 파장이다.",
+    "진동수가 반이 된다고 보았다.",
+    "파장이 속력에 반비례한다고 보았다.",
+    "곱하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "f": 2,
+      "vA": 4,
+      "vB": 2
+    },
+    "params": {
+      "f": 2,
+      "vA": 4,
+      "vB": 2
+    },
+    "answer_rule": "lambda=vB/f"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

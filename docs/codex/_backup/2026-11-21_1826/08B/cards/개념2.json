@@ -1,0 +1,40 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "절대 온도 $0\\,\\mathrm{K}$는 섭씨 온도로 약 몇 도인가?",
+  "options": [
+    "$0\\,^{\\circ}\\mathrm{C}$",
+    "$-273\\,^{\\circ}\\mathrm{C}$",
+    "$273\\,^{\\circ}\\mathrm{C}$",
+    "$-100\\,^{\\circ}\\mathrm{C}$",
+    "$100\\,^{\\circ}\\mathrm{C}$"
+  ],
+  "answer": "②",
+  "solution": "절대 온도 $T$와 섭씨 온도 $t$는 $T=t+273$의 관계가 있다. $0\\,\\mathrm{K}$는 $-273\\,^{\\circ}\\mathrm{C}$이다.",
+  "distractor_reasons": "①물이 어는 온도는 약 273 K이다. ③부호를 반대로 적었다. ④절대 온도와 섭씨 온도의 관계를 잘못 적용하였다. ⑤물이 끓는 온도와 혼동하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "절대 온도 $0\\,\\mathrm{K}$는 섭씨 온도로 약 몇 도인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "물이 어는 온도는 약 273 K이다.",
+    "부호를 반대로 적었다.",
+    "절대 온도와 섭씨 온도의 관계를 잘못 적용하였다.",
+    "물이 끓는 온도와 혼동하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

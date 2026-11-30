@@ -1,0 +1,753 @@
+{
+  "temporary_filename": "3A. 등속 원운동.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-03A · [12역학01-03]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "한 직선 위에서 속력이 일정하면 가속도는 $0$이에요. 원 위에서는 속력이 같아도 속도의 방향이 바뀌므로 가속도가 있어요.",
+      "given_conditions": "왼쪽은 직선 등속, 오른쪽은 등속 원운동의 속도와 가속도.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              2.6712000680395804,
+              2.1440248034760097
+            ],
+            "tip": [
+              2.370222341912992,
+              2.970954309767609
+            ],
+            "mag": 8.0,
+            "deg": 110.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.479944875252304,
+              1.733876718960305
+            ],
+            "tip": [
+              1.7281907786235773,
+              1.4602606042997701
+            ],
+            "mag": 8.0,
+            "deg": 200.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "d774b4d7e6e8f0750e123229cfd17175cadaf0f748490a0580ce04f7fe872adb",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "왼쪽은 직선 등속, 오른쪽은 등속 원운동의 속도와 가속도.",
+        "caption": "한 직선 위에서 속력이 일정하면 가속도는 $0$이에요. 원 위에서는 속력이 같아도 속도의 방향이 바뀌므로 가속도가 있어요.",
+        "sha256": "d774b4d7e6e8f0750e123229cfd17175cadaf0f748490a0580ce04f7fe872adb",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "속력은 같지만, 속도의 방향이 접선을 따라 바뀌어요. 속도가 변하므로 가속도가 있어요.",
+      "given_conditions": "원 위 네 위치의 속도 화살표(접선 방향).",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              3.172819397929789,
+              2.7248411273097073
+            ],
+            "tip": [
+              2.844480060337147,
+              3.626946043264179
+            ],
+            "mag": 8.0,
+            "deg": 110.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.275158872690293,
+              3.172819397929789
+            ],
+            "tip": [
+              0.37305395673582087,
+              2.844480060337147
+            ],
+            "mag": 8.0,
+            "deg": 200.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              0.8271806020702108,
+              1.275158872690293
+            ],
+            "tip": [
+              1.155519939662853,
+              0.373053956735821
+            ],
+            "mag": 8.0,
+            "deg": 290.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.7248411273097077,
+              0.827180602070211
+            ],
+            "tip": [
+              3.6269460432641796,
+              1.1555199396628533
+            ],
+            "mag": 8.0,
+            "deg": 380.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "d82e709ab8479d6f583402b5b79b77723f9dfb79e947aa6ac7b8a27b860bc5b4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "원 위 네 위치의 속도 화살표(접선 방향).",
+        "caption": "속력은 같지만, 속도의 방향이 접선을 따라 바뀌어요. 속도가 변하므로 가속도가 있어요.",
+        "sha256": "d82e709ab8479d6f583402b5b79b77723f9dfb79e947aa6ac7b8a27b860bc5b4",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "한 바퀴를 도는 데 걸리는 시간이 주기 $T$예요. 각속도 $\\omega$와 속력은 $v=r\\omega=\\dfrac{2\\pi r}{T}$로 이어져요.",
+      "given_conditions": "반지름 r, 각속도, 접선 속력 관계.",
+      "construction_only": {
+        "r": 5,
+        "omega": 2,
+        "T": "pi",
+        "forces": [
+          {
+            "start": [
+              3.25,
+              2.15
+            ],
+            "tip": [
+              3.25,
+              3.19
+            ],
+            "mag": 8.0,
+            "deg": 90.0,
+            "scale": 0.13,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "e5fae7a9a0419f13877d4e1358c6833d568763c8ea6b18ae4d8b4ecfa9008ef9",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "반지름 r, 각속도, 접선 속력 관계.",
+        "caption": "한 바퀴를 도는 데 걸리는 시간이 주기 $T$예요. 각속도 $\\omega$와 속력은 $v=r\\omega=\\dfrac{2\\pi r}{T}$로 이어져요.",
+        "sha256": "e5fae7a9a0419f13877d4e1358c6833d568763c8ea6b18ae4d8b4ecfa9008ef9",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "가속도는 그 순간 원의 중심을 향해요. 크기는 $a_{c}=\\dfrac{v^{2}}{r}=r\\omega^{2}$예요.",
+      "given_conditions": "네 위치에서 접선 속도와 중심을 향하는 가속도.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              3.113634764446896,
+              2.8061746779794734
+            ],
+            "tip": [
+              2.7417306941150805,
+              3.6037255305717255
+            ],
+            "mag": 8.0,
+            "deg": 115.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.9878754878699483,
+              2.4606539052973626
+            ],
+            "tip": [
+              2.262829258240628,
+              2.122559295904803
+            ],
+            "mag": 8.0,
+            "deg": 205.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              1.1938253220205268,
+              3.113634764446896
+            ],
+            "tip": [
+              0.3962744694282748,
+              2.7417306941150805
+            ],
+            "mag": 8.0,
+            "deg": 205.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.5393460947026376,
+              2.9878754878699483
+            ],
+            "tip": [
+              1.8774407040951973,
+              2.2628292582406284
+            ],
+            "mag": 8.0,
+            "deg": 295.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              0.8863652355531042,
+              1.193825322020527
+            ],
+            "tip": [
+              1.25826930588492,
+              0.39627446942827504
+            ],
+            "mag": 8.0,
+            "deg": 295.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.0121245121300513,
+              1.5393460947026378
+            ],
+            "tip": [
+              1.7371707417593711,
+              1.8774407040951975
+            ],
+            "mag": 8.0,
+            "deg": 385.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              2.8061746779794734,
+              0.8863652355531044
+            ],
+            "tip": [
+              3.6037255305717255,
+              1.25826930588492
+            ],
+            "mag": 8.0,
+            "deg": 385.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.4606539052973626,
+              1.0121245121300517
+            ],
+            "tip": [
+              2.1225592959048036,
+              1.737170741759372
+            ],
+            "mag": 8.0,
+            "deg": 475.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "6acc3149f1e96e8db541ca3969b8d12ab04fd26ed17a681f665683f2e82a30a9",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "네 위치에서 접선 속도와 중심을 향하는 가속도.",
+        "caption": "가속도는 그 순간 원의 중심을 향해요. 크기는 $a_{c}=\\dfrac{v^{2}}{r}=r\\omega^{2}$예요.",
+        "sha256": "6acc3149f1e96e8db541ca3969b8d12ab04fd26ed17a681f665683f2e82a30a9",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "구심력은 새로운 힘이 아니에요. 원을 유지하게 하는 알짜힘에 붙인 이름이에요. 수평면에서는 장력이 그 역할을 해요.",
+      "given_conditions": "수평면 위 물체의 자유물체도: 장력, 수직항력, 중력.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              1.05,
+              1.45
+            ],
+            "tip": [
+              -0.1499999999999999,
+              1.4500000000000002
+            ],
+            "mag": 10.0,
+            "deg": 180.0,
+            "scale": 0.12,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.55,
+              1.93
+            ],
+            "tip": [
+              1.55,
+              2.77
+            ],
+            "mag": 7.0,
+            "deg": 90.0,
+            "scale": 0.12,
+            "color": "#2e7d32"
+          },
+          {
+            "start": [
+              1.55,
+              0.97
+            ],
+            "tip": [
+              1.55,
+              0.13
+            ],
+            "mag": 7.0,
+            "deg": -90.0,
+            "scale": 0.12,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "f205757a1999384100853b3b33e2bf3577b6edea2b5bab12a4dcdc1f385cd373",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "수평면 위 물체의 자유물체도: 장력, 수직항력, 중력.",
+        "caption": "구심력은 새로운 힘이 아니에요. 원을 유지하게 하는 알짜힘에 붙인 이름이에요. 수평면에서는 장력이 그 역할을 해요.",
+        "sha256": "f205757a1999384100853b3b33e2bf3577b6edea2b5bab12a4dcdc1f385cd373",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "어떤 힘이 구심력의 역할을 하는지는 상황에 따라 달라요. 식을 쓰기 전에 자유물체도에서 어느 쪽이 중심인지를 먼저 확인해요.",
+      "given_conditions": "수평면, 연직면 최하점, 연직면 최고점의 자유물체도.",
+      "construction_only": {},
+      "sha256": "bd0359070a8bd385d51cc7928633da9917ab43c38434b1709f774372427f6c54",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "수평면, 연직면 최하점, 연직면 최고점의 자유물체도.",
+        "caption": "어떤 힘이 구심력의 역할을 하는지는 상황에 따라 달라요. 식을 쓰기 전에 자유물체도에서 어느 쪽이 중심인지를 먼저 확인해요.",
+        "sha256": "bd0359070a8bd385d51cc7928633da9917ab43c38434b1709f774372427f6c54",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "등속 원운동하는 물체가 P에 있을 때 속도와 가속도의 방향을 봐요.",
+      "given_conditions": "원과 점 P, 접선 속도, 중심 가속도.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              3.051414644625435,
+              2.8212960763739043
+            ],
+            "tip": [
+              2.544272730536596,
+              3.908865420817884
+            ],
+            "mag": 10.0,
+            "deg": 115.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.90630778703665,
+              2.4226182617406997
+            ],
+            "tip": [
+              2.0,
+              2.0000000000000004
+            ],
+            "mag": 10.0,
+            "deg": 205.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "0e73927b075b6601e1c451da32877fa6937f115c227ffd532d61cde1ffedc8a1",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "원과 점 P, 접선 속도, 중심 가속도.",
+        "caption": "등속 원운동하는 물체가 P에 있을 때 속도와 가속도의 방향을 봐요.",
+        "sha256": "0e73927b075b6601e1c451da32877fa6937f115c227ffd532d61cde1ffedc8a1",
+        "plot_x_range": null
+      }
+    },
+    "P-T16": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16.png",
+      "description": "연직면 원의 최하점을 지날 때 자유물체도예요. 장력은 위, 중력은 아래예요.",
+      "given_conditions": "실에 매달린 추, 최하점, F_{\\text{장력}} 위, mg 아래.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              1.7,
+              1.5499999999999998
+            ],
+            "tip": [
+              1.7,
+              2.75
+            ],
+            "mag": 12.0,
+            "deg": 90.0,
+            "scale": 0.1,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.7,
+              0.85
+            ],
+            "tip": [
+              1.7,
+              0.2499999999999999
+            ],
+            "mag": 6.0,
+            "deg": -90.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "758567d78d078bc0c6ea70bee4a60eb2a693d07ffd84461af2c54e327f595eca",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16.png",
+        "alt_text": "실에 매달린 추, 최하점, F_{\\text{장력}} 위, mg 아래.",
+        "caption": "연직면 원의 최하점을 지날 때 자유물체도예요. 장력은 위, 중력은 아래예요.",
+        "sha256": "758567d78d078bc0c6ea70bee4a60eb2a693d07ffd84461af2c54e327f595eca",
+        "plot_x_range": null
+      }
+    },
+    "P-T17": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T17.png",
+      "description": "연직면 원의 최고점을 지날 때 자유물체도예요. 장력과 중력이 모두 아래(중심)를 향해요.",
+      "given_conditions": "실에 매달린 추, 최고점, F_{\\text{장력}}와 mg 아래 (좌우로 조금 벌림).",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              1.56,
+              1.5499999999999998
+            ],
+            "tip": [
+              1.56,
+              0.7499999999999998
+            ],
+            "mag": 8.0,
+            "deg": -90.0,
+            "scale": 0.1,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.8399999999999999,
+              1.5499999999999998
+            ],
+            "tip": [
+              1.8399999999999999,
+              0.9499999999999997
+            ],
+            "mag": 6.0,
+            "deg": -90.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "bc2d05fda10c6452b35b54c76fed3cfd5c7d3f4402940553ae09dda17a7d06f6",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T17.png",
+        "alt_text": "실에 매달린 추, 최고점, F_{\\text{장력}}와 mg 아래 (좌우로 조금 벌림).",
+        "caption": "연직면 원의 최고점을 지날 때 자유물체도예요. 장력과 중력이 모두 아래(중심)를 향해요.",
+        "sha256": "bc2d05fda10c6452b35b54c76fed3cfd5c7d3f4402940553ae09dda17a7d06f6",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T16"
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T17"
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    }
+  ]
+}

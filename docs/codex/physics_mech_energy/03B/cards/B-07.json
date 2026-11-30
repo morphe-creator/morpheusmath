@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$, 실의 길이 $5\\,\\mathrm{m}$인 추가 최하점을 속력 $5\\sqrt{2}\\,\\mathrm{m/s}$로 지날 때 실의 장력은? (단, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$20\\,\\mathrm{N}$",
+    "$60\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$0$",
+    "$40\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "최하점에서 $F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{L}$이다. $v^{2}=50$이므로 $\\dfrac{mv^{2}}{L}=20\\,\\mathrm{N}$, $F_{\\text{장력}}=20+20=40\\,\\mathrm{N}$이다. 무게의 $2$배이다.",
+  "distractor_reasons": "①중력만 적거나, $\\dfrac{mv^{2}}{L}$만 적었다. ②$v=10\\,\\mathrm{m/s}$인 등속 원 최하점 값을 적었다. ③양 끝의 장력을 적었다. ④최하점에서 장력이 $0$이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$, 실의 길이 $5\\,\\mathrm{m}$인 추가 최하점을 속력 $5\\sqrt{2}\\,\\mathrm{m/s}$로 지날 때 실의 장력은? (단, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "중력만 적거나, $\\dfrac{mv^{2}}{L}$만 적었다.",
+    "$v=10\\,\\mathrm{m/s}$인 등속 원 최하점 값을 적었다.",
+    "양 끝의 장력을 적었다.",
+    "최하점에서 장력이 $0$이라고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

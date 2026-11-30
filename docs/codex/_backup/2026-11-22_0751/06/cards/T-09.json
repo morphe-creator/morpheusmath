@@ -1,0 +1,50 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "창문이 없는 엘리베이터 안에서 할 수 있는 실험만으로, 등가 원리에 따라 *구별할 수 없는* 것은?",
+  "options": [
+    "중력이 세진 것과 엘리베이터가 연직 위로 가속한 것",
+    "엘리베이터가 연직 위로 가속한 것과 연직 아래로 가속한 것",
+    "정지하던 것과 자유 낙하하는 것",
+    "속력이 일정한 것과 연직 위로 가속하는 것",
+    "저울 눈금이 $0$인 것과 $mg$인 것"
+  ],
+  "answer": "①",
+  "solution": "등가 원리는 국소적으로 중력과 가속을 구별할 수 없다는 뜻이다. 눈금이 커진 것만으로는 중력이 세진 것인지 방이 위로 가속한 것인지 알 수 없다. 위와 아래 가속처럼 눈금의 변화가 반대이면 구별할 수 있다.",
+  "distractor_reasons": "②한쪽은 눈금이 커지고 다른 쪽은 작아지므로 구별할 수 있다. ③정지하면 $N=mg$, 자유 낙하하면 $N=0$이므로 구별할 수 있다. ④등속이면 $N=mg$, 위로 가속하면 눈금이 커져 구별할 수 있다. ⑤눈금 자체가 다르므로 구별할 수 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "창문이 없는 엘리베이터 안에서 할 수 있는 실험만으로, 등가 원리에 따라 *구별할 수 없는* 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한쪽은 눈금이 커지고 다른 쪽은 작아지므로 구별할 수 있다.",
+    "정지하면 $N=mg$, 자유 낙하하면 $N=0$이므로 구별할 수 있다.",
+    "등속이면 $N=mg$, 위로 가속하면 눈금이 커져 구별할 수 있다.",
+    "눈금 자체가 다르므로 구별할 수 있다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "eq": "indistinguishable"
+    },
+    "params": {
+      "eq": "indistinguishable"
+    },
+    "answer_rule": "stronger g vs a up"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

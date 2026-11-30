@@ -1,0 +1,50 @@
+{
+  "id": "T-18",
+  "printed_label": "T-18",
+  "goal": "보강 유형",
+  "stem": "원 궤도 속력이 $v$인 위치에서 중력에 속박되어 탈출하지 못하려면, 그 위치에서 속력 $u$는 어느 범위에 있어야 하는가? (방향은 고려하지 않고 크기만 본다)",
+  "options": [
+    "$u<v$",
+    "$u<\\sqrt{2}\\,v$",
+    "$u>\\sqrt{2}\\,v$",
+    "$u=v$",
+    "$u=0$"
+  ],
+  "answer": "②",
+  "solution": "같은 위치에서 $E<0$이려면 $\\dfrac{1}{2}u^{2}<G\\dfrac{M}{r}=v^{2}$, 곧 $u<\\sqrt{2}\\,v$이다. $u=v$는 그 안의 한 경우(원 궤도)이다. $v<u<\\sqrt{2}\\,v$이어도 $E<0$이므로 탈출하지 못하지만, 이것만으로 행성 표면에 떨어진다고 단정할 수는 없다.",
+  "distractor_reasons": "①원 궤도 속력보다 조금 커도, $\\sqrt{2}\\,v$보다 작으면 아직 $E<0$이다. ③그 범위는 $E>0$이어서 탈출한다. ④등호는 원 궤도일 뿐이고, 탈출 여부의 경계는 $\\sqrt{2}\\,v$이다. 또 이 보기는 범위가 아니다. ⑤속력이 $0$이면 속박되지만, 그것이 유일한 경우는 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "원 궤도 속력이 $v$인 위치에서 중력에 속박되어 탈출하지 못하려면, 그 위치에서 속력 $u$는 어느 범위에 있어야 하는가? (방향은 고려하지 않고 크기만 본다)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "원 궤도 속력보다 조금 커도, $\\sqrt{2}\\,v$보다 작으면 아직 $E<0$이다.",
+    "그 범위는 $E>0$이어서 탈출한다.",
+    "등호는 원 궤도일 뿐이고, 탈출 여부의 경계는 $\\sqrt{2}\\,v$이다. 또 이 보기는 범위가 아니다.",
+    "속력이 $0$이면 속박되지만, 그것이 유일한 경우는 아니다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "bound": "u"
+    },
+    "params": {
+      "bound": "u"
+    },
+    "answer_rule": "bound if u < sqrt(2) v"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

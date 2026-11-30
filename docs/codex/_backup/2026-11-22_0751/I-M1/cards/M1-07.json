@@ -1,0 +1,45 @@
+{
+  "id": "M1-07",
+  "printed_label": "7",
+  "goal": "운동 에너지 $E_{k}=\\dfrac{1}{2}mv^{2}$",
+  "stem": "질량 $5\\,\\mathrm{kg}$인 물체의 속력이 $8\\,\\mathrm{m\\,s^{-1}}$일 때 운동 에너지는?",
+  "options": [
+    "$40\\,\\mathrm{J}$",
+    "$160\\,\\mathrm{J}$",
+    "$320\\,\\mathrm{J}$",
+    "$80\\,\\mathrm{J}$",
+    "$20\\,\\mathrm{J}$"
+  ],
+  "answer": "②",
+  "solution": "$E_{k}=\\dfrac{1}{2}mv^{2}=\\dfrac{1}{2}\\times 5\\times 64=160\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①$\\dfrac{1}{2}$를 두 번 곱하거나 $mv$만 구하였다가 $5\\times 8$로 두었다. ③$\\dfrac{1}{2}$를 빠뜨렸다($mv^{2}$). ④$v$를 제곱하지 않고 $\\dfrac{1}{2}mv$로 계산하였다. ⑤$m+v$처럼 잘못 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $5\\,\\mathrm{kg}$인 물체의 속력이 $8\\,\\mathrm{m\\,s^{-1}}$일 때 운동 에너지는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$\\dfrac{1}{2}$를 두 번 곱하거나 $mv$만 구하였다가 $5\\times 8$로 두었다.",
+    "$\\dfrac{1}{2}$를 빠뜨렸다($mv^{2}$).",
+    "$v$를 제곱하지 않고 $\\dfrac{1}{2}mv$로 계산하였다.",
+    "$m+v$처럼 잘못 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "02B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

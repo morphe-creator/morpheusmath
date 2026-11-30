@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $30^{\\circ}$로 던졌다. 최고점에서 운동 에너지는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$100\\,\\mathrm{J}$",
+    "$300\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "처음 $E_{k}=400\\,\\mathrm{J}$, 최고점 $H=5\\,\\mathrm{m}$, $E_{p}=100\\,\\mathrm{J}$이므로 $E_{k}=400-100=300\\,\\mathrm{J}$이다. $v_{x}=10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$로 계산해도 $\\dfrac{1}{2}\\cdot 2\\cdot(10\\sqrt{3})^{2}=300\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①최고점에서 운동 에너지가 $0$이라고 보았다. ②위치 에너지를 운동 에너지로 적었다. ④처음 운동 에너지가 그대로라고 보았다. ⑤처음 값의 반으로 어림했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $30^{\\circ}$로 던졌다. 최고점에서 운동 에너지는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점에서 운동 에너지가 $0$이라고 보았다.",
+    "위치 에너지를 운동 에너지로 적었다.",
+    "처음 운동 에너지가 그대로라고 보았다.",
+    "처음 값의 반으로 어림했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

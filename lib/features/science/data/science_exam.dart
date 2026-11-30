@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/exam/curriculum_exam.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/features/science/data/mech_energy/mech_energy_catalog.dart';
 import 'package:morpheusmath/features/science/data/physics_curriculum_practice.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
 
@@ -27,6 +28,13 @@ abstract final class ScienceExam {
     final out = <SciencePredictItem>[];
     for (final zone in zones) {
       if (!allowed.contains(zone.id)) continue;
+      // 역학과 에너지: 대단원마다 그 대단원 통합 모의 보기 은행에서 낸다.
+      if (MechEnergyCatalog.isEyZone(zone.id)) {
+        for (final item in MechEnergyCatalog.examPool(zone.id)) {
+          if (seen.add(item.id)) out.add(item);
+        }
+        continue;
+      }
       for (final level in zone.levels) {
         if (!level.isQuiz) continue;
         for (final item in PhysicsCurriculumPractice.forLevelId(level.id)) {

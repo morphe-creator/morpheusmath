@@ -33,7 +33,7 @@ void main() {
             id: id,
             category: category,
             tab: skillTab,
-            band: tab == CurriculumProgressTab.elementary
+            band: tab == elementaryDiagnosticTab
                 ? GradeBand.elementary
                 : GradeBand.middle,
           ),
@@ -43,7 +43,7 @@ void main() {
     }
 
     addLane(
-      tab: CurriculumProgressTab.elementary,
+      tab: elementaryDiagnosticTab,
       skillTab: MathSkillTab.numbersAndExpressions,
       title: '덧셈',
       category: OperationCategory.addition,
@@ -137,7 +137,7 @@ void main() {
       ],
       lanes: [
         const MathDiagnosticLane(
-          tab: CurriculumProgressTab.elementary,
+          tab: elementaryDiagnosticTab,
           title: '덧셈',
           levelIds: ['E-ADD-01'],
         ),

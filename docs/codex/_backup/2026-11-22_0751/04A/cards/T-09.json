@@ -1,0 +1,50 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "같은 항성을 도는 행성 A, B의 주기가 각각 $T$, $8T$일 때, 긴반지름 비 $a_{\\mathrm{A}}:a_{\\mathrm{B}}$는?",
+  "options": [
+    "$1:8$",
+    "$1:2$",
+    "$1:16$",
+    "$1:4$",
+    "$1:64$"
+  ],
+  "answer": "④",
+  "solution": "$a^{3}\\propto T^{2}$이므로 $\\dfrac{a_{\\mathrm{B}}}{a_{\\mathrm{A}}}=8^{2/3}=4$이다.",
+  "distractor_reasons": "①$a\\propto T$로 보았다. ②제곱근만 취하였다. ③$T^{2}$을 $a$로 보았다. ⑤$a\\propto T^{3}$으로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 항성을 도는 행성 A, B의 주기가 각각 $T$, $8T$일 때, 긴반지름 비 $a_{\\mathrm{A}}:a_{\\mathrm{B}}$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$a\\propto T$로 보았다.",
+    "제곱근만 취하였다.",
+    "$T^{2}$을 $a$로 보았다.",
+    "$a\\propto T^{3}$으로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "T_ratio": 8
+    },
+    "params": {
+      "T_ratio": 8
+    },
+    "answer_rule": "a ratio = (T ratio)^{2/3}"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

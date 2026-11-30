@@ -1,0 +1,52 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "질량이 $4$배, 반지름이 $4$배인 행성에서 표면 탈출 속력은 어떻게 되는가? (처음 행성의 탈출 속력과 비교)",
+  "options": [
+    "$2$배가 된다",
+    "$4$배가 된다",
+    "그대로이다",
+    "$\\dfrac{1}{2}$배가 된다",
+    "$\\sqrt{2}$배가 된다"
+  ],
+  "answer": "③",
+  "solution": "$v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{R}}$이므로 비는 $\\sqrt{\\dfrac{4M}{4R}}=\\sqrt{\\dfrac{M}{R}}$과 같다. 탈출 속력은 그대로이다.",
+  "distractor_reasons": "①$v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{R}}$에서 $M$과 $R$이 모두 $4$배이면 비는 $\\sqrt{4/4}=1$이다. ②질량만 보거나 반지름만 보았다. ④반지름만 분모에 넣었다. ⑤인자를 일부만 넣었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량이 $4$배, 반지름이 $4$배인 행성에서 표면 탈출 속력은 어떻게 되는가? (처음 행성의 탈출 속력과 비교)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{R}}$에서 $M$과 $R$이 모두 $4$배이면 비는 $\\sqrt{4/4}=1$이다.",
+    "질량만 보거나 반지름만 보았다.",
+    "반지름만 분모에 넣었다.",
+    "인자를 일부만 넣었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "M": 4,
+      "R": 4
+    },
+    "params": {
+      "M": 4,
+      "R": 4
+    },
+    "answer_rule": "vesc unchanged if M and R both ×4"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

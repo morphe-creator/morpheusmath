@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "정지한 음원이 진동수 $680\\,\\mathrm{Hz}$의 소리를 낸다. 공기 중에서 이 소리의 파장은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "options": [
+    "$2\\,\\mathrm{m}$",
+    "$1\\,\\mathrm{m}$",
+    "$0.25\\,\\mathrm{m}$",
+    "$0.5\\,\\mathrm{m}$",
+    "$340\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "$\\lambda=\\dfrac{340}{680}=0.5\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①비를 거꾸로 하였다. ②두 배로 계산하였다. ③반으로 계산하였다. ⑤음속을 그대로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정지한 음원이 진동수 $680\\,\\mathrm{Hz}$의 소리를 낸다. 공기 중에서 이 소리의 파장은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "비를 거꾸로 하였다.",
+    "두 배로 계산하였다.",
+    "반으로 계산하였다.",
+    "음속을 그대로 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

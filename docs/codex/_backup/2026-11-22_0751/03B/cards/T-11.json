@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "추의 역학적 에너지를 쓸 때, 기준면을 최하점이 아니라 고정점의 높이로 바꾸면 최하점의 속력은? (단, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$이 된다",
+    "더 커진다",
+    "그대로이다",
+    "더 작아진다",
+    "질량을 알아야 한다"
+  ],
+  "answer": "③",
+  "solution": "기준면은 위치 에너지의 영점만 바꾼다. 양 끝과 최하점의 높이 차는 그대로이므로 속력도 그대로이다.",
+  "distractor_reasons": "①기준면을 바꾸면 속력이 바뀐다고 보았다. ②위치 에너지의 값은 바뀌지만, 두 위치의 차이는 같다. ④속력은 높이 차로 정한다. ⑤속력은 질량과 무관하고, 기준면과도 무관하다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "추의 역학적 에너지를 쓸 때, 기준면을 최하점이 아니라 고정점의 높이로 바꾸면 최하점의 속력은? (단, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기준면을 바꾸면 속력이 바뀐다고 보았다.",
+    "위치 에너지의 값은 바뀌지만, 두 위치의 차이는 같다.",
+    "속력은 높이 차로 정한다.",
+    "속력은 질량과 무관하고, 기준면과도 무관하다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "href": "support"
+    },
+    "params": {
+      "href": "support"
+    },
+    "answer_rule": "changing reference does not change speed"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

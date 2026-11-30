@@ -15,6 +15,7 @@ import 'package:morpheusmath/features/math_training/data/gamification_repository
 import 'package:morpheusmath/features/math_training/data/elementary_foundation_levels.dart';
 import 'package:morpheusmath/features/math_training/data/middle_divisor_levels.dart';
 import 'package:morpheusmath/features/math_training/data/middle_number_levels.dart';
+import 'package:morpheusmath/features/math_training/data/middle_statistics_levels.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_progress_tree.dart';
 import 'package:morpheusmath/features/math_training/domain/equation_skill_tree.dart';
 import 'package:morpheusmath/features/math_training/domain/function_skill_tree.dart';
@@ -41,6 +42,7 @@ bool _mathRowUnlocked({
   required bool unlockAll,
   required Map<String, int?> bestScores,
   required Set<String> directUnlocks,
+  List<List<SkillLevelDefinition>> legacySegments = const [],
 }) {
   if (index < 0 || index >= levels.length || !levels[index].implemented) {
     return false;
@@ -55,12 +57,22 @@ bool _mathRowUnlocked({
       HomeworkPlaySession.allowsStage(levels[index].id)) {
     return true;
   }
-  return isMathLevelUnlocked(
+  bool isCleared(String levelId) => _mathLevelCleared(bestScores, levelId);
+  if (isMathLevelUnlocked(
     levels: levels,
     index: index,
     unlockAll: unlockAll,
-    isCleared: (levelId) => _mathLevelCleared(bestScores, levelId),
-  );
+    isCleared: isCleared,
+  )) {
+    return true;
+  }
+  // 줄을 합치거나 순서를 바꾸기 전 순서로 열려 있던 칸은 다시 잠그지 않는다.
+  return legacySegments.isNotEmpty &&
+      isMathLevelUnlockedByLegacyOrder(
+        levelId: levels[index].id,
+        legacySegments: legacySegments,
+        isCleared: isCleared,
+      );
 }
 
 Future<void> _mathNodeTap(
@@ -71,6 +83,7 @@ Future<void> _mathNodeTap(
   required Map<String, int?> bestScores,
   required Set<String> directUnlocks,
   required int treeContentCount,
+  List<List<SkillLevelDefinition>> legacySegments = const [],
 }) {
   if (_mathRowUnlocked(
     levels: levels,
@@ -78,6 +91,7 @@ Future<void> _mathNodeTap(
     unlockAll: unlockAll,
     bestScores: bestScores,
     directUnlocks: directUnlocks,
+    legacySegments: legacySegments,
   )) {
     showLevelDetailDialog(context, levels[index]);
     return Future<void>.value();
@@ -572,11 +586,8 @@ class _SkillTreeMapState extends State<SkillTreeMap> {
       };
     }
 
-    // 초등 E-XXX-NN 계열: 약칭 대신 LvN 으로 통일 (소제목은 아래 줄)
-    final eMatch = RegExp(r'^E-[A-Z]+-(\d+)$').firstMatch(level.id);
-    if (eMatch != null) return 'Lv${int.parse(eMatch.group(1)!)}';
-
-    // 덧셈·뺄셈 열: 줄 안 순번(1, 2, 3…)이 단조 증가
+    // 덧셈·뺄셈 열: 줄 안 순번(1, 2, 3…)이 단조 증가.
+    // E-ADD/E-SUB도 이 순번을 써야 하므로 E-XXX-NN 규칙보다 먼저 본다.
     if (_isElementaryNumbersTree &&
         _displayCategory(level) == OperationCategory.addition) {
       final seq = elementaryAddSubDisplayIndex(level.id);
@@ -587,6 +598,22 @@ class _SkillTreeMapState extends State<SkillTreeMap> {
         return seq > 0 ? 'Lv$seq' : 'Lv${level.levelNumber}';
       }
     }
+
+    // 초등 「네모와 덧셈·뺄셈」 합친 줄: ID 번호 대신 줄 안 순서대로 Lv1~6.
+    if (level.id.startsWith('E-EQ-')) {
+      final display = elementaryBoxAdditionDisplayLevel(level.id);
+      if (display != null) return 'Lv$display';
+    }
+
+    // 중등 자료와 통계: 2022 학습 순서대로 Lv1~
+    if (level.id.startsWith('M-ST-')) {
+      final display = middleStatisticsDisplayLevel(level.id);
+      if (display != null) return 'Lv$display';
+    }
+
+    // 초등 E-XXX-NN 계열: 약칭 대신 LvN 으로 통일 (소제목은 아래 줄)
+    final eMatch = RegExp(r'^E-[A-Z]+-(\d+)$').firstMatch(level.id);
+    if (eMatch != null) return 'Lv${int.parse(eMatch.group(1)!)}';
 
     // 분수·소수 곱셈·나눗셈 전용 짧은 명칭 (트리 표시용) - 통일 스타일
     if (level.id.startsWith('E-FM-')) {
@@ -729,6 +756,25 @@ class _SkillTreeMapState extends State<SkillTreeMap> {
     if (widget.gradeBand == GradeBand.middle &&
         level.category == OperationCategory.additionSubtraction) {
       final display = middleAddSubDisplayLevel(level.id);
+      if (display != null) return 'Lv$display';
+    }
+
+    // 중등 곱셈과 나눗셈: 덧셈과 뺄셈처럼 표시 순서대로 Lv1~
+    if (widget.gradeBand == GradeBand.middle &&
+        level.category == OperationCategory.multiplicationDivision) {
+      final display = middleMulDivDisplayLevel(level.id);
+      if (display != null) return 'Lv$display';
+    }
+
+    // 중등 무리수 줄: 연산·응용 → 대소 비교 순서대로 Lv1~
+    if (level.id.startsWith('M-IRR-')) {
+      final display = middleIrrationalDisplayLevel(level.id);
+      if (display != null) return 'Lv$display';
+    }
+
+    // 중등 일차부등식 줄: 절댓값·연립부등식이 13 다음에 오는 순서대로 Lv1~
+    if (level.id.startsWith('M-INEQ-')) {
+      final display = middleLinearInequalityDisplayLevel(level.id);
       if (display != null) return 'Lv$display';
     }
 
@@ -970,6 +1016,14 @@ class _SkillTreeMapState extends State<SkillTreeMap> {
   }
 }
 
+/// 진도별 보기 한 단원의 칸 번호(Lv1~N, 심화는 기본 칸 번호에 붙임).
+String Function(SkillLevelDefinition level) _progressLaneLabeler(
+  SkillTreeLane lane,
+) {
+  final labels = progressLaneLevelLabels(lane.levels);
+  return (level) => labels[level.id] ?? 'Lv${level.levelNumber}';
+}
+
 class _ProgressLaneColumn extends StatelessWidget {
   const _ProgressLaneColumn({
     required this.lanes,
@@ -1024,6 +1078,7 @@ class _ProgressLaneColumn extends StatelessWidget {
             key: ValueKey(lanes[i].title),
             category: OperationCategory.addition,
             levels: lanes[i].levels,
+            legacySegments: lanes[i].legacySegments,
             bestGrades: bestGrades,
             bestScores: bestScores,
             unlockAll: unlockAll,
@@ -1042,7 +1097,8 @@ class _ProgressLaneColumn extends StatelessWidget {
             compact: compact,
             locale: locale,
             l10n: l10n,
-            nodeLabel: nodeLabel,
+            // 진도별 보기: 단원 안 순서대로 Lv1~N (ID·진도 기록은 그대로).
+            nodeLabel: _progressLaneLabeler(lanes[i]),
             labelOverride: lanes[i].title,
             directUnlocks: directUnlocks,
             treeContentCount: treeContentCount,
@@ -1390,6 +1446,13 @@ class _EquationTreeRow extends StatelessWidget {
       if (sectionLevels.isEmpty) continue;
 
       final children = <Widget>[];
+      final legacySegments = [
+        for (final segment in section.legacyLevelIdSegments)
+          [
+            for (final levelId in segment)
+              if (_levelById(levelId) != null) _levelById(levelId)!,
+          ],
+      ];
       final color = branchTint(section.branch);
       children.add(_branchLabel(section.branch, color, branchRowHeight));
 
@@ -1401,6 +1464,7 @@ class _EquationTreeRow extends StatelessWidget {
           unlockAll: unlockAll,
           bestScores: bestScores,
           directUnlocks: directUnlocks,
+          legacySegments: legacySegments,
         );
         children.add(_connector());
         children.add(
@@ -1430,6 +1494,7 @@ class _EquationTreeRow extends StatelessWidget {
                   bestScores: bestScores,
                   directUnlocks: directUnlocks,
                   treeContentCount: treeContentCount,
+                  legacySegments: legacySegments,
                 ),
               );
             },
@@ -1502,8 +1567,11 @@ class _OperationRow extends StatelessWidget {
     required this.directUnlocks,
     required this.treeContentCount,
     this.labelOverride,
+    this.legacySegments = const [],
   });
 
+  /// 줄을 합치거나 순서를 바꾸기 전 순서(예전에 열린 칸 유지용).
+  final List<List<SkillLevelDefinition>> legacySegments;
   final OperationCategory category;
   final List<SkillLevelDefinition> levels;
   final Map<String, MathGrade?> bestGrades;
@@ -1593,6 +1661,7 @@ class _OperationRow extends StatelessWidget {
                     unlockAll: unlockAll,
                     bestScores: bestScores,
                     directUnlocks: directUnlocks,
+                    legacySegments: legacySegments,
                   ),
                   onTap: () {
                     unawaited(
@@ -1604,6 +1673,7 @@ class _OperationRow extends StatelessWidget {
                         bestScores: bestScores,
                         directUnlocks: directUnlocks,
                         treeContentCount: treeContentCount,
+                        legacySegments: legacySegments,
                       ),
                     );
                   },

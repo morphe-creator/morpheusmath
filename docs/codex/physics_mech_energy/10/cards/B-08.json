@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "열기관 속 기체가 한 번 순환할 때, 기체가 흡수한 알짜 열과 기체가 한 알짜 일의 관계로 옳은 것은?",
+  "options": [
+    "두 값이 같다",
+    "알짜 열이 알짜 일보다 언제나 크다",
+    "알짜 일이 언제나 0이다",
+    "알짜 열이 언제나 0이다",
+    "관계를 알 수 없다"
+  ],
+  "answer": "①",
+  "solution": "한 번 순환하면 $\\Delta U=0$이므로 $Q=\\Delta U+W$에서 알짜 열 $Q$와 알짜 일 $W$가 같다.",
+  "distractor_reasons": "②한 번 순환하면 $\\Delta U=0$이므로 같다. ③열기관은 한 번 순환할 때 일을 한다. ④열기관은 흡수한 열이 방출한 열보다 크다. ⑤열역학 제1법칙으로 알 수 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열기관 속 기체가 한 번 순환할 때, 기체가 흡수한 알짜 열과 기체가 한 알짜 일의 관계로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한 번 순환하면 $\\Delta U=0$이므로 같다.",
+    "열기관은 한 번 순환할 때 일을 한다.",
+    "열기관은 흡수한 열이 방출한 열보다 크다.",
+    "열역학 제1법칙으로 알 수 있다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

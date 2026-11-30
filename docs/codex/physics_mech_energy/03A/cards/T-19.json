@@ -1,0 +1,73 @@
+{
+  "id": "T-19",
+  "printed_label": "T-19",
+  "goal": "보강 유형",
+  "stem": "그림은 $xy$ 평면에서 원점을 중심으로 등속 원운동하는 물체의 속도의 $x$ 성분 $v_{x}$를 시간 $t$에 따라 나타낸 것이다. $v_{x}$는 최댓값 $4\\,\\mathrm{m/s}$와 최솟값 $-4\\,\\mathrm{m/s}$ 사이에서 주기 $\\pi\\,\\mathrm{s}$로 반복된다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 물체의 속력은 $4\\,\\mathrm{m/s}$이다.\nㄴ. 원운동의 반지름은 $2\\,\\mathrm{m}$이다.\nㄷ. 구심 가속도의 크기는 $16\\,\\mathrm{m/s^{2}}$이다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. $v_{x}$가 가장 클 때 속도 전체가 $x$ 방향이므로 속력은 $4\\,\\mathrm{m/s}$이다. ㄴ. 주기가 $T=\\pi\\,\\mathrm{s}$이므로 각속도는 $\\omega=\\dfrac{2\\pi}{T}=2\\,\\mathrm{rad/s}$이고, 반지름은 $r=\\dfrac{v}{\\omega}=2\\,\\mathrm{m}$이다. ㄷ. 구심 가속도의 크기는 $a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{16}{2}=8\\,\\mathrm{m/s^{2}}$이다.",
+  "distractor_reasons": "②ㄴ도 옳다. 주기가 $T=\\pi\\,\\mathrm{s}$이므로 각속도는 $\\omega=\\dfrac{2\\pi}{T}=2\\,\\mathrm{rad/s}$이고, 반지름은 $r=\\dfrac{v}{\\omega}=2\\,\\mathrm{m}$이다. ③ㄱ도 옳다. $v_{x}$가 가장 클 때 속도 전체가 $x$ 방향이므로 속력은 $4\\,\\mathrm{m/s}$이다. ④ㄷ은 옳지 않다. 구심 가속도의 크기는 $a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{16}{2}=8\\,\\mathrm{m/s^{2}}$이다. ⑤ㄴ도 옳다. 주기가 $T=\\pi\\,\\mathrm{s}$이므로 각속도는 $\\omega=\\dfrac{2\\pi}{T}=2\\,\\mathrm{rad/s}$이고, 반지름은 $r=\\dfrac{v}{\\omega}=2\\,\\mathrm{m}$이다. ㄷ은 옳지 않다. 구심 가속도의 크기는 $a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{16}{2}=8\\,\\mathrm{m/s^{2}}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T19",
+  "function_domain": "",
+  "given_conditions": "그림은 $xy$ 평면에서 원점을 중심으로 등속 원운동하는 물체의 속도의 $x$ 성분 $v_{x}$를 시간 $t$에 따라 나타낸 것이다. $v_{x}$는 최댓값 $4\\,\\mathrm{m/s}$와 최솟값 $-4\\,\\mathrm{m/s}$ 사이에서 주기 $\\pi\\,\\mathrm{s}$로 반복된다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 물체의 속력은 $4\\,\\mathrm{m/s}$이다.\\nㄴ. 원운동의 반지름은 $2\\,\\mathrm{m}$이다.\\nㄷ. 구심 가속도의 크기는 $16\\,\\mathrm{m/s^{2}}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 주기가 $T=\\pi\\,\\mathrm{s}$이므로 각속도는 $\\omega=\\dfrac{2\\pi}{T}=2\\,\\mathrm{rad/s}$이고, 반지름은 $r=\\dfrac{v}{\\omega}=2\\,\\mathrm{m}$이다.",
+    "ㄱ도 옳다. $v_{x}$가 가장 클 때 속도 전체가 $x$ 방향이므로 속력은 $4\\,\\mathrm{m/s}$이다.",
+    "ㄷ은 옳지 않다. 구심 가속도의 크기는 $a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{16}{2}=8\\,\\mathrm{m/s^{2}}$이다.",
+    "ㄴ도 옳다. 주기가 $T=\\pi\\,\\mathrm{s}$이므로 각속도는 $\\omega=\\dfrac{2\\pi}{T}=2\\,\\mathrm{rad/s}$이고, 반지름은 $r=\\dfrac{v}{\\omega}=2\\,\\mathrm{m}$이다. ㄷ은 옳지 않다. 구심 가속도의 크기는 $a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{16}{2}=8\\,\\mathrm{m/s^{2}}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v": 4,
+      "T": "π"
+    },
+    "params": {
+      "v": 4,
+      "T": "π"
+    },
+    "answer_rule": "v=vx최대, r=v/ω"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T19.png",
+      "alt_text": "v_x-t 그래프",
+      "caption": "등속 원운동하는 물체의 속도 x 성분 v_x: 최댓값 4 m/s, 최솟값 −4 m/s, 주기 π s.",
+      "sha256": "c9741beab67d4df7dbd1f9ec90c78a4dfc8d45be6c53fcd79295f23a53d3e5c3",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T19.png",
+      "description": "등속 원운동하는 물체의 속도 x 성분 v_x: 최댓값 4 m/s, 최솟값 −4 m/s, 주기 π s.",
+      "given_conditions": "v_x-t 그래프",
+      "construction_only": {},
+      "sha256": "c9741beab67d4df7dbd1f9ec90c78a4dfc8d45be6c53fcd79295f23a53d3e5c3",
+      "question_refs": [
+        "T-19"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

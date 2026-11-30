@@ -1,0 +1,52 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "진동수 $500\\,\\mathrm{Hz}$의 소리를 내는 정지한 음원을 향해 자전거를 탄 관찰자가 다가가며 $550\\,\\mathrm{Hz}$를 들었다. 관찰자의 속력은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "options": [
+    "$50\\,\\mathrm{m/s}$",
+    "$17\\,\\mathrm{m/s}$",
+    "$34\\,\\mathrm{m/s}$",
+    "$3.4\\,\\mathrm{m/s}$",
+    "$68\\,\\mathrm{m/s}$"
+  ],
+  "answer": "③",
+  "solution": "$550=500\\times\\dfrac{340+v_{\\text{관찰자}}}{340}$에서 $v_{\\text{관찰자}}=34\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①진동수 차를 속력으로 보았다. ②반으로 계산하였다. ④한 자리를 잘못 계산하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $500\\,\\mathrm{Hz}$의 소리를 내는 정지한 음원을 향해 자전거를 탄 관찰자가 다가가며 $550\\,\\mathrm{Hz}$를 들었다. 관찰자의 속력은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동수 차를 속력으로 보았다.",
+    "반으로 계산하였다.",
+    "한 자리를 잘못 계산하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "f": 500,
+      "fp": 550
+    },
+    "params": {
+      "f": 500,
+      "fp": 550
+    },
+    "answer_rule": "observer approaching"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

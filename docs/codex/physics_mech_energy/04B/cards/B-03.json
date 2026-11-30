@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위에서 궤도 반지름이 $2$배가 되면 원 궤도 속력은 어떻게 되는가?",
+  "options": [
+    "$\\dfrac{1}{2}$배가 된다",
+    "$2$배가 된다",
+    "$\\sqrt{2}$배가 된다",
+    "처음의 $\\dfrac{1}{\\sqrt{2}}$배가 된다",
+    "그대로이다"
+  ],
+  "answer": "④",
+  "solution": "$v=\\sqrt{\\dfrac{GM}{r}}$이므로 $r$이 $2$배가 되면 $v$는 $\\dfrac{1}{\\sqrt{2}}$배가 된다.",
+  "distractor_reasons": "①$v\\propto 1/r$로 보았다. $v\\propto 1/\\sqrt{r}$이다. ②반지름에 비례한다고 보았다. ③비를 거꾸로 적었다. ⑤속력은 반지름에 따라 달라진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위에서 궤도 반지름이 $2$배가 되면 원 궤도 속력은 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v\\propto 1/r$로 보았다. $v\\propto 1/\\sqrt{r}$이다.",
+    "반지름에 비례한다고 보았다.",
+    "비를 거꾸로 적었다.",
+    "속력은 반지름에 따라 달라진다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,52 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "$100\\,^{\\circ}\\mathrm{C}$로 가열한 질량 $0.5\\,\\mathrm{kg}$의 금속을 $20\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$에 넣었더니 열평형 온도가 $30\\,^{\\circ}\\mathrm{C}$가 되었다. 금속의 비열은? (물의 비열은 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 용기와 외부로의 열 출입은 무시한다.)",
+  "options": [
+    "$8.4\\times 10^{2}\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$6.0\\times 10^{2}\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$1.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$2.4\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$"
+  ],
+  "answer": "③",
+  "solution": "물이 얻은 열은 $1\\times 4.2\\times 10^{3}\\times 10=4.2\\times 10^{4}\\,\\mathrm{J}$이다. 금속이 잃은 열은 $0.5\\times c\\times 70$이므로 $c=\\dfrac{4.2\\times 10^{4}}{35}=1.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$이다.",
+  "distractor_reasons": "①금속의 온도 변화를 $100\\,\\mathrm{K}$로 보았다. ②금속의 질량을 곱하지 않았다. ④금속의 비열이 물과 같다고 보았다. ⑤금속의 질량을 두 번 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$100\\,^{\\circ}\\mathrm{C}$로 가열한 질량 $0.5\\,\\mathrm{kg}$의 금속을 $20\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$에 넣었더니 열평형 온도가 $30\\,^{\\circ}\\mathrm{C}$가 되었다. 금속의 비열은? (물의 비열은 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 용기와 외부로의 열 출입은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "금속의 온도 변화를 $100\\,\\mathrm{K}$로 보았다.",
+    "금속의 질량을 곱하지 않았다.",
+    "금속의 비열이 물과 같다고 보았다.",
+    "금속의 질량을 두 번 나누었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 0.5,
+      "T0": 100
+    },
+    "params": {
+      "m": 0.5,
+      "T0": 100
+    },
+    "answer_rule": "lost=gained"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

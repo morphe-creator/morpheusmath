@@ -1,0 +1,1017 @@
+{
+  "temporary_filename": "1B. 알짜힘과 운동 예측.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-01B · [12역학01-01]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "빗면에서 중력은 연직 아래로 작용해요. 중력을 빗면과 나란한 성분 및 수직인 성분으로 나누고 다른 힘도 고려해야 운동을 예측할 수 있어요.",
+      "given_conditions": "기울기 30° 빗면과 상자, 중력 화살표.",
+      "construction_only": {
+        "theta": 30,
+        "forces": [
+          {
+            "start": [
+              1.8420508075688775,
+              1.3290896534380865
+            ],
+            "tip": [
+              1.8420508075688773,
+              0.2090896534380864
+            ],
+            "mag": 4.0,
+            "deg": 270.0,
+            "scale": 0.28,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "c08424135dac3aadf5ef14f14636b1eb44f4ad44f007fa23779dc7d920a6c020",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "기울기 30° 빗면과 상자, 중력 화살표.",
+        "caption": "빗면에서 중력은 연직 아래로 작용해요. 중력을 빗면과 나란한 성분 및 수직인 성분으로 나누고 다른 힘도 고려해야 운동을 예측할 수 있어요.",
+        "sha256": "c08424135dac3aadf5ef14f14636b1eb44f4ad44f007fa23779dc7d920a6c020",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "수평면 위 한 물체의 자유물체도예요. 중력과 수직항력, 미는 힘, 마찰력을 이 물체에만 그렸어요.",
+      "given_conditions": "m의 FBD: mg=20 N, N=20 N, F=12 N, f=4 N.",
+      "construction_only": {
+        "m": 2,
+        "mg": 20,
+        "N": 20,
+        "F": 12,
+        "f": 4,
+        "forces": [
+          {
+            "start": [
+              2.2,
+              1.28
+            ],
+            "tip": [
+              2.2,
+              0.17999999999999994
+            ],
+            "mag": 20.0,
+            "deg": 270.0,
+            "scale": 0.055,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.2,
+              2.12
+            ],
+            "tip": [
+              2.2,
+              3.22
+            ],
+            "mag": 20.0,
+            "deg": 90.0,
+            "scale": 0.055,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              2.62,
+              1.7
+            ],
+            "tip": [
+              3.2800000000000002,
+              1.7
+            ],
+            "mag": 12.0,
+            "deg": 0.0,
+            "scale": 0.055,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              1.7800000000000002,
+              1.7
+            ],
+            "tip": [
+              1.5600000000000003,
+              1.7
+            ],
+            "mag": 4.0,
+            "deg": 180.0,
+            "scale": 0.055,
+            "color": "#2e7d32"
+          }
+        ]
+      },
+      "sha256": "7e9c8f8609a29defe6426b84525f519f950bc7a42965380a5f8f9527a0458a78",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "m의 FBD: mg=20 N, N=20 N, F=12 N, f=4 N.",
+        "caption": "수평면 위 한 물체의 자유물체도예요. 중력과 수직항력, 미는 힘, 마찰력을 이 물체에만 그렸어요.",
+        "sha256": "7e9c8f8609a29defe6426b84525f519f950bc7a42965380a5f8f9527a0458a78",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "알짜힘 8 N을 질량 2 kg으로 나누면 가속도는 4 m/s²이고, 방향은 알짜힘과 같아요.",
+      "given_conditions": "알짜힘 8 N, 질량 2 kg, a=4 m/s².",
+      "construction_only": {
+        "Fnet": 8,
+        "m": 2,
+        "a": 4,
+        "forces": [
+          {
+            "start": [
+              1.8,
+              1.2
+            ],
+            "tip": [
+              3.24,
+              1.2
+            ],
+            "mag": 8,
+            "deg": 0,
+            "scale": 0.18
+          }
+        ]
+      },
+      "sha256": "d48853b688275809bc3c7bc3541c0d79e6ec0887329ed6e559a6992f7f6f4596",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "알짜힘 8 N, 질량 2 kg, a=4 m/s².",
+        "caption": "알짜힘 8 N을 질량 2 kg으로 나누면 가속도는 4 m/s²이고, 방향은 알짜힘과 같아요.",
+        "sha256": "d48853b688275809bc3c7bc3541c0d79e6ec0887329ed6e559a6992f7f6f4596",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "빗면의 한 물체예요. 중력은 연직 아래이고, 빗면 아래 성분은 mg sinθ예요. 성분은 중력을 나눠 쓴 것이지 힘을 더 그린 것이 아니에요.",
+      "given_conditions": "30° 빗면, 4 kg, 마찰 없음. mg와 N, mg sin30° 성분.",
+      "construction_only": {
+        "m": 4,
+        "theta": 30,
+        "mg": 40,
+        "N": 34.64101615137754,
+        "mg_sin": 20,
+        "forces": [
+          {
+            "start": [
+              2.0186533479473217,
+              1.4964101615137753
+            ],
+            "tip": [
+              2.018653347947321,
+              -0.10358983848622483
+            ],
+            "mag": 40.0,
+            "deg": 270.0,
+            "scale": 0.04,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.8186533479473217,
+              2.242820323027551
+            ],
+            "tip": [
+              1.125833024919771,
+              3.442820323027551
+            ],
+            "mag": 34.64101615137755,
+            "deg": 120.0,
+            "scale": 0.04,
+            "color": "#276b9d"
+          }
+        ]
+      },
+      "sha256": "1e399400e8d8a9c86c4f4fa330c31328c304621f70fcbc9f91b6f19ca487c7a7",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "30° 빗면, 4 kg, 마찰 없음. mg와 N, mg sin30° 성분.",
+        "caption": "빗면의 한 물체예요. 중력은 연직 아래이고, 빗면 아래 성분은 mg sinθ예요. 성분은 중력을 나눠 쓴 것이지 힘을 더 그린 것이 아니에요.",
+        "sha256": "1e399400e8d8a9c86c4f4fa330c31328c304621f70fcbc9f91b6f19ca487c7a7",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "빗면 아래로 미끄러질 때 마찰력은 빗면 위쪽이에요. 알짜힘은 mg sinθ − f 예요.",
+      "given_conditions": "30° 빗면, 4 kg, f=10 N. FBD 한 물체.",
+      "construction_only": {
+        "m": 4,
+        "theta": 30,
+        "f": 10,
+        "mg_sin": 20,
+        "Fnet": 10,
+        "forces": [
+          {
+            "start": [
+              2.0186533479473217,
+              1.4964101615137753
+            ],
+            "tip": [
+              2.018653347947321,
+              -0.10358983848622483
+            ],
+            "mag": 40.0,
+            "deg": 270.0,
+            "scale": 0.04,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.8186533479473217,
+              2.242820323027551
+            ],
+            "tip": [
+              1.1258330249197712,
+              3.4428203230275507
+            ],
+            "mag": 34.64101615137754,
+            "deg": 120.0,
+            "scale": 0.04,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              2.382384017536786,
+              2.106410161513775
+            ],
+            "tip": [
+              2.728794179050561,
+              2.3064101615137753
+            ],
+            "mag": 10.0,
+            "deg": 30.0,
+            "scale": 0.04,
+            "color": "#2e7d32"
+          }
+        ]
+      },
+      "sha256": "5e54d5d689c2715f1b84b321cd40567c1d32dfa98498264f1279fba6275f1bf9",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "30° 빗면, 4 kg, f=10 N. FBD 한 물체.",
+        "caption": "빗면 아래로 미끄러질 때 마찰력은 빗면 위쪽이에요. 알짜힘은 mg sinθ − f 예요.",
+        "sha256": "5e54d5d689c2715f1b84b321cd40567c1d32dfa98498264f1279fba6275f1bf9",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "실로 이어진 두 물체는 자유물체도를 물체마다 따로 그려요. A의 장력과 B의 장력은 크기가 같고, 한 그림에 섞지 않아요.",
+      "given_conditions": "A 3 kg 수평, B 2 kg 매달림. 각 FBD 분리. 장력=12 N, a=4 m/s².",
+      "construction_only": {
+        "mA": 3,
+        "mB": 2,
+        "F_장력": 12,
+        "a": 4,
+        "forces_A": [
+          {
+            "start": [
+              1.2,
+              1.58
+            ],
+            "tip": [
+              1.2,
+              3.38
+            ],
+            "mag": 30.0,
+            "deg": 90.0,
+            "scale": 0.06,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.2,
+              0.82
+            ],
+            "tip": [
+              1.1999999999999997,
+              -0.9799999999999999
+            ],
+            "mag": 30.0,
+            "deg": 270.0,
+            "scale": 0.06,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.65,
+              1.2
+            ],
+            "tip": [
+              2.37,
+              1.2
+            ],
+            "mag": 12.0,
+            "deg": 0.0,
+            "scale": 0.06,
+            "color": "#bd771b"
+          }
+        ],
+        "forces_B": [
+          {
+            "start": [
+              1.2,
+              1.7799999999999998
+            ],
+            "tip": [
+              1.2,
+              2.5
+            ],
+            "mag": 12.0,
+            "deg": 90.0,
+            "scale": 0.06,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              1.2,
+              1.02
+            ],
+            "tip": [
+              1.1999999999999997,
+              -0.17999999999999994
+            ],
+            "mag": 20.0,
+            "deg": 270.0,
+            "scale": 0.06,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "41f8406451e170e83793b43bc0685f1a800e6d4e1004c2eebe3e1b8a32e77778",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "A 3 kg 수평, B 2 kg 매달림. 각 FBD 분리. 장력=12 N, a=4 m/s².",
+        "caption": "실로 이어진 두 물체는 자유물체도를 물체마다 따로 그려요. A의 장력과 B의 장력은 크기가 같고, 한 그림에 섞지 않아요.",
+        "sha256": "41f8406451e170e83793b43bc0685f1a800e6d4e1004c2eebe3e1b8a32e77778",
+        "plot_x_range": null
+      }
+    },
+    "E6": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E6.png",
+      "description": "아트우드 장치도 물체마다 따로 그려요. 무거운 쪽은 mg가 장력보다 크고, 가벼운 쪽은 장력이 mg보다 크며, 장력의 크기는 같아요.",
+      "given_conditions": "4 kg와 2 kg 아트우드. 각 FBD 분리. 장력=80/3 N, a=10/3 m/s².",
+      "construction_only": {
+        "m1": 4,
+        "m2": 2,
+        "F_장력": 26.666666666666668,
+        "a": 3.3333333333333335,
+        "forces_4": [
+          {
+            "start": [
+              1.1,
+              0.92
+            ],
+            "tip": [
+              1.0999999999999996,
+              -1.08
+            ],
+            "mag": 40.0,
+            "deg": 270.0,
+            "scale": 0.05,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.1,
+              1.6800000000000002
+            ],
+            "tip": [
+              1.1,
+              3.0133333333333336
+            ],
+            "mag": 26.666666666666668,
+            "deg": 90.0,
+            "scale": 0.05,
+            "color": "#bd771b"
+          }
+        ],
+        "forces_2": [
+          {
+            "start": [
+              1.1,
+              0.92
+            ],
+            "tip": [
+              1.0999999999999999,
+              -0.07999999999999996
+            ],
+            "mag": 20.0,
+            "deg": 270.0,
+            "scale": 0.05,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.1,
+              1.6800000000000002
+            ],
+            "tip": [
+              1.1,
+              3.0133333333333336
+            ],
+            "mag": 26.666666666666668,
+            "deg": 90.0,
+            "scale": 0.05,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "3aa1d7c185651025bb7e3f2966093ec99c3e601cd7e3ce01412394cb233d19d4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E6.png",
+        "alt_text": "4 kg와 2 kg 아트우드. 각 FBD 분리. 장력=80/3 N, a=10/3 m/s².",
+        "caption": "아트우드 장치도 물체마다 따로 그려요. 무거운 쪽은 mg가 장력보다 크고, 가벼운 쪽은 장력이 mg보다 크며, 장력의 크기는 같아요.",
+        "sha256": "3aa1d7c185651025bb7e3f2966093ec99c3e601cd7e3ce01412394cb233d19d4",
+        "plot_x_range": null
+      }
+    },
+    "P-T07": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T07.png",
+      "description": "수평면 위 2 kg 물체의 자유물체도. 연직 20 N끼리, 수평 8 N과 4 N.",
+      "given_conditions": "FBD: N=20 N, mg=20 N, 오른쪽 8 N, 왼쪽 4 N, m=2 kg.",
+      "construction_only": {
+        "m": 2,
+        "N": 20,
+        "mg": 20,
+        "F": 8,
+        "f": 4,
+        "forces": [
+          {
+            "start": [
+              2.2,
+              2.12
+            ],
+            "tip": [
+              2.2,
+              3.22
+            ],
+            "mag": 20.0,
+            "deg": 90.0,
+            "scale": 0.055,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              2.2,
+              1.28
+            ],
+            "tip": [
+              2.2,
+              0.17999999999999994
+            ],
+            "mag": 20.0,
+            "deg": 270.0,
+            "scale": 0.055,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.62,
+              1.7
+            ],
+            "tip": [
+              3.06,
+              1.7
+            ],
+            "mag": 8.0,
+            "deg": 0.0,
+            "scale": 0.055,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              1.7800000000000002,
+              1.7
+            ],
+            "tip": [
+              1.5600000000000003,
+              1.7
+            ],
+            "mag": 4.0,
+            "deg": 180.0,
+            "scale": 0.055,
+            "color": "#2e7d32"
+          }
+        ]
+      },
+      "sha256": "d98f8b1517b53f455b48594946204264008dff27edbbc224574977536a29688c",
+      "question_refs": [
+        "T-07"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T07.png",
+        "alt_text": "FBD: N=20 N, mg=20 N, 오른쪽 8 N, 왼쪽 4 N, m=2 kg.",
+        "caption": "수평면 위 2 kg 물체의 자유물체도. 연직 20 N끼리, 수평 8 N과 4 N.",
+        "sha256": "d98f8b1517b53f455b48594946204264008dff27edbbc224574977536a29688c",
+        "plot_x_range": null
+      }
+    },
+    "P-T10": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T10.png",
+      "description": "도르래로 연결된 4 kg과 2 kg. 힘 화살표는 그리지 않음(학생이 자유물체도를 그림).",
+      "given_conditions": "아트우드 상황: 4 kg, 2 kg.",
+      "construction_only": {
+        "m1": 4,
+        "m2": 2
+      },
+      "sha256": "89061168918d507a9c6c3a9d6f51917421feff0ca5a73e52bfd1f5b436b1f80c",
+      "question_refs": [
+        "T-10"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T10.png",
+        "alt_text": "아트우드 상황: 4 kg, 2 kg.",
+        "caption": "도르래로 연결된 4 kg과 2 kg. 힘 화살표는 그리지 않음(학생이 자유물체도를 그림).",
+        "sha256": "89061168918d507a9c6c3a9d6f51917421feff0ca5a73e52bfd1f5b436b1f80c",
+        "plot_x_range": null
+      }
+    },
+    "P-T14": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T14.png",
+      "description": "30° 빗면의 A(2 kg)와 매달린 B(4 kg). 힘 화살표 없음.",
+      "given_conditions": "빗면 30°, A=2 kg, B=4 kg 상황.",
+      "construction_only": {
+        "mA": 2,
+        "mB": 4,
+        "theta": 30
+      },
+      "sha256": "e5b9caaff378411b5d649950d5845c445118d8fd4942e289d6685bcf2ad19967",
+      "question_refs": [
+        "T-14"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T14.png",
+        "alt_text": "빗면 30°, A=2 kg, B=4 kg 상황.",
+        "caption": "30° 빗면의 A(2 kg)와 매달린 B(4 kg). 힘 화살표 없음.",
+        "sha256": "e5b9caaff378411b5d649950d5845c445118d8fd4942e289d6685bcf2ad19967",
+        "plot_x_range": null
+      }
+    },
+    "P-T15": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T15.png",
+      "description": "30° 빗면의 A(4 kg)와 매달린 B(2 kg). 힘 화살표 없음.",
+      "given_conditions": "빗면 30°, A=4 kg, B=2 kg 상황.",
+      "construction_only": {
+        "mA": 4,
+        "mB": 2,
+        "theta": 30
+      },
+      "sha256": "3fa749cbdf2b865d983a165f04547551b6e91fe449fea9479925b8848d8e2d7e",
+      "question_refs": [
+        "T-15"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15.png",
+        "alt_text": "빗면 30°, A=4 kg, B=2 kg 상황.",
+        "caption": "30° 빗면의 A(4 kg)와 매달린 B(2 kg). 힘 화살표 없음.",
+        "sha256": "3fa749cbdf2b865d983a165f04547551b6e91fe449fea9479925b8848d8e2d7e",
+        "plot_x_range": null
+      }
+    },
+    "P-T17": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T17.png",
+      "description": "정지한 두 물체를 아래로 이어 매달았을 때. 위 실 장력 $F_{\\text{장력},1}$, 아래 실 장력 $F_{\\text{장력},2}$. FBD는 물체마다 따로.",
+      "given_conditions": "천장-장력1-A(4 kg)-장력2-B(2 kg), 정지. 장력1=60 N, 장력2=20 N.",
+      "construction_only": {
+        "mA": 4,
+        "mB": 2,
+        "F_장력1": 60,
+        "F_장력2": 20,
+        "forces_A": [
+          {
+            "start": [
+              1.2,
+              1.7799999999999998
+            ],
+            "tip": [
+              1.2000000000000002,
+              3.88
+            ],
+            "mag": 60.0,
+            "deg": 90.0,
+            "scale": 0.035,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              1.2,
+              1.02
+            ],
+            "tip": [
+              1.1999999999999997,
+              -0.3800000000000001
+            ],
+            "mag": 40.0,
+            "deg": 270.0,
+            "scale": 0.035,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.3499999999999999,
+              1.02
+            ],
+            "tip": [
+              1.3499999999999996,
+              0.31999999999999995
+            ],
+            "mag": 20.0,
+            "deg": 270.0,
+            "scale": 0.035,
+            "color": "#2e7d32"
+          }
+        ],
+        "forces_B": [
+          {
+            "start": [
+              1.2,
+              1.88
+            ],
+            "tip": [
+              1.2,
+              2.58
+            ],
+            "mag": 20.0,
+            "deg": 90.0,
+            "scale": 0.035,
+            "color": "#2e7d32"
+          },
+          {
+            "start": [
+              1.2,
+              1.12
+            ],
+            "tip": [
+              1.1999999999999997,
+              0.42000000000000004
+            ],
+            "mag": 20.0,
+            "deg": 270.0,
+            "scale": 0.035,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "4c3cc28f9ba70914b21647f84afe35f0de7557807ff7b47665bbc96439675f49",
+      "question_refs": [
+        "T-17"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T17.png",
+        "alt_text": "천장-장력1-A(4 kg)-장력2-B(2 kg), 정지. 장력1=60 N, 장력2=20 N.",
+        "caption": "정지한 두 물체를 아래로 이어 매달았을 때. 위 실 장력 $F_{\\text{장력},1}$, 아래 실 장력 $F_{\\text{장력},2}$. FBD는 물체마다 따로.",
+        "sha256": "4c3cc28f9ba70914b21647f84afe35f0de7557807ff7b47665bbc96439675f49",
+        "plot_x_range": null
+      }
+    },
+    "P-T19": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T19.png",
+      "description": "질량 2 kg 물체의 속도-시간 그래프: 0~2초 0→8 m/s, 2~4초 8 m/s 일정, 4~8초 8→0 m/s.",
+      "given_conditions": "v-t 그래프",
+      "construction_only": {},
+      "sha256": "3ca389191e7ee07a9396842dd1a343e896b2d8a80a9595d8db5f322c4ce27f7a",
+      "question_refs": [
+        "T-19"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T19.png",
+        "alt_text": "v-t 그래프",
+        "caption": "질량 2 kg 물체의 속도-시간 그래프: 0~2초 0→8 m/s, 2~4초 8 m/s 일정, 4~8초 8→0 m/s.",
+        "sha256": "3ca389191e7ee07a9396842dd1a343e896b2d8a80a9595d8db5f322c4ce27f7a",
+        "plot_x_range": null
+      }
+    },
+    "P-T20": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T20.png",
+      "description": "(가) 실로 이은 A(2 kg), B(2 kg)를 힘 F로 당김. (나) 0~2초 둘 다 0→4 m/s, 2초에 실이 끊어진 뒤 A는 4 m/s 일정, B는 4초에 12 m/s.",
+      "given_conditions": "실로 이은 두 물체와 v-t 그래프",
+      "construction_only": {},
+      "sha256": "348acac775291f019f6860793fefd06b4b87d802eec02a363274d338020dcb17",
+      "question_refs": [
+        "T-20"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T20.png",
+        "alt_text": "실로 이은 두 물체와 v-t 그래프",
+        "caption": "(가) 실로 이은 A(2 kg), B(2 kg)를 힘 F로 당김. (나) 0~2초 둘 다 0→4 m/s, 2초에 실이 끊어진 뒤 A는 4 m/s 일정, B는 4초에 12 m/s.",
+        "sha256": "348acac775291f019f6860793fefd06b4b87d802eec02a363274d338020dcb17",
+        "plot_x_range": null
+      }
+    },
+    "P-T21": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T21.png",
+      "description": "A(1 kg)는 0~3초 0→6 m/s, B(2 kg)는 0~3초 6→0 m/s인 속도-시간 그래프.",
+      "given_conditions": "두 물체의 v-t 그래프",
+      "construction_only": {},
+      "sha256": "7cd71f318d9e0b279f3c4ead3f1c1b430eed39d6346b2a9405c8d830020663e7",
+      "question_refs": [
+        "T-21"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T21.png",
+        "alt_text": "두 물체의 v-t 그래프",
+        "caption": "A(1 kg)는 0~3초 0→6 m/s, B(2 kg)는 0~3초 6→0 m/s인 속도-시간 그래프.",
+        "sha256": "7cd71f318d9e0b279f3c4ead3f1c1b430eed39d6346b2a9405c8d830020663e7",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T07"
+    },
+    {
+      "id": "T-19",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T19"
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T10"
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-21",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T21"
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T14"
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T15"
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T17"
+    },
+    {
+      "id": "T-20",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T20"
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "화석 연료를 쓰는 열기관이 환경에 미치는 영향으로 가장 적절한 것은?",
+  "options": [
+    "방출하는 열이 없어 환경에 영향을 주지 않는다",
+    "이산화 탄소를 흡수하여 대기를 깨끗하게 한다",
+    "열효율이 높을수록 배출 물질이 많아진다",
+    "연소 과정에서 이산화 탄소 등이 배출되어 지구 온난화와 대기 오염에 영향을 준다",
+    "열기관은 산업 발전과 관계가 없다"
+  ],
+  "answer": "④",
+  "solution": "화석 연료를 연소하면 이산화 탄소와 대기 오염 물질이 배출되고, 방출한 열도 주변 온도를 높인다. 열효율을 높이면 같은 일을 하는 데 드는 연료를 줄일 수 있다.",
+  "distractor_reasons": "①열기관은 반드시 열을 방출한다. ②연소하면 이산화 탄소가 배출된다. ③열효율이 높으면 같은 일에 연료가 적게 든다. ⑤열기관은 산업 혁명을 이끌었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "화석 연료를 쓰는 열기관이 환경에 미치는 영향으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "열기관은 반드시 열을 방출한다.",
+    "연소하면 이산화 탄소가 배출된다.",
+    "열효율이 높으면 같은 일에 연료가 적게 든다.",
+    "열기관은 산업 혁명을 이끌었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "초음파 영상 장치가 몸속의 모양을 알아내는 원리로 가장 적절한 것은?",
+  "options": [
+    "초음파가 몸속을 지날 때 진동수가 두 배로 바뀌는 것을 이용한다",
+    "초음파가 몸속에서 빛으로 바뀌는 것을 이용한다",
+    "초음파가 모든 조직을 반사 없이 투과하는 것을 이용한다",
+    "초음파가 진공에서 더 빨리 진행하는 것을 이용한다",
+    "밀도가 다른 조직의 경계에서 반사되어 돌아오는 초음파의 시간과 세기를 측정한다"
+  ],
+  "answer": "⑤",
+  "solution": "성질이 다른 매질의 경계에서 일부가 반사된다. 반사파가 돌아오는 시간으로 경계까지의 거리를, 세기로 조직의 차이를 알아낸다.",
+  "distractor_reasons": "①진동수는 바뀌지 않는다. ②초음파는 탄성파이다. ③경계에서 반사가 일어나야 영상을 얻는다. ④진공에서는 전달되지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "초음파 영상 장치가 몸속의 모양을 알아내는 원리로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동수는 바뀌지 않는다.",
+    "초음파는 탄성파이다.",
+    "경계에서 반사가 일어나야 영상을 얻는다.",
+    "진공에서는 전달되지 않는다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "질량 $4\\,\\mathrm{kg}$인 물체의 높이가 기준면보다 $5\\,\\mathrm{m}$일 때 중력 위치 에너지는? (단, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$20\\,\\mathrm{J}$",
+    "$100\\,\\mathrm{J}$",
+    "$50\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$"
+  ],
+  "answer": "④",
+  "solution": "$E_{p}=mgh=4\\cdot 10\\cdot 5=200\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①$mg$만 적었다. ②질량을 $2\\,\\mathrm{kg}$으로 계산했다. ③$\\dfrac{1}{2}mgh$로 계산했다. ⑤$2mgh$로 계산했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $4\\,\\mathrm{kg}$인 물체의 높이가 기준면보다 $5\\,\\mathrm{m}$일 때 중력 위치 에너지는? (단, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$mg$만 적었다.",
+    "질량을 $2\\,\\mathrm{kg}$으로 계산했다.",
+    "$\\dfrac{1}{2}mgh$로 계산했다.",
+    "$2mgh$로 계산했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

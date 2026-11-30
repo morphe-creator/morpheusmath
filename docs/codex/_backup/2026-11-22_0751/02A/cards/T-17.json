@@ -1,0 +1,58 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "높이 $20\\,\\mathrm{m}$인 건물에서 수평으로 $10\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던진 물체가, 옥상에서 $5\\,\\mathrm{m}$ 아래로 내려왔을 때까지 걸린 시간은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$2\\,\\mathrm{s}$",
+    "$\\sqrt{2}\\,\\mathrm{s}$",
+    "$0.5\\,\\mathrm{s}$",
+    "$1\\,\\mathrm{s}$",
+    "$5\\,\\mathrm{s}$"
+  ],
+  "answer": "④",
+  "solution": "수평 던지기의 연직은 $y=\\dfrac{1}{2}gt^{2}$ (아래를 양으로 보면)이다. $5=5t^{2}$, $t=1\\,\\mathrm{s}$이다. 수평 속력은 이 시간에 영향을 주지 않는다.",
+  "distractor_reasons": "①지면에 닿는 시간을 답했다. ②변위 $10\\,\\mathrm{m}$로 계산했다. ③$h=gt$로 계산했다. ⑤변위를 시간으로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "높이 $20\\,\\mathrm{m}$인 건물에서 수평으로 $10\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던진 물체가, 옥상에서 $5\\,\\mathrm{m}$ 아래로 내려왔을 때까지 걸린 시간은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지면에 닿는 시간을 답했다.",
+    "변위 $10\\,\\mathrm{m}$로 계산했다.",
+    "$h=gt$로 계산했다.",
+    "변위를 시간으로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "h_drop": 5,
+      "v0": 10
+    },
+    "params": {
+      "h_drop": [
+        5,
+        20
+      ],
+      "v0x": [
+        10
+      ],
+      "constraint": "h=5 t^2"
+    },
+    "answer_rule": "t=sqrt(2 Δy / g)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

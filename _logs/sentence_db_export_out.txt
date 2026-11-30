@@ -1,0 +1,14 @@
+﻿  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_math 2.4.3 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter_wkwebview 3.27.0 (3.27.2 available)
+Got dependencies!
+72 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/sentence_db_export_test.dart
+00:00 +0: 보기 정규화(McQuestionUtils)가 새 문항의 정답 위치/보기를 깨지 않는다
+00:00 +1: 내보내기 목록: 내부 키(sentence_db, typo_fixes)는 문제 유형으로 나오지 않는다
+00:00 +2: 지문이 바뀌어 낡은 신버전 뱅크는 내보내기 목록에서 빠지고, 구버전 뱅크는 계속 나온다
+00:00 +3: Word 내보내기: 새 뱅크 O/X + 무관한 문장(DB) 세트, 3문장 짧은 지문도 동작
+00:00 +4: 내보내기 O/X: 신버전 뱅크 비율 40~60%, 규칙 패턴 없음 (목록 길이만큼 TF 항목)
+00:00 +5: All tests passed!

@@ -7,6 +7,11 @@ import 'package:morpheusmath/features/word_training/domain/word_quiz_mode.dart';
 class WordGradingPolicy {
   WordGradingPolicy._();
 
+  static const _subjectiveEquivalentAnswers = <String, Set<String>>{
+    'nevertheless': {'nonetheless'},
+    'nonetheless': {'nevertheless'},
+  };
+
   // ── 서술형(주관식) ──
   static const subjectiveSGradeSeconds = 8.0;
   static const subjectiveGradeStepSeconds = 2.0;
@@ -41,4 +46,11 @@ class WordGradingPolicy {
 
   static double get cGradeThreshold =>
       cGradeThresholdFor(WordTestFormat.subjective);
+
+  /// 뜻과 쓰임이 같은 것으로 검수된 단어만 주관식 대체 정답으로 허용한다.
+  /// 객관식 보기 구성이나 일반 동의어 채점에는 적용하지 않는다.
+  static Set<String> subjectiveAlternativesFor(String expected) {
+    final normalized = expected.trim().toLowerCase();
+    return _subjectiveEquivalentAnswers[normalized] ?? const <String>{};
+  }
 }

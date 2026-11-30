@@ -1,0 +1,57 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "지면과 $60^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 떨어질 때 수평 도달 거리는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$40\\,\\mathrm{m}$",
+    "$20\\,\\mathrm{m}$",
+    "$20\\sqrt{3}\\,\\mathrm{m}$",
+    "$10\\sqrt{3}\\,\\mathrm{m}$",
+    "$40\\sqrt{3}\\,\\mathrm{m}$"
+  ],
+  "answer": "③",
+  "solution": "$R=v_{0x}t=10\\times 2\\sqrt{3}=20\\sqrt{3}\\,\\mathrm{m}$이다. $30^{\\circ}$로 던질 때와 같다.",
+  "distractor_reasons": "①$45^{\\circ}$ 사거리를 구했다. ②수평 속력에 시간 $2\\,\\mathrm{s}$를 곱했다. ④최고점까지만 곱했다. ⑤체공 시간을 두 배로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $60^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 떨어질 때 수평 도달 거리는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$45^{\\circ}$ 사거리를 구했다.",
+    "수평 속력에 시간 $2\\,\\mathrm{s}$를 곱했다.",
+    "최고점까지만 곱했다.",
+    "체공 시간을 두 배로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 60
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30,
+        60
+      ]
+    },
+    "answer_rule": "v0^2 sin(2theta)/g"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

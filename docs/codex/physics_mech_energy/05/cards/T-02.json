@@ -1,0 +1,50 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "만유인력의 위치 에너지(기준점 무한대)에 대한 설명으로 옳은 것은?",
+  "options": [
+    "$r$이 커질수록 $E_{p}$는 $-\\infty$로 간다",
+    "$r$이 커질수록 $E_{p}$는 $0$에 가까워진다",
+    "$E_{p}$는 항상 $0$보다 크다",
+    "표면에서 $E_{p}=0$이다",
+    "$E_{p}=-G\\dfrac{Mm}{2r}$이다"
+  ],
+  "answer": "②",
+  "solution": "$E_{p}=-G\\dfrac{Mm}{r}$이므로 $r$이 커질수록 $E_{p}$는 아래쪽에서 $0$에 가까워진다. 무한대에서 $E_{p}=0$이다.",
+  "distractor_reasons": "①$r$이 커지면 $\\left|-G\\dfrac{Mm}{r}\\right|$는 작아져 $0$에 가까워진다. ③유한한 $r$에서 $E_{p}<0$이다. ④표면을 기준으로 두면 그렇게 잡을 수 있으나, 이 단원의 기준점은 무한대이다. ⑤그것은 원 궤도의 역학적 에너지이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "만유인력의 위치 에너지(기준점 무한대)에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$r$이 커지면 $\\left|-G\\dfrac{Mm}{r}\\right|$는 작아져 $0$에 가까워진다.",
+    "유한한 $r$에서 $E_{p}<0$이다.",
+    "표면을 기준으로 두면 그렇게 잡을 수 있으나, 이 단원의 기준점은 무한대이다.",
+    "그것은 원 궤도의 역학적 에너지이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Ep": "vs r"
+    },
+    "params": {
+      "Ep": "vs r"
+    },
+    "answer_rule": "Ep approaches 0 from below"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

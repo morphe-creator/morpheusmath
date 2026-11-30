@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $45^{\\circ}$로 던진 물체의 최고점에서, 운동 에너지 $E_{k}$와 위치 에너지 $E_{p}$의 관계는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "options": [
+    "$E_{k}=0$",
+    "$E_{p}=0$",
+    "$E_{k}=E_{p}$",
+    "$E_{k}=3E_{p}$",
+    "$E_{p}=3E_{k}$"
+  ],
+  "answer": "③",
+  "solution": "처음 역학적 에너지는 $\\dfrac{1}{2}m\\cdot 20^{2}=200m$이다. 최고점 높이 $H=10\\,\\mathrm{m}$이므로 $E_{p}=m\\cdot 10\\cdot 10=100m$이고, $E_{k}=200m-100m=100m$이다. 따라서 $E_{k}=E_{p}$이다.",
+  "distractor_reasons": "①최고점에서 운동 에너지가 $0$이라고 보았다. ②최고점에서 위치 에너지가 $0$이라고 보았다. ④$30^{\\circ}$의 $E_{k}:E_{p}$를 적었다. ⑤$60^{\\circ}$의 $E_{p}:E_{k}$를 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $45^{\\circ}$로 던진 물체의 최고점에서, 운동 에너지 $E_{k}$와 위치 에너지 $E_{p}$의 관계는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점에서 운동 에너지가 $0$이라고 보았다.",
+    "최고점에서 위치 에너지가 $0$이라고 보았다.",
+    "$30^{\\circ}$의 $E_{k}:E_{p}$를 적었다.",
+    "$60^{\\circ}$의 $E_{p}:E_{k}$를 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

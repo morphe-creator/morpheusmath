@@ -1,0 +1,45 @@
+{
+  "id": "M1-17",
+  "printed_label": "17",
+  "goal": "최대 열효율",
+  "stem": "고온 열원 $500\\,\\mathrm{K}$와 저온 열원 $300\\,\\mathrm{K}$ 사이에서 작동하는 열기관의 최대 열효율은?",
+  "options": [
+    "$0.4$",
+    "$0.6$",
+    "$\\dfrac{5}{3}$",
+    "$1$",
+    "$0.2$"
+  ],
+  "answer": "①",
+  "solution": "$e=1-\\dfrac{T_{\\text{저}}}{T_{\\text{고}}}=1-\\dfrac{300}{500}=0.4$이다.",
+  "distractor_reasons": "②저온과 고온의 비를 구하였다. ③고온을 저온으로 나누었다. ④이상적인 기관은 효율이 1이라고 보았다. ⑤온도 차를 1000으로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "고온 열원 $500\\,\\mathrm{K}$와 저온 열원 $300\\,\\mathrm{K}$ 사이에서 작동하는 열기관의 최대 열효율은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "저온과 고온의 비를 구하였다.",
+    "고온을 저온으로 나누었다.",
+    "이상적인 기관은 효율이 1이라고 보았다.",
+    "온도 차를 1000으로 나누었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "10"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -16,24 +16,24 @@ void main() {
   /// 문제 풀이에 필요한 자료를 담은 그림(그래프·번호만 붙은 도식)만 허용한다.
   /// 이름 규칙: *_numbers(번호 도식), vt_/st_/vi_ 그래프, *_plain(글자 뺀 도식·그래프) 등.
   final allowedImage = RegExp(
-    r'(_numbers\.(png|webp)$|_plain(_numbers)?\.png$|/vt_[a-z0-9_]+\.png$|/st_[a-z0-9_]+\.png$|/vi_ohm2\.png$|/arrow_many\.png$|/eclipse_align_numbers\.png$|/prop_[a-z_]+_numbers\.png$)',
+    r'(_numbers\.webp$|_plain(_numbers)?\.webp$|/vt_[a-z0-9_]+\.webp$|/st_[a-z0-9_]+\.webp$|/vi_ohm2\.webp$|/arrow_many\.webp$|/eclipse_align_numbers\.webp$|/prop_[a-z_]+_numbers\.webp$)',
   );
 
   /// 정답이 글자로 적혀 있어 쓰지 않기로 한 그림.
   const revealing = {
-    'energy_bars.png',
-    'gravity_mass_weight.png',
-    'pressure_area_numbers.png',
-    'arrow_gravity_ground.png',
-    'conservation_webs.png',
-    'conservation_corridor.png',
-    'heat_bimetal.png',
-    'inquiry_mixed.png',
-    'state_particles_numbers.png',
-    'heat_particles.png',
-    'planet_types.png',
-    'boyle_pv.png',
-    'charles_vt.png',
+    'energy_bars.webp',
+    'gravity_mass_weight.webp',
+    'pressure_area_numbers.webp',
+    'arrow_gravity_ground.webp',
+    'conservation_webs.webp',
+    'conservation_corridor.webp',
+    'heat_bimetal.webp',
+    'inquiry_mixed.webp',
+    'state_particles_numbers.webp',
+    'heat_particles.webp',
+    'planet_types.webp',
+    'boyle_pv.webp',
+    'charles_vt.webp',
   };
 
   List<SciencePredictItem> all() {
@@ -55,7 +55,7 @@ void main() {
   test('장면 삽화(sceneAsset)는 두 번째 그래프로 쓰는 1문항만 남는다', () {
     final withScene = all().where((i) => i.sceneAsset != null).toList();
     expect(withScene.map((i) => i.id), ['P-ME-C2-05-P-G3']);
-    expect(withScene.single.sceneAsset, contains('/st_quad.png'));
+    expect(withScene.single.sceneAsset, contains('/st_quad.webp'));
   });
 
   test('남아 있는 그림은 모두 허용 목록 안이고 정답을 적어 둔 그림이 없다', () {

@@ -9,6 +9,7 @@ import 'package:morpheusmath/features/math_training/domain/sequence_a1d_answer.d
 import 'package:morpheusmath/features/math_training/domain/sequence_sum_even_answer.dart';
 import 'package:morpheusmath/features/math_training/domain/synthetic_division_answer.dart';
 import 'package:morpheusmath/features/math_training/domain/xy_pair_answer.dart';
+import 'package:morpheusmath/features/math_training/domain/special_equation_answer.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_input_panel.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/handwriting_answer_surface.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_keypad.dart';
@@ -90,6 +91,10 @@ class QuizRightChalkboardPanel extends StatefulWidget {
   /// 그래프 탭이 도형(geometry)인지 — true면 탭 라벨을 도형 쪽으로 표시.
   final bool graphIsDiagram;
 
+  /// 초등 연산학습소에서는 풀이용 필기판을 먼저 두고,
+  /// 그림이 있으면 그림과 필기판을 바로 오갈 수 있게 배치한다.
+  final bool elementaryOperationMode;
+
   const QuizRightChalkboardPanel({
     super.key,
     required this.problemIndex,
@@ -104,6 +109,7 @@ class QuizRightChalkboardPanel extends StatefulWidget {
     this.initialTabIndex = 0,
     this.hideAnswerInputTabs = false,
     this.graphIsDiagram = false,
+    this.elementaryOperationMode = false,
     this.showRemainderHint = false,
     this.sequentialRemainder = false,
     this.remainderInput,
@@ -312,43 +318,57 @@ class _QuizRightChalkboardPanelState extends State<QuizRightChalkboardPanel>
     final hideInput = widget.hideAnswerInputTabs;
 
     // 객관식 등 hideInput: 참고용 그래프/도형 + 연습장만
-    final graphLabel = hideInput
+    final graphLabel = widget.elementaryOperationMode
+        ? '그림'
+        : hideInput
         ? (widget.graphIsDiagram
-            ? l10n.quizReferenceDiagramTab
-            : l10n.quizReferenceGraphTab)
+              ? l10n.quizReferenceDiagramTab
+              : l10n.quizReferenceGraphTab)
         : (widget.graphIsDiagram ? l10n.quizDiagramTab : l10n.quizGraphTab);
     final graphIcon = widget.graphIsDiagram
         ? Icons.category_outlined
         : Icons.show_chart_outlined;
 
-    final tabs = <Tab>[
-      if (_hasGraph)
-        practiceModeTab(
-          context,
-          icon: graphIcon,
-          label: graphLabel,
-        ),
-      if (!hideInput) ...[
-        practiceModeTab(
-          context,
-          icon: Icons.draw_outlined,
-          label: l10n.answerHandwriting,
-        ),
-        practiceModeTab(
-          context,
-          icon: Icons.dialpad_outlined,
-          label: l10n.answerKeyboardInput,
-        ),
-      ],
-      practiceModeTab(
-        context,
-        icon: Icons.edit_note_outlined,
-        label: l10n.scratchPad,
-      ),
-    ];
+    final graphTab = practiceModeTab(
+      context,
+      icon: graphIcon,
+      label: graphLabel,
+    );
+    final inkTab = practiceModeTab(
+      context,
+      icon: Icons.draw_outlined,
+      label: l10n.answerHandwriting,
+    );
+    final keypadTab = practiceModeTab(
+      context,
+      icon: Icons.dialpad_outlined,
+      label: l10n.answerKeyboardInput,
+    );
+    final scratchTab = practiceModeTab(
+      context,
+      icon: Icons.edit_note_outlined,
+      label: widget.elementaryOperationMode ? '필기판' : l10n.scratchPad,
+    );
+    final tabs = widget.elementaryOperationMode
+        ? <Tab>[
+            if (_hasGraph) graphTab,
+            scratchTab,
+            if (!hideInput) inkTab,
+            if (!hideInput) keypadTab,
+          ]
+        : <Tab>[
+            if (_hasGraph) graphTab,
+            if (!hideInput) inkTab,
+            if (!hideInput) keypadTab,
+            scratchTab,
+          ];
 
     // 필기 탭 인덱스 (숨기면 존재하지 않음 → bottomActions는 항상 표시 가능)
-    final inkTabIndex = hideInput ? -1 : (_hasGraph ? 1 : 0);
+    final inkTabIndex = hideInput
+        ? -1
+        : widget.elementaryOperationMode
+        ? (_hasGraph ? 2 : 1)
+        : (_hasGraph ? 1 : 0);
     final inkSideSymbols = widget.sequentialIntercept
         ? const [',']
         : widget.sequentialLinearEquation
@@ -359,91 +379,104 @@ class _QuizRightChalkboardPanelState extends State<QuizRightChalkboardPanel>
         ? const <String>[]
         : widget.inkSideSymbols;
 
-    final views = <Widget>[
-      if (_hasGraph) widget.graphChild!,
-      if (!hideInput) ...[
-        inkOk
-            ? HandwritingAnswerSurface(
-                key: ValueKey(
-                  'ink-surface-${widget.problemIndex}-${widget.inkSessionKey}',
-                ),
-                problemKey: widget.problemIndex + widget.inkSessionKey * 1000,
-                enabled: widget.enabled,
-                sideSymbols: inkSideSymbols,
-                onSideSymbol: _handleSideSymbol,
-                showEnterButton: widget.sequentialRemainder,
-                onEnterPressed: () => _handleSideSymbol('R'),
-                onRecognized: _handleInkRecognized,
-                trailingActions:
-                    widget.inkBottomActions ?? widget.bottomActions,
-              )
-            : Center(
-                child: Padding(
-                  padding: const EdgeInsets.all(12),
-                  child: Text(
-                    l10n.answerInkUnsupported,
-                    style: const TextStyle(color: Colors.white54),
-                    textAlign: TextAlign.center,
-                  ),
-                ),
-              ),
-        LayoutBuilder(
-          builder: (context, constraints) => AnswerKeypad(
-            value:
-                widget.sequentialA1d ||
-                    widget.sequentialSynthetic ||
-                    widget.sequentialSumEven ||
-                    widget.sequentialLinearEquation ||
-                    widget.sequentialXYPair
-                ? ''
-                : widget.value,
-            onChanged: widget.onChanged,
-            // a₁·d/r/re·im 은 문제 영역 정사각 위젯에만 표시 (키패드 상단 중복 바 없음)
-            showValueDisplay:
-                widget.sequentialIntercept ||
-                widget.sequentialRemainder ||
-                widget.sequentialLinearEquation ||
-                widget.sequentialXYPair,
-            extraSymbols: widget.extraSymbols,
-            showVariableKeys: widget.showVariableKeys,
-            showRemainderHint: widget.showRemainderHint,
+    final inkView = inkOk
+        ? HandwritingAnswerSurface(
+            key: ValueKey(
+              'ink-surface-${widget.problemIndex}-${widget.inkSessionKey}',
+            ),
+            problemKey: widget.problemIndex + widget.inkSessionKey * 1000,
             enabled: widget.enabled,
-            maxHeight: constraints.maxHeight,
-            sequentialRemainder: widget.sequentialRemainder,
-            remainderInput: widget.remainderInput,
-            onRemainderChanged: widget.onRemainderChanged,
-            sequentialA1d: widget.sequentialA1d,
-            sequenceA1dInput: widget.sequenceA1dInput,
-            onSequenceA1dChanged: widget.onSequenceA1dChanged,
-            sequentialSynthetic: widget.sequentialSynthetic,
-            syntheticInput: widget.syntheticInput,
-            onSyntheticChanged: widget.onSyntheticChanged,
-            onSequenceA1dConfirm: widget.onSequenceA1dConfirm,
-            sequentialSumEven: widget.sequentialSumEven,
-            sequenceSumEvenInput: widget.sequenceSumEvenInput,
-            onSequenceSumEvenChanged: widget.onSequenceSumEvenChanged,
-            expectedSumEven: widget.expectedSumEven,
-            sequentialIntercept: widget.sequentialIntercept,
-            interceptInput: widget.interceptInput,
-            onInterceptChanged: widget.onInterceptChanged,
-            interceptSingleAskX: widget.interceptSingleAskX,
-            showInterceptHint: widget.showInterceptHint,
-            sequentialLinearEquation: widget.sequentialLinearEquation,
-            linearEquationInput: widget.linearEquationInput,
-            onLinearEquationChanged: widget.onLinearEquationChanged,
-            sequentialXYPair: widget.sequentialXYPair,
-            xyPairInput: widget.xyPairInput,
-            onXYPairChanged: widget.onXYPairChanged,
-            variableKeysAtTop: widget.variableKeysAtTop,
-            visibleKeys: widget.visibleKeypadKeys,
-          ),
-        ),
-      ],
-      ExpandableScratchPad(
-        scratchPadKey: widget.scratchPadKey,
+            sideSymbols: inkSideSymbols,
+            onSideSymbol: _handleSideSymbol,
+            showEnterButton: widget.sequentialRemainder,
+            onEnterPressed: () => _handleSideSymbol('R'),
+            onRecognized: _handleInkRecognized,
+            trailingActions: widget.inkBottomActions ?? widget.bottomActions,
+            showSpecialSolutionKeys: allowsSpecialEquationAnswers(
+              widget.levelId,
+            ),
+            specialAnswerValue: widget.value,
+            onSpecialSolution: widget.onChanged,
+          )
+        : Center(
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Text(
+                l10n.answerInkUnsupported,
+                style: const TextStyle(color: Colors.white54),
+                textAlign: TextAlign.center,
+              ),
+            ),
+          );
+    final keypadView = LayoutBuilder(
+      builder: (context, constraints) => AnswerKeypad(
+        value:
+            widget.sequentialA1d ||
+                widget.sequentialSynthetic ||
+                widget.sequentialSumEven ||
+                widget.sequentialLinearEquation ||
+                widget.sequentialXYPair
+            ? ''
+            : widget.value,
+        onChanged: widget.onChanged,
+        // a₁·d/r/re·im 은 문제 영역 정사각 위젯에만 표시 (키패드 상단 중복 바 없음)
+        showValueDisplay:
+            widget.sequentialIntercept ||
+            widget.sequentialRemainder ||
+            widget.sequentialLinearEquation ||
+            widget.sequentialXYPair,
+        extraSymbols: widget.extraSymbols,
+        showVariableKeys: widget.showVariableKeys,
+        showRemainderHint: widget.showRemainderHint,
         enabled: widget.enabled,
+        maxHeight: constraints.maxHeight,
+        sequentialRemainder: widget.sequentialRemainder,
+        remainderInput: widget.remainderInput,
+        onRemainderChanged: widget.onRemainderChanged,
+        sequentialA1d: widget.sequentialA1d,
+        sequenceA1dInput: widget.sequenceA1dInput,
+        onSequenceA1dChanged: widget.onSequenceA1dChanged,
+        sequentialSynthetic: widget.sequentialSynthetic,
+        syntheticInput: widget.syntheticInput,
+        onSyntheticChanged: widget.onSyntheticChanged,
+        onSequenceA1dConfirm: widget.onSequenceA1dConfirm,
+        sequentialSumEven: widget.sequentialSumEven,
+        sequenceSumEvenInput: widget.sequenceSumEvenInput,
+        onSequenceSumEvenChanged: widget.onSequenceSumEvenChanged,
+        expectedSumEven: widget.expectedSumEven,
+        sequentialIntercept: widget.sequentialIntercept,
+        interceptInput: widget.interceptInput,
+        onInterceptChanged: widget.onInterceptChanged,
+        interceptSingleAskX: widget.interceptSingleAskX,
+        showInterceptHint: widget.showInterceptHint,
+        sequentialLinearEquation: widget.sequentialLinearEquation,
+        linearEquationInput: widget.linearEquationInput,
+        onLinearEquationChanged: widget.onLinearEquationChanged,
+        sequentialXYPair: widget.sequentialXYPair,
+        xyPairInput: widget.xyPairInput,
+        onXYPairChanged: widget.onXYPairChanged,
+        variableKeysAtTop: widget.variableKeysAtTop,
+        visibleKeys: widget.visibleKeypadKeys,
+        showSpecialSolutionKeys: allowsSpecialEquationAnswers(widget.levelId),
       ),
-    ];
+    );
+    final scratchView = ExpandableScratchPad(
+      scratchPadKey: widget.scratchPadKey,
+      enabled: widget.enabled,
+    );
+    final views = widget.elementaryOperationMode
+        ? <Widget>[
+            if (_hasGraph) widget.graphChild!,
+            scratchView,
+            if (!hideInput) inkView,
+            if (!hideInput) keypadView,
+          ]
+        : <Widget>[
+            if (_hasGraph) widget.graphChild!,
+            if (!hideInput) inkView,
+            if (!hideInput) keypadView,
+            scratchView,
+          ];
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -454,7 +487,11 @@ class _QuizRightChalkboardPanelState extends State<QuizRightChalkboardPanel>
         if (widget.blackboardPages.isNotEmpty) ...[
           BlackboardExplanation(
             pages: widget.blackboardPages,
-            title: '칠판 설명',
+            title: switch (widget.levelId) {
+              'M-ST-02' => '도수분포표',
+              'M-ST-11' => '줄기와 잎 그림',
+              _ => '칠판 설명',
+            },
           ),
           SizedBox(height: quizSpacing(context, 4)),
         ],
@@ -469,7 +506,7 @@ class _QuizRightChalkboardPanelState extends State<QuizRightChalkboardPanel>
           practiceModeTabBar(
             context: context,
             controller: _tabs,
-            isScrollable: _hasGraph,
+            isScrollable: _hasGraph || widget.elementaryOperationMode,
             tabs: tabs,
           ),
         Expanded(
@@ -484,13 +521,8 @@ class _QuizRightChalkboardPanelState extends State<QuizRightChalkboardPanel>
                     children: views,
                   ),
                 ),
-                if (widget.bottomActions != null &&
-                    _tabs.index != inkTabIndex)
-                  Positioned(
-                    right: 0,
-                    bottom: 0,
-                    child: widget.bottomActions!,
-                  ),
+                if (widget.bottomActions != null && _tabs.index != inkTabIndex)
+                  Positioned(right: 0, bottom: 0, child: widget.bottomActions!),
               ],
             ),
           ),

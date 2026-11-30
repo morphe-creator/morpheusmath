@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "공기 저항을 무시하면, 던진 뒤에는 공에 작용하는 힘이 중력뿐이다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "손을 떠난 뒤에는 던진 힘도, 공 안의 엔진도 없다. 공기 저항을 무시하면 남는 힘은 연직 아래의 중력뿐이다. 그래서 수평 가속도는 $0$, 연직 가속도는 $g$이다.",
+  "distractor_reasons": "던진 힘이 비행 중에도 남아 있다고 생각하지 않는다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공기 저항을 무시하면, 던진 뒤에는 공에 작용하는 힘이 중력뿐이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -20,6 +20,8 @@ class KoreanSequentialDictationScreen extends ConsumerStatefulWidget {
     super.key,
     this.sentenceLevel = 1,
     this.wrongAgeId,
+    this.onFinished,
+    this.roundSize,
   });
 
   /// 1단계는 2어절, 20단계는 20어절이다.
@@ -27,6 +29,17 @@ class KoreanSequentialDictationScreen extends ConsumerStatefulWidget {
 
   /// 한글 놀이 나이. 없으면 틀린문제에 저장하지 않는다.
   final String? wrongAgeId;
+
+  /// 한 판(처음 [hangulRoundSize]문항, [roundSize]가 있으면 그 수)이 끝나면
+  /// 처음에 맞힌 수와 문항 수를 알려 준다.
+  final void Function(int correct, int total)? onFinished;
+
+  /// 한 단계에서 낼 문항 수. 있으면 문제 풀(단계마다 50문장)을 섞어 그만큼만
+  /// 내고, 다 풀면 결과를 보여 주며 끝난다. 없으면 풀 전체를 돌아가며 낸다.
+  final int? roundSize;
+
+  /// 별관 한글 길에서 진도를 매기는 한 단계 문항 수.
+  static const hangulRoundSize = 10;
 
   @override
   ConsumerState<KoreanSequentialDictationScreen> createState() =>
@@ -38,7 +51,14 @@ class _KoreanSequentialDictationScreenState
   final _tts = WordTtsService();
   final _random = Random();
   late final Future<KoreanVocabularyProgressRepository> _repositoryFuture;
+
   var _questionIndex = 0;
+  var _roundDone = false;
+  var _source = const <KoreanDictationSentenceQuestion>[];
+  var _roundAttempted = 0;
+  var _roundCorrect = 0;
+  var _roundReported = false;
+  final Set<int> _firstAttemptScored = <int>{};
   var _bank = const <KoreanDictationSentenceQuestion>[];
   var _ready = false;
   KoreanDictationSentenceQuestion? _presented;
@@ -69,11 +89,33 @@ class _KoreanSequentialDictationScreenState
     if (!mounted) return;
     final source = generated.isEmpty ? koreanDictationSentenceBank : generated;
     setState(() {
-      _bank = shuffledDictationRound(source, _random);
-      _questionIndex = 0;
+      _source = source;
+      _startRound();
       _ready = true;
-      _resetQuestion();
     });
+  }
+
+  int get _reportSize =>
+      widget.roundSize ?? KoreanSequentialDictationScreen.hangulRoundSize;
+
+  bool get _isLastInRound =>
+      widget.roundSize != null && _questionIndex >= _bank.length - 1;
+
+  /// 풀을 섞어 한 판을 만든다. [KoreanSequentialDictationScreen.roundSize]가
+  /// 있으면 그 수만큼만 고른다.
+  void _startRound() {
+    final shuffled = shuffledDictationRound(_source, _random);
+    final size = widget.roundSize;
+    _bank = size == null || size >= shuffled.length
+        ? shuffled
+        : shuffled.take(size).toList();
+    _questionIndex = 0;
+    _roundDone = false;
+    _roundAttempted = 0;
+    _roundCorrect = 0;
+    _roundReported = false;
+    _firstAttemptScored.clear();
+    _resetQuestion();
   }
 
   @override
@@ -140,6 +182,14 @@ class _KoreanSequentialDictationScreenState
       _correct = isCorrect;
     });
     playQuizAnswerSound(ref, isCorrect);
+    if (_firstAttemptScored.add(_questionIndex)) {
+      _roundAttempted += 1;
+      if (isCorrect) _roundCorrect += 1;
+      if (!_roundReported && _roundAttempted >= _reportSize) {
+        _roundReported = true;
+        widget.onFinished?.call(_roundCorrect, _roundAttempted);
+      }
+    }
     await _playSentence();
     if (!mounted) return;
     final ageId = widget.wrongAgeId;
@@ -165,10 +215,18 @@ class _KoreanSequentialDictationScreenState
   }
 
   void _nextQuestion() {
+    if (_isLastInRound) {
+      setState(() => _roundDone = true);
+      return;
+    }
     setState(() {
       _questionIndex = (_questionIndex + 1) % _bank.length;
       _resetQuestion();
     });
+  }
+
+  void _restartRound() {
+    setState(_startRound);
   }
 
   void _retryQuestion() {
@@ -195,9 +253,9 @@ class _KoreanSequentialDictationScreenState
           ),
           FilledButton.icon(
             key: const Key('sentence-dictation-next'),
-            onPressed: _checked ? _nextQuestion : null,
+            onPressed: _checked && !_roundDone ? _nextQuestion : null,
             icon: const Icon(Icons.arrow_forward_rounded, size: 18),
-            label: const Text('다음 문장'),
+            label: Text(_isLastInRound ? '결과 보기' : '다음 문장'),
             style: FilledButton.styleFrom(
               backgroundColor: const Color(0xFF287BC1),
               foregroundColor: Colors.white,
@@ -215,6 +273,14 @@ class _KoreanSequentialDictationScreenState
         builder: (context, snapshot) {
           if (!snapshot.hasData || !_ready || _bank.isEmpty) {
             return const Center(child: CircularProgressIndicator());
+          }
+          if (_roundDone) {
+            return _RoundDone(
+              correct: _roundCorrect,
+              total: _bank.length,
+              onAgain: _restartRound,
+              onClose: () => Navigator.of(context).maybePop(),
+            );
           }
           return _buildBody(context, snapshot.data!);
         },
@@ -241,7 +307,7 @@ class _KoreanSequentialDictationScreenState
       };
     }
     final actionLabel = _checked
-        ? '다음 문장'
+        ? (_isLastInRound ? '결과 보기' : '다음 문장')
         : lastToken
         ? '정답 확인'
         : '다음 어절';
@@ -348,6 +414,84 @@ class _KoreanSequentialDictationScreenState
               ],
             ),
         ],
+      ),
+    );
+  }
+}
+
+/// 한 판을 다 풀었을 때의 결과. 처음에 맞힌 문장 수로 진도를 매긴다.
+class _RoundDone extends StatelessWidget {
+  const _RoundDone({
+    required this.correct,
+    required this.total,
+    required this.onAgain,
+    required this.onClose,
+  });
+
+  final int correct;
+  final int total;
+  final VoidCallback onAgain;
+  final VoidCallback onClose;
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(18),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 420),
+          child: Container(
+            key: const Key('sentence-dictation-round-done'),
+            padding: const EdgeInsets.all(18),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(20),
+              border: Border.all(color: const Color(0xFFB7E3F5), width: 2),
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const Text(
+                  '이 단계를 다 풀었어요',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    color: Color(0xFF12345B),
+                    fontSize: 20,
+                    fontWeight: FontWeight.w900,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  '처음에 맞힌 문장 $correct/$total',
+                  key: const Key('sentence-dictation-round-score'),
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    color: Color(0xFF173D67),
+                    fontSize: 17,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                const SizedBox(height: 16),
+                FilledButton.icon(
+                  key: const Key('sentence-dictation-round-again'),
+                  onPressed: onAgain,
+                  icon: const Icon(Icons.replay_rounded),
+                  label: const Text('다시 하기'),
+                  style: _primaryButtonStyle,
+                ),
+                const SizedBox(height: 8),
+                OutlinedButton.icon(
+                  key: const Key('sentence-dictation-round-close'),
+                  onPressed: onClose,
+                  icon: const Icon(Icons.list_rounded),
+                  label: const Text('단계 목록으로'),
+                  style: _secondaryButtonStyle,
+                ),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }

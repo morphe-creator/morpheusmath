@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/features/word_training/domain/word_models.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_study_font_scale.dart';
+import 'package:morpheusmath/features/word_training/presentation/widgets/prep_adverb_contrast_card.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
 /// 객관식 단어 테스트 — 한국어 뜻 + 영어 보기 2×2
@@ -130,6 +131,13 @@ class WordMcQuizPanel extends ConsumerWidget {
                             textAlign: TextAlign.center,
                             softWrap: true,
                           ),
+                          SizedBox(height: scaledSpacing(context, 8)),
+                          PrepAdverbQuestionHint(
+                            lemma: question.targetLemma ?? question.correctEn,
+                            pos: question.pos,
+                            clozeSentence: question.clozeSentence,
+                            fontSize: hintSize,
+                          ),
                         ],
                       ),
                     ),
@@ -223,6 +231,13 @@ class WordMcQuizPanel extends ConsumerWidget {
                         ),
                         textAlign: TextAlign.center,
                         softWrap: true,
+                      ),
+                      SizedBox(height: scaledSpacing(context, 8)),
+                      PrepAdverbQuestionHint(
+                        lemma: question.targetLemma ?? question.correctEn,
+                        pos: question.pos,
+                        clozeSentence: question.clozeSentence,
+                        fontSize: hintSize,
                       ),
                     ],
                   ),

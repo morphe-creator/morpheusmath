@@ -1,0 +1,504 @@
+{
+  "temporary_filename": "8B. 이상 기체의 상태 방정식.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-08B · [12역학02-02]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "피스톤으로 막은 실린더 속 기체. 기체의 압력·부피·온도가 함께 변해요.",
+      "given_conditions": "실린더와 피스톤",
+      "construction_only": {},
+      "sha256": "e994b963a8a65e6477a876db4ad1d6b32eb01266fa1e970971d85501d497fd1e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "실린더와 피스톤",
+        "caption": "피스톤으로 막은 실린더 속 기체. 기체의 압력·부피·온도가 함께 변해요.",
+        "sha256": "e994b963a8a65e6477a876db4ad1d6b32eb01266fa1e970971d85501d497fd1e",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "단면적 0.02 m²인 피스톤 위에 추를 올린 실린더. 기체의 압력 1.5×10⁵ Pa, 대기압 1.0×10⁵ Pa.",
+      "given_conditions": "피스톤 무게·마찰 무시",
+      "construction_only": {},
+      "sha256": "e4ae6bd62e7aaf8275ef86641f5c6472f62ff0f234eceed198b407da45e9ad00",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "피스톤 무게·마찰 무시",
+        "caption": "단면적 0.02 m²인 피스톤 위에 추를 올린 실린더. 기체의 압력 1.5×10⁵ Pa, 대기압 1.0×10⁵ Pa.",
+        "sha256": "e4ae6bd62e7aaf8275ef86641f5c6472f62ff0f234eceed198b407da45e9ad00",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "온도가 일정할 때 압력-부피 그래프는 반비례 곡선이에요.",
+      "given_conditions": "온도 일정, PV = 6×10⁵ Pa·L",
+      "construction_only": {},
+      "sha256": "3649e2f64ecfb58dcbeaa96f141c1db5e432eaf03fd7e3642adedfb0c29b23d4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "온도 일정, PV = 6×10⁵ Pa·L",
+        "caption": "온도가 일정할 때 압력-부피 그래프는 반비례 곡선이에요.",
+        "sha256": "3649e2f64ecfb58dcbeaa96f141c1db5e432eaf03fd7e3642adedfb0c29b23d4",
+        "plot_x_range": null
+      }
+    },
+    "P-T03": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "온도가 일정할 때 일정량의 기체의 압력-부피 그래프. A(6 L, 1×10⁵ Pa), B(3 L, 2×10⁵ Pa), C는 압력 3×10⁵ Pa인 상태.",
+      "given_conditions": "온도 일정, PV = 6×10⁵ Pa·L",
+      "construction_only": {},
+      "sha256": "1aefca44c82f0d5c3416946441962b16878ea0ff3804455c3300a00418cee1a3",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T03.png",
+        "alt_text": "온도 일정, PV = 6×10⁵ Pa·L",
+        "caption": "온도가 일정할 때 일정량의 기체의 압력-부피 그래프. A(6 L, 1×10⁵ Pa), B(3 L, 2×10⁵ Pa), C는 압력 3×10⁵ Pa인 상태.",
+        "sha256": "1aefca44c82f0d5c3416946441962b16878ea0ff3804455c3300a00418cee1a3",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "압력이 일정할 때 부피-섭씨 온도 그래프. 연장하면 −273 °C에서 부피가 0이 되는 직선이에요.",
+      "given_conditions": "압력 일정, 0 °C 273 mL, 100 °C 373 mL",
+      "construction_only": {},
+      "sha256": "6d8f8ba90be794ac8ad054624c77fe4ae85e34c6edcb290d270daee17557c1b4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "압력 일정, 0 °C 273 mL, 100 °C 373 mL",
+        "caption": "압력이 일정할 때 부피-섭씨 온도 그래프. 연장하면 −273 °C에서 부피가 0이 되는 직선이에요.",
+        "sha256": "6d8f8ba90be794ac8ad054624c77fe4ae85e34c6edcb290d270daee17557c1b4",
+        "plot_x_range": null
+      }
+    },
+    "P-T05": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "압력이 일정할 때 부피-섭씨 온도 그래프. 0 °C에서 273 mL, 100 °C에서 373 mL.",
+      "given_conditions": "압력 일정, 0 °C 273 mL, 100 °C 373 mL",
+      "construction_only": {},
+      "sha256": "273b13ac892f9af170ed15f2547b09f7474edb4b992bbd19bb9833cdcbb94615",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T05.png",
+        "alt_text": "압력 일정, 0 °C 273 mL, 100 °C 373 mL",
+        "caption": "압력이 일정할 때 부피-섭씨 온도 그래프. 0 °C에서 273 mL, 100 °C에서 373 mL.",
+        "sha256": "273b13ac892f9af170ed15f2547b09f7474edb4b992bbd19bb9833cdcbb94615",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "온도가 높을수록 분자가 빠르게 운동해(화살표가 길수록 빠름) 벽에 더 세게, 더 자주 충돌하고 압력이 커져요.",
+      "given_conditions": "같은 부피, 같은 분자 수",
+      "construction_only": {},
+      "sha256": "7a1bac06cb1b95e5b59fbebbd70a10e355288a3f66ebf8a1361648c8e68ab76c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "같은 부피, 같은 분자 수",
+        "caption": "온도가 높을수록 분자가 빠르게 운동해(화살표가 길수록 빠름) 벽에 더 세게, 더 자주 충돌하고 압력이 커져요.",
+        "sha256": "7a1bac06cb1b95e5b59fbebbd70a10e355288a3f66ebf8a1361648c8e68ab76c",
+        "plot_x_range": null
+      }
+    },
+    "P-T13": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "부피가 같은 용기 A, B 속 기체의 압력-절대 온도 그래프. 300 K에서 A 2×10⁵ Pa, B 1×10⁵ Pa.",
+      "given_conditions": "압력-절대 온도 그래프",
+      "construction_only": {},
+      "sha256": "3817941dd45f005e78e15dcd7ed01a48b6a7a57a56ee59dc62226b470c9151a4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T13.png",
+        "alt_text": "압력-절대 온도 그래프",
+        "caption": "부피가 같은 용기 A, B 속 기체의 압력-절대 온도 그래프. 300 K에서 A 2×10⁵ Pa, B 1×10⁵ Pa.",
+        "sha256": "3817941dd45f005e78e15dcd7ed01a48b6a7a57a56ee59dc62226b470c9151a4",
+        "plot_x_range": null
+      }
+    },
+    "P-T14": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T14.png",
+      "description": "등온 곡선 두 개 위의 상태 A(3×10⁵ Pa, 2 L)와 B(2×10⁵ Pa, 6 L).",
+      "given_conditions": "등온 곡선 두 개",
+      "construction_only": {},
+      "sha256": "3b888dd75b3303344f8b05e3ccd80c07871d3817f67e3b1b66a873fd3f57214d",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T14.png",
+        "alt_text": "등온 곡선 두 개",
+        "caption": "등온 곡선 두 개 위의 상태 A(3×10⁵ Pa, 2 L)와 B(2×10⁵ Pa, 6 L).",
+        "sha256": "3b888dd75b3303344f8b05e3ccd80c07871d3817f67e3b1b66a873fd3f57214d",
+        "plot_x_range": null
+      }
+    },
+    "P-T15": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15.png",
+      "description": "같은 양의 기체 A, B를 각각 일정한 압력으로 유지한 부피-절대 온도 그래프. 300 K에서 A 3 L, B 1 L.",
+      "given_conditions": "부피-절대 온도 그래프",
+      "construction_only": {},
+      "sha256": "cd9ad59d1f0e907c513db39532cda16bd209986c31e7d9365d94da373aa2680f",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15.png",
+        "alt_text": "부피-절대 온도 그래프",
+        "caption": "같은 양의 기체 A, B를 각각 일정한 압력으로 유지한 부피-절대 온도 그래프. 300 K에서 A 3 L, B 1 L.",
+        "sha256": "cd9ad59d1f0e907c513db39532cda16bd209986c31e7d9365d94da373aa2680f",
+        "plot_x_range": null
+      }
+    },
+    "P-T16": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16.png",
+      "description": "압력-부피 그래프. A(P₀, V₀) → B(P₀, 2V₀) 압력 일정 → C(P₀/2, 2V₀) 부피 일정.",
+      "given_conditions": "A → B → C의 압력-부피 그래프",
+      "construction_only": {},
+      "sha256": "4e5b74a8214371d20606b70ca9c8cd3526476b2811c441e624e1f0ce0db46ece",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16.png",
+        "alt_text": "A → B → C의 압력-부피 그래프",
+        "caption": "압력-부피 그래프. A(P₀, V₀) → B(P₀, 2V₀) 압력 일정 → C(P₀/2, 2V₀) 부피 일정.",
+        "sha256": "4e5b74a8214371d20606b70ca9c8cd3526476b2811c441e624e1f0ce0db46ece",
+        "plot_x_range": null
+      }
+    },
+    "P-T16-1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16-1.png",
+      "description": "부피-절대 온도 그래프: A → B 원점을 지나는 직선, B → C 부피 2V₀에서 온도가 T₀로 낮아지는 수평선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "8293c3221f84fec3ee377323640f12d047ff071851b24bf5661f5314a7fa760e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16-1.png",
+        "alt_text": "보기 그래프",
+        "caption": "부피-절대 온도 그래프: A → B 원점을 지나는 직선, B → C 부피 2V₀에서 온도가 T₀로 낮아지는 수평선.",
+        "sha256": "8293c3221f84fec3ee377323640f12d047ff071851b24bf5661f5314a7fa760e",
+        "plot_x_range": null
+      }
+    },
+    "P-T16-2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16-2.png",
+      "description": "부피-절대 온도 그래프: A → B 원점을 지나는 직선, B → C 온도 2T₀에서 부피가 V₀로 줄어드는 수직선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "c5cc12e877edef6a6f7d53b3ecc947697eb07957c027629b74227c283f3419d4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16-2.png",
+        "alt_text": "보기 그래프",
+        "caption": "부피-절대 온도 그래프: A → B 원점을 지나는 직선, B → C 온도 2T₀에서 부피가 V₀로 줄어드는 수직선.",
+        "sha256": "c5cc12e877edef6a6f7d53b3ecc947697eb07957c027629b74227c283f3419d4",
+        "plot_x_range": null
+      }
+    },
+    "P-T16-3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16-3.png",
+      "description": "부피-절대 온도 그래프: A → B 온도 T₀에서 부피가 커지는 수직선, B → C 온도가 T₀/2로 낮아지는 수평선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "4e919d03edb7217d845e96bb39b03c51bf523b3a36ee7fcf5a14e5e2a07b99b1",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16-3.png",
+        "alt_text": "보기 그래프",
+        "caption": "부피-절대 온도 그래프: A → B 온도 T₀에서 부피가 커지는 수직선, B → C 온도가 T₀/2로 낮아지는 수평선.",
+        "sha256": "4e919d03edb7217d845e96bb39b03c51bf523b3a36ee7fcf5a14e5e2a07b99b1",
+        "plot_x_range": null
+      }
+    },
+    "P-T16-4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16-4.png",
+      "description": "부피-절대 온도 그래프: A → B 원점을 지나는 직선, B → C 온도가 T₀/2로 낮아지는 수평선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "e824a2f7459b09bb5aa56da476a8e1cca95e09cb6e4914fe75d99def5cc67cfa",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16-4.png",
+        "alt_text": "보기 그래프",
+        "caption": "부피-절대 온도 그래프: A → B 원점을 지나는 직선, B → C 온도가 T₀/2로 낮아지는 수평선.",
+        "sha256": "e824a2f7459b09bb5aa56da476a8e1cca95e09cb6e4914fe75d99def5cc67cfa",
+        "plot_x_range": null
+      }
+    },
+    "P-T16-5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16-5.png",
+      "description": "부피-절대 온도 그래프: A → B 원점을 지나는 직선, B → C 온도가 4T₀로 높아지는 수평선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "be9837eec05f0a5e2c084c342017dc2bd343179a80437da9ccd4474843976f2f",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16-5.png",
+        "alt_text": "보기 그래프",
+        "caption": "부피-절대 온도 그래프: A → B 원점을 지나는 직선, B → C 온도가 4T₀로 높아지는 수평선.",
+        "sha256": "be9837eec05f0a5e2c084c342017dc2bd343179a80437da9ccd4474843976f2f",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T03"
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T14"
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T15"
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T16"
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T13"
+    }
+  ]
+}

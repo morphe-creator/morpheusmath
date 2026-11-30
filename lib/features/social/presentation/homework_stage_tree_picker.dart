@@ -6,6 +6,8 @@ import 'package:morpheusmath/features/korean/data/korean_vocabulary_homework.dar
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_forest.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
+import 'package:morpheusmath/features/nonfiction/data/nonfiction_catalog.dart';
+import 'package:morpheusmath/features/nonfiction/data/nonfiction_models.dart';
 import 'package:morpheusmath/features/science/data/physics_forest.dart';
 import 'package:morpheusmath/features/social/data/social_integrated_books.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
@@ -330,8 +332,37 @@ class HomeworkCurriculumTrees {
       HomeworkSubject.koreanVocab => await koreanVocabularyTree(),
       HomeworkSubject.history => historyTree(),
       HomeworkSubject.social => socialTree(),
+      HomeworkSubject.nonfiction => nonfictionTree(),
     };
   }
+
+  /// 비문학 훈련소: 철학 계보 → 시대 → 단원(PH-*). 단원 id가 숙제 stageId.
+  static List<HomeworkTreeNode> nonfictionTree() => [
+    for (final tradition in NonfictionTradition.values)
+      if (NonfictionCatalog.unitsFor(tradition).isNotEmpty)
+        HomeworkTreeNode(
+          id: 'nonfiction:${tradition.name}',
+          titleKo: tradition.labelKo,
+          children: [
+            for (final era in NonfictionEra.values)
+              if (NonfictionCatalog.unitsIn(
+                era,
+                tradition: tradition,
+              ).isNotEmpty)
+                HomeworkTreeNode(
+                  id: 'nonfiction:${tradition.name}:${era.name}',
+                  titleKo: era.labelKo,
+                  children: [
+                    for (final unit in NonfictionCatalog.unitsIn(
+                      era,
+                      tradition: tradition,
+                    ))
+                      HomeworkTreeNode(id: unit.id, titleKo: unit.title),
+                  ],
+                ),
+          ],
+        ),
+  ];
 
   static Map<String, String> leafTitles(List<HomeworkTreeNode> roots) {
     final map = <String, String>{};
@@ -516,7 +547,7 @@ class _HomeworkStageTreePickerState extends State<HomeworkStageTreePicker> {
               ? const Center(child: Text('선택 가능한 단원이 없어요.'))
               : ListView.separated(
                   itemCount: _current.length,
-                  separatorBuilder: (_, __) => const Divider(height: 1),
+                  separatorBuilder: (_, _) => const Divider(height: 1),
                   itemBuilder: (ctx, i) {
                     final node = _current[i];
                     if (node.isLeaf && _atLeaves) {

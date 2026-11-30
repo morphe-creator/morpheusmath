@@ -1,0 +1,20 @@
+rules_version = '2';
+
+// 개념정리·원고 파일 배포용.
+// content/** : 로그인한 사용자만 읽기, 앱에서는 아무도 쓰지 못함(업로드는 관리자 도구만).
+// science/middle1/infographics/** : 중1 과학 공개 WebP. 앱에서는 쓰지 못함.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /content/{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+    match /science/middle1/infographics/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

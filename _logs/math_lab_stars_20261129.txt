@@ -1,0 +1,38 @@
+﻿math_lab_stars_20261129
+시각: 2026-11-29 16:28 (Asia/Seoul, UTC+9)
+작업: 초등 학습소·중등 수학학습소 하늘 별 입장료와 소단원 트리 이용권
+
+백업: _backup\math_lab_stars_20261129\
+
+기존 트리 이용권(재사용)
+- 구매 UI: AlertDialog 확인 → 만능별 차감 → prefs 저장 → pushTreePasses()
+- 원장: 기존 과목 카테고리. 학습소는 StarLedgerCategory.mathLesson
+- 차감/부족: WalletStarGate.ensureEnough → 교환·상점·광고 시트
+- 동기화: users/{uid}.treePasses + AccountEntitlementGuard 계정 격리
+- 가격(만능별): 사회/비문학/수학맵 기준 500, 한국사 500/700, 영문법 탭 400/300/200, 국어 어휘 학년 150~350
+- 참고: mathTreePassRedCost=500은 연산 스킬트리 개별 해금 기준값일 뿐, 학습소 전체 이용권 버튼은 없었음
+
+적용
+- 개념 보기(개념정리·유형 예제): 하늘 별 5 (StarKind.blue, elemLabConceptBlueCost)
+- 연습 단계·연산 연습(드릴)·총괄평가: 하늘 별 3 (elemLabPracticeBlueCost)
+- 소단원(ElemTree) 트리 이용권: 만능별 초1-2=20, 초3-4=25, 초5-6=30, 중1+=40
+  소단원 팝업의 「트리 이용권」버튼. 구매 시 그 트리의 개념·연습·연산 연습·총괄평가 면제
+- 저장 키: elem_lab_tree_owned_ids_v1 (진도 키 elem_course_v1 과 분리)
+- 클라우드: treePasses.elemLabTrees 합집합 동기화
+- 입장 게이트: ElemCourseScreen (초등·중등 학습소 공통)
+
+확인이 필요한 결정
+1) 연산 드릴·총괄평가도 문제로 보아 3별 (통과한 총괄평가 재입장 0, 드릴은 선택 연습이라 회당 3. 대단원 드릴은 그 단원 1순환 트리를 모두 샀거나 무료 소단원이면 0)
+2) 이미 본 개념(conceptSeen 또는 납부 기록)은 다시 보기 무료. 읽다 만 뒤에도 한 번 낸 소단원은 재과금 없음
+3) 학년당 앞 1순환 소단원 2개는 기존 freeLessonChapterCount=2와 같이 무료 (응용·심화는 해당 없음)
+4) 트리 이용권은 소단원 단위, 가격은 위 20~40 (학년 전체 500대가 아님)
+5) 관리자/개발자(AdminConfig)는 전부 면제. 선생님 도구는 기존 LessonStarPolicy처럼 이미 연 항목만 재입장 면제
+6) 별 부족 시 기존 광고·교환·상점 시트. 90% 통과 환급은 넣지 않음
+
+분석: 변경 파일 dart analyze 이슈 0
+테스트: 관련 테스트 63 통과, 3 실패
+- 실패 3건은 test/entitlement_restore_pending_test.dart
+  백업본 코덱/동기화로 다시 돌려도 동일 실패 → 이번 변경과 무관한 기존 실패
+- 신규 test/elem_lab_star_test.dart 및 학습소 화면·드릴·이용권 코덱/가드 테스트는 통과
+
+커밋·실행·설치·ColorBurst 없음

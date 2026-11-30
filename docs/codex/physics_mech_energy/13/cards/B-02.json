@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "주기가 $0.02\\,\\mathrm{s}$인 파동의 진동수는?",
+  "options": [
+    "$0.02\\,\\mathrm{Hz}$",
+    "$5\\,\\mathrm{Hz}$",
+    "$500\\,\\mathrm{Hz}$",
+    "$50\\,\\mathrm{Hz}$",
+    "$100\\,\\mathrm{Hz}$"
+  ],
+  "answer": "④",
+  "solution": "$f=\\dfrac{1}{T}=\\dfrac{1}{0.02}=50\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①주기를 그대로 적었다. ②한 자리를 잘못 계산하였다. ③한 자리를 잘못 계산하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "주기가 $0.02\\,\\mathrm{s}$인 파동의 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "주기를 그대로 적었다.",
+    "한 자리를 잘못 계산하였다.",
+    "한 자리를 잘못 계산하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

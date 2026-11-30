@@ -1,0 +1,91 @@
+모페스쿨 릴리스 AAB 재빌드 기록
+시작: 2026-11-25 16:07:28 (Asia/Seoul)
+버전: 0.1.5+35
+작업 범위: bak 이동, 기호 분리, Gradle 힙 4G/workers=1, hprof 삭제, flutter build appbundle --release
+금지: flutter run/install, git commit, 비밀값 출력, ColorBurst, PC 종료
+
+[백업] _backup\release_20261125\ 에 pubspec.yaml, gradle.properties, build.gradle.kts 보관
+
+[유지 — 앱이 rootBundle로 여는 자산, 번들에서 빼지 않음]
+- 사회 PDF/Word: assets/social/int1, int2 (social_manuscript_save.dart rootBundle.load)
+- 영문법 원고: docs/english_grammar/applied_manuscripts (grammar_worksheet_exporter)
+- 국어문법 원고: docs/korean_grammar/applied_manuscripts (korean_grammar_word_export)
+- 고등한국사 Word: docs/history/concept_notes/고등한국사 (Firebase 없을 때 선생님 Word 대체)
+- 적분 Word: assets/math_docs/integral
+pubspec 자산 선언은 바꾸지 않음.
+
+[이동] 자산/.bak* 465개 60.47 MiB → _backup\asset_bak_20261125\ (원래 경로 유지, 삭제 아님)
+  assets\social 270개 46.92, assets\science 41개 8.08, docs\english_grammar 92개 4.28,
+  assets\questions 59개 0.79, assets\words 2개 0.23, assets\image 1개 0.18
+  상세: _logs\_asset_bak_move_20261125.txt
+  스캔 폴더에 남은 .bak* : 0
+
+[Gradle]
+- org.gradle.jvmargs -Xmx2G → -Xmx4G, workers.max 2 → 1 (나머지 유지)
+- release ndk.debugSymbolLevel = NONE (기호는 aab에 넣지 않음)
+- 이전 빌드 심볼 zip: _backup\release_20261125\native-debug-symbols-from-prior-intermediates.zip (117.5 MiB)
+
+[삭제] android\java_pid37128.hprof 1,539.5 MiB만 삭제. 디스크 여유 약 17.2GB.
+
+==== flutter build appbundle --release started 2026-11-25 16:07:28 (Asia/Seoul) ====
+
+==== build attempt 1 FAILED 2026-11-25 16:22:11 (Asia/Seoul) ====
+원인: :app:packageReleaseBundle가 이전 실패 빌드의 2G Gradle 데몬(PID 37128, -Xmx2G)이 잠근 intermediary-bundle.aab를 덮어쓰지 못함(FileSystemException, 다른 프로세스 사용 중). OOM 아님. 해당 데몬만 종료 후 재시도.
+
+==== flutter build appbundle --release retry started 2026-11-25 16:22:21 (Asia/Seoul) ====
+
+==== 결과 2026-11-25 16:37:54 (Asia/Seoul) ====
+
+[재시도 1] packageReleaseBundle 실패. 원인: 이전 15:35 OOM 빌드의 2G Gradle 데몬(PID 37128)이 intermediary-bundle.aab를 잠금. 해당 데몬만 종료(GradleDaemon, -Xmx2G 확인). 4G 데몬·Android Studio는 유지.
+
+[재시도 2] Gradle 서명 성공. 서명된 aab 생성됨.
+  경로: build\app\outputs\bundle\release\app-release.aab
+  크기: 266,493,852바이트 (254.15 MiB)
+  시각: 2026-11-25 16:24:41 (Asia/Seoul)
+  버전: 0.1.5+35
+  서명: META-INF/UPLOAD.SF, UPLOAD.RSA, MANIFEST.MF 있음
+  압축 전 합계 543.40 MiB / zip 엔트리 압축 합 253.62 MiB
+    base/ 453.85 unc (설치 본체, 이전 514.15에서 60.3 감소 — bak 제거)
+      lib/ 288.20 (스트립된 .so, arm64 libapp.so 51.88 등 이전과 동일)
+      assets/ 148.38 (flutter_assets 146.56; 사회 38.22, 과학 31.31, 이미지 30.77, 단어 25.36, 원고 docs 유지)
+    BUNDLE-METADATA/ 88.85 unc / 7.23 comp  — 네이티브 .sym 없음
+    proguard.map 88.82 unc / 7.22 comp (aab 안에도 압축되어 들어 있음)
+  이전 실패 산출물 intermediary-bundle.aab 868.81 MiB 대비 파일 크기 614.66 MiB 감소
+    (bak 60.5 + 디버그 심볼 265 + 최종 aab 압축)
+
+  Flutter 도구는 빌드 후 aab 안에 libflutter.so.sym·libapp.so.sym이 있는지로 스트립 여부를 검사함.
+  기호를 aab에서 빼서 이 검사가 실패해 flutter 종료코드 1. 실제 .so는 스트립됨. Gradle 서명은 성공.
+
+[기호·매핑 — Play 별도 업로드용]
+  네이티브 심볼 zip: _backup\release_20261125\native-debug-symbols-from-prior-intermediates.zip (117.5 MiB)
+  복사본: build\app\outputs\native-debug-symbols\release\native-debug-symbols.zip
+  (이번 빌드는 debugSymbolLevel=NONE이라 심볼 테이블을 다시 만들지 않음. libapp.so 크기가 이전 스트립본과 같아 같은 바이너리에 해당)
+  R8 매핑: build\app\outputs\mapping\release\mapping.txt (88.82 MiB, 16:19:16)
+
+[설치 본체 추정]
+  비압축 base 453.85 MiB. 기기(arm64) 대략 lib 95.94 + assets 148.38 + dex 15.39 ≈ 262 MiB(비압축).
+  Play가 ABI를 나누고 다운로드 zip은 더 작아짐.
+
+[테스트] flutter test 자산 관련 9개 파일: 40통과, 1실패
+  실패는 기존 이슈: korean_grammar_manuscripts_test (기대 656, 실제 662). 이번 작업과 무관(후순위 국어문법 문항 수).
+  science_high1: 번들 science 백업 파일 0개 확인.
+
+[analyze] error 0, warning 0, info 1004
+
+[유지한 자산] 사회 PDF/Word, 영·국어 문법 원고, 고등한국사 Word, 적분 Word — 앱이 rootBundle로 열어 제외하지 않음.
+pubspec 자산 목록은 변경 없음. git commit / flutter run 하지 않음.
+==== v36 build started 2026-11-25 17:01:02 (Asia/Seoul) ====
+v35 artifacts kept in _backup\release_20261125\v35\
+version 0.1.5+36, debugSymbolLevel=SYMBOL_TABLE, heap 4G, workers=1, bak still excluded.
+
+==== v36 build SUCCESS 2026-11-25 17:17:07 (Asia/Seoul) ====
+flutter build appbundle --release exit 0, 877.7s gradle.
+path: build\app\outputs\bundle\release\app-release.aab
+size: 378690063 bytes (361.15 MiB), mtime 2026-11-25 17:16:05 Asia/Seoul
+version: 0.1.5+36
+signed: META-INF/UPLOAD.SF, UPLOAD.RSA, MANIFEST.MF
+symbols: YES, 12 .sym in BUNDLE-METADATA/com.android.tools.build.debugsymbols/ (libapp.so.sym + libflutter.so.sym for arm64, armeabi-v7a, x86_64). unc 265.17 MiB, compressed 110.59 MiB.
+unc total 803.37 MiB, zip comp 360.62 MiB. base 448.65 unc.
+backup: _backup\release_20261125\v36\ (aab, mapping.txt, native-debug-symbols.zip)
+v35 kept at _backup\release_20261125\v35\
+heap stayed at 4G, no OOM. no git commit, no flutter run.

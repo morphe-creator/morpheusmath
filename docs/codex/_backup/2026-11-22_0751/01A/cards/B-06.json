@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "크기가 같은 두 힘 $6\\,\\mathrm{N}$, $6\\,\\mathrm{N}$이 $60^{\\circ}$를 이룰 때, 합력의 크기는?",
+  "options": [
+    "$6\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$",
+    "$0$",
+    "$6\\sqrt{3}\\,\\mathrm{N}$",
+    "$6\\sqrt{2}\\,\\mathrm{N}$"
+  ],
+  "answer": "④",
+  "solution": "합력의 크기 $R=\\sqrt{F^{2}+F^{2}+2F\\cdot F\\cos 60^{\\circ}}=\\sqrt{36+36+36}=\\sqrt{108}=6\\sqrt{3}\\,\\mathrm{N}$이다. 평행사변형이 마름모이고, 두 힘 사이의 각이 $60^{\\circ}$이면 합력은 $2F\\cos 30^{\\circ}=6\\sqrt{3}\\,\\mathrm{N}$로도 구할 수 있다.",
+  "distractor_reasons": "①각을 $120^{\\circ}$로 착각했거나 한 힘만 남겼다. ②같은 방향으로 더했다. ③각이 있으면 상쇄된다고 보았다. ⑤직각인 경우의 식을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기가 같은 두 힘 $6\\,\\mathrm{N}$, $6\\,\\mathrm{N}$이 $60^{\\circ}$를 이룰 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "각을 $120^{\\circ}$로 착각했거나 한 힘만 남겼다.",
+    "같은 방향으로 더했다.",
+    "각이 있으면 상쇄된다고 보았다.",
+    "직각인 경우의 식을 썼다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

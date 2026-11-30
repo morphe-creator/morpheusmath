@@ -1,0 +1,45 @@
+{
+  "id": "M1-18",
+  "printed_label": "18",
+  "goal": "냉장고와 열펌프",
+  "stem": "냉장고가 저온 쪽에서 $300\\,\\mathrm{J}$의 열을 흡수하는 동안 $100\\,\\mathrm{J}$의 일을 받았다. 고온 쪽으로 방출하는 열은?",
+  "options": [
+    "$200\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$",
+    "$300\\,\\mathrm{J}$",
+    "$100\\,\\mathrm{J}$",
+    "$30\\,\\mathrm{J}$"
+  ],
+  "answer": "②",
+  "solution": "방출하는 열 = 흡수한 열 + 받은 일이다(에너지 보존).",
+  "distractor_reasons": "①일을 뺐다. ③흡수한 열만 방출한다고 보았다. ④받은 일만 방출한다고 보았다. ⑤두 값을 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "냉장고가 저온 쪽에서 $300\\,\\mathrm{J}$의 열을 흡수하는 동안 $100\\,\\mathrm{J}$의 일을 받았다. 고온 쪽으로 방출하는 열은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "일을 뺐다.",
+    "흡수한 열만 방출한다고 보았다.",
+    "받은 일만 방출한다고 보았다.",
+    "두 값을 곱하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "10"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,727 @@
+{
+  "temporary_filename": "2A. 포물선 운동.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-02A · [12역학01-02]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "한 방향의 등가속도 공식만으로는 포물선 운동을 구하기 어려워요. 이차식을 두 일차식으로 나누듯, 수평과 연직으로 나누면 계산할 수 있어요.",
+      "given_conditions": "왼쪽은 한 방향 그래프의 한계, 오른쪽은 20 m/s 30° 궤적과 속도 성분.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 30,
+        "g": 10,
+        "t": 1.9999999999999996,
+        "H": 5,
+        "R": 34.64101615137754
+      },
+      "sha256": "8ff54a4fa3f8978213aab77485d15134ac3372278836f88d8a8cf45211944415",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "왼쪽은 한 방향 그래프의 한계, 오른쪽은 20 m/s 30° 궤적과 속도 성분.",
+        "caption": "한 방향의 등가속도 공식만으로는 포물선 운동을 구하기 어려워요. 이차식을 두 일차식으로 나누듯, 수평과 연직으로 나누면 계산할 수 있어요.",
+        "sha256": "8ff54a4fa3f8978213aab77485d15134ac3372278836f88d8a8cf45211944415",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "공기 저항을 무시하면, 던진 뒤에는 어느 위치에서든 공에 작용하는 힘이 연직 아래의 중력뿐이에요.",
+      "given_conditions": "20 m/s 45° 궤적, 세 위치에서 mg만.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 45,
+        "g": 10,
+        "R": 40,
+        "t": 2.8284271247461903
+      },
+      "sha256": "9a33eb0047d928558736f4f61ffd638dfeaa14f65c4ce2f48304a800805dfcbe",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "20 m/s 45° 궤적, 세 위치에서 mg만.",
+        "caption": "공기 저항을 무시하면, 던진 뒤에는 어느 위치에서든 공에 작용하는 힘이 연직 아래의 중력뿐이에요.",
+        "sha256": "9a33eb0047d928558736f4f61ffd638dfeaa14f65c4ce2f48304a800805dfcbe",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "수평 속도는 끝까지 같고, 연직 속도만 변해요. 최고점에서 연직 속도는 0이고, 같은 높이로 돌아오면 연직 속도의 크기만 처음과 같아요.",
+      "given_conditions": "20 m/s 30° 궤적. t=0, 1, 2 s의 속도 성분. vx=10√3, H=5 m, t=2 s.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 30,
+        "g": 10,
+        "vx": 17.32050807568877,
+        "H": 5,
+        "t": 2,
+        "forces": [
+          {
+            "start": [
+              0.0,
+              0.0
+            ],
+            "tip": [
+              0.0,
+              1.7999999999999996
+            ],
+            "mag": 9.999999999999998,
+            "deg": 90,
+            "scale": 0.18
+          },
+          {
+            "start": [
+              0.0,
+              0.0
+            ],
+            "tip": [
+              3.1176914536239795,
+              0.0
+            ],
+            "mag": 17.320508075688775,
+            "deg": 0,
+            "scale": 0.18
+          },
+          {
+            "start": [
+              17.320508075688775,
+              4.999999999999998
+            ],
+            "tip": [
+              20.438199529312755,
+              4.999999999999998
+            ],
+            "mag": 17.320508075688775,
+            "deg": 0,
+            "scale": 0.18
+          },
+          {
+            "start": [
+              34.64101615137755,
+              -3.552713678800501e-15
+            ],
+            "tip": [
+              34.64101615137755,
+              -1.8000000000000038
+            ],
+            "mag": 10.000000000000002,
+            "deg": 270,
+            "scale": 0.18
+          },
+          {
+            "start": [
+              34.64101615137755,
+              -3.552713678800501e-15
+            ],
+            "tip": [
+              37.758707605001526,
+              -3.552713678800501e-15
+            ],
+            "mag": 17.320508075688775,
+            "deg": 0,
+            "scale": 0.18
+          }
+        ]
+      },
+      "sha256": "2c59deaadd5afbdbbef69523d7b8a13af6032e67381c4ad7f8d05c9923adb236",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "20 m/s 30° 궤적. t=0, 1, 2 s의 속도 성분. vx=10√3, H=5 m, t=2 s.",
+        "caption": "수평 속도는 끝까지 같고, 연직 속도만 변해요. 최고점에서 연직 속도는 0이고, 같은 높이로 돌아오면 연직 속도의 크기만 처음과 같아요.",
+        "sha256": "2c59deaadd5afbdbbef69523d7b8a13af6032e67381c4ad7f8d05c9923adb236",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "최고점에서는 연직 속도만 0이에요. 수평 속도는 그대로 남아 있으므로, 속력은 0이 아니에요.",
+      "given_conditions": "20 m/s 30°의 최고점. vx=10√3 m/s, vy=0, H=5 m.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 30,
+        "H": 5,
+        "vx": 17.32050807568877,
+        "forces": [
+          {
+            "start": [
+              17.320508075688775,
+              4.999999999999998
+            ],
+            "tip": [
+              21.131019852340305,
+              4.999999999999998
+            ],
+            "mag": 17.320508075688775,
+            "deg": 0,
+            "scale": 0.22
+          }
+        ]
+      },
+      "sha256": "2feed295e898746c395a3b645e49ee62f036a5ecd17da6a4d1084dbbb1b21e6b",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "20 m/s 30°의 최고점. vx=10√3 m/s, vy=0, H=5 m.",
+        "caption": "최고점에서는 연직 속도만 0이에요. 수평 속도는 그대로 남아 있으므로, 속력은 0이 아니에요.",
+        "sha256": "2feed295e898746c395a3b645e49ee62f036a5ecd17da6a4d1084dbbb1b21e6b",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "연직 속도-시간 그래프에서 부호를 고려한 넓이가 연직 변위예요. 올라갈 때 넓이 5 m가 최고점 높이이고, 체공 시간 2 s 동안 수평으로 10√3 × 2 = 20√3 m를 가요.",
+      "given_conditions": "20 m/s 30°. t=2 s, H=5 m, R=20√3 m. vy-t 삼각형 넓이 5 m.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 30,
+        "t": 2,
+        "H": 5,
+        "R": 34.64101615137754,
+        "area": 5
+      },
+      "sha256": "27dc1b863e3810d21019560ebd87cdb6344cc5f25de593871d5f348ccd3728c8",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "20 m/s 30°. t=2 s, H=5 m, R=20√3 m. vy-t 삼각형 넓이 5 m.",
+        "caption": "연직 속도-시간 그래프에서 부호를 고려한 넓이가 연직 변위예요. 올라갈 때 넓이 5 m가 최고점 높이이고, 체공 시간 2 s 동안 수평으로 10√3 × 2 = 20√3 m를 가요.",
+        "sha256": "27dc1b863e3810d21019560ebd87cdb6344cc5f25de593871d5f348ccd3728c8",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "같은 속력이면 30°와 60°의 수평 도달 거리는 같고, 45°일 때 가장 멀어요. 최고점과 체공 시간은 각이 클수록 커요.",
+      "given_conditions": "v0=20 m/s, θ=30/45/60의 궤적과 표. R30=R60=20√3 m, R45=40 m.",
+      "construction_only": {
+        "v0": 20,
+        "g": 10,
+        "rows": [
+          {
+            "theta": 30,
+            "H": 5,
+            "t": 2,
+            "R": 34.64101615137754
+          },
+          {
+            "theta": 45,
+            "H": 10,
+            "t": 2.8284271247461903,
+            "R": 40
+          },
+          {
+            "theta": 60,
+            "H": 15,
+            "t": 3.4641016151377544,
+            "R": 34.64101615137754
+          }
+        ]
+      },
+      "sha256": "db3e1b6198ca9980b45f868a4e53e1cdfcfcc85baffeeadbfd9d35a864db7101",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "v0=20 m/s, θ=30/45/60의 궤적과 표. R30=R60=20√3 m, R45=40 m.",
+        "caption": "같은 속력이면 30°와 60°의 수평 도달 거리는 같고, 45°일 때 가장 멀어요. 최고점과 체공 시간은 각이 클수록 커요.",
+        "sha256": "db3e1b6198ca9980b45f868a4e53e1cdfcfcc85baffeeadbfd9d35a864db7101",
+        "plot_x_range": null
+      }
+    },
+    "E6": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E6.png",
+      "description": "수평으로 던지면 처음 연직 속도는 0이에요. 떨어지는 시간은 높이만으로 정해지고, 던진 속력은 수평 거리에만 영향을 줘요.",
+      "given_conditions": "높이 20 m, 수평 10 m/s, t=2 s, R=20 m.",
+      "construction_only": {
+        "h": 20,
+        "v0": 10,
+        "t": 2,
+        "R": 20,
+        "g": 10
+      },
+      "sha256": "1a7cc783320b6a592cac5125587619a27172ee1ce33b4e48544e7b179f12369e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E6.png",
+        "alt_text": "높이 20 m, 수평 10 m/s, t=2 s, R=20 m.",
+        "caption": "수평으로 던지면 처음 연직 속도는 0이에요. 떨어지는 시간은 높이만으로 정해지고, 던진 속력은 수평 거리에만 영향을 줘요.",
+        "sha256": "1a7cc783320b6a592cac5125587619a27172ee1ce33b4e48544e7b179f12369e",
+        "plot_x_range": null
+      }
+    },
+    "P-T13": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T13.png",
+      "description": "x-t는 기울기 10 m/s인 직선(t=2 s에서 x=20 m). y-t는 높이 20 m에서 떨어지는 곡선.",
+      "given_conditions": "x=10t m, y=20-5t² m (수평 던지기).",
+      "construction_only": {
+        "vx": 10,
+        "h": 20,
+        "t_mark": 2,
+        "x_mark": 20,
+        "g": 10
+      },
+      "sha256": "edbd18775cd838780bdfe18e7eb0994201c8e81690b613e283217cb03a50582d",
+      "question_refs": [
+        "T-13"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T13.png",
+        "alt_text": "x=10t m, y=20-5t² m (수평 던지기).",
+        "caption": "x-t는 기울기 10 m/s인 직선(t=2 s에서 x=20 m). y-t는 높이 20 m에서 떨어지는 곡선.",
+        "sha256": "edbd18775cd838780bdfe18e7eb0994201c8e81690b613e283217cb03a50582d",
+        "plot_x_range": null
+      }
+    },
+    "P-T09": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T09.png",
+      "description": "같은 속력 20 m/s로 30°와 60°로 던진 두 궤적. 수평 도달 거리는 같다.",
+      "given_conditions": "같은 속력 20 m/s, 30°와 60°. R는 같고 t와 H는 60°가 더 큼.",
+      "construction_only": {
+        "v0": 20,
+        "thetas": [
+          30,
+          60
+        ],
+        "R": 34.64101615137754,
+        "H30": 5,
+        "H60": 15,
+        "T30": 2,
+        "T60": 3.4641016151377544
+      },
+      "sha256": "605137d937be0bf468f4330716cb67e6460f9e0e4185f59750617f40b01b5956",
+      "question_refs": [
+        "T-09"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T09.png",
+        "alt_text": "같은 속력 20 m/s, 30°와 60°. R는 같고 t와 H는 60°가 더 큼.",
+        "caption": "같은 속력 20 m/s로 30°와 60°로 던진 두 궤적. 수평 도달 거리는 같다.",
+        "sha256": "605137d937be0bf468f4330716cb67e6460f9e0e4185f59750617f40b01b5956",
+        "plot_x_range": null
+      }
+    },
+    "P-T14": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T14.png",
+      "description": "같은 위치에서 같은 속력으로 30°와 60°로 동시에 던진 두 궤적.",
+      "given_conditions": "같은 속력 20 m/s, 30°와 60°. R는 같고 t와 H는 60°가 더 큼.",
+      "construction_only": {
+        "v0": 20,
+        "thetas": [
+          30,
+          60
+        ],
+        "R": 34.64101615137754,
+        "H30": 5,
+        "H60": 15,
+        "T30": 2,
+        "T60": 3.4641016151377544
+      },
+      "sha256": "605137d937be0bf468f4330716cb67e6460f9e0e4185f59750617f40b01b5956",
+      "question_refs": [
+        "T-14"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T14.png",
+        "alt_text": "같은 속력 20 m/s, 30°와 60°. R는 같고 t와 H는 60°가 더 큼.",
+        "caption": "같은 위치에서 같은 속력으로 30°와 60°로 동시에 던진 두 궤적.",
+        "sha256": "605137d937be0bf468f4330716cb67e6460f9e0e4185f59750617f40b01b5956",
+        "plot_x_range": null
+      }
+    },
+    "P-T11": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T11.png",
+      "description": "20 m/s 30°로 던진 뒤 1 s일 때의 위치. 마침 최고점이며 x=10√3 m, y=5 m.",
+      "given_conditions": "v0=20 m/s, 30°, t=1 s, x=10√3 m, y=5 m.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 30,
+        "t": 1,
+        "x": 17.32050807568877,
+        "y": 5
+      },
+      "sha256": "2c317ee6ac49059641e9d257f835fbe159192f3d8a8c71235da37c168d5ff1f8",
+      "question_refs": [
+        "T-11"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T11.png",
+        "alt_text": "v0=20 m/s, 30°, t=1 s, x=10√3 m, y=5 m.",
+        "caption": "20 m/s 30°로 던진 뒤 1 s일 때의 위치. 마침 최고점이며 x=10√3 m, y=5 m.",
+        "sha256": "2c317ee6ac49059641e9d257f835fbe159192f3d8a8c71235da37c168d5ff1f8",
+        "plot_x_range": null
+      }
+    },
+    "P-T21": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T21.png",
+      "description": "(가) x-t 그래프: 0초 0, 4초 12 m인 직선. (나) v_y-t 그래프: 0초 4 m/s, 4초 −4 m/s인 직선.",
+      "given_conditions": "성분 그래프 두 개",
+      "construction_only": {},
+      "sha256": "a6373f5999f44407fe1e6b7bf93a24d8a0fbb5bef992124267f93cc8afa18a18",
+      "question_refs": [
+        "T-21"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T21.png",
+        "alt_text": "성분 그래프 두 개",
+        "caption": "(가) x-t 그래프: 0초 0, 4초 12 m인 직선. (나) v_y-t 그래프: 0초 4 m/s, 4초 −4 m/s인 직선.",
+        "sha256": "a6373f5999f44407fe1e6b7bf93a24d8a0fbb5bef992124267f93cc8afa18a18",
+        "plot_x_range": null
+      }
+    },
+    "P-T22": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T22.png",
+      "description": "(가) 수평 성분 v_x = 5 m/s 일정. (나) 연직 성분의 크기 v_y는 0초 0, 2초 20 m/s인 직선.",
+      "given_conditions": "수평으로 던진 물체의 속도 성분",
+      "construction_only": {},
+      "sha256": "02a3e8cb6cd2f88a29a718ef0121372a61fd0e81b0f876865ba434395efb8b95",
+      "question_refs": [
+        "T-22"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T22.png",
+        "alt_text": "수평으로 던진 물체의 속도 성분",
+        "caption": "(가) 수평 성분 v_x = 5 m/s 일정. (나) 연직 성분의 크기 v_y는 0초 0, 2초 20 m/s인 직선.",
+        "sha256": "02a3e8cb6cd2f88a29a718ef0121372a61fd0e81b0f876865ba434395efb8b95",
+        "plot_x_range": null
+      }
+    },
+    "P-T23": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T23.png",
+      "description": "높이 H인 점 p에서 비스듬히 위로 던진 물체가 포물선을 그리며 3초 뒤 수평면의 q에 도달.",
+      "given_conditions": "높이 H에서 비스듬히 던진 운동",
+      "construction_only": {},
+      "sha256": "9acdb309fcbfa3c1bbf63e6e4e2d824c778f86cbe278c3397cf7b14ec62a8989",
+      "question_refs": [
+        "T-23"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T23.png",
+        "alt_text": "높이 H에서 비스듬히 던진 운동",
+        "caption": "높이 H인 점 p에서 비스듬히 위로 던진 물체가 포물선을 그리며 3초 뒤 수평면의 q에 도달.",
+        "sha256": "9acdb309fcbfa3c1bbf63e6e4e2d824c778f86cbe278c3397cf7b14ec62a8989",
+        "plot_x_range": null
+      }
+    },
+    "P-T24": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T24.png",
+      "description": "같은 점에서 던진 A, B의 경로. 최고점 높이 20 m로 같고, 수평 도달 거리 A 40 m, B 80 m.",
+      "given_conditions": "두 포물선 경로",
+      "construction_only": {},
+      "sha256": "f2c9bf3800552b4aaf074a69677d3df10178068eb4fe297036d9b1eb2914197f",
+      "question_refs": [
+        "T-24"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T24.png",
+        "alt_text": "두 포물선 경로",
+        "caption": "같은 점에서 던진 A, B의 경로. 최고점 높이 20 m로 같고, 수평 도달 거리 A 40 m, B 80 m.",
+        "sha256": "f2c9bf3800552b4aaf074a69677d3df10178068eb4fe297036d9b1eb2914197f",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T09"
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T11"
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T13"
+    },
+    {
+      "id": "T-21",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T21"
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T14"
+    },
+    {
+      "id": "T-24",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T24"
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-23",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T23"
+    },
+    {
+      "id": "T-19",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-20",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-22",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T22"
+    }
+  ]
+}

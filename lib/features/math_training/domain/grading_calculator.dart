@@ -129,6 +129,11 @@ String formatGradingSeconds(double seconds) {
   return seconds.toStringAsFixed(1);
 }
 
+/// 시작할 때 소모한 별은 A·S 등급에서만 돌려준다.
+/// 100% 정답으로 보장된 B등급은 다음 경로는 열지만 별은 환급하지 않는다.
+bool mathGradeRefundsStar(MathGrade grade) =>
+    grade == MathGrade.s || grade == MathGrade.a;
+
 class GradingCalculator {
   static const maxTimeScore = 50;
   static const maxAccuracyScore = 50;
@@ -164,6 +169,19 @@ class GradingCalculator {
     if (totalScore >= 90) return MathGrade.a;
     if (totalScore >= 80) return MathGrade.b;
     return MathGrade.c;
+  }
+
+  /// 모든 문항을 맞힌 학습은 풀이 시간이 길더라도 B등급 아래로 내리지 않는다.
+  /// 점수는 실제 시간·정답률 점수를 유지하고, 등급만 학습 통과 기준을 보장한다.
+  static MathGrade applyPerfectAccuracyFloor({
+    required MathGrade grade,
+    required int correctCount,
+    required int totalCount,
+  }) {
+    if (totalCount > 0 && correctCount == totalCount && grade == MathGrade.c) {
+      return MathGrade.b;
+    }
+    return grade;
   }
 
   static MathGrade gradeFromAverage({
@@ -227,7 +245,11 @@ class GradingCalculator {
       totalCount: attempts.length,
     );
     final totalScore = timeScore + accuracyScore;
-    final finalGrade = gradeFromTotalScore(totalScore);
+    final finalGrade = applyPerfectAccuracyFloor(
+      grade: gradeFromTotalScore(totalScore),
+      correctCount: correct,
+      totalCount: attempts.length,
+    );
 
     return QuizSessionResult(
       levelId: level.id,

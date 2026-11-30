@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "기울기 $30^{\\circ}$인 빗면에 질량 $4\\,\\mathrm{kg}$인 물체가 빗면 아래로 미끄러진다. 마찰력이 $10\\,\\mathrm{N}$일 때 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$5\\,\\mathrm{m\\,s^{-2}}$",
+    "$7.5\\,\\mathrm{m\\,s^{-2}}$",
+    "$2\\,\\mathrm{m\\,s^{-2}}$",
+    "$10\\,\\mathrm{m\\,s^{-2}}$",
+    "$2.5\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "⑤",
+  "solution": "빗면 아래 성분 $mg\\sin 30^{\\circ}=20\\,\\mathrm{N}$, 알짜힘 $20-10=10\\,\\mathrm{N}$, $a=\\dfrac{10}{4}=2.5\\,\\mathrm{m\\,s^{-2}}$이다.",
+  "distractor_reasons": "①마찰을 무시하고 $g\\sin 30^{\\circ}$만 구했다. ②마찰을 빗면 아래 힘에 더했다. ③알짜힘 $10\\,\\mathrm{N}$을 $4$와 $g$로 잘못 나누었다. ④$a=g$로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기울기 $30^{\\circ}$인 빗면에 질량 $4\\,\\mathrm{kg}$인 물체가 빗면 아래로 미끄러진다. 마찰력이 $10\\,\\mathrm{N}$일 때 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "마찰을 무시하고 $g\\sin 30^{\\circ}$만 구했다.",
+    "마찰을 빗면 아래 힘에 더했다.",
+    "알짜힘 $10\\,\\mathrm{N}$을 $4$와 $g$로 잘못 나누었다.",
+    "$a=g$로 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

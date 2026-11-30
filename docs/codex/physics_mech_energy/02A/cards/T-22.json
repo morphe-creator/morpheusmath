@@ -1,0 +1,73 @@
+{
+  "id": "T-22",
+  "printed_label": "T-22",
+  "goal": "보강 유형",
+  "stem": "그림 (가), (나)는 수평으로 던진 물체의 속도의 수평 성분 $v_{x}$와 연직 성분의 크기 $v_{y}$를 시간 $t$에 따라 나타낸 것이다. $v_{x}$는 $5\\,\\mathrm{m/s}$로 일정하고, $v_{y}$는 $0$에서 시작해 2초일 때 $20\\,\\mathrm{m/s}$가 되도록 일정하게 증가한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 공기 저항은 무시한다.)\n<보기>\nㄱ. 0~2초 동안 물체의 수평 이동 거리는 $10\\,\\mathrm{m}$이다.\nㄴ. 0~2초 동안 물체가 떨어진 높이는 $40\\,\\mathrm{m}$이다.\nㄷ. 2초일 때 물체의 속도의 방향과 수평면이 이루는 각은 $45^{\\circ}$보다 크다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄷ",
+    "ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 수평 방향은 등속 운동이므로 $5\\times 2=10\\,\\mathrm{m}$이다. ㄴ. 떨어진 높이는 (나)의 넓이 $\\dfrac{1}{2}\\times 2\\times 20=20\\,\\mathrm{m}$이다. ㄷ. $v_{y}=20\\,\\mathrm{m/s}$가 $v_{x}=5\\,\\mathrm{m/s}$보다 크므로 속도는 수평면과 $45^{\\circ}$보다 큰 각을 이룬다.",
+  "distractor_reasons": "①ㄷ도 옳다. $v_{y}=20\\,\\mathrm{m/s}$가 $v_{x}=5\\,\\mathrm{m/s}$보다 크므로 속도는 수평면과 $45^{\\circ}$보다 큰 각을 이룬다. ③ㄱ도 옳다. 수평 방향은 등속 운동이므로 $5\\times 2=10\\,\\mathrm{m}$이다. ④ㄴ은 옳지 않다. 떨어진 높이는 (나)의 넓이 $\\dfrac{1}{2}\\times 2\\times 20=20\\,\\mathrm{m}$이다. ⑤ㄴ은 옳지 않다. 떨어진 높이는 (나)의 넓이 $\\dfrac{1}{2}\\times 2\\times 20=20\\,\\mathrm{m}$이다. ㄷ도 옳다. $v_{y}=20\\,\\mathrm{m/s}$가 $v_{x}=5\\,\\mathrm{m/s}$보다 크므로 속도는 수평면과 $45^{\\circ}$보다 큰 각을 이룬다.",
+  "kind": "선택",
+  "resource_id": "P-T22",
+  "function_domain": "",
+  "given_conditions": "그림 (가), (나)는 수평으로 던진 물체의 속도의 수평 성분 $v_{x}$와 연직 성분의 크기 $v_{y}$를 시간 $t$에 따라 나타낸 것이다. $v_{x}$는 $5\\,\\mathrm{m/s}$로 일정하고, $v_{y}$는 $0$에서 시작해 2초일 때 $20\\,\\mathrm{m/s}$가 되도록 일정하게 증가한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 공기 저항은 무시한다.)\\n<보기>\\nㄱ. 0~2초 동안 물체의 수평 이동 거리는 $10\\,\\mathrm{m}$이다.\\nㄴ. 0~2초 동안 물체가 떨어진 높이는 $40\\,\\mathrm{m}$이다.\\nㄷ. 2초일 때 물체의 속도의 방향과 수평면이 이루는 각은 $45^{\\circ}$보다 크다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. $v_{y}=20\\,\\mathrm{m/s}$가 $v_{x}=5\\,\\mathrm{m/s}$보다 크므로 속도는 수평면과 $45^{\\circ}$보다 큰 각을 이룬다.",
+    "ㄱ도 옳다. 수평 방향은 등속 운동이므로 $5\\times 2=10\\,\\mathrm{m}$이다.",
+    "ㄴ은 옳지 않다. 떨어진 높이는 (나)의 넓이 $\\dfrac{1}{2}\\times 2\\times 20=20\\,\\mathrm{m}$이다.",
+    "ㄴ은 옳지 않다. 떨어진 높이는 (나)의 넓이 $\\dfrac{1}{2}\\times 2\\times 20=20\\,\\mathrm{m}$이다. ㄷ도 옳다. $v_{y}=20\\,\\mathrm{m/s}$가 $v_{x}=5\\,\\mathrm{m/s}$보다 크므로 속도는 수평면과 $45^{\\circ}$보다 큰 각을 이룬다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "vx": 5,
+      "t": 2
+    },
+    "params": {
+      "vx": 5,
+      "t": 2
+    },
+    "answer_rule": "x=vx t, h=넓이"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T22.png",
+      "alt_text": "수평으로 던진 물체의 속도 성분",
+      "caption": "(가) 수평 성분 v_x = 5 m/s 일정. (나) 연직 성분의 크기 v_y는 0초 0, 2초 20 m/s인 직선.",
+      "sha256": "02a3e8cb6cd2f88a29a718ef0121372a61fd0e81b0f876865ba434395efb8b95",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T22.png",
+      "description": "(가) 수평 성분 v_x = 5 m/s 일정. (나) 연직 성분의 크기 v_y는 0초 0, 2초 20 m/s인 직선.",
+      "given_conditions": "수평으로 던진 물체의 속도 성분",
+      "construction_only": {},
+      "sha256": "02a3e8cb6cd2f88a29a718ef0121372a61fd0e81b0f876865ba434395efb8b95",
+      "question_refs": [
+        "T-22"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

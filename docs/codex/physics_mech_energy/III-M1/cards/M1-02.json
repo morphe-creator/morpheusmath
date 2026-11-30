@@ -1,0 +1,45 @@
+{
+  "id": "M1-02",
+  "printed_label": "2",
+  "goal": "용수철 진자의 주기",
+  "stem": "질량 $1\\,\\mathrm{kg}$인 물체를 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달아 단진동시킬 때 주기는?",
+  "options": [
+    "$0.1\\pi\\,\\mathrm{s}$",
+    "$20\\pi\\,\\mathrm{s}$",
+    "$0.02\\pi\\,\\mathrm{s}$",
+    "$0.4\\pi\\,\\mathrm{s}$",
+    "$0.2\\pi\\,\\mathrm{s}$"
+  ],
+  "answer": "⑤",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{m}{k}}=2\\pi\\sqrt{\\dfrac{1}{100}}=0.2\\pi\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①$2$를 곱하지 않았다. ②$\\dfrac{k}{m}$을 썼다. ③제곱근을 구하지 않았다. ④두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $1\\,\\mathrm{kg}$인 물체를 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달아 단진동시킬 때 주기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$2$를 곱하지 않았다.",
+    "$\\dfrac{k}{m}$을 썼다.",
+    "제곱근을 구하지 않았다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "12"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

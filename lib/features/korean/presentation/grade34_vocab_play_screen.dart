@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:morpheusmath/core/services/digital_ink_service.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/services/word_tts_service.dart';
@@ -11,13 +12,22 @@ import 'package:morpheusmath/features/korean/data/grade34_vocab_activities.dart'
 import 'package:morpheusmath/features/korean/data/grade34_vocabulary.dart';
 import 'package:morpheusmath/features/korean/presentation/elementary_sound_settings_sheet.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_vocabulary_paper.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/handwriting_answer_surface.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
+import 'package:morpheusmath/l10n/app_localizations.dart';
 
 const double _kVocabOptionDimOpacity = 0.42;
 const Color _kVocabCorrectFill = Color(0xFFD8F5E3);
 const Color _kVocabCorrectBorder = Color(0xFF21824A);
 const Color _kVocabWrongFill = Color(0xFFFFE1E1);
 const Color _kVocabWrongBorder = Color(0xFFC4453A);
+
+/// 이 너비부터 3·4학년 어휘의 모든 유형을 좌우(왼쪽 문제 | 오른쪽 답)로 나눈다.
+/// 더 좁은 세로 화면에서는 문제 위, 답 아래로 쌓는다.
+const double kGrade34SideBySideMinWidth = 560;
+
+/// 예전 이름. 「초성 보고 쓰기」도 같은 기준을 쓴다.
+const double kGrade34WriteSideBySideMinWidth = kGrade34SideBySideMinWidth;
 
 /// 본관 어휘학습소 「3·4학년 어휘」한 판. 문제지 테마를 쓴다.
 class Grade34VocabPlayScreen extends ConsumerStatefulWidget {
@@ -51,6 +61,15 @@ class _Grade34VocabPlayScreenState
   var _reported = false;
   final _writeController = TextEditingController();
 
+  /// 필기로 인식한 낱말. 3·4학년 쓰기는 필기 입력이 기본이다.
+  String _inkText = '';
+
+  /// 필기판을 새로 그릴 때마다 올린다(틀린 뒤 다시 쓰기).
+  var _inkRound = 0;
+
+  /// 필기 인식을 못 쓰는 기기(PC·웹)이거나 학생이 자판을 고른 경우.
+  var _useKeyboard = !digitalInkSupported;
+
   @override
   void initState() {
     super.initState();
@@ -59,6 +78,9 @@ class _Grade34VocabPlayScreenState
         widget.session ??
         Grade34VocabSession.forLevel(widget.levelNumber, random: widget.random);
     _prepareItem();
+    if (digitalInkSupported) {
+      unawaited(DigitalInkService.instance.ensureKoreanReady());
+    }
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       _maybeSpeakListen();
@@ -75,6 +97,26 @@ class _Grade34VocabPlayScreenState
     _placedBlank = null;
     _picked = null;
     _writeController.clear();
+    _inkText = '';
+    _inkRound++;
+  }
+
+  void _onWriteSubmit(String value) {
+    if (_session.finished || _session.resolved) return;
+    final answer = value.trim();
+    if (answer.isEmpty) return;
+    final ok = _session.submit(answer);
+    _playSound(ok);
+    setState(() {
+      if (!ok) {
+        // 틀리면 필기판과 입력칸을 비우고 다시 쓰게 한다.
+        _inkText = '';
+        _inkRound++;
+        _writeController.clear();
+      } else if (!_useKeyboard) {
+        _inkText = answer;
+      }
+    });
   }
 
   Future<void> _speak(String text) async {
@@ -341,7 +383,27 @@ class _Grade34VocabPlayScreenState
         missed: _session.missedCurrent,
         answer: question.answer,
         onRead: _readPrompt,
-        onSubmit: _onChoice,
+        onSubmit: _onWriteSubmit,
+        useKeyboard: _useKeyboard,
+        canHandwrite: digitalInkSupported,
+        inkText: _inkText,
+        inkKey: '${question.id}-$_inkRound',
+        onInkRecognized: (text) {
+          if (_session.resolved) return;
+          setState(() => _inkText = text);
+        },
+        onInkCleared: () {
+          if (_session.resolved) return;
+          setState(() => _inkText = '');
+        },
+        onToggleKeyboard: digitalInkSupported
+            ? () => setState(() {
+                _useKeyboard = !_useKeyboard;
+                _inkText = '';
+                _inkRound++;
+                _writeController.clear();
+              })
+            : null,
       ),
     };
   }
@@ -362,6 +424,60 @@ class _Panel extends StatelessWidget {
     ),
     child: child,
   );
+}
+
+/// 3·4학년 어휘 한 문항의 공통 틀: 왼쪽 문제, 오른쪽 답(보기·카드·필기판).
+/// 좁은 세로 화면에서는 문제 위, 답 아래로 쌓는다.
+/// 문제 쪽은 길면 스크롤되고, 답 쪽은 남은 높이를 모두 쓴다.
+class _QuestionAnswerSplit extends StatelessWidget {
+  const _QuestionAnswerSplit({
+    required this.keyPrefix,
+    required this.question,
+    required this.answer,
+  });
+
+  /// 예: `grade34-vocab-choice` → `-layout-side`, `-question`, `-input`.
+  final String keyPrefix;
+  final Widget Function(bool compact) question;
+  final Widget answer;
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final sideBySide = constraints.maxWidth >= kGrade34SideBySideMinWidth;
+        final questionPanel = _Panel(
+          child: SingleChildScrollView(
+            key: Key('$keyPrefix-question'),
+            child: question(!sideBySide),
+          ),
+        );
+        final answerPanel = _Panel(
+          child: KeyedSubtree(key: Key('$keyPrefix-input'), child: answer),
+        );
+        if (sideBySide) {
+          return Row(
+            key: Key('$keyPrefix-layout-side'),
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(flex: 5, child: questionPanel),
+              const SizedBox(width: 12),
+              Expanded(flex: 6, child: answerPanel),
+            ],
+          );
+        }
+        return Column(
+          key: Key('$keyPrefix-layout-stack'),
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Flexible(flex: 2, child: questionPanel),
+            const SizedBox(height: 10),
+            Expanded(flex: 3, child: answerPanel),
+          ],
+        );
+      },
+    );
+  }
 }
 
 class _ReadButton extends StatelessWidget {
@@ -406,8 +522,10 @@ class _ChoiceActivity extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return _Panel(
-      child: Column(
+    // 왼쪽: 소리 듣기·문제 / 오른쪽: 보기
+    return _QuestionAnswerSplit(
+      keyPrefix: 'grade34-vocab-choice',
+      question: (compact) => Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
@@ -418,25 +536,22 @@ class _ChoiceActivity extends StatelessWidget {
           ),
           Text(
             prompt,
+            key: const Key('grade34-vocab-prompt'),
             textAlign: TextAlign.center,
             style: TextStyle(
               color: SocialStudyChrome.ink,
               fontWeight: FontWeight.w900,
-              fontSize: promptBig ? 28 : 16,
+              fontSize: promptBig ? (compact ? 24 : 28) : 16,
               height: 1.35,
             ),
           ),
-          const SizedBox(height: 12),
-          Expanded(
-            child: ListView.separated(
-              itemCount: choices.length,
-              separatorBuilder: (_, _) => const SizedBox(height: 8),
-              itemBuilder: (context, i) {
-                return _choiceButton(i);
-              },
-            ),
-          ),
         ],
+      ),
+      answer: ListView.separated(
+        key: const Key('grade34-vocab-choice-list'),
+        itemCount: choices.length,
+        separatorBuilder: (_, _) => const SizedBox(height: 8),
+        itemBuilder: (context, i) => _choiceButton(i),
       ),
     );
   }
@@ -536,8 +651,10 @@ class _BlankActivity extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return _Panel(
-      child: Column(
+    // 왼쪽: 빈칸 문장·뜻 / 오른쪽: 빈칸 자리와 낱말 카드
+    return _QuestionAnswerSplit(
+      keyPrefix: 'grade34-vocab-blank',
+      question: (compact) => Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
@@ -548,6 +665,7 @@ class _BlankActivity extends StatelessWidget {
           ),
           Text(
             prompt,
+            key: const Key('grade34-vocab-prompt'),
             textAlign: TextAlign.center,
             style: const TextStyle(
               color: SocialStudyChrome.ink,
@@ -562,52 +680,62 @@ class _BlankActivity extends StatelessWidget {
             textAlign: TextAlign.center,
             style: const TextStyle(color: SocialStudyChrome.inkSoft),
           ),
-          const SizedBox(height: 12),
-          DragTarget<String>(
-            onAcceptWithDetails: (details) => onPlace(details.data),
-            builder: (context, candidate, _) {
-              return Container(
-                padding: const EdgeInsets.symmetric(vertical: 16),
-                decoration: BoxDecoration(
-                  color: candidate.isNotEmpty
-                      ? const Color(0xFFFFF0B8)
-                      : placed == null
-                      ? SocialStudyChrome.paper
-                      : placed == answer
-                      ? _kVocabCorrectFill
-                      : _kVocabWrongFill,
-                  borderRadius: BorderRadius.circular(12),
-                  border: Border.all(
-                    color: placed == null
-                        ? SocialStudyChrome.line
-                        : placed == answer
-                        ? _kVocabCorrectBorder
-                        : _kVocabWrongBorder,
-                    width: 2,
-                  ),
-                ),
-                child: Text(
-                  placed ?? '이곳으로 끌어다 놓아요',
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    color: placed == null
-                        ? SocialStudyChrome.inkSoft
-                        : SocialStudyChrome.ink,
-                    fontWeight: FontWeight.w900,
-                    fontSize: 20,
-                  ),
-                ),
-              );
-            },
-          ),
-          const SizedBox(height: 16),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            alignment: WrapAlignment.center,
-            children: [for (var i = 0; i < choices.length; i++) _optionChip(i)],
-          ),
         ],
+      ),
+      answer: SingleChildScrollView(
+        key: const Key('grade34-vocab-blank-options'),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            DragTarget<String>(
+              key: const Key('grade34-vocab-blank-target'),
+              onAcceptWithDetails: (details) => onPlace(details.data),
+              builder: (context, candidate, _) {
+                return Container(
+                  padding: const EdgeInsets.symmetric(vertical: 16),
+                  decoration: BoxDecoration(
+                    color: candidate.isNotEmpty
+                        ? const Color(0xFFFFF0B8)
+                        : placed == null
+                        ? SocialStudyChrome.paper
+                        : placed == answer
+                        ? _kVocabCorrectFill
+                        : _kVocabWrongFill,
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(
+                      color: placed == null
+                          ? SocialStudyChrome.line
+                          : placed == answer
+                          ? _kVocabCorrectBorder
+                          : _kVocabWrongBorder,
+                      width: 2,
+                    ),
+                  ),
+                  child: Text(
+                    placed ?? '이곳으로 끌어다 놓아요',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: placed == null
+                          ? SocialStudyChrome.inkSoft
+                          : SocialStudyChrome.ink,
+                      fontWeight: FontWeight.w900,
+                      fontSize: 20,
+                    ),
+                  ),
+                );
+              },
+            ),
+            const SizedBox(height: 14),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              alignment: WrapAlignment.center,
+              children: [
+                for (var i = 0; i < choices.length; i++) _optionChip(i),
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -693,6 +821,13 @@ class _WriteActivity extends StatelessWidget {
     required this.answer,
     required this.onRead,
     required this.onSubmit,
+    required this.useKeyboard,
+    required this.canHandwrite,
+    required this.inkText,
+    required this.inkKey,
+    required this.onInkRecognized,
+    required this.onInkCleared,
+    this.onToggleKeyboard,
   });
 
   final String prompt;
@@ -703,79 +838,124 @@ class _WriteActivity extends StatelessWidget {
   final String answer;
   final VoidCallback onRead;
   final ValueChanged<String> onSubmit;
+  final bool useKeyboard;
+  final bool canHandwrite;
+  final String inkText;
+  final String inkKey;
+  final ValueChanged<String> onInkRecognized;
+  final VoidCallback onInkCleared;
+  final VoidCallback? onToggleKeyboard;
 
   @override
   Widget build(BuildContext context) {
-    return _Panel(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Row(
-            children: [
-              const Expanded(child: SizedBox()),
-              _ReadButton(onPressed: onRead),
-            ],
+    // 필기판은 앱 번역(AppLocalizations)을 쓴다. 없는 화면에서는 자판으로 둔다.
+    final inkReady =
+        canHandwrite &&
+        Localizations.of<AppLocalizations>(context, AppLocalizations) != null;
+    // 왼쪽: 뜻·초성·소리 듣기 / 오른쪽: 필기판·확인
+    return _QuestionAnswerSplit(
+      keyPrefix: 'grade34-vocab-write',
+      question: (compact) => _questionColumn(compact: compact),
+      answer: _inputColumn(inkReady: inkReady),
+    );
+  }
+
+  Widget _questionColumn({required bool compact}) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          children: [
+            const Expanded(child: SizedBox()),
+            _ReadButton(onPressed: onRead),
+          ],
+        ),
+        Text(
+          prompt,
+          style: const TextStyle(
+            color: SocialStudyChrome.ink,
+            fontWeight: FontWeight.w800,
+            fontSize: 18,
+            height: 1.35,
           ),
-          Text(
-            prompt,
-            style: const TextStyle(
-              color: SocialStudyChrome.ink,
-              fontWeight: FontWeight.w800,
-              fontSize: 18,
-              height: 1.35,
-            ),
+        ),
+        SizedBox(height: compact ? 8 : 16),
+        Text(
+          '초성  ${slots.join(' ')}',
+          key: const Key('grade34-vocab-choseong-hint'),
+          style: const TextStyle(
+            color: SocialStudyChrome.seal,
+            fontWeight: FontWeight.w900,
+            fontSize: 28,
+            letterSpacing: 4,
           ),
+          textAlign: TextAlign.center,
+        ),
+        if (resolved) ...[
           const SizedBox(height: 12),
           Text(
-            '초성  ${slots.join(' ')}',
-            key: const Key('grade34-vocab-choseong-hint'),
-            style: const TextStyle(
-              color: SocialStudyChrome.seal,
-              fontWeight: FontWeight.w900,
-              fontSize: 28,
-              letterSpacing: 4,
-            ),
+            missed ? '정답은 "$answer"이에요.' : '바로 그 낱말이에요.',
+            key: const Key('grade34-vocab-write-feedback'),
             textAlign: TextAlign.center,
+            style: TextStyle(
+              color: missed
+                  ? SocialStudyChrome.market
+                  : SocialStudyChrome.peace,
+              fontWeight: FontWeight.w800,
+            ),
           ),
-          const SizedBox(height: 16),
+        ],
+      ],
+    );
+  }
+
+  Widget _inputColumn({required bool inkReady}) {
+    final keyboard = useKeyboard || !inkReady;
+    final toggle = onToggleKeyboard == null || !inkReady
+        ? null
+        : Align(
+            alignment: Alignment.centerRight,
+            child: TextButton.icon(
+              key: const Key('grade34-vocab-write-toggle'),
+              onPressed: resolved ? null : onToggleKeyboard,
+              icon: Icon(
+                useKeyboard ? Icons.draw_outlined : Icons.keyboard_outlined,
+                size: 18,
+              ),
+              label: Text(useKeyboard ? '필기로 쓰기' : '자판으로 쓰기'),
+              style: TextButton.styleFrom(
+                foregroundColor: SocialStudyChrome.inkSoft,
+                visualDensity: VisualDensity.compact,
+              ),
+            ),
+          );
+    if (keyboard) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          ?toggle,
+          if (!inkReady)
+            const Padding(
+              padding: EdgeInsets.only(bottom: 8),
+              child: Text(
+                '이 기기에서는 필기 인식을 쓸 수 없어 자판으로 써요.',
+                key: Key('grade34-vocab-write-keyboard-note'),
+                textAlign: TextAlign.center,
+                style: TextStyle(color: SocialStudyChrome.inkSoft),
+              ),
+            ),
+          const Spacer(),
           TextField(
             key: const Key('grade34-vocab-write-field'),
             controller: controller,
             readOnly: resolved,
-            enabled: true,
             textAlign: TextAlign.center,
             style: const TextStyle(
               fontWeight: FontWeight.w900,
               fontSize: 22,
               color: SocialStudyChrome.ink,
             ),
-            decoration: InputDecoration(
-              hintText: '낱말을 써 보세요',
-              filled: true,
-              fillColor: resolved
-                  ? _kVocabCorrectFill
-                  : SocialStudyChrome.paper,
-              border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(12),
-                borderSide: const BorderSide(color: SocialStudyChrome.line),
-              ),
-              enabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(12),
-                borderSide: BorderSide(
-                  color: resolved
-                      ? _kVocabCorrectBorder
-                      : SocialStudyChrome.line,
-                ),
-              ),
-              focusedBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(12),
-                borderSide: BorderSide(
-                  color: resolved
-                      ? _kVocabCorrectBorder
-                      : SocialStudyChrome.seal,
-                ),
-              ),
-            ),
+            decoration: _fieldDecoration(),
             onSubmitted: (value) {
               if (!resolved && value.trim().isNotEmpty) {
                 onSubmit(value.trim());
@@ -783,34 +963,125 @@ class _WriteActivity extends StatelessWidget {
             },
           ),
           const SizedBox(height: 10),
-          FilledButton(
-            key: const Key('grade34-vocab-write-submit'),
-            onPressed: resolved
-                ? null
-                : () {
-                    final value = controller.text.trim();
-                    if (value.isNotEmpty) onSubmit(value);
-                  },
-            style: FilledButton.styleFrom(
-              backgroundColor: SocialStudyChrome.seal,
-              foregroundColor: Colors.white,
-            ),
-            child: const Text('확인'),
-          ),
-          if (resolved) ...[
-            const SizedBox(height: 8),
-            Text(
-              missed ? '정답은 "$answer"이에요.' : '바로 그 낱말이에요.',
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                color: missed
-                    ? SocialStudyChrome.market
-                    : SocialStudyChrome.peace,
-                fontWeight: FontWeight.w800,
-              ),
-            ),
-          ],
+          _submitButton(() => controller.text),
+          const Spacer(),
         ],
+      );
+    }
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        // 휴대폰 가로처럼 답 칸이 낮으면 필기 결과와 확인 단추를 한 줄에 둔다.
+        final tight = constraints.maxHeight < 260;
+        final draft = _inkDraft();
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            ?toggle,
+            Expanded(child: _inkSurface()),
+            const SizedBox(height: 8),
+            if (tight)
+              Row(
+                children: [
+                  Expanded(child: draft),
+                  const SizedBox(width: 8),
+                  SizedBox(
+                    width: 96,
+                    child: _submitButton(() => inkText, wide: false),
+                  ),
+                ],
+              )
+            else ...[
+              draft,
+              const SizedBox(height: 8),
+              _submitButton(() => inkText),
+            ],
+          ],
+        );
+      },
+    );
+  }
+
+  Widget _inkSurface() {
+    return HandwritingAnswerSurface(
+      key: ValueKey('grade34-vocab-ink-$inkKey'),
+      problemKey: inkKey.hashCode,
+      enabled: !resolved,
+      recognitionMode: InkRecognitionMode.korean,
+      strokeColor: SocialStudyChrome.ink,
+      controlsOnTop: true,
+      topLabel: '필기 입력',
+      topLabelColor: SocialStudyChrome.ink,
+      controlColor: SocialStudyChrome.ink,
+      onCleared: onInkCleared,
+      onRecognized: onInkRecognized,
+    );
+  }
+
+  Widget _inkDraft() {
+    return Container(
+      key: const Key('grade34-vocab-ink-draft'),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      decoration: BoxDecoration(
+        color: resolved ? _kVocabCorrectFill : SocialStudyChrome.paper,
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(
+          color: resolved ? _kVocabCorrectBorder : SocialStudyChrome.line,
+        ),
+      ),
+      child: Text(
+        inkText.trim().isEmpty ? '낱말을 쓰면 여기에 보여요' : inkText,
+        textAlign: TextAlign.center,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: TextStyle(
+          color: inkText.trim().isEmpty
+              ? SocialStudyChrome.inkSoft
+              : SocialStudyChrome.ink,
+          fontSize: inkText.trim().isEmpty ? 14 : 22,
+          fontWeight: FontWeight.w900,
+        ),
+      ),
+    );
+  }
+
+  Widget _submitButton(String Function() read, {bool wide = true}) {
+    return FilledButton(
+      key: const Key('grade34-vocab-write-submit'),
+      onPressed: resolved
+          ? null
+          : () {
+              final value = read().trim();
+              if (value.isNotEmpty) onSubmit(value);
+            },
+      style: FilledButton.styleFrom(
+        backgroundColor: SocialStudyChrome.seal,
+        foregroundColor: Colors.white,
+        minimumSize: Size(wide ? double.infinity : 0, 48),
+      ),
+      child: const Text('확인'),
+    );
+  }
+
+  InputDecoration _fieldDecoration() {
+    return InputDecoration(
+      hintText: '낱말을 써 보세요',
+      filled: true,
+      fillColor: resolved ? _kVocabCorrectFill : SocialStudyChrome.paper,
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: SocialStudyChrome.line),
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: BorderSide(
+          color: resolved ? _kVocabCorrectBorder : SocialStudyChrome.line,
+        ),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12),
+        borderSide: BorderSide(
+          color: resolved ? _kVocabCorrectBorder : SocialStudyChrome.seal,
+        ),
       ),
     );
   }

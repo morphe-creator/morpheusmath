@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "같은 원 위를 도는 같은 질량의 물체에서, 속력만 $2$배가 되면 구심력은 어떻게 되는가?",
+  "options": [
+    "$2$배가 된다",
+    "$4$배가 된다",
+    "그대로이다",
+    "$\\dfrac{1}{2}$배가 된다",
+    "$\\dfrac{1}{4}$배가 된다"
+  ],
+  "answer": "②",
+  "solution": "$F=m\\dfrac{v^{2}}{r}$이므로 속력이 $2$배가 되면 $v^{2}$는 $4$배이고, 구심력도 $4$배이다.",
+  "distractor_reasons": "①$F$가 $v$에 정비례한다고 보았다. $F\\propto v^{2}$이다. ③반지름이 같으면 힘도 같다고 보았다. ④관계를 반대로 보았다. ⑤$v^{2}$에 반비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 원 위를 도는 같은 질량의 물체에서, 속력만 $2$배가 되면 구심력은 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$F$가 $v$에 정비례한다고 보았다. $F\\propto v^{2}$이다.",
+    "반지름이 같으면 힘도 같다고 보았다.",
+    "관계를 반대로 보았다.",
+    "$v^{2}$에 반비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

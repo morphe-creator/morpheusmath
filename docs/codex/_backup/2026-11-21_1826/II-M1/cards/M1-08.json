@@ -1,0 +1,45 @@
+{
+  "id": "M1-08",
+  "printed_label": "8",
+  "goal": "보일 법칙",
+  "stem": "온도가 일정할 때 압력 $1$기압, 부피 $6\\,\\mathrm{L}$인 기체의 압력을 $3$기압으로 바꾸면 부피는?",
+  "options": [
+    "$2\\,\\mathrm{L}$",
+    "$18\\,\\mathrm{L}$",
+    "$6\\,\\mathrm{L}$",
+    "$4\\,\\mathrm{L}$",
+    "$1\\,\\mathrm{L}$"
+  ],
+  "answer": "①",
+  "solution": "$P_{1}V_{1}=P_{2}V_{2}$에서 $V_{2}=2\\,\\mathrm{L}$이다.",
+  "distractor_reasons": "②부피가 압력에 비례한다고 보았다. ③부피가 변하지 않는다고 보았다. ④압력이 늘어난 만큼 부피를 뺐다. ⑤절반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "온도가 일정할 때 압력 $1$기압, 부피 $6\\,\\mathrm{L}$인 기체의 압력을 $3$기압으로 바꾸면 부피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부피가 압력에 비례한다고 보았다.",
+    "부피가 변하지 않는다고 보았다.",
+    "압력이 늘어난 만큼 부피를 뺐다.",
+    "절반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

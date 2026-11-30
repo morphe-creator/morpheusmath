@@ -1,0 +1,45 @@
+{
+  "id": "M2-08",
+  "printed_label": "8",
+  "goal": "초음파와 음파 탐지",
+  "stem": "몸속을 검사하는 초음파 장치가 속력 $1500\\,\\mathrm{m/s}$인 파동을 보내고 $4\\times 10^{-5}\\,\\mathrm{s}$ 뒤에 반사파를 받았다. 반사면까지의 거리는?",
+  "options": [
+    "$0.06\\,\\mathrm{m}$",
+    "$0.015\\,\\mathrm{m}$",
+    "$0.12\\,\\mathrm{m}$",
+    "$0.09\\,\\mathrm{m}$",
+    "$0.03\\,\\mathrm{m}$"
+  ],
+  "answer": "⑤",
+  "solution": "왕복하므로 $d=\\dfrac{vt}{2}=0.03\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①왕복 거리를 답으로 보았다. ②네 번 나누었다. ③두 배로 계산하였다. ④세 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "몸속을 검사하는 초음파 장치가 속력 $1500\\,\\mathrm{m/s}$인 파동을 보내고 $4\\times 10^{-5}\\,\\mathrm{s}$ 뒤에 반사파를 받았다. 반사면까지의 거리는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "왕복 거리를 답으로 보았다.",
+    "네 번 나누었다.",
+    "두 배로 계산하였다.",
+    "세 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "13"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

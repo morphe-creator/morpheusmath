@@ -5,6 +5,7 @@ import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/study_plan/data/math_study_plan_adapter.dart';
 import 'package:morpheusmath/features/study_plan/domain/study_plan_models.dart';
+import 'package:morpheusmath/features/study_plan/domain/study_plan_progress.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 final studyPlanRepositoryProvider = Provider<StudyPlanRepository>(
@@ -30,14 +31,16 @@ class StudyPlanRepository {
 
   /// 레거시 단일 문서 또는 과목 맵의 수학 계획. 기존 게이트/홈을 깨지 않는다.
   StudyPlanDocument? load() {
-    return loadFor(MathStudyPlanAdapter.subject) ?? _loadLegacy();
+    final loaded = loadFor(MathStudyPlanAdapter.subject) ?? _loadLegacy();
+    return loaded == null ? null : sanitizeStudyPlan(loaded);
   }
 
   StudyPlanDocument? loadFor(String subjectId) {
     final fromMap = _loadMap()[subjectId];
-    if (fromMap != null) return fromMap;
+    if (fromMap != null) return sanitizeStudyPlan(fromMap);
     if (subjectId == MathStudyPlanAdapter.subject) {
-      return _loadLegacy();
+      final legacy = _loadLegacy();
+      return legacy == null ? null : sanitizeStudyPlan(legacy);
     }
     return null;
   }
@@ -48,10 +51,11 @@ class StudyPlanRepository {
     if (legacy != null && !map.containsKey(legacy.subjectId)) {
       map[legacy.subjectId] = legacy;
     }
-    return map.values.toList();
+    return [for (final plan in map.values) sanitizeStudyPlan(plan)];
   }
 
   Future<void> save(StudyPlanDocument plan) async {
+    plan = sanitizeStudyPlan(plan);
     final map = _loadMap();
     map[plan.subjectId] = plan;
     final encoded = <String, dynamic>{

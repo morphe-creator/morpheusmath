@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 추가 연직과 $60^{\\circ}$를 이룰 때, 복원력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$20\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$20\\sqrt{3}\\,\\mathrm{N}$",
+    "$10\\sqrt{3}\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "④",
+  "solution": "복원력의 크기는 $mg\\sin\\theta=2\\cdot 10\\cdot\\sin 60^{\\circ}=20\\cdot\\dfrac{\\sqrt{3}}{2}=10\\sqrt{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①중력의 크기만 적었다. ②$mg\\cos 60^{\\circ}$를 적었다. 그것은 실 방향 성분이다. ③$mg\\tan 60^{\\circ}$ 또는 $2mg\\sin 60^{\\circ}$로 계산했다. ⑤장력이 중력을 상쇄한다고 보았다. 접선 방향에서는 장력이 $0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 추가 연직과 $60^{\\circ}$를 이룰 때, 복원력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "중력의 크기만 적었다.",
+    "$mg\\cos 60^{\\circ}$를 적었다. 그것은 실 방향 성분이다.",
+    "$mg\\tan 60^{\\circ}$ 또는 $2mg\\sin 60^{\\circ}$로 계산했다.",
+    "장력이 중력을 상쇄한다고 보았다. 접선 방향에서는 장력이 $0$이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -73,15 +73,23 @@ class InsertionQuizUtils {
   static List<Map<String, dynamic>> generateCompositeMaps(
     List<String> all, {
     int maxCount = 4,
+    Random? random,
   }) {
     if (all.length < 5) return [];
 
+    final rnd = random ?? Random();
     final questions = <Map<String, dynamic>>[];
     final slots = min(maxCount, (all.length - 4) ~/ 2 + 1);
 
+    // 정답 위치를 한 바퀴씩 섞어 소진 — (2)(3)(4)에만 몰리지 않게 한다.
+    final removeOrder = <int>[];
+    while (removeOrder.length < slots) {
+      removeOrder.addAll([1, 2, 3, 4]..shuffle(rnd));
+    }
+
     for (var i = 0; i < slots && questions.length < maxCount; i++) {
       final start = (i * 2) % (all.length - 4);
-      final removeIndex = 1 + (i % 4);
+      final removeIndex = removeOrder[i];
       final item = buildFromBlock(all.sublist(start, start + 5), removeIndex: removeIndex);
       questions.add({
         '_compositeType': 'insertion',

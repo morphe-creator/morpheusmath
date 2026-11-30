@@ -1,0 +1,580 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isMe(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    function friendshipDocId(a, b) {
+      return a < b ? a + '_' + b : b + '_' + a;
+    }
+    function fieldOrEmpty(data, key) {
+      return key in data && data[key] != null ? data[key] : '';
+    }
+    function areFriends(a, b) {
+      return exists(/databases/$(database)/documents/friendships/$(friendshipDocId(a, b)))
+        && get(/databases/$(database)/documents/friendships/$(friendshipDocId(a, b))).data.status == 'accepted';
+    }
+
+    function isTeacherOfStudent(teacher, student) {
+      return exists(/databases/$(database)/documents/friendships/$(friendshipDocId(teacher, student)))
+        && get(/databases/$(database)/documents/friendships/$(friendshipDocId(teacher, student))).data.status == 'accepted'
+        && get(/databases/$(database)/documents/friendships/$(friendshipDocId(teacher, student))).data.relation == 'teacher_student'
+        && get(/databases/$(database)/documents/friendships/$(friendshipDocId(teacher, student))).data.teacherUid == teacher
+        && get(/databases/$(database)/documents/friendships/$(friendshipDocId(teacher, student))).data.studentUid == student;
+    }
+    function isAdmin() {
+      return signedIn()
+        && request.auth.token.email != null
+        && request.auth.token.email.lower() == 'morpheschool@gmail.com';
+    }
+
+    // 구매·구독 표시는 Cloud Functions만 쓴다. 앱이 자기 구독을 켜지 못하게 한다.
+    function billingUnchanged() {
+      return request.resource.data.get('billing', null) == resource.data.get('billing', null);
+    }
+
+    function progressStarsAbsentOnCreate() {
+      return !request.resource.data.get('progress', {}).keys().hasAny([
+        'redStars', 'blueStars', 'yellowStars'
+      ]);
+    }
+
+    function progressStarsUnchanged() {
+      return request.resource.data.get('progress', {}).get('redStars', null)
+          == resource.data.get('progress', {}).get('redStars', null)
+        && request.resource.data.get('progress', {}).get('blueStars', null)
+          == resource.data.get('progress', {}).get('blueStars', null)
+        && request.resource.data.get('progress', {}).get('yellowStars', null)
+          == resource.data.get('progress', {}).get('yellowStars', null);
+    }
+
+    // 로그인한 사용자가 최신 앱 배포 정보를 확인할 수 있도록 허용한다.
+    // 배포 정보 작성·수정은 관리자만 가능하다.
+    match /appMeta/release {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // 교무실 쪽지. 학생은 자신의 글만 만들고, 읽기·수정은 관리자만 한다.
+    match /developer_messages/{id} {
+      allow create: if signedIn()
+        && request.resource.data.senderUid == request.auth.uid
+        && request.resource.data.body is string
+        && request.resource.data.body.size() > 0
+        && request.resource.data.body.size() <= 4000
+        && request.resource.data.read == false
+        && request.resource.data.nickname is string
+        && request.resource.data.grade is string
+        && request.resource.data.appVersion is string
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.keys().hasOnly([
+          'senderUid', 'senderEmail', 'nickname', 'grade',
+          'appVersion', 'createdAt', 'body', 'read'
+        ]);
+      allow read: if isAdmin();
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['read', 'reply', 'repliedAt']);
+      allow delete: if false;
+    }
+
+    // 본인 프로필 R/W, 친구(및 선생-학생)는 progress 읽기
+    match /users/{uid} {
+      allow read: if isMe(uid) || (signedIn() && areFriends(request.auth.uid, uid));
+      allow create: if isMe(uid)
+        && !request.resource.data.keys().hasAny(['billing'])
+        && progressStarsAbsentOnCreate();
+      // 무료 숙제 보내기 사용 횟수(freeHomeworkSendsUsed)는 늘리기만 가능.
+      allow update: if isMe(uid)
+        && request.resource.data.get('freeHomeworkSendsUsed', 0)
+          >= resource.data.get('freeHomeworkSendsUsed', 0)
+        && billingUnchanged()
+        && progressStarsUnchanged();
+      allow delete: if isMe(uid);
+
+      match /fcmTokens/{tokenId} {
+        allow read: if isMe(uid);
+        allow write: if isMe(uid);
+        allow delete: if isMe(uid);
+      }
+
+      // 개념정리 파일 받기 기록. 앱을 다시 깔아도 첫 무료 받기가 되풀이되지 않게 지우지 못한다.
+      match /contentDownloads/{fileId} {
+        allow read: if isMe(uid);
+        allow create: if isMe(uid)
+          && request.resource.data.keys().hasOnly(['firstAt', 'lastAt', 'count', 'paidCount', 'sha'])
+          && request.resource.data.count == 1
+          && request.resource.data.paidCount == 0;
+        allow update: if isMe(uid)
+          && request.resource.data.keys().hasOnly(['firstAt', 'lastAt', 'count', 'paidCount', 'sha'])
+          && request.resource.data.firstAt == resource.data.firstAt
+          && request.resource.data.count == resource.data.count + 1
+          && request.resource.data.paidCount >= resource.data.paidCount;
+        allow delete: if false;
+      }
+
+      // 충전·광고 보상 직후 서버가 남기는 별 잔액 스냅샷.
+      match /starBalanceRecords/{recordId} {
+        allow read: if isMe(uid) || isAdmin();
+        allow write: if false;
+      }
+
+      // 로그인·로비 별 지급 상태. 서버(Cloud Functions)만 쓴다.
+      match /starClaims/{claimId} {
+        allow read: if isMe(uid) || isAdmin();
+        allow write: if false;
+      }
+
+      // 별 지급·거절 감사 기록. 클라이언트는 읽기만, 쓰기·삭제 금지.
+      match /starGrantLog/{logId} {
+        allow read: if isMe(uid) || isAdmin();
+        allow write: if false;
+      }
+
+      // 레벨별 최고기록 전체 백업. 공개 progress 요약과 분리해 본인만 읽고 쓴다.
+      match /privateProgress/{subject} {
+        allow read: if isMe(uid);
+        // 앱이 쓰는 과목만 허용(PrivateProgressUploader.subjects 와 같아야 한다).
+        allow create, update: if isMe(uid)
+          && request.resource.data is map
+          && (
+            (subject in ['math', 'word', 'grammar', 'science', 'school']
+              && request.resource.data.keys().hasOnly(['records', 'theoryCompletedIds', 'updatedAt'])
+              && (!('records' in request.resource.data)
+                  || (request.resource.data.records is map
+                      && request.resource.data.records.size() <= 5000))
+              && (!('theoryCompletedIds' in request.resource.data)
+                  || (request.resource.data.theoryCompletedIds is list
+                      && request.resource.data.theoryCompletedIds.size() <= 5000)))
+            ||
+            (subject == 'koreanVocab'
+              && request.resource.data.keys().hasOnly([
+                'stars', 'learnedIds', 'wrongItems', 'favoriteIds',
+                'wrongUpdatedAt', 'favoritesUpdatedAt', 'updatedAt'
+              ])
+              && (!('stars' in request.resource.data)
+                  || (request.resource.data.stars is map
+                      && request.resource.data.stars.size() <= 5000))
+              && (!('learnedIds' in request.resource.data)
+                  || (request.resource.data.learnedIds is list
+                      && request.resource.data.learnedIds.size() <= 5000))
+              && (!('wrongItems' in request.resource.data)
+                  || (request.resource.data.wrongItems is list
+                      && request.resource.data.wrongItems.size() <= 5000))
+              && (!('favoriteIds' in request.resource.data)
+                  || (request.resource.data.favoriteIds is list
+                      && request.resource.data.favoriteIds.size() <= 5000))
+              && (!('wrongUpdatedAt' in request.resource.data)
+                  || request.resource.data.wrongUpdatedAt is string)
+              && (!('favoritesUpdatedAt' in request.resource.data)
+                  || request.resource.data.favoritesUpdatedAt is string))
+            ||
+            (subject == 'nonfiction'
+              && request.resource.data.keys().hasOnly([
+                'stars', 'wrongItems', 'wrongUpdatedAt', 'updatedAt'
+              ])
+              && (!('stars' in request.resource.data)
+                  || (request.resource.data.stars is map
+                      && request.resource.data.stars.size() <= 5000))
+              && (!('wrongItems' in request.resource.data)
+                  || (request.resource.data.wrongItems is list
+                      && request.resource.data.wrongItems.size() <= 5000))
+              && (!('wrongUpdatedAt' in request.resource.data)
+                  || request.resource.data.wrongUpdatedAt is string))
+          )
+          && (!('updatedAt' in request.resource.data)
+              || request.resource.data.updatedAt is string);
+        allow delete: if isMe(uid);
+      }
+    }
+
+    function acceptedOfferMatches(data, offer) {
+      return data.status == 'accepted'
+        && data.uids.size() == 2
+        && offer.fromUid in data.uids && offer.toUid in data.uids
+        && (
+          (offer.get('relationOffer', 'friend') == 'friend'
+            && data.relation == 'friend'
+            && fieldOrEmpty(data, 'teacherUid') == ''
+            && fieldOrEmpty(data, 'studentUid') == '')
+          || (offer.relationOffer == 'i_am_teacher'
+            && data.relation == 'teacher_student'
+            && data.teacherUid == offer.fromUid && data.studentUid == offer.toUid)
+          || (offer.relationOffer == 'i_am_student'
+            && data.relation == 'teacher_student'
+            && data.teacherUid == offer.toUid && data.studentUid == offer.fromUid)
+        );
+    }
+
+    function approvedConnection(data, id, changing) {
+      let offer = get(/databases/$(database)/documents/friendRequests/$(data.requestId)).data;
+      let after = getAfter(/databases/$(database)/documents/friendRequests/$(data.requestId)).data;
+      return signedIn()
+        && offer.toUid == request.auth.uid && offer.fromUid != offer.toUid
+        && offer.status == 'pending' && after.status == 'accepted'
+        && id == friendshipDocId(offer.fromUid, offer.toUid)
+        && acceptedOfferMatches(data, offer)
+        && (changing
+          ? offer.get('kind', 'connection') == 'relation_change'
+          : offer.get('kind', 'connection') != 'relation_change');
+    }
+
+    function unchangedBase(data) {
+      let offer = get(/databases/$(database)/documents/friendRequests/$(data.requestId)).data;
+      return resource.data.status == 'accepted'
+        && offer.baseRelation.relation == resource.data.relation
+        && fieldOrEmpty(offer.baseRelation, 'teacherUid') == fieldOrEmpty(resource.data, 'teacherUid')
+        && fieldOrEmpty(offer.baseRelation, 'studentUid') == fieldOrEmpty(resource.data, 'studentUid')
+        && (
+             fieldOrEmpty(offer.baseRelation, 'version') == fieldOrEmpty(resource.data, 'updatedAt')
+             || (
+               fieldOrEmpty(resource.data, 'updatedAt') == ''
+               && fieldOrEmpty(offer.baseRelation, 'version') == fieldOrEmpty(resource.data, 'createdAt')
+             )
+           )
+        && data.createdAt == resource.data.createdAt
+        && data.updatedAt is string;
+    }
+
+    match /friendRequests/{id} {
+      allow create: if signedIn()
+        && request.resource.data.fromUid == request.auth.uid
+        && request.resource.data.toUid is string
+        && request.resource.data.toUid != request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.get('relationOffer', 'friend') in ['friend', 'i_am_teacher', 'i_am_student'];
+      allow read: if signedIn()
+        && (resource.data.fromUid == request.auth.uid || resource.data.toUid == request.auth.uid);
+      allow update: if signedIn()
+        && resource.data.toUid == request.auth.uid
+        && resource.data.status == 'pending'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'respondedAt'])
+        && (request.resource.data.status == 'rejected'
+          || (request.resource.data.status == 'accepted'
+            && getAfter(/databases/$(database)/documents/friendships/$(friendshipDocId(resource.data.fromUid, resource.data.toUid))).data.requestId == id));
+      allow delete: if signedIn()
+        && (resource.data.fromUid == request.auth.uid || resource.data.toUid == request.auth.uid);
+    }
+
+    match /friendships/{id} {
+      allow read: if signedIn() && request.auth.uid in resource.data.uids;
+      allow create: if approvedConnection(request.resource.data, id, false);
+      allow update: if approvedConnection(request.resource.data, id, true)
+        && unchangedBase(request.resource.data);
+      allow delete: if signedIn() && request.auth.uid in resource.data.uids;
+    }
+
+    // 진도 상황 메일 (선택 상대에게 스냅샷 전송)
+    match /progressMails/{id} {
+      allow create: if signedIn()
+        && request.resource.data.fromUid == request.auth.uid
+        && request.resource.data.toUid is string
+        && request.resource.data.toUid != request.auth.uid;
+      allow read: if signedIn()
+        && (resource.data.fromUid == request.auth.uid
+            || resource.data.toUid == request.auth.uid);
+      allow update: if signedIn()
+        && resource.data.toUid == request.auth.uid
+        && request.resource.data.fromUid == resource.data.fromUid
+        && request.resource.data.toUid == resource.data.toUid;
+      allow delete: if signedIn()
+        && (resource.data.fromUid == request.auth.uid
+            || resource.data.toUid == request.auth.uid);
+    }
+
+        // 아이디코드 → uid. 선물·친구 찾기용. 본인 코드만 씀.
+    match /inviteIndex/{code} {
+      allow read: if signedIn();
+      allow create, update: if signedIn()
+        && request.resource.data.uid == request.auth.uid;
+      allow delete: if signedIn()
+        && resource.data.uid == request.auth.uid;
+    }
+
+    // 구매 원장. 쓰기는 서버 함수만. 본인 기록은 읽을 수 있다.
+    match /purchaseRecords/{id} {
+      allow read: if isAdmin()
+        || (signedIn() && resource.data.uid == request.auth.uid);
+      allow write: if false;
+    }
+
+    // 숙제 전송 기록. 학생 수와 그때 빠진 노란별.
+    match /homeworkSends/{id} {
+      allow read: if isAdmin()
+        || (signedIn() && resource.data.uid == request.auth.uid);
+      allow write: if false;
+    }
+
+    // 정규화 이메일 → uid. 친구·선생 찾기용. 본인 이메일만 씀.
+    match /emailIndex/{emailKey} {
+      allow read: if signedIn();
+      allow create, update: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.email is string
+        && request.resource.data.email == emailKey;
+      allow delete: if signedIn()
+        && resource.data.uid == request.auth.uid;
+    }
+
+    // 콘솔에서 admins/{내uid} 문서를 만들면 개발자 선물 발송 가능.
+    match /admins/{uid} {
+      allow read: if isMe(uid);
+      allow write: if false;
+    }
+
+    // 만능 별 선물. 만들기는 관리자(admins/{uid})만. 받기는 본인만 수령 표시.
+
+    // 선생님 → 학생 숙제
+    match /assignments/{id} {
+      allow create: if signedIn()
+        && request.resource.data.teacherUid == request.auth.uid
+        && request.resource.data.studentUid is string
+        && request.resource.data.studentUid != request.auth.uid
+        && request.resource.data.status == 'assigned'
+        && request.resource.data.subject in ['math', 'word', 'grammar', 'science', 'korean', 'koreanVocab', 'history', 'social', 'nonfiction']
+        && request.resource.data.stageId is string
+        && request.resource.data.titleKo is string
+        && request.resource.data.titleKo.size() > 0 && request.resource.data.titleKo.size() <= 120
+        && isTeacherOfStudent(request.auth.uid, request.resource.data.studentUid);
+      allow read: if signedIn()
+        && (resource.data.teacherUid == request.auth.uid
+            || resource.data.studentUid == request.auth.uid);
+      allow update: if signedIn() && (
+        (
+          resource.data.studentUid == request.auth.uid
+          && resource.data.status == 'assigned'
+          && request.resource.data.status == 'completed'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'completedAt', 'completedScore'])
+          && (!('minScore' in resource.data) || request.resource.data.completedScore >= resource.data.minScore)
+          && request.resource.data.teacherUid == resource.data.teacherUid
+          && request.resource.data.studentUid == resource.data.studentUid
+          && request.resource.data.subject == resource.data.subject
+          && request.resource.data.stageId == resource.data.stageId
+          && request.resource.data.titleKo == resource.data.titleKo
+        ) || (
+          resource.data.studentUid == request.auth.uid
+          && resource.data.status == 'assigned'
+          && request.resource.data.status == 'missing'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'missingAt'])
+          && request.resource.data.teacherUid == resource.data.teacherUid
+          && request.resource.data.studentUid == resource.data.studentUid
+          && request.resource.data.stageId == resource.data.stageId
+          && request.resource.data.titleKo == resource.data.titleKo
+        ) || (
+          resource.data.teacherUid == request.auth.uid
+          && resource.data.status == 'assigned'
+          && request.resource.data.status == 'cancelled'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'cancelledAt'])
+          && request.resource.data.teacherUid == resource.data.teacherUid
+          && request.resource.data.studentUid == resource.data.studentUid
+          && request.resource.data.subject == resource.data.subject
+          && request.resource.data.stageId == resource.data.stageId
+          && request.resource.data.titleKo == resource.data.titleKo
+        )
+      );
+      allow delete: if signedIn()
+        && (resource.data.teacherUid == request.auth.uid
+            || resource.data.studentUid == request.auth.uid);
+    }
+
+    match /giftMails/{id} {
+      allow create: if isAdmin()
+        && request.resource.data.fromUid == request.auth.uid
+        && request.resource.data.toUid is string
+        && request.resource.data.toUid != request.auth.uid
+        && request.resource.data.redStars is int
+        && request.resource.data.redStars > 0
+        && request.resource.data.redStars <= 9999
+        && request.resource.data.claimed == false;
+      allow read: if signedIn()
+        && (resource.data.toUid == request.auth.uid
+            || resource.data.fromUid == request.auth.uid);
+      allow update: if signedIn()
+        && resource.data.toUid == request.auth.uid
+        && resource.data.claimed == false
+        && request.resource.data.claimed == true
+        && request.resource.data.toUid == resource.data.toUid
+        && request.resource.data.fromUid == resource.data.fromUid
+        && request.resource.data.redStars == resource.data.redStars;
+      allow delete: if signedIn()
+        && (resource.data.fromUid == request.auth.uid
+            || resource.data.toUid == request.auth.uid);
+    }
+
+    // 대결방 설정(문항·범위·인원 등)은 만든 뒤 바꿀 수 없다.
+    // 자동 대기 방의 방장만, 그 사람이 나갈 때 다른 참가자에게 넘긴다.
+    function duelRoomLockedKeys() {
+      return ['subject', 'stageIds', 'stageTitles', 'questions',
+        'settingsLocked', 'maxPlayers', 'questionCount', 'timeLimitMinutes', 'settleSeconds', 'createdAt',
+        'matchKind', 'visibility', 'band', 'startMode', 'listTitle', 'expiresAt', 'answerMode'];
+    }
+
+    function duelRoomMember() {
+      return request.auth.uid in resource.data.memberUids
+        || request.auth.uid in resource.data.members;
+    }
+
+    // 목록 조회는 listKey 일치만 본다. 쿼리는 규칙이 검사하는 필드를 모두 제약해야 한다.
+    // 문항이 없는 것은 생성 규칙과 duelListKeyUpdateOk가 지킨다.
+    function duelRoomListed() {
+      return resource.data.listKey == 'online:foundation:waiting'
+        || resource.data.listKey == 'online:standard:waiting'
+        || resource.data.listKey == 'online:advanced:waiting';
+    }
+
+    // 목록에 올라온 온라인 대기 방. 입장 검사에 쓴다.
+    function duelRoomPublicWaiting() {
+      return resource.data.matchKind == 'online'
+        && resource.data.visibility == 'listed'
+        && resource.data.status == 'waiting'
+        && resource.data.listKey is string
+        && resource.data.band is string
+        && resource.data.listKey == 'online:' + resource.data.band + ':waiting'
+        && !resource.data.keys().hasAny(['questions']);
+    }
+
+    // 목록 키는 만들 때 한 번만 넣고, 시작할 때 지운다.
+    function duelListKeyUpdateOk() {
+      return (
+          !resource.data.keys().hasAny(['listKey'])
+          && !request.resource.data.keys().hasAny(['listKey'])
+        ) || (
+          resource.data.keys().hasAny(['listKey'])
+          && !request.resource.data.keys().hasAny(['listKey'])
+        ) || (
+          resource.data.keys().hasAny(['listKey'])
+          && request.resource.data.keys().hasAny(['listKey'])
+          && request.resource.data.listKey == resource.data.listKey
+        );
+    }
+
+    function duelOnlineStrangerJoin() {
+      return duelRoomPublicWaiting()
+        && request.resource.data.status == 'waiting'
+        && request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['members', 'memberUids'])
+        && !(request.auth.uid in resource.data.memberUids)
+        && (
+          !(request.auth.uid in resource.data.members)
+          || resource.data.members[request.auth.uid].status != 'kicked'
+        )
+        && request.resource.data.memberUids.toSet()
+            .difference(resource.data.memberUids.toSet())
+            .hasOnly([request.auth.uid])
+        && resource.data.memberUids.toSet()
+            .difference(request.resource.data.memberUids.toSet()).size() == 0
+        && request.resource.data.members.diff(resource.data.members)
+            .affectedKeys().hasOnly([request.auth.uid])
+        && request.resource.data.members[request.auth.uid].uid == request.auth.uid
+        && request.resource.data.members[request.auth.uid].status == 'joined'
+        && resource.data.memberUids.size() < resource.data.maxPlayers;
+    }
+
+    // 방장 넘김은 자동 대기 방에서, 나가거나 부재가 된 방장만 대상으로 한다.
+    function duelHostUidOk() {
+      return request.resource.data.hostUid == resource.data.hostUid
+        || (
+          resource.data.matchKind == 'online'
+          && resource.data.status == 'waiting'
+          && request.resource.data.status == 'waiting'
+          && resource.data.startMode == 'auto'
+          && request.auth.uid in resource.data.memberUids
+          && !(resource.data.hostUid in request.resource.data.memberUids)
+          && request.resource.data.hostUid in resource.data.memberUids
+          && request.resource.data.hostUid in request.resource.data.memberUids
+          && request.resource.data.members[resource.data.hostUid].status in ['left', 'absent']
+        );
+    }
+
+    // 15분이 지난 공개 대기 방은 채널을 연 사람이 한 번 닫는다.
+    function duelOnlineExpire() {
+      return duelRoomPublicWaiting()
+        && resource.data.expiresAt is timestamp
+        && request.time >= resource.data.expiresAt
+        && request.resource.data.status == 'cancelled'
+        && request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['status', 'listKey'])
+        && !request.resource.data.keys().hasAny(['listKey']);
+    }
+
+    match /duelRooms/{id} {
+      allow create: if signedIn()
+        && request.resource.data.hostUid == request.auth.uid
+        && request.resource.data.memberUids == [request.auth.uid]
+        && request.resource.data.members.keys().hasOnly([request.auth.uid])
+        && request.resource.data.status == 'waiting'
+        && (
+          !request.resource.data.keys().hasAny(['listKey'])
+          || (
+            request.resource.data.matchKind == 'online'
+            && request.resource.data.band is string
+            && request.resource.data.listKey == 'online:' + request.resource.data.band + ':waiting'
+            && !request.resource.data.keys().hasAny(['questions'])
+            && request.resource.data.expiresAt is timestamp
+            && request.resource.data.expiresAt > request.time
+            && request.resource.data.expiresAt < request.time + duration.value(60, 'm')
+          )
+        );
+      // 멤버는 친구 방도 읽는다. 모르는 사람은 대기 목록 키가 있는 방만 읽는다.
+      allow read: if signedIn()
+        && (duelRoomMember() || duelRoomListed());
+      allow update: if signedIn()
+        && duelListKeyUpdateOk()
+        && duelHostUidOk()
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(duelRoomLockedKeys())
+        && (
+          request.auth.uid in resource.data.memberUids
+          || (
+            // 초대가 만료(absent)된 뒤 수락하는 경우: 자기 칸만 바꾸고 자기 uid만 추가
+            request.auth.uid in resource.data.members
+            && resource.data.members[request.auth.uid].status != 'kicked'
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['members', 'memberUids'])
+            && request.resource.data.members.diff(resource.data.members).affectedKeys().hasOnly([request.auth.uid])
+            && request.resource.data.memberUids.toSet().difference(resource.data.memberUids.toSet()).hasOnly([request.auth.uid])
+            && resource.data.memberUids.toSet().difference(request.resource.data.memberUids.toSet()).size() == 0
+          )
+          || duelOnlineStrangerJoin()
+          || duelOnlineExpire()
+        );
+      allow delete: if signedIn() && resource.data.hostUid == request.auth.uid;
+
+      match /paper/{paperId} {
+        function duelPaperRoom() {
+          return get(/databases/$(database)/documents/duelRooms/$(id)).data;
+        }
+        allow read: if signedIn()
+          && (request.auth.uid in duelPaperRoom().memberUids
+            || request.auth.uid in duelPaperRoom().members);
+        allow create: if signedIn()
+          && paperId == 'current'
+          && request.resource.data.hostUid == request.auth.uid
+          && duelPaperRoom().hostUid == request.auth.uid
+          && request.resource.data.questions is list
+          && request.resource.data.questions.size() > 0
+          && request.resource.data.questions.size() <= 50;
+        allow update, delete: if false;
+      }
+    }
+
+    match /duelInvites/{id} {
+      allow create: if signedIn()
+        && request.resource.data.fromUid == request.auth.uid
+        && request.resource.data.toUid is string
+        && request.resource.data.toUid != request.auth.uid
+        && request.resource.data.roomId is string;
+      allow read: if signedIn()
+        && (resource.data.fromUid == request.auth.uid
+            || resource.data.toUid == request.auth.uid);
+      allow update: if signedIn()
+        && (resource.data.fromUid == request.auth.uid
+            || resource.data.toUid == request.auth.uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'respondedAt']);
+      allow delete: if signedIn()
+        && (resource.data.fromUid == request.auth.uid
+            || resource.data.toUid == request.auth.uid);
+    }
+  }
+}

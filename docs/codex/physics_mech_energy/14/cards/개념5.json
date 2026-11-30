@@ -1,0 +1,20 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "음원이 관찰자에게 다가오면 음원이 내는 소리의 진동수 자체가 커진다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "음원의 진동수는 그대로이다. 달라지는 것은 관찰자 쪽에 도달하는 파장(또는 관찰자가 만나는 파면의 수)이고, 그 결과 관측 진동수가 달라진다.",
+  "distractor_reasons": "음원 자체의 진동수가 바뀐다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "음원이 관찰자에게 다가오면 음원이 내는 소리의 진동수 자체가 커진다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

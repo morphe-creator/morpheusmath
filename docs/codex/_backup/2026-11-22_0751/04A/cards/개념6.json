@@ -1,0 +1,20 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "만유인력은 무거운 물체가 가벼운 물체를 한쪽으로만 당기는 힘이다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "만유인력은 질량이 있는 두 물체가 서로를 같은 크기로 당기는 힘이다. 방향은 서로를 잇는 선을 따른다.",
+  "distractor_reasons": "지구가 사과만 당긴다고 보았다. 사과도 지구를 같은 크기의 힘으로 당긴다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "만유인력은 무거운 물체가 가벼운 물체를 한쪽으로만 당기는 힘이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

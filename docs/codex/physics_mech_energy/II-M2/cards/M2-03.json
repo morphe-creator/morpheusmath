@@ -1,0 +1,45 @@
+{
+  "id": "M2-03",
+  "printed_label": "3",
+  "goal": "비열과 잠열의 연결",
+  "stem": "$-20\\,^{\\circ}\\mathrm{C}$의 얼음 $1\\,\\mathrm{kg}$을 모두 $0\\,^{\\circ}\\mathrm{C}$의 물로 만드는 데 필요한 열은? (얼음의 비열 $2.1\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$)",
+  "options": [
+    "$3.36\\times 10^{5}\\,\\mathrm{J}$",
+    "$4.2\\times 10^{4}\\,\\mathrm{J}$",
+    "$2.94\\times 10^{5}\\,\\mathrm{J}$",
+    "$3.78\\times 10^{5}\\,\\mathrm{J}$",
+    "$4.2\\times 10^{5}\\,\\mathrm{J}$"
+  ],
+  "answer": "④",
+  "solution": "얼음 가열 $mc\\Delta T=4.2\\times 10^{4}\\,\\mathrm{J}$, 융해 $mL=3.36\\times 10^{5}\\,\\mathrm{J}$이므로 합은 $3.78\\times 10^{5}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①얼음의 온도를 높이는 열을 빠뜨렸다. ②녹이는 데 필요한 열을 빠뜨렸다. ③두 열의 차를 구하였다. ⑤얼음 대신 물의 비열을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$-20\\,^{\\circ}\\mathrm{C}$의 얼음 $1\\,\\mathrm{kg}$을 모두 $0\\,^{\\circ}\\mathrm{C}$의 물로 만드는 데 필요한 열은? (얼음의 비열 $2.1\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "얼음의 온도를 높이는 열을 빠뜨렸다.",
+    "녹이는 데 필요한 열을 빠뜨렸다.",
+    "두 열의 차를 구하였다.",
+    "얼음 대신 물의 비열을 썼다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "원 궤도를 도는 인공위성을 잡아 주는 새로운 종류의 힘이 따로 있다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "위성을 원 궤도에 잡아 두는 힘은 지구와 위성 사이 만유인력이다. 이 만유인력이 구심력의 역할을 한다. 새로운 종류의 힘이 생기는 것이 아니다.",
+  "distractor_reasons": "구심력을 만유인력과 다른 새 힘으로 보았다. 구심력은 알짜힘에 붙인 이름이다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "원 궤도를 도는 인공위성을 잡아 주는 새로운 종류의 힘이 따로 있다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

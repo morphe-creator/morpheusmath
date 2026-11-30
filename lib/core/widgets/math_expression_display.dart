@@ -342,7 +342,8 @@ class MathExpressionDisplay extends StatelessWidget {
 
   /// 행렬·분수 렌더 전 문자열 정규화 (JSON 이스케이프·쉼표 표기·근호·극한 통일 등).
   static String normalizeMathExpression(String raw) {
-    var s = raw;
+    // 저작 데이터의 분수 빗금(U+2044)도 기존 세로형 분수 파서로 보낸다.
+    var s = raw.replaceAll('⁄', '/');
     if (s.contains(r'\n')) {
       s = s.replaceAll(r'\n', '\n');
     }

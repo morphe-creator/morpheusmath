@@ -1,0 +1,64 @@
+{
+  "id": "M2-05",
+  "printed_label": "5",
+  "goal": "변위·속도·가속도의 관계(위치-시간 그래프)",
+  "stem": "그림은 단진동하는 물체의 위치 $x$를 시간 $t$에 따라 나타낸 것이다. $x$는 평형 위치에서 오른쪽을 $+$로 잡았다. p 순간 물체의 운동 상태로 옳은 것은?",
+  "options": [
+    "속도는 최대이고 가속도는 0이다",
+    "속도는 0이고 가속도는 왼쪽으로 최대이다",
+    "속도와 가속도가 모두 0이다",
+    "속도는 0이고 가속도는 오른쪽으로 최대이다",
+    "속도와 가속도가 모두 최대이다"
+  ],
+  "answer": "②",
+  "solution": "p에서 $x=+A$(오른쪽 끝)이다. 그래프가 꼭대기에서 평평하므로 속도는 0이고, $a=-\\dfrac{k}{m}x$이므로 가속도는 왼쪽으로 최대이다.",
+  "distractor_reasons": "①평형 위치(q)의 상태이다. ③양 끝에서 가속도는 최대이다. ④가속도는 변위와 반대 방향이다. ⑤양 끝에서 속도는 0이다.",
+  "kind": "선택",
+  "resource_id": "IIIM-shm-xt",
+  "function_domain": "",
+  "given_conditions": "그림은 단진동하는 물체의 위치 $x$를 시간 $t$에 따라 나타낸 것이다. $x$는 평형 위치에서 오른쪽을 $+$로 잡았다. p 순간 물체의 운동 상태로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "평형 위치(q)의 상태이다.",
+    "양 끝에서 가속도는 최대이다.",
+    "가속도는 변위와 반대 방향이다.",
+    "양 끝에서 속도는 0이다."
+  ],
+  "_fresh": true,
+  "units": [
+    "12"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/IIIM-shm-xt.png",
+      "alt_text": "위치-시간 그래프: p는 +A, q는 평형 위치, r은 −A",
+      "caption": "단진동하는 물체의 위치 x-시간 t 그래프. 평형 위치가 0, 오른쪽이 +. 한 주기 T 동안 p(t = T/4, x = +A), q(t = T/2, x = 0, 왼쪽으로 지나는 중), r(t = 3T/4, x = −A).",
+      "sha256": "b78c7dd7a5218b40f25730fa0b7cad69ab7bc395305a759eda2257eb872eb7b6",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/IIIM-shm-xt.png",
+      "description": "단진동하는 물체의 위치 x-시간 t 그래프. 평형 위치가 0, 오른쪽이 +. 한 주기 T 동안 p(t = T/4, x = +A), q(t = T/2, x = 0, 왼쪽으로 지나는 중), r(t = 3T/4, x = −A).",
+      "given_conditions": "위치-시간 그래프: p는 +A, q는 평형 위치, r은 −A",
+      "construction_only": {},
+      "sha256": "b78c7dd7a5218b40f25730fa0b7cad69ab7bc395305a759eda2257eb872eb7b6",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

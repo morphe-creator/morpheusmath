@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "질량 $0.5\\,\\mathrm{kg}$인 물의 열용량은? (물의 비열은 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$)",
+  "options": [
+    "$4.2\\times 10^{3}\\,\\mathrm{J/K}$",
+    "$2.1\\times 10^{3}\\,\\mathrm{J/K}$",
+    "$8.4\\times 10^{3}\\,\\mathrm{J/K}$",
+    "$2.1\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$2.1\\times 10^{2}\\,\\mathrm{J/K}$"
+  ],
+  "answer": "②",
+  "solution": "$C=mc=0.5\\times 4.2\\times 10^{3}=2.1\\times 10^{3}\\,\\mathrm{J/K}$이다.",
+  "distractor_reasons": "①질량을 곱하지 않았다. ③질량으로 나누었다. ④값은 맞지만 단위를 비열의 단위로 적었다. ⑤지수를 한 자리 잘못 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $0.5\\,\\mathrm{kg}$인 물의 열용량은? (물의 비열은 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량을 곱하지 않았다.",
+    "질량으로 나누었다.",
+    "값은 맞지만 단위를 비열의 단위로 적었다.",
+    "지수를 한 자리 잘못 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

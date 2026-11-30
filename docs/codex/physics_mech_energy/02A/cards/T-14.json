@@ -1,0 +1,92 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "같은 위치에서 같은 속력 $20\\,\\mathrm{m/s}$로, 한 공은 지면과 $30^{\\circ}$, 다른 공은 $60^{\\circ}$로 동시에 던진다. 옳은 것은? (단, $g=10\\,\\mathrm{m/s^{2}}$, 같은 높이의 지면에 떨어진다.)",
+  "options": [
+    "$30^{\\circ}$로 던진 공의 수평 도달 거리가 더 크다",
+    "두 공은 같은 시각에 땅에 닿는다",
+    "$60^{\\circ}$로 던진 공의 수평 도달 거리가 더 크다",
+    "두 공의 최고점 높이가 같다",
+    "두 공의 수평 도달 거리는 같고, $60^{\\circ}$로 던진 공이 더 늦게 땅에 닿는다"
+  ],
+  "answer": "⑤",
+  "solution": "수평 도달 거리는 $R=\\dfrac{v_{0}^{2}\\sin 2\\theta}{g}$로 같고, 체공 시간 $t=\\dfrac{2v_{0}\\sin\\theta}{g}$는 $\\sin 60^{\\circ}>\\sin 30^{\\circ}$이므로 $60^{\\circ}$가 더 길다($2\\sqrt{3}\\,\\mathrm{s}$와 $2\\,\\mathrm{s}$). 최고점 높이도 $60^{\\circ}$가 더 높다.",
+  "distractor_reasons": "①각이 낮으면 항상 더 멀다고 보았다. ②체공 시간이 각에 무관하다고 보았다. ③각이 높으면 항상 더 멀다고 보았다. ④도달 거리와 최고점 높이를 같은 것으로 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T14",
+  "function_domain": "",
+  "given_conditions": "같은 위치에서 같은 속력 $20\\,\\mathrm{m/s}$로, 한 공은 지면과 $30^{\\circ}$, 다른 공은 $60^{\\circ}$로 동시에 던진다. 옳은 것은? (단, $g=10\\,\\mathrm{m/s^{2}}$, 같은 높이의 지면에 떨어진다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "각이 낮으면 항상 더 멀다고 보았다.",
+    "체공 시간이 각에 무관하다고 보았다.",
+    "각이 높으면 항상 더 멀다고 보았다.",
+    "도달 거리와 최고점 높이를 같은 것으로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta1": 30,
+      "theta2": 60
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "pair": [
+        [
+          30,
+          60
+        ]
+      ]
+    },
+    "answer_rule": "R same, t(60)>t(30)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T14.png",
+      "alt_text": "같은 속력 20 m/s, 30°와 60°. R는 같고 t와 H는 60°가 더 큼.",
+      "caption": "같은 위치에서 같은 속력으로 30°와 60°로 동시에 던진 두 궤적.",
+      "sha256": "605137d937be0bf468f4330716cb67e6460f9e0e4185f59750617f40b01b5956",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T14.png",
+      "description": "같은 위치에서 같은 속력으로 30°와 60°로 동시에 던진 두 궤적.",
+      "given_conditions": "같은 속력 20 m/s, 30°와 60°. R는 같고 t와 H는 60°가 더 큼.",
+      "construction_only": {
+        "v0": 20,
+        "thetas": [
+          30,
+          60
+        ],
+        "R": 34.64101615137754,
+        "H30": 5,
+        "H60": 15,
+        "T30": 2,
+        "T60": 3.4641016151377544
+      },
+      "sha256": "605137d937be0bf468f4330716cb67e6460f9e0e4185f59750617f40b01b5956",
+      "question_refs": [
+        "T-14"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

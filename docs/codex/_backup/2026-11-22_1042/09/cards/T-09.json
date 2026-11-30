@@ -1,0 +1,52 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "피스톤이 있는 실린더 속 기체가 $1000\\,\\mathrm{J}$의 열을 흡수하는 동안 내부 에너지가 $600\\,\\mathrm{J}$ 증가하였다. 기체가 외부에 한 일은?",
+  "options": [
+    "$1600\\,\\mathrm{J}$",
+    "$600\\,\\mathrm{J}$",
+    "$1000\\,\\mathrm{J}$",
+    "$-400\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$"
+  ],
+  "answer": "⑤",
+  "solution": "$W=Q-\\Delta U=1000-600=400\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①두 값을 더하였다. ②내부 에너지 변화를 일로 보았다. ③흡수한 열을 모두 일로 보았다. ④부호를 반대로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "피스톤이 있는 실린더 속 기체가 $1000\\,\\mathrm{J}$의 열을 흡수하는 동안 내부 에너지가 $600\\,\\mathrm{J}$ 증가하였다. 기체가 외부에 한 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 값을 더하였다.",
+    "내부 에너지 변화를 일로 보았다.",
+    "흡수한 열을 모두 일로 보았다.",
+    "부호를 반대로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Q": 1000,
+      "dU": 600
+    },
+    "params": {
+      "Q": 1000,
+      "dU": 600
+    },
+    "answer_rule": "Q-ΔU"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

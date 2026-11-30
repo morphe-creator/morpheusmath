@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "겨울철 난방기를 창 아래쪽 바닥 가까이에 설치하는 것과 가장 관계있는 열의 전달 방법은?",
+  "options": [
+    "대류",
+    "전도",
+    "복사",
+    "선팽창",
+    "열평형"
+  ],
+  "answer": "①",
+  "solution": "데워진 공기는 밀도가 작아져 올라가고 찬 공기가 내려온다. 난방기를 아래에 두면 방 전체에 공기의 순환, 곧 대류가 일어난다.",
+  "distractor_reasons": "②방 안 공기 전체를 데우는 것은 공기가 이동하는 대류이다. ③난방기 근처에서 복사도 일어나지만, 설치 위치를 정하는 것은 공기의 순환이다. ④선팽창은 고체의 길이 변화이다. ⑤열평형은 열 전달의 결과 상태이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "겨울철 난방기를 창 아래쪽 바닥 가까이에 설치하는 것과 가장 관계있는 열의 전달 방법은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방 안 공기 전체를 데우는 것은 공기가 이동하는 대류이다.",
+    "난방기 근처에서 복사도 일어나지만, 설치 위치를 정하는 것은 공기의 순환이다.",
+    "선팽창은 고체의 길이 변화이다.",
+    "열평형은 열 전달의 결과 상태이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

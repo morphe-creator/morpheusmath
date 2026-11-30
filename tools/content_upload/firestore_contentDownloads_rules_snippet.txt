@@ -1,0 +1,16 @@
+// 검토용 초안 — firestore.rules 의 `match /users/{uid} { ... }` 블록 안에 넣는다.
+// (isMe(uid) 는 기존 firestore.rules 의 함수를 그대로 사용)
+      match /contentDownloads/{fileId} {
+        allow read: if isMe(uid);
+        allow create: if isMe(uid)
+          && request.resource.data.keys().hasOnly(['firstAt', 'lastAt', 'count', 'paidCount', 'sha'])
+          && request.resource.data.count == 1
+          && request.resource.data.paidCount == 0;
+        // 다시 받기: 횟수는 1씩만 증가, firstAt 은 바꿀 수 없음
+        allow update: if isMe(uid)
+          && request.resource.data.keys().hasOnly(['firstAt', 'lastAt', 'count', 'paidCount', 'sha'])
+          && request.resource.data.firstAt == resource.data.firstAt
+          && request.resource.data.count == resource.data.count + 1
+          && request.resource.data.paidCount >= resource.data.paidCount;
+        allow delete: if false; // 기록을 지워 다시 무료로 받는 것 방지
+      }

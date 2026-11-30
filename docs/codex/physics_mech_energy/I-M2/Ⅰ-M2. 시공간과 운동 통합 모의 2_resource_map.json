@@ -1,0 +1,252 @@
+{
+  "temporary_filename": "Ⅰ-M2. 시공간과 운동 통합 모의 2.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-I-M2 · [12역학01-01]~[12역학01-06]",
+  "resources": {
+    "P-M2-01": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-01.png",
+      "description": "마찰이 없는 빗면에서 알짜힘은 중력의 빗면 성분 $mg\\sin\\theta$이다. 가속도는 $g\\sin\\theta$이다.",
+      "given_conditions": "기울기 θ인 마찰 없는 빗면과 물체, 중력·수직항력·빗면 성분.",
+      "construction_only": {},
+      "sha256": "a32aa116b776142da49db8ace1db9ee281e5ac0db9eddebf830b6576066bf7d2",
+      "question_refs": [
+        "P-M2-01"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M2-01.png",
+        "alt_text": "마찰 없는 빗면 위의 물체와 힘",
+        "caption": "마찰이 없는 빗면에서 알짜힘은 중력의 빗면 성분 $mg\\sin\\theta$이다. 가속도는 $g\\sin\\theta$이다.",
+        "sha256": "a32aa116b776142da49db8ace1db9ee281e5ac0db9eddebf830b6576066bf7d2",
+        "plot_x_range": null
+      }
+    },
+    "P-M2-05": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-05.png",
+      "description": "등속 원운동의 알짜힘은 $F_{\\mathrm{net}}=mv^{2}/r$이고, 그 순간 원의 중심을 향한다. 속력이 일정해도 알짜힘은 $0$이 아니다.",
+      "given_conditions": "원 위를 등속 원운동하는 물체. 접선 속도과 중심 방향 알짜힘.",
+      "construction_only": {},
+      "sha256": "87dbc4425ff022e4c6f2bacdab7c9f6571d9796d381ead82a30f125608cb99f4",
+      "question_refs": [
+        "P-M2-05"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M2-05.png",
+        "alt_text": "등속 원운동하는 물체와 중심 방향 알짜힘",
+        "caption": "등속 원운동의 알짜힘은 $F_{\\mathrm{net}}=mv^{2}/r$이고, 그 순간 원의 중심을 향한다. 속력이 일정해도 알짜힘은 $0$이 아니다.",
+        "sha256": "87dbc4425ff022e4c6f2bacdab7c9f6571d9796d381ead82a30f125608cb99f4",
+        "plot_x_range": null
+      }
+    },
+    "P-M2-06": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-06.png",
+      "description": "최하점에서 장력은 위, 중력은 아래이고 $F_{\\text{장력}}-mg=mv^{2}/L$이다. 따라서 장력은 무게보다 크다.",
+      "given_conditions": "단진자 추가 최하점을 지날 때 장력(위)과 중력(아래).",
+      "construction_only": {},
+      "sha256": "ac3a264adab11481e5f76f6ae2ffb71ff7476250b258da1bf54c38f9ddbef443",
+      "question_refs": [
+        "P-M2-06"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M2-06.png",
+        "alt_text": "최하점을 지나는 단진자의 장력과 중력",
+        "caption": "최하점에서 장력은 위, 중력은 아래이고 $F_{\\text{장력}}-mg=mv^{2}/L$이다. 따라서 장력은 무게보다 크다.",
+        "sha256": "ac3a264adab11481e5f76f6ae2ffb71ff7476250b258da1bf54c38f9ddbef443",
+        "plot_x_range": null
+      }
+    },
+    "P-M2-13": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-13.png",
+      "description": "저울 눈금은 수직항력 $N$이다. 가속의 방향을 읽고, 위로 가속이면 $N=m(g+a)$, 아래로 가속이면 $N=m(g-a)$이다.",
+      "given_conditions": "저울 위에 선 사람이 있는 엘리베이터. 가속도의 방향은 문항을 따른다.",
+      "construction_only": {},
+      "sha256": "f4ff24339979cdec4c0ad9b22bd2487ce8d2c1a9d36184d427ea1f334363fde2",
+      "question_refs": [
+        "P-M2-13"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M2-13.png",
+        "alt_text": "저울이 있는 엘리베이터",
+        "caption": "저울 눈금은 수직항력 $N$이다. 가속의 방향을 읽고, 위로 가속이면 $N=m(g+a)$, 아래로 가속이면 $N=m(g-a)$이다.",
+        "sha256": "f4ff24339979cdec4c0ad9b22bd2487ce8d2c1a9d36184d427ea1f334363fde2",
+        "plot_x_range": null
+      }
+    },
+    "P-M2-17": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-17.png",
+      "description": "연직과 각 $\\theta$인 위치에서 최하점까지 내려온 높이는 $h=L(1-\\cos\\theta)$이다. 역학적 에너지가 보존되므로 $mgh=\\frac{1}{2}mv^{2}$이다.",
+      "given_conditions": "단진자의 한쪽 끝과 최하점, 내려온 높이 h.",
+      "construction_only": {},
+      "sha256": "437a23575c26ce3165fa97be78e793f1a4494c1d6b7bd1650c2428e1f0caf621",
+      "question_refs": [
+        "P-M2-17"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M2-17.png",
+        "alt_text": "단진자의 한쪽 끝과 최하점, 내려온 높이",
+        "caption": "연직과 각 $\\theta$인 위치에서 최하점까지 내려온 높이는 $h=L(1-\\cos\\theta)$이다. 역학적 에너지가 보존되므로 $mgh=\\frac{1}{2}mv^{2}$이다.",
+        "sha256": "437a23575c26ce3165fa97be78e793f1a4494c1d6b7bd1650c2428e1f0caf621",
+        "plot_x_range": null
+      }
+    },
+    "P-M2-20": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-20.png",
+      "description": "행성 주위 원 궤도이다. 궤도 반지름은 행성 중심에서 위성까지이고, 표면에서의 높이와 같다 두지 않는다.",
+      "given_conditions": "행성 반지름 R과 원 궤도. 궤도 반지름은 문항에 주어진 값을 쓴다.",
+      "construction_only": {},
+      "sha256": "3bb350048b0845415121c37826983b506bba4aa4fc7012476e22542db848561d",
+      "question_refs": [
+        "P-M2-20"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M2-20.png",
+        "alt_text": "행성 주위 반지름 2R인 원 궤도",
+        "caption": "행성 주위 원 궤도이다. 궤도 반지름은 행성 중심에서 위성까지이고, 표면에서의 높이와 같다 두지 않는다.",
+        "sha256": "3bb350048b0845415121c37826983b506bba4aa4fc7012476e22542db848561d",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "M2-01",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-M2-01"
+    },
+    {
+      "id": "M2-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M2-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M2-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M2-05",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-M2-05"
+    },
+    {
+      "id": "M2-06",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-M2-06"
+    },
+    {
+      "id": "M2-07",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M2-08",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M2-09",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M2-10",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M2-11",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M2-12",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M2-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-M2-13"
+    },
+    {
+      "id": "M2-14",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M2-15",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M2-16",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M2-17",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-M2-17"
+    },
+    {
+      "id": "M2-18",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M2-19",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M2-20",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-M2-20"
+    }
+  ]
+}

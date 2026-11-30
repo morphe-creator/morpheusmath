@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/services/digital_ink_service.dart';
+import 'package:morpheusmath/features/math_training/domain/special_equation_answer.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_control_bar.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_pad.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
@@ -23,6 +24,9 @@ class HandwritingAnswerSurface extends StatefulWidget {
     this.topLabel,
     this.topLabelColor,
     this.controlColor,
+    this.showSpecialSolutionKeys = false,
+    this.specialAnswerValue = '',
+    this.onSpecialSolution,
   });
 
   final int problemKey;
@@ -40,6 +44,9 @@ class HandwritingAnswerSurface extends StatefulWidget {
   final String? topLabel;
   final Color? topLabelColor;
   final Color? controlColor;
+  final bool showSpecialSolutionKeys;
+  final String specialAnswerValue;
+  final ValueChanged<String>? onSpecialSolution;
 
   @override
   State<HandwritingAnswerSurface> createState() =>
@@ -72,27 +79,76 @@ class _HandwritingAnswerSurfaceState extends State<HandwritingAnswerSurface> {
       hasTrailing: widget.trailingActions != null,
     );
 
+    final inkPad = AnswerInkPad(
+      key: _inkKey,
+      enabled: widget.enabled,
+      expand: true,
+      hideHeaderBar: true,
+      sideSymbols: widget.sideSymbols,
+      onSideSymbol: widget.onSideSymbol,
+      onRecognized: widget.onRecognized,
+      onInkChanged: _notifyInkChanged,
+      recognitionMode: widget.recognitionMode,
+      strokeColor: widget.strokeColor,
+    );
+
+    Widget controlTop() => SizedBox(
+      height: 40.0,
+      child: _CompactInkControlRow(
+        label: widget.topLabel,
+        labelColor: widget.topLabelColor,
+        controlColor: widget.controlColor,
+        recognizing: ink?.recognizing ?? false,
+        hasInk: ink?.hasInk ?? false,
+        enabled: widget.enabled,
+        onRecognize: _recognize,
+        onClear: _clear,
+      ),
+    );
+
+    Widget controlBottom() => AnswerInkControlBar(
+      recognizing: ink?.recognizing ?? false,
+      hasInk: ink?.hasInk ?? false,
+      enabled: widget.enabled,
+      onRecognize: _recognize,
+      onClear: _clear,
+      showEnterButton: widget.showEnterButton,
+      onEnterPressed: widget.onEnterPressed,
+      trailing: widget.trailingActions,
+    );
+
+    Widget specialRow() => Padding(
+      padding: const EdgeInsets.symmetric(vertical: 2),
+      child: _SpecialSolutionButtonRow(
+        enabled: widget.enabled,
+        value: widget.specialAnswerValue,
+        onSelected: (token) {
+          final next = widget.specialAnswerValue == token ? '' : token;
+          widget.onSpecialSolution?.call(next);
+        },
+      ),
+    );
+
     return LayoutBuilder(
       builder: (context, constraints) {
+        // 특수해 버튼이 있는 단원만 캔버스를 Expanded로 줄여
+        // 인식·지우기·정답확인 줄이 넘치지 않게 한다.
+        if (widget.showSpecialSolutionKeys) {
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (widget.controlsOnTop) controlTop(),
+              Expanded(child: inkPad),
+              specialRow(),
+              if (!widget.controlsOnTop) controlBottom(),
+            ],
+          );
+        }
+
         final topControlHeight = widget.controlsOnTop ? 40.0 : barHeight;
         final padHeight = (constraints.maxHeight - topControlHeight).clamp(
           48.0,
           4000.0,
-        );
-        final inkPad = SizedBox(
-          height: padHeight,
-          child: AnswerInkPad(
-            key: _inkKey,
-            enabled: widget.enabled,
-            expand: true,
-            hideHeaderBar: true,
-            sideSymbols: widget.sideSymbols,
-            onSideSymbol: widget.onSideSymbol,
-            onRecognized: widget.onRecognized,
-            onInkChanged: _notifyInkChanged,
-            recognitionMode: widget.recognitionMode,
-            strokeColor: widget.strokeColor,
-          ),
         );
 
         return Column(
@@ -112,7 +168,7 @@ class _HandwritingAnswerSurfaceState extends State<HandwritingAnswerSurface> {
                   onClear: _clear,
                 ),
               ),
-            inkPad,
+            SizedBox(height: padHeight, child: inkPad),
             if (!widget.controlsOnTop)
               AnswerInkControlBar(
                 recognizing: ink?.recognizing ?? false,
@@ -204,6 +260,66 @@ class _CompactInkControlRow extends StatelessWidget {
           label: Text(l10n.answerInkClear),
           style: buttonStyle,
         ),
+      ],
+    );
+  }
+}
+
+class _SpecialSolutionButtonRow extends StatelessWidget {
+  const _SpecialSolutionButtonRow({
+    required this.enabled,
+    required this.value,
+    required this.onSelected,
+  });
+
+  final bool enabled;
+  final String value;
+  final ValueChanged<String> onSelected;
+
+  @override
+  Widget build(BuildContext context) {
+    Widget button(String token, String label) {
+      final selected = parseSpecialEquationAnswer(value) ==
+          parseSpecialEquationAnswer(token);
+      return Expanded(
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 2),
+          child: Material(
+            color: !enabled
+                ? Colors.white10
+                : selected
+                ? Colors.amber.withValues(alpha: 0.3)
+                : Colors.white12,
+            borderRadius: BorderRadius.circular(6),
+            child: InkWell(
+              onTap: enabled ? () => onSelected(token) : null,
+              borderRadius: BorderRadius.circular(6),
+              child: SizedBox(
+                height: 28,
+                child: Center(
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      label,
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontWeight: FontWeight.w600,
+                        fontSize: 13,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+
+    return Row(
+      children: [
+        button(kNoSolutionToken, kNoSolutionLabel),
+        button(kInfiniteSolutionsToken, kInfiniteSolutionsLabel),
       ],
     );
   }

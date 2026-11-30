@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "속력이 일정한 엘리베이터와, 연직 위로 가속하는 엘리베이터를 비교할 때 옳은 것은? (같은 사람, 같은 저울)",
+  "options": [
+    "위로 가속할 때 저울 눈금이 더 크다",
+    "두 경우 저울 눈금이 같다",
+    "위로 가속할 때 저울 눈금이 더 작다",
+    "등속일 때만 관성력이 아래를 향한다",
+    "두 경우 모두 관성력이 위를 향한다"
+  ],
+  "answer": "①",
+  "solution": "속력이 일정하면 관성력이 없어 $N=mg$이다. 위로 가속하면 $N=m(g+a)$이므로 저울 눈금이 더 크다.",
+  "distractor_reasons": "②등속일 때는 $N=mg$, 위로 가속할 때는 $N=m(g+a)$로 더 크다. ③눈금이 작아지는 것은 아래로 가속할 때이다. ④등속에는 관성력이 없다. 위로 가속할 때 관성력이 아래를 향한다. ⑤등속에는 관성력이 없고, 위로 가속할 때 관성력은 아래이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "속력이 일정한 엘리베이터와, 연직 위로 가속하는 엘리베이터를 비교할 때 옳은 것은? (같은 사람, 같은 저울)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "등속일 때는 $N=mg$, 위로 가속할 때는 $N=m(g+a)$로 더 크다.",
+    "눈금이 작아지는 것은 아래로 가속할 때이다.",
+    "등속에는 관성력이 없다. 위로 가속할 때 관성력이 아래를 향한다.",
+    "등속에는 관성력이 없고, 위로 가속할 때 관성력은 아래이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

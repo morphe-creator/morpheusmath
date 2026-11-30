@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "파동이 진행할 때 매질의 입자는 파동과 함께 멀리 이동하지 않고 제자리에서 진동하며, 에너지가 전달된다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "파동은 매질의 진동이 이웃한 입자로 차례로 전달되는 현상이다. 매질은 제자리에서 진동하고, 에너지가 전달된다.",
+  "distractor_reasons": "매질의 입자가 파동과 함께 이동한다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "파동이 진행할 때 매질의 입자는 파동과 함께 멀리 이동하지 않고 제자리에서 진동하며, 에너지가 전달된다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

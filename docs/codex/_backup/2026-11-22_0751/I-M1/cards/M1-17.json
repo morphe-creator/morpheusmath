@@ -1,0 +1,45 @@
+{
+  "id": "M1-17",
+  "printed_label": "17",
+  "goal": "표면 탈출 속력 $v_{\\text{탈출}}=\\sqrt{2gR}$",
+  "stem": "가상 행성($g=10\\,\\mathrm{m\\,s^{-2}}$, $R=5.0\\times 10^{6}\\,\\mathrm{m}$) 표면에서 탈출 속력은?",
+  "options": [
+    "$5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$",
+    "$5.0\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$2.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "②",
+  "solution": "표면에서 $v_{\\text{탈출}}=\\sqrt{2gR}=\\sqrt{1.0\\times 10^{8}}=1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "①표면 바로 위 원 궤도 속력이다. 탈출 속력은 $\\sqrt{2}$배이다. ③$r=2R$ 궤도 속력이다. ④$2\\sqrt{gR}$처럼 $2$를 제곱근 밖에 두었다. ⑤$g$ 값을 속력으로 읽었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "가상 행성($g=10\\,\\mathrm{m\\,s^{-2}}$, $R=5.0\\times 10^{6}\\,\\mathrm{m}$) 표면에서 탈출 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "표면 바로 위 원 궤도 속력이다. 탈출 속력은 $\\sqrt{2}$배이다.",
+    "$r=2R$ 궤도 속력이다.",
+    "$2\\sqrt{gR}$처럼 $2$를 제곱근 밖에 두었다.",
+    "$g$ 값을 속력으로 읽었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "05"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,71 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "그림은 단진동하는 물체의 변위를 시간에 따라 나타낸 것이다. 점 ㄴ(변위가 최대인 점)에서 물체의 속도와 가속도로 옳은 것은?",
+  "options": [
+    "속도는 최대이고, 가속도는 0이다",
+    "속도는 0이고, 가속도는 음(−)의 방향으로 크기가 최대이다",
+    "속도는 0이고, 가속도는 0이다",
+    "속도는 0이고, 가속도는 양(+)의 방향으로 최대이다",
+    "속도와 가속도가 모두 최대이다"
+  ],
+  "answer": "②",
+  "solution": "변위가 최대인 점에서 물체는 방향을 바꾸므로 속도가 0이고, $a=-\\dfrac{k}{m}x$에 따라 가속도는 변위와 반대인 음(−)의 방향으로 크기가 최대이다.",
+  "distractor_reasons": "①평형 위치의 경우이다. ③변위가 최대이면 가속도도 최대이다. ④가속도는 변위와 반대 방향이다. ⑤속도는 0이다.",
+  "kind": "선택",
+  "resource_id": "P-T07",
+  "function_domain": "",
+  "given_conditions": "그림은 단진동하는 물체의 변위를 시간에 따라 나타낸 것이다. 점 ㄴ(변위가 최대인 점)에서 물체의 속도와 가속도로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "평형 위치의 경우이다.",
+    "변위가 최대이면 가속도도 최대이다.",
+    "가속도는 변위와 반대 방향이다.",
+    "속도는 0이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "graph": "x-t",
+      "point": "max"
+    },
+    "params": {
+      "graph": "x-t",
+      "point": "max"
+    },
+    "answer_rule": "v=0, a=-max"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T07.png",
+      "alt_text": "변위-시간 그래프, 점 ㄱ~ㄹ",
+      "caption": "단진동하는 물체의 변위-시간 그래프와 점 ㄱ~ㄹ",
+      "sha256": "a31e5c87810f25c3c6c26e14b75647d0184e14b0da4d751cc387f35211d2100c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T07.png",
+      "description": "단진동하는 물체의 변위-시간 그래프와 점 ㄱ~ㄹ",
+      "given_conditions": "변위-시간 그래프, 점 ㄱ~ㄹ",
+      "construction_only": {},
+      "sha256": "a31e5c87810f25c3c6c26e14b75647d0184e14b0da4d751cc387f35211d2100c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "선팽창 계수가 큰 금속 A와 작은 금속 B를 붙여 만든 곧은 바이메탈을 가열할 때의 변화로 옳은 것은?",
+  "options": [
+    "B가 바깥(볼록한 쪽)이 되도록 A 쪽으로 휜다",
+    "A가 바깥(볼록한 쪽)이 되도록 B 쪽으로 휜다",
+    "휘지 않고 길이만 늘어난다",
+    "A만 늘어나고 B는 줄어든다",
+    "어느 쪽으로 휘는지는 금속의 질량으로만 정해진다"
+  ],
+  "answer": "②",
+  "solution": "가열하면 두 금속이 모두 늘어나지만 선팽창 계수가 큰 A가 더 많이 늘어난다. 붙어 있으므로 길이가 긴 A가 바깥(볼록한 쪽)이 되도록 B 쪽으로 휜다. 냉각하면 반대로 휜다.",
+  "distractor_reasons": "①가열하면 더 많이 늘어나는 A가 바깥이 된다. ③두 금속이 늘어나는 길이가 달라 휜다. ④두 금속 모두 늘어나며, 늘어나는 정도가 다르다. ⑤휘는 방향은 선팽창 계수의 크기로 정해진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "선팽창 계수가 큰 금속 A와 작은 금속 B를 붙여 만든 곧은 바이메탈을 가열할 때의 변화로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "가열하면 더 많이 늘어나는 A가 바깥이 된다.",
+    "두 금속이 늘어나는 길이가 달라 휜다.",
+    "두 금속 모두 늘어나며, 늘어나는 정도가 다르다.",
+    "휘는 방향은 선팽창 계수의 크기로 정해진다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

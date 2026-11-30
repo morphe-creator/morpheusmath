@@ -1,0 +1,46 @@
+{
+  "id": "M2-08",
+  "printed_label": "8",
+  "goal": "원 궤도에서도 $T^{2}\\propto r^{3}$",
+  "stem": "같은 행성을 도는 두 원 궤도에서 반지름이 $2$배가 되면 주기는 몇 배가 되는가?",
+  "options": [
+    "$2\\sqrt{2}$배",
+    "$2$배",
+    "$4$배",
+    "$8$배",
+    "$\\sqrt{2}$배"
+  ],
+  "answer": "①",
+  "solution": "원 궤도에서도 케플러 제3법칙 $T^{2}\\propto r^{3}$이 성립한다. $r$이 $2$배이면 $T$는 $2^{3/2}=2\\sqrt{2}$배이다.",
+  "distractor_reasons": "②$T\\propto r$로 두었다. $T^{2}\\propto r^{3}$이므로 $T\\propto r^{3/2}$이다. ③$T\\propto r^{2}$로 두었다. ④$r$이 $4$배일 때의 값이다. $2^{3/2}=2\\sqrt{2}$이다. ⑤$T\\propto \\sqrt{r}$로 두었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성을 도는 두 원 궤도에서 반지름이 $2$배가 되면 주기는 몇 배가 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$T\\propto r$로 두었다. $T^{2}\\propto r^{3}$이므로 $T\\propto r^{3/2}$이다.",
+    "$T\\propto r^{2}$로 두었다.",
+    "$r$이 $4$배일 때의 값이다. $2^{3/2}=2\\sqrt{2}$이다.",
+    "$T\\propto \\sqrt{r}$로 두었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "04A",
+    "04B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

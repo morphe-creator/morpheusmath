@@ -1,0 +1,157 @@
+﻿
+Resolving dependencies...
+Downloading packages...
+00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/_tmp_choice_print_test.dart
+00:00 +0: print
+=== grammar normal choice_ab 정답=2
+다음 글의 (A), (B), (C)의 각 네모 안에서 어법에 맞는 표현을 골라 짝지은 것으로 가장 적절한 것은?
+(A) Neighbors who work together often develops / Neighbors who work together often develop stronger friendships and a greater sense of community.
+Children who visit the gardens learn (B) where their food actually come from / where their food actually comes from.
+Some cities have even converted abandoned lots into productive green spaces.
+Studies show that plants in crowded areas can reduce the temperature of nearby buildings.
+However, finding enough land for gardens remains the biggest challenge for city planners.
+If more people volunteer their time, urban gardens (C) could transforming the way / could transform the way cities look and feel.
+① (A) Neighbors who work together often develop   (B) where their food actually come from   (C) could transform the way
+② (A) Neighbors who work together often develop   (B) where their food actually comes from   (C) could transform the way
+③ (A) Neighbors who work together often develops   (B) where their food actually comes from   (C) could transforming the way
+④ (A) Neighbors who work together often develop   (B) where their food actually comes from   (C) could transforming the way
+⑤ (A) Neighbors who work together often develops   (B) where their food actually comes from   (C) could transform the way
+정답 ②: (A) Neighbors who work together often develop, (B) where their food actually comes from, (C) could transform the way
+(A) "Neighbors who work together often develop"이(가) 맞다. "Neighbors who work together often develops"은(는) 어법상 틀리다. (주어 Neighbors는 복수.)
+(B) "where their food actually comes from"이(가) 맞다. "where their food actually come from"은(는) 어법상 틀리다. (food는 단수.)
+(C) "could transform the way"이(가) 맞다. "could transforming the way"은(는) 어법상 틀리다. (조동사 뒤 동사원형.)
+
+=== grammar normal choice_ab 정답=5
+다음 글의 (A), (B), (C)의 각 네모 안에서 어법에 맞는 표현을 골라 짝지은 것으로 가장 적절한 것은?
+(A) Neighbors who work together often develop / Neighbors who work together often develops stronger friendships and a greater sense of community.
+Children who visit the gardens learn where their food actually comes from.
+Some cities (B) have even converted / have even converting abandoned lots into productive green spaces.
+Studies show that plants in crowded areas can reduce the temperature of nearby buildings.
+However, (C) finding enough land for gardens remains / finding enough land for gardens remain the biggest challenge for city planners.
+① (A) Neighbors who work together often develop   (B) have even converting   (C) finding enough land for gardens remains
+② (A) Neighbors who work together often develops   (B) have even converted   (C) finding enough land for gardens remains
+③ (A) Neighbors who work together often develop   (B) have even converted   (C) finding enough land for gardens remain
+④ (A) Neighbors who work together often develops   (B) have even converting   (C) finding enough land for gardens remains
+⑤ (A) Neighbors who work together often develop   (B) have even converted   (C) finding enough land for gardens remains
+정답 ⑤: (A) Neighbors who work together often develop, (B) have even converted, (C) finding enough land for gardens remains
+(A) "Neighbors who work together often develop"이(가) 맞다. "Neighbors who work together often develops"은(는) 어법상 틀리다. (주어 Neighbors는 복수.)
+(B) "have even converted"이(가) 맞다. "have even converting"은(는) 어법상 틀리다. (현재완료는 have + p.p.)
+(C) "finding enough land for gardens remains"이(가) 맞다. "finding enough land for gardens remain"은(는) 어법상 틀리다. (동명사 주어는 단수.)
+
+=== grammar high choice_combo 정답=2
+다음 글의 밑줄 친 (a)~(d) 중, 어법상 틀린 것을 모두 고른 것은?
+(a) Neighbors who work together often develop stronger friendships and a greater sense of community.
+Children who visit the gardens learn (b) where their food actually come from.
+Some cities (c) have even converted abandoned lots into productive green spaces.
+(d) Studies show what plants in crowded areas can reduce the temperature of nearby buildings.
+① c, d
+② b, d
+③ a, b, d
+④ b, c, d
+⑤ a, b
+틀린 것은 b, d.
+(a) "Neighbors who work together often develop" → 맞음. 어법에 맞는 표현이다.
+(b) "where their food actually come from" → 틀림. 맞는 표현은 "where their food actually comes from". (food는 단수.)
+(c) "have even converted" → 맞음. 어법에 맞는 표현이다.
+(d) "Studies show what plants" → 틀림. 맞는 표현은 "Studies show that plants". (show 뒤 완전한 절은 that.)
+
+=== grammar high choice_count 정답=4
+다음 글의 밑줄 친 (a)~(d) 중, 어법상 틀린 것의 개수는?
+These gardens provide fresh vegetables (a) what residents can harvest throughout the summer.
+Neighbors who work together often develop stronger friendships and a greater sense of community.
+Children who visit the gardens learn (b) where their food actually come from.
+Some cities (c) have even converted abandoned lots into productive green spaces.
+Studies show that plants in crowded areas can reduce the temperature of nearby buildings.
+However, finding enough land for gardens remains the biggest challenge for city planners.
+If more people volunteer their time, urban gardens (d) could transforming the way cities look and feel.
+① 0개
+② 1개
+③ 2개
+④ 3개
+⑤ 4개
+틀린 것은 a, b, d — 모두 3개.
+(a) "what residents can harvest" → 틀림. 맞는 표현은 "that residents can harvest". (선행사 vegetables를 받는 관계대명사 that.)
+(b) "where their food actually come from" → 틀림. 맞는 표현은 "where their food actually comes from". (food는 단수.)
+(c) "have even converted" → 맞음. 어법에 맞는 표현이다.
+(d) "could transforming the way" → 틀림. 맞는 표현은 "could transform the way". (조동사 뒤 동사원형.)
+
+=== vocab normal choice_ab 정답=2
+다음 글의 (A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말을 골라 짝지은 것으로 가장 적절한 것은?
+Urban gardens have become increasingly (A) popular / unpopular in many cities around the world.
+These gardens provide fresh vegetables that residents can harvest throughout the summer.
+Neighbors who work (B) together / separately often develop stronger friendships and a greater sense of community.
+Children who visit the gardens learn where their food actually comes from.
+Some cities have even converted abandoned lots into productive green spaces.
+Studies show that plants in crowded areas can reduce the temperature of nearby buildings.
+However, finding (C) little / enough land for gardens remains the biggest challenge for city planners.
+① (A) popular   (B) together   (C) little
+② (A) popular   (B) together   (C) enough
+③ (A) unpopular   (B) together   (C) enough
+④ (A) popular   (B) separately   (C) enough
+⑤ (A) unpopular   (B) together   (C) little
+정답 ②: (A) popular, (B) together, (C) enough
+(A) "popular"이(가) 문맥에 맞다. "unpopular"은(는) 문맥과 반대 뜻이라 어색하다.
+(B) "together"이(가) 문맥에 맞다. "separately"은(는) 문맥과 반대 뜻이라 어색하다.
+(C) "enough"이(가) 문맥에 맞다. "little"은(는) 문맥과 반대 뜻이라 어색하다.
+
+=== vocab normal choice_ab 정답=5
+다음 글의 (A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말을 골라 짝지은 것으로 가장 적절한 것은?
+Urban gardens have become (A) increasingly / decreasingly popular in many cities around the world.
+These gardens provide fresh vegetables that residents can harvest throughout the summer.
+Neighbors who work together often develop (B) stronger / weaker friendships and a greater sense of community.
+Children who visit the gardens learn where their food actually comes from.
+Some cities have even converted abandoned lots into productive green spaces.
+Studies show that plants in crowded areas can reduce the temperature of nearby buildings.
+However, finding enough land for gardens remains the biggest challenge for city planners.
+If more people volunteer their time, urban gardens could (C) transform / preserve the way cities look and feel.
+① (A) increasingly   (B) weaker   (C) preserve
+② (A) increasingly   (B) weaker   (C) transform
+③ (A) increasingly   (B) stronger   (C) preserve
+④ (A) decreasingly   (B) stronger   (C) transform
+⑤ (A) increasingly   (B) stronger   (C) transform
+정답 ⑤: (A) increasingly, (B) stronger, (C) transform
+(A) "increasingly"이(가) 문맥에 맞다. "decreasingly"은(는) 문맥과 반대 뜻이라 어색하다.
+(B) "stronger"이(가) 문맥에 맞다. "weaker"은(는) 문맥과 반대 뜻이라 어색하다.
+(C) "transform"이(가) 문맥에 맞다. "preserve"은(는) 문맥과 반대 뜻이라 어색하다.
+
+=== vocab high choice_combo 정답=2
+다음 글의 밑줄 친 (a)~(d) 중, 문맥상 낱말의 쓰임이 적절하지 않은 것을 모두 고른 것은?
+Urban gardens have become (a) more and more popular in many cities around the world.
+These gardens provide fresh vegetables that residents can harvest throughout the summer.
+Neighbors who work together often develop stronger friendships and a greater sense of community.
+Children who visit the gardens learn where their food actually comes from.
+Some cities have even converted (b) crowded lots into productive green spaces.
+Studies show that plants in (c) empty areas can reduce the temperature of nearby buildings.
+However, finding enough land for gardens remains the (d) smallest challenge for city planners.
+① c, d
+② b, c, d
+③ b, c
+④ b, d
+⑤ a, b, d
+틀린 것은 b, c, d.
+(a) "more and more" → 맞음. 원문 "increasingly"과 뜻이 통하는 유의어라 문맥에 맞다.
+(b) "crowded" → 틀림. 문맥상 "abandoned"의 반대 뜻이라 어색하다. 맞는 낱말은 "abandoned".
+(c) "empty" → 틀림. 문맥상 "crowded"의 반대 뜻이라 어색하다. 맞는 낱말은 "crowded".
+(d) "smallest" → 틀림. 문맥상 "biggest"의 반대 뜻이라 어색하다. 맞는 낱말은 "biggest".
+
+=== vocab high choice_count 정답=2
+다음 글의 밑줄 친 (a)~(d) 중, 문맥상 낱말의 쓰임이 적절하지 않은 것의 개수는?
+Studies show that plants in (a) empty areas can (b) reduce the temperature of nearby buildings.
+However, finding enough land for gardens remains the (c) biggest challenge for city planners.
+If more people volunteer their time, urban gardens could (d) change the way cities look and feel.
+① 0개
+② 1개
+③ 2개
+④ 3개
+⑤ 4개
+틀린 것은 a — 모두 1개.
+(a) "empty" → 틀림. 문맥상 "crowded"의 반대 뜻이라 어색하다. 맞는 낱말은 "crowded".
+(b) "reduce" → 맞음. 문맥에 맞는 낱말이다.
+(c) "biggest" → 맞음. 문맥에 맞는 낱말이다.
+(d) "change" → 맞음. 원문 "transform"과 뜻이 통하는 유의어라 문맥에 맞다.
+
+
+00:00 +1: All tests passed!
+
+
+

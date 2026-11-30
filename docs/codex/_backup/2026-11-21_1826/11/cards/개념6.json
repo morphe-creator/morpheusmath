@@ -1,0 +1,20 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "상자 속 분자 4개가 왼쪽과 오른쪽에 2개씩 나뉘는 경우의 수는, 4개가 모두 왼쪽에 모이는 경우의 수보다 많다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "2개씩 나뉘는 경우의 수는 6가지, 모두 왼쪽에 모이는 경우는 1가지이다. 고르게 퍼진 상태가 나타날 확률이 더 크다.",
+  "distractor_reasons": "모든 배열이 나타날 확률이 같으므로 두 상태의 확률도 같다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "상자 속 분자 4개가 왼쪽과 오른쪽에 2개씩 나뉘는 경우의 수는, 4개가 모두 왼쪽에 모이는 경우의 수보다 많다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

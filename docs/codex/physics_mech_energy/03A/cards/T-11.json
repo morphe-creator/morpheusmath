@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "가속도의 크기 $a_{c}=\\dfrac{v^{2}}{r}$과 $a=r\\omega^{2}$에 대한 설명으로 옳은 것은?",
+  "options": [
+    "같은 크기를 다른 양으로 나타낸 것이다",
+    "$a_{c}=\\dfrac{v^{2}}{r}$만 옳다",
+    "$a=r\\omega^{2}$만 옳다",
+    "두 값이 달라서 평균을 써야 한다",
+    "속력이 일정하면 둘 다 $0$이다"
+  ],
+  "answer": "①",
+  "solution": "$v=r\\omega$를 $\\dfrac{v^{2}}{r}$에 넣으면 $r\\omega^{2}$가 된다. 두 식은 같은 가속도를 다른 측정량으로 쓴 것이다.",
+  "distractor_reasons": "②$v=r\\omega$를 넣으면 $a=r\\omega^{2}$가 된다. ③두 식은 동치이다. ④두 식은 같은 값이다. ⑤속력이 일정해도 구심 가속도는 $0$이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "가속도의 크기 $a_{c}=\\dfrac{v^{2}}{r}$과 $a=r\\omega^{2}$에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v=r\\omega$를 넣으면 $a=r\\omega^{2}$가 된다.",
+    "두 식은 동치이다.",
+    "두 식은 같은 값이다.",
+    "속력이 일정해도 구심 가속도는 $0$이 아니다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "forms": 2
+    },
+    "params": {
+      "forms": 2
+    },
+    "answer_rule": "a=v^2/r = r omega^2"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

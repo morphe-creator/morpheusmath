@@ -36,6 +36,7 @@ import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/social/data/friend_repository.dart';
 import 'package:morpheusmath/features/social/data/inbox_notification_provider.dart';
 import 'package:morpheusmath/features/social/domain/inbox_notifications.dart';
+import 'package:morpheusmath/features/social/presentation/progress_friends_tabs.dart';
 import 'package:morpheusmath/features/social/presentation/widgets/inbox_bulk_widgets.dart';
 import 'package:morpheusmath/features/social/data/social_integrated_books.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
@@ -46,6 +47,7 @@ import 'package:morpheusmath/features/social/domain/social_models.dart';
 import 'package:morpheusmath/core/services/teacher_entitlement.dart';
 import 'package:morpheusmath/core/services/teacher_paywall.dart';
 import 'package:morpheusmath/features/social/presentation/assign_homework_sheet.dart';
+import 'package:morpheusmath/features/social/presentation/teacher_bulk_homework_screen.dart';
 import 'package:morpheusmath/features/social/presentation/school_record_page.dart';
 import 'package:morpheusmath/core/services/homework_play_session.dart';
 import 'package:morpheusmath/features/social/presentation/progress_owner_dialog.dart';
@@ -107,17 +109,18 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
   void _openInboxTabIfRequested() {
     if (!mounted) return;
     final tab = GoRouterState.of(context).uri.queryParameters['tab'];
-    if (tab == 'inbox') {
-      _tabs.index = 1;
+    final index = ProgressFriendsTabs.indexOf(tab);
+    if (index != null) {
+      _tabs.index = index;
     }
   }
 
   void _refreshInboxBadge() {
+    ref.invalidate(inboxNotificationCountsProvider);
     ref.invalidate(inboxNotificationCountProvider);
   }
 
-  int get _unreadInboxCount => InboxNotifications.total(
-    incomingRequests: _incoming.length,
+  int get _unreadInboxCount => InboxNotifications.inboxTabCount(
     unclaimedGifts: _gifts
         .where(
           (g) => InboxNotifications.isUnclaimedGift(
@@ -127,6 +130,9 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
         )
         .length,
     unreadMails: _inbox.where((m) => !m.read).length,
+    assignedHomework: _myHomework
+        .where((h) => h.status == HomeworkStatus.assigned)
+        .length,
   );
 
   Future<bool> _confirmDelete({
@@ -193,9 +199,7 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
         context: context,
         builder: (ctx) => AlertDialog(
           title: const Text('아직 받지 않은 선물'),
-          content: const Text(
-            '아직 받지 않은 만능 별이 있어 지울 수 없습니다. 먼저 「받기」를 눌러 주세요.',
-          ),
+          content: const Text('아직 받지 않은 만능 별이 있어 지울 수 없습니다. 먼저 「받기」를 눌러 주세요.'),
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(ctx),
@@ -1106,6 +1110,10 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
         context.push(
           '${AppRoutes.socialIntegrated}/quiz?unit=${Uri.encodeComponent(a.stageId)}&layer=practice$hwQ',
         );
+      case HomeworkSubject.nonfiction:
+        context.push(
+          '${AppRoutes.nonfictionTraining}/quiz/${Uri.encodeComponent(a.stageId)}?layer=check$hwQ',
+        );
     }
   }
 
@@ -1628,10 +1636,8 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
         .length;
     final claimedGiftCount = _gifts
         .where(
-          (g) => InboxNotifications.canBulkDeleteGift(
-            g,
-            locallyClaimed: claimed,
-          ),
+          (g) =>
+              InboxNotifications.canBulkDeleteGift(g, locallyClaimed: claimed),
         )
         .length;
     return ListView(
@@ -1777,6 +1783,11 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
                   onPressed: () => context.push(AppRoutes.adminGift),
                   child: const Text('관리자 창 열기'),
                 ),
+                const SizedBox(height: 8),
+                StarBurstButton(
+                  onPressed: () => context.push(AppRoutes.adminDeveloperInbox),
+                  child: const Text('받은 쪽지함'),
+                ),
               ],
             ),
           ),
@@ -1813,7 +1824,10 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
                           alignment: Alignment.centerRight,
                           padding: const EdgeInsets.only(right: 16),
                           color: const Color(0xFFC62828),
-                          child: const Icon(Icons.delete_outline, color: Colors.white),
+                          child: const Icon(
+                            Icons.delete_outline,
+                            color: Colors.white,
+                          ),
                         ),
                         child: ListTile(
                           contentPadding: EdgeInsets.zero,
@@ -1827,13 +1841,13 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
                                   onChanged: (_) => _toggleGiftSelected(g.id),
                                 )
                               : Icon(
-                            g.claimed || claimed.contains(g.id)
-                                ? Icons.card_giftcard
-                                : Icons.redeem,
-                            color: g.claimed || claimed.contains(g.id)
-                                ? const Color(0xFF748278)
-                                : const Color(0xFFA855F7),
-                          ),
+                                  g.claimed || claimed.contains(g.id)
+                                      ? Icons.card_giftcard
+                                      : Icons.redeem,
+                                  color: g.claimed || claimed.contains(g.id)
+                                      ? const Color(0xFF748278)
+                                      : const Color(0xFFA855F7),
+                                ),
                           title: Text(
                             g.subject,
                             style: const TextStyle(
@@ -1852,25 +1866,31 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
                           trailing: _selecting
                               ? null
                               : Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              if (g.claimed || claimed.contains(g.id))
-                                const Text(
-                                  '받음',
-                                  style: TextStyle(color: Color(0xFF748278)),
-                                )
-                              else
-                                TextButton(
-                                  onPressed: _busy ? null : () => _claimGift(g),
-                                  child: const Text('받기'),
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    if (g.claimed || claimed.contains(g.id))
+                                      const Text(
+                                        '받음',
+                                        style: TextStyle(
+                                          color: Color(0xFF748278),
+                                        ),
+                                      )
+                                    else
+                                      TextButton(
+                                        onPressed: _busy
+                                            ? null
+                                            : () => _claimGift(g),
+                                        child: const Text('받기'),
+                                      ),
+                                    IconButton(
+                                      tooltip: '삭제',
+                                      onPressed: _busy
+                                          ? null
+                                          : () => _deleteGiftMail(g),
+                                      icon: const Icon(Icons.delete_outline),
+                                    ),
+                                  ],
                                 ),
-                              IconButton(
-                                tooltip: '삭제',
-                                onPressed: _busy ? null : () => _deleteGiftMail(g),
-                                icon: const Icon(Icons.delete_outline),
-                              ),
-                            ],
-                          ),
                         ),
                       ),
                   ],
@@ -1901,7 +1921,10 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
                           alignment: Alignment.centerRight,
                           padding: const EdgeInsets.only(right: 16),
                           color: const Color(0xFFC62828),
-                          child: const Icon(Icons.delete_outline, color: Colors.white),
+                          child: const Icon(
+                            Icons.delete_outline,
+                            color: Colors.white,
+                          ),
                         ),
                         child: ListTile(
                           contentPadding: EdgeInsets.zero,
@@ -1912,13 +1935,13 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
                                   onChanged: (_) => _toggleMailSelected(m.id),
                                 )
                               : Icon(
-                            m.read
-                                ? Icons.mark_email_read_outlined
-                                : Icons.mark_email_unread,
-                            color: m.read
-                                ? const Color(0xFF748278)
-                                : const Color(0xFF92712E),
-                          ),
+                                  m.read
+                                      ? Icons.mark_email_read_outlined
+                                      : Icons.mark_email_unread,
+                                  color: m.read
+                                      ? const Color(0xFF748278)
+                                      : const Color(0xFF92712E),
+                                ),
                           title: Text(
                             m.subject,
                             style: TextStyle(
@@ -2026,6 +2049,23 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
     );
   }
 
+  /// 학생을 걸러 학년에 맞는 숙제를 한꺼번에 보내는 화면.
+  Future<void> _openBulkHomework() async {
+    if (!mounted || _students.isEmpty) return;
+    final teacherUid = ref.read(cloudSyncServiceProvider).currentUid ?? '';
+    final sent = await Navigator.of(context).push<int>(
+      MaterialPageRoute(
+        builder: (_) => TeacherBulkHomeworkScreen(
+          students: _students.map(_studentForDisplay).toList(),
+          teacherUid: teacherUid,
+        ),
+      ),
+    );
+    if (!mounted || sent == null) return;
+    setState(() => _message = '숙제 $sent건을 보냈습니다.');
+    await _reload();
+  }
+
   Widget _buildStudentsTab(EdgeInsets pad) {
     final isDeveloper = AdminConfig.isAdminEmail(
       ref.watch(googleAccountProvider)?.email,
@@ -2058,6 +2098,19 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
             );
           },
         ),
+        if (_students.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: FilledButton.icon(
+                key: const Key('open-bulk-homework'),
+                onPressed: _openBulkHomework,
+                icon: const Icon(Icons.groups_2_outlined),
+                label: const Text('숙제 일괄 전송'),
+              ),
+            ),
+          ),
         _SectionCard(
           title: '학생 생활기록부',
           child: _students.isEmpty

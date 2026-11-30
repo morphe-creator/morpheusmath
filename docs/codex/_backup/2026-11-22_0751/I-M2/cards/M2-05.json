@@ -1,0 +1,67 @@
+{
+  "id": "M2-05",
+  "printed_label": "5",
+  "goal": "원 운동의 알짜힘 $mv^{2}/r$",
+  "stem": "질량 $3\\,\\mathrm{kg}$인 물체가 반지름 $2\\,\\mathrm{m}$인 원 위를 속력 $6\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동한다. 알짜힘의 크기는?",
+  "options": [
+    "$18\\,\\mathrm{N}$",
+    "$9\\,\\mathrm{N}$",
+    "$36\\,\\mathrm{N}$",
+    "$54\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "④",
+  "solution": "등속 원운동의 알짜힘은 $F_{\\mathrm{net}}=\\dfrac{mv^{2}}{r}=\\dfrac{3\\times 36}{2}=54\\,\\mathrm{N}$이고, 중심을 향한다.",
+  "distractor_reasons": "①$F=mv/r$로 계산하였다. ②$F=mv$로 두었다. ③질량을 곱하지 않고 $v^{2}/r$만 구하였다. ⑤속력이 일정하면 알짜힘이 $0$이라고 보았다.",
+  "kind": "선택",
+  "resource_id": "P-M2-05",
+  "function_domain": "",
+  "given_conditions": "질량 $3\\,\\mathrm{kg}$인 물체가 반지름 $2\\,\\mathrm{m}$인 원 위를 속력 $6\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동한다. 알짜힘의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$F=mv/r$로 계산하였다.",
+    "$F=mv$로 두었다.",
+    "질량을 곱하지 않고 $v^{2}/r$만 구하였다.",
+    "속력이 일정하면 알짜힘이 $0$이라고 보았다."
+  ],
+  "_fresh": true,
+  "units": [
+    "01B",
+    "03A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-M2-05.png",
+      "alt_text": "등속 원운동하는 물체와 중심 방향 알짜힘",
+      "caption": "등속 원운동의 알짜힘은 $F_{\\mathrm{net}}=mv^{2}/r$이고, 그 순간 원의 중심을 향한다. 속력이 일정해도 알짜힘은 $0$이 아니다.",
+      "sha256": "87dbc4425ff022e4c6f2bacdab7c9f6571d9796d381ead82a30f125608cb99f4",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-05.png",
+      "description": "등속 원운동의 알짜힘은 $F_{\\mathrm{net}}=mv^{2}/r$이고, 그 순간 원의 중심을 향한다. 속력이 일정해도 알짜힘은 $0$이 아니다.",
+      "given_conditions": "원 위를 등속 원운동하는 물체. 접선 속도과 중심 방향 알짜힘.",
+      "construction_only": {},
+      "sha256": "87dbc4425ff022e4c6f2bacdab7c9f6571d9796d381ead82a30f125608cb99f4",
+      "question_refs": [
+        "P-M2-05"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

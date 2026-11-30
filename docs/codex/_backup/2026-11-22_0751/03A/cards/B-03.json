@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "각속도 $2\\,\\mathrm{rad\\,s^{-1}}$로 반지름 $5\\,\\mathrm{m}$인 원 위를 도는 물체의 속력은?",
+  "options": [
+    "$2\\,\\mathrm{m\\,s^{-1}}$",
+    "$5\\,\\mathrm{m\\,s^{-1}}$",
+    "$\\dfrac{5}{2}\\,\\mathrm{m\\,s^{-1}}$",
+    "$25\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "⑤",
+  "solution": "$v=r\\omega=5\\cdot 2=10\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "①각속도를 속력으로 적었다. ②반지름만 적었다. ③$\\dfrac{r}{\\omega}$로 계산했다. ④$r\\omega$가 아니라 다른 곱으로 계산했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "각속도 $2\\,\\mathrm{rad\\,s^{-1}}$로 반지름 $5\\,\\mathrm{m}$인 원 위를 도는 물체의 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "각속도를 속력으로 적었다.",
+    "반지름만 적었다.",
+    "$\\dfrac{r}{\\omega}$로 계산했다.",
+    "$r\\omega$가 아니라 다른 곱으로 계산했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

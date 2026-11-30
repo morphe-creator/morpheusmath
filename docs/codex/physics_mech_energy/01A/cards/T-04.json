@@ -1,0 +1,120 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 모눈종이 위에 두 힘 $\\vec{A}$, $\\vec{B}$가 주어져 있다. 한 칸의 길이가 $1\\,\\mathrm{N}$일 때, 합력 $\\vec{A}+\\vec{B}$의 크기는?",
+  "options": [
+    "$7\\,\\mathrm{N}$",
+    "$1\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$",
+    "$4\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "$\\vec{A}$는 오른쪽으로 $3\\,\\mathrm{N}$, $\\vec{B}$는 위쪽으로 $4\\,\\mathrm{N}$이다. 합력의 크기는 $\\sqrt{3^{2}+4^{2}}=5\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①칸 수를 더했다. ②칸 수를 뺐다. ③칸 수를 곱했다. ④세로 성분만 세었다.",
+  "kind": "선택",
+  "resource_id": "P-T04",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 모눈종이 위에 두 힘 $\\vec{A}$, $\\vec{B}$가 주어져 있다. 한 칸의 길이가 $1\\,\\mathrm{N}$일 때, 합력 $\\vec{A}+\\vec{B}$의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "칸 수를 더했다.",
+    "칸 수를 뺐다.",
+    "칸 수를 곱했다.",
+    "세로 성분만 세었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Ax": 3,
+      "By": 4
+    },
+    "params": {
+      "grid_unit": "1 N",
+      "Ax": {
+        "values": [
+          3,
+          6,
+          9
+        ]
+      },
+      "By": {
+        "values": [
+          4,
+          8,
+          12
+        ]
+      },
+      "constraint": "직각, 3-4-5 계열"
+    },
+    "answer_rule": "sqrt(Ax^2+By^2)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T04.png",
+      "alt_text": "모눈, A=3 N 동쪽, B=4 N 북쪽.",
+      "caption": "모눈 한 칸이 1 N. A는 오른쪽으로 3칸, B는 위쪽으로 4칸.",
+      "sha256": "92cf261fab235260e36b8eb09d16c3f7935fcc0e3e27aa4b54690d147239a153",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T04.png",
+      "description": "모눈 한 칸이 1 N. A는 오른쪽으로 3칸, B는 위쪽으로 4칸.",
+      "given_conditions": "모눈, A=3 N 동쪽, B=4 N 북쪽.",
+      "construction_only": {
+        "Ax": 3,
+        "By": 4,
+        "R": 5,
+        "forces": [
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              3.0,
+              0.0
+            ],
+            "mag": 3,
+            "deg": 0.0,
+            "scale": 1.0
+          },
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              0.0,
+              4.0
+            ],
+            "mag": 4,
+            "deg": 90.0,
+            "scale": 1.0
+          }
+        ],
+        "grid_unit": 1
+      },
+      "sha256": "92cf261fab235260e36b8eb09d16c3f7935fcc0e3e27aa4b54690d147239a153",
+      "question_refs": [
+        "T-04"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

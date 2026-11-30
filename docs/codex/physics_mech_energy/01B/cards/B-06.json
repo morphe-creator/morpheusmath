@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "기울기 $30^{\\circ}$인 빗면에 질량 $4\\,\\mathrm{kg}$인 물체가 있다. 빗면이 물체를 수직으로 받치는 힘(수직항력)의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "options": [
+    "$40\\,\\mathrm{N}$",
+    "$20\\,\\mathrm{N}$",
+    "$20\\sqrt{3}\\,\\mathrm{N}$",
+    "$40\\sqrt{3}\\,\\mathrm{N}$",
+    "$10\\sqrt{3}\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "빗면에 수직인 방향으로 가속도가 없으므로 수직항력 $N=mg\\cos 30^{\\circ}=40\\times\\dfrac{\\sqrt{3}}{2}=20\\sqrt{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①중력 전체를 수직항력으로 보았다. ②$mg\\sin 30^{\\circ}$를 답했다. ④$mg\\tan 30^{\\circ}$ 또는 $\\sqrt{3}$을 잘못 곱했다. ⑤질량을 $2\\,\\mathrm{kg}$처럼 계산했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기울기 $30^{\\circ}$인 빗면에 질량 $4\\,\\mathrm{kg}$인 물체가 있다. 빗면이 물체를 수직으로 받치는 힘(수직항력)의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "중력 전체를 수직항력으로 보았다.",
+    "$mg\\sin 30^{\\circ}$를 답했다.",
+    "$mg\\tan 30^{\\circ}$ 또는 $\\sqrt{3}$을 잘못 곱했다.",
+    "질량을 $2\\,\\mathrm{kg}$처럼 계산했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

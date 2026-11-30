@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "열효율이 $0.4$인 열기관이 $5000\\,\\mathrm{J}$의 열을 흡수할 때 하는 일은?",
+  "options": [
+    "$3000\\,\\mathrm{J}$",
+    "$12500\\,\\mathrm{J}$",
+    "$2000\\,\\mathrm{J}$",
+    "$5000\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "$W=eQ_{\\text{흡수}}=0.4\\times 5000=2000\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①방출하는 열을 구하였다. ②열효율로 나누었다. ④흡수한 열을 모두 일로 보았다. ⑤자릿수를 잘못 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열효율이 $0.4$인 열기관이 $5000\\,\\mathrm{J}$의 열을 흡수할 때 하는 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방출하는 열을 구하였다.",
+    "열효율로 나누었다.",
+    "흡수한 열을 모두 일로 보았다.",
+    "자릿수를 잘못 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

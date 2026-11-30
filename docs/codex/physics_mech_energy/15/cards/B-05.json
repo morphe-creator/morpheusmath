@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "같은 위상으로 파장이 $0.5\\,\\mathrm{m}$인 소리를 내는 두 스피커가 있다. 상쇄 간섭이 일어나는 가장 작은 경로 차는?",
+  "options": [
+    "$0.25\\,\\mathrm{m}$",
+    "$0.5\\,\\mathrm{m}$",
+    "$1\\,\\mathrm{m}$",
+    "$0$",
+    "$0.125\\,\\mathrm{m}$"
+  ],
+  "answer": "①",
+  "solution": "가장 작은 상쇄 조건은 $\\dfrac{\\lambda}{2}=0.25\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "②보강 간섭 조건이다. ③두 파장이다. ④보강 간섭 조건이다. ⑤파장의 4분의 1을 반으로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 파장이 $0.5\\,\\mathrm{m}$인 소리를 내는 두 스피커가 있다. 상쇄 간섭이 일어나는 가장 작은 경로 차는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "보강 간섭 조건이다.",
+    "두 파장이다.",
+    "보강 간섭 조건이다.",
+    "파장의 4분의 1을 반으로 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

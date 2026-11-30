@@ -1,0 +1,58 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "지면과 $60^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던질 때, 처음 수평 속력의 크기는?",
+  "options": [
+    "$10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "③",
+  "solution": "$v_{0x}=20\\cos 60^{\\circ}=20\\times\\dfrac{1}{2}=10\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "①$v_{0}\\sin 60^{\\circ}$를 답했다. ②각을 무시했다. ④$45^{\\circ}$ 값을 썼다. ⑤$\\sqrt{3}$만 곱했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $60^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던질 때, 처음 수평 속력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v_{0}\\sin 60^{\\circ}$를 답했다.",
+    "각을 무시했다.",
+    "$45^{\\circ}$ 값을 썼다.",
+    "$\\sqrt{3}$만 곱했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 60
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30,
+        45,
+        60
+      ]
+    },
+    "answer_rule": "v0 cos theta"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

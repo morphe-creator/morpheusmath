@@ -1,0 +1,1975 @@
+################################################################
+# FILE: grade3_term1.dart
+################################################################
+----- @ line 116 -----
+final ElemTree _g3Add = conceptTree(
+  id: '초3-덧뺄-01',
+  title: '세 자리 수의 덧셈',
+  codes: const ['4수01-03'],
+  summary: '일의 자리부터 더하고, 10이 넘으면 윗자리로 받아올려요.',
+  legacy: const ['add_12', 'add_11'],
+  intro: introScreen('도서관에 책이 248권 있는데 165권을 더 사 왔어요. 모두 몇 권일까요?',
+      figure: const ElemPlaceValueFigure(hundreds: 3, tens: 10, ones: 13)),
+  teach: [
+    talk('받아올림 없는 덧셈', '246 + 351은요?', '같은 자리끼리 더해요. 6 + 1 = 7, 4 + 5 = 9, 2 + 3 = 5. 597이에요.'),
+    talk('받아올림 한 번', '247 + 136은요?', '7 + 6 = 13이라 3을 쓰고 1을 십의 자리로 올려요. 4 + 3 + 1 = 8, 2 + 1 = 3. 383이에요.',
+        why: '일 모형 10개는 십 모형 1개와 같기 때문이에요.'),
+    talk('받아올림 여러 번', '672 + 459는요?', '2 + 9 = 11, 7 + 5 + 1 = 13, 6 + 4 + 1 = 11. 합은 1131, 네 자리 수가 돼요.'),
+  ],
+  core: coreScreen('일 → 십 → 백 순서로 더하고, 10이 되면 1을 올려요.', '올린 1을 꼭 더해요.'),
+  check: checkScreen('385 + 467 = ?', const ['742', '852', '842'], 1, '5 + 7 = 12, 8 + 6 + 1 = 15, 3 + 4 + 1 = 8. 852예요.'),
+
+----- @ line 146 -----
+final ElemTree _g3Sub = conceptTree(
+  id: '초3-덧뺄-02',
+  title: '세 자리 수의 뺄셈',
+  codes: const ['4수01-03'],
+  summary: '같은 자리끼리 빼고, 뺄 수 없으면 윗자리에서 10을 받아내려요.',
+  legacy: const ['sub_12', 'sub_11', 'E-SUB-20'],
+  intro: introScreen('색종이 652장 가운데 287장을 썼어요. 남은 색종이는 몇 장일까요?',
+      figure: const ElemPlaceValueFigure(hundreds: 6, tens: 5, ones: 2)),
+  teach: [
+    talk('받아내림', '652 − 287에서 2 − 7은 못 빼요.', '십의 자리에서 10을 받아 12 − 7 = 5. 십의 자리는 4 − 8도 못 빼니 백에서 받아 14 − 8 = 6. 5 − 2 = 3. 365예요.'),
+    talk('0이 있는 수에서 빼기', '500 − 173은요?', '500을 4백 9십 10으로 바꿔 생각해요. 10 − 3 = 7, 9 − 7 = 2, 4 − 1 = 3. 327이에요.',
+        why: '일의 자리와 십의 자리가 0이라 백의 자리에서 차례로 받아내려요.'),
+  ],
+  core: coreScreen('뺄 수 없으면 윗자리에서 10을 받아내려요.', '받아내린 자리는 1 작아져요.'),
+  check: checkScreen('734 − 58 = ?', const ['676', '686', '724'], 0, '14 − 8 = 6, 12 − 5 = 7, 6. 676이에요.'),
+
+----- @ line 175 -----
+final ElemTree _g3Estimate = conceptTree(
+  id: '초3-덧뺄-03',
+  title: '덧셈과 뺄셈 어림하기',
+  codes: const ['4수01-08'],
+  summary: '몇백으로 어림해 계산 결과가 맞는지 살펴요.',
+  intro: introScreen('398 + 207은 대략 얼마쯤일까요? 정확히 계산하기 전에 어림해 봐요.'),
+  teach: [
+    talk('몇백으로 어림하기', '398은 몇백에 가까워요?', '400에 가까워요. 207은 200에 가까우니 합은 약 600이에요.',
+        figure: const ElemNumberLineFigure(min: 300, max: 500, marks: [398])),
+    talk('어림으로 확인하기', '실제 합 605는 맞는 답일까요?', '어림한 600과 가까우니 알맞은 답이에요.'),
+  ],
+  core: coreScreen('가까운 몇백으로 바꾸어 계산해요.', '어림한 값과 실제 값이 크게 다르면 다시 계산해요.'),
+  check: checkScreen('512 + 289를 몇백으로 어림하면?', const ['약 700', '약 800', '약 900'], 1, '500 + 300 = 800, 약 800이에요.'),
+
+----- @ line 209 -----
+final ElemTree _g3AddSubApplied = appliedTree(
+  id: '초3-덧뺄-응용',
+  title: '덧셈과 뺄셈 응용·심화',
+  codes: const ['4수01-03', '4수01-08'],
+  summary: '□가 있는 식, 거꾸로 생각하기, 세 수 계산, 두 단계 문장제를 풀어요.',
+  legacy: const ['E-ADD-20', 'E-SUB-20'],
+  remember: '덧셈과 뺄셈은 서로 거꾸로예요. □ + 245 = 600 이면 □ = 600 − 245.',
+  core: '받아올림·받아내림을 자리마다 확인해요.',
+  typePrefix: 'E3-ASX',
+  titles: const ['□가 있는 식', '거꾸로 생각하기', '세 수의 계산', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final (a, b) = addPair(r, 1 + i % 2, maxSum: 999);
+    return switch (i % 3) {
+      0 => numQ('□ + $b = ${a + b}', a, '${minus(a + b, b)} = $a이므로 □는 ${yeyo('$a')}.'),
+      1 => numQ('${a + b} $kMinus □ = $a', b, '${minus(a + b, a)} = $b이므로 □는 ${yeyo('$b')}.'),
+      _ => numQ('□ $kMinus $b = $a', a + b, '${plus(a, b)} = ${a + b}이므로 □는 ${yeyo('${a + b}')}.'),
+    };
+  },
+  reverse: (r, i) {
+    final (a, b) = addPair(r, 1, maxSum: 999);
+    return i.isEven
+        ? numQ('어떤 수에 ${eulReul(b)} 더해야 할 것을 잘못하여 뺐더니 ${iGa(a)} 되었어요. 바르게 계산하면?', a + 2 * b,
+            '어떤 수는 ${plus(a, b)} = ${a + b}, 바른 계산은 ${plus(a + b, b)} = ${a + 2 * b}')
+        : numQ('어떤 수에서 ${eulReul(b)} 뺐더니 ${iGa(a)} 되었어요. 어떤 수는?', a + b, '${plus(a, b)} = ${a + b}');
+  },
+  mix: (r, i) {
+    final a = rnd(r, 120, 480), b = rnd(r, 110, 450), c = rnd(r, 50, min(a + b - 10, 400));
+    return i.isEven
+        ? numQ('${plus(a, b)} $kMinus $c = □', a + b - c, '${plus(a, b)} = ${a + b}, ${minus(a + b, c)} = ${a + b - c}')
+        : numQ('${minus(a + b, c)} + $b = □', a + 2 * b - c,
+            '${minus(a + b, c)} = ${a + b - c}, ${plus(a + b - c, b)} = ${a + 2 * b - c}');
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 300, 700), b = rnd(r, 120, 290), c = rnd(r, 100, 280);
+    return i.isEven
+        ? numQ('줄넘기를 첫째 날 $a번, 둘째 날은 첫째 날보다 $b번 더 했어요. 이틀 동안 모두 몇 번 했을까요?', 2 * a + b,
+            '둘째 날 ${plus(a, b)} = ${a + b}, 모두 ${plus(a, a + b)} = ${2 * a + b}')
+        : numQ('${a + b + c}원이 있었어요. $b원짜리 공책과 $c원짜리 연필을 샀어요. 남은 돈은 몇 원일까요?',
+            a, '${minus(a + b + c, b)} = ${a + c}, ${minus(a + c, c)} = $a');
+  },
+  speed: (r, i) {
+    final (a, b) = addPair(r, i % 3);
+    return i.isEven ? numQ('${plus(a, b)} = □', a + b, '${plus(a, b)} = ${a + b}') : numQ('${minus(a + b, b)} = □', a, '${minus(a + b, b)} = $a');
+  },
+  speedSeconds: 8,
+);
+
+----- @ line 282 -----
+final ElemTree _g3Lines = conceptTree(
+  id: '초3-평면-01',
+  title: '선분, 반직선, 직선',
+  codes: const ['4수03-01'],
+  summary: '끝점이 몇 개인지로 선분·반직선·직선을 구별해요.',
+  legacy: const ['E-GEO-11'],
+  intro: introScreen('두 점을 곧게 이은 선, 한쪽으로 끝없이 늘인 선, 양쪽으로 끝없이 늘인 선을 알아봐요.',
+      figure: const ElemLinesFigure('segment')),
+  teach: [
+    talk('선분', '두 점을 곧게 이은 선은요?', '선분이에요. 끝점이 2개예요. 선분 ㄱㄴ이라고 읽어요.', figure: const ElemLinesFigure('segment')),
+    talk('반직선', '한쪽으로 끝없이 늘인 선은요?', '반직선이에요. 끝점이 1개예요. 시작점을 먼저 읽어 반직선 ㄱㄴ이에요.',
+        figure: const ElemLinesFigure('ray')),
+    talk('직선', '양쪽으로 끝없이 늘이면요?', '직선이에요. 끝점이 없어요.', figure: const ElemLinesFigure('line')),
+  ],
+  core: coreScreen('끝점 2개 → 선분, 1개 → 반직선, 0개 → 직선', '반직선은 시작점을 먼저 읽어요.'),
+  check: checkScreen('끝점이 하나인 곧은 선은?', _lineNames, 1, '한쪽으로만 끝없이 늘어나는 반직선이에요.'),
+
+----- @ line 323 -----
+final ElemTree _g3Angles = conceptTree(
+  id: '초3-평면-02',
+  title: '각과 직각, 예각과 둔각',
+  codes: const ['4수03-02'],
+  summary: '두 반직선으로 이루어진 각을 알고, 직각과 비교해 예각·둔각을 구별해요.',
+  legacy: const ['E-ANG-01'],
+  intro: introScreen('종이를 반듯하게 두 번 접으면 생기는 각이 직각이에요.', figure: const ElemAngleFigure(90)),
+  teach: [
+    talk('각', '각은 어떻게 생겼어요?', '한 점에서 그은 두 반직선으로 이루어진 도형이에요. 그 점이 꼭짓점, 반직선이 변이에요.',
+        figure: const ElemAngleFigure(50)),
+    talk('직각', '직각은요?', '종이를 반듯하게 두 번 접었을 때 생기는 각이에요. ㄴ 표시를 해요.', figure: const ElemAngleFigure(90)),
+    talk('예각과 둔각', '직각보다 작거나 큰 각은요?', '직각보다 작으면 예각, 직각보다 크고 일직선보다 작으면 둔각이에요.',
+        figure: const ElemAngleFigure(130)),
+  ],
+  core: coreScreen('직각보다 작다 → 예각, 크다 → 둔각', '각의 크기는 변의 길이와 상관없어요.'),
+  check: checkScreen('그림의 각은?', const ['예각', '직각', '둔각'], 2, '직각보다 크니까 둔각이에요.', figure: const ElemAngleFigure(140)),
+
+----- @ line 374 -----
+final ElemTree _g3RightShapes = conceptTree(
+  id: '초3-평면-03',
+  title: '직각삼각형, 직사각형, 정사각형',
+  codes: const ['4수03-09', '4수03-10'],
+  summary: '직각이 있는 도형의 이름과 성질을 알아요.',
+  legacy: const ['E-GEO-11'],
+  intro: introScreen('공책, 타일, 삼각자에서 직각을 찾아봐요.', figure: const ElemPolyFigure(kRectPts, rightAngles: [0, 1, 2, 3])),
+  teach: [
+    talk('직각삼각형', '한 각이 직각인 삼각형은요?', '직각삼각형이에요.', figure: const ElemPolyFigure(kRightTriPts, rightAngles: [1])),
+    talk('직사각형', '네 각이 모두 직각인 사각형은요?', '직사각형이에요. 마주 보는 두 변의 길이가 같아요.',
+        figure: const ElemPolyFigure(kRectPts, rightAngles: [0, 1, 2, 3], sideLabels: ['8cm', '4cm', '', ''])),
+    talk('정사각형', '네 변의 길이까지 모두 같으면요?', '정사각형이에요. 정사각형도 직사각형이에요.',
+        why: '네 각이 모두 직각이라는 직사각형의 조건을 갖추었기 때문이에요.',
+        figure: const ElemPolyFigure(kSquarePts, rightAngles: [0, 1, 2, 3], sideLabels: ['5cm', '5cm', '5cm', '5cm'])),
+  ],
+  core: coreScreen('직각삼각형: 직각 1개 · 직사각형: 직각 4개 · 정사각형: 직각 4개 + 네 변이 같음',
+      '정사각형은 직사각형이지만, 직사각형이 모두 정사각형은 아니에요.'),
+  check: checkScreen('네 각이 모두 직각이고 네 변의 길이가 같은 사각형은?', const ['직사각형', '정사각형', '직각삼각형'], 1, '정사각형이에요.'),
+
+----- @ line 432 -----
+final ElemTree _g3PlaneApplied = appliedTree(
+  id: '초3-평면-응용',
+  title: '평면도형 응용·심화',
+  codes: const ['4수03-01', '4수03-02', '4수03-09', '4수03-10'],
+  summary: '도형 속 선분·각·직각을 세고, 변의 길이로 문제를 풀어요.',
+  legacy: const ['E-GEO-11', 'E-ANG-01'],
+  remember: '선분: 끝점 2개, 반직선: 1개, 직선: 0개. 직각보다 작으면 예각, 크면 둔각.',
+  core: '직사각형은 마주 보는 변이 같고, 정사각형은 네 변이 모두 같아요.',
+  figure: const ElemPolyFigure(kRectPts, rightAngles: [0, 1, 2, 3]),
+  typePrefix: 'E3-GEOX',
+  titles: const ['빈칸의 길이', '거꾸로 생각하기', '도형 이어 붙이기', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final w = rnd(r, 5, 20), h = rnd(r, 2, w - 1);
+    final total = 2 * (w + h);
+    return numQ('직사각형의 네 변의 길이의 합이 ${total}cm이고 가로가 ${w}cm예요. 세로는 몇 cm일까요?', h,
+        '$total에서 가로 두 개 ${eulReul(2 * w)} 빼면 ${2 * h}, 세로 하나는 ${yeyo('${h}cm')}.',
+        figure: ElemPolyFigure(kRectPts, rightAngles: const [0, 1, 2, 3], sideLabels: ['${w}cm', '□', '', '']));
+  },
+  reverse: (r, i) {
+    final s = rnd(r, 3, 25);
+    final n = pick(r, const [3, 4]);
+    return n == 4
+        ? numQ('정사각형 하나를 만드는 데 철사 ${4 * s}cm를 모두 썼어요. 한 변은 몇 cm일까요?', s, '${times(s, 4)} = ${4 * s}이므로 ${yeyo('${s}cm')}.')
+        : numQ('세 변의 길이가 같은 삼각형 하나를 만드는 데 철사 ${3 * s}cm를 썼어요. 한 변은 몇 cm일까요?', s, '${times(s, 3)} = ${3 * s}이므로 ${yeyo('${s}cm')}.');
+  },
+  mix: (r, i) {
+    final s = rnd(r, 2, 12), n = rnd(r, 2, 6);
+    return i.isEven
+        ? numQ('한 변이 ${s}cm인 정사각형 $n개를 옆으로 나란히 붙여 직사각형을 만들었어요. 가로는 몇 cm일까요?', s * n, '${times(s, n)} = ${s * n}',
+            figure: ElemArrayFigure(1, n))
+        : numQ('한 변이 ${s}cm인 정사각형 $n개를 옆으로 붙여 만든 직사각형의 네 변의 길이의 합은 몇 cm일까요?', 2 * (s * n + s),
+            '가로 ${s * n}cm, 세로 ${s}cm. ${s * n} + $s + ${s * n} + $s = ${2 * (s * n + s)}', figure: ElemArrayFigure(1, n));
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 2, 6), b = rnd(r, 2, 6);
+    return i.isEven
+        ? numQ('직사각형 $a개와 직각삼각형 $b개가 있어요. 직각은 모두 몇 개일까요?', 4 * a + b, '${times(4, a)} + $b = ${4 * a + b}')
+        : numQ('정사각형 $a개와 삼각형 $b개가 있어요. 꼭짓점은 모두 몇 개일까요?', 4 * a + 3 * b, '${times(4, a)} + ${times(3, b)} = ${4 * a + 3 * b}');
+  },
+  speed: (r, i) {
+    final kind = r.nextInt(3);
+    final deg = switch (kind) { 0 => rnd(r, 3, 16) * 5, 1 => 90, _ => rnd(r, 20, 34) * 5 };
+    const names = ['예각', '직각', '둔각'];
+    return pickWord(r, '어떤 각일까요?', names[kind], names, yeyo(names[kind]), figure: ElemAngleFigure(deg));
+  },
+  speedSeconds: 4,
+);
+
+----- @ line 533 -----
+final ElemTree _g3DivMeaning = conceptTree(
+  id: '초3-나눗-01',
+  title: '똑같이 나누기',
+  codes: const ['4수01-05'],
+  summary: '똑같이 나누는 상황과 몇씩 덜어 내는 상황을 나눗셈식으로 나타내요.',
+  legacy: const ['div_02'],
+  intro: introScreen('사탕 12개를 3명이 똑같이 나누어 가지려고 해요.', figure: _groups(ElemThing.candy, 4, 3)),
+  teach: [
+    talk('똑같이 나누기', '12개를 3명이 똑같이 나누면요?', '한 명에게 4개씩이에요. 12 ÷ 3 = 4라고 써요.',
+        figure: _groups(ElemThing.candy, 4, 3)),
+    talk('몇씩 덜어 내기', '12개를 3개씩 담으면 몇 봉지예요?', '3개씩 4번 덜어 낼 수 있어서 4봉지예요. 이것도 12 ÷ 3 = 4예요.',
+        figure: _groups(ElemThing.candy, 3, 4)),
+    talk('읽기', '12 ÷ 3 = 4는 어떻게 읽어요?', '12 나누기 3은 4와 같습니다. 4를 몫, 12를 나누어지는 수, 3을 나누는 수라고 해요.'),
+  ],
+  core: coreScreen('■ ÷ ▲ = ● : ■를 ▲묶음으로 똑같이 / ▲씩 덜어 내면 ●', '나눗셈의 답을 몫이라고 해요.'),
+  check: checkScreen('15 ÷ 5 = ?', const ['3', '5', '10'], 0, '15를 5씩 덜어 내면 3번이에요.'),
+
+----- @ line 567 -----
+final ElemTree _g3DivMul = conceptTree(
+  id: '초3-나눗-02',
+  title: '곱셈과 나눗셈의 관계',
+  codes: const ['4수01-05'],
+  summary: '곱셈식 하나로 나눗셈식 두 개를 만들어요.',
+  legacy: const ['E-EQ-03', 'E-EQ-04', 'E-EQ-12'],
+  intro: introScreen('의자가 한 줄에 4개씩 3줄 있어요. 곱셈식과 나눗셈식으로 나타내 봐요.', figure: const ElemArrayFigure(3, 4)),
+  teach: [
+    talk('곱셈식에서 나눗셈식으로', '3 × 4 = 12에서요?', '12 ÷ 3 = 4, 12 ÷ 4 = 3을 만들 수 있어요.', figure: const ElemArrayFigure(3, 4)),
+    talk('□ 구하기', '□ × 6 = 42는요?', '42 ÷ 6 = 7이라서 □는 7이에요.', why: '곱셈과 나눗셈은 서로 거꾸로 하는 계산이에요.'),
+  ],
+  core: coreScreen('▲ × ● = ■ → ■ ÷ ▲ = ●, ■ ÷ ● = ▲', '나눗셈의 몫은 곱셈구구로 찾아요.'),
+  check: checkScreen('6 × 7 = 42일 때 42 ÷ 7 = ?', const ['6', '7', '8'], 0, '42 ÷ 7 = 6이에요.'),
+
+----- @ line 594 -----
+final ElemTree _g3DivFacts = conceptTree(
+  id: '초3-나눗-03',
+  title: '곱셈구구로 몫 구하기',
+  codes: const ['4수01-05'],
+  summary: '나누는 수의 단 곱셈구구로 몫을 빠르게 찾아요.',
+  legacy: const ['div_02', 'div_03', 'div_04', 'div_05', 'div_06', 'div_07', 'div_08', 'div_09'],
+  intro: introScreen('56 ÷ 8은 8단에서 56을 찾으면 돼요.'),
+  teach: [
+    talk('나누는 수의 단', '56 ÷ 8은요?', '8 × 7 = 56이니까 몫은 7이에요.'),
+    talk('0과 1', '0 ÷ 5와 7 ÷ 1은요?', '0을 나누면 몫은 0, 1로 나누면 나누어지는 수 그대로예요.'),
+  ],
+  core: coreScreen('■ ÷ ▲ → ▲단에서 ■를 찾아요.', '나누는 수가 같을 때 나누어지는 수가 커지면 몫도 커져요.'),
+  check: checkScreen('63 ÷ 9 = ?', const ['6', '7', '8'], 1, '9 × 7 = 63이에요.'),
+
+----- @ line 616 -----
+final ElemTree _g3Div1Applied = appliedTree(
+  id: '초3-나눗-응용',
+  title: '나눗셈 응용·심화',
+  codes: const ['4수01-05', '4수01-06'],
+  summary: '□가 있는 나눗셈, 어떤 수 구하기, 곱셈과 섞인 두 단계 문제를 풀어요.',
+  legacy: const ['E-INEQ-07', 'E-EQ-15', 'E-EQ-16'],
+  remember: '▲ × ● = ■ 이면 ■ ÷ ▲ = ●',
+  core: '나눗셈 문장제: 똑같이 나누기, 몇씩 덜어 내기',
+  typePrefix: 'E3-DIVX',
+  titles: const ['□가 있는 나눗셈', '어떤 수 구하기', '나눗셈과 곱셈 섞기', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final b = rnd(r, 2, 9), q = rnd(r, 2, 9);
+    return i.isEven ? numQ('□ ÷ $b = $q', b * q, '${times(b, q)} = ${b * q}') : numQ('${b * q} ÷ □ = $q', b, '${divide(b * q, q)} = $b');
+  },
+  reverse: (r, i) {
+    final b = rnd(r, 2, 9), q = rnd(r, 2, 9);
+    return i.isEven
+        ? numQ('어떤 수를 ${euro(b)} 나누었더니 몫이 ${iGa(q)} 되었어요. 어떤 수는?', b * q, '${times(b, q)} = ${b * q}')
+        : numQ('어떤 수에 ${eulReul(b)} 곱해야 할 것을 잘못하여 나누었더니 ${iGa(q)} 되었어요. 바르게 계산하면?', b * q * b,
+            '어떤 수는 ${times(b, q)} = ${b * q}, 바른 계산은 ${times(b * q, b)} = ${b * q * b}');
+  },
+  mix: (r, i) {
+    final b = rnd(r, 2, 9), q = rnd(r, 2, 9), c = rnd(r, 2, 5);
+    return i.isEven
+        ? numQ('${divide(b * q, b)} × $c = □', q * c, '${divide(b * q, b)} = $q, ${times(q, c)} = ${q * c}')
+        : numQ('${divide(b * q, b)} + ${divide(b * c, c)} = □', q + b, '$q + $b = ${q + b}');
+  },
+  twoStep: (r, i) {
+    final b = rnd(r, 2, 6), q = rnd(r, 3, 9), extra = rnd(r, 1, b * q - 2);
+    return i.isEven
+        ? numQ('구슬을 형이 ${b * q - extra}개, 동생이 $extra개 가지고 있어요. 모두 모아 $b명이 똑같이 나누면 한 명이 몇 개씩 가질까요?', q,
+            '${plus(b * q - extra, extra)} = ${b * q}, ${divide(b * q, b)} = $q')
+        : numQ('한 상자에 $b개씩 든 빵이 $q상자 있어요. 이 빵을 $q명에게 똑같이 나누면 한 명이 몇 개씩 받을까요?', b,
+            '${times(b, q)} = ${b * q}, ${divide(b * q, q)} = $b');
+  },
+  speed: (r, i) {
+    final b = rnd(r, 2, 9), q = rnd(r, 1, 9);
+    return numQ('${divide(b * q, b)} = □', q, '${times(b, q)} = ${b * q}');
+  },
+  speedSeconds: 3,
+);
+
+----- @ line 694 -----
+final ElemTree _g3Mul1 = conceptTree(
+  id: '초3-곱셈1-01',
+  title: '(두 자리 수) × (한 자리 수)',
+  codes: const ['4수01-04'],
+  summary: '십의 자리와 일의 자리를 따로 곱해 더해요. 올림이 있으면 윗자리에 더해요.',
+  legacy: const ['E-MUL-10'],
+  intro: introScreen('한 상자에 사과가 23개씩 3상자 있어요. 모두 몇 개일까요?',
+      figure: const ElemPlaceValueFigure(tens: 6, ones: 9)),
+  teach: [
+    talk('올림이 없는 곱셈', '23 × 3은요?', '20 × 3 = 60, 3 × 3 = 9, 합쳐서 69예요.', figure: const ElemPlaceValueFigure(tens: 6, ones: 9)),
+    talk('일의 자리에서 올림', '16 × 4는요?', '6 × 4 = 24, 4를 쓰고 2를 올려요. 1 × 4 + 2 = 6. 64예요.'),
+    talk('십의 자리에서 올림', '52 × 3은요?', '2 × 3 = 6, 50 × 3 = 150. 156이에요.', why: '십 모형 15개는 백 모형 1개와 십 모형 5개예요.'),
+  ],
+  core: coreScreen('(몇십 × 몇) + (몇 × 몇)', '올림한 수는 윗자리 곱에 더해요.'),
+  check: checkScreen('34 × 2 = ?', const ['68', '64', '86'], 0, '30 × 2 = 60, 4 × 2 = 8. 68이에요.'),
+
+----- @ line 730 -----
+final ElemTree _g3MulEstimate = conceptTree(
+  id: '초3-곱셈1-02',
+  title: '곱셈 어림하기',
+  codes: const ['4수01-08'],
+  summary: '두 자리 수를 몇십으로 어림해 곱을 짐작해요.',
+  intro: introScreen('한 묶음 29장인 색종이 4묶음은 대략 몇 장일까요?'),
+  teach: [
+    talk('몇십으로 어림', '29 × 4는 대략요?', '29를 30으로 보면 30 × 4 = 120, 약 120장이에요.'),
+    talk('확인하기', '실제로는요?', '29 × 4 = 116이에요. 어림한 120과 가까우니 알맞아요.'),
+  ],
+  core: coreScreen('가까운 몇십 × 몇 으로 어림해요.', '어림은 계산 결과가 맞는지 확인할 때 써요.'),
+  check: checkScreen('41 × 5를 어림하면?', const ['약 150', '약 200', '약 250'], 1, '40 × 5 = 200이에요.'),
+
+----- @ line 755 -----
+final ElemTree _g3Mul1Applied = appliedTree(
+  id: '초3-곱셈1-응용',
+  title: '곱셈 응용·심화(1학기)',
+  codes: const ['4수01-04', '4수01-08'],
+  summary: '□가 있는 곱셈, 거꾸로 생각하기, 덧셈과 섞인 두 단계 문제를 풀어요.',
+  legacy: const ['E-MUL-10'],
+  remember: '(두 자리) × (한 자리) = (몇십 × 몇) + (몇 × 몇)',
+  core: '올림한 수를 잊지 말아요.',
+  typePrefix: 'E3-MUL1X',
+  titles: const ['□가 있는 곱셈', '거꾸로 생각하기', '곱셈과 덧셈·뺄셈', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 11, 49), b = rnd(r, 2, 9);
+    return i.isEven ? numQ('□ × $b = ${a * b}', a, '${divide(a * b, b)} = $a') : numQ('$a × □ = ${a * b}', b, '${divide(a * b, a)} = $b');
+  },
+  reverse: (r, i) {
+    final a = rnd(r, 12, 39), b = rnd(r, 2, 6);
+    return numQ('어떤 수에 ${eulReul(b)} 더해야 할 것을 잘못하여 곱했더니 ${iGa(a * b)} 되었어요. 바르게 계산하면?', a + b,
+        '어떤 수는 ${a * b} ÷ $b = $a, 바른 계산은 ${plus(a, b)} = ${a + b}');
+  },
+  mix: (r, i) {
+    final a = rnd(r, 12, 49), b = rnd(r, 2, 6), c = rnd(r, 5, 23);
+    return i.isEven
+        ? numQ('${times(a, b)} + $c = □', a * b + c, '${times(a, b)} = ${a * b}, ${plus(a * b, c)} = ${a * b + c}')
+        : numQ('${times(a, b)} $kMinus $c = □', a * b - c, '${times(a, b)} = ${a * b}, ${minus(a * b, c)} = ${a * b - c}');
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 12, 35), b = rnd(r, 3, 6), c = rnd(r, 2, 9);
+    return i.isEven
+        ? numQ('한 봉지에 귤이 $a개씩 $b봉지 있고, 낱개로 $c개가 더 있어요. 귤은 모두 몇 개일까요?', a * b + c, '${times(a, b)} + $c = ${a * b + c}')
+        : numQ('한 상자에 $a개씩 든 공책을 $b상자 사서 $c권을 나누어 주었어요. 남은 공책은 몇 권일까요?', a * b - c, '${times(a, b)} $kMinus $c = ${a * b - c}');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 11, 49), b = rnd(r, 2, 5);
+    return numQ('${times(a, b)} = □', a * b, '${times(a, b)} = ${a * b}');
+  },
+  speedSeconds: 7,
+);
+
+----- @ line 807 -----
+final ElemTree _g3MmKm = conceptTree(
+  id: '초3-길이시간-01',
+  title: '1 mm와 1 km',
+  codes: const ['4수03-13', '4수03-14'],
+  summary: '1 cm = 10 mm, 1 km = 1000 m를 알고 단위를 바꾸어요.',
+  legacy: const ['E-UNIT-01'],
+  intro: introScreen('클립의 길이는 cm로 재기에 애매하고, 학교에서 공원까지는 m로 재기에 너무 멀어요.',
+      figure: const ElemRulerFigure(length: 3, about: true, label: '클립')),
+  teach: [
+    talk('1 mm', '1 cm보다 작은 단위는요?', '1 cm를 10칸으로 똑같이 나눈 한 칸이 1 mm예요. 1 cm = 10 mm.'),
+    talk('몇 cm 몇 mm', '3 cm 4 mm는 몇 mm예요?', '30 mm와 4 mm, 34 mm예요.'),
+    talk('1 km', '1000 m는요?', '1 km(1 킬로미터)예요. 2 km 300 m는 2300 m예요.'),
+  ],
+  core: coreScreen('1 cm = 10 mm, 1 km = 1000 m', '큰 단위를 작은 단위로 바꾸면 수가 커져요.'),
+  check: checkScreen('5 cm 2 mm = □ mm', const ['52', '502', '25'], 0, '50 mm + 2 mm = 52 mm예요.'),
+
+----- @ line 853 -----
+final ElemTree _g3Seconds = conceptTree(
+  id: '초3-길이시간-02',
+  title: '1초와 시간의 단위',
+  codes: const ['4수03-15'],
+  summary: '초침을 읽고, 1분 = 60초로 시간의 단위를 바꾸어요.',
+  legacy: const ['E-TIME-02'],
+  intro: introScreen('100 m 달리기 기록은 분으로 재기엔 너무 짧아요. 더 작은 단위가 필요해요.',
+      figure: const ElemClockFigure(3, 10, second: 25)),
+  teach: [
+    talk('초바늘', '가장 가늘고 빨리 도는 바늘은요?', '초바늘이에요. 작은 눈금 한 칸이 1초예요.', figure: const ElemClockFigure(3, 10, second: 25)),
+    talk('1분 = 60초', '초바늘이 한 바퀴 돌면요?', '60초가 지나요. 60초는 1분이에요.'),
+    talk('바꾸기', '2분 15초는 몇 초예요?', '120초와 15초, 135초예요.'),
+  ],
+  core: coreScreen('1분 = 60초, 1시간 = 60분', '초바늘이 숫자 1을 가리키면 5초, 2를 가리키면 10초예요.'),
+  check: checkScreen('1분 30초 = □초', const ['90', '130', '70'], 0, '60초 + 30초 = 90초예요.'),
+
+----- @ line 908 -----
+final ElemTree _g3TimeCalc = conceptTree(
+  id: '초3-길이시간-03',
+  title: '시간의 덧셈과 뺄셈',
+  codes: const ['4수03-16'],
+  summary: '시는 시끼리, 분은 분끼리, 초는 초끼리 계산하고 60이 넘으면 바꾸어요.',
+  legacy: const ['E-TIME-04', 'E-TIME-05'],
+  intro: introScreen('9시 40분에 시작한 수업이 1시간 35분 걸리면 언제 끝날까요?', figure: const ElemClockFigure(9, 40)),
+  teach: [
+    talk('시각 + 시간', '9시 40분 + 1시간 35분은요?', '분끼리 40 + 35 = 75분 = 1시간 15분. 9 + 1 + 1 = 11시. 11시 15분이에요.'),
+    talk('시각 − 시각', '3시 20분 − 1시 45분은요?', '20분에서 45분을 못 빼니 1시간을 60분으로 바꿔요. 80 − 45 = 35분, 2 − 1 = 1시간. 1시간 35분이에요.'),
+  ],
+  core: coreScreen('같은 단위끼리 계산하고, 60분 = 1시간, 60초 = 1분으로 바꿔요.', '시각 + 시간 = 시각, 시각 − 시각 = 시간'),
+  check: checkScreen('2분 40초 + 1분 30초 = ?', const ['3분 70초', '4분 10초', '3분 10초'], 1, '70초 = 1분 10초, 모두 4분 10초예요.'),
+
+----- @ line 951 -----
+final ElemTree _g3LenTimeApplied = appliedTree(
+  id: '초3-길이시간-응용',
+  title: '길이와 시간 응용·심화',
+  codes: const ['4수03-13', '4수03-14', '4수03-15', '4수03-16'],
+  summary: '길이와 시간을 단위에 맞추어 더하고 빼는 생활 문제를 풀어요.',
+  legacy: const ['E-UNIT-01', 'E-TIME-04'],
+  remember: '1 cm = 10 mm, 1 km = 1000 m, 1분 = 60초',
+  core: '같은 단위끼리 계산해요.',
+  typePrefix: 'E3-LTX',
+  titles: const ['단위가 섞인 □', '거꾸로 생각하기', '길이 더하고 빼기', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final km = rnd(r, 1, 5), m = rnd(r, 1, 9) * 100, m2 = rnd(r, 1, 9) * 100;
+    final t = km * 1000 + m + m2;
+    return i.isEven
+        ? numQ('$km km $m m + $m2 m = □ m', t, '${km * 1000 + m} m + $m2 m = $t m')
+        : numQ('$km km $m m + □ m = ${t ~/ 1000} km ${t % 1000} m', m2, '$t m − ${km * 1000 + m} m = $m2 m');
+  },
+  reverse: (r, i) {
+    final h = rnd(r, 9, 15), m = rnd(r, 0, 11) * 5, dh = rnd(r, 1, 2), dm = rnd(r, 1, 11) * 5;
+    final s = h * 60 + m - dh * 60 - dm;
+    return numQ('${dur(dh, dm)} 동안 공부했더니 ${iGa(hm(h, m))} 되었어요. 공부를 시작한 시각은 □시${s % 60 == 0 ? '' : ' ${s % 60}분'}',
+        s ~/ 60, '${hm(h, m)} − ${dur(dh, dm)} = ${hm(s ~/ 60, s % 60)}');
+  },
+  mix: (r, i) {
+    final a = rnd(r, 2, 9), b = rnd(r, 1, 9), c = rnd(r, 1, a - 1), d = rnd(r, 1, 9);
+    return i.isEven
+        ? numQ('$a cm $b mm + $c cm $d mm = □ mm', (a + c) * 10 + b + d, '${a * 10 + b} mm + ${c * 10 + d} mm = ${(a + c) * 10 + b + d} mm')
+        : numQ('$a cm $b mm − $c cm $d mm = □ mm', (a - c) * 10 + b - d, '${a * 10 + b} mm − ${c * 10 + d} mm = ${(a - c) * 10 + b - d} mm');
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 1, 3) * 1000 + rnd(r, 1, 9) * 100, b = rnd(r, 1, 2) * 1000 + rnd(r, 1, 9) * 50;
+    if (i.isEven) {
+      return numQ('집에서 도서관까지 $a m, 도서관에서 공원까지 $b m예요. 집에서 도서관을 거쳐 공원까지 갔다가 같은 길로 돌아오면 모두 몇 m일까요?',
+          2 * (a + b), '${plus(a, b)} = ${a + b}, 왕복이라 ${times(a + b, 2)} = ${2 * (a + b)}');
+    }
+    final m = rnd(r, 1, 3), sec = rnd(r, 1, 11) * 5, days = rnd(r, 2, 5);
+    final one = m * 60 + sec;
+    return numQ('하루에 줄넘기를 ${ms(m, sec)}씩 $days일 동안 했어요. 모두 몇 초 동안 했을까요?', one * days,
+        '하루 $one초, ${times(one, days)} = ${one * days}');
+  },
+  speed: (r, i) {
+    final cm = rnd(r, 1, 19), mm = rnd(r, 1, 9), mi = rnd(r, 1, 9);
+    return i.isEven ? numQ('$cm cm $mm mm = □ mm', cm * 10 + mm, '${cm * 10 + mm} mm') : numQ('$mi분 $mm초 = □초', mi * 60 + mm, '${mi * 60 + mm}초');
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 1014 -----
+final ElemTree _g3FracIntro = conceptTree(
+  id: '초3-분소-01',
+  title: '똑같이 나누기와 분수',
+  codes: const ['4수01-09', '4수01-10'],
+  summary: '전체를 똑같이 나눈 것 중의 몇을 분수로 나타내요.',
+  intro: introScreen('피자 한 판을 4조각으로 똑같이 나누어 1조각을 먹었어요.', figure: const ElemFractionFigure(1, 4, shape: ElemFracShape.circle)),
+  teach: [
+    talk('똑같이 나누기', '모양이 같으면 똑같이 나눈 거예요?', '크기와 모양이 같게 나누어야 해요. 크기가 다르면 똑같이 나눈 게 아니에요.'),
+    talk('분수', '4로 똑같이 나눈 것 중의 1은요?', '1/4(4분의 1)이라고 써요. 아래가 분모 4, 위가 분자 1이에요.',
+        figure: const ElemFractionFigure(1, 4)),
+    talk('남은 부분', '먹고 남은 부분은요?', '4조각 중 3조각, 3/4이에요.', figure: const ElemFractionFigure(3, 4, shape: ElemFracShape.circle)),
+  ],
+  core: coreScreen('전체를 ■로 똑같이 나눈 것 중의 ▲ → ▲/■', '분모는 나눈 수, 분자는 가리키는 수예요. 답은 3/4처럼 써요.'),
+  check: checkScreen('색칠한 부분은 전체의 얼마?', const ['2/5', '3/5', '2/3'], 0, '5칸 중 2칸이에요.', figure: const ElemFractionFigure(2, 5)),
+
+----- @ line 1042 -----
+final ElemTree _g3UnitFrac = conceptTree(
+  id: '초3-분소-02',
+  title: '단위분수와 분수의 크기',
+  codes: const ['4수01-10', '4수01-11'],
+  summary: '단위분수가 몇 개인지 알고, 분모가 같은 분수와 단위분수의 크기를 비교해요.',
+  intro: introScreen('같은 크기의 빵을 3명이 나누는 것과 5명이 나누는 것, 한 사람 몫은 어느 쪽이 클까요?',
+      figure: const ElemFractionFigure(1, 3, shape: ElemFracShape.circle)),
+  teach: [
+    talk('단위분수', '1/3, 1/5처럼 분자가 1인 분수는요?', '단위분수라고 해요.'),
+    talk('단위분수의 크기', '1/3과 1/5 중 어느 것이 커요?', '1/3이 커요. 분모가 작을수록 한 조각이 커요.',
+        why: '똑같이 나누는 수가 많을수록 한 조각은 작아지기 때문이에요.', figure: const ElemFractionFigure(1, 5)),
+    talk('분모가 같은 분수', '3/7과 5/7은요?', '1/7이 3개와 5개, 5/7이 더 커요.', figure: const ElemFractionFigure(5, 7)),
+  ],
+  core: coreScreen('분모가 같으면 분자가 큰 쪽이 커요. 단위분수는 분모가 작은 쪽이 커요.', '▲/■는 1/■가 ▲개예요.'),
+  check: checkScreen('더 큰 분수는?', const ['1/4', '1/6'], 0, '분모가 작은 1/4이 더 커요.'),
+
+----- @ line 1074 -----
+final ElemTree _g3Decimal = conceptTree(
+  id: '초3-분소-03',
+  title: '소수 알아보기',
+  codes: const ['4수01-12', '4수01-14'],
+  summary: '1/10을 0.1로 쓰고, 소수 한 자리 수를 읽고 크기를 비교해요.',
+  intro: introScreen('1 cm를 10칸으로 나눈 한 칸, 1 mm는 몇 cm일까요?', figure: const ElemFractionFigure(1, 10, shape: ElemFracShape.grid)),
+  teach: [
+    talk('0.1', '1/10을 다르게 쓸 수 있어요?', '0.1(영 점 일)이라고 써요. 0.1, 0.2, 0.3처럼 쓰는 수를 소수라고 해요.',
+        figure: const ElemFractionFigure(3, 10, shape: ElemFracShape.grid)),
+    talk('몇 점 몇', '3 cm 7 mm는 몇 cm예요?', '7 mm = 0.7 cm라서 3.7 cm예요. 3.7은 0.1이 37개예요.'),
+    talk('크기 비교', '2.4와 2.7은요?', '자연수 부분이 같으면 소수 부분을 비교해요. 2.7이 더 커요.'),
+  ],
+  core: coreScreen('1/10 = 0.1, ■ cm ▲ mm = ■.▲ cm', '소수점(.)은 자판의 점 단추로 써요.'),
+  check: checkScreen('0.1이 8개이면?', const ['0.8', '8', '0.08'], 0, '0.8이에요.'),
+
+----- @ line 1111 -----
+final ElemTree _g3FracDecApplied = appliedTree(
+  id: '초3-분소-응용',
+  title: '분수와 소수 응용·심화',
+  codes: const ['4수01-09', '4수01-10', '4수01-11', '4수01-12', '4수01-14'],
+  summary: '분수와 소수를 바꾸고, 크기를 비교하고, 생활 장면에 써요.',
+  remember: '1/10 = 0.1, 분모가 같으면 분자가 큰 분수가 커요.',
+  core: '단위분수는 분모가 작을수록 커요.',
+  figure: const ElemFractionFigure(7, 10, shape: ElemFracShape.grid),
+  typePrefix: 'E3-FDX',
+  titles: const ['□ 안의 수', '거꾸로 생각하기', '분수·소수 섞어 비교', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final d = rnd(r, 3, 12), a = rnd(r, 1, d - 1);
+    if (i.isEven) {
+      return numQ('${eunNeun(fr(a, d))} 1/□이 $a개예요. □는?', d, '분모가 ${yeyo('$d')}.');
+    }
+    final n = a * 10 + rnd(r, 1, 9);
+    return numQ('0.1이 □개이면 ${yeyo(dec(n, 1))}.', n, '0.1이 ${yeyo('$n개')}.');
+  },
+  reverse: (r, i) {
+    final d = rnd(r, 3, 12), a = rnd(r, 1, d - 1);
+    return i.isEven
+        ? numQ('케이크를 똑같이 나눈 것 중 $a조각을 먹었더니 전체의 ${fr(a, d)}만큼 먹은 셈이에요. 케이크를 몇 조각으로 나누었을까요?', d,
+            '분모가 나눈 수, ${yeyo('$d조각')}.')
+        : strQ('색 테이프의 ${eulReul(fr(a, d))} 썼어요. 남은 부분은 전체의 얼마일까요?', fr(d - a, d),
+            '${fr(d, d)}에서 ${eulReul(fr(a, d))} 빼면 ${yeyo(fr(d - a, d))}.');
+  },
+  mix: (r, i) {
+    final b = rnd(r, 1, 9);
+    var c = rnd(r, 1, 9);
+    if (c == b) c = b == 9 ? 8 : b + 1;
+    return choiceQ(r, '더 큰 수는?', c > b ? dec(c, 1) : fr(b, 10), [c > b ? fr(b, 10) : dec(c, 1)],
+        '${fr(b, 10)} = ${dec(b, 1)}로 바꾸어 비교해요.', count: 2);
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 1, 9), b = rnd(r, 1, 9), c = rnd(r, 1, 5);
+    if (i.isEven) {
+      return strQ('끈이 $c cm $a mm 있어요. 친구에게 $b mm를 더 받았어요. 끈은 몇 cm일까요?', dec(c * 10 + a + b, 1),
+          '${c * 10 + a} mm + $b mm = ${c * 10 + a + b} mm = ${dec(c * 10 + a + b, 1)} cm');
+    }
+    final d = rnd(r, 5, 12), x = rnd(r, 1, d ~/ 2), y = rnd(r, 1, d - x - 1);
+    return strQ('피자 한 판을 $d조각으로 똑같이 나누어 형이 $x조각, 동생이 $y조각 먹었어요. 남은 피자는 전체의 얼마일까요?', fr(d - x - y, d),
+        '먹은 것은 ${fr(x + y, d)}, 남은 것은 ${yeyo(fr(d - x - y, d))}.');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 1, 9), b = rnd(r, 0, 9);
+    return strQ('$b cm $a mm = □ cm', dec(b * 10 + a, 1), '${dec(b * 10 + a, 1)} cm');
+  },
+  speedSeconds: 5,
+);
+
+################################################################
+# FILE: grade3_term2.dart
+################################################################
+----- @ line 21 -----
+final ElemTree _g3Mul3x1 = conceptTree(
+  id: '초3-곱셈2-01',
+  title: '(세 자리 수) × (한 자리 수)',
+  codes: const ['4수01-04'],
+  summary: '백, 십, 일의 자리를 차례로 곱하고 올림을 더해요.',
+  legacy: const ['E-MUL-10'],
+  intro: introScreen('한 상자에 구슬이 213개씩 3상자 있어요.', figure: const ElemPlaceValueFigure(hundreds: 6, tens: 3, ones: 9)),
+  teach: [
+    talk('올림이 없을 때', '213 × 3은요?', '200 × 3 = 600, 10 × 3 = 30, 3 × 3 = 9. 639예요.', figure: const ElemPlaceValueFigure(hundreds: 6, tens: 3, ones: 9)),
+    talk('올림이 있을 때', '256 × 4는요?', '6 × 4 = 24 → 4 쓰고 2 올림, 5 × 4 + 2 = 22 → 2 쓰고 2 올림, 2 × 4 + 2 = 10. 1024예요.'),
+  ],
+  core: coreScreen('일 → 십 → 백 순서로 곱하고 올림을 더해요.', '어림: 256 × 4는 약 250 × 4 = 1000'),
+  check: checkScreen('312 × 3 = ?', const ['936', '963', '906'], 0, '900 + 30 + 6 = 936이에요.'),
+
+----- @ line 43 -----
+final ElemTree _g3Mul2x2 = conceptTree(
+  id: '초3-곱셈2-02',
+  title: '(두 자리 수) × (두 자리 수)',
+  codes: const ['4수01-04', '4수01-08'],
+  summary: '(몇십) × (몇십)부터, 일의 자리 곱과 십의 자리 곱을 더해 구해요.',
+  legacy: const ['E-MUL-10', 'mul_10'],
+  intro: introScreen('한 줄에 24명씩 13줄로 섰어요. 모두 몇 명일까요?', figure: const ElemArrayFigure(4, 6)),
+  teach: [
+    talk('(몇십) × (몇십)', '30 × 40은요?', '3 × 4 = 12에 0을 두 개 붙여 1200이에요.'),
+    talk('(두 자리) × (두 자리)', '24 × 13은요?', '24 × 3 = 72, 24 × 10 = 240. 72 + 240 = 312예요.',
+        why: '13을 10과 3으로 나누어 곱한 다음 더했어요.'),
+  ],
+  core: coreScreen('■ × ▲● = ■ × ● + ■ × ▲0', '어림: 24 × 13은 약 20 × 10 = 200보다 커요.'),
+  check: checkScreen('20 × 30 = ?', const ['60', '600', '6000'], 1, '2 × 3 = 6에 0 두 개, 600이에요.'),
+
+----- @ line 73 -----
+final ElemTree _g3Mul2Applied = appliedTree(
+  id: '초3-곱셈2-응용',
+  title: '곱셈 응용·심화(2학기)',
+  codes: const ['4수01-04', '4수01-08'],
+  summary: '큰 수의 곱셈을 어림하고, □와 두 단계 문제를 풀어요.',
+  legacy: const ['E-MUL-10'],
+  remember: '■ × ▲● = ■ × ● + ■ × ▲0',
+  core: '곱하는 두 수를 바꾸어도 곱은 같아요.',
+  typePrefix: 'E3-MUL2X',
+  titles: const ['□가 있는 곱셈', '거꾸로 생각하기', '곱셈 어림', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 11, 99), b = rnd(r, 2, 9) * 10;
+    return i.isEven ? numQ('$a × □ = ${a * b}', b, '${a * b} ÷ $a = $b') : numQ('□ × $b = ${a * b}', a, '${a * b} ÷ $b = $a');
+  },
+  reverse: (r, i) {
+    final a = rnd(r, 12, 60), b = rnd(r, 11, 25);
+    return numQ('어떤 수에 ${eulReul(b)} 곱해야 할 것을 잘못하여 더했더니 ${iGa(a + b)} 되었어요. 바르게 계산하면?', a * b,
+        '어떤 수는 ${minus(a + b, b)} = $a, 바른 계산은 ${times(a, b)} = ${a * b}');
+  },
+  mix: (r, i) {
+    final t = rnd(r, 2, 9), u = rnd(r, 2, 9);
+    final a = t * 10 + pick<int>(r, const [-1, 1]), b = u * 10 + pick<int>(r, const [-1, 1]);
+    return choiceQ(r, '${times(a, b)}에 가장 가까운 값은?', '${t * u * 100}', ['${t * u * 10}', '${t * u * 1000}', '${(t + 1) * (u + 1) * 100}'],
+        '${eunNeun(a)} 약 ${t * 10}, ${eunNeun(b)} 약 ${u * 10}, ${times(t * 10, u * 10)} = ${t * u * 100}');
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 120, 450), b = rnd(r, 3, 8), c = rnd(r, 100, 500);
+    return i.isEven
+        ? numQ('한 개에 $a원인 공책을 $b권 사고 $c원짜리 지우개를 하나 샀어요. 모두 얼마일까요?', a * b + c, '${times(a, b)} + $c = ${a * b + c}')
+        : numQ('하루에 $a m씩 $b일 동안 걸었어요. 그중 비 오는 날 하루는 쉬었어요. 걸은 거리는 몇 m일까요?', a * (b - 1), '${times(a, b - 1)} = ${a * (b - 1)}');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 1, 9) * 10, b = rnd(r, 1, 9) * 10;
+    return numQ('${times(a, b)} = □', a * b, '${times(a, b)} = ${a * b}');
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 127 -----
+final ElemTree _g3DivTens = conceptTree(
+  id: '초3-나눗2-01',
+  title: '(몇십) ÷ (몇), (두 자리 수) ÷ (한 자리 수)',
+  codes: const ['4수01-05', '4수01-06'],
+  summary: '십의 자리부터 나누고, 남은 수를 일의 자리와 함께 나누어요.',
+  legacy: const ['div_adv_01'],
+  intro: introScreen('색종이 60장을 3명에게 똑같이 나누어 주면 몇 장씩일까요?', figure: const ElemPlaceValueFigure(tens: 6)),
+  teach: [
+    talk('(몇십) ÷ (몇)', '60 ÷ 3은요?', '6 ÷ 3 = 2니까 60 ÷ 3 = 20이에요.', figure: const ElemPlaceValueFigure(tens: 6)),
+    talk('십의 자리부터', '72 ÷ 3은요?', '70을 3으로 나누면 20이고 10이 남아요. 남은 10과 2를 합한 12 ÷ 3 = 4. 몫은 24예요.'),
+  ],
+  core: coreScreen('십의 자리 → 일의 자리 순서로 나누어요.', '남은 십은 일로 바꾸어 다음 자리와 함께 나누어요.'),
+  check: checkScreen('84 ÷ 4 = ?', const ['21', '22', '12'], 0, '8 ÷ 4 = 2, 4 ÷ 4 = 1. 21이에요.'),
+
+----- @ line 167 -----
+final ElemTree _g3DivRem = conceptTree(
+  id: '초3-나눗2-02',
+  title: '나머지가 있는 나눗셈',
+  codes: const ['4수01-05', '4수01-06'],
+  summary: '나누어떨어지지 않으면 몫과 나머지로 나타내고, 검산으로 확인해요.',
+  legacy: const ['div_adv_02', 'E-DIV-10'],
+  intro: introScreen('사탕 17개를 5개씩 봉지에 담으면 몇 봉지가 되고 몇 개가 남을까요?', figure: const ElemGroupsFigure([
+    ElemGroup(ElemThing.candy, 5),
+    ElemGroup(ElemThing.candy, 5),
+    ElemGroup(ElemThing.candy, 5),
+    ElemGroup(ElemThing.candy, 2, faded: 2),
+  ])),
+  teach: [
+    talk('몫과 나머지', '17 ÷ 5는요?', '5씩 3묶음, 2개가 남아요. 몫은 3, 나머지는 2라고 써요. 17 ÷ 5 = 3 … 2'),
+    talk('나머지의 크기', '나머지가 5보다 클 수 있어요?', '안 돼요. 나머지는 항상 나누는 수보다 작아요.'),
+    talk('검산', '맞게 계산했는지 어떻게 알아요?', '5 × 3 + 2 = 17. 나누는 수 × 몫 + 나머지 = 나누어지는 수예요.'),
+  ],
+  core: coreScreen('■ ÷ ▲ = ● … ◆ → ▲ × ● + ◆ = ■', '나머지 ◆는 나누는 수 ▲보다 작아요.'),
+  check: checkScreen('23 ÷ 4의 나머지는?', const ['3', '5', '1'], 0, '4 × 5 = 20, 23 − 20 = 3이에요.'),
+
+----- @ line 200 -----
+final ElemTree _g3Div3x1 = conceptTree(
+  id: '초3-나눗2-03',
+  title: '(세 자리 수) ÷ (한 자리 수)',
+  codes: const ['4수01-05', '4수01-06'],
+  summary: '백의 자리부터 차례로 나누고, 몫의 자리를 맞추어 써요.',
+  legacy: const ['div_adv_03', 'div_adv_04'],
+  intro: introScreen('공 486개를 3상자에 똑같이 나누어 담으면 한 상자에 몇 개씩일까요?'),
+  teach: [
+    talk('백의 자리부터', '486 ÷ 3은요?', '4 ÷ 3 = 1 남는 1, 18 ÷ 3 = 6, 6 ÷ 3 = 2. 162예요.'),
+    talk('몫이 두 자리', '252 ÷ 4는요?', '2는 4로 못 나누니 25 ÷ 4 = 6 … 1, 12 ÷ 4 = 3. 63이에요.'),
+  ],
+  core: coreScreen('나눌 수 있는 자리부터 나누어요.', '어림: 486 ÷ 3은 약 450 ÷ 3 = 150보다 조금 커요.'),
+  check: checkScreen('369 ÷ 3 = ?', const ['123', '132', '113'], 0, '3 ÷ 3 = 1, 6 ÷ 3 = 2, 9 ÷ 3 = 3. 123이에요.'),
+
+----- @ line 226 -----
+final ElemTree _g3Div2Applied = appliedTree(
+  id: '초3-나눗2-응용',
+  title: '나눗셈 응용·심화(2학기)',
+  codes: const ['4수01-05', '4수01-06'],
+  summary: '나머지를 생각해야 하는 생활 문제, 어떤 수 구하기를 풀어요.',
+  legacy: const ['E-DIV-10', 'div_10'],
+  remember: '나누는 수 × 몫 + 나머지 = 나누어지는 수',
+  core: '남는 것도 모두 담으려면 몫에 1을 더해요.',
+  typePrefix: 'E3-DIV2X',
+  titles: const ['□가 있는 나눗셈', '어떤 수 구하기', '나머지를 생각하는 문제', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final b = rnd(r, 3, 9), q = rnd(r, 11, 30), rem = rnd(r, 1, b - 1);
+    return i.isEven
+        ? numQ('□ ÷ $b = ${remS(q, rem)}', b * q + rem, '${times(b, q)} + $rem = ${b * q + rem}')
+        : numQ('${b * q} ÷ □ = $q', b, '${divide(b * q, q)} = $b');
+  },
+  reverse: (r, i) {
+    final b = rnd(r, 3, 9), q = rnd(r, 11, 40), rem = rnd(r, 1, b - 1);
+    return numQ('어떤 수를 ${euro(b)} 나누었더니 몫이 $q, 나머지가 ${iGa(rem)} 되었어요. 어떤 수는?', b * q + rem,
+        '${times(b, q)} + $rem = ${b * q + rem}');
+  },
+  mix: (r, i) {
+    final b = rnd(r, 3, 9), q = rnd(r, 3, 15), rem = rnd(r, 1, b - 1);
+    final n = b * q + rem;
+    return i.isEven
+        ? numQ('학생 $n명이 한 대에 $b명씩 보트를 타요. 모두 타려면 보트는 적어도 몇 대 필요할까요?', q + 1,
+            '${divide(n, b)} = ${remS(q, rem)}, 남은 $rem명도 타야 하니 ${q + 1}대')
+        : numQ('리본 ${n}cm로 한 개에 ${b}cm씩 꽃을 만들어요. 꽃은 몇 개까지 만들 수 있을까요?', q, '${divide(n, b)} = ${remS(q, rem)}, ${yeyo('$q개')}.');
+  },
+  twoStep: (r, i) {
+    final b = rnd(r, 3, 9), k = rnd(r, 2, 5), q = rnd(r, 2, 9);
+    final boxes = q * k;
+    return i.isEven
+        ? numQ('한 상자에 $b개씩 든 귤이 $boxes상자 있어요. 이 귤을 $k명이 똑같이 나누면 한 명이 몇 개씩 가질까요?', b * q,
+            '${times(b, boxes)} = ${b * boxes}, ${divide(b * boxes, k)} = ${b * q}')
+        : numQ('사탕 ${b * boxes}개를 $k모둠이 똑같이 나눈 다음, 모둠마다 $q명이 다시 똑같이 나누었어요. 한 명이 몇 개씩 가질까요?', b,
+            '${divide(b * boxes, k)} = ${b * q}, ${divide(b * q, q)} = $b');
+  },
+  speed: (r, i) {
+    final b = rnd(r, 2, 9), q = rnd(r, 2, 9) * 10;
+    return numQ('${divide(b * q, b)} = □', q, '${times(b, q)} = ${b * q}');
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 285 -----
+final ElemTree _g3Circle = conceptTree(
+  id: '초3-원-01',
+  title: '원의 중심, 반지름, 지름',
+  codes: const ['4수03-06', '4수03-07'],
+  summary: '원의 중심·반지름·지름을 알고, 지름은 반지름의 2배임을 알아요.',
+  legacy: const ['E-GEO-12'],
+  intro: introScreen('누름 못과 띠 종이로 원을 그려 봐요. 누름 못이 꽂힌 점이 원의 중심이에요.',
+      figure: const ElemCircleFigure()),
+  teach: [
+    talk('반지름', '원의 중심과 원 위의 한 점을 이은 선분은요?', '반지름이에요. 한 원에서 반지름은 모두 길이가 같아요.',
+        figure: const ElemCircleFigure(radiusLabel: '반지름')),
+    talk('지름', '원의 중심을 지나 원 위의 두 점을 이은 선분은요?', '지름이에요. 원 안에 그을 수 있는 가장 긴 선분이에요.',
+        figure: const ElemCircleFigure(diameterLabel: '지름')),
+    talk('지름과 반지름', '지름은 반지름의 몇 배예요?', '2배예요. 반지름이 4 cm면 지름은 8 cm예요.'),
+  ],
+  core: coreScreen('지름 = 반지름 × 2, 반지름 = 지름 ÷ 2', '한 원에서 반지름(지름)은 모두 같아요.'),
+  check: checkScreen('반지름이 6 cm인 원의 지름은?', const ['3 cm', '6 cm', '12 cm'], 2, '6 × 2 = 12 cm예요.'),
+
+----- @ line 318 -----
+final ElemTree _g3CircleUse = conceptTree(
+  id: '초3-원-02',
+  title: '원을 이용한 길이 구하기',
+  codes: const ['4수03-06', '4수03-07'],
+  summary: '맞닿은 원, 상자 속 원에서 반지름과 지름으로 길이를 구해요.',
+  legacy: const ['E-GEO-12'],
+  intro: introScreen('똑같은 동전 3개를 일렬로 붙여 놓았어요. 전체 길이는 얼마일까요?', figure: const ElemCircleFigure(diameterLabel: '2cm')),
+  teach: [
+    talk('일렬로 놓인 원', '지름 2 cm 원 3개를 붙이면요?', '지름 3개 길이, 6 cm예요.'),
+    talk('상자 속 원', '정사각형 안에 꼭 맞는 원의 지름은요?', '정사각형 한 변의 길이와 같아요.'),
+  ],
+  core: coreScreen('원 ■개를 일렬로 붙인 길이 = 지름 × ■', '꼭 맞는 원: 지름 = 상자의 한 변'),
+  check: checkScreen('반지름 3 cm 원 2개를 붙인 길이는?', const ['6 cm', '12 cm', '9 cm'], 1, '지름 6 cm × 2 = 12 cm예요.'),
+
+----- @ line 348 -----
+final ElemTree _g3CircleApplied = appliedTree(
+  id: '초3-원-응용',
+  title: '원 응용·심화',
+  codes: const ['4수03-06', '4수03-07'],
+  summary: '지름과 반지름의 관계로 여러 원이 겹치거나 맞닿은 문제를 풀어요.',
+  legacy: const ['E-GEO-12'],
+  remember: '지름 = 반지름 × 2',
+  core: '한 원의 반지름은 모두 같아요.',
+  figure: const ElemCircleFigure(radiusLabel: '반지름', diameterLabel: '지름'),
+  typePrefix: 'E3-CIRX',
+  titles: const ['□ 안의 길이', '거꾸로 생각하기', '큰 원과 작은 원', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final rad = rnd(r, 2, 50);
+    return i.isEven ? numQ('반지름 ${rad}cm → 지름 □cm', rad * 2, '${times(rad, 2)} = ${rad * 2}') : numQ('지름 ${rad * 2}cm → 반지름 □cm', rad, '${divide(rad * 2, 2)} = $rad');
+  },
+  reverse: (r, i) {
+    final rad = rnd(r, 2, 20), n = rnd(r, 3, 6);
+    return numQ('원의 반지름 $n개의 길이를 더했더니 ${rad * n}cm예요. 이 원의 지름은 몇 cm일까요?', rad * 2,
+        '반지름 ${divide(rad * n, n)} = $rad, 지름 ${rad * 2}');
+  },
+  mix: (r, i) {
+    final rad = rnd(r, 2, 30);
+    return i.isEven
+        ? numQ('큰 원 안에 같은 작은 원 2개가 큰 원의 지름에 꼭 맞게 들어 있어요. 작은 원의 반지름이 ${rad}cm이면 큰 원의 반지름은 몇 cm일까요?', rad * 2,
+            '큰 원의 지름 = 작은 원 지름 2개 = ${rad * 4}, 반지름 ${rad * 2}')
+        : numQ('큰 원의 반지름이 ${rad * 2}cm이고, 그 안에 작은 원 2개가 지름에 꼭 맞게 들어 있어요. 작은 원의 지름은 몇 cm일까요?', rad * 2,
+            '큰 원의 지름 ${rad * 4} = 작은 원 지름 2개, 작은 원 지름 ${rad * 2}');
+  },
+  twoStep: (r, i) {
+    final rad = rnd(r, 2, 10), n = rnd(r, 2, 5), m = rnd(r, 2, 4);
+    return numQ('반지름 ${rad}cm인 원을 가로로 $n개, 세로로 $m줄 꼭 맞게 넣은 직사각형의 네 변의 길이의 합은 몇 cm일까요?', 2 * (rad * 2 * n + rad * 2 * m),
+        '가로 ${rad * 2 * n}, 세로 ${rad * 2 * m}, 합 ${2 * (rad * 2 * n + rad * 2 * m)}');
+  },
+  speed: (r, i) {
+    final rad = rnd(r, 2, 50);
+    return numQ('반지름 ${rad}cm인 원의 지름은 몇 cm?', rad * 2, '${rad * 2}cm');
+  },
+  speedSeconds: 4,
+);
+
+----- @ line 402 -----
+final ElemTree _g3FracOfSet = conceptTree(
+  id: '초3-분수-01',
+  title: '분수로 나타내기와 전체의 분수만큼',
+  codes: const ['4수01-09', '4수01-10'],
+  summary: '묶음으로 나눈 것을 분수로 나타내고, 전체의 ▲/■가 얼마인지 구해요.',
+  intro: introScreen('사과 12개를 4개씩 묶으면 8개는 전체의 몇 분의 몇일까요?', figure: const ElemGroupsFigure([
+    ElemGroup(ElemThing.apple, 4),
+    ElemGroup(ElemThing.apple, 4),
+    ElemGroup(ElemThing.apple, 4, faded: 4),
+  ])),
+  teach: [
+    talk('묶음의 분수', '12를 4씩 묶으면 몇 묶음이에요?', '3묶음이에요. 8은 3묶음 중 2묶음이라 전체의 2/3이에요.'),
+    talk('전체의 분수만큼', '12의 1/3은요?', '12를 3묶음으로 나눈 1묶음, 4예요. 12의 2/3은 8이에요.',
+        why: '1/3이 얼마인지 먼저 구하고, 분자만큼 곱하면 돼요.'),
+  ],
+  core: coreScreen('■의 ▲/● = (■ ÷ ●) × ▲', '먼저 똑같이 묶은 다음 세요.'),
+  check: checkScreen('15의 2/5는?', const ['3', '6', '10'], 1, '15 ÷ 5 = 3, 3 × 2 = 6이에요.'),
+
+----- @ line 435 -----
+final ElemTree _g3FracKinds = conceptTree(
+  id: '초3-분수-02',
+  title: '진분수, 가분수, 대분수',
+  codes: const ['4수01-10', '4수01-11'],
+  summary: '진분수·가분수·대분수를 구별하고, 가분수와 대분수를 서로 바꾸어요.',
+  intro: introScreen('1/4이 5개이면 5/4예요. 1보다 큰 분수도 있어요.', figure: const ElemFractionFigure(5, 4, wholes: 2)),
+  teach: [
+    talk('진분수와 가분수', '3/4과 5/4은 무엇이 달라요?', '분자가 분모보다 작으면 진분수, 분자가 분모와 같거나 크면 가분수예요.'),
+    talk('대분수', '1과 1/4은요?', '자연수와 진분수로 이루어진 분수, 대분수예요. 5/4 = 1과 1/4이에요.',
+        figure: const ElemFractionFigure(5, 4, wholes: 2)),
+    talk('바꾸기', '2와 3/5을 가분수로 바꾸면요?', '2 = 10/5이라 10/5 + 3/5 = 13/5이에요.'),
+  ],
+  core: coreScreen('가분수 → 대분수: 분자 ÷ 분모의 몫이 자연수, 나머지가 분자', '대분수 → 가분수: 자연수 × 분모 + 분자'),
+  check: checkScreen('7/3을 대분수로 나타내면?', const ['2와 1/3', '1과 4/3', '3과 1/7'], 0, '7 ÷ 3 = 2 … 1, 2와 1/3이에요.'),
+
+----- @ line 469 -----
+final ElemTree _g3FracCompare = conceptTree(
+  id: '초3-분수-03',
+  title: '분모가 같은 분수의 크기 비교',
+  codes: const ['4수01-11'],
+  summary: '가분수와 대분수를 같은 꼴로 바꾸어 크기를 비교해요.',
+  intro: introScreen('11/4과 2와 1/4 중 어느 것이 더 클까요?'),
+  teach: [
+    talk('같은 꼴로', '11/4과 2와 1/4은요?', '2와 1/4 = 9/4이에요. 11/4이 더 커요.'),
+    talk('대분수끼리', '3과 2/5과 2와 4/5은요?', '자연수가 큰 3과 2/5이 더 커요.', why: '자연수 부분이 크면 분수 부분과 상관없이 더 커요.'),
+  ],
+  core: coreScreen('자연수 부분 → 분자 순서로 비교해요.', '분모가 같으면 가분수끼리 분자를 비교해도 돼요.'),
+  check: checkScreen('더 큰 수는?', const ['8/3', '2와 1/3'], 0, '2와 1/3 = 7/3이라 8/3이 커요.'),
+
+----- @ line 493 -----
+final ElemTree _g3Frac2Applied = appliedTree(
+  id: '초3-분수-응용',
+  title: '분수 응용·심화',
+  codes: const ['4수01-09', '4수01-10', '4수01-11'],
+  summary: '전체의 분수만큼, 가분수·대분수 바꾸기를 생활 장면에 써요.',
+  remember: '■의 ▲/● = (■ ÷ ●) × ▲',
+  core: '대분수 ↔ 가분수: 자연수 × 분모 + 분자',
+  typePrefix: 'E3-FR2X',
+  titles: const ['□ 안의 수', '전체 구하기', '가장 큰 분수 만들기', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final d = rnd(r, 2, 9), w = rnd(r, 1, 5), n = rnd(r, 1, d - 1);
+    return i.isEven
+        ? numQ('${mixed(w, n, d)} = □/$d', w * d + n, '${times(w, d)} + $n = ${w * d + n}')
+        : numQ('${eulReul(fr(w * d + n, d))} 대분수로 나타내면 자연수 부분은?', w, '${w * d + n} ÷ $d = $w … $n, ${mixed(w, n, d)}');
+  },
+  reverse: (r, i) {
+    final d = rnd(r, 2, 8), each = rnd(r, 2, 12), n = rnd(r, 1, d - 1);
+    return numQ('구슬의 ${eunNeun(fr(n, d))} ${each * n}개예요. 구슬은 모두 몇 개일까요?', each * d,
+        '${fr(1, d)}은 ${divide(each * n, n)} = $each, 전체는 ${times(each, d)} = ${each * d}');
+  },
+  mix: (r, i) {
+    final digits = <int>{};
+    while (digits.length < 3) {
+      digits.add(rnd(r, 2, 9));
+    }
+    final s = digits.toList()..sort();
+    return i.isEven
+        ? strQ('수 카드 ${s.join(', ')} 중 2장으로 만들 수 있는 가장 큰 가분수는?', fr(s[2], s[0]), '분자는 가장 크게, 분모는 가장 작게: ${fr(s[2], s[0])}')
+        : strQ('수 카드 ${s.join(', ')} 중 2장으로 만들 수 있는 가장 작은 진분수는?', fr(s[0], s[2]), '분자는 가장 작게, 분모는 가장 크게: ${fr(s[0], s[2])}');
+  },
+  twoStep: (r, i) {
+    final d = rnd(r, 3, 6), each = rnd(r, 3, 10), n = rnd(r, 1, d - 1);
+    final total = d * each;
+    return numQ('색종이 $total장 중 ${eulReul(fr(n, d))} 동생에게 주고, 남은 것에서 2장을 썼어요. 남은 색종이는 몇 장일까요?',
+        total - each * n - 2, '동생에게 ${each * n}장, 남은 ${total - each * n}장에서 2장을 쓰면 ${total - each * n - 2}장');
+  },
+  speed: (r, i) {
+    final d = rnd(r, 2, 9), each = rnd(r, 2, 9), n = rnd(r, 1, d - 1);
+    return numQ('${d * each}의 ${eunNeun(fr(n, d))}?', each * n, '${each * n}');
+  },
+  speedSeconds: 6,
+);
+
+----- @ line 553 -----
+final ElemTree _g3Volume = conceptTree(
+  id: '초3-들이무게-01',
+  title: '들이: L와 mL',
+  codes: const ['4수03-17', '4수03-18', '4수03-19', '4수03-23'],
+  summary: '1 L = 1000 mL를 알고, 들이를 어림하고 더하고 빼요.',
+  legacy: const ['E-UNIT-02', 'E-UNIT-05'],
+  intro: introScreen('우유갑과 물병 중 어느 것에 물이 더 많이 들어갈까요?', figure: const ElemGaugeFigure('beaker', 600, 1000)),
+  teach: [
+    talk('L와 mL', '들이의 단위는요?', '1 리터(1 L)와 1 밀리리터(1 mL)가 있어요. 1 L = 1000 mL예요.', figure: const ElemGaugeFigure('beaker', 600, 1000)),
+    talk('몇 L 몇 mL', '1 L 300 mL는 몇 mL예요?', '1000 mL + 300 mL = 1300 mL예요.'),
+    talk('계산', '1 L 600 mL + 2 L 700 mL는요?', 'mL끼리 1300 mL = 1 L 300 mL, L끼리 3 L. 모두 4 L 300 mL예요.'),
+  ],
+  core: coreScreen('1 L = 1000 mL', 'mL끼리 더해 1000이 넘으면 1 L로 받아올려요.'),
+  check: checkScreen('2 L 50 mL = □ mL', const ['250', '2050', '2500'], 1, '2000 + 50 = 2050 mL예요.'),
+
+----- @ line 583 -----
+final ElemTree _g3Weight = conceptTree(
+  id: '초3-들이무게-02',
+  title: '무게: kg과 g, t',
+  codes: const ['4수03-20', '4수03-21', '4수03-22', '4수03-23'],
+  summary: '1 kg = 1000 g, 1 t = 1000 kg을 알고, 저울을 읽고 무게를 계산해요.',
+  legacy: const ['E-UNIT-03', 'E-UNIT-06'],
+  intro: introScreen('사과와 귤 중 어느 것이 더 무거울까요? 저울로 재어 봐요.', figure: const ElemGaugeFigure('scale', 350, 1000)),
+  teach: [
+    talk('kg과 g', '무게의 단위는요?', '1 킬로그램(1 kg)과 1 그램(1 g)이 있어요. 1 kg = 1000 g이에요.', figure: const ElemGaugeFigure('scale', 350, 1000)),
+    talk('1 t', '아주 무거운 트럭은요?', '1 톤(1 t)을 써요. 1 t = 1000 kg이에요.'),
+    talk('계산', '2 kg 400 g − 1 kg 700 g은요?', '400 g에서 700 g을 못 빼니 1 kg을 1000 g으로 바꿔요. 1400 − 700 = 700 g, 1 − 1 = 0 kg. 700 g이에요.'),
+  ],
+  core: coreScreen('1 kg = 1000 g, 1 t = 1000 kg', 'g끼리 뺄 수 없으면 1 kg을 1000 g으로 바꿔요.'),
+  check: checkScreen('3 kg 200 g = □ g', const ['3200', '320', '3020'], 0, '3000 + 200 = 3200 g이에요.'),
+
+----- @ line 613 -----
+final ElemTree _g3VolWtApplied = appliedTree(
+  id: '초3-들이무게-응용',
+  title: '들이와 무게 응용·심화',
+  codes: const ['4수03-17', '4수03-19', '4수03-20', '4수03-22', '4수03-23'],
+  summary: '들이와 무게를 어림하고, 받아올림·받아내림이 있는 생활 문제를 풀어요.',
+  legacy: const ['E-UNIT-05', 'E-UNIT-06'],
+  remember: '1 L = 1000 mL, 1 kg = 1000 g',
+  core: '같은 단위끼리 계산하고, 1000이 넘거나 모자라면 바꾸어요.',
+  typePrefix: 'E3-VWX',
+  titles: const ['□ 안의 수', '거꾸로 생각하기', '알맞은 단위 고르기', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 11, 49) * 100, b = rnd(r, 3, 19) * 100;
+    return i.isEven
+        ? numQ('${lml(a)} + □ mL = ${lml(a + b)}', b, '${a + b} − $a = $b')
+        : numQ('${kgg(a + b)} − □ g = ${kgg(a)}', b, '${a + b} − $a = $b');
+  },
+  reverse: (r, i) {
+    final box = rnd(r, 2, 9) * 100, each = rnd(r, 2, 9) * 50, n = rnd(r, 2, 6);
+    return numQ('빈 상자의 무게는 $box g이에요. 한 개에 $each g인 책을 $n권 넣으면 모두 몇 g일까요?', box + each * n,
+        '${times(each, n)} = ${each * n}, ${plus(box, each * n)} = ${box + each * n}');
+  },
+  mix: (r, i) {
+    final items = [
+      ('물컵의 들이', '200 mL', ['2 L', '20 L']),
+      ('욕조의 들이', '200 L', ['200 mL', '2 L']),
+      ('주사기의 들이', '5 mL', ['5 L', '50 L']),
+      ('우유 한 팩의 들이', '1 L', ['1 mL', '100 L']),
+      ('수박 한 통의 무게', '5 kg', ['5 g', '500 kg']),
+      ('클립 한 개의 무게', '1 g', ['1 kg', '1 t']),
+      ('트럭의 무게', '5 t', ['5 kg', '5 g']),
+      ('책가방의 무게', '3 kg', ['3 g', '3 t']),
+      ('달걀 한 개의 무게', '60 g', ['60 kg', '6 kg']),
+      ('어항의 들이', '30 L', ['30 mL', '3 mL']),
+      ('숟가락의 들이', '10 mL', ['10 L', '1 L']),
+      ('양동이의 들이', '10 L', ['10 mL', '1 mL']),
+      ('요구르트 병의 들이', '65 mL', ['65 L', '6 L']),
+      ('주스 병의 들이', '1500 mL', ['15 mL', '150 L']),
+      ('냉장고 물통의 들이', '2 L', ['2 mL', '200 L']),
+      ('연필 한 자루의 무게', '5 g', ['5 kg', '50 kg']),
+      ('강아지의 무게', '8 kg', ['8 g', '8 t']),
+      ('코끼리의 무게', '4 t', ['4 kg', '40 g']),
+      ('동화책 한 권의 무게', '300 g', ['300 kg', '3 t']),
+      ('자전거의 무게', '12 kg', ['12 g', '12 t']),
+      ('사과 한 개의 무게', '250 g', ['250 kg', '25 kg']),
+      ('버스의 무게', '10 t', ['10 kg', '100 g']),
+    ];
+    if (i.isOdd) {
+      final a = rnd(r, 11, 49) * 100, b = rnd(r, 2, 10) * 100;
+      return r.nextBool()
+          ? numQ('물병에 ${lml(a)}, 주전자에 ${iGa(lml(b))} 들어가요. 물병에는 주전자보다 몇 mL 더 들어갈까요?', a - b, '$a − $b = ${a - b}')
+          : numQ('수박은 ${kgg(a)}, 멜론은 ${yeyo(kgg(b))}. 수박은 멜론보다 몇 g 더 무거울까요?', a - b, '$a − $b = ${a - b}');
+    }
+    final (what, ans, wrong) = items[r.nextInt(items.length)];
+    return choiceQ(r, '$what로 알맞은 것은?', ans, wrong, '생활 속 물건의 크기를 떠올려 어림해요.');
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 12, 29) * 100, b = rnd(r, 5, 11) * 100, c = rnd(r, 2, 9) * 100;
+    return i.isEven
+        ? numQ('물통에 ${lml(a)}의 물이 있었어요. ${eulReul(lml(b))} 마시고 ${eulReul(lml(c))} 더 부었어요. 물은 몇 mL일까요?', a - b + c,
+            '$a − $b + $c = ${a - b + c}')
+        : numQ('감자 ${waGwa(kgg(a))} 고구마 ${eulReul(kgg(b))} 바구니에 담았더니 ${iGa(kgg(a + b + c))} 되었어요. 빈 바구니는 몇 g일까요?', c,
+            '${a + b + c} − $a − $b = $c');
+  },
+  speed: (r, i) {
+    final k = rnd(r, 1, 9), g = rnd(r, 1, 9) * 100;
+    return i.isEven ? numQ('$k L $g mL = □ mL', k * 1000 + g, '${k * 1000 + g} mL') : numQ('$k kg $g g = □ g', k * 1000 + g, '${k * 1000 + g} g');
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 709 -----
+final ElemTree _g3PicGraph = conceptTree(
+  id: '초3-그림그래프-01',
+  title: '그림그래프 읽고 나타내기',
+  codes: const ['4수04-01'],
+  summary: '큰 그림과 작은 그림이 나타내는 수를 알고 그림그래프를 읽어요.',
+  intro: introScreen('마을별로 기르는 소의 수를 그림으로 나타냈어요.', figure: const ElemPictureGraphFigure(['가 마을', '나 마을', '다 마을'], [32, 25, 41])),
+  teach: [
+    talk('그림의 뜻', '큰 그림과 작은 그림은요?', '큰 그림 하나는 10, 작은 그림 하나는 1이에요. 큰 그림 3개, 작은 그림 2개면 32예요.'),
+    talk('비교하기', '가장 많은 곳은요?', '큰 그림이 가장 많은 곳을 먼저 봐요. 큰 그림 수가 같으면 작은 그림을 비교해요.'),
+    talk('표와 그림그래프', '표보다 좋은 점은요?', '그림만 보고도 많고 적음을 한눈에 비교할 수 있어요.'),
+  ],
+  core: coreScreen('큰 그림 수 × 큰 그림 값 + 작은 그림 수 × 작은 그림 값', '그림그래프는 많고 적음을 한눈에 보여 줘요.'),
+  check: checkScreen('큰 그림 10, 작은 그림 1일 때 큰 그림 2개와 작은 그림 4개는?', const ['24', '42', '6'], 0, '20 + 4 = 24예요.'),
+
+----- @ line 739 -----
+final ElemTree _g3PicGraphApplied = appliedTree(
+  id: '초3-그림그래프-응용',
+  title: '그림그래프 응용·심화',
+  codes: const ['4수04-01'],
+  summary: '그림그래프로 모르는 값을 구하고, 자료를 해석해요.',
+  remember: '큰 그림·작은 그림의 값을 먼저 확인해요.',
+  core: '전체 합에서 아는 값을 빼면 모르는 값이 나와요.',
+  typePrefix: 'E3-PGX',
+  titles: const ['빈 곳의 값', '거꾸로 생각하기', '그림 수 세기', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final f = _pg(r);
+    final total = f.values.reduce((a, b) => a + b);
+    final k = r.nextInt(4);
+    return numQ('네 곳의 합이 $total이에요. ${f.labels[k]}의 수는 얼마일까요? (나머지는 그래프에서 읽어요)', f.values[k],
+        '$total에서 나머지 세 곳을 빼요.',
+        figure: ElemPictureGraphFigure(f.labels, [for (var j = 0; j < 4; j++) j == k ? 0 : f.values[j]]));
+  },
+  reverse: (r, i) {
+    final n = rnd(r, 11, 59);
+    return numQ('큰 그림이 10, 작은 그림이 1을 나타내요. $n을 나타내려면 작은 그림은 몇 개 필요할까요?', n % 10, '$n = ${n ~/ 10 * 10} + ${n % 10}');
+  },
+  mix: (r, i) {
+    final n = rnd(r, 11, 99);
+    return numQ('큰 그림이 10, 작은 그림이 1을 나타내요. $n을 나타내려면 그림은 모두 몇 개 필요할까요?', n ~/ 10 + n % 10,
+        '큰 그림 ${n ~/ 10}개, 작은 그림 ${n % 10}개');
+  },
+  twoStep: (r, i) {
+    final f = _pg(r);
+    final k = r.nextInt(4);
+    final price = rnd(r, 2, 9) * 100;
+    return numQ('${f.labels[k]}의 수만큼 한 개에 $price원인 물건을 사면 모두 몇 원일까요?', f.values[k] * price,
+        '${times(f.values[k], price)} = ${f.values[k] * price}', figure: f);
+  },
+  speed: (r, i) {
+    final a = rnd(r, 1, 9), b = rnd(r, 0, 9);
+    return numQ('큰 그림(10) $a개, 작은 그림(1) $b개 → □', a * 10 + b, '${a * 10 + b}');
+  },
+  speedSeconds: 5,
+);
+
+################################################################
+# FILE: grade4_term1.dart
+################################################################
+----- @ line 39 -----
+final ElemTree _g4Man = conceptTree(
+  id: '초4-큰수-01',
+  title: '만과 다섯 자리 수',
+  codes: const ['4수01-01'],
+  summary: '10000(만)을 알고, 다섯 자리 수의 자릿값을 읽어요.',
+  legacy: const ['E-NUM-01'],
+  intro: introScreen('1000원짜리 지폐 10장은 얼마일까요?', figure: const ElemPlaceValueFigure(thousands: 10)),
+  teach: [
+    talk('만', '1000이 10개면요?', '10000이에요. 만 또는 일만이라고 읽어요. 9999보다 1 큰 수예요.'),
+    talk('다섯 자리 수', '34528은 어떻게 읽어요?', '삼만 사천오백이십팔이에요. 3은 만의 자리 숫자로 30000을 나타내요.',
+        figure: const ElemTableFigure(['만', '천', '백', '십', '일'], [
+          ['3', '4', '5', '2', '8'],
+        ])),
+  ],
+  core: coreScreen('10000 = 1000 × 10 = 9999 + 1', '같은 숫자라도 자리에 따라 나타내는 값이 달라요.'),
+  check: checkScreen('52819에서 5가 나타내는 값은?', const ['5000', '50000', '500'], 1, '만의 자리 숫자라 50000이에요.'),
+
+----- @ line 75 -----
+final ElemTree _g4Eok = conceptTree(
+  id: '초4-큰수-02',
+  title: '억과 조',
+  codes: const ['4수01-01'],
+  summary: '1000만이 10개인 억, 1000억이 10개인 조를 알고 큰 수를 읽어요.',
+  legacy: const ['E-NUM-01'],
+  intro: introScreen('우리나라 인구는 약 5000만 명, 지구에서 태양까지는 약 1억 5000만 km예요.'),
+  teach: [
+    talk('억', '1000만이 10개면요?', '1억이에요. 100000000, 0이 8개예요.'),
+    talk('조', '1000억이 10개면요?', '1조예요. 0이 12개예요.'),
+    talk('네 자리씩 끊어 읽기', '325000000은요?', '뒤에서부터 네 자리씩 끊으면 3억 2500만, 삼억 이천오백만이에요.',
+        figure: const ElemTableFigure(['억', '천만', '백만', '십만', '만'], [
+          ['3', '2', '5', '0', '0'],
+        ])),
+  ],
+  core: coreScreen('만 → 억 → 조: 네 자리마다 새 단위', '1억 = 1000만 × 10, 1조 = 1000억 × 10'),
+  check: checkScreen('1억은 0이 몇 개?', const ['6', '8', '12'], 1, '100000000, 0이 8개예요.'),
+
+----- @ line 108 -----
+final ElemTree _g4BigCompare = conceptTree(
+  id: '초4-큰수-03',
+  title: '뛰어 세기와 큰 수의 크기 비교',
+  codes: const ['4수01-02'],
+  summary: '만, 십만, 억 단위로 뛰어 세고, 자릿수와 높은 자리부터 크기를 비교해요.',
+  legacy: const ['E-NUM-06'],
+  intro: introScreen('저금통에 매달 10만 원씩 모으면 어떻게 늘어날까요?'),
+  teach: [
+    talk('뛰어 세기', '35만에서 10만씩 뛰어 세면요?', '35만, 45만, 55만… 십만의 자리 숫자가 1씩 커져요.'),
+    talk('크기 비교', '987654와 1023456은요?', '자릿수가 많은 1023456이 커요. 자릿수가 같으면 가장 높은 자리부터 비교해요.'),
+  ],
+  core: coreScreen('자릿수가 다르면 자릿수가 많은 쪽이 커요.', '자릿수가 같으면 높은 자리부터 차례로 비교해요.'),
+  check: checkScreen('더 큰 수는?', const ['3억 2000만', '3억 1999만'], 0, '천만의 자리 2 > 1이에요.'),
+
+----- @ line 137 -----
+final ElemTree _g4BigApplied = appliedTree(
+  id: '초4-큰수-응용',
+  title: '큰 수 응용·심화',
+  codes: const ['4수01-01', '4수01-02'],
+  summary: '큰 수의 자릿값, 뛰어 세기 규칙, 수 카드로 수 만들기를 풀어요.',
+  legacy: const ['E-NUM-01', 'E-NUM-06'],
+  remember: '네 자리마다 만 → 억 → 조',
+  core: '자리마다 10배씩 커져요.',
+  typePrefix: 'E4-NUMX',
+  titles: const ['□ 안의 수', '거꾸로 뛰어 세기', '수 카드로 수 만들기', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 2, 99);
+    return i.isEven
+        ? numQ('10만이 □개이면 ${a}00만', a * 10, '${a}00만 = 10만 × ${a * 10}')
+        : numQ('$a억은 1000만이 □개', a * 10, '1억 = 1000만 × 10, $a억 = 1000만 × ${a * 10}');
+  },
+  reverse: (r, i) {
+    final start = rnd(r, 11, 80), step = pick<int>(r, const [10, 100, 1000]), k = rnd(r, 2, 6);
+    return numQ('어떤 수에서 $step만씩 $k번 뛰어 세었더니 ${start + step * k}만이 되었어요. 어떤 수는 □만', start,
+        '${start + step * k} − ${times(step, k)} = $start');
+  },
+  mix: (r, i) {
+    final digits = <int>{};
+    while (digits.length < 5) {
+      digits.add(rnd(r, 0, 9));
+    }
+    final ds = digits.toList()..sort();
+    final big = int.parse(ds.reversed.join());
+    final firstNonZero = ds.firstWhere((d) => d > 0);
+    final rest = [...ds]..remove(firstNonZero);
+    final small = int.parse('$firstNonZero${rest.join()}');
+    return i.isEven
+        ? numQ('수 카드 ${ds.join(', ')}를 한 번씩 모두 써서 만들 수 있는 가장 큰 다섯 자리 수는?', big, '큰 숫자부터 차례로: $big')
+        : numQ('수 카드 ${ds.join(', ')}를 한 번씩 모두 써서 만들 수 있는 가장 작은 다섯 자리 수는?', small, '0은 맨 앞에 올 수 없어요: $small');
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 2, 9), b = rnd(r, 2, 9), c = rnd(r, 1, 9);
+    return numQ('100만 원짜리 수표 $a장, 10만 원짜리 수표 $b장, 만 원짜리 지폐 $c장이 있어요. 모두 □만 원', a * 100 + b * 10 + c,
+        '${a * 100} + ${b * 10} + $c = ${a * 100 + b * 10 + c}');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 1, 9999), b = rnd(r, 1, 9999);
+    return numQ('$a억 $b만 = □만', a * 10000 + b, '${a * 10000 + b}만');
+  },
+  speedSeconds: 6,
+);
+
+----- @ line 198 -----
+final ElemTree _g4AngleMeasure = conceptTree(
+  id: '초4-각도-01',
+  title: '각의 크기와 각도의 합·차',
+  codes: const ['4수03-24', '4수03-25'],
+  summary: '직각을 90°로 나눈 1°를 알고, 각도를 어림하고 더하고 빼요.',
+  legacy: const ['E-ANG-01', 'E-ANG-02', 'E-ANG-03'],
+  intro: introScreen('부채를 펼친 정도처럼 각의 크기도 잴 수 있어요.', figure: const ElemAngleFigure(60, showValue: true)),
+  teach: [
+    talk('1도', '각의 크기 단위는요?', '직각을 똑같이 90으로 나눈 하나가 1도(1°)예요. 직각은 90°예요.', figure: const ElemAngleFigure(90, showValue: true)),
+    talk('예각과 둔각', '0°와 90° 사이, 90°와 180° 사이는요?', '0°보다 크고 직각보다 작으면 예각, 직각보다 크고 180°보다 작으면 둔각이에요.',
+        figure: const ElemAngleFigure(125, showValue: true)),
+    talk('각도의 합과 차', '40° + 75°는요?', '자연수처럼 더해 115°예요. 뺄셈도 같아요.'),
+  ],
+  core: coreScreen('직각 = 90°, 일직선 = 180°, 한 바퀴 = 360°', '각도는 자연수처럼 더하고 빼요.'),
+  check: checkScreen('130°는 어떤 각?', const ['예각', '직각', '둔각'], 2, '90°보다 크고 180°보다 작아 둔각이에요.'),
+
+----- @ line 230 -----
+final ElemTree _g4AngleSum = conceptTree(
+  id: '초4-각도-02',
+  title: '삼각형과 사각형의 각의 합',
+  codes: const ['4수03-25'],
+  summary: '삼각형의 세 각의 합은 180°, 사각형의 네 각의 합은 360°임을 이용해요.',
+  legacy: const ['E-ANG-04', 'E-GEO-03'],
+  intro: introScreen('삼각형의 세 각을 잘라 한 점에 모으면 일직선이 돼요.', figure: const ElemPolyFigure(kAcuteTriPts)),
+  teach: [
+    talk('삼각형', '세 각을 모으면요?', '일직선, 180°가 돼요. 두 각을 알면 나머지 한 각은 180°에서 빼요.',
+        figure: const ElemPolyFigure(kAcuteTriPts, vertexLabels: ['60°', '50°', '?'])),
+    talk('사각형', '사각형은요?', '대각선으로 삼각형 2개로 나누면 180° × 2 = 360°예요.',
+        figure: const ElemPolyFigure(kTrapPts, extra: [((0.25, 0.1), (1, 0.9))])),
+  ],
+  core: coreScreen('삼각형의 세 각의 합 = 180°, 사각형의 네 각의 합 = 360°', '모르는 각 = 합 − 아는 각들'),
+  check: checkScreen('두 각이 70°, 60°인 삼각형의 나머지 각은?', const ['40°', '50°', '60°'], 1, '180 − 70 − 60 = 50°예요.'),
+
+----- @ line 262 -----
+final ElemTree _g4AngleApplied = appliedTree(
+  id: '초4-각도-응용',
+  title: '각도 응용·심화',
+  codes: const ['4수03-24', '4수03-25'],
+  summary: '시계 바늘, 일직선, 삼각자 각도를 이용해 각을 구해요.',
+  legacy: const ['E-ANG-04'],
+  remember: '일직선 180°, 삼각형 180°, 사각형 360°',
+  core: '시계에서 숫자 한 칸은 30°예요.',
+  typePrefix: 'E4-ANGX',
+  titles: const ['□ 안의 각도', '거꾸로 생각하기', '시계 바늘의 각', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 2, 34) * 5;
+    return i.isEven ? numQ('□° + $a° = 180°', 180 - a, '180 − $a = ${180 - a}') : numQ('$a° + □° = 360°', 360 - a, '360 − $a = ${360 - a}');
+  },
+  reverse: (r, i) {
+    final a = rnd(r, 10, 170);
+    return numQ('어떤 각에 ${eulReul('$a°')} 더했더니 일직선이 되었어요. 어떤 각은 몇 도일까요?', 180 - a, '180 − $a = ${180 - a}');
+  },
+  mix: (r, i) {
+    if (i % 3 == 1) {
+      final m = rnd(r, 1, 59);
+      return numQ('$m분 동안 시계의 긴바늘은 몇 도 돌까요?', 6 * m, '1분에 6°씩, ${times(6, m)} = ${6 * m}');
+    }
+    if (i % 3 == 2) {
+      final n = rnd(r, 1, 12);
+      return numQ('$n시간 동안 시계의 짧은바늘은 몇 도 돌까요?', 30 * n, '1시간에 30°씩, ${times(30, n)} = ${30 * n}');
+    }
+    final h = rnd(r, 1, 11);
+    final gap = min(h, 12 - h) * 30;
+    return numQ('$h시 정각에 시계의 긴바늘과 짧은바늘이 이루는 작은 쪽의 각은 몇 도일까요?', gap, '숫자 ${min(h, 12 - h)}칸 × 30° = $gap°',
+        figure: ElemClockFigure(h, 0));
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 4, 16) * 5, b = rnd(r, 4, 32 - a ~/ 5) * 5;
+    final c = 180 - a - b;
+    return numQ('삼각형의 두 각이 $a°, $b°예요. 나머지 한 각의 바깥쪽(일직선 위) 각은 몇 도일까요?', 180 - c, '나머지 각 $c°, 180 − $c = ${180 - c}');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 2, 17) * 5, b = rnd(r, 2, 17) * 5;
+    return numQ('$a° + $b° = □°', a + b, '${a + b}°');
+  },
+  speedSeconds: 4,
+);
+
+----- @ line 320 -----
+final ElemTree _g4Mul = conceptTree(
+  id: '초4-곱나-01',
+  title: '(세 자리 수) × (두 자리 수)',
+  codes: const ['4수01-04', '4수01-08'],
+  summary: '곱하는 수를 일의 자리와 십의 자리로 나누어 곱한 다음 더해요.',
+  legacy: const ['E-MUL-10'],
+  intro: introScreen('한 개에 325원인 지우개 24개는 얼마일까요?'),
+  teach: [
+    talk('(몇백) × (몇십)', '300 × 20은요?', '3 × 2 = 6에 0 세 개, 6000이에요.'),
+    talk('(세 자리) × (두 자리)', '325 × 24는요?', '325 × 4 = 1300, 325 × 20 = 6500. 더하면 7800이에요.',
+        why: '24 = 20 + 4로 나누어 곱했어요.'),
+  ],
+  core: coreScreen('■ × ▲● = ■ × ● + ■ × ▲0', '어림: 325 × 24 ≈ 300 × 20 = 6000보다 커요.'),
+  check: checkScreen('200 × 30 = ?', const ['600', '6000', '60000'], 1, '2 × 3 = 6에 0 세 개, 6000이에요.'),
+
+----- @ line 369 -----
+final ElemTree _g4Div = conceptTree(
+  id: '초4-곱나-02',
+  title: '(세 자리 수) ÷ (두 자리 수)',
+  codes: const ['4수01-05', '4수01-06', '4수01-07'],
+  summary: '몫을 어림해 정하고, 나머지가 나누는 수보다 작은지 확인해요.',
+  legacy: const ['div_10', 'E-DIV-10'],
+  intro: introScreen('사탕 420개를 35명에게 똑같이 나누면 몇 개씩일까요?'),
+  teach: [
+    talk('(몇백몇십) ÷ (몇십)', '240 ÷ 30은요?', '24 ÷ 3 = 8, 몫은 8이에요.'),
+    talk('몫 어림하기', '420 ÷ 35는요?', '35 × 10 = 350, 35 × 12 = 420. 몫은 12예요.', why: '나누는 수에 어림한 몫을 곱해 보며 맞춰요.'),
+    talk('나머지', '200 ÷ 23은요?', '23 × 8 = 184, 200 − 184 = 16. 200 ÷ 23 = 8 … 16이에요.'),
+  ],
+  core: coreScreen('나누는 수 × 몫 + 나머지 = 나누어지는 수', '나머지 < 나누는 수'),
+  check: checkScreen('360 ÷ 40 = ?', const ['8', '9', '90'], 1, '36 ÷ 4 = 9예요.'),
+
+----- @ line 401 -----
+final ElemTree _g4MulDivApplied = appliedTree(
+  id: '초4-곱나-응용',
+  title: '곱셈과 나눗셈 응용·심화',
+  codes: const ['4수01-04', '4수01-05', '4수01-06', '4수01-07', '4수01-08'],
+  summary: '큰 수의 곱셈과 나눗셈을 어림하고, 나머지를 생각하는 생활 문제를 풀어요.',
+  legacy: const ['E-MUL-10', 'E-DIV-10'],
+  remember: '나누는 수 × 몫 + 나머지 = 나누어지는 수',
+  core: '어림으로 답이 알맞은지 확인해요.',
+  typePrefix: 'E4-MDX',
+  titles: const ['□가 있는 식', '어떤 수 구하기', '나머지를 생각하는 문제', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final b = rnd(r, 12, 60), q = rnd(r, 3, 16);
+    return i.isEven ? numQ('□ ÷ $b = $q', b * q, '${times(b, q)} = ${b * q}') : numQ('$b × □ = ${b * q}', q, '${divide(b * q, b)} = $q');
+  },
+  reverse: (r, i) {
+    final b = rnd(r, 12, 40), q = rnd(r, 3, 20), rem = rnd(r, 1, b - 1);
+    return numQ('어떤 수를 ${euro(b)} 나누었더니 몫이 $q, 나머지가 ${iGa(rem)} 되었어요. 어떤 수는?', b * q + rem, '${times(b, q)} + $rem = ${b * q + rem}');
+  },
+  mix: (r, i) {
+    final b = rnd(r, 12, 45), q = rnd(r, 3, 20), rem = rnd(r, 1, b - 1);
+    final n = b * q + rem;
+    return i.isEven
+        ? numQ('학생 $n명이 한 버스에 $b명씩 타요. 모두 타려면 버스는 적어도 몇 대 필요할까요?', q + 1, '${divide(n, b)} = $q … $rem, 남은 $rem명도 타야 해서 ${q + 1}대')
+        : numQ('끈 ${n}cm를 ${b}cm씩 잘라 리본을 만들어요. 리본은 몇 개까지 만들 수 있을까요?', q, '${divide(n, b)} = $q … $rem');
+  },
+  twoStep: (r, i) {
+    final k = rnd(r, 2, 6), a = rnd(r, 30, 120) * k, b = rnd(r, 12, 30);
+    return i.isEven
+        ? numQ('한 권에 $a원인 공책 $b권 값을 $k명이 똑같이 나누어 내요. 한 명이 몇 원씩 낼까요?', a * b ~/ k,
+            '${times(a, b)} = ${a * b}, ${divide(a * b, k)} = ${a * b ~/ k}')
+        : numQ('공장에서 하루에 장난감을 $a개씩 만들어요. $b일 동안 만든 장난감을 한 상자에 $k개씩 담으면 몇 상자일까요?', a * b ~/ k,
+            '${times(a, b)} = ${a * b}, ${divide(a * b, k)} = ${a * b ~/ k}');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 2, 9) * 100, b = rnd(r, 2, 9) * 10;
+    return i.isEven ? numQ('${times(a, b)} = □', a * b, '${a * b}') : numQ('${divide(a * b, b)} = □', a, '$a');
+  },
+  speedSeconds: 6,
+);
+
+----- @ line 464 -----
+final ElemTree _g4PointMove = conceptTree(
+  id: '초4-이동-01',
+  title: '점의 이동',
+  codes: const ['4수03-04'],
+  summary: '점을 어느 방향으로 몇 칸 옮겼는지 말하고, 옮긴 위치를 찾아요.',
+  legacy: const ['E-GEO-16'],
+  intro: introScreen('보물 지도에서 오른쪽으로 3칸, 위로 2칸 가면 보물이 있어요.', figure: const ElemGridMoveFigure(6, 4, (1, 3), to: (4, 1))),
+  teach: [
+    talk('방향과 칸 수', '파란 점이 주황 점으로 가려면요?', '오른쪽으로 3칸, 위쪽으로 2칸 옮겨요.', figure: const ElemGridMoveFigure(6, 4, (1, 3), to: (4, 1))),
+    talk('거꾸로', '주황 점에서 파란 점으로 돌아가려면요?', '왼쪽으로 3칸, 아래쪽으로 2칸이에요.'),
+  ],
+  core: coreScreen('방향(위·아래·왼쪽·오른쪽)과 칸 수로 말해요.', '거꾸로 가려면 방향을 반대로 해요.'),
+  check: checkScreen('오른쪽으로 2칸 옮긴 다음 왼쪽으로 5칸 옮기면?', const ['왼쪽으로 3칸', '오른쪽으로 3칸', '왼쪽으로 7칸'], 0, '5 − 2 = 3, 왼쪽으로 3칸이에요.'),
+
+----- @ line 493 -----
+final ElemTree _g4ShapeMove = conceptTree(
+  id: '초4-이동-02',
+  title: '밀기, 뒤집기, 돌리기',
+  codes: const ['4수03-05'],
+  summary: '도형을 밀거나 뒤집거나 돌렸을 때의 모양을 알아요.',
+  legacy: const ['E-GEO-16'],
+  intro: introScreen('조각을 밀고, 뒤집고, 돌려서 무늬를 만들어 봐요.', figure: const ElemTileFigure('flipH')),
+  teach: [
+    talk('밀기', '도형을 밀면요?', '위치만 바뀌고 모양과 방향은 그대로예요.', figure: const ElemTileFigure('slide')),
+    talk('뒤집기', '오른쪽으로 뒤집으면요?', '왼쪽과 오른쪽이 바뀌어요. 위쪽으로 뒤집으면 위와 아래가 바뀌어요.', figure: const ElemTileFigure('flipH')),
+    talk('돌리기', '시계 방향으로 90° 돌리면요?', '위쪽이 오른쪽으로 가요. 시계 방향 90°를 4번 돌리면 처음과 같아요.', figure: const ElemTileFigure('rot90')),
+  ],
+  core: coreScreen('밀기: 그대로 · 뒤집기: 반대쪽 · 돌리기: 돌린 만큼', '같은 방향으로 2번 뒤집으면 처음 모양이에요.'),
+  check: checkScreen('시계 방향으로 90°씩 몇 번 돌리면 처음 모양이 될까요?', const ['2번', '3번', '4번'], 2, '90° × 4 = 360°, 한 바퀴예요.'),
+
+----- @ line 522 -----
+final ElemTree _g4MoveApplied = appliedTree(
+  id: '초4-이동-응용',
+  title: '평면도형의 이동 응용·심화',
+  codes: const ['4수03-04', '4수03-05'],
+  summary: '여러 번 옮기기, 뒤집고 돌리기를 이어서 생각해요.',
+  legacy: const ['E-GEO-16'],
+  remember: '같은 방향으로 2번 뒤집으면 제자리, 90°씩 4번 돌리면 제자리',
+  core: '여러 번 움직인 결과는 한 번씩 차례로 생각해요.',
+  figure: const ElemTileFigure('rot180'),
+  typePrefix: 'E4-MOVX',
+  titles: const ['몇 칸 옮겼을까', '거꾸로 생각하기', '여러 번 움직이기', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 2, 9), b = rnd(r, 1, a - 1);
+    return numQ('점을 오른쪽으로 $a칸 옮긴 다음 왼쪽으로 $b칸 옮겼어요. 처음보다 오른쪽으로 몇 칸 옮겨졌을까요?', a - b, '$a − $b = ${a - b}');
+  },
+  reverse: (r, i) {
+    final x = rnd(r, 3, 12), y = rnd(r, 2, 9), a = rnd(r, 1, x - 1), b = rnd(r, 1, y - 1);
+    return i.isEven
+        ? numQ('어떤 점을 오른쪽으로 $a칸 옮겼더니 왼쪽에서 $x번째 칸에 왔어요. 처음에는 왼쪽에서 몇 번째 칸이었을까요?', x - a, '$x − $a = ${x - a}')
+        : numQ('어떤 점을 아래쪽으로 $b칸 옮겼더니 위에서 $y번째 줄에 왔어요. 처음에는 위에서 몇 번째 줄이었을까요?', y - b, '$y − $b = ${y - b}');
+  },
+  mix: (r, i) {
+    final n = rnd(r, 2, 30);
+    return i.isEven
+        ? pickWord(r, '오른쪽으로 $n번 뒤집은 모양은 어느 것과 같을까요?', n.isEven ? '처음 모양' : '오른쪽으로 1번 뒤집은 모양',
+            const ['처음 모양', '오른쪽으로 1번 뒤집은 모양', '시계 방향으로 90° 돌린 모양'], n.isEven ? '2번 뒤집으면 제자리예요.' : '짝수 번은 제자리, 남는 1번만 생각해요.')
+        : numQ('시계 반대 방향으로 90°씩 $n번 돌린 것은 시계 방향으로 몇 도 돌린 것과 같을까요? (360°보다 작게)', (360 * n - 90 * n) % 360,
+            '시계 반대 방향 90°는 시계 방향 270°와 같아요.');
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 1, 6), b = rnd(r, 1, 6), c = rnd(r, 1, 4), d = rnd(r, 1, 4);
+    return numQ('점을 오른쪽으로 $a칸, 위로 $c칸 옮긴 다음 다시 오른쪽으로 $b칸, 위로 $d칸 옮겼어요. 모두 몇 칸 움직였을까요?', a + b + c + d,
+        '오른쪽 ${a + b}칸, 위 ${c + d}칸, 모두 ${a + b + c + d}칸');
+  },
+  speed: (r, i) {
+    final k = r.nextInt(kMoves.length);
+    return pickWord(r, '어떻게 움직였을까요?', kMoves[k].$2, [for (final m in kMoves) m.$2], yeyo(kMoves[k].$2), figure: ElemTileFigure(kMoves[k].$1));
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 595 -----
+final ElemTree _g4Bar = conceptTree(
+  id: '초4-막대-01',
+  title: '막대그래프 읽기',
+  codes: const ['4수04-01', '4수04-03'],
+  summary: '눈금 한 칸의 크기를 확인하고 막대의 길이로 수량을 읽어요.',
+  legacy: const ['E-DATA-03'],
+  intro: introScreen('반 친구들이 좋아하는 과일을 막대그래프로 나타냈어요.', figure: const ElemBarGraphFigure(['사과', '배', '포도', '귤'], [6, 3, 8, 5], unit: '명')),
+  teach: [
+    talk('가로와 세로', '막대그래프에서 무엇을 봐요?', '가로는 종류, 세로 눈금은 수를 나타내요. 막대가 길수록 많아요.'),
+    talk('눈금 한 칸', '눈금 한 칸이 2명이면요?', '막대가 4칸이면 8명이에요. 눈금 한 칸의 크기를 먼저 확인해요.',
+        figure: const ElemBarGraphFigure(['봄', '여름', '가을', '겨울'], [8, 12, 6, 4], step: 2, unit: '명')),
+  ],
+  core: coreScreen('수량 = 칸 수 × 눈금 한 칸의 크기', '막대그래프는 많고 적음을 한눈에 비교하기 좋아요.'),
+  check: checkScreen('눈금 한 칸이 5명이고 막대가 3칸이면?', const ['8명', '15명', '35명'], 1, '5 × 3 = 15명이에요.'),
+
+----- @ line 624 -----
+final ElemTree _g4BarApplied = appliedTree(
+  id: '초4-막대-응용',
+  title: '막대그래프 응용·심화',
+  codes: const ['4수04-01', '4수04-03'],
+  summary: '막대그래프로 모르는 값을 구하고 자료를 해석해요.',
+  legacy: const ['E-DATA-03'],
+  remember: '눈금 한 칸의 크기를 먼저 확인해요.',
+  core: '전체에서 아는 값을 빼면 모르는 값이 나와요.',
+  typePrefix: 'E4-BARX',
+  titles: const ['빈 막대의 값', '눈금 한 칸 구하기', '몇 배일까', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final f = barOf(r, step: pick(r, const [1, 2, 5]));
+    final k = r.nextInt(f.labels.length);
+    final total = f.values.reduce((a, b) => a + b);
+    return numQ('합계가 $total이에요. ${f.labels[k]}의 수는 얼마일까요? (그 막대는 지워져 있어요)', f.values[k], '$total에서 나머지를 빼요.',
+        figure: ElemBarGraphFigure(f.labels, [for (var j = 0; j < f.values.length; j++) j == k ? 0 : f.values[j]], step: f.step, unit: f.unit));
+  },
+  reverse: (r, i) {
+    final step = pick(r, const [2, 4, 5, 10, 20, 25, 50]), cells = rnd(r, 3, 12);
+    return numQ('막대가 $cells칸이고 ${step * cells}명을 나타내요. 눈금 한 칸은 몇 명일까요?', step, '${divide(step * cells, cells)} = $step');
+  },
+  mix: (r, i) {
+    final f = barOf(r);
+    final a = r.nextInt(f.labels.length);
+    final small = rnd(r, 1, 6), k = rnd(r, 2, 4);
+    return numQ('${f.labels[a]}의 수가 $small이고, 다른 막대는 그 $k배예요. 다른 막대의 수는?', small * k, '${times(small, k)} = ${small * k}');
+  },
+  twoStep: (r, i) {
+    final f = barOf(r, step: 2);
+    final k = r.nextInt(f.labels.length);
+    final price = rnd(r, 2, 9) * 100;
+    return numQ('${f.labels[k]}의 수만큼 한 개에 $price원인 선물을 준비해요. 모두 얼마일까요?', f.values[k] * price, '${times(f.values[k], price)} = ${f.values[k] * price}', figure: f);
+  },
+  speed: (r, i) {
+    final step = pick(r, const [2, 5, 10]), c = rnd(r, 1, 12);
+    return numQ('눈금 한 칸이 $step, 막대가 $c칸이면?', step * c, '${times(step, c)} = ${step * c}');
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 678 -----
+final ElemTree _g4NumPattern = conceptTree(
+  id: '초4-규칙-01',
+  title: '수의 배열에서 규칙 찾기',
+  codes: const ['4수02-01'],
+  summary: '수가 몇씩 커지는지, 몇 배씩 커지는지 찾아 빈칸을 채워요.',
+  legacy: const ['E-PAT-01', 'E-PAT-02'],
+  intro: introScreen('1001, 1101, 1201, 1301… 어떤 규칙일까요?'),
+  teach: [
+    talk('몇씩 커지는 규칙', '1001, 1101, 1201은요?', '100씩 커져요. 다음 수는 1301이에요.'),
+    talk('몇 배씩 커지는 규칙', '3, 6, 12, 24는요?', '2배씩 커져요. 다음 수는 48이에요.'),
+    talk('표에서 규칙', '가로줄과 세로줄은요?', '가로로 1씩, 세로로 10씩 커지는 수 배열표도 있어요.',
+        figure: const ElemTableFigure(['', '1열', '2열', '3열'], [
+          ['1행', '101', '102', '103'],
+          ['2행', '111', '112', '113'],
+        ])),
+  ],
+  core: coreScreen('이웃한 두 수의 차 또는 몇 배인지 확인해요.', '규칙을 말로 설명할 수 있어야 해요.'),
+  check: checkScreen('5, 15, 45, 135 다음 수는?', const ['145', '270', '405'], 2, '3배씩 커지니까 405예요.'),
+
+----- @ line 713 -----
+final ElemTree _g4CalcPattern = conceptTree(
+  id: '초4-규칙-02',
+  title: '계산식의 규칙',
+  codes: const ['4수02-02'],
+  summary: '계산식이 바뀌는 규칙을 찾아 다음 계산식과 결과를 알아맞혀요.',
+  legacy: const ['E-PAT-02'],
+  intro: introScreen('100 + 200 = 300, 200 + 300 = 500, 300 + 400 = 700… 다음은?'),
+  teach: [
+    talk('덧셈식의 규칙', '더하는 두 수가 100씩 커지면요?', '합은 200씩 커져요. 다음은 400 + 500 = 900이에요.'),
+    talk('곱셈식의 규칙', '11 × 11 = 121, 111 × 111 = 12321은요?', '1111 × 1111 = 1234321이에요. 가운데 숫자가 1의 개수와 같아요.'),
+  ],
+  core: coreScreen('바뀌는 수와 그대로인 수를 찾아요.', '규칙으로 다음 식을 만들고 계산으로 확인해요.'),
+  check: checkScreen('9 × 12 = 108, 9 × 112 = 1008, 9 × 1112 = ?', const ['10008', '11008', '10108'], 0, '0이 하나씩 늘어나요. 10008이에요.'),
+
+----- @ line 743 -----
+final ElemTree _g4Equal = conceptTree(
+  id: '초4-규칙-03',
+  title: '등호(=)로 같은 값 나타내기',
+  codes: const ['4수02-03'],
+  summary: '등호 양쪽의 값이 같도록 □를 찾고, 크기가 같은 두 양을 식으로 나타내요.',
+  legacy: const ['E-EX-01', 'E-EQ-05'],
+  intro: introScreen('양팔 저울이 평평하면 양쪽의 무게가 같아요. 식에서는 등호(=)로 나타내요.'),
+  teach: [
+    talk('등호의 뜻', '17 + 5 = 20 + □에서 □는요?', '왼쪽이 22니까 오른쪽도 22, □는 2예요. 등호는 「계산 결과」가 아니라 「같다」는 뜻이에요.'),
+    talk('바꾸어 보기', '8 × 6 = 4 × □는요?', '곱하는 수 8을 반으로 줄였으니 6은 2배인 12가 되어야 해요.', why: '한쪽을 줄인 만큼 다른 쪽을 늘리면 값이 같아요.'),
+  ],
+  core: coreScreen('= 는 양쪽의 크기가 같다는 뜻', '한쪽에 더한 만큼 다른 쪽에서 빼면 합이 같아요.'),
+  check: checkScreen('35 + 18 = 33 + □', const ['16', '20', '18'], 1, '35가 33으로 2 작아졌으니 18은 2 커진 20이에요.'),
+
+----- @ line 770 -----
+final ElemTree _g4RuleApplied = appliedTree(
+  id: '초4-규칙-응용',
+  title: '규칙과 관계 응용·심화',
+  codes: const ['4수02-01', '4수02-02', '4수02-03'],
+  summary: '규칙으로 몇 번째 수를 구하고, 등호를 이용해 식을 완성해요.',
+  legacy: const ['E-PAT-02', 'E-EX-01'],
+  remember: '이웃한 수의 차나 몇 배를 확인해요.',
+  core: '= 의 양쪽은 크기가 같아요.',
+  typePrefix: 'E4-PATX',
+  titles: const ['□ 안의 수', '거꾸로 생각하기', '몇 번째 수', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 21, 99), b = rnd(r, 21, 99), k = rnd(r, 2, 19);
+    return i.isEven
+        ? numQ('$a + $b = ${a - k} + □', b + k, '${eunNeun(a)} $k 작아졌으니 ${eulReul(b)} $k 키워요.')
+        : numQ('${a + b} − $a = ${a + b + k} − □', a + k, '양쪽 모두 ${yeyo('$b')}.');
+  },
+  reverse: (r, i) {
+    final step = rnd(r, 2, 12), n = rnd(r, 5, 12), last = rnd(r, 100, 400);
+    return numQ('$step씩 커지는 규칙으로 수를 늘어놓았더니 $n번째 수가 ${yeyo('$last')}. 첫 번째 수는?', last - step * (n - 1),
+        '$last − ${times(step, n - 1)} = ${last - step * (n - 1)}');
+  },
+  mix: (r, i) {
+    final first = rnd(r, 1, 30), step = rnd(r, 2, 15), n = rnd(r, 8, 20);
+    return numQ('$first, ${first + step}, ${first + step * 2}, ${first + step * 3}, … $n번째 수는?', first + step * (n - 1),
+        '$first + ${times(step, n - 1)} = ${first + step * (n - 1)}');
+  },
+  twoStep: (r, i) {
+    final per = rnd(r, 3, 6), n = rnd(r, 5, 15);
+    return numQ('바둑돌을 1번째에 $per개, 2번째에 ${per * 2}개, 3번째에 ${per * 3}개처럼 늘어놓아요. 1번째부터 $n번째까지 모두 몇 개일까요?',
+        per * n * (n + 1) ~/ 2,
+        '$per × (1 + 2 + … + $n) = ${per * n * (n + 1) ~/ 2}');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 11, 60), b = rnd(r, 11, 60), k = rnd(r, 1, 9);
+    return numQ('$a + $b = ${a + k} + □', b - k, '${b - k}');
+  },
+  speedSeconds: 7,
+);
+
+################################################################
+# FILE: grade4_term2.dart
+################################################################
+----- @ line 27 -----
+final ElemTree _g4TriSides = conceptTree(
+  id: '초4-삼각형-01',
+  title: '이등변삼각형과 정삼각형',
+  codes: const ['4수03-08'],
+  summary: '변의 길이에 따라 이등변삼각형·정삼각형으로 분류하고 각의 성질을 알아요.',
+  legacy: const ['E-GEO-13'],
+  intro: introScreen('두 변의 길이가 같은 삼각형을 접으면 꼭 겹쳐요.', figure: const ElemPolyFigure(kIsoPts, sideLabels: ['5cm', '', '5cm'])),
+  teach: [
+    talk('이등변삼각형', '두 변의 길이가 같은 삼각형은요?', '이등변삼각형이에요. 길이가 같은 두 변에 붙은 두 각의 크기도 같아요.',
+        figure: const ElemPolyFigure(kIsoPts, sideLabels: ['5cm', '', '5cm'], vertexLabels: ['', '70°', '70°'])),
+    talk('정삼각형', '세 변의 길이가 모두 같으면요?', '정삼각형이에요. 세 각이 모두 60°예요.',
+        figure: const ElemPolyFigure(kEquiPts, sideLabels: ['4cm', '4cm', '4cm'], vertexLabels: ['60°', '60°', '60°'])),
+  ],
+  core: coreScreen('이등변삼각형: 두 변·두 각이 같아요. 정삼각형: 세 변이 같고 세 각이 60°', '정삼각형은 이등변삼각형이라고도 할 수 있어요.'),
+  check: checkScreen('이등변삼각형의 꼭지각이 40°일 때 나머지 한 각은?', const ['40°', '70°', '140°'], 1, '(180 − 40) ÷ 2 = 70°예요.'),
+
+----- @ line 60 -----
+final ElemTree _g4TriAngles = conceptTree(
+  id: '초4-삼각형-02',
+  title: '예각삼각형과 둔각삼각형',
+  codes: const ['4수03-09'],
+  summary: '가장 큰 각의 크기에 따라 예각·직각·둔각삼각형으로 분류해요.',
+  legacy: const ['E-GEO-13'],
+  intro: introScreen('삼각형의 가장 큰 각을 보면 이름을 알 수 있어요.', figure: const ElemPolyFigure(kObtuseTriPts)),
+  teach: [
+    talk('예각삼각형', '세 각이 모두 예각이면요?', '예각삼각형이에요.', figure: const ElemPolyFigure(kAcuteTriPts)),
+    talk('둔각삼각형', '한 각이 둔각이면요?', '둔각삼각형이에요. 둔각은 하나만 있을 수 있어요.', figure: const ElemPolyFigure(kObtuseTriPts)),
+  ],
+  core: coreScreen('가장 큰 각 < 90° → 예각, = 90° → 직각, > 90° → 둔각삼각형', '세 각의 합이 180°라 둔각이나 직각은 하나뿐이에요.'),
+  check: checkScreen('두 각이 30°, 40°인 삼각형은?', const ['예각삼각형', '직각삼각형', '둔각삼각형'], 2, '나머지 각 110°, 둔각삼각형이에요.'),
+
+----- @ line 92 -----
+final ElemTree _g4TriApplied = appliedTree(
+  id: '초4-삼각형-응용',
+  title: '삼각형 응용·심화',
+  codes: const ['4수03-08', '4수03-09'],
+  summary: '이등변삼각형·정삼각형의 성질로 각과 변을 구해요.',
+  legacy: const ['E-GEO-13'],
+  remember: '이등변삼각형: 두 밑각이 같아요. 정삼각형: 60°, 60°, 60°',
+  core: '삼각형의 세 각의 합은 180°',
+  typePrefix: 'E4-TRIX',
+  titles: const ['□ 안의 각', '거꾸로 생각하기', '정삼각형 이어 붙이기', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    if (i.isOdd) {
+      final a = rnd(r, 20, 100), b = rnd(r, 20, 150 - a);
+      return numQ('삼각형에서 $a° + $b° + □° = 180°', 180 - a - b, '180 − $a − $b = ${180 - a - b}');
+    }
+    final base = rnd(r, 20, 85);
+    return numQ('이등변삼각형에서 □° + $base° + $base° = 180°', 180 - 2 * base, '180 − ${2 * base} = ${180 - 2 * base}');
+  },
+  reverse: (r, i) {
+    final s = rnd(r, 2, 15), b = rnd(r, 2, 20);
+    return numQ('세 변의 길이의 합이 ${2 * s + b}cm인 이등변삼각형의 나머지 한 변이 ${b}cm예요. 길이가 같은 변 하나는 몇 cm일까요?', s,
+        '(${2 * s + b} − $b) ÷ 2 = $s');
+  },
+  mix: (r, i) {
+    final s = rnd(r, 2, 12), n = rnd(r, 2, 6);
+    return numQ('한 변이 ${s}cm인 정삼각형 $n개를 한 줄로 이어 붙여 만든 도형의 둘레(바깥 테두리)는 몇 cm일까요?', s * (n + 2),
+        '바깥 변은 ${n + 2}개, ${times(s, n + 2)} = ${s * (n + 2)}');
+  },
+  twoStep: (r, i) {
+    final top = rnd(r, 10, 85) * 2;
+    final base = (180 - top) ~/ 2;
+    return numQ('이등변삼각형의 꼭지각이 $top°예요. 밑각 하나의 바깥쪽 각(일직선 위)은 몇 도일까요?', 180 - base, '밑각 $base°, 180 − $base = ${180 - base}');
+  },
+  speed: (r, i) {
+    final top = rnd(r, 2, 32) * 5;
+    return numQ('이등변삼각형 꼭지각 $top° → 밑각 □°', (180 - top) ~/ 2, '${(180 - top) ~/ 2}°');
+  },
+  speedSeconds: 6,
+);
+
+----- @ line 161 -----
+final ElemTree _g4FracAdd = conceptTree(
+  id: '초4-분수덧뺄-01',
+  title: '분모가 같은 진분수의 덧셈과 뺄셈',
+  codes: const ['4수01-15'],
+  summary: '분모는 그대로 두고 분자끼리 더하거나 빼요.',
+  legacy: const ['add_16', 'sub_16'],
+  intro: introScreen('피자 2/8과 3/8을 먹으면 모두 얼마를 먹은 걸까요?', figure: const ElemFractionFigure(5, 8, shape: ElemFracShape.circle)),
+  teach: [
+    talk('덧셈', '2/8 + 3/8은요?', '1/8이 2개와 3개, 모두 5개라서 5/8이에요.', figure: const ElemFractionFigure(5, 8)),
+    talk('뺄셈', '7/9 − 4/9는요?', '1/9이 7개에서 4개를 빼면 3개, 3/9예요.'),
+    talk('합이 1보다 크면', '5/6 + 4/6은요?', '9/6 = 1과 3/6이에요. 가분수는 대분수로 바꾸어 나타내요.'),
+  ],
+  core: coreScreen('▲/■ + ●/■ = (▲ + ●)/■', '분모끼리는 더하지 않아요.'),
+  check: checkScreen('3/7 + 2/7 = ?', const ['5/7', '5/14', '6/7'], 0, '분자끼리 3 + 2 = 5, 5/7이에요.'),
+
+----- @ line 214 -----
+final ElemTree _g4MixedAdd = conceptTree(
+  id: '초4-분수덧뺄-02',
+  title: '대분수의 덧셈과 뺄셈',
+  codes: const ['4수01-15'],
+  summary: '자연수끼리, 분수끼리 계산하고, 모자라면 자연수에서 1을 받아내려요.',
+  legacy: const ['add_20', 'sub_20', 'add_17', 'sub_17'],
+  intro: introScreen('끈 2와 3/5 m와 1과 4/5 m를 이으면 몇 m일까요?'),
+  teach: [
+    talk('대분수의 덧셈', '2와 3/5 + 1과 4/5은요?', '자연수 2 + 1 = 3, 분수 3/5 + 4/5 = 7/5 = 1과 2/5. 모두 4와 2/5예요.'),
+    talk('받아내림이 있는 뺄셈', '3과 1/4 − 1과 3/4은요?', '1/4에서 3/4을 뺄 수 없으니 3과 1/4을 2와 5/4로 바꿔요. 2와 5/4 − 1과 3/4 = 1과 2/4예요.',
+        why: '자연수 1은 4/4와 같아요.'),
+    talk('가분수로 바꾸어 계산', '다른 방법은요?', '3과 1/4 = 13/4, 1과 3/4 = 7/4. 13/4 − 7/4 = 6/4 = 1과 2/4예요.'),
+  ],
+  core: coreScreen('자연수끼리, 분수끼리', '분수 부분이 모자라면 자연수 1을 ■/■로 바꾸어요.'),
+  check: checkScreen('1과 2/6 + 2와 3/6 = ?', const ['3과 5/6', '3과 5/12', '4와 5/6'], 0, '자연수 3, 분수 5/6이에요.'),
+
+----- @ line 249 -----
+final ElemTree _g4FracApplied = appliedTree(
+  id: '초4-분수덧뺄-응용',
+  title: '분수의 덧셈과 뺄셈 응용·심화',
+  codes: const ['4수01-15'],
+  summary: '□가 있는 분수 식, 어떤 수 구하기, 이어 붙인 길이 문제를 풀어요.',
+  legacy: const ['add_20', 'sub_20'],
+  remember: '분모가 같으면 분자끼리 계산해요.',
+  core: '자연수 1 = ■/■',
+  typePrefix: 'E4-FRAX',
+  titles: const ['□ 안의 분수', '어떤 수 구하기', '세 분수의 계산', '두 단계 문장제', '시간 단축 도전'],
+  blank: (r, i) {
+    final d = rnd(r, 4, 15), a = rnd(r, 1, d - 2), b = rnd(r, 1, d - 1 - a);
+    return i.isEven
+        ? numQ('${fr(a, d)} + □/$d = ${fr(a + b, d)}', b, '${a + b} − $a = $b')
+        : numQ('${fr(a + b, d)} − □/$d = ${fr(a, d)}', b, '${a + b} − $a = $b');
+  },
+  reverse: (r, i) {
+    final d = rnd(r, 4, 12), a = rnd(r, 1, d - 2), b = rnd(r, 1, d - 1 - a);
+    return strQ('어떤 수에 ${eulReul(fr(b, d))} 더했더니 ${iGa(fr(a + b, d))} 되었어요. 어떤 수는?', fr(a, d), '${fr(a + b, d)} − ${fr(b, d)} = ${fr(a, d)}');
+  },
+  mix: (r, i) {
+    final d = rnd(r, 5, 15), a = rnd(r, 2, d - 1), b = rnd(r, 1, d - 1), c = rnd(r, 1, min(a + b - 1, d - 1));
+    return fracAnsQ(r, '${fr(a, d)} + ${fr(b, d)} − ${fr(c, d)} = ?', a + b - c, d, '분자끼리 $a + $b − $c = ${a + b - c}');
+  },
+  twoStep: (r, i) {
+    final d = rnd(r, 3, 9), a = rnd(r, 1, d - 1), b = rnd(r, 1, d - 1), over = rnd(r, 1, min(a, b));
+    return fracAnsQ(r, '길이가 ${fr(a + d, d)} m와 ${fr(b + d, d)} m인 두 끈을 ${fr(over, d)} m 겹쳐 이었어요. 이은 끈은 몇 m일까요?',
+        a + b + 2 * d - over, d, '${fr(a + d, d)} + ${fr(b + d, d)} − ${fr(over, d)} = ${fr(a + b + 2 * d - over, d)}');
+  },
+  speed: (r, i) {
+    final d = rnd(r, 3, 15), a = rnd(r, 1, d - 2), b = rnd(r, 1, d - 1 - a);
+    return strQ('${fr(a, d)} + ${fr(b, d)} = ?', fr(a + b, d), fr(a + b, d));
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 303 -----
+final ElemTree _g4PerpPar = conceptTree(
+  id: '초4-사각형-01',
+  title: '수직과 평행',
+  codes: const ['4수03-03'],
+  summary: '두 직선이 직각으로 만나면 수직, 만나지 않으면 평행이에요.',
+  legacy: const ['E-ANG-05'],
+  intro: introScreen('공책의 줄과 세로선은 어떻게 만날까요?', figure: const ElemLinesFigure('perpendicular')),
+  teach: [
+    talk('수직과 수선', '두 직선이 만나서 직각을 이루면요?', '서로 수직이라고 하고, 한 직선을 다른 직선의 수선이라고 해요.',
+        figure: const ElemLinesFigure('perpendicular')),
+    talk('평행과 평행선', '아무리 늘여도 만나지 않으면요?', '평행하다고 하고, 그 두 직선을 평행선이라고 해요.', figure: const ElemLinesFigure('parallel')),
+    talk('평행선 사이의 거리', '평행선 사이의 거리는요?', '한 직선에서 다른 직선에 그은 수선의 길이예요. 어디서 재어도 같아요.'),
+  ],
+  core: coreScreen('수직: 만나서 직각 · 평행: 만나지 않음', '평행선 사이의 거리는 수선의 길이'),
+  check: checkScreen('직사각형에서 서로 평행한 변은 몇 쌍?', const ['1쌍', '2쌍', '4쌍'], 1, '마주 보는 변이 2쌍 평행해요.'),
+
+----- @ line 341 -----
+final ElemTree _g4Quads = conceptTree(
+  id: '초4-사각형-02',
+  title: '여러 가지 사각형',
+  codes: const ['4수03-10'],
+  summary: '사다리꼴·평행사변형·마름모의 뜻과 성질을 알고 사각형 사이의 관계를 알아요.',
+  legacy: const ['E-GEO-14'],
+  intro: introScreen('평행한 변의 수와 변의 길이로 사각형을 나누어 봐요.', figure: const ElemPolyFigure(kParaPts)),
+  teach: [
+    talk('사다리꼴', '평행한 변이 한 쌍이라도 있으면요?', '사다리꼴이에요.', figure: const ElemPolyFigure(kTrapPts)),
+    talk('평행사변형', '마주 보는 두 쌍의 변이 평행하면요?', '평행사변형이에요. 마주 보는 변의 길이와 마주 보는 각의 크기가 같아요.',
+        figure: const ElemPolyFigure(kParaPts, vertexLabels: ['120°', '60°', '120°', '60°'])),
+    talk('마름모', '네 변의 길이가 모두 같으면요?', '마름모예요. 마주 보는 각이 같고, 두 대각선이 수직으로 만나요.', figure: const ElemPolyFigure(kRhombusPts)),
+  ],
+  core: coreScreen('정사각형 ⊂ 직사각형 ⊂ 평행사변형 ⊂ 사다리꼴, 정사각형 ⊂ 마름모 ⊂ 평행사변형', '평행사변형의 이웃한 두 각의 합은 180°'),
+  check: checkScreen('네 변의 길이가 모두 같은 사각형은?', const ['사다리꼴', '마름모', '직사각형'], 1, '마름모예요.'),
+
+----- @ line 382 -----
+final ElemTree _g4QuadApplied = appliedTree(
+  id: '초4-사각형-응용',
+  title: '사각형 응용·심화',
+  codes: const ['4수03-03', '4수03-10'],
+  summary: '사각형의 성질로 각과 변의 길이, 평행선 사이의 거리를 구해요.',
+  legacy: const ['E-GEO-14', 'E-ANG-05'],
+  remember: '평행사변형: 마주 보는 변·각이 같고 이웃한 각의 합은 180°',
+  core: '마름모: 네 변이 같아요.',
+  typePrefix: 'E4-QUADX',
+  titles: const ['□ 안의 각', '거꾸로 생각하기', '사각형 사이의 관계', '두 단계 문제', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 20, 160);
+    return numQ('평행사변형에서 □° + $a° = 180°', 180 - a, '180 − $a = ${180 - a}');
+  },
+  reverse: (r, i) {
+    final s = rnd(r, 3, 25), t = rnd(r, 3, 25);
+    return i.isEven
+        ? numQ('네 변의 길이의 합이 ${4 * s}cm인 마름모의 한 변은 몇 cm일까요?', s, '${divide(4 * s, 4)} = $s')
+        : numQ('네 변의 길이의 합이 ${2 * (s + t)}cm인 평행사변형의 한 변이 ${s}cm예요. 다른 한 변은 몇 cm일까요?', t, '${2 * (s + t)} ÷ 2 − $s = $t');
+  },
+  mix: (r, i) {
+    if (i % 3 == 1) {
+      final a = rnd(r, 20, 160);
+      return numQ('마름모의 한 각이 $a°예요. 이 각과 이웃한 각은 몇 도일까요?', 180 - a, '이웃한 두 각의 합은 180°, 180 − $a = ${180 - a}',
+          figure: const ElemPolyFigure(kRhombusPts));
+    }
+    if (i % 3 == 2) {
+      final s = rnd(r, 2, 30);
+      return numQ('네 변의 길이의 합이 ${4 * s}cm인 정사각형과 둘레가 같은 마름모의 한 변은 몇 cm일까요?', s, '${divide(4 * s, 4)} = $s');
+    }
+    final s = rnd(r, 2, 30), t = rnd(r, 2, 30), a = rnd(r, 30, 80);
+    final (q, ans) = switch (r.nextInt(4)) {
+      0 => ('네 변이 모두 ${s}cm이고 한 각이 $a°인 사각형', '마름모'),
+      1 => ('네 변이 모두 ${s}cm이고 네 각이 모두 직각인 사각형', '정사각형'),
+      2 => ('두 변이 ${s}cm, ${s + t}cm이고 네 각이 모두 직각인 사각형', '직사각형'),
+      _ => ('마주 보는 변이 ${s}cm, ${s + t}cm로 같고 한 각이 $a°인 사각형', '평행사변형'),
+    };
+    return pickWord(r, '$q의 가장 알맞은 이름은?', ans, kQuadNames, '조건을 모두 갖춘 가장 좁은 이름은 ${yeyo(ans)}.', count: 4);
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 7, 17) * 5 + 5, b = rnd(r, 7, 17) * 5 + 5;
+    final c = rnd(r, 7, 17) * 5 + 5;
+    final d = 360 - a - b - c;
+    if (d <= 0 || d >= 180) {
+      return numQ('평행사변형의 한 각이 $a°예요. 나머지 세 각의 합은 몇 도일까요?', 360 - a, '네 각의 합 360°, 360 − $a = ${360 - a}');
+    }
+    return numQ('사각형의 세 각이 $a°, $b°, $c°예요. 나머지 한 각은 몇 도일까요?', d, '360 − $a − $b − $c = $d');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 20, 160);
+    return numQ('평행사변형 한 각 $a° → 이웃한 각 □°', 180 - a, '${180 - a}°');
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 451 -----
+final ElemTree _g4DecRead = conceptTree(
+  id: '초4-소수덧뺄-01',
+  title: '소수 두 자리 수와 세 자리 수',
+  codes: const ['4수01-13', '4수01-14'],
+  summary: '0.01, 0.001을 알고 소수의 자릿값과 크기 비교, 10배·1/10을 알아요.',
+  legacy: const ['E-NUM-02'],
+  intro: introScreen('1을 100으로 똑같이 나눈 하나는 얼마일까요?', figure: const ElemFractionFigure(1, 100, shape: ElemFracShape.grid)),
+  teach: [
+    talk('0.01', '1/100은 소수로요?', '0.01이라 쓰고 영 점 영일이라고 읽어요.', figure: const ElemFractionFigure(37, 100, shape: ElemFracShape.grid)),
+    talk('0.001', '1/1000은요?', '0.001, 영 점 영영일이에요.'),
+    talk('자릿값', '2.475에서 7은?', '소수 둘째 자리 숫자이고 0.07을 나타내요.'),
+    talk('10배와 1/10', '0.35를 10배 하면요?', '소수점이 오른쪽으로 한 칸 옮겨져 3.5예요. 1/10이면 왼쪽으로 한 칸, 0.035예요.'),
+  ],
+  core: coreScreen('0.01 = 1/100, 0.001 = 1/1000', '소수 끝자리 0은 생략할 수 있어요. 0.50 = 0.5'),
+  check: checkScreen('0.4와 0.38 중 더 큰 수는?', const ['0.4', '0.38', '같아요'], 0, '소수 첫째 자리 4 > 3이라서 0.4가 커요.'),
+
+----- @ line 499 -----
+final ElemTree _g4DecAdd = conceptTree(
+  id: '초4-소수덧뺄-02',
+  title: '소수의 덧셈과 뺄셈',
+  codes: const ['4수01-16'],
+  summary: '소수점끼리 맞추어 세로로 쓰고 자연수처럼 계산한 뒤 소수점을 내려 찍어요.',
+  legacy: const ['add_13', 'add_14', 'add_15', 'sub_13', 'sub_14', 'sub_15'],
+  intro: introScreen('1.25 kg과 0.6 kg을 합하면 몇 kg일까요?'),
+  teach: [
+    talk('소수점 맞추기', '1.25 + 0.6은 어떻게 써요?', '소수점끼리 맞추어 세로로 써요. 0.6은 0.60으로 생각해서 1.25 + 0.60 = 1.85예요.'),
+    talk('받아올림', '0.8 + 0.5는요?', '8 + 5 = 13, 0.1이 13개라서 1.3이에요.'),
+    talk('뺄셈', '3 − 1.47은요?', '3을 3.00으로 생각하고 받아내림하면 1.53이에요.'),
+  ],
+  core: coreScreen('소수점끼리 맞추어 계산', '빈자리는 0이 있다고 생각해요.'),
+  check: checkScreen('2.4 + 1.35 = ?', const ['3.75', '3.59', '2.59'], 0, '2.40 + 1.35 = 3.75예요.'),
+
+----- @ line 558 -----
+final ElemTree _g4DecApplied = appliedTree(
+  id: '초4-소수덧뺄-응용',
+  title: '소수의 덧셈과 뺄셈 응용·심화',
+  codes: const ['4수01-13', '4수01-14', '4수01-16'],
+  summary: '□가 있는 소수 식, 어떤 수, 세 수의 계산, 바르게 계산하기를 풀어요.',
+  legacy: const ['add_15', 'sub_15'],
+  remember: '소수점끼리 맞추어 계산해요.',
+  core: '빈자리에는 0이 있다고 생각해요.',
+  typePrefix: 'E4-DECX',
+  titles: const ['□ 안의 소수', '어떤 수 구하기', '세 소수의 계산', '바르게 계산하기', '시간 단축 도전'],
+  blank: (r, i) {
+    final a = rnd(r, 101, 999), b = rnd(r, 11, 999);
+    final bb = b % 10 == 0 ? b + 1 : b;
+    return strQ('${dec(a, 2)} + □ = ${dec(a + bb, 2)}', dec(bb, 2), '${dec(a + bb, 2)} − ${dec(a, 2)} = ${dec(bb, 2)}');
+  },
+  reverse: (r, i) {
+    final a = rnd(r, 101, 999), b = rnd(r, 11, 99);
+    return strQ('어떤 수에서 ${eulReul(dec(b, 1))} 뺐더니 ${iGa(dec(a, 2))} 되었어요. 어떤 수는?',
+        dec(a + b * 10, 2), '${dec(a, 2)} + ${dec(b, 1)} = ${dec(a + b * 10, 2)}');
+  },
+  mix: (r, i) {
+    final a = rnd(r, 101, 999), b = rnd(r, 11, 99), c = rnd(r, 11, min(99, (a + b * 10) ~/ 10 - 1));
+    return strQ('${dec(a, 2)} + ${dec(b, 1)} − ${dec(c, 1)} = ?', dec(a + b * 10 - c * 10, 2),
+        '${dec(a + b * 10, 2)} − ${dec(c, 1)} = ${dec(a + b * 10 - c * 10, 2)}');
+  },
+  twoStep: (r, i) {
+    final x = rnd(r, 101, 999), b = rnd(r, 11, 99) * 10 + rnd(r, 1, 9);
+    return strQ('어떤 수에 ${eulReul(dec(b, 2))} 더해야 할 것을 잘못하여 뺐더니 ${iGa(dec(x, 2))} 되었어요. 바르게 계산하면?', dec(x + 2 * b, 2),
+        '어떤 수 ${dec(x + b, 2)}, ${dec(x + b, 2)} + ${dec(b, 2)} = ${dec(x + 2 * b, 2)}');
+  },
+  speed: (r, i) {
+    final a = rnd(r, 1, 9), b = rnd(r, 1, 9);
+    return strQ('0.$a + 0.$b = ?', dec(a + b, 1), dec(a + b, 1));
+  },
+  speedSeconds: 5,
+);
+
+----- @ line 611 -----
+final ElemTree _g4Polygons = conceptTree(
+  id: '초4-다각형-01',
+  title: '다각형과 정다각형',
+  codes: const ['4수03-11'],
+  summary: '선분으로만 둘러싸인 도형인 다각형과 정다각형, 대각선을 알아요.',
+  legacy: const ['E-GEO-15'],
+  intro: introScreen('벌집 한 칸은 변이 몇 개일까요?', figure: const ElemPolyFigure(kHexPts)),
+  teach: [
+    talk('다각형', '선분으로만 둘러싸인 도형은요?', '다각형이에요. 변의 수에 따라 오각형, 육각형…이라고 해요.', figure: const ElemPolyFigure(kPentPts)),
+    talk('정다각형', '변의 길이와 각의 크기가 모두 같으면요?', '정다각형이에요. 정육각형은 여섯 변이 모두 같아요.', figure: const ElemPolyFigure(kHexPts)),
+    talk('대각선', '이웃하지 않는 두 꼭짓점을 이은 선분은요?', '대각선이에요. 사각형에는 대각선이 2개 있어요.',
+        figure: const ElemPolyFigure(kSquarePts, extra: [((0.2, 0), (0.8, 1)), ((0.8, 0), (0.2, 1))])),
+  ],
+  core: coreScreen('■각형: 변 ■개, 꼭짓점 ■개', '삼각형에는 대각선이 없어요.'),
+  check: checkScreen('변이 8개인 다각형은?', const ['육각형', '칠각형', '팔각형'], 2, '팔각형이에요.'),
+
+----- @ line 642 -----
+final ElemTree _g4PolyApplied = appliedTree(
+  id: '초4-다각형-응용',
+  title: '다각형 응용·심화',
+  codes: const ['4수03-11', '4수03-12'],
+  summary: '정다각형의 변과 각, 대각선의 수, 모양 조각 채우기를 풀어요.',
+  legacy: const ['E-GEO-15'],
+  remember: '정다각형은 변의 길이와 각의 크기가 모두 같아요.',
+  core: '■각형의 대각선 수 = ■ × (■ − 3) ÷ 2',
+  typePrefix: 'E4-POLYX',
+  titles: const ['□ 안의 수', '거꾸로 생각하기', '정다각형의 각', '모양 조각 채우기', '시간 단축 도전'],
+  blank: (r, i) {
+    final n = rnd(r, 3, 10), k = rnd(r, 2, 9);
+    return numQ('${kPolyNames[n - 3]} $k개의 꼭짓점은 모두 □개', n * k, '한 개에 $n개, ${times(n, k)} = ${n * k}');
+  },
+  reverse: (r, i) {
+    final n = rnd(r, 4, 10);
+    return pickWord(r, '대각선이 모두 ${n * (n - 3) ~/ 2}개인 다각형은?', kPolyNames[n - 3], kPolyNames.sublist(1),
+        '${times(n, n - 3)} ÷ 2 = ${n * (n - 3) ~/ 2}이라서 ${yeyo(kPolyNames[n - 3])}.');
+  },
+  mix: (r, i) {
+    if (i % 3 == 2) {
+      final n1 = rnd(r, 3, 6), n2 = rnd(r, 3, 10), k = rnd(r, 1, 5);
+      final n2b = n2 == n1 ? n2 + 1 : n2;
+      return numQ('한 변이 ${n1 * k}cm인 정${kPolyNames[n2b - 3]}과 둘레가 같은 정${kPolyNames[n1 - 3]}의 한 변은 몇 cm일까요?', n2b * k,
+          '둘레 ${times(n1 * k, n2b)} = ${n1 * n2b * k}, ${divide(n1 * n2b * k, n1)} = ${n2b * k}');
+    }
+    final (n, deg) = pick(r, const [(3, 60), (4, 90), (5, 108), (6, 120), (8, 135), (10, 144)]);
+    final name = kPolyNames[n - 3];
+    return i.isEven
+        ? numQ('정$name의 모든 각의 크기의 합은 ${n * deg}°예요. 한 각은 몇 도일까요?', deg, '${divide(n * deg, n)} = $deg')
+        : numQ('정$name의 한 각이 $deg°예요. 모든 각의 크기의 합은 몇 도일까요?', n * deg, '${times(deg, n)} = ${n * deg}');
+  },
+  twoStep: (r, i) {
+    final (piece, need) = pick(r, const [('정삼각형', 6), ('마름모(정삼각형 2개)', 3), ('사다리꼴(정삼각형 3개)', 2)]);
+    final k = rnd(r, 2, 30);
+    return numQ('정육각형 하나를 $piece 모양 조각 $need개로 채울 수 있어요. 정육각형 $k개를 채우려면 조각이 몇 개 필요할까요?', need * k,
+        '${times(need, k)} = ${need * k}', figure: const ElemPolyFigure(kHexPts));
+  },
+  speed: (r, i) {
+    final n = rnd(r, 3, 10), s = rnd(r, 2, 12);
+    return numQ('한 변 ${s}cm 정${kPolyNames[n - 3]}의 둘레 □cm', s * n, '${times(s, n)} = ${s * n}');
+  },
+  speedSeconds: 4,
+);
+
+----- @ line 722 -----
+final ElemTree _g4LineGraph = conceptTree(
+  id: '초4-꺾은선-01',
+  title: '꺾은선그래프',
+  codes: const ['4수04-02', '4수04-03'],
+  summary: '시간에 따른 변화를 점과 선으로 나타낸 꺾은선그래프를 읽고 그려요.',
+  legacy: const ['E-DATA-04'],
+  intro: introScreen('하루 동안 기온이 어떻게 변했는지 한눈에 보려면?',
+      figure: const ElemLineGraphFigure(['9시', '10시', '11시', '12시', '1시'], [12, 14, 17, 19, 18], unit: '°C')),
+  teach: [
+    talk('꺾은선그래프', '점을 선분으로 이은 그래프는요?', '꺾은선그래프예요. 시간에 따른 변화를 알아보기 좋아요.',
+        figure: const ElemLineGraphFigure(['3월', '4월', '5월', '6월'], [4, 8, 14, 22], step: 2, unit: 'cm')),
+    talk('기울기', '선이 가장 많이 기울어진 곳은요?', '변화가 가장 큰 때예요. 오르면 늘어난 것, 내려가면 줄어든 것이에요.'),
+    talk('물결선', '필요 없는 아랫부분은요?', '물결선으로 줄여서 변화가 잘 보이게 해요.'),
+  ],
+  core: coreScreen('눈금 한 칸의 크기를 먼저 읽어요.', '막대그래프는 양 비교, 꺾은선그래프는 변화'),
+  check: checkScreen('하루 기온 변화를 나타내기 좋은 그래프는?', const ['막대그래프', '꺾은선그래프', '그림그래프'], 1, '변화는 꺾은선그래프로 나타내요.'),
+
+----- @ line 760 -----
+final ElemTree _g4LineApplied = appliedTree(
+  id: '초4-꺾은선-응용',
+  title: '꺾은선그래프 응용·심화',
+  codes: const ['4수04-02', '4수04-03'],
+  summary: '변화가 가장 큰 때, 중간값 예상, 두 그래프 비교를 풀어요.',
+  legacy: const ['E-DATA-04'],
+  remember: '선이 많이 기울수록 변화가 커요.',
+  core: '사이 값은 두 점의 가운데쯤으로 예상해요.',
+  typePrefix: 'E4-LINEX',
+  titles: const ['□ 안의 값', '거꾸로 생각하기', '변화가 가장 큰 때', '중간값 예상', '시간 단축 도전'],
+  blank: (r, i) {
+    final (labels, values, step, unit) = _lineData(r);
+    final k = r.nextInt(labels.length);
+    return numQ('그래프에서 ${labels[k]}의 값은 □$unit', values[k], '${values[k]}$unit',
+        figure: ElemLineGraphFigure(labels, values, step: step, unit: unit));
+  },
+  reverse: (r, i) {
+    final (labels, values, _, unit) = _lineData(r);
+    final first = values.first, last = values.last;
+    final diff = (last - first).abs();
+    if (diff == 0) {
+      return numQ('${labels.first}에 $first$unit였고 ${labels.last}에도 같았어요. ${labels.last}의 값은?', last, '변화가 없으니 $last$unit');
+    }
+    final up = last > first;
+    return numQ('${labels.first}에 $first$unit였고, ${labels.last}에는 그보다 $diff$unit ${up ? '높았어요' : '낮았어요'}. ${labels.last}의 값은 몇 $unit일까요?',
+        last, up ? '$first + $diff = $last' : '$first − $diff = $last');
+  },
+  mix: (r, i) {
+    final (labels, values, step, unit) = _lineData(r);
+    var best = 0;
+    for (var k = 1; k < values.length - 1; k++) {
+      if ((values[k + 1] - values[k]).abs() > (values[best + 1] - values[best]).abs()) best = k;
+    }
+    final d = (values[best + 1] - values[best]).abs();
+    return numQ('바로 이웃한 두 때 사이에서 변화가 가장 큰 곳의 변화량은 몇 $unit일까요?', d, '${labels[best]} → ${labels[best + 1]}: $d$unit',
+        figure: ElemLineGraphFigure(labels, values, step: step, unit: unit));
+  },
+  twoStep: (r, i) {
+    final a = rnd(r, 5, 20) * 2, gap = rnd(r, 1, 8) * 2;
+    final b = r.nextBool() ? a + gap : a - gap + (a - gap > 0 ? 0 : 2 * gap);
+    return numQ('10시에 $a°C, 11시에 $b°C였어요. 10시 30분의 기온은 약 몇 °C로 예상할 수 있을까요?', (a + b) ~/ 2,
+        '($a + $b) ÷ 2 = ${(a + b) ~/ 2}', figure: ElemLineGraphFigure(const ['10시', '11시'], [a, b], step: 2, unit: '°C'));
+  },
+  speed: (r, i) {
+    final a = rnd(r, 5, 40), b = rnd(r, 5, 40);
+    return numQ('$a에서 ${euro(b)} 변했어요. 변화량은 □', (a - b).abs(), '${max(a, b)} − ${min(a, b)} = ${(a - b).abs()}');
+  },
+  speedSeconds: 5,
+);
+

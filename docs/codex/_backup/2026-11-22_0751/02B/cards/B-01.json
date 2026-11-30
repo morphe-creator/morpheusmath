@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체의 속력이 $20\\,\\mathrm{m\\,s^{-1}}$일 때 운동 에너지는?",
+  "options": [
+    "$40\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$",
+    "$800\\,\\mathrm{J}$",
+    "$20\\,\\mathrm{J}$"
+  ],
+  "answer": "②",
+  "solution": "$E_{k}=\\dfrac{1}{2}mv^{2}=\\dfrac{1}{2}\\cdot 2\\cdot 20^{2}=400\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①$mv$로 계산했다. ③$\\dfrac{1}{2}mv$로 계산했다. ④$mv^{2}$으로 계산했다. ⑤속력만 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체의 속력이 $20\\,\\mathrm{m\\,s^{-1}}$일 때 운동 에너지는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$mv$로 계산했다.",
+    "$\\dfrac{1}{2}mv$로 계산했다.",
+    "$mv^{2}$으로 계산했다.",
+    "속력만 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

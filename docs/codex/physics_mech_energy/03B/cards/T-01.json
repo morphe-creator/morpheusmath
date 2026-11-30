@@ -1,0 +1,132 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 실에 매달린 추가 연직과 $\\theta$를 이룰 때, 자유물체도에 대한 설명으로 옳은 것은?",
+  "options": [
+    "장력은 실 방향, 중력은 연직 아래이며, 복원력은 중력의 접선 성분이다",
+    "장력이 곧 복원력이다",
+    "중력만 그리고 장력은 그리지 않는다",
+    "원심력을 바깥 방향으로 더 그린다",
+    "알짜힘은 항상 $0$이다"
+  ],
+  "answer": "①",
+  "solution": "한 물체의 자유물체도에는 장력과 중력만 그린다. 중력을 실 방향 $mg\\cos\\theta$와 접선 방향 $mg\\sin\\theta$로 분해하면, 접선 성분이 복원력이다.",
+  "distractor_reasons": "②장력은 접선 성분이 $0$이다. ③추에 작용하는 힘은 장력과 중력이다. 물체마다 자유물체도를 하나만 그린다. ④관성계의 실제 힘이 아니다. 자유물체도에 넣지 않는다. ⑤접선 방향 알짜힘(복원력)이 있어 속력이 변한다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 실에 매달린 추가 연직과 $\\theta$를 이룰 때, 자유물체도에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "장력은 접선 성분이 $0$이다.",
+    "추에 작용하는 힘은 장력과 중력이다. 물체마다 자유물체도를 하나만 그린다.",
+    "관성계의 실제 힘이 아니다. 자유물체도에 넣지 않는다.",
+    "접선 방향 알짜힘(복원력)이 있어 속력이 변한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "theta": 60
+    },
+    "params": {
+      "theta": [
+        30,
+        60
+      ]
+    },
+    "answer_rule": "FBD: F_{\\text{장력}} and mg; restoring = mg sinθ"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "장력, 중력, 중력의 성분.",
+      "caption": "연직과 각 $\\theta$를 이룰 때 추의 자유물체도예요. 복원력은 $mg\\sin\\theta$예요.",
+      "sha256": "22ece2d01498f8614861d6d2128bd7b5a664745558eb4f3f0a7f20a121c11a23",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "연직과 각 $\\theta$를 이룰 때 추의 자유물체도예요. 복원력은 $mg\\sin\\theta$예요.",
+      "given_conditions": "장력, 중력, 중력의 성분.",
+      "construction_only": {
+        "theta": 60,
+        "forces": [
+          {
+            "start": [
+              1.388230854637602,
+              1.88
+            ],
+            "tip": [
+              0.26239782971783177,
+              2.53
+            ],
+            "mag": 10.0,
+            "deg": 150.0,
+            "scale": 0.13,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.7,
+              1.3399999999999999
+            ],
+            "tip": [
+              1.7,
+              0.039999999999999813
+            ],
+            "mag": 10.0,
+            "deg": -90.0,
+            "scale": 0.13,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              2.2664101615137753,
+              1.46
+            ],
+            "tip": [
+              2.8293266739736604,
+              1.135
+            ],
+            "mag": 5.0,
+            "deg": -30.0,
+            "scale": 0.13,
+            "color": "#9e9e9e"
+          },
+          {
+            "start": [
+              1.6,
+              1.2935898384862243
+            ],
+            "tip": [
+              1.0345000000000004,
+              0.31411510680602417
+            ],
+            "mag": 8.7,
+            "deg": -120.0,
+            "scale": 0.13,
+            "color": "#2e7d32"
+          }
+        ]
+      },
+      "sha256": "22ece2d01498f8614861d6d2128bd7b5a664745558eb4f3f0a7f20a121c11a23",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

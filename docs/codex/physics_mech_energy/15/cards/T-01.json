@@ -1,0 +1,71 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 변위가 위로 $2\\,\\mathrm{cm}$인 펄스 A와 아래로 $1\\,\\mathrm{cm}$인 펄스 B가 마주 보고 진행한다. 두 펄스의 꼭대기가 정확히 겹친 순간 그 점의 변위는?",
+  "options": [
+    "위로 $3\\,\\mathrm{cm}$",
+    "아래로 $1\\,\\mathrm{cm}$",
+    "$0$",
+    "위로 $2\\,\\mathrm{cm}$",
+    "위로 $1\\,\\mathrm{cm}$"
+  ],
+  "answer": "⑤",
+  "solution": "위쪽을 양으로 하면 $2+(-1)=1$이므로 위로 $1\\,\\mathrm{cm}$이다.",
+  "distractor_reasons": "①방향을 고려하지 않았다. ②부호를 반대로 적었다. ③반대 방향이면 0이 된다고 보았다. ④B를 무시하였다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 변위가 위로 $2\\,\\mathrm{cm}$인 펄스 A와 아래로 $1\\,\\mathrm{cm}$인 펄스 B가 마주 보고 진행한다. 두 펄스의 꼭대기가 정확히 겹친 순간 그 점의 변위는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방향을 고려하지 않았다.",
+    "부호를 반대로 적었다.",
+    "반대 방향이면 0이 된다고 보았다.",
+    "B를 무시하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "a": 2,
+      "b": -1
+    },
+    "params": {
+      "a": 2,
+      "b": -1
+    },
+    "answer_rule": "sum"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "펄스 A·B",
+      "caption": "같은 줄에서 마주 보고 진행하는 펄스 A(위로 볼록)와 B(아래로 볼록)",
+      "sha256": "829f6c7d93f2a8144cc5eec298ecf0cf1d36ef8a8f27951f16f3e7aee6a5208c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "같은 줄에서 마주 보고 진행하는 펄스 A(위로 볼록)와 B(아래로 볼록)",
+      "given_conditions": "펄스 A·B",
+      "construction_only": {},
+      "sha256": "829f6c7d93f2a8144cc5eec298ecf0cf1d36ef8a8f27951f16f3e7aee6a5208c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

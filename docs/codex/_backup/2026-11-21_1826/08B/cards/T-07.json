@@ -1,0 +1,50 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "$27\\,^{\\circ}\\mathrm{C}$에서 자동차 타이어 속 공기의 압력이 $2.4\\times 10^{5}\\,\\mathrm{Pa}$였다. 기온이 $-3\\,^{\\circ}\\mathrm{C}$로 내려갔을 때 타이어 속 공기의 압력은? (타이어의 부피와 공기의 양은 변하지 않는다고 본다.)",
+  "options": [
+    "$2.4\\times 10^{5}\\,\\mathrm{Pa}$",
+    "$-2.7\\times 10^{4}\\,\\mathrm{Pa}$",
+    "$2.16\\times 10^{5}\\,\\mathrm{Pa}$",
+    "$2.67\\times 10^{5}\\,\\mathrm{Pa}$",
+    "$2.1\\times 10^{5}\\,\\mathrm{Pa}$"
+  ],
+  "answer": "③",
+  "solution": "부피가 일정하면 $\\dfrac{P}{T}$가 일정하다. $P_{2}=2.4\\times 10^{5}\\times\\dfrac{270}{300}=2.16\\times 10^{5}\\,\\mathrm{Pa}$이다. 겨울에 타이어 압력을 점검하는 까닭이다.",
+  "distractor_reasons": "①압력이 변하지 않는다고 보았다. ②섭씨 온도의 비로 계산하였다. ④비를 거꾸로 적용하였다. ⑤온도가 내려간 만큼 압력이 같은 비율로 크게 줄어든다고 보고 어림하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$27\\,^{\\circ}\\mathrm{C}$에서 자동차 타이어 속 공기의 압력이 $2.4\\times 10^{5}\\,\\mathrm{Pa}$였다. 기온이 $-3\\,^{\\circ}\\mathrm{C}$로 내려갔을 때 타이어 속 공기의 압력은? (타이어의 부피와 공기의 양은 변하지 않는다고 본다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "압력이 변하지 않는다고 보았다.",
+    "섭씨 온도의 비로 계산하였다.",
+    "비를 거꾸로 적용하였다.",
+    "온도가 내려간 만큼 압력이 같은 비율로 크게 줄어든다고 보고 어림하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "t2": -3
+    },
+    "params": {
+      "t2": -3
+    },
+    "answer_rule": "P ∝ T"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,73 @@
+{
+  "id": "T-20",
+  "printed_label": "T-20",
+  "goal": "보강 유형",
+  "stem": "그림은 $xy$ 평면에서 원점 O를 중심으로 반지름 $2\\,\\mathrm{m}$인 원 위를 시계 반대 방향으로 $4\\,\\mathrm{m/s}$의 일정한 속력으로 도는 물체가 점 P$(2\\,\\mathrm{m},\\ 0)$와 점 Q$(0,\\ 2\\,\\mathrm{m})$를 지나는 모습을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. P에서 물체의 속도 방향은 $+y$ 방향이다.\nㄴ. Q에서 물체의 가속도 방향은 $-y$ 방향이다.\nㄷ. P에서 Q까지 가는 데 걸리는 시간은 $\\dfrac{\\pi}{4}\\,\\mathrm{s}$이다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 시계 반대 방향으로 돌 때 P에서 속도는 원의 접선 방향인 $+y$ 방향이다. ㄴ. 등속 원운동의 가속도는 원의 중심을 향하므로 Q에서 $-y$ 방향이다. ㄷ. 주기는 $T=\\dfrac{2\\pi r}{v}=\\dfrac{2\\pi\\times 2}{4}=\\pi\\,\\mathrm{s}$이고, P에서 Q까지는 $\\dfrac{1}{4}$바퀴이므로 $\\dfrac{\\pi}{4}\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①ㄷ도 옳다. 주기는 $T=\\dfrac{2\\pi r}{v}=\\dfrac{2\\pi\\times 2}{4}=\\pi\\,\\mathrm{s}$이고, P에서 Q까지는 $\\dfrac{1}{4}$바퀴이므로 $\\dfrac{\\pi}{4}\\,\\mathrm{s}$이다. ③ㄴ도 옳다. 등속 원운동의 가속도는 원의 중심을 향하므로 Q에서 $-y$ 방향이다. ④ㄱ도 옳다. 시계 반대 방향으로 돌 때 P에서 속도는 원의 접선 방향인 $+y$ 방향이다. ⑤ㄴ도 옳다. 등속 원운동의 가속도는 원의 중심을 향하므로 Q에서 $-y$ 방향이다. ㄷ도 옳다. 주기는 $T=\\dfrac{2\\pi r}{v}=\\dfrac{2\\pi\\times 2}{4}=\\pi\\,\\mathrm{s}$이고, P에서 Q까지는 $\\dfrac{1}{4}$바퀴이므로 $\\dfrac{\\pi}{4}\\,\\mathrm{s}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T20",
+  "function_domain": "",
+  "given_conditions": "그림은 $xy$ 평면에서 원점 O를 중심으로 반지름 $2\\,\\mathrm{m}$인 원 위를 시계 반대 방향으로 $4\\,\\mathrm{m/s}$의 일정한 속력으로 도는 물체가 점 P$(2\\,\\mathrm{m},\\ 0)$와 점 Q$(0,\\ 2\\,\\mathrm{m})$를 지나는 모습을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. P에서 물체의 속도 방향은 $+y$ 방향이다.\\nㄴ. Q에서 물체의 가속도 방향은 $-y$ 방향이다.\\nㄷ. P에서 Q까지 가는 데 걸리는 시간은 $\\dfrac{\\pi}{4}\\,\\mathrm{s}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 주기는 $T=\\dfrac{2\\pi r}{v}=\\dfrac{2\\pi\\times 2}{4}=\\pi\\,\\mathrm{s}$이고, P에서 Q까지는 $\\dfrac{1}{4}$바퀴이므로 $\\dfrac{\\pi}{4}\\,\\mathrm{s}$이다.",
+    "ㄴ도 옳다. 등속 원운동의 가속도는 원의 중심을 향하므로 Q에서 $-y$ 방향이다.",
+    "ㄱ도 옳다. 시계 반대 방향으로 돌 때 P에서 속도는 원의 접선 방향인 $+y$ 방향이다.",
+    "ㄴ도 옳다. 등속 원운동의 가속도는 원의 중심을 향하므로 Q에서 $-y$ 방향이다. ㄷ도 옳다. 주기는 $T=\\dfrac{2\\pi r}{v}=\\dfrac{2\\pi\\times 2}{4}=\\pi\\,\\mathrm{s}$이고, P에서 Q까지는 $\\dfrac{1}{4}$바퀴이므로 $\\dfrac{\\pi}{4}\\,\\mathrm{s}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": 2,
+      "v": 4
+    },
+    "params": {
+      "r": 2,
+      "v": 4
+    },
+    "answer_rule": "속도는 접선, 가속도는 중심"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T20.png",
+      "alt_text": "원운동과 두 점",
+      "caption": "원점 O 중심 반지름 2 m인 원을 시계 반대 방향으로 도는 물체와 점 P(2 m, 0), Q(0, 2 m).",
+      "sha256": "bec35d3c28bac0c5d5bb9867fec66cb926d1b4ba869d749a0844741e912f733a",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T20.png",
+      "description": "원점 O 중심 반지름 2 m인 원을 시계 반대 방향으로 도는 물체와 점 P(2 m, 0), Q(0, 2 m).",
+      "given_conditions": "원운동과 두 점",
+      "construction_only": {},
+      "sha256": "bec35d3c28bac0c5d5bb9867fec66cb926d1b4ba869d749a0844741e912f733a",
+      "question_refs": [
+        "T-20"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

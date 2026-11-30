@@ -1,0 +1,50 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "표면에서 $v=5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$로 연직 위로 던진 물체가 도달하는 가장 먼 거리는? ($R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$, 저항 없음)",
+  "options": [
+    "행성 중심에서 $R$",
+    "행성 중심에서 $4R$",
+    "무한대",
+    "행성 중심에서 $2R$",
+    "행성 중심에서 $\\dfrac{4R}{3}$"
+  ],
+  "answer": "④",
+  "solution": "$v^{2}=5.0\\times 10^{7}=gR$이므로 $\\dfrac{1}{2}v^{2}-G\\dfrac{M}{R}=\\dfrac{gR}{2}-gR=-\\dfrac{gR}{2}$이다. 최고점에서 속력이 $0$이면 $-G\\dfrac{M}{r}=-\\dfrac{gR}{2}$이고, $GM=gR^{2}$이므로 $r=2R$이다.",
+  "distractor_reasons": "①표면에서 바로 멈춘다고 보았다. ②에너지 차를 두 배로 잡았다. ③탈출 속력 $1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$보다 작으므로 $E<0$이다. ⑤$v=5.0\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$로 계산한 결과이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "표면에서 $v=5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$로 연직 위로 던진 물체가 도달하는 가장 먼 거리는? ($R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$, 저항 없음)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "표면에서 바로 멈춘다고 보았다.",
+    "에너지 차를 두 배로 잡았다.",
+    "탈출 속력 $1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$보다 작으므로 $E<0$이다.",
+    "$v=5.0\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$로 계산한 결과이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v": "5sqrt2 e3"
+    },
+    "params": {
+      "v": "5sqrt2 e3"
+    },
+    "answer_rule": "max r=2R"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

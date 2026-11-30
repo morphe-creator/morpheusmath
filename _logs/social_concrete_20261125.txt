@@ -1,0 +1,186 @@
+모페스쿨 사회학습소 개념 구체성 보강
+날짜: 2026-11-25 (Asia/Seoul)
+백업: C:\Users\janghwi\StudioProjects\morpheusmath\_backup\social_concrete_20261125\
+
+[조사]
+- 이전 대화·기억: 사회학습소는 핵심·설명을 좌우로 보여주고, 단순 정의가 아니라 ‘왜’와 실제 쓰임을 이해시키라는 기준이 있다. 통합사회1은 2026-10 가독성 검토본이 들어가 일상 예시가 비교적 많다. 통합사회2 후반(특히 13~16단원)은 요점(points)이 비어 한 장 스크롤이었고, 본문은 하다체이며 설명이 요점을 반복하는 경우가 많았다.
+- 최신 Word: C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\개념정리원고\문법학습소_앱반영_Word원고\사회\
+  통합사회1 가독성검토완료 zip(2026-10-09), 통합사회2 SOC-H-INT2-01~16_최종통합검수본.zip(2026-10-09), 임시 원고는 INT2-01·02·08 중심(2026-10-05~08).
+
+[이번 조치 단원]
+1) 금융 생활과 자산 관리: 설명 칸이 요점 반복. 용돈·학원비·할부·모둠 발표 비유를 넣고, 이자·물가 숫자는 ‘원리를 위한 간단한 보기’로 명시.
+2) 세계화와 지역 변화: 요점 반복. 거리 풍경, 운동화 주문, 지역 축제, 관광 부담 예시를 보강.
+3) 국제 분쟁과 평화: 추상적 정의 위주. 학급 다툼·물 분쟁·휴전 감시 등 메커니즘 예시와 기억할 점을 추가. 기존 검사 문구 ‘보복의 두려움’ 유지.
+4) 한반도·동아시아와 세계 평화: 요점이 없어 좌우 화면이 아니었어서, 모든 절에 요점을 달고 본문을 해요체로 바꿨다. 달력·이산가족·접경 지역·연락 통로 예시를 보강. 1953년 정전협정, 1950년 6월 25일 남침, 38도선의 성격은 교과 정설이며 새 통계는 넣지 않음.
+
+[바꾸지 않은 것]
+- 문항, id, answerIndex, 단원 제목, 절 제목은 유지.
+- 통합사회1 전반, 통합사회2 1~8·10단원 본문, 14~16단원, 보충 절(p2 additions)은 이번에 손대지 않음.
+
+[테스트]
+- flutter analyze (변경 파일 6개): No issues found. 오류 0.
+- flutter test:
+  social_topic_notes_test.dart, social_notes_font_control_test.dart: 전부 통과.
+  함께 돌린 social_notes_narrow_layout_test.dart, social_integrated2_catalog_test.dart, social_integrated2_map_test.dart, social_capitalism_app_test.dart: 실패 없음(이전 일괄 실행에서 실패한 것은 개념 정리 쪽 페이지 수 검사뿐이었음).
+- 테스트 수정 원인: 13단원을 요점·설명 화면으로 바꾸며 스크롤 단원 검사를 세계시민 단원으로 옮김. 통합사회2 페이지 수(1 / N)는 본문 절 + 마무리 쪽을 반영해 실제 장 수와 맞춤(추가 원고 절이 늘어난 뒤에도 옛 숫자가 남아 있었음).
+
+[Word 동기화 후순위]
+앱에서 먼저 고쳤으므로 Word는 나중에 맞출 것.
+- C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\개념정리원고\문법학습소_앱반영_Word원고\사회\통합사회2\SOC-H-INT2-01~16_최종통합검수본.zip
+- 같은 폴더 통합사회2_PDF 아래 해당 단원 01_개념.pdf (금융 생활, 세계화와 지역 변화, 국제 분쟁과 평화, 한반도·동아시아)
+
+커밋하지 않음. flutter run 하지 않음.
+======== 2차 (2026-11-25 01:17~ Asia/Seoul) ========
+작업: 통합사회2 세계시민(INT2-14), 인구 문제(INT2-15), 자원 위기(INT2-16) 핵심 개념을 요점+해요체+구체 예시+기억할 점으로 재작성. 15·16 보충 설명에서 요점(은설 대화·표) 반복을 걷고 해요체로 정리. 제목은 원래 문장으로 복구. 커밋·flutter run 없음.
+
+백업: C:\Users\janghwi\StudioProjects\morpheusmath\_backup\social_concrete_20261125\
+  (2차 접미사 _r2, 1차 백업 덮어쓰지 않음)
+  social_integrated_unit14_r2.dart
+  social_integrated_unit15_r2.dart
+  social_integrated_unit16_r2.dart
+  social_integrated_p2_additions_r2.dart
+  social_topic_notes_test_r2.dart
+  social_notes_font_control_test_r2.dart
+
+변경 파일:
+  lib\features\social\data\social_integrated_unit14.dart (핵심 12절 요점 추가, 해요체, 예시, 기억할 점. 제목 유지. 문구 '우리가 입는 옷, 먹는 초콜릿'은 설명에만)
+  lib\features\social\data\social_integrated_unit15.dart (핵심 15절 요점 추가, 해요체, 예시, 기억할 점. 제목은 원문 유지)
+  lib\features\social\data\social_integrated_unit16.dart (핵심 15절 요점 추가, 해요체, 예시, 기억할 점. 제목은 원문 유지)
+  lib\features\social\data\social_integrated_p2_additions.dart (Unit15 보충 3절, Unit16 보충 4절: 요점·제목 유지, 설명에서 대화/표 중복 제거, 해요체, 기억할 점. Unit16 보충 B의 O/X 문항·정답은 설명에 유지)
+  test\social_topic_notes_test.dart (요점 없는 스크롤 단원 검사 제거. 9~16단원 요점·설명, 쪽수 14=13, 15=19, 16=20, 고유 문구)
+  test\social_notes_font_control_test.dart (INT2-14를 요점·설명 단원으로 검사)
+
+확정·예시 숫자 (새로 공식 통계를 만들지 않음):
+  - 유엔 고령화 구분 7% / 14% / 20% (기존 원고, 보충 PART 14 설명에 '유엔이 사용해 온 구분'으로 명시)
+  - 기후 변화 협약 1992, 교토 의정서 1997, 파리 협정 2015 (기존 원고 유지)
+  - 개념 비교용 예시(공식 통계 아님): A/B 사회 100명 구조, 피라미드 12/58/30%, 가채연수 4,000÷100=40년, 밀도 A 6,000만/30만 km2, 갑·을국 에너지 소비 비교
+
+검사:
+  flutter analyze (unit14/15/16, p2_additions, notes/font tests) — No issues found
+  제목 복구 후 analyze unit15/16 — No issues found (0)
+  flutter test:
+    social_topic_notes_test.dart + social_notes_narrow_layout_test.dart + social_integrated2_map_test.dart — All tests passed
+    social_notes_font_control_test.dart + social_int2_human_rights_table_test.dart — All tests passed
+    social_integrated2_catalog_test.dart + social_capitalism_app_test.dart — All tests passed
+
+Word 동기화 대상 (앱에서 Word로 역반영, 이번 회차 추기):
+  C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\개념정리원고\문법학습소_앱반영_Word원고\사회\통합사회2\SOC-H-INT2-01~16_최종통합검수본.zip (2026-10-09)
+  통합사회2_PDF 01_개념.pdf 중 INT2-14 세계시민, INT2-15 인구 문제, INT2-16 자원 위기 및 해당 보충(인구 지표 분모, 인구 변천·이동, 신·재생·자원 갈등, 기후 협약)
+
+남은 작업:
+  인권(INT2-01), 헌법(INT2-03), 정의(INT2-07), 합리적 선택(INT2-08) 핵심은 이미 요점+해요체+일상 예시가 있음. '기억할 점' 맺음과 '한눈에 보기' 등 요점 반복 설명의 가벼운 다듬기는 아직.
+  INT2-01~13 보충 중 설명에 은설 대화·표가 요점과 그대로 겹치는 절.
+  요점이 비어 스크롤만 쓰는 통합사회2 단원은 더 없음.
+
+======== 3차 (2026-11-25 01:28~ Asia/Seoul) ========
+작업: 인권(INT2-01), 헌법(INT2-03), 정의(INT2-07), 합리적 선택(INT2-08) 핵심에 기억할 점 맺음을 달고, 요점을 되풀이하던 한눈에 보기(및 일부 정의 반복 절)를 일상 예시+이유로 다듬음. INT2-01~13 보충 중 설명이 요점/표/은설 대화를 그대로 반복하던 절의 설명을 해요체로 다시 씀. 요점 칸의 은설 대화는 유지하고, 설명 칸에 새 말풍선은 넣지 않음. 제목·요점·문항 ID는 유지. 커밋·flutter run 없음.
+
+백업: C:\Users\janghwi\StudioProjects\morpheusmath\_backup\social_concrete_20261125\
+  (3차 접미사 _r3, 1·2차 백업 덮어쓰지 않음)
+  social_integrated_unit1_r3.dart
+  social_integrated_unit03_r3.dart
+  social_integrated_unit07_r3.dart
+  social_integrated_unit08_r3.dart
+  social_integrated_p2_additions_r3.dart
+
+변경 파일:
+  lib\features\social\data\social_integrated_unit1.dart (핵심 7절 기억할 점, 한눈에 보기·PART 2·PART 3 설명 재작성. 검사 문구 존중받아야 할 정도가 / 보편성은 모든 인간이 인권의 주체 유지)
+  lib\features\social\data\social_integrated_unit03.dart (핵심 9절 기억할 점, 한눈에 보기 재작성. 정부를 비판하는 글 유지)
+  lib\features\social\data\social_integrated_unit07.dart (핵심 10절 기억할 점, 한눈에 보기 재작성, 핵심 파일 안의 보충 롤스·샌델 설명 중복 제거·해요체. 같은 양의 학습 지원금 유지)
+  lib\features\social\data\social_integrated_unit08.dart (핵심 11절 기억할 점, 한눈에 보기 재작성, 핵심 파일 안의 보충 윤리적 소비 설명 중복 제거·해요체. 표값은 0원 유지)
+  lib\features\social\data\social_integrated_p2_additions.dart
+    보충 설명 재작성(요점·제목 유지, 설명에서 은설 대화·표 반복 제거):
+    INT2-01 PART 6(1·2·3세대 인권)
+    INT2-04 보충 PART A(소수자와 평등권)
+    INT2-06 보충 B-2, C, D
+    INT2-07 보충 A, A-2, B, B-2, C, D, E
+    INT2-08 보충 B, C, D, E, F, G
+    INT2-09 보충 E, F
+    INT2-10 보충 E, F
+    INT2-12 PART 2, 3, 11, 12
+    (02·03·05·11·13 보충 목록은 원래 비어 있음)
+
+확정 사실(새로 공식 통계를 만들지 않음):
+  - 롤스 『정의론』(1971), 샌델 『정의란 무엇인가』(2009) — 기존 원고 유지
+  - 유엔 안보리 상임이사국 5개국과 거부권 — 기존 원고 유지
+  - 가상의 수업·아르바이트·원두 비교 예시는 개념용이며 공식 통계가 아님
+
+검사:
+  flutter analyze (unit1/03/07/08, p2_additions) — No issues found (0)
+  문구·길이 수정 후 analyze unit1, p2_additions — 0
+  flutter test 모두 통과:
+    social_topic_notes_test.dart, social_integrated2_map_test.dart, social_integrated2_catalog_test.dart
+    social_notes_font_control_test.dart, social_notes_narrow_layout_test.dart
+    social_capitalism_app_test.dart, social_int2_human_rights_table_test.dart
+  고친 검사: 한눈에 보기 대화창 문구 '보편성은 모든 인간이 인권의 주체' 복구.
+    INT2-06 보충은 요점과 설명이 같은 글이 아니고, 설명 길이가 요점보다 길어야 한다는 기존 검사를 충족하도록 B-2·D 설명을 보강.
+
+Word 동기화 대상 (앱에서 Word로 역반영, 이번 회차 추기):
+  C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\개념정리원고\문법학습소_앱반영_Word원고\사회\통합사회2\SOC-H-INT2-01~16_최종통합검수본.zip (2026-10-09)
+  통합사회2_PDF 01_개념.pdf 중 INT2-01 인권, INT2-03 헌법, INT2-07 정의, INT2-08 합리적 선택 핵심
+  같은 PDF·zip의 해당 보충(1·2·3세대 인권, 소수자·평등권, 임금 체불·시민 참여·차별 완화, 롤스·샌델 및 정의 보충, 시장 실패·노동 3권·소비자 주권 등, 금융 자산·예금자 보호, 무역 영향·협정, 분쟁 폭력 유형·유엔)
+
+남은 작업:
+  통합사회2 핵심 중 이번 다듬기 대상이 아닌 단원(문화, 불평등·노동, 시장과 정부, 자본주의 07B, 정보화 등)은 이미 요점·해요체·예시가 있는 편이지만, 기억할 점 맺음은 일괄 적용하지 않음.
+  통합사회1 12단원: 이미 해요체가 많고, 한눈에 보기는 일부 단원에만 있음. 기억할 점 맺음은 없음. 2차·3차처럼 심한 하다체·요점 공백은 아님. 같은 가벼운 맺음·중복 정리는 여지로 남음.
+  사회 영역 다른 파일(평가, 동기화, 목록)은 개념 본문이 아님.
+======== Round 4 (2026-11-25 01:43 Asia/Seoul) ========
+작업: 통합사회1 12단원 핵심 가벼운 다듬기. 선조치 후보고.
+규칙: 백업 접미사 _r4, UTF-8 BOM 없음, flutter test만, analyze 0, 커밋·실행·PC 종료 없음, 새 통계 창작 없음, 설명에 새 말풍선 없음.
+자료 구조·ID·요점·제목·쪽수 유지. 하다체는 설명에만 손댐(요점·제목은 기존 문체 유지).
+
+백업:
+  C:\Users\janghwi\StudioProjects\morpheusmath\_backup\social_concrete_20261125\
+  social_integrated1_unit01_r4.dart ~ unit12_r4.dart
+
+변경 단원 (INT1-01~12, 핵심 85절 전부):
+  모든 핵심 절에 '기억할 점' 맺음 추가(해요체).
+  요점 열을 거의 그대로 반복하던 한눈에 보기 설명을 생활 예시+이유+기억할 점으로 재작성:
+    INT1-01 한눈에 보기 (지각이 늘었을 때를 네 관점으로 나눠 보기. 검사 문구 '과거부터 현재까지 무엇이 어떻게 변했는지'는 요점에만 유지)
+    INT1-02 한눈에 보기 (같은 성적·용돈을 받은 두 친구)
+    INT1-08 한눈에 보기 (낯선 식사 예절, 이해와 승인의 구분)
+  INT1-01 PART 8: 요점을 되풀이하던 뒷문단을 학교 앞 교통사고 기사 예시로 교체.
+  INT1-04 PART 7: 시험 함정 문장은 인용으로 남기고, 맞는 설명은 해요체로 바꿈.
+  그 밖의 단원은 기존 예시·해요체 본문을 유지한 채 기억할 점만 덧붙임.
+  검사 고정 문구 유지: 우리 반에서 지각하는 학생 / 우산을 챙기고 / 오래된 나무가 있다고 / 공장 굴뚝에서만 / 급식 시간을 떠올려 / 손으로 음식을 먹는 / 대규모 산업 단지 / 학교 앞 정류장
+  쪽수 유지: INT1-01 11, 02 8, 03 7, 04 8, 05 7, 06 7, 07 7, 08 10, 09 8, 10 8, 11 8, 12 8 (마무리 포함).
+
+확정 사실(새로 공식 통계를 만들지 않음):
+  - 가상의 두 친구·지각·교통사고 기사·식사 예절 예시는 개념용이며 공식 통계가 아님.
+  - 기존 원고의 기후·재해·문화 상대주의 등 개념 서술은 수치를 보태지 않고 유지.
+
+검사:
+  flutter analyze (social_integrated1_unit01.dart ~ unit12.dart) — No issues found (0)
+  flutter test 모두 통과 (27):
+    social_topic_notes_test.dart
+    social_notes_font_control_test.dart
+    social_notes_narrow_layout_test.dart
+    social_integrated2_map_test.dart
+
+Word 동기화 대상 (앱에서 Word로 역반영, 이번 회차 추기, 통합사회1):
+  C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\개념정리원고\문법학습소_앱반영_Word원고\사회\SOC-H-INT1-01~06_개념정리_가독성검토완료.zip
+    01_개념_INT1-01_통합적관점_가독성검토완료.docx
+    01_개념_INT1-02_행복의의미와기준_가독성검토완료.docx
+    01_개념_INT1-03_행복의조건_가독성검토완료.docx
+    01_개념_INT1-04_자연환경과인간생활_가독성검토완료.docx
+    01_개념_INT1-05_자연관_가독성검토완료.docx
+    01_개념_INT1-06_환경문제와생태시민_가독성검토완료.docx
+  C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\개념정리원고\문법학습소_앱반영_Word원고\사회\SOC-H-INT1-07~12_개념정리_가독성검토완료_재압축.zip
+    01_개념_INT1-07_문화권과문화변동_가독성보강본.docx
+    01_개념_INT1-08_문화상대주의와보편윤리_검토완료.docx
+    01_개념_INT1-09_다문화사회_가독성보강본.docx
+    01_개념_INT1-10_산업화도시화_가독성보강본.docx
+    01_개념_INT1-11_교통과생활양식_검토완료.docx
+    01_개념_INT1-12_지역공간변화_검토완료.docx
+  같은 원고의 사본:
+    ...\사회\통합사회2\SOC-H-INT1-01~06_개념+문제_통합본.zip (개념\ 폴더)
+    ...\사회\통합사회2\SOC-H-INT1-07~12_개념+문제_최종통합검토본.zip (개념 폴더)
+  PDF 참고본: ...\사회\통합사회2\통합사회1_PDF\INT1-01_통합적관점 ~ INT1-12_지역공간변화\01_개념.pdf
+  (문제은행·실전문제 Word/PDF는 이번 개념 본문 변경의 직접 대상이 아님)
+
+남은 작업:
+  통합사회1·2 용어 정리(glossary)는 여전히 하다체 정의문이고, 이번 범위에 넣지 않음.
+  개념 정리 마지막 '마무리'(한 줄 정리·판단 순서·시험 함정) 페이지도 이번 회차에 손대지 않음.
+  통합사회2 가운데 3회차에서 기억할 점을 일괄 넣지 않은 단원(문화, 불평등·노동, 시장과 정부, 자본주의 07B, 정보화 등)은 여전히 여지로 남음.
+  이 앱의 사회 개념 데이터는 통합사회1·2가 전부로 보이며, 한국지리·경제·정치와 법 등 다른 사회 과목 개념 정리 파일은 없음.
+  Word 원고는 아직 앱 변경을 반영하지 않음(동기화는 별도 작업).

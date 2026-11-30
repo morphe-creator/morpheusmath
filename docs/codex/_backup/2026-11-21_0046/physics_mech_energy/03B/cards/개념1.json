@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "실에 매달린 추가 호를 따라 왕복할 때, 최하점으로 되돌리는 힘(복원력)은 중력의 접선 성분이다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "추에 작용하는 힘은 장력과 중력이다. 장력은 실 방향이라 호의 접선과 수직이고, 접선 방향 알짜힘은 중력의 접선 성분 $mg\\sin\\theta$이다. 이 힘이 추를 최하점으로 되돌린다.",
+  "distractor_reasons": "장력이 복원력을 맡는다고 보았다. 장력은 실 방향이다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "실에 매달린 추가 호를 따라 왕복할 때, 최하점으로 되돌리는 힘(복원력)은 중력의 접선 성분이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

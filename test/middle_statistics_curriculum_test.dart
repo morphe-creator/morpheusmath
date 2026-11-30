@@ -19,31 +19,27 @@ void main() {
     expect(titles.contains('표준편차'), isTrue);
   });
 
-  test('중1 통계 열과 진도는 같은 여덟 단계다', () {
-    const middle1 = [
-      'M-ST-01',
-      'M-ST-05',
-      'M-ST-06',
-      'M-ST-11',
-      'M-ST-02',
-      'M-ST-03',
-      'M-ST-12',
-      'M-ST-04',
-    ];
+  test('중1 자료 정리와 중3 통계(대푯값 포함) 열이 진도와 같다', () {
     expect(
-      middleStatisticsSkillLevels.map((e) => e.id).take(8).toList(),
-      middle1,
+      middleStatisticsSkillLevels.map((e) => e.id).toList(),
+      middleStatisticsLevelIds,
     );
-    expect(middleStatisticsSkillLevels.map((e) => e.id).skip(8).toList(), [
-      'M-ST-07',
-      'M-ST-08',
-      'M-ST-09',
-      'M-ST-10',
-    ]);
+    expect(
+      middleStatisticsLevelIds.take(6).toList(),
+      middle1StatisticsLevelIds,
+    );
+    expect(
+      middleStatisticsLevelIds.skip(6).toList(),
+      middle3StatisticsLevelIds,
+    );
     final lane = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle1Term2,
     ).firstWhere((row) => row.title == '자료의 정리와 해석');
-    expect(lane.levelIds, middle1);
+    expect(lane.levelIds, middle1StatisticsLevelIds);
+    final m3 = CurriculumProgressTree.lanesFor(
+      CurriculumProgressTab.middle3Term2,
+    ).firstWhere((row) => row.title == '통계');
+    expect(m3.levelIds, middle3StatisticsLevelIds);
     final gradeColumn = allSkillLevels
         .where(
           (level) =>
@@ -52,13 +48,7 @@ void main() {
         )
         .map((level) => level.id)
         .toList();
-    expect(gradeColumn, [
-      ...middle1,
-      'M-ST-07',
-      'M-ST-08',
-      'M-ST-09',
-      'M-ST-10',
-    ]);
+    expect(gradeColumn, middleStatisticsLevelIds);
   });
 
   test('all M-ST-01~12 generate problems with explanations', () {
@@ -127,15 +117,91 @@ void main() {
 
   test('줄기와 잎·히스토그램·상대도수·중앙값이 한 가지로 고정되지 않는다', () {
     final gen = MiddleStatisticsProblemGenerator(random: Random(4));
-    final stems = gen.generate('M-ST-11', 36);
-    expect(stems.any((p) => p.question.contains('가장 작은')), isTrue);
-    expect(stems.any((p) => p.question.contains('자료 개수')), isTrue);
-    expect(stems.any((p) => p.question.contains('가장 큰')), isTrue);
-    final maxAnswers = stems
-        .where((p) => p.question.contains('가장 큰'))
-        .map((p) => p.answer)
-        .toSet();
-    expect(maxAnswers.length, greaterThan(1));
+    final stems = gen.generate('M-ST-11', 72);
+
+    String chosen(MathProblem problem) {
+      final number = int.parse(problem.answer);
+      final prefix = '$number. ';
+      return problem.question
+          .split('\n')
+          .firstWhere((line) => line.startsWith(prefix))
+          .substring(prefix.length);
+    }
+
+    List<int> tableData(MathProblem problem) {
+      final values = <int>[];
+      for (final line in problem.blackboardPages.single.split('\n')) {
+        final match = RegExp(r'^\s*(\d+)\s+│\s*(.*)$').firstMatch(line);
+        if (match == null) continue;
+        final stem = int.parse(match.group(1)!);
+        for (final leaf in RegExp(r'\d+').allMatches(match.group(2)!)) {
+          values.add(stem * 10 + int.parse(leaf.group(0)!));
+        }
+      }
+      return values;
+    }
+
+    final coveredTypes = <String>{};
+    for (final problem in stems) {
+      expect(problem.multipleChoiceGridLayout, isTrue);
+      expect(problem.blackboardPages, hasLength(1));
+      expect(problem.question, isNot(contains('줄기 │ 잎')));
+      final table = problem.blackboardPages.single;
+      expect(table, contains('줄기 │ 잎'));
+      expect(table, contains('읽는 법:'));
+      final data = tableData(problem);
+      expect(data.length, inInclusiveRange(10, 25), reason: table);
+      expect(data, orderedEquals([...data]..sort()));
+      expect(
+        data.map((value) => value ~/ 10).toSet().length,
+        greaterThanOrEqualTo(3),
+      );
+
+      final answer = chosen(problem);
+      final question = problem.question;
+      if (question.contains('가장 큰 자료')) {
+        coveredTypes.add('max');
+        expect(answer, '${data.last}');
+      } else if (question.contains('가장 작은 자료')) {
+        coveredTypes.add('min');
+        expect(answer, '${data.first}');
+      } else if (question.contains('자료의 합')) {
+        coveredTypes.add('sum');
+        final positions = RegExp(r'(\d+)번째').allMatches(question).toList();
+        final a = int.parse(positions[0].group(1)!);
+        final b = int.parse(positions[1].group(1)!);
+        expect(answer, '${data[a - 1] + data[b - 1]}');
+      } else if (question.contains('몇 %')) {
+        coveredTypes.add('percent');
+        expect(data, hasLength(20));
+        final bounds = RegExp(r'(\d+) 이상 (\d+) 이하').firstMatch(question)!;
+        final low = int.parse(bounds.group(1)!);
+        final high = int.parse(bounds.group(2)!);
+        final count = data
+            .where((value) => value >= low && value <= high)
+            .length;
+        expect(answer, '${count * 5}%');
+      } else if (question.contains('자료의 개수')) {
+        coveredTypes.add('range');
+        final bounds = RegExp(r'(\d+) 이상 (\d+) 이하').firstMatch(question)!;
+        final low = int.parse(bounds.group(1)!);
+        final high = int.parse(bounds.group(2)!);
+        final count = data
+            .where((value) => value >= low && value <= high)
+            .length;
+        expect(answer, '$count');
+      } else {
+        coveredTypes.add('nth');
+        final order = int.parse(
+          RegExp(r'(\d+)번째').firstMatch(question)!.group(1)!,
+        );
+        expect(answer, '${data[order - 1]}');
+      }
+    }
+    expect(
+      coveredTypes,
+      containsAll(['max', 'min', 'nth', 'sum', 'range', 'percent']),
+    );
 
     final bars = gen.generate('M-ST-03', 12);
     for (final p in bars) {
@@ -147,6 +213,14 @@ void main() {
     final tables = gen.generate('M-ST-02', 40);
     expect(tables.any((p) => p.question.contains('계급의 크기')), isTrue);
     expect(tables.any((p) => p.question.contains('계급값')), isTrue);
+    expect(tables.any((p) => p.question.contains('번째로 잘하는')), isTrue);
+    for (final problem in tables) {
+      expect(problem.blackboardPages, hasLength(1));
+      expect(problem.question, isNot(contains('도수(명)')));
+      expect(problem.blackboardPages.single, contains('계급'));
+      expect(problem.blackboardPages.single, contains('도수(명)'));
+      expect(problem.blackboardPages.single, contains('합계'));
+    }
 
     final relatives = gen.generate('M-ST-04', 36);
     expect(relatives.any((p) => p.question.contains('상대도수가 더 큰 반')), isTrue);
@@ -161,8 +235,8 @@ void main() {
 
     for (final p in gen.generate('M-ST-02', 240)) {
       if (!p.question.contains('도수가 가장 큰 계급')) continue;
-      final frequencies = RegExp(r'미만: (\d+)명')
-          .allMatches(p.question)
+      final frequencies = RegExp(r'미만\s*│\s*(\d+)')
+          .allMatches(p.blackboardPages.single)
           .map((m) => int.parse(m.group(1)!))
           .toList();
       expect(_hasUniqueMaximum(frequencies), isTrue, reason: p.question);
@@ -170,28 +244,69 @@ void main() {
 
     for (final p in gen.generate('M-ST-03', 240)) {
       if (!p.question.contains('도수가 가장 큰 구간')) continue;
-      final frequencies = RegExp(r'미만: (■+)')
-          .allMatches(p.question)
-          .map((m) => m.group(1)!.length)
-          .toList();
+      final frequencies = RegExp(
+        r'미만: (■+)',
+      ).allMatches(p.question).map((m) => m.group(1)!.length).toList();
       expect(_hasUniqueMaximum(frequencies), isTrue, reason: p.question);
     }
 
     for (final p in gen.generate('M-ST-12', 240)) {
       if (!p.question.contains('도수가 가장 큰 계급값')) continue;
-      final frequencies = RegExp(r'\d+: (\d+)')
-          .allMatches(p.question)
-          .map((m) => int.parse(m.group(1)!))
-          .toList();
+      final frequencies = RegExp(
+        r'\d+: (\d+)',
+      ).allMatches(p.question).map((m) => int.parse(m.group(1)!)).toList();
       expect(_hasUniqueMaximum(frequencies), isTrue, reason: p.question);
+    }
+  });
+
+  test('도수분포표에서 높은 점수부터 누적해 n번째 학생의 계급을 찾는다', () {
+    final gen = MiddleStatisticsProblemGenerator(random: Random(20261126));
+    final problems = gen
+        .generate('M-ST-02', 120)
+        .where((problem) => problem.question.contains('번째로 잘하는'))
+        .toList();
+    expect(problems, isNotEmpty);
+
+    for (final problem in problems) {
+      final rank = int.parse(
+        RegExp(r'(\d+)번째로 잘하는').firstMatch(problem.question)!.group(1)!,
+      );
+      final rows = RegExp(r'(\d+) 이상 (\d+) 미만\s*│\s*(\d+)')
+          .allMatches(problem.blackboardPages.single)
+          .map(
+            (match) => (
+              int.parse(match.group(1)!),
+              int.parse(match.group(2)!),
+              int.parse(match.group(3)!),
+            ),
+          )
+          .toList();
+      expect(rows, hasLength(4));
+
+      var accumulated = 0;
+      late (int, int, int) expected;
+      for (final row in rows.reversed) {
+        accumulated += row.$3;
+        if (rank <= accumulated) {
+          expected = row;
+          break;
+        }
+      }
+      final answerNumber = int.parse(problem.answer);
+      final answerPrefix = '$answerNumber. ';
+      final chosen = problem.question
+          .split('\n')
+          .firstWhere((line) => line.startsWith(answerPrefix))
+          .substring(answerPrefix.length);
+      expect(chosen, '${expected.$1} 이상 ${expected.$2} 미만');
     }
   });
 
   test('상대도수 비교 문제는 같은 값이면 정답 선택지가 생기지 않는다', () {
     final gen = MiddleStatisticsProblemGenerator(random: Random(20261020));
-    final problems = gen.generate('M-ST-04', 240).where(
-      (p) => p.question.contains('상대도수가 더 큰 반'),
-    );
+    final problems = gen
+        .generate('M-ST-04', 240)
+        .where((p) => p.question.contains('상대도수가 더 큰 반'));
     for (final p in problems) {
       expect(p.answer, anyOf('1', '2'), reason: p.question);
     }

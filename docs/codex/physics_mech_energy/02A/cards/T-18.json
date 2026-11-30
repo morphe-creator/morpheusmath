@@ -1,0 +1,44 @@
+{
+  "id": "T-18",
+  "printed_label": "T-18",
+  "goal": "보강 유형",
+  "stem": "포물선 운동을 하는 물체가 최고점에 있을 때, 옳은 것은? (단, 공기 저항은 무시한다.)",
+  "options": [
+    "연직 속력은 $0$이고, 수평 속력은 $0$이 아니며, 연직 가속도의 크기는 $g$이다",
+    "속력이 $0$이고, 가속도도 $0$이다",
+    "연직 속력과 수평 속력이 모두 $0$이다",
+    "연직 가속도가 $0$이다",
+    "연직 가속도의 방향이 위쪽으로 바뀐다"
+  ],
+  "answer": "①",
+  "solution": "최고점은 연직 속력만 $0$인 순간이다. 수평 속력은 그대로이고, 중력은 여전히 아래를 향하므로 연직 가속도는 $g$이다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "포물선 운동을 하는 물체가 최고점에 있을 때, 옳은 것은? (단, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "최고점을 ‘정지’로 오해했다.",
+    "수평 속력이 남는 것을 빠뜨렸다.",
+    "중력이 사라진다고 보았다.",
+    "내려가기 직전이라 가속도 부호가 바뀐다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "state": "apex"
+    },
+    "params": {
+      "state": "apex"
+    },
+    "answer_rule": "vy=0, vx=v0x≠0, ay=g down"
+  },
+  "resource": null,
+  "app_import_or_render_verified": false
+}

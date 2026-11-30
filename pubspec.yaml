@@ -1,7 +1,7 @@
 name: morpheusmath
 description: "모르페우스 훈련소 - 영어·수학 학습 연산 앱"
 publish_to: 'none'
-version: 0.1.4+33
+version: 0.1.5+36
 
 environment:
   sdk: ^3.11.5
@@ -64,7 +64,9 @@ flutter:
     - assets/image/cast/expr/heukseol/
     - assets/image/cast/supporters/
     - assets/image/history/
+    - assets/image/nonfiction/
     - assets/image/intro/
+    - assets/image/story/episode1/
     - assets/image/profile/
     - assets/image/profile/backgrounds/
     - assets/image/profile/characters/
@@ -74,6 +76,20 @@ flutter:
     - assets/image/hangul/
     - assets/image/word/
     - assets/image/math_theory/
+    - assets/image/math_theory/probability/unit01/
+    - assets/image/math_theory/probability/unit02/
+    - assets/image/math_theory/probability/unit03/
+    - assets/image/math_theory/probability/unit04/
+    - assets/image/math_theory/probability/unit05/
+    - assets/image/math_theory/probability/unit06/
+    - assets/image/math_theory/probability/unit07/
+    - assets/image/math_theory/probability/unit08/
+    - assets/image/math_theory/probability/unit09/
+    - assets/image/math_theory/probability/unit10/
+    - assets/image/math_theory/probability/unit11/
+    - assets/image/math_theory/probability/unit12/
+    - assets/image/math_theory/probability/unit13/
+    - assets/image/math_theory/probability/unit14/
     - assets/image/early_math/
     - assets/questions/
     - assets/questions/high/
@@ -83,6 +99,33 @@ flutter:
     - assets/science/heat_cast/
     - assets/science/img/P-FL-01/
     - assets/science/img/P-FL-03/
+    - assets/science/img/P-EY-01A/
+    - assets/science/img/P-EY-01B/
+    - assets/science/img/P-EY-02A/
+    - assets/science/img/P-EY-02B/
+    - assets/science/img/P-EY-03A/
+    - assets/science/img/P-EY-03B/
+    - assets/science/img/P-EY-04A/
+    - assets/science/img/P-EY-04B/
+    - assets/science/img/P-EY-05/
+    - assets/science/img/P-EY-06/
+    - assets/science/img/P-EY-I-M1/
+    - assets/science/img/P-EY-I-M2/
+    - assets/science/img/P-EY-07/
+    - assets/science/img/P-EY-08A/
+    - assets/science/img/P-EY-08B/
+    - assets/science/img/P-EY-09/
+    - assets/science/img/P-EY-10/
+    - assets/science/img/P-EY-11/
+    - assets/science/img/P-EY-12/
+    - assets/science/img/P-EY-13/
+    - assets/science/img/P-EY-14/
+    - assets/science/img/P-EY-15/
+    - assets/science/img/P-EY-16/
+    - assets/science/img/P-EY-II-M1/
+    - assets/science/img/P-EY-II-M2/
+    - assets/science/img/P-EY-III-M1/
+    - assets/science/img/P-EY-III-M2/
     - assets/science/practice/
     - assets/science/high1/data/
     - assets/science/high1/infographics/
@@ -184,3 +227,6 @@ flutter:
     - docs/korean_grammar/applied_manuscripts/KG-OR/
     - docs/korean_grammar/applied_manuscripts/KG-HS/
     - docs/history/concept_notes/고등한국사/
+    - assets/math_docs/integral/
+    - assets/elementary_concepts/
+    - docs/elementary_concepts/

@@ -32,6 +32,7 @@ import 'package:morpheusmath/features/word_training/presentation/widgets/word_wr
 import 'package:morpheusmath/features/word_training/presentation/word_library_theme.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
+import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 
 class WordTrainingScreen extends ConsumerStatefulWidget {
   const WordTrainingScreen({super.key});
@@ -86,7 +87,6 @@ class _WordTrainingScreenState extends ConsumerState<WordTrainingScreen> {
     }
 
     final prefs = ref.read(sharedPreferencesProvider);
-    final wallet = ref.read(gamificationRepositoryProvider);
     final curriculumCount = themes.where((item) => !_isUserTheme(item)).length;
     final cost = ContentProgression.directUnlockCost(
       wholeTreeCost: StarEconomy.curriculumTreePassRedCost,
@@ -98,7 +98,7 @@ class _WordTrainingScreenState extends ConsumerState<WordTrainingScreen> {
       context,
       previousTitle: previous?.displayNameForLaunch(locale),
       starCost: cost,
-      canSpendStars: wallet.redStars >= cost,
+      canSpendStars: true,
     );
     if (!mounted) return;
     if (choice == PreviousUnitTestChoice.enterTest) {
@@ -106,7 +106,17 @@ class _WordTrainingScreenState extends ConsumerState<WordTrainingScreen> {
       return;
     }
     if (choice != PreviousUnitTestChoice.unlockWithStars) return;
-    final spent = await wallet.spendStars(
+    if (!await WalletStarGate.ensureEnough(
+      context: context,
+      ref: ref,
+      kind: StarKind.red,
+      needed: cost,
+    )) {
+      return;
+    }
+    if (!mounted) return;
+    final readyWallet = ref.read(gamificationRepositoryProvider);
+    final spent = await readyWallet.spendStars(
       StarKind.red,
       cost,
       category: StarLedgerCategory.wordTest,

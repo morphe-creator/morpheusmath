@@ -12,9 +12,9 @@ import 'package:morpheusmath/features/korean/data/annex_grade12_vocab_activities
 import 'package:morpheusmath/features/korean/data/annex_grade12_vocabulary.dart';
 import 'package:morpheusmath/features/korean/presentation/elementary_sound_settings_sheet.dart';
 
-/// 초성 맞추기에서 문제와 보기를 좌우로 두는 최소 너비.
+/// 글자 카드 맞추기에서 문제와 보기를 좌우로 두는 최소 너비.
 /// 이보다 좁은 세로 화면에서는 위아래로 두고, 보기는 2행 n열을 유지한다.
-const double kAnnexVocabChoseongSideBySideMinWidth = 560;
+const double kAnnexVocabSyllableSideBySideMinWidth = 560;
 
 /// 낱말 뒤집기를 4열로 두는 최소 너비. 가로로도 충분히 넓을 때만 쓴다.
 const double kAnnexVocabMatchFourColumnMinWidth = 620;
@@ -72,7 +72,7 @@ class _AnnexGrade12VocabPlayScreenState
   String? _placedBlank;
   String? _selectedChip;
   String? _picked;
-  List<String?> _choseongPlaced = [];
+  List<String?> _syllablePlaced = [];
   late List<_MatchCard> _cards;
   final List<int> _open = [];
   var _lockMatch = false;
@@ -101,12 +101,12 @@ class _AnnexGrade12VocabPlayScreenState
     _lockMatch = false;
     _previewing = false;
     if (_session.isEmpty || _session.finished) {
-      _choseongPlaced = [];
+      _syllablePlaced = [];
       _cards = [];
       return;
     }
     final question = _session.current;
-    _choseongPlaced = List<String?>.filled(question.choseongSlots.length, null);
+    _syllablePlaced = List<String?>.filled(question.syllableSlots.length, null);
     _cards = _buildCards(question);
     _previewing = question.kind == AnnexVocabActivityKind.cardMatch;
   }
@@ -189,23 +189,27 @@ class _AnnexGrade12VocabPlayScreenState
     }
   }
 
-  void _placeChoseong(int slot, String block) {
+  void _placeSyllable(int slot, String block) {
     if (_session.resolved || _session.finished) return;
     setState(() {
-      final already = _choseongPlaced.indexOf(block);
-      if (already >= 0) _choseongPlaced[already] = null;
-      _choseongPlaced[slot] = block;
+      // 같은 글자가 두 번 들어가는 낱말도 앞 칸을 지우지 않는다.
+      _syllablePlaced = annexPlaceSyllableBlock(
+        placed: _syllablePlaced,
+        pool: _session.current.syllablePool,
+        slot: slot,
+        block: block,
+      );
       _selectedChip = null;
     });
-    if (_choseongPlaced.any((block) => block == null)) return;
+    if (_syllablePlaced.any((block) => block == null)) return;
     final ok = _session.submit(
-      _choseongPlaced.map((block) => block!).join(' '),
+      _syllablePlaced.map((block) => block!).join(' '),
     );
     _playSound(ok);
     if (!ok) {
       setState(() {
-        _choseongPlaced = List<String?>.filled(
-          _session.current.choseongSlots.length,
+        _syllablePlaced = List<String?>.filled(
+          _session.current.syllableSlots.length,
           null,
         );
       });
@@ -214,9 +218,9 @@ class _AnnexGrade12VocabPlayScreenState
     }
   }
 
-  void _clearChoseongSlot(int slot) {
+  void _clearSyllableSlot(int slot) {
     if (_session.resolved) return;
-    setState(() => _choseongPlaced[slot] = null);
+    setState(() => _syllablePlaced[slot] = null);
   }
 
   void _endFlipPreview() {
@@ -479,16 +483,16 @@ class _AnnexGrade12VocabPlayScreenState
         onPlace: _placeBlank,
         onRead: _readPrompt,
       ),
-      AnnexVocabActivityKind.choseongBlocks => _ChoseongActivity(
+      AnnexVocabActivityKind.syllableBlocks => _SyllableActivity(
         prompt: question.prompt,
-        slots: question.choseongSlots,
-        pool: question.choseongPool,
-        placed: _choseongPlaced,
+        slots: question.syllableSlots,
+        pool: question.syllablePool,
+        placed: _syllablePlaced,
         selected: _selectedChip,
         resolved: _session.resolved,
         onSelectChip: (block) => setState(() => _selectedChip = block),
-        onPlace: _placeChoseong,
-        onClear: _clearChoseongSlot,
+        onPlace: _placeSyllable,
+        onClear: _clearSyllableSlot,
         onRead: _readPrompt,
       ),
       AnnexVocabActivityKind.cardMatch => _MatchActivity(
@@ -830,8 +834,8 @@ class _BlankActivity extends StatelessWidget {
   }
 }
 
-class _ChoseongActivity extends StatelessWidget {
-  const _ChoseongActivity({
+class _SyllableActivity extends StatelessWidget {
+  const _SyllableActivity({
     required this.prompt,
     required this.slots,
     required this.pool,
@@ -860,7 +864,7 @@ class _ChoseongActivity extends StatelessWidget {
     return LayoutBuilder(
       builder: (context, constraints) {
         final sideBySide =
-            constraints.maxWidth >= kAnnexVocabChoseongSideBySideMinWidth;
+            constraints.maxWidth >= kAnnexVocabSyllableSideBySideMinWidth;
         final question = SingleChildScrollView(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -913,7 +917,9 @@ class _ChoseongActivity extends StatelessWidget {
                               ),
                             ),
                             child: Text(
-                              filled ?? '${i + 1}',
+                              // 빈 칸에는 숫자를 쓰지 않는다. 숫자가 답처럼 보인다.
+                              filled ?? '',
+                              key: Key('annex-vocab-slot-text-$i'),
                               style: TextStyle(
                                 color: filled == null
                                     ? const Color(0xFF9AABB8)
@@ -936,7 +942,7 @@ class _ChoseongActivity extends StatelessWidget {
         final options = _optionBoard(fillHeight: sideBySide);
         if (sideBySide) {
           return Row(
-            key: const Key('annex-vocab-choseong-layout-side'),
+            key: const Key('annex-vocab-syllable-layout-side'),
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Expanded(flex: 5, child: _Panel(child: question)),
@@ -946,7 +952,7 @@ class _ChoseongActivity extends StatelessWidget {
           );
         }
         return Column(
-          key: const Key('annex-vocab-choseong-layout-stack'),
+          key: const Key('annex-vocab-syllable-layout-stack'),
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Expanded(child: _Panel(child: question)),
@@ -986,7 +992,7 @@ class _ChoseongActivity extends StatelessWidget {
           areaHeight = desired.clamp(0.0, maxH).toDouble();
         }
         return SizedBox(
-          key: const Key('annex-vocab-choseong-options'),
+          key: const Key('annex-vocab-syllable-options'),
           height: areaHeight,
           width: constraints.maxWidth,
           child: visible.isEmpty
@@ -1033,7 +1039,7 @@ class _ChoseongActivity extends StatelessWidget {
   }
 
   bool _isPlacedInstance(int poolIndex) {
-    // 같은 초성이 여러 개일 수 있어, 앞에서부터 놓인 개수만큼만 숨긴다.
+    // 같은 글자가 여러 장일 수 있어, 앞에서부터 놓인 개수만큼만 숨긴다.
     final block = pool[poolIndex];
     final before = pool.take(poolIndex).where((item) => item == block).length;
     final used = placed.where((item) => item == block).length;

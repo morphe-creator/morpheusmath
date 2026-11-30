@@ -1,0 +1,11 @@
+=== Middle word synonym/antonym example audit ===
+Source: docs/중등 영단어.docx + assets/words/middle_words.json
+Groups: 51
+Syn/ant entries with example field in JSON: 0
+Identical to essential mainExample in JSON: 0
+
+--- docs/중등 영단어.docx structure ---
+유의어=true, 반의어=true, 예문=true. 각 항목은 기본단어 1개 예문만 있고 유의어·반의어에는 별도 예문이 없습니다.
+
+--- JSON vs doc ---
+OK: JSON matches doc — 예문은 essential(기본단어)에만 있고 유의어·반의어는 en/ko 뜻만 있습니다.

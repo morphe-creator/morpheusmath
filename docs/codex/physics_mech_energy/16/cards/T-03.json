@@ -1,0 +1,54 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "길이가 $0.6\\,\\mathrm{m}$이고 양 끝이 고정된 줄에서 파동의 속력이 $120\\,\\mathrm{m/s}$이다. 배가 2개인 정상파의 진동수는?",
+  "options": [
+    "$200\\,\\mathrm{Hz}$",
+    "$100\\,\\mathrm{Hz}$",
+    "$400\\,\\mathrm{Hz}$",
+    "$50\\,\\mathrm{Hz}$",
+    "$300\\,\\mathrm{Hz}$"
+  ],
+  "answer": "①",
+  "solution": "$\\lambda=\\dfrac{2l}{n}=\\dfrac{2\\times 0.6}{2}=0.6\\,\\mathrm{m}$이므로 $f=\\dfrac{120}{0.6}=200\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "②기본 진동수이다. ③배가 4개인 경우이다. ④한쪽 닫힌 관의 식을 썼다. ⑤배가 3개인 경우이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이가 $0.6\\,\\mathrm{m}$이고 양 끝이 고정된 줄에서 파동의 속력이 $120\\,\\mathrm{m/s}$이다. 배가 2개인 정상파의 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기본 진동수이다.",
+    "배가 4개인 경우이다.",
+    "한쪽 닫힌 관의 식을 썼다.",
+    "배가 3개인 경우이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "l": 0.6,
+      "v": 120,
+      "n": 2
+    },
+    "params": {
+      "l": 0.6,
+      "v": 120,
+      "n": 2
+    },
+    "answer_rule": "f=nv/2l"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

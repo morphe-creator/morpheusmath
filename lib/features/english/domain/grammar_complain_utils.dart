@@ -379,6 +379,7 @@ JSON만:
   static bool isGrammarMcQuestion(Map<String, dynamic> q, String effectiveType) =>
       effectiveType == 'grammar' &&
       !PassageCorrectionQuizUtils.isDescriptiveQuestion(q) &&
+      !(q['mode']?.toString().startsWith('choice_') ?? false) && // 자리별/개수/조합형은 이의제기(한 밑줄 판정) 대상이 아님
       (q['options'] as List?)?.isNotEmpty == true;
 }
 

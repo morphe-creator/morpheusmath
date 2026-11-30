@@ -1,0 +1,54 @@
+
+
+======== 3차 (2026-11-25 01:28~ Asia/Seoul) ========
+작업: 인권(INT2-01), 헌법(INT2-03), 정의(INT2-07), 합리적 선택(INT2-08) 핵심에 기억할 점 맺음을 달고, 요점을 되풀이하던 한눈에 보기(및 일부 정의 반복 절)를 일상 예시+이유로 다듬음. INT2-01~13 보충 중 설명이 요점/표/은설 대화를 그대로 반복하던 절의 설명을 해요체로 다시 씀. 요점 칸의 은설 대화는 유지하고, 설명 칸에 새 말풍선은 넣지 않음. 제목·요점·문항 ID는 유지. 커밋·flutter run 없음.
+
+백업: C:\Users\janghwi\StudioProjects\morpheusmath\_backup\social_concrete_20261125\
+  (3차 접미사 _r3, 1·2차 백업 덮어쓰지 않음)
+  social_integrated_unit1_r3.dart
+  social_integrated_unit03_r3.dart
+  social_integrated_unit07_r3.dart
+  social_integrated_unit08_r3.dart
+  social_integrated_p2_additions_r3.dart
+
+변경 파일:
+  lib\features\social\data\social_integrated_unit1.dart (핵심 7절 기억할 점, 한눈에 보기·PART 2·PART 3 설명 재작성. 검사 문구 존중받아야 할 정도가 / 보편성은 모든 인간이 인권의 주체 유지)
+  lib\features\social\data\social_integrated_unit03.dart (핵심 9절 기억할 점, 한눈에 보기 재작성. 정부를 비판하는 글 유지)
+  lib\features\social\data\social_integrated_unit07.dart (핵심 10절 기억할 점, 한눈에 보기 재작성, 핵심 파일 안의 보충 롤스·샌델 설명 중복 제거·해요체. 같은 양의 학습 지원금 유지)
+  lib\features\social\data\social_integrated_unit08.dart (핵심 11절 기억할 점, 한눈에 보기 재작성, 핵심 파일 안의 보충 윤리적 소비 설명 중복 제거·해요체. 표값은 0원 유지)
+  lib\features\social\data\social_integrated_p2_additions.dart
+    보충 설명 재작성(요점·제목 유지, 설명에서 은설 대화·표 반복 제거):
+    INT2-01 PART 6(1·2·3세대 인권)
+    INT2-04 보충 PART A(소수자와 평등권)
+    INT2-06 보충 B-2, C, D
+    INT2-07 보충 A, A-2, B, B-2, C, D, E
+    INT2-08 보충 B, C, D, E, F, G
+    INT2-09 보충 E, F
+    INT2-10 보충 E, F
+    INT2-12 PART 2, 3, 11, 12
+    (02·03·05·11·13 보충 목록은 원래 비어 있음)
+
+확정 사실(새로 공식 통계를 만들지 않음):
+  - 롤스 『정의론』(1971), 샌델 『정의란 무엇인가』(2009) — 기존 원고 유지
+  - 유엔 안보리 상임이사국 5개국과 거부권 — 기존 원고 유지
+  - 가상의 수업·아르바이트·원두 비교 예시는 개념용이며 공식 통계가 아님
+
+검사:
+  flutter analyze (unit1/03/07/08, p2_additions) — No issues found (0)
+  문구·길이 수정 후 analyze unit1, p2_additions — 0
+  flutter test 모두 통과:
+    social_topic_notes_test.dart, social_integrated2_map_test.dart, social_integrated2_catalog_test.dart
+    social_notes_font_control_test.dart, social_notes_narrow_layout_test.dart
+    social_capitalism_app_test.dart, social_int2_human_rights_table_test.dart
+  고친 검사: 한눈에 보기 대화창 문구 '보편성은 모든 인간이 인권의 주체' 복구.
+    INT2-06 보충은 요점과 설명이 같은 글이 아니고, 설명 길이가 요점보다 길어야 한다는 기존 검사를 충족하도록 B-2·D 설명을 보강.
+
+Word 동기화 대상 (앱에서 Word로 역반영, 이번 회차 추기):
+  C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\개념정리원고\문법학습소_앱반영_Word원고\사회\통합사회2\SOC-H-INT2-01~16_최종통합검수본.zip (2026-10-09)
+  통합사회2_PDF 01_개념.pdf 중 INT2-01 인권, INT2-03 헌법, INT2-07 정의, INT2-08 합리적 선택 핵심
+  같은 PDF·zip의 해당 보충(1·2·3세대 인권, 소수자·평등권, 임금 체불·시민 참여·차별 완화, 롤스·샌델 및 정의 보충, 시장 실패·노동 3권·소비자 주권 등, 금융 자산·예금자 보호, 무역 영향·협정, 분쟁 폭력 유형·유엔)
+
+남은 작업:
+  통합사회2 핵심 중 이번 다듬기 대상이 아닌 단원(문화, 불평등·노동, 시장과 정부, 자본주의 07B, 정보화 등)은 이미 요점·해요체·예시가 있는 편이지만, 기억할 점 맺음은 일괄 적용하지 않음.
+  통합사회1 12단원: 이미 해요체가 많고, 한눈에 보기는 일부 단원에만 있음. 기억할 점 맺음은 없음. 2차·3차처럼 심한 하다체·요점 공백은 아님. 같은 가벼운 맺음·중복 정리는 여지로 남음.
+  사회 영역 다른 파일(평가, 동기화, 목록)은 개념 본문이 아님.

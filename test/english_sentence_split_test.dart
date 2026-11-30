@@ -4,6 +4,18 @@ import 'package:morpheusmath/features/english/domain/passage_append_utils.dart';
 
 void main() {
   group('EnglishPassage.splitSentences', () {
+    test('단어 끝 al. / ms. / dr. 는 약어가 아니므로 문장을 나눈다', () {
+      const text =
+          'Be professional. Be friendly. They solved the problems. However, it was hard. He is a doctor. Then he left.';
+      expect(EnglishPassage.splitSentences(text), [
+        'Be professional.',
+        'Be friendly.',
+        'They solved the problems.',
+        'However, it was hard.',
+        'He is a doctor.',
+        'Then he left.',
+      ]);
+    });
     test('OCR·직접 입력도 Mr. Miss. 에서는 문장을 나누지 않는다', () {
       const text =
           'Mr. Kim left early. Miss. Park stayed. Dr. Lee arrived later.';

@@ -1,0 +1,69 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "그림의 공명 실험에서 관 입구에서 수면까지 $0.25\\,\\mathrm{m}$일 때 처음 공명이 일어났다. 수면을 계속 내릴 때 다음 공명이 일어나는 길이는?",
+  "options": [
+    "$0.75\\,\\mathrm{m}$",
+    "$0.5\\,\\mathrm{m}$",
+    "$1\\,\\mathrm{m}$",
+    "$1.25\\,\\mathrm{m}$",
+    "$0.125\\,\\mathrm{m}$"
+  ],
+  "answer": "①",
+  "solution": "첫 공명은 $\\dfrac{\\lambda}{4}=0.25\\,\\mathrm{m}$이므로 $\\lambda=1\\,\\mathrm{m}$이다. 다음 공명은 $\\dfrac{3\\lambda}{4}=0.75\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "②반파장 대신 파장의 4분의 1만큼 더하였다. ③한 파장 길이로 보았다. ④세 번째 공명 길이이다. ⑤반으로 나누었다.",
+  "kind": "선택",
+  "resource_id": "P-T09",
+  "function_domain": "",
+  "given_conditions": "그림의 공명 실험에서 관 입구에서 수면까지 $0.25\\,\\mathrm{m}$일 때 처음 공명이 일어났다. 수면을 계속 내릴 때 다음 공명이 일어나는 길이는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반파장 대신 파장의 4분의 1만큼 더하였다.",
+    "한 파장 길이로 보았다.",
+    "세 번째 공명 길이이다.",
+    "반으로 나누었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "l1": 0.25
+    },
+    "params": {
+      "l1": 0.25
+    },
+    "answer_rule": "3*l1"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T09.png",
+      "alt_text": "공명관과 두 수면 위치",
+      "caption": "소리굽쇠를 관 입구에 대고 수면을 내릴 때 소리가 크게 들린 두 수면 위치(관 입구에서 0.25 m, 0.75 m)",
+      "sha256": "1638bea3879c80f759c23650f72360c6714fd9ae5334e9cc317826de45392b9c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T09.png",
+      "description": "소리굽쇠를 관 입구에 대고 수면을 내릴 때 소리가 크게 들린 두 수면 위치(관 입구에서 0.25 m, 0.75 m)",
+      "given_conditions": "공명관과 두 수면 위치",
+      "construction_only": {},
+      "sha256": "1638bea3879c80f759c23650f72360c6714fd9ae5334e9cc317826de45392b9c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,45 @@
+{
+  "id": "M2-11",
+  "printed_label": "11",
+  "goal": "관측 진동수로 음원의 속력 구하기",
+  "stem": "진동수 $600\\,\\mathrm{Hz}$의 소리를 내며 일정한 속력으로 다가오는 음원의 소리가 정지한 관찰자에게 $680\\,\\mathrm{Hz}$로 들렸다. 음원의 속력은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$80\\,\\mathrm{m/s}$",
+    "$20\\,\\mathrm{m/s}$",
+    "$120\\,\\mathrm{m/s}$",
+    "$40\\,\\mathrm{m/s}$",
+    "$160\\,\\mathrm{m/s}$"
+  ],
+  "answer": "④",
+  "solution": "$680=600\\times\\dfrac{340}{340-v_{\\text{음원}}}$에서 $v_{\\text{음원}}=40\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①진동수 차를 속력으로 보았다. ②절반으로 계산하였다. ③세 배로 계산하였다. ⑤네 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $600\\,\\mathrm{Hz}$의 소리를 내며 일정한 속력으로 다가오는 음원의 소리가 정지한 관찰자에게 $680\\,\\mathrm{Hz}$로 들렸다. 음원의 속력은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동수 차를 속력으로 보았다.",
+    "절반으로 계산하였다.",
+    "세 배로 계산하였다.",
+    "네 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "14"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

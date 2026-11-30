@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "온도가 일정할 때 일정량의 기체의 부피를 $\\dfrac{1}{2}$로 줄이면 압력은 처음의 몇 배인가?",
+  "options": [
+    "$2$배",
+    "$\\dfrac{1}{2}$배",
+    "$1$배",
+    "$4$배",
+    "$\\dfrac{1}{4}$배"
+  ],
+  "answer": "①",
+  "solution": "$PV$가 일정하므로 부피가 $\\dfrac{1}{2}$배가 되면 압력은 $2$배가 된다.",
+  "distractor_reasons": "②압력이 부피에 비례한다고 보았다. ③압력이 변하지 않는다고 보았다. ④부피 비를 제곱하였다. ⑤부피 비를 제곱하여 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "온도가 일정할 때 일정량의 기체의 부피를 $\\dfrac{1}{2}$로 줄이면 압력은 처음의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "압력이 부피에 비례한다고 보았다.",
+    "압력이 변하지 않는다고 보았다.",
+    "부피 비를 제곱하였다.",
+    "부피 비를 제곱하여 곱하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

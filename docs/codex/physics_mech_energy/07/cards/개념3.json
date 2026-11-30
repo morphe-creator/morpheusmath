@@ -1,0 +1,40 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "물질(매질)이 없는 진공에서도 일어나는 열의 전달 방법은?",
+  "options": [
+    "전도",
+    "대류",
+    "전도와 대류",
+    "복사",
+    "증발"
+  ],
+  "answer": "④",
+  "solution": "복사는 전자기파로 에너지가 전달되므로 물질이 없어도 일어난다. 태양 에너지가 우주 공간을 지나 지구에 도달하는 것이 그 예이다.",
+  "distractor_reasons": "①전도는 이웃한 입자 사이로 에너지가 전달되므로 물질이 필요하다. ②대류는 액체나 기체가 직접 이동하여 열을 전달하므로 유체가 필요하다. ③두 방법 모두 물질이 필요하다. ⑤증발은 상태 변화이며, 진공에서 열을 전달하는 방법이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "물질(매질)이 없는 진공에서도 일어나는 열의 전달 방법은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "전도는 이웃한 입자 사이로 에너지가 전달되므로 물질이 필요하다.",
+    "대류는 액체나 기체가 직접 이동하여 열을 전달하므로 유체가 필요하다.",
+    "두 방법 모두 물질이 필요하다.",
+    "증발은 상태 변화이며, 진공에서 열을 전달하는 방법이 아니다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

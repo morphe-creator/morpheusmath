@@ -1,0 +1,52 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "배에서 바다 밑으로 음파를 보냈더니 $0.4\\,\\mathrm{s}$ 뒤에 반사파가 돌아왔다. 바닷물 속 음속이 $1500\\,\\mathrm{m/s}$일 때 바다의 깊이는?",
+  "options": [
+    "$600\\,\\mathrm{m}$",
+    "$150\\,\\mathrm{m}$",
+    "$3750\\,\\mathrm{m}$",
+    "$68\\,\\mathrm{m}$",
+    "$300\\,\\mathrm{m}$"
+  ],
+  "answer": "⑤",
+  "solution": "왕복 거리 $1500\\times 0.4=600\\,\\mathrm{m}$의 절반이므로 $300\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①왕복 거리를 구하였다. ②한 번 더 반으로 나누었다. ③시간으로 나누었다. ④공기 중 음속을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "배에서 바다 밑으로 음파를 보냈더니 $0.4\\,\\mathrm{s}$ 뒤에 반사파가 돌아왔다. 바닷물 속 음속이 $1500\\,\\mathrm{m/s}$일 때 바다의 깊이는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "왕복 거리를 구하였다.",
+    "한 번 더 반으로 나누었다.",
+    "시간으로 나누었다.",
+    "공기 중 음속을 썼다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v": 1500,
+      "t": 0.4
+    },
+    "params": {
+      "v": 1500,
+      "t": 0.4
+    },
+    "answer_rule": "d=vt/2"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

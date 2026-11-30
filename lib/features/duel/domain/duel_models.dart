@@ -1,5 +1,6 @@
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/features/duel/domain/duel_answer_check.dart';
+import 'package:morpheusmath/features/duel/domain/duel_answer_mode.dart';
 import 'package:morpheusmath/features/duel/domain/duel_online.dart';
 import 'package:morpheusmath/features/duel/domain/duel_rating.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
@@ -131,7 +132,8 @@ class DuelQuestion {
     'correctIndex': correctIndex,
     if (gloss.isNotEmpty) 'gloss': gloss,
     if (isBuild) 'cards': cards,
-    if (isBuild) 'accepted': accepted,
+    // 객관식도 필기 대결용 다른 정답(동의어)이 있으면 남긴다.
+    if (isBuild || accepted.isNotEmpty) 'accepted': accepted,
     if (imageAsset.isNotEmpty) 'imageAsset': imageAsset,
     if (sceneAsset.isNotEmpty) 'sceneAsset': sceneAsset,
     if (geometry.isNotEmpty) 'geometry': geometry,
@@ -341,6 +343,7 @@ class DuelRoom {
     this.band,
     this.startMode = DuelStartMode.auto,
     this.listTitle,
+    this.answerMode = DuelAnswerMode.choice,
   });
 
   final String id;
@@ -367,6 +370,9 @@ class DuelRoom {
   final DuelOnlineBand? band;
   final DuelStartMode startMode;
   final String? listTitle;
+
+  /// 답하기 방식(객관식·필기 입력). 방장이 만들 때 정하고 모두 같이 쓴다.
+  final DuelAnswerMode answerMode;
 
   /// 온라인 방 제목은 생성 설정과 같아야 한다. 친구 방은 제목이 없다.
   bool get onlineTitleMatchesSettings {
@@ -454,6 +460,7 @@ class DuelRoom {
       band: band,
       startMode: startMode,
       listTitle: listTitle,
+      answerMode: answerMode,
     );
   }
 
@@ -587,6 +594,10 @@ class DuelRoom {
       band: DuelOnlineBand.fromWire(map['band']?.toString()),
       startMode: DuelStartMode.fromWire(map['startMode']?.toString()),
       listTitle: map['listTitle']?.toString(),
+      answerMode: DuelAnswerMode.effective(
+        HomeworkSubjectX.fromWire(map['subject']?.toString()),
+        DuelAnswerMode.fromWire(map['answerMode']?.toString()),
+      ),
     );
   }
 }

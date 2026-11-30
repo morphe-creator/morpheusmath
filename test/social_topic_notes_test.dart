@@ -160,14 +160,6 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('요점이 없는 단원은 한 장으로 이어 읽는다', (tester) async {
-    await pumpUnit(tester, 'INT2-13');
-
-    expect(find.text('요점'), findsNothing);
-    expect(find.text('설명'), findsNothing);
-    expect(find.textContaining('1953년 정전협정으로'), findsOneWidget);
-    expect(find.byKey(const ValueKey('social-notes-next')), findsNothing);
-  });
 
   testWidgets('통합사회1 2단원부터 6단원은 요점과 설명을 보여 준다', (tester) async {
     const pages = <String, String>{
@@ -237,10 +229,10 @@ void main() {
 
   testWidgets('통합사회2 1단원부터 4단원은 요점과 설명을 보여 준다', (tester) async {
     const pages = <String, String>{
-      'INT2-01': '1 / 8',
+      'INT2-01': '1 / 9',
       'INT2-02': '1 / 9',
       'INT2-03': '1 / 10',
-      'INT2-04': '1 / 10',
+      'INT2-04': '1 / 11',
     };
     for (final entry in pages.entries) {
       await pumpUnit(tester, entry.key);
@@ -268,9 +260,9 @@ void main() {
   testWidgets('통합사회2 5단원부터 8단원은 요점과 설명을 보여 준다', (tester) async {
     const pages = <String, String>{
       'INT2-05': '1 / 9',
-      'INT2-06': '1 / 9',
-      'INT2-07': '1 / 11',
-      'INT2-08': '1 / 12',
+      'INT2-06': '1 / 14',
+      'INT2-07': '1 / 19',
+      'INT2-08': '1 / 19',
     };
     for (final entry in pages.entries) {
       await pumpUnit(tester, entry.key);
@@ -295,12 +287,16 @@ void main() {
     expect(find.textContaining('표값은 0원'), findsOneWidget);
   });
 
-  testWidgets('통합사회2 9단원부터 12단원은 요점과 설명을 보여 준다', (tester) async {
+  testWidgets('통합사회2 9단원부터 16단원은 요점과 설명을 보여 준다', (tester) async {
     const pages = <String, String>{
-      'INT2-09': '1 / 12',
-      'INT2-10': '1 / 12',
+      'INT2-09': '1 / 14',
+      'INT2-10': '1 / 14',
       'INT2-11': '1 / 12',
-      'INT2-12': '1 / 13',
+      'INT2-12': '1 / 17',
+      'INT2-13': '1 / 13',
+      'INT2-14': '1 / 13',
+      'INT2-15': '1 / 19',
+      'INT2-16': '1 / 20',
     };
     for (final entry in pages.entries) {
       await pumpUnit(tester, entry.key);
@@ -323,5 +319,17 @@ void main() {
 
     await pumpUnit(tester, 'INT2-12');
     expect(find.textContaining('보복의 두려움'), findsOneWidget);
+
+    await pumpUnit(tester, 'INT2-13');
+    expect(find.textContaining('달력으로 보면 큰 전투가'), findsOneWidget);
+
+    await pumpUnit(tester, 'INT2-14');
+    expect(find.textContaining('우리가 입는 옷, 먹는 초콜릿'), findsOneWidget);
+
+    await pumpUnit(tester, 'INT2-15');
+    expect(find.textContaining('소아과와 학원'), findsOneWidget);
+
+    await pumpUnit(tester, 'INT2-16');
+    expect(find.textContaining('새로운 광산이 발견되거나'), findsOneWidget);
   });
 }

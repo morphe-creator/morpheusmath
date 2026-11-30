@@ -1,0 +1,50 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "같은 위치에서 원 궤도의 역학적 에너지가 $-E_{0}$일 때, 그 위치의 위치 에너지와 탈출에 필요한 추가 운동 에너지는?",
+  "options": [
+    "위치 에너지는 $-E_{0}$, 추가 운동 에너지는 $E_{0}$",
+    "위치 에너지는 $-2E_{0}$, 추가 운동 에너지는 $E_{0}$",
+    "위치 에너지는 $-2E_{0}$, 추가 운동 에너지는 $2E_{0}$",
+    "위치 에너지는 $0$, 추가 운동 에너지는 $E_{0}$",
+    "위치 에너지는 $-2E_{0}$, 추가 운동 에너지는 $0$"
+  ],
+  "answer": "②",
+  "solution": "원 궤도에서 $E=-E_{0}=-G\\dfrac{Mm}{2r}$이면 $E_{p}=-2E_{0}$, $E_{k}=E_{0}$이다. $E=0$이 되려면 운동 에너지를 $E_{0}$만큼 더해야 한다.",
+  "distractor_reasons": "①위치 에너지는 역학적 에너지의 $2$배이다. ③이미 $E_{k}=E_{0}$이 있으므로 추가로 $E_{0}$만 있으면 $E=0$이 된다. ④그 위치에서 $E_{p}=-2E_{0}$이다. ⑤$E=-E_{0}<0$이므로 그대로는 탈출하지 못한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위치에서 원 궤도의 역학적 에너지가 $-E_{0}$일 때, 그 위치의 위치 에너지와 탈출에 필요한 추가 운동 에너지는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "위치 에너지는 역학적 에너지의 $2$배이다.",
+    "이미 $E_{k}=E_{0}$이 있으므로 추가로 $E_{0}$만 있으면 $E=0$이 된다.",
+    "그 위치에서 $E_{p}=-2E_{0}$이다.",
+    "$E=-E_{0}<0$이므로 그대로는 탈출하지 못한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "E0": "circ"
+    },
+    "params": {
+      "E0": "circ"
+    },
+    "answer_rule": "Ep=-2E0, add Ek=E0"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

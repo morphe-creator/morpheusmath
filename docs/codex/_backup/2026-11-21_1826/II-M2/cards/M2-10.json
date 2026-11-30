@@ -1,0 +1,65 @@
+{
+  "id": "M2-10",
+  "printed_label": "10",
+  "goal": "순환 과정의 알짜 일",
+  "stem": "그림과 같이 이상 기체가 A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$) → B → C($P=3\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.03\\,\\mathrm{m^{3}}$) → D → A로 한 번 순환하였다. 한 번 순환하는 동안 기체가 외부에 한 알짜 일은?",
+  "options": [
+    "$6000\\,\\mathrm{J}$",
+    "$0\\,\\mathrm{J}$",
+    "$4000\\,\\mathrm{J}$",
+    "$2000\\,\\mathrm{J}$",
+    "$8000\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "알짜 일은 그래프로 둘러싸인 넓이 $(3\\times 10^{5}-1\\times 10^{5})\\times(0.03-0.01)=4000\\,\\mathrm{J}$이고, 시계 방향이므로 양(+)이다.",
+  "distractor_reasons": "①D → A 동안 받은 일을 빼지 않았다. ②처음 상태로 돌아오면 일도 0이라고 보았다. ④D → A 동안 받은 일만 구하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": "IIM-PV-rect",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 이상 기체가 A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$) → B → C($P=3\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.03\\,\\mathrm{m^{3}}$) → D → A로 한 번 순환하였다. 한 번 순환하는 동안 기체가 외부에 한 알짜 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "D → A 동안 받은 일을 빼지 않았다.",
+    "처음 상태로 돌아오면 일도 0이라고 보았다.",
+    "D → A 동안 받은 일만 구하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "09",
+    "10"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/IIM-PV-rect.png",
+      "alt_text": "직사각형 순환",
+      "caption": "A → B → C → D → A로 시계 방향 순환하는 직사각형 과정. 값은 문항에 있다.",
+      "sha256": "2def5f1397506f7d334836c6fa8f7aa68c12bfb52636535cdbf48343fcecdc5c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/IIM-PV-rect.png",
+      "description": "A → B → C → D → A로 시계 방향 순환하는 직사각형 과정. 값은 문항에 있다.",
+      "given_conditions": "직사각형 순환",
+      "construction_only": {},
+      "sha256": "2def5f1397506f7d334836c6fa8f7aa68c12bfb52636535cdbf48343fcecdc5c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

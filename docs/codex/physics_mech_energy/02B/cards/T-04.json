@@ -1,0 +1,63 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m/s}$, $30^{\\circ}$로 던졌다. 최고점에서 운동 에너지와 위치 에너지의 비 $E_{k}:E_{p}$는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "options": [
+    "$1:1$",
+    "$3:1$",
+    "$1:3$",
+    "$1:4$",
+    "$0:1$"
+  ],
+  "answer": "②",
+  "solution": "$E_{k}=300\\,\\mathrm{J}$, $E_{p}=100\\,\\mathrm{J}$이므로 $E_{k}:E_{p}=3:1$이다.",
+  "distractor_reasons": "①$45^{\\circ}$의 비를 적었다. ③$E_{k}$와 $E_{p}$를 바꾸었다. 그것은 $60^{\\circ}$이다. ④$E_{p}:E$를 적었다. ⑤최고점에서 $E_{k}=0$이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m/s}$, $30^{\\circ}$로 던졌다. 최고점에서 운동 에너지와 위치 에너지의 비 $E_{k}:E_{p}$는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$45^{\\circ}$의 비를 적었다.",
+    "$E_{k}$와 $E_{p}$를 바꾸었다. 그것은 $60^{\\circ}$이다.",
+    "$E_{p}:E$를 적었다.",
+    "최고점에서 $E_{k}=0$이라고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "v0": 20,
+      "theta": 30
+    },
+    "params": {
+      "m": [
+        2
+      ],
+      "v0": [
+        20
+      ],
+      "theta": [
+        30,
+        45,
+        60
+      ],
+      "constraint": "E_{k}:E_{p} = cot^2 theta at apex"
+    },
+    "answer_rule": "E_{k}:E_{p} = (v0 cosθ)^2 : (v0 sinθ)^2"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

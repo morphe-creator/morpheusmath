@@ -1,0 +1,45 @@
+{
+  "id": "M1-08",
+  "printed_label": "8",
+  "goal": "역학적 에너지 보존으로 속력·높이",
+  "stem": "높이 $20\\,\\mathrm{m}$인 곳에서 정지 상태로 놓은 물체가 지면에 닿는 순간의 속력은? (공기 저항 없음, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$20\\,\\mathrm{m/s}$",
+    "$10\\,\\mathrm{m/s}$",
+    "$200\\,\\mathrm{m/s}$",
+    "$14\\,\\mathrm{m/s}$",
+    "$40\\,\\mathrm{m/s}$"
+  ],
+  "answer": "①",
+  "solution": "역학적 에너지 보존에서 $mgh=\\dfrac{1}{2}mv^{2}$, $v=\\sqrt{2gh}=\\sqrt{400}=20\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "②$v=gh$ 또는 $v=\\sqrt{gh}$로 계산하였다. ③$v=2gh$로 두었다. ④$\\sqrt{2gh}$에서 $2$를 빠뜨려 $\\sqrt{gh}$에 가까운 값을 골랐다. ⑤$v=2g$처럼 높이를 잘못 넣었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "높이 $20\\,\\mathrm{m}$인 곳에서 정지 상태로 놓은 물체가 지면에 닿는 순간의 속력은? (공기 저항 없음, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v=gh$ 또는 $v=\\sqrt{gh}$로 계산하였다.",
+    "$v=2gh$로 두었다.",
+    "$\\sqrt{2gh}$에서 $2$를 빠뜨려 $\\sqrt{gh}$에 가까운 값을 골랐다.",
+    "$v=2g$처럼 높이를 잘못 넣었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "02B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

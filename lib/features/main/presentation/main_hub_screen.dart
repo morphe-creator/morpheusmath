@@ -2,7 +2,6 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
@@ -20,8 +19,23 @@ import 'package:morpheusmath/features/settings/presentation/settings_sheet.dart'
 import 'package:morpheusmath/features/duel/presentation/duel_invite_prompt_listener.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_study_hub_button.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_wall_plaque_button.dart';
-import 'package:morpheusmath/features/profile/domain/profile_catalog.dart';
-import 'package:morpheusmath/features/profile/widgets/lobby_profile_badge.dart';
+import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
+import 'package:morpheusmath/features/entrance_exam/data/horong_daily_mission_repository.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/entrance_application_screen.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/entrance_story_episode1_screen.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/horong_daily_mission_box_screen.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/horong_memory_orb_plate.dart';
+import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
+import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_annex_button.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_hollong_blink.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_profile_chip.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_right_dock.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_wallet_star_badge.dart';
+import 'package:morpheusmath/features/social/domain/inbox_notifications.dart';
+import 'package:morpheusmath/features/social/presentation/progress_friends_tabs.dart';
 import 'package:morpheusmath/features/profile/presentation/profile_setup_screen.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
@@ -29,57 +43,89 @@ import 'package:morpheusmath/features/main/presentation/widgets/lobby_message_ba
 import 'package:morpheusmath/features/social/data/inbox_notification_provider.dart';
 import 'package:morpheusmath/features/social/presentation/progress_owner_dialog.dart';
 
+/// 모든 층의 방 문은 별도 캐릭터 이동 연출 없이 즉시 목적지로 전환한다.
+void navigateLobbyRoom(BuildContext context, String route) => context.go(route);
+
+/// 숨은 별 개수와 보유 별 지갑을 한 행에 붙여 겹침을 막는다.
+class LobbyStarStatusRow extends StatelessWidget {
+  const LobbyStarStatusRow({super.key, required this.remainingHiddenStars});
+
+  final int remainingHiddenStars;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      key: const ValueKey('lobby-star-status-row'),
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        if (remainingHiddenStars > 0) ...[
+          LobbyRemainingStarBadge(count: remainingHiddenStars),
+          const SizedBox(width: 6),
+        ],
+        const LobbyWalletStarBadge(),
+      ],
+    );
+  }
+}
+
 class MainHubScreen extends ConsumerStatefulWidget {
   const MainHubScreen({super.key});
 
-  static const lobbyBg = 'assets/image/intro/lobby_hallway.webp';
+  static const lobbyBg = 'assets/image/intro/lobby_hallway_v3.webp';
   static const imageSize = Size(1536, 1024);
 
   @override
   ConsumerState<MainHubScreen> createState() => _MainHubScreenState();
 }
 
-class _MainHubScreenState extends ConsumerState<MainHubScreen>
-    with TickerProviderStateMixin {
-  late final AnimationController _walkCtrl;
-  late final AnimationController _doorOpenCtrl;
-  late final AnimationController _doorZoom;
-  late final Animation<double> _zoomScale;
-  late final Animation<double> _zoomFade;
-  Alignment _zoomAlign = Alignment.center;
-  bool _entering = false;
-  _LobbyDoor? _activeDoor;
+class _MainHubScreenState extends ConsumerState<MainHubScreen> {
+  int _remainingHiddenStars = 0;
 
   @override
   void initState() {
     super.initState();
-    _walkCtrl = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 1280),
-    );
-    _doorOpenCtrl = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 280),
-    );
-    _doorZoom = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 620),
-    );
-    _zoomScale = Tween<double>(
-      begin: 1.0,
-      end: 1.35,
-    ).animate(CurvedAnimation(parent: _doorZoom, curve: Curves.easeInCubic));
-    _zoomFade = Tween<double>(begin: 1.0, end: 0.0).animate(
-      CurvedAnimation(
-        parent: _doorZoom,
-        curve: const Interval(0.42, 1.0, curve: Curves.easeIn),
-      ),
-    );
     // 앱 시작 때 복원된 로그인이면 계정 진도를 쓰고, 구독 안내·별 이전만 한 번 띄운다.
     WidgetsBinding.instance.addPostFrameCallback(
       (_) => _promptOwnerConflictOnce(),
     );
     Future<void>.delayed(const Duration(seconds: 5), _promptOwnerConflictOnce);
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => unawaited(_maybeShowEntranceApplicationOnce()),
+    );
+  }
+
+  Future<void> _maybeShowEntranceApplicationOnce() async {
+    final prefs = ref.read(sharedPreferencesProvider);
+    final grade = ref.read(learnerGradeRepositoryProvider).load();
+    final shouldShow = await claimFirstEntranceApplicationPrompt(
+      prefs: prefs,
+      grade: grade,
+    );
+    if (!shouldShow) return;
+    if (!mounted) return;
+    final result = await Navigator.of(
+      context,
+    ).push(EntranceApplicationScreen.route(firstVisit: true));
+    if (!mounted || result != LearnerGradeChoice.none) return;
+    await showDialog<void>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        key: const ValueKey('entrance-application-deferred-guide'),
+        title: const Text('입학시험은 나중에도 볼 수 있어요'),
+        content: const Text('로비에 있는 호롱이를 누르면 입학 원서를 다시 작성하고 입학시험을 시작할 수 있어요.'),
+        actions: [
+          FilledButton(
+            onPressed: () => Navigator.of(dialogContext).pop(),
+            child: const Text('알겠어요'),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _setRemainingHiddenStars(int count) {
+    if (!mounted || _remainingHiddenStars == count) return;
+    setState(() => _remainingHiddenStars = count);
   }
 
   void _promptOwnerConflictOnce() {
@@ -87,31 +133,7 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen>
     unawaited(resolveProgressOwnerConflictOncePerLaunch(context, ref));
   }
 
-  @override
-  void dispose() {
-    _walkCtrl.dispose();
-    _doorOpenCtrl.dispose();
-    _doorZoom.dispose();
-    super.dispose();
-  }
-
-  Future<void> _enterDoor(_LobbyDoor door) async {
-    if (_entering) return;
-    setState(() {
-      _entering = true;
-      _activeDoor = door;
-      _zoomAlign = _doorAlignment(door);
-    });
-    await _walkCtrl.forward();
-    if (!mounted) return;
-    await _doorOpenCtrl.forward();
-    if (!mounted) return;
-    await HapticFeedback.mediumImpact();
-    if (!mounted) return;
-    await _doorZoom.forward();
-    if (!mounted) return;
-    context.go(door.route);
-  }
+  void _enterDoor(_LobbyDoor door) => navigateLobbyRoom(context, door.route);
 
   @override
   Widget build(BuildContext context) {
@@ -120,8 +142,12 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen>
     final isDeveloper = AdminConfig.isAdminFromPrefs(
       ref.watch(sharedPreferencesProvider),
     );
-    final messageBadgeCount =
-        ref.watch(inboxNotificationCountProvider).asData?.value ?? 0;
+    final inboxCounts =
+        ref.watch(inboxNotificationCountsProvider).asData?.value ??
+        const InboxNotificationCounts();
+    final messageBadgeCount = inboxCounts.inbox;
+    final isTeacher =
+        ref.watch(isTeacherAccountProvider).asData?.value ?? false;
     // 로그인 복원이 끝나 계정 정보가 바뀌면 충돌 안내를 다시 확인한다(실행당 한 번만 표시).
     ref.listen(googleAccountProvider, (_, _) {
       WidgetsBinding.instance.addPostFrameCallback(
@@ -141,229 +167,395 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen>
 
     return Scaffold(
       backgroundColor: const Color(0xFFE8D7B8),
-      body: AnimatedBuilder(
-        animation: Listenable.merge([_doorZoom, _walkCtrl, _doorOpenCtrl]),
-        builder: (context, child) {
-          return Opacity(
-            opacity: _zoomFade.value,
-            child: Transform.scale(
-              scale: _zoomScale.value,
-              alignment: _zoomAlign,
-              child: child,
+      body: Stack(
+        fit: StackFit.expand,
+        children: [
+          Positioned(
+            left: 0,
+            top: 0,
+            child: LobbyStarClaim(
+              includeDailyLogin: true,
+              roomId: LobbyStarRooms.mainLobby,
+              showRemainingCountBadge: false,
+              onRemainingCountChanged: _setRemainingHiddenStars,
             ),
-          );
-        },
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            const Positioned(
-              left: 0,
-              top: 0,
-              child: LobbyStarClaim(
-                includeDailyLogin: true,
-                roomId: LobbyStarRooms.mainLobby,
-              ),
+          ),
+          const Positioned.fill(
+            child: Image(
+              image: AssetImage(MainHubScreen.lobbyBg),
+              fit: BoxFit.cover,
+              alignment: Alignment.center,
             ),
-            const Positioned.fill(
-              child: Image(
-                image: AssetImage(MainHubScreen.lobbyBg),
-                fit: BoxFit.cover,
-                alignment: Alignment.center,
-              ),
-            ),
-            LayoutBuilder(
-              builder: (context, constraints) {
-                final painted = coverDestinationRect(
-                  viewport: constraints.biggest,
-                  imageSize: MainHubScreen.imageSize,
-                );
-                return Stack(
-                  children: [
-                    for (final door in _lobbyDoors)
-                      _LobbyDoorHotspot(
-                        painted: painted,
-                        door: door,
-                        enabled: !_entering,
-                        onTap: () => _enterDoor(door),
-                      ),
-                    for (final frame in _lobbyFrames)
-                      _LobbyFrameHotspot(
-                        painted: painted,
-                        frame: frame,
-                        enabled: !_entering,
-                         onTap: () => showPlayerInfoPopup(
-                           context,
-                           stats: playerStats,
-                           onCustomize: () {
-                             Navigator.of(context)
-                                 .push(
-                                   MaterialPageRoute<void>(
-                                     builder: (_) => const ProfileSetupScreen(
-                                       testMode: true,
-                                       editMode: true,
-                                     ),
-                                   ),
-                                 )
-                                 .then((_) {
-                                   if (mounted) {
-                                     ref.invalidate(profileRepositoryProvider);
-                                   }
-                                 });
-                           },
-                         ),
-                      ),
-                    for (final prop in _lobbyWallProps)
-                      _LobbyWallPropHotspot(
-                        painted: painted,
-                        prop: prop,
-                        enabled: !_entering,
-                        badgeCount: prop.showMessageBadge
-                            ? messageBadgeCount
-                            : 0,
-                        onTap: () {
-                          if (prop.showMessageBadge) {
-                            context
-                                .push('${AppRoutes.progressFriends}?tab=inbox')
-                                .then((_) {
-                                  if (mounted) {
-                                    ref.invalidate(
-                                      inboxNotificationCountProvider,
-                                    );
-                                  }
-                                });
-                          } else {
-                            prop.activate(context);
-                          }
-                        },
-                      ),
-                    Positioned.fromRect(
-                      rect: mapLobbyCoverRect(
-                        painted,
-                        LobbyFloor1WallHits.studyHub,
-                      ),
-                      child: LobbyStudyHubButton(enabled: !_entering),
+          ),
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final painted = coverDestinationRect(
+                viewport: constraints.biggest,
+                imageSize: MainHubScreen.imageSize,
+              );
+              return Stack(
+                children: [
+                  for (final door in _lobbyDoors)
+                    _LobbyDoorHotspot(
+                      painted: painted,
+                      door: door,
+                      onTap: () => _enterDoor(door),
                     ),
+                  Positioned.fromRect(
+                    rect: mapLobbyCoverRect(
+                      painted,
+                      LobbyFloor1WallHits.reportBoard,
+                    ),
+                    child: Semantics(
+                      button: true,
+                      label: '성적표',
+                      child: const LobbyReportBoardButton(),
+                    ),
+                  ),
+                  _LobbyObjectHotspot(
+                    painted: painted,
+                    hit: LobbyFloor1WallHits.horong,
+                    label: '호롱',
+                    tapKey: const ValueKey('lobby-horong-open'),
+                    enabled: true,
+                    onTap: _openHorong,
+                  ),
+                  LobbyHollongBlinkLayer(painted: painted),
+                  _LobbyObjectHotspot(
+                    painted: painted,
+                    hit: LobbyFloor1WallHits.missionBox,
+                    label: '미션함',
+                    tapKey: const ValueKey('lobby-mission-box-open'),
+                    enabled: true,
+                    onTap: () => openHorongDailyMissionBox(context),
+                  ),
+                  Positioned.fromRect(
+                    rect: mapLobbyCoverRect(
+                      painted,
+                      LobbyFloor1WallHits.orbPlate,
+                    ),
+                    child: HorongMemoryOrbPlate(
+                      compact: true,
+                      box: ref.watch(horongDailyMissionControllerProvider),
+                      onTap: () => openHorongDailyMissionBox(context),
+                    ),
+                  ),
+                  _LobbyObjectHotspot(
+                    painted: painted,
+                    hit: LobbyFloor1WallHits.clock,
+                    label: '설정',
+                    tapKey: const ValueKey('lobby-settings-open'),
+                    enabled: true,
+                    onTap: () => showSettingsSheet(context),
+                  ),
+                  _LobbyObjectHotspot(
+                    painted: painted,
+                    hit: LobbyFloor1WallHits.mailbox,
+                    label: '메시지',
+                    enabled: true,
+                    badgeCount: messageBadgeCount,
+                    onTap: () {
+                      context
+                          .push(
+                            ProgressFriendsTabs.path(ProgressFriendsTabs.inbox),
+                          )
+                          .then((_) {
+                            if (mounted) {
+                              ref.invalidate(inboxNotificationCountsProvider);
+                            }
+                          });
+                    },
+                  ),
+                  _LobbyObjectHotspot(
+                    painted: painted,
+                    hit: LobbyFloor1WallHits.kiosk,
+                    label: '매점',
+                    enabled: true,
+                    onTap: () => context.push(AppRoutes.shop),
+                  ),
+                  _LobbyObjectHotspot(
+                    painted: painted,
+                    hit: LobbyFloor1WallHits.stairs,
+                    label: '2층',
+                    enabled: true,
+                    onTap: () => context.go(AppRoutes.lobbyFloor2),
+                  ),
+                  _LobbyObjectHotspot(
+                    painted: painted,
+                    hit: LobbyFloor1WallHits.signDorm,
+                    label: '기숙사',
+                    enabled: true,
+                    onTap: () => context.push(AppRoutes.lobbyDorm),
+                  ),
+                  _LobbyObjectHotspot(
+                    painted: painted,
+                    hit: LobbyFloor1WallHits.signAnnex,
+                    label: '학습소',
+                    semanticLabel: '어린이 학습소',
+                    enabled: true,
+                    onTap: () => context.go(AppRoutes.childrenLearning),
+                  ),
+                  if (isDeveloper)
                     _ViewportChip(
                       viewport: constraints.biggest,
-                      align: Alignment.bottomRight,
-                      icon: Icons.arrow_upward,
-                      label: '2층',
-                      enabled: !_entering,
-                      stackAbove: 1,
-                      onTap: () => context.go(AppRoutes.lobbyFloor2),
-                    ),
-                    _ViewportChip(
-                      viewport: constraints.biggest,
-                      align: Alignment.bottomRight,
-                      icon: Icons.stairs,
-                      label: '3층',
-                      enabled: !_entering,
-                      onTap: () => context.go(AppRoutes.lobbyFloor3),
-                    ),
-                    _ViewportChip(
-                      viewport: constraints.biggest,
-                      align: Alignment.bottomLeft,
-                      icon: Icons.night_shelter_outlined,
-                      label: '기숙사',
-                      enabled: !_entering,
-                      onTap: () => context.push(AppRoutes.lobbyDorm),
-                    ),
-                    _ViewportChip(
-                      viewport: constraints.biggest,
-                      align: Alignment.bottomLeft,
-                      icon: Icons.sports_kabaddi_outlined,
-                      label: '대결실',
-                      enabled: !_entering,
-                      stackBeside: 1,
-                      onTap: () => context.go(AppRoutes.duel),
-                    ),
-                    _ViewportChip(
-                      viewport: constraints.biggest,
-                      align: Alignment.bottomLeft,
-                      icon: Icons.child_friendly_rounded,
-                      label: '별관',
-                      enabled: !_entering,
-                      stackBeside: 2,
-                      onTap: () => context.go(AppRoutes.childrenLearning),
-                    ),
-                    if (isDeveloper)
-                      _ViewportChip(
-                        viewport: constraints.biggest,
-                        align: Alignment.bottomLeft,
-                        icon: Icons.rocket_launch_rounded,
-                        label: '스타트 테스트',
-                        enabled: !_entering,
-                        stackBeside: 3,
-                        onTap: () => Navigator.of(context).push(
-                          MaterialPageRoute<void>(
-                            builder: (_) => const ProfileSetupScreen(
-                              testMode: true,
-                            ),
-                          ),
+                      align: Alignment.bottomCenter,
+                      icon: Icons.rocket_launch_rounded,
+                      label: '스타트 테스트',
+                      enabled: true,
+                      onTap: () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) =>
+                              const ProfileSetupScreen(testMode: true),
                         ),
                       ),
-                    if (_entering && _activeDoor != null) ...[
-                      _DoorSwingOverlay(
-                        painted: painted,
-                        door: _activeDoor!,
-                        open: _doorOpenCtrl.value,
+                    ),
+                ],
+              );
+            },
+          ),
+          const DuelInvitePromptListener(),
+          // 로비 위 가운데: 게스트 안내 / 오프라인 표시 (같은 자리).
+          const SafeArea(
+            child: Align(
+              alignment: Alignment.topCenter,
+              child: Padding(
+                padding: EdgeInsets.only(top: 8),
+                child: LobbyConnectionBanner(),
+              ),
+            ),
+          ),
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final viewport = constraints.biggest;
+              final painted = coverDestinationRect(
+                viewport: viewport,
+                imageSize: MainHubScreen.imageSize,
+              );
+              final horong = mapLobbyCoverRect(
+                painted,
+                LobbyFloor1WallHits.horong,
+              );
+              final pad = MediaQuery.paddingOf(context);
+              final slot = lobbyProfileChipSlot(
+                viewport: viewport,
+                horong: horong,
+                padding: pad,
+              );
+              return Stack(
+                children: [
+                  LobbyAnnexButton(
+                    viewport: viewport,
+                    safePadding: pad,
+                    onTap: () => context.go(AppRoutes.childrenLearning),
+                  ),
+                  Positioned.fromRect(
+                    rect: slot,
+                    child: LobbyProfileChip(
+                      onTap: () => showPlayerInfoPopup(
+                        context,
+                        stats: playerStats,
+                        onCustomize: () {
+                          Navigator.of(context)
+                              .push(
+                                MaterialPageRoute<void>(
+                                  builder: (_) => const ProfileSetupScreen(
+                                    testMode: true,
+                                    editMode: true,
+                                  ),
+                                ),
+                              )
+                              .then((_) {
+                                if (mounted) {
+                                  ref.invalidate(profileRepositoryProvider);
+                                }
+                              });
+                        },
                       ),
-                      _LobbyWalker(
-                        painted: painted,
-                        door: _activeDoor!,
-                        t: CurvedAnimation(
-                          parent: _walkCtrl,
-                          curve: Curves.easeInOut,
-                        ).value,
-                        elapsedMs:
-                            _walkCtrl.value *
-                            _walkCtrl.duration!.inMilliseconds,
+                    ),
+                  ),
+                  Positioned(
+                    top: pad.top + 6,
+                    right: pad.right + 8,
+                    child: LobbyStarStatusRow(
+                      remainingHiddenStars: _remainingHiddenStars,
+                    ),
+                  ),
+                  Positioned(
+                    right: pad.right + 8,
+                    bottom: pad.bottom + 64,
+                    child: LobbyRightDock(
+                      inboxCount: inboxCounts.inbox,
+                      connectCount: inboxCounts.connect,
+                      isTeacher: isTeacher,
+                      onOpenSocialTab: (tab) {
+                        context.push(ProgressFriendsTabs.path(tab)).then((_) {
+                          if (mounted) {
+                            ref.invalidate(inboxNotificationCountsProvider);
+                          }
+                        });
+                      },
+                      onOpenDuel: () => context.go(AppRoutes.duel),
+                      onOpenSettings: () => showSettingsSheet(context),
+                    ),
+                  ),
+                  Positioned(
+                    right: pad.right + 8,
+                    bottom: pad.bottom + 8,
+                    child: LobbyFloorTravel(
+                      current: LobbyPlaceId.floor1,
+                      onTravel: (place) => navigateLobbyPlace(context, place),
+                    ),
+                  ),
+                ],
+              );
+            },
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _openHorong() {
+    final grade = ref.read(learnerGradeRepositoryProvider).load();
+    final storyUnlocked = ref
+        .read(entranceExamControllerProvider)
+        .storyEpisode1Unlocked;
+    if (!storyUnlocked) {
+      openEntranceExamEntry(context, grade: grade);
+      return;
+    }
+    showDialog<void>(
+      context: context,
+      builder: (ctx) {
+        return Dialog(
+          key: const ValueKey('horong-entry-dialog'),
+          backgroundColor: const Color(0xFFFFF9EC),
+          shape: RoundedRectangleBorder(
+            side: const BorderSide(color: Color(0xFFD4BE91), width: 1.5),
+            borderRadius: BorderRadius.circular(22),
+          ),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 520),
+            child: SingleChildScrollView(
+              padding: const EdgeInsets.all(22),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  const Text(
+                    '어디로 갈까요?',
+                    style: TextStyle(
+                      color: Color(0xFF2F2A21),
+                      fontSize: 22,
+                      fontWeight: FontWeight.w900,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  const Text(
+                    '입학 진단을 이어 가거나 열린 이야기를 볼 수 있어요.',
+                    style: TextStyle(color: Color(0xFF665D4D), height: 1.4),
+                  ),
+                  const SizedBox(height: 18),
+                  _HorongEntryCard(
+                    key: const ValueKey('horong-entry-application'),
+                    icon: Icons.edit_note,
+                    title: '입학 원서',
+                    subtitle: '과목 진단과 입학 이야기를 이어 가요',
+                    accent: const Color(0xFF176C78),
+                    background: const Color(0xFFE4F4F2),
+                    onTap: () {
+                      Navigator.of(ctx).pop();
+                      openEntranceExamEntry(context, grade: grade);
+                    },
+                  ),
+                  const SizedBox(height: 12),
+                  _HorongEntryCard(
+                    key: const ValueKey('horong-entry-story'),
+                    icon: Icons.auto_stories_outlined,
+                    title: '호롱 이야기',
+                    subtitle: '첫 입학 진단으로 열린 이야기',
+                    accent: const Color(0xFF9A531D),
+                    background: const Color(0xFFFFECD6),
+                    onTap: () {
+                      Navigator.of(ctx).pop();
+                      Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => const EntranceStoryEpisode1Screen(),
+                        ),
+                      );
+                    },
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _HorongEntryCard extends StatelessWidget {
+  const _HorongEntryCard({
+    super.key,
+    required this.icon,
+    required this.title,
+    required this.subtitle,
+    required this.accent,
+    required this.background,
+    required this.onTap,
+  });
+
+  final IconData icon;
+  final String title;
+  final String subtitle;
+  final Color accent;
+  final Color background;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: background,
+      shape: RoundedRectangleBorder(
+        side: BorderSide(color: accent.withValues(alpha: 0.45)),
+        borderRadius: BorderRadius.circular(16),
+      ),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(16),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 15),
+          child: Row(
+            children: [
+              Icon(icon, color: accent, size: 30),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      title,
+                      style: TextStyle(
+                        color: accent,
+                        fontWeight: FontWeight.w900,
+                        fontSize: 17,
                       ),
-                    ],
+                    ),
+                    const SizedBox(height: 3),
+                    Text(
+                      subtitle,
+                      style: const TextStyle(
+                        color: Color(0xFF403A31),
+                        height: 1.35,
+                      ),
+                    ),
                   ],
-                );
-              },
-            ),
-            const DuelInvitePromptListener(),
-            // 로비 위 가운데: 게스트 안내 / 오프라인 표시 (같은 자리).
-            const SafeArea(
-              child: Align(
-                alignment: Alignment.topCenter,
-                child: Padding(
-                  padding: EdgeInsets.only(top: 8),
-                  child: LobbyConnectionBanner(),
                 ),
               ),
-            ),
-             SafeArea(
-               child: Align(
-                alignment: Alignment.topLeft,
-                child: Padding(
-                  padding: EdgeInsets.fromLTRB(12, 8, 0, 0),
-                   child: LobbyProfileBadge(
-                     onTap: () => showPlayerInfoPopup(
-                       context,
-                       stats: playerStats,
-                       onCustomize: () {
-                         Navigator.of(context)
-                             .push(
-                               MaterialPageRoute<void>(
-                                 builder: (_) => const ProfileSetupScreen(
-                                   testMode: true,
-                                   editMode: true,
-                                 ),
-                               ),
-                             )
-                             .then((_) {
-                               if (mounted) ref.invalidate(profileRepositoryProvider);
-                             });
-                       },
-                     ),
-                   ),
-                ),
-              ),
-            ),
-          ],
+              Icon(Icons.chevron_right, color: accent),
+            ],
+          ),
         ),
       ),
     );
@@ -376,125 +568,45 @@ class _LobbyDoor {
     required this.route,
     required this.hit,
     required this.plaque,
-    required this.labelColor,
-    required this.leafColor,
   });
 
   final String label;
   final String route;
   final Rect hit;
   final Rect plaque;
-  final Color labelColor;
-  final Color leafColor;
 }
 
 const _lobbyDoors = [
   _LobbyDoor(
     label: '국어학습실',
     route: AppRoutes.classroomKorean,
-    hit: Rect.fromLTRB(0.255, 0.185, 0.385, 0.68),
-    plaque: Rect.fromLTRB(0.271, 0.194, 0.375, 0.226),
-    labelColor: Color(0xFFF8FFFE),
-    leafColor: Color(0xFF2A8A86),
+    hit: Rect.fromLTRB(0.276, 0.218, 0.388, 0.685),
+    plaque: Rect.fromLTRB(0.268, 0.168, 0.378, 0.215),
   ),
   _LobbyDoor(
-    label: '수학교실',
+    label: '수학학습실',
     route: AppRoutes.classroomMath,
-    hit: Rect.fromLTRB(0.445, 0.185, 0.595, 0.68),
-    plaque: Rect.fromLTRB(0.448, 0.190, 0.555, 0.226),
-    labelColor: Color(0xFFFFF8EE),
-    leafColor: Color(0xFF5C3A1E),
+    hit: Rect.fromLTRB(0.442, 0.218, 0.578, 0.685),
+    plaque: Rect.fromLTRB(0.448, 0.168, 0.572, 0.215),
   ),
   _LobbyDoor(
-    label: '영어교실',
+    label: '영어학습실',
     route: AppRoutes.classroomEnglish,
-    hit: Rect.fromLTRB(0.625, 0.185, 0.765, 0.68),
-    plaque: Rect.fromLTRB(0.640, 0.194, 0.750, 0.226),
-    labelColor: Color(0xFF3E2A14),
-    leafColor: Color(0xFFD4C09A),
+    hit: Rect.fromLTRB(0.628, 0.218, 0.758, 0.685),
+    plaque: Rect.fromLTRB(0.638, 0.168, 0.752, 0.215),
   ),
 ];
-
-/// Painted picture-frame niches on lobby_hallway.png (1536×1024).
-/// Doors occupy x [0.255–0.385], [0.445–0.595], [0.625–0.765] × y [0.185–0.68].
-/// Frames sit to the RIGHT of their nearest door / in the wall gap — no overlap.
-class _LobbyFrame {
-  const _LobbyFrame({required this.hit, required this.label});
-
-  final Rect hit;
-  final String label;
-}
-
-const _lobbyFrames = [
-  // Painted niche: window ↔ 과학실. Door hit starts 0.255 — keep clear.
-  _LobbyFrame(hit: Rect.fromLTRB(0.148, 0.235, 0.242, 0.430), label: '성적표'),
-  // Fallback between doors: right of 과학실 (0.385) / left of 수학교실 (0.445).
-  _LobbyFrame(hit: Rect.fromLTRB(0.390, 0.248, 0.440, 0.432), label: '성적표'),
-  // Painted niche: 영어교실 (ends 0.765) ↔ stairs.
-  // 학습 허브(설정 왼쪽, bottom 0.275)와 겹치지 않게 위쪽을 조금 내린다.
-  _LobbyFrame(hit: Rect.fromLTRB(0.772, 0.280, 0.868, 0.430), label: '성적표'),
-];
-
-class _LobbyWallProp {
-  const _LobbyWallProp({
-    required this.hit,
-    required this.icon,
-    required this.label,
-    required this.activate,
-    this.showMessageBadge = false,
-    this.buttonKey,
-  });
-
-  final Rect hit;
-  final IconData icon;
-  final String label;
-  final void Function(BuildContext context) activate;
-  final bool showMessageBadge;
-  final Key? buttonKey;
-}
-
-// Right-wall / locker objects. Doors end at 0.765. 학습 허브는 설정 왼쪽에 따로 둔다.
-final _lobbyWallProps = <_LobbyWallProp>[
-  _LobbyWallProp(
-    hit: LobbyFloor1WallHits.settings,
-    icon: Icons.schedule,
-    label: '설정',
-    buttonKey: const ValueKey('lobby-settings-open'),
-    activate: showSettingsSheet,
-  ),
-  _LobbyWallProp(
-    hit: const Rect.fromLTRB(0.900, 0.295, 0.982, 0.415),
-    icon: Icons.storefront_outlined,
-    label: '매점',
-    activate: (ctx) => ctx.push(AppRoutes.shop),
-  ),
-  _LobbyWallProp(
-    hit: const Rect.fromLTRB(0.900, 0.435, 0.982, 0.555),
-    icon: Icons.mail_outline,
-    label: '메시지',
-    showMessageBadge: true,
-    activate: (ctx) => ctx.push('${AppRoutes.progressFriends}?tab=inbox'),
-  ),
-];
-
-Alignment _doorAlignment(_LobbyDoor door) {
-  final cx = (door.hit.left + door.hit.right) / 2;
-  final cy = (door.hit.top + door.hit.bottom) / 2;
-  return Alignment((cx - 0.5) * 2, (cy - 0.5) * 2);
-}
 
 class _LobbyDoorHotspot extends StatelessWidget {
   const _LobbyDoorHotspot({
     required this.painted,
     required this.door,
     required this.onTap,
-    required this.enabled,
   });
 
   final Rect painted;
   final _LobbyDoor door;
   final VoidCallback onTap;
-  final bool enabled;
 
   @override
   Widget build(BuildContext context) {
@@ -504,21 +616,19 @@ class _LobbyDoorHotspot extends StatelessWidget {
       children: [
         Positioned.fromRect(
           rect: plaque,
-          child: IgnorePointer(
-            child: LobbyDoorPlaqueLabel(
-              label: door.label,
-              color: door.labelColor,
-              paintedHeight: painted.height,
-            ),
-          ),
+          child: IgnorePointer(child: LobbyDoorPlaqueLabel(label: door.label)),
         ),
         Positioned.fromRect(
           rect: hit,
           child: HubTapObject(
-            enabled: enabled,
+            enabled: true,
             haptic: HubHapticKind.medium,
             onTap: onTap,
-            child: const SizedBox.expand(),
+            child: Semantics(
+              button: true,
+              label: door.label,
+              child: const SizedBox.expand(),
+            ),
           ),
         ),
       ],
@@ -526,210 +636,76 @@ class _LobbyDoorHotspot extends StatelessWidget {
   }
 }
 
-class _LobbyFrameHotspot extends StatelessWidget {
-  const _LobbyFrameHotspot({
+class _LobbyObjectHotspot extends StatelessWidget {
+  const _LobbyObjectHotspot({
     required this.painted,
-    required this.frame,
+    required this.hit,
+    required this.label,
     required this.onTap,
     required this.enabled,
-  });
-
-  final Rect painted;
-  final _LobbyFrame frame;
-  final VoidCallback onTap;
-  final bool enabled;
-
-  @override
-  Widget build(BuildContext context) {
-    final hit = mapLobbyCoverRect(painted, frame.hit);
-    return Positioned.fromRect(
-      rect: hit,
-      child: HubTapObject(
-        enabled: enabled,
-        haptic: HubHapticKind.selection,
-        onTap: onTap,
-        child: Semantics(
-          button: true,
-          label: frame.label,
-          child: const SizedBox.expand(),
-        ),
-      ),
-    );
-  }
-}
-
-class _LobbyWallPropHotspot extends StatelessWidget {
-  const _LobbyWallPropHotspot({
-    required this.painted,
-    required this.prop,
-    required this.onTap,
-    required this.enabled,
+    this.semanticLabel,
+    this.tapKey,
     this.badgeCount = 0,
   });
 
   final Rect painted;
-  final _LobbyWallProp prop;
+  final Rect hit;
+  final String label;
+  final String? semanticLabel;
   final VoidCallback onTap;
   final bool enabled;
+  final Key? tapKey;
   final int badgeCount;
 
   @override
   Widget build(BuildContext context) {
-    final hit = mapLobbyCoverRect(painted, prop.hit);
-    // 배지가 버튼 위로 조금 걸쳐도 잘리지 않도록 자리만 살짝 확보한다.
-    // 버튼 본체와 옆 버튼 위치는 그대로 둔다.
+    final mapped = mapLobbyCoverRect(painted, hit);
     const badgePad = 8.0;
     final showBadge = badgeCount > 0;
     final padded = showBadge
         ? Rect.fromLTRB(
-            hit.left,
-            hit.top - badgePad,
-            hit.right,
-            hit.bottom,
+            mapped.left,
+            mapped.top - badgePad,
+            mapped.right,
+            mapped.bottom,
           )
-        : hit;
-    return Positioned.fromRect(
-      rect: padded,
-      child: Stack(
-        clipBehavior: Clip.none,
-        children: [
-          Positioned(
-            left: 0,
-            right: 0,
-            top: showBadge ? badgePad : 0,
-            bottom: 0,
-            child: LobbyWallPlaqueButton(
-              tapKey: prop.buttonKey,
-              icon: prop.icon,
-              label: prop.label,
-              enabled: enabled,
-              onTap: onTap,
-            ),
-          ),
-          if (showBadge)
-            Positioned(
-              top: 0,
-              right: 0,
-              child: IgnorePointer(
-                child: LobbyMessageBadge(count: badgeCount),
-              ),
-            ),
-        ],
-      ),
-    );
-  }
-}
-
-class _DoorSwingOverlay extends StatelessWidget {
-  const _DoorSwingOverlay({
-    required this.painted,
-    required this.door,
-    required this.open,
-  });
-
-  final Rect painted;
-  final _LobbyDoor door;
-  final double open;
-
-  @override
-  Widget build(BuildContext context) {
-    final hit = mapLobbyCoverRect(painted, door.hit);
-    return Positioned.fromRect(
-      rect: hit,
-      child: IgnorePointer(
+        : mapped;
+    final children = <Widget>[
+      Positioned.fromRect(
+        rect: padded,
         child: Stack(
-          fit: StackFit.expand,
+          clipBehavior: Clip.none,
           children: [
-            Opacity(
-              opacity: open * 0.62,
-              child: const ColoredBox(color: Color(0xFF120C08)),
-            ),
-            Transform(
-              alignment: Alignment.centerLeft,
-              transform: Matrix4.identity()
-                ..setEntry(3, 2, 0.0012)
-                ..rotateY(-open * 1.15),
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    colors: [
-                      door.leafColor.withValues(alpha: 0.55),
-                      door.leafColor.withValues(alpha: 0.12),
-                    ],
-                  ),
+            Positioned(
+              left: 0,
+              right: 0,
+              top: showBadge ? badgePad : 0,
+              bottom: 0,
+              child: HubTapObject(
+                key: tapKey,
+                enabled: enabled,
+                haptic: HubHapticKind.selection,
+                onTap: onTap,
+                child: Semantics(
+                  button: true,
+                  label: semanticLabel ?? label,
+                  child: const SizedBox.expand(),
                 ),
               ),
             ),
+            if (showBadge)
+              Positioned(
+                top: 0,
+                right: 0,
+                child: IgnorePointer(
+                  child: LobbyMessageBadge(count: badgeCount),
+                ),
+              ),
           ],
         ),
       ),
-    );
-  }
-}
-
-class _LobbyWalker extends ConsumerWidget {
-  const _LobbyWalker({
-    required this.painted,
-    required this.door,
-    required this.t,
-    required this.elapsedMs,
-  });
-
-  final Rect painted;
-  final _LobbyDoor door;
-  final double t;
-  final double elapsedMs;
-
-  static const _fadeInMs = 280.0;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final characterId =
-        ref.watch(profileRepositoryProvider).resolvedCharacterId;
-    final asset = characterId == null
-        ? null
-        : ProfileCatalog.characterById(characterId)?.assetPath;
-    if (asset == null) {
-      return const SizedBox.shrink();
-    }
-    // Start on the compass star (hallway floor). End at the painted door center.
-    const startN = Offset(0.50, 0.90);
-    final endN = Offset(
-      (door.hit.left + door.hit.right) / 2,
-      door.hit.bottom - 0.02,
-    );
-    final nx = startN.dx + (endN.dx - startN.dx) * t;
-    final ny = startN.dy + (endN.dy - startN.dy) * t;
-    final startH = painted.height * 0.42;
-    final endH = painted.height * 0.26;
-    final h = startH + (endH - startH) * t;
-    final bob = math.sin(t * math.pi * 4) * (1.0 - t) * 4;
-    final cx = painted.left + painted.width * nx;
-    final feetY = painted.top + painted.height * ny;
-    final fadeIn = (elapsedMs / _fadeInMs).clamp(0.0, 1.0);
-    final fadeOut = t < 0.92 ? 1.0 : (1 - (t - 0.92) / 0.08).clamp(0.0, 1.0);
-    return Positioned(
-      left: cx - h * 0.28,
-      top: feetY - h + bob,
-      width: h * 0.56,
-      height: h,
-      child: IgnorePointer(
-        child: Opacity(
-          opacity: fadeIn * fadeOut,
-          child: Image.asset(
-            asset,
-            key: ValueKey('lobby-walk-$asset'),
-            width: h * 0.56,
-            height: h,
-            fit: BoxFit.contain,
-            alignment: Alignment.bottomCenter,
-            filterQuality: FilterQuality.medium,
-            gaplessPlayback: false,
-            errorBuilder: (_, _, _) => const SizedBox.shrink(),
-          ),
-        ),
-      ),
-    );
+    ];
+    return Stack(children: children);
   }
 }
 
@@ -742,8 +718,6 @@ class _ViewportChip extends StatelessWidget {
     required this.label,
     required this.onTap,
     required this.enabled,
-    this.stackAbove = 0,
-    this.stackBeside = 0,
   });
 
   final Size viewport;
@@ -753,12 +727,6 @@ class _ViewportChip extends StatelessWidget {
   final VoidCallback onTap;
   final bool enabled;
 
-  /// 같은 모서리에서 이 칸 높이만큼 위로 올린다. (2층 칩을 3층 위에 둘 때)
-  final int stackAbove;
-
-  /// 같은 모서리에서 이 칸 너비만큼 옆으로 민다. (기숙사 옆에 대결실)
-  final int stackBeside;
-
   @override
   Widget build(BuildContext context) {
     final side = math.min(viewport.width, viewport.height);
@@ -766,58 +734,21 @@ class _ViewportChip extends StatelessWidget {
     final h = side * 0.13;
     final padX = viewport.width * 0.02;
     final padY = viewport.height * 0.04;
-    final gap = side * 0.012;
-    final shiftX = stackBeside * (w + gap);
-    final left = align.x >= 0
-        ? viewport.width - padX - w - shiftX
-        : padX + shiftX;
-    final baseTop = align.y >= 0 ? viewport.height - padY - h : padY;
-    final top = baseTop - stackAbove * (h + gap);
+    final left = align.x >= 0 ? viewport.width - padX - w : padX;
+    final top = align.y >= 0 ? viewport.height - padY - h : padY;
     return Positioned(
       left: left,
       top: top,
       width: w,
       height: h,
-      child: HubTapObject(
+      child: LobbyChromeButton(
         enabled: enabled,
         haptic: HubHapticKind.selection,
-        borderRadius: BorderRadius.circular(8),
+        icon: icon,
+        label: label,
+        expandColumn: true,
+        padding: EdgeInsets.symmetric(horizontal: w * 0.08, vertical: h * 0.08),
         onTap: onTap,
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            color: const Color(0xCC3A2A18),
-            borderRadius: BorderRadius.circular(8),
-            border: Border.all(color: const Color(0xFFD4A574), width: 1.4),
-          ),
-          child: Padding(
-            padding: EdgeInsets.symmetric(
-              horizontal: w * 0.08,
-              vertical: h * 0.08,
-            ),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Expanded(
-                  child: FittedBox(
-                    child: Icon(icon, color: const Color(0xFFFFE082)),
-                  ),
-                ),
-                FittedBox(
-                  child: Text(
-                    label,
-                    maxLines: 1,
-                    style: const TextStyle(
-                      color: Color(0xFFF6EED4),
-                      fontWeight: FontWeight.w800,
-                      fontSize: 12,
-                      height: 1,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
       ),
     );
   }

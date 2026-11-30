@@ -1,0 +1,20 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "정상파에서 이웃한 두 마디 사이의 거리는 한 파장이다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "이웃한 두 마디 사이의 거리는 반파장 $\\dfrac{\\lambda}{2}$이고, 마디와 이웃한 배 사이의 거리는 $\\dfrac{\\lambda}{4}$이다.",
+  "distractor_reasons": "마디 사이를 한 파장으로 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정상파에서 이웃한 두 마디 사이의 거리는 한 파장이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

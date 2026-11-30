@@ -165,6 +165,7 @@ class WordTheme {
     this.subtitleEn,
     this.themePos,
     this.affixIntro,
+    this.conceptIntro,
   });
 
   final String id;
@@ -181,10 +182,14 @@ class WordTheme {
   final String? themePos;
   /// 접두·접미 시리즈 도입 설명 (학습 화면 상단)
   final WordAffixIntro? affixIntro;
+  /// 전치사·부사 등 품사 개념 안내 (학습 화면 상단, 진도 ID와 무관)
+  final WordAffixIntro? conceptIntro;
 
   bool get isClozeHandwriting => quizType == WordQuizType.clozeHandwriting;
   bool get hasAffixIntro =>
       affixIntro != null && !affixIntro!.isEmpty;
+  bool get hasConceptIntro =>
+      conceptIntro != null && !conceptIntro!.isEmpty;
 
   List<WordGroup> get richGroups => groups;
 
@@ -381,6 +386,7 @@ class WordQuizQuestion {
     this.exampleEn,
     this.targetLemma,
     this.vocabMode,
+    this.pos,
   });
 
   final String themeId;
@@ -393,6 +399,8 @@ class WordQuizQuestion {
   final String? exampleEn;
   final String? targetLemma;
   final WordVocabMode? vocabMode;
+  /// 문항 품사 (전치사·부사 구분 안내용). 진도 키와 무관.
+  final String? pos;
 
   bool get isClozeHandwriting => quizType == WordQuizType.clozeHandwriting;
 }

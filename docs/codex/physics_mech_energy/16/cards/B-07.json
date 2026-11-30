@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "길이가 $0.85\\,\\mathrm{m}$이고 한쪽 끝이 닫힌 관의 기본 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$200\\,\\mathrm{Hz}$",
+    "$100\\,\\mathrm{Hz}$",
+    "$300\\,\\mathrm{Hz}$",
+    "$400\\,\\mathrm{Hz}$",
+    "$50\\,\\mathrm{Hz}$"
+  ],
+  "answer": "②",
+  "solution": "닫힌 끝이 마디, 열린 끝이 배이므로 $\\lambda=4l=3.4\\,\\mathrm{m}$이고 $f=\\dfrac{340}{3.4}=100\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①양 끝이 열린 관의 식을 썼다. ③두 번째로 낮은 정상파(기본 진동수의 3배)의 진동수이다. ④파장을 관 길이로 보았다. ⑤파장을 관 길이의 8배로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이가 $0.85\\,\\mathrm{m}$이고 한쪽 끝이 닫힌 관의 기본 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "양 끝이 열린 관의 식을 썼다.",
+    "두 번째로 낮은 정상파(기본 진동수의 3배)의 진동수이다.",
+    "파장을 관 길이로 보았다.",
+    "파장을 관 길이의 8배로 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

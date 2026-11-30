@@ -1,0 +1,40 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "정상파에서 전혀 진동하지 않는 점을 무엇이라고 하는가?",
+  "options": [
+    "배",
+    "마루",
+    "골",
+    "파원",
+    "마디"
+  ],
+  "answer": "⑤",
+  "solution": "정상파에서 진동하지 않는 점을 마디, 가장 크게 진동하는 점을 배라고 한다.",
+  "distractor_reasons": "①가장 크게 진동하는 점이다. ②진행파에서 가장 높은 점이다. ③진행파에서 가장 낮은 점이다. ④파동을 만드는 곳이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정상파에서 전혀 진동하지 않는 점을 무엇이라고 하는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "가장 크게 진동하는 점이다.",
+    "진행파에서 가장 높은 점이다.",
+    "진행파에서 가장 낮은 점이다.",
+    "파동을 만드는 곳이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

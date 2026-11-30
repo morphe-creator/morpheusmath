@@ -1,0 +1,45 @@
+초등 호롱 메신저 구현 로그 (Asia/Seoul)
+날짜: 2026-11-24
+
+[백업]
+C:\Users\janghwi\StudioProjects\morpheusmath\_backup\20261124_초등호롱메신저\
+
+[바꾼 파일]
+- 새 파일: lib\features\math_training\elementary\presentation\elem_hollong.dart
+- 수정: lib\features\math_training\elementary\presentation\elem_widgets.dart (ElemBubble 메신저)
+- 수정: lib\features\math_training\elementary\presentation\elem_concept_screen.dart (주석만)
+- 수정: lib\features\math_training\elementary\presentation\elem_course_screen.dart (수수께끼/힌트/축하/? 가림)
+- 수정: test\elementary_course_screens_test.dart (신규 4개 포함)
+
+건드리지 않음: staged_reading, study_plan, ColorBurst, 문제 풀이 화면, 은설/흑설, horong_owl_badge
+
+[호롱 자산]
+사용: assets/image/intro/lobby_hallway_v3.webp
+잘라 쓰는 영역: 원본 1536x1024 기준 픽셀 (148,252)-(300,470)
+쓰지 않음(로비 깜빡임 전용): assets/image/intro/hollong_eyes_open.webp, hollong_blink_half.webp, hollong_blink_closed.webp
+쓰지 않음: horong_owl_badge, 은설/흑설
+
+[포인트 플래그]
+ElemHollong.points = true (끄려면 이 상수만 false)
+적용: 오늘의 수수께끼, 다음 유형 물음표+힌트, 단원 완료 축하
+메신저 말풍선은 플래그와 무관하게 항상 켜짐
+
+[테스트]
+flutter test test/elementary_course_screens_test.dart
+  +15 All tests passed
+  로그: _logs\flutter_test_elem_hollong_20261124.txt
+
+flutter test (elementary_*_test.dart 27개)
+  +149 All tests passed (기존 +145, 신규 +4)
+  로그: _logs\flutter_test_elementary_hollong_20261124.txt
+실패 없음.
+
+[분석]
+elementary 모듈 + 관련 테스트: flutter analyze --no-fatal-infos → No issues found (error 0, warning 0)
+로그: _logs\flutter_analyze_elem_hollong_20261124.txt
+
+전체 프로젝트 flutter analyze: issues 1075 (error 2, warning 0, info 1073)
+error 2건은 다른 executor가 수정 중인 staged_reading_unit_list_screen.dart (track 필드). 이번 작업 파일이 아님. 초등 모듈 이슈 0.
+로그: _logs\flutter_analyze_full_elem_hollong_20261124.txt
+
+flutter run / 설치 / 커밋 하지 않음.

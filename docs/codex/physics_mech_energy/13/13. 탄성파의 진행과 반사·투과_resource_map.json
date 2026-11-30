@@ -1,0 +1,402 @@
+{
+  "temporary_filename": "13. 탄성파의 진행과 반사·투과.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-13 · [12역학03-02]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "횡파는 매질이 진행 방향에 수직으로, 종파는 나란하게 진동해요. 빨간 화살표는 진행 방향, 초록 화살표는 매질의 진동 방향이에요.",
+      "given_conditions": "횡파와 종파",
+      "construction_only": {},
+      "sha256": "9edc7a8bdf092170041300324155c604e6db7048516ff64fecda1e8c094b1d8c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "횡파와 종파",
+        "caption": "횡파는 매질이 진행 방향에 수직으로, 종파는 나란하게 진동해요. 빨간 화살표는 진행 방향, 초록 화살표는 매질의 진동 방향이에요.",
+        "sha256": "9edc7a8bdf092170041300324155c604e6db7048516ff64fecda1e8c094b1d8c",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "이웃한 마루와 마루 사이의 거리가 파장, 평형 위치에서 마루까지의 높이가 진폭이에요.",
+      "given_conditions": "파장과 진폭",
+      "construction_only": {},
+      "sha256": "b199e623ba33c785877563ef784be66e5dd96d181a7038911319fa3e2be10069",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "파장과 진폭",
+        "caption": "이웃한 마루와 마루 사이의 거리가 파장, 평형 위치에서 마루까지의 높이가 진폭이에요.",
+        "sha256": "b199e623ba33c785877563ef784be66e5dd96d181a7038911319fa3e2be10069",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "고정단에서는 위상이 반대로(뒤집혀), 자유단에서는 위상이 그대로 반사돼요.",
+      "given_conditions": "고정단 반사와 자유단 반사",
+      "construction_only": {},
+      "sha256": "36c45c228f4601a9f02e4fd30a95838a16f0a2931538bd2ce527a5f7a6c03035",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "고정단 반사와 자유단 반사",
+        "caption": "고정단에서는 위상이 반대로(뒤집혀), 자유단에서는 위상이 그대로 반사돼요.",
+        "sha256": "36c45c228f4601a9f02e4fd30a95838a16f0a2931538bd2ce527a5f7a6c03035",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "가는 줄에서 굵은 줄로 펄스가 진행하면 경계에서 일부는 뒤집혀 반사되고, 일부는 뒤집히지 않고 투과해요.",
+      "given_conditions": "경계에서 반사와 투과",
+      "construction_only": {},
+      "sha256": "4f8adb1713de9888044031dcd9f63c3b5abe0cd6938deef22ed32580b425b6c2",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "경계에서 반사와 투과",
+        "caption": "가는 줄에서 굵은 줄로 펄스가 진행하면 경계에서 일부는 뒤집혀 반사되고, 일부는 뒤집히지 않고 투과해요.",
+        "sha256": "4f8adb1713de9888044031dcd9f63c3b5abe0cd6938deef22ed32580b425b6c2",
+        "plot_x_range": null
+      }
+    },
+    "P-B04": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-B04.png",
+      "description": "어느 순간 줄을 따라 진행하는 파동의 변위-위치 그래프(가로 눈금 1칸 1 m, 세로 눈금 1칸 0.1 m)",
+      "given_conditions": "가로 1칸 1 m, 세로 1칸 0.1 m",
+      "construction_only": {},
+      "sha256": "24756be3749433ea2a37912c089ab5e8b9a78d4bab3d35562625fbcc637951cf",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-B04.png",
+        "alt_text": "가로 1칸 1 m, 세로 1칸 0.1 m",
+        "caption": "어느 순간 줄을 따라 진행하는 파동의 변위-위치 그래프(가로 눈금 1칸 1 m, 세로 눈금 1칸 0.1 m)",
+        "sha256": "24756be3749433ea2a37912c089ab5e8b9a78d4bab3d35562625fbcc637951cf",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "진동수 5 Hz인 파동의 어느 순간 모습(가로 눈금 1칸 0.5 m)",
+      "given_conditions": "가로 1칸 0.5 m",
+      "construction_only": {},
+      "sha256": "a26f4cab8772c6c7e7ef12f5c37c8d9706c38afbaa5069b3ebfe7f1e76189edf",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "가로 1칸 0.5 m",
+        "caption": "진동수 5 Hz인 파동의 어느 순간 모습(가로 눈금 1칸 0.5 m)",
+        "sha256": "a26f4cab8772c6c7e7ef12f5c37c8d9706c38afbaa5069b3ebfe7f1e76189edf",
+        "plot_x_range": null
+      }
+    },
+    "P-T05": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "벽에 고정된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+      "given_conditions": "벽에 고정된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+      "construction_only": {},
+      "sha256": "7e3fcf90542b05cdc7564b4092e5a907042e874e72ff5424c59856a3c847f70b",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T05.png",
+        "alt_text": "벽에 고정된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+        "caption": "벽에 고정된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+        "sha256": "7e3fcf90542b05cdc7564b4092e5a907042e874e72ff5424c59856a3c847f70b",
+        "plot_x_range": null
+      }
+    },
+    "P-T06": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T06.png",
+      "description": "막대에 끼운 고리에 연결된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+      "given_conditions": "막대에 끼운 고리에 연결된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+      "construction_only": {},
+      "sha256": "603a0c747fb768bcfbc2e4071c4b9e237040ed0c39fc4e403661f0af5b51f9d8",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T06.png",
+        "alt_text": "막대에 끼운 고리에 연결된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+        "caption": "막대에 끼운 고리에 연결된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+        "sha256": "603a0c747fb768bcfbc2e4071c4b9e237040ed0c39fc4e403661f0af5b51f9d8",
+        "plot_x_range": null
+      }
+    },
+    "P-T08": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T08.png",
+      "description": "가는 줄과 굵은 줄을 이어 붙인 줄. 가는 줄 쪽에서 위로 볼록한 펄스가 경계를 향해 진행해요.",
+      "given_conditions": "가는 줄 → 굵은 줄",
+      "construction_only": {},
+      "sha256": "c3f36907799387a61f95b7efb72becd4dfc1c939c61394ce32d1af93bfb98bb7",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T08.png",
+        "alt_text": "가는 줄 → 굵은 줄",
+        "caption": "가는 줄과 굵은 줄을 이어 붙인 줄. 가는 줄 쪽에서 위로 볼록한 펄스가 경계를 향해 진행해요.",
+        "sha256": "c3f36907799387a61f95b7efb72becd4dfc1c939c61394ce32d1af93bfb98bb7",
+        "plot_x_range": null
+      }
+    },
+    "P-T13": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "(가) t=0 파형: 파장 4 m, x=0에서 y=0, x=1 m에서 마루. (나) x=0인 점의 y-t: 주기 2 s, t=0에서 0이고 이후 증가.",
+      "given_conditions": "y-x와 y-t 그래프",
+      "construction_only": {},
+      "sha256": "08d2ea70f5de6f383b01ec6ef0fe152960d6190bcb71c7483ad22e6296b2aeba",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T13.png",
+        "alt_text": "y-x와 y-t 그래프",
+        "caption": "(가) t=0 파형: 파장 4 m, x=0에서 y=0, x=1 m에서 마루. (나) x=0인 점의 y-t: 주기 2 s, t=0에서 0이고 이후 증가.",
+        "sha256": "08d2ea70f5de6f383b01ec6ef0fe152960d6190bcb71c7483ad22e6296b2aeba",
+        "plot_x_range": null
+      }
+    },
+    "P-T14": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T14.png",
+      "description": "+x 방향으로 진행하는 파동: t=0(실선, 마루 x=1 m)과 t=0.5 s(점선, 마루 x=2 m). 파장 4 m.",
+      "given_conditions": "두 시각의 파형",
+      "construction_only": {},
+      "sha256": "50ce04c9e210946a97f0b9c7da14a3b67e462ec6204a141c1a2d0c20bd640068",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T14.png",
+        "alt_text": "두 시각의 파형",
+        "caption": "+x 방향으로 진행하는 파동: t=0(실선, 마루 x=1 m)과 t=0.5 s(점선, 마루 x=2 m). 파장 4 m.",
+        "sha256": "50ce04c9e210946a97f0b9c7da14a3b67e462ec6204a141c1a2d0c20bd640068",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-B04"
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T13"
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T14"
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T06"
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T08"
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    }
+  ]
+}

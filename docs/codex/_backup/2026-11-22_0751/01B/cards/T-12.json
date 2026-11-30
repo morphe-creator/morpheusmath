@@ -1,0 +1,62 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "수평면 위 질량 $2\\,\\mathrm{kg}$인 물체가 오른쪽 수평력 $12\\,\\mathrm{N}$과 왼쪽 마찰력 $4\\,\\mathrm{N}$을 받으며 오른쪽으로 가속하고 있다. 수평력을 제거한 직후, 가속도의 크기는?",
+  "options": [
+    "$2\\,\\mathrm{m\\,s^{-2}}$",
+    "$4\\,\\mathrm{m\\,s^{-2}}$",
+    "$6\\,\\mathrm{m\\,s^{-2}}$",
+    "$0$",
+    "$10\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "①",
+  "solution": "수평력을 제거하면 남는 수평힘은 마찰력 $4\\,\\mathrm{N}$(왼쪽)뿐이다. $a=\\dfrac{4}{2}=2\\,\\mathrm{m\\,s^{-2}}$이고, 방향은 운동과 반대이다. 따라서 물체는 점점 느려진다.",
+  "distractor_reasons": "②힘을 제거하기 전의 가속도를 그대로 썼다. ③남은 힘 $4\\,\\mathrm{N}$을 빼지 않고 $12/2$처럼 계산했다. ④힘을 제거하면 마찰도 사라진다고 보았다. ⑤$g$를 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "수평면 위 질량 $2\\,\\mathrm{kg}$인 물체가 오른쪽 수평력 $12\\,\\mathrm{N}$과 왼쪽 마찰력 $4\\,\\mathrm{N}$을 받으며 오른쪽으로 가속하고 있다. 수평력을 제거한 직후, 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "힘을 제거하기 전의 가속도를 그대로 썼다.",
+    "남은 힘 $4\\,\\mathrm{N}$을 빼지 않고 $12/2$처럼 계산했다.",
+    "힘을 제거하면 마찰도 사라진다고 보았다.",
+    "$g$를 답했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "F": 12,
+      "f": 4
+    },
+    "params": {
+      "m": [
+        2,
+        4
+      ],
+      "F": [
+        12
+      ],
+      "f": [
+        4
+      ],
+      "constraint": "F removed, f remains"
+    },
+    "answer_rule": "f/m, opposite motion"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

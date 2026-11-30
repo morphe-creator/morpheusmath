@@ -1,0 +1,32 @@
+// 제안(배포 안 함) — firestore.rules 에 넣을 변경 2가지. 사용자 승인 후 적용·배포.
+//
+// 1) users/{uid} 클라이언트 삭제 금지.
+//    지금은 `allow delete: if isMe(uid);` 라서 앱이 자기 users 문서를 지우면
+//    서버 별 잔액(progress.redStars/blueStars/yellowStars)이 사라진다.
+//    starClaims/seed_done 은 하위 컬렉션이라 남으므로 다시 시드도 안 되고,
+//    그 뒤로는 서버가 잔액을 모른 채 "기록만" 하게 되어 기기 잔액이 사실상 기준이 된다.
+//    → 삭제는 Cloud Function(관리자 SDK)으로 옮기고 규칙은 막는다.
+//    주의: lib/features/social/data/cloud_sync_service.dart deleteMyCloudData() 가
+//    users 문서를 직접 지우므로, 이 규칙을 넣으면 그 줄은 실패(catch 로 조용히 넘어감)한다.
+//    계정 삭제 함수를 따로 만든 뒤 함께 배포해야 한다.
+    match /users/{uid} {
+      ...
+      allow delete: if false;   // 기존: if isMe(uid);
+      ...
+    }
+
+// 2) 이상 감지 기록은 관리자만 읽고, 클라이언트는 쓰지 못한다(함수만 씀).
+//    (규칙에 match 가 없으면 이미 기본 거부라 쓰기는 막혀 있다. 관리자 읽기만 추가.)
+    match /star_anomalies/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+    match /star_anomaly_counters/{uid} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+
+// 참고: 별 잔액 직접 쓰기는 이미 막혀 있다.
+//   create: progressStarsAbsentOnCreate(), update: progressStarsUnchanged()
+//   starBalanceRecords / starClaims / starGrantLog: write false
+//   starSpendEvents / starGrantEvents: match 없음 → 기본 거부

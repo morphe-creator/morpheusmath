@@ -1,0 +1,92 @@
+﻿2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\1. 미분계수의 뜻.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\2. 도함수.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\3. 미분가능과 연속.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\4. 그래프에서 극한·연속·미분가능 판정.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\14. 그래프와 실근의 개수.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\15. 최대·최소와 방정식·부등식 활용.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\적분\01. 부정적분의 뜻.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\적분\07. 정적분의 뜻.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\적분\25. 적분 통합 모의 (기본 20문항).docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\적분\26. 적분 통합 모의 [심화 15문항].docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\1. 미분계수의 뜻.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\2. 도함수.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\3. 미분가능과 연속.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\4. 그래프에서 극한·연속·미분가능 판정.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\14. 그래프와 실근의 개수.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\15. 최대·최소와 방정식·부등식 활용.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\적분_26단원\01. 부정적분의 뜻.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\적분_26단원\07. 정적분의 뜻.docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\적분_26단원\25. 적분 통합 모의 (기본 20문항).docx.bak_20261113typo
+2026-11-13 23:27:26  BACKUP C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\적분_26단원\26. 적분 통합 모의 [심화 15문항].docx.bak_20261113typo
+2026-11-13 23:27:32  Word version=16.0
+2026-11-13 23:27:32  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\1. 미분계수의 뜻.docx
+2026-11-13 23:27:39    '평균변화율는' -> '평균변화율은'  before=2 leftover_old=0 new_count=13
+2026-11-13 23:27:41    SAVED
+2026-11-13 23:27:41  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\2. 도함수.docx
+2026-11-13 23:27:43    '평균변화율는' -> '평균변화율은'  before=4 leftover_old=0 new_count=4
+2026-11-13 23:27:45    '평균변화율와' -> '평균변화율과'  before=2 leftover_old=0 new_count=2
+2026-11-13 23:27:46    SAVED
+2026-11-13 23:27:46  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\3. 미분가능과 연속.docx
+2026-11-13 23:27:47    '평균변화율는' -> '평균변화율은'  before=3 leftover_old=0 new_count=3
+2026-11-13 23:27:48    '평균변화율를' -> '평균변화율을'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:27:50    SAVED
+2026-11-13 23:27:50  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\4. 그래프에서 극한·연속·미분가능 판정.docx
+2026-11-13 23:27:52    '평균변화율는' -> '평균변화율은'  before=2 leftover_old=0 new_count=2
+2026-11-13 23:27:53    '평균변화율를' -> '평균변화율을'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:27:54    SAVED
+2026-11-13 23:27:54  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\14. 그래프와 실근의 개수.docx
+2026-11-13 23:27:58    '값는' -> '값은'  before=1 leftover_old=0 new_count=3
+2026-11-13 23:28:00    '값를' -> '값을'  before=1 leftover_old=0 new_count=10
+2026-11-13 23:28:01    SAVED
+2026-11-13 23:28:01  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\미분\15. 최대·최소와 방정식·부등식 활용.docx
+2026-11-13 23:28:06    '값는' -> '값은'  before=1 leftover_old=0 new_count=33
+2026-11-13 23:28:07    SAVED
+2026-11-13 23:28:07  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\적분\01. 부정적분의 뜻.docx
+2026-11-13 23:28:11    '이라고 불러.' -> '이라고 불러요.'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:28:13    '뭐라고 불러?' -> '뭐라고 불러요?'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:28:14    SAVED
+2026-11-13 23:28:14  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\적분\07. 정적분의 뜻.docx
+2026-11-13 23:28:19    '뭐라고 불러?' -> '뭐라고 불러요?'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:28:21    SAVED
+2026-11-13 23:28:21  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\적분\25. 적분 통합 모의 (기본 20문항).docx
+2026-11-13 23:28:26    '27를' -> '27을'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:28:26    SAVED
+2026-11-13 23:28:26  EDIT C:\Users\janghwi\StudioProjects\morpheusmath\docs\math_operations\levels\고등\적분\26. 적분 통합 모의 [심화 15문항].docx
+2026-11-13 23:28:32    '8와' -> '8과'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:28:32    SAVED
+2026-11-13 23:28:32  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\1. 미분계수의 뜻.docx
+2026-11-13 23:28:35    '평균변화율는' -> '평균변화율은'  before=2 leftover_old=0 new_count=13
+2026-11-13 23:28:39    SAVED
+2026-11-13 23:28:40  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\2. 도함수.docx
+2026-11-13 23:28:43    '평균변화율는' -> '평균변화율은'  before=4 leftover_old=0 new_count=4
+2026-11-13 23:28:44    '평균변화율와' -> '평균변화율과'  before=2 leftover_old=0 new_count=2
+2026-11-13 23:28:46    SAVED
+2026-11-13 23:28:47  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\3. 미분가능과 연속.docx
+2026-11-13 23:28:49    '평균변화율는' -> '평균변화율은'  before=3 leftover_old=0 new_count=3
+2026-11-13 23:28:50    '평균변화율를' -> '평균변화율을'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:28:53    SAVED
+2026-11-13 23:28:53  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\4. 그래프에서 극한·연속·미분가능 판정.docx
+2026-11-13 23:28:56    '평균변화율는' -> '평균변화율은'  before=2 leftover_old=0 new_count=2
+2026-11-13 23:28:57    '평균변화율를' -> '평균변화율을'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:28:59    SAVED
+2026-11-13 23:29:00  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\14. 그래프와 실근의 개수.docx
+2026-11-13 23:29:04    '값는' -> '값은'  before=1 leftover_old=0 new_count=3
+2026-11-13 23:29:06    '값를' -> '값을'  before=1 leftover_old=0 new_count=10
+2026-11-13 23:29:09    SAVED
+2026-11-13 23:29:09  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원\15. 최대·최소와 방정식·부등식 활용.docx
+2026-11-13 23:29:14    '값는' -> '값은'  before=1 leftover_old=0 new_count=33
+2026-11-13 23:29:18    SAVED
+2026-11-13 23:29:19  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\적분_26단원\01. 부정적분의 뜻.docx
+2026-11-13 23:29:24    '이라고 불러.' -> '이라고 불러요.'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:29:25    '뭐라고 불러?' -> '뭐라고 불러요?'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:29:27    SAVED
+2026-11-13 23:29:28  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\적분_26단원\07. 정적분의 뜻.docx
+2026-11-13 23:29:33    '뭐라고 불러?' -> '뭐라고 불러요?'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:29:36    SAVED
+2026-11-13 23:29:36  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\적분_26단원\25. 적분 통합 모의 (기본 20문항).docx
+2026-11-13 23:29:41    '27를' -> '27을'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:29:43    SAVED
+2026-11-13 23:29:43  EDIT C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\적분_26단원\26. 적분 통합 모의 [심화 15문항].docx
+2026-11-13 23:29:49    '8와' -> '8과'  before=1 leftover_old=0 new_count=1
+2026-11-13 23:29:50    SAVED
+2026-11-13 23:29:54  DONE typo fixes

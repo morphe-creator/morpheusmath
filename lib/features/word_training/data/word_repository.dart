@@ -652,6 +652,14 @@ class WordRepository {
       fileIntro = WordAffixIntro.fromJson(introRaw.cast<String, dynamic>());
       if (fileIntro.isEmpty) fileIntro = null;
     }
+    WordAffixIntro? fileConcept;
+    final conceptRaw = json['concept_intro'];
+    if (conceptRaw is Map) {
+      fileConcept = WordAffixIntro.fromJson(
+        conceptRaw.cast<String, dynamic>(),
+      );
+      if (fileConcept.isEmpty) fileConcept = null;
+    }
 
     return (json['themes'] as List? ?? [])
         .map((t) {
@@ -738,6 +746,14 @@ class WordRepository {
             );
             if (!ti.isEmpty) themeIntro = ti;
           }
+          WordAffixIntro? themeConcept = fileConcept;
+          final themeConceptRaw = m['concept_intro'];
+          if (themeConceptRaw is Map) {
+            final ci = WordAffixIntro.fromJson(
+              themeConceptRaw.cast<String, dynamic>(),
+            );
+            if (!ci.isEmpty) themeConcept = ci;
+          }
 
           return WordTheme(
             id: m['id'] as String,
@@ -754,6 +770,7 @@ class WordRepository {
             subtitleEn: m['subtitle_en'] as String?,
             themePos: m['pos'] as String?,
             affixIntro: themeIntro,
+            conceptIntro: themeConcept,
           );
         })
         .toList();
@@ -822,8 +839,10 @@ class WordRepository {
     final byEn = <String, WordEntry>{};
     for (final t in themes) {
       for (final w in t.words) {
-        final key = w.en.toLowerCase().trim();
-        if (key.isEmpty) continue;
+        final lemma = w.en.toLowerCase().trim();
+        if (lemma.isEmpty) continue;
+        // 같은 철자라도 품사가 다르면 구분 (toward 전치사/부사 등)
+        final key = '$lemma|${(w.pos ?? '').toLowerCase()}';
         byEn.putIfAbsent(key, () => w);
       }
     }
@@ -849,7 +868,7 @@ class WordRepository {
     final seen = <String>{};
     for (final t in sources) {
       for (final w in t.words) {
-        final k = w.en.toLowerCase();
+        final k = '${w.en.toLowerCase()}|${(w.pos ?? '').toLowerCase()}';
         if (seen.add(k)) words.add(w);
       }
     }
@@ -1063,6 +1082,7 @@ class WordRepository {
       choices: choices,
       exampleKo: word.exampleKo,
       exampleEn: word.exampleEn,
+      pos: word.pos,
     );
   }
 
@@ -1101,6 +1121,7 @@ class WordRepository {
             quizType: WordQuizType.meaningChoice,
             exampleKo: word.exampleKo,
             exampleEn: word.exampleEn,
+            pos: word.pos ?? base.pos,
           );
         })
         .toList();

@@ -1,0 +1,93 @@
+﻿--------- beginning of main
+11-29 22:58:51.842 26417 26417 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 22:58:51.842 26417 26417 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 22:58:51.842 26417 26417 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 22:58:51.842 26417 26417 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 22:58:51.842 26417 26417 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 22:58:51.842 26417 26417 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 22:58:51.842 26417 26417 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 22:58:51.842 26417 26417 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 22:58:51.842 26417 26417 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 22:58:51.842 26417 26417 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 22:58:51.842 26417 26417 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 22:58:51.842 26417 26417 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 22:58:51.842 26417 26417 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 22:58:51.842 26417 26417 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 22:58:51.842 26417 26417 I flutter : 
+11-29 23:15:48.222 26417 26417 I flutter : QuizSoundService: BG playing assets/sound/background_morning_sunlight.mp3 (foreground)
+11-29 23:20:01.959 26417 11274 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+11-29 23:20:02.566 26417 26417 I flutter : main._configureQuizAudio: platform=android, kIsWeb=false (just_audio - no special context needed for assets)
+11-29 23:20:02.692 26417 26417 I flutter : FirebaseBootstrap: ready
+11-29 23:20:03.290 26417 26417 I flutter : QuizSoundService: init platform=android, kIsWeb=false
+11-29 23:20:03.554 26417 26417 I flutter : CloudSyncService.onSignedIn: uid=RloNTgvWHXRQXdjiuihw2EMEANj1 email=morpheschool@gmail.com
+11-29 23:20:03.562 26417 26417 I flutter : AdMob: testDeviceIds=1 registered
+11-29 23:20:03.610 26417 26417 I flutter : AdMob initialized · preferTestAds=true useTestAds=false unit=ca-app-pub-3940256099942544/5224354917
+11-29 23:20:03.912 26417 26417 I flutter : CloudSyncService.onSignedIn: inviteCode=Z4VVXU
+11-29 23:20:04.329 26417 26417 I flutter : CloudSyncService.saveProgressToSettings: math=3 word=13 grammar=0
+11-29 23:20:05.532 26417 26417 I flutter : IapService restore: seatPackSeen=false packs=0
+11-29 23:20:05.532 26417 26417 I flutter : IapService ready: 6 products (stars_75, stars_150, stars_300, stars_600, teacher_monthly, teacher_seats_10) teacherSub=false
+11-29 23:20:06.139 26417 26417 I flutter : CloudSyncService.flushPushNow: ok (piggyback-star-claim)
+11-29 23:20:19.747 26417 26417 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 23:20:19.747 26417 26417 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 23:20:19.747 26417 26417 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 23:20:19.747 26417 26417 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 23:20:19.747 26417 26417 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 23:20:19.747 26417 26417 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 23:20:19.747 26417 26417 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 23:20:19.747 26417 26417 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 23:20:19.747 26417 26417 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 23:20:19.747 26417 26417 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 23:20:19.747 26417 26417 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 23:20:19.747 26417 26417 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 23:20:19.747 26417 26417 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 23:20:19.747 26417 26417 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 23:20:19.747 26417 26417 I flutter : 
+11-29 23:22:43.009 12422 12474 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+11-29 23:22:43.045 12422 12486 I flutter : The Dart VM service is listening on http://127.0.0.1:44157/0VA82YZBUfw=/
+11-29 23:22:43.508 12422 12422 I flutter : main._configureQuizAudio: platform=android, kIsWeb=false (just_audio - no special context needed for assets)
+11-29 23:22:43.945 12422 12422 I flutter : FirebaseBootstrap: ready
+11-29 23:22:44.516 12422 12422 I flutter : QuizSoundService: init platform=android, kIsWeb=false
+11-29 23:22:44.772 12422 12422 I flutter : CloudSyncService.onSignedIn: uid=RloNTgvWHXRQXdjiuihw2EMEANj1 email=morpheschool@gmail.com
+11-29 23:22:44.775 12422 12422 I flutter : AdMob: testDeviceIds=1 registered
+11-29 23:22:45.288 12422 12422 I flutter : AdMob initialized · preferTestAds=true useTestAds=false unit=ca-app-pub-3940256099942544/5224354917
+11-29 23:22:45.651 12422 12422 I flutter : CloudSyncService.onSignedIn: inviteCode=Z4VVXU
+11-29 23:22:46.052 12422 12422 I flutter : CloudSyncService.saveProgressToSettings: math=3 word=13 grammar=0
+11-29 23:22:46.737 12422 12422 I flutter : IapService restore: seatPackSeen=false packs=0
+11-29 23:22:46.739 12422 12422 I flutter : IapService ready: 6 products (stars_150, stars_300, stars_600, stars_75, teacher_monthly, teacher_seats_10) teacherSub=false
+11-29 23:23:05.297 12422 12422 I flutter : CloudSyncService.flushPushNow: ok (piggyback-star-claim)
+11-29 23:23:13.680 12422 12422 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 23:23:13.680 12422 12422 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 23:23:13.680 12422 12422 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 23:23:13.680 12422 12422 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 23:23:13.680 12422 12422 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 23:23:13.680 12422 12422 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 23:23:13.680 12422 12422 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 23:23:13.680 12422 12422 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 23:23:13.680 12422 12422 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 23:23:13.680 12422 12422 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 23:23:13.680 12422 12422 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 23:23:13.681 12422 12422 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 23:23:13.681 12422 12422 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 23:23:13.681 12422 12422 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 23:23:13.681 12422 12422 I flutter : 
+11-29 23:23:34.563 12422 12422 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 23:23:34.563 12422 12422 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 23:23:34.563 12422 12422 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 23:23:34.563 12422 12422 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 23:23:34.563 12422 12422 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 23:23:34.563 12422 12422 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 23:23:34.563 12422 12422 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 23:23:34.563 12422 12422 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 23:23:34.563 12422 12422 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 23:23:34.563 12422 12422 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 23:23:34.563 12422 12422 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 23:23:34.563 12422 12422 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 23:23:34.563 12422 12422 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 23:23:34.563 12422 12422 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 23:23:34.563 12422 12422 I flutter : 
+11-29 23:25:38.576 12422 12422 I flutter : [AI 개발자 진단] GPT 성공
+11-29 23:25:38.583 12422 12422 I flutter : [AI 개발자 진단] [시도=1] 문장DB[titles1-9] 프롬프트=1792자(≈512토큰) 응답=2674자(≈764토큰, 요청 maxTokens=4096) 끝문자="}" 닫힘=true JSON 키=[titles] 슬롯원본=- 통과=15 제외=0 최소=4
+11-29 23:25:38.583 12422 12422 I flutter : [AI 개발자 진단] raw[titles]#0 {"titles":[{"en":"The Subtle Social Effects of Microwave Technology","ko":"전자레인지 기술의 미묘한 사회적 영향","role":"main","evidence":[1,5,6,7,9],"reason":"지문 전체가 전자레인지가 가져온 미묘한 사회 변화에 초점을 맞추고 있기 때문에 적절하다."},{"en":"How Microwave Ovens Changed Family Mealtime Habits","ko":"전자레인지가 가족 식사 습관에 미친 변화","role":"main","evidence":[2,5,6,7],"reason":"전자레인지가 가족 식사 습관에 미친 주요 변화를 다루어 지문의 핵심 주제와 부합한다."},{"en":"Technology’s Impact on Traditional Food Preparation","ko":"전통 음식 준비에 미친 기술의 영향","role":"main","evidence":[1,3,4,5,6],"reason":"기술이 전통적인 음식 준비 방식을 변화시킨다는 점을 중심으로 지문 내용을 잘 포괄한다."},{"en":"Unintended Consequences of Microwave Convenience","ko":"전자레인지 편리함의 의도치 않은 �
+11-29 23:25:38.583 12422 12422 I flutter : [AI 개발자 진단] raw[titles]#1 의 편리함이 가져온 예상치 못한 가족 식사 문화 변화에 초점을 맞췄다."},{"en":"From Long Meals to Quick Food: Changing Family Dynamics","ko":"긴 식사에서 간편식으로 변화한 가족 역학","role":"main","evidence":[4,5,6,7,8],"reason":"식사가 짧아지면서 변화한 가족의 역할과 분위기를 잘 설명하고 있다."},{"en":"The Microwave Oven and Its Effects on Family Life","ko":"전자레인지가 가족 생활에 미친 영향","role":"main","evidence":[2,5,6,7,9],"reason":"전자레인지가 가족 생활 전반에 끼친 영향에 대해 다루어 지문의 주제를 잘 포괄한다."},{"en":"How Technology Transformed Domestic Meal Practices","ko":"기술이 가정 식사 관행을 변화시킨 방법","role":"main","evidence":[1,3,4,5,6,7],"reason":"기술 변화가 가정 내 식사 관행을 변화시킨 내용을 중점적으로 다룬 제목이다."},{"en":"The Rise of Microwave Ovens in the 1980s","ko":"1980년�
+11-29 23:25:38.584 12422 12422 I flutter : [AI 개발자 진단] raw[titles]#2 son":"전자레인지의 역사적 등장만 다뤄 지문의 핵심인 사회적 변화는 포괄하지 못한다."},{"en":"Modern Cooking Technology and Its Benefits","ko":"현대 조리 기술과 그 이점","role":"too_broad","evidence":[1,3,5],"reason":"조리 기술 전반과 편리함을 다루며, 지문의 사회적 변화라는 구체적 주제에서 벗어났다."},{"en":"Convenience of Microwave Cooking in Daily Life","ko":"일상생활 속 전자레인지 조리 편리함","role":"too_narrow","evidence":[5],"reason":"오직 조리 편리성만 집중하여 가족 문화 변화까지 다루지 못한다."},{"en":"Technology's Role in Changing Society at Large","ko":"사회 전반을 변화시키는 기술의 역할","role":"too_broad","evidence":[1],"reason":"지문의 특정 미디어 기술과 가족 식사 변화를 넘어서 사회 전반의 변화를 지나치게 포괄했다."},{"en":"Microwave Oven Benefits for Modern Families","ko":"현대 가족을 위
+11-29 23:25:38.584 12422 12422 I flutter : [AI 개발자 진단] raw[titles]#3 절약 같은 일부 장점만 다루어 전체 주제에서 벗어났다."},{"en":"The Importance of Traditional Family Dinners","ko":"전통 가족 식사의 중요성","role":"detail_as_main","evidence":[4,7,8],"reason":"전자레인지가 변화시킨 가족 식사에 대한 세부 사항만 강조해 오히려 그런 세부 주제를 주제로 잘못 착각했다."},{"en":"Microwave Oven Revolutionized Food Industry","ko":"전자레인지가 식품 산업을 혁신하다","role":"off_topic","evidence":[],"reason":"지문은 가족 식사 문화 변화에 관한 내용이므로 식품 산업 혁신과는 관련이 없다."},{"en":"Families Should Avoid Using Microwave Ovens","ko":"가족들은 전자레인지 사용을 피해야 한다","role":"opposite","evidence":[5,6,7],"reason":"전자레인지 사용의 부정적 영향만을 강조하며, 지문은 객관적 분석으로 반대 주장은 적절치 않다."}]}

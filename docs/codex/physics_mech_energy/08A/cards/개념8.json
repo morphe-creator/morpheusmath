@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "비열 $c$의 단위로 옳은 것은?",
+  "options": [
+    "$\\mathrm{J/K}$",
+    "$\\mathrm{J/kg}$",
+    "$\\mathrm{J}$",
+    "$\\mathrm{J/(kg\\cdot K)}$",
+    "$\\mathrm{K/J}$"
+  ],
+  "answer": "④",
+  "solution": "$c=\\dfrac{Q}{m\\Delta T}$이므로 비열의 단위는 $\\mathrm{J/(kg\\cdot K)}$이다. 열용량은 $\\mathrm{J/K}$, 잠열은 $\\mathrm{J/kg}$이다.",
+  "distractor_reasons": "①이것은 열용량의 단위이다. ②이것은 잠열의 단위이다. ③이것은 열(열량)의 단위이다. ⑤$c=\\dfrac{Q}{m\\Delta T}$이므로 단위는 $\\mathrm{J/(kg\\cdot K)}$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "비열 $c$의 단위로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이것은 열용량의 단위이다.",
+    "이것은 잠열의 단위이다.",
+    "이것은 열(열량)의 단위이다.",
+    "$c=\\dfrac{Q}{m\\Delta T}$이므로 단위는 $\\mathrm{J/(kg\\cdot K)}$이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

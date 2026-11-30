@@ -1,0 +1,59 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "높이 $45\\,\\mathrm{m}$인 건물에서 수평으로 $15\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던진 물체의 수평 도달 거리는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$15\\,\\mathrm{m}$",
+    "$30\\,\\mathrm{m}$",
+    "$90\\,\\mathrm{m}$",
+    "$22.5\\,\\mathrm{m}$",
+    "$45\\,\\mathrm{m}$"
+  ],
+  "answer": "⑤",
+  "solution": "$t=\\sqrt{\\dfrac{2h}{g}}=3\\,\\mathrm{s}$, $R=v_{0}t=15\\times 3=45\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①속력만 적었다. ②시간을 $2\\,\\mathrm{s}$로 보았다. ③시간을 $6\\,\\mathrm{s}$로 보았다. ④높이를 반으로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "높이 $45\\,\\mathrm{m}$인 건물에서 수평으로 $15\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던진 물체의 수평 도달 거리는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속력만 적었다.",
+    "시간을 $2\\,\\mathrm{s}$로 보았다.",
+    "시간을 $6\\,\\mathrm{s}$로 보았다.",
+    "높이를 반으로 나누었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "h": 45,
+      "v0": 15
+    },
+    "params": {
+      "h": [
+        20,
+        45
+      ],
+      "v0": [
+        10,
+        15
+      ],
+      "constraint": "t=sqrt(2h/g) 정수"
+    },
+    "answer_rule": "v0 * sqrt(2h/g)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

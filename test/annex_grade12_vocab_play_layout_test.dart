@@ -49,60 +49,60 @@ void main() {
     });
   });
 
-  group('초성 맞추기 보기 배치', () {
+  group('글자 카드 맞추기 보기 배치', () {
     testWidgets('360x800 4보기는 위아래 배치와 2행 2열이고 넘치지 않는다', (tester) async {
-      await _show(tester, phone, _choseongSession(optionCount: 4));
+      await _show(tester, phone, _syllableSession(optionCount: 4));
       expect(
-        find.byKey(const Key('annex-vocab-choseong-layout-stack')),
+        find.byKey(const Key('annex-vocab-syllable-layout-stack')),
         findsOneWidget,
       );
       expect(
-        find.byKey(const Key('annex-vocab-choseong-layout-side')),
+        find.byKey(const Key('annex-vocab-syllable-layout-side')),
         findsNothing,
       );
       _expectQuestionAboveOptions(tester);
       _expectTwoRowGrid(tester, optionCount: 4, columns: 2);
-      _expectChoseongOnScreen(tester, phone, optionCount: 4);
+      _expectSyllableOnScreen(tester, phone, optionCount: 4);
       expect(tester.takeException(), isNull);
     });
 
     testWidgets('360x800 6보기는 위아래 배치와 2행 3열이고 넘치지 않는다', (tester) async {
-      await _show(tester, phone, _choseongSession(optionCount: 6));
+      await _show(tester, phone, _syllableSession(optionCount: 6));
       expect(
-        find.byKey(const Key('annex-vocab-choseong-layout-stack')),
+        find.byKey(const Key('annex-vocab-syllable-layout-stack')),
         findsOneWidget,
       );
       _expectQuestionAboveOptions(tester);
       _expectTwoRowGrid(tester, optionCount: 6, columns: 3);
-      _expectChoseongOnScreen(tester, phone, optionCount: 6);
+      _expectSyllableOnScreen(tester, phone, optionCount: 6);
       expect(tester.takeException(), isNull);
     });
 
     testWidgets('1280x720 4보기는 좌우 배치와 2행 2열이고 넘치지 않는다', (tester) async {
-      await _show(tester, landscape, _choseongSession(optionCount: 4));
+      await _show(tester, landscape, _syllableSession(optionCount: 4));
       expect(
-        find.byKey(const Key('annex-vocab-choseong-layout-side')),
+        find.byKey(const Key('annex-vocab-syllable-layout-side')),
         findsOneWidget,
       );
       expect(
-        find.byKey(const Key('annex-vocab-choseong-layout-stack')),
+        find.byKey(const Key('annex-vocab-syllable-layout-stack')),
         findsNothing,
       );
       _expectQuestionLeftOfOptions(tester);
       _expectTwoRowGrid(tester, optionCount: 4, columns: 2);
-      _expectChoseongOnScreen(tester, landscape, optionCount: 4);
+      _expectSyllableOnScreen(tester, landscape, optionCount: 4);
       expect(tester.takeException(), isNull);
     });
 
     testWidgets('1280x720 6보기는 좌우 배치와 2행 3열이고 넘치지 않는다', (tester) async {
-      await _show(tester, landscape, _choseongSession(optionCount: 6));
+      await _show(tester, landscape, _syllableSession(optionCount: 6));
       expect(
-        find.byKey(const Key('annex-vocab-choseong-layout-side')),
+        find.byKey(const Key('annex-vocab-syllable-layout-side')),
         findsOneWidget,
       );
       _expectQuestionLeftOfOptions(tester);
       _expectTwoRowGrid(tester, optionCount: 6, columns: 3);
-      _expectChoseongOnScreen(tester, landscape, optionCount: 6);
+      _expectSyllableOnScreen(tester, landscape, optionCount: 6);
       expect(tester.takeException(), isNull);
     });
   });
@@ -123,11 +123,11 @@ AnnexVocabSession _matchSession() {
   return AnnexVocabSession([question]);
 }
 
-AnnexVocabSession _choseongSession({required int optionCount}) {
+AnnexVocabSession _syllableSession({required int optionCount}) {
   final pool = AnnexGrade12Vocab.questionEntries(3);
   final target = pool.firstWhere((entry) => entry.word == '떡국');
-  final slots = annexChoseongBlocks(target.word);
-  const extras = ['ㅅ', 'ㅇ', 'ㅁ', 'ㅂ', 'ㅈ', 'ㄴ'];
+  final slots = annexSyllableBlocks(target.word);
+  const extras = ['떡', '국', '설', '날', '만', '두', '밥'];
   final blocks = <String>[...slots];
   for (final block in extras) {
     if (blocks.length >= optionCount) break;
@@ -135,14 +135,14 @@ AnnexVocabSession _choseongSession({required int optionCount}) {
   }
   return AnnexVocabSession([
     AnnexVocabQuestion(
-      id: '${target.id}-choseong',
-      kind: AnnexVocabActivityKind.choseongBlocks,
+      id: '${target.id}-syllable',
+      kind: AnnexVocabActivityKind.syllableBlocks,
       target: target,
       choices: const [],
       answer: slots.join(' '),
       prompt: target.childMeaning,
-      choseongSlots: slots,
-      choseongPool: blocks.take(optionCount).toList(growable: false),
+      syllableSlots: slots,
+      syllablePool: blocks.take(optionCount).toList(growable: false),
     ),
   ]);
 }
@@ -183,7 +183,7 @@ void _expectCardColumns(WidgetTester tester, int columns) {
 void _expectQuestionAboveOptions(WidgetTester tester) {
   final slot = tester.getRect(find.byKey(const Key('annex-vocab-slot-0')));
   final options = tester.getRect(
-    find.byKey(const Key('annex-vocab-choseong-options')),
+    find.byKey(const Key('annex-vocab-syllable-options')),
   );
   expect(slot.bottom, lessThanOrEqualTo(options.top + 1));
 }
@@ -191,7 +191,7 @@ void _expectQuestionAboveOptions(WidgetTester tester) {
 void _expectQuestionLeftOfOptions(WidgetTester tester) {
   final slot = tester.getRect(find.byKey(const Key('annex-vocab-slot-0')));
   final options = tester.getRect(
-    find.byKey(const Key('annex-vocab-choseong-options')),
+    find.byKey(const Key('annex-vocab-syllable-options')),
   );
   expect(slot.right, lessThanOrEqualTo(options.left + 1));
 }
@@ -215,7 +215,7 @@ void _expectTwoRowGrid(
   expect(firstRow, columns);
 }
 
-void _expectChoseongOnScreen(
+void _expectSyllableOnScreen(
   WidgetTester tester,
   Size size, {
   required int optionCount,
@@ -223,7 +223,7 @@ void _expectChoseongOnScreen(
   _expectOnScreen(tester, find.byKey(const Key('annex-vocab-slot-0')), size);
   _expectOnScreen(
     tester,
-    find.byKey(const Key('annex-vocab-choseong-options')),
+    find.byKey(const Key('annex-vocab-syllable-options')),
     size,
   );
   for (var i = 0; i < optionCount; i++) {

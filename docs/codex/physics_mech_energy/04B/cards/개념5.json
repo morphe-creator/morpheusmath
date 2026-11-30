@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "질량 $M$인 행성 주위를 반지름 $r$인 원 궤도로 도는 위성의 주기는?",
+  "options": [
+    "$T=2\\pi\\sqrt{\\dfrac{r^{3}}{GM}}$",
+    "$T=2\\pi\\sqrt{\\dfrac{r}{GM}}$",
+    "$T=2\\pi\\sqrt{\\dfrac{GM}{r^{3}}}$",
+    "$T=2\\pi\\dfrac{r^{3}}{GM}$",
+    "$T=2\\pi\\sqrt{\\dfrac{r^{3}}{GMm}}$"
+  ],
+  "answer": "①",
+  "solution": "$T=\\dfrac{2\\pi r}{v}=2\\pi r\\sqrt{\\dfrac{r}{GM}}=2\\pi\\sqrt{\\dfrac{r^{3}}{GM}}$이다. 이는 케플러 제3법칙과 같다.",
+  "distractor_reasons": "②$v=\\dfrac{2\\pi r}{T}$와 $v=\\sqrt{\\dfrac{GM}{r}}$을 결합하면 $r^{3}$이 남는다. ③제곱근 안을 거꾸로 적었다. ④제곱근이 빠졌다. ⑤위성 질량 $m$은 약분된다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $M$인 행성 주위를 반지름 $r$인 원 궤도로 도는 위성의 주기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v=\\dfrac{2\\pi r}{T}$와 $v=\\sqrt{\\dfrac{GM}{r}}$을 결합하면 $r^{3}$이 남는다.",
+    "제곱근 안을 거꾸로 적었다.",
+    "제곱근이 빠졌다.",
+    "위성 질량 $m$은 약분된다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

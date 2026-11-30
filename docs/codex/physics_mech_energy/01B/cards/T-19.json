@@ -1,0 +1,73 @@
+{
+  "id": "T-19",
+  "printed_label": "T-19",
+  "goal": "보강 유형",
+  "stem": "그림은 직선 위에서 운동하는 질량 $2\\,\\mathrm{kg}$인 물체의 속도 $v$를 시간 $t$에 따라 나타낸 것이다. $v$는 0~2초 동안 $0$에서 $8\\,\\mathrm{m/s}$로 일정하게 증가하고, 2~4초 동안 $8\\,\\mathrm{m/s}$로 일정하며, 4~8초 동안 $8\\,\\mathrm{m/s}$에서 $0$으로 일정하게 감소한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 0~2초 동안 물체에 작용하는 알짜힘의 크기는 $8\\,\\mathrm{N}$이다.\nㄴ. 4~8초 동안 물체에 작용하는 알짜힘의 크기는 $4\\,\\mathrm{N}$이다.\nㄷ. 0~8초 동안 물체가 이동한 거리는 $40\\,\\mathrm{m}$이다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 가속도는 그래프의 기울기 $\\dfrac{8}{2}=4\\,\\mathrm{m/s^{2}}$이므로 알짜힘은 $F=ma=2\\times 4=8\\,\\mathrm{N}$이다. ㄴ. 가속도의 크기는 $\\dfrac{8}{4}=2\\,\\mathrm{m/s^{2}}$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다. ㄷ. 이동 거리는 그래프 아래 넓이 $8+16+16=40\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①ㄷ도 옳다. 이동 거리는 그래프 아래 넓이 $8+16+16=40\\,\\mathrm{m}$이다. ③ㄴ도 옳다. 가속도의 크기는 $\\dfrac{8}{4}=2\\,\\mathrm{m/s^{2}}$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다. ④ㄱ도 옳다. 가속도는 그래프의 기울기 $\\dfrac{8}{2}=4\\,\\mathrm{m/s^{2}}$이므로 알짜힘은 $F=ma=2\\times 4=8\\,\\mathrm{N}$이다. ⑤ㄴ도 옳다. 가속도의 크기는 $\\dfrac{8}{4}=2\\,\\mathrm{m/s^{2}}$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다. ㄷ도 옳다. 이동 거리는 그래프 아래 넓이 $8+16+16=40\\,\\mathrm{m}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T19",
+  "function_domain": "",
+  "given_conditions": "그림은 직선 위에서 운동하는 질량 $2\\,\\mathrm{kg}$인 물체의 속도 $v$를 시간 $t$에 따라 나타낸 것이다. $v$는 0~2초 동안 $0$에서 $8\\,\\mathrm{m/s}$로 일정하게 증가하고, 2~4초 동안 $8\\,\\mathrm{m/s}$로 일정하며, 4~8초 동안 $8\\,\\mathrm{m/s}$에서 $0$으로 일정하게 감소한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 0~2초 동안 물체에 작용하는 알짜힘의 크기는 $8\\,\\mathrm{N}$이다.\\nㄴ. 4~8초 동안 물체에 작용하는 알짜힘의 크기는 $4\\,\\mathrm{N}$이다.\\nㄷ. 0~8초 동안 물체가 이동한 거리는 $40\\,\\mathrm{m}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 이동 거리는 그래프 아래 넓이 $8+16+16=40\\,\\mathrm{m}$이다.",
+    "ㄴ도 옳다. 가속도의 크기는 $\\dfrac{8}{4}=2\\,\\mathrm{m/s^{2}}$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다.",
+    "ㄱ도 옳다. 가속도는 그래프의 기울기 $\\dfrac{8}{2}=4\\,\\mathrm{m/s^{2}}$이므로 알짜힘은 $F=ma=2\\times 4=8\\,\\mathrm{N}$이다.",
+    "ㄴ도 옳다. 가속도의 크기는 $\\dfrac{8}{4}=2\\,\\mathrm{m/s^{2}}$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다. ㄷ도 옳다. 이동 거리는 그래프 아래 넓이 $8+16+16=40\\,\\mathrm{m}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "v": 8
+    },
+    "params": {
+      "m": 2,
+      "v": 8
+    },
+    "answer_rule": "a=기울기, s=넓이"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T19.png",
+      "alt_text": "v-t 그래프",
+      "caption": "질량 2 kg 물체의 속도-시간 그래프: 0~2초 0→8 m/s, 2~4초 8 m/s 일정, 4~8초 8→0 m/s.",
+      "sha256": "3ca389191e7ee07a9396842dd1a343e896b2d8a80a9595d8db5f322c4ce27f7a",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T19.png",
+      "description": "질량 2 kg 물체의 속도-시간 그래프: 0~2초 0→8 m/s, 2~4초 8 m/s 일정, 4~8초 8→0 m/s.",
+      "given_conditions": "v-t 그래프",
+      "construction_only": {},
+      "sha256": "3ca389191e7ee07a9396842dd1a343e896b2d8a80a9595d8db5f322c4ce27f7a",
+      "question_refs": [
+        "T-19"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

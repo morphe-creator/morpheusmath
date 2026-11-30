@@ -1,0 +1,50 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "등속 원운동에서 한 주기 동안 속력과 속도에 대한 설명으로 옳은 것은?",
+  "options": [
+    "속력과 속도가 모두 일정하다",
+    "속력과 속도가 모두 변한다",
+    "속력은 일정하고, 속도는 계속 변한다",
+    "속력은 변하고 속도는 일정하다",
+    "한 바퀴를 돌면 변위가 가장 크다"
+  ],
+  "answer": "③",
+  "solution": "속력은 일정하다. 그러나 방향이 바뀌므로 속도는 변하고, 따라서 가속도가 있다. 한 바퀴의 변위는 $0$, 이동 거리는 $2\\pi r$이다.",
+  "distractor_reasons": "①속도는 벡터이므로 방향이 바뀌면 변한다. ②속력(속도의 크기)은 일정하다. ④관계를 반대로 적었다. ⑤한 바퀴를 돌면 변위는 $0$이다. 이동 거리는 원둘레이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등속 원운동에서 한 주기 동안 속력과 속도에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속도는 벡터이므로 방향이 바뀌면 변한다.",
+    "속력(속도의 크기)은 일정하다.",
+    "관계를 반대로 적었다.",
+    "한 바퀴를 돌면 변위는 $0$이다. 이동 거리는 원둘레이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "period": 1
+    },
+    "params": {
+      "period": 1
+    },
+    "answer_rule": "speed constant, velocity changes"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "선팽창 계수가 $2.4\\times 10^{-5}\\,\\mathrm{K^{-1}}$인 알루미늄 막대의 처음 길이가 $1000\\,\\mathrm{mm}$이다. 온도가 $100\\,\\mathrm{K}$ 올라간 뒤의 길이는?",
+  "options": [
+    "$1024\\,\\mathrm{mm}$",
+    "$1002.4\\,\\mathrm{mm}$",
+    "$2.4\\,\\mathrm{mm}$",
+    "$1001.2\\,\\mathrm{mm}$",
+    "$997.6\\,\\mathrm{mm}$"
+  ],
+  "answer": "②",
+  "solution": "$\\Delta l=2.4\\times 10^{-5}\\times 1000\\times 100=2.4\\,\\mathrm{mm}$이므로 $l=l_{0}+\\Delta l=1002.4\\,\\mathrm{mm}$이다.",
+  "distractor_reasons": "①늘어난 길이를 10배로 계산하였다. ③늘어난 길이만 적었다. 나중 길이는 처음 길이에 늘어난 길이를 더한다. ④온도 변화를 $50\\,\\mathrm{K}$로 계산하였다. ⑤가열하면 길이가 줄어든다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "선팽창 계수가 $2.4\\times 10^{-5}\\,\\mathrm{K^{-1}}$인 알루미늄 막대의 처음 길이가 $1000\\,\\mathrm{mm}$이다. 온도가 $100\\,\\mathrm{K}$ 올라간 뒤의 길이는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "늘어난 길이를 10배로 계산하였다.",
+    "늘어난 길이만 적었다. 나중 길이는 처음 길이에 늘어난 길이를 더한다.",
+    "온도 변화를 $50\\,\\mathrm{K}$로 계산하였다.",
+    "가열하면 길이가 줄어든다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

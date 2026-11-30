@@ -1,0 +1,40 @@
+단계별 훈련(단계별 독해) 작업 기록
+시각: 2026-11-24 18:38 KST (Asia/Seoul)
+프로젝트: C:\Users\janghwi\StudioProjects\morpheusmath
+
+[변환]
+- 도구: tool\staged_reading\extract_staged_reading_units.py
+         tool\staged_reading\generate_staged_reading_dart.py
+- 결과: 단원 84, 통합평가 14, 문항 692, 경고 0
+- 분야 키: field=philosophy, 학생 이름 「단계별 훈련」, 분야 라벨 「철학」
+- 문항 ID: SR-philosophy-S{n}-{nn|EA|EB}
+
+[앱]
+- 기능 경로: lib\features\staged_reading\
+- 비문학 훈련소 입구(/nonfiction-training): 철학 계보 / 단계별 훈련
+- 철학 계보: /nonfiction-training/lineage (기존 트리)
+- 단계별 훈련: /nonfiction-training/staged → 분야 선택(지금은 철학) → /staged/philosophy 1~7 계단 → 단원 목록 → 읽기 → 한 문항씩 퀴즈 → 결과 → (있으면) 생각 쓰기
+- 진도 키: philosophy|{unitId}
+- 철학자 카드: 계보 단원이 있으면 연결, 없으면 「곧 열릴 예정」
+- 쓰기: 채점 없음, 예시·스스로 점검, 초안은 SharedPreferences에 분야 키와 함께 저장
+
+[백업]
+- C:\Users\janghwi\StudioProjects\morpheusmath\_backup\staged_reading_20261124\
+  app_router.dart, nonfiction_notes/quiz/wrong_note_screen.dart
+
+[검증]
+- flutter test test\staged_reading_catalog_test.dart : 6 passed
+- 관련 nonfiction *.dart 테스트는 통과. .bak 테스트 파일은 실행하지 않는 것이 맞다.
+- flutter analyze (staged_reading, app_router, nonfiction presentation, 카탈로그 테스트): No issues found
+- flutter build apk --debug: 성공
+  C:\Users\janghwi\StudioProjects\morpheusmath\build\app\outputs\flutter-apk\app-debug.apk
+
+[설치]
+- 시도하지 못함. adb(C:\Users\janghwi\AppData\Local\Android\Sdk\platform-tools\adb.exe)에 시리얼 R3CW10NYYET(SM-S918N)이 보이지 않음.
+- Windows에는 예전에 연결됐던 「장휘의 S23 Ultra」 항목이 Unknown 상태로만 남아 있음.
+- flutter run / uninstall 은 하지 않음.
+
+[아직 안 한 일]
+- LessonTrack 추가와 별 입장·잠금·트리자유이용권 공유 연결
+- 입학시험 초등·중등 국어 비문학을 단계별 훈련 통합평가 문항으로 교체(고등은 기존 유지)
+- 폰 설치, logcat, 화면 캡처

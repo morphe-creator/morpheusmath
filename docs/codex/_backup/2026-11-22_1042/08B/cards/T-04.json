@@ -1,0 +1,50 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "주사기에 공기를 넣고 끝을 막은 뒤 온도를 일정하게 유지하며 압력 센서로 측정하였더니, 압력이 $100\\,\\mathrm{kPa}$, $150\\,\\mathrm{kPa}$, $200\\,\\mathrm{kPa}$일 때 부피가 각각 $30\\,\\mathrm{mL}$, $20\\,\\mathrm{mL}$, $15\\,\\mathrm{mL}$였다. 압력이 $300\\,\\mathrm{kPa}$일 때 부피는? ($\\mathrm{kPa}$는 킬로파스칼, $\\mathrm{mL}$는 밀리리터이다.)",
+  "options": [
+    "$10\\,\\mathrm{mL}$",
+    "$5\\,\\mathrm{mL}$",
+    "$7.5\\,\\mathrm{mL}$",
+    "$0\\,\\mathrm{mL}$",
+    "$45\\,\\mathrm{mL}$"
+  ],
+  "answer": "①",
+  "solution": "세 측정값 모두 압력 × 부피 = $3000\\,\\mathrm{kPa\\cdot mL}$로 일정하다(보일 법칙). $300\\,\\mathrm{kPa}$에서 부피는 $\\dfrac{3000}{300}=10\\,\\mathrm{mL}$이다.",
+  "distractor_reasons": "②압력이 $50\\,\\mathrm{kPa}$ 늘 때마다 부피가 같은 양씩 줄어든다고 보았다. ③압력 비를 두 번 적용하였다. ④표를 직선으로 연장하였다. ⑤부피가 압력에 비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "주사기에 공기를 넣고 끝을 막은 뒤 온도를 일정하게 유지하며 압력 센서로 측정하였더니, 압력이 $100\\,\\mathrm{kPa}$, $150\\,\\mathrm{kPa}$, $200\\,\\mathrm{kPa}$일 때 부피가 각각 $30\\,\\mathrm{mL}$, $20\\,\\mathrm{mL}$, $15\\,\\mathrm{mL}$였다. 압력이 $300\\,\\mathrm{kPa}$일 때 부피는? ($\\mathrm{kPa}$는 킬로파스칼, $\\mathrm{mL}$는 밀리리터이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "압력이 $50\\,\\mathrm{kPa}$ 늘 때마다 부피가 같은 양씩 줄어든다고 보았다.",
+    "압력 비를 두 번 적용하였다.",
+    "표를 직선으로 연장하였다.",
+    "부피가 압력에 비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "P": 300
+    },
+    "params": {
+      "P": 300
+    },
+    "answer_rule": "PV=3000"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

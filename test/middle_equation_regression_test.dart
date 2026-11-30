@@ -87,11 +87,13 @@ void main() {
       CurriculumProgressTab.middle1Term1,
     );
     final linear = m1Lanes.firstWhere((lane) => lane.title == '일차방정식');
-    final application = m1Lanes.firstWhere(
-      (lane) => lane.title == '일차방정식의 활용',
-    );
     expect(linear.levelIds, containsAll(['M-EQ-12', 'M-EQ-14']));
-    expect(application.levelIds, containsAll(['M-EQ-13', 'M-EQ-15']));
+    // 2026-11-13: 「일차방정식의 활용」 줄은 일차방정식 줄 끝에 이어 붙였다(5줄 제한).
+    expect(linear.levelIds.sublist(linear.levelIds.length - 2), [
+      'M-EQ-13',
+      'M-EQ-15',
+    ]);
+    expect(m1Lanes.where((lane) => lane.title == '일차방정식의 활용'), isEmpty);
 
     final lanes = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle2Term1,

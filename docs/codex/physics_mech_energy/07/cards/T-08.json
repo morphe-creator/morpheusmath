@@ -1,0 +1,52 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "막대 A는 처음 길이 $2\\,\\mathrm{m}$, 선팽창 계수 $1.2\\times 10^{-5}\\mathrm{/K}$이고, 막대 B는 처음 길이 $1\\,\\mathrm{m}$, 선팽창 계수 $2.4\\times 10^{-5}\\mathrm{/K}$이다. 같은 온도만큼 가열할 때 늘어난 길이의 비 $\\Delta l_{\\mathrm{A}}:\\Delta l_{\\mathrm{B}}$는?",
+  "options": [
+    "$2:1$",
+    "$1:2$",
+    "$4:1$",
+    "$1:4$",
+    "$1:1$"
+  ],
+  "answer": "⑤",
+  "solution": "$\\Delta l=\\alpha l_{0}\\Delta T$이므로 $\\Delta l_{\\mathrm{A}}:\\Delta l_{\\mathrm{B}}=(1.2\\times 2):(2.4\\times 1)=1:1$이다.",
+  "distractor_reasons": "①처음 길이만 비교하였다. ②선팽창 계수만 비교하였다. ③처음 길이의 비와 계수의 역비를 곱하였다. ④두 비를 모두 거꾸로 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "막대 A는 처음 길이 $2\\,\\mathrm{m}$, 선팽창 계수 $1.2\\times 10^{-5}\\mathrm{/K}$이고, 막대 B는 처음 길이 $1\\,\\mathrm{m}$, 선팽창 계수 $2.4\\times 10^{-5}\\mathrm{/K}$이다. 같은 온도만큼 가열할 때 늘어난 길이의 비 $\\Delta l_{\\mathrm{A}}:\\Delta l_{\\mathrm{B}}$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "처음 길이만 비교하였다.",
+    "선팽창 계수만 비교하였다.",
+    "처음 길이의 비와 계수의 역비를 곱하였다.",
+    "두 비를 모두 거꾸로 곱하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "lA": 2,
+      "lB": 1
+    },
+    "params": {
+      "lA": 2,
+      "lB": 1
+    },
+    "answer_rule": "alpha*l0 ratio"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

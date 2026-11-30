@@ -1,0 +1,45 @@
+{
+  "id": "M1-03",
+  "printed_label": "3",
+  "goal": "단열의 원리",
+  "stem": "보온병의 두 겹 유리 사이 진공층이 주로 줄이는 열 전달 방법은?",
+  "options": [
+    "복사",
+    "전도",
+    "전도와 대류",
+    "대류",
+    "증발"
+  ],
+  "answer": "③",
+  "solution": "전도와 대류는 물질이 있어야 일어나므로 진공층이 두 방법을 모두 줄인다. 복사는 은도금한 면이 줄인다.",
+  "distractor_reasons": "①이 구조가 주로 줄이는 열 전달 방법이 아니다. ②이 구조가 주로 줄이는 열 전달 방법이 아니다. ④이 구조가 주로 줄이는 열 전달 방법이 아니다. ⑤이 구조가 주로 줄이는 열 전달 방법이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "보온병의 두 겹 유리 사이 진공층이 주로 줄이는 열 전달 방법은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이 구조가 주로 줄이는 열 전달 방법이 아니다.",
+    "이 구조가 주로 줄이는 열 전달 방법이 아니다.",
+    "이 구조가 주로 줄이는 열 전달 방법이 아니다.",
+    "이 구조가 주로 줄이는 열 전달 방법이 아니다."
+  ],
+  "_fresh": true,
+  "units": [
+    "07"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

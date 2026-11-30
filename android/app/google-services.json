@@ -1,0 +1,92 @@
+{
+  "project_info": {
+    "project_number": "440900790104",
+    "project_id": "morphetrainning",
+    "storage_bucket": "morphetrainning.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440900790104:android:3c7670d81fb6c32845e72d",
+        "android_client_info": {
+          "package_name": "com.morpheus_academy.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "440900790104-8ecqoa1mjfj6rsheloos3rerts0i1rht.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.morpheus_academy.app",
+            "certificate_hash": "7aa96488f3e5541ca0c44ce5289d7f6777fa0065"
+          }
+        },
+        {
+          "client_id": "440900790104-mo3ra9v2f8grq64304ue5e89d5d39htk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.morpheus_academy.app",
+            "certificate_hash": "8450989dab9f77689db8c66598d1455e4f5055c9"
+          }
+        },
+        {
+          "client_id": "440900790104-pg8sfc8lorra9kn9kbpgaeqb3tuuioqb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.morpheus_academy.app",
+            "certificate_hash": "de1bdbde38b8759aa4dc0c4fafab4cd27822586f"
+          }
+        },
+        {
+          "client_id": "440900790104-dpruq3tnkm8o0lteouf8gqnda4vul5m0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgDjKwy9m4PbsWc-Mmm_DAFPCMQS1kxj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "440900790104-dpruq3tnkm8o0lteouf8gqnda4vul5m0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440900790104:android:3c7670d81fb6c32845e72d",
+        "android_client_info": {
+          "package_name": "com.morpheus_academy.app.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "440900790104-dpruq3tnkm8o0lteouf8gqnda4vul5m0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgDjKwy9m4PbsWc-Mmm_DAFPCMQS1kxj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "440900790104-dpruq3tnkm8o0lteouf8gqnda4vul5m0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "표면 탈출 속력이 $v$인 행성에서, 중심으로부터 $4R$인 지점의 탈출 속력은?",
+  "options": [
+    "$v$",
+    "$\\dfrac{v}{4}$",
+    "$2v$",
+    "$\\dfrac{v}{2}$",
+    "$\\dfrac{v}{\\sqrt{2}}$"
+  ],
+  "answer": "④",
+  "solution": "표면에서 $v=\\sqrt{\\dfrac{2GM}{R}}$이다. $r=4R$에서는 $v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{4R}}=\\dfrac{v}{2}$이다.",
+  "distractor_reasons": "①탈출 속력이 위치에 관계없다고 보았다. ②$v_{\\text{탈출}}\\propto 1/r$로 보았다. $\\propto 1/\\sqrt{r}$이다. ③비를 거꾸로 적었다. ⑤$r=2R$일 때의 비이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "표면 탈출 속력이 $v$인 행성에서, 중심으로부터 $4R$인 지점의 탈출 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "탈출 속력이 위치에 관계없다고 보았다.",
+    "$v_{\\text{탈출}}\\propto 1/r$로 보았다. $\\propto 1/\\sqrt{r}$이다.",
+    "비를 거꾸로 적었다.",
+    "$r=2R$일 때의 비이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r_factor": 4
+    },
+    "params": {
+      "r_factor": 4
+    },
+    "answer_rule": "vesc(4R)=v/2"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

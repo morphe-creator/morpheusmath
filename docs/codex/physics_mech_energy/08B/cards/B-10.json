@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "압력이 일정할 때 기체의 부피-섭씨 온도 그래프를 온도가 낮은 쪽으로 연장하면, 부피가 0이 되는 온도는?",
+  "options": [
+    "$0\\,^{\\circ}\\mathrm{C}$",
+    "$-273\\,^{\\circ}\\mathrm{C}$",
+    "$-100\\,^{\\circ}\\mathrm{C}$",
+    "$273\\,^{\\circ}\\mathrm{C}$",
+    "$-373\\,^{\\circ}\\mathrm{C}$"
+  ],
+  "answer": "②",
+  "solution": "부피-섭씨 온도 그래프의 연장선은 $-273\\,^{\\circ}\\mathrm{C}$에서 부피 0과 만난다. 이 온도를 $0\\,\\mathrm{K}$로 하는 것이 절대 온도이다. 실제 기체는 그 전에 액체나 고체가 된다.",
+  "distractor_reasons": "①섭씨 0도에서 부피가 0이라고 보았다. ③연장선의 값을 잘못 읽었다. ④부호를 반대로 적었다. ⑤물의 끓는점을 더하여 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력이 일정할 때 기체의 부피-섭씨 온도 그래프를 온도가 낮은 쪽으로 연장하면, 부피가 0이 되는 온도는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "섭씨 0도에서 부피가 0이라고 보았다.",
+    "연장선의 값을 잘못 읽었다.",
+    "부호를 반대로 적었다.",
+    "물의 끓는점을 더하여 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

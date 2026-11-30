@@ -1,0 +1,40 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "온도가 일정할 때 일정량의 기체의 압력과 부피의 관계(보일 법칙)로 옳은 것은?",
+  "options": [
+    "압력과 부피는 반비례한다",
+    "압력과 부피는 비례한다",
+    "압력이 변해도 부피는 일정하다",
+    "부피는 압력의 제곱에 반비례한다",
+    "압력과 부피의 합이 일정하다"
+  ],
+  "answer": "①",
+  "solution": "보일 법칙: 온도가 일정할 때 일정량의 기체는 $PV$가 일정하다. 압력과 부피는 반비례한다.",
+  "distractor_reasons": "②압력을 높이면 부피는 줄어든다. ③온도가 일정해도 압력이 변하면 부피가 변한다. ④$PV$가 일정하므로 부피는 압력에 반비례한다. ⑤일정한 것은 곱 $PV$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "온도가 일정할 때 일정량의 기체의 압력과 부피의 관계(보일 법칙)로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "압력을 높이면 부피는 줄어든다.",
+    "온도가 일정해도 압력이 변하면 부피가 변한다.",
+    "$PV$가 일정하므로 부피는 압력에 반비례한다.",
+    "일정한 것은 곱 $PV$이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,64 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "크기 $20\\,\\mathrm{N}$인 힘 $\\vec{F}$가 수평면과 $30^{\\circ}$를 이룬다. $\\vec{F}$의 수평 성분의 크기는?",
+  "options": [
+    "$10\\,\\mathrm{N}$",
+    "$10\\sqrt{3}\\,\\mathrm{N}$",
+    "$20\\,\\mathrm{N}$",
+    "$20\\sqrt{3}\\,\\mathrm{N}$",
+    "$10\\sqrt{2}\\,\\mathrm{N}$"
+  ],
+  "answer": "②",
+  "solution": "$F_{x}=F\\cos 30^{\\circ}=20\\times\\dfrac{\\sqrt{3}}{2}=10\\sqrt{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①연직 성분 $F\\sin 30^{\\circ}$를 답했다. ③각을 무시했다. ④$\\sqrt{3}$만 곱했다. ⑤$45^{\\circ}$ 값을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기 $20\\,\\mathrm{N}$인 힘 $\\vec{F}$가 수평면과 $30^{\\circ}$를 이룬다. $\\vec{F}$의 수평 성분의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "연직 성분 $F\\sin 30^{\\circ}$를 답했다.",
+    "각을 무시했다.",
+    "$\\sqrt{3}$만 곱했다.",
+    "$45^{\\circ}$ 값을 썼다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F": 20,
+      "theta": 30
+    },
+    "params": {
+      "F": {
+        "values": [
+          10,
+          12,
+          20
+        ],
+        "unit": "N"
+      },
+      "theta": {
+        "values": [
+          30
+        ],
+        "unit": "deg"
+      }
+    },
+    "answer_rule": "F cos theta"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

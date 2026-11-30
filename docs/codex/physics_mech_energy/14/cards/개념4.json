@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "정지한 음원을 향해 관찰자가 다가갈 때 더 높은 소리를 듣는 까닭으로 옳은 것은?",
+  "options": [
+    "음원 앞쪽의 파장이 짧아지기 때문이다",
+    "음원의 진동수가 커지기 때문이다",
+    "1초 동안 관찰자가 만나는 파면의 수가 많아지기 때문이다",
+    "음속이 느려지기 때문이다",
+    "소리의 진폭이 커지기 때문이다"
+  ],
+  "answer": "③",
+  "solution": "관찰자가 다가가면 파면을 더 자주 만나므로 관측 진동수가 커진다. 파장은 그대로이다.",
+  "distractor_reasons": "①음원이 정지해 있으므로 파장은 그대로이다. ②음원의 진동수는 그대로이다. ④공기에 대한 음속은 그대로이다. ⑤진폭은 높이와 관계없다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정지한 음원을 향해 관찰자가 다가갈 때 더 높은 소리를 듣는 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "음원이 정지해 있으므로 파장은 그대로이다.",
+    "음원의 진동수는 그대로이다.",
+    "공기에 대한 음속은 그대로이다.",
+    "진폭은 높이와 관계없다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

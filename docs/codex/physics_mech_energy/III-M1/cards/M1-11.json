@@ -1,0 +1,45 @@
+{
+  "id": "M1-11",
+  "printed_label": "11",
+  "goal": "멀어지는 음원",
+  "stem": "진동수 $800\\,\\mathrm{Hz}$의 소리를 내는 음원이 $60\\,\\mathrm{m/s}$의 속력으로 정지한 관찰자에게서 멀어진다. 관찰자가 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$800\\,\\mathrm{Hz}$",
+    "$740\\,\\mathrm{Hz}$",
+    "$860\\,\\mathrm{Hz}$",
+    "$1360\\,\\mathrm{Hz}$",
+    "$680\\,\\mathrm{Hz}$"
+  ],
+  "answer": "⑤",
+  "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}}{v_{\\text{소리}}+v_{\\text{음원}}}=800\\times\\dfrac{340}{400}=680\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①진동수가 그대로라고 보았다. ②음원의 속력을 진동수에서 뺐다. ③음원의 속력을 진동수에 더하였다. ④두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $800\\,\\mathrm{Hz}$의 소리를 내는 음원이 $60\\,\\mathrm{m/s}$의 속력으로 정지한 관찰자에게서 멀어진다. 관찰자가 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동수가 그대로라고 보았다.",
+    "음원의 속력을 진동수에서 뺐다.",
+    "음원의 속력을 진동수에 더하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "14"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

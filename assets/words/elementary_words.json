@@ -3777,6 +3777,11 @@
       "name_en": "Adverb 1",
       "subtitle_ko": "빈도·정도",
       "subtitle_en": "Frequency & Degree",
+      "concept_intro": {
+        "form": "전치사와 부사의 차이",
+        "meaning_ko": "뜻이 비슷해도, 뒤에 명사(목적어)가 있으면 전치사, 없으면 부사예요.",
+        "note_ko": "전치사는 뒤에 반드시 명사(목적어)가 따라와 '상자 안에', '책상 위에'처럼 명사와 짝을 이룹니다.\n부사는 뒤에 명사 없이 혼자 쓰여 동사나 문장을 꾸미고 '안으로', '위로', '전에'처럼 방향·상태를 나타냅니다.\n예) 전치사: The cat is in the box. (고양이가 상자 안에 있어요.)\n예) 부사: Please come in. (들어와요.)\n이 단원의 always, here, well처럼 혼자 쓰이는 말이 부사예요. up, down, in처럼 전치사로도 쓰이는 단어는 전치사 단원에서 만나요."
+      },
       "words": [
         {
           "en": "very",
@@ -3993,6 +3998,11 @@
       "pos": "preposition",
       "name_ko": "전치사 1",
       "name_en": "Preposition 1",
+      "concept_intro": {
+        "form": "전치사와 부사의 차이",
+        "meaning_ko": "뜻이 비슷해도, 뒤에 명사(목적어)가 있으면 전치사, 없으면 부사예요.",
+        "note_ko": "전치사는 뒤에 반드시 명사(목적어)가 따라와 '상자 안에', '책상 위에'처럼 명사와 짝을 이룹니다.\n부사는 뒤에 명사 없이 혼자 쓰여 동사나 문장을 꾸미고 '안으로', '위로', '전에'처럼 방향·상태를 나타냅니다.\n예) 전치사: The cat is in the box. (고양이가 상자 안에 있어요.)\n예) 부사: Please come in. (들어와요.)\n이 단원의 in, on, up, down처럼 부사로도 쓰이는 단어는, 예문에서 뒤에 명사가 있는지부터 확인하세요."
+      },
       "words": [
         {
           "en": "in",
@@ -4026,8 +4036,8 @@
           "en": "over",
           "ko": "~위로",
           "pos": "preposition",
-          "example_en": "The ball is over the box.",
-          "example_ko": "공이 상자 ~위로 있어요."
+          "example_en": "A bird flew over the house.",
+          "example_ko": "새가 집 위로 날아갔어요."
         },
         {
           "en": "with",
@@ -4075,8 +4085,8 @@
           "en": "about",
           "ko": "~에 대해",
           "pos": "preposition",
-          "example_en": "The ball is about the box.",
-          "example_ko": "공이 상자 ~에 대해 있어요."
+          "example_en": "We talked about the movie.",
+          "example_ko": "우리는 그 영화에 대해 이야기했어요."
         },
         {
           "en": "of",
@@ -4094,38 +4104,38 @@
         },
         {
           "en": "up",
-          "ko": "위로",
+          "ko": "~위로",
           "pos": "preposition",
-          "example_en": "The ball is up the box.",
-          "example_ko": "공이 상자 위로 있어요."
+          "example_en": "The cat ran up the tree.",
+          "example_ko": "고양이가 나무를 타고 올라갔어요."
         },
         {
           "en": "down",
-          "ko": "아래로",
+          "ko": "~아래로",
           "pos": "preposition",
-          "example_en": "The ball is down the box.",
-          "example_ko": "공이 상자 아래로 있어요."
+          "example_en": "He walked down the hill.",
+          "example_ko": "그는 언덕을 따라 내려갔어요."
         },
         {
           "en": "before",
           "ko": "~전에",
           "pos": "preposition",
-          "example_en": "The ball is before the box.",
-          "example_ko": "공이 상자 ~전에 있어요."
+          "example_en": "Wash your hands before lunch.",
+          "example_ko": "점심 전에 손을 씻어요."
         },
         {
           "en": "near",
           "ko": "~가까이",
           "pos": "preposition",
-          "example_en": "The ball is near the box.",
-          "example_ko": "공이 상자 ~가까이 있어요."
+          "example_en": "The shop is near the school.",
+          "example_ko": "가게가 학교 가까이에 있어요."
         },
         {
           "en": "behind",
           "ko": "~뒤에",
           "pos": "preposition",
-          "example_en": "The ball is behind the box.",
-          "example_ko": "공이 상자 ~뒤에 있어요."
+          "example_en": "The cat is behind the door.",
+          "example_ko": "고양이가 문 뒤에 있어요."
         },
         {
           "en": "between",

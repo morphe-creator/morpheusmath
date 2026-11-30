@@ -2862,7 +2862,8 @@ class MiddleGeometryProblemGenerator {
 
   /// M-GEO-56 구
   MathProblem _sphereProblem() {
-    final r = [3, 6][_random.nextInt(2)];
+    const radiusPool = [2, 3, 4, 5, 6, 7, 8, 9, 10, 12];
+    final r = radiusPool[_random.nextInt(radiusPool.length)];
     final t = _random.nextInt(3);
     switch (t) {
       case 0:
@@ -2877,12 +2878,19 @@ class MiddleGeometryProblemGenerator {
           markedSides: ['$r'],
         );
       case 1:
-        final volNum = 4 * r * r * r ~/ 3;
+        final cube = r * r * r;
+        final volume = _fractionPi(4 * cube, 3);
         return _diagramMc(
           question: '반지름 $r인 구의 부피는 몇 π일까?',
           answer: 1,
-          options: _numberOptions(volNum),
-          explanation: '구의 부피는 (4/3)πr³이야. r=$r을 넣으면 ${volNum}π야.',
+          options: _textOptions(volume, [
+            _fractionPi(cube, 3),
+            '${4 * cube}π',
+            _fractionPi(4 * r * r, 3),
+            _fractionPi(3 * cube, 4),
+          ]),
+          explanation:
+              '구의 부피는 ⅓×4πr³이야. r=$r을 넣으면 ⅓×4π×$cube=$volume야.',
           kind: GeometryDiagramKind.middleSolid,
           labels: const ['sphere'],
           markedSides: ['$r'],
@@ -2891,13 +2899,13 @@ class MiddleGeometryProblemGenerator {
         return _diagramMc(
           question: '구의 겉넓이·부피 공식으로 옳은 짝은? (반지름 r)',
           answer: 1,
-          options: _textOptions('S=4πr², V=(4/3)πr³', [
+          options: _textOptions('S=4πr², V=⅓×4πr³', [
             'S=2πr, V=πr²',
-            'S=πr², V=(1/3)πr²h',
+            'S=πr², V=⅓πr²h',
             'S=4πr, V=4πr³',
             'S=πr³, V=4πr²',
           ]),
-          explanation: '겉넓이 4πr², 부피 (4/3)πr³.',
+          explanation: '겉넓이는 4πr², 부피는 ⅓×4πr³이야.',
           kind: GeometryDiagramKind.middleSolid,
           labels: const ['sphere'],
         );
@@ -2915,6 +2923,27 @@ class MiddleGeometryProblemGenerator {
   String _batchimEun(int n) => _numberHasBatchim(n) ? '은' : '는';
 
   String _batchimIya(int n) => _numberHasBatchim(n) ? '이야' : '야';
+
+  int _greatestCommonDivisor(int a, int b) {
+    var x = a.abs();
+    var y = b.abs();
+    while (y != 0) {
+      final remainder = x % y;
+      x = y;
+      y = remainder;
+    }
+    return x;
+  }
+
+  /// 저작 데이터에는 ASCII 빗금 대신 분수 빗금(U+2044)을 사용한다.
+  /// 화면에서는 공통 수식 표시기가 이를 세로형 분수로 바꿔 보여 준다.
+  String _fractionPi(int numerator, int denominator) {
+    final divisor = _greatestCommonDivisor(numerator, denominator);
+    final reducedNumerator = numerator ~/ divisor;
+    final reducedDenominator = denominator ~/ divisor;
+    if (reducedDenominator == 1) return '$reducedNumeratorπ';
+    return '$reducedNumerator⁄$reducedDenominatorπ';
+  }
 
   List<String> _numberOptions(int correct, {String unit = ''}) {
     final values = <int>{correct};

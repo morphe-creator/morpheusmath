@@ -1,0 +1,34 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "공기 저항을 무시할 때, 포물선 운동의 수평 방향 운동으로 옳은 것은?",
+  "options": [
+    "등속도 운동이다",
+    "등가속도 운동이고, 가속도의 크기는 $g$이다",
+    "점점 느려진다",
+    "최고점에서 멈췄다가 다시 빨라진다",
+    "가속도의 방향이 속력 방향과 같다"
+  ],
+  "answer": "①",
+  "solution": "수평 방향으로는 힘이 $0$이므로 가속도가 $0$이고, 수평 속력은 일정하다. 곧 등속도 운동이다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공기 저항을 무시할 때, 포물선 운동의 수평 방향 운동으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "연직 방향의 설명을 수평에 붙였다.",
+    "수평에도 힘이 있다고 보았다.",
+    "수평 속력과 연직 속력을 섞었다.",
+    "수평 가속도는 $0$이다."
+  ],
+  "_fresh": true,
+  "resource": null,
+  "app_import_or_render_verified": false
+}

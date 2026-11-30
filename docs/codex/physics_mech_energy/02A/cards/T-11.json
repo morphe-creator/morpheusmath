@@ -1,0 +1,87 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체의, 던진 뒤 $1\\,\\mathrm{s}$일 때 수평 좌표와 연직 좌표는? (단, 던진 지점을 원점, 연직 위를 양, $g=10\\,\\mathrm{m/s^{2}}$로 한다.)",
+  "options": [
+    "$x=10\\sqrt{3}\\,\\mathrm{m}$, $y=10\\,\\mathrm{m}$",
+    "$x=10\\sqrt{3}\\,\\mathrm{m}$, $y=5\\,\\mathrm{m}$",
+    "$x=10\\,\\mathrm{m}$, $y=5\\,\\mathrm{m}$",
+    "$x=20\\,\\mathrm{m}$, $y=5\\,\\mathrm{m}$",
+    "$x=10\\sqrt{3}\\,\\mathrm{m}$, $y=0$"
+  ],
+  "answer": "②",
+  "solution": "$x=v_{0x}t=10\\sqrt{3}\\times 1=10\\sqrt{3}\\,\\mathrm{m}$, $y=v_{0y}t-\\dfrac{1}{2}gt^{2}=10-5=5\\,\\mathrm{m}$이다. 이 시각은 마침 최고점이다.",
+  "distractor_reasons": "①연직에서 $\\dfrac{1}{2}gt^{2}$를 빼지 않았다. ③수평 속력을 $10\\,\\mathrm{m/s}$로 보았다. ④수평에 $v_{0}$를 그대로 곱했다. ⑤이 시각을 착지로 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T11",
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체의, 던진 뒤 $1\\,\\mathrm{s}$일 때 수평 좌표와 연직 좌표는? (단, 던진 지점을 원점, 연직 위를 양, $g=10\\,\\mathrm{m/s^{2}}$로 한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "연직에서 $\\dfrac{1}{2}gt^{2}$를 빼지 않았다.",
+    "수평 속력을 $10\\,\\mathrm{m/s}$로 보았다.",
+    "수평에 $v_{0}$를 그대로 곱했다.",
+    "이 시각을 착지로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 30,
+      "t": 1
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30
+      ],
+      "t": [
+        1
+      ]
+    },
+    "answer_rule": "x=v0x t, y=v0y t - 0.5 g t^2"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T11.png",
+      "alt_text": "v0=20 m/s, 30°, t=1 s, x=10√3 m, y=5 m.",
+      "caption": "20 m/s 30°로 던진 뒤 1 s일 때의 위치. 마침 최고점이며 x=10√3 m, y=5 m.",
+      "sha256": "2c317ee6ac49059641e9d257f835fbe159192f3d8a8c71235da37c168d5ff1f8",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T11.png",
+      "description": "20 m/s 30°로 던진 뒤 1 s일 때의 위치. 마침 최고점이며 x=10√3 m, y=5 m.",
+      "given_conditions": "v0=20 m/s, 30°, t=1 s, x=10√3 m, y=5 m.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 30,
+        "t": 1,
+        "x": 17.32050807568877,
+        "y": 5
+      },
+      "sha256": "2c317ee6ac49059641e9d257f835fbe159192f3d8a8c71235da37c168d5ff1f8",
+      "question_refs": [
+        "T-11"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

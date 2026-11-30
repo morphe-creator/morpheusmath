@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "움직이는 음원의 앞쪽과 뒤쪽에서 잰 소리의 파장의 비가 $8:9$였다. 음원의 속력은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "options": [
+    "$40\\,\\mathrm{m/s}$",
+    "$10\\,\\mathrm{m/s}$",
+    "$17\\,\\mathrm{m/s}$",
+    "$42.5\\,\\mathrm{m/s}$",
+    "$20\\,\\mathrm{m/s}$"
+  ],
+  "answer": "⑤",
+  "solution": "앞쪽 파장 $\\dfrac{340-v_{\\text{음원}}}{f}$, 뒤쪽 파장 $\\dfrac{340+v_{\\text{음원}}}{f}$의 비가 $8:9$이므로 $9(340-v_{\\text{음원}})=8(340+v_{\\text{음원}})$, $v_{\\text{음원}}=20\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①두 배로 계산하였다. ②반으로 계산하였다. ③두 비의 합을 속력으로 보았다. ④음속을 8로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "움직이는 음원의 앞쪽과 뒤쪽에서 잰 소리의 파장의 비가 $8:9$였다. 음원의 속력은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 배로 계산하였다.",
+    "반으로 계산하였다.",
+    "두 비의 합을 속력으로 보았다.",
+    "음속을 8로 나누었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "ratio": "8:9"
+    },
+    "params": {
+      "ratio": "8:9"
+    },
+    "answer_rule": "(c-vs)/(c+vs)=8/9"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

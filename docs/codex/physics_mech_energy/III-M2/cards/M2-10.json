@@ -1,0 +1,45 @@
+{
+  "id": "M2-10",
+  "printed_label": "10",
+  "goal": "다가갈 때와 멀어질 때의 비교",
+  "stem": "정지한 음원이 진동수 $500\\,\\mathrm{Hz}$의 소리를 낸다. 관찰자가 $34\\,\\mathrm{m/s}$의 속력으로 음원에 다가갈 때와, 같은 속력으로 멀어질 때 듣는 진동수의 차는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$100\\,\\mathrm{Hz}$",
+    "$50\\,\\mathrm{Hz}$",
+    "$0\\,\\mathrm{Hz}$",
+    "$68\\,\\mathrm{Hz}$",
+    "$200\\,\\mathrm{Hz}$"
+  ],
+  "answer": "①",
+  "solution": "다가갈 때 $500\\times\\dfrac{374}{340}=550\\,\\mathrm{Hz}$, 멀어질 때 $500\\times\\dfrac{306}{340}=450\\,\\mathrm{Hz}$이므로 차는 $100\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "②한쪽 경우의 변화량만 구하였다. ③두 경우가 상쇄된다고 보았다. ④관찰자의 속력을 두 번 더하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정지한 음원이 진동수 $500\\,\\mathrm{Hz}$의 소리를 낸다. 관찰자가 $34\\,\\mathrm{m/s}$의 속력으로 음원에 다가갈 때와, 같은 속력으로 멀어질 때 듣는 진동수의 차는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한쪽 경우의 변화량만 구하였다.",
+    "두 경우가 상쇄된다고 보았다.",
+    "관찰자의 속력을 두 번 더하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "14"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "비가역 현상은 외부의 도움 없이는 저절로 처음 상태로 되돌아가지 않는 현상이다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "물에 떨어뜨린 잉크가 퍼지거나 뜨거운 물이 식는 현상은 저절로 거꾸로 일어나지 않는다. 이런 현상을 비가역 현상이라고 한다.",
+  "distractor_reasons": "비가역 현상도 저절로 되돌아갈 수 있다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "비가역 현상은 외부의 도움 없이는 저절로 처음 상태로 되돌아가지 않는 현상이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

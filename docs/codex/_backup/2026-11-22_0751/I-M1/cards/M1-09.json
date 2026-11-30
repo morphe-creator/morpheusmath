@@ -1,0 +1,45 @@
+{
+  "id": "M1-09",
+  "printed_label": "9",
+  "goal": "구심 가속도 $a_{c}=v^{2}/r$",
+  "stem": "반지름 $3\\,\\mathrm{m}$인 원 위를 속력 $6\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동하는 물체의 가속도의 크기는?",
+  "options": [
+    "$2\\,\\mathrm{m\\,s^{-2}}$",
+    "$12\\,\\mathrm{m\\,s^{-2}}$",
+    "$18\\,\\mathrm{m\\,s^{-2}}$",
+    "$36\\,\\mathrm{m\\,s^{-2}}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "$a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{36}{3}=12\\,\\mathrm{m\\,s^{-2}}$이다. 속력이 일정해도 속도의 방향이 바뀌므로 가속도는 $0$이 아니다.",
+  "distractor_reasons": "①$a=v/r$로 계산하였다. ③$a=vr$로 계산하였다. ④$a=v^{2}$만 구하고 $r$로 나누지 않았다. ⑤속력이 일정하면 가속도가 $0$이라고 보았다. 방향이 바뀌므로 가속도가 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $3\\,\\mathrm{m}$인 원 위를 속력 $6\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동하는 물체의 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$a=v/r$로 계산하였다.",
+    "$a=vr$로 계산하였다.",
+    "$a=v^{2}$만 구하고 $r$로 나누지 않았다.",
+    "속력이 일정하면 가속도가 $0$이라고 보았다. 방향이 바뀌므로 가속도가 있다."
+  ],
+  "_fresh": true,
+  "units": [
+    "03A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

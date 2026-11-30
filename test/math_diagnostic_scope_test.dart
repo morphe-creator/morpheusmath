@@ -3,6 +3,7 @@ import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_axi
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_difficulty.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_models.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_scope.dart';
+import 'package:morpheusmath/features/math_diagnostic/domain/math_exam_range_prerequisites.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_progress_tree.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/grading_calculator.dart';
@@ -14,12 +15,12 @@ void main() {
   test('고2 이전 과정에는 초등이 없고, 고3 선택과목은 기본이 대수·미적분·확통이다', () {
     expect(
       priorTabsFor(MathDiagnosticTarget.h2),
-      isNot(contains(CurriculumProgressTab.elementary)),
+      isNot(contains(elementaryDiagnosticTab)),
     );
     expect(
       priorTabsFor(MathDiagnosticTarget.m2),
       containsAll([
-        CurriculumProgressTab.elementary,
+        elementaryDiagnosticTab,
         CurriculumProgressTab.middle1Term1,
         CurriculumProgressTab.middle1Term2,
       ]),
@@ -77,7 +78,7 @@ void main() {
     );
     final lanes = [
       MathDiagnosticLane(
-        tab: CurriculumProgressTab.elementary,
+        tab: elementaryDiagnosticTab,
         title: '덧셈',
         levelIds: ['E-ADD-01', 'E-ADD-99', 'E-ADD-02', 'E-ADD-EX'],
       ),
@@ -94,6 +95,8 @@ void main() {
     );
     expect(review.map((c) => c.levelId), ['E-ADD-01', 'M-LIN-01']);
 
+    // 시험범위는 고른 단원 자체가 아니라 이전 학년 하위개념을 낸다.
+    // 이 풀에는 함수 선수 단원이 없어서, 고른 단원의 가장 앞(자기 자신)으로 대신한다.
     final examRange = collectDiagnosticCandidates(
       levels: [add, fn],
       lanes: lanes,
@@ -102,6 +105,21 @@ void main() {
       areaFilters: {MathDiagnosticAxis.function},
     );
     expect(examRange.map((c) => c.levelId), ['M-LIN-01']);
+  });
+
+  test('고2 현재 과정은 선택 과목이고, 중3 현재 과정은 중3 학기다', () {
+    expect(
+      currentTabsFor(MathDiagnosticTarget.m3),
+      [CurriculumProgressTab.middle3Term1, CurriculumProgressTab.middle3Term2],
+    );
+    expect(
+      currentTabsFor(MathDiagnosticTarget.h1),
+      [CurriculumProgressTab.commonMath1, CurriculumProgressTab.commonMath2],
+    );
+    expect(
+      currentTabsFor(MathDiagnosticTarget.m2),
+      isNot(contains(CurriculumProgressTab.middle1Term1)),
+    );
   });
 
   test('난이도는 레인 위치로 유도하고, 이차 이상이면 한 단계 올린다', () {

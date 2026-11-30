@@ -1,0 +1,56 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "길이 $5\\,\\mathrm{m}$인 실의 추를 연직과 $60^{\\circ}$인 곳에서 가만히 놓은 뒤, 반대쪽 같은 각의 위치에 처음 도착할 때 속력은? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$5\\sqrt{2}\\,\\mathrm{m/s}$",
+    "$5\\,\\mathrm{m/s}$",
+    "$10\\,\\mathrm{m/s}$",
+    "질량을 알아야 한다"
+  ],
+  "answer": "①",
+  "solution": "반대쪽 같은 각은 높이가 같다. 가만히 놓았으므로 처음 속력이 $0$이고, 같은 높이에서 속력도 $0$이다. 그곳에 잠시 멈춘 뒤 다시 최하점으로 돌아온다.",
+  "distractor_reasons": "②최하점 속력을 적었다. ③높이 차를 잘못 넣었다. 같은 높이이므로 속력은 처음과 같이 $0$이다. ④$h=L$로 계산했다. ⑤같은 높이이면 속력은 처음과 같고, 질량과 무관하다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이 $5\\,\\mathrm{m}$인 실의 추를 연직과 $60^{\\circ}$인 곳에서 가만히 놓은 뒤, 반대쪽 같은 각의 위치에 처음 도착할 때 속력은? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최하점 속력을 적었다.",
+    "높이 차를 잘못 넣었다. 같은 높이이므로 속력은 처음과 같이 $0$이다.",
+    "$h=L$로 계산했다.",
+    "같은 높이이면 속력은 처음과 같고, 질량과 무관하다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "L": 5,
+      "theta": 60
+    },
+    "params": {
+      "L": [
+        5
+      ],
+      "theta": [
+        60
+      ]
+    },
+    "answer_rule": "same height as release: v=0"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

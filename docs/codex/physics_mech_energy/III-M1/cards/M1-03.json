@@ -1,0 +1,45 @@
+{
+  "id": "M1-03",
+  "printed_label": "3",
+  "goal": "단진동의 위치별 운동 상태",
+  "stem": "수평면에서 단진동하는 용수철 진자에서 가속도의 크기가 가장 큰 곳은?",
+  "options": [
+    "평형 위치",
+    "평형 위치와 양 끝의 한가운데",
+    "진동의 양 끝 지점",
+    "모든 곳에서 같다",
+    "속력이 가장 큰 곳"
+  ],
+  "answer": "③",
+  "solution": "$a=-\\dfrac{k}{m}x$이므로 변위가 가장 큰 양 끝에서 가속도의 크기가 가장 크다.",
+  "distractor_reasons": "①평형 위치에서는 알짜힘이 0이다. ②변위가 최대가 아니다. ④가속도는 변위에 비례한다. ⑤속력이 가장 큰 곳은 평형 위치이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "수평면에서 단진동하는 용수철 진자에서 가속도의 크기가 가장 큰 곳은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "평형 위치에서는 알짜힘이 0이다.",
+    "변위가 최대가 아니다.",
+    "가속도는 변위에 비례한다.",
+    "속력이 가장 큰 곳은 평형 위치이다."
+  ],
+  "_fresh": true,
+  "units": [
+    "12"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

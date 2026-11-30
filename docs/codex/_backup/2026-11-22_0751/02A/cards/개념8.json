@@ -1,0 +1,34 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "같은 속력으로 지면과 $30^{\\circ}$, $60^{\\circ}$로 던져 같은 높이의 지면에 떨어지게 하면, 수평 도달 거리는?",
+  "options": [
+    "두 각에서 같다",
+    "$30^{\\circ}$가 더 크다",
+    "$60^{\\circ}$가 더 크다",
+    "둘 다 $0$이다",
+    "질량을 알아야 비교할 수 있다"
+  ],
+  "answer": "①",
+  "solution": "$R=\\dfrac{v_{0}^{2}\\sin 2\\theta}{g}$이므로 $2\\times 30^{\\circ}=60^{\\circ}$, $2\\times 60^{\\circ}=120^{\\circ}$이고 $\\sin 60^{\\circ}=\\sin 120^{\\circ}$이다. 같은 속력이면 $30^{\\circ}$와 $60^{\\circ}$의 수평 도달 거리는 같다. 다만 체공 시간과 최고점 높이는 $60^{\\circ}$가 더 크다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 속력으로 지면과 $30^{\\circ}$, $60^{\\circ}$로 던져 같은 높이의 지면에 떨어지게 하면, 수평 도달 거리는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "각이 낮으면 더 멀리 간다고만 생각했다.",
+    "각이 높으면 더 멀리 간다고만 생각했다.",
+    "같은 높이로 돌아온다는 뜻을 오해했다.",
+    "도달 거리는 질량과 무관하다."
+  ],
+  "_fresh": true,
+  "resource": null,
+  "app_import_or_render_verified": false
+}

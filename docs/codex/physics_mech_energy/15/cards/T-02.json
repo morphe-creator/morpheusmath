@@ -1,0 +1,71 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "그림의 펄스 A(위로 $2\\,\\mathrm{cm}$)와 B(아래로 $1\\,\\mathrm{cm}$)가 겹쳤다가 완전히 지나갔다. 이때 두 펄스에 대한 설명으로 옳은 것은?",
+  "options": [
+    "A만 위로 $1\\,\\mathrm{cm}$로 남는다",
+    "A는 위로 $2\\,\\mathrm{cm}$, B는 아래로 $1\\,\\mathrm{cm}$인 모양으로 계속 진행한다",
+    "두 펄스 모두 사라진다",
+    "A와 B가 서로 모양을 바꾸어 진행한다",
+    "두 펄스 모두 처음 방향으로 되돌아간다"
+  ],
+  "answer": "②",
+  "solution": "겹친 동안에만 변위가 더해지고, 지나간 뒤에는 각 펄스가 원래 모양과 진행 방향을 유지한다.",
+  "distractor_reasons": "①겹친 순간의 변위를 남는 모양으로 보았다. ③서로 통과한다. ④각자 모양을 유지한다. ⑤서로 통과한다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림의 펄스 A(위로 $2\\,\\mathrm{cm}$)와 B(아래로 $1\\,\\mathrm{cm}$)가 겹쳤다가 완전히 지나갔다. 이때 두 펄스에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "겹친 순간의 변위를 남는 모양으로 보았다.",
+    "서로 통과한다.",
+    "각자 모양을 유지한다.",
+    "서로 통과한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "a": 2,
+      "b": -1
+    },
+    "params": {
+      "a": 2,
+      "b": -1
+    },
+    "answer_rule": "independence"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "펄스 A·B",
+      "caption": "같은 줄에서 마주 보고 진행하는 펄스 A(위로 볼록)와 B(아래로 볼록)",
+      "sha256": "829f6c7d93f2a8144cc5eec298ecf0cf1d36ef8a8f27951f16f3e7aee6a5208c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "같은 줄에서 마주 보고 진행하는 펄스 A(위로 볼록)와 B(아래로 볼록)",
+      "given_conditions": "펄스 A·B",
+      "construction_only": {},
+      "sha256": "829f6c7d93f2a8144cc5eec298ecf0cf1d36ef8a8f27951f16f3e7aee6a5208c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

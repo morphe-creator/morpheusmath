@@ -1,0 +1,50 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "진폭 $A$로 단진동하는 용수철 진자가 변위 $\\dfrac{A}{2}$인 곳을 지날 때, 운동 에너지는 역학적 에너지의 몇 배인가?",
+  "options": [
+    "$\\dfrac{3}{4}$배",
+    "$\\dfrac{1}{2}$배",
+    "$\\dfrac{1}{4}$배",
+    "$1$배",
+    "$\\dfrac{2}{3}$배"
+  ],
+  "answer": "①",
+  "solution": "탄성 퍼텐셜 에너지는 $\\dfrac{1}{2}k\\left(\\dfrac{A}{2}\\right)^{2}=\\dfrac{1}{4}\\times\\dfrac{1}{2}kA^{2}$이므로 운동 에너지는 나머지 $\\dfrac{3}{4}$이다.",
+  "distractor_reasons": "②탄성 퍼텐셜 에너지가 변위에 비례한다고 보았다. ③탄성 퍼텐셜 에너지의 비를 구하였다. ④운동 에너지가 일정하다고 보았다. ⑤비를 잘못 세웠다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진폭 $A$로 단진동하는 용수철 진자가 변위 $\\dfrac{A}{2}$인 곳을 지날 때, 운동 에너지는 역학적 에너지의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "탄성 퍼텐셜 에너지가 변위에 비례한다고 보았다.",
+    "탄성 퍼텐셜 에너지의 비를 구하였다.",
+    "운동 에너지가 일정하다고 보았다.",
+    "비를 잘못 세웠다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "x_over_A": 0.5
+    },
+    "params": {
+      "x_over_A": 0.5
+    },
+    "answer_rule": "1-(x/A)^2"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

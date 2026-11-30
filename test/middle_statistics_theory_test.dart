@@ -33,7 +33,24 @@ void main() {
         }
         expect(dual, greaterThanOrEqualTo(4), reason: '$id dual count');
         final title = MiddleStatisticsTheoryPages.headerTitle(id);
-        expect(title.contains('자료와 통계'), isTrue, reason: title);
+        final isMiddle3 = const {
+          'M-ST-05',
+          'M-ST-06',
+          'M-ST-07',
+          'M-ST-08',
+          'M-ST-09',
+          'M-ST-10',
+        }.contains(id);
+        if (isMiddle3) {
+          expect(title.startsWith('중3 통계'), isTrue, reason: title);
+        } else {
+          expect(
+            title.startsWith('중1 자료의 정리와 해석'),
+            isTrue,
+            reason: title,
+          );
+        }
+        expect(title.contains('Lv'), isTrue, reason: title);
         expect(title, isNot(equals('자료와 통계 — 개념 정리')), reason: id);
       }
       expect(MiddleStatisticsTheoryPages.hasTheory('M-PR-01'), isFalse);
@@ -55,7 +72,8 @@ void main() {
         }
         expect(dual, greaterThanOrEqualTo(3), reason: '$id dual count');
         final title = MiddleStatisticsTheoryPages.headerTitle(id);
-        expect(title.contains('자료와 통계'), isTrue, reason: title);
+        expect(title.contains('자료의 정리와 해석'), isTrue, reason: title);
+        expect(title.startsWith('중1 '), isTrue, reason: title);
       }
       expect(
         MiddleStatisticsTheoryPages.pagesFor('M-ST-11'),

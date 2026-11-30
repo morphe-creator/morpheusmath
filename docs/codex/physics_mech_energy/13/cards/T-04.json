@@ -1,0 +1,54 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "진동수 $500\\,\\mathrm{Hz}$인 소리가 공기(음속 $340\\,\\mathrm{m/s}$)에서 물(음속 $1500\\,\\mathrm{m/s}$)로 진행한다. 물속에서의 진동수와 파장을 바르게 짝지은 것은?",
+  "options": [
+    "$2206\\,\\mathrm{Hz}$, $0.68\\,\\mathrm{m}$",
+    "$500\\,\\mathrm{Hz}$, $3\\,\\mathrm{m}$",
+    "$500\\,\\mathrm{Hz}$, $0.68\\,\\mathrm{m}$",
+    "$113\\,\\mathrm{Hz}$, $3\\,\\mathrm{m}$",
+    "$1000\\,\\mathrm{Hz}$, $1.5\\,\\mathrm{m}$"
+  ],
+  "answer": "②",
+  "solution": "진동수는 파원이 정하므로 그대로 $500\\,\\mathrm{Hz}$이다. 물속 파장은 $\\dfrac{1500}{500}=3\\,\\mathrm{m}$로 길어진다.",
+  "distractor_reasons": "①파장이 그대로이고 진동수가 바뀐다고 보았다. ③공기 중 파장을 적었다. ④진동수가 바뀐다고 보았다. ⑤진동수가 두 배가 된다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $500\\,\\mathrm{Hz}$인 소리가 공기(음속 $340\\,\\mathrm{m/s}$)에서 물(음속 $1500\\,\\mathrm{m/s}$)로 진행한다. 물속에서의 진동수와 파장을 바르게 짝지은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "파장이 그대로이고 진동수가 바뀐다고 보았다.",
+    "공기 중 파장을 적었다.",
+    "진동수가 바뀐다고 보았다.",
+    "진동수가 두 배가 된다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "f": 500,
+      "v1": 340,
+      "v2": 1500
+    },
+    "params": {
+      "f": 500,
+      "v1": 340,
+      "v2": 1500
+    },
+    "answer_rule": "f same, lambda=v2/f"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

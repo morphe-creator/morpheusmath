@@ -1,0 +1,50 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "추가 양 끝을 지날 때와 최하점을 지날 때, 속력으로 옳은 것은?",
+  "options": [
+    "양 끝에서 가장 크고, 최하점에서 $0$",
+    "양 끝에서 $0$, 최하점에서 가장 크다",
+    "두 위치에서 같다",
+    "양 끝에서만 속력을 정할 수 있다",
+    "최하점에서 $0$, 양 끝에서 장력과 같다"
+  ],
+  "answer": "②",
+  "solution": "양 끝은 가장 높아 속력이 $0$이고, 최하점은 가장 낮아 속력이 가장 크다.",
+  "distractor_reasons": "①관계를 반대로 적었다. ③높이가 다르면 속력도 다르다. ④에너지 보존으로 두 위치 모두 구할 수 있다. ⑤속력과 장력을 혼동했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "추가 양 끝을 지날 때와 최하점을 지날 때, 속력으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "관계를 반대로 적었다.",
+    "높이가 다르면 속력도 다르다.",
+    "에너지 보존으로 두 위치 모두 구할 수 있다.",
+    "속력과 장력을 혼동했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "ends": true
+    },
+    "params": {
+      "ends": true
+    },
+    "answer_rule": "v=0 at ends, max at bottom"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

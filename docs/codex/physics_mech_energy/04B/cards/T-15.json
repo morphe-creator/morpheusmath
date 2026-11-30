@@ -1,0 +1,50 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "질량이 각각 $m$, $2m$인 두 위성이 같은 행성 주위를 같은 반지름의 원 궤도로 돈다. 두 위성의 주기 비는?",
+  "options": [
+    "$1:1$",
+    "$1:2$",
+    "$2:1$",
+    "$1:\\sqrt{2}$",
+    "$1:4$"
+  ],
+  "answer": "①",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{r^{3}}{GM}}$이므로 주기는 위성 질량에 의존하지 않는다. 같은 $r$이면 주기도 같다.",
+  "distractor_reasons": "②주기가 질량에 비례한다고 보았다. $T$는 $m$에 의존하지 않는다. ③주기가 질량에 반비례한다고 보았다. ④운동 에너지와 혼동하였다. ⑤만유인력의 비와 혼동하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량이 각각 $m$, $2m$인 두 위성이 같은 행성 주위를 같은 반지름의 원 궤도로 돈다. 두 위성의 주기 비는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "주기가 질량에 비례한다고 보았다. $T$는 $m$에 의존하지 않는다.",
+    "주기가 질량에 반비례한다고 보았다.",
+    "운동 에너지와 혼동하였다.",
+    "만유인력의 비와 혼동하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m_ratio": 2
+    },
+    "params": {
+      "m_ratio": 2
+    },
+    "answer_rule": "T independent of m"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

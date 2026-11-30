@@ -1,0 +1,50 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m/s^{2}}$인 행성 중심에서 $r=2R$인 지점의 탈출 속력은?",
+  "options": [
+    "$1.0\\times 10^{4}\\,\\mathrm{m/s}$",
+    "$5.0\\times 10^{3}\\,\\mathrm{m/s}$",
+    "$5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m/s}$",
+    "$2.5\\times 10^{3}\\,\\mathrm{m/s}$",
+    "$1.0\\sqrt{2}\\times 10^{4}\\,\\mathrm{m/s}$"
+  ],
+  "answer": "③",
+  "solution": "$v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{2R}}=\\sqrt{gR}=\\sqrt{5.0\\times 10^{7}}=5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①표면 탈출 속력이다. ②$r=2R$ 원 궤도 속력이다. 탈출 속력은 $\\sqrt{2}$배이다. ④$r=8R$ 원 궤도 속력이다. ⑤표면 탈출 속력에 $\\sqrt{2}$를 한 번 더 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m/s^{2}}$인 행성 중심에서 $r=2R$인 지점의 탈출 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "표면 탈출 속력이다.",
+    "$r=2R$ 원 궤도 속력이다. 탈출 속력은 $\\sqrt{2}$배이다.",
+    "$r=8R$ 원 궤도 속력이다.",
+    "표면 탈출 속력에 $\\sqrt{2}$를 한 번 더 곱하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": "2R"
+    },
+    "params": {
+      "r": "2R"
+    },
+    "answer_rule": "vesc(2R)=sqrt(gR)"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

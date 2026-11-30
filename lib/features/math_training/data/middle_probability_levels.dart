@@ -24,87 +24,91 @@ SkillLevelDefinition _middlePr(
   );
 }
 
-/// 중등 경우의 수·확률: 중1~중2 단원 + 합·곱 혼합·복합 실험·종합 응용.
+/// 중등 경우의 수·확률: 재구성 14단원 + 흡수 연습 레벨(ID 유지).
+/// 목록 순서는 M-PR-01~19 번호순(진도 저장과 테스트 호환).
+/// 트리 표시 순서는 curriculum_progress_tree 의 명시 목록을 따른다.
 final middleProbabilitySkillLevels = [
   // ── 경우의 수 기초 ──────────────────────────────────────
-  _middlePr(1, '표로 세는 경우의 수', 'Counting with tables', 5.0),
-  _middlePr(2, '나무그림으로 세기', 'Tree diagrams', 5.5),
+  _middlePr(1, '사건과 경우의 수', 'Events and counting', 5.0),
+  _middlePr(2, '연습 · 나무그림으로 세기', 'Practice: tree diagrams', 5.5),
   _middlePr(3, '합의 법칙', 'Rule of sum', 5.5),
   _middlePr(4, '곱의 법칙', 'Rule of product', 6.0),
-  _middlePr(5, '순서 있게 뽑기', 'Ordered selections', 6.5),
-  _middlePr(6, '순서 없이 뽑기', 'Unordered selections', 7.0),
+  _middlePr(5, '한 줄로 세우기', 'Line arrangements', 6.5),
+  _middlePr(6, '대표 뽑기', 'Choosing representatives', 7.0),
   // ── 확률 기초 ──────────────────────────────────────────
   _middlePr(
     7,
-    '확률의 뜻',
-    'Meaning of probability',
+    '확률의 뜻과 성질',
+    'Meaning and properties of probability',
     5.5,
     category: OperationCategory.probability,
   ),
   _middlePr(
     8,
-    '주사위·동전 확률',
-    'Dice and coin probability',
+    '연습 · 주사위·동전 확률',
+    'Practice: dice and coin probability',
     6.0,
     category: OperationCategory.probability,
   ),
   _middlePr(
     9,
-    '카드·구슬 확률',
-    'Cards and marbles probability',
+    '연습 · 카드·구슬 확률',
+    'Practice: cards and marbles probability',
     6.5,
     category: OperationCategory.probability,
   ),
   _middlePr(
     10,
-    '여사건 확률',
-    'Complement probability',
+    '어떤 사건이 일어나지 않을 확률',
+    'Probability that an event does not occur',
     7.0,
     category: OperationCategory.probability,
   ),
   _middlePr(
     11,
-    '확률의 합',
-    'Probability of union',
+    '사건 A 또는 B가 일어날 확률',
+    'Probability of A or B',
     7.5,
     category: OperationCategory.probability,
   ),
   _middlePr(
     12,
-    '실생활 확률 판단',
-    'Real-world probability reasoning',
+    '연습 · 실생활 확률 판단',
+    'Practice: real-world probability reasoning',
     8.0,
     category: OperationCategory.probability,
   ),
   // ── 응용·종합 ──────────────────────────────────────────
-  _middlePr(13, '합·곱 혼합 경우의 수', 'Mixed sum-product counting', 8.0),
+  _middlePr(13, '연습 · 합·곱 혼합 경우의 수', 'Practice: mixed sum-product counting', 8.0),
   _middlePr(
     14,
-    '복합 실험·두 주사위',
-    'Compound experiments & two dice',
+    '두 사건이 동시에 일어날 확률',
+    'Probability of two events at once',
     8.5,
     category: OperationCategory.probability,
   ),
   _middlePr(
     15,
-    '경우의 수와 확률 종합',
-    'Counting & probability applications',
+    '경우의 수와 확률 종합 [기본 모의]',
+    'Counting and probability mock exam',
     9.0,
     category: OperationCategory.probability,
   ),
-  // 연속 뽑기, 기댓값
   _middlePr(
     16,
-    '복원·비복원 추출',
-    'With/without replacement',
+    '연속하여 꺼내는 경우의 확률',
+    'Probability of drawing in succession',
     8.5,
     category: OperationCategory.probability,
   ),
   _middlePr(
     17,
-    '기댓값 기초',
-    'Expected value basics',
+    '기댓값 — 실생활의 평균 [심화]',
+    'Expected value in daily life',
     9.0,
     category: OperationCategory.probability,
   ),
+  // ── 재구성에서 새로 둔 단원 ────────────────────────────────
+  _middlePr(18, '숫자 카드로 수 만들기', 'Making numbers with cards', 6.5),
+  _middlePr(19, '색칠하는 방법', 'Ways of coloring regions', 7.0),
 ];

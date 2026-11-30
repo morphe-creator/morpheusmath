@@ -1,0 +1,59 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "반지름 $4\\,\\mathrm{m}$인 원 위를 속력 $8\\,\\mathrm{m/s}$로 도는 물체의 가속도의 크기는?",
+  "options": [
+    "$2\\,\\mathrm{m/s^{2}}$",
+    "$8\\,\\mathrm{m/s^{2}}$",
+    "$64\\,\\mathrm{m/s^{2}}$",
+    "$0$",
+    "$16\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "⑤",
+  "solution": "$a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{64}{4}=16\\,\\mathrm{m/s^{2}}$이다. $\\omega=2\\,\\mathrm{rad/s}$로 $a=r\\omega^{2}$를 써도 같다.",
+  "distractor_reasons": "①각속도만 적었다. ②속력을 가속도에 적었다. ③$v^{2}$만 구했다. ④속력이 일정하면 가속도가 $0$이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $4\\,\\mathrm{m}$인 원 위를 속력 $8\\,\\mathrm{m/s}$로 도는 물체의 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "각속도만 적었다.",
+    "속력을 가속도에 적었다.",
+    "$v^{2}$만 구했다.",
+    "속력이 일정하면 가속도가 $0$이라고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": 4,
+      "v": 8
+    },
+    "params": {
+      "r": [
+        4,
+        5
+      ],
+      "v": [
+        8,
+        10
+      ],
+      "constraint": "v/r=2"
+    },
+    "answer_rule": "a=v^2/r"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

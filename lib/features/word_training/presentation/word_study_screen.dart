@@ -21,6 +21,7 @@ import 'package:morpheusmath/features/word_training/presentation/widgets/syn_ant
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_verb_forms_summary.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_priority_stars.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_study_font_scale.dart';
+import 'package:morpheusmath/features/word_training/presentation/widgets/prep_adverb_contrast_card.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 import 'package:morpheusmath/features/word_training/presentation/word_library_theme.dart';
 
@@ -354,6 +355,7 @@ class _WordStudyScreenState extends ConsumerState<WordStudyScreen> {
                     word: word,
                     wordGroup: _currentGroup,
                     affixIntro: _fullTheme?.affixIntro,
+                    conceptIntro: _fullTheme?.conceptIntro,
                     showAffixIntro: _wordIndex == 0,
                     themeId: widget.themeId,
                     gradeBand: _themeGrade,
@@ -491,6 +493,7 @@ class _StudyPanel {
     required this.word,
     this.wordGroup,
     this.affixIntro,
+    this.conceptIntro,
     this.showAffixIntro = false,
     required this.themeId,
     required this.gradeBand,
@@ -513,7 +516,8 @@ class _StudyPanel {
   final WordEntry word;
   final WordGroup? wordGroup;
   final WordAffixIntro? affixIntro;
-  /// 첫 단어 학습 단계에서만 접두·접미 도입 배너 표시
+  final WordAffixIntro? conceptIntro;
+  /// 첫 단어 학습 단계에서만 접두·접미·개념 도입 배너 표시
   final bool showAffixIntro;
   final String themeId;
   final GradeBand gradeBand;
@@ -670,7 +674,14 @@ class _StudyPanel {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // 접두·접미 시리즈 도입 (첫 단어·뜻 맞추기 단계)
+          // 개념·접두·접미 도입 (첫 단어·뜻 맞추기 단계)
+          if (step == _StudyStep.learnKorean &&
+              showAffixIntro &&
+              conceptIntro != null &&
+              !conceptIntro!.isEmpty) ...[
+            _affixIntroBanner(conceptIntro!),
+            SizedBox(height: metrics.sp(10)),
+          ],
           if (step == _StudyStep.learnKorean &&
               showAffixIntro &&
               affixIntro != null &&
@@ -689,6 +700,12 @@ class _StudyPanel {
           SizedBox(height: metrics.sp(12)),
           _studyExampleSection(useBlank: step == _StudyStep.recallEnglish),
           if (step == _StudyStep.learnKorean) ...[
+            SizedBox(height: metrics.sp(10)),
+            PrepAdverbContrastCard(
+              lemma: word.en,
+              pos: word.pos,
+              metrics: metrics,
+            ),
             SizedBox(height: metrics.sp(10)),
             _meaningStepContext(),
           ],
@@ -1059,6 +1076,11 @@ class _StudyPanel {
               ),
               SizedBox(height: metrics.sp(10)),
             ],
+            PrepAdverbContrastCard(
+              lemma: word.en,
+              pos: word.pos,
+              metrics: metrics,
+            ),
           ],
         ),
       ),
@@ -1070,31 +1092,39 @@ class _StudyPanel {
 
   Widget _wordMeaningOnlyDisplay() {
     return Center(
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          WordPriorityStars(priority: word.priority, size: metrics.sp(18)),
-          SizedBox(height: metrics.sp(6)),
-          Text(
-            word.en,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              color: Colors.white,
-              fontSize: metrics.fs(26),
-              fontWeight: FontWeight.bold,
+      child: SingleChildScrollView(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            WordPriorityStars(priority: word.priority, size: metrics.sp(18)),
+            SizedBox(height: metrics.sp(6)),
+            Text(
+              word.en,
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: metrics.fs(26),
+                fontWeight: FontWeight.bold,
+              ),
             ),
-          ),
-          SizedBox(height: metrics.sp(10)),
-          Text(
-            word.ko,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              color: WordLibraryPalette.goldLight,
-              fontSize: metrics.fs(20),
-              fontWeight: FontWeight.w800,
+            SizedBox(height: metrics.sp(10)),
+            Text(
+              word.ko,
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: WordLibraryPalette.goldLight,
+                fontSize: metrics.fs(20),
+                fontWeight: FontWeight.w800,
+              ),
             ),
-          ),
-        ],
+            SizedBox(height: metrics.sp(12)),
+            PrepAdverbContrastCard(
+              lemma: word.en,
+              pos: word.pos,
+              metrics: metrics,
+            ),
+          ],
+        ),
       ),
     );
   }

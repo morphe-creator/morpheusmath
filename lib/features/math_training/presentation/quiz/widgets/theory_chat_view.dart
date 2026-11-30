@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/widgets/box_aware_math_text.dart';
 import 'package:morpheusmath/features/math_training/domain/theory_chat_page.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/popup_figure_button.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/theory_scroll_more_hint.dart';
 
 /// 좌우 대화형 개념 쪽: 학생(왼쪽) · 선생님(오른쪽) 말풍선과
@@ -157,7 +158,9 @@ class TheoryChatView extends StatelessWidget {
   }
 
   Widget _figure(BuildContext context, TheoryChatTurn t) {
-    final ref = t.title.trim();
+    var ref = t.title.trim();
+    final isPopup = ref.startsWith('popup:');
+    if (isPopup) ref = ref.substring('popup:'.length).trim();
     Widget? child;
     if (ref.startsWith('asset:')) {
       child = Image.asset(
@@ -167,6 +170,9 @@ class TheoryChatView extends StatelessWidget {
       );
     } else if (ref.startsWith('__DIAGRAM:') && figureBuilder != null) {
       child = SizedBox(height: 260, child: figureBuilder!(ref));
+    }
+    if (isPopup) {
+      return PopupFigureButton(figureRef: ref, caption: t.text);
     }
     if (child == null) return const SizedBox.shrink();
     return Column(

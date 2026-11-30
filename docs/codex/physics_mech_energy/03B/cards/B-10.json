@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "실에 매달린 추가 양 끝 사이를 왕복할 때, 실의 장력이 가장 큰 위치는?",
+  "options": [
+    "양 끝",
+    "모든 위치에서 같다",
+    "장력은 항상 $0$이다",
+    "최하점",
+    "연직과 $60^{\\circ}$인 곳만"
+  ],
+  "answer": "④",
+  "solution": "최하점에서 속력이 가장 크고, 중력과 장력이 한 직선 위에 있으며 $F_{\\text{장력}}=mg+\\dfrac{mv^{2}}{L}$이다. 따라서 장력이 가장 크다.",
+  "distractor_reasons": "①양 끝에서 속력이 $0$이고, $F_{\\text{장력}}=mg\\cos\\theta$는 $mg$보다 작다. ②속력과 각이 바뀌므로 장력도 바뀐다. ③실이 추를 당기고 있다. ⑤그 각이 양 끝이면 장력은 최댓값이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "실에 매달린 추가 양 끝 사이를 왕복할 때, 실의 장력이 가장 큰 위치는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "양 끝에서 속력이 $0$이고, $F_{\\text{장력}}=mg\\cos\\theta$는 $mg$보다 작다.",
+    "속력과 각이 바뀌므로 장력도 바뀐다.",
+    "실이 추를 당기고 있다.",
+    "그 각이 양 끝이면 장력은 최댓값이 아니다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "질량을 무시할 수 있는 실로 이어진 두 물체에서, 실이 팽팽할 때 실이 양쪽 물체를 당기는 힘의 크기는 같다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "질량이 없는 실에서는 실 양끝의 장력 크기가 같다. 두 물체를 한 계로 보면 안쪽 장력은 서로 상쇄되고, 두 물체의 가속도 크기는 같다(실 길이가 변하지 않을 때).",
+  "distractor_reasons": "무거운 쪽 장력이 더 크다고 생각하지 않는다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량을 무시할 수 있는 실로 이어진 두 물체에서, 실이 팽팽할 때 실이 양쪽 물체를 당기는 힘의 크기는 같다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

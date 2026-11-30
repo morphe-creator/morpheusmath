@@ -1,0 +1,74 @@
+﻿{
+    "pool":  [
+                 {
+                     "sentenceIndex":  0,
+                     "wrongSentence":  "Currently, urban regeneration projects in degraded areas has been promoted as improving the wellbeing of residents and solving environmental injustice problems.",
+                     "correctPhrase":  "have been promoted as",
+                     "errorPhrase":  "has been promoted as",
+                     "explanation":  "[수일치] 주어 \u0027projects\u0027가 복수형이므로 \u0027have been\u0027이 맞고, \u0027has been\u0027은 수일치 오류입니다.",
+                     "gid":  "G02",
+                     "errorType":  "수일치"
+                 },
+                 {
+                     "sentenceIndex":  1,
+                     "wrongSentence":  "However, such environmental improvement in ethnic communities and/or low-income households can create an urban green space paradox.",
+                     "correctPhrase":  "environmental improvements in",
+                     "errorPhrase":  "environmental improvement in",
+                     "explanation":  "[수일치] 복수형 \u0027improvements\u0027에 대응하여 복수형 동사나 표현이 적합하며, 단수형 \u0027improvement\u0027는 문맥상 어울리지 않습니다.",
+                     "gid":  "G01",
+                     "errorType":  "수일치"
+                 },
+                 {
+                     "sentenceIndex":  3,
+                     "wrongSentence":  "By contrast, the cost of housing can rise, and residents may not able to afford the rent.",
+                     "correctPhrase":  "may not be able to afford",
+                     "errorPhrase":  "may not able to afford",
+                     "explanation":  "[조동사+have p.p.] 조동사 \u0027may\u0027 뒤에는 반드시 \u0027be able to\u0027 형태가 와야 합니다.",
+                     "gid":  "S04",
+                     "errorType":  "조동사+have p.p."
+                 },
+                 {
+                     "sentenceIndex":  3,
+                     "wrongSentence":  "By contrast, the cost of housing can rise, and residents might not be able to afford the rent.",
+                     "correctPhrase":  "may not be able to afford",
+                     "errorPhrase":  "might not be able to afford",
+                     "explanation":  "[조동사+have p.p.] 조동사 \u0027may\u0027 뒤에는 반드시 \u0027be able to\u0027 형태가 와야 합니다.",
+                     "gid":  "S04",
+                     "errorType":  "조동사+have p.p."
+                 },
+                 {
+                     "sentenceIndex":  4,
+                     "wrongSentence":  "This results in the exclusion or displacement of the poor neighbourhood\u0027s residents, who was intended to benefit from the ecosystem services provided by the new green space.",
+                     "correctPhrase":  "who were intended to benefit",
+                     "errorPhrase":  "who was intended to benefit",
+                     "explanation":  "[수일치] \u0027Residents\u0027에 맞춰 관계대명사 뒤 동사는 복수형 \u0027were\u0027로 써야 합니다.",
+                     "gid":  "G07",
+                     "errorType":  "수일치"
+                 },
+                 {
+                     "sentenceIndex":  5,
+                     "wrongSentence":  "In turn, the residents may only be able to afford live in a similar degraded neighbourhood to the one they left, with low access to green infrastructure.",
+                     "correctPhrase":  "to afford to live",
+                     "errorPhrase":  "to afford live",
+                     "explanation":  "[동명사/to부정사] \u0027afford\u0027 동사는 보통 \u0027to부정사\u0027와 함께 쓰이므로 \u0027to afford to live\u0027가 맞습니다.",
+                     "gid":  "G05",
+                     "errorType":  "동명사/to부정사"
+                 }
+             ],
+    "selectedIndices":  [
+                            0,
+                            1,
+                            3,
+                            4,
+                            5
+                        ],
+    "skipSentences":  [
+
+                      ],
+    "questions":  [
+
+                  ],
+    "bankVersion":  2,
+    "sentenceHash":  "50sl0z",
+    "sentenceCount":  6
+}

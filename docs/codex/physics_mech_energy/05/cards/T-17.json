@@ -1,0 +1,50 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "같은 $g$, 반지름 비가 $1:9$인 두 행성 표면의 탈출 속력 비는?",
+  "options": [
+    "$1:9$",
+    "$1:\\sqrt{3}$",
+    "$1:81$",
+    "$3:1$",
+    "$1:3$"
+  ],
+  "answer": "⑤",
+  "solution": "$v_{\\text{탈출}}=\\sqrt{2gR}$이고 $g$가 같으므로 비는 $\\sqrt{1}:\\sqrt{9}=1:3$이다.",
+  "distractor_reasons": "①$v_{\\text{탈출}}\\propto R$로 보았다. $\\propto\\sqrt{R}$이다. ②제곱근을 한 번 덜 취하였다. ③$R^{2}$에 비례한다고 보았다. ④비를 거꾸로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 $g$, 반지름 비가 $1:9$인 두 행성 표면의 탈출 속력 비는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v_{\\text{탈출}}\\propto R$로 보았다. $\\propto\\sqrt{R}$이다.",
+    "제곱근을 한 번 덜 취하였다.",
+    "$R^{2}$에 비례한다고 보았다.",
+    "비를 거꾸로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "R_ratio": 9
+    },
+    "params": {
+      "R_ratio": 9
+    },
+    "answer_rule": "vesc ratio = 1:3"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

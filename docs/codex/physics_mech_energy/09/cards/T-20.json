@@ -1,0 +1,76 @@
+{
+  "id": "T-20",
+  "printed_label": "T-20",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체의 상태가 A → B → C로 변할 때 부피 $V$와 절대 온도 $T$의 관계를 나타낸 것이다. A(온도 $T_{0}$, 부피 $V_{0}$) → B(온도 $2T_{0}$, 부피 $2V_{0}$)는 원점을 지나는 직선 위에 있고, B → C는 온도가 $2T_{0}$로 일정한 채 부피가 $V_{0}$로 줄어드는 과정이다. A의 압력을 $P_{0}$이라 할 때, 이 과정을 압력-부피 그래프로 옳게 나타낸 것은?",
+  "options": [
+    "A → B는 압력 $P_{0}$인 수평선, B → C는 부피 $2V_{0}$에서 압력이 커지는 수직선",
+    "A → B는 부피 $V_{0}$에서 압력이 커지는 수직선, B → C는 압력이 작아지는 곡선",
+    "A → B는 압력 $P_{0}$인 수평선, B → C는 압력이 $2P_{0}$까지 커지는 곡선",
+    "A → B는 압력 $P_{0}$인 수평선, B → C는 압력이 $\\dfrac{1}{2}P_{0}$까지 작아지는 곡선",
+    "A → B는 원점을 향하는 기울어진 직선, B → C는 압력 $2P_{0}$인 수평선"
+  ],
+  "answer": "③",
+  "solution": "A → B: $V\\propto T$이므로 압력이 일정한 과정이고 $P=P_{0}$이다. B → C: 온도가 일정하므로 $PV$가 일정하다. B의 $PV=2P_{0}V_{0}$이므로 부피가 $V_{0}$이 되면 압력은 $2P_{0}$이다. 그래서 A → B는 수평선, B → C는 압력이 커지는 곡선(등온 곡선)이다.",
+  "distractor_reasons": "①B → C는 부피가 줄어드는 과정인데 부피가 일정하다고 보았다. ②부피-온도 그래프에서 원점을 지나는 직선은 압력이 일정한 과정이다. ④온도가 일정할 때 부피가 줄면 압력은 커진다. ⑤부피-온도 그래프의 모양을 그대로 옮겼다.",
+  "kind": "선택",
+  "resource_id": "P-T20",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체의 상태가 A → B → C로 변할 때 부피 $V$와 절대 온도 $T$의 관계를 나타낸 것이다. A(온도 $T_{0}$, 부피 $V_{0}$) → B(온도 $2T_{0}$, 부피 $2V_{0}$)는 원점을 지나는 직선 위에 있고, B → C는 온도가 $2T_{0}$로 일정한 채 부피가 $V_{0}$로 줄어드는 과정이다. A의 압력을 $P_{0}$이라 할 때, 이 과정을 압력-부피 그래프로 옳게 나타낸 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "B → C는 부피가 줄어드는 과정인데 부피가 일정하다고 보았다.",
+    "부피-온도 그래프에서 원점을 지나는 직선은 압력이 일정한 과정이다.",
+    "온도가 일정할 때 부피가 줄면 압력은 커진다.",
+    "부피-온도 그래프의 모양을 그대로 옮겼다."
+  ],
+  "_fresh": true,
+  "choice_figs": [
+    "P-T20-2",
+    "P-T20-3",
+    "P-T20-1",
+    "P-T20-4",
+    "P-T20-5"
+  ],
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "conv": "VT→PV"
+    },
+    "params": {
+      "conv": "VT→PV"
+    },
+    "answer_rule": "V∝T isobaric, T const PV const"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T20.png",
+      "alt_text": "A → B → C의 부피-온도 그래프",
+      "caption": "부피-절대 온도 그래프. A(T₀, V₀) → B(2T₀, 2V₀)는 원점을 지나는 직선 위, B → C는 온도 2T₀로 일정하게 부피가 V₀로 줄어요.",
+      "sha256": "6bdb9a67c618f925d87eeb8f3bdce6d5418fcdd87637d09355a18d4c6660c88d",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T20.png",
+      "description": "부피-절대 온도 그래프. A(T₀, V₀) → B(2T₀, 2V₀)는 원점을 지나는 직선 위, B → C는 온도 2T₀로 일정하게 부피가 V₀로 줄어요.",
+      "given_conditions": "A → B → C의 부피-온도 그래프",
+      "construction_only": {},
+      "sha256": "6bdb9a67c618f925d87eeb8f3bdce6d5418fcdd87637d09355a18d4c6660c88d",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

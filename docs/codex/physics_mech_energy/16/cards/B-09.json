@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "기타 줄을 손가락으로 눌러 진동하는 부분의 길이를 짧게 하면 어떻게 되는가?",
+  "options": [
+    "파장이 길어져 낮은 소리가 난다",
+    "줄에서 파동의 속력이 0이 된다",
+    "진동수는 그대로이고 소리만 커진다",
+    "정상파가 생기지 않는다",
+    "파장이 짧아져 기본 진동수가 커지므로 높은 소리가 난다"
+  ],
+  "answer": "⑤",
+  "solution": "기본 진동의 파장은 $\\lambda=2l$이므로 $l$이 짧아지면 $\\lambda$가 짧아지고, 속력이 같으므로 $f=\\dfrac{v}{\\lambda}$가 커진다.",
+  "distractor_reasons": "①진동하는 길이가 짧아지면 파장도 짧아진다. ②속력은 줄의 팽팽한 정도로 정해진다. ③진동수가 바뀐다. ④짧은 줄에도 정상파가 생긴다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기타 줄을 손가락으로 눌러 진동하는 부분의 길이를 짧게 하면 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동하는 길이가 짧아지면 파장도 짧아진다.",
+    "속력은 줄의 팽팽한 정도로 정해진다.",
+    "진동수가 바뀐다.",
+    "짧은 줄에도 정상파가 생긴다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

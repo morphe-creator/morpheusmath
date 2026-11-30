@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "처음 길이가 같은 알루미늄 막대($\\alpha=2.4\\times 10^{-5}\\,\\mathrm{K^{-1}}$)와 철 막대($\\alpha=1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$)를 같은 온도만큼 가열하였다. 알루미늄 막대가 늘어난 길이는 철 막대의 몇 배인가?",
+  "options": [
+    "$\\dfrac{1}{2}$배",
+    "$1$배",
+    "$2$배",
+    "$4$배",
+    "$1.2$배"
+  ],
+  "answer": "③",
+  "solution": "$l_{0}$와 $\\Delta T$가 같으므로 $\\Delta l$은 $\\alpha$에 비례한다. $\\dfrac{2.4\\times 10^{-5}}{1.2\\times 10^{-5}}=2$이다.",
+  "distractor_reasons": "①비를 거꾸로 적었다. ②늘어난 길이가 물질과 관계없다고 보았다. ④선팽창 계수의 제곱에 비례한다고 보았다. ⑤두 계수의 차를 비로 읽었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "처음 길이가 같은 알루미늄 막대($\\alpha=2.4\\times 10^{-5}\\,\\mathrm{K^{-1}}$)와 철 막대($\\alpha=1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$)를 같은 온도만큼 가열하였다. 알루미늄 막대가 늘어난 길이는 철 막대의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "비를 거꾸로 적었다.",
+    "늘어난 길이가 물질과 관계없다고 보았다.",
+    "선팽창 계수의 제곱에 비례한다고 보았다.",
+    "두 계수의 차를 비로 읽었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

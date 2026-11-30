@@ -1,0 +1,72 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "질량이 $4\\,\\mathrm{kg}$인 물체에 오른쪽으로 $16\\,\\mathrm{N}$, 왼쪽으로 $4\\,\\mathrm{N}$이 작용한다. 가속도의 크기는?",
+  "options": [
+    "$5\\,\\mathrm{m\\,s^{-2}}$",
+    "$4\\,\\mathrm{m\\,s^{-2}}$",
+    "$12\\,\\mathrm{m\\,s^{-2}}$",
+    "$10\\,\\mathrm{m\\,s^{-2}}$",
+    "$3\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "⑤",
+  "solution": "알짜힘 $16-4=12\\,\\mathrm{N}$, $a=\\dfrac{12}{4}=3\\,\\mathrm{m\\,s^{-2}}$이다.",
+  "distractor_reasons": "①두 힘을 더한 뒤 나누었다. ②큰 힘만 넣고 나누었다. ③알짜힘만 구하고 나누지 않았다. ④$g$를 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량이 $4\\,\\mathrm{kg}$인 물체에 오른쪽으로 $16\\,\\mathrm{N}$, 왼쪽으로 $4\\,\\mathrm{N}$이 작용한다. 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 힘을 더한 뒤 나누었다.",
+    "큰 힘만 넣고 나누었다.",
+    "알짜힘만 구하고 나누지 않았다.",
+    "$g$를 답했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 4,
+      "F1": 16,
+      "F2": 4
+    },
+    "params": {
+      "m": {
+        "values": [
+          2,
+          3,
+          4
+        ]
+      },
+      "F1": {
+        "values": [
+          12,
+          16,
+          18
+        ]
+      },
+      "F2": {
+        "values": [
+          4,
+          6
+        ]
+      },
+      "constraint": "(F1-F2)/m 정수"
+    },
+    "answer_rule": "(F1-F2)/m"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "줄의 길이가 같을 때 줄을 더 팽팽하게 당기면 기본 진동수가 커진다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "줄을 팽팽하게 하면 줄에서 파동의 속력 $v$가 커진다. 파장은 줄의 길이로 정해지므로 $f=\\dfrac{v}{\\lambda}$가 커져 높은 소리가 난다.",
+  "distractor_reasons": "팽팽하게 해도 진동수는 그대로라고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "줄의 길이가 같을 때 줄을 더 팽팽하게 당기면 기본 진동수가 커진다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

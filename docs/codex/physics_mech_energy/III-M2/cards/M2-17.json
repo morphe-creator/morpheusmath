@@ -1,0 +1,45 @@
+{
+  "id": "M2-17",
+  "printed_label": "17",
+  "goal": "줄의 길이와 음의 높이",
+  "stem": "진동하는 길이가 $0.8\\,\\mathrm{m}$인 줄의 기본 진동수가 $200\\,\\mathrm{Hz}$이다. 줄에서 파동의 속력은 그대로 두고 진동하는 길이를 $0.5\\,\\mathrm{m}$로 하면 기본 진동수는?",
+  "options": [
+    "$125\\,\\mathrm{Hz}$",
+    "$320\\,\\mathrm{Hz}$",
+    "$200\\,\\mathrm{Hz}$",
+    "$512\\,\\mathrm{Hz}$",
+    "$640\\,\\mathrm{Hz}$"
+  ],
+  "answer": "②",
+  "solution": "$f=\\dfrac{v}{2l}$에서 $f$는 $l$에 반비례하므로 $200\\times\\dfrac{0.8}{0.5}=320\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①길이에 비례한다고 보았다. ③진동수가 그대로라고 보았다. ④길이 비를 제곱하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동하는 길이가 $0.8\\,\\mathrm{m}$인 줄의 기본 진동수가 $200\\,\\mathrm{Hz}$이다. 줄에서 파동의 속력은 그대로 두고 진동하는 길이를 $0.5\\,\\mathrm{m}$로 하면 기본 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "길이에 비례한다고 보았다.",
+    "진동수가 그대로라고 보았다.",
+    "길이 비를 제곱하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "16"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

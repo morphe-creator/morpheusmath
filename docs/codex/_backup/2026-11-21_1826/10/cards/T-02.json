@@ -1,0 +1,69 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "T-01의 열기관을 개선하여 흡수하는 열은 그대로 두고 방출하는 열을 $600\\,\\mathrm{J}$으로 줄였다. 개선한 열기관의 열효율은?",
+  "options": [
+    "$0.25$",
+    "$0.33$",
+    "$0.75$",
+    "$2$",
+    "$0.5$"
+  ],
+  "answer": "⑤",
+  "solution": "$e=1-\\dfrac{600}{1200}=0.5$이다. 같은 열에서 방출하는 열이 줄면 일이 늘어 열효율이 커진다.",
+  "distractor_reasons": "①개선 전 값을 적었다. ②방출한 열의 비율 감소분만 계산하였다. ③방출 열이 줄어든 비율을 더하였다. ④비를 거꾸로 구하였다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "T-01의 열기관을 개선하여 흡수하는 열은 그대로 두고 방출하는 열을 $600\\,\\mathrm{J}$으로 줄였다. 개선한 열기관의 열효율은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "개선 전 값을 적었다.",
+    "방출한 열의 비율 감소분만 계산하였다.",
+    "방출 열이 줄어든 비율을 더하였다.",
+    "비를 거꾸로 구하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "QL": 600
+    },
+    "params": {
+      "QL": 600
+    },
+    "answer_rule": "1-QL/QH"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "에너지 흐름도",
+      "caption": "열기관의 에너지 흐름: 흡수 1200 J, 일 300 J, 방출 900 J.",
+      "sha256": "611d84a35b2a57f076b0d418e6752e0f96a619bfe918730f3068abb409152db9",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "열기관의 에너지 흐름: 흡수 1200 J, 일 300 J, 방출 900 J.",
+      "given_conditions": "에너지 흐름도",
+      "construction_only": {},
+      "sha256": "611d84a35b2a57f076b0d418e6752e0f96a619bfe918730f3068abb409152db9",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

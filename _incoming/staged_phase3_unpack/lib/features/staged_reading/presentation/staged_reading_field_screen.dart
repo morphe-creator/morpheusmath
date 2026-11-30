@@ -1,0 +1,102 @@
+import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
+import 'package:morpheusmath/features/staged_reading/data/staged_reading_catalog.dart';
+import 'package:morpheusmath/features/staged_reading/data/staged_reading_models.dart';
+import 'package:morpheusmath/features/staged_reading/data/staged_reading_routes.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_scaffold.dart';
+
+/// 단계별 훈련 분야 선택. 지금은 철학만 열려 있다.
+class StagedReadingFieldScreen extends StatelessWidget {
+  const StagedReadingFieldScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final fields = StagedReadingCatalog.fields;
+    return StagedReadingScaffold(
+      title: '단계별 훈련',
+      body: ListView(
+        key: const ValueKey('staged-reading-field'),
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
+        children: [
+          const Text(
+            '읽고 싶은 분야를 고르세요.',
+            style: TextStyle(
+              color: SocialStudyChrome.inkSoft,
+              fontSize: 15,
+              height: 1.4,
+            ),
+          ),
+          const SizedBox(height: 16),
+          for (final field in fields) ...[
+            StagedReadingCard(
+              key: ValueKey('staged-reading-field-${field.id}'),
+              onTap: () => context.push(StagedReadingRoutes.fieldOf(field.id)),
+              child: _FieldTile(field: field),
+            ),
+            const SizedBox(height: 12),
+          ],
+          const Padding(
+            padding: EdgeInsets.only(top: 8),
+            child: Text(
+              '다른 분야는 곧 열려요.',
+              style: TextStyle(color: SocialStudyChrome.inkSoft),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _FieldTile extends StatelessWidget {
+  const _FieldTile({required this.field});
+
+  final StagedReadingField field;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: [
+        Container(
+          width: 52,
+          height: 52,
+          decoration: BoxDecoration(
+            color: SocialStudyChrome.paperDeep,
+            borderRadius: BorderRadius.circular(14),
+          ),
+          child: const Icon(
+            Icons.menu_book_outlined,
+            color: SocialStudyChrome.seal,
+            size: 28,
+          ),
+        ),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                field.labelKo,
+                style: const TextStyle(
+                  color: SocialStudyChrome.ink,
+                  fontWeight: FontWeight.w900,
+                  fontSize: 20,
+                ),
+              ),
+              const SizedBox(height: 4),
+              const Text(
+                '1단계부터 7단계까지 계단을 따라 읽어요.',
+                style: TextStyle(
+                  color: SocialStudyChrome.inkSoft,
+                  height: 1.4,
+                ),
+              ),
+            ],
+          ),
+        ),
+        const Icon(Icons.chevron_right, color: SocialStudyChrome.inkSoft),
+      ],
+    );
+  }
+}

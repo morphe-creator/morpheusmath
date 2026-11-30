@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "두 질점의 질량이 모두 $2$배가 되고 거리는 그대로일 때, 만유인력의 크기는 어떻게 되는가?",
+  "options": [
+    "$2$배가 된다",
+    "$8$배가 된다",
+    "$4$배가 된다",
+    "그대로이다",
+    "$\\dfrac{1}{4}$이 된다"
+  ],
+  "answer": "③",
+  "solution": "$F\\propto Mm$이므로 두 질량이 모두 $2$배가 되면 $F$는 $4$배가 된다.",
+  "distractor_reasons": "①질량 하나만 곱하였다. ②질량 세 개를 곱하였다. ④질량이 바뀌면 힘의 크기도 바뀐다. ⑤질량의 곱이 분모에 들어간다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "두 질점의 질량이 모두 $2$배가 되고 거리는 그대로일 때, 만유인력의 크기는 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량 하나만 곱하였다.",
+    "질량 세 개를 곱하였다.",
+    "질량이 바뀌면 힘의 크기도 바뀐다.",
+    "질량의 곱이 분모에 들어간다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "끓는 물에 담가 둔 금속 숟가락의 손잡이 끝까지 뜨거워지는 현상과 관계있는 열의 전달 방법은?",
+  "options": [
+    "대류",
+    "복사",
+    "증발",
+    "단열",
+    "전도"
+  ],
+  "answer": "⑤",
+  "solution": "금속 숟가락에서는 물질의 이동 없이 이웃한 입자 사이로 에너지가 전달된다. 이것이 전도이며, 금속은 열전도율이 커서 손잡이까지 빨리 뜨거워진다.",
+  "distractor_reasons": "①숟가락은 고체이므로 물질이 직접 흐르며 열을 전달하지 않는다. ②숟가락을 따라 열이 전달되는 것은 이웃한 입자 사이의 전달이다. ③증발은 상태 변화이다. ④단열은 열의 전달을 줄이는 것이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "끓는 물에 담가 둔 금속 숟가락의 손잡이 끝까지 뜨거워지는 현상과 관계있는 열의 전달 방법은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "숟가락은 고체이므로 물질이 직접 흐르며 열을 전달하지 않는다.",
+    "숟가락을 따라 열이 전달되는 것은 이웃한 입자 사이의 전달이다.",
+    "증발은 상태 변화이다.",
+    "단열은 열의 전달을 줄이는 것이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

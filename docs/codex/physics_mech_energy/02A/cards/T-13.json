@@ -1,0 +1,87 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "그림은 어느 포물선 운동의 수평 좌표 $x$와 연직 좌표 $y$를 시간에 따라 나타낸 것이다. 물체를 던진 속력의 수평 성분은? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "options": [
+    "$20\\,\\mathrm{m/s}$",
+    "$5\\,\\mathrm{m/s}$",
+    "$0$",
+    "$10\\,\\mathrm{m/s}$",
+    "$10\\sqrt{3}\\,\\mathrm{m/s}$"
+  ],
+  "answer": "④",
+  "solution": "그림의 $x$-$t$는 기울기가 일정한 직선이다. $t=2\\,\\mathrm{s}$일 때 $x=20\\,\\mathrm{m}$이면 $v_{x}=\\dfrac{20}{2}=10\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①처음 속력의 크기를 답했다. ②연직 처음 속력을 답했다. ③수평 운동을 없다고 보았다. ⑤$30^{\\circ}$ 문제의 값을 그대로 가져왔다.",
+  "kind": "선택",
+  "resource_id": "P-T13",
+  "function_domain": "",
+  "given_conditions": "그림은 어느 포물선 운동의 수평 좌표 $x$와 연직 좌표 $y$를 시간에 따라 나타낸 것이다. 물체를 던진 속력의 수평 성분은? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "처음 속력의 크기를 답했다.",
+    "연직 처음 속력을 답했다.",
+    "수평 운동을 없다고 보았다.",
+    "$30^{\\circ}$ 문제의 값을 그대로 가져왔다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "vx": 10,
+      "t_mark": 2,
+      "x_mark": 20
+    },
+    "params": {
+      "vx": [
+        10
+      ],
+      "t_mark": [
+        2
+      ],
+      "x_mark": [
+        20
+      ]
+    },
+    "answer_rule": "vx = x/t (등속)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T13.png",
+      "alt_text": "x=10t m, y=20-5t² m (수평 던지기).",
+      "caption": "x-t는 기울기 10 m/s인 직선(t=2 s에서 x=20 m). y-t는 높이 20 m에서 떨어지는 곡선.",
+      "sha256": "edbd18775cd838780bdfe18e7eb0994201c8e81690b613e283217cb03a50582d",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T13.png",
+      "description": "x-t는 기울기 10 m/s인 직선(t=2 s에서 x=20 m). y-t는 높이 20 m에서 떨어지는 곡선.",
+      "given_conditions": "x=10t m, y=20-5t² m (수평 던지기).",
+      "construction_only": {
+        "vx": 10,
+        "h": 20,
+        "t_mark": 2,
+        "x_mark": 20,
+        "g": 10
+      },
+      "sha256": "edbd18775cd838780bdfe18e7eb0994201c8e81690b613e283217cb03a50582d",
+      "question_refs": [
+        "T-13"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -79,7 +79,7 @@ class PhysicsTopicPages {
           '경사면을 내려오는 수레, 떨어지는 사과는 힘과 가는 방향이 같다. 속력이 커진다. '
           '위로 던진 공이 올라갈 때, 브레이크를 밟은 자동차는 힘이 가는 방향과 반대라 속력이 작아진다. '
           '방향을 꺾는 손이 아니니 속력 이야기만 남는다. F=ma 이름은 아직이다.',
-      illustAsset: 'assets/science/practice/net_force_three.png',
+      illustAsset: 'assets/science/practice/net_force_three.webp',
     ),
     ScienceDualPage(
       title: '5. 수직이면 방향만 변한다',
@@ -89,7 +89,7 @@ class PhysicsTopicPages {
           '힘이 옆에서 직각으로만 당기면, 빠르기를 더하거나 빼지 않고 길만 꺾는다. '
           '그래서 일정한 속력으로 원을 그릴 수 있다. 원의 중심 쪽으로 당기는 손이다. '
           '속력이 변한다고 단정하지 마라. 직각이면 방향의 이야기다.',
-      illustAsset: 'assets/science/practice/net_force_three.png',
+      illustAsset: 'assets/science/practice/net_force_three.webp',
     ),
     ScienceDualPage(
       title: '6. 비스듬하면 둘 다 변한다',
@@ -99,7 +99,7 @@ class PhysicsTopicPages {
           '힘에 나란한 조각은 속력을, 직각인 조각은 방향을 바꾼다. '
           '비스듬히 던진 공이 포물선을 그리는 까닭이다. '
           '왜 세 갈래로 나누냐면, 남는 손이 어느 쪽을 가리키느냐에 따라 바뀌는 이야기가 다르기 때문이다.',
-      illustAsset: 'assets/science/practice/net_force_three.png',
+      illustAsset: 'assets/science/practice/net_force_three.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -117,7 +117,7 @@ class PhysicsTopicPages {
       title: '1. 같은 줄에서',
       points: '힘을 한 줄에 놓고\n같은 방향은 더하고\n반대는 빼\n그걸 합성이라 해',
       story: '화살표를 같은 줄에 그려 봐. 앞으로 3, 또 앞으로 2면 앞으로 5. 앞으로 3, 뒤로 2면 앞으로 1.',
-      illustAsset: 'assets/science/practice/arrow_many.png',
+      illustAsset: 'assets/science/practice/arrow_many.webp',
     ),
     ScienceDualPage(
       title: '2. 같은 방향',
@@ -152,7 +152,7 @@ class PhysicsTopicPages {
       title: '5. 화살표로 다시',
       points: '긴 화살표가 센 힘\n합친 화살표 하나\n알짜힘과 같은 그림\n힘의 표시와 이어짐',
       story: '힘의 표시에서 배운 화살표를, 이제 하나로 합쳐. 그 하나가 남는 이야기야.',
-      illustAsset: 'assets/science/practice/force_12_4.png',
+      illustAsset: 'assets/science/practice/force_12_4.webp',
     ),
     ScienceDualPage(
       title: '6. 같은 줄 정리',
@@ -184,7 +184,7 @@ class PhysicsTopicPages {
           '힘의 합성은 여러 힘을 하나의 화살표로 바꾸어 읽는 방법이다. '
           '먼저 방향을 확인하고, 같은 방향이면 더하고 반대 방향이면 뺀다.',
       glossary: '합성힘: 여러 힘을 하나로 합쳐 나타낸 힘.',
-      illustAsset: 'assets/science/practice/force_12_4.png',
+      illustAsset: 'assets/science/practice/force_12_4.webp',
     ),
   ];
 
@@ -395,7 +395,7 @@ class PhysicsTopicPages {
           '창밖 가로수가 스칠 때마다 점이 위로 올라가. '
           '그 점들을 이으면 선이 된다. 그게 자리-시간 그림이야. '
           '실험 차의 위 칸에 있던 그 그림과 같아. 새 실험이 아니야.',
-      illustAsset: 'assets/science/practice/st_linear.png',
+      illustAsset: 'assets/science/practice/st_linear.webp',
       motionGraph: _xtUniform,
     ),
     ScienceDualPage(
@@ -411,7 +411,7 @@ class PhysicsTopicPages {
           '선의 높이가 지금 자리이고, 기울기가 지금 얼마나 빠른지다. 두 말을 섞지 마.',
       glossary: '기울기: 가로(시간)가 한 칸 갈 때 세로(자리)가 얼마나 오르나.\n'
           '자리-시간에서 그 기울기가 지금 속력이다.',
-      illustAsset: 'assets/science/practice/st_linear.png',
+      illustAsset: 'assets/science/practice/st_linear.webp',
       motionGraph: _xtUniform,
     ),
     ScienceDualPage(
@@ -424,7 +424,7 @@ class PhysicsTopicPages {
           '가로수가 같은 박자면, 자리-시간 선은 곧은 오름선이야. '
           '기울기가 그대로라 지금 빠름이 안 변해. 등속. '
           '휘는 선이나 가로로 누운 선과 바꿔 읽지 마.',
-      illustAsset: 'assets/science/practice/st_linear.png',
+      illustAsset: 'assets/science/practice/st_linear.webp',
       motionGraph: _xtUniform,
     ),
     ScienceDualPage(
@@ -437,7 +437,7 @@ class PhysicsTopicPages {
           '창밖 박자가 점점 촘촘해지면 선이 점점 가팔라져. 그게 휘는 선이야. '
           '옆 별 등가속의 장면. '
           '곧은 등속의 오름선으로 읽지 마. 기울기가 커지고 있으면 지금 빠름이 커지는 중이야.',
-      illustAsset: 'assets/science/practice/st_accel.png',
+      illustAsset: 'assets/science/practice/st_accel.webp',
       motionGraph: _xtAccel,
     ),
     ScienceDualPage(
@@ -463,7 +463,7 @@ class PhysicsTopicPages {
           '16 ÷ 2 = 8. 지금 빠름은 8 m/s. '
           '세로 숫자 16을 그대로 빠르기라 적으면 틀린다. 시간으로 나눠야 기울기다. '
           '5 s면 자리는 40 m. 40 ÷ 5 도 역시 8.',
-      illustAsset: 'assets/science/practice/st_linear.png',
+      illustAsset: 'assets/science/practice/st_linear.webp',
       motionGraph: _xtUniform,
     ),
     ScienceDualPage(
@@ -475,7 +475,7 @@ class PhysicsTopicPages {
       story:
           '선은 창밖의 박자를 종이에 옮긴 것이다. '
           '기울기를 가로수 스침으로 되돌리면, 이 별은 끝이다. 옆 별에서 속도-시간을 본다.',
-      illustAsset: 'assets/science/practice/st_linear.png',
+      illustAsset: 'assets/science/practice/st_linear.webp',
       motionGraph: _xtUniform,
     ),
   ];
@@ -503,7 +503,7 @@ class PhysicsTopicPages {
           '창밖 박자가 고르면, 세로 숫자가 그대로라 선이 가로로 평평해. '
           '박자가 점점 빨라지면, 세로가 올라가며 선이 기운다. '
           '실험 차의 옆 칸에 있던 그 그림과 같아.',
-      illustAsset: 'assets/science/practice/vt_uniform.png',
+      illustAsset: 'assets/science/practice/vt_uniform.webp',
       motionGraph: _vtUniform,
     ),
     ScienceDualPage(
@@ -519,7 +519,7 @@ class PhysicsTopicPages {
           '세로가 지금 빠름이고, 기울기가 그 빠름이 얼마나 불어나나다.',
       glossary: 'v-t 기울기: 가로(시간)가 한 칸 갈 때 세로(속력)가 얼마나 오르나.\n'
           '그게 가속도다. 자리-시간의 기울기(속력)와 다른 말.',
-      illustAsset: 'assets/science/practice/vt_a2.png',
+      illustAsset: 'assets/science/practice/vt_a2.webp',
       motionGraph: _vtAccel,
     ),
     ScienceDualPage(
@@ -535,7 +535,7 @@ class PhysicsTopicPages {
           '고르게 8 m/s 로 5 s 이면 아래가 직사각형이라 8 × 5 = 40 m.',
       glossary: 'v-t 넓이: 속력×시간의 칸. 고르면 직사각형. 불어나면 아래 직사각형+위 삼각형.\n'
           '그 칸이 옮긴 자리다.',
-      illustAsset: 'assets/science/practice/vt_uniform.png',
+      illustAsset: 'assets/science/practice/vt_uniform.webp',
       motionGraph: _vtUniform,
     ),
     ScienceDualPage(
@@ -548,7 +548,7 @@ class PhysicsTopicPages {
           '같은 창가다. 선이 가로로 평평하면 이미 빠른데 더 빨라지지는 않아. 등속. '
           '선이 곧게 오르면 매 초 같은 크기로 불어난다. 등가속. '
           '창밖이 빨리 스친다고 해서 꼭 더 빨라지고 있는 건 아니야.',
-      illustAsset: 'assets/science/practice/vt_a2.png',
+      illustAsset: 'assets/science/practice/vt_a2.webp',
       motionGraph: _vtAccel,
     ),
     ScienceDualPage(
@@ -564,7 +564,7 @@ class PhysicsTopicPages {
           '그 위, 불어난 빠름의 삼각형은 (16×8)/2=64 m. '
           '16+64=80 m. (2+18)/2×8 과 같은 80이다. '
           '18×8=144 는 칸을 큰 네모로만 센 함정이다.',
-      illustAsset: 'assets/science/practice/vt_a2.png',
+      illustAsset: 'assets/science/practice/vt_a2.webp',
     ),
     ScienceDualPage(
       title: '7. 빨라지다가 고른 박자',
@@ -577,7 +577,7 @@ class PhysicsTopicPages {
           '앞 칸은 삼각형 ½×4×12=24 m. 뒤 칸은 직사각형 12×4=48 m. '
           '더하면 72 m. 12를 거리라 적거나 12×8=96 하면 칸을 안 센 것이다. '
           '같은 창밖을 직사각형+삼각형으로 세는 버릇이면, 사다리꼴 80도 16+64로 열린다.',
-      illustAsset: 'assets/science/practice/vt_then_coast.png',
+      illustAsset: 'assets/science/practice/vt_then_coast.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -588,7 +588,7 @@ class PhysicsTopicPages {
       story:
           '같은 창밖을 두 그림으로 읽는다. 자리-시간은 기울기가 빠름, 속도-시간은 넓이가 이동. '
           '사다리꼴 80은 16+64. 두 선을 바꿔 부르지 않으면 이 별은 끝이다.',
-      illustAsset: 'assets/science/practice/vt_uniform.png',
+      illustAsset: 'assets/science/practice/vt_uniform.webp',
       motionGraph: _vtUniform,
     ),
   ];
@@ -1038,7 +1038,7 @@ class PhysicsTopicPages {
           '같은 손을 넓은 널빤지에 주면 나무가 거의 안 들어간다. '
           '힘이 사라진 게 아니다. 면적이 나눠 먹어서 한 칸이 약해진 것이다. '
           '눈 위에 눕으면 덜 빠지고 발끝으로 서면 푹 들어가는 것도 같은 이유다.',
-      illustAsset: 'assets/science/practice/pressure_area.png',
+      illustAsset: 'assets/science/practice/pressure_area.webp',
     ),
     ScienceDualPage(
       title: '3. 기체는 벽에 부딪혀 민다',
@@ -1386,7 +1386,7 @@ class PhysicsTopicPages {
           '점 A는 가로 1 → 세로 4, 점 B는 가로 2 → 세로 2. '
           '칸이 넓어지니 충돌이 드물어 세로가 낮아진 것이다. '
           '곱을 계산하는 일이 아니라, 가로를 넣고 세로를 읽는 시소다.',
-      illustAsset: 'assets/science/practice/boyle_pv.png',
+      illustAsset: 'assets/science/practice/boyle_pv.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -1455,7 +1455,7 @@ class PhysicsTopicPages {
           '점 C는 가로 1 → 세로 1, 점 D는 가로 3 → 세로 3. '
           '활기가 커지니 뚜껑이 밀려 세로가 높아진 것이다. '
           '절대온도 곱이 아니라, 가로를 넣고 세로를 읽는 같이 감이다.',
-      illustAsset: 'assets/science/practice/charles_vt.png',
+      illustAsset: 'assets/science/practice/charles_vt.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -1783,7 +1783,7 @@ class PhysicsTopicPages {
           '입자가 더 세게 흔들리면 서로 밀어내듯 사이가 멀어진다. 그래서 더워지면 부피가 늘어나는 쪽이 보통이다. '
           '뜨거운 물체가 식을 때에는 움직임이 둔해지고 사이가 다시 가까워진다. '
           '‘온도가 높을수록 입자가 가깝다’는 말은 뒤집힌 것이다.',
-      illustAsset: 'assets/science/practice/heat_particles.png',
+      illustAsset: 'assets/science/practice/heat_particles.webp',
     ),
     ScienceDualPage(
       title: '3. 온도와 열은 다른 말',
@@ -1877,7 +1877,7 @@ class PhysicsTopicPages {
           '국이 위아래로 섞이는 것은 대류, '
           '창가 햇볕은 복사다. '
           '이름을 먼저 외우지 말고, 무엇이 흔들림을 넘기는지·무엇이 자리를 바꾸는지·무엇이 공간을 건너는지 읽어라.',
-      illustAsset: 'assets/science/practice/heat_three_paths.png',
+      illustAsset: 'assets/science/practice/heat_three_paths.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -1939,7 +1939,7 @@ class PhysicsTopicPages {
           '붙어 있으니 직선으로 못 가고, 덜 늘어나는 금속 쪽으로 휜다. '
           '그래서 바이메탈이 스위치를 밀거나 당길 수 있다. '
           '휘는 마법이 아니라, 늘어남이 달라서 생기는 몸짓이다.',
-      illustAsset: 'assets/science/practice/heat_bimetal.png',
+      illustAsset: 'assets/science/practice/heat_bimetal.webp',
     ),
     ScienceDualPage(
       title: '요약',

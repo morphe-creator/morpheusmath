@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던질 때, 처음 수평 속력 $v_{0x}$의 크기는?",
+  "options": [
+    "$10\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "④",
+  "solution": "$v_{0x}=v_{0}\\cos 30^{\\circ}=20\\times\\dfrac{\\sqrt{3}}{2}=10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "①$v_{0}\\sin 30^{\\circ}$를 답했다. ②각을 무시했다. ③$\\sqrt{3}$만 곱했다. ⑤$45^{\\circ}$ 값을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던질 때, 처음 수평 속력 $v_{0x}$의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v_{0}\\sin 30^{\\circ}$를 답했다.",
+    "각을 무시했다.",
+    "$\\sqrt{3}$만 곱했다.",
+    "$45^{\\circ}$ 값을 썼다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

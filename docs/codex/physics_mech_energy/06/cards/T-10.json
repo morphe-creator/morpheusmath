@@ -1,0 +1,50 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "연직 위로 가속하는 엘리베이터 안에서 가로로 진행하는 빛의 경로가 아래로 휘어 보인다. 등가 원리로 이어서 말할 수 있는 것으로 옳은 것은?",
+  "options": [
+    "빛은 질량이 없으므로 실제 중력 근처에서는 직선으로만 간다",
+    "이 휘어짐은 공기가 빛을 꺾기 때문에만 생긴다",
+    "빛의 경로는 엘리베이터가 가속할 때만 휘고, 중력과는 무관하다",
+    "시공간은 언제나 평평하고, 휘어짐은 착시일 뿐이다",
+    "중력 근처에서도 빛의 경로가 휘어진다"
+  ],
+  "answer": "⑤",
+  "solution": "가속 방에서 빛이 휘어 보이고, 그 방과 중력을 구별할 수 없다면, 중력 근처에서도 빛의 경로가 휘어진다고 보아야 한다. 이를 시공간이 휘어진다는 말로 기초적으로 설명한다.",
+  "distractor_reasons": "①등가 원리를 쓰면 중력 근처에서도 휘어진다고 보아야 한다. ②가속되는 방에서는 공기가 없어도 경로가 휘어 보인다. ③등가 원리의 핵심은 두 상황을 구별할 수 없다는 것이다. ④이 단원에서는 질량이 있는 곳 주위로 시공간이 휜다고 기초적으로 설명한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "연직 위로 가속하는 엘리베이터 안에서 가로로 진행하는 빛의 경로가 아래로 휘어 보인다. 등가 원리로 이어서 말할 수 있는 것으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "등가 원리를 쓰면 중력 근처에서도 휘어진다고 보아야 한다.",
+    "가속되는 방에서는 공기가 없어도 경로가 휘어 보인다.",
+    "등가 원리의 핵심은 두 상황을 구별할 수 없다는 것이다.",
+    "이 단원에서는 질량이 있는 곳 주위로 시공간이 휜다고 기초적으로 설명한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "light": true
+    },
+    "params": {
+      "light": true
+    },
+    "answer_rule": "light bends in gravity too"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

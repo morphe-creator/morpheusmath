@@ -1,0 +1,50 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "부피가 일정한 용기에 든 기체의 일부가 빠져나가, 온도는 그대로인 채 압력이 $3\\times 10^{5}\\,\\mathrm{Pa}$에서 $2\\times 10^{5}\\,\\mathrm{Pa}$로 낮아졌다. 용기에 남은 기체의 양은 처음의 몇 배인가?",
+  "options": [
+    "$\\dfrac{1}{3}$배",
+    "$\\dfrac{3}{2}$배",
+    "$\\dfrac{2}{3}$배",
+    "$1$배",
+    "$\\dfrac{4}{9}$배"
+  ],
+  "answer": "③",
+  "solution": "$V$와 $T$가 일정하면 $n\\propto P$이다. 남은 양은 처음의 $\\dfrac{2}{3}$배이다.",
+  "distractor_reasons": "①빠져나간 양을 남은 양으로 보았다. ②비를 거꾸로 적용하였다. ④기체의 양과 압력이 관계없다고 보았다. ⑤압력 비를 제곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "부피가 일정한 용기에 든 기체의 일부가 빠져나가, 온도는 그대로인 채 압력이 $3\\times 10^{5}\\,\\mathrm{Pa}$에서 $2\\times 10^{5}\\,\\mathrm{Pa}$로 낮아졌다. 용기에 남은 기체의 양은 처음의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "빠져나간 양을 남은 양으로 보았다.",
+    "비를 거꾸로 적용하였다.",
+    "기체의 양과 압력이 관계없다고 보았다.",
+    "압력 비를 제곱하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "P2": 2
+    },
+    "params": {
+      "P2": 2
+    },
+    "answer_rule": "n ∝ P"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

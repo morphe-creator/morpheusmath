@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "앞 문항과 같은 조건에서 최하점의 속력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$5\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\,\\mathrm{m\\,s^{-1}}$",
+    "$2.5\\,\\mathrm{m\\,s^{-1}}$",
+    "$5\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "⑤",
+  "solution": "$v=\\sqrt{2gh}=\\sqrt{50}=5\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "①최하점에서 멈춘다고 보았다. ②$\\sqrt{2gh}$의 계수를 빠뜨렸다. ③$h=L$로 계산했다. ④높이를 속력으로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "앞 문항과 같은 조건에서 최하점의 속력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최하점에서 멈춘다고 보았다.",
+    "$\\sqrt{2gh}$의 계수를 빠뜨렸다.",
+    "$h=L$로 계산했다.",
+    "높이를 속력으로 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

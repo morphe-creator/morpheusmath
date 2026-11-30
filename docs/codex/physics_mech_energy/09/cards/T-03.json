@@ -1,0 +1,69 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체가 A $(1\\times 10^{-3}\\,\\mathrm{m^{3}},\\ 1\\times 10^{5}\\,\\mathrm{Pa})$ → B $(1\\times 10^{-3}\\,\\mathrm{m^{3}},\\ 3\\times 10^{5}\\,\\mathrm{Pa})$ → C $(3\\times 10^{-3}\\,\\mathrm{m^{3}},\\ 3\\times 10^{5}\\,\\mathrm{Pa})$로 변하는 과정이다. A → B → C 동안 기체가 외부에 한 일은?",
+  "options": [
+    "$200\\,\\mathrm{J}$",
+    "$800\\,\\mathrm{J}$",
+    "$600\\,\\mathrm{J}$",
+    "$0\\,\\mathrm{J}$",
+    "$900\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "A → B는 부피가 일정하므로 일이 0이다. B → C는 $3\\times 10^{5}\\times 2\\times 10^{-3}=600\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①B → C의 압력을 $1\\times 10^{5}\\,\\mathrm{Pa}$로 보았다. ②A → B에서도 일을 한다고 보았다. ④처음과 나중의 압력만 비교하였다. ⑤나중 부피 전체를 곱하였다.",
+  "kind": "선택",
+  "resource_id": "P-T03",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체가 A $(1\\times 10^{-3}\\,\\mathrm{m^{3}},\\ 1\\times 10^{5}\\,\\mathrm{Pa})$ → B $(1\\times 10^{-3}\\,\\mathrm{m^{3}},\\ 3\\times 10^{5}\\,\\mathrm{Pa})$ → C $(3\\times 10^{-3}\\,\\mathrm{m^{3}},\\ 3\\times 10^{5}\\,\\mathrm{Pa})$로 변하는 과정이다. A → B → C 동안 기체가 외부에 한 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "B → C의 압력을 $1\\times 10^{5}\\,\\mathrm{Pa}$로 보았다.",
+    "A → B에서도 일을 한다고 보았다.",
+    "처음과 나중의 압력만 비교하였다.",
+    "나중 부피 전체를 곱하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "path": "ABC"
+    },
+    "params": {
+      "path": "ABC"
+    },
+    "answer_rule": "area under BC"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T03.png",
+      "alt_text": "A→B 등적, B→C 등압",
+      "caption": "A(1×10⁻³ m³, 1×10⁵ Pa) → B(1×10⁻³ m³, 3×10⁵ Pa) → C(3×10⁻³ m³, 3×10⁵ Pa) 과정의 압력-부피 그래프.",
+      "sha256": "ded190dba0d8c26cb3f10148b5487f89c3c1cfc6bfcd54b7fd7de6444e464c4b",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "A(1×10⁻³ m³, 1×10⁵ Pa) → B(1×10⁻³ m³, 3×10⁵ Pa) → C(3×10⁻³ m³, 3×10⁵ Pa) 과정의 압력-부피 그래프.",
+      "given_conditions": "A→B 등적, B→C 등압",
+      "construction_only": {},
+      "sha256": "ded190dba0d8c26cb3f10148b5487f89c3c1cfc6bfcd54b7fd7de6444e464c4b",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

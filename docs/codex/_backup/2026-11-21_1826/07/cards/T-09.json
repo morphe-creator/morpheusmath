@@ -1,0 +1,52 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "어떤 금속 막대를 $40\\,\\mathrm{K}$ 가열하였더니 길이가 $2.4\\,\\mathrm{mm}$ 늘어났다. 같은 막대를 처음 온도에서 $100\\,\\mathrm{K}$ 가열하면 늘어나는 길이는?",
+  "options": [
+    "$2.4\\,\\mathrm{mm}$",
+    "$0.96\\,\\mathrm{mm}$",
+    "$6.0\\,\\mathrm{mm}$",
+    "$4.8\\,\\mathrm{mm}$",
+    "$15\\,\\mathrm{mm}$"
+  ],
+  "answer": "③",
+  "solution": "같은 막대에서 $\\Delta l$은 $\\Delta T$에 비례한다. $2.4\\times\\dfrac{100}{40}=6.0\\,\\mathrm{mm}$이다.",
+  "distractor_reasons": "①온도 변화와 관계없다고 보았다. ②비를 거꾸로 곱하였다. ④$80\\,\\mathrm{K}$로 계산하였다. ⑤온도 변화의 제곱에 비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "어떤 금속 막대를 $40\\,\\mathrm{K}$ 가열하였더니 길이가 $2.4\\,\\mathrm{mm}$ 늘어났다. 같은 막대를 처음 온도에서 $100\\,\\mathrm{K}$ 가열하면 늘어나는 길이는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "온도 변화와 관계없다고 보았다.",
+    "비를 거꾸로 곱하였다.",
+    "$80\\,\\mathrm{K}$로 계산하였다.",
+    "온도 변화의 제곱에 비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "dT1": 40,
+      "dT2": 100
+    },
+    "params": {
+      "dT1": 40,
+      "dT2": 100
+    },
+    "answer_rule": "proportional to dT"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

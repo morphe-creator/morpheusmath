@@ -1,0 +1,54 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "$10\\,^{\\circ}\\mathrm{C}$의 물 $2\\,\\mathrm{kg}$에 $70\\,^{\\circ}\\mathrm{C}$의 물을 섞어 $30\\,^{\\circ}\\mathrm{C}$의 물을 만들려고 한다. 필요한 $70\\,^{\\circ}\\mathrm{C}$의 물의 질량은? (외부와의 열 출입은 무시한다.)",
+  "options": [
+    "$2\\,\\mathrm{kg}$",
+    "$1\\,\\mathrm{kg}$",
+    "$4\\,\\mathrm{kg}$",
+    "$0.5\\,\\mathrm{kg}$",
+    "$1.5\\,\\mathrm{kg}$"
+  ],
+  "answer": "②",
+  "solution": "$m\\times c\\times(70-30)=2\\times c\\times(30-10)$에서 $40m=40$, $m=1\\,\\mathrm{kg}$이다.",
+  "distractor_reasons": "①같은 질량을 섞으면 된다고 보았다. ③온도 차의 비를 거꾸로 적용하였다. ④비를 두 번 적용하였다. ⑤온도 차를 잘못 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$10\\,^{\\circ}\\mathrm{C}$의 물 $2\\,\\mathrm{kg}$에 $70\\,^{\\circ}\\mathrm{C}$의 물을 섞어 $30\\,^{\\circ}\\mathrm{C}$의 물을 만들려고 한다. 필요한 $70\\,^{\\circ}\\mathrm{C}$의 물의 질량은? (외부와의 열 출입은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 질량을 섞으면 된다고 보았다.",
+    "온도 차의 비를 거꾸로 적용하였다.",
+    "비를 두 번 적용하였다.",
+    "온도 차를 잘못 계산하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "T1": 10,
+      "T2": 70,
+      "Tf": 30
+    },
+    "params": {
+      "T1": 10,
+      "T2": 70,
+      "Tf": 30
+    },
+    "answer_rule": "m*40=2*20"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

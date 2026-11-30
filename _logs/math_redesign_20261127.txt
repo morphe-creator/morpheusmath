@@ -1,0 +1,108 @@
+수학 초등 학습소 명칭 변경 및 검토 로그 (Asia/Seoul)
+작성: 2026-11-27 16:32:56
+
+[백업]
+C:\Users\janghwi\StudioProjects\morpheusmath\_backup\math_redesign_20261127\
+- lib\features\main\presentation\classroom_hub_screen.dart
+- lib\features\math_training\elementary\presentation\elem_lab_entry_screen.dart
+- test\classroom_social_board_test.dart
+- test\elementary_lab_entry_test.dart
+
+[즉시 적용] 사용자 표시 라벨만 변경. 식별자·파일명·진도 키(elem_course_v1, 단원/트리/단계 id)는 유지.
+- classroom_hub_screen.dart:196  label: '초등연산학습소' → '초등 학습소'
+- elem_lab_entry_screen.dart:20  title: '초등연산학습소' → '초등 학습소'
+  (같은 파일 1행 주석의 표시명도 맞춤)
+- test\classroom_social_board_test.dart, test\elementary_lab_entry_test.dart 의 find.text/tap/테스트명 동기화
+- 남긴 것: quiz_right_chalkboard_panel.dart:94 주석('초등 연산학습소에서는…') — 화면 문구 아님, 식별자 아님
+
+[flutter analyze] 2026-11-27, 187.9s, --no-pub
+- error 0, warning 0, info 1002 (기존 이슈. 수정 파일에는 이슈 없음)
+- 도구 종료코드 1은 info 집계 때문. 오류 0건 확인.
+
+[flutter test] 관련 2개 파일, 10 passed, TEST_EXIT=0
+- test/classroom_social_board_test.dart
+- test/elementary_lab_entry_test.dart
+
+[조사 핵심 수치] 초등 학습소 개념 화면 그림 사용(4~6학년)
+개념 화면(intro+talk+core+check) 410장 중 figure 있는 화면 140장(34%).
+talk만 200장 중 76장(38%). coreScreen 헬퍼는 그림 인자가 없어 항상 빈 그림칸.
+응용 트리 appliedTree 36개 중 figure 지정 9개(25%). 초5 1학기는 6개 모두 없음.
+초1~2 ElemScreen은 파일별로 그림 비율이 대략 70~90%로 높음.
+
+[확정된 고학년 개념 2단 구성] (t2230u)
+1) 호롱이가 기본 구성·원리를 먼저 설명·제시
+2) 이어서 오해하기 쉬운 부분을 호롱이·학생 대화로 짚음
+이 흐름을 이후 파서·데이터 구조·시범 단원 개선의 기본 골격으로 둔다.
+
+커밋·flutter run/install은 하지 않음.
+
+------------------------------------------------------------
+트리 입장 화면 개선 (Asia/Seoul) 작성: 2026-11-27 17:32:51
+
+[백업] C:\Users\janghwi\StudioProjects\morpheusmath\_backup\math_redesign_20261127_tree\
+
+[구현] lib\features\math_training\elementary\presentation\elem_course_screen.dart
+- 학기별 원형 노드 트리(아래 단원명, 위 별 0~3). 별은 표시만 하며 elem_course_v1 키는 유지.
+- 노드를 누르면 시트에서 해당 단원 트리의 개념정리·유형 예제·연산·문장제 단계로 진입.
+- 가로·세로 스크롤바(전용 ScrollController). 기존 단계 버튼 키 유지.
+- 진도·ID 변경 없음.
+
+[테스트 수정] elementary_upper_kit.dart(openElemUnitSheet), elementary_course_screens_test.dart, elementary_grade2_screens_test.dart, elementary_question_count_test.dart
+[새 테스트] test\elementary_course_tree_entry_test.dart
+
+[flutter analyze] 수정 파일 No issues found, error 0
+[flutter test] 모두 통과
+- 새 트리 입장 테스트 + course/lab/question_count/grade2 + grade3~6 screens (이 묶음 43 passed, 앞서 lab/question_count/grade2 포함 관련 테스트 전부 통과)
+
+[예시문] _logs\elem_g5_mix_concept_sample.md (초5 자연수의 혼합 계산, 2단 구성)
+
+커밋·flutter run/install 하지 않음.
+[2026-11-27 18:21:30 Asia/Seoul] 초5 혼합 계산 원고 반영 + 자동 파서·2단 화면
+- 백업: _backup\math_redesign_20261127_parser\
+- 원고: docs\elementary_concepts\ (drafts\ 는 앱 미반영). 고친 뒤 dart run tool/sync_elem_concepts.dart
+- 생성: lib\features\math_training\elementary\data\elem_concept_sources.g.dart, assets\elementary_concepts\
+- 파서: domain\elem_concept_markdown.dart, data\elem_concept_book.dart, data\elem_concept_figures.dart
+- 2단 화면: 핵심이 있으면 왼쪽 핵심 고정, 오른쪽 설명·오개념+그림. 핵심이 없으면 기존 대화+그림. 빈 칸 "그림이 없어요." 제거
+- 반영: 초5-혼합-01·02만 manuscriptTree로 교체. 단계 ID·elem_course_v1·응용 트리 유지. 곱셈 먼저 이유(한 덩어리) 포함
+- 다음 단원 초안(미반영): docs\elementary_concepts\drafts\g5-factor.md, _logs\elem_g5_factor_concept_draft.md (g5-factor, 초5-약배-01·02)
+- flutter analyze(변경 파일) 0 issues
+- flutter test elementary*_test.dart exit=0 (elementary_upper_kit.dart는 helper라 제외)
+- git commit / flutter run 하지 않음
+[2026-11-28 00:41:38 Asia/Seoul] 칠판형 스텝 개념 화면 + 초5 혼합 계산 단계 입력
+- 백업: _backup\math_redesign_20261127_step_board\
+- 화면: 왼쪽 칠판(식·규칙·그림), 오른쪽 호롱이 대사+키패드/선택. 아래는 페이지 숫자 대신 Step 1… 칩. 제목 중복 제거.
+- 단계 입력: 중간답을 이어서 입력. 오답 시 힌트, 최대 3회, 3회 실패 시 정답·풀이 후 다음 가능.
+- 반영: 초5-혼합-01·02만. 단계 ID·elem_course_v1·응용 트리 유지. 초1·초2 기존 화면 호환.
+- 원고: docs\elementary_concepts\g5-mix.md 를 ## Step 형식으로 확장. dart run tool/sync_elem_concepts.dart 로 반영. README 갱신.
+- 임시 파일(_tmp_step_board, 번들, apply_step_board.js) 정리.
+- flutter analyze(변경 파일) 0 issues
+- flutter test test/elementary*_test.dart 169개 모두 통과
+- git commit / flutter run 하지 않음
+[2026-11-28 01:48:35 Asia/Seoul] 스텝 화면 종이 카드 복원 + 호롱이 프로필 + 전체 식 유지 (t2253u)
+- 백업: _backup\math_redesign_20261127_step_polish\
+- 왼쪽: 초록 칠판 디자인을 걷고 기존 EyPaperCard·EyChrome 종이 카드 스타일로 복원. 정보 판 구조·여백은 유지. 키 elem-chalkboard 유지.
+- 오른쪽: ElemBubble + ElemHollongAvatar(동그란 프로필) 복원. 텍스트 라벨만 두지 않음.
+- 중간 계산: Step 안 전체 식(칠판/boardExpr)을 상단에 고정. 같은 식이면 완료 줄(① …)과 현재 계산 줄을 누적. 새 칠판 식이 나오면 이력 초기화.
+- 좁은 화면: 숫자 키패드 2줄(1–5 / 6–0), 오른쪽·왼쪽 스크롤. 640×360·560×320 오버플로우 검사 추가.
+- 수정: lib\features\math_training\elementary\presentation\elem_step_concept_view.dart, test\elementary_mix_concept_screen_test.dart
+- flutter analyze --no-pub (변경 파일) 0 issues
+- flutter test test/elementary*_test.dart 32파일 172개 모두 통과
+- git commit / flutter run 하지 않음
+[2026-11-28 02:06:12 Asia/Seoul] 인포그래픽 전용 Step 분리 + 연습 화면 그림/연습장 전환 (t2257u, t2258u)
+- 백업: _backup\math_redesign_20261127_figure_pad\
+- 기기 캡처(R3CW10NYYET): 초5-혼합-01 Step 3 계산 중에 mix01_compare가 식·중간 계산 줄 아래에 작게 줄어 보임.
+- 개념: 계산 Step에서 그림을 빼고, 초5-혼합-01 Step 4(mix01_compare), 초5-혼합-02 Step 2(mix02_flow)·Step 5(mix02_compare)에서 왼쪽 판 전체로 크게 보여주고 오른쪽 호롱이가 해설. 계산 줄이 있는 동안 그림은 숨김.
+- 원고 동기화: dart run tool/sync_elem_concepts.dart (g5-mix.md)
+- 연습 화면: ElemFigurePanel에 그림/연습장 전환. 그림 있으면 기본 그림+전환, 없으면 연습장만. 문항이 바뀌면 필기 초기화·탭 자동 전환. 새 위젯 elem_scratch_pad.dart (펜·지우개·되돌리기·지우기, 종이 톤).
+- 수정: elem_step_concept_view.dart, elem_widgets.dart, elem_scratch_pad.dart(신규), elem_concept_figures.dart, docs\elementary_concepts\g5-mix.md, README.md, 생성 파일, 기존 테스트 인덱스만 맞춤.
+- flutter analyze --no-pub (변경 파일) 0 issues
+- flutter test test/elementary_concept_markdown_test.dart, test/elementary_mix_concept_screen_test.dart 통과 (요청에 따라 전체 초등 스위트는 생략)
+- git commit / flutter run 하지 않음
+
+=== 2026-11-28 초등 페이지 템플릿 (T-26) ===
+백업: _backup\elem_page_templates_20261128 (수정 전 원본과 해시 동일 확인)
+새 파일: lib/.../elementary/domain/elem_page_types.dart
+새 폴더: lib/.../elementary/presentation/page_templates/ (README, template, registry, intro, dialogue, infographic, compare, motion, sfx)
+수정: elem_concept_markdown.dart(형식·인트로 파서/검증), elem_lesson.dart(type, fields), elem_step_concept_view.dart(레지스트리·애니메이션),
+      tool/sync_elem_concepts.dart(원고 검증 후 반영), docs/elementary_concepts/g5-mix.md(인트로+형식), docs README, 테스트 2개(Step 번호 +1, 신규 케이스)
+검증: flutter analyze 변경 파일 No issues / sync 스크립트 OK (오류 케이스는 반영 안 하고 종료 확인) / 테스트 2개 파일 통과

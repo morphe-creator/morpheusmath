@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "질량이 같은 물체 A, B에 같은 양의 열을 가하였다. A의 비열이 B의 2배일 때, A의 온도 변화는 B의 몇 배인가?",
+  "options": [
+    "$2$배",
+    "$1$배",
+    "$4$배",
+    "$\\dfrac{1}{4}$배",
+    "$\\dfrac{1}{2}$배"
+  ],
+  "answer": "⑤",
+  "solution": "$\\Delta T=\\dfrac{Q}{mc}$이므로 $Q$와 $m$이 같으면 $\\Delta T$는 $c$에 반비례한다. A의 온도 변화는 B의 $\\dfrac{1}{2}$배이다.",
+  "distractor_reasons": "①온도 변화가 비열에 비례한다고 보았다. ②비열이 온도 변화와 관계없다고 보았다. ③비열의 비를 제곱하였다. ④비열의 비를 제곱하여 뒤집었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량이 같은 물체 A, B에 같은 양의 열을 가하였다. A의 비열이 B의 2배일 때, A의 온도 변화는 B의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "온도 변화가 비열에 비례한다고 보았다.",
+    "비열이 온도 변화와 관계없다고 보았다.",
+    "비열의 비를 제곱하였다.",
+    "비열의 비를 제곱하여 뒤집었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

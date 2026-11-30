@@ -1,0 +1,50 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "다음 중 음파의 상쇄 간섭을 직접 이용하여 소음을 줄이는 방법은?",
+  "options": [
+    "도로 옆에 높은 방음벽을 세운다",
+    "자동차 실내에 소음과 반대 위상의 소리를 스피커로 내보낸다",
+    "벽에 구멍이 많은 흡음재를 붙인다",
+    "창문을 이중창으로 바꾼다",
+    "귀를 손으로 막는다"
+  ],
+  "answer": "②",
+  "solution": "반대 위상의 소리를 더해 변위를 상쇄시키는 것이 간섭을 이용한 능동 소음 제어이다. 나머지는 반사·흡수·차단을 이용한다.",
+  "distractor_reasons": "①소리를 막거나 반사하는 방법이다. ③소리 에너지를 흡수하는 방법이다. ④전달을 줄이는 방법이다. ⑤전달을 막는 방법이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 중 음파의 상쇄 간섭을 직접 이용하여 소음을 줄이는 방법은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "소리를 막거나 반사하는 방법이다.",
+    "소리 에너지를 흡수하는 방법이다.",
+    "전달을 줄이는 방법이다.",
+    "전달을 막는 방법이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "active"
+    },
+    "params": {
+      "case": "active"
+    },
+    "answer_rule": "active noise control"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

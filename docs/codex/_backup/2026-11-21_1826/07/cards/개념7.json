@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "고체 막대의 선팽창에서 늘어난 길이는, 온도 변화가 같을 때 처음 길이에 비례한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "$\\Delta l=\\alpha l_{0}\\Delta T$이므로 같은 물질에서 온도 변화가 같으면 늘어난 길이 $\\Delta l$은 처음 길이 $l_{0}$에 비례한다.",
+  "distractor_reasons": "늘어난 길이가 처음 길이와 관계없이 같다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "고체 막대의 선팽창에서 늘어난 길이는, 온도 변화가 같을 때 처음 길이에 비례한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

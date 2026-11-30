@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "방 한쪽에서 향수병의 마개를 열면 향기가 방 전체로 퍼지고, 저절로 다시 병 속으로 모이지 않는다. 그 까닭으로 가장 적절한 것은?",
+  "options": [
+    "향수 분자가 방 전체로 퍼지면 에너지가 늘어나기 때문이다",
+    "향수 분자가 공기 분자를 싫어하기 때문이다",
+    "퍼진 상태의 엔트로피가 더 작기 때문이다",
+    "향수 분자가 방 전체에 퍼진 상태의 경우의 수가 병 근처에 모인 상태보다 훨씬 많기 때문이다",
+    "향수 분자의 운동이 멈추기 때문이다"
+  ],
+  "answer": "④",
+  "solution": "분자는 무작위로 운동하므로 경우의 수가 많은 상태, 곧 퍼진 상태가 나타날 확률이 압도적으로 크다. 따라서 퍼지는 방향으로만 저절로 일어나며 엔트로피가 증가한다.",
+  "distractor_reasons": "①고립계에서 에너지는 보존된다. ②분자의 퍼짐은 경우의 수와 확률로 설명한다. ③퍼진 상태의 엔트로피가 더 크다. ⑤분자는 계속 운동한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "방 한쪽에서 향수병의 마개를 열면 향기가 방 전체로 퍼지고, 저절로 다시 병 속으로 모이지 않는다. 그 까닭으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "고립계에서 에너지는 보존된다.",
+    "분자의 퍼짐은 경우의 수와 확률로 설명한다.",
+    "퍼진 상태의 엔트로피가 더 크다.",
+    "분자는 계속 운동한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "perfume"
+    },
+    "params": {
+      "case": "perfume"
+    },
+    "answer_rule": "multiplicity"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

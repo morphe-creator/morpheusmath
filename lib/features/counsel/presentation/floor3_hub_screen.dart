@@ -1,4 +1,3 @@
-import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
@@ -7,6 +6,7 @@ import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_door_plaque_label.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/school_nameplate.dart';
 
@@ -32,7 +32,7 @@ class Floor3HubScreen extends StatelessWidget {
           ),
           const Positioned.fill(
             child: Image(
-              image: AssetImage('assets/image/intro/lobby_floor3.webp'),
+              image: AssetImage('assets/image/intro/lobby_floor3_v3.webp'),
               fit: BoxFit.cover,
               alignment: Alignment.center,
             ),
@@ -51,16 +51,13 @@ class Floor3HubScreen extends StatelessWidget {
                       room: room,
                       onTap: () => _openRoom(context, room),
                     ),
-                  _Floor3DownChip(
-                    viewport: constraints.biggest,
-                    label: '2층',
-                    onDown: () => context.go(AppRoutes.lobbyFloor2),
-                  ),
-                  _Floor3DownChip(
-                    viewport: constraints.biggest,
-                    label: '1층',
-                    alignRight: false,
-                    onDown: () => context.go(AppRoutes.main),
+                  Positioned(
+                    right: 8,
+                    bottom: 8,
+                    child: LobbyFloorTravel(
+                      current: LobbyPlaceId.floor3,
+                      onTravel: (place) => navigateLobbyPlace(context, place),
+                    ),
                   ),
                 ],
               );
@@ -89,7 +86,7 @@ class Floor3HubScreen extends StatelessWidget {
   void _openRoom(BuildContext context, _Floor3Room room) {
     HapticFeedback.selectionClick();
     if (room.route != null) {
-      context.go(room.route!);
+      navigateLobbyRoom(context, room.route!);
       return;
     }
     showDialog<void>(
@@ -114,7 +111,6 @@ class _Floor3Room {
     required this.label,
     required this.hit,
     required this.plaque,
-    required this.labelColor,
     required this.comingSoonKo,
     this.route,
   });
@@ -123,7 +119,6 @@ class _Floor3Room {
   final String? route;
   final Rect hit;
   final Rect plaque;
-  final Color labelColor;
   final String comingSoonKo;
 }
 
@@ -134,7 +129,6 @@ const _floor3Rooms = [
     route: AppRoutes.teachersOffice,
     hit: Rect.fromLTRB(0.262, 0.260, 0.374, 0.738),
     plaque: Rect.fromLTRB(0.258, 0.163, 0.377, 0.219),
-    labelColor: Color(0xFFF8FFFE),
     comingSoonKo: '선생님 숙제·학생 관리 공간이에요.',
   ),
   _Floor3Room(
@@ -142,15 +136,13 @@ const _floor3Rooms = [
     route: AppRoutes.counselDesk,
     hit: Rect.fromLTRB(0.445, 0.260, 0.560, 0.738),
     plaque: Rect.fromLTRB(0.443, 0.163, 0.563, 0.219),
-    labelColor: Colors.white,
-    comingSoonKo: '친구와 대결하는 수련관이에요.',
+    comingSoonKo: '선생님과 상담하고 마음을 나누는 공간이에요.',
   ),
   _Floor3Room(
     label: '수련관',
     route: AppRoutes.duel,
     hit: Rect.fromLTRB(0.633, 0.260, 0.750, 0.738),
     plaque: Rect.fromLTRB(0.632, 0.163, 0.750, 0.219),
-    labelColor: Color(0xFFFFF8EE),
     comingSoonKo: '친구와 함께 실력을 겨루는 수련관이에요.',
   ),
 ];
@@ -174,97 +166,21 @@ class _Floor3RoomHotspot extends StatelessWidget {
       children: [
         Positioned.fromRect(
           rect: plaque,
-          child: IgnorePointer(
-            child: LobbyDoorPlaqueLabel(
-              label: room.label,
-              color: room.labelColor,
-              paintedHeight: painted.height,
-            ),
-          ),
+          child: IgnorePointer(child: LobbyDoorPlaqueLabel(label: room.label)),
         ),
         Positioned.fromRect(
           rect: hit,
           child: HubTapObject(
             haptic: HubHapticKind.selection,
             onTap: onTap,
-            child: const SizedBox.expand(),
+            child: Semantics(
+              button: true,
+              label: room.label,
+              child: const SizedBox.expand(),
+            ),
           ),
         ),
       ],
-    );
-  }
-}
-
-class _Floor3DownChip extends StatelessWidget {
-  const _Floor3DownChip({
-    required this.viewport,
-    required this.label,
-    required this.onDown,
-    this.alignRight = true,
-  });
-
-  final Size viewport;
-  final String label;
-  final VoidCallback onDown;
-  final bool alignRight;
-
-  @override
-  Widget build(BuildContext context) {
-    final side = math.min(viewport.width, viewport.height);
-    final w = side * 0.16;
-    final h = side * 0.13;
-    final left = alignRight
-        ? viewport.width - viewport.width * 0.02 - w
-        : viewport.width * 0.02;
-    final top = viewport.height - viewport.height * 0.04 - h;
-    return Positioned(
-      left: left,
-      top: top,
-      width: w,
-      height: h,
-      child: HubTapObject(
-        haptic: HubHapticKind.selection,
-        borderRadius: BorderRadius.circular(8),
-        onTap: onDown,
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            color: const Color(0xCC3A2A18),
-            borderRadius: BorderRadius.circular(8),
-            border: Border.all(color: const Color(0xFFD4A574), width: 1.4),
-          ),
-          child: Padding(
-            padding: EdgeInsets.symmetric(
-              horizontal: w * 0.08,
-              vertical: h * 0.08,
-            ),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Expanded(
-                  child: FittedBox(
-                    child: Icon(
-                      Icons.arrow_downward,
-                      color: const Color(0xFFFFE082),
-                    ),
-                  ),
-                ),
-                FittedBox(
-                  child: Text(
-                    label,
-                    maxLines: 1,
-                    style: TextStyle(
-                      color: Color(0xFFF6EED4),
-                      fontWeight: FontWeight.w800,
-                      fontSize: 12,
-                      height: 1,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
     );
   }
 }

@@ -1,0 +1,71 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "진동수가 일정한 소리를 내는 음원이 일정한 속력으로 직선 도로를 달려 길가에 정지해 있는 관찰자 앞을 지나간다. 그림은 관찰자가 측정한 소리의 진동수를 시간에 따라 나타낸 것으로, 음원이 다가오는 동안 $1100\\,\\mathrm{Hz}$, 멀어지는 동안 $900\\,\\mathrm{Hz}$이다. 음원은 관찰자를 향해 다가왔다가 같은 직선을 따라 멀어진다고 본다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)\n<보기>\nㄱ. 음원의 속력은 $34\\,\\mathrm{m/s}$이다.\nㄴ. 음원이 내는 소리의 진동수는 $990\\,\\mathrm{Hz}$이다.\nㄷ. 음원이 멀어질 때 관찰자가 측정한 파장은 다가올 때보다 길다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 음원이 내는 소리의 진동수를 $f$라 하면 $1100=f\\times\\dfrac{340}{340-v_{\\text{음원}}}$, $900=f\\times\\dfrac{340}{340+v_{\\text{음원}}}$이다. 두 식을 나누면 $\\dfrac{340+v_{\\text{음원}}}{340-v_{\\text{음원}}}=\\dfrac{11}{9}$이므로 $v_{\\text{음원}}=34\\,\\mathrm{m/s}$이다. ㄴ. $f=1100\\times\\dfrac{340-34}{340}=990\\,\\mathrm{Hz}$이다. ㄷ. 음속은 같으므로 측정한 진동수가 작은 멀어질 때 파장이 더 길다.",
+  "distractor_reasons": "①ㄷ도 옳다. 음속은 같으므로 측정한 진동수가 작은 멀어질 때 파장이 더 길다. ③ㄴ도 옳다. $f=1100\\times\\dfrac{340-34}{340}=990\\,\\mathrm{Hz}$이다. ④ㄱ도 옳다. 음원이 내는 소리의 진동수를 $f$라 하면 $1100=f\\times\\dfrac{340}{340-v_{\\text{음원}}}$, $900=f\\times\\dfrac{340}{340+v_{\\text{음원}}}$이다. 두 식을 나누면 $\\dfrac{340+v_{\\text{음원}}}{340-v_{\\text{음원}}}=\\dfrac{11}{9}$이므로 $v_{\\text{음원}}=34\\,\\mathrm{m/s}$이다. ⑤ㄴ도 옳다. $f=1100\\times\\dfrac{340-34}{340}=990\\,\\mathrm{Hz}$이다. ㄷ도 옳다. 음속은 같으므로 측정한 진동수가 작은 멀어질 때 파장이 더 길다.",
+  "kind": "선택",
+  "resource_id": "P-T11",
+  "function_domain": "",
+  "given_conditions": "진동수가 일정한 소리를 내는 음원이 일정한 속력으로 직선 도로를 달려 길가에 정지해 있는 관찰자 앞을 지나간다. 그림은 관찰자가 측정한 소리의 진동수를 시간에 따라 나타낸 것으로, 음원이 다가오는 동안 $1100\\,\\mathrm{Hz}$, 멀어지는 동안 $900\\,\\mathrm{Hz}$이다. 음원은 관찰자를 향해 다가왔다가 같은 직선을 따라 멀어진다고 본다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)\\n<보기>\\nㄱ. 음원의 속력은 $34\\,\\mathrm{m/s}$이다.\\nㄴ. 음원이 내는 소리의 진동수는 $990\\,\\mathrm{Hz}$이다.\\nㄷ. 음원이 멀어질 때 관찰자가 측정한 파장은 다가올 때보다 길다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 음속은 같으므로 측정한 진동수가 작은 멀어질 때 파장이 더 길다.",
+    "ㄴ도 옳다. $f=1100\\times\\dfrac{340-34}{340}=990\\,\\mathrm{Hz}$이다.",
+    "ㄱ도 옳다. 음원이 내는 소리의 진동수를 $f$라 하면 $1100=f\\times\\dfrac{340}{340-v_{\\text{음원}}}$, $900=f\\times\\dfrac{340}{340+v_{\\text{음원}}}$이다. 두 식을 나누면 $\\dfrac{340+v_{\\text{음원}}}{340-v_{\\text{음원}}}=\\dfrac{11}{9}$이므로 $v_{\\text{음원}}=34\\,\\mathrm{m/s}$이다.",
+    "ㄴ도 옳다. $f=1100\\times\\dfrac{340-34}{340}=990\\,\\mathrm{Hz}$이다. ㄷ도 옳다. 음속은 같으므로 측정한 진동수가 작은 멀어질 때 파장이 더 길다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "f1": 1100,
+      "f2": 900
+    },
+    "params": {
+      "f1": 1100,
+      "f2": 900
+    },
+    "answer_rule": "source passing"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T11.png",
+      "alt_text": "진동수-시간 그래프",
+      "caption": "정지한 관찰자가 측정한 진동수-시간 그래프: 음원이 다가오는 동안 1100 Hz, 지나간 뒤 멀어지는 동안 900 Hz.",
+      "sha256": "1e098c0a4d7a1100aeee6a9440913c7c524241e436504859f5ccce5277ded097",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T11.png",
+      "description": "정지한 관찰자가 측정한 진동수-시간 그래프: 음원이 다가오는 동안 1100 Hz, 지나간 뒤 멀어지는 동안 900 Hz.",
+      "given_conditions": "진동수-시간 그래프",
+      "construction_only": {},
+      "sha256": "1e098c0a4d7a1100aeee6a9440913c7c524241e436504859f5ccce5277ded097",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

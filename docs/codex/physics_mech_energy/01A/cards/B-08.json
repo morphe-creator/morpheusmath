@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "서로 직각인 두 힘 $5\\,\\mathrm{N}$과 $12\\,\\mathrm{N}$의 합력의 크기는?",
+  "options": [
+    "$17\\,\\mathrm{N}$",
+    "$7\\,\\mathrm{N}$",
+    "$13\\,\\mathrm{N}$",
+    "$60\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "$\\sqrt{5^{2}+12^{2}}=\\sqrt{169}=13\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①더했다. ②뺐다. ④곱했다. ⑤큰 힘만 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 직각인 두 힘 $5\\,\\mathrm{N}$과 $12\\,\\mathrm{N}$의 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "더했다.",
+    "뺐다.",
+    "곱했다.",
+    "큰 힘만 답했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

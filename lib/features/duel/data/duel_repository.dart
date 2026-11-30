@@ -8,6 +8,7 @@ import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
 import 'package:morpheusmath/features/duel/data/duel_online_bands.dart';
 import 'package:morpheusmath/features/duel/data/duel_question_factory.dart';
+import 'package:morpheusmath/features/duel/domain/duel_answer_mode.dart';
 import 'package:morpheusmath/features/duel/domain/duel_models.dart';
 import 'package:morpheusmath/features/duel/domain/duel_online.dart';
 import 'package:morpheusmath/features/duel/domain/duel_online_presence.dart';
@@ -81,12 +82,14 @@ class DuelRepository {
     String? characterId,
     String? backgroundId,
     String? frameId,
+    DuelAnswerMode answerMode = DuelAnswerMode.choice,
   }) async {
     final me = _user;
     final db = _db;
     if (me == null || db == null) {
       throw StateError('클라우드 로그인이 필요합니다.');
     }
+    final mode = DuelAnswerMode.effective(subject, answerMode);
     final stats = await loadMyStats();
     final count = questionCount.clamp(
       DuelRepository.minQuestionCount,
@@ -107,6 +110,7 @@ class DuelRepository {
       seed: seed,
       wordThemes: wordThemes,
       koreanVocabularyEntries: koreanVocabularyEntries,
+      answerMode: mode,
     );
     if (questions.isEmpty) {
       throw StateError(
@@ -116,7 +120,7 @@ class DuelRepository {
     }
     if (questions.length < count) {
       throw StateError(
-        '선택한 범위에서 만들 수 있는 문항은 ${questions.length}개입니다. '
+        '선택한 범위에서 ${mode.isHandwriting ? '필기로 낼 수 있는' : '만들 수 있는'} 문항은 ${questions.length}개입니다. '
         '문항 수를 줄이거나 범위를 더 선택해 주세요.',
       );
     }
@@ -150,6 +154,7 @@ class DuelRepository {
       'matchKind': DuelMatchKind.friend.name,
       'visibility': DuelRoomVisibility.invite.name,
       'startMode': DuelStartMode.auto.name,
+      'answerMode': mode.wire,
       'memberUids': [me.uid],
       'members': {me.uid: host.toMap()},
       'createdAt': now.toIso8601String(),

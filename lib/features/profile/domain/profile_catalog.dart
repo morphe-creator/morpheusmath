@@ -167,7 +167,7 @@ abstract final class ProfileCatalog {
     ProfileAssetItem(
       id: 'classic_gold',
       labelKo: '클래식 골드',
-      assetPath: '${framesRoot}frame_classic_gold.png',
+      assetPath: '${framesRoot}frame_classic_gold.webp',
     ),
   ];
 

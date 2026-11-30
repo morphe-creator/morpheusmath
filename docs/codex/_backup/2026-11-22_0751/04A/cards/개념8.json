@@ -1,0 +1,20 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "만유인력의 크기는 두 물체 사이 거리의 제곱에 반비례한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "$F=G\\dfrac{Mm}{r^{2}}$이므로, 질량이 같으면 $F\\propto\\dfrac{1}{r^{2}}$이다.",
+  "distractor_reasons": "거리에 반비례한다고 보았다. 제곱에 반비례한다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "만유인력의 크기는 두 물체 사이 거리의 제곱에 반비례한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

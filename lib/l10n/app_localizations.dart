@@ -2511,25 +2511,25 @@ abstract class AppLocalizations {
   /// No description provided for @typeGrammarErrorAi.
   ///
   /// In en, this message translates to:
-  /// **'Grammar error finding (AI)'**
+  /// **'Find the grammar error'**
   String get typeGrammarErrorAi;
 
   /// No description provided for @typeContentMatchKoAi.
   ///
   /// In en, this message translates to:
-  /// **'Content match (Korean) (AI)'**
+  /// **'Content match (Korean)'**
   String get typeContentMatchKoAi;
 
   /// No description provided for @typeContentMatchEnAi.
   ///
   /// In en, this message translates to:
-  /// **'Content match (English) (AI)'**
+  /// **'Content match (English)'**
   String get typeContentMatchEnAi;
 
   /// No description provided for @typeVocabTransformAi.
   ///
   /// In en, this message translates to:
-  /// **'Vocabulary transformation (AI)'**
+  /// **'Find the wrong word'**
   String get typeVocabTransformAi;
 
   /// No description provided for @typeAiVocabReinforcement.
@@ -2595,7 +2595,7 @@ abstract class AppLocalizations {
   /// No description provided for @aiBulkGenerateSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Generate all missing AI problem types at once. (2 stars per type)'**
+  /// **'Generate all missing AI problem types at once. (Yellow stars only when the passage DB is fetched the first time; later sets use blue stars.)'**
   String get aiBulkGenerateSubtitle;
 
   /// No description provided for @aiBulkGenerateAllDone.

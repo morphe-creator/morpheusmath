@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "$80\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$과 $20\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$을 섞었다. 열평형 온도는? (외부와의 열 출입은 무시한다.)",
+  "options": [
+    "$60\\,^{\\circ}\\mathrm{C}$",
+    "$100\\,^{\\circ}\\mathrm{C}$",
+    "$40\\,^{\\circ}\\mathrm{C}$",
+    "$30\\,^{\\circ}\\mathrm{C}$",
+    "$50\\,^{\\circ}\\mathrm{C}$"
+  ],
+  "answer": "⑤",
+  "solution": "잃은 열 = 얻은 열이므로 $1\\times c\\times(80-T)=1\\times c\\times(T-20)$에서 $T=50\\,^{\\circ}\\mathrm{C}$이다. 질량과 비열이 같으면 두 온도의 가운데 값이다.",
+  "distractor_reasons": "①두 온도의 차를 구하였다. ②두 온도를 더하였다. ③평균을 잘못 계산하였다. ④두 온도 차의 절반을 열평형 온도로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$80\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$과 $20\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$을 섞었다. 열평형 온도는? (외부와의 열 출입은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 온도의 차를 구하였다.",
+    "두 온도를 더하였다.",
+    "평균을 잘못 계산하였다.",
+    "두 온도 차의 절반을 열평형 온도로 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

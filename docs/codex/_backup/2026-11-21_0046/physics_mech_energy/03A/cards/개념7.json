@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "등속 원운동하는 물체에는 원의 바깥으로 미는 원심력이 실제 힘으로 작용한다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "관성계에서 물체에 작용하는 힘은 장력, 중력, 수직항력과 같이 확인되는 힘뿐이다. 원을 유지하는 것은 중심을 향하는 알짜힘이다. 바깥으로 밀리는 듯한 느낌은 관성이지, 새로운 실제 힘이 아니다.",
+  "distractor_reasons": "체감되는 바깥 방향의 느낌을 실제 힘으로 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등속 원운동하는 물체에는 원의 바깥으로 미는 원심력이 실제 힘으로 작용한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

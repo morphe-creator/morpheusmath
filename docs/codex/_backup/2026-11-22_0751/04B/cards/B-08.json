@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "지구 정지 위성에 대한 설명으로 옳은 것은?",
+  "options": [
+    "극 위 한 지점 위에 머무르는 것처럼 보인다",
+    "우주에서 속력이 $0$이다",
+    "궤도 반지름이 지구 반지름과 같다",
+    "지구 자전과 반대 방향으로 돈다",
+    "적도 위 한 지점 위에 머무르는 것처럼 보인다"
+  ],
+  "answer": "⑤",
+  "solution": "정지 위성은 적도면에서 자전과 같은 방향, 같은 주기로 돌아 적도 위 한 지점 위에 머무르는 것처럼 보인다.",
+  "distractor_reasons": "①궤도면이 적도면과 같아야 한다. ②원 궤도를 따라 돈다. 속력은 $0$이 아니다. ③주기가 자전 주기와 같으려면 궤도 반지름이 지구 반지름보다 크다. ④같은 방향으로 돌아야 한 지점 위에 머무른다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지구 정지 위성에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "궤도면이 적도면과 같아야 한다.",
+    "원 궤도를 따라 돈다. 속력은 $0$이 아니다.",
+    "주기가 자전 주기와 같으려면 궤도 반지름이 지구 반지름보다 크다.",
+    "같은 방향으로 돌아야 한 지점 위에 머무른다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "단열이 잘 된 실린더 속 기체가 피스톤을 밀어 추를 들어 올렸더니 기체의 온도가 내려갔다. 그 까닭으로 가장 적절한 것은?",
+  "options": [
+    "실린더 벽을 통해 기체가 바깥으로 열을 방출했기 때문이다",
+    "추의 무게 때문에 기체가 압축되었기 때문이다",
+    "기체가 추를 들어 올리는 일을 한 만큼 내부 에너지가 줄었기 때문이다",
+    "피스톤이 움직이는 동안 기체의 내부 에너지가 늘었기 때문이다",
+    "피스톤이 움직이며 실린더 속 기체 분자의 수가 줄었기 때문이다"
+  ],
+  "answer": "③",
+  "solution": "단열되어 있으므로 $Q=0$이고, 기체가 팽창하며 외부에 일을 하므로 $W>0$이다. $\\Delta U=-W<0$이므로 내부 에너지가 줄어 온도가 내려간다(단열 팽창).",
+  "distractor_reasons": "①단열이 잘 되어 있어 열 출입이 없다. ②피스톤을 밀어 올렸으므로 기체는 팽창하였다. ④내부 에너지가 늘면 온도가 오른다. ⑤실린더 속 기체의 양은 그대로이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "단열이 잘 된 실린더 속 기체가 피스톤을 밀어 추를 들어 올렸더니 기체의 온도가 내려갔다. 그 까닭으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "단열이 잘 되어 있어 열 출입이 없다.",
+    "피스톤을 밀어 올렸으므로 기체는 팽창하였다.",
+    "내부 에너지가 늘면 온도가 오른다.",
+    "실린더 속 기체의 양은 그대로이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "piston"
+    },
+    "params": {
+      "case": "piston"
+    },
+    "answer_rule": "adiabatic expansion cools"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

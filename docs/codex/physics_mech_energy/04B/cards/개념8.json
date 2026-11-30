@@ -1,0 +1,20 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "정지 위성은 우주에서 실제로 멈추어 있다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "정지 위성도 원 궤도를 따라 돌고 있다. 다만 주기와 방향이 지구 자전과 같아, 지표면의 한 지점 위에 머무르는 것처럼 보일 뿐이다.",
+  "distractor_reasons": "이름 그대로 속력이 $0$이라고 보았다. 궤도 속력은 $0$이 아니다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정지 위성은 우주에서 실제로 멈추어 있다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

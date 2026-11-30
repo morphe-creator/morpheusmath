@@ -1,0 +1,34 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "수평면에서 오른쪽으로 미끄러지고 있는 물체에 작용하는 마찰력의 방향은?",
+  "options": [
+    "왼쪽",
+    "오른쪽",
+    "연직 아래",
+    "연직 위",
+    "마찰은 방향이 없다"
+  ],
+  "answer": "①",
+  "solution": "미끄럼 마찰력은 상대 운동을 방해하는 쪽이므로, 오른쪽으로 미끄러질 때는 왼쪽이다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "수평면에서 오른쪽으로 미끄러지고 있는 물체에 작용하는 마찰력의 방향은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "운동 방향과 같다고 보았다.",
+    "중력과 혼동했다.",
+    "수직항력과 혼동했다.",
+    "마찰력도 벡터이다."
+  ],
+  "_fresh": true,
+  "resource": null,
+  "app_import_or_render_verified": false
+}

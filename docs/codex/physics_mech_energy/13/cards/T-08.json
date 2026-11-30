@@ -1,0 +1,69 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 가는 줄과 굵은 줄을 이어 붙이고, 가는 줄 쪽에서 위로 볼록한 펄스를 보냈다. 굵은 줄에서 파동의 속력은 가는 줄보다 느리다. 경계에서 생긴 반사 펄스와 투과 펄스를 바르게 짝지은 것은?",
+  "options": [
+    "반사: 아래로 볼록, 투과: 위로 볼록",
+    "반사: 위로 볼록, 투과: 위로 볼록",
+    "반사: 아래로 볼록, 투과: 아래로 볼록",
+    "반사: 위로 볼록, 투과: 아래로 볼록",
+    "반사되지 않고 모두 투과한다"
+  ],
+  "answer": "①",
+  "solution": "가는 줄에서 굵은(무거운) 줄로 갈 때 경계는 고정단처럼 작용하여 반사 펄스가 뒤집힌다. 투과 펄스는 뒤집히지 않고 더 느리게 진행한다.",
+  "distractor_reasons": "②느린 매질 쪽 경계는 고정단처럼 반사한다. ③투과 펄스는 뒤집히지 않는다. ④둘 다 반대로 적었다. ⑤경계에서는 일부가 반사된다.",
+  "kind": "선택",
+  "resource_id": "P-T08",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 가는 줄과 굵은 줄을 이어 붙이고, 가는 줄 쪽에서 위로 볼록한 펄스를 보냈다. 굵은 줄에서 파동의 속력은 가는 줄보다 느리다. 경계에서 생긴 반사 펄스와 투과 펄스를 바르게 짝지은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "느린 매질 쪽 경계는 고정단처럼 반사한다.",
+    "투과 펄스는 뒤집히지 않는다.",
+    "둘 다 반대로 적었다.",
+    "경계에서는 일부가 반사된다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "light-to-heavy"
+    },
+    "params": {
+      "case": "light-to-heavy"
+    },
+    "answer_rule": "reflect inverted"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T08.png",
+      "alt_text": "가는 줄 → 굵은 줄",
+      "caption": "가는 줄과 굵은 줄을 이어 붙인 줄. 가는 줄 쪽에서 위로 볼록한 펄스가 경계를 향해 진행해요.",
+      "sha256": "c3f36907799387a61f95b7efb72becd4dfc1c939c61394ce32d1af93bfb98bb7",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T08.png",
+      "description": "가는 줄과 굵은 줄을 이어 붙인 줄. 가는 줄 쪽에서 위로 볼록한 펄스가 경계를 향해 진행해요.",
+      "given_conditions": "가는 줄 → 굵은 줄",
+      "construction_only": {},
+      "sha256": "c3f36907799387a61f95b7efb72becd4dfc1c939c61394ce32d1af93bfb98bb7",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

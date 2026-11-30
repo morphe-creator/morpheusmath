@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "블랙홀에 대한 설명으로 옳은 것은?",
+  "options": [
+    "멀리 있는 행성까지 모두 끌어들여 궤도를 없앤다",
+    "어떤 경계(사건의 지평선) 안에서는 빛도 벗어날 수 없다",
+    "탈출 속력이 $0$인 천체이다",
+    "지구의 탈출 속력과 같은 속력이면 블랙홀이 된다",
+    "사건의 지평선 밖에서는 중력이 전혀 없다"
+  ],
+  "answer": "②",
+  "solution": "탈출 속력이 빛의 속력 이상이 되면 빛도 벗어날 수 없다. 그 경계를 사건의 지평선이라고 하며, 이런 천체를 블랙홀이라고 한다.",
+  "distractor_reasons": "①멀리서는 같은 질량의 보통 천체처럼 중력을 준다. ③오히려 탈출 속력이 빛의 속력 이상인 천체이다. ④지구 표면의 탈출 속력은 빛의 속력보다 훨씬 작다. ⑤지평선 밖에서도 질량에 해당하는 중력이 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "블랙홀에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "멀리서는 같은 질량의 보통 천체처럼 중력을 준다.",
+    "오히려 탈출 속력이 빛의 속력 이상인 천체이다.",
+    "지구 표면의 탈출 속력은 빛의 속력보다 훨씬 작다.",
+    "지평선 밖에서도 질량에 해당하는 중력이 있다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

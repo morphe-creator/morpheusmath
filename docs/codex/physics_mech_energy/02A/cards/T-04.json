@@ -1,0 +1,58 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "지면과 $60^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체의 최고점 높이는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 던진 높이를 $0$으로 한다.)",
+  "options": [
+    "$5\\,\\mathrm{m}$",
+    "$15\\,\\mathrm{m}$",
+    "$10\\,\\mathrm{m}$",
+    "$20\\,\\mathrm{m}$",
+    "$30\\,\\mathrm{m}$"
+  ],
+  "answer": "②",
+  "solution": "$v_{0y}=20\\sin 60^{\\circ}=10\\sqrt{3}\\,\\mathrm{m/s}$, $H=\\dfrac{(10\\sqrt{3})^{2}}{2\\cdot 10}=\\dfrac{300}{20}=15\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①$30^{\\circ}$의 높이를 구했다. ③$v_{0y}=10\\sqrt{3}$을 $10$으로 계산했다. ④$v_{0}^{2}/2g$를 구했다. ⑤$2g$ 대신 $g$로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $60^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체의 최고점 높이는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 던진 높이를 $0$으로 한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$30^{\\circ}$의 높이를 구했다.",
+    "$v_{0y}=10\\sqrt{3}$을 $10$으로 계산했다.",
+    "$v_{0}^{2}/2g$를 구했다.",
+    "$2g$ 대신 $g$로 나누었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 60
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30,
+        45,
+        60
+      ]
+    },
+    "answer_rule": "(v0 sin theta)^2 / (2g)"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

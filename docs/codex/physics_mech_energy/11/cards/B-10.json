@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "다음 중 그 물체(계)만 보았을 때 엔트로피가 감소하는 경우는?",
+  "options": [
+    "얼음이 녹아 물이 될 때 얼음의 엔트로피",
+    "물에 잉크가 퍼질 때 잉크의 엔트로피",
+    "기체가 진공으로 퍼질 때 기체의 엔트로피",
+    "차가운 물체가 열을 흡수할 때 그 물체의 엔트로피",
+    "물이 얼어 얼음이 될 때 물의 엔트로피"
+  ],
+  "answer": "⑤",
+  "solution": "물이 얼 때는 열을 방출하므로 물의 엔트로피는 감소한다. 이때 방출한 열을 받은 주변의 엔트로피가 더 크게 증가하므로 전체 엔트로피는 감소하지 않는다.",
+  "distractor_reasons": "①열을 흡수하므로 증가한다. ②퍼지면 증가한다. ③퍼지면 증가한다. ④열을 흡수하면 증가한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 중 그 물체(계)만 보았을 때 엔트로피가 감소하는 경우는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "열을 흡수하므로 증가한다.",
+    "퍼지면 증가한다.",
+    "퍼지면 증가한다.",
+    "열을 흡수하면 증가한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

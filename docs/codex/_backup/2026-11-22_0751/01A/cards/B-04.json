@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "크기 $12\\,\\mathrm{N}$인 힘을 수평면과 $30^{\\circ}$로 작용할 때, 연직 성분의 크기는?",
+  "options": [
+    "$6\\sqrt{3}\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$",
+    "$6\\,\\mathrm{N}$",
+    "$4\\,\\mathrm{N}$",
+    "$12\\sqrt{3}\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "연직 성분은 $F\\sin\\theta=12\\sin 30^{\\circ}=12\\times\\dfrac{1}{2}=6\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①$\\cos 30^{\\circ}$를 곱해 수평 성분을 구했다. ②각을 무시했다. ④$12\\times\\dfrac{1}{3}$로 계산했다. ⑤$\\sqrt{3}$만 곱했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기 $12\\,\\mathrm{N}$인 힘을 수평면과 $30^{\\circ}$로 작용할 때, 연직 성분의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$\\cos 30^{\\circ}$를 곱해 수평 성분을 구했다.",
+    "각을 무시했다.",
+    "$12\\times\\dfrac{1}{3}$로 계산했다.",
+    "$\\sqrt{3}$만 곱했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

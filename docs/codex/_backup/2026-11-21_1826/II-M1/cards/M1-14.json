@@ -1,0 +1,45 @@
+{
+  "id": "M1-14",
+  "printed_label": "14",
+  "goal": "과정 구별",
+  "stem": "이상 기체의 어떤 과정에서 $Q=0$이었다. 이 과정은?",
+  "options": [
+    "등적 과정",
+    "등압 과정",
+    "등온 과정",
+    "순환 과정",
+    "단열 과정"
+  ],
+  "answer": "⑤",
+  "solution": "열 출입이 없으면 단열 과정이다.",
+  "distractor_reasons": "①0이 되는 양과 과정을 잘못 짝지었다. ②0이 되는 양과 과정을 잘못 짝지었다. ③0이 되는 양과 과정을 잘못 짝지었다. ④0이 되는 양과 과정을 잘못 짝지었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "이상 기체의 어떤 과정에서 $Q=0$이었다. 이 과정은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "0이 되는 양과 과정을 잘못 짝지었다.",
+    "0이 되는 양과 과정을 잘못 짝지었다.",
+    "0이 되는 양과 과정을 잘못 짝지었다.",
+    "0이 되는 양과 과정을 잘못 짝지었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "09"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

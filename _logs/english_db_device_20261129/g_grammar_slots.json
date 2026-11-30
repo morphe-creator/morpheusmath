@@ -1,0 +1,94 @@
+﻿{
+    "slots":  [
+                  {
+                      "n":  1,
+                      "gid":  "G02",
+                      "span":  "have been promoted as",
+                      "correct":  "have been promoted as",
+                      "wrong":  [
+                                    {
+                                        "text":  "has been promoted as",
+                                        "type":  "수일치"
+                                    }
+                                ],
+                      "allowed":  [
+
+                                  ],
+                      "note":  "주어 \u0027projects\u0027가 복수형이므로 \u0027have been\u0027이 맞고, \u0027has been\u0027은 수일치 오류입니다."
+                  },
+                  {
+                      "n":  2,
+                      "gid":  "G01",
+                      "span":  "environmental improvements in",
+                      "correct":  "environmental improvements in",
+                      "wrong":  [
+                                    {
+                                        "text":  "environmental improvement in",
+                                        "type":  "수일치"
+                                    }
+                                ],
+                      "allowed":  [
+
+                                  ],
+                      "note":  "복수형 \u0027improvements\u0027에 대응하여 복수형 동사나 표현이 적합하며, 단수형 \u0027improvement\u0027는 문맥상 어울리지 않습니다."
+                  },
+                  {
+                      "n":  4,
+                      "gid":  "S04",
+                      "span":  "may not be able to afford",
+                      "correct":  "may not be able to afford",
+                      "wrong":  [
+                                    {
+                                        "text":  "may not able to afford",
+                                        "type":  "조동사+have p.p."
+                                    },
+                                    {
+                                        "text":  "might not be able to afford",
+                                        "type":  "조동사+have p.p."
+                                    }
+                                ],
+                      "allowed":  [
+                                      "can not be able to afford",
+                                      "could not be able to afford"
+                                  ],
+                      "note":  "조동사 \u0027may\u0027 뒤에는 반드시 \u0027be able to\u0027 형태가 와야 합니다."
+                  },
+                  {
+                      "n":  5,
+                      "gid":  "G07",
+                      "span":  "who were intended to benefit",
+                      "correct":  "who were intended to benefit",
+                      "wrong":  [
+                                    {
+                                        "text":  "who was intended to benefit",
+                                        "type":  "수일치"
+                                    }
+                                ],
+                      "allowed":  [
+                                      "that were intended to benefit"
+                                  ],
+                      "note":  "\u0027Residents\u0027에 맞춰 관계대명사 뒤 동사는 복수형 \u0027were\u0027로 써야 합니다."
+                  },
+                  {
+                      "n":  6,
+                      "gid":  "G05",
+                      "span":  "to afford to live",
+                      "correct":  "to afford to live",
+                      "wrong":  [
+                                    {
+                                        "text":  "to afford live",
+                                        "type":  "동명사/to부정사"
+                                    }
+                                ],
+                      "allowed":  [
+                                      "to afford living"
+                                  ],
+                      "note":  "\u0027afford\u0027 동사는 보통 \u0027to부정사\u0027와 함께 쓰이므로 \u0027to afford to live\u0027가 맞습니다."
+                  }
+              ],
+    "suspicious":  [
+
+                   ],
+    "kept":  5,
+    "rejected":  1
+}

@@ -40,7 +40,7 @@ Future<ComboAppealReview?> runComboAppealWithCloudAi(
     context: context,
     ref: ref,
     cost: ComboWritingAppeal.yellowCost,
-    actionLabel: '복합작문 이의 제기 AI 판정',
+    actionLabel: '실전영작훈련 이의 제기 AI 판정',
     kind: StarKind.yellow,
     category: StarLedgerCategory.enGrammar,
     contentId: item.id,
@@ -77,17 +77,17 @@ Future<ComboAppealReview?> runComboAppealWithCloudAi(
       throw Exception('AI 판정 응답을 해석하지 못했습니다.');
     }
     if (review.verdict == ComboAppealVerdict.accepted) {
-      await refund('복합작문 이의 제기 인정 환급');
+      await refund('실전영작훈련 이의 제기 인정 환급');
     }
     return review;
   } catch (e) {
-    await refund('복합작문 이의 제기 판정 실패 환급');
+    await refund('실전영작훈련 이의 제기 판정 실패 환급');
     if (context.mounted) {
       await showCloudAiErrorDialog(
         context,
         e,
         provider: provider,
-        actionLabel: '복합작문 이의 제기 AI 판정',
+        actionLabel: '실전영작훈련 이의 제기 AI 판정',
       );
     }
     return null;

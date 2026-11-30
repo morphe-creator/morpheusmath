@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "길이 $5\\,\\mathrm{m}$인 실에 매달린 추를 연직과 $60^{\\circ}$인 위치에서 가만히 놓았다. 최하점과 그 위치의 높이 차는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$5\\,\\mathrm{m}$",
+    "$5\\sqrt{3}\\,\\mathrm{m}$",
+    "$0$",
+    "$10\\,\\mathrm{m}$",
+    "$2.5\\,\\mathrm{m}$"
+  ],
+  "answer": "⑤",
+  "solution": "최하점에서 추의 높이를 $0$으로 두면, 각 $\\theta$인 곳의 높이는 $h=L-L\\cos\\theta=L(1-\\cos\\theta)$이다. $1-\\cos 60^{\\circ}=\\dfrac{1}{2}$이므로 $h=2.5\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①실의 길이를 높이 차로 보았다. $h=L(1-\\cos\\theta)$이다. ②$L\\sin\\theta$를 높이로 적었다. 그것은 수평 변위에 가깝다. ③같은 실에 매달려 있으면 높이가 같다고 보았다. ④$2L$을 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이 $5\\,\\mathrm{m}$인 실에 매달린 추를 연직과 $60^{\\circ}$인 위치에서 가만히 놓았다. 최하점과 그 위치의 높이 차는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "실의 길이를 높이 차로 보았다. $h=L(1-\\cos\\theta)$이다.",
+    "$L\\sin\\theta$를 높이로 적었다. 그것은 수평 변위에 가깝다.",
+    "같은 실에 매달려 있으면 높이가 같다고 보았다.",
+    "$2L$을 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

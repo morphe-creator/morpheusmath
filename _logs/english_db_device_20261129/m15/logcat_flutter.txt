@@ -1,0 +1,68 @@
+﻿--------- beginning of main
+11-29 17:22:04.660 26417 26417 I flutter : [세트] 선택 grammarx3,vocab_transformx3,irrelevant_sentencex3
+11-29 17:22:04.661 26417 26417 I flutter : [세트] 자료 부족={} 사용=grammar,vocab_transform,irrelevant_sentence 건너뜀=[]
+11-29 17:22:04.694 26417 26417 I flutter : [세트] 문항=9 작문=null 건너뜀=[]
+11-29 17:22:04.694 26417 26417 I flutter : [세트] 하늘 별 단계 fetchedNow=false
+11-29 17:22:16.029 26417 26417 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 17:22:16.029 26417 26417 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 17:22:16.029 26417 26417 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 17:22:16.029 26417 26417 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 17:22:16.029 26417 26417 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 17:22:16.029 26417 26417 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 17:22:16.029 26417 26417 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 17:22:16.029 26417 26417 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 17:22:16.029 26417 26417 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 17:22:16.029 26417 26417 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 17:22:16.029 26417 26417 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 17:22:16.029 26417 26417 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 17:22:16.029 26417 26417 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 17:22:16.029 26417 26417 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 17:22:16.029 26417 26417 I flutter : 
+11-29 17:29:17.024 26417 26417 I flutter : [세트] 선택 content_kox3
+11-29 17:29:17.024 26417 26417 I flutter : [세트] 자료 부족={} 사용=content_ko 건너뜀=[]
+11-29 17:29:17.030 26417 26417 I flutter : [세트] 문항=3 작문=null 건너뜀=[]
+11-29 17:29:17.030 26417 26417 I flutter : [세트] 하늘 별 단계 fetchedNow=false
+11-29 17:29:19.247 26417 26417 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 17:29:19.247 26417 26417 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 17:29:19.247 26417 26417 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 17:29:19.247 26417 26417 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 17:29:19.247 26417 26417 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 17:29:19.247 26417 26417 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 17:29:19.247 26417 26417 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 17:29:19.247 26417 26417 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 17:29:19.247 26417 26417 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 17:29:19.247 26417 26417 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 17:29:19.247 26417 26417 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 17:29:19.247 26417 26417 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 17:29:19.247 26417 26417 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 17:29:19.247 26417 26417 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 17:29:19.247 26417 26417 I flutter : 
+11-29 17:32:09.844 26417 26417 I flutter : [세트] 선택 writing_cardx3
+11-29 17:32:09.845 26417 26417 I flutter : [세트] 자료 부족={} 사용=writing_card 건너뜀=[]
+11-29 17:32:09.850 26417 26417 I flutter : [세트] 문항=0 작문=4 건너뜀=[]
+11-29 17:32:09.851 26417 26417 I flutter : [세트] 하늘 별 단계 fetchedNow=false
+11-29 17:34:34.298 26417 26417 I flutter : FlutterError: A RenderFlex overflowed by 20 pixels on the bottom.
+11-29 17:34:34.298 26417 26417 I flutter : null
+11-29 17:34:34.853 26417 26417 I flutter : FlutterError: A RenderFlex overflowed by 19 pixels on the bottom.
+11-29 17:34:34.853 26417 26417 I flutter : null
+11-29 17:34:34.856 26417 26417 I flutter : FlutterError: A RenderFlex overflowed by 19 pixels on the bottom.
+11-29 17:34:34.856 26417 26417 I flutter : null
+11-29 17:34:34.912 26417 26417 I flutter : FlutterError: A RenderFlex overflowed by 28 pixels on the bottom.
+11-29 17:34:34.912 26417 26417 I flutter : null
+11-29 17:35:00.390 26417 26417 I flutter : QuizSoundService: BG playing assets/sound/background_morning_sunlight.mp3 (foreground)
+11-29 17:35:13.737 26417 26417 I flutter : CloudSyncService.flushPushNow: ok (resume)
+11-29 17:35:47.190 26417 26417 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 17:35:47.190 26417 26417 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 17:35:47.190 26417 26417 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 17:35:47.190 26417 26417 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 17:35:47.190 26417 26417 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 17:35:47.190 26417 26417 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 17:35:47.190 26417 26417 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 17:35:47.190 26417 26417 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 17:35:47.190 26417 26417 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 17:35:47.190 26417 26417 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 17:35:47.190 26417 26417 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 17:35:47.190 26417 26417 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 17:35:47.190 26417 26417 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 17:35:47.190 26417 26417 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 17:35:47.190 26417 26417 I flutter : 

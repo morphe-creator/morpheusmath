@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/math_training/data/math_wrong_repository.dart';
@@ -12,8 +13,10 @@ import 'package:morpheusmath/features/study_plan/domain/study_plan_builder.dart'
 import 'package:morpheusmath/features/study_plan/domain/study_plan_diagnostic.dart';
 import 'package:morpheusmath/features/study_plan/domain/study_plan_models.dart';
 import 'package:morpheusmath/features/study_plan/domain/study_plan_recommender.dart';
+import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
 import 'package:morpheusmath/features/study_plan/presentation/study_plan_diagnostic_screen.dart';
 import 'package:morpheusmath/features/study_plan/presentation/study_plan_theme.dart';
+import 'package:morpheusmath/features/study_plan/presentation/study_plan_unit_diagnostic_fee_dialog.dart';
 
 class StudyPlanWizardScreen extends ConsumerStatefulWidget {
   const StudyPlanWizardScreen({
@@ -48,6 +51,7 @@ class _StudyPlanWizardScreenState extends ConsumerState<StudyPlanWizardScreen> {
   var _dailyMinutes = 20;
   var _weeks = 4;
   final _rest = <int>{DateTime.saturday, DateTime.sunday};
+  var _saving = false;
 
   @override
   void initState() {
@@ -64,15 +68,11 @@ class _StudyPlanWizardScreenState extends ConsumerState<StudyPlanWizardScreen> {
         setState(() {
           _grade = prefill;
           _catalog = catalog;
-          _selected = {
-            ...?widget.prefillUnitIds,
-          };
+          _selected = {...?widget.prefillUnitIds};
           if (_selected.isEmpty) {
             _selected = recommendStudyPlanUnits(catalog: catalog).toSet();
           }
-          _statuses = {
-            ...?widget.prefillStatuses,
-          };
+          _statuses = {...?widget.prefillStatuses};
           if (widget.skipDiagnostic) {
             _didDiagnostic = true;
             _diagnosticSkipped = false;
@@ -112,9 +112,7 @@ class _StudyPlanWizardScreenState extends ConsumerState<StudyPlanWizardScreen> {
 
   List<StudyPlanCatalogUnit> get _selectedUnits {
     final byId = {for (final u in _catalog) u.unitId: u};
-    return [
-      for (final id in _selected) byId[id] ?? _remedialUnit(id),
-    ];
+    return [for (final id in _selected) byId[id] ?? _remedialUnit(id)];
   }
 
   StudyPlanCatalogUnit _remedialUnit(String id) {
@@ -141,7 +139,7 @@ class _StudyPlanWizardScreenState extends ConsumerState<StudyPlanWizardScreen> {
     if (extras.isEmpty || !mounted) return;
     final picked = await showModalBottomSheet<String>(
       context: context,
-      backgroundColor: StudyPlanTheme.bgBottom,
+      backgroundColor: StudyPlanTheme.bgTop,
       builder: (context) {
         return ListView(
           padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
@@ -192,11 +190,19 @@ class _StudyPlanWizardScreenState extends ConsumerState<StudyPlanWizardScreen> {
       });
       return;
     }
+    final charged = await confirmAndChargeStudyPlanUnitDiagnostic(
+      context: context,
+      ref: ref,
+      subjectId: MathStudyPlanAdapter.subject,
+    );
+    if (!charged || !mounted) return;
     final result = await Navigator.of(context).push<StudyPlanDiagnosticResult>(
       MaterialPageRoute(
         builder: (_) => StudyPlanDiagnosticScreen(
           units: _selectedUnits,
-          questionsPerUnit: diagnosticQuestionCount(unitCount: _selected.length),
+          questionsPerUnit: diagnosticQuestionCount(
+            unitCount: _selected.length,
+          ),
         ),
       ),
     );
@@ -215,160 +221,162 @@ class _StudyPlanWizardScreenState extends ConsumerState<StudyPlanWizardScreen> {
     });
   }
 
-  Future<void> _savePlan() async {
-    final grade = _grade;
-    if (grade == null || _selected.isEmpty) return;
-    if (!_didDiagnostic) {
-      _statuses = statusesFromDiagnostic(
-        subjectId: MathStudyPlanAdapter.subject,
-        unitIds: _selected,
-        scores: const {},
-        now: DateTime.now(),
-        skipped: true,
-      );
-      _diagnosticSkipped = true;
-    }
-    final now = DateTime.now();
-    final start = studyDateOnly(now);
-    final end = start.add(Duration(days: _weeks * 7 - 1));
-    final wrongIds = ref
-        .read(mathWrongRepositoryProvider)
-        .loadAll()
-        .map((r) => r.levelId)
-        .where(_selected.contains)
-        .toSet();
-    final plan = composeStudyPlan(
-      id: 'math-${start.millisecondsSinceEpoch}',
-      subjectId: MathStudyPlanAdapter.subject,
-      gradeBand: grade,
-      dailyMinutes: _dailyMinutes,
-      restWeekdays: Set<int>.of(_rest),
-      startDate: start,
-      endDate: end,
-      selectedUnitIds: _selected.toList(),
-      statuses: _statuses,
-      clearedUnitIds: _cleared,
-      now: now,
-      unitIdsWithWrongNotes: wrongIds,
-      diagnosticSkipped: _diagnosticSkipped,
-    );
-    await ref.read(studyPlanRepositoryProvider).save(plan);
-    ref.read(studyPlanRefreshProvider.notifier).refresh();
+  void _showPlanError(String message) {
     if (!mounted) return;
-    if (widget.editing) {
-      Navigator.of(context).pop();
-    } else {
-      // Gate가 계획을 다시 읽어 홈으로 바뀐다.
-      setState(() {});
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
+  }
+
+  Future<void> _savePlan() async {
+    if (_saving) return;
+    final grade = _grade;
+    if (grade == null || _selected.isEmpty) {
+      _showPlanError('학년과 단원을 먼저 골라 주세요.');
+      return;
+    }
+    setState(() => _saving = true);
+    try {
+      if (!_didDiagnostic) {
+        _statuses = statusesFromDiagnostic(
+          subjectId: MathStudyPlanAdapter.subject,
+          unitIds: _selected,
+          scores: const {},
+          now: DateTime.now(),
+          skipped: true,
+        );
+        _diagnosticSkipped = true;
+      }
+      final now = DateTime.now();
+      final start = studyDateOnly(now);
+      final end = start.add(Duration(days: _weeks * 7 - 1));
+      final wrongIds = ref
+          .read(mathWrongRepositoryProvider)
+          .loadAll()
+          .map((r) => r.levelId)
+          .where(_selected.contains)
+          .toSet();
+      final plan = composeStudyPlan(
+        id: 'math-${start.millisecondsSinceEpoch}',
+        subjectId: MathStudyPlanAdapter.subject,
+        gradeBand: grade,
+        dailyMinutes: _dailyMinutes,
+        restWeekdays: Set<int>.of(_rest),
+        startDate: start,
+        endDate: end,
+        selectedUnitIds: _selected.toList(),
+        statuses: _statuses,
+        clearedUnitIds: _cleared,
+        now: now,
+        unitIdsWithWrongNotes: wrongIds,
+        diagnosticSkipped: _diagnosticSkipped,
+      );
+      await ref.read(studyPlanRepositoryProvider).save(plan);
+      ref.read(studyPlanRefreshProvider.notifier).refresh();
+      if (!mounted) return;
+      if (widget.editing) {
+        Navigator.of(context).pop();
+        return;
+      }
+      // 진단 결과에서 마법사를 따로 연 경우에는 Gate가 없어서
+      // setState만으로는 홈으로 바뀌지 않는다. 계획이 저장된 뒤
+      // /study-plan으로 가면 Gate가 홈을 보여 준다.
+      final router = GoRouter.maybeOf(context);
+      if (router != null) {
+        context.go('/study-plan');
+      } else if (Navigator.of(context).canPop()) {
+        Navigator.of(context).pop(true);
+      }
+    } catch (_) {
+      if (!mounted) return;
+      setState(() => _saving = false);
+      _showPlanError('계획을 만들지 못했어요. 다시 시도해 주세요.');
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: DecoratedBox(
-        decoration: StudyPlanTheme.background,
-        child: SafeArea(
-          child: Column(
-            children: [
-              Padding(
-                padding: const EdgeInsets.fromLTRB(8, 4, 16, 0),
-                child: Row(
-                  children: [
-                    IconButton(
-                      onPressed: () {
-                        if (_step > 0) {
-                          setState(() => _step -= 1);
-                        } else {
-                          Navigator.of(context).maybePop();
-                        }
-                      },
-                      icon: const Icon(
-                        Icons.arrow_back,
-                        color: StudyPlanTheme.text,
-                      ),
-                    ),
-                    Expanded(
-                      child: Text(
-                        widget.editing ? '계획 다시 설정' : '학습 계획 만들기',
-                        style: const TextStyle(
-                          color: StudyPlanTheme.text,
-                          fontSize: 20,
-                          fontWeight: FontWeight.w800,
-                        ),
-                      ),
-                    ),
-                    Text(
-                      '${_step + 1}/4',
-                      style: const TextStyle(color: StudyPlanTheme.muted),
-                    ),
-                  ],
-                ),
-              ),
-              Expanded(
-                child: AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 200),
-                  child: switch (_step) {
-                    0 => _GradeStep(grade: _grade, onSelect: _applyGrade),
-                    1 => _RangeStep(
-                      units: _selectedUnits,
-                      onRemove: (id) => setState(() => _selected.remove(id)),
-                      onAdd: _openAddSheet,
-                      onReroll: () {
-                        final grade = _grade;
-                        if (grade != null) _applyGrade(grade);
-                      },
-                    ),
-                    2 => _DiagnosticIntroStep(
-                      unitCount: _selected.length,
-                      questionCount: diagnosticQuestionCount(
-                        unitCount: _selected.length,
-                      ),
-                      onStart: () => _runDiagnostic(skip: false),
-                      onSkip: () => _runDiagnostic(skip: true),
-                    ),
-                    _ => _ScheduleStep(
-                      dailyMinutes: _dailyMinutes,
-                      weeks: _weeks,
-                      rest: _rest,
-                      onMinutes: (v) => setState(() => _dailyMinutes = v),
-                      onWeeks: (v) => setState(() => _weeks = v),
-                      onToggleRest: (day) {
-                        setState(() {
-                          if (_rest.contains(day)) {
-                            if (_rest.length < 6) _rest.remove(day);
-                          } else {
-                            _rest.add(day);
-                          }
-                        });
-                      },
-                      onSubmit: _savePlan,
-                    ),
+    return MathDiagnosticPaperScaffold(
+      title: widget.editing ? '계획 다시 설정' : '학습 계획 만들기',
+      onBack: () {
+        if (_step > 0) {
+          setState(() => _step -= 1);
+        } else {
+          Navigator.of(context).maybePop();
+        }
+      },
+      actions: [
+        Text(
+          '${_step + 1}/4',
+          style: const TextStyle(color: StudyPlanTheme.muted),
+        ),
+      ],
+      body: Column(
+        children: [
+          Expanded(
+            child: AnimatedSwitcher(
+              duration: const Duration(milliseconds: 200),
+              child: switch (_step) {
+                0 => _GradeStep(grade: _grade, onSelect: _applyGrade),
+                1 => _RangeStep(
+                  units: _selectedUnits,
+                  onRemove: (id) => setState(() => _selected.remove(id)),
+                  onAdd: _openAddSheet,
+                  onReroll: () {
+                    final grade = _grade;
+                    if (grade != null) _applyGrade(grade);
                   },
                 ),
-              ),
-              if (_step < 2)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
-                  child: SizedBox(
-                    width: double.infinity,
-                    child: FilledButton(
-                      onPressed: (_step == 0 && _grade == null) ||
-                              (_step == 1 && _selected.isEmpty)
-                          ? null
-                          : () => setState(() => _step += 1),
-                      style: FilledButton.styleFrom(
-                        backgroundColor: StudyPlanTheme.accent,
-                        foregroundColor: StudyPlanTheme.bgTop,
-                        disabledBackgroundColor: StudyPlanTheme.card,
-                      ),
-                      child: Text(_step == 0 ? '다음' : '진단으로'),
-                    ),
+                2 => _DiagnosticIntroStep(
+                  unitCount: _selected.length,
+                  questionCount: diagnosticQuestionCount(
+                    unitCount: _selected.length,
                   ),
+                  onStart: () => _runDiagnostic(skip: false),
+                  onSkip: () => _runDiagnostic(skip: true),
                 ),
-            ],
+                _ => _ScheduleStep(
+                  saving: _saving,
+                  dailyMinutes: _dailyMinutes,
+                  weeks: _weeks,
+                  rest: _rest,
+                  onMinutes: (v) => setState(() => _dailyMinutes = v),
+                  onWeeks: (v) => setState(() => _weeks = v),
+                  onToggleRest: (day) {
+                    setState(() {
+                      if (_rest.contains(day)) {
+                        if (_rest.length < 6) _rest.remove(day);
+                      } else {
+                        _rest.add(day);
+                      }
+                    });
+                  },
+                  onSubmit: _savePlan,
+                ),
+              },
+            ),
           ),
-        ),
+          if (_step < 2)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
+              child: SizedBox(
+                width: double.infinity,
+                child: FilledButton(
+                  onPressed:
+                      (_step == 0 && _grade == null) ||
+                          (_step == 1 && _selected.isEmpty)
+                      ? null
+                      : () => setState(() => _step += 1),
+                  style: FilledButton.styleFrom(
+                    backgroundColor: StudyPlanTheme.accent,
+                    foregroundColor: StudyPlanTheme.onAccent,
+                    disabledBackgroundColor: StudyPlanTheme.card,
+                  ),
+                  child: Text(_step == 0 ? '다음' : '진단으로'),
+                ),
+              ),
+            ),
+        ],
       ),
     );
   }
@@ -503,7 +511,7 @@ class _DiagnosticIntroStep extends StatelessWidget {
             onPressed: onStart,
             style: FilledButton.styleFrom(
               backgroundColor: StudyPlanTheme.accent,
-              foregroundColor: StudyPlanTheme.bgTop,
+              foregroundColor: StudyPlanTheme.onAccent,
             ),
             child: const Text('진단 시작'),
           ),
@@ -523,6 +531,7 @@ class _DiagnosticIntroStep extends StatelessWidget {
 
 class _ScheduleStep extends StatelessWidget {
   const _ScheduleStep({
+    required this.saving,
     required this.dailyMinutes,
     required this.weeks,
     required this.rest,
@@ -532,6 +541,7 @@ class _ScheduleStep extends StatelessWidget {
     required this.onSubmit,
   });
 
+  final bool saving;
   final int dailyMinutes;
   final int weeks;
   final Set<int> rest;
@@ -613,12 +623,18 @@ class _ScheduleStep extends StatelessWidget {
         ),
         const SizedBox(height: 24),
         FilledButton(
-          onPressed: onSubmit,
+          onPressed: saving ? null : onSubmit,
           style: FilledButton.styleFrom(
             backgroundColor: StudyPlanTheme.accent,
-            foregroundColor: StudyPlanTheme.bgTop,
+            foregroundColor: StudyPlanTheme.onAccent,
           ),
-          child: const Text('계획 만들기'),
+          child: saving
+              ? const SizedBox(
+                  width: 22,
+                  height: 22,
+                  child: CircularProgressIndicator(strokeWidth: 2),
+                )
+              : const Text('계획 만들기'),
         ),
       ],
     );

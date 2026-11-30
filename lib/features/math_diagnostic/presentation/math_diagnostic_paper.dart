@@ -11,12 +11,14 @@ class MathDiagnosticPaperScaffold extends StatelessWidget {
     required this.body,
     this.actions,
     this.bottom,
+    this.onBack,
   });
 
   final String title;
   final Widget body;
   final List<Widget>? actions;
   final Widget? bottom;
+  final VoidCallback? onBack;
 
   @override
   Widget build(BuildContext context) {
@@ -30,6 +32,7 @@ class MathDiagnosticPaperScaffold extends StatelessWidget {
             trailingAction: actions == null
                 ? null
                 : Row(mainAxisSize: MainAxisSize.min, children: actions!),
+            onBack: onBack,
           ),
           body: SafeArea(
             child: Column(

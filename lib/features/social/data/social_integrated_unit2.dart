@@ -52,6 +52,7 @@ class SocialQuestion {
     required this.answerIndex,
     required this.explanation,
     this.source,
+    this.sourceTable = const [],
     this.type = '선택형',
   });
 
@@ -62,7 +63,10 @@ class SocialQuestion {
   final int answerIndex;
   final String explanation;
   final String? source;
+  final List<List<String>> sourceTable;
   final String type;
+
+  bool get hasSourceTable => sourceTable.isNotEmpty;
 }
 
 class SocialIntegratedUnit {

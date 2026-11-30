@@ -1,0 +1,60 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체의, 던진 뒤 $1\\,\\mathrm{s}$일 때 수평 속력과 연직 속력은? (단, 연직 위를 양, $g=10\\,\\mathrm{m/s^{2}}$로 한다.)",
+  "options": [
+    "$v_{x}=0$, $v_{y}=0$",
+    "$v_{x}=10\\sqrt{3}\\,\\mathrm{m/s}$, $v_{y}=10\\,\\mathrm{m/s}$",
+    "$v_{x}=10\\,\\mathrm{m/s}$, $v_{y}=0$",
+    "$v_{x}=10\\sqrt{3}\\,\\mathrm{m/s}$, $v_{y}=-10\\,\\mathrm{m/s}$",
+    "$v_{x}=10\\sqrt{3}\\,\\mathrm{m/s}$, $v_{y}=0$"
+  ],
+  "answer": "⑤",
+  "solution": "$v_{x}=v_{0x}=10\\sqrt{3}\\,\\mathrm{m/s}$로 일정하다. $v_{y}=v_{0y}-gt=10-10=0$이다. 최고점에서는 연직 속력만 $0$이다.",
+  "distractor_reasons": "①최고점에서 속력이 모두 $0$이라고 보았다. ②연직 속력이 변하지 않는다고 보았다. ③수평 성분을 $\\sin 30^{\\circ}$로 구했다. ④이미 내려오는 중이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체의, 던진 뒤 $1\\,\\mathrm{s}$일 때 수평 속력과 연직 속력은? (단, 연직 위를 양, $g=10\\,\\mathrm{m/s^{2}}$로 한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점에서 속력이 모두 $0$이라고 보았다.",
+    "연직 속력이 변하지 않는다고 보았다.",
+    "수평 성분을 $\\sin 30^{\\circ}$로 구했다.",
+    "이미 내려오는 중이라고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 30,
+      "t": 1
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30
+      ],
+      "t": [
+        1
+      ]
+    },
+    "answer_rule": "vx=v0 cosθ, vy=v0 sinθ - g t"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

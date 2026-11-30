@@ -1,0 +1,69 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체가 압력 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정하게 상태 A에서 B로 변하는 과정의 압력-부피 그래프이다. 부피는 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$에서 $4\\times 10^{-3}\\,\\mathrm{m^{3}}$로 늘었다. 기체가 외부에 한 일은?",
+  "options": [
+    "$800\\,\\mathrm{J}$",
+    "$1000\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$",
+    "$600\\,\\mathrm{J}$",
+    "$-600\\,\\mathrm{J}$"
+  ],
+  "answer": "④",
+  "solution": "그래프 아래 직사각형 넓이: $W=2\\times 10^{5}\\times 3\\times 10^{-3}=600\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①나중 부피만 곱하였다. ②두 부피를 더하여 곱하였다. ③처음 부피만 곱하였다. ⑤팽창에서 부호를 음으로 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체가 압력 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정하게 상태 A에서 B로 변하는 과정의 압력-부피 그래프이다. 부피는 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$에서 $4\\times 10^{-3}\\,\\mathrm{m^{3}}$로 늘었다. 기체가 외부에 한 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "나중 부피만 곱하였다.",
+    "두 부피를 더하여 곱하였다.",
+    "처음 부피만 곱하였다.",
+    "팽창에서 부호를 음으로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "P": 200000.0
+    },
+    "params": {
+      "P": 200000.0
+    },
+    "answer_rule": "PΔV"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+      "caption": "압력 2×10⁵ Pa로 일정하게 A(1×10⁻³ m³)에서 B(4×10⁻³ m³)로 변하는 과정.",
+      "sha256": "7a8dba34c63d62a61413115266e6cd4f256d98c595f3408147fdf0e6df42d6f5",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "압력 2×10⁵ Pa로 일정하게 A(1×10⁻³ m³)에서 B(4×10⁻³ m³)로 변하는 과정.",
+      "given_conditions": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+      "construction_only": {},
+      "sha256": "7a8dba34c63d62a61413115266e6cd4f256d98c595f3408147fdf0e6df42d6f5",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

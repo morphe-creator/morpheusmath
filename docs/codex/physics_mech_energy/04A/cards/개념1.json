@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "행성의 궤도는 태양을 중심으로 하는 원이다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "케플러 제1법칙에 따르면 행성의 궤도는 태양을 한 초점으로 하는 타원이다. 원은 타원의 특별한 경우일 뿐이다.",
+  "distractor_reasons": "태양을 원의 중심에 두고 그렸다. 태양은 타원의 한 초점에 있다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "행성의 궤도는 태양을 중심으로 하는 원이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import 'package:morpheusmath/features/english/domain/writing_card_rules.dart';
+
 /// 어휘카드 작문 — AI 생성 문항 정규화·카드 셔플·정답 판별.
 class WritingCardQuizUtils {
   WritingCardQuizUtils._();
@@ -115,6 +117,45 @@ class WritingCardQuizUtils {
     return result;
   }
 
+  /// AI가 자유 형식으로 추가한 항목(DB 편집의 「AI 추가」)을 낱말 카드 규칙으로 걸러낸다.
+  /// 정답 카드가 낱말 하나씩 6~15개가 아니거나 순서가 여럿일 수 있으면 null, 함정은 낱말 하나이면서
+  /// 분명히 틀린 것(증명 가능한 문법 종류)만 남기고 하나도 없으면 null.
+  static Map<String, dynamic>? validatePhraseItem(Map<String, dynamic> item) {
+    final cards = resolveCorrectCards(item);
+    if (WritingCardRules.wordCardsProblem(cards) != null) return null;
+    if (WritingCardRules.orderProblem(cards) != null) return null;
+    final sentence = (item['source_sentence'] ?? '').toString();
+    final prefix = (item['prefix_en'] ?? '').toString();
+    if (sentence.isEmpty) return null;
+    final coreCards = [for (final c in cards) WritingCardRules.core(c)];
+    final kept = <String>[];
+    final seen = <String>{};
+    for (final t in resolveDistractors(item)) {
+      if (WritingCardRules.words(t).length != 1) continue;
+      final key = WritingCardRules.core(t);
+      if (key.isEmpty || coreCards.contains(key) || !seen.add(key)) continue;
+      final ok = WritingCardRules.extractTrap(cards, t, '').any(
+        (c) =>
+            WritingCardRules.trapCheck(
+              parts: cards,
+              baseIdx: c.idx,
+              trap: t,
+              aiType: null,
+              sentence: sentence,
+              prefix: prefix,
+            ).problem ==
+            null,
+      );
+      if (ok) kept.add(t);
+    }
+    if (kept.length < WritingCardRules.minTraps) return null;
+    return {
+      ...item,
+      'correct_cards': cards,
+      'blank_count': cards.length,
+      'distractors': kept.take(WritingCardRules.maxTraps).toList(),
+    };
+  }
   static bool isValidItem(Map<String, dynamic> item) =>
       normalizeItem(item) != null;
 

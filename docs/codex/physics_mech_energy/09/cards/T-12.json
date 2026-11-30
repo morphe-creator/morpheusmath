@@ -1,0 +1,50 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "같은 이상 기체를 (가) 부피를 일정하게 하고 $300\\,\\mathrm{J}$의 열을 가하는 방법과, (나) 열 출입 없이 외부에서 $300\\,\\mathrm{J}$의 일을 하여 압축하는 방법으로 각각 처음 상태에서 변화시켰다. (가)와 (나)에서 같은 것은?",
+  "options": [
+    "기체가 흡수한 열",
+    "내부 에너지 변화량",
+    "기체의 부피 변화",
+    "기체가 외부에 한 일",
+    "기체의 압력 변화 방식과 나중 부피"
+  ],
+  "answer": "②",
+  "solution": "(가) $W=0$이므로 $\\Delta U=Q=300\\,\\mathrm{J}$이다. (나) $Q=0$, $W=-300\\,\\mathrm{J}$이므로 $\\Delta U=300\\,\\mathrm{J}$이다. 열과 일 모두 내부 에너지를 바꿀 수 있고, 두 경우 내부 에너지 변화량이 같다.",
+  "distractor_reasons": "①(나)에서는 열 출입이 없다. ③(가)는 부피가 일정하고 (나)는 부피가 줄어든다. ④(가)는 0, (나)는 음(−)이다. ⑤두 과정의 경로와 나중 부피는 다르다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 이상 기체를 (가) 부피를 일정하게 하고 $300\\,\\mathrm{J}$의 열을 가하는 방법과, (나) 열 출입 없이 외부에서 $300\\,\\mathrm{J}$의 일을 하여 압축하는 방법으로 각각 처음 상태에서 변화시켰다. (가)와 (나)에서 같은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "(나)에서는 열 출입이 없다.",
+    "(가)는 부피가 일정하고 (나)는 부피가 줄어든다.",
+    "(가)는 0, (나)는 음(−)이다.",
+    "두 과정의 경로와 나중 부피는 다르다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "E": 300
+    },
+    "params": {
+      "E": 300
+    },
+    "answer_rule": "ΔU same"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

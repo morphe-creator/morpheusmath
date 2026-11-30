@@ -1,0 +1,318 @@
+{
+  "temporary_filename": "9. 열역학 제1법칙.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-09 · [12역학02-03]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "펌프를 빠르게 누르면 열을 가하지 않아도 속의 공기 온도가 올라가요.",
+      "given_conditions": "단열 압축의 예",
+      "construction_only": {},
+      "sha256": "4e89ba55f1835a6caf05601593c151863097c3611229fad97ec8c895576d0508",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "단열 압축의 예",
+        "caption": "펌프를 빠르게 누르면 열을 가하지 않아도 속의 공기 온도가 올라가요.",
+        "sha256": "4e89ba55f1835a6caf05601593c151863097c3611229fad97ec8c895576d0508",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "기체가 흡수한 열 Q는 내부 에너지 증가 ΔU와 외부에 한 일 W로 나뉘어요.",
+      "given_conditions": "Q = ΔU + W",
+      "construction_only": {},
+      "sha256": "4209ebe571139e7fedaf8a9af2601985fff65550dccbb4cb454ff69e10fd0dbd",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "Q = ΔU + W",
+        "caption": "기체가 흡수한 열 Q는 내부 에너지 증가 ΔU와 외부에 한 일 W로 나뉘어요.",
+        "sha256": "4209ebe571139e7fedaf8a9af2601985fff65550dccbb4cb454ff69e10fd0dbd",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "압력이 일정할 때 압력-부피 그래프 아래 직사각형의 넓이가 기체가 한 일이에요.",
+      "given_conditions": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+      "construction_only": {},
+      "sha256": "0117e712b9df9e631f36cffaca25f1b716e077c2a1d1ae388c588a9f47bca6fc",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+        "caption": "압력이 일정할 때 압력-부피 그래프 아래 직사각형의 넓이가 기체가 한 일이에요.",
+        "sha256": "0117e712b9df9e631f36cffaca25f1b716e077c2a1d1ae388c588a9f47bca6fc",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "압력 2×10⁵ Pa로 일정하게 A(1×10⁻³ m³)에서 B(4×10⁻³ m³)로 변하는 과정.",
+      "given_conditions": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+      "construction_only": {},
+      "sha256": "7a8dba34c63d62a61413115266e6cd4f256d98c595f3408147fdf0e6df42d6f5",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+        "caption": "압력 2×10⁵ Pa로 일정하게 A(1×10⁻³ m³)에서 B(4×10⁻³ m³)로 변하는 과정.",
+        "sha256": "7a8dba34c63d62a61413115266e6cd4f256d98c595f3408147fdf0e6df42d6f5",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "네 가지 과정의 압력-부피 그래프. 단열 곡선은 등온 곡선보다 기울기가 가팔라요.",
+      "given_conditions": "등압, 등적, 등온, 단열",
+      "construction_only": {},
+      "sha256": "f3ad85378cd7dd50af9307982ffe18814afd1052dc0938ffee339c931ba9b516",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "등압, 등적, 등온, 단열",
+        "caption": "네 가지 과정의 압력-부피 그래프. 단열 곡선은 등온 곡선보다 기울기가 가팔라요.",
+        "sha256": "f3ad85378cd7dd50af9307982ffe18814afd1052dc0938ffee339c931ba9b516",
+        "plot_x_range": null
+      }
+    },
+    "P-T03": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "A(1×10⁻³ m³, 1×10⁵ Pa) → B(1×10⁻³ m³, 3×10⁵ Pa) → C(3×10⁻³ m³, 3×10⁵ Pa) 과정의 압력-부피 그래프.",
+      "given_conditions": "A→B 등적, B→C 등압",
+      "construction_only": {},
+      "sha256": "26d37b04820fcca88e84ab8fe5351aeb7c2fc33f06cebe21ca59f3aa1d57c6b5",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T03.png",
+        "alt_text": "A→B 등적, B→C 등압",
+        "caption": "A(1×10⁻³ m³, 1×10⁵ Pa) → B(1×10⁻³ m³, 3×10⁵ Pa) → C(3×10⁻³ m³, 3×10⁵ Pa) 과정의 압력-부피 그래프.",
+        "sha256": "26d37b04820fcca88e84ab8fe5351aeb7c2fc33f06cebe21ca59f3aa1d57c6b5",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "산을 타고 오르는 공기는 단열 팽창해서 온도가 내려가고, 수증기가 응결해 구름이 생겨요.",
+      "given_conditions": "공기 덩어리의 단열 팽창",
+      "construction_only": {},
+      "sha256": "b490b7e69a0dd58969de0acf36c847e226bf4627efc9cdcb8198b620a1503260",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "공기 덩어리의 단열 팽창",
+        "caption": "산을 타고 오르는 공기는 단열 팽창해서 온도가 내려가고, 수증기가 응결해 구름이 생겨요.",
+        "sha256": "b490b7e69a0dd58969de0acf36c847e226bf4627efc9cdcb8198b620a1503260",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T03"
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T03"
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    }
+  ]
+}

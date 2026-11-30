@@ -1,0 +1,40 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "등속 원운동하는 물체의 구심 가속도의 방향으로 옳은 것은?",
+  "options": [
+    "그 순간 원의 중심을 향한다",
+    "속도의 방향과 같다(접선 방향)",
+    "원의 바깥을 향한다",
+    "중력과 같은 방향이다",
+    "가속도는 $0$이므로 방향이 없다"
+  ],
+  "answer": "①",
+  "solution": "속도의 방향이 원의 접선을 따라 바뀌므로, 가속도는 그 순간 원의 중심을 향하며 속도에 수직이다. 이를 구심 가속도 $a_{c}$라고 한다.",
+  "distractor_reasons": "②속도는 접선 방향이고, 가속도는 중심을 향하며 속도에 수직이다. ③바깥을 향하는 실제 힘(원심력)이 있다고 보았다. ④수평면상의 원운동에서는 구심 가속도와 중력이 서로 수직이다. ⑤속력이 일정해도 가속도는 $0$이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등속 원운동하는 물체의 구심 가속도의 방향으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속도는 접선 방향이고, 가속도는 중심을 향하며 속도에 수직이다.",
+    "바깥을 향하는 실제 힘(원심력)이 있다고 보았다.",
+    "수평면상의 원운동에서는 구심 가속도와 중력이 서로 수직이다.",
+    "속력이 일정해도 가속도는 $0$이 아니다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

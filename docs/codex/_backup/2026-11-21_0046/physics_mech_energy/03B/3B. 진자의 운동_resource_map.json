@@ -1,0 +1,616 @@
+{
+  "temporary_filename": "3B. 진자의 운동.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-03B · [12역학01-03]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "등속 원운동에서는 속력이 일정해요. 진자에서는 중력의 접선 성분이 복원력으로 작용하여 속력이 바뀌어요.",
+      "given_conditions": "왼쪽은 등속 원운동, 오른쪽은 실에 매달린 추가 호를 따라 움직이는 모습.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              2.7965835182025702,
+              1.3621268417348105
+            ],
+            "tip": [
+              2.301637058743935,
+              0.7722726205331973
+            ],
+            "mag": 7.0,
+            "deg": -130.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "43acfe56d82ce426a8c649768bc0f1ebc5fce5575225725815effc3a57dd1a53",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "왼쪽은 등속 원운동, 오른쪽은 실에 매달린 추가 호를 따라 움직이는 모습.",
+        "caption": "등속 원운동에서는 속력이 일정해요. 진자에서는 중력의 접선 성분이 복원력으로 작용하여 속력이 바뀌어요.",
+        "sha256": "43acfe56d82ce426a8c649768bc0f1ebc5fce5575225725815effc3a57dd1a53",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "추에 작용하는 힘은 장력과 중력이에요. 중력을 실 방향과 접선 방향으로 나누면, 접선 성분 $mg\\sin\theta$가 추를 최하점으로 되돌리는 복원력이에요.",
+      "given_conditions": "왼쪽은 실에 매달린 추, 오른쪽은 자유물체도와 중력의 성분.",
+      "construction_only": {
+        "theta": 60,
+        "forces": [
+          {
+            "start": [
+              1.1882308546376021,
+              1.88
+            ],
+            "tip": [
+              0.06239782971783181,
+              2.53
+            ],
+            "mag": 10.0,
+            "deg": 150.0,
+            "scale": 0.13,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.5,
+              1.3399999999999999
+            ],
+            "tip": [
+              1.5,
+              0.039999999999999813
+            ],
+            "mag": 10.0,
+            "deg": -90.0,
+            "scale": 0.13,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              2.0664101615137755,
+              1.46
+            ],
+            "tip": [
+              2.6293266739736607,
+              1.135
+            ],
+            "mag": 5.0,
+            "deg": -30.0,
+            "scale": 0.13,
+            "color": "#9e9e9e"
+          },
+          {
+            "start": [
+              1.4000000000000001,
+              1.2935898384862243
+            ],
+            "tip": [
+              0.8345000000000004,
+              0.31411510680602417
+            ],
+            "mag": 8.7,
+            "deg": -120.0,
+            "scale": 0.13,
+            "color": "#2e7d32"
+          }
+        ]
+      },
+      "sha256": "af52b1712a0db8968fdd100ea5432007364e579c12edd5a35692607064576c3a",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "왼쪽은 실에 매달린 추, 오른쪽은 자유물체도와 중력의 성분.",
+        "caption": "추에 작용하는 힘은 장력과 중력이에요. 중력을 실 방향과 접선 방향으로 나누면, 접선 성분 $mg\\sin\theta$가 추를 최하점으로 되돌리는 복원력이에요.",
+        "sha256": "af52b1712a0db8968fdd100ea5432007364e579c12edd5a35692607064576c3a",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "양 끝 P, R에서 속력은 $0$이에요. 최하점 Q에서 속력이 가장 크고, 속도는 수평(접선) 방향이에요.",
+      "given_conditions": "실의 길이 5 m, 연직과 60°인 양 끝과 최하점.",
+      "construction_only": {
+        "L": 5,
+        "theta": 60,
+        "forces": [
+          {
+            "start": [
+              3.48,
+              0.9500000000000002
+            ],
+            "tip": [
+              4.6,
+              0.9500000000000002
+            ],
+            "mag": 8.0,
+            "deg": 0.0,
+            "scale": 0.14,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "993db5b00e1fc8f54646f742af1cb30bd59cfeae46467fe3503697238f7beec1",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "실의 길이 5 m, 연직과 60°인 양 끝과 최하점.",
+        "caption": "양 끝 P, R에서 속력은 $0$이에요. 최하점 Q에서 속력이 가장 크고, 속도는 수평(접선) 방향이에요.",
+        "sha256": "993db5b00e1fc8f54646f742af1cb30bd59cfeae46467fe3503697238f7beec1",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "최하점을 기준으로 하면, 연직과 $\\theta$를 이루는 위치의 높이는 $h=L(1-\\cos\\theta)$예요. $60^{\\circ}$이면 $h=\\dfrac{L}{2}$예요.",
+      "given_conditions": "실의 길이와 높이 차 도형. L=5 m, 60°이면 h=2.5 m.",
+      "construction_only": {
+        "L": 5,
+        "theta": 60,
+        "h": 2.5
+      },
+      "sha256": "c9f41ad65fe4795e7c58e29c3f45683d5f03123b3a32560399d8ab46fccc42c6",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "실의 길이와 높이 차 도형. L=5 m, 60°이면 h=2.5 m.",
+        "caption": "최하점을 기준으로 하면, 연직과 $\\theta$를 이루는 위치의 높이는 $h=L(1-\\cos\\theta)$예요. $60^{\\circ}$이면 $h=\\dfrac{L}{2}$예요.",
+        "sha256": "c9f41ad65fe4795e7c58e29c3f45683d5f03123b3a32560399d8ab46fccc42c6",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "최하점에서 장력은 위, 중력은 아래예요. 속력이 있을 때 장력은 무게보다 커요. 복원력은 이 위치에서 $0$이에요.",
+      "given_conditions": "최하점의 속도와 자유물체도.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              1.5,
+              1.85
+            ],
+            "tip": [
+              1.5,
+              3.17
+            ],
+            "mag": 12.0,
+            "deg": 90.0,
+            "scale": 0.11,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.5,
+              1.15
+            ],
+            "tip": [
+              1.5,
+              0.4899999999999999
+            ],
+            "mag": 6.0,
+            "deg": -90.0,
+            "scale": 0.11,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "fa4e5b5e26863bbcbdfb1fcca143a1a9fd01690094544333aba1d487c31b46e8",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "최하점의 속도와 자유물체도.",
+        "caption": "최하점에서 장력은 위, 중력은 아래예요. 속력이 있을 때 장력은 무게보다 커요. 복원력은 이 위치에서 $0$이에요.",
+        "sha256": "fa4e5b5e26863bbcbdfb1fcca143a1a9fd01690094544333aba1d487c31b46e8",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "벽에 비친 그림자(수평 정사영)는 좌우를 왕복해요. 가운데 Q에서 그림자의 속력이 가장 크고, 양 끝 P, R에서 $0$이에요.",
+      "given_conditions": "추의 세 위치와 바닥의 정사영.",
+      "construction_only": {
+        "theta": 50
+      },
+      "sha256": "dc3440004477ca1f5eed9ff751b5b52d801f671cd5ff13c9d73f5ccbefcbcb65",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "추의 세 위치와 바닥의 정사영.",
+        "caption": "벽에 비친 그림자(수평 정사영)는 좌우를 왕복해요. 가운데 Q에서 그림자의 속력이 가장 크고, 양 끝 P, R에서 $0$이에요.",
+        "sha256": "dc3440004477ca1f5eed9ff751b5b52d801f671cd5ff13c9d73f5ccbefcbcb65",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "연직과 각 $\\theta$를 이룰 때 추의 자유물체도예요. 복원력은 $mg\\sin\\theta$예요.",
+      "given_conditions": "장력, 중력, 중력의 성분.",
+      "construction_only": {
+        "theta": 60,
+        "forces": [
+          {
+            "start": [
+              1.388230854637602,
+              1.88
+            ],
+            "tip": [
+              0.26239782971783177,
+              2.53
+            ],
+            "mag": 10.0,
+            "deg": 150.0,
+            "scale": 0.13,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.7,
+              1.3399999999999999
+            ],
+            "tip": [
+              1.7,
+              0.039999999999999813
+            ],
+            "mag": 10.0,
+            "deg": -90.0,
+            "scale": 0.13,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              2.2664101615137753,
+              1.46
+            ],
+            "tip": [
+              2.8293266739736604,
+              1.135
+            ],
+            "mag": 5.0,
+            "deg": -30.0,
+            "scale": 0.13,
+            "color": "#9e9e9e"
+          },
+          {
+            "start": [
+              1.6,
+              1.2935898384862243
+            ],
+            "tip": [
+              1.0345000000000004,
+              0.31411510680602417
+            ],
+            "mag": 8.7,
+            "deg": -120.0,
+            "scale": 0.13,
+            "color": "#2e7d32"
+          }
+        ]
+      },
+      "sha256": "22ece2d01498f8614861d6d2128bd7b5a664745558eb4f3f0a7f20a121c11a23",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "장력, 중력, 중력의 성분.",
+        "caption": "연직과 각 $\\theta$를 이룰 때 추의 자유물체도예요. 복원력은 $mg\\sin\\theta$예요.",
+        "sha256": "22ece2d01498f8614861d6d2128bd7b5a664745558eb4f3f0a7f20a121c11a23",
+        "plot_x_range": null
+      }
+    },
+    "P-T16": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16.png",
+      "description": "최하점을 지날 때 자유물체도예요. 장력은 위, 중력은 아래예요.",
+      "given_conditions": "F_{\text{장력}} 위, mg 아래.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              1.7,
+              1.85
+            ],
+            "tip": [
+              1.7,
+              3.17
+            ],
+            "mag": 12.0,
+            "deg": 90.0,
+            "scale": 0.11,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.7,
+              1.15
+            ],
+            "tip": [
+              1.7,
+              0.4899999999999999
+            ],
+            "mag": 6.0,
+            "deg": -90.0,
+            "scale": 0.11,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "13a8e6789b2f55e2b1c7205d438830aadc5f1fb48ade32061d319831122b5cd4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16.png",
+        "alt_text": "F_{\text{장력}} 위, mg 아래.",
+        "caption": "최하점을 지날 때 자유물체도예요. 장력은 위, 중력은 아래예요.",
+        "sha256": "13a8e6789b2f55e2b1c7205d438830aadc5f1fb48ade32061d319831122b5cd4",
+        "plot_x_range": null
+      }
+    },
+    "P-T17": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T17.png",
+      "description": "추의 그림자(수평 정사영)가 P, Q, R에 있을 때를 나타낸 그림이에요.",
+      "given_conditions": "세 위치와 바닥의 정사영.",
+      "construction_only": {
+        "theta": 50
+      },
+      "sha256": "0abaa48b6b4e4195adf11fd3cc00c02f3778936092849ab19d6f0909d349d449",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T17.png",
+        "alt_text": "세 위치와 바닥의 정사영.",
+        "caption": "추의 그림자(수평 정사영)가 P, Q, R에 있을 때를 나타낸 그림이에요.",
+        "sha256": "0abaa48b6b4e4195adf11fd3cc00c02f3778936092849ab19d6f0909d349d449",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T16"
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T17"
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    }
+  ]
+}

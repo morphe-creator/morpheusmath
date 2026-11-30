@@ -1,0 +1,57 @@
+{
+  "id": "T-20",
+  "printed_label": "T-20",
+  "goal": "보강 유형",
+  "stem": "하준은 「수평으로 던진 물체의 체공 시간은 던진 속력이 클수록 길다.」라고 적었다. 바르게 고친 것은? (단, 공기 저항은 무시하고, 던진 높이는 같다.)",
+  "options": [
+    "수평으로 던지면 체공 시간은 높이만으로 정해지고, 던진 속력과 무관하다",
+    "하준의 말이 맞다.",
+    "던진 속력이 클수록 체공 시간은 짧다.",
+    "체공 시간은 항상 $2\\,\\mathrm{s}$이다.",
+    "체공 시간은 질량이 클수록 길다."
+  ],
+  "answer": "①",
+  "solution": "수평으로 던지면 처음 연직 속력은 $0$이고, $h=\\dfrac{1}{2}gt^{2}$만으로 시간이 정해진다. 던진 속력은 수평 도달 거리만 바꾸고, 체공 시간은 바꾸지 않는다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "하준은 「수평으로 던진 물체의 체공 시간은 던진 속력이 클수록 길다.」라고 적었다. 바르게 고친 것은? (단, 공기 저항은 무시하고, 던진 높이는 같다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "수평 속력이 연직 운동을 바꾼다고 보았다.",
+    "반대 방향으로 같은 오해를 했다.",
+    "한 예의 숫자를 공식으로 고정했다.",
+    "자유낙하 시간이 질량에 무관함을 잊었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "launch": "horizontal"
+    },
+    "params": {
+      "h": {
+        "values": [
+          20,
+          45,
+          80
+        ]
+      },
+      "v0": {
+        "values": [
+          10,
+          15,
+          20
+        ]
+      }
+    },
+    "answer_rule": "t=sqrt(2h/g), independent of v0"
+  },
+  "resource": null,
+  "app_import_or_render_verified": false
+}

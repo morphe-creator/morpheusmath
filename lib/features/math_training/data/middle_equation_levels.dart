@@ -233,12 +233,12 @@ final middleEquationSkillLevels = [
     implemented: true,
     levelNumber: 16,
   ),
-  // 특수해 (해 없음 / 모든 수)
+  // 일차방정식+특수해 (유일해 / 해 없음 / 무수히 많음)
   _middleEq(
     14,
     OperationCategory.basicEquation,
-    '특수해(무해·항등)',
-    'No solution / identity',
+    '일차방정식+특수해',
+    'Linear equations + special cases',
     9.0,
     implemented: true,
     answerPrefix: '',

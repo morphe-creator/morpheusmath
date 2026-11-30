@@ -6,9 +6,9 @@ void main() {
 
   test('물리 DualPane이 쓰는 하위 폴더 그림이 번들에 있다', () async {
     for (final path in [
-      'assets/science/practice/arrow_one.png',
-      'assets/science/practice/arrow_many.png',
-      'assets/science/practice/force_12_4.png',
+      'assets/science/practice/arrow_one.webp',
+      'assets/science/practice/arrow_many.webp',
+      'assets/science/practice/force_12_4.webp',
       'assets/science/concept/eun_push.webp',
       'assets/science/concept/both_push.webp',
       'assets/science/lab_car_side.webp',

@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "서로 반대 방향으로 크기 $9\\,\\mathrm{N}$과 $4\\,\\mathrm{N}$인 두 힘이 작용할 때, 합력의 크기는?",
+  "options": [
+    "$13\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$",
+    "$9\\,\\mathrm{N}$",
+    "$36\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "$9-4=5\\,\\mathrm{N}$이고, 방향은 $9\\,\\mathrm{N}$ 쪽이다.",
+  "distractor_reasons": "①더했다. ③큰 힘만 답했다. ④곱했다. ⑤반대이면 항상 상쇄된다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 반대 방향으로 크기 $9\\,\\mathrm{N}$과 $4\\,\\mathrm{N}$인 두 힘이 작용할 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "더했다.",
+    "큰 힘만 답했다.",
+    "곱했다.",
+    "반대이면 항상 상쇄된다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

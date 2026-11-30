@@ -1,0 +1,40 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "지구 주위를 원 궤도로 도는 위성에서 구심력의 역할을 하는 힘은?",
+  "options": [
+    "지구와 위성 사이 만유인력",
+    "위성에 실은 로켓의 추력",
+    "대기와의 마찰힘",
+    "원심력",
+    "지구의 자전 때문에 생기는 힘"
+  ],
+  "answer": "①",
+  "solution": "만유인력 $G\\dfrac{Mm}{r^{2}}$이 구심력 $\\dfrac{mv^{2}}{r}$의 역할을 한다.",
+  "distractor_reasons": "②원 궤도에서는 만유인력만으로 충분하다. 추력은 궤도를 바꿀 때 쓴다. ③대기 밖에서는 마찰힘을 무시한다. 또 마찰힘은 접선 방향이다. ④원심력은 실제 힘이 아니다. ⑤궤도를 유지하는 힘은 만유인력이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지구 주위를 원 궤도로 도는 위성에서 구심력의 역할을 하는 힘은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "원 궤도에서는 만유인력만으로 충분하다. 추력은 궤도를 바꿀 때 쓴다.",
+    "대기 밖에서는 마찰힘을 무시한다. 또 마찰힘은 접선 방향이다.",
+    "원심력은 실제 힘이 아니다.",
+    "궤도를 유지하는 힘은 만유인력이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

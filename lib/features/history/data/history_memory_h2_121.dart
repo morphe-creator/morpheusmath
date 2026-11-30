@@ -47,7 +47,7 @@ class HistoryMemoryH2121 {
       SciencePredictItem(
         id: 'HST2-121-01-M-3',
         question: '소수림왕이 한 일로 알맞은 것은?',
-        choices: ['진대법', '동옥저 복속', '6좌평 16관등', '불교 수용·태학·율령'],
+        choices: ['빈민을 구제하는 진대법', '동옥저를 복속한 일', '6좌평과 16관등의 정비', '불교 수용·태학·율령'],
         correctIndex: 3,
         whyPoints:
             '소수림왕 = 불교, 태학, 율령.\n'
@@ -63,7 +63,7 @@ class HistoryMemoryH2121 {
     examples: ['한강 = 농경·철기·교통·중국 문물', '석촌동 무덤 ≈ 고구려 계통'],
     mustRemember: [
       '목지국은 마한의 중심국, 고이왕 때 백제가 마한 세력을 점차 압도',
-      '근초고왕의 큰 확장은 다음 단원이다',
+      '근초고왕의 큰 확장은 4세기 후반 백제의 전성기에 해당한다',
     ],
     quizzes: [
       SciencePredictItem(

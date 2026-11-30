@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "우주에서 정지해 있던 발사체가 질량 $1\\,\\mathrm{kg}$의 기체를 속력 $20\\,\\mathrm{m/s}$로 뒤로 밀어 냈다. 남은 질량이 $4\\,\\mathrm{kg}$일 때, 발사체가 앞으로 얻는 속력의 크기는? (외력 없음)",
+  "options": [
+    "$20\\,\\mathrm{m/s}$",
+    "$4\\,\\mathrm{m/s}$",
+    "$16\\,\\mathrm{m/s}$",
+    "$5\\,\\mathrm{m/s}$",
+    "$0$"
+  ],
+  "answer": "④",
+  "solution": "외력이 없으면 운동량의 합은 $0$으로 남는다. $1\\cdot 20=4\\cdot v$이므로 $v=5\\,\\mathrm{m/s}$이다. 방향은 기체와 반대이다.",
+  "distractor_reasons": "①기체와 같은 속력이라고 보았다. ②$20/5$로 나누었다. 남은 질량은 $4\\,\\mathrm{kg}$이다. ③$20-4$를 하였다. ⑤공기가 없으면 가속할 수 없다고 보았다. 기체에 대한 반작용으로 가속한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "우주에서 정지해 있던 발사체가 질량 $1\\,\\mathrm{kg}$의 기체를 속력 $20\\,\\mathrm{m/s}$로 뒤로 밀어 냈다. 남은 질량이 $4\\,\\mathrm{kg}$일 때, 발사체가 앞으로 얻는 속력의 크기는? (외력 없음)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기체와 같은 속력이라고 보았다.",
+    "$20/5$로 나누었다. 남은 질량은 $4\\,\\mathrm{kg}$이다.",
+    "$20-4$를 하였다.",
+    "공기가 없으면 가속할 수 없다고 보았다. 기체에 대한 반작용으로 가속한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

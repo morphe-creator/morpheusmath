@@ -1,0 +1,54 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체가 용수철 상수 $400\\,\\mathrm{N/m}$인 용수철에 매달려 단진동한다. 평형 위치에서 왼쪽으로 $0.05\\,\\mathrm{m}$인 곳을 지날 때 복원력과 가속도의 크기를 바르게 짝지은 것은?",
+  "options": [
+    "$20\\,\\mathrm{N}$, $40\\,\\mathrm{m/s^{2}}$",
+    "$10\\,\\mathrm{N}$, $5\\,\\mathrm{m/s^{2}}$",
+    "$2\\,\\mathrm{N}$, $1\\,\\mathrm{m/s^{2}}$",
+    "$20\\,\\mathrm{N}$, $10\\,\\mathrm{m/s^{2}}$",
+    "$0$, $0$"
+  ],
+  "answer": "④",
+  "solution": "$F=kx=400\\times 0.05=20\\,\\mathrm{N}$, $a=\\dfrac{F}{m}=10\\,\\mathrm{m/s^{2}}$이다. 둘 다 오른쪽(평형 위치 쪽)을 향한다.",
+  "distractor_reasons": "①질량을 곱하였다. ②복원력을 잘못 구하였다. ③한 자리를 잘못 계산하였다. ⑤평형 위치의 값이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체가 용수철 상수 $400\\,\\mathrm{N/m}$인 용수철에 매달려 단진동한다. 평형 위치에서 왼쪽으로 $0.05\\,\\mathrm{m}$인 곳을 지날 때 복원력과 가속도의 크기를 바르게 짝지은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량을 곱하였다.",
+    "복원력을 잘못 구하였다.",
+    "한 자리를 잘못 계산하였다.",
+    "평형 위치의 값이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "k": 400,
+      "m": 2,
+      "x": 0.05
+    },
+    "params": {
+      "k": 400,
+      "m": 2,
+      "x": 0.05
+    },
+    "answer_rule": "F=kx, a=F/m"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

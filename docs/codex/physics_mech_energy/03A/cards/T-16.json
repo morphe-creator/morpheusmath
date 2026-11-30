@@ -1,0 +1,110 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 실에 매달린 질량 $2\\,\\mathrm{kg}$인 물체가 연직면 원의 최하점을 속력 $10\\,\\mathrm{m/s}$로 지난다. 실의 길이는 $5\\,\\mathrm{m}$이다. 실의 장력은? (단, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$40\\,\\mathrm{N}$",
+    "$20\\,\\mathrm{N}$",
+    "$80\\,\\mathrm{N}$",
+    "$60\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$"
+  ],
+  "answer": "④",
+  "solution": "최하점의 자유물체도에서 장력은 위, 중력은 아래이다. 중심이 위이므로 $F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{r}$, $F_{\\text{장력}}=60\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①장력을 $\\dfrac{mv^{2}}{r}$과 같다고 두었다. 최하점에서는 $F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{r}$이다. ②중력만 적었다. ③$mg$를 두 번 더했다. ⑤속력을 힘으로 적었다.",
+  "kind": "선택",
+  "resource_id": "P-T16",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 실에 매달린 질량 $2\\,\\mathrm{kg}$인 물체가 연직면 원의 최하점을 속력 $10\\,\\mathrm{m/s}$로 지난다. 실의 길이는 $5\\,\\mathrm{m}$이다. 실의 장력은? (단, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "장력을 $\\dfrac{mv^{2}}{r}$과 같다고 두었다. 최하점에서는 $F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{r}$이다.",
+    "중력만 적었다.",
+    "$mg$를 두 번 더했다.",
+    "속력을 힘으로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "r": 5,
+      "v": 10
+    },
+    "params": {
+      "m": [
+        2
+      ],
+      "r": [
+        5
+      ],
+      "v": [
+        10
+      ]
+    },
+    "answer_rule": "F_{\\text{장력}}-mg=mv^2/r at bottom"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T16.png",
+      "alt_text": "실에 매달린 추, 최하점, F_{\\text{장력}} 위, mg 아래.",
+      "caption": "연직면 원의 최하점을 지날 때 자유물체도예요. 장력은 위, 중력은 아래예요.",
+      "sha256": "758567d78d078bc0c6ea70bee4a60eb2a693d07ffd84461af2c54e327f595eca",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16.png",
+      "description": "연직면 원의 최하점을 지날 때 자유물체도예요. 장력은 위, 중력은 아래예요.",
+      "given_conditions": "실에 매달린 추, 최하점, F_{\\text{장력}} 위, mg 아래.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              1.7,
+              1.5499999999999998
+            ],
+            "tip": [
+              1.7,
+              2.75
+            ],
+            "mag": 12.0,
+            "deg": 90.0,
+            "scale": 0.1,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.7,
+              0.85
+            ],
+            "tip": [
+              1.7,
+              0.2499999999999999
+            ],
+            "mag": 6.0,
+            "deg": -90.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "758567d78d078bc0c6ea70bee4a60eb2a693d07ffd84461af2c54e327f595eca",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

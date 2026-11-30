@@ -12,11 +12,14 @@ abstract final class KoreanHangulWrongSource {
   static const pronounce = 'pronounce';
   static const speech = 'speech';
 
+  /// 틀린문제 화면에 보이는 출처 이름. 지금 한글 길의 활동 이름에 맞춘다.
+  /// 저장하는 값([concept], [pronounce] 등)은 바꾸지 않는다.
+  /// 받아쓰기 낱말과 문장 받아쓰기는 같은 [dictation]으로 저장되어 「받아쓰기」로 묶는다.
   static String label(String source) => switch (source) {
     concept => '개념학습',
     dictation => '받아쓰기',
     word => '낱말찾기',
-    pronounce => '발음 연습',
+    pronounce => '소리 듣기',
     speech => '상황에 맞는 말',
     _ => '틀린문제',
   };

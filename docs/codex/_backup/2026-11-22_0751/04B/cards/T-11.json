@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위 두 원 궤도 A, B의 주기 비가 $1:8$일 때, 궤도 반지름 비 $r_{\\mathrm{A}}:r_{\\mathrm{B}}$는?",
+  "options": [
+    "$1:4$",
+    "$1:8$",
+    "$1:2$",
+    "$1:16$",
+    "$1:64$"
+  ],
+  "answer": "①",
+  "solution": "$T^{2}\\propto r^{3}$이므로 $r$ 비는 $8^{2/3}=4$, 곧 $1:4$이다.",
+  "distractor_reasons": "②$r\\propto T$로 보았다. ③제곱근만 취하였다. ④$T^{2}$을 $r$로 보았다. ⑤$r\\propto T^{3}$으로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위 두 원 궤도 A, B의 주기 비가 $1:8$일 때, 궤도 반지름 비 $r_{\\mathrm{A}}:r_{\\mathrm{B}}$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$r\\propto T$로 보았다.",
+    "제곱근만 취하였다.",
+    "$T^{2}$을 $r$로 보았다.",
+    "$r\\propto T^{3}$으로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "T_ratio": 8
+    },
+    "params": {
+      "T_ratio": 8
+    },
+    "answer_rule": "r ratio = 1:4"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

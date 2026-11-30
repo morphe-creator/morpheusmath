@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "케플러 제3법칙으로 옳은 것은? (같은 중심 천체를 도는 경우)",
+  "options": [
+    "주기 $T$는 긴반지름 $a$에 비례한다",
+    "주기 $T$의 제곱은 긴반지름 $a$에 비례한다",
+    "주기 $T$는 긴반지름 $a$의 세제곱에 비례한다",
+    "주기 $T$의 세제곱은 긴반지름 $a$의 제곱에 비례한다",
+    "주기 $T$의 제곱은 긴반지름 $a$의 세제곱에 비례한다"
+  ],
+  "answer": "⑤",
+  "solution": "같은 중심 천체를 도는 행성(또는 위성)에 대해 $T^{2}\\propto a^{3}$, 곧 $\\dfrac{T^{2}}{a^{3}}$이 같다. 이 관계는 공전 물체의 질량을 중심 천체에 비해 무시할 수 있을 때 쓰는 근사이다.",
+  "distractor_reasons": "①$T\\propto a$가 아니다. $T^{2}\\propto a^{3}$이다. ②$T^{2}\\propto a$가 아니다. $T^{2}\\propto a^{3}$이다. ③$T\\propto a^{3}$이 아니다. $T^{2}\\propto a^{3}$이다. ④$T$와 $a$의 지수를 바꾸어 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "케플러 제3법칙으로 옳은 것은? (같은 중심 천체를 도는 경우)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$T\\propto a$가 아니다. $T^{2}\\propto a^{3}$이다.",
+    "$T^{2}\\propto a$가 아니다. $T^{2}\\propto a^{3}$이다.",
+    "$T\\propto a^{3}$이 아니다. $T^{2}\\propto a^{3}$이다.",
+    "$T$와 $a$의 지수를 바꾸어 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

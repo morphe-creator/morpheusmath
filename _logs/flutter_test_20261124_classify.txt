@@ -1,0 +1,79 @@
+전체 flutter test (2026-11-24 07:57–08:23 한국 시간)
+결과: +5328 ~27 -111 (Some tests failed)
+이전(07:01): +5281 ~27 -113
+로그: C:\Users\janghwi\StudioProjects\morpheusmath\_logs\flutter_test_20261124.txt
+
+초등 모듈 실패: 0
+- test\elementary_*.dart [E]: 0
+- stack에 lib\features\math_training\elementary\: 0
+- 기존 파일·H-EQ 테스트 수정 없음
+
+따로 실행한 초등 테스트(27개 파일, 08:27–08:30): +145 All tests passed
+로그: C:\Users\janghwi\StudioProjects\morpheusmath\_logs\flutter_test_elementary_20261124.txt
+
+기존 실패(오전 실행과 파일 겹침) 38개 파일:
+_tmp_handmade_figure_dump_test.dart
+entitlement_restore_pending_test.dart
+export_s_time_examples_test.dart
+function_parabola_grid_test.dart
+high_calculus_integral_test.dart
+high_equation_theory_test.dart
+high_function_b_revision_regression_test.dart
+high_function_graph_items_test.dart
+high_general_angle_test.dart
+high_geo_49_tangent_types_test.dart
+high_geometry_equation_audit_test.dart
+high_geometry_theory_test.dart
+high_sequence_display_order_test.dart
+high_training_completeness_audit_test.dart
+high1_uniqueness_audit_test.dart  (H-EQ-18 unique=14/24, H-EQ-19 unique=12/24)
+history_h1_source_addon_test.dart
+history_h2_111_test.dart
+history_tree_layout_test.dart
+history_world_catalog_test.dart
+homework_bulk_plan_test.dart
+korean_grammar_manuscripts_test.dart
+korean_vocabulary_cloud_sync_test.dart
+lesson_star_gate_test.dart
+metal_redox_test.dart
+middle_abs01_types_test.dart
+middle_integer_number_line_test.dart
+middle_pr_sum_product_test.dart
+middle_time_utils_test.dart
+middle_verb_pattern_utils_test.dart
+projectile_motion_test.dart
+science_training_header_layout_test.dart
+seq_sum_geo_audit_test.dart
+seq23_seq25_compound_test.dart
+social_topic_notes_test.dart
+tools\export_grammar_map_manifest_test.dart
+tools\export_grammar_word_docs_test.dart
+tools\export_unit_03_word_test.dart
+tools\export_unit_103_word_test.dart
+
+이번 실행에만 보인 파일 10개(초등 모듈 import 없음, 손대지 않음):
+advanced_function_diversity_test.dart
+composite_function_diversity_test.dart
+high_coordinate_division_test.dart
+history_world_classroom_test.dart
+integral_p2_port_test.dart
+korean_dictation_layout_test.dart
+korean_dictation_start_test.dart
+korean_vocabulary_unlock_test.dart
+physics_ey_screen_test.dart
+review_function_diversity_test.dart
+
+오전에 실패했다가 이번엔 통과한 파일 13개:
+content_download_mapping_test.dart
+correspondence_diversity_test.dart
+correspondence_practice_test.dart
+correspondence_unlock_test.dart
+counting_diagram_layout_test.dart
+export_science_mechanics_payload_test.dart
+internal_division_exact_test.dart
+korean_data_production_layout_test.dart
+korean_grammar_lab_test.dart
+middle_pr_curriculum_test.dart
+principal_note_page_test.dart
+school_record_test.dart
+tools\export_grammar_to_desktop_test.dart

@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "압력이 일정할 때 기체의 온도를 $27\\,^{\\circ}\\mathrm{C}$에서 $327\\,^{\\circ}\\mathrm{C}$로 높이면 부피는 처음의 몇 배인가?",
+  "options": [
+    "$\\dfrac{327}{27}$배",
+    "$1$배",
+    "$2$배",
+    "$\\dfrac{1}{2}$배",
+    "$4$배"
+  ],
+  "answer": "③",
+  "solution": "절대 온도는 $300\\,\\mathrm{K}$에서 $600\\,\\mathrm{K}$로 $2$배가 되므로 부피도 $2$배가 된다.",
+  "distractor_reasons": "①섭씨 온도의 비로 계산하였다. ②부피가 변하지 않는다고 보았다. ④부피가 온도에 반비례한다고 보았다. ⑤온도 비를 제곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력이 일정할 때 기체의 온도를 $27\\,^{\\circ}\\mathrm{C}$에서 $327\\,^{\\circ}\\mathrm{C}$로 높이면 부피는 처음의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "섭씨 온도의 비로 계산하였다.",
+    "부피가 변하지 않는다고 보았다.",
+    "부피가 온도에 반비례한다고 보았다.",
+    "온도 비를 제곱하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

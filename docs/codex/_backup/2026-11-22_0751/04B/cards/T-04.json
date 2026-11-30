@@ -1,0 +1,50 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위 두 원 궤도의 반지름 비가 $1:4$일 때, 궤도 속력 비로 옳은 것은?",
+  "options": [
+    "$1:2$",
+    "$2:1$",
+    "$4:1$",
+    "$1:4$",
+    "$1:8$"
+  ],
+  "answer": "②",
+  "solution": "$v\\propto 1/\\sqrt{r}$이므로 속력 비는 $2:1$이다.",
+  "distractor_reasons": "①비를 거꾸로 적었다. ③$v\\propto 1/r$로 보았다. ④$v\\propto r$로 보았다. ⑤주기 비를 속력 비로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위 두 원 궤도의 반지름 비가 $1:4$일 때, 궤도 속력 비로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "비를 거꾸로 적었다.",
+    "$v\\propto 1/r$로 보았다.",
+    "$v\\propto r$로 보았다.",
+    "주기 비를 속력 비로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r_ratio": 4
+    },
+    "params": {
+      "r_ratio": 4
+    },
+    "answer_rule": "v ratio = 2:1"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

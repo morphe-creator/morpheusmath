@@ -1,0 +1,135 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 한 점에 세 힘 $\\vec{F}_{1}$, $\\vec{F}_{2}$, $\\vec{F}_{3}$이 작용한다. 한 칸의 길이가 $1\\,\\mathrm{N}$일 때, 합력의 크기는?",
+  "options": [
+    "$7\\,\\mathrm{N}$",
+    "$0$",
+    "$3\\,\\mathrm{N}$",
+    "$2\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "오른쪽 $2\\,\\mathrm{N}$과 왼쪽 $2\\,\\mathrm{N}$은 상쇄되고, 위쪽 $3\\,\\mathrm{N}$만 남는다. 합력의 크기는 $3\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①세 힘의 크기를 모두 더했다. ②왼쪽과 오른쪽이 같아서 모두 상쇄된다고 보았다. ④가로 성분만 남겼다. ⑤가로와 세로를 피타고라스로 잘못 합쳤다.",
+  "kind": "선택",
+  "resource_id": "P-T05",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 한 점에 세 힘 $\\vec{F}_{1}$, $\\vec{F}_{2}$, $\\vec{F}_{3}$이 작용한다. 한 칸의 길이가 $1\\,\\mathrm{N}$일 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "세 힘의 크기를 모두 더했다.",
+    "왼쪽과 오른쪽이 같아서 모두 상쇄된다고 보았다.",
+    "가로 성분만 남겼다.",
+    "가로와 세로를 피타고라스로 잘못 합쳤다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F_east": 2,
+      "F_north": 3,
+      "F_west": 2
+    },
+    "params": {
+      "grid_unit": "1 N",
+      "F_east": {
+        "values": [
+          2,
+          3,
+          4
+        ]
+      },
+      "F_north": {
+        "values": [
+          3,
+          4,
+          5
+        ]
+      },
+      "F_west_equals_east": true
+    },
+    "answer_rule": "F_north  (동서 성분이 같으면 상쇄)"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T05.png",
+      "alt_text": "모눈, F1=2 N 동, F2=3 N 북, F3=2 N 서.",
+      "caption": "모눈 한 칸이 1 N. 오른쪽 2 N, 위 3 N, 왼쪽 2 N.",
+      "sha256": "d17b1716bffd299033865931c0061fc7dccdf49eed366c7d50000446e968f7ab",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T05.png",
+      "description": "모눈 한 칸이 1 N. 오른쪽 2 N, 위 3 N, 왼쪽 2 N.",
+      "given_conditions": "모눈, F1=2 N 동, F2=3 N 북, F3=2 N 서.",
+      "construction_only": {
+        "Feast": 2,
+        "Fnorth": 3,
+        "Fwest": 2,
+        "R": 3,
+        "forces": [
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              2.0,
+              0.0
+            ],
+            "mag": 2,
+            "deg": 0.0,
+            "scale": 1.0
+          },
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              0.0,
+              3.0
+            ],
+            "mag": 3,
+            "deg": 90.0,
+            "scale": 1.0
+          },
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              -2.0,
+              0.0
+            ],
+            "mag": 2,
+            "deg": 180.0,
+            "scale": 1.0
+          }
+        ],
+        "grid_unit": 1
+      },
+      "sha256": "d17b1716bffd299033865931c0061fc7dccdf49eed366c7d50000446e968f7ab",
+      "question_refs": [
+        "T-05"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

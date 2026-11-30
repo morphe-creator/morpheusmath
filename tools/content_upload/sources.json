@@ -1,0 +1,5653 @@
+{
+  "bucket": "morphetrainning.firebasestorage.app",
+  "sources": [
+    {
+      "subject": "history",
+      "level": "h1",
+      "dirs": [
+        {
+          "dir": "docs/history/concept_notes/고등한국사",
+          "ext": "docx"
+        },
+        {
+          "dir": "docs/history/concept_notes/고등한국사/pdf",
+          "ext": "pdf"
+        }
+      ],
+      "pattern": "^HST1-(\\d{3})_(.+)_개념정리\\.(docx|pdf)$",
+      "unit": "hs-$1",
+      "fileId": "HST1-$1_concept",
+      "title": "$2 개념정리"
+    },
+    {
+      "subject": "history",
+      "level": "h3",
+      "dirs": [
+        {
+          "dir": "docs/history/concept_notes/중등세계사/pdf",
+          "ext": "pdf"
+        }
+      ],
+      "pattern": "^HST3-(\\d{3})_(.+)_개념정리\\.pdf$",
+      "unit": "hw-$1",
+      "fileId": "HST3-$1_concept",
+      "title": "$2 개념정리"
+    },
+    {
+      "subject": "history",
+      "level": "h2",
+      "files": [
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-111-01_구석기-신석기_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-111",
+          "fileId": "HST2-111-01_lesson",
+          "displayName": "HST2-111-01_구석기-신석기_개념+문제.docx",
+          "title": "구석기·신석기 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-111-02_청동기_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-111",
+          "fileId": "HST2-111-02_lesson",
+          "displayName": "HST2-111-02_청동기_개념+문제.docx",
+          "title": "청동기 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-111-03_고조선의 성장_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-111",
+          "fileId": "HST2-111-03_lesson",
+          "displayName": "HST2-111-03_고조선의 성장_개념+문제.docx",
+          "title": "고조선의 성장 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-112-01_철기의 보급_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-112",
+          "fileId": "HST2-112-01_lesson",
+          "displayName": "HST2-112-01_철기의 보급_개념+문제.docx",
+          "title": "철기의 보급 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-112-02_부여와 고구려_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-112",
+          "fileId": "HST2-112-02_lesson",
+          "displayName": "HST2-112-02_부여와 고구려_개념+문제.docx",
+          "title": "부여와 고구려 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-112-03_옥저-동예-삼한_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-112",
+          "fileId": "HST2-112-03_lesson",
+          "displayName": "HST2-112-03_옥저-동예-삼한_개념+문제.docx",
+          "title": "옥저·동예·삼한 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-121-01_고구려의 성장_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-121",
+          "fileId": "HST2-121-01_lesson",
+          "displayName": "HST2-121-01_고구려의 성장_개념+문제.docx",
+          "title": "고구려의 성장 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-121-02_백제의 건국과 성장_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-121",
+          "fileId": "HST2-121-02_lesson",
+          "displayName": "HST2-121-02_백제의 건국과 성장_개념+문제.docx",
+          "title": "백제의 건국과 성장 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-121-03_신라와 가야_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-121",
+          "fileId": "HST2-121-03_lesson",
+          "displayName": "HST2-121-03_신라와 가야_개념+문제.docx",
+          "title": "신라와 가야 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-122-01_백제-고구려의 전성기_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-122",
+          "fileId": "HST2-122-01_lesson",
+          "displayName": "HST2-122-01_백제-고구려의 전성기_개념+문제.docx",
+          "title": "백제·고구려의 전성기 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-122-02_백제의 중흥과 신라의 정비_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-122",
+          "fileId": "HST2-122-02_lesson",
+          "displayName": "HST2-122-02_백제의 중흥과 신라의 정비_개념+문제.docx",
+          "title": "백제의 중흥과 신라의 정비 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-122-03_진흥왕과 가야의 멸망_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-122",
+          "fileId": "HST2-122-03_lesson",
+          "displayName": "HST2-122-03_진흥왕과 가야의 멸망_개념+문제.docx",
+          "title": "진흥왕과 가야의 멸망 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-131-01_불교와 도교_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-131",
+          "fileId": "HST2-131-01_lesson",
+          "displayName": "HST2-131-01_불교와 도교_개념+문제.docx",
+          "title": "불교와 도교 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-131-02_학문-고분-일상_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-131",
+          "fileId": "HST2-131-02_lesson",
+          "displayName": "HST2-131-02_학문-고분-일상_개념+문제.docx",
+          "title": "학문·고분·일상 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-131-03_중국-서역-일본_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-131",
+          "fileId": "HST2-131-03_lesson",
+          "displayName": "HST2-131-03_중국-서역-일본_개념+문제.docx",
+          "title": "중국·서역·일본 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-211-01_십자형 외교_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-211",
+          "fileId": "HST2-211-01_lesson",
+          "displayName": "HST2-211-01_십자형 외교_개념+문제.docx",
+          "title": "십자형 외교 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-211-02_살수 대첩_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-211",
+          "fileId": "HST2-211-02_lesson",
+          "displayName": "HST2-211-02_살수 대첩_개념+문제.docx",
+          "title": "살수 대첩 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-211-03_연개소문과 안시성_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-211",
+          "fileId": "HST2-211-03_lesson",
+          "displayName": "HST2-211-03_연개소문과 안시성_개념+문제.docx",
+          "title": "연개소문과 안시성 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-212-01_나당 동맹과 백제 멸망_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-212",
+          "fileId": "HST2-212-01_lesson",
+          "displayName": "HST2-212-01_나당 동맹과 백제 멸망_개념+문제.docx",
+          "title": "나당 동맹과 백제 멸망 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-212-02_고구려 멸망과 나당 전쟁_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-212",
+          "fileId": "HST2-212-02_lesson",
+          "displayName": "HST2-212-02_고구려 멸망과 나당 전쟁_개념+문제.docx",
+          "title": "고구려 멸망과 나당 전쟁 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-212-03_발해와 남북국_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-212",
+          "fileId": "HST2-212-03_lesson",
+          "displayName": "HST2-212-03_발해와 남북국_개념+문제.docx",
+          "title": "발해와 남북국 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-221-01_통일 신라의 왕권 강화_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-221",
+          "fileId": "HST2-221-01_lesson",
+          "displayName": "HST2-221-01_통일 신라의 왕권 강화_개념+문제.docx",
+          "title": "통일 신라의 왕권 강화 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-221-02_통일 신라의 통치 체제_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-221",
+          "fileId": "HST2-221-02_lesson",
+          "displayName": "HST2-221-02_통일 신라의 통치 체제_개념+문제.docx",
+          "title": "통일 신라의 통치 체제 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-221-03_발해의 발전과 통치 체제_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-221",
+          "fileId": "HST2-221-03_lesson",
+          "displayName": "HST2-221-03_발해의 발전과 통치 체제_개념+문제.docx",
+          "title": "발해의 발전과 통치 체제 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-222-01_신라 말 정치-사회의 동요_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-222",
+          "fileId": "HST2-222-01_lesson",
+          "displayName": "HST2-222-01_신라 말 정치-사회의 동요_개념+문제.docx",
+          "title": "신라 말 정치·사회의 동요 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-222-02_호족과 새로운 사상_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-222",
+          "fileId": "HST2-222-02_lesson",
+          "displayName": "HST2-222-02_호족과 새로운 사상_개념+문제.docx",
+          "title": "호족과 새로운 사상 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-222-03_후삼국과 발해의 멸망_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-222",
+          "fileId": "HST2-222-03_lesson",
+          "displayName": "HST2-222-03_후삼국과 발해의 멸망_개념+문제.docx",
+          "title": "후삼국과 발해의 멸망 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-231-01_통일 신라의 불교 문화_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-231",
+          "fileId": "HST2-231-01_lesson",
+          "displayName": "HST2-231-01_통일 신라의 불교 문화_개념+문제.docx",
+          "title": "통일 신라의 불교 문화 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-231-02_유학과 발해의 문화_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-231",
+          "fileId": "HST2-231-02_lesson",
+          "displayName": "HST2-231-02_유학과 발해의 문화_개념+문제.docx",
+          "title": "유학과 발해의 문화 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-231-03_남북국의 대외 교류_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-231",
+          "fileId": "HST2-231-03_lesson",
+          "displayName": "HST2-231-03_남북국의 대외 교류_개념+문제.docx",
+          "title": "남북국의 대외 교류 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-311-01_고려의 건국과 후삼국 통일_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-311",
+          "fileId": "HST2-311-01_lesson",
+          "displayName": "HST2-311-01_고려의 건국과 후삼국 통일_개념+문제.docx",
+          "title": "고려의 건국과 후삼국 통일 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-311-02_태조의 정책_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-311",
+          "fileId": "HST2-311-02_lesson",
+          "displayName": "HST2-311-02_태조의 정책_개념+문제.docx",
+          "title": "태조의 정책 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-311-03_훈요 10조와 왕권의 안정_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-311",
+          "fileId": "HST2-311-03_lesson",
+          "displayName": "HST2-311-03_훈요 10조와 왕권의 안정_개념+문제.docx",
+          "title": "훈요 10조와 왕권의 안정 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-312-01_중앙 정치 제도_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-312",
+          "fileId": "HST2-312-01_lesson",
+          "displayName": "HST2-312-01_중앙 정치 제도_개념+문제.docx",
+          "title": "중앙 정치 제도 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-312-02_지방 행정과 군사_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-312",
+          "fileId": "HST2-312-02_lesson",
+          "displayName": "HST2-312-02_지방 행정과 군사_개념+문제.docx",
+          "title": "지방 행정과 군사 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-312-03_교육과 관리 등용_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-312",
+          "fileId": "HST2-312-03_lesson",
+          "displayName": "HST2-312-03_교육과 관리 등용_개념+문제.docx",
+          "title": "교육과 관리 등용 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-313-01_이자겸의 난과 묘청의 서경 천도_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-313",
+          "fileId": "HST2-313-01_lesson",
+          "displayName": "HST2-313-01_이자겸의 난과 묘청의 서경 천도_개념+문제.docx",
+          "title": "이자겸의 난과 묘청의 서경 천도 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-313-02_무신 정변과 최씨 정권_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-313",
+          "fileId": "HST2-313-02_lesson",
+          "displayName": "HST2-313-02_무신 정변과 최씨 정권_개념+문제.docx",
+          "title": "무신 정변과 최씨 정권 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-313-03_최씨 기구와 농민-천민 봉기_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-313",
+          "fileId": "HST2-313-03_lesson",
+          "displayName": "HST2-313-03_최씨 기구와 농민-천민 봉기_개념+문제.docx",
+          "title": "최씨 기구와 농민·천민 봉기 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-321-01_거란의 침입과 서희-양규_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-321",
+          "fileId": "HST2-321-01_lesson",
+          "displayName": "HST2-321-01_거란의 침입과 서희-양규_개념+문제.docx",
+          "title": "거란의 침입과 서희·양규 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-321-02_귀주 대첩과 여진_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-321",
+          "fileId": "HST2-321-02_lesson",
+          "displayName": "HST2-321-02_귀주 대첩과 여진_개념+문제.docx",
+          "title": "귀주 대첩과 여진 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-321-03_대외 교류와 벽란도_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-321",
+          "fileId": "HST2-321-03_lesson",
+          "displayName": "HST2-321-03_대외 교류와 벽란도_개념+문제.docx",
+          "title": "대외 교류와 벽란도 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-322-01_몽골의 침입과 강화도 천도_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-322",
+          "fileId": "HST2-322-01_lesson",
+          "displayName": "HST2-322-01_몽골의 침입과 강화도 천도_개념+문제.docx",
+          "title": "몽골의 침입과 강화도 천도 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-322-02_처인성과 팔만대장경_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-322",
+          "fileId": "HST2-322-02_lesson",
+          "displayName": "HST2-322-02_처인성과 팔만대장경_개념+문제.docx",
+          "title": "처인성과 팔만대장경 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-322-03_강화와 삼별초 항쟁_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-322",
+          "fileId": "HST2-322-03_lesson",
+          "displayName": "HST2-322-03_강화와 삼별초 항쟁_개념+문제.docx",
+          "title": "강화와 삼별초 항쟁 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-331-01_원의 내정 간섭_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-331",
+          "fileId": "HST2-331-01_lesson",
+          "displayName": "HST2-331-01_원의 내정 간섭_개념+문제.docx",
+          "title": "원의 내정 간섭 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-331-02_권문세족과 충선왕_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-331",
+          "fileId": "HST2-331-02_lesson",
+          "displayName": "HST2-331-02_권문세족과 충선왕_개념+문제.docx",
+          "title": "권문세족과 충선왕 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-331-03_공민왕의 개혁_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-331",
+          "fileId": "HST2-331-03_lesson",
+          "displayName": "HST2-331-03_공민왕의 개혁_개념+문제.docx",
+          "title": "공민왕의 개혁 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-332-01_신진 사대부의 성장_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-332",
+          "fileId": "HST2-332-01_lesson",
+          "displayName": "HST2-332-01_신진 사대부의 성장_개념+문제.docx",
+          "title": "신진 사대부의 성장 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-332-02_홍건적-왜구와 신흥 무인_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-332",
+          "fileId": "HST2-332-02_lesson",
+          "displayName": "HST2-332-02_홍건적-왜구와 신흥 무인_개념+문제.docx",
+          "title": "홍건적·왜구와 신흥 무인 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-332-03_위화도 회군과 고려의 멸망_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-332",
+          "fileId": "HST2-332-03_lesson",
+          "displayName": "HST2-332-03_위화도 회군과 고려의 멸망_개념+문제.docx",
+          "title": "위화도 회군과 고려의 멸망 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-341-01_고려인의 생활_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-341",
+          "fileId": "HST2-341-01_lesson",
+          "displayName": "HST2-341-01_고려인의 생활_개념+문제.docx",
+          "title": "고려인의 생활 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-341-02_종교와 학문_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-341",
+          "fileId": "HST2-341-02_lesson",
+          "displayName": "HST2-341-02_종교와 학문_개념+문제.docx",
+          "title": "종교와 학문 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-341-03_문화와 예술_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-341",
+          "fileId": "HST2-341-03_lesson",
+          "displayName": "HST2-341-03_문화와 예술_개념+문제.docx",
+          "title": "문화와 예술 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-411-01_조선의 건국과 국가 기틀_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-411",
+          "fileId": "HST2-411-01_lesson",
+          "displayName": "HST2-411-01_조선의 건국과 국가 기틀_개념+문제.docx",
+          "title": "조선의 건국과 국가 기틀 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-411-02_통치 체제의 정비_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-411",
+          "fileId": "HST2-411-02_lesson",
+          "displayName": "HST2-411-02_통치 체제의 정비_개념+문제.docx",
+          "title": "통치 체제의 정비 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-411-03_교육과 대외 관계_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-411",
+          "fileId": "HST2-411-03_lesson",
+          "displayName": "HST2-411-03_교육과 대외 관계_개념+문제.docx",
+          "title": "교육과 대외 관계 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-421-01_훈구와 사림_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-421",
+          "fileId": "HST2-421-01_lesson",
+          "displayName": "HST2-421-01_훈구와 사림_개념+문제.docx",
+          "title": "훈구와 사림 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-421-02_사화, 서원과 향약_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-421",
+          "fileId": "HST2-421-02_lesson",
+          "displayName": "HST2-421-02_사화, 서원과 향약_개념+문제.docx",
+          "title": "사화, 서원과 향약 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-421-03_붕당의 형성_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-421",
+          "fileId": "HST2-421-03_lesson",
+          "displayName": "HST2-421-03_붕당의 형성_개념+문제.docx",
+          "title": "붕당의 형성 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-431-01_유교 윤리와 서적 편찬_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-431",
+          "fileId": "HST2-431-01_lesson",
+          "displayName": "HST2-431-01_유교 윤리와 서적 편찬_개념+문제.docx",
+          "title": "유교 윤리와 서적 편찬 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-431-02_훈민정음과 과학 기술_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-431",
+          "fileId": "HST2-431-02_lesson",
+          "displayName": "HST2-431-02_훈민정음과 과학 기술_개념+문제.docx",
+          "title": "훈민정음과 과학 기술 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-431-03_양반 중심의 문화_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-431",
+          "fileId": "HST2-431-03_lesson",
+          "displayName": "HST2-431-03_양반 중심의 문화_개념+문제.docx",
+          "title": "양반 중심의 문화 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-441-01_전쟁 전의 동아시아와 임진왜란_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-441",
+          "fileId": "HST2-441-01_lesson",
+          "displayName": "HST2-441-01_전쟁 전의 동아시아와 임진왜란_개념+문제.docx",
+          "title": "전쟁 전의 동아시아와 임진왜란 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-441-02_의병-수군과 전세의 역전_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-441",
+          "fileId": "HST2-441-02_lesson",
+          "displayName": "HST2-441-02_의병-수군과 전세의 역전_개념+문제.docx",
+          "title": "의병·수군과 전세의 역전 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-441-03_정유재란과 왜란 이후_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-441",
+          "fileId": "HST2-441-03_lesson",
+          "displayName": "HST2-441-03_정유재란과 왜란 이후_개념+문제.docx",
+          "title": "정유재란과 왜란 이후 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-442-01_광해군의 복구와 중립 외교_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-442",
+          "fileId": "HST2-442-01_lesson",
+          "displayName": "HST2-442-01_광해군의 복구와 중립 외교_개념+문제.docx",
+          "title": "광해군의 복구와 중립 외교 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-442-02_인조반정과 정묘호란_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-442",
+          "fileId": "HST2-442-02_lesson",
+          "displayName": "HST2-442-02_인조반정과 정묘호란_개념+문제.docx",
+          "title": "인조반정과 정묘호란 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-442-03_병자호란과 북벌-북학_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-442",
+          "fileId": "HST2-442-03_lesson",
+          "displayName": "HST2-442-03_병자호란과 북벌-북학_개념+문제.docx",
+          "title": "병자호란과 북벌·북학 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-511-01_통치 기구의 변화_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-511",
+          "fileId": "HST2-511-01_lesson",
+          "displayName": "HST2-511-01_통치 기구의 변화_개념+문제.docx",
+          "title": "통치 기구의 변화 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-511-02_조세 제도의 개편_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-511",
+          "fileId": "HST2-511-02_lesson",
+          "displayName": "HST2-511-02_조세 제도의 개편_개념+문제.docx",
+          "title": "조세 제도의 개편 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-511-03_붕당 정치의 전개와 변질_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-511",
+          "fileId": "HST2-511-03_lesson",
+          "displayName": "HST2-511-03_붕당 정치의 전개와 변질_개념+문제.docx",
+          "title": "붕당 정치의 전개와 변질 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-512-01_영조의 탕평과 개혁_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-512",
+          "fileId": "HST2-512-01_lesson",
+          "displayName": "HST2-512-01_영조의 탕평과 개혁_개념+문제.docx",
+          "title": "영조의 탕평과 개혁 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-512-02_정조의 탕평과 개혁_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-512",
+          "fileId": "HST2-512-02_lesson",
+          "displayName": "HST2-512-02_정조의 탕평과 개혁_개념+문제.docx",
+          "title": "정조의 탕평과 개혁 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-512-03_세도 정치의 전개와 폐단_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-512",
+          "fileId": "HST2-512-03_lesson",
+          "displayName": "HST2-512-03_세도 정치의 전개와 폐단_개념+문제.docx",
+          "title": "세도 정치의 전개와 폐단 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-521-01_농업 경영의 변화와 수공업_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-521",
+          "fileId": "HST2-521-01_lesson",
+          "displayName": "HST2-521-01_농업 경영의 변화와 수공업_개념+문제.docx",
+          "title": "농업 경영의 변화와 수공업 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-521-02_상업과 화폐, 광업_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-521",
+          "fileId": "HST2-521-02_lesson",
+          "displayName": "HST2-521-02_상업과 화폐, 광업_개념+문제.docx",
+          "title": "상업과 화폐, 광업 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-521-03_신분제의 동요_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-521",
+          "fileId": "HST2-521-03_lesson",
+          "displayName": "HST2-521-03_신분제의 동요_개념+문제.docx",
+          "title": "신분제의 동요 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-522-01_예언 사상과 천주교_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-522",
+          "fileId": "HST2-522-01_lesson",
+          "displayName": "HST2-522-01_예언 사상과 천주교_개념+문제.docx",
+          "title": "예언 사상과 천주교 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-522-02_동학과 홍경래의 난_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-522",
+          "fileId": "HST2-522-02_lesson",
+          "displayName": "HST2-522-02_동학과 홍경래의 난_개념+문제.docx",
+          "title": "동학과 홍경래의 난 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-522-03_임술 농민 봉기_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-522",
+          "fileId": "HST2-522-03_lesson",
+          "displayName": "HST2-522-03_임술 농민 봉기_개념+문제.docx",
+          "title": "임술 농민 봉기 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-531-01_통신사-연행사와 서양 문물_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-531",
+          "fileId": "HST2-531-01_lesson",
+          "displayName": "HST2-531-01_통신사-연행사와 서양 문물_개념+문제.docx",
+          "title": "통신사·연행사와 서양 문물 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-531-02_실학과 국학_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-531",
+          "fileId": "HST2-531-02_lesson",
+          "displayName": "HST2-531-02_실학과 국학_개념+문제.docx",
+          "title": "실학과 국학 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-531-03_예술과 서민 문화_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-531",
+          "fileId": "HST2-531-03_lesson",
+          "displayName": "HST2-531-03_예술과 서민 문화_개념+문제.docx",
+          "title": "예술과 서민 문화 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-611-01_흥선 대원군의 개혁_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-611",
+          "fileId": "HST2-611-01_lesson",
+          "displayName": "HST2-611-01_흥선 대원군의 개혁_개념+문제.docx",
+          "title": "흥선 대원군의 개혁 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-611-02_통상 수교 거부와 두 차례 양요_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-611",
+          "fileId": "HST2-611-02_lesson",
+          "displayName": "HST2-611-02_통상 수교 거부와 두 차례 양요_개념+문제.docx",
+          "title": "통상 수교 거부와 두 차례 양요 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-611-03_강화도 조약과 개항_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-611",
+          "fileId": "HST2-611-03_lesson",
+          "displayName": "HST2-611-03_강화도 조약과 개항_개념+문제.docx",
+          "title": "강화도 조약과 개항 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-612-01_3-1 운동과 임시 정부_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-612",
+          "fileId": "HST2-612-01_lesson",
+          "displayName": "HST2-612-01_3-1 운동과 임시 정부_개념+문제.docx",
+          "title": "3·1 운동과 임시 정부 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-612-02_국내 운동과 무장 투쟁_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-612",
+          "fileId": "HST2-612-02_lesson",
+          "displayName": "HST2-612-02_국내 운동과 무장 투쟁_개념+문제.docx",
+          "title": "국내 운동과 무장 투쟁 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-612-03_의열 투쟁과 건국 준비_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-612",
+          "fileId": "HST2-612-03_lesson",
+          "displayName": "HST2-612-03_의열 투쟁과 건국 준비_개념+문제.docx",
+          "title": "의열 투쟁과 건국 준비 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-613-01_광복과 신탁 통치 갈등_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-613",
+          "fileId": "HST2-613-01_lesson",
+          "displayName": "HST2-613-01_광복과 신탁 통치 갈등_개념+문제.docx",
+          "title": "광복과 신탁 통치 갈등 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-613-02_통일 정부를 향한 노력과 충돌_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-613",
+          "fileId": "HST2-613-02_lesson",
+          "displayName": "HST2-613-02_통일 정부를 향한 노력과 충돌_개념+문제.docx",
+          "title": "통일 정부를 향한 노력과 충돌 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-613-03_대한민국 정부 수립_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-613",
+          "fileId": "HST2-613-03_lesson",
+          "displayName": "HST2-613-03_대한민국 정부 수립_개념+문제.docx",
+          "title": "대한민국 정부 수립 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-614-01_개화 정책과 임오군란_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-614",
+          "fileId": "HST2-614-01_lesson",
+          "displayName": "HST2-614-01_개화 정책과 임오군란_개념+문제.docx",
+          "title": "개화 정책과 임오군란 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-614-02_갑신정변_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-614",
+          "fileId": "HST2-614-02_lesson",
+          "displayName": "HST2-614-02_갑신정변_개념+문제.docx",
+          "title": "갑신정변 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-614-03_동학 농민 운동과 갑오-을미개혁_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-614",
+          "fileId": "HST2-614-03_lesson",
+          "displayName": "HST2-614-03_동학 농민 운동과 갑오-을미개혁_개념+문제.docx",
+          "title": "동학 농민 운동과 갑오·을미개혁 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-615-01_독립 협회와 대한 제국_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-615",
+          "fileId": "HST2-615-01_lesson",
+          "displayName": "HST2-615-01_독립 협회와 대한 제국_개념+문제.docx",
+          "title": "독립 협회와 대한 제국 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-615-02_일본의 국권 침탈과 독도-간도_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-615",
+          "fileId": "HST2-615-02_lesson",
+          "displayName": "HST2-615-02_일본의 국권 침탈과 독도-간도_개념+문제.docx",
+          "title": "일본의 국권 침탈과 독도·간도 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-615-03_의병 운동과 애국 계몽 운동_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-615",
+          "fileId": "HST2-615-03_lesson",
+          "displayName": "HST2-615-03_의병 운동과 애국 계몽 운동_개념+문제.docx",
+          "title": "의병 운동과 애국 계몽 운동 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-616-01_1910년대 무단 통치_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-616",
+          "fileId": "HST2-616-01_lesson",
+          "displayName": "HST2-616-01_1910년대 무단 통치_개념+문제.docx",
+          "title": "1910년대 무단 통치 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-616-02_1920년대 이른바 문화 통치_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-616",
+          "fileId": "HST2-616-02_lesson",
+          "displayName": "HST2-616-02_1920년대 이른바 문화 통치_개념+문제.docx",
+          "title": "1920년대 이른바 문화 통치 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-616-03_1930년대 이후 민족 말살 통치와 전시 동원_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-616",
+          "fileId": "HST2-616-03_lesson",
+          "displayName": "HST2-616-03_1930년대 이후 민족 말살 통치와 전시 동원_개념+문제.docx",
+          "title": "1930년대 이후 민족 말살 통치와 전시 동원 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-621-01_개항 이후 경제 침탈과 구국_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-621",
+          "fileId": "HST2-621-01_lesson",
+          "displayName": "HST2-621-01_개항 이후 경제 침탈과 구국_개념+문제.docx",
+          "title": "개항 이후 경제 침탈과 구국 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-621-02_일제의 경제 수탈_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-621",
+          "fileId": "HST2-621-02_lesson",
+          "displayName": "HST2-621-02_일제의 경제 수탈_개념+문제.docx",
+          "title": "일제의 경제 수탈 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-621-03_농민-노동-차별 철폐 운동_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-621",
+          "fileId": "HST2-621-03_lesson",
+          "displayName": "HST2-621-03_농민-노동-차별 철폐 운동_개념+문제.docx",
+          "title": "농민·노동·차별 철폐 운동 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-622-01_경제 성장의 길_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-622",
+          "fileId": "HST2-622-01_lesson",
+          "displayName": "HST2-622-01_경제 성장의 길_개념+문제.docx",
+          "title": "경제 성장의 길 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-622-02_외환 위기와 사회 변화_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-622",
+          "fileId": "HST2-622-02_lesson",
+          "displayName": "HST2-622-02_외환 위기와 사회 변화_개념+문제.docx",
+          "title": "외환 위기와 사회 변화 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-622-03_대중문화와 스포츠_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-622",
+          "fileId": "HST2-622-03_lesson",
+          "displayName": "HST2-622-03_대중문화와 스포츠_개념+문제.docx",
+          "title": "대중문화와 스포츠 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-631-01_임시 정부 헌법과 제헌 헌법_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-631",
+          "fileId": "HST2-631-01_lesson",
+          "displayName": "HST2-631-01_임시 정부 헌법과 제헌 헌법_개념+문제.docx",
+          "title": "임시 정부 헌법과 제헌 헌법 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-631-02_이승만 정권의 독재_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-631",
+          "fileId": "HST2-631-02_lesson",
+          "displayName": "HST2-631-02_이승만 정권의 독재_개념+문제.docx",
+          "title": "이승만 정권의 독재 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-631-03_4-19 혁명과 장면 정부_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-631",
+          "fileId": "HST2-631-03_lesson",
+          "displayName": "HST2-631-03_4-19 혁명과 장면 정부_개념+문제.docx",
+          "title": "4·19 혁명과 장면 정부 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-632-01_5-16과 박정희 정부_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-632",
+          "fileId": "HST2-632-01_lesson",
+          "displayName": "HST2-632-01_5-16과 박정희 정부_개념+문제.docx",
+          "title": "5·16과 박정희 정부 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-632-02_유신 체제_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-632",
+          "fileId": "HST2-632-02_lesson",
+          "displayName": "HST2-632-02_유신 체제_개념+문제.docx",
+          "title": "유신 체제 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-632-03_신군부의 등장_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-632",
+          "fileId": "HST2-632-03_lesson",
+          "displayName": "HST2-632-03_신군부의 등장_개념+문제.docx",
+          "title": "신군부의 등장 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-633-01_5-18 민주화 운동_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-633",
+          "fileId": "HST2-633-01_lesson",
+          "displayName": "HST2-633-01_5-18 민주화 운동_개념+문제.docx",
+          "title": "5·18 민주화 운동 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-633-02_전두환 정부의 강압과 유화_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-633",
+          "fileId": "HST2-633-02_lesson",
+          "displayName": "HST2-633-02_전두환 정부의 강압과 유화_개념+문제.docx",
+          "title": "전두환 정부의 강압과 유화 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-633-03_6월 민주 항쟁과 이후_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-633",
+          "fileId": "HST2-633-03_lesson",
+          "displayName": "HST2-633-03_6월 민주 항쟁과 이후_개념+문제.docx",
+          "title": "6월 민주 항쟁과 이후 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-641-01_냉전과 남북 분단_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-641",
+          "fileId": "HST2-641-01_lesson",
+          "displayName": "HST2-641-01_냉전과 남북 분단_개념+문제.docx",
+          "title": "냉전과 남북 분단 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-641-02_6-25 전쟁의 발발과 전개_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-641",
+          "fileId": "HST2-641-02_lesson",
+          "displayName": "HST2-641-02_6-25 전쟁의 발발과 전개_개념+문제.docx",
+          "title": "6·25 전쟁의 발발과 전개 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-641-03_전쟁의 피해와 분단의 고착_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-641",
+          "fileId": "HST2-641-03_lesson",
+          "displayName": "HST2-641-03_전쟁의 피해와 분단의 고착_개념+문제.docx",
+          "title": "전쟁의 피해와 분단의 고착 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-642-01_통일 원칙에서 기본 합의까지_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-642",
+          "fileId": "HST2-642-01_lesson",
+          "displayName": "HST2-642-01_통일 원칙에서 기본 합의까지_개념+문제.docx",
+          "title": "통일 원칙에서 기본 합의까지 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-642-02_정상 회담과 햇볕 정책_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-642",
+          "fileId": "HST2-642-02_lesson",
+          "displayName": "HST2-642-02_정상 회담과 햇볕 정책_개념+문제.docx",
+          "title": "정상 회담과 햇볕 정책 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-642-03_왜 통일이 필요한가_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-642",
+          "fileId": "HST2-642-03_lesson",
+          "displayName": "HST2-642-03_왜 통일이 필요한가_개념+문제.docx",
+          "title": "왜 통일이 필요한가 개념+문제"
+        },
+        {
+          "local": "docs/history/levels/중등한국사 수정본/HST2-642-04_지속 가능한 발전과 우리의 과제_개념+문제.docx",
+          "subject": "history",
+          "level": "h2",
+          "unit": "h2-642",
+          "fileId": "HST2-642-04_lesson",
+          "displayName": "HST2-642-04_지속 가능한 발전과 우리의 과제_개념+문제.docx",
+          "title": "지속 가능한 발전과 우리의 과제 개념+문제"
+        }
+      ]
+    },
+    {
+      "subject": "social",
+      "files": [
+        {
+          "local": "assets/social/int1/INT1-01_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-01",
+          "fileId": "INT1-01_concept",
+          "ext": "pdf",
+          "displayName": "INT1-01_통합적관점_개념.pdf",
+          "title": "INT1-01 통합적관점 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-01_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-01",
+          "fileId": "INT1-01_bank",
+          "ext": "pdf",
+          "displayName": "INT1-01_통합적관점_문제은행.pdf",
+          "title": "INT1-01 통합적관점 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-01_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-01",
+          "fileId": "INT1-01_exam",
+          "ext": "pdf",
+          "displayName": "INT1-01_통합적관점_실전문제.pdf",
+          "title": "INT1-01 통합적관점 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-02_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-02",
+          "fileId": "INT1-02_concept",
+          "ext": "pdf",
+          "displayName": "INT1-02_행복의의미와기준_개념.pdf",
+          "title": "INT1-02 행복의의미와기준 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-02_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-02",
+          "fileId": "INT1-02_bank",
+          "ext": "pdf",
+          "displayName": "INT1-02_행복의의미와기준_문제은행.pdf",
+          "title": "INT1-02 행복의의미와기준 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-02_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-02",
+          "fileId": "INT1-02_exam",
+          "ext": "pdf",
+          "displayName": "INT1-02_행복의의미와기준_실전문제.pdf",
+          "title": "INT1-02 행복의의미와기준 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-03_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-03",
+          "fileId": "INT1-03_concept",
+          "ext": "pdf",
+          "displayName": "INT1-03_행복의조건_개념.pdf",
+          "title": "INT1-03 행복의조건 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-03_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-03",
+          "fileId": "INT1-03_bank",
+          "ext": "pdf",
+          "displayName": "INT1-03_행복의조건_문제은행.pdf",
+          "title": "INT1-03 행복의조건 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-03_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-03",
+          "fileId": "INT1-03_exam",
+          "ext": "pdf",
+          "displayName": "INT1-03_행복의조건_실전문제.pdf",
+          "title": "INT1-03 행복의조건 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-04_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-04",
+          "fileId": "INT1-04_concept",
+          "ext": "pdf",
+          "displayName": "INT1-04_자연환경과인간생활_개념.pdf",
+          "title": "INT1-04 자연환경과인간생활 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-04_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-04",
+          "fileId": "INT1-04_bank",
+          "ext": "pdf",
+          "displayName": "INT1-04_자연환경과인간생활_문제은행.pdf",
+          "title": "INT1-04 자연환경과인간생활 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-04_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-04",
+          "fileId": "INT1-04_exam",
+          "ext": "pdf",
+          "displayName": "INT1-04_자연환경과인간생활_실전문제.pdf",
+          "title": "INT1-04 자연환경과인간생활 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-05_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-05",
+          "fileId": "INT1-05_concept",
+          "ext": "pdf",
+          "displayName": "INT1-05_자연관_개념.pdf",
+          "title": "INT1-05 자연관 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-05_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-05",
+          "fileId": "INT1-05_bank",
+          "ext": "pdf",
+          "displayName": "INT1-05_자연관_문제은행.pdf",
+          "title": "INT1-05 자연관 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-05_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-05",
+          "fileId": "INT1-05_exam",
+          "ext": "pdf",
+          "displayName": "INT1-05_자연관_실전문제.pdf",
+          "title": "INT1-05 자연관 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-06_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-06",
+          "fileId": "INT1-06_concept",
+          "ext": "pdf",
+          "displayName": "INT1-06_환경문제와생태시민_개념.pdf",
+          "title": "INT1-06 환경문제와생태시민 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-06_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-06",
+          "fileId": "INT1-06_bank",
+          "ext": "pdf",
+          "displayName": "INT1-06_환경문제와생태시민_문제은행.pdf",
+          "title": "INT1-06 환경문제와생태시민 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-06_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-06",
+          "fileId": "INT1-06_exam",
+          "ext": "pdf",
+          "displayName": "INT1-06_환경문제와생태시민_실전문제.pdf",
+          "title": "INT1-06 환경문제와생태시민 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-07_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-07",
+          "fileId": "INT1-07_concept",
+          "ext": "pdf",
+          "displayName": "INT1-07_문화권과문화변동_개념.pdf",
+          "title": "INT1-07 문화권과문화변동 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-07_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-07",
+          "fileId": "INT1-07_bank",
+          "ext": "pdf",
+          "displayName": "INT1-07_문화권과문화변동_문제은행.pdf",
+          "title": "INT1-07 문화권과문화변동 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-07_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-07",
+          "fileId": "INT1-07_exam",
+          "ext": "pdf",
+          "displayName": "INT1-07_문화권과문화변동_실전문제.pdf",
+          "title": "INT1-07 문화권과문화변동 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-08_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-08",
+          "fileId": "INT1-08_concept",
+          "ext": "pdf",
+          "displayName": "INT1-08_문화상대주의와보편윤리_개념.pdf",
+          "title": "INT1-08 문화상대주의와보편윤리 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-08_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-08",
+          "fileId": "INT1-08_bank",
+          "ext": "pdf",
+          "displayName": "INT1-08_문화상대주의와보편윤리_문제은행.pdf",
+          "title": "INT1-08 문화상대주의와보편윤리 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-08_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-08",
+          "fileId": "INT1-08_exam",
+          "ext": "pdf",
+          "displayName": "INT1-08_문화상대주의와보편윤리_실전문제.pdf",
+          "title": "INT1-08 문화상대주의와보편윤리 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-09_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-09",
+          "fileId": "INT1-09_concept",
+          "ext": "pdf",
+          "displayName": "INT1-09_다문화사회_개념.pdf",
+          "title": "INT1-09 다문화사회 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-09_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-09",
+          "fileId": "INT1-09_bank",
+          "ext": "pdf",
+          "displayName": "INT1-09_다문화사회_문제은행.pdf",
+          "title": "INT1-09 다문화사회 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-09_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-09",
+          "fileId": "INT1-09_exam",
+          "ext": "pdf",
+          "displayName": "INT1-09_다문화사회_실전문제.pdf",
+          "title": "INT1-09 다문화사회 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-10_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-10",
+          "fileId": "INT1-10_concept",
+          "ext": "pdf",
+          "displayName": "INT1-10_산업화도시화_개념.pdf",
+          "title": "INT1-10 산업화도시화 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-10_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-10",
+          "fileId": "INT1-10_bank",
+          "ext": "pdf",
+          "displayName": "INT1-10_산업화도시화_문제은행.pdf",
+          "title": "INT1-10 산업화도시화 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-10_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-10",
+          "fileId": "INT1-10_exam",
+          "ext": "pdf",
+          "displayName": "INT1-10_산업화도시화_실전문제.pdf",
+          "title": "INT1-10 산업화도시화 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-11_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-11",
+          "fileId": "INT1-11_concept",
+          "ext": "pdf",
+          "displayName": "INT1-11_교통과생활양식_개념.pdf",
+          "title": "INT1-11 교통과생활양식 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-11_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-11",
+          "fileId": "INT1-11_bank",
+          "ext": "pdf",
+          "displayName": "INT1-11_교통과생활양식_문제은행.pdf",
+          "title": "INT1-11 교통과생활양식 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-11_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-11",
+          "fileId": "INT1-11_exam",
+          "ext": "pdf",
+          "displayName": "INT1-11_교통과생활양식_실전문제.pdf",
+          "title": "INT1-11 교통과생활양식 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-12_개념.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-12",
+          "fileId": "INT1-12_concept",
+          "ext": "pdf",
+          "displayName": "INT1-12_지역공간변화_개념.pdf",
+          "title": "INT1-12 지역공간변화 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-12_문제은행.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-12",
+          "fileId": "INT1-12_bank",
+          "ext": "pdf",
+          "displayName": "INT1-12_지역공간변화_문제은행.pdf",
+          "title": "INT1-12 지역공간변화 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-12_실전문제.pdf",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-12",
+          "fileId": "INT1-12_exam",
+          "ext": "pdf",
+          "displayName": "INT1-12_지역공간변화_실전문제.pdf",
+          "title": "INT1-12 지역공간변화 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-01_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-01",
+          "fileId": "INT2-01_concept",
+          "ext": "pdf",
+          "displayName": "INT2-01_인권의의미와특징_개념.pdf",
+          "title": "INT2-01 인권의의미와특징 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-01_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-01",
+          "fileId": "INT2-01_bank",
+          "ext": "pdf",
+          "displayName": "INT2-01_인권의의미와특징_문제은행.pdf",
+          "title": "INT2-01 인권의의미와특징 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-01_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-01",
+          "fileId": "INT2-01_exam",
+          "ext": "pdf",
+          "displayName": "INT2-01_인권의의미와특징_실전문제.pdf",
+          "title": "INT2-01 인권의의미와특징 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-02_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-02",
+          "fileId": "INT2-02_concept",
+          "ext": "pdf",
+          "displayName": "INT2-02_인권보장의역사적전개_개념.pdf",
+          "title": "INT2-02 인권보장의역사적전개 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-02_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-02",
+          "fileId": "INT2-02_bank",
+          "ext": "pdf",
+          "displayName": "INT2-02_인권보장의역사적전개_문제은행.pdf",
+          "title": "INT2-02 인권보장의역사적전개 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-02_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-02",
+          "fileId": "INT2-02_exam",
+          "ext": "pdf",
+          "displayName": "INT2-02_인권보장의역사적전개_실전문제.pdf",
+          "title": "INT2-02 인권보장의역사적전개 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-03_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-03",
+          "fileId": "INT2-03_concept",
+          "ext": "pdf",
+          "displayName": "INT2-03_헌법과기본권_개념.pdf",
+          "title": "INT2-03 헌법과기본권 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-03_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-03",
+          "fileId": "INT2-03_bank",
+          "ext": "pdf",
+          "displayName": "INT2-03_헌법과기본권_문제은행.pdf",
+          "title": "INT2-03 헌법과기본권 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-03_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-03",
+          "fileId": "INT2-03_exam",
+          "ext": "pdf",
+          "displayName": "INT2-03_헌법과기본권_실전문제.pdf",
+          "title": "INT2-03 헌법과기본권 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-04_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-04",
+          "fileId": "INT2-04_concept",
+          "ext": "pdf",
+          "displayName": "INT2-04_기본권의종류_개념.pdf",
+          "title": "INT2-04 기본권의종류 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-04_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-04",
+          "fileId": "INT2-04_bank",
+          "ext": "pdf",
+          "displayName": "INT2-04_기본권의종류_문제은행.pdf",
+          "title": "INT2-04 기본권의종류 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-04_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-04",
+          "fileId": "INT2-04_exam",
+          "ext": "pdf",
+          "displayName": "INT2-04_기본권의종류_실전문제.pdf",
+          "title": "INT2-04 기본권의종류 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-05_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-05",
+          "fileId": "INT2-05_concept",
+          "ext": "pdf",
+          "displayName": "INT2-05_기본권제한과충돌_개념.pdf",
+          "title": "INT2-05 기본권제한과충돌 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-05_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-05",
+          "fileId": "INT2-05_bank",
+          "ext": "pdf",
+          "displayName": "INT2-05_기본권제한과충돌_문제은행.pdf",
+          "title": "INT2-05 기본권제한과충돌 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-05_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-05",
+          "fileId": "INT2-05_exam",
+          "ext": "pdf",
+          "displayName": "INT2-05_기본권제한과충돌_실전문제.pdf",
+          "title": "INT2-05 기본권제한과충돌 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-06_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-06",
+          "fileId": "INT2-06_concept",
+          "ext": "pdf",
+          "displayName": "INT2-06_인권침해와권리구제_개념.pdf",
+          "title": "INT2-06 인권침해와권리구제 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-06_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-06",
+          "fileId": "INT2-06_bank",
+          "ext": "pdf",
+          "displayName": "INT2-06_인권침해와권리구제_문제은행.pdf",
+          "title": "INT2-06 인권침해와권리구제 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-06_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-06",
+          "fileId": "INT2-06_exam",
+          "ext": "pdf",
+          "displayName": "INT2-06_인권침해와권리구제_실전문제.pdf",
+          "title": "INT2-06 인권침해와권리구제 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-07_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07",
+          "fileId": "INT2-07_concept",
+          "ext": "pdf",
+          "displayName": "INT2-07_사회정의와불평등_개념.pdf",
+          "title": "INT2-07 사회정의와불평등 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-07_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07",
+          "fileId": "INT2-07_bank",
+          "ext": "pdf",
+          "displayName": "INT2-07_사회정의와불평등_문제은행.pdf",
+          "title": "INT2-07 사회정의와불평등 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-07_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07",
+          "fileId": "INT2-07_exam",
+          "ext": "pdf",
+          "displayName": "INT2-07_사회정의와불평등_실전문제.pdf",
+          "title": "INT2-07 사회정의와불평등 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-08_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-08",
+          "fileId": "INT2-08_concept",
+          "ext": "pdf",
+          "displayName": "INT2-08_합리적선택과경제주체_개념.pdf",
+          "title": "INT2-08 합리적선택과경제주체 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-08_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-08",
+          "fileId": "INT2-08_bank",
+          "ext": "pdf",
+          "displayName": "INT2-08_합리적선택과경제주체_문제은행.pdf",
+          "title": "INT2-08 합리적선택과경제주체 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-08_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-08",
+          "fileId": "INT2-08_exam",
+          "ext": "pdf",
+          "displayName": "INT2-08_합리적선택과경제주체_실전문제.pdf",
+          "title": "INT2-08 합리적선택과경제주체 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-09_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-09",
+          "fileId": "INT2-09_concept",
+          "ext": "pdf",
+          "displayName": "INT2-09_금융생활과자산관리_개념.pdf",
+          "title": "INT2-09 금융생활과자산관리 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-09_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-09",
+          "fileId": "INT2-09_bank",
+          "ext": "pdf",
+          "displayName": "INT2-09_금융생활과자산관리_문제은행.pdf",
+          "title": "INT2-09 금융생활과자산관리 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-09_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-09",
+          "fileId": "INT2-09_exam",
+          "ext": "pdf",
+          "displayName": "INT2-09_금융생활과자산관리_실전문제.pdf",
+          "title": "INT2-09 금융생활과자산관리 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-10_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-10",
+          "fileId": "INT2-10_concept",
+          "ext": "pdf",
+          "displayName": "INT2-10_국제분업과무역_개념.pdf",
+          "title": "INT2-10 국제분업과무역 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-10_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-10",
+          "fileId": "INT2-10_bank",
+          "ext": "pdf",
+          "displayName": "INT2-10_국제분업과무역_문제은행.pdf",
+          "title": "INT2-10 국제분업과무역 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-10_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-10",
+          "fileId": "INT2-10_exam",
+          "ext": "pdf",
+          "displayName": "INT2-10_국제분업과무역_실전문제.pdf",
+          "title": "INT2-10 국제분업과무역 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-11_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-11",
+          "fileId": "INT2-11_concept",
+          "ext": "pdf",
+          "displayName": "INT2-11_세계화와지역변화_개념.pdf",
+          "title": "INT2-11 세계화와지역변화 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-11_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-11",
+          "fileId": "INT2-11_bank",
+          "ext": "pdf",
+          "displayName": "INT2-11_세계화와지역변화_문제은행.pdf",
+          "title": "INT2-11 세계화와지역변화 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-11_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-11",
+          "fileId": "INT2-11_exam",
+          "ext": "pdf",
+          "displayName": "INT2-11_세계화와지역변화_실전문제.pdf",
+          "title": "INT2-11 세계화와지역변화 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-12_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-12",
+          "fileId": "INT2-12_concept",
+          "ext": "pdf",
+          "displayName": "INT2-12_국제분쟁과평화_개념.pdf",
+          "title": "INT2-12 국제분쟁과평화 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-12_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-12",
+          "fileId": "INT2-12_bank",
+          "ext": "pdf",
+          "displayName": "INT2-12_국제분쟁과평화_문제은행.pdf",
+          "title": "INT2-12 국제분쟁과평화 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-12_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-12",
+          "fileId": "INT2-12_exam",
+          "ext": "pdf",
+          "displayName": "INT2-12_국제분쟁과평화_실전문제.pdf",
+          "title": "INT2-12 국제분쟁과평화 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-13_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-13",
+          "fileId": "INT2-13_concept",
+          "ext": "pdf",
+          "displayName": "INT2-13_한반도동아시아와세계평화_개념.pdf",
+          "title": "INT2-13 한반도동아시아와세계평화 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-13_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-13",
+          "fileId": "INT2-13_bank",
+          "ext": "pdf",
+          "displayName": "INT2-13_한반도동아시아와세계평화_문제은행.pdf",
+          "title": "INT2-13 한반도동아시아와세계평화 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-13_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-13",
+          "fileId": "INT2-13_exam",
+          "ext": "pdf",
+          "displayName": "INT2-13_한반도동아시아와세계평화_실전문제.pdf",
+          "title": "INT2-13 한반도동아시아와세계평화 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-14_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-14",
+          "fileId": "INT2-14_concept",
+          "ext": "pdf",
+          "displayName": "INT2-14_세계시민과국제협력_개념.pdf",
+          "title": "INT2-14 세계시민과국제협력 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-14_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-14",
+          "fileId": "INT2-14_bank",
+          "ext": "pdf",
+          "displayName": "INT2-14_세계시민과국제협력_문제은행.pdf",
+          "title": "INT2-14 세계시민과국제협력 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-14_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-14",
+          "fileId": "INT2-14_exam",
+          "ext": "pdf",
+          "displayName": "INT2-14_세계시민과국제협력_실전문제.pdf",
+          "title": "INT2-14 세계시민과국제협력 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-15_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-15",
+          "fileId": "INT2-15_concept",
+          "ext": "pdf",
+          "displayName": "INT2-15_인구문제와미래사회_개념.pdf",
+          "title": "INT2-15 인구문제와미래사회 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-15_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-15",
+          "fileId": "INT2-15_bank",
+          "ext": "pdf",
+          "displayName": "INT2-15_인구문제와미래사회_문제은행.pdf",
+          "title": "INT2-15 인구문제와미래사회 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-15_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-15",
+          "fileId": "INT2-15_exam",
+          "ext": "pdf",
+          "displayName": "INT2-15_인구문제와미래사회_실전문제.pdf",
+          "title": "INT2-15 인구문제와미래사회 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-16_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-16",
+          "fileId": "INT2-16_concept",
+          "ext": "pdf",
+          "displayName": "INT2-16_자원위기와지속가능한미래_개념.pdf",
+          "title": "INT2-16 자원위기와지속가능한미래 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-16_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-16",
+          "fileId": "INT2-16_bank",
+          "ext": "pdf",
+          "displayName": "INT2-16_자원위기와지속가능한미래_문제은행.pdf",
+          "title": "INT2-16 자원위기와지속가능한미래 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-16_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-16",
+          "fileId": "INT2-16_exam",
+          "ext": "pdf",
+          "displayName": "INT2-16_자원위기와지속가능한미래_실전문제.pdf",
+          "title": "INT2-16 자원위기와지속가능한미래 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-01_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-01",
+          "fileId": "INT1-01_concept",
+          "ext": "docx",
+          "displayName": "INT1-01_통합적관점_개념.docx",
+          "title": "INT1-01 통합적관점 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-01_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-01",
+          "fileId": "INT1-01_bank",
+          "ext": "docx",
+          "displayName": "INT1-01_통합적관점_문제은행.docx",
+          "title": "INT1-01 통합적관점 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-01_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-01",
+          "fileId": "INT1-01_exam",
+          "ext": "docx",
+          "displayName": "INT1-01_통합적관점_실전문제.docx",
+          "title": "INT1-01 통합적관점 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-02_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-02",
+          "fileId": "INT1-02_concept",
+          "ext": "docx",
+          "displayName": "INT1-02_행복의의미와기준_개념.docx",
+          "title": "INT1-02 행복의의미와기준 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-02_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-02",
+          "fileId": "INT1-02_bank",
+          "ext": "docx",
+          "displayName": "INT1-02_행복의의미와기준_문제은행.docx",
+          "title": "INT1-02 행복의의미와기준 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-02_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-02",
+          "fileId": "INT1-02_exam",
+          "ext": "docx",
+          "displayName": "INT1-02_행복의의미와기준_실전문제.docx",
+          "title": "INT1-02 행복의의미와기준 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-03_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-03",
+          "fileId": "INT1-03_concept",
+          "ext": "docx",
+          "displayName": "INT1-03_행복의조건_개념.docx",
+          "title": "INT1-03 행복의조건 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-03_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-03",
+          "fileId": "INT1-03_bank",
+          "ext": "docx",
+          "displayName": "INT1-03_행복의조건_문제은행.docx",
+          "title": "INT1-03 행복의조건 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-03_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-03",
+          "fileId": "INT1-03_exam",
+          "ext": "docx",
+          "displayName": "INT1-03_행복의조건_실전문제.docx",
+          "title": "INT1-03 행복의조건 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-04_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-04",
+          "fileId": "INT1-04_concept",
+          "ext": "docx",
+          "displayName": "INT1-04_자연환경과인간생활_개념.docx",
+          "title": "INT1-04 자연환경과인간생활 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-04_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-04",
+          "fileId": "INT1-04_bank",
+          "ext": "docx",
+          "displayName": "INT1-04_자연환경과인간생활_문제은행.docx",
+          "title": "INT1-04 자연환경과인간생활 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-04_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-04",
+          "fileId": "INT1-04_exam",
+          "ext": "docx",
+          "displayName": "INT1-04_자연환경과인간생활_실전문제.docx",
+          "title": "INT1-04 자연환경과인간생활 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-05_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-05",
+          "fileId": "INT1-05_concept",
+          "ext": "docx",
+          "displayName": "INT1-05_자연관_개념.docx",
+          "title": "INT1-05 자연관 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-05_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-05",
+          "fileId": "INT1-05_bank",
+          "ext": "docx",
+          "displayName": "INT1-05_자연관_문제은행.docx",
+          "title": "INT1-05 자연관 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-05_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-05",
+          "fileId": "INT1-05_exam",
+          "ext": "docx",
+          "displayName": "INT1-05_자연관_실전문제.docx",
+          "title": "INT1-05 자연관 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-06_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-06",
+          "fileId": "INT1-06_concept",
+          "ext": "docx",
+          "displayName": "INT1-06_환경문제와생태시민_개념.docx",
+          "title": "INT1-06 환경문제와생태시민 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-06_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-06",
+          "fileId": "INT1-06_bank",
+          "ext": "docx",
+          "displayName": "INT1-06_환경문제와생태시민_문제은행.docx",
+          "title": "INT1-06 환경문제와생태시민 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-06_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-06",
+          "fileId": "INT1-06_exam",
+          "ext": "docx",
+          "displayName": "INT1-06_환경문제와생태시민_실전문제.docx",
+          "title": "INT1-06 환경문제와생태시민 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-07_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-07",
+          "fileId": "INT1-07_concept",
+          "ext": "docx",
+          "displayName": "INT1-07_문화권과문화변동_개념.docx",
+          "title": "INT1-07 문화권과문화변동 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-07_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-07",
+          "fileId": "INT1-07_bank",
+          "ext": "docx",
+          "displayName": "INT1-07_문화권과문화변동_문제은행.docx",
+          "title": "INT1-07 문화권과문화변동 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-07_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-07",
+          "fileId": "INT1-07_exam",
+          "ext": "docx",
+          "displayName": "INT1-07_문화권과문화변동_실전문제.docx",
+          "title": "INT1-07 문화권과문화변동 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-08_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-08",
+          "fileId": "INT1-08_concept",
+          "ext": "docx",
+          "displayName": "INT1-08_문화상대주의와보편윤리_개념.docx",
+          "title": "INT1-08 문화상대주의와보편윤리 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-08_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-08",
+          "fileId": "INT1-08_bank",
+          "ext": "docx",
+          "displayName": "INT1-08_문화상대주의와보편윤리_문제은행.docx",
+          "title": "INT1-08 문화상대주의와보편윤리 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-08_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-08",
+          "fileId": "INT1-08_exam",
+          "ext": "docx",
+          "displayName": "INT1-08_문화상대주의와보편윤리_실전문제.docx",
+          "title": "INT1-08 문화상대주의와보편윤리 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-09_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-09",
+          "fileId": "INT1-09_concept",
+          "ext": "docx",
+          "displayName": "INT1-09_다문화사회_개념.docx",
+          "title": "INT1-09 다문화사회 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-09_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-09",
+          "fileId": "INT1-09_bank",
+          "ext": "docx",
+          "displayName": "INT1-09_다문화사회_문제은행.docx",
+          "title": "INT1-09 다문화사회 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-09_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-09",
+          "fileId": "INT1-09_exam",
+          "ext": "docx",
+          "displayName": "INT1-09_다문화사회_실전문제.docx",
+          "title": "INT1-09 다문화사회 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-10_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-10",
+          "fileId": "INT1-10_concept",
+          "ext": "docx",
+          "displayName": "INT1-10_산업화도시화_개념.docx",
+          "title": "INT1-10 산업화도시화 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-10_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-10",
+          "fileId": "INT1-10_bank",
+          "ext": "docx",
+          "displayName": "INT1-10_산업화도시화_문제은행.docx",
+          "title": "INT1-10 산업화도시화 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-10_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-10",
+          "fileId": "INT1-10_exam",
+          "ext": "docx",
+          "displayName": "INT1-10_산업화도시화_실전문제.docx",
+          "title": "INT1-10 산업화도시화 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-11_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-11",
+          "fileId": "INT1-11_concept",
+          "ext": "docx",
+          "displayName": "INT1-11_교통과생활양식_개념.docx",
+          "title": "INT1-11 교통과생활양식 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-11_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-11",
+          "fileId": "INT1-11_bank",
+          "ext": "docx",
+          "displayName": "INT1-11_교통과생활양식_문제은행.docx",
+          "title": "INT1-11 교통과생활양식 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-11_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-11",
+          "fileId": "INT1-11_exam",
+          "ext": "docx",
+          "displayName": "INT1-11_교통과생활양식_실전문제.docx",
+          "title": "INT1-11 교통과생활양식 실전문제"
+        },
+        {
+          "local": "assets/social/int1/INT1-12_개념.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-12",
+          "fileId": "INT1-12_concept",
+          "ext": "docx",
+          "displayName": "INT1-12_지역공간변화_개념.docx",
+          "title": "INT1-12 지역공간변화 개념"
+        },
+        {
+          "local": "assets/social/int1/INT1-12_문제은행.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-12",
+          "fileId": "INT1-12_bank",
+          "ext": "docx",
+          "displayName": "INT1-12_지역공간변화_문제은행.docx",
+          "title": "INT1-12 지역공간변화 문제은행"
+        },
+        {
+          "local": "assets/social/int1/INT1-12_실전문제.docx",
+          "subject": "social",
+          "level": "int1",
+          "unit": "INT1-12",
+          "fileId": "INT1-12_exam",
+          "ext": "docx",
+          "displayName": "INT1-12_지역공간변화_실전문제.docx",
+          "title": "INT1-12 지역공간변화 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-01_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-01",
+          "fileId": "INT2-01_concept",
+          "ext": "docx",
+          "displayName": "INT2-01_인권의의미와특징_개념.docx",
+          "title": "INT2-01 인권의의미와특징 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-01_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-01",
+          "fileId": "INT2-01_bank",
+          "ext": "docx",
+          "displayName": "INT2-01_인권의의미와특징_문제은행.docx",
+          "title": "INT2-01 인권의의미와특징 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-01_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-01",
+          "fileId": "INT2-01_exam",
+          "ext": "docx",
+          "displayName": "INT2-01_인권의의미와특징_실전문제.docx",
+          "title": "INT2-01 인권의의미와특징 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-02_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-02",
+          "fileId": "INT2-02_concept",
+          "ext": "docx",
+          "displayName": "INT2-02_인권보장의역사적전개_개념.docx",
+          "title": "INT2-02 인권보장의역사적전개 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-02_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-02",
+          "fileId": "INT2-02_bank",
+          "ext": "docx",
+          "displayName": "INT2-02_인권보장의역사적전개_문제은행.docx",
+          "title": "INT2-02 인권보장의역사적전개 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-02_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-02",
+          "fileId": "INT2-02_exam",
+          "ext": "docx",
+          "displayName": "INT2-02_인권보장의역사적전개_실전문제.docx",
+          "title": "INT2-02 인권보장의역사적전개 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-03_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-03",
+          "fileId": "INT2-03_concept",
+          "ext": "docx",
+          "displayName": "INT2-03_헌법과기본권_개념.docx",
+          "title": "INT2-03 헌법과기본권 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-03_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-03",
+          "fileId": "INT2-03_bank",
+          "ext": "docx",
+          "displayName": "INT2-03_헌법과기본권_문제은행.docx",
+          "title": "INT2-03 헌법과기본권 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-03_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-03",
+          "fileId": "INT2-03_exam",
+          "ext": "docx",
+          "displayName": "INT2-03_헌법과기본권_실전문제.docx",
+          "title": "INT2-03 헌법과기본권 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-04_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-04",
+          "fileId": "INT2-04_concept",
+          "ext": "docx",
+          "displayName": "INT2-04_기본권의종류_개념.docx",
+          "title": "INT2-04 기본권의종류 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-04_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-04",
+          "fileId": "INT2-04_bank",
+          "ext": "docx",
+          "displayName": "INT2-04_기본권의종류_문제은행.docx",
+          "title": "INT2-04 기본권의종류 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-04_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-04",
+          "fileId": "INT2-04_exam",
+          "ext": "docx",
+          "displayName": "INT2-04_기본권의종류_실전문제.docx",
+          "title": "INT2-04 기본권의종류 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-05_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-05",
+          "fileId": "INT2-05_concept",
+          "ext": "docx",
+          "displayName": "INT2-05_기본권제한과충돌_개념.docx",
+          "title": "INT2-05 기본권제한과충돌 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-05_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-05",
+          "fileId": "INT2-05_bank",
+          "ext": "docx",
+          "displayName": "INT2-05_기본권제한과충돌_문제은행.docx",
+          "title": "INT2-05 기본권제한과충돌 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-05_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-05",
+          "fileId": "INT2-05_exam",
+          "ext": "docx",
+          "displayName": "INT2-05_기본권제한과충돌_실전문제.docx",
+          "title": "INT2-05 기본권제한과충돌 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-06_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-06",
+          "fileId": "INT2-06_concept",
+          "ext": "docx",
+          "displayName": "INT2-06_인권침해와권리구제_개념.docx",
+          "title": "INT2-06 인권침해와권리구제 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-06_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-06",
+          "fileId": "INT2-06_bank",
+          "ext": "docx",
+          "displayName": "INT2-06_인권침해와권리구제_문제은행.docx",
+          "title": "INT2-06 인권침해와권리구제 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-06_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-06",
+          "fileId": "INT2-06_exam",
+          "ext": "docx",
+          "displayName": "INT2-06_인권침해와권리구제_실전문제.docx",
+          "title": "INT2-06 인권침해와권리구제 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-07_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07",
+          "fileId": "INT2-07_concept",
+          "ext": "docx",
+          "displayName": "INT2-07_사회정의와불평등_개념.docx",
+          "title": "INT2-07 사회정의와불평등 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-07_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07",
+          "fileId": "INT2-07_bank",
+          "ext": "docx",
+          "displayName": "INT2-07_사회정의와불평등_문제은행.docx",
+          "title": "INT2-07 사회정의와불평등 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-07_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07",
+          "fileId": "INT2-07_exam",
+          "ext": "docx",
+          "displayName": "INT2-07_사회정의와불평등_실전문제.docx",
+          "title": "INT2-07 사회정의와불평등 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-07B_개념.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07B",
+          "fileId": "INT2-07B_concept",
+          "ext": "pdf",
+          "displayName": "INT2-07B_자본주의의역사적전개_개념.pdf",
+          "title": "INT2-07B 자본주의의역사적전개 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-07B_문제은행.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07B",
+          "fileId": "INT2-07B_bank",
+          "ext": "pdf",
+          "displayName": "INT2-07B_자본주의의역사적전개_문제은행.pdf",
+          "title": "INT2-07B 자본주의의역사적전개 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-07B_실전문제.pdf",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07B",
+          "fileId": "INT2-07B_exam",
+          "ext": "pdf",
+          "displayName": "INT2-07B_자본주의의역사적전개_실전문제.pdf",
+          "title": "INT2-07B 자본주의의역사적전개 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-07B_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07B",
+          "fileId": "INT2-07B_concept",
+          "ext": "docx",
+          "displayName": "INT2-07B_자본주의의역사적전개_개념.docx",
+          "title": "INT2-07B 자본주의의역사적전개 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-07B_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07B",
+          "fileId": "INT2-07B_bank",
+          "ext": "docx",
+          "displayName": "INT2-07B_자본주의의역사적전개_문제은행.docx",
+          "title": "INT2-07B 자본주의의역사적전개 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-07B_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-07B",
+          "fileId": "INT2-07B_exam",
+          "ext": "docx",
+          "displayName": "INT2-07B_자본주의의역사적전개_실전문제.docx",
+          "title": "INT2-07B 자본주의의역사적전개 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-08_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-08",
+          "fileId": "INT2-08_concept",
+          "ext": "docx",
+          "displayName": "INT2-08_합리적선택과경제주체_개념.docx",
+          "title": "INT2-08 합리적선택과경제주체 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-08_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-08",
+          "fileId": "INT2-08_bank",
+          "ext": "docx",
+          "displayName": "INT2-08_합리적선택과경제주체_문제은행.docx",
+          "title": "INT2-08 합리적선택과경제주체 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-08_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-08",
+          "fileId": "INT2-08_exam",
+          "ext": "docx",
+          "displayName": "INT2-08_합리적선택과경제주체_실전문제.docx",
+          "title": "INT2-08 합리적선택과경제주체 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-09_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-09",
+          "fileId": "INT2-09_concept",
+          "ext": "docx",
+          "displayName": "INT2-09_금융생활과자산관리_개념.docx",
+          "title": "INT2-09 금융생활과자산관리 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-09_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-09",
+          "fileId": "INT2-09_bank",
+          "ext": "docx",
+          "displayName": "INT2-09_금융생활과자산관리_문제은행.docx",
+          "title": "INT2-09 금융생활과자산관리 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-09_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-09",
+          "fileId": "INT2-09_exam",
+          "ext": "docx",
+          "displayName": "INT2-09_금융생활과자산관리_실전문제.docx",
+          "title": "INT2-09 금융생활과자산관리 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-10_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-10",
+          "fileId": "INT2-10_concept",
+          "ext": "docx",
+          "displayName": "INT2-10_국제분업과무역_개념.docx",
+          "title": "INT2-10 국제분업과무역 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-10_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-10",
+          "fileId": "INT2-10_bank",
+          "ext": "docx",
+          "displayName": "INT2-10_국제분업과무역_문제은행.docx",
+          "title": "INT2-10 국제분업과무역 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-10_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-10",
+          "fileId": "INT2-10_exam",
+          "ext": "docx",
+          "displayName": "INT2-10_국제분업과무역_실전문제.docx",
+          "title": "INT2-10 국제분업과무역 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-11_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-11",
+          "fileId": "INT2-11_concept",
+          "ext": "docx",
+          "displayName": "INT2-11_세계화와지역변화_개념.docx",
+          "title": "INT2-11 세계화와지역변화 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-11_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-11",
+          "fileId": "INT2-11_bank",
+          "ext": "docx",
+          "displayName": "INT2-11_세계화와지역변화_문제은행.docx",
+          "title": "INT2-11 세계화와지역변화 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-11_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-11",
+          "fileId": "INT2-11_exam",
+          "ext": "docx",
+          "displayName": "INT2-11_세계화와지역변화_실전문제.docx",
+          "title": "INT2-11 세계화와지역변화 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-12_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-12",
+          "fileId": "INT2-12_concept",
+          "ext": "docx",
+          "displayName": "INT2-12_국제분쟁과평화_개념.docx",
+          "title": "INT2-12 국제분쟁과평화 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-12_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-12",
+          "fileId": "INT2-12_bank",
+          "ext": "docx",
+          "displayName": "INT2-12_국제분쟁과평화_문제은행.docx",
+          "title": "INT2-12 국제분쟁과평화 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-12_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-12",
+          "fileId": "INT2-12_exam",
+          "ext": "docx",
+          "displayName": "INT2-12_국제분쟁과평화_실전문제.docx",
+          "title": "INT2-12 국제분쟁과평화 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-13_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-13",
+          "fileId": "INT2-13_concept",
+          "ext": "docx",
+          "displayName": "INT2-13_한반도동아시아와세계평화_개념.docx",
+          "title": "INT2-13 한반도동아시아와세계평화 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-13_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-13",
+          "fileId": "INT2-13_bank",
+          "ext": "docx",
+          "displayName": "INT2-13_한반도동아시아와세계평화_문제은행.docx",
+          "title": "INT2-13 한반도동아시아와세계평화 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-13_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-13",
+          "fileId": "INT2-13_exam",
+          "ext": "docx",
+          "displayName": "INT2-13_한반도동아시아와세계평화_실전문제.docx",
+          "title": "INT2-13 한반도동아시아와세계평화 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-14_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-14",
+          "fileId": "INT2-14_concept",
+          "ext": "docx",
+          "displayName": "INT2-14_세계시민과국제협력_개념.docx",
+          "title": "INT2-14 세계시민과국제협력 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-14_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-14",
+          "fileId": "INT2-14_bank",
+          "ext": "docx",
+          "displayName": "INT2-14_세계시민과국제협력_문제은행.docx",
+          "title": "INT2-14 세계시민과국제협력 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-14_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-14",
+          "fileId": "INT2-14_exam",
+          "ext": "docx",
+          "displayName": "INT2-14_세계시민과국제협력_실전문제.docx",
+          "title": "INT2-14 세계시민과국제협력 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-15_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-15",
+          "fileId": "INT2-15_concept",
+          "ext": "docx",
+          "displayName": "INT2-15_인구문제와미래사회_개념.docx",
+          "title": "INT2-15 인구문제와미래사회 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-15_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-15",
+          "fileId": "INT2-15_bank",
+          "ext": "docx",
+          "displayName": "INT2-15_인구문제와미래사회_문제은행.docx",
+          "title": "INT2-15 인구문제와미래사회 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-15_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-15",
+          "fileId": "INT2-15_exam",
+          "ext": "docx",
+          "displayName": "INT2-15_인구문제와미래사회_실전문제.docx",
+          "title": "INT2-15 인구문제와미래사회 실전문제"
+        },
+        {
+          "local": "assets/social/int2/INT2-16_개념.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-16",
+          "fileId": "INT2-16_concept",
+          "ext": "docx",
+          "displayName": "INT2-16_자원위기와지속가능한미래_개념.docx",
+          "title": "INT2-16 자원위기와지속가능한미래 개념"
+        },
+        {
+          "local": "assets/social/int2/INT2-16_문제은행.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-16",
+          "fileId": "INT2-16_bank",
+          "ext": "docx",
+          "displayName": "INT2-16_자원위기와지속가능한미래_문제은행.docx",
+          "title": "INT2-16 자원위기와지속가능한미래 문제은행"
+        },
+        {
+          "local": "assets/social/int2/INT2-16_실전문제.docx",
+          "subject": "social",
+          "level": "int2",
+          "unit": "INT2-16",
+          "fileId": "INT2-16_exam",
+          "ext": "docx",
+          "displayName": "INT2-16_자원위기와지속가능한미래_실전문제.docx",
+          "title": "INT2-16 자원위기와지속가능한미래 실전문제"
+        }
+      ]
+    },
+    {
+      "subject": "korean_grammar",
+      "files": [
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-PH/KG-PH-01_음운과_음절_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-PH",
+          "unit": "KG-PH-01",
+          "fileId": "KG-PH-01_notes",
+          "displayName": "KG-PH-01_음운과_음절_내용정리.docx",
+          "title": "KG-PH-01 음운과 음절 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-PH/KG-PH-02_자음의_체계_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-PH",
+          "unit": "KG-PH-02",
+          "fileId": "KG-PH-02_notes",
+          "displayName": "KG-PH-02_자음의_체계_내용정리.docx",
+          "title": "KG-PH-02 자음의 체계 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-PH/KG-PH-03_모음의_체계_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-PH",
+          "unit": "KG-PH-03",
+          "fileId": "KG-PH-03_notes",
+          "displayName": "KG-PH-03_모음의_체계_내용정리.docx",
+          "title": "KG-PH-03 모음의 체계 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-PH/KG-PH-04_음운_변동의_네_갈래_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-PH",
+          "unit": "KG-PH-04",
+          "fileId": "KG-PH-04_notes",
+          "displayName": "KG-PH-04_음운_변동의_네_갈래_내용정리.docx",
+          "title": "KG-PH-04 음운 변동의 네 갈래 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-PH/KG-PH-05_교체_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-PH",
+          "unit": "KG-PH-05",
+          "fileId": "KG-PH-05_notes",
+          "displayName": "KG-PH-05_교체_내용정리.docx",
+          "title": "KG-PH-05 교체 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-PH/KG-PH-06_탈락_첨가_축약_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-PH",
+          "unit": "KG-PH-06",
+          "fileId": "KG-PH-06_notes",
+          "displayName": "KG-PH-06_탈락_첨가_축약_내용정리.docx",
+          "title": "KG-PH-06 탈락 첨가 축약 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-PH/KG-PH_1단원_총괄평가_1세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-PH",
+          "unit": "KG-PH-R1",
+          "fileId": "KG-PH-R1_review",
+          "displayName": "KG-PH_1단원_총괄평가_1세트.docx",
+          "title": "KG-PH 1단원 총괄평가 1세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-PH/KG-PH_1단원_총괄평가_2세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-PH",
+          "unit": "KG-PH-R2",
+          "fileId": "KG-PH-R2_review",
+          "displayName": "KG-PH_1단원_총괄평가_2세트.docx",
+          "title": "KG-PH 1단원 총괄평가 2세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD-01_형태소_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-01",
+          "fileId": "KG-WD-01_notes",
+          "displayName": "KG-WD-01_형태소_내용정리.docx",
+          "title": "KG-WD-01 형태소 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD-02_어근과_접사_어간과_어미_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-02",
+          "fileId": "KG-WD-02_notes",
+          "displayName": "KG-WD-02_어근과_접사_어간과_어미_내용정리.docx",
+          "title": "KG-WD-02 어근과 접사 어간과 어미 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD-03_단일어와_복합어_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-03",
+          "fileId": "KG-WD-03_notes",
+          "displayName": "KG-WD-03_단일어와_복합어_내용정리.docx",
+          "title": "KG-WD-03 단일어와 복합어 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD-04_합성어의_갈래와_직접구성_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-04",
+          "fileId": "KG-WD-04_notes",
+          "displayName": "KG-WD-04_합성어의_갈래와_직접구성_내용정리.docx",
+          "title": "KG-WD-04 합성어의 갈래와 직접구성 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD-05_한_단어가_가지는_뜻_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-05",
+          "fileId": "KG-WD-05_notes",
+          "displayName": "KG-WD-05_한_단어가_가지는_뜻_내용정리.docx",
+          "title": "KG-WD-05 한 단어가 가지는 뜻 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD-06_단어_사이의_의미_관계_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-06",
+          "fileId": "KG-WD-06_notes",
+          "displayName": "KG-WD-06_단어_사이의_의미_관계_내용정리.docx",
+          "title": "KG-WD-06 단어 사이의 의미 관계 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD-07_품사의_기준_체언과_용언_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-07",
+          "fileId": "KG-WD-07_notes",
+          "displayName": "KG-WD-07_품사의_기준_체언과_용언_내용정리.docx",
+          "title": "KG-WD-07 품사의 기준 체언과 용언 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD-08_수식언_조사_어종_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-08",
+          "fileId": "KG-WD-08_notes",
+          "displayName": "KG-WD-08_수식언_조사_어종_내용정리.docx",
+          "title": "KG-WD-08 수식언 조사 어종 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD_2단원_총괄평가_1세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-R1",
+          "fileId": "KG-WD-R1_review",
+          "displayName": "KG-WD_2단원_총괄평가_1세트.docx",
+          "title": "KG-WD 2단원 총괄평가 1세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-WD/KG-WD_2단원_총괄평가_2세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-WD",
+          "unit": "KG-WD-R2",
+          "fileId": "KG-WD-R2_review",
+          "displayName": "KG-WD_2단원_총괄평가_2세트.docx",
+          "title": "KG-WD 2단원 총괄평가 2세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-ST/KG-ST-01_문장의_주성분_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-ST",
+          "unit": "KG-ST-01",
+          "fileId": "KG-ST-01_notes",
+          "displayName": "KG-ST-01_문장의_주성분_내용정리.docx",
+          "title": "KG-ST-01 문장의 주성분 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-ST/KG-ST-02_부속_성분과_독립어_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-ST",
+          "unit": "KG-ST-02",
+          "fileId": "KG-ST-02_notes",
+          "displayName": "KG-ST-02_부속_성분과_독립어_내용정리.docx",
+          "title": "KG-ST-02 부속 성분과 독립어 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-ST/KG-ST-03_문장의_짜임_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-ST",
+          "unit": "KG-ST-03",
+          "fileId": "KG-ST-03_notes",
+          "displayName": "KG-ST-03_문장의_짜임_내용정리.docx",
+          "title": "KG-ST-03 문장의 짜임 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-ST/KG-ST-04_종결_높임_시제_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-ST",
+          "unit": "KG-ST-04",
+          "fileId": "KG-ST-04_notes",
+          "displayName": "KG-ST-04_종결_높임_시제_내용정리.docx",
+          "title": "KG-ST-04 종결 높임 시제 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-ST/KG-ST-05_피동_사동_부정_중의_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-ST",
+          "unit": "KG-ST-05",
+          "fileId": "KG-ST-05_notes",
+          "displayName": "KG-ST-05_피동_사동_부정_중의_내용정리.docx",
+          "title": "KG-ST-05 피동 사동 부정 중의 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-ST/KG-ST-06_인용_표현_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-ST",
+          "unit": "KG-ST-06",
+          "fileId": "KG-ST-06_notes",
+          "displayName": "KG-ST-06_인용_표현_내용정리.docx",
+          "title": "KG-ST-06 인용 표현 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-ST/KG-ST_3단원_총괄평가_1세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-ST",
+          "unit": "KG-ST-R1",
+          "fileId": "KG-ST-R1_review",
+          "displayName": "KG-ST_3단원_총괄평가_1세트.docx",
+          "title": "KG-ST 3단원 총괄평가 1세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-ST/KG-ST_3단원_총괄평가_2세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-ST",
+          "unit": "KG-ST-R2",
+          "fileId": "KG-ST-R2_review",
+          "displayName": "KG-ST_3단원_총괄평가_2세트.docx",
+          "title": "KG-ST 3단원 총괄평가 2세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-DC/KG-DC-01_담화와_발화_상황_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-DC",
+          "unit": "KG-DC-01",
+          "fileId": "KG-DC-01_notes",
+          "displayName": "KG-DC-01_담화와_발화_상황_내용정리.docx",
+          "title": "KG-DC-01 담화와 발화 상황 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-DC/KG-DC-02_지시_대용_접속_생략_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-DC",
+          "unit": "KG-DC-02",
+          "fileId": "KG-DC-02_notes",
+          "displayName": "KG-DC-02_지시_대용_접속_생략_내용정리.docx",
+          "title": "KG-DC-02 지시 대용 접속 생략 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-DC/KG-DC-03_담화의_종류와_표현_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-DC",
+          "unit": "KG-DC-03",
+          "fileId": "KG-DC-03_notes",
+          "displayName": "KG-DC-03_담화의_종류와_표현_내용정리.docx",
+          "title": "KG-DC-03 담화의 종류와 표현 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-DC/KG-DC_4단원_총괄평가_1세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-DC",
+          "unit": "KG-DC-R1",
+          "fileId": "KG-DC-R1_review",
+          "displayName": "KG-DC_4단원_총괄평가_1세트.docx",
+          "title": "KG-DC 4단원 총괄평가 1세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-DC/KG-DC_4단원_총괄평가_2세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-DC",
+          "unit": "KG-DC-R2",
+          "fileId": "KG-DC-R2_review",
+          "displayName": "KG-DC_4단원_총괄평가_2세트.docx",
+          "title": "KG-DC 4단원 총괄평가 2세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-OR/KG-OR-01_한글_맞춤법의_두_축_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-OR",
+          "unit": "KG-OR-01",
+          "fileId": "KG-OR-01_notes",
+          "displayName": "KG-OR-01_한글_맞춤법의_두_축_내용정리.docx",
+          "title": "KG-OR-01 한글 맞춤법의 두 축 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-OR/KG-OR-02_사이시옷_두음_준말_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-OR",
+          "unit": "KG-OR-02",
+          "fileId": "KG-OR-02_notes",
+          "displayName": "KG-OR-02_사이시옷_두음_준말_내용정리.docx",
+          "title": "KG-OR-02 사이시옷 두음 준말 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-OR/KG-OR-03_띄어쓰기_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-OR",
+          "unit": "KG-OR-03",
+          "fileId": "KG-OR-03_notes",
+          "displayName": "KG-OR-03_띄어쓰기_내용정리.docx",
+          "title": "KG-OR-03 띄어쓰기 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-OR/KG-OR-04_표준어_외래어_로마자_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-OR",
+          "unit": "KG-OR-04",
+          "fileId": "KG-OR-04_notes",
+          "displayName": "KG-OR-04_표준어_외래어_로마자_내용정리.docx",
+          "title": "KG-OR-04 표준어 외래어 로마자 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-OR/KG-OR_5단원_총괄평가_1세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-OR",
+          "unit": "KG-OR-R1",
+          "fileId": "KG-OR-R1_review",
+          "displayName": "KG-OR_5단원_총괄평가_1세트.docx",
+          "title": "KG-OR 5단원 총괄평가 1세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-OR/KG-OR_5단원_총괄평가_2세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-OR",
+          "unit": "KG-OR-R2",
+          "fileId": "KG-OR-R2_review",
+          "displayName": "KG-OR_5단원_총괄평가_2세트.docx",
+          "title": "KG-OR 5단원 총괄평가 2세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-HS/KG-HS-01_시대와_자료_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-HS",
+          "unit": "KG-HS-01",
+          "fileId": "KG-HS-01_notes",
+          "displayName": "KG-HS-01_시대와_자료_내용정리.docx",
+          "title": "KG-HS-01 시대와 자료 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-HS/KG-HS-02_중세의_음운과_표기_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-HS",
+          "unit": "KG-HS-02",
+          "fileId": "KG-HS-02_notes",
+          "displayName": "KG-HS-02_중세의_음운과_표기_내용정리.docx",
+          "title": "KG-HS-02 중세의 음운과 표기 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-HS/KG-HS-03_중세의_단어와_문장_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-HS",
+          "unit": "KG-HS-03",
+          "fileId": "KG-HS-03_notes",
+          "displayName": "KG-HS-03_중세의_단어와_문장_내용정리.docx",
+          "title": "KG-HS-03 중세의 단어와 문장 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-HS/KG-HS-04_근대_국어의_변화_내용정리.docx",
+          "subject": "korean_grammar",
+          "level": "KG-HS",
+          "unit": "KG-HS-04",
+          "fileId": "KG-HS-04_notes",
+          "displayName": "KG-HS-04_근대_국어의_변화_내용정리.docx",
+          "title": "KG-HS-04 근대 국어의 변화 내용정리"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-HS/KG-HS_6단원_총괄평가_1세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-HS",
+          "unit": "KG-HS-R1",
+          "fileId": "KG-HS-R1_review",
+          "displayName": "KG-HS_6단원_총괄평가_1세트.docx",
+          "title": "KG-HS 6단원 총괄평가 1세트"
+        },
+        {
+          "local": "docs/korean_grammar/applied_manuscripts/KG-HS/KG-HS_6단원_총괄평가_2세트.docx",
+          "subject": "korean_grammar",
+          "level": "KG-HS",
+          "unit": "KG-HS-R2",
+          "fileId": "KG-HS-R2_review",
+          "displayName": "KG-HS_6단원_총괄평가_2세트.docx",
+          "title": "KG-HS 6단원 총괄평가 2세트"
+        }
+      ]
+    },
+    {
+      "subject": "english_grammar",
+      "level": "egr",
+      "files": [
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-00.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-00",
+          "fileId": "E-GR-B-00_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-00.docx",
+          "title": "E-GR-B-00 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-00.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-00",
+          "fileId": "E-GR-B-00_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-00.pdf",
+          "title": "E-GR-B-00 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-01.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-01",
+          "fileId": "E-GR-B-01_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-01.docx",
+          "title": "E-GR-B-01 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-01.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-01",
+          "fileId": "E-GR-B-01_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-01.pdf",
+          "title": "E-GR-B-01 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-01B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-01B",
+          "fileId": "E-GR-B-01B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-01B.docx",
+          "title": "E-GR-B-01B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-01B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-01B",
+          "fileId": "E-GR-B-01B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-01B.pdf",
+          "title": "E-GR-B-01B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-02.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-02",
+          "fileId": "E-GR-B-02_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-02.docx",
+          "title": "E-GR-B-02 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-02.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-02",
+          "fileId": "E-GR-B-02_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-02.pdf",
+          "title": "E-GR-B-02 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-03.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-03",
+          "fileId": "E-GR-B-03_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-03.docx",
+          "title": "E-GR-B-03 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-03.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-03",
+          "fileId": "E-GR-B-03_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-03.pdf",
+          "title": "E-GR-B-03 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-04.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-04",
+          "fileId": "E-GR-B-04_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-04.docx",
+          "title": "E-GR-B-04 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-04.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-04",
+          "fileId": "E-GR-B-04_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-04.pdf",
+          "title": "E-GR-B-04 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-05.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-05",
+          "fileId": "E-GR-B-05_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-05.docx",
+          "title": "E-GR-B-05 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-05.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-05",
+          "fileId": "E-GR-B-05_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-05.pdf",
+          "title": "E-GR-B-05 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-06.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-06",
+          "fileId": "E-GR-B-06_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-06.docx",
+          "title": "E-GR-B-06 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-06.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-06",
+          "fileId": "E-GR-B-06_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-06.pdf",
+          "title": "E-GR-B-06 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-07.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-07",
+          "fileId": "E-GR-B-07_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-07.docx",
+          "title": "E-GR-B-07 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-07.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-07",
+          "fileId": "E-GR-B-07_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-07.pdf",
+          "title": "E-GR-B-07 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-08.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-08",
+          "fileId": "E-GR-B-08_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-08.docx",
+          "title": "E-GR-B-08 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-08.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-08",
+          "fileId": "E-GR-B-08_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-08.pdf",
+          "title": "E-GR-B-08 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-08B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-08B",
+          "fileId": "E-GR-B-08B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-08B.docx",
+          "title": "E-GR-B-08B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-08B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-08B",
+          "fileId": "E-GR-B-08B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-08B.pdf",
+          "title": "E-GR-B-08B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-09.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-09",
+          "fileId": "E-GR-B-09_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-09.docx",
+          "title": "E-GR-B-09 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-09.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-09",
+          "fileId": "E-GR-B-09_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-09.pdf",
+          "title": "E-GR-B-09 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-10.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-10",
+          "fileId": "E-GR-B-10_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-10.docx",
+          "title": "E-GR-B-10 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-10.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-10",
+          "fileId": "E-GR-B-10_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-10.pdf",
+          "title": "E-GR-B-10 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-10B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-10B",
+          "fileId": "E-GR-B-10B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-10B.docx",
+          "title": "E-GR-B-10B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-10B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-10B",
+          "fileId": "E-GR-B-10B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-10B.pdf",
+          "title": "E-GR-B-10B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-11.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11",
+          "fileId": "E-GR-B-11_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-11.docx",
+          "title": "E-GR-B-11 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-11.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11",
+          "fileId": "E-GR-B-11_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-11.pdf",
+          "title": "E-GR-B-11 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-11B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11B",
+          "fileId": "E-GR-B-11B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-11B.docx",
+          "title": "E-GR-B-11B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-11B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11B",
+          "fileId": "E-GR-B-11B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-11B.pdf",
+          "title": "E-GR-B-11B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-11C.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11C",
+          "fileId": "E-GR-B-11C_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-11C.docx",
+          "title": "E-GR-B-11C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-11C.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11C",
+          "fileId": "E-GR-B-11C_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-11C.pdf",
+          "title": "E-GR-B-11C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-11D.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11D",
+          "fileId": "E-GR-B-11D_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-11D.docx",
+          "title": "E-GR-B-11D 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-11D.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11D",
+          "fileId": "E-GR-B-11D_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-11D.pdf",
+          "title": "E-GR-B-11D 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-11E.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11E",
+          "fileId": "E-GR-B-11E_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-11E.docx",
+          "title": "E-GR-B-11E 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-11E.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-11E",
+          "fileId": "E-GR-B-11E_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-11E.pdf",
+          "title": "E-GR-B-11E 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-12.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-12",
+          "fileId": "E-GR-B-12_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-12.docx",
+          "title": "E-GR-B-12 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-12.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-12",
+          "fileId": "E-GR-B-12_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-12.pdf",
+          "title": "E-GR-B-12 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-13.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-13",
+          "fileId": "E-GR-B-13_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-13.docx",
+          "title": "E-GR-B-13 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-13.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-13",
+          "fileId": "E-GR-B-13_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-13.pdf",
+          "title": "E-GR-B-13 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-14.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14",
+          "fileId": "E-GR-B-14_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-14.docx",
+          "title": "E-GR-B-14 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-14.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14",
+          "fileId": "E-GR-B-14_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-14.pdf",
+          "title": "E-GR-B-14 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-14B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14B",
+          "fileId": "E-GR-B-14B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-14B.docx",
+          "title": "E-GR-B-14B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-14B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14B",
+          "fileId": "E-GR-B-14B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-14B.pdf",
+          "title": "E-GR-B-14B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-14C.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14C",
+          "fileId": "E-GR-B-14C_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-14C.docx",
+          "title": "E-GR-B-14C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-14C.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14C",
+          "fileId": "E-GR-B-14C_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-14C.pdf",
+          "title": "E-GR-B-14C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-14D.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14D",
+          "fileId": "E-GR-B-14D_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-14D.docx",
+          "title": "E-GR-B-14D 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-14D.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14D",
+          "fileId": "E-GR-B-14D_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-14D.pdf",
+          "title": "E-GR-B-14D 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-14E.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14E",
+          "fileId": "E-GR-B-14E_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-14E.docx",
+          "title": "E-GR-B-14E 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-14E.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-14E",
+          "fileId": "E-GR-B-14E_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-14E.pdf",
+          "title": "E-GR-B-14E 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-15.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-15",
+          "fileId": "E-GR-B-15_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-15.docx",
+          "title": "E-GR-B-15 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-15.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-15",
+          "fileId": "E-GR-B-15_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-15.pdf",
+          "title": "E-GR-B-15 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-17.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-17",
+          "fileId": "E-GR-B-17_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-17.docx",
+          "title": "E-GR-B-17 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-17.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-17",
+          "fileId": "E-GR-B-17_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-17.pdf",
+          "title": "E-GR-B-17 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-18.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-18",
+          "fileId": "E-GR-B-18_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-18.docx",
+          "title": "E-GR-B-18 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-18.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-18",
+          "fileId": "E-GR-B-18_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-18.pdf",
+          "title": "E-GR-B-18 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-19.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-19",
+          "fileId": "E-GR-B-19_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-19.docx",
+          "title": "E-GR-B-19 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-19.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-19",
+          "fileId": "E-GR-B-19_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-19.pdf",
+          "title": "E-GR-B-19 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-20.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-20",
+          "fileId": "E-GR-B-20_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-20.docx",
+          "title": "E-GR-B-20 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-20.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-20",
+          "fileId": "E-GR-B-20_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-20.pdf",
+          "title": "E-GR-B-20 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-20B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-20B",
+          "fileId": "E-GR-B-20B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-20B.docx",
+          "title": "E-GR-B-20B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-20B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-20B",
+          "fileId": "E-GR-B-20B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-20B.pdf",
+          "title": "E-GR-B-20B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-20C.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-20C",
+          "fileId": "E-GR-B-20C_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-20C.docx",
+          "title": "E-GR-B-20C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-20C.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-20C",
+          "fileId": "E-GR-B-20C_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-20C.pdf",
+          "title": "E-GR-B-20C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-21.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21",
+          "fileId": "E-GR-B-21_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-21.docx",
+          "title": "E-GR-B-21 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-21.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21",
+          "fileId": "E-GR-B-21_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-21.pdf",
+          "title": "E-GR-B-21 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-21B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21B",
+          "fileId": "E-GR-B-21B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-21B.docx",
+          "title": "E-GR-B-21B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-21B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21B",
+          "fileId": "E-GR-B-21B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-21B.pdf",
+          "title": "E-GR-B-21B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-21C.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21C",
+          "fileId": "E-GR-B-21C_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-21C.docx",
+          "title": "E-GR-B-21C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-21C.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21C",
+          "fileId": "E-GR-B-21C_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-21C.pdf",
+          "title": "E-GR-B-21C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-21D.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21D",
+          "fileId": "E-GR-B-21D_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-21D.docx",
+          "title": "E-GR-B-21D 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-21D.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21D",
+          "fileId": "E-GR-B-21D_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-21D.pdf",
+          "title": "E-GR-B-21D 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-21E.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21E",
+          "fileId": "E-GR-B-21E_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-21E.docx",
+          "title": "E-GR-B-21E 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-21E.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-21E",
+          "fileId": "E-GR-B-21E_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-21E.pdf",
+          "title": "E-GR-B-21E 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-ART.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-ART",
+          "fileId": "E-GR-B-ART_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-ART.docx",
+          "title": "E-GR-B-ART 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-ART.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-ART",
+          "fileId": "E-GR-B-ART_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-ART.pdf",
+          "title": "E-GR-B-ART 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-ARTB.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-ARTB",
+          "fileId": "E-GR-B-ARTB_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-ARTB.docx",
+          "title": "E-GR-B-ARTB 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-ARTB.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-ARTB",
+          "fileId": "E-GR-B-ARTB_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-ARTB.pdf",
+          "title": "E-GR-B-ARTB 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-FIVE.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-FIVE",
+          "fileId": "E-GR-B-FIVE_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-FIVE.docx",
+          "title": "E-GR-B-FIVE 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-FIVE.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-FIVE",
+          "fileId": "E-GR-B-FIVE_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-FIVE.pdf",
+          "title": "E-GR-B-FIVE 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-NOUN.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-NOUN",
+          "fileId": "E-GR-B-NOUN_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-NOUN.docx",
+          "title": "E-GR-B-NOUN 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-NOUN.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-NOUN",
+          "fileId": "E-GR-B-NOUN_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-NOUN.pdf",
+          "title": "E-GR-B-NOUN 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-PREP.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-PREP",
+          "fileId": "E-GR-B-PREP_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-PREP.docx",
+          "title": "E-GR-B-PREP 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-PREP.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-PREP",
+          "fileId": "E-GR-B-PREP_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-PREP.pdf",
+          "title": "E-GR-B-PREP 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-B-QTY.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-QTY",
+          "fileId": "E-GR-B-QTY_concept",
+          "ext": "docx",
+          "displayName": "E-GR-B-QTY.docx",
+          "title": "E-GR-B-QTY 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-B-QTY.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-B-QTY",
+          "fileId": "E-GR-B-QTY_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-B-QTY.pdf",
+          "title": "E-GR-B-QTY 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-46.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-46",
+          "fileId": "E-GR-D-46_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-46.docx",
+          "title": "E-GR-D-46 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-46.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-46",
+          "fileId": "E-GR-D-46_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-46.pdf",
+          "title": "E-GR-D-46 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-47.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-47",
+          "fileId": "E-GR-D-47_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-47.docx",
+          "title": "E-GR-D-47 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-47.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-47",
+          "fileId": "E-GR-D-47_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-47.pdf",
+          "title": "E-GR-D-47 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-48.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-48",
+          "fileId": "E-GR-D-48_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-48.docx",
+          "title": "E-GR-D-48 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-48.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-48",
+          "fileId": "E-GR-D-48_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-48.pdf",
+          "title": "E-GR-D-48 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-48B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-48B",
+          "fileId": "E-GR-D-48B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-48B.docx",
+          "title": "E-GR-D-48B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-48B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-48B",
+          "fileId": "E-GR-D-48B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-48B.pdf",
+          "title": "E-GR-D-48B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-49.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-49",
+          "fileId": "E-GR-D-49_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-49.docx",
+          "title": "E-GR-D-49 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-49.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-49",
+          "fileId": "E-GR-D-49_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-49.pdf",
+          "title": "E-GR-D-49 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-49B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-49B",
+          "fileId": "E-GR-D-49B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-49B.docx",
+          "title": "E-GR-D-49B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-49B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-49B",
+          "fileId": "E-GR-D-49B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-49B.pdf",
+          "title": "E-GR-D-49B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-49C.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-49C",
+          "fileId": "E-GR-D-49C_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-49C.docx",
+          "title": "E-GR-D-49C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-49C.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-49C",
+          "fileId": "E-GR-D-49C_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-49C.pdf",
+          "title": "E-GR-D-49C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-50.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-50",
+          "fileId": "E-GR-D-50_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-50.docx",
+          "title": "E-GR-D-50 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-50.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-50",
+          "fileId": "E-GR-D-50_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-50.pdf",
+          "title": "E-GR-D-50 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-51.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-51",
+          "fileId": "E-GR-D-51_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-51.docx",
+          "title": "E-GR-D-51 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-51.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-51",
+          "fileId": "E-GR-D-51_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-51.pdf",
+          "title": "E-GR-D-51 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52",
+          "fileId": "E-GR-D-52_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52.docx",
+          "title": "E-GR-D-52 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52",
+          "fileId": "E-GR-D-52_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52.pdf",
+          "title": "E-GR-D-52 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52B",
+          "fileId": "E-GR-D-52B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52B.docx",
+          "title": "E-GR-D-52B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52B",
+          "fileId": "E-GR-D-52B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52B.pdf",
+          "title": "E-GR-D-52B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52C.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52C",
+          "fileId": "E-GR-D-52C_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52C.docx",
+          "title": "E-GR-D-52C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52C.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52C",
+          "fileId": "E-GR-D-52C_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52C.pdf",
+          "title": "E-GR-D-52C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52D.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52D",
+          "fileId": "E-GR-D-52D_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52D.docx",
+          "title": "E-GR-D-52D 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52D.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52D",
+          "fileId": "E-GR-D-52D_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52D.pdf",
+          "title": "E-GR-D-52D 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52E.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52E",
+          "fileId": "E-GR-D-52E_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52E.docx",
+          "title": "E-GR-D-52E 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52E.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52E",
+          "fileId": "E-GR-D-52E_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52E.pdf",
+          "title": "E-GR-D-52E 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52F.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52F",
+          "fileId": "E-GR-D-52F_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52F.docx",
+          "title": "E-GR-D-52F 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52F.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52F",
+          "fileId": "E-GR-D-52F_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52F.pdf",
+          "title": "E-GR-D-52F 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52G.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52G",
+          "fileId": "E-GR-D-52G_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52G.docx",
+          "title": "E-GR-D-52G 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52G.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52G",
+          "fileId": "E-GR-D-52G_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52G.pdf",
+          "title": "E-GR-D-52G 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52H.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52H",
+          "fileId": "E-GR-D-52H_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52H.docx",
+          "title": "E-GR-D-52H 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52H.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52H",
+          "fileId": "E-GR-D-52H_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52H.pdf",
+          "title": "E-GR-D-52H 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52I.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52I",
+          "fileId": "E-GR-D-52I_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52I.docx",
+          "title": "E-GR-D-52I 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52I.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52I",
+          "fileId": "E-GR-D-52I_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52I.pdf",
+          "title": "E-GR-D-52I 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52J.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52J",
+          "fileId": "E-GR-D-52J_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52J.docx",
+          "title": "E-GR-D-52J 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52J.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52J",
+          "fileId": "E-GR-D-52J_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52J.pdf",
+          "title": "E-GR-D-52J 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52K.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52K",
+          "fileId": "E-GR-D-52K_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52K.docx",
+          "title": "E-GR-D-52K 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52K.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52K",
+          "fileId": "E-GR-D-52K_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52K.pdf",
+          "title": "E-GR-D-52K 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52L.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52L",
+          "fileId": "E-GR-D-52L_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52L.docx",
+          "title": "E-GR-D-52L 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52L.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52L",
+          "fileId": "E-GR-D-52L_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52L.pdf",
+          "title": "E-GR-D-52L 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52M.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52M",
+          "fileId": "E-GR-D-52M_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52M.docx",
+          "title": "E-GR-D-52M 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52M.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52M",
+          "fileId": "E-GR-D-52M_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52M.pdf",
+          "title": "E-GR-D-52M 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52N.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52N",
+          "fileId": "E-GR-D-52N_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52N.docx",
+          "title": "E-GR-D-52N 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52N.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52N",
+          "fileId": "E-GR-D-52N_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52N.pdf",
+          "title": "E-GR-D-52N 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52O.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52O",
+          "fileId": "E-GR-D-52O_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52O.docx",
+          "title": "E-GR-D-52O 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52O.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52O",
+          "fileId": "E-GR-D-52O_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52O.pdf",
+          "title": "E-GR-D-52O 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52P.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52P",
+          "fileId": "E-GR-D-52P_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52P.docx",
+          "title": "E-GR-D-52P 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52P.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52P",
+          "fileId": "E-GR-D-52P_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52P.pdf",
+          "title": "E-GR-D-52P 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52Q.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52Q",
+          "fileId": "E-GR-D-52Q_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52Q.docx",
+          "title": "E-GR-D-52Q 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52Q.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52Q",
+          "fileId": "E-GR-D-52Q_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52Q.pdf",
+          "title": "E-GR-D-52Q 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52R.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52R",
+          "fileId": "E-GR-D-52R_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52R.docx",
+          "title": "E-GR-D-52R 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52R.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52R",
+          "fileId": "E-GR-D-52R_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52R.pdf",
+          "title": "E-GR-D-52R 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52S.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52S",
+          "fileId": "E-GR-D-52S_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52S.docx",
+          "title": "E-GR-D-52S 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52S.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52S",
+          "fileId": "E-GR-D-52S_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52S.pdf",
+          "title": "E-GR-D-52S 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52T.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52T",
+          "fileId": "E-GR-D-52T_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52T.docx",
+          "title": "E-GR-D-52T 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52T.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52T",
+          "fileId": "E-GR-D-52T_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52T.pdf",
+          "title": "E-GR-D-52T 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52U.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52U",
+          "fileId": "E-GR-D-52U_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52U.docx",
+          "title": "E-GR-D-52U 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52U.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52U",
+          "fileId": "E-GR-D-52U_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52U.pdf",
+          "title": "E-GR-D-52U 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52V.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52V",
+          "fileId": "E-GR-D-52V_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52V.docx",
+          "title": "E-GR-D-52V 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52V.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52V",
+          "fileId": "E-GR-D-52V_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52V.pdf",
+          "title": "E-GR-D-52V 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52W.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52W",
+          "fileId": "E-GR-D-52W_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52W.docx",
+          "title": "E-GR-D-52W 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52W.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52W",
+          "fileId": "E-GR-D-52W_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52W.pdf",
+          "title": "E-GR-D-52W 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52X.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52X",
+          "fileId": "E-GR-D-52X_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52X.docx",
+          "title": "E-GR-D-52X 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52X.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52X",
+          "fileId": "E-GR-D-52X_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52X.pdf",
+          "title": "E-GR-D-52X 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52Y.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52Y",
+          "fileId": "E-GR-D-52Y_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52Y.docx",
+          "title": "E-GR-D-52Y 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52Y.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52Y",
+          "fileId": "E-GR-D-52Y_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52Y.pdf",
+          "title": "E-GR-D-52Y 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-52Z.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52Z",
+          "fileId": "E-GR-D-52Z_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-52Z.docx",
+          "title": "E-GR-D-52Z 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-52Z.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-52Z",
+          "fileId": "E-GR-D-52Z_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-52Z.pdf",
+          "title": "E-GR-D-52Z 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-53.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-53",
+          "fileId": "E-GR-D-53_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-53.docx",
+          "title": "E-GR-D-53 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-53.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-53",
+          "fileId": "E-GR-D-53_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-53.pdf",
+          "title": "E-GR-D-53 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-53B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-53B",
+          "fileId": "E-GR-D-53B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-53B.docx",
+          "title": "E-GR-D-53B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-53B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-53B",
+          "fileId": "E-GR-D-53B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-53B.pdf",
+          "title": "E-GR-D-53B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-53C.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-53C",
+          "fileId": "E-GR-D-53C_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-53C.docx",
+          "title": "E-GR-D-53C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-53C.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-53C",
+          "fileId": "E-GR-D-53C_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-53C.pdf",
+          "title": "E-GR-D-53C 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-54.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-54",
+          "fileId": "E-GR-D-54_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-54.docx",
+          "title": "E-GR-D-54 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-54.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-54",
+          "fileId": "E-GR-D-54_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-54.pdf",
+          "title": "E-GR-D-54 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-54B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-54B",
+          "fileId": "E-GR-D-54B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-54B.docx",
+          "title": "E-GR-D-54B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-54B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-54B",
+          "fileId": "E-GR-D-54B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-54B.pdf",
+          "title": "E-GR-D-54B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-55.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-55",
+          "fileId": "E-GR-D-55_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-55.docx",
+          "title": "E-GR-D-55 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-55.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-55",
+          "fileId": "E-GR-D-55_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-55.pdf",
+          "title": "E-GR-D-55 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-56.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-56",
+          "fileId": "E-GR-D-56_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-56.docx",
+          "title": "E-GR-D-56 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-56.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-56",
+          "fileId": "E-GR-D-56_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-56.pdf",
+          "title": "E-GR-D-56 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-57.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-57",
+          "fileId": "E-GR-D-57_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-57.docx",
+          "title": "E-GR-D-57 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-57.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-57",
+          "fileId": "E-GR-D-57_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-57.pdf",
+          "title": "E-GR-D-57 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-58.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-58",
+          "fileId": "E-GR-D-58_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-58.docx",
+          "title": "E-GR-D-58 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-58.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-58",
+          "fileId": "E-GR-D-58_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-58.pdf",
+          "title": "E-GR-D-58 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-58B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-58B",
+          "fileId": "E-GR-D-58B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-58B.docx",
+          "title": "E-GR-D-58B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-58B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-58B",
+          "fileId": "E-GR-D-58B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-58B.pdf",
+          "title": "E-GR-D-58B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-59.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-59",
+          "fileId": "E-GR-D-59_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-59.docx",
+          "title": "E-GR-D-59 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-59.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-59",
+          "fileId": "E-GR-D-59_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-59.pdf",
+          "title": "E-GR-D-59 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/docx/E-GR-D-59B.docx",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-59B",
+          "fileId": "E-GR-D-59B_concept",
+          "ext": "docx",
+          "displayName": "E-GR-D-59B.docx",
+          "title": "E-GR-D-59B 개념정리"
+        },
+        {
+          "local": "docs/english_grammar/server_content/pdf/E-GR-D-59B.pdf",
+          "subject": "english_grammar",
+          "level": "egr",
+          "unit": "E-GR-D-59B",
+          "fileId": "E-GR-D-59B_concept",
+          "ext": "pdf",
+          "displayName": "E-GR-D-59B.pdf",
+          "title": "E-GR-D-59B 개념정리"
+        }
+      ]
+    },
+    {
+      "subject": "nonfiction",
+      "level": "western",
+      "files": [
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-1_탈레스.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-01",
+          "fileId": "PH-AN-01_unit",
+          "displayName": "고대-1_탈레스.docx",
+          "title": "고대-1 탈레스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-1_탈레스.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-01",
+          "fileId": "PH-AN-01_unit",
+          "displayName": "고대-1_탈레스.pdf",
+          "title": "고대-1 탈레스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-2_헤라클레이토스와_파르메니데스.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-02",
+          "fileId": "PH-AN-02_unit",
+          "displayName": "고대-2_헤라클레이토스와_파르메니데스.docx",
+          "title": "고대-2 헤라클레이토스와 파르메니데스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-2_헤라클레이토스와_파르메니데스.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-02",
+          "fileId": "PH-AN-02_unit",
+          "displayName": "고대-2_헤라클레이토스와_파르메니데스.pdf",
+          "title": "고대-2 헤라클레이토스와 파르메니데스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-3_소크라테스.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-03",
+          "fileId": "PH-AN-03_unit",
+          "displayName": "고대-3_소크라테스.docx",
+          "title": "고대-3 소크라테스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-3_소크라테스.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-03",
+          "fileId": "PH-AN-03_unit",
+          "displayName": "고대-3_소크라테스.pdf",
+          "title": "고대-3 소크라테스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-4_플라톤.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-04",
+          "fileId": "PH-AN-04_unit",
+          "displayName": "고대-4_플라톤.docx",
+          "title": "고대-4 플라톤"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-4_플라톤.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-04",
+          "fileId": "PH-AN-04_unit",
+          "displayName": "고대-4_플라톤.pdf",
+          "title": "고대-4 플라톤"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-5_아리스토텔레스.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-05",
+          "fileId": "PH-AN-05_unit",
+          "displayName": "고대-5_아리스토텔레스.docx",
+          "title": "고대-5 아리스토텔레스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-5_아리스토텔레스.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-05",
+          "fileId": "PH-AN-05_unit",
+          "displayName": "고대-5_아리스토텔레스.pdf",
+          "title": "고대-5 아리스토텔레스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-6_에피쿠로스와_스토아.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-06",
+          "fileId": "PH-AN-06_unit",
+          "displayName": "고대-6_에피쿠로스와_스토아.docx",
+          "title": "고대-6 에피쿠로스와 스토아"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-6_에피쿠로스와_스토아.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-06",
+          "fileId": "PH-AN-06_unit",
+          "displayName": "고대-6_에피쿠로스와_스토아.pdf",
+          "title": "고대-6 에피쿠로스와 스토아"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-7_고대총정리.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-07",
+          "fileId": "PH-AN-07_unit",
+          "displayName": "고대-7_고대총정리.docx",
+          "title": "고대-7 고대총정리"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/01_고대/고대-7_고대총정리.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-AN-07",
+          "fileId": "PH-AN-07_unit",
+          "displayName": "고대-7_고대총정리.pdf",
+          "title": "고대-7 고대총정리"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-1_아우구스티누스.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-01",
+          "fileId": "PH-ME-01_unit",
+          "displayName": "중세-1_아우구스티누스.docx",
+          "title": "중세-1 아우구스티누스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-1_아우구스티누스.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-01",
+          "fileId": "PH-ME-01_unit",
+          "displayName": "중세-1_아우구스티누스.pdf",
+          "title": "중세-1 아우구스티누스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-2_안셀무스.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-02",
+          "fileId": "PH-ME-02_unit",
+          "displayName": "중세-2_안셀무스.docx",
+          "title": "중세-2 안셀무스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-2_안셀무스.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-02",
+          "fileId": "PH-ME-02_unit",
+          "displayName": "중세-2_안셀무스.pdf",
+          "title": "중세-2 안셀무스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-3_아벨라르와_보편논쟁.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-03",
+          "fileId": "PH-ME-03_unit",
+          "displayName": "중세-3_아벨라르와_보편논쟁.docx",
+          "title": "중세-3 아벨라르와 보편논쟁"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-3_아벨라르와_보편논쟁.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-03",
+          "fileId": "PH-ME-03_unit",
+          "displayName": "중세-3_아벨라르와_보편논쟁.pdf",
+          "title": "중세-3 아벨라르와 보편논쟁"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-4_토마스_아퀴나스.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-04",
+          "fileId": "PH-ME-04_unit",
+          "displayName": "중세-4_토마스_아퀴나스.docx",
+          "title": "중세-4 토마스 아퀴나스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-4_토마스_아퀴나스.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-04",
+          "fileId": "PH-ME-04_unit",
+          "displayName": "중세-4_토마스_아퀴나스.pdf",
+          "title": "중세-4 토마스 아퀴나스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-5_오컴.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-05",
+          "fileId": "PH-ME-05_unit",
+          "displayName": "중세-5_오컴.docx",
+          "title": "중세-5 오컴"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-5_오컴.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-05",
+          "fileId": "PH-ME-05_unit",
+          "displayName": "중세-5_오컴.pdf",
+          "title": "중세-5 오컴"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-6_중세총정리.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-06",
+          "fileId": "PH-ME-06_unit",
+          "displayName": "중세-6_중세총정리.docx",
+          "title": "중세-6 중세총정리"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/02_중세/중세-6_중세총정리.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-ME-06",
+          "fileId": "PH-ME-06_unit",
+          "displayName": "중세-6_중세총정리.pdf",
+          "title": "중세-6 중세총정리"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-1_베이컨.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-01",
+          "fileId": "PH-MO-01_unit",
+          "displayName": "근대-1_베이컨.docx",
+          "title": "근대-1 베이컨"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-1_베이컨.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-01",
+          "fileId": "PH-MO-01_unit",
+          "displayName": "근대-1_베이컨.pdf",
+          "title": "근대-1 베이컨"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-2_데카르트.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-02",
+          "fileId": "PH-MO-02_unit",
+          "displayName": "근대-2_데카르트.docx",
+          "title": "근대-2 데카르트"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-2_데카르트.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-02",
+          "fileId": "PH-MO-02_unit",
+          "displayName": "근대-2_데카르트.pdf",
+          "title": "근대-2 데카르트"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-3_스피노자와_라이프니츠.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-03",
+          "fileId": "PH-MO-03_unit",
+          "displayName": "근대-3_스피노자와_라이프니츠.docx",
+          "title": "근대-3 스피노자와 라이프니츠"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-3_스피노자와_라이프니츠.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-03",
+          "fileId": "PH-MO-03_unit",
+          "displayName": "근대-3_스피노자와_라이프니츠.pdf",
+          "title": "근대-3 스피노자와 라이프니츠"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-4_로크.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-04",
+          "fileId": "PH-MO-04_unit",
+          "displayName": "근대-4_로크.docx",
+          "title": "근대-4 로크"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-4_로크.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-04",
+          "fileId": "PH-MO-04_unit",
+          "displayName": "근대-4_로크.pdf",
+          "title": "근대-4 로크"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-5_버클리와_흄.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-05",
+          "fileId": "PH-MO-05_unit",
+          "displayName": "근대-5_버클리와_흄.docx",
+          "title": "근대-5 버클리와 흄"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-5_버클리와_흄.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-05",
+          "fileId": "PH-MO-05_unit",
+          "displayName": "근대-5_버클리와_흄.pdf",
+          "title": "근대-5 버클리와 흄"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-6_칸트.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-06",
+          "fileId": "PH-MO-06_unit",
+          "displayName": "근대-6_칸트.docx",
+          "title": "근대-6 칸트"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-6_칸트.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-06",
+          "fileId": "PH-MO-06_unit",
+          "displayName": "근대-6_칸트.pdf",
+          "title": "근대-6 칸트"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-7_근대총정리.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-07",
+          "fileId": "PH-MO-07_unit",
+          "displayName": "근대-7_근대총정리.docx",
+          "title": "근대-7 근대총정리"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/03_근대/근대-7_근대총정리.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-MO-07",
+          "fileId": "PH-MO-07_unit",
+          "displayName": "근대-7_근대총정리.pdf",
+          "title": "근대-7 근대총정리"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-1_헤겔.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-01",
+          "fileId": "PH-CO-01_unit",
+          "displayName": "현대-1_헤겔.docx",
+          "title": "현대-1 헤겔"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-1_헤겔.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-01",
+          "fileId": "PH-CO-01_unit",
+          "displayName": "현대-1_헤겔.pdf",
+          "title": "현대-1 헤겔"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-2_마르크스.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-02",
+          "fileId": "PH-CO-02_unit",
+          "displayName": "현대-2_마르크스.docx",
+          "title": "현대-2 마르크스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-2_마르크스.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-02",
+          "fileId": "PH-CO-02_unit",
+          "displayName": "현대-2_마르크스.pdf",
+          "title": "현대-2 마르크스"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-3_니체.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-03",
+          "fileId": "PH-CO-03_unit",
+          "displayName": "현대-3_니체.docx",
+          "title": "현대-3 니체"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-3_니체.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-03",
+          "fileId": "PH-CO-03_unit",
+          "displayName": "현대-3_니체.pdf",
+          "title": "현대-3 니체"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-4_키르케고르와_사르트르.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-04",
+          "fileId": "PH-CO-04_unit",
+          "displayName": "현대-4_키르케고르와_사르트르.docx",
+          "title": "현대-4 키르케고르와 사르트르"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-4_키르케고르와_사르트르.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-04",
+          "fileId": "PH-CO-04_unit",
+          "displayName": "현대-4_키르케고르와_사르트르.pdf",
+          "title": "현대-4 키르케고르와 사르트르"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-5_비트겐슈타인과_분석철학.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-05",
+          "fileId": "PH-CO-05_unit",
+          "displayName": "현대-5_비트겐슈타인과_분석철학.docx",
+          "title": "현대-5 비트겐슈타인과 분석철학"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-5_비트겐슈타인과_분석철학.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-05",
+          "fileId": "PH-CO-05_unit",
+          "displayName": "현대-5_비트겐슈타인과_분석철학.pdf",
+          "title": "현대-5 비트겐슈타인과 분석철학"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-6_현대총정리.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-06",
+          "fileId": "PH-CO-06_unit",
+          "displayName": "현대-6_현대총정리.docx",
+          "title": "현대-6 현대총정리"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/04_현대/현대-6_현대총정리.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-CO-06",
+          "fileId": "PH-CO-06_unit",
+          "displayName": "현대-6_현대총정리.pdf",
+          "title": "현대-6 현대총정리"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/05_총괄/총괄-1_기본.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-OV-01",
+          "fileId": "PH-OV-01_unit",
+          "displayName": "총괄-1_기본.docx",
+          "title": "총괄-1 기본"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/05_총괄/총괄-1_기본.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-OV-01",
+          "fileId": "PH-OV-01_unit",
+          "displayName": "총괄-1_기본.pdf",
+          "title": "총괄-1 기본"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/05_총괄/총괄-2_중급.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-OV-02",
+          "fileId": "PH-OV-02_unit",
+          "displayName": "총괄-2_중급.docx",
+          "title": "총괄-2 중급"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/05_총괄/총괄-2_중급.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-OV-02",
+          "fileId": "PH-OV-02_unit",
+          "displayName": "총괄-2_중급.pdf",
+          "title": "총괄-2 중급"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/05_총괄/총괄-3_실전모의.docx",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-OV-03",
+          "fileId": "PH-OV-03_unit",
+          "displayName": "총괄-3_실전모의.docx",
+          "title": "총괄-3 실전모의"
+        },
+        {
+          "local": "docs/nonfiction/철학계보/서양철학/05_총괄/총괄-3_실전모의.pdf",
+          "subject": "nonfiction",
+          "level": "western",
+          "unit": "PH-OV-03",
+          "fileId": "PH-OV-03_unit",
+          "displayName": "총괄-3_실전모의.pdf",
+          "title": "총괄-3 실전모의"
+        }
+      ]
+    }
+  ],
+  "excluded": {
+    "science": "앱 워드 받기 연결·검토 상태 미확인"
+  }
+}

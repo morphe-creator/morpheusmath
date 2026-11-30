@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "매끄러운 수평면 위에서 질량 $2\\,\\mathrm{kg}$인 물체가 길이 $5\\,\\mathrm{m}$인 실에 묶여 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동한다. 실의 장력은?",
+  "options": [
+    "$20\\,\\mathrm{N}$",
+    "$40\\,\\mathrm{N}$",
+    "$60\\,\\mathrm{N}$",
+    "$0$",
+    "$10\\,\\mathrm{N}$"
+  ],
+  "answer": "②",
+  "solution": "수평면에서는 중력과 수직항력이 상쇄되고, 장력이 곧 알짜힘이다. $F_{\\text{장력}}=\\dfrac{mv^{2}}{r}=40\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①중력만 적었다. ③연직면 최하점 공식을 그대로 썼다. ④수평면에서 장력이 $0$이라고 보았다. ⑤속력을 힘으로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "매끄러운 수평면 위에서 질량 $2\\,\\mathrm{kg}$인 물체가 길이 $5\\,\\mathrm{m}$인 실에 묶여 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동한다. 실의 장력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "중력만 적었다.",
+    "연직면 최하점 공식을 그대로 썼다.",
+    "수평면에서 장력이 $0$이라고 보았다.",
+    "속력을 힘으로 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

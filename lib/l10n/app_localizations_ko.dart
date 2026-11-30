@@ -1355,16 +1355,16 @@ class AppLocalizationsKo extends AppLocalizations {
   String get typeTitleFindingAi => '제목 찾기 (AI)';
 
   @override
-  String get typeGrammarErrorAi => '문법 오류 찾기 (AI)';
+  String get typeGrammarErrorAi => '문법 오류 찾기';
 
   @override
-  String get typeContentMatchKoAi => '내용 일치 한글형 (AI)';
+  String get typeContentMatchKoAi => '내용 일치 (한글)';
 
   @override
-  String get typeContentMatchEnAi => '내용 일치 영문형 (AI)';
+  String get typeContentMatchEnAi => '내용 일치 (영어)';
 
   @override
-  String get typeVocabTransformAi => '어휘 변형 (AI)';
+  String get typeVocabTransformAi => '어휘 변형 찾기';
 
   @override
   String get typeAiVocabReinforcement => 'AI어휘력 강화';
@@ -1401,7 +1401,8 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get aiBulkGenerateSubtitle => '미생성 AI 문제 유형을 한 번에 생성합니다. (유형당 별 2개)';
+  String get aiBulkGenerateSubtitle =>
+      '미생성 AI 문제 유형을 한 번에 생성합니다. (지문 DB를 처음 받을 때만 노랑 별, 이후 세트는 하늘 별)';
 
   @override
   String get aiBulkGenerateAllDone => '모든 AI 문제 유형이 이미 생성되어 있습니다.';
@@ -1411,7 +1412,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String aiBulkGenerateConfirmBody(int count, int stars, String typeList) {
-    return '다음 $count개 유형을 생성합니다.\n별 $stars개가 사용됩니다.\n\n$typeList';
+    return '다음 $count개 유형을 생성합니다.\n지문 DB를 처음 받는 몫으로 노랑 별 $stars개가 사용됩니다.\n\n$typeList';
   }
 
   @override
@@ -1436,18 +1437,19 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get typeGrammarErrorDesc =>
-      '긴 문장 5개 선별 → 변형 10개 풀 → 연속 지문(최대 10문장) + 보기 5지선다(옳지 않은 문장).';
+      '문법 슬롯 DB로 원문 일부만 바꿔 연속 지문의 밑줄 ①~⑤ 중 문법상 틀린 것 1개 고르기.';
 
   @override
   String get typeContentMatchKoDesc =>
-      '지문과 일치/불일치 한글 문장 고르기 (correct/incorrect + 해설). 최대 50개.';
+      '문장별 내용 DB(원문·같은 뜻·어휘만 바뀐 뜻·완전히 다른 뜻)로 한글 보기 5개 중 일치/불일치 고르기. 고난도는 같은 주제의 변형 문장 포함.';
 
   @override
-  String get typeContentMatchEnDesc => '지문과 일치/불일치 영문 문장 고르기. 최대 50개.';
+  String get typeContentMatchEnDesc =>
+      '문장별 내용 DB로 영어 보기 5개 중 지문과 일치/불일치하는 것 고르기. 고난도는 같은 주제의 변형 문장 포함.';
 
   @override
   String get typeVocabTransformDesc =>
-      '문장별 유의어·반의어 변형 DB → 연속 지문(최대 8문장) 밑줄 5지선다 (고등 모의고사 스타일).';
+      '문장마다 반의어로 바꿀 수 있는 단어 2~3개 DB → 밑줄 ①~⑤ 중 문맥에 안 맞는 낱말 고르기. 아주 짧은 지문은 한 지문에 밑줄 5개.';
 
   @override
   String get typeAiVocabReinforcementDesc =>

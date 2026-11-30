@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "열 출입이 없는 상태에서 외부가 기체를 압축하며 기체에 $100\\,\\mathrm{J}$의 일을 하였다. 기체의 내부 에너지 변화량은?",
+  "options": [
+    "$100\\,\\mathrm{J}$ 감소",
+    "$100\\,\\mathrm{J}$ 증가",
+    "$0\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$ 증가",
+    "$50\\,\\mathrm{J}$ 증가"
+  ],
+  "answer": "②",
+  "solution": "기체가 한 일은 $W=-100\\,\\mathrm{J}$이고 $Q=0$이므로 $\\Delta U=0-(-100)=100\\,\\mathrm{J}$ 증가한다.",
+  "distractor_reasons": "①기체가 받은 일을 $W=+100\\,\\mathrm{J}$로 넣었다. ③열 출입이 없으면 내부 에너지가 변하지 않는다고 보았다. ④두 배로 계산하였다. ⑤반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열 출입이 없는 상태에서 외부가 기체를 압축하며 기체에 $100\\,\\mathrm{J}$의 일을 하였다. 기체의 내부 에너지 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기체가 받은 일을 $W=+100\\,\\mathrm{J}$로 넣었다.",
+    "열 출입이 없으면 내부 에너지가 변하지 않는다고 보았다.",
+    "두 배로 계산하였다.",
+    "반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "질량 $1\\,\\mathrm{kg}$인 물체를 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달았다. 단진동의 주기는?",
+  "options": [
+    "$0.2\\pi\\,\\mathrm{s}$",
+    "$20\\pi\\,\\mathrm{s}$",
+    "$0.1\\pi\\,\\mathrm{s}$",
+    "$0.02\\pi\\,\\mathrm{s}$",
+    "$0.2\\,\\mathrm{s}$"
+  ],
+  "answer": "①",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{m}{k}}=2\\pi\\sqrt{\\dfrac{1}{100}}=0.2\\pi\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "②질량과 용수철 상수를 바꾸어 넣었다. ③$2$를 곱하지 않았다. ④제곱근을 구하지 않았다. ⑤$\\pi$를 빠뜨렸다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $1\\,\\mathrm{kg}$인 물체를 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달았다. 단진동의 주기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량과 용수철 상수를 바꾸어 넣었다.",
+    "$2$를 곱하지 않았다.",
+    "제곱근을 구하지 않았다.",
+    "$\\pi$를 빠뜨렸다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

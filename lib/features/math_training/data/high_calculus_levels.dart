@@ -2,6 +2,9 @@ import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/grading_calculator.dart';
 import 'package:morpheusmath/features/math_training/domain/math_skill_tab.dart';
 
+/// 미분 통합 모의(H-DER-20·21) 등급 간격(초). 자동 간격 0.9초의 약 1.4배.
+const double mockGradeStepSeconds = 1.25;
+
 SkillLevelDefinition _calc({
   required String id,
   required int n,
@@ -15,6 +18,8 @@ SkillLevelDefinition _calc({
   String? advancedOf,
   SkillLevelKind kind = SkillLevelKind.normal,
   List<String> answerSymbols = const [],
+  // null이면 기존처럼 LevelGradingPolicy 자동 간격을 쓴다.
+  double? gradeStepSeconds,
 }) {
   return SkillLevelDefinition(
     tab: MathSkillTab.calculus,
@@ -30,6 +35,9 @@ SkillLevelDefinition _calc({
             ? HighCourseScope.high2
             : null),
     sGradeSeconds: sTime,
+    gradeStepSeconds:
+        gradeStepSeconds ?? SkillLevelDefinition.defaultGradeStepSeconds,
+    lockGradeStepSeconds: gradeStepSeconds != null,
     implemented: implemented,
     isAdvanced: isAdvanced,
     advancedOf: advancedOf,
@@ -476,11 +484,11 @@ final highCalculusSkillLevels = _orderHighCalculusLevels([
   ),
   _calc(
     id: 'H-DER-06',
-    n: 7,
+    n: 21,
     category: OperationCategory.derivative,
-    ko: '미분6 (몫의 미분법)',
-    en: 'Deriv 6 · quotient rule',
-    sTime: 15.0,
+    ko: '미분21 (몫의 미분법) [심화·미적분Ⅰ 선행]',
+    en: 'Deriv 21 · quotient rule · advanced preview',
+    sTime: 18.0,
     highCourseScope: HighCourseScope.high2,
     isAdvanced: true,
     advancedOf: 'H-DER-05',
@@ -508,10 +516,10 @@ final highCalculusSkillLevels = _orderHighCalculusLevels([
   // P0: 접선 심화 (미분8 직후)
   _calc(
     id: 'H-DER-13',
-    n: 10,
+    n: 17,
     category: OperationCategory.derivative,
-    ko: '미분13 (곡선 밖 점에서의 접선)',
-    en: 'Deriv 13 · tangent from an external point',
+    ko: '미분17 (곡선 밖 점에서의 접선) [심화]',
+    en: 'Deriv 17 · tangent from an external point · advanced',
     sTime: 19.0,
     isAdvanced: true,
     advancedOf: 'H-DER-08',
@@ -519,10 +527,10 @@ final highCalculusSkillLevels = _orderHighCalculusLevels([
   ),
   _calc(
     id: 'H-DER-14',
-    n: 11,
+    n: 18,
     category: OperationCategory.derivative,
-    ko: '미분14 (접선의 개수 · 기울기 조건)',
-    en: 'Deriv 14 · number of tangents / slope',
+    ko: '미분18 (접선의 개수와 기울기 조건) [심화]',
+    en: 'Deriv 18 · number of tangents and slope conditions',
     sTime: 19.0,
     isAdvanced: true,
     advancedOf: 'H-DER-08',
@@ -539,10 +547,10 @@ final highCalculusSkillLevels = _orderHighCalculusLevels([
   ),
   _calc(
     id: 'H-DER-19',
-    n: 13,
+    n: 20,
     category: OperationCategory.derivative,
-    ko: '미분19 (변화율 비교 ㄱㄴㄷ · 심화)',
-    en: 'Deriv 19 · rate comparison statements · advanced',
+    ko: '미분20 (변화율 비교 종합) [심화]',
+    en: 'Deriv 20 · comprehensive rate comparison · advanced',
     sTime: 20.0,
     highCourseScope: HighCourseScope.high3,
     isAdvanced: true,
@@ -579,10 +587,10 @@ final highCalculusSkillLevels = _orderHighCalculusLevels([
   // P0: 삼차 개형 · f(x)=k (극값 직후 · 일반 활용 전)
   _calc(
     id: 'H-DER-15',
-    n: 14,
+    n: 19,
     category: OperationCategory.derivative,
-    ko: '미분15 (삼차함수 그래프 유형)',
-    en: 'Deriv 15 · cubic graph types',
+    ko: '미분19 (삼차함수 조건과 그래프 종합) [심화]',
+    en: 'Deriv 19 · cubic conditions and graph synthesis',
     sTime: 20.0,
     isAdvanced: true,
     advancedOf: 'H-DER-16',
@@ -599,41 +607,44 @@ final highCalculusSkillLevels = _orderHighCalculusLevels([
   ),
   _calc(
     id: 'H-DER-11',
-    n: 16,
+    n: 15,
     category: OperationCategory.derivative,
-    ko: '미분11 (그래프·방정식·부등식 활용)',
-    en: 'Deriv 11 · graph & equation apps',
+    ko: '미분15 (최대·최소와 방정식·부등식 활용)',
+    en: 'Deriv 15 · extrema applications',
     sTime: 17.0,
     answerSymbols: const ['-', "'"],
   ),
   _calc(
     id: 'H-DER-12',
-    n: 17,
+    n: 16,
     category: OperationCategory.derivative,
-    ko: '미분12 (속도·가속도 · 종합)',
-    en: 'Deriv 12 · motion & review',
+    ko: '미분16 (속도·가속도와 미분 종합)',
+    en: 'Deriv 16 · motion and derivatives',
     sTime: 16.0,
     answerSymbols: const ['-', "'"],
   ),
   _calc(
     id: 'H-DER-20',
-    n: 20,
+    n: 22,
     category: OperationCategory.derivative,
-    ko: '미분20 (미분 기본 통합 모의)',
-    en: 'Deriv 20 · basic cumulative mock',
-    sTime: 20.0,
-    implemented: false,
+    ko: '미분22 (미분 기본 통합 모의)',
+    en: 'Deriv 22 · basic cumulative mock',
+    // 2026-11-16 사용자 결정: S 25초, 등급 간격은 자동 0.9초보다 넓은 1.25초.
+    sTime: 25.0,
+    gradeStepSeconds: mockGradeStepSeconds,
+    implemented: true,
     kind: SkillLevelKind.mock,
     answerSymbols: const ['-', "'"],
   ),
   _calc(
     id: 'H-DER-21',
-    n: 21,
+    n: 23,
     category: OperationCategory.derivative,
-    ko: '미분21 (미분 심화 통합 모의)',
-    en: 'Deriv 21 · advanced cumulative mock',
-    sTime: 22.0,
-    implemented: false,
+    ko: '미분23 (미분 심화 통합 모의) [심화]',
+    en: 'Deriv 23 · advanced cumulative mock',
+    sTime: 25.0,
+    gradeStepSeconds: mockGradeStepSeconds,
+    implemented: true,
     isAdvanced: true,
     advancedOf: 'H-DER-20',
     kind: SkillLevelKind.mock,

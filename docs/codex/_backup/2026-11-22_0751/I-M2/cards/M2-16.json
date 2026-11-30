@@ -1,0 +1,46 @@
+{
+  "id": "M2-16",
+  "printed_label": "16",
+  "goal": "포물선과 원 운동에서 힘(가속도)의 방향",
+  "stem": "공기 저항이 없을 때, 포물선 운동과 등속 원운동을 비교한 설명으로 옳은 것은?",
+  "options": [
+    "둘 다 알짜힘이 $0$이다",
+    "포물선에서는 알짜힘이 항상 연직 아래이고, 원 운동에서는 그 순간 중심을 향한다",
+    "둘 다 알짜힘이 속도 방향이다",
+    "포물선에서만 가속도가 있고, 원 운동에서는 속력이 일정하므로 가속도가 $0$이다",
+    "둘 다 알짜힘의 방향이 연직 아래이다"
+  ],
+  "answer": "②",
+  "solution": "포물선: 중력만 작용해 알짜힘·가속도는 항상 연직 아래. 등속 원운동: 알짜힘·가속도는 그 순간 중심을 향한다.",
+  "distractor_reasons": "①둘 다 속도의 방향이 바뀌므로 알짜힘이 있다. ③알짜힘이 속도 방향이면 속력만 커지고 방향은 바뀌지 않는다. ④원 운동에서도 구심 가속도가 있다. ⑤원 운동의 알짜힘은 중심 방향이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공기 저항이 없을 때, 포물선 운동과 등속 원운동을 비교한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "둘 다 속도의 방향이 바뀌므로 알짜힘이 있다.",
+    "알짜힘이 속도 방향이면 속력만 커지고 방향은 바뀌지 않는다.",
+    "원 운동에서도 구심 가속도가 있다.",
+    "원 운동의 알짜힘은 중심 방향이다."
+  ],
+  "_fresh": true,
+  "units": [
+    "02A",
+    "03A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

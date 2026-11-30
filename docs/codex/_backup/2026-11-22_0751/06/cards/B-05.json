@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "질량 $m=80\\,\\mathrm{kg}$인 사람이 저울 위에 서 있다. 엘리베이터가 연직 위로 가속도의 크기 $a=5\\,\\mathrm{m\\,s^{-2}}$로 가속할 때 저울이 가리키는 힘의 크기는? ($g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$8.0\\times 10^{2}\\,\\mathrm{N}$",
+    "$1.2\\times 10^{3}\\,\\mathrm{N}$",
+    "$4.0\\times 10^{2}\\,\\mathrm{N}$",
+    "$4.0\\times 10^{3}\\,\\mathrm{N}$",
+    "$1.0\\times 10^{3}\\,\\mathrm{N}$"
+  ],
+  "answer": "②",
+  "solution": "$N=m(g+a)=80\\times 15=1200\\,\\mathrm{N}=1.2\\times 10^{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①정지할 때의 $mg$이다. ③아래로 $a=5\\,\\mathrm{m\\,s^{-2}}$로 가속할 때의 값이다. ④$g$의 단위를 잘못 넣었거나 $m$과 $a$를 곱하는 자리를 바꾸었다. ⑤$m(g+a/2)$로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=80\\,\\mathrm{kg}$인 사람이 저울 위에 서 있다. 엘리베이터가 연직 위로 가속도의 크기 $a=5\\,\\mathrm{m\\,s^{-2}}$로 가속할 때 저울이 가리키는 힘의 크기는? ($g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "정지할 때의 $mg$이다.",
+    "아래로 $a=5\\,\\mathrm{m\\,s^{-2}}$로 가속할 때의 값이다.",
+    "$g$의 단위를 잘못 넣었거나 $m$과 $a$를 곱하는 자리를 바꾸었다.",
+    "$m(g+a/2)$로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

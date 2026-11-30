@@ -1,0 +1,20 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "행성이 태양에 가장 가까울 때 공전 속력이 가장 크다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "케플러 제2법칙에서 같은 시간 동안 쓸고 간 면적이 같다. 태양에 가까울수록 같은 면적을 쓰려면 더 멀리, 더 빠르게 움직여야 하므로 근일점에서 속력이 가장 크다.",
+  "distractor_reasons": "궤도가 정해져 있으면 속력도 일정하다고 보았다. 타원 궤도에서는 위치에 따라 속력이 달라진다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "행성이 태양에 가장 가까울 때 공전 속력이 가장 크다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

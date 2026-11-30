@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "절벽을 향해 소리를 지르고 $2\\,\\mathrm{s}$ 뒤에 메아리를 들었다. 음속이 $340\\,\\mathrm{m/s}$일 때 절벽까지의 거리는?",
+  "options": [
+    "$680\\,\\mathrm{m}$",
+    "$170\\,\\mathrm{m}$",
+    "$1360\\,\\mathrm{m}$",
+    "$340\\,\\mathrm{m}$",
+    "$85\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "왕복 거리 $340\\times 2=680\\,\\mathrm{m}$의 절반이므로 $340\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①왕복 거리를 구하였다. ②시간을 한 번 더 반으로 나누었다. ③네 배로 계산하였다. ⑤나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "절벽을 향해 소리를 지르고 $2\\,\\mathrm{s}$ 뒤에 메아리를 들었다. 음속이 $340\\,\\mathrm{m/s}$일 때 절벽까지의 거리는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "왕복 거리를 구하였다.",
+    "시간을 한 번 더 반으로 나누었다.",
+    "네 배로 계산하였다.",
+    "나누었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

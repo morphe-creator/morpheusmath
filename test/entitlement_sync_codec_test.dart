@@ -4,10 +4,10 @@ import 'package:morpheusmath/core/services/entitlement_sync_codec.dart';
 
 void main() {
   group('bool 이용권 매핑', () {
-    test('사회 2개, 세계사, 한국사 2개, 영문법 3개, 국어 어휘 7개가 중복 없이 대응한다', () {
+    test('사회 2개, 세계사, 한국사 2개, 영문법 3개, 국어 어휘 7개, 비문학 1개가 중복 없이 대응한다', () {
       final mapping = EntitlementSyncCodec.boolFieldByStorageKey;
-      expect(mapping, hasLength(15));
-      expect(mapping.values.toSet(), hasLength(15));
+      expect(mapping, hasLength(16));
+      expect(mapping.values.toSet(), hasLength(16));
       expect(mapping[StorageKeys.socialInt1TreeOwned], 'socialInt1');
       expect(mapping[StorageKeys.historyWorldTreeOwned], 'historyWorld');
       expect(
@@ -18,6 +18,7 @@ void main() {
         mapping[StorageKeys.historyStandardTreeOwned],
         'historyStandard',
       );
+      expect(mapping[StorageKeys.nonfictionTreeOwned], 'nonfiction');
       expect(
         mapping[StorageKeys.englishGrammarCoreTreeOwned],
         'englishGrammarCore',

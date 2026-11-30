@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "같은 위상으로 파장 $1\\,\\mathrm{m}$인 소리를 내는 두 스피커 사이의 한가운데에서 마이크를 한 스피커 쪽으로 천천히 옮긴다. 처음으로 소리가 가장 작게 측정되는 곳은 한가운데에서 얼마나 떨어진 곳인가?",
+  "options": [
+    "$0.5\\,\\mathrm{m}$",
+    "$1\\,\\mathrm{m}$",
+    "$0.125\\,\\mathrm{m}$",
+    "$0$",
+    "$0.25\\,\\mathrm{m}$"
+  ],
+  "answer": "⑤",
+  "solution": "한가운데에서 $x$만큼 옮기면 경로 차는 $2x$이다. $2x=\\dfrac{\\lambda}{2}$에서 $x=\\dfrac{\\lambda}{4}=0.25\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①경로 차가 반파장이 되는 이동 거리를 반파장으로 보았다. ②한 파장으로 보았다. ③한 번 더 반으로 나누었다. ④한가운데는 보강 간섭이 일어난다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 파장 $1\\,\\mathrm{m}$인 소리를 내는 두 스피커 사이의 한가운데에서 마이크를 한 스피커 쪽으로 천천히 옮긴다. 처음으로 소리가 가장 작게 측정되는 곳은 한가운데에서 얼마나 떨어진 곳인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "경로 차가 반파장이 되는 이동 거리를 반파장으로 보았다.",
+    "한 파장으로 보았다.",
+    "한 번 더 반으로 나누었다.",
+    "한가운데는 보강 간섭이 일어난다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "lam": 1
+    },
+    "params": {
+      "lam": 1
+    },
+    "answer_rule": "lambda/4"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

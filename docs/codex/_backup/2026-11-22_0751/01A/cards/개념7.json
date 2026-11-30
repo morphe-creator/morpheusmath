@@ -1,0 +1,34 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "다음 중 스칼라인 것만을 있는 대로 고른 것은?",
+  "options": [
+    "질량, 시간, 속력",
+    "질량, 속도, 시간",
+    "힘, 속력, 시간",
+    "가속도, 질량, 온도",
+    "변위, 시간, 온도"
+  ],
+  "answer": "①",
+  "solution": "크기만 있으면 되는 양이 스칼라이다. 질량, 시간, 속력, 온도가 이에 해당한다. 힘·속도·가속도·변위는 벡터이다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 중 스칼라인 것만을 있는 대로 고른 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "속도는 벡터이다.",
+    "힘은 벡터이다.",
+    "가속도는 벡터이다.",
+    "변위는 벡터이다."
+  ],
+  "_fresh": true,
+  "resource": null,
+  "app_import_or_render_verified": false
+}

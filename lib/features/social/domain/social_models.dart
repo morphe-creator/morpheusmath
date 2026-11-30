@@ -1,3 +1,4 @@
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_teacher_summary.dart';
 /// 과목별 진도 요약 (수학 · 영단어 · 영문법).
 class SubjectProgress {
   const SubjectProgress({
@@ -55,6 +56,8 @@ class ProgressSummary {
     this.koreanVocab = const SubjectProgress(),
     this.history = const SubjectProgress(),
     this.social = const SubjectProgress(),
+    this.entranceExam,
+    this.memoryOrbCount = 0,
     this.updatedAt,
   });
 
@@ -77,6 +80,12 @@ class ProgressSummary {
 
   /// 통합사회1·2 단원 기록.
   final SubjectProgress social;
+
+  /// 입학시험 과목별 요약. 없으면 구버전 기록.
+  final EntranceExamTeacherSummary? entranceExam;
+
+  /// 매일 미션을 모두 끝내 모은 기억의 구슬 개수.
+  final int memoryOrbCount;
   Map<String, SubjectProgress> get subjects => {
     '수학': math,
     '영단어': word,
@@ -105,6 +114,8 @@ class ProgressSummary {
     'koreanVocab': koreanVocab.toMap(),
     'history': history.toMap(),
     'social': social.toMap(),
+    if (entranceExam != null) 'entranceExam': entranceExam!.toMap(),
+    if (memoryOrbCount > 0) 'memoryOrbCount': memoryOrbCount,
     'updatedAt': updatedAt?.toIso8601String(),
   };
 
@@ -188,6 +199,8 @@ class ProgressSummary {
       social: SubjectProgress.fromMap(
         map['social'] is Map ? Map<String, dynamic>.from(map['social']) : null,
       ),
+      entranceExam: EntranceExamTeacherSummary.fromMap(map['entranceExam']),
+      memoryOrbCount: (map['memoryOrbCount'] as num?)?.toInt() ?? 0,
       updatedAt: updated,
     );
   }

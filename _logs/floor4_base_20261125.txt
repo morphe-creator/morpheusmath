@@ -1,0 +1,71 @@
+# 4층 베이스 구현 로그
+작성: 2026-11-25 00:38:30 (Asia/Seoul)
+프로젝트: C:\Users\janghwi\StudioProjects\morpheusmath
+백업: C:\Users\janghwi\StudioProjects\morpheusmath\_backup\floor4_base_20261125\
+
+## v2 배경
+- 원본 시안: /workspace/floor4_design/floor4_option_a_16x9_v2.jpg (1280x720, 317151 bytes, 2026-11-25 00:25 Asia/Seoul)
+  창문의 중앙 간판을 지우고 둥근 IQ 책상 위에 작은 빈 나무 푯말을 둠. 왼쪽 소파/오락기, 오른쪽 선반+횃대, 빈 벽 푯말, 글자/캐릭터 없음.
+- 변환 webp(품질 88): /workspace/floor4_design/lobby_floor4_v1.webp (100608 bytes)
+- 프로젝트 자산: C:\Users\janghwi\StudioProjects\morpheusmath\assets\image\intro\lobby_floor4_v1.webp (100608 bytes, 2026-11-25 00:26:09 Asia/Seoul)
+  pubspec.yaml의 assets/image/intro/ 폴더 항목으로 포함됨. assets/res에 .bak 없음.
+
+## 구현 요약
+- 4층 허브: Floor4HubScreen, contain 맞춤(소파/책상/선반이 세로 화면에서 잘리지 않게), SchoolNameplate '4층', LobbyFloorTravel current=floor4, LobbyStarClaim roomId=floor4Lobby
+- 핫스팟 3개(크림색 푯말 오버레이, 그림의 빈 나무판 위):
+  - 휴게실 → /lobby/floor4/lounge (준비 중 화면만. 코인/게임 로직 없음)
+  - IQ측정실 → /lobby/floor4/iq
+  - 기억보관소 → /lobby/floor4/archive (화면 제목은 기억앨범)
+- 라우트: LobbyPlaceId.floor4, AppRoutes.lobbyFloor4='/lobby/floor4', lounge, iqLab, iqSession, iqResult, memoryArchive
+- IQ: IqGenerator.generate(seed, difficulty), 8유형(행렬/수열/유추/다른 것 찾기/회전/접기/규칙/대칭), 세션 유형당 1문항, IqResult에 iqScore 필드 없음, 안내문 「유형별 연습 결과예요. 지능 점수가 아닙니다.」
+- 기억보관소: MemoryCharacter, MemoryEpisode, StorageKeys.memoryArchiveProgressV1='memory_archive_progress_v1'
+  호롱 1화 「1화. 도망쳐서 배워라」 → 기존 EntranceStoryEpisode1Screen, 은설·흑설은 slotOnly, ColorBurst 이름(클레어/엘리아/무명/홍련 등) 카탈로그 금지
+- flutter run / install / git commit 하지 않음
+
+## 파일
+### 신규
+- lib\features\floor4\presentation\floor4_hub_screen.dart
+- lib\features\lounge\presentation\lounge_screen.dart
+- lib\features\iq_lab\domain\iq_item_type.dart
+- lib\features\iq_lab\domain\iq_item.dart
+- lib\features\iq_lab\domain\iq_generator.dart
+- lib\features\iq_lab\domain\iq_session.dart
+- lib\features\iq_lab\domain\iq_result.dart
+- lib\features\iq_lab\data\generators\iq_generators.dart
+- lib\features\iq_lab\presentation\iq_glyph_view.dart
+- lib\features\iq_lab\presentation\iq_lab_screen.dart
+- lib\features\iq_lab\presentation\iq_session_screen.dart
+- lib\features\iq_lab\presentation\iq_result_screen.dart
+- lib\features\memory_archive\domain\memory_character.dart
+- lib\features\memory_archive\domain\memory_unlock.dart
+- lib\features\memory_archive\domain\memory_episode.dart
+- lib\features\memory_archive\data\memory_catalog.dart
+- lib\features\memory_archive\data\memory_progress_store.dart
+- lib\features\memory_archive\presentation\memory_archive_screen.dart
+- test\iq_lab_test.dart
+- test\memory_archive_test.dart
+- test\floor4_travel_test.dart
+- assets\image\intro\lobby_floor4_v1.webp
+
+### 덮어쓰기 전 백업 후 수정
+- lib\features\main\presentation\widgets\lobby_floor_travel.dart  (LobbyPlaceId.floor4, 라벨 4층, 경로 lobbyFloor4)
+- lib\features\main\presentation\widgets\lobby_star_claim.dart  (floor4Lobby, 별 자리 목록 12개)
+- lib\core\constants\storage_keys.dart  (memoryArchiveProgressV1)
+- lib\core\router\app_router.dart  (라우트·import)
+- test\lobby_nav_layout_test.dart  (목적지 목록에 4층, 1층 화살표 순환 매점→2층→3층→4층→매점)
+- test\lobby_star_drop_test.dart  (길이 11→12)
+
+## 테스트 (flutter test only)
+1) test/iq_lab_test.dart (4) + memory_archive_test.dart (3) + floor4_travel_test.dart (1) + lobby_nav_layout_test.dart (19) = 27 passed, exit 0
+   마지막 수정: 1층 장소 이동 위젯 테스트가 3단 순환만 기대해서 실패 → 4층을 순환에 넣음.
+2) test/lobby_star_drop_test.dart 6 passed, exit 0
+합계 관련 테스트 33 passed.
+
+## 분석 (flutter analyze)
+- 변경 파일 13항목: No issues found! (ran in 14.7s), errors=0 warnings=0 infos=0, exit 0
+- 전체 프로젝트는 기존 info/warning 약 1005개로 exit 1일 수 있으나 error는 0.
+
+## 하지 않은 일
+- flutter run / install / uninstall
+- git commit
+- ColorBurst, 게임 코인, 은설·흑설 스토리 본문

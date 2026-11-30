@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "반지름 $5\\,\\mathrm{m}$인 원 위를 주기 $\\pi\\,\\mathrm{s}$로 등속 원운동하는 물체의 속력은?",
+  "options": [
+    "$5\\,\\mathrm{m/s}$",
+    "$2\\,\\mathrm{m/s}$",
+    "$5\\pi\\,\\mathrm{m/s}$",
+    "$10\\,\\mathrm{m/s}$",
+    "$\\dfrac{5}{\\pi}\\,\\mathrm{m/s}$"
+  ],
+  "answer": "④",
+  "solution": "$v=\\dfrac{2\\pi r}{T}=\\dfrac{2\\pi\\cdot 5}{\\pi}=10\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①반지름만 적었다. ②각속도만 적었다. ③$2$를 곱하지 않았다. $v=\\dfrac{2\\pi r}{T}$이다. ⑤주기를 분자에 두었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $5\\,\\mathrm{m}$인 원 위를 주기 $\\pi\\,\\mathrm{s}$로 등속 원운동하는 물체의 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반지름만 적었다.",
+    "각속도만 적었다.",
+    "$2$를 곱하지 않았다. $v=\\dfrac{2\\pi r}{T}$이다.",
+    "주기를 분자에 두었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

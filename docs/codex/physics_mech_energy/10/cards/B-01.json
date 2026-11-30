@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "열기관이 $1000\\,\\mathrm{J}$의 열을 흡수하여 $300\\,\\mathrm{J}$의 일을 하였다. 열효율은?",
+  "options": [
+    "$0.7$",
+    "$3.3$",
+    "$0.3$",
+    "$0.43$",
+    "$300$"
+  ],
+  "answer": "③",
+  "solution": "$e=\\dfrac{W}{Q_{\\text{흡수}}}=\\dfrac{300}{1000}=0.3$이다. 곧 $30\\,\\%$이다.",
+  "distractor_reasons": "①방출한 열의 비율을 구하였다. ②비를 거꾸로 구하였다. ④일을 방출한 열로 나누었다. ⑤일만 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열기관이 $1000\\,\\mathrm{J}$의 열을 흡수하여 $300\\,\\mathrm{J}$의 일을 하였다. 열효율은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방출한 열의 비율을 구하였다.",
+    "비를 거꾸로 구하였다.",
+    "일을 방출한 열로 나누었다.",
+    "일만 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

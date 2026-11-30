@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "기체가 압축되면서 외부로부터 $50\\,\\mathrm{J}$의 일을 받고, 동시에 $200\\,\\mathrm{J}$의 열을 방출하였다. 내부 에너지 변화량은?",
+  "options": [
+    "$250\\,\\mathrm{J}$ 감소",
+    "$150\\,\\mathrm{J}$ 감소",
+    "$150\\,\\mathrm{J}$ 증가",
+    "$250\\,\\mathrm{J}$ 증가",
+    "$200\\,\\mathrm{J}$ 감소"
+  ],
+  "answer": "②",
+  "solution": "$Q=-200\\,\\mathrm{J}$, $W=-50\\,\\mathrm{J}$이므로 $\\Delta U=Q-W=-200+50=-150\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①받은 일의 부호를 반대로 넣었다. ③전체 부호를 반대로 적었다. ④방출한 열을 흡수한 열로 보았다. ⑤받은 일을 빠뜨렸다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기체가 압축되면서 외부로부터 $50\\,\\mathrm{J}$의 일을 받고, 동시에 $200\\,\\mathrm{J}$의 열을 방출하였다. 내부 에너지 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "받은 일의 부호를 반대로 넣었다.",
+    "전체 부호를 반대로 적었다.",
+    "방출한 열을 흡수한 열로 보았다.",
+    "받은 일을 빠뜨렸다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

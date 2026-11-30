@@ -1,0 +1,50 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "다음 중 구심력이라는 이름의 알짜힘의 역할을 중력만 하는 경우는?",
+  "options": [
+    "매끄러운 수평면 위에서 실에 묶여 도는 물체",
+    "연직면 원 궤도의 최하점을 지나는 실에 매달린 물체",
+    "원궤도를 도는 인공위성(만유인력을 중력으로 볼 때)",
+    "수평 원판 위에 가만히 놓여 원판과 같이 도는 물체(마찰 있음)",
+    "한 직선 위를 일정한 속력으로 가는 물체"
+  ],
+  "answer": "③",
+  "solution": "인공위성의 원궤도에서는 지구가 당기는 힘이 곧 구심력이다. 실이나 마찰이 있는 경우에는 그 힘들이 함께 구심력의 역할을 한다. (여기서는 만유인력을 중력으로 보아 역할을 구분한다.)",
+  "distractor_reasons": "①이 경우 장력이 구심력의 역할을 한다. ②최하점에서 알짜힘은 $F_{\\text{장력}}-mg$이다. 중력만의 값이 아니다. ④마찰력이 구심력의 역할을 한다. ⑤이 경우 알짜힘과 가속도가 $0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 중 구심력이라는 이름의 알짜힘의 역할을 중력만 하는 경우는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이 경우 장력이 구심력의 역할을 한다.",
+    "최하점에서 알짜힘은 $F_{\\text{장력}}-mg$이다. 중력만의 값이 아니다.",
+    "마찰력이 구심력의 역할을 한다.",
+    "이 경우 알짜힘과 가속도가 $0$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "who": "gravity"
+    },
+    "params": {
+      "who": "gravity"
+    },
+    "answer_rule": "satellite: gravity provides centripetal force"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

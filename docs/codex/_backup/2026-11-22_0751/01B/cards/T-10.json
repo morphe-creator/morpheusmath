@@ -1,0 +1,82 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "가벼운 실과 도르래로 연결된 질량 $4\\,\\mathrm{kg}$과 $2\\,\\mathrm{kg}$인 두 물체가 연직으로 매달려 있다. 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 도르래의 질량과 마찰은 무시한다.)",
+  "options": [
+    "$10\\,\\mathrm{m\\,s^{-2}}$",
+    "$5\\,\\mathrm{m\\,s^{-2}}$",
+    "$20\\,\\mathrm{m\\,s^{-2}}$",
+    "$2.5\\,\\mathrm{m\\,s^{-2}}$",
+    "$\\dfrac{10}{3}\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "⑤",
+  "solution": "$a=\\dfrac{(4-2)g}{4+2}=\\dfrac{10}{3}\\,\\mathrm{m\\,s^{-2}}$이다.",
+  "distractor_reasons": "①무거운 쪽이 자유낙하한다고 보았다. ②분모에 한 질량만 넣었다. ③알짜힘만 적었다. ④$\\dfrac{(4-2)g}{8}$로 계산했다.",
+  "kind": "선택",
+  "resource_id": "P-T10",
+  "function_domain": "",
+  "given_conditions": "가벼운 실과 도르래로 연결된 질량 $4\\,\\mathrm{kg}$과 $2\\,\\mathrm{kg}$인 두 물체가 연직으로 매달려 있다. 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 도르래의 질량과 마찰은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "무거운 쪽이 자유낙하한다고 보았다.",
+    "분모에 한 질량만 넣었다.",
+    "알짜힘만 적었다.",
+    "$\\dfrac{(4-2)g}{8}$로 계산했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m1": 4,
+      "m2": 2
+    },
+    "params": {
+      "m1": [
+        4,
+        3
+      ],
+      "m2": [
+        2
+      ],
+      "constraint": "Atwood"
+    },
+    "answer_rule": "(m1-m2)g/(m1+m2)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T10.png",
+      "alt_text": "아트우드 상황: 4 kg, 2 kg.",
+      "caption": "도르래로 연결된 4 kg과 2 kg. 힘 화살표는 그리지 않음(학생이 자유물체도를 그림).",
+      "sha256": "89061168918d507a9c6c3a9d6f51917421feff0ca5a73e52bfd1f5b436b1f80c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T10.png",
+      "description": "도르래로 연결된 4 kg과 2 kg. 힘 화살표는 그리지 않음(학생이 자유물체도를 그림).",
+      "given_conditions": "아트우드 상황: 4 kg, 2 kg.",
+      "construction_only": {
+        "m1": 4,
+        "m2": 2
+      },
+      "sha256": "89061168918d507a9c6c3a9d6f51917421feff0ca5a73e52bfd1f5b436b1f80c",
+      "question_refs": [
+        "T-10"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

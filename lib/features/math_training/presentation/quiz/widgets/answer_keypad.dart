@@ -3,6 +3,7 @@ import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/widgets/math_expression_display.dart';
 import 'package:morpheusmath/features/math_training/domain/intercept_answer.dart';
 import 'package:morpheusmath/features/math_training/domain/linear_equation_answer.dart';
+import 'package:morpheusmath/features/math_training/domain/special_equation_answer.dart';
 import 'package:morpheusmath/features/math_training/domain/remainder_answer.dart';
 import 'package:morpheusmath/features/math_training/domain/sequence_a1d_answer.dart';
 import 'package:morpheusmath/features/math_training/domain/sequence_sum_even_answer.dart';
@@ -48,6 +49,7 @@ class AnswerKeypad extends StatelessWidget {
     this.showVariableKeys = false,
     this.variableKeysAtTop = false,
     this.visibleKeys,
+    this.showSpecialSolutionKeys = false,
   });
 
   final String value;
@@ -102,6 +104,7 @@ class AnswerKeypad extends StatelessWidget {
   /// 기존 false(하단) 유지 시 다른 학년/화면 영향 없음.
   final bool variableKeysAtTop;
   final Set<String>? visibleKeys;
+  final bool showSpecialSolutionKeys;
 
   static const _layoutPaddingGuard = 13.0;
 
@@ -258,14 +261,23 @@ class AnswerKeypad extends StatelessWidget {
       return;
     }
 
+    if (token == kNoSolutionToken || token == kInfiniteSolutionsToken) {
+      onChanged(value == token ? '' : token);
+      return;
+    }
     if (token == 'C') {
       onChanged('');
-    } else if (token == '↵') {
-      onChanged(_startRadicandInput(value));
+      return;
+    }
+    final fresh = isSpecialEquationAnswer(value) ? '' : value;
+    if (token == '↵') {
+      onChanged(_startRadicandInput(fresh));
     } else if (token == '√') {
-      onChanged(_appendRootSymbol(value));
+      onChanged(_appendRootSymbol(fresh));
+    } else if (fresh.isEmpty) {
+      onChanged(token);
     } else {
-      onChanged(value + token);
+      onChanged(fresh + token);
     }
   }
 
@@ -357,6 +369,10 @@ class AnswerKeypad extends StatelessWidget {
     }
 
     if (value.isEmpty) return;
+    if (isSpecialEquationAnswer(value)) {
+      onChanged('');
+      return;
+    }
     onChanged(value.substring(0, value.length - 1));
   }
 
@@ -413,6 +429,9 @@ class AnswerKeypad extends StatelessWidget {
           : sequenceSumEvenInput!.sum;
       return '$e × $p = $s';
     }
+    if (isSpecialEquationAnswer(value)) {
+      return formatSpecialEquationAnswer(value);
+    }
     return value.isEmpty ? '?' : value;
   }
 
@@ -441,6 +460,7 @@ class AnswerKeypad extends StatelessWidget {
           if (sequentialLinearEquation) overhead += compact ? 12.0 : 14.0;
           if (sequentialXYPair) overhead += compact ? 12.0 : 14.0;
           if (sequentialSumEven) overhead += compact ? 12.0 : 14.0;
+          if (showSpecialSolutionKeys) overhead += compact ? 34.0 : 38.0;
           final available = budget - overhead;
           final gridNeeded = rowCount * keyHeight + (rowCount - 1) * rowGap;
           if (available > 0 && gridNeeded > available) {
@@ -463,8 +483,10 @@ class AnswerKeypad extends StatelessWidget {
             ? const ['R']
             : extraSymbols;
 
-        return Column(
-          mainAxisSize: MainAxisSize.min,
+        final column = Column(
+          mainAxisSize: showSpecialSolutionKeys && budget.isFinite
+              ? MainAxisSize.max
+              : MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             if (showValueDisplay)
@@ -579,40 +601,124 @@ class AnswerKeypad extends StatelessWidget {
                 ),
               ),
             ],
+            if (showSpecialSolutionKeys) ...[
+              SizedBox(height: compact ? 2 : 4),
+              _buildSpecialSolutionRow(
+                context: context,
+                keyHeight: compact ? 26.0 : 30.0,
+                keyFont: compact ? 11.0 : 13.0,
+                compact: compact,
+              ),
+            ],
             SizedBox(height: compact ? 2 : 4),
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Expanded(
-                  child: _buildGrid(
-                    context: context,
-                    keyHeight: keyHeight,
-                    keyFont: keyFont,
-                    compact: compact,
-                    rowGap: rowGap,
-                    showVariableKeys: effectiveShowVariableKeys,
-                  ),
-                ),
-                // a₁·d 는 정사각 칸 탭으로 선택 — 엔터/입력 확정 버튼 없음
-                if (sideSymbols.isNotEmpty) ...[
-                  SizedBox(width: compact ? 4 : 6),
-                  _buildExtraColumn(
-                    symbols: sideSymbols,
-                    keyHeight: keyHeight,
-                    keyFont: keyFont,
-                    compact: compact,
-                    rowGap: rowGap,
-                  ),
-                ],
-              ],
+            _buildKeyGridRow(
+              context: context,
+              keyHeight: keyHeight,
+              keyFont: keyFont,
+              compact: compact,
+              rowGap: rowGap,
+              effectiveShowVariableKeys: effectiveShowVariableKeys,
+              sideSymbols: sideSymbols,
+              expand: showSpecialSolutionKeys && budget.isFinite,
             ),
           ],
         );
+        if (showSpecialSolutionKeys && budget.isFinite) {
+          return SizedBox(height: budget, child: column);
+        }
+        return column;
       },
     );
   }
 
+  Widget _buildKeyGridRow({
+    required BuildContext context,
+    required double keyHeight,
+    required double keyFont,
+    required bool compact,
+    required double rowGap,
+    required bool effectiveShowVariableKeys,
+    required List<String> sideSymbols,
+    required bool expand,
+  }) {
+    final row = Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Expanded(
+          child: _buildGrid(
+            context: context,
+            keyHeight: keyHeight,
+            keyFont: keyFont,
+            compact: compact,
+            rowGap: rowGap,
+            showVariableKeys: effectiveShowVariableKeys,
+          ),
+        ),
+        // a₁·d 는 정사각 칸 탭으로 선택 — 엔터/입력 확정 버튼 없음
+        if (sideSymbols.isNotEmpty) ...[
+          SizedBox(width: compact ? 4 : 6),
+          _buildExtraColumn(
+            symbols: sideSymbols,
+            keyHeight: keyHeight,
+            keyFont: keyFont,
+            compact: compact,
+            rowGap: rowGap,
+          ),
+        ],
+      ],
+    );
+    if (expand) {
+      return Expanded(
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            return SingleChildScrollView(
+              physics: const ClampingScrollPhysics(),
+              child: ConstrainedBox(
+                constraints: BoxConstraints(minWidth: constraints.maxWidth),
+                child: row,
+              ),
+            );
+          },
+        ),
+      );
+    }
+    return row;
+  }
+
+  Widget _buildSpecialSolutionRow({
+    required BuildContext context,
+    required double keyHeight,
+    required double keyFont,
+    required bool compact,
+  }) {
+    Widget button(String token, String label) {
+      final selected = parseSpecialEquationAnswer(value) ==
+          parseSpecialEquationAnswer(token);
+      return Expanded(
+        child: Padding(
+          padding: EdgeInsets.symmetric(horizontal: compact ? 1 : 2),
+          child: _KeyButton(
+            label: label,
+            height: keyHeight,
+            fontSize: keyFont,
+            onTap: () => _append(token),
+            enabled: enabled,
+            selected: selected,
+          ),
+        ),
+      );
+    }
+
+    return Row(
+      children: [
+        button(kNoSolutionToken, kNoSolutionLabel),
+        button(kInfiniteSolutionsToken, kInfiniteSolutionsLabel),
+      ],
+    );
+  }
+
   Widget _buildGrid({
+
     required BuildContext context,
     required double keyHeight,
     required double keyFont,
@@ -745,6 +851,7 @@ class _KeyButton extends StatelessWidget {
     required this.fontSize,
     required this.onTap,
     required this.enabled,
+    this.selected = false,
   }) : assert(label != null || icon != null);
 
   final String? label;
@@ -753,11 +860,16 @@ class _KeyButton extends StatelessWidget {
   final double fontSize;
   final VoidCallback onTap;
   final bool enabled;
+  final bool selected;
 
   @override
   Widget build(BuildContext context) {
     return Material(
-      color: enabled ? Colors.white12 : Colors.white10,
+      color: !enabled
+          ? Colors.white10
+          : selected
+          ? Colors.amber.withValues(alpha: 0.3)
+          : Colors.white12,
       borderRadius: BorderRadius.circular(6),
       child: InkWell(
         onTap: enabled ? onTap : null,

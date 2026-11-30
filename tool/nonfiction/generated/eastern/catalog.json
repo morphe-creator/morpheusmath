@@ -1,0 +1,67 @@
+{
+  "subject": "비문학 훈련소 · 철학 계보 · 동양철학",
+  "eras": [
+    {
+      "id": "ancient",
+      "id_ko": "고대",
+      "prefix": "PH-EA",
+      "units": [
+        {
+          "id": "PH-EA-01",
+          "title": "동양고대-1 공자",
+          "subtitle": "사람다움은 어떻게 세상을 바꾸는가",
+          "kind": "philosopher",
+          "number": 1
+        },
+        {
+          "id": "PH-EA-02",
+          "title": "동양고대-2 맹자와 순자",
+          "subtitle": "인간의 본성은 선한가, 악한가",
+          "kind": "philosopher",
+          "number": 2
+        },
+        {
+          "id": "PH-EA-03",
+          "title": "동양고대-3 노자와 장자",
+          "subtitle": "억지로 다스리지 않고 자유롭게 살아가기",
+          "kind": "philosopher",
+          "number": 3
+        },
+        {
+          "id": "PH-EA-04",
+          "title": "동양고대-4 묵자와 한비자",
+          "subtitle": "사랑과 규칙으로 혼란을 바로잡다",
+          "kind": "philosopher",
+          "number": 4
+        },
+        {
+          "id": "PH-EA-05",
+          "title": "동양고대-5 인도 고대철학과 불교의 출발",
+          "subtitle": "고통에서 벗어나는 길을 묻다",
+          "kind": "philosopher",
+          "number": 5
+        },
+        {
+          "id": "PH-EA-06",
+          "title": "동양고대-6 초기 불교의 핵심 사상",
+          "subtitle": "괴로움은 어떻게 생기고 사라지는가",
+          "kind": "philosopher",
+          "number": 6
+        },
+        {
+          "id": "PH-EA-07",
+          "title": "동양고대-7 고대 동양철학 총정리",
+          "subtitle": "서로 다른 답, 이어지는 물음",
+          "kind": "summary",
+          "number": 7
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "units": 7,
+    "check_questions": 40,
+    "passage_questions": 28,
+    "questions": 68
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "질량 $1\\,\\mathrm{kg}$인 물에 $4.2\\times 10^{4}\\,\\mathrm{J}$의 열을 가하였다. 물의 온도 변화는? (물의 비열은 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 열 손실은 무시한다.)",
+  "options": [
+    "$1\\,\\mathrm{K}$",
+    "$100\\,\\mathrm{K}$",
+    "$10\\,\\mathrm{K}$",
+    "$4.2\\,\\mathrm{K}$",
+    "$0.1\\,\\mathrm{K}$"
+  ],
+  "answer": "③",
+  "solution": "$\\Delta T=\\dfrac{Q}{mc}=\\dfrac{4.2\\times 10^{4}}{1\\times 4.2\\times 10^{3}}=10\\,\\mathrm{K}$이다.",
+  "distractor_reasons": "①지수를 한 자리 잘못 계산하였다. ②지수를 한 자리 잘못 계산하였다. ④비열로 나누지 않았다. ⑤비를 거꾸로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $1\\,\\mathrm{kg}$인 물에 $4.2\\times 10^{4}\\,\\mathrm{J}$의 열을 가하였다. 물의 온도 변화는? (물의 비열은 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 열 손실은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지수를 한 자리 잘못 계산하였다.",
+    "지수를 한 자리 잘못 계산하였다.",
+    "비열로 나누지 않았다.",
+    "비를 거꾸로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -18,8 +18,8 @@ void main() {
     final ids = levels.map((level) => level.id).toList();
     expect(ids.indexOf('H-DER-17'), lessThan(ids.indexOf('H-DER-18')));
     expect(ids.indexOf('H-DER-18'), lessThan(ids.indexOf('H-DER-04')));
-    expect(ids.indexOf('H-DER-09'), lessThan(ids.indexOf('H-DER-19')));
-    expect(ids.indexOf('H-DER-19'), lessThan(ids.indexOf('H-DER-10')));
+    expect(ids.indexOf('H-DER-15'), lessThan(ids.indexOf('H-DER-19')));
+    expect(ids.indexOf('H-DER-19'), lessThan(ids.indexOf('H-DER-06')));
     expect(
       HighCalculusDerivativeTheoryPages.pagesFor('H-DER-18').length,
       greaterThanOrEqualTo(6),
@@ -67,29 +67,25 @@ void main() {
     expect(answerPositions.length, greaterThanOrEqualTo(4));
   });
 
-  test('H-DER-19 ㄱㄴㄷ 조합은 다섯 선택지를 고르게 사용한다', () {
-    final generator = HighCalculusProblemGenerator();
-    final problems = generator.generate('H-DER-19', 60);
-    final combos = <String>{};
-    var allTrue = 0;
+  test('H-DER-19는 신판 네 변화율 비교 유형을 고르게 사용한다', () {
+    final generator = MathProblemGenerator();
+    final problems = generator.generate('H-DER-19', 40);
+    final types = <String>{};
     for (final problem in problems) {
-      final extras = problem.geometryExtras;
-      expect(extras?.kind, GeometryDiagramKind.rateCompareGraph);
-      expect(extras?.rateGraph, isNotNull);
       final opts = options(problem.question);
       expect(opts.length, 5, reason: problem.question);
       expect(opts.toSet().length, 5, reason: problem.question);
       final answerIndex = int.parse(problem.answer);
       expect(answerIndex, inInclusiveRange(1, 5));
-      final correct = opts[answerIndex - 1];
-      combos.add(correct);
-      if (correct == 'ㄱ, ㄴ, ㄷ') allTrue++;
-      expect(problem.question.contains('x²'), isFalse);
-      expect(problem.question.contains('x³'), isFalse);
-      expect(problem.question.contains('3.14'), isFalse);
+      types.add(problem.practiceTypeId!);
+      expect(problem.explanation, isNotEmpty);
     }
-    expect(combos, containsAll(<String>['ㄱ', 'ㄴ', 'ㄱ, ㄴ', 'ㄴ, ㄷ', 'ㄱ, ㄴ, ㄷ']));
-    expect(allTrue, lessThanOrEqualTo(18));
+    expect(types, {
+      'd18_claim_range',
+      'd18_guarantee',
+      'd18_sign_combo',
+      'd18_tangent_intercept',
+    });
   });
 
   test('MathProblemGenerator routes H-DER-18/19', () {

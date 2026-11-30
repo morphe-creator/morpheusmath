@@ -1,0 +1,64 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "크기가 $8\\,\\mathrm{N}$으로 같은 두 힘이 $120^{\\circ}$를 이룰 때, 합력의 크기는?",
+  "options": [
+    "$8\\,\\mathrm{N}$",
+    "$16\\,\\mathrm{N}$",
+    "$0$",
+    "$8\\sqrt{3}\\,\\mathrm{N}$",
+    "$8\\sqrt{2}\\,\\mathrm{N}$"
+  ],
+  "answer": "①",
+  "solution": "$R=\\sqrt{8^{2}+8^{2}+2\\cdot 8\\cdot 8\\cdot\\cos 120^{\\circ}}=\\sqrt{64}=8\\,\\mathrm{N}$이다. 크기가 같은 두 힘이 $120^{\\circ}$를 이루면 합력의 크기는 한 힘과 같다.",
+  "distractor_reasons": "②같은 방향으로 더했다. ③완전히 상쇄된다고 보았다. ④$60^{\\circ}$일 때의 식을 썼다. ⑤직각 식을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기가 $8\\,\\mathrm{N}$으로 같은 두 힘이 $120^{\\circ}$를 이룰 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 방향으로 더했다.",
+    "완전히 상쇄된다고 보았다.",
+    "$60^{\\circ}$일 때의 식을 썼다.",
+    "직각 식을 썼다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F": 8,
+      "theta": 120
+    },
+    "params": {
+      "F": {
+        "values": [
+          4,
+          6,
+          8
+        ],
+        "unit": "N"
+      },
+      "theta": {
+        "values": [
+          120
+        ],
+        "unit": "deg"
+      }
+    },
+    "answer_rule": "sqrt(2F^2(1+cos theta)); 120°이면 R=F"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

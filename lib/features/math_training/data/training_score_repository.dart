@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/lesson_completion_bus.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -172,6 +173,7 @@ class TrainingScoreRepository {
             playedAt: DateTime.now(),
           );
     await _writeAll(all);
+    LessonCompletionBus.emit(levelId);
     return improved;
   }
 

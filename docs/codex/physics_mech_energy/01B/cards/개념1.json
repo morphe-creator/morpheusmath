@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "자유물체도에는 한 물체에 작용하는 힘만 그리고, 그 물체가 다른 물체를 미는 힘과 한 그림에 섞어 그리지 않는다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "자유물체도는 ‘지금 보려는 물체 하나’에 작용하는 힘만 모은 그림이다. 작용·반작용은 물체가 서로 다르므로 한 그림에 섞지 않는다.",
+  "distractor_reasons": "두 물체가 서로 미는 힘을 한 화살표 쌍으로 같은 물체 위에 두지 않는다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "자유물체도에는 한 물체에 작용하는 힘만 그리고, 그 물체가 다른 물체를 미는 힘과 한 그림에 섞어 그리지 않는다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

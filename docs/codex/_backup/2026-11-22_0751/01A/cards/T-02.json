@@ -1,0 +1,69 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "서로 반대 방향으로 크기 $10\\,\\mathrm{N}$과 $4\\,\\mathrm{N}$인 두 힘이 한 물체에 작용한다. 합력의 크기는?",
+  "options": [
+    "$14\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$0$",
+    "$6\\,\\mathrm{N}$",
+    "$40\\,\\mathrm{N}$"
+  ],
+  "answer": "④",
+  "solution": "반대 방향이므로 $10-4=6\\,\\mathrm{N}$이고, 방향은 $10\\,\\mathrm{N}$ 쪽이다.",
+  "distractor_reasons": "①더했다. ②큰 힘만 답했다. ③반대이면 항상 0이라고 보았다. ⑤곱했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 반대 방향으로 크기 $10\\,\\mathrm{N}$과 $4\\,\\mathrm{N}$인 두 힘이 한 물체에 작용한다. 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "더했다.",
+    "큰 힘만 답했다.",
+    "반대이면 항상 0이라고 보았다.",
+    "곱했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F1": 10,
+      "F2": 4
+    },
+    "params": {
+      "F1": {
+        "values": [
+          8,
+          9,
+          10,
+          12
+        ],
+        "unit": "N"
+      },
+      "F2": {
+        "values": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "unit": "N"
+      },
+      "relation": "opposite"
+    },
+    "answer_rule": "|F1-F2|"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "두 질점 사이 만유인력의 크기로 옳은 것은?",
+  "options": [
+    "$F=G\\dfrac{Mm}{r}$",
+    "$F=G\\dfrac{Mm}{r^{2}}$",
+    "$F=G\\dfrac{M+m}{r^{2}}$",
+    "$F=G(M+m)r^{2}$",
+    "$F=\\dfrac{Mm}{Gr^{2}}$"
+  ],
+  "answer": "②",
+  "solution": "만유인력의 크기는 $F=G\\dfrac{Mm}{r^{2}}$이다. $G$는 만유인력 상수, $r$은 두 질점 사이 거리이다.",
+  "distractor_reasons": "①거리는 제곱에 반비례한다. ③질량은 곱이 들어간다. ④거리의 제곱에 반비례하고, 질량은 곱이다. ⑤$G$는 분모가 아니라 앞에 곱한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "두 질점 사이 만유인력의 크기로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "거리는 제곱에 반비례한다.",
+    "질량은 곱이 들어간다.",
+    "거리의 제곱에 반비례하고, 질량은 곱이다.",
+    "$G$는 분모가 아니라 앞에 곱한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

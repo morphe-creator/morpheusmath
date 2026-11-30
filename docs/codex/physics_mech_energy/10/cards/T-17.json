@@ -1,0 +1,69 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체가 A → B(부피가 일정하게 압력 증가) → C(압력이 일정하게 팽창) → D(부피가 일정하게 압력 감소) → A(압력이 일정하게 압축)로 시계 방향으로 순환하는 압력-부피 그래프이다. 기체가 열을 흡수하는 과정만을 있는 대로 고른 것은?",
+  "options": [
+    "B → C",
+    "A → B, B → C",
+    "A → B, D → A",
+    "B → C, C → D",
+    "A → B, B → C, C → D"
+  ],
+  "answer": "②",
+  "solution": "온도는 $PV$에 비례한다. A → B: $W=0$, 온도 상승($\\Delta U>0$) → 흡수. B → C: 팽창($W>0$), 온도 상승 → 흡수. C → D: $W=0$, 온도 하강 → 방출. D → A: 압축($W<0$), 온도 하강 → 방출. $Q=\\Delta U+W$의 두 항 부호로 판단한다.",
+  "distractor_reasons": "①A → B도 부피가 일정한 채 압력이 커져 온도가 오르므로 열을 흡수한다. ③D → A는 압축되며 온도가 내려가 열을 방출한다. ④C → D는 부피가 일정한 채 압력이 작아져 온도가 내려가므로 열을 방출한다. ⑤C → D는 열을 방출한다.",
+  "kind": "선택",
+  "resource_id": "P-T17",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체가 A → B(부피가 일정하게 압력 증가) → C(압력이 일정하게 팽창) → D(부피가 일정하게 압력 감소) → A(압력이 일정하게 압축)로 시계 방향으로 순환하는 압력-부피 그래프이다. 기체가 열을 흡수하는 과정만을 있는 대로 고른 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "A → B도 부피가 일정한 채 압력이 커져 온도가 오르므로 열을 흡수한다.",
+    "D → A는 압축되며 온도가 내려가 열을 방출한다.",
+    "C → D는 부피가 일정한 채 압력이 작아져 온도가 내려가므로 열을 방출한다.",
+    "C → D는 열을 방출한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "cycle": "rect-cw"
+    },
+    "params": {
+      "cycle": "rect-cw"
+    },
+    "answer_rule": "signs of ΔU and W"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T17.png",
+      "alt_text": "시계 방향 직사각형 순환",
+      "caption": "A → B 부피 일정 압력 증가 → C 압력 일정 팽창 → D 부피 일정 압력 감소 → A 압력 일정 압축, 시계 방향.",
+      "sha256": "caa88d0973fdae2ef688021f944dc7ca5c479f0dc5905d11b53fb1ef9a3f167c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T17.png",
+      "description": "A → B 부피 일정 압력 증가 → C 압력 일정 팽창 → D 부피 일정 압력 감소 → A 압력 일정 압축, 시계 방향.",
+      "given_conditions": "시계 방향 직사각형 순환",
+      "construction_only": {},
+      "sha256": "caa88d0973fdae2ef688021f944dc7ca5c479f0dc5905d11b53fb1ef9a3f167c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

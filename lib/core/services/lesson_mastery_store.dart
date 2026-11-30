@@ -4,6 +4,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
+import 'package:morpheusmath/features/nonfiction/data/nonfiction_labels.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/lesson_star_policy.dart';
@@ -20,11 +21,14 @@ final lessonMasteryStoreProvider = Provider<LessonMasteryStore>(
   (ref) => LessonMasteryStore(ref.watch(sharedPreferencesProvider)),
 );
 
-/// 단계별 최고 성취 별과 통합사회·역사 트리자유이용권.
+/// 단계별 최고 성취 별과 통합사회·역사·비문학 트리자유이용권.
 class LessonMasteryStore {
   LessonMasteryStore(this._prefs);
 
   final SharedPreferences _prefs;
+
+  /// 최고 별을 갱신했을 때. 인자는 저장 키(과목|단원|단계).
+  static void Function(String key)? onBestStarsChanged;
 
   /// 선생님 구독 또는 관리자 ([TeacherEntitlement.canUseTeacherTools]).
   bool get teacherToolsActive => TeacherEntitlement.canUseTeacherTools(
@@ -50,6 +54,10 @@ class LessonMasteryStore {
   bool get historyStandardOwned =>
       _prefs.getBool(StorageKeys.historyStandardTreeOwned) ?? false;
 
+  /// 비문학 훈련소(서양철학 계보) 트리자유이용권.
+  bool get nonfictionOwned =>
+      _prefs.getBool(StorageKeys.nonfictionTreeOwned) ?? false;
+
   bool ownsHistoryTree(HistoryTree tree) => switch (tree) {
     HistoryTree.foundation => historyFoundationOwned,
     HistoryTree.standard => historyStandardOwned,
@@ -72,6 +80,8 @@ class LessonMasteryStore {
     LessonTrack.socialInt2 => socialInt2Owned,
     LessonTrack.historyWorld => historyWorldOwned,
     LessonTrack.history => ownsHistoryTreeForLevel(levelId),
+    LessonTrack.nonfiction => nonfictionOwned,
+    LessonTrack.stagedReading => nonfictionOwned,
     _ => false,
   };
 
@@ -177,6 +187,7 @@ class LessonMasteryStore {
     if (previous != null && previous >= next) return;
     all[id] = next;
     await _write(all);
+    onBestStarsChanged?.call(id);
   }
 
   Future<bool> purchaseSocialTree(
@@ -216,6 +227,21 @@ class LessonMasteryStore {
     return true;
   }
 
+  /// 비문학 훈련소 트리자유이용권을 만능별로 산다. 이미 있으면 별을 쓰지 않는다.
+  Future<bool> purchaseNonfictionTree(GamificationRepository wallet) async {
+    if (nonfictionOwned) return true;
+    final ok = await wallet.spendStars(
+      StarKind.red,
+      StarEconomy.nonfictionTreePassRedCost,
+      category: StarLedgerCategory.nonfictionLesson,
+      labelKo: NonfictionLabels.treePass,
+      contentId: 'PH-TREE',
+    );
+    if (!ok) return false;
+    await _prefs.setBool(StorageKeys.nonfictionTreeOwned, true);
+    return true;
+  }
+
   /// 중등한국사 또는 고등한국사 트리자유이용권을 만능별로 산다. 이미 있으면 별을 쓰지 않는다.
   Future<bool> purchaseHistoryTree(
     HistoryTree tree,
@@ -241,6 +267,84 @@ class LessonMasteryStore {
       true,
     );
     return true;
+  }
+
+  List<String> _elemLabOwned() => List<String>.from(
+    _prefs.getStringList(StorageKeys.elemLabTreeOwnedIds) ?? const <String>[],
+  );
+
+  /// 수학학습소 소단원 트리 이용권을 가졌는지.
+  bool ownsElemLabTree(String treeId) {
+    final id = treeId.trim();
+    if (id.isEmpty) return false;
+    return _elemLabOwned().contains(id);
+  }
+
+  /// [treeIds]를 모두 가졌는지. 목록이 비면 false.
+  bool ownsAllElemLabTrees(Iterable<String> treeIds) {
+    final ids = [for (final raw in treeIds) raw.trim()].where((e) => e.isNotEmpty).toList();
+    if (ids.isEmpty) return false;
+    final owned = _elemLabOwned().toSet();
+    return ids.every(owned.contains);
+  }
+
+  List<String> elemLabOwnedTreeIds() => _elemLabOwned();
+
+  /// 서버 복원 등에서 이용권 id를 합친다. 별을 쓰지 않는다.
+  Future<void> addElemLabOwnedTreeIds(Iterable<String> ids) async {
+    final next = _elemLabOwned();
+    var changed = false;
+    for (final raw in ids) {
+      final id = raw.trim();
+      if (id.isEmpty || next.contains(id)) continue;
+      next.add(id);
+      changed = true;
+    }
+    if (changed) {
+      await _prefs.setStringList(StorageKeys.elemLabTreeOwnedIds, next);
+    }
+  }
+
+  /// 수학학습소 소단원 트리 이용권을 만능별로 산다. 이미 있으면 별을 쓰지 않는다.
+  Future<bool> purchaseElemLabTree({
+    required String treeId,
+    required String title,
+    required int grade,
+    required GamificationRepository wallet,
+  }) async {
+    final id = treeId.trim();
+    if (id.isEmpty) return false;
+    if (ownsElemLabTree(id)) return true;
+    final cost = StarEconomy.elemLabTreePassRedCost(grade);
+    final ok = await wallet.spendStars(
+      StarKind.red,
+      cost,
+      category: StarLedgerCategory.mathLesson,
+      labelKo: '수학학습소 「$title」 트리 이용권',
+      contentId: 'ELEM-LAB-TREE-$id',
+    );
+    if (!ok) return false;
+    final next = _elemLabOwned();
+    if (!next.contains(id)) next.add(id);
+    await _prefs.setStringList(StorageKeys.elemLabTreeOwnedIds, next);
+    return true;
+  }
+
+  bool conceptCharged(String treeId) =>
+      (_prefs.getStringList(StorageKeys.elemLabConceptChargedIds) ??
+              const <String>[])
+          .contains(treeId);
+
+  Future<void> markConceptCharged(String treeId) async {
+    final id = treeId.trim();
+    if (id.isEmpty) return;
+    final cur = List<String>.from(
+      _prefs.getStringList(StorageKeys.elemLabConceptChargedIds) ??
+          const <String>[],
+    );
+    if (cur.contains(id)) return;
+    cur.add(id);
+    await _prefs.setStringList(StorageKeys.elemLabConceptChargedIds, cur);
   }
 }
 

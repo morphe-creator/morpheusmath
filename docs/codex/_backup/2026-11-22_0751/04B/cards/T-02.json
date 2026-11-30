@@ -1,0 +1,50 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "원 궤도를 도는 위성에 대한 설명으로 옳은 것은?",
+  "options": [
+    "속력과 속도가 모두 일정하다",
+    "속력은 일정하고, 속도의 방향은 계속 변한다",
+    "속력과 속도가 모두 변한다",
+    "속력은 변하고, 속도는 일정하다",
+    "가속도가 $0$이다"
+  ],
+  "answer": "②",
+  "solution": "원 궤도는 등속 원운동이다. 속력은 일정하고 속도의 방향은 접선을 따라 바뀐다.",
+  "distractor_reasons": "①속도는 벡터이므로 방향이 바뀌면 변한다. ③원 궤도에서는 속력이 일정하다. ④속력과 속도를 바꾸어 적었다. ⑤속도의 방향이 바뀌므로 가속도가 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "원 궤도를 도는 위성에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속도는 벡터이므로 방향이 바뀌면 변한다.",
+    "원 궤도에서는 속력이 일정하다.",
+    "속력과 속도를 바꾸어 적었다.",
+    "속도의 방향이 바뀌므로 가속도가 있다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "motion": "ucm"
+    },
+    "params": {
+      "motion": "ucm"
+    },
+    "answer_rule": "constant speed, changing velocity"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

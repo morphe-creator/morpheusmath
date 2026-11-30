@@ -21,6 +21,7 @@ class SlopeRankQuestionPanel extends StatelessWidget {
     this.answered = false,
     this.isCorrect = false,
     this.expectedIndex,
+    this.showEquations = false,
     /// true면 예전처럼 문제 옆에 그래프를 붙임. 객관식 기본은 false.
     this.showInlineGraph = false,
   });
@@ -34,6 +35,8 @@ class SlopeRankQuestionPanel extends StatelessWidget {
   final bool answered;
   final bool isCorrect;
   final int? expectedIndex;
+  /// 진단평가는 그래프 렌더링과 무관하게 함수식만으로도 풀 수 있게 한다.
+  final bool showEquations;
   final bool showInlineGraph;
 
   double _optionHeight(BuildContext context) {
@@ -75,7 +78,9 @@ class SlopeRankQuestionPanel extends StatelessWidget {
             child: SizedBox(
               height: optH,
               child: _SlopeRankOptionTile(
-                label: graphLineChoiceOnlyLabel(graphLines[i]),
+                label: showEquations
+                    ? graphLineOptionLabel(graphLines[i])
+                    : graphLineChoiceOnlyLabel(graphLines[i]),
                 index: graphLines[i].index,
                 lineColor: functionGraphLineColor(graphLines[i].index),
                 fontSize: optFont,

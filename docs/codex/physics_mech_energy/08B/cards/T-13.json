@@ -1,0 +1,69 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "그림은 부피가 같은 두 용기 A, B에 각각 들어 있는 이상 기체의 압력 $P$를 절대 온도 $T$에 따라 나타낸 것이다. 두 그래프는 원점을 지나는 직선이고, $300\\,\\mathrm{K}$에서 A의 압력은 $2\\times 10^{5}\\,\\mathrm{Pa}$, B의 압력은 $1\\times 10^{5}\\,\\mathrm{Pa}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 기체의 양(몰수)은 A가 B의 2배이다.\nㄴ. $600\\,\\mathrm{K}$에서 B의 압력은 $2\\times 10^{5}\\,\\mathrm{Pa}$이다.\nㄷ. 같은 온도에서 기체 분자의 평균 운동 에너지는 A가 B의 2배이다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. $PV=nRT$에서 $V$와 $T$가 같으면 $P\\propto n$이므로 $n_{\\mathrm{A}}:n_{\\mathrm{B}}=2:1$이다. ㄴ. 부피가 일정하면 $P\\propto T$이므로 온도가 2배이면 압력도 2배이다. ㄷ. 분자의 평균 운동 에너지는 절대 온도에 비례하므로 같은 온도에서 같다. 그래프의 기울기 $\\dfrac{P}{T}=\\dfrac{nR}{V}$는 몰수에 비례한다.",
+  "distractor_reasons": "①ㄴ도 옳다. 부피가 일정하면 $P\\propto T$이다. ③ㄱ도 옳다. $V$, $T$가 같으면 $P\\propto n$이다. ④분자의 평균 운동 에너지는 절대 온도로만 정해진다. ⑤ㄷ은 옳지 않다. 같은 온도에서 평균 운동 에너지는 같다.",
+  "kind": "선택",
+  "resource_id": "P-T13",
+  "function_domain": "",
+  "given_conditions": "그림은 부피가 같은 두 용기 A, B에 각각 들어 있는 이상 기체의 압력 $P$를 절대 온도 $T$에 따라 나타낸 것이다. 두 그래프는 원점을 지나는 직선이고, $300\\,\\mathrm{K}$에서 A의 압력은 $2\\times 10^{5}\\,\\mathrm{Pa}$, B의 압력은 $1\\times 10^{5}\\,\\mathrm{Pa}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 기체의 양(몰수)은 A가 B의 2배이다.\\nㄴ. $600\\,\\mathrm{K}$에서 B의 압력은 $2\\times 10^{5}\\,\\mathrm{Pa}$이다.\\nㄷ. 같은 온도에서 기체 분자의 평균 운동 에너지는 A가 B의 2배이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 부피가 일정하면 $P\\propto T$이다.",
+    "ㄱ도 옳다. $V$, $T$가 같으면 $P\\propto n$이다.",
+    "분자의 평균 운동 에너지는 절대 온도로만 정해진다.",
+    "ㄷ은 옳지 않다. 같은 온도에서 평균 운동 에너지는 같다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "graph": "P-T"
+    },
+    "params": {
+      "graph": "P-T"
+    },
+    "answer_rule": "slope ∝ n"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T13.png",
+      "alt_text": "압력-절대 온도 그래프",
+      "caption": "부피가 같은 용기 A, B 속 기체의 압력-절대 온도 그래프. 300 K에서 A 2×10⁵ Pa, B 1×10⁵ Pa.",
+      "sha256": "3817941dd45f005e78e15dcd7ed01a48b6a7a57a56ee59dc62226b470c9151a4",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "부피가 같은 용기 A, B 속 기체의 압력-절대 온도 그래프. 300 K에서 A 2×10⁵ Pa, B 1×10⁵ Pa.",
+      "given_conditions": "압력-절대 온도 그래프",
+      "construction_only": {},
+      "sha256": "3817941dd45f005e78e15dcd7ed01a48b6a7a57a56ee59dc62226b470c9151a4",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

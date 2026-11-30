@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "동쪽으로 $3\\,\\mathrm{N}$, 북쪽으로 $4\\,\\mathrm{N}$, 서쪽으로 $6\\,\\mathrm{N}$인 세 힘이 한 점에 작용할 때, 합력의 크기는?",
+  "options": [
+    "$13\\,\\mathrm{N}$",
+    "$7\\,\\mathrm{N}$",
+    "$3\\,\\mathrm{N}$",
+    "$1\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "동–서를 $x$축으로 모으면 $3-6=-3\\,\\mathrm{N}$(서쪽 $3\\,\\mathrm{N}$), 북쪽 $4\\,\\mathrm{N}$이므로 $\\sqrt{(-3)^{2}+4^{2}}=5\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①세 힘을 모두 더했다. ②동쪽과 서쪽만 빼고 북쪽을 빠뜨렸다. ③동쪽과 서쪽의 차만 답했다. ④성분 계산을 잘못했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "동쪽으로 $3\\,\\mathrm{N}$, 북쪽으로 $4\\,\\mathrm{N}$, 서쪽으로 $6\\,\\mathrm{N}$인 세 힘이 한 점에 작용할 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "세 힘을 모두 더했다.",
+    "동쪽과 서쪽만 빼고 북쪽을 빠뜨렸다.",
+    "동쪽과 서쪽의 차만 답했다.",
+    "성분 계산을 잘못했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

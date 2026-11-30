@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "같은 항성을 도는 행성 A, B의 긴반지름이 각각 $a$, $4a$일 때, 주기 비 $T_{\\mathrm{A}}:T_{\\mathrm{B}}$는?",
+  "options": [
+    "$1:4$",
+    "$1:8$",
+    "$1:2$",
+    "$1:16$",
+    "$1:64$"
+  ],
+  "answer": "②",
+  "solution": "$T^{2}\\propto a^{3}$이므로 $\\dfrac{T_{\\mathrm{B}}}{T_{\\mathrm{A}}}=4^{3/2}=8$이다.",
+  "distractor_reasons": "①$T\\propto a$로 보았다. ③제곱근만 취하였다. ④$T\\propto a^{2}$로 보았다. ⑤$T\\propto a^{3}$으로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 항성을 도는 행성 A, B의 긴반지름이 각각 $a$, $4a$일 때, 주기 비 $T_{\\mathrm{A}}:T_{\\mathrm{B}}$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$T\\propto a$로 보았다.",
+    "제곱근만 취하였다.",
+    "$T\\propto a^{2}$로 보았다.",
+    "$T\\propto a^{3}$으로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "a_ratio": 4
+    },
+    "params": {
+      "a_ratio": 4
+    },
+    "answer_rule": "T ratio = (a ratio)^{3/2}"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

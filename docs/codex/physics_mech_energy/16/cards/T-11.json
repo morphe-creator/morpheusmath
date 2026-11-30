@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "악기의 소리에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 관악기는 관 속 공기 기둥에 생기는 정상파로 소리를 낸다.\nㄴ. 소리의 세기는 진동수로 정해진다.\nㄷ. 같은 높이의 음이라도 악기마다 음색이 다른 것은 함께 섞인 진동수 성분의 비율이 다르기 때문이다.",
+  "options": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "④",
+  "solution": "소리의 높이는 진동수, 세기는 진폭, 음색은 섞인 진동수 성분의 비율로 정해진다.",
+  "distractor_reasons": "①ㄷ도 옳다. ②ㄱ도 옳다. ③소리의 세기는 진폭으로 정해진다. ⑤ㄴ은 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "악기의 소리에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 관악기는 관 속 공기 기둥에 생기는 정상파로 소리를 낸다.\nㄴ. 소리의 세기는 진동수로 정해진다.\nㄷ. 같은 높이의 음이라도 악기마다 음색이 다른 것은 함께 섞인 진동수 성분의 비율이 다르기 때문이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다.",
+    "ㄱ도 옳다.",
+    "소리의 세기는 진폭으로 정해진다.",
+    "ㄴ은 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "instrument"
+    },
+    "params": {
+      "case": "instrument"
+    },
+    "answer_rule": "ㄱ,ㄷ"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,67 @@
+== chunks1-3#2 kept=2 rejected=4
+  함정 "as improve"(동사형태) 제외: 분명히 틀렸다고 확인할 수 없는 교체(improving→improve)
+  함정 "in degraded area"(단어오용) 제외: 같은 어근이면 형태 함정으로 써야 함
+  통과: [urban regeneration projects | in degraded areas | have been promoted | as improving | the wellbeing | of residents] 함정 has been promoted
+  버림: 카드 규칙 - 전체 4단어(허용 5~40) [solving | environmental injustice problems]
+  함정 "such environment improvements"(단어오용) 제외: 같은 어근이면 형태 함정으로 써야 함
+  함정 "in ethic communities"(단어오용) 제외: 같은 어근이면 형태 함정으로 써야 함
+  함정 "and/or low-income household"(수일치) 제외: 분명히 틀렸다고 확인할 수 없는 교체(households→household)
+  버림: 쓸 수 있는 함정 0개(최소 1, 증명 가능한 것 1개 이상) [such environmental improvements | in ethnic communities | and/or low-income households]
+  버림: 카드 규칙 - 카드 2개는 각각 4단어 이상일 때만(짧으면 찍어도 맞음) [can create | an urban green space paradox]
+  함정 "The creations"(수일치) 제외: 분명히 틀렸다고 확인할 수 없는 교체(creation→creations)
+  함정 "of new, high-quality green space"(수일치) 제외: 분명히 틀렸다고 확인할 수 없는 교체(spaces→space)
+  통과: [The creation | of new, high-quality green spaces | can increase | attractiveness] 함정 can increases
+  함정 "making" 제외: 대신할 카드를 못 찾음(카드와 한 곳만 다른 함정이 아님)
+  함정 "make"(동사형태) 제외: 분명히 틀렸다고 확인할 수 없는 교체(making→make)
+  함정 "more desireable"(단어오용) 제외: 품사가 어긋나 문법이 깨진다고 확인할 수 없음(반의어·비슷한 말·명사 수식 교체는 문장이 될 수 있음)
+  버림: 쓸 수 있는 함정 0개(최소 1, 증명 가능한 것 1개 이상) [making | these neighbourhoods | more desirable]
+== chunks4-6#1 kept=3 rejected=1
+  함정 "in the inclusion or displacement"(단어오용) 제외: 품사가 어긋나 문법이 깨진다고 확인할 수 없음(반의어·비슷한 말·명사 수식 교체는 문장이 될 수 있음)
+  함정 "of poor neighbourhood residents" 제외: 대신할 카드를 못 찾음(카드와 한 곳만 다른 함정이 아님)
+  통과: [This results | in the exclusion or displacement | of the poor neighbourhood's residents] 함정 This result
+  함정 "provided of the new green space"(전치사) 제외: 앞 낱말이 전치사를 정해 주는 짝이 아님(provided)
+  통과: [who were intended | to benefit from | the ecosystem services | provided by the new green space] 함정 who was intended, to benefit for
+  함정 "In turns"(단어오용) 제외: 같은 어근이면 형태 함정으로 써야 함
+  함정 "the resident"(수일치) 제외: 분명히 틀렸다고 확인할 수 없는 교체(residents→resident)
+  함정 "may only be able" 제외: 대신할 카드를 못 찾음(카드와 한 곳만 다른 함정이 아님)
+  버림: 쓸 수 있는 함정 0개(최소 1, 증명 가능한 것 1개 이상) [In turn | the residents | may only be able | to afford to live | in a similar degraded neighbourhood]
+  함정 "to the one they leaves"(동사형태) 제외: 분명히 틀렸다고 확인할 수 없는 교체(left→leaves)
+  함정 "with high access"(단어오용) 제외: 품사가 어긋나 문법이 깨진다고 확인할 수 없음(반의어·비슷한 말·명사 수식 교체는 문장이 될 수 있음)
+  통과: [to the one they left | with low access | to green infrastructure] 함정 at green infrastructure
+== chunks4-6#3 kept=3 rejected=0
+  카드 다시 나눔: [the cost of housing can rise | and residents may not be able to afford the rent] → [the cost of housing can rise | and residents may not be able | to afford the rent]
+  함정 "the cost of housing can rose"(동사형태) 제외: 분명히 틀렸다고 확인할 수 없는 교체(rise→rose)
+  함정 "and residents may not be able afford the rent" 제외: 대신할 카드를 못 찾음(카드와 한 곳만 다른 함정이 아님)
+  통과: [the cost of housing can rise | and residents may not be able | to afford the rent] 함정 the cost of housing can rises
+  통과: [This results in the exclusion or displacement | of the poor neighbourhood's residents | who were intended to benefit from the ecosystem services] 함정 This result in the exclusion or displacement, who were intended to benefit of the ecosystem services, who were intended to benefiting from the ecosystem services
+  함정 "in a similar degraded neighbourhood" 제외: 대신할 카드를 못 찾음(카드와 한 곳만 다른 함정이 아님)
+  통과: [the residents may only be able to afford to live | in a similar degraded neighbourhood | to the one they left | with low access to green infrastructure] 함정 the residents may only be able to afford living, with low access at green infrastructure
+== chunks1-3#1 kept=1 rejected=6
+  통과: [urban regeneration projects | in degraded areas | have been promoted] 함정 has been promoted
+  함정 "as improved"(동사형태) 제외: 분명히 틀렸다고 확인할 수 없는 교체(improving→improved)
+  버림: 쓸 수 있는 함정 0개(최소 1, 증명 가능한 것 1개 이상) [have been promoted | as improving | the wellbeing of residents]
+  버림: 카드 규칙 - 카드 2개는 각각 4단어 이상일 때만(짧으면 찍어도 맞음) [and solving | environmental injustice problems]
+  함정 "such environmental improve"(수일치) 제외: 분명히 틀렸다고 확인할 수 없는 교체(improvements→improve)
+  함정 "such environmental improvements" 제외: 대신할 카드를 못 찾음(카드와 한 곳만 다른 함정이 아님)
+  버림: 쓸 수 있는 함정 0개(최소 1, 증명 가능한 것 1개 이상) [such environmental improvements | in ethnic communities | and/or low-income households]
+  버림: 카드 규칙 - 카드 2개는 각각 4단어 이상일 때만(짧으면 찍어도 맞음) [can create | an urban green space paradox]
+  함정 "can increases"(동사형태) 제외: 여러 낱말이 바뀌어 틀렸다고 증명할 수 없음
+  버림: 쓸 수 있는 함정 0개(최소 1, 증명 가능한 것 1개 이상) [The creation of new | high-quality green spaces | can increase attractiveness]
+  버림: 카드 규칙 - 카드 2개는 각각 4단어 이상일 때만(짧으면 찍어도 맞음) [making these neighbourhoods | more desirable]
+== chunks1-3#3 kept=2 rejected=1
+  함정 "as improve the wellbeing"(동사형태) 제외: 분명히 틀렸다고 확인할 수 없는 교체(improving→improve)
+  함정 "of resident"(수일치) 제외: 분명히 틀렸다고 확인할 수 없는 교체(residents→resident)
+  통과: [urban regeneration projects | in degraded areas | have been promoted | as improving the wellbeing | of residents] 함정 has been promoted
+  버림: 카드를 원문에서 못 찾음 [such environmental improvements in ethnic communities can create an urban green space paradox]
+  함정 "The creation of newly"(단어오용) 제외: 같은 어근이면 형태 함정으로 써야 함
+  함정 "make these neighbourhoods more desirable"(동사형태) 제외: 분명히 틀렸다고 확인할 수 없는 교체(making→make)
+  통과: [The creation of new | high-quality green spaces | can increase attractiveness | making these neighbourhoods more desirable] 함정 can increases attractiveness
+== chunks4-6#2 kept=3 rejected=3
+  함정 "the exclusion or inclusion"(단어오용) 제외: 품사가 어긋나 문법이 깨진다고 확인할 수 없음(반의어·비슷한 말·명사 수식 교체는 문장이 될 수 있음)
+  통과: [This results in | the exclusion or displacement | of the poor neighbourhood's residents] 함정 This result in, This results at
+  통과: [who were intended | to benefit from | the ecosystem services] 함정 who was intended, to benefit at, to benefit on
+  버림: 카드 규칙 - 카드 2개는 각각 4단어 이상일 때만(짧으면 찍어도 맞음) [provided by | the new green space]
+  함정 "in a similar developed neighbourhood"(단어오용) 제외: 품사가 어긋나 문법이 깨진다고 확인할 수 없음(반의어·비슷한 말·명사 수식 교체는 문장이 될 수 있음)
+  통과: [the residents may only be able | to afford to live | in a similar degraded neighbourhood] 함정 the residents may only is able, to afford living
+  버림: 카드 규칙 - 카드 2개는 각각 4단어 이상일 때만(짧으면 찍어도 맞음) [to the one | they left]
+  버림: 카드 규칙 - 카드 2개는 각각 4단어 이상일 때만(짧으면 찍어도 맞음) [with low access | to green infrastructure]

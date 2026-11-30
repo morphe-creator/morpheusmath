@@ -1,0 +1,50 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "블랙홀에 대한 설명으로 옳지 않은 것은?",
+  "options": [
+    "사건의 지평선 안에서는 빛도 벗어날 수 없다",
+    "멀리서는 같은 질량의 보통 천체처럼 중력을 준다",
+    "사건의 지평선 밖의 물체도 모두 곧바로 빨려 들어간다",
+    "탈출 속력의 의미로부터 기초적으로 이해할 수 있다",
+    "일반 상대론의 자세한 공식 없이도 뜻을 기초적으로 말할 수 있다"
+  ],
+  "answer": "③",
+  "solution": "블랙홀은 지평선 안에서 빛도 벗어나지 못한다는 뜻이지, 멀리 있는 모든 물체를 곧바로 빨아들인다는 뜻이 아니다. 멀리서는 같은 질량 $M$의 중력으로 이해한다.",
+  "distractor_reasons": "①바른 기초 설명이다. ②거리와 관계없이 멀리 있는 모든 물체를 끌어들이지 않는다. ④성취기준 해설의 설명 방식이다. ⑤이 단원의 수준이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "블랙홀에 대한 설명으로 옳지 않은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "바른 기초 설명이다.",
+    "거리와 관계없이 멀리 있는 모든 물체를 끌어들이지 않는다.",
+    "성취기준 해설의 설명 방식이다.",
+    "이 단원의 수준이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "bh": "not vacuum"
+    },
+    "params": {
+      "bh": "not vacuum"
+    },
+    "answer_rule": "not a vacuum cleaner"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

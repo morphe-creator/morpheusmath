@@ -192,31 +192,30 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('상황에 맞는 말 개념에서 부모님 녹음을 연다', (tester) async {
+  testWidgets('상황에 맞는 말 목록에는 개념 배우기 문이 없다', (tester) async {
     const size = Size(360, 640);
     await _show(tester, size, const KoreanHangulLearningScreen());
-    await tester.tap(find.byKey(const Key('hangul-door-speech')));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 400));
-    await tester.ensureVisible(
-      find.byKey(const Key('hangul-extra-speech-concept')),
+    final door = find.byKey(const Key('hangul-door-speech'));
+    await tester.scrollUntilVisible(
+      door,
+      80,
+      scrollable: find
+          .descendant(
+            of: find.byKey(const Key('hangul-path-board')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
     );
     await tester.pump();
-    await tester.tap(find.byKey(const Key('hangul-extra-speech-concept')));
+    await tester.tap(door);
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
-    expect(find.text('인사하기'), findsOneWidget);
-    _expectOnScreen(
-      tester,
-      find.byKey(const Key('speech-practice-open')),
-      size,
-    );
-    await tester.tap(find.byKey(const Key('speech-practice-open')));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 400));
-    expect(find.byType(KoreanSituationSpeechEditorScreen), findsOneWidget);
+    expect(find.byKey(const Key('hangul-level-grid-speech')), findsOneWidget);
+    expect(find.byKey(const Key('hangul-extra-speech-concept')), findsNothing);
+    expect(find.text('개념 배우기'), findsNothing);
     expect(tester.takeException(), isNull);
   });
+
   testWidgets('보호자 편집에서 문제 추가를 눌러도 오류 없이 저장된다', (tester) async {
     SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();

@@ -1,0 +1,69 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "그림은 압력이 일정할 때 일정량의 기체의 부피-섭씨 온도 그래프이다. $0\\,^{\\circ}\\mathrm{C}$에서 부피는 $273\\,\\mathrm{mL}$, $100\\,^{\\circ}\\mathrm{C}$에서 $373\\,\\mathrm{mL}$이다. $27\\,^{\\circ}\\mathrm{C}$에서의 부피는?",
+  "options": [
+    "$273\\,\\mathrm{mL}$",
+    "$27\\,\\mathrm{mL}$",
+    "$2730\\,\\mathrm{mL}$",
+    "$246\\,\\mathrm{mL}$",
+    "$300\\,\\mathrm{mL}$"
+  ],
+  "answer": "⑤",
+  "solution": "그래프는 $1\\,^{\\circ}\\mathrm{C}$마다 $1\\,\\mathrm{mL}$씩 늘어나므로 $27\\,^{\\circ}\\mathrm{C}$에서 $273+27=300\\,\\mathrm{mL}$이다. 절대 온도 $300\\,\\mathrm{K}$에 비례하는 값과 같다.",
+  "distractor_reasons": "①부피가 변하지 않는다고 보았다. ②섭씨 온도 값을 부피로 보았다. ③섭씨 온도에 비례하여 $0\\,^{\\circ}\\mathrm{C}$를 기준으로 곱하였다. ④온도가 오르면 부피가 줄어든다고 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T05",
+  "function_domain": "",
+  "given_conditions": "그림은 압력이 일정할 때 일정량의 기체의 부피-섭씨 온도 그래프이다. $0\\,^{\\circ}\\mathrm{C}$에서 부피는 $273\\,\\mathrm{mL}$, $100\\,^{\\circ}\\mathrm{C}$에서 $373\\,\\mathrm{mL}$이다. $27\\,^{\\circ}\\mathrm{C}$에서의 부피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부피가 변하지 않는다고 보았다.",
+    "섭씨 온도 값을 부피로 보았다.",
+    "섭씨 온도에 비례하여 $0\\,^{\\circ}\\mathrm{C}$를 기준으로 곱하였다.",
+    "온도가 오르면 부피가 줄어든다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "t": 27
+    },
+    "params": {
+      "t": 27
+    },
+    "answer_rule": "V ∝ T"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T05.png",
+      "alt_text": "압력 일정, 0 °C 273 mL, 100 °C 373 mL",
+      "caption": "압력이 일정할 때 부피-섭씨 온도 그래프. 0 °C에서 273 mL, 100 °C에서 373 mL.",
+      "sha256": "273b13ac892f9af170ed15f2547b09f7474edb4b992bbd19bb9833cdcbb94615",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "압력이 일정할 때 부피-섭씨 온도 그래프. 0 °C에서 273 mL, 100 °C에서 373 mL.",
+      "given_conditions": "압력 일정, 0 °C 273 mL, 100 °C 373 mL",
+      "construction_only": {},
+      "sha256": "273b13ac892f9af170ed15f2547b09f7474edb4b992bbd19bb9833cdcbb94615",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

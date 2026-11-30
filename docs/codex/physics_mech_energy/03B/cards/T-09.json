@@ -1,0 +1,56 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "같은 조건에서 질량만 $4\\,\\mathrm{kg}$이면, 최하점의 속력과 운동 에너지는 질량 $2\\,\\mathrm{kg}$일 때와 비교하여 어떻게 되는가?",
+  "options": [
+    "속력과 운동 에너지가 모두 $2$배이다",
+    "속력은 같고, 운동 에너지는 $2$배이다",
+    "속력이 $2$배, 운동 에너지는 같다",
+    "둘 다 같다",
+    "속력이 $\\dfrac{1}{2}$배이다"
+  ],
+  "answer": "②",
+  "solution": "$v=\\sqrt{2gh}$에서 질량이 약분되므로 속력은 같다. $E_{k}=mgh$이므로 질량이 $2$배이면 운동 에너지도 $2$배이다.",
+  "distractor_reasons": "①속력 $v=\\sqrt{2gh}$는 질량과 무관하다. ③관계를 반대로 적었다. ④운동 에너지는 질량에 비례한다. ⑤질량이 크면 더 느리다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 조건에서 질량만 $4\\,\\mathrm{kg}$이면, 최하점의 속력과 운동 에너지는 질량 $2\\,\\mathrm{kg}$일 때와 비교하여 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속력 $v=\\sqrt{2gh}$는 질량과 무관하다.",
+    "관계를 반대로 적었다.",
+    "운동 에너지는 질량에 비례한다.",
+    "질량이 크면 더 느리다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m1": 2,
+      "m2": 4
+    },
+    "params": {
+      "m1": [
+        2
+      ],
+      "m2": [
+        4
+      ]
+    },
+    "answer_rule": "v independent of m, E_{k} proportional to m"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 다시 떨어질 때까지 걸린 시간은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$1\\,\\mathrm{s}$",
+    "$2\\,\\mathrm{s}$",
+    "$4\\,\\mathrm{s}$",
+    "$2\\sqrt{3}\\,\\mathrm{s}$",
+    "$\\sqrt{2}\\,\\mathrm{s}$"
+  ],
+  "answer": "②",
+  "solution": "$v_{0y}=10\\,\\mathrm{m\\,s^{-1}}$이다. 올라갈 때 $v_{y}=v_{0y}-gt=0$이 되는 시각이 $1\\,\\mathrm{s}$이고, 같은 높이로 돌아오는 데는 그 두 배인 $2\\,\\mathrm{s}$가 걸린다. $t=\\dfrac{2v_{0}\\sin\\theta}{g}=2$이다.",
+  "distractor_reasons": "①최고점까지 시간만 구했다. ③연직 성분을 $20\\,\\mathrm{m\\,s^{-1}}$로 보았다. ④$60^{\\circ}$로 던진 시간을 구했다. ⑤수평 던지기 식을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 다시 떨어질 때까지 걸린 시간은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점까지 시간만 구했다.",
+    "연직 성분을 $20\\,\\mathrm{m\\,s^{-1}}$로 보았다.",
+    "$60^{\\circ}$로 던진 시간을 구했다.",
+    "수평 던지기 식을 썼다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

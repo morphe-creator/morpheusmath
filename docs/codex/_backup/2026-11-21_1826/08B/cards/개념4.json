@@ -1,0 +1,20 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "압력이 일정할 때 일정량의 기체의 부피는 섭씨 온도에 비례한다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "샤를 법칙에서 부피는 절대 온도에 비례한다. 섭씨 온도가 2배가 되어도 부피는 2배가 되지 않는다.",
+  "distractor_reasons": "섭씨 온도와 절대 온도를 구별하지 않았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력이 일정할 때 일정량의 기체의 부피는 섭씨 온도에 비례한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

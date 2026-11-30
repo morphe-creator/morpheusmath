@@ -1,0 +1,69 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "그림은 온도가 일정할 때 일정량의 기체의 압력-부피 그래프이다. 상태 A는 $1\\times 10^{5}\\,\\mathrm{Pa}$, $6\\,\\mathrm{L}$, 상태 B는 $2\\times 10^{5}\\,\\mathrm{Pa}$, $3\\,\\mathrm{L}$이다. 압력이 $3\\times 10^{5}\\,\\mathrm{Pa}$인 상태 C의 부피는?",
+  "options": [
+    "$1\\,\\mathrm{L}$",
+    "$0\\,\\mathrm{L}$",
+    "$18\\,\\mathrm{L}$",
+    "$2\\,\\mathrm{L}$",
+    "$1.5\\,\\mathrm{L}$"
+  ],
+  "answer": "④",
+  "solution": "$PV=1\\times 10^{5}\\times 6$이 일정하므로 $V=\\dfrac{6\\times 10^{5}}{3\\times 10^{5}}=2\\,\\mathrm{L}$이다. 그래프는 직선이 아니라 반비례 곡선이다.",
+  "distractor_reasons": "①압력이 $1\\times 10^{5}\\,\\mathrm{Pa}$만큼 늘 때마다 부피가 $3\\,\\mathrm{L}$씩 줄어든다고 보았다. ②그래프를 직선으로 연장하였다. ③부피가 압력에 비례한다고 보았다. ⑤압력 비를 잘못 적용하였다.",
+  "kind": "선택",
+  "resource_id": "P-T03",
+  "function_domain": "",
+  "given_conditions": "그림은 온도가 일정할 때 일정량의 기체의 압력-부피 그래프이다. 상태 A는 $1\\times 10^{5}\\,\\mathrm{Pa}$, $6\\,\\mathrm{L}$, 상태 B는 $2\\times 10^{5}\\,\\mathrm{Pa}$, $3\\,\\mathrm{L}$이다. 압력이 $3\\times 10^{5}\\,\\mathrm{Pa}$인 상태 C의 부피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "압력이 $1\\times 10^{5}\\,\\mathrm{Pa}$만큼 늘 때마다 부피가 $3\\,\\mathrm{L}$씩 줄어든다고 보았다.",
+    "그래프를 직선으로 연장하였다.",
+    "부피가 압력에 비례한다고 보았다.",
+    "압력 비를 잘못 적용하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "PC": 3
+    },
+    "params": {
+      "PC": 3
+    },
+    "answer_rule": "PV const"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T03.png",
+      "alt_text": "온도 일정, PV = 6×10⁵ Pa·L",
+      "caption": "온도가 일정할 때 일정량의 기체의 압력-부피 그래프. A(6 L, 1×10⁵ Pa), B(3 L, 2×10⁵ Pa), C는 압력 3×10⁵ Pa인 상태.",
+      "sha256": "8ec20895cd487de58cca68a3bef068f8ca8d7f8b02cffd1d7e9a3eeca7a85945",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "온도가 일정할 때 일정량의 기체의 압력-부피 그래프. A(6 L, 1×10⁵ Pa), B(3 L, 2×10⁵ Pa), C는 압력 3×10⁵ Pa인 상태.",
+      "given_conditions": "온도 일정, PV = 6×10⁵ Pa·L",
+      "construction_only": {},
+      "sha256": "8ec20895cd487de58cca68a3bef068f8ca8d7f8b02cffd1d7e9a3eeca7a85945",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

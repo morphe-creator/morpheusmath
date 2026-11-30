@@ -4,6 +4,7 @@ import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/features/duel/data/duel_korean_vocabulary_question_factory.dart';
 import 'package:morpheusmath/features/duel/data/duel_math_question_factory.dart';
 import 'package:morpheusmath/features/duel/data/duel_word_question_factory.dart';
+import 'package:morpheusmath/features/duel/domain/duel_answer_mode.dart';
 import 'package:morpheusmath/features/duel/domain/duel_models.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_practice_banks.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_practice_session.dart';
@@ -54,6 +55,7 @@ class DuelQuestionFactory {
     int seed = 0,
     List<WordTheme> wordThemes = const [],
     List<KoreanVocabularyTrainingEntry> koreanVocabularyEntries = const [],
+    DuelAnswerMode answerMode = DuelAnswerMode.choice,
   }) {
     final stages = <String>[];
     for (final id in stageIds) {
@@ -70,6 +72,9 @@ class DuelQuestionFactory {
           koreanVocabularyEntries,
         ),
     ];
+    if (DuelAnswerMode.effective(subject, answerMode).isHandwriting) {
+      _keepWritable(subject, pools);
+    }
     final finalRng = Random(seed + 104729);
     final cursors = List<int>.filled(pools.length, 0);
     final seenIds = <String>{};
@@ -93,6 +98,22 @@ class DuelQuestionFactory {
       }
     }
     return out;
+  }
+
+  /// 필기 대결: 한 낱말로 쓸 수 있고, 같은 뜻에 다른 정답이 없는 문항만 남긴다.
+  static void _keepWritable(
+    HomeworkSubject subject,
+    List<List<DuelQuestion>> pools,
+  ) {
+    final ambiguous = DuelWrittenAnswer.ambiguousIds(pools.expand((p) => p));
+    for (var i = 0; i < pools.length; i++) {
+      pools[i] = [
+        for (final q in pools[i])
+          if (DuelWrittenAnswer.usable(q, subject) &&
+              !ambiguous.contains(q.id))
+            q,
+      ];
+    }
   }
 
   /// 내용 중복 판정 키.
@@ -178,6 +199,8 @@ class DuelQuestionFactory {
           ),
           HomeworkSubject.history => _choices(historyItemsFor(stageId)),
           HomeworkSubject.social => _socialChoices(socialItemsFor(stageId)),
+          // 비문학은 숙제 전용(대결 과목 아님).
+          HomeworkSubject.nonfiction => const <DuelQuestion>[],
           HomeworkSubject.word => DuelWordQuestionFactory.build(
             stageId: stageId,
             rng: rng,

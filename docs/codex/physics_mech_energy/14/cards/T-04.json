@@ -1,0 +1,52 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "진동수 $500\\,\\mathrm{Hz}$의 소리를 내는 정지한 음원 옆을 관찰자가 $34\\,\\mathrm{m/s}$로 지나간다. 지나가기 전과 후에 관찰자가 듣는 진동수의 차는? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "options": [
+    "$50\\,\\mathrm{Hz}$",
+    "$0\\,\\mathrm{Hz}$",
+    "$68\\,\\mathrm{Hz}$",
+    "$500\\,\\mathrm{Hz}$",
+    "$100\\,\\mathrm{Hz}$"
+  ],
+  "answer": "⑤",
+  "solution": "지나가기 전 $550\\,\\mathrm{Hz}$, 지나간 후 $450\\,\\mathrm{Hz}$이므로 차는 $100\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①한쪽만 계산하였다. ②두 값이 같다고 보았다. ③속력의 두 배를 진동수 차로 보았다. ④원래 진동수를 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $500\\,\\mathrm{Hz}$의 소리를 내는 정지한 음원 옆을 관찰자가 $34\\,\\mathrm{m/s}$로 지나간다. 지나가기 전과 후에 관찰자가 듣는 진동수의 차는? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한쪽만 계산하였다.",
+    "두 값이 같다고 보았다.",
+    "속력의 두 배를 진동수 차로 보았다.",
+    "원래 진동수를 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "f": 500,
+      "vo": 34
+    },
+    "params": {
+      "f": 500,
+      "vo": 34
+    },
+    "answer_rule": "2 f vo / c"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

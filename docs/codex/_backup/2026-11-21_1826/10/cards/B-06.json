@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "열효율이 $0.25$인 열기관이 $500\\,\\mathrm{J}$의 일을 할 때 방출하는 열은?",
+  "options": [
+    "$2000\\,\\mathrm{J}$",
+    "$125\\,\\mathrm{J}$",
+    "$1500\\,\\mathrm{J}$",
+    "$375\\,\\mathrm{J}$",
+    "$500\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "$Q_{\\text{흡수}}=\\dfrac{500}{0.25}=2000\\,\\mathrm{J}$이고, $Q_{\\text{방출}}=Q_{\\text{흡수}}-W=1500\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①흡수한 열을 구하였다. ②열효율을 곱하였다. ④일에서 일의 25 %를 뺐다. ⑤방출한 열이 일과 같다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열효율이 $0.25$인 열기관이 $500\\,\\mathrm{J}$의 일을 할 때 방출하는 열은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "흡수한 열을 구하였다.",
+    "열효율을 곱하였다.",
+    "일에서 일의 25 %를 뺐다.",
+    "방출한 열이 일과 같다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

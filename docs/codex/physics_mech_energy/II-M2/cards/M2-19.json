@@ -1,0 +1,46 @@
+{
+  "id": "M2-19",
+  "printed_label": "19",
+  "goal": "열평형과 엔트로피",
+  "stem": "$400\\,\\mathrm{K}$인 물체와 $300\\,\\mathrm{K}$인 물체를 외부와 열을 주고받지 않는 용기 안에서 붙여 두었더니 열평형에 이르렀다. 이 과정에서 두 물체 전체의 엔트로피는?",
+  "options": [
+    "감소한다",
+    "변하지 않는다",
+    "처음에 감소하다가 증가한다",
+    "증가한다",
+    "0이 된다"
+  ],
+  "answer": "④",
+  "solution": "열이 이동하는 매 순간 고온 물체의 온도가 저온 물체보다 높으므로, 고온 물체가 잃는 엔트로피 $\\dfrac{Q}{T_{\\text{고}}}$보다 저온 물체가 얻는 엔트로피 $\\dfrac{Q}{T_{\\text{저}}}$가 크다. 여기서 $Q$는 그동안 이동한 열이다. 따라서 전체 엔트로피는 증가한다.",
+  "distractor_reasons": "①고립계에서는 줄지 않는다. ②비가역 과정이다. ③열이 이동하는 동안 계속 증가한다. ⑤엔트로피는 0이 되지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$400\\,\\mathrm{K}$인 물체와 $300\\,\\mathrm{K}$인 물체를 외부와 열을 주고받지 않는 용기 안에서 붙여 두었더니 열평형에 이르렀다. 이 과정에서 두 물체 전체의 엔트로피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "고립계에서는 줄지 않는다.",
+    "비가역 과정이다.",
+    "열이 이동하는 동안 계속 증가한다.",
+    "엔트로피는 0이 되지 않는다."
+  ],
+  "_fresh": true,
+  "units": [
+    "07",
+    "11"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

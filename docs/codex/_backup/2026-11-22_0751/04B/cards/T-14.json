@@ -1,0 +1,50 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "원 궤도를 도는 위성 안의 물체가 떠 있는 것처럼 보이는 까닭으로 옳은 것은?",
+  "options": [
+    "위성에 중력이 미치지 않기 때문이다",
+    "만유인력과 원심력이 서로 상쇄되기 때문이다",
+    "위성의 속력이 $0$이기 때문이다",
+    "대기압이 $0$이기 때문이다",
+    "물체도 위성과 같은 가속도로 행성 중심을 향해 떨어지고 있기 때문이다"
+  ],
+  "answer": "⑤",
+  "solution": "위성과 그 안의 물체는 같은 만유인력을 받아 같은 가속도로 중심을 향한다. 서로에 대한 가속도가 없어 떠 있는 것처럼 보인다. 중력이 사라진 것이 아니라, 받치는 힘이 거의 없어 무게가 없는 것처럼 보일 뿐이다.",
+  "distractor_reasons": "①만유인력은 작용하고 있다. 그 힘이 구심력의 역할을 한다. ②원심력은 실제 힘이 아니다. 알짜힘은 $0$이 아니다. ③궤도 속력은 $0$이 아니다. ④떠 보이는 현상은 압력 때문이 아니라, 위성과 물체가 함께 가속되기 때문이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "원 궤도를 도는 위성 안의 물체가 떠 있는 것처럼 보이는 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "만유인력은 작용하고 있다. 그 힘이 구심력의 역할을 한다.",
+    "원심력은 실제 힘이 아니다. 알짜힘은 $0$이 아니다.",
+    "궤도 속력은 $0$이 아니다.",
+    "떠 보이는 현상은 압력 때문이 아니라, 위성과 물체가 함께 가속되기 때문이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "float": true
+    },
+    "params": {
+      "float": true
+    },
+    "answer_rule": "same acceleration, gravity present"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

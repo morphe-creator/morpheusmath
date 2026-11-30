@@ -1,0 +1,67 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "기울기 $30^{\\circ}$인 빗면에 질량 $2\\,\\mathrm{kg}$인 물체가 빗면 아래로 미끄러진다. 마찰력이 $4\\,\\mathrm{N}$일 때 가속도의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "options": [
+    "$5\\,\\mathrm{m/s^{2}}$",
+    "$3\\,\\mathrm{m/s^{2}}$",
+    "$7\\,\\mathrm{m/s^{2}}$",
+    "$2\\,\\mathrm{m/s^{2}}$",
+    "$10\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "②",
+  "solution": "$mg\\sin 30^{\\circ}=10\\,\\mathrm{N}$, 알짜힘 $10-4=6\\,\\mathrm{N}$, $a=\\dfrac{6}{2}=3\\,\\mathrm{m/s^{2}}$이다.",
+  "distractor_reasons": "①마찰을 빼지 않았다. ③마찰을 더했다. ④알짜힘 $4\\,\\mathrm{N}$을 질량으로만 나누었다. ⑤$a=g$로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기울기 $30^{\\circ}$인 빗면에 질량 $2\\,\\mathrm{kg}$인 물체가 빗면 아래로 미끄러진다. 마찰력이 $4\\,\\mathrm{N}$일 때 가속도의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "마찰을 빼지 않았다.",
+    "마찰을 더했다.",
+    "알짜힘 $4\\,\\mathrm{N}$을 질량으로만 나누었다.",
+    "$a=g$로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "theta": 30,
+      "f": 4
+    },
+    "params": {
+      "m": {
+        "values": [
+          2,
+          4
+        ]
+      },
+      "theta": [
+        30
+      ],
+      "f": {
+        "values": [
+          4,
+          10
+        ]
+      },
+      "constraint": "mg sinθ > f, a 깨끗한 수"
+    },
+    "answer_rule": "(mg sinθ - f)/m"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

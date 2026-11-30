@@ -1,0 +1,50 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "어떤 행성의 정지 위성 주기와, 반지름이 그 $1/4$인 원 궤도의 주기 비는? (행성의 자전 주기는 정지 위성 주기와 같다)",
+  "options": [
+    "$8:1$",
+    "$4:1$",
+    "$2:1$",
+    "$64:1$",
+    "$1:8$"
+  ],
+  "answer": "①",
+  "solution": "정지 위성의 반지름을 $r$이라 하면 다른 궤도의 반지름은 $\\dfrac{r}{4}$이다. $T\\propto r^{3/2}$이므로 주기 비는 $1:(1/4)^{3/2}=1:\\dfrac{1}{8}=8:1$이다.",
+  "distractor_reasons": "②$T\\propto r$로 보았다. ③제곱근만 취하였다. ④$r^{3}$에 비례한다고 보았다. ⑤비를 거꾸로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "어떤 행성의 정지 위성 주기와, 반지름이 그 $1/4$인 원 궤도의 주기 비는? (행성의 자전 주기는 정지 위성 주기와 같다)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$T\\propto r$로 보았다.",
+    "제곱근만 취하였다.",
+    "$r^{3}$에 비례한다고 보았다.",
+    "비를 거꾸로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "geo_ratio": 4
+    },
+    "params": {
+      "geo_ratio": 4
+    },
+    "answer_rule": "T_geo : T_inner = 8:1"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "용기 속 기체가 벽에 압력을 작용하는 까닭으로 옳은 것은?",
+  "options": [
+    "기체 분자들이 벽에 붙어 있기 때문이다",
+    "기체 분자들이 정지해 있기 때문이다",
+    "기체의 무게만큼 아래쪽 벽에만 작용하기 때문이다",
+    "용기의 벽이 기체를 밀기 때문이다",
+    "기체 분자들이 벽에 끊임없이 충돌하며 힘을 작용하기 때문이다"
+  ],
+  "answer": "⑤",
+  "solution": "기체 분자는 끊임없이 운동하며 벽에 충돌한다. 충돌할 때마다 운동량이 변하면서 벽에 힘을 작용하고, 이 힘을 넓이로 나눈 것이 기체의 압력이다.",
+  "distractor_reasons": "①분자는 끊임없이 운동하며 벽에 충돌한다. ②분자는 정지해 있지 않다. ③기체의 압력은 모든 방향의 벽에 작용한다. ④압력은 분자의 충돌로 생긴다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용기 속 기체가 벽에 압력을 작용하는 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "분자는 끊임없이 운동하며 벽에 충돌한다.",
+    "분자는 정지해 있지 않다.",
+    "기체의 압력은 모든 방향의 벽에 작용한다.",
+    "압력은 분자의 충돌로 생긴다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

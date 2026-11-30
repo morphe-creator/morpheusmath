@@ -1,27 +1,26 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
 
-/// 우주 테마. 은설·흑설 말풍선은 쓰지 않는다.
+/// 진단평가와 같은 학습지 색. 우주 테마·은설·흑설 말풍선은 쓰지 않는다.
 abstract final class StudyPlanTheme {
-  static const bgTop = Color(0xFF07101F);
-  static const bgBottom = Color(0xFF12203A);
-  static const card = Color(0xCC152238);
-  static const accent = Color(0xFF7DD3FC);
-  static const gold = Color(0xFFD4A574);
-  static const text = Color(0xFFF6EED4);
-  static const muted = Color(0xFFB8C4D6);
-  static const danger = Color(0xFFF9A8A8);
+  static const bgTop = SocialStudyChrome.paper;
+  static const bgBottom = SocialStudyChrome.paperDeep;
+  static const card = SocialStudyChrome.paperCard;
+  static const accent = SocialStudyChrome.seal;
+  static const gold = SocialStudyChrome.market;
+  static const text = SocialStudyChrome.ink;
+  static const muted = SocialStudyChrome.inkSoft;
+  static const danger = SocialStudyChrome.justice;
+  static const onAccent = Color(0xFFF6F1E7);
 
-  static const background = BoxDecoration(
-    gradient: LinearGradient(
-      begin: Alignment.topCenter,
-      end: Alignment.bottomCenter,
-      colors: [bgTop, bgBottom],
-    ),
-  );
+  static const background = BoxDecoration(color: SocialStudyChrome.paper);
 
   static BoxDecoration cardBox({Color? border}) => BoxDecoration(
     color: card,
     borderRadius: BorderRadius.circular(16),
-    border: Border.all(color: border ?? gold.withValues(alpha: 0.7), width: 1.2),
+    border: Border.all(color: border ?? SocialStudyChrome.line, width: 1.2),
+    boxShadow: const [
+      BoxShadow(color: Color(0x1A2A241C), blurRadius: 8, offset: Offset(0, 3)),
+    ],
   );
 }

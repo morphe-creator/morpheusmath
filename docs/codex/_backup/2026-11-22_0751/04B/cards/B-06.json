@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "같은 원 궤도에서 위성의 질량이 $2$배가 되면 궤도 속력은 어떻게 되는가?",
+  "options": [
+    "$2$배가 된다",
+    "$\\dfrac{1}{2}$배가 된다",
+    "그대로이다",
+    "$\\sqrt{2}$배가 된다",
+    "$\\dfrac{1}{\\sqrt{2}}$배가 된다"
+  ],
+  "answer": "③",
+  "solution": "$v=\\sqrt{\\dfrac{GM}{r}}$이므로 위성 질량은 궤도 속력에 영향을 주지 않는다.",
+  "distractor_reasons": "①$m$이 속력 식에 남는다고 보았다. $m$은 약분된다. ②질량에 반비례한다고 보았다. ④운동 에너지와 혼동하였다. ⑤$m$을 분모에 넣었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 원 궤도에서 위성의 질량이 $2$배가 되면 궤도 속력은 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$m$이 속력 식에 남는다고 보았다. $m$은 약분된다.",
+    "질량에 반비례한다고 보았다.",
+    "운동 에너지와 혼동하였다.",
+    "$m$을 분모에 넣었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

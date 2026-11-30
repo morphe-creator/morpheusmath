@@ -61,21 +61,27 @@ void main() {
       }
     });
 
-    test('M-EQ-14 intentionally includes identity / no-solution (allowed)', () {
+    test('M-EQ-14 4지선다에 특수해 보기가 있고 특수해 정답도 나온다', () {
       final problems = eq.generate('M-EQ-14', 20);
       expect(problems.length, 20);
-      final answers = problems.map((p) => p.answer).toSet();
-      // 특수해 레벨은 "모든 수" 또는 "해 없음" 계열 포함
+      final chosen = <String>{};
+      for (final p in problems) {
+        expect(p.question, contains('해가 없다'));
+        expect(p.question, contains('해가 무수히 많다'));
+        final opts = <String>[];
+        for (final line in p.question.split('\n')) {
+          final m = RegExp(r'^(\d+)\.\s*(.+)$').firstMatch(line.trim());
+          if (m != null) opts.add(m.group(2)!);
+        }
+        expect(opts, hasLength(4), reason: p.question);
+        final idx = int.parse(p.answer.trim());
+        expect(idx, inInclusiveRange(1, 4));
+        chosen.add(opts[idx - 1]);
+      }
       expect(
-        answers.any(
-          (a) =>
-              a.contains('모든') ||
-              a.contains('해 없음') ||
-              a.contains('무수') ||
-              a.contains('없음'),
-        ),
+        chosen.any((a) => a == '해가 없다' || a.contains('무수히')),
         isTrue,
-        reason: 'M-EQ-14 should teach special cases, got $answers',
+        reason: 'M-EQ-14 should teach special cases, got $chosen',
       );
     });
   });

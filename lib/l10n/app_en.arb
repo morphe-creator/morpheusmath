@@ -881,10 +881,10 @@
   "passageAnalysisUsageBody": "How would you like to use the saved passage analysis DB?\n\n• Passage learning: view vocabulary, grammar, literal translation, summary in AI analysis\n• Passage memorization: memorization practice based on literal translation",
   "noMemorizationSentences": "No sentences to memorize.",
   "typeTitleFindingAi": "Title finding (AI)",
-  "typeGrammarErrorAi": "Grammar error finding (AI)",
-  "typeContentMatchKoAi": "Content match (Korean) (AI)",
-  "typeContentMatchEnAi": "Content match (English) (AI)",
-  "typeVocabTransformAi": "Vocabulary transformation (AI)",
+  "typeGrammarErrorAi": "Find the grammar error",
+  "typeContentMatchKoAi": "Content match (Korean)",
+  "typeContentMatchEnAi": "Content match (English)",
+  "typeVocabTransformAi": "Find the wrong word",
   "typeAiVocabReinforcement": "AI vocabulary reinforcement",
   "statusDbSuffix": "  [DB]",
   "statusNotGeneratedSuffix": "  [Not generated]",
@@ -900,7 +900,7 @@
       "count": { "type": "int" }
     }
   },
-  "aiBulkGenerateSubtitle": "Generate all missing AI problem types at once. (2 stars per type)",
+  "aiBulkGenerateSubtitle": "Generate all missing AI problem types at once. (Yellow stars only when the passage DB is fetched the first time; later sets use blue stars.)",
   "aiBulkGenerateAllDone": "All AI problem types are already generated.",
   "aiBulkGenerateConfirmTitle": "Generate all AI types",
   "aiBulkGenerateConfirmBody": "Generate the following {count} types.\nUses {stars} stars.\n\n{typeList}",

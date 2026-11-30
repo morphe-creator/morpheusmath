@@ -69,12 +69,12 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('요점이 없는 단원도 위 오른쪽 글자 버튼으로 본문이 커진다', (tester) async {
+  testWidgets('세계시민 단원도 위 오른쪽 글자 버튼으로 본문이 커진다', (tester) async {
     const size = Size(400, 800);
-    await pumpUnit(tester, 'INT2-13', size);
+    await pumpUnit(tester, 'INT2-14', size);
     expectTopRight(tester, size);
 
-    final text = find.textContaining('1953년 정전협정으로');
+    final text = find.textContaining('우리가 입는 옷, 먹는 초콜릿');
     final before = tester.getSize(text).height;
     await tester.tap(up);
     await tester.pump();
@@ -86,7 +86,7 @@ void main() {
   });
 
   for (final size in const [Size(320, 568), Size(360, 640)]) {
-    for (final unitId in const ['INT1-01', 'INT2-13']) {
+    for (final unitId in const ['INT1-01', 'INT2-14']) {
       testWidgets('${size.width.toInt()}폭 $unitId 글자를 최대로 키워도 넘치지 않는다', (
         tester,
       ) async {
@@ -103,15 +103,13 @@ void main() {
         expect(tester.takeException(), isNull);
         expectTopRight(tester, size);
 
-        if (unitId == 'INT1-01') {
-          final points = tester.getRect(
-            find.byKey(const ValueKey('social-notes-points')),
-          );
-          final story = tester.getRect(
-            find.byKey(const ValueKey('social-notes-story')),
-          );
-          expect(story.left, greaterThan(points.right - 1));
-        }
+        final points = tester.getRect(
+          find.byKey(const ValueKey('social-notes-points')),
+        );
+        final story = tester.getRect(
+          find.byKey(const ValueKey('social-notes-story')),
+        );
+        expect(story.left, greaterThan(points.right - 1));
       });
     }
   }

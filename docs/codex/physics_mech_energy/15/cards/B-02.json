@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "변위가 위로 $3\\,\\mathrm{cm}$인 펄스와 아래로 $3\\,\\mathrm{cm}$인 펄스가 같은 줄에서 정확히 겹친 순간, 그 점의 변위는?",
+  "options": [
+    "위로 $6\\,\\mathrm{cm}$",
+    "위로 $3\\,\\mathrm{cm}$",
+    "$0$",
+    "아래로 $6\\,\\mathrm{cm}$",
+    "아래로 $3\\,\\mathrm{cm}$"
+  ],
+  "answer": "③",
+  "solution": "$3+(-3)=0$이다. 겹친 뒤 두 펄스는 다시 원래 모양으로 진행한다.",
+  "distractor_reasons": "①방향을 고려하지 않았다. ②한 펄스만 남는다고 보았다. ④방향을 고려하지 않았다. ⑤한 펄스만 남는다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "변위가 위로 $3\\,\\mathrm{cm}$인 펄스와 아래로 $3\\,\\mathrm{cm}$인 펄스가 같은 줄에서 정확히 겹친 순간, 그 점의 변위는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방향을 고려하지 않았다.",
+    "한 펄스만 남는다고 보았다.",
+    "방향을 고려하지 않았다.",
+    "한 펄스만 남는다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

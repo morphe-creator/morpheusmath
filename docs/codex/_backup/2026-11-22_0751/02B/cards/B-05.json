@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $30^{\\circ}$로 던진 물체의 최고점 속력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$10\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\,\\mathrm{m\\,s^{-1}}$",
+    "$5\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "⑤",
+  "solution": "최고점에서는 $v_{y}=0$이고 $v=v_{x}=v_{0}\\cos 30^{\\circ}=10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$이다. 에너지로 보아도 같다. 질량은 약분된다.",
+  "distractor_reasons": "①최고점에서 속력이 $0$이라고 보았다. ②처음 연직 속력을 답했다. 그것은 $60^{\\circ}$의 최고점 속력이다. ③처음 속력이 그대로라고 보았다. ④최고점 높이를 속력으로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $30^{\\circ}$로 던진 물체의 최고점 속력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점에서 속력이 $0$이라고 보았다.",
+    "처음 연직 속력을 답했다. 그것은 $60^{\\circ}$의 최고점 속력이다.",
+    "처음 속력이 그대로라고 보았다.",
+    "최고점 높이를 속력으로 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

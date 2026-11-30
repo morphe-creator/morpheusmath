@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m/s}$로 등속 원운동하는 물체의 각속도는?",
+  "options": [
+    "$5\\,\\mathrm{rad/s}$",
+    "$10\\,\\mathrm{rad/s}$",
+    "$\\dfrac{1}{2}\\,\\mathrm{rad/s}$",
+    "$50\\,\\mathrm{rad/s}$",
+    "$2\\,\\mathrm{rad/s}$"
+  ],
+  "answer": "⑤",
+  "solution": "각속도 $\\omega$와 속력의 관계는 $v=r\\omega$이다. $\\omega=\\dfrac{v}{r}=\\dfrac{10}{5}=2\\,\\mathrm{rad/s}$이다.",
+  "distractor_reasons": "①$r$를 그대로 적었다. ②속력을 각속도로 적었다. ③$\\dfrac{r}{v}$로 계산했다. ④$rv$로 계산했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m/s}$로 등속 원운동하는 물체의 각속도는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$r$를 그대로 적었다.",
+    "속력을 각속도로 적었다.",
+    "$\\dfrac{r}{v}$로 계산했다.",
+    "$rv$로 계산했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

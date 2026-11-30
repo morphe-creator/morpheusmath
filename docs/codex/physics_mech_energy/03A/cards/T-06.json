@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "각속도 $\\omega$와 주기 $T$, 속력 $v$, 반지름 $r$의 관계로 옳지 않은 것은?",
+  "options": [
+    "$v=r\\omega$",
+    "$\\omega=\\dfrac{2\\pi}{T}$",
+    "$v=\\dfrac{2\\pi r}{T}$",
+    "$\\omega=vT$",
+    "$\\omega=\\dfrac{v}{r}$"
+  ],
+  "answer": "④",
+  "solution": "각속도와 주기의 곱은 $\\omega T=2\\pi$이다. $\\omega=vT$는 단위도, 관계도 성립하지 않는다.",
+  "distractor_reasons": "①이 관계는 옳다. ②이 관계는 옳다. ③이 관계는 옳다. ⑤이 관계는 옳다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "각속도 $\\omega$와 주기 $T$, 속력 $v$, 반지름 $r$의 관계로 옳지 않은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이 관계는 옳다.",
+    "이 관계는 옳다.",
+    "이 관계는 옳다.",
+    "이 관계는 옳다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "relations": 5
+    },
+    "params": {
+      "relations": 5
+    },
+    "answer_rule": "omega=vT is false"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

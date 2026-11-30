@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "행성의 공전 속력이 가장 큰 위치는?",
+  "options": [
+    "원일점",
+    "근일점",
+    "타원의 중심",
+    "두 초점의 중점",
+    "어느 위치에서나 같다"
+  ],
+  "answer": "②",
+  "solution": "태양에 가장 가까운 근일점에서 같은 면적을 쓰려면 더 빠르게 움직여야 하므로 속력이 가장 크다.",
+  "distractor_reasons": "①원일점에서 속력은 가장 작다. ③중심은 행성이 지나는 점이 아니다. ④속력의 극값은 근일점과 원일점에서 나타난다. ⑤타원 궤도에서는 위치에 따라 속력이 달라진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "행성의 공전 속력이 가장 큰 위치는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "원일점에서 속력은 가장 작다.",
+    "중심은 행성이 지나는 점이 아니다.",
+    "속력의 극값은 근일점과 원일점에서 나타난다.",
+    "타원 궤도에서는 위치에 따라 속력이 달라진다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "pos": "peri"
+    },
+    "params": {
+      "pos": "peri"
+    },
+    "answer_rule": "max speed at perihelion"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

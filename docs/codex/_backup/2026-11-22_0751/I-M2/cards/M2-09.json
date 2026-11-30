@@ -1,0 +1,46 @@
+{
+  "id": "M2-09",
+  "printed_label": "9",
+  "goal": "같은 위치에서 $v_{\\text{탈출}}=\\sqrt{2}\\,v$",
+  "stem": "어떤 위치에서 원 궤도 속력이 $v$일 때, 같은 위치의 탈출 속력은?",
+  "options": [
+    "$2v$",
+    "$\\sqrt{2}\\,v$",
+    "$v$",
+    "$v/2$",
+    "$v^{2}$"
+  ],
+  "answer": "②",
+  "solution": "같은 $r$에서 $v=\\sqrt{GM/r}$, $v_{\\text{탈출}}=\\sqrt{2GM/r}=\\sqrt{2}\\,v$이다.",
+  "distractor_reasons": "①제곱근이 빠졌다. $\\sqrt{2GM/r}=\\sqrt{2}\\sqrt{GM/r}$이다. ③궤도 속력과 탈출 속력을 같다고 보았다. ④비를 거꾸로 두었다. ⑤차원도 속력이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "어떤 위치에서 원 궤도 속력이 $v$일 때, 같은 위치의 탈출 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "제곱근이 빠졌다. $\\sqrt{2GM/r}=\\sqrt{2}\\sqrt{GM/r}$이다.",
+    "궤도 속력과 탈출 속력을 같다고 보았다.",
+    "비를 거꾸로 두었다.",
+    "차원도 속력이 아니다."
+  ],
+  "_fresh": true,
+  "units": [
+    "04B",
+    "05"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

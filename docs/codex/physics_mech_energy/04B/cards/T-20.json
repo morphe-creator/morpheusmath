@@ -1,0 +1,71 @@
+{
+  "id": "T-20",
+  "printed_label": "T-20",
+  "goal": "보강 유형",
+  "stem": "그림은 반지름이 $R$인 행성의 중심으로부터 거리 $r$에 따라 질량 $1\\,\\mathrm{kg}$인 물체가 받는 중력의 크기 $F$를 나타낸 것이다. $r=R$에서 $F=10\\,\\mathrm{N}$, $r=2R$에서 $F=2.5\\,\\mathrm{N}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. $r=3R$에서 $F$는 $\\dfrac{10}{9}\\,\\mathrm{N}$이다.\nㄴ. $r=2R$인 원 궤도를 도는 인공위성의 구심 가속도의 크기는 $2.5\\,\\mathrm{m/s^{2}}$이다.\nㄷ. $r=2R$인 원 궤도의 속력은 행성 표면을 스치듯 도는 원 궤도의 속력의 $\\dfrac{1}{2}$이다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 중력의 크기는 $r^{2}$에 반비례하므로 $10\\times\\dfrac{1}{9}=\\dfrac{10}{9}\\,\\mathrm{N}$이다. ㄴ. 원 궤도에서는 중력이 구심력이므로 구심 가속도의 크기는 $\\dfrac{F}{m}=\\dfrac{2.5}{1}=2.5\\,\\mathrm{m/s^{2}}$이다. ㄷ. 원 궤도 속력은 $v=\\sqrt{\\dfrac{GM}{r}}$이므로 반지름이 2배이면 속력은 $\\dfrac{1}{\\sqrt{2}}$배이다. ($G$: 만유인력 상수, $M$: 행성의 질량)",
+  "distractor_reasons": "①ㄴ도 옳다. 원 궤도에서는 중력이 구심력이므로 구심 가속도의 크기는 $\\dfrac{F}{m}=\\dfrac{2.5}{1}=2.5\\,\\mathrm{m/s^{2}}$이다. ③ㄱ도 옳다. 중력의 크기는 $r^{2}$에 반비례하므로 $10\\times\\dfrac{1}{9}=\\dfrac{10}{9}\\,\\mathrm{N}$이다. ④ㄷ은 옳지 않다. 원 궤도 속력은 $v=\\sqrt{\\dfrac{GM}{r}}$이므로 반지름이 2배이면 속력은 $\\dfrac{1}{\\sqrt{2}}$배이다. ($G$: 만유인력 상수, $M$: 행성의 질량) ⑤ㄴ도 옳다. 원 궤도에서는 중력이 구심력이므로 구심 가속도의 크기는 $\\dfrac{F}{m}=\\dfrac{2.5}{1}=2.5\\,\\mathrm{m/s^{2}}$이다. ㄷ은 옳지 않다. 원 궤도 속력은 $v=\\sqrt{\\dfrac{GM}{r}}$이므로 반지름이 2배이면 속력은 $\\dfrac{1}{\\sqrt{2}}$배이다. ($G$: 만유인력 상수, $M$: 행성의 질량)",
+  "kind": "선택",
+  "resource_id": "P-T20",
+  "function_domain": "",
+  "given_conditions": "그림은 반지름이 $R$인 행성의 중심으로부터 거리 $r$에 따라 질량 $1\\,\\mathrm{kg}$인 물체가 받는 중력의 크기 $F$를 나타낸 것이다. $r=R$에서 $F=10\\,\\mathrm{N}$, $r=2R$에서 $F=2.5\\,\\mathrm{N}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. $r=3R$에서 $F$는 $\\dfrac{10}{9}\\,\\mathrm{N}$이다.\\nㄴ. $r=2R$인 원 궤도를 도는 인공위성의 구심 가속도의 크기는 $2.5\\,\\mathrm{m/s^{2}}$이다.\\nㄷ. $r=2R$인 원 궤도의 속력은 행성 표면을 스치듯 도는 원 궤도의 속력의 $\\dfrac{1}{2}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 원 궤도에서는 중력이 구심력이므로 구심 가속도의 크기는 $\\dfrac{F}{m}=\\dfrac{2.5}{1}=2.5\\,\\mathrm{m/s^{2}}$이다.",
+    "ㄱ도 옳다. 중력의 크기는 $r^{2}$에 반비례하므로 $10\\times\\dfrac{1}{9}=\\dfrac{10}{9}\\,\\mathrm{N}$이다.",
+    "ㄷ은 옳지 않다. 원 궤도 속력은 $v=\\sqrt{\\dfrac{GM}{r}}$이므로 반지름이 2배이면 속력은 $\\dfrac{1}{\\sqrt{2}}$배이다. ($G$: 만유인력 상수, $M$: 행성의 질량)",
+    "ㄴ도 옳다. 원 궤도에서는 중력이 구심력이므로 구심 가속도의 크기는 $\\dfrac{F}{m}=\\dfrac{2.5}{1}=2.5\\,\\mathrm{m/s^{2}}$이다. ㄷ은 옳지 않다. 원 궤도 속력은 $v=\\sqrt{\\dfrac{GM}{r}}$이므로 반지름이 2배이면 속력은 $\\dfrac{1}{\\sqrt{2}}$배이다. ($G$: 만유인력 상수, $M$: 행성의 질량)"
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F_R": 10
+    },
+    "params": {
+      "F_R": 10
+    },
+    "answer_rule": "F∝1/r^2, v∝1/sqrt(r)"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T20.png",
+      "alt_text": "중력-거리 그래프",
+      "caption": "질량 1 kg 물체가 받는 중력의 크기-거리 그래프: r=R에서 10 N, 2R에서 2.5 N, 거리의 제곱에 반비례하는 곡선.",
+      "sha256": "5b7b2ef7d8b86ce038d10bfdd07c08a3c4df0bfff1106bccc85e9edb356e7551",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T20.png",
+      "description": "질량 1 kg 물체가 받는 중력의 크기-거리 그래프: r=R에서 10 N, 2R에서 2.5 N, 거리의 제곱에 반비례하는 곡선.",
+      "given_conditions": "중력-거리 그래프",
+      "construction_only": {},
+      "sha256": "5b7b2ef7d8b86ce038d10bfdd07c08a3c4df0bfff1106bccc85e9edb356e7551",
+      "question_refs": [
+        "T-20"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

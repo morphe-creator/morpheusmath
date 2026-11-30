@@ -21,11 +21,15 @@ class DuelChoiceView extends StatelessWidget {
     required this.selected,
     required this.answered,
     required this.onSelect,
+    this.dense = false,
   });
 
   final List<String> options;
   final int correctIndex;
   final DuelChoiceStyle style;
+
+  /// 폰 가로에서 자료가 오른쪽에 있을 때. 보기 칸을 낮춰 스크롤 없이 다 보이게 한다.
+  final bool dense;
 
   /// 0부터.
   final int? selected;
@@ -57,6 +61,7 @@ class DuelChoiceView extends StatelessWidget {
       selected: selected,
       answered: answered,
       onSelect: onSelect,
+      dense: dense,
     );
   }
 }
@@ -70,6 +75,7 @@ class _PracticeBookChoices extends StatelessWidget {
     required this.selected,
     required this.answered,
     required this.onSelect,
+    this.dense = false,
   });
 
   final List<String> options;
@@ -77,6 +83,7 @@ class _PracticeBookChoices extends StatelessWidget {
   final int? selected;
   final bool answered;
   final ValueChanged<int>? onSelect;
+  final bool dense;
 
   bool get _grid => options.length == 4 && options.every((c) => c.length <= 10);
 
@@ -90,6 +97,7 @@ class _PracticeBookChoices extends StatelessWidget {
       correct: i == correctIndex,
       onTap: answered || onSelect == null ? null : () => onSelect!(i),
       compact: _grid,
+      dense: dense,
     );
     if (!_grid) {
       return Column(
@@ -128,6 +136,7 @@ class _ChoiceTile extends StatelessWidget {
     required this.correct,
     required this.onTap,
     this.compact = false,
+    this.dense = false,
   });
 
   final int index;
@@ -137,6 +146,7 @@ class _ChoiceTile extends StatelessWidget {
   final bool correct;
   final VoidCallback? onTap;
   final bool compact;
+  final bool dense;
 
   @override
   Widget build(BuildContext context) {
@@ -154,7 +164,7 @@ class _ChoiceTile extends StatelessWidget {
     }
 
     return Padding(
-      padding: EdgeInsets.only(bottom: scaledSpacing(context, 6)),
+      padding: EdgeInsets.only(bottom: scaledSpacing(context, dense ? 4 : 6)),
       child: Material(
         color: fill,
         borderRadius: BorderRadius.circular(10),
@@ -166,7 +176,7 @@ class _ChoiceTile extends StatelessWidget {
             alignment: compact ? Alignment.center : Alignment.centerLeft,
             padding: EdgeInsets.symmetric(
               horizontal: scaledSpacing(context, 10),
-              vertical: scaledSpacing(context, compact ? 12 : 9),
+              vertical: scaledSpacing(context, dense ? 5 : (compact ? 12 : 9)),
             ),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(10),
@@ -177,8 +187,8 @@ class _ChoiceTile extends StatelessWidget {
               style: TextStyle(
                 color: Colors.white,
                 fontWeight: FontWeight.w700,
-                fontSize: scaledFont(context, 15),
-                height: 1.3,
+                fontSize: scaledFont(context, dense ? 13 : 15),
+                height: dense ? 1.2 : 1.3,
               ),
             ),
           ),

@@ -1,0 +1,45 @@
+{
+  "id": "M2-02",
+  "printed_label": "2",
+  "goal": "바이메탈",
+  "stem": "선팽창 계수가 철보다 큰 구리와 철을 붙인 곧은 바이메탈을 가열하면?",
+  "options": [
+    "구리 쪽으로 휜다",
+    "휘지 않고 길어지기만 한다",
+    "휘지 않고 짧아지기만 한다",
+    "가열하든 냉각하든 같은 쪽으로 휜다",
+    "철 쪽으로 휜다"
+  ],
+  "answer": "⑤",
+  "solution": "구리가 더 많이 늘어나므로 구리가 바깥쪽(긴 쪽)이 되어 철 쪽으로 휜다.",
+  "distractor_reasons": "①더 많이 늘어나는 구리가 바깥쪽이 되므로 철 쪽으로 휜다. ②두 금속이 늘어나는 정도가 달라 휜다. ③가열하면 두 금속 모두 늘어난다. ④냉각하면 반대쪽으로 휜다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "선팽창 계수가 철보다 큰 구리와 철을 붙인 곧은 바이메탈을 가열하면?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "더 많이 늘어나는 구리가 바깥쪽이 되므로 철 쪽으로 휜다.",
+    "두 금속이 늘어나는 정도가 달라 휜다.",
+    "가열하면 두 금속 모두 늘어난다.",
+    "냉각하면 반대쪽으로 휜다."
+  ],
+  "_fresh": true,
+  "units": [
+    "07"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

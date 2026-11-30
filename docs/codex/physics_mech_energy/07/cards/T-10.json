@@ -1,0 +1,52 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "길이 $100\\,\\mathrm{m}$인 강철 다리의 온도가 한 해 동안 $50\\,\\mathrm{K}$ 범위에서 변한다. 강철의 선팽창 계수가 $1.2\\times 10^{-5}\\mathrm{/K}$일 때, 다리 이음매에 남겨 두어야 할 틈은 최소 얼마인가?",
+  "options": [
+    "$6.0\\,\\mathrm{mm}$",
+    "$60\\,\\mathrm{cm}$",
+    "$1.2\\,\\mathrm{cm}$",
+    "$6.0\\,\\mathrm{cm}$",
+    "$3.0\\,\\mathrm{cm}$"
+  ],
+  "answer": "④",
+  "solution": "$\\Delta l=1.2\\times 10^{-5}\\times 100\\times 50=6.0\\times 10^{-2}\\,\\mathrm{m}=6.0\\,\\mathrm{cm}$이다. 다리 이음매에는 이 길이 변화만큼 틈을 남겨 둔다.",
+  "distractor_reasons": "①단위를 바꿀 때 자리를 잘못 옮겼다. ②지수를 한 자리 잘못 계산하였다. ③온도 변화를 곱하지 않고 계산하였다. ⑤온도 범위의 절반만 사용하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이 $100\\,\\mathrm{m}$인 강철 다리의 온도가 한 해 동안 $50\\,\\mathrm{K}$ 범위에서 변한다. 강철의 선팽창 계수가 $1.2\\times 10^{-5}\\mathrm{/K}$일 때, 다리 이음매에 남겨 두어야 할 틈은 최소 얼마인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "단위를 바꿀 때 자리를 잘못 옮겼다.",
+    "지수를 한 자리 잘못 계산하였다.",
+    "온도 변화를 곱하지 않고 계산하였다.",
+    "온도 범위의 절반만 사용하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "l0": 100,
+      "dT": 50
+    },
+    "params": {
+      "l0": 100,
+      "dT": 50
+    },
+    "answer_rule": "6 cm"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

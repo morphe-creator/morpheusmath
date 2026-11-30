@@ -1190,7 +1190,7 @@ class ForceKindsPractice {
       correctIndex: 0,
       why: '한 물체에 화살표가 여러 개일 수 있다. '
           '어디로 가는지 알려면 시작과 끝을 잇는다.',
-      imageAsset: 'assets/science/practice/arrow_many.png',
+      imageAsset: 'assets/science/practice/arrow_many.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-05-P-7',
@@ -1284,7 +1284,7 @@ class ForceKindsPractice {
       correctIndex: 0,
       why: '상자 하나에 힘이 여러 개일 수 있다. '
           '시작과 끝을 이으면 남는 힘을 안다.',
-      imageAsset: 'assets/science/practice/arrow_many.png',
+      imageAsset: 'assets/science/practice/arrow_many.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-05-P-17',
@@ -1347,7 +1347,7 @@ class ForceKindsPractice {
       ],
       correctIndex: 2,
       why: '어디로 가는지 알고 싶다면 모든 화살표의 시작과 끝점을 연결하면 된다.',
-      imageAsset: 'assets/science/practice/arrow_many.png',
+      imageAsset: 'assets/science/practice/arrow_many.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C1-05-P-23',

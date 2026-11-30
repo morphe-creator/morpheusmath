@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "기체가 $800\\,\\mathrm{J}$의 열을 흡수하는 동안 내부 에너지가 $500\\,\\mathrm{J}$ 증가하였다. 기체가 외부에 한 일은?",
+  "options": [
+    "$300\\,\\mathrm{J}$",
+    "$1300\\,\\mathrm{J}$",
+    "$-300\\,\\mathrm{J}$",
+    "$500\\,\\mathrm{J}$",
+    "$800\\,\\mathrm{J}$"
+  ],
+  "answer": "①",
+  "solution": "$W=Q-\\Delta U=800-500=300\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "②두 값을 더하였다. ③부호를 반대로 적었다. ④내부 에너지 변화를 일로 보았다. ⑤흡수한 열을 모두 일로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기체가 $800\\,\\mathrm{J}$의 열을 흡수하는 동안 내부 에너지가 $500\\,\\mathrm{J}$ 증가하였다. 기체가 외부에 한 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 값을 더하였다.",
+    "부호를 반대로 적었다.",
+    "내부 에너지 변화를 일로 보았다.",
+    "흡수한 열을 모두 일로 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

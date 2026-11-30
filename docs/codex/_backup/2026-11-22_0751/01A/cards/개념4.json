@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "한 물체에 서로 반대 방향으로 크기 $8\\,\\mathrm{N}$과 $3\\,\\mathrm{N}$인 두 힘이 작용할 때, 합력의 크기는?",
+  "options": [
+    "$11\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$",
+    "$8\\,\\mathrm{N}$",
+    "$24\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "반대 방향이면 큰 쪽에서 작은 쪽을 뺀다. $8\\,\\mathrm{N}-3\\,\\mathrm{N}=5\\,\\mathrm{N}$이고, 방향은 큰 힘 쪽이다.",
+  "distractor_reasons": "①같은 방향으로 더했다. ③큰 힘만 남겼다. ④두 힘을 곱했다. ⑤반대 방향이면 항상 0이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "한 물체에 서로 반대 방향으로 크기 $8\\,\\mathrm{N}$과 $3\\,\\mathrm{N}$인 두 힘이 작용할 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 방향으로 더했다.",
+    "큰 힘만 남겼다.",
+    "두 힘을 곱했다.",
+    "반대 방향이면 항상 0이라고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,45 @@
+{
+  "id": "M1-05",
+  "printed_label": "5",
+  "goal": "열평형 혼합",
+  "stem": "$80\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$과 $20\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$을 섞었다. 열평형 온도는? (외부와 용기의 열 출입은 무시한다.)",
+  "options": [
+    "$50\\,^{\\circ}\\mathrm{C}$",
+    "$60\\,^{\\circ}\\mathrm{C}$",
+    "$100\\,^{\\circ}\\mathrm{C}$",
+    "$40\\,^{\\circ}\\mathrm{C}$",
+    "$30\\,^{\\circ}\\mathrm{C}$"
+  ],
+  "answer": "①",
+  "solution": "잃은 열 = 얻은 열: $1(T_{1}-T)=1(T-T_{2})$에서 $T=50\\,^{\\circ}\\mathrm{C}$이다. 여기서 $T_{1}$, $T_{2}$는 두 물의 처음 온도이다.",
+  "distractor_reasons": "②두 온도의 차를 구하였다. ③두 온도를 더하였다. ④평균을 잘못 계산하였다. ⑤온도 차의 절반을 답으로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$80\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$과 $20\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$을 섞었다. 열평형 온도는? (외부와 용기의 열 출입은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 온도의 차를 구하였다.",
+    "두 온도를 더하였다.",
+    "평균을 잘못 계산하였다.",
+    "온도 차의 절반을 답으로 보았다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

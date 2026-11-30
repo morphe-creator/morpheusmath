@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "서로 구별되는 분자 4개가 각각 상자의 왼쪽 또는 오른쪽에 있을 수 있을 때, 전체 경우의 수는?",
+  "options": [
+    "$8$",
+    "$6$",
+    "$4$",
+    "$24$",
+    "$16$"
+  ],
+  "answer": "⑤",
+  "solution": "분자마다 2가지이므로 $2\\times 2\\times 2\\times 2=16$가지이다.",
+  "distractor_reasons": "①분자 수에 2를 곱하였다. ②2개씩 나뉘는 경우만 세었다. ③분자 수만 적었다. ④분자를 일렬로 배열하는 경우의 수를 구하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 구별되는 분자 4개가 각각 상자의 왼쪽 또는 오른쪽에 있을 수 있을 때, 전체 경우의 수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "분자 수에 2를 곱하였다.",
+    "2개씩 나뉘는 경우만 세었다.",
+    "분자 수만 적었다.",
+    "분자를 일렬로 배열하는 경우의 수를 구하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

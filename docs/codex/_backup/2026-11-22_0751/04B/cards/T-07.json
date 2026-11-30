@@ -1,0 +1,50 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 주위를 $r=2R$인 원 궤도로 도는 위성의 주기는?",
+  "options": [
+    "$2000\\pi\\,\\mathrm{s}$",
+    "$8000\\pi\\,\\mathrm{s}$",
+    "$32000\\pi\\,\\mathrm{s}$",
+    "$2\\pi\\times 10^{3}\\,\\mathrm{s}$",
+    "$4000\\pi\\,\\mathrm{s}$"
+  ],
+  "answer": "⑤",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{8R}{g}}=2\\pi\\cdot 2000=4000\\pi\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①$\\sqrt{r^{3}/GM}=2000$에 $2\\pi$를 곱하지 않았다. ②$2$를 한 번 더 곱하였다. ③$r=8R$일 때의 주기이다. ④제곱근 값을 잘못 구하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 주위를 $r=2R$인 원 궤도로 도는 위성의 주기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$\\sqrt{r^{3}/GM}=2000$에 $2\\pi$를 곱하지 않았다.",
+    "$2$를 한 번 더 곱하였다.",
+    "$r=8R$일 때의 주기이다.",
+    "제곱근 값을 잘못 구하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": "2R"
+    },
+    "params": {
+      "r": "2R"
+    },
+    "answer_rule": "T=4000π s at r=2R"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

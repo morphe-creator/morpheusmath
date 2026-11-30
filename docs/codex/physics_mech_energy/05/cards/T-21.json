@@ -1,0 +1,74 @@
+{
+  "id": "T-21",
+  "printed_label": "T-21",
+  "goal": "보강 유형",
+  "stem": "그림은 반지름이 같은 여러 행성에서 행성의 질량 $M$에 따른 탈출 속력 $v_{\\text{탈출}}$을 나타낸 것이다. 질량이 $M_{0}$인 행성에서 $v_{\\text{탈출}}=v_{0}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 질량이 $4M_{0}$인 행성에서 $v_{\\text{탈출}}$은 $2v_{0}$이다.\nㄴ. $v_{\\text{탈출}}$은 행성의 질량에 비례한다.\nㄷ. 질량이 $2M_{0}$이고 반지름이 2배인 행성에서 $v_{\\text{탈출}}$은 $v_{0}$이다.",
+  "options": [
+    "ㄱ, ㄷ",
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. $v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{R}}$이므로 질량이 4배이면 $\\sqrt{4}=2$배이다. ($G$: 만유인력 상수, $R$: 행성의 반지름) ㄴ. $v_{\\text{탈출}}$은 질량의 제곱근에 비례하므로 그래프는 원점을 지나는 직선이 아니라 곡선이다. ㄷ. $\\dfrac{M}{R}$가 그대로이므로 $v_{\\text{탈출}}$도 $v_{0}$으로 같다.",
+  "distractor_reasons": "②ㄷ도 옳다. $\\dfrac{M}{R}$가 그대로이므로 $v_{\\text{탈출}}$도 $v_{0}$으로 같다. ③ㄱ도 옳다. $v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{R}}$이므로 질량이 4배이면 $\\sqrt{4}=2$배이다. ($G$: 만유인력 상수, $R$: 행성의 반지름) ④ㄴ은 옳지 않다. $v_{\\text{탈출}}$은 질량의 제곱근에 비례하므로 그래프는 원점을 지나는 직선이 아니라 곡선이다. ⑤ㄴ은 옳지 않다. $v_{\\text{탈출}}$은 질량의 제곱근에 비례하므로 그래프는 원점을 지나는 직선이 아니라 곡선이다. ㄷ도 옳다. $\\dfrac{M}{R}$가 그대로이므로 $v_{\\text{탈출}}$도 $v_{0}$으로 같다.",
+  "kind": "선택",
+  "resource_id": "P-T21",
+  "function_domain": "",
+  "given_conditions": "그림은 반지름이 같은 여러 행성에서 행성의 질량 $M$에 따른 탈출 속력 $v_{\\text{탈출}}$을 나타낸 것이다. 질량이 $M_{0}$인 행성에서 $v_{\\text{탈출}}=v_{0}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 질량이 $4M_{0}$인 행성에서 $v_{\\text{탈출}}$은 $2v_{0}$이다.\\nㄴ. $v_{\\text{탈출}}$은 행성의 질량에 비례한다.\\nㄷ. 질량이 $2M_{0}$이고 반지름이 2배인 행성에서 $v_{\\text{탈출}}$은 $v_{0}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. $\\dfrac{M}{R}$가 그대로이므로 $v_{\\text{탈출}}$도 $v_{0}$으로 같다.",
+    "ㄱ도 옳다. $v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{R}}$이므로 질량이 4배이면 $\\sqrt{4}=2$배이다. ($G$: 만유인력 상수, $R$: 행성의 반지름)",
+    "ㄴ은 옳지 않다. $v_{\\text{탈출}}$은 질량의 제곱근에 비례하므로 그래프는 원점을 지나는 직선이 아니라 곡선이다.",
+    "ㄴ은 옳지 않다. $v_{\\text{탈출}}$은 질량의 제곱근에 비례하므로 그래프는 원점을 지나는 직선이 아니라 곡선이다. ㄷ도 옳다. $\\dfrac{M}{R}$가 그대로이므로 $v_{\\text{탈출}}$도 $v_{0}$으로 같다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "M": "M0, 4M0"
+    },
+    "params": {
+      "M": [
+        1,
+        4
+      ]
+    },
+    "answer_rule": "v=sqrt(2GM/R)"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T21.png",
+      "alt_text": "탈출 속력-질량 그래프",
+      "caption": "반지름이 같은 행성에서 질량에 따른 탈출 속력: M₀에서 v₀, 4M₀에서 2v₀인 위로 볼록한 곡선.",
+      "sha256": "d23fbf17c35597b97c9eb22a2a0f890caaa9c3e21a751ea7eee14d3adaa4e060",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T21.png",
+      "description": "반지름이 같은 행성에서 질량에 따른 탈출 속력: M₀에서 v₀, 4M₀에서 2v₀인 위로 볼록한 곡선.",
+      "given_conditions": "탈출 속력-질량 그래프",
+      "construction_only": {},
+      "sha256": "d23fbf17c35597b97c9eb22a2a0f890caaa9c3e21a751ea7eee14d3adaa4e060",
+      "question_refs": [
+        "T-21"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

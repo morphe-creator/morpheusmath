@@ -1,0 +1,20 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "실에 매달린 추가 호를 따라 왕복할 때, 속력은 일정하다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "등속 원운동과 달리, 진자에서는 접선 방향 알짜힘(복원력)이 있어 속력이 변한다. 양 끝에서 속력은 $0$이고, 최하점에서 속력이 가장 크다.",
+  "distractor_reasons": "앞 단원의 등속 원운동을 그대로 적용했다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "실에 매달린 추가 호를 따라 왕복할 때, 속력은 일정하다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

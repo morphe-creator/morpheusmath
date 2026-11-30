@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "진폭 $0.1\\,\\mathrm{m}$, 각진동수 $10\\,\\mathrm{rad/s}$로 단진동하는 물체의 최대 속력은?",
+  "options": [
+    "$10\\,\\mathrm{m/s}$",
+    "$0.01\\,\\mathrm{m/s}$",
+    "$1\\,\\mathrm{m/s}$",
+    "$100\\,\\mathrm{m/s}$",
+    "$0$"
+  ],
+  "answer": "③",
+  "solution": "최대 속력은 정사영한 원운동의 속력과 같으므로 $A\\omega=0.1\\times 10=1\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①최대 가속도를 구하였다. ②나누었다. ④각진동수를 제곱하고 진폭을 빠뜨렸다. ⑤양 끝의 속력이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진폭 $0.1\\,\\mathrm{m}$, 각진동수 $10\\,\\mathrm{rad/s}$로 단진동하는 물체의 최대 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최대 가속도를 구하였다.",
+    "나누었다.",
+    "각진동수를 제곱하고 진폭을 빠뜨렸다.",
+    "양 끝의 속력이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -6,6 +6,7 @@ import 'package:morpheusmath/core/services/passage_text_normalize.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/english/domain/ai_problem_bank_utils.dart';
 import 'package:morpheusmath/features/english/domain/english_models.dart';
+import 'package:morpheusmath/features/english/domain/sentence_db.dart';
 import 'package:morpheusmath/features/english/domain/passage_append_utils.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -171,7 +172,15 @@ class EnglishPassageRepository {
       _ensureSentenceLimit(updated.text);
     }
     if (idx >= 0) {
-      current[idx] = updated;
+      // 편집 화면이 뱅크를 스탬프 없이 다시 쓰더라도, 이전에 신버전이던 뱅크는 신버전 표시를 유지한다.
+      // (그렇지 않으면 편집만 해도 「낡음」으로 보여 다시 생성하며 별을 쓰게 된다.)
+      final merged = SentenceDb.keepStamps(
+        current[idx].aiProblemBanks,
+        updated.aiProblemBanks,
+      );
+      current[idx] = identical(merged, updated.aiProblemBanks)
+          ? updated
+          : updated.copyWith(aiProblemBanks: merged);
       await _saveAll(current, expectId: updated.id);
     } else {
       await savePassage(text: updated.text, title: updated.title);

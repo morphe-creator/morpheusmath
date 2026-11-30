@@ -1,0 +1,76 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체의 상태가 A(압력 $P_{0}$, 부피 $V_{0}$, 절대 온도 $T_{0}$) → B(압력 $P_{0}$, 부피 $2V_{0}$) → C(압력 $\\dfrac{1}{2}P_{0}$, 부피 $2V_{0}$)로 변할 때의 압력-부피 그래프이다. 이 과정을 부피-절대 온도 그래프로 옳게 나타낸 것은?",
+  "options": [
+    "A → B는 원점을 지나는 직선, B → C는 온도 $2T_{0}$에서 부피가 $V_{0}$으로 줄어드는 수직선",
+    "A → B는 온도 $T_{0}$에서 부피가 커지는 수직선, B → C는 온도가 $\\dfrac{1}{2}T_{0}$로 낮아지는 수평선",
+    "A → B는 원점을 지나는 직선($T_{0}$ → $2T_{0}$), B → C는 부피 $2V_{0}$에서 온도가 $T_{0}$로 낮아지는 수평선",
+    "A → B는 원점을 지나는 직선, B → C는 온도가 $\\dfrac{1}{2}T_{0}$로 낮아지는 수평선",
+    "A → B는 원점을 지나는 직선, B → C는 온도가 $4T_{0}$로 높아지는 수평선"
+  ],
+  "answer": "③",
+  "solution": "A → B: 압력이 일정하므로 $V\\propto T$이고, 부피가 2배이면 온도도 $2T_{0}$이다. 부피-온도 그래프에서 원점을 지나는 직선 위를 움직인다. B → C: 부피가 일정하므로 $P\\propto T$이고, 압력이 절반이 되면 온도도 $2T_{0}$에서 $T_{0}$로 낮아진다. 부피 $2V_{0}$인 수평선을 따라 왼쪽으로 간다.",
+  "distractor_reasons": "①B → C는 부피가 일정한 과정이다. ②A → B를 등온 과정으로 보았다. 압력이 일정하면 부피는 절대 온도에 비례한다. ④B의 온도 $2T_{0}$에서 압력이 절반이 되면 온도도 절반인 $T_{0}$이다. ⑤부피가 일정할 때 압력이 작아지면 온도는 낮아진다.",
+  "kind": "선택",
+  "resource_id": "P-T16",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체의 상태가 A(압력 $P_{0}$, 부피 $V_{0}$, 절대 온도 $T_{0}$) → B(압력 $P_{0}$, 부피 $2V_{0}$) → C(압력 $\\dfrac{1}{2}P_{0}$, 부피 $2V_{0}$)로 변할 때의 압력-부피 그래프이다. 이 과정을 부피-절대 온도 그래프로 옳게 나타낸 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "B → C는 부피가 일정한 과정이다.",
+    "A → B를 등온 과정으로 보았다. 압력이 일정하면 부피는 절대 온도에 비례한다.",
+    "B의 온도 $2T_{0}$에서 압력이 절반이 되면 온도도 절반인 $T_{0}$이다.",
+    "부피가 일정할 때 압력이 작아지면 온도는 낮아진다."
+  ],
+  "_fresh": true,
+  "choice_figs": [
+    "P-T16-2",
+    "P-T16-3",
+    "P-T16-1",
+    "P-T16-4",
+    "P-T16-5"
+  ],
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "conv": "PV→VT"
+    },
+    "params": {
+      "conv": "PV→VT"
+    },
+    "answer_rule": "isobaric V∝T, isochoric P∝T"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T16.png",
+      "alt_text": "A → B → C의 압력-부피 그래프",
+      "caption": "압력-부피 그래프. A(P₀, V₀) → B(P₀, 2V₀) 압력 일정 → C(P₀/2, 2V₀) 부피 일정.",
+      "sha256": "4e5b74a8214371d20606b70ca9c8cd3526476b2811c441e624e1f0ce0db46ece",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16.png",
+      "description": "압력-부피 그래프. A(P₀, V₀) → B(P₀, 2V₀) 압력 일정 → C(P₀/2, 2V₀) 부피 일정.",
+      "given_conditions": "A → B → C의 압력-부피 그래프",
+      "construction_only": {},
+      "sha256": "4e5b74a8214371d20606b70ca9c8cd3526476b2811c441e624e1f0ce0db46ece",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

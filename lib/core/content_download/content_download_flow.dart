@@ -13,6 +13,7 @@ import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/math_training/services/math_worksheet_exporter.dart';
 
+import 'content_download_offline.dart';
 import 'content_download_policy.dart';
 import 'content_download_service.dart';
 
@@ -100,6 +101,20 @@ Future<File?> runContentDownload({
     await source.copy(out.path);
     return out;
   } catch (e) {
+    if (isContentDownloadOfflineError(e)) {
+      if (!context.mounted) return null;
+      final retry = await showContentDownloadOfflineDialog(context);
+      if (retry && context.mounted) {
+        return runContentDownload(
+          context: context,
+          ref: ref,
+          file: file,
+          category: category,
+          service: svc,
+        );
+      }
+      return null;
+    }
     snack('파일 받기 실패: $e');
     return null;
   }

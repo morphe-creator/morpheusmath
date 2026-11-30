@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "추를 양 끝에서 가만히 놓을 때, 놓는 순간의 속력은?",
+  "options": [
+    "최하점과 같다",
+    "$5\\sqrt{2}\\,\\mathrm{m/s}$",
+    "$0$",
+    "질량에 따라 다르다",
+    "실의 길이에 따라 다르다"
+  ],
+  "answer": "③",
+  "solution": "가만히 놓으면 그 순간의 속력은 $0$이다. 위치 에너지가 이후의 운동 에너지로 바뀐다.",
+  "distractor_reasons": "①가만히 놓으므로 처음 속력은 $0$이다. ②최하점 속력을 적었다. ④가만히 놓으면 속력은 $0$이다. ⑤처음 속력은 $0$으로 정해진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "추를 양 끝에서 가만히 놓을 때, 놓는 순간의 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "가만히 놓으므로 처음 속력은 $0$이다.",
+    "최하점 속력을 적었다.",
+    "가만히 놓으면 속력은 $0$이다.",
+    "처음 속력은 $0$으로 정해진다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

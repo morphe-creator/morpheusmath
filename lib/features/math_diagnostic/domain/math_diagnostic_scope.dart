@@ -3,6 +3,7 @@ import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_axi
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_difficulty.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_models.dart';
 import 'package:morpheusmath/features/math_training/domain/grading_calculator.dart';
+import 'package:morpheusmath/features/math_diagnostic/domain/math_exam_range_prerequisites.dart';
 
 /// 진단에 넣을 수 있는 단원 후보.
 class MathDiagnosticCandidate {
@@ -49,21 +50,21 @@ List<CurriculumProgressTab> priorTabsFor(
         CurriculumProgressTab.probabilityStats,
       };
   return switch (target) {
-    MathDiagnosticTarget.m1 => const [CurriculumProgressTab.elementary],
+    MathDiagnosticTarget.m1 => const [elementaryDiagnosticTab],
     MathDiagnosticTarget.m2 => const [
-        CurriculumProgressTab.elementary,
+        elementaryDiagnosticTab,
         CurriculumProgressTab.middle1Term1,
         CurriculumProgressTab.middle1Term2,
       ],
     MathDiagnosticTarget.m3 => const [
-        CurriculumProgressTab.elementary,
+        elementaryDiagnosticTab,
         CurriculumProgressTab.middle1Term1,
         CurriculumProgressTab.middle1Term2,
         CurriculumProgressTab.middle2Term1,
         CurriculumProgressTab.middle2Term2,
       ],
     MathDiagnosticTarget.h1 => [
-        CurriculumProgressTab.elementary,
+        elementaryDiagnosticTab,
         ...middle,
       ],
     MathDiagnosticTarget.h2 => [
@@ -91,7 +92,7 @@ List<CurriculumProgressTab> immediatePriorTabsFor(
         CurriculumProgressTab.probabilityStats,
       };
   return switch (target) {
-    MathDiagnosticTarget.m1 => const [CurriculumProgressTab.elementary],
+    MathDiagnosticTarget.m1 => const [elementaryDiagnosticTab],
     MathDiagnosticTarget.m2 => const [
         CurriculumProgressTab.middle1Term1,
         CurriculumProgressTab.middle1Term2,
@@ -135,7 +136,7 @@ bool isImplementedNormalUnit(SkillLevelDefinition level) {
       level.kind == SkillLevelKind.normal;
 }
 
-/// 풀 구성. 시험범위는 선택 단원·영역으로 거른다.
+/// 풀 구성. 전체 진단은 이전 교육과정, 시험 대비는 고른 단원의 이전 학년 하위개념만.
 List<MathDiagnosticCandidate> collectDiagnosticCandidates({
   required List<SkillLevelDefinition> levels,
   required List<MathDiagnosticLane> lanes,
@@ -146,6 +147,17 @@ List<MathDiagnosticCandidate> collectDiagnosticCandidates({
   Set<MathDiagnosticAxis> areaFilters = const <MathDiagnosticAxis>{},
   Set<CurriculumProgressTab>? high3Electives,
 }) {
+  if (kind == MathDiagnosticKind.examRange) {
+    return resolveExamRangePrerequisites(
+      levels: levels,
+      lanes: lanes,
+      target: target,
+      selectedUnitIds: selectedUnitIds,
+      areaFilters: areaFilters,
+      high3Electives: high3Electives,
+      placementTabFor: placementTabFor,
+    ).candidates;
+  }
   final byId = <String, SkillLevelDefinition>{
     for (final level in levels)
       if (isImplementedNormalUnit(level)) level.id: level,
@@ -172,11 +184,7 @@ List<MathDiagnosticCandidate> collectDiagnosticCandidates({
         !allowedTabs.contains(tab)) {
       return;
     }
-    if (kind == MathDiagnosticKind.examRange &&
-        selectedUnitIds.isNotEmpty &&
-        !selectedUnitIds.contains(level.id)) {
-      return;
-    }
+
     final axis = diagnosticAxisOf(level);
     if (areaFilters.isNotEmpty && !areaFilters.contains(axis)) {
       return;
@@ -211,7 +219,7 @@ List<MathDiagnosticCandidate> collectDiagnosticCandidates({
     final fallbackLane = firstLaneOf[level.id];
     addFrom(
       level: level,
-      tab: placed ?? fallbackLane?.tab ?? CurriculumProgressTab.elementary,
+      tab: placed ?? fallbackLane?.tab ?? elementaryDiagnosticTab,
       laneTitle: fallbackLane?.title ?? level.titleKo,
       laneIds: fallbackLane?.levelIds ?? const <String>[],
     );

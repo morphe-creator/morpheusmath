@@ -1,0 +1,80 @@
+{
+  "id": "T-20",
+  "printed_label": "T-20",
+  "goal": "보강 유형",
+  "stem": "질량 $50\\,\\mathrm{kg}$인 사람이 엘리베이터 바닥에 놓인 저울 위에 서 있다. 그림은 엘리베이터의 속도 $v$를 시간 $t$에 따라 나타낸 것으로, 연직 위쪽을 양으로 한다. $v$는 0~2초 동안 $0$에서 $4\\,\\mathrm{m/s}$로 일정하게 증가하고, 2~6초 동안 $4\\,\\mathrm{m/s}$로 일정하며, 6~8초 동안 $4\\,\\mathrm{m/s}$에서 $0$으로 일정하게 감소한다. 저울의 눈금을 시간에 따라 나타낸 그래프로 옳은 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "options": [
+    "0~2초 $600\\,\\mathrm{N}$, 2~6초 $500\\,\\mathrm{N}$, 6~8초 $400\\,\\mathrm{N}$",
+    "0~2초 $400\\,\\mathrm{N}$, 2~6초 $500\\,\\mathrm{N}$, 6~8초 $600\\,\\mathrm{N}$",
+    "0~8초 내내 $500\\,\\mathrm{N}$",
+    "0~2초 $600\\,\\mathrm{N}$, 2~6초 $600\\,\\mathrm{N}$, 6~8초 $400\\,\\mathrm{N}$",
+    "0~2초 $700\\,\\mathrm{N}$, 2~6초 $500\\,\\mathrm{N}$, 6~8초 $300\\,\\mathrm{N}$"
+  ],
+  "answer": "①",
+  "solution": "저울의 눈금 $N$(사람이 저울을 누르는 힘의 크기)은 엘리베이터의 가속도 $a$에 따라 $N=m(g+a)$이다. 0~2초: $a=\\dfrac{4}{2}=2\\,\\mathrm{m/s^{2}}$이므로 $N=50\\times 12=600\\,\\mathrm{N}$. 2~6초: $a=0$이므로 $N=500\\,\\mathrm{N}$. 6~8초: $a=-2\\,\\mathrm{m/s^{2}}$이므로 $N=50\\times 8=400\\,\\mathrm{N}$.",
+  "distractor_reasons": "②가속도의 방향을 반대로 보았다. 위로 빨라질 때 가속도는 위쪽이다. ③눈금이 언제나 몸무게와 같다고 보았다. 가속도가 있으면 눈금이 달라진다. ④등속으로 올라가는 동안에도 눈금이 크다고 보았다. 등속이면 가속도가 0이라 눈금은 몸무게와 같다. ⑤가속도를 $4\\,\\mathrm{m/s^{2}}$로 보았다. 기울기는 $\\dfrac{4}{2}=2\\,\\mathrm{m/s^{2}}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T20",
+  "function_domain": "",
+  "given_conditions": "질량 $50\\,\\mathrm{kg}$인 사람이 엘리베이터 바닥에 놓인 저울 위에 서 있다. 그림은 엘리베이터의 속도 $v$를 시간 $t$에 따라 나타낸 것으로, 연직 위쪽을 양으로 한다. $v$는 0~2초 동안 $0$에서 $4\\,\\mathrm{m/s}$로 일정하게 증가하고, 2~6초 동안 $4\\,\\mathrm{m/s}$로 일정하며, 6~8초 동안 $4\\,\\mathrm{m/s}$에서 $0$으로 일정하게 감소한다. 저울의 눈금을 시간에 따라 나타낸 그래프로 옳은 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "가속도의 방향을 반대로 보았다. 위로 빨라질 때 가속도는 위쪽이다.",
+    "눈금이 언제나 몸무게와 같다고 보았다. 가속도가 있으면 눈금이 달라진다.",
+    "등속으로 올라가는 동안에도 눈금이 크다고 보았다. 등속이면 가속도가 0이라 눈금은 몸무게와 같다.",
+    "가속도를 $4\\,\\mathrm{m/s^{2}}$로 보았다. 기울기는 $\\dfrac{4}{2}=2\\,\\mathrm{m/s^{2}}$이다."
+  ],
+  "_fresh": true,
+  "choice_figs": [
+    "P-T20-1",
+    "P-T20-2",
+    "P-T20-3",
+    "P-T20-4",
+    "P-T20-5"
+  ],
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 50,
+      "a": 2
+    },
+    "params": {
+      "m": 50,
+      "a": 2
+    },
+    "answer_rule": "N=m(g+a)"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T20.png",
+      "alt_text": "엘리베이터 v-t 그래프",
+      "caption": "엘리베이터 속도-시간 그래프(위쪽이 양): 0~2초 0→4 m/s, 2~6초 4 m/s, 6~8초 4→0 m/s.",
+      "sha256": "442ca31b2727c47f2cb3252161c67a2df601733b3c7f82aa75a5f2a77ae5338e",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T20.png",
+      "description": "엘리베이터 속도-시간 그래프(위쪽이 양): 0~2초 0→4 m/s, 2~6초 4 m/s, 6~8초 4→0 m/s.",
+      "given_conditions": "엘리베이터 v-t 그래프",
+      "construction_only": {},
+      "sha256": "442ca31b2727c47f2cb3252161c67a2df601733b3c7f82aa75a5f2a77ae5338e",
+      "question_refs": [
+        "T-20"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

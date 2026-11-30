@@ -1,0 +1,50 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 표면 바로 위($r=R$)를 원 궤도로 도는 위성의 속력은?",
+  "options": [
+    "$5.0\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$",
+    "$5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$1.0\\sqrt{2}\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$",
+    "$2.5\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "③",
+  "solution": "$v=\\sqrt{\\dfrac{GM}{R}}=\\sqrt{gR}=\\sqrt{10\\cdot 5.0\\times 10^{6}}=5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "①$r=2R$일 때의 값이다. ②탈출 속력 $\\sqrt{2gR}$을 적었다. ④$2$를 한 번 더 곱하였다. ⑤$r=8R$일 때의 값이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 표면 바로 위($r=R$)를 원 궤도로 도는 위성의 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$r=2R$일 때의 값이다.",
+    "탈출 속력 $\\sqrt{2gR}$을 적었다.",
+    "$2$를 한 번 더 곱하였다.",
+    "$r=8R$일 때의 값이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": "R"
+    },
+    "params": {
+      "r": "R"
+    },
+    "answer_rule": "v=sqrt(gR) at r=R"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

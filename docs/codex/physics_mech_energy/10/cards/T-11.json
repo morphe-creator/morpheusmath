@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "증기 기관의 개발이 산업과 사회에 미친 영향으로 가장 적절한 것은?",
+  "options": [
+    "사람과 가축의 힘을 쓰는 일이 늘어났다",
+    "공장의 기계를 움직이고 증기 기관차와 증기선의 수송을 가능하게 하여 산업 혁명을 이끌었다",
+    "화석 연료의 사용이 줄어들었다",
+    "물건을 옮기는 데 걸리는 시간이 늘어났다",
+    "공장이 모두 문을 닫았다"
+  ],
+  "answer": "②",
+  "solution": "증기 기관은 석탄의 열을 일로 바꾸어 공장의 기계, 증기 기관차, 증기선을 움직였다. 대량 생산과 빠른 수송이 가능해져 산업 혁명을 이끌었지만, 석탄 사용이 늘어 대기 오염도 커졌다.",
+  "distractor_reasons": "①증기 기관은 사람과 가축의 힘을 대신하였다. ③석탄 사용이 크게 늘어났다. ④수송 시간이 크게 줄어들었다. ⑤공장 생산이 크게 늘었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "증기 기관의 개발이 산업과 사회에 미친 영향으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "증기 기관은 사람과 가축의 힘을 대신하였다.",
+    "석탄 사용이 크게 늘어났다.",
+    "수송 시간이 크게 줄어들었다.",
+    "공장 생산이 크게 늘었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "topic": "steam"
+    },
+    "params": {
+      "topic": "steam"
+    },
+    "answer_rule": "industrial revolution"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

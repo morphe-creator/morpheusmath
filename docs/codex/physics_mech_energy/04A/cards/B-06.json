@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "두 질점 사이 거리가 $2$배가 되고 질량은 그대로일 때, 만유인력의 크기는 어떻게 되는가?",
+  "options": [
+    "처음의 $\\dfrac{1}{2}$이 된다",
+    "처음의 $\\dfrac{1}{4}$이 된다",
+    "$2$배가 된다",
+    "$4$배가 된다",
+    "그대로이다"
+  ],
+  "answer": "②",
+  "solution": "$F\\propto\\dfrac{1}{r^{2}}$이므로 $r$이 $2$배가 되면 $F$는 $\\dfrac{1}{4}$이 된다.",
+  "distractor_reasons": "①거리에 반비례한다고 보았다. 제곱에 반비례한다. ③거리에 비례한다고 보았다. ④거리의 제곱에 비례한다고 보았다. ⑤거리가 바뀌면 힘의 크기도 바뀐다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "두 질점 사이 거리가 $2$배가 되고 질량은 그대로일 때, 만유인력의 크기는 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "거리에 반비례한다고 보았다. 제곱에 반비례한다.",
+    "거리에 비례한다고 보았다.",
+    "거리의 제곱에 비례한다고 보았다.",
+    "거리가 바뀌면 힘의 크기도 바뀐다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

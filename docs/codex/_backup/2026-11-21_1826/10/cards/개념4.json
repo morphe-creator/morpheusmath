@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "열기관 속 기체가 한 번 순환하여 처음 상태로 돌아왔을 때, 기체의 내부 에너지 변화량은?",
+  "options": [
+    "흡수한 열과 같다",
+    "기체가 한 일과 같다",
+    "방출한 열과 같다",
+    "언제나 음(−)이다",
+    "0이다"
+  ],
+  "answer": "⑤",
+  "solution": "내부 에너지는 상태(온도)로 정해지므로 한 번 순환하면 $\\Delta U=0$이다. 따라서 한 번 순환 동안 $W=Q_{\\text{흡수}}-Q_{\\text{방출}}$이다.",
+  "distractor_reasons": "①처음 상태로 돌아왔으므로 온도가 같다. ②내부 에너지는 상태로 정해진다. ③처음 상태로 돌아오면 내부 에너지가 같다. ④처음과 나중 온도가 같으므로 0이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열기관 속 기체가 한 번 순환하여 처음 상태로 돌아왔을 때, 기체의 내부 에너지 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "처음 상태로 돌아왔으므로 온도가 같다.",
+    "내부 에너지는 상태로 정해진다.",
+    "처음 상태로 돌아오면 내부 에너지가 같다.",
+    "처음과 나중 온도가 같으므로 0이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,65 @@
+{
+  "id": "M2-14",
+  "printed_label": "14",
+  "goal": "그래프에서 열효율",
+  "stem": "그림의 순환 과정(A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$), C($P=3\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.03\\,\\mathrm{m^{3}}$))으로 작동하는 열기관이 한 번 순환하는 동안 $1\\times 10^{4}\\,\\mathrm{J}$의 열을 흡수한다. 열효율은?",
+  "options": [
+    "$0.6$",
+    "$2.5$",
+    "$0.4$",
+    "$0.2$",
+    "$0.8$"
+  ],
+  "answer": "③",
+  "solution": "알짜 일 $W=4000\\,\\mathrm{J}$(직사각형 넓이)이므로 $e=\\dfrac{4000}{1\\times 10^{4}}=0.4$이다.",
+  "distractor_reasons": "①방출한 열의 비율을 구하였다. ②비를 거꾸로 구하였다. ④절반으로 계산하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": "IIM-PV-rect",
+  "function_domain": "",
+  "given_conditions": "그림의 순환 과정(A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$), C($P=3\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.03\\,\\mathrm{m^{3}}$))으로 작동하는 열기관이 한 번 순환하는 동안 $1\\times 10^{4}\\,\\mathrm{J}$의 열을 흡수한다. 열효율은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방출한 열의 비율을 구하였다.",
+    "비를 거꾸로 구하였다.",
+    "절반으로 계산하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "09",
+    "10"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/IIM-PV-rect.png",
+      "alt_text": "직사각형 순환",
+      "caption": "A → B → C → D → A로 시계 방향 순환하는 직사각형 과정. 값은 문항에 있다.",
+      "sha256": "2def5f1397506f7d334836c6fa8f7aa68c12bfb52636535cdbf48343fcecdc5c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/IIM-PV-rect.png",
+      "description": "A → B → C → D → A로 시계 방향 순환하는 직사각형 과정. 값은 문항에 있다.",
+      "given_conditions": "직사각형 순환",
+      "construction_only": {},
+      "sha256": "2def5f1397506f7d334836c6fa8f7aa68c12bfb52636535cdbf48343fcecdc5c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

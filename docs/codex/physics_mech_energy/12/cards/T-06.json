@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "용수철 진자에서 용수철만 용수철 상수가 4배인 것으로 바꾸면 주기는 처음의 몇 배가 되는가?",
+  "options": [
+    "$\\dfrac{1}{2}$배",
+    "$2$배",
+    "$\\dfrac{1}{4}$배",
+    "$4$배",
+    "$1$배"
+  ],
+  "answer": "①",
+  "solution": "$T\\propto\\dfrac{1}{\\sqrt{k}}$이므로 $\\dfrac{1}{\\sqrt{4}}=\\dfrac{1}{2}$배이다.",
+  "distractor_reasons": "②주기가 용수철 상수의 제곱근에 비례한다고 보았다. ③제곱근을 구하지 않았다. ④비례한다고 보았다. ⑤주기가 용수철 상수와 관계없다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 진자에서 용수철만 용수철 상수가 4배인 것으로 바꾸면 주기는 처음의 몇 배가 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "주기가 용수철 상수의 제곱근에 비례한다고 보았다.",
+    "제곱근을 구하지 않았다.",
+    "비례한다고 보았다.",
+    "주기가 용수철 상수와 관계없다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "ratio_k": 4
+    },
+    "params": {
+      "ratio_k": 4
+    },
+    "answer_rule": "T∝1/√k"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

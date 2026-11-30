@@ -1,0 +1,64 @@
+{
+  "id": "M2-11",
+  "printed_label": "11",
+  "goal": "순환 과정의 열 출입",
+  "stem": "그림과 같이 이상 기체가 A → B → C → D → A로 시계 방향으로 순환한다. 기체의 온도가 가장 높은 상태는?",
+  "options": [
+    "A",
+    "B",
+    "D",
+    "네 상태의 온도가 같다",
+    "C"
+  ],
+  "answer": "⑤",
+  "solution": "$T$는 $PV$에 비례하므로 $PV$가 가장 큰 C의 온도가 가장 높다.",
+  "distractor_reasons": "①압력과 부피가 모두 가장 작다. ②부피가 C보다 작다. ③압력이 C보다 작다. ④$PV$가 서로 다르다.",
+  "kind": "선택",
+  "resource_id": "IIM-PV-rect",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 이상 기체가 A → B → C → D → A로 시계 방향으로 순환한다. 기체의 온도가 가장 높은 상태는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "압력과 부피가 모두 가장 작다.",
+    "부피가 C보다 작다.",
+    "압력이 C보다 작다.",
+    "$PV$가 서로 다르다."
+  ],
+  "_fresh": true,
+  "units": [
+    "09"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/IIM-PV-rect.png",
+      "alt_text": "직사각형 순환",
+      "caption": "A → B → C → D → A로 시계 방향 순환하는 직사각형 과정. 값은 문항에 있다.",
+      "sha256": "2def5f1397506f7d334836c6fa8f7aa68c12bfb52636535cdbf48343fcecdc5c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/IIM-PV-rect.png",
+      "description": "A → B → C → D → A로 시계 방향 순환하는 직사각형 과정. 값은 문항에 있다.",
+      "given_conditions": "직사각형 순환",
+      "construction_only": {},
+      "sha256": "2def5f1397506f7d334836c6fa8f7aa68c12bfb52636535cdbf48343fcecdc5c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

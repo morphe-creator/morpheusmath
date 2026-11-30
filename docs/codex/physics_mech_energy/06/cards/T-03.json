@@ -1,0 +1,53 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "질량 $m=40\\,\\mathrm{kg}$인 사람이 저울 위에 서 있다. 엘리베이터가 연직 위로 가속도의 크기 $a=4\\,\\mathrm{m/s^{2}}$로 가속할 때 저울이 가리키는 힘의 크기는? ($g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$400\\,\\mathrm{N}$",
+    "$240\\,\\mathrm{N}$",
+    "$560\\,\\mathrm{N}$",
+    "$160\\,\\mathrm{N}$",
+    "$720\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "$N=m(g+a)=40\\times 14=560\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①정지할 때의 $mg$이다. ②아래로 같은 크기 $a$로 가속할 때의 $m(g-a)$이다. ④관성력의 크기 $ma$이다. ⑤$m(g+2a)$로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=40\\,\\mathrm{kg}$인 사람이 저울 위에 서 있다. 엘리베이터가 연직 위로 가속도의 크기 $a=4\\,\\mathrm{m/s^{2}}$로 가속할 때 저울이 가리키는 힘의 크기는? ($g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "정지할 때의 $mg$이다.",
+    "아래로 같은 크기 $a$로 가속할 때의 $m(g-a)$이다.",
+    "관성력의 크기 $ma$이다.",
+    "$m(g+2a)$로 계산하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 40,
+      "a": 4
+    },
+    "params": {
+      "m": 40,
+      "a": 4,
+      "dir": "up"
+    },
+    "answer_rule": "N=m(g+a)=560"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

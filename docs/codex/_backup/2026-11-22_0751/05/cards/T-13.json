@@ -1,0 +1,50 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "로켓 추진에 대한 설명으로 옳은 것은?",
+  "options": [
+    "바깥 공기를 밀어야만 가속한다",
+    "기체를 뒤로 밀어 내는 작용의 반작용으로 로켓이 앞으로 가속한다",
+    "로켓 안의 연료가 타기만 하면, 기체를 내보내지 않아도 가속한다",
+    "만유인력을 이겨 내는 새로운 종류의 힘이 생긴다",
+    "로켓의 질량이 변하지 않아도 같은 추력을 무한히 유지한다"
+  ],
+  "answer": "②",
+  "solution": "작용 반작용으로 설명한다. 밀어 내는 대상은 로켓이 내보낸 기체이므로, 공기가 없어도 추진할 수 있다.",
+  "distractor_reasons": "①공기가 없는 우주에서도 내보낸 기체에 대한 반작용으로 가속한다. ③기체를 뒤로 내보내야 그 반작용으로 가속한다. ④추진력은 기체를 밀어 내는 힘의 반작용이다. ⑤연료(기체)를 내보내면 로켓의 질량은 줄어든다. 이 단원에서는 질량이 줄어든다는 점만 기억하고, 미적분은 쓰지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "로켓 추진에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "공기가 없는 우주에서도 내보낸 기체에 대한 반작용으로 가속한다.",
+    "기체를 뒤로 내보내야 그 반작용으로 가속한다.",
+    "추진력은 기체를 밀어 내는 힘의 반작용이다.",
+    "연료(기체)를 내보내면 로켓의 질량은 줄어든다. 이 단원에서는 질량이 줄어든다는 점만 기억하고, 미적분은 쓰지 않는다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "rocket": "qual"
+    },
+    "params": {
+      "rocket": "qual"
+    },
+    "answer_rule": "reaction against exhaust"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

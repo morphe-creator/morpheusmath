@@ -1,0 +1,23 @@
+단계별 훈련 등급·매일 제안·다음 단계 진단 연결 기록
+시각: 2026-11-24 20:55 (A45ia-Seoul)
+프로젝트: C:\Users\janghwi\StudioProjects\morpheusmath
+백업: C:\Users\janghwi\StudioProjects\morpheusmath\_backup\staged_reading_daily_20261124\
+인코딩: UTF-8(BOM 없음)
+금지: flutter run, adb install, commit, uninstall, ColorBurst 미변경
+
+파악한 매일학습 구조
+- 교실 팻말 아래 자동학습추천 카드(ClassroomRecommendationCard). 수학은 진단/학습계획, 역사·사회는 SteadyPlan, 국어는 기존에 카드가 없었음.
+- study_plan은 마법사·단원 진단·스케줄 문서 중심. 단원 진단 요금(study_plan_unit_diagnostic_fee*)은 과목별 첫 1회 무료, 이후 노랑별. 이번 다음 단계 진단에는 적용하지 않음.
+
+구현
+- 국어 입학시험으로 저장한 placement를 등급(단계)으로 씀.
+- 국어교실 자동학습추천 → 오늘의 단계별 훈련(하루 1~2단원, 복습 규칙·대기 안내 포함). 탭하면 해당 단원. 학습 계획 → 단계 계단.
+- 12단원+통합평가 A·B를 별 2개 이상으로 모두 마치면 매일학습·계단·단원 목록에 '다음 단계 진단평가' 제시.
+- 문항은 다음 단계 통합평가 진단 문항, staged_reading_diagnostic_used_v1로 이미 쓴 문항 제외, 최대 10개. 새 요금 없음(입장 별 0).
+- 결과: 80% 이상=다음 단계 천천히, 60~80%=다음 단계 앞부분 촘촘히, 60% 미만=같은 단계 복습(reviewSame). 복습 학습 2회 후 진단 재제안.
+- 출발 단계의 첫 단원은 해금(이전 단계를 다 안 풀어도 등급 출발점이 열림).
+- 다음 단계 진단 결과는 통합평가 A·B 클리어로 치지 않고 출발점만 갱신.
+
+검사
+- flutter analyze: error 0 (기존 info만, 이번 변경 파일 이슈 없음)
+- flutter test daily+adaptive+catalog+progress: All tests passed! (46)

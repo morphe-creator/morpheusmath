@@ -1,0 +1,3 @@
+﻿[2026-11-29 00:30] stage2 (drill) start. backup=_backup\math_drill_20261129 (6 files)
+[00:33] wrote elem_drill_source.dart, elem_drill_screen.dart; edited store(+ElemDrillRecord, drill key), popup(drillAvailable), chain(ElemDrillNode), course screen
+[00:37] stage2 done. analyze 0 issues (lib/.../elementary + 2 tests). tests pass: tree_entry, course_screens, question_count, grade2-6 screens, elementary_drill_test(new). drill entries: tree 37/161, unit 20/71 (rest hidden). new key: elem_course_v1:drill:<id>. probe log: _logs\math_drill_probe_20261129.txt

@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/presentation/result/quiz_result_screen.dart';
@@ -29,8 +31,11 @@ void main() {
         tester.view.devicePixelRatio = 1;
         addTearDown(tester.view.resetPhysicalSize);
         addTearDown(tester.view.resetDevicePixelRatio);
+        SharedPreferences.setMockInitialValues({});
+        final prefs = await SharedPreferences.getInstance();
         await tester.pumpWidget(
           ProviderScope(
+            overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
             child: MaterialApp(
               locale: const Locale('ko'),
               localizationsDelegates: AppLocalizations.localizationsDelegates,

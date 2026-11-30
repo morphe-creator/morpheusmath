@@ -15,6 +15,7 @@ import 'package:morpheusmath/features/social/data/friend_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/social/data/assignment_repository.dart';
 import 'package:morpheusmath/features/social/domain/social_models.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_teacher_summary.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
 import 'package:morpheusmath/features/social/domain/homework_send_cost.dart';
 
@@ -365,6 +366,8 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                       ),
                     ),
                     const SizedBox(height: 16),
+                    _entranceExamPaper(progress.entranceExam, memoryOrbCount: progress.memoryOrbCount),
+                    const SizedBox(height: 16),
                     _paper(
                       '02  과목별 학습 기록',
                       Column(
@@ -498,6 +501,66 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
             );
           },
         ),
+      ),
+    );
+  }
+
+  Widget _entranceExamPaper(EntranceExamTeacherSummary? summary, {int memoryOrbCount = 0}) {
+    final rows = summary?.subjects ?? const <EntranceExamTeacherSubject>[];
+    return _paper(
+      '입학시험',
+      Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            summary?.gradeLabel == null
+                ? '원서 학년이 아직 동기화되지 않았습니다.'
+                : '원서 학년  ${summary!.gradeLabel}',
+          ),
+          if (memoryOrbCount > 0) ...[
+            const SizedBox(height: 4),
+            Text('기억의 구슬  $memoryOrbCount개'),
+          ],
+          const SizedBox(height: 8),
+          if (rows.isEmpty)
+            const Text('아직 동기화된 입학 진단이 없습니다.')
+          else
+            for (final row in rows)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      row.labelKo,
+                      style: const TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                    Text(
+                      row.completed
+                          ? '${row.score}점 · ${row.verdictLabel ?? ''}'
+                              '${row.completedAt == null ? '' : ' · ${_date(row.completedAt!)}'}'
+                          : '진단 전',
+                    ),
+                    if (row.completed && row.weakAreas.isNotEmpty)
+                      Text(
+                        '약한 영역  ${row.weakAreas.join(', ')}',
+                        style: const TextStyle(
+                          fontSize: 13,
+                          color: Colors.black87,
+                        ),
+                      ),
+                    if (row.completed && row.startStepLabel != null)
+                      Text(
+                        '시작 단계  ${row.startStepLabel}',
+                        style: const TextStyle(
+                          fontSize: 12,
+                          color: Colors.black54,
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+        ],
       ),
     );
   }

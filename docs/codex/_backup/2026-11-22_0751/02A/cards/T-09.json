@@ -1,0 +1,92 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "같은 속력 $20\\,\\mathrm{m\\,s^{-1}}$로 지면과 $30^{\\circ}$, $60^{\\circ}$로 각각 던져 같은 높이의 지면에 떨어지게 한다. 두 경우의 수평 도달 거리를 비교한 것으로 옳은 것은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$30^{\\circ}$가 $20\\sqrt{3}\\,\\mathrm{m}$로 더 크다",
+    "$60^{\\circ}$가 $20\\sqrt{3}\\,\\mathrm{m}$로 더 크다",
+    "두 도달 거리는 같고, 그 값은 $20\\sqrt{3}\\,\\mathrm{m}$이다",
+    "두 도달 거리는 같고, 그 값은 $40\\,\\mathrm{m}$이다",
+    "두 도달 거리는 같고, 그 값은 $10\\sqrt{3}\\,\\mathrm{m}$이다"
+  ],
+  "answer": "③",
+  "solution": "$\\sin 60^{\\circ}=\\sin 120^{\\circ}$이므로 $R_{30}=R_{60}=\\dfrac{400\\sin 60^{\\circ}}{10}=20\\sqrt{3}\\,\\mathrm{m}$이다. 체공 시간과 최고점 높이는 $60^{\\circ}$가 더 크다.",
+  "distractor_reasons": "①각이 낮으면 항상 더 멀다고 보았다. ②각이 높으면 항상 더 멀다고 보았다. ④$45^{\\circ}$ 사거리를 적었다. ⑤최고점까지만 곱했다.",
+  "kind": "선택",
+  "resource_id": "P-T09",
+  "function_domain": "",
+  "given_conditions": "같은 속력 $20\\,\\mathrm{m\\,s^{-1}}$로 지면과 $30^{\\circ}$, $60^{\\circ}$로 각각 던져 같은 높이의 지면에 떨어지게 한다. 두 경우의 수평 도달 거리를 비교한 것으로 옳은 것은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "각이 낮으면 항상 더 멀다고 보았다.",
+    "각이 높으면 항상 더 멀다고 보았다.",
+    "$45^{\\circ}$ 사거리를 적었다.",
+    "최고점까지만 곱했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta1": 30,
+      "theta2": 60
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "pair": [
+        [
+          30,
+          60
+        ]
+      ]
+    },
+    "answer_rule": "R(θ)=R(90-θ)=v0^2 sin2θ / g"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T09.png",
+      "alt_text": "같은 속력 20 m/s, 30°와 60°. R는 같고 t와 H는 60°가 더 큼.",
+      "caption": "같은 속력 20 m/s로 30°와 60°로 던진 두 궤적. 수평 도달 거리는 같다.",
+      "sha256": "605137d937be0bf468f4330716cb67e6460f9e0e4185f59750617f40b01b5956",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T09.png",
+      "description": "같은 속력 20 m/s로 30°와 60°로 던진 두 궤적. 수평 도달 거리는 같다.",
+      "given_conditions": "같은 속력 20 m/s, 30°와 60°. R는 같고 t와 H는 60°가 더 큼.",
+      "construction_only": {
+        "v0": 20,
+        "thetas": [
+          30,
+          60
+        ],
+        "R": 34.64101615137754,
+        "H30": 5,
+        "H60": 15,
+        "T30": 2,
+        "T60": 3.4641016151377544
+      },
+      "sha256": "605137d937be0bf468f4330716cb67e6460f9e0e4185f59750617f40b01b5956",
+      "question_refs": [
+        "T-09"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

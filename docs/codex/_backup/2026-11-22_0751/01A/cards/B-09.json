@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "크기 $8\\,\\mathrm{N}$인 힘을 수평면과 $45^{\\circ}$로 작용할 때, 수평 성분과 연직 성분의 크기는?",
+  "options": [
+    "각각 $8\\,\\mathrm{N}$",
+    "각각 $4\\,\\mathrm{N}$",
+    "수평 $8\\,\\mathrm{N}$, 연직 $0$",
+    "각각 $4\\sqrt{2}\\,\\mathrm{N}$",
+    "각각 $8\\sqrt{2}\\,\\mathrm{N}$"
+  ],
+  "answer": "④",
+  "solution": "$8\\cos 45^{\\circ}=8\\sin 45^{\\circ}=8\\times\\dfrac{\\sqrt{2}}{2}=4\\sqrt{2}\\,\\mathrm{N}$이다. 두 성분을 다시 합성하면 $\\sqrt{(4\\sqrt{2})^{2}+(4\\sqrt{2})^{2}}=8\\,\\mathrm{N}$으로 원래 힘이 된다.",
+  "distractor_reasons": "①각을 무시했다. ②반으로만 나누고 $\\sqrt{2}$를 빠뜨렸다. ③수평으로만 작용한다고 보았다. ⑤나누지 않고 $\\sqrt{2}$를 곱했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기 $8\\,\\mathrm{N}$인 힘을 수평면과 $45^{\\circ}$로 작용할 때, 수평 성분과 연직 성분의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "각을 무시했다.",
+    "반으로만 나누고 $\\sqrt{2}$를 빠뜨렸다.",
+    "수평으로만 작용한다고 보았다.",
+    "나누지 않고 $\\sqrt{2}$를 곱했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

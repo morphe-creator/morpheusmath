@@ -1,11 +1,11 @@
 import 'dart:async';
 
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
-import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/core/services/auth_session.dart';
+import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/services/google_sign_in_flow.dart';
 import 'package:morpheusmath/core/services/network_check.dart';
 import 'package:morpheusmath/core/widgets/cosmic_dialog_shell.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
@@ -60,8 +60,24 @@ class _LobbyConnectionBannerState extends ConsumerState<LobbyConnectionBanner> {
     super.dispose();
   }
 
-  bool get _signedIn =>
-      FirebaseBootstrap.isReady && FirebaseAuth.instance.currentUser != null;
+  Future<void> _startGoogleLogin() async {
+    final result = await startAppGoogleSignIn(ref: ref, context: context);
+    if (!mounted) return;
+    await _check();
+    if (!mounted) return;
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    if (messenger == null) return;
+    if (result.success) {
+      final name = result.account?.displayName ?? result.account?.email ?? '';
+      messenger.showSnackBar(
+        SnackBar(content: Text(name.isEmpty ? '로그인했어요.' : '$name 님, 로그인했어요.')),
+      );
+    } else if (!result.canceled) {
+      messenger.showSnackBar(
+        SnackBar(content: Text(result.errorMessage ?? '구글 로그인에 실패했어요.')),
+      );
+    }
+  }
 
   Future<void> _check() async {
     if (!mounted || _checking) return;
@@ -71,17 +87,38 @@ class _LobbyConnectionBannerState extends ConsumerState<LobbyConnectionBanner> {
       _set(LobbyBannerState.none);
       return;
     }
-    if (!_signedIn) {
-      _set(LobbyBannerState.guest);
+    final restoreFinished = ref.read(authRestoreFinishedProvider);
+    final signedIn = ref.read(googleAuthServiceProvider).isSignedIn;
+    final early = resolveLobbyAuthNotice(
+      authRestoreFinished: restoreFinished,
+      signedIn: signedIn,
+    );
+    if (!restoreFinished || !signedIn) {
+      _set(
+        early == LobbyAuthNotice.guest
+            ? LobbyBannerState.guest
+            : LobbyBannerState.none,
+      );
       return;
     }
     _checking = true;
     try {
       final online = await NetworkCheck.isOnline();
       if (!mounted) return;
+      final notice = resolveLobbyAuthNotice(
+        authRestoreFinished: ref.read(authRestoreFinishedProvider),
+        signedIn: ref.read(googleAuthServiceProvider).isSignedIn,
+        online: online,
+      );
       final wasOffline = _state == LobbyBannerState.offline;
-      _set(online ? LobbyBannerState.none : LobbyBannerState.offline);
-      if (online && wasOffline) {
+      _set(
+        notice == LobbyAuthNotice.offline
+            ? LobbyBannerState.offline
+            : notice == LobbyAuthNotice.guest
+            ? LobbyBannerState.guest
+            : LobbyBannerState.none,
+      );
+      if (online && wasOffline && notice == LobbyAuthNotice.hidden) {
         // 다시 연결됨: 쌓인 별 사용·지급을 곧바로 서버에 보낸다.
         unawaited(
           ref.read(cloudSyncServiceProvider).flushPushNow(reason: 'manual'),
@@ -99,6 +136,12 @@ class _LobbyConnectionBannerState extends ConsumerState<LobbyConnectionBanner> {
 
   @override
   Widget build(BuildContext context) {
+    ref.listen<bool>(authRestoreFinishedProvider, (_, _) {
+      unawaited(_check());
+    });
+    ref.listen(googleAccountProvider, (_, _) {
+      unawaited(_check());
+    });
     if (_state == LobbyBannerState.none) return const SizedBox.shrink();
     final guest = _state == LobbyBannerState.guest;
     final accent =
@@ -118,7 +161,7 @@ class _LobbyConnectionBannerState extends ConsumerState<LobbyConnectionBanner> {
             key: ValueKey(guest ? 'lobby-banner-guest' : 'lobby-banner-offline'),
             borderRadius: BorderRadius.circular(18),
             onTap: () => guest
-                ? showLobbyGuestDialog(context)
+                ? showLobbyGuestDialog(context, onLogin: _startGoogleLogin)
                 : showLobbyOfflineDialog(context),
             child: Ink(
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
@@ -172,7 +215,10 @@ class _LobbyConnectionBannerState extends ConsumerState<LobbyConnectionBanner> {
 }
 
 /// 게스트 제한 안내 팝업.
-Future<void> showLobbyGuestDialog(BuildContext context) {
+Future<void> showLobbyGuestDialog(
+  BuildContext context, {
+  Future<void> Function()? onLogin,
+}) {
   const accent = LobbyBannerColors.guestAccent;
   return showDialog<void>(
     context: context,
@@ -190,8 +236,10 @@ Future<void> showLobbyGuestDialog(BuildContext context) {
           key: const ValueKey('lobby-guest-login'),
           onPressed: () {
             Navigator.pop(ctx);
-            // 로그인(구글)은 매점 화면에 있다.
-            GoRouter.of(context).push(AppRoutes.shop);
+            // 상점(매점)이 아니라 앱의 구글 로그인 흐름을 바로 실행한다.
+            if (onLogin != null) {
+              unawaited(onLogin());
+            }
           },
           style: CosmicDialogShell.primaryButtonStyle(accent),
           child: const Text('로그인하기'),

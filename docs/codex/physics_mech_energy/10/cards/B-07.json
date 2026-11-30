@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "고온 열원의 온도가 $500\\,\\mathrm{K}$, 저온 열원의 온도가 $300\\,\\mathrm{K}$일 때 이 두 열원 사이에서 작동하는 열기관의 최대 열효율은?",
+  "options": [
+    "$0.4$",
+    "$0.6$",
+    "$1.67$",
+    "$0.2$",
+    "$1$"
+  ],
+  "answer": "①",
+  "solution": "이상적인 열기관(카르노 기관)의 열효율은 $e=1-\\dfrac{T_{\\text{저}}}{T_{\\text{고}}}=1-\\dfrac{300}{500}=0.4$이다. 실제 열기관은 이보다 작다.",
+  "distractor_reasons": "②저온과 고온의 비를 구하였다. ③고온을 저온으로 나누었다. ④온도 차를 1000으로 나누었다. ⑤이상적인 기관은 효율이 1이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "고온 열원의 온도가 $500\\,\\mathrm{K}$, 저온 열원의 온도가 $300\\,\\mathrm{K}$일 때 이 두 열원 사이에서 작동하는 열기관의 최대 열효율은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "저온과 고온의 비를 구하였다.",
+    "고온을 저온으로 나누었다.",
+    "온도 차를 1000으로 나누었다.",
+    "이상적인 기관은 효율이 1이라고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

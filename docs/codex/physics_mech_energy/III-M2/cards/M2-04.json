@@ -1,0 +1,45 @@
+{
+  "id": "M2-04",
+  "printed_label": "4",
+  "goal": "단진동의 에너지 나눔",
+  "stem": "용수철 상수 $100\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.2\\,\\mathrm{m}$로 단진동한다. 변위가 $0.1\\,\\mathrm{m}$인 순간 물체의 운동 에너지는? (마찰은 무시한다.)",
+  "options": [
+    "$1.5\\,\\mathrm{J}$",
+    "$2\\,\\mathrm{J}$",
+    "$0.5\\,\\mathrm{J}$",
+    "$1\\,\\mathrm{J}$",
+    "$3\\,\\mathrm{J}$"
+  ],
+  "answer": "①",
+  "solution": "역학적 에너지 $\\dfrac{1}{2}kA^{2}=2\\,\\mathrm{J}$, 탄성 퍼텐셜 에너지 $\\dfrac{1}{2}kx^{2}=0.5\\,\\mathrm{J}$이므로 운동 에너지는 $1.5\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "②역학적 에너지 전체를 답으로 보았다. ③운동 에너지와 탄성 퍼텐셜 에너지를 바꾸었다. ④변위가 절반이면 에너지도 절반이라고 보았다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 상수 $100\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.2\\,\\mathrm{m}$로 단진동한다. 변위가 $0.1\\,\\mathrm{m}$인 순간 물체의 운동 에너지는? (마찰은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "역학적 에너지 전체를 답으로 보았다.",
+    "운동 에너지와 탄성 퍼텐셜 에너지를 바꾸었다.",
+    "변위가 절반이면 에너지도 절반이라고 보았다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "12"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

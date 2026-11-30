@@ -1,0 +1,40 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "정지해 있을 때 저울 눈금이 $mg$인 엘리베이터가 연직 위로 가속하면, 같은 저울의 눈금은 어떻게 되는가? (저울 위에 사람이 서 있다)",
+  "options": [
+    "그대로 $mg$이다",
+    "$m(g-a)$로 작아진다",
+    "$m(g+a)$로 커진다",
+    "$0$이 된다",
+    "$ma$가 된다"
+  ],
+  "answer": "③",
+  "solution": "위로 가속할 때 겉보기 무게(저울이 가리키는 힘, 수직항력 $N$)는 $N=m(g+a)$로, 정지할 때보다 커진다. $mg$ 자체는 그 자리에서 거의 그대로이다.",
+  "distractor_reasons": "①정지·등속일 때만 $N=mg$이다. 위로 가속하면 저울이 더 큰 힘으로 민다. ②아래로 가속할 때의 식이다. ④$N=0$은 자유 낙하($a=g$로 아래)일 때이다. ⑤저울 눈금은 수직항력 $N$이고, 위로 가속하면 $N=m(g+a)$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정지해 있을 때 저울 눈금이 $mg$인 엘리베이터가 연직 위로 가속하면, 같은 저울의 눈금은 어떻게 되는가? (저울 위에 사람이 서 있다)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "정지·등속일 때만 $N=mg$이다. 위로 가속하면 저울이 더 큰 힘으로 민다.",
+    "아래로 가속할 때의 식이다.",
+    "$N=0$은 자유 낙하($a=g$로 아래)일 때이다.",
+    "저울 눈금은 수직항력 $N$이고, 위로 가속하면 $N=m(g+a)$이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

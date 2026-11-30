@@ -8,6 +8,7 @@ import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
+import 'package:morpheusmath/features/social/domain/homework_bulk_plan.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -117,6 +118,102 @@ class AssignmentRepository {
       }
     }
     return null;
+  }
+
+  /// 한 번의 일괄 쓰기에 넣을 서로 다른 학생 수.
+  /// 보안 규칙이 문서마다 학생 연결(friendships)을 읽는데, 일괄 쓰기 한 번에
+  /// 읽을 수 있는 문서 수(20)를 넘지 않게 학생 10명씩 나눈다.
+  static const bulkStudentsPerBatch = 10;
+
+  /// 일괄 쓰기 한 번의 문서 수 상한(Firestore 500보다 여유 있게).
+  static const bulkWritesPerBatch = 450;
+
+  /// 학년별·일괄 숙제. 학생 연결을 먼저 모두 확인한 뒤 일괄 쓰기로 저장한다.
+  /// 문서 모양은 [assignHomework]와 같다.
+  Future<String?> assignHomeworkPlan(BulkHomeworkPlan plan) async {
+    final me = _user;
+    final db = _db;
+    if (me == null || db == null) return '클라우드 로그인 필요';
+    if (plan.studentCount == 0) return '학생을 선택해 주세요';
+    if (plan.groupsMissingStages.isNotEmpty) {
+      return '${plan.groupsMissingStages.first.label} 숙제를 골라 주세요';
+    }
+    if (!plan.deadlineAt.isAfter(DateTime.now())) {
+      return '제출기한은 현재 시각 이후여야 합니다';
+    }
+    final minScore = plan.minScore;
+    if (minScore != null && (minScore < 0 || minScore > 200)) {
+      return '목표 점수는 0~200으로 지정하세요';
+    }
+    for (final g in plan.groups) {
+      for (final st in g.stages) {
+        final t = st.titleKo.trim();
+        if (t.isEmpty) return '숙제 제목을 입력하세요';
+        if (t.length > 120) return '제목은 120자 이내로 입력하세요';
+      }
+    }
+    final students = plan.studentUids;
+    if (students.contains(me.uid)) return '자기 자신에게는 숙제를 낼 수 없습니다';
+
+    // 선생-학생 관계 확인(학생마다 한 번).
+    final checks = await Future.wait([
+      for (final uid in students)
+        db.collection('friendships').doc(_pairId(me.uid, uid)).get(),
+    ]);
+    for (var i = 0; i < students.length; i++) {
+      final snap = checks[i];
+      if (!snap.exists) return '연결된 학생이 아닙니다';
+      final f = snap.data() ?? {};
+      if (f['status'] != 'accepted' ||
+          f['relation'] != 'teacher_student' ||
+          f['teacherUid']?.toString() != me.uid ||
+          f['studentUid']?.toString() != students[i]) {
+        return '선생님-학생 관계가 아닙니다';
+      }
+    }
+
+    final payloads = plan.assignmentPayloads(
+      teacherUid: me.uid,
+      now: DateTime.now(),
+    );
+    for (final chunk in chunkBulkPayloads(payloads)) {
+      final batch = db.batch();
+      for (final p in chunk) {
+        batch.set(db.collection('assignments').doc(), p);
+      }
+      await batch.commit();
+    }
+    return null;
+  }
+
+  static String _pairId(String a, String b) {
+    final pair = [a, b]..sort();
+    return '${pair[0]}_${pair[1]}';
+  }
+
+  /// 일괄 쓰기 묶음 나누기: 학생 [bulkStudentsPerBatch]명, 문서 [bulkWritesPerBatch]개 이하.
+  @visibleForTesting
+  static List<List<Map<String, dynamic>>> chunkBulkPayloads(
+    List<Map<String, dynamic>> payloads,
+  ) {
+    final chunks = <List<Map<String, dynamic>>>[];
+    var current = <Map<String, dynamic>>[];
+    var students = <String>{};
+    for (final p in payloads) {
+      final uid = p['studentUid'].toString();
+      final newStudent = !students.contains(uid);
+      if (current.isNotEmpty &&
+          ((newStudent && students.length >= bulkStudentsPerBatch) ||
+              current.length >= bulkWritesPerBatch)) {
+        chunks.add(current);
+        current = [];
+        students = {};
+      }
+      current.add(p);
+      students.add(uid);
+    }
+    if (current.isNotEmpty) chunks.add(current);
+    return chunks;
   }
 
   Future<String?> assignHomework({

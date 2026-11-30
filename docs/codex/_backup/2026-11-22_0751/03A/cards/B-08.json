@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체가 길이 $5\\,\\mathrm{m}$인 실에 매달려 연직면 안에서 원을 그린다. 최하점을 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 지날 때 실의 장력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$40\\,\\mathrm{N}$",
+    "$20\\,\\mathrm{N}$",
+    "$40\\,\\mathrm{N}$과 중력이 같다고 보아 $0$",
+    "$80\\,\\mathrm{N}$",
+    "$60\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "최하점에서 장력은 위, 중력은 아래이므로 중심(위)을 향하는 알짜힘은 $F_{\\text{장력}}-mg$이다. $F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{r}$에서 $F_{\\text{장력}}=20+40=60\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①$F_{\\text{장력}}=\\dfrac{mv^{2}}{r}$만 적고 중력을 빼거나 더하지 않았다. ②중력만 적었다. ③최하점에서 장력과 중력의 방향이 반대이다. 알짜힘은 $F_{\\text{장력}}-mg$이다. ④$F_{\\text{장력}}=mg+\\dfrac{mv^{2}}{r}$에서 항을 두 번 더했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체가 길이 $5\\,\\mathrm{m}$인 실에 매달려 연직면 안에서 원을 그린다. 최하점을 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 지날 때 실의 장력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$F_{\\text{장력}}=\\dfrac{mv^{2}}{r}$만 적고 중력을 빼거나 더하지 않았다.",
+    "중력만 적었다.",
+    "최하점에서 장력과 중력의 방향이 반대이다. 알짜힘은 $F_{\\text{장력}}-mg$이다.",
+    "$F_{\\text{장력}}=mg+\\dfrac{mv^{2}}{r}$에서 항을 두 번 더했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

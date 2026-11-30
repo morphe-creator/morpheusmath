@@ -21,6 +21,18 @@ void main() {
     });
   });
 
+  group('numericAnswersEqual 등식 전체 검증', () {
+    test('오른쪽 일부만 정답과 같은 잘못된 식은 정답이 아니다', () {
+      expect(numericAnswersEqual('0', 'x-225-10-4=0'), isFalse);
+      expect(numericAnswersEqual('0', '알수없는식=0'), isFalse);
+    });
+
+    test('양변 계산이 실제로 같은 산술 등식은 허용한다', () {
+      expect(numericAnswersEqual('0', '1-1=0'), isTrue);
+      expect(numericAnswersEqual('3', '1+2=3'), isTrue);
+    });
+  });
+
   group('numericAnswersEqual 대분수·쉼표·기약', () {
     test('공백을 지운 대분수와 가분수는 다르다', () {
       expect(numericAnswersEqual('6 2/3', '62/3'), isFalse);
@@ -35,14 +47,8 @@ void main() {
 
     test('대분수로 요구하면 가분수는 오답', () {
       const fmt = NumericAnswerFormat(requireMixed: true);
-      expect(
-        numericAnswersEqual('11 2/3', '11 2/3', format: fmt),
-        isTrue,
-      );
-      expect(
-        numericAnswersEqual('11 2/3', '35/3', format: fmt),
-        isFalse,
-      );
+      expect(numericAnswersEqual('11 2/3', '11 2/3', format: fmt), isTrue);
+      expect(numericAnswersEqual('11 2/3', '35/3', format: fmt), isFalse);
     });
 
     test('기약분수 요구하면 약분하지 않은 답은 오답', () {
@@ -71,9 +77,7 @@ void main() {
         '3/4 ÷ 1/6을 계산하여 기약분수로 나타내세요.',
       );
       expect(reduced?.requireReduced, isTrue);
-      final process = numericAnswerFormatFromQuestion(
-        '약분하기 전 분자는 얼마인가요?',
-      );
+      final process = numericAnswerFormatFromQuestion('약분하기 전 분자는 얼마인가요?');
       expect(process, isNull);
     });
   });

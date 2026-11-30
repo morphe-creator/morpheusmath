@@ -4,6 +4,7 @@ import 'package:morpheusmath/features/science/data/physics_curriculum_practice.d
 import 'package:morpheusmath/features/science/data/physics_forest.dart';
 import 'package:morpheusmath/features/science/data/force_kinds_pages.dart';
 import 'package:morpheusmath/features/science/data/force_kinds_practice.dart';
+import 'package:morpheusmath/features/science/data/mech_energy/mech_energy_catalog.dart';
 import 'package:morpheusmath/features/science/data/science_memory_packs.dart';
 import 'package:morpheusmath/features/science/data/science_subject_pages.dart';
 import 'package:morpheusmath/features/science/data/science_high1_json.dart';
@@ -22,6 +23,15 @@ void main() {
     expect(ids.toSet().length, ids.length);
 
     for (final level in levels.where((level) => level.playable && !level.isLab)) {
+      // 역학과 에너지(P-EY-*)는 자체 카탈로그로 연결된다(physics_ey_theory_structure_test).
+      if (MechEnergyCatalog.isEyLevel(level.id)) {
+        expect(
+            MechEnergyCatalog.unitFor(level.id) ??
+                MechEnergyCatalog.mockFor(level.id),
+            isNotNull,
+            reason: level.id);
+        continue;
+      }
       final topicId = PhysicsForest.topicIdOf(level.id);
       final pages = PhysicsCurriculumPages.forTopic(topicId);
       expect(pages, isNotEmpty, reason: '${level.id} has no concept pages');

@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "용수철 진자의 주기를 늘리는 방법으로 옳은 것은?",
+  "options": [
+    "진폭을 크게 한다",
+    "용수철 상수가 더 큰 용수철로 바꾼다",
+    "물체를 더 세게 당겼다 놓는다",
+    "진폭을 작게 한다",
+    "물체의 질량을 늘린다"
+  ],
+  "answer": "⑤",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{m}{k}}$이므로 질량이 클수록, 용수철 상수가 작을수록 주기가 길다. 진폭과는 관계없다.",
+  "distractor_reasons": "①주기는 진폭과 관계없다. ②주기가 짧아진다. ③진폭만 커진다. ④주기는 진폭과 관계없다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 진자의 주기를 늘리는 방법으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "주기는 진폭과 관계없다.",
+    "주기가 짧아진다.",
+    "진폭만 커진다.",
+    "주기는 진폭과 관계없다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

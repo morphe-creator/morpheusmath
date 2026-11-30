@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$과 $4\\,\\mathrm{kg}$인 물체를 같은 속력 $20\\,\\mathrm{m\\,s^{-1}}$, 같은 각 $30^{\\circ}$로 지면에서 던졌다. 최고점 높이의 비(작은 질량 : 큰 질량)는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$1:1$",
+    "$1:2$",
+    "$2:1$",
+    "$1:4$",
+    "$4:1$"
+  ],
+  "answer": "①",
+  "solution": "최고점 높이 $H=\\dfrac{(v_{0}\\sin\\theta)^{2}}{2g}$는 질량과 무관하다. 두 물체 모두 $H=5\\,\\mathrm{m}$이므로 비는 $1:1$이다.",
+  "distractor_reasons": "②높이가 질량에 비례한다고 보았다. ③높이가 질량에 반비례한다고 보았다. ④운동 에너지의 비를 높이의 비로 보았다. ⑤운동 에너지 비의 역을 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$과 $4\\,\\mathrm{kg}$인 물체를 같은 속력 $20\\,\\mathrm{m\\,s^{-1}}$, 같은 각 $30^{\\circ}$로 지면에서 던졌다. 최고점 높이의 비(작은 질량 : 큰 질량)는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "높이가 질량에 비례한다고 보았다.",
+    "높이가 질량에 반비례한다고 보았다.",
+    "운동 에너지의 비를 높이의 비로 보았다.",
+    "운동 에너지 비의 역을 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

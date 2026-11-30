@@ -1,0 +1,71 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "그림은 열기관 속 이상 기체가 A → B(압력이 일정한 팽창) → C(단열 팽창) → D(압력이 일정한 압축) → A(단열 압축)로 순환하는 압력-부피 그래프와, 과정별로 기체가 주고받은 열을 나타낸 표이다. A → B에서 흡수한 열은 $500\\,\\mathrm{J}$, C → D에서 방출한 열은 $300\\,\\mathrm{J}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 열기관의 열효율은 $0.4$이다.\nㄴ. 한 번 순환하는 동안 기체가 한 알짜 일은 $200\\,\\mathrm{J}$이다.\nㄷ. B → C 과정에서 기체의 온도는 올라간다.",
+  "options": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "③",
+  "solution": "단열 과정은 열 출입이 없으므로 흡수한 열은 $500\\,\\mathrm{J}$, 방출한 열은 $300\\,\\mathrm{J}$뿐이다. 한 번 순환하면 처음 상태로 돌아와 $\\Delta U=0$이므로 $W=500-300=200\\,\\mathrm{J}$(ㄴ), $e=\\dfrac{200}{500}=0.4$(ㄱ)이다. ㄷ. B → C는 단열 팽창이라 외부에 일을 한 만큼 내부 에너지가 줄어 온도가 내려간다.",
+  "distractor_reasons": "①ㄴ도 옳다. 한 번 순환하면 $\\Delta U=0$이므로 $W=500-300$이다. ②ㄱ도 옳다. $e=\\dfrac{200}{500}$이다. ④단열 팽창에서는 온도가 내려간다. ⑤ㄷ은 옳지 않다. 단열 팽창하면 내부 에너지가 줄어든다.",
+  "kind": "선택",
+  "resource_id": "P-T14",
+  "function_domain": "",
+  "given_conditions": "그림은 열기관 속 이상 기체가 A → B(압력이 일정한 팽창) → C(단열 팽창) → D(압력이 일정한 압축) → A(단열 압축)로 순환하는 압력-부피 그래프와, 과정별로 기체가 주고받은 열을 나타낸 표이다. A → B에서 흡수한 열은 $500\\,\\mathrm{J}$, C → D에서 방출한 열은 $300\\,\\mathrm{J}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 열기관의 열효율은 $0.4$이다.\\nㄴ. 한 번 순환하는 동안 기체가 한 알짜 일은 $200\\,\\mathrm{J}$이다.\\nㄷ. B → C 과정에서 기체의 온도는 올라간다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 한 번 순환하면 $\\Delta U=0$이므로 $W=500-300$이다.",
+    "ㄱ도 옳다. $e=\\dfrac{200}{500}$이다.",
+    "단열 팽창에서는 온도가 내려간다.",
+    "ㄷ은 옳지 않다. 단열 팽창하면 내부 에너지가 줄어든다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "QH": 500,
+      "QL": 300
+    },
+    "params": {
+      "QH": 500,
+      "QL": 300
+    },
+    "answer_rule": "W=QH-QL"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T14.png",
+      "alt_text": "순환 과정과 과정별 열",
+      "caption": "A → B 압력 일정 팽창(흡수 500 J) → C 단열 팽창 → D 압력 일정 압축(방출 300 J) → A 단열 압축.",
+      "sha256": "a72ba300b38913cbd44f599fab037fa5240abc6cfb2b7606a4a674ac42a65bd7",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T14.png",
+      "description": "A → B 압력 일정 팽창(흡수 500 J) → C 단열 팽창 → D 압력 일정 압축(방출 300 J) → A 단열 압축.",
+      "given_conditions": "순환 과정과 과정별 열",
+      "construction_only": {},
+      "sha256": "a72ba300b38913cbd44f599fab037fa5240abc6cfb2b7606a4a674ac42a65bd7",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -16,8 +16,9 @@ import 'package:morpheusmath/features/korean/presentation/korean_child_dialog.da
 import 'package:morpheusmath/features/korean/presentation/korean_vocabulary_paper.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
+import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 
-/// 본관 영어 「복합작문」 단계 목록. 학습지 테마.
+/// 본관 영어 「실전영작훈련」 단계 목록. 학습지 테마.
 class ComboWritingMapScreen extends ConsumerStatefulWidget {
   const ComboWritingMapScreen({super.key, this.levels = comboWritingLevels});
 
@@ -54,19 +55,22 @@ class _ComboWritingMapScreenState extends ConsumerState<ComboWritingMapScreen> {
       return;
     }
     if (plan.cost > 0) {
-      final wallet = ref.read(gamificationRepositoryProvider);
-      if (wallet.blueStars < plan.cost) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(const SnackBar(content: Text('하늘별이 부족해요.')));
+      if (!await WalletStarGate.ensureEnough(
+        context: context,
+        ref: ref,
+        kind: StarKind.blue,
+        needed: plan.cost,
+      )) {
         return;
       }
+      if (!mounted) return;
+      final wallet = ref.read(gamificationRepositoryProvider);
       _opening = true;
       final ok = await wallet.spendStars(
         StarKind.blue,
         plan.cost,
         category: StarLedgerCategory.enGrammar,
-        labelKo: '복합작문 ${level.number}단계',
+        labelKo: '실전영작훈련 ${level.number}단계',
         contentId: level.id,
       );
       _opening = false;
@@ -154,7 +158,7 @@ class _ComboWritingMapScreenState extends ConsumerState<ComboWritingMapScreen> {
               icon: const Icon(Icons.arrow_back),
             ),
             title: const Text(
-              '복합작문',
+              '실전영작훈련',
               style: TextStyle(
                 color: SocialStudyChrome.ink,
                 fontWeight: FontWeight.w800,

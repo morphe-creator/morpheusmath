@@ -1,0 +1,20 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "같은 위상으로 소리를 내는 두 스피커 앞에서 걸어가며 들으면, 위치에 따라 소리가 크게 들리는 곳과 작게 들리는 곳이 번갈아 나타난다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "위치에 따라 경로 차가 달라지므로 보강 간섭과 상쇄 간섭이 일어나는 곳이 번갈아 나타난다.",
+  "distractor_reasons": "어디서나 같은 크기로 들린다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 소리를 내는 두 스피커 앞에서 걸어가며 들으면, 위치에 따라 소리가 크게 들리는 곳과 작게 들리는 곳이 번갈아 나타난다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

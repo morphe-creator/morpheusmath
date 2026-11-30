@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "기체가 단열 팽창하면서 외부에 $150\\,\\mathrm{J}$의 일을 하였다. 내부 에너지 변화량은?",
+  "options": [
+    "$150\\,\\mathrm{J}$ 감소",
+    "$150\\,\\mathrm{J}$ 증가",
+    "$0\\,\\mathrm{J}$",
+    "$300\\,\\mathrm{J}$ 감소",
+    "$75\\,\\mathrm{J}$ 감소"
+  ],
+  "answer": "①",
+  "solution": "$Q=0$이므로 $\\Delta U=-W=-150\\,\\mathrm{J}$이다. 내부 에너지가 $150\\,\\mathrm{J}$ 감소하고 온도가 내려간다.",
+  "distractor_reasons": "②부호를 반대로 적었다. ③단열이면 내부 에너지가 변하지 않는다고 보았다. ④두 배로 계산하였다. ⑤반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기체가 단열 팽창하면서 외부에 $150\\,\\mathrm{J}$의 일을 하였다. 내부 에너지 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부호를 반대로 적었다.",
+    "단열이면 내부 에너지가 변하지 않는다고 보았다.",
+    "두 배로 계산하였다.",
+    "반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

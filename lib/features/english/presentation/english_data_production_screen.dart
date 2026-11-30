@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/ai_request_runner.dart';
+import 'package:morpheusmath/core/services/passage_typo_fix.dart';
+import 'package:morpheusmath/features/english/domain/sentence_db.dart';
 import 'package:morpheusmath/core/services/cloud_ai_error_dialog.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/passage_ai_extraction_service.dart';
@@ -40,6 +42,8 @@ class _EnglishDataProductionScreenState
   final TextEditingController _contentCtrl = TextEditingController();
   bool _isSaving = false;
   bool _isAiExtracting = false;
+  /// AI 지문 추출 때 자동 교정한 명백한 오타 기록 (저장 시 aiProblemBanks['typo_fixes']).
+  List<PassageTypoFix> _typoFixes = [];
   String? _extractionAnswer;
   String? _extractionExplanation;
 
@@ -50,6 +54,7 @@ class _EnglishDataProductionScreenState
   void _clearExtractionSolution() {
     _extractionAnswer = null;
     _extractionExplanation = null;
+    _typoFixes = [];
   }
 
   void _applyExtractionSolution(PassageAiExtractionResult extracted) {
@@ -95,12 +100,24 @@ class _EnglishDataProductionScreenState
 
     try {
       final repo = ref.read(englishPassageRepositoryProvider);
-      final passage = await repo.savePassage(
+      var passage = await repo.savePassage(
         text: text,
         title: title.isNotEmpty ? title : null,
         extractionAnswer: _extractionAnswer,
         extractionExplanation: _extractionExplanation,
       );
+      // 자동 교정 기록을 지문에 남긴다 (기존 aiProblemBanks는 그대로 유지).
+      if (_typoFixes.isNotEmpty) {
+        try {
+          final banks = Map<String, dynamic>.from(passage.aiProblemBanks ?? const {});
+          banks[SentenceDb.typoFixesKey] = _typoFixes.map((e) => e.toJson()).toList();
+          final withFixes = passage.copyWith(aiProblemBanks: banks);
+          await repo.updatePassage(withFixes);
+          passage = withFixes;
+        } catch (_) {
+          // 기록 저장 실패는 지문 저장 자체를 막지 않는다.
+        }
+      }
 
       if (!mounted) return;
 
@@ -215,6 +232,13 @@ class _EnglishDataProductionScreenState
     }
 
     _contentCtrl.text = result.combinedText;
+    if (extracted != null && extracted.typoFixes.isNotEmpty) {
+      _typoFixes = shouldAppend
+          ? [..._typoFixes, ...extracted.typoFixes]
+          : List<PassageTypoFix>.from(extracted.typoFixes);
+    } else if (!shouldAppend) {
+      _typoFixes = [];
+    }
     if (!shouldAppend) {
       if (extracted != null) {
         _applyExtractionSolution(extracted);
@@ -240,12 +264,15 @@ class _EnglishDataProductionScreenState
         ? ' 최대 ${PassageAppendUtils.maxSentences}문장만 남겼습니다.'
         : '';
     final starNote = result.starCost > 0 ? ' 노랑 별 ${result.starCost}개 사용.' : '';
+    final typoNote = (extracted != null && extracted.typoFixes.isNotEmpty)
+        ? ' 오타 ${extracted.typoFixes.length}곳 자동 교정: ${PassageTypoFixUtils.summary(extracted.typoFixes)}.'
+        : '';
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(
           shouldAppend
-              ? '이어붙이기 ${result.addedCount}문장 · 총 ${result.totalCount}문장.$starNote$capNote 확인 후 저장하세요.'
-              : '${replaceSuccessMessage ?? '인식이 완료되었습니다.'}$capNote 내용을 확인 후 저장하세요.',
+              ? '이어붙이기 ${result.addedCount}문장 · 총 ${result.totalCount}문장.$starNote$capNote$typoNote 확인 후 저장하세요.'
+              : '${replaceSuccessMessage ?? '인식이 완료되었습니다.'}$capNote$typoNote 내용을 확인 후 저장하세요.',
         ),
       ),
     );

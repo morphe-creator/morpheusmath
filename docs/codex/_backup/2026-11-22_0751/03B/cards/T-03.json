@@ -1,0 +1,50 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "등속 원운동과 진자의 운동을 비교한 것으로 옳은 것은?",
+  "options": [
+    "등속 원운동은 속력이 일정하고, 진자에서는 복원력 때문에 속력이 변한다",
+    "둘 다 속력이 일정하다",
+    "둘 다 가속도가 $0$이다",
+    "진자에서는 구심 가속도가 없다",
+    "둘 다 장력이 복원력이다"
+  ],
+  "answer": "①",
+  "solution": "앞 단원의 등속 원운동은 접선 방향 알짜힘이 $0$이라 속력이 일정하다. 진자에서는 중력의 접선 성분이 복원력으로 작용하여 속력이 변한다. 반지름 방향의 알짜힘은 그 순간의 $\\dfrac{mv^{2}}{L}$이다.",
+  "distractor_reasons": "②진자에는 접선 방향 알짜힘이 있다. ③둘 다 속도의 방향이 바뀌고, 진자에서는 속력도 변한다. ④추는 호를 따라가므로 반지름 방향의 가속도 $\\dfrac{v^{2}}{L}$도 있다. 다만 $v$가 위치에 따라 변한다. ⑤복원력은 중력의 접선 성분이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등속 원운동과 진자의 운동을 비교한 것으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진자에는 접선 방향 알짜힘이 있다.",
+    "둘 다 속도의 방향이 바뀌고, 진자에서는 속력도 변한다.",
+    "추는 호를 따라가므로 반지름 방향의 가속도 $\\dfrac{v^{2}}{L}$도 있다. 다만 $v$가 위치에 따라 변한다.",
+    "복원력은 중력의 접선 성분이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "compare": "UCM vs pendulum"
+    },
+    "params": {
+      "compare": "UCM vs pendulum"
+    },
+    "answer_rule": "pendulum speed changes due to tangential mg sinθ"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

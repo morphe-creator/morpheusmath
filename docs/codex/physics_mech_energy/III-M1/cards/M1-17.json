@@ -1,0 +1,45 @@
+{
+  "id": "M1-17",
+  "printed_label": "17",
+  "goal": "줄의 기본 진동수",
+  "stem": "길이가 $0.5\\,\\mathrm{m}$이고 양 끝이 고정된 줄에서 파동의 속력이 $200\\,\\mathrm{m/s}$이다. 이 줄의 기본 진동수는?",
+  "options": [
+    "$400\\,\\mathrm{Hz}$",
+    "$100\\,\\mathrm{Hz}$",
+    "$200\\,\\mathrm{Hz}$",
+    "$600\\,\\mathrm{Hz}$",
+    "$800\\,\\mathrm{Hz}$"
+  ],
+  "answer": "③",
+  "solution": "기본 진동에서 $\\lambda=2l=1\\,\\mathrm{m}$이므로 $f=\\dfrac{v}{\\lambda}=200\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①파장을 줄 길이로 보았다. ②한쪽 닫힌 관의 식을 썼다. ④세 번째 정상파의 진동수이다. ⑤네 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이가 $0.5\\,\\mathrm{m}$이고 양 끝이 고정된 줄에서 파동의 속력이 $200\\,\\mathrm{m/s}$이다. 이 줄의 기본 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "파장을 줄 길이로 보았다.",
+    "한쪽 닫힌 관의 식을 썼다.",
+    "세 번째 정상파의 진동수이다.",
+    "네 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "16"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "같은 실과 같은 각으로 왕복할 때, 장력이 가장 큰 위치와 그 까닭으로 옳은 것은?",
+  "options": [
+    "양 끝, 높이가 가장 크기 때문이다",
+    "모든 위치에서 같고, 무게와 같기 때문이다",
+    "최하점, 복원력이 가장 크기 때문이다",
+    "최하점, 속력이 가장 크고 중력이 장력과 반대로 놓이기 때문이다",
+    "양 끝, 복원력이 가장 크기 때문이다"
+  ],
+  "answer": "④",
+  "solution": "$F_{\\text{장력}}=\\dfrac{mv^{2}}{L}+mg\\cos\\theta$ 꼴로 보면, 최하점에서 $v$가 가장 크고 $\\cos\\theta=1$이다. 그래서 장력이 가장 크다.",
+  "distractor_reasons": "①양 끝에서 속력은 $0$이고 장력은 $mg\\cos\\theta$로 작다. ②장력은 위치마다 다르다. ③최하점에서 복원력은 $0$이다. 장력과 복원력을 구별해야 한다. ⑤복원력은 양 끝에서 더 클 수 있으나, 장력의 최댓값은 최하점이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 실과 같은 각으로 왕복할 때, 장력이 가장 큰 위치와 그 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "양 끝에서 속력은 $0$이고 장력은 $mg\\cos\\theta$로 작다.",
+    "장력은 위치마다 다르다.",
+    "최하점에서 복원력은 $0$이다. 장력과 복원력을 구별해야 한다.",
+    "복원력은 양 끝에서 더 클 수 있으나, 장력의 최댓값은 최하점이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "where": "bottom"
+    },
+    "params": {
+      "where": "max F_{\\text{장력}}"
+    },
+    "answer_rule": "max tension at bottom"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

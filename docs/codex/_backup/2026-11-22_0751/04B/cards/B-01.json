@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "원 궤도를 도는 위성에 작용하는 알짜힘의 방향으로 옳은 것은?",
+  "options": [
+    "속도의 방향과 같다",
+    "속도와 반대 방향이다",
+    "궤도의 바깥을 향한다",
+    "알짜힘은 $0$이다",
+    "그 순간 행성의 중심을 향한다"
+  ],
+  "answer": "⑤",
+  "solution": "만유인력은 행성 중심을 향하고, 이 힘이 곧 알짜힘이다. 속력은 일정해도 속도의 방향이 바뀐다.",
+  "distractor_reasons": "①속도는 접선 방향이고, 알짜힘(만유인력)은 중심을 향한다. ②만유인력은 속도를 늦추는 힘이 아니라 방향을 바꾸는 힘이다. ③만유인력은 서로를 향하므로 중심을 향한다. ④속도의 방향이 바뀌므로 가속도가 있고, 알짜힘도 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "원 궤도를 도는 위성에 작용하는 알짜힘의 방향으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속도는 접선 방향이고, 알짜힘(만유인력)은 중심을 향한다.",
+    "만유인력은 속도를 늦추는 힘이 아니라 방향을 바꾸는 힘이다.",
+    "만유인력은 서로를 향하므로 중심을 향한다.",
+    "속도의 방향이 바뀌므로 가속도가 있고, 알짜힘도 있다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

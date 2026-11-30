@@ -1,0 +1,50 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "지구의 반대편 일부 지역에서는 P파는 관측되지만 S파는 관측되지 않는다. 이 사실로 알 수 있는 것으로 가장 적절한 것은?",
+  "options": [
+    "지구 내부에 액체 상태인 층(외핵)이 있다",
+    "지구 내부는 모두 고체이다",
+    "S파가 P파보다 빠르다",
+    "P파는 횡파이다",
+    "지진파는 진공을 지난다"
+  ],
+  "answer": "①",
+  "solution": "횡파인 S파는 고체에서만 전달된다. S파가 지나지 못하는 영역이 있으므로 액체 상태인 외핵이 있음을 알 수 있다.",
+  "distractor_reasons": "②그러면 S파도 지나야 한다. ③P파가 더 빠르다. ④P파는 종파이다. ⑤지구 내부 물질을 지난다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지구의 반대편 일부 지역에서는 P파는 관측되지만 S파는 관측되지 않는다. 이 사실로 알 수 있는 것으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그러면 S파도 지나야 한다.",
+    "P파가 더 빠르다.",
+    "P파는 종파이다.",
+    "지구 내부 물질을 지난다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "shadow"
+    },
+    "params": {
+      "case": "shadow"
+    },
+    "answer_rule": "liquid outer core"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

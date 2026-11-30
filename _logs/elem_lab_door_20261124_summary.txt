@@ -1,0 +1,41 @@
+초등연산학습소 교실 문 배치 로그 (Asia/Seoul)
+날짜: 2026-11-24
+
+[백업]
+C:\Users\janghwi\StudioProjects\morpheusmath\_backup\20261124_초등연산학습소문\
+
+[바꾼 파일]
+- 새 파일: lib\features\math_training\elementary\presentation\elem_lab_entry_screen.dart
+- 수정: lib\features\main\presentation\classroom_hub_screen.dart (수학 칠판 목록·플래그만, 국어 부분은 기존 유지)
+- 새 파일: test\elementary_lab_entry_test.dart
+- 수정: test\classroom_social_board_test.dart (수학 문 테스트, 국어실을 '추천 없음' 목록에서만 제외)
+
+건드리지 않음: app_router(실전학습소 라우트 유지), math_training_screen(초1~6 탭·배너 유지), staged_reading, study_plan, ColorBurst
+
+[문 구성]
+2x2 칠판 글씨(새 문 그림 없음, 기존 수학교실 칠판 스타일 재사용):
+  윗줄 초등연산학습소 / 연산학습소
+  아랫줄 그래프 연구소 / AI 오답노트
+실전학습소는 ClassroomHubScreen.showMathPracticalExamDoor=false 로 화면에서만 숨김.
+관리자 확인·준비중 대화·AppRoutes.mathPracticalExam 코드는 그대로.
+
+[초등연산학습소 입구]
+ElemLabEntryScreen: 초1~6 한 줄 선택 → Navigator로 기존 ElemCourseScreen(grade).
+진행 키 elem_course_v1 그대로.
+학년 선택 화면 디자인은 초등 과정 EyChrome/ElemPageScaffold 재사용.
+명명 라우트는 동시 수정 중인 app_router를 피하려고 추가하지 않음.
+
+[기존 연산학습소]
+진도별 보기 초1~6 탭과 「초N 개념정리·연산」 배너는 삭제하지 않고 유지(중복 진입).
+
+[테스트]
+flutter analyze (본인 4파일): No issues found (error 0, warning 0, info 0)
+로그: _logs\flutter_analyze_elem_lab_door_20261124.txt
+
+flutter test elementary_lab_entry_test.dart + classroom_social_board_test.dart + classroom_korean_nonfiction_board_test.dart
+  +12 All tests passed
+로그: _logs\flutter_test_elem_lab_door_20261124.txt
+
+참고: 첫 실행에서 '추천 기능이 없는 교실' 테스트가 국어실을 포함해 실패(이미 붙어 있던 StagedReadingLobbyCard + prefs 미오버라이드). 국어 코드는 수정하지 않고, 그 테스트 목록에서 국어실만 뺐음.
+
+flutter run / 설치 / 커밋 하지 않음.

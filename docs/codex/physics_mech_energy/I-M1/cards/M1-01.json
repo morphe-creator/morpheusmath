@@ -1,0 +1,45 @@
+{
+  "id": "M1-01",
+  "printed_label": "1",
+  "goal": "같은 직선 위에서 힘의 합력",
+  "stem": "같은 방향으로 크기 $7\\,\\mathrm{N}$과 $3\\,\\mathrm{N}$인 두 힘이 한 물체에 작용할 때, 합력의 크기는?",
+  "options": [
+    "$4\\,\\mathrm{N}$",
+    "$21\\,\\mathrm{N}$",
+    "$7\\,\\mathrm{N}$",
+    "$3\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "같은 직선 위의 같은 방향 힘은 크기를 더한다. 합력의 크기는 $7+3=10\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①같은 방향이면 더한다. $4\\,\\mathrm{N}$은 반대 방향일 때의 합력이다. ②두 힘을 곱하였다. ③한 힘만 남겼다. ④두 힘의 차를 같은 방향에 적용하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 방향으로 크기 $7\\,\\mathrm{N}$과 $3\\,\\mathrm{N}$인 두 힘이 한 물체에 작용할 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 방향이면 더한다. $4\\,\\mathrm{N}$은 반대 방향일 때의 합력이다.",
+    "두 힘을 곱하였다.",
+    "한 힘만 남겼다.",
+    "두 힘의 차를 같은 방향에 적용하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "01A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -10,6 +10,7 @@ import 'package:morpheusmath/features/counsel/data/counsel_form_inventory.dart';
 import 'package:morpheusmath/features/counsel/domain/counsel_character.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
+import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 
 class CounselDeskScreen extends ConsumerWidget {
   const CounselDeskScreen({super.key});
@@ -79,14 +80,18 @@ class CounselDeskScreen extends ConsumerWidget {
     final stars = ref.read(gamificationRepositoryProvider);
     if (stars.redStars < StarEconomy.counselFormOmniCost) {
       if (!context.mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('만능별이 부족합니다. 상점에서 충전하세요.')),
+      final filled = await WalletStarGate.ensureEnough(
+        context: context,
+        ref: ref,
+        kind: StarKind.red,
+        needed: StarEconomy.counselFormOmniCost,
       );
-      return;
+      if (!filled || !context.mounted) return;
     }
+    final starsReady = ref.read(gamificationRepositoryProvider);
     final ok = await ref
         .read(counselFormInventoryProvider)
-        .buyOneWithOmni(stars);
+        .buyOneWithOmni(starsReady);
     ref.invalidate(gamificationRepositoryProvider);
     ref.invalidate(counselFormInventoryProvider);
     if (!context.mounted) return;

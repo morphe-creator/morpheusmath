@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "$60\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$과 $30\\,^{\\circ}\\mathrm{C}$의 물 $2\\,\\mathrm{kg}$을 섞었다. 열평형 온도는? (외부와의 열 출입은 무시한다.)",
+  "options": [
+    "$40\\,^{\\circ}\\mathrm{C}$",
+    "$45\\,^{\\circ}\\mathrm{C}$",
+    "$50\\,^{\\circ}\\mathrm{C}$",
+    "$35\\,^{\\circ}\\mathrm{C}$",
+    "$30\\,^{\\circ}\\mathrm{C}$"
+  ],
+  "answer": "①",
+  "solution": "$1\\times c\\times(60-T)=2\\times c\\times(T-30)$에서 $60-T=2T-60$, $T=40\\,^{\\circ}\\mathrm{C}$이다. 질량이 큰 쪽의 처음 온도에 더 가까워진다.",
+  "distractor_reasons": "②질량을 고려하지 않고 두 온도의 가운데 값을 구하였다. ③질량이 큰 쪽과 작은 쪽을 바꾸어 계산하였다. ④질량 비를 제곱하여 계산하였다. ⑤차가운 물의 온도가 변하지 않는다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$60\\,^{\\circ}\\mathrm{C}$의 물 $1\\,\\mathrm{kg}$과 $30\\,^{\\circ}\\mathrm{C}$의 물 $2\\,\\mathrm{kg}$을 섞었다. 열평형 온도는? (외부와의 열 출입은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량을 고려하지 않고 두 온도의 가운데 값을 구하였다.",
+    "질량이 큰 쪽과 작은 쪽을 바꾸어 계산하였다.",
+    "질량 비를 제곱하여 계산하였다.",
+    "차가운 물의 온도가 변하지 않는다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

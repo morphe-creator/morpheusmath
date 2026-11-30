@@ -1,0 +1,46 @@
+{
+  "id": "M2-18",
+  "printed_label": "18",
+  "goal": "상태 변화와 엔트로피",
+  "stem": "$0\\,^{\\circ}\\mathrm{C}$($273\\,\\mathrm{K}$)의 얼음 $0.273\\,\\mathrm{kg}$이 모두 녹을 때 얼음의 엔트로피 변화량은? (융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$, 녹는 동안 온도는 일정하다.)",
+  "options": [
+    "$336\\,\\mathrm{J/K}$",
+    "$-336\\,\\mathrm{J/K}$",
+    "$0\\,\\mathrm{J/K}$",
+    "$9.173\\times 10^{4}\\,\\mathrm{J/K}$",
+    "$672\\,\\mathrm{J/K}$"
+  ],
+  "answer": "①",
+  "solution": "$\\Delta S=\\dfrac{Q}{T}=\\dfrac{mL}{T}=\\dfrac{9.173\\times 10^{4}}{273}= 336\\,\\mathrm{J/K}$로 증가한다.",
+  "distractor_reasons": "②열을 방출한다고 보았다. ③온도가 일정하면 엔트로피도 일정하다고 보았다. ④절대 온도로 나누지 않았다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$0\\,^{\\circ}\\mathrm{C}$($273\\,\\mathrm{K}$)의 얼음 $0.273\\,\\mathrm{kg}$이 모두 녹을 때 얼음의 엔트로피 변화량은? (융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$, 녹는 동안 온도는 일정하다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "열을 방출한다고 보았다.",
+    "온도가 일정하면 엔트로피도 일정하다고 보았다.",
+    "절대 온도로 나누지 않았다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "11",
+    "08A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

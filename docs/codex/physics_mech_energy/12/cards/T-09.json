@@ -1,0 +1,52 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "용수철 상수 $100\\,\\mathrm{N/m}$인 용수철 진자를 평형 위치에서 $0.2\\,\\mathrm{m}$ 당겼다 놓았다. 평형 위치를 지날 때 물체의 운동 에너지는? (마찰은 무시한다.)",
+  "options": [
+    "$4\\,\\mathrm{J}$",
+    "$10\\,\\mathrm{J}$",
+    "$0$",
+    "$2\\,\\mathrm{J}$",
+    "$1\\,\\mathrm{J}$"
+  ],
+  "answer": "④",
+  "solution": "처음 탄성 퍼텐셜 에너지 $\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 100\\times 0.2^{2}=2\\,\\mathrm{J}$가 평형 위치에서 모두 운동 에너지로 바뀐다.",
+  "distractor_reasons": "①$\\dfrac{1}{2}$을 빠뜨렸다. ②진폭을 제곱하지 않았다. ③평형 위치에서는 운동 에너지가 0이라고 보았다. ⑤반으로 한 번 더 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 상수 $100\\,\\mathrm{N/m}$인 용수철 진자를 평형 위치에서 $0.2\\,\\mathrm{m}$ 당겼다 놓았다. 평형 위치를 지날 때 물체의 운동 에너지는? (마찰은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$\\dfrac{1}{2}$을 빠뜨렸다.",
+    "진폭을 제곱하지 않았다.",
+    "평형 위치에서는 운동 에너지가 0이라고 보았다.",
+    "반으로 한 번 더 나누었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "k": 100,
+      "A": 0.2
+    },
+    "params": {
+      "k": 100,
+      "A": 0.2
+    },
+    "answer_rule": "Ek=kA^2/2"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

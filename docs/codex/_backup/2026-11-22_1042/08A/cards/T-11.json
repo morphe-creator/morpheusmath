@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "자동차 엔진의 냉각수로 물을 쓰는 까닭으로 가장 적절한 것은?",
+  "options": [
+    "물은 비열이 커서 온도가 조금 오르는 동안 많은 열을 흡수하기 때문이다",
+    "물은 비열이 작아 빨리 뜨거워지기 때문이다",
+    "물은 열전도율이 매우 작기 때문이다",
+    "물은 어떤 온도에서도 끓지 않기 때문이다",
+    "물은 열을 흡수하지 않기 때문이다"
+  ],
+  "answer": "①",
+  "solution": "$Q=mc\\Delta T$에서 비열 $c$가 크면 같은 온도 변화 동안 흡수하는 열이 크다. 물은 비열이 커서 엔진의 열을 많이 흡수할 수 있다.",
+  "distractor_reasons": "②물의 비열은 크다. 냉각에는 비열이 큰 물질이 유리하다. ③열전도율이 작으면 엔진의 열을 잘 받아들이지 못한다. ④물은 끓는점에서 끓는다. ⑤냉각수는 엔진의 열을 흡수한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "자동차 엔진의 냉각수로 물을 쓰는 까닭으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "물의 비열은 크다. 냉각에는 비열이 큰 물질이 유리하다.",
+    "열전도율이 작으면 엔진의 열을 잘 받아들이지 못한다.",
+    "물은 끓는점에서 끓는다.",
+    "냉각수는 엔진의 열을 흡수한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "coolant"
+    },
+    "params": {
+      "case": "coolant"
+    },
+    "answer_rule": "large c"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

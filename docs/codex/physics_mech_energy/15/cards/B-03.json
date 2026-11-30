@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "같은 위상으로 진동수 $170\\,\\mathrm{Hz}$의 소리를 내는 두 스피커에서 점 P까지의 경로 차가 $4\\,\\mathrm{m}$이다. P에서 일어나는 간섭은? (음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "상쇄 간섭이 일어난다",
+    "간섭이 일어나지 않는다",
+    "보강 간섭이 일어난다",
+    "진동수가 두 배가 된다",
+    "소리가 언제나 들리지 않는다"
+  ],
+  "answer": "③",
+  "solution": "$\\lambda=\\dfrac{340}{170}=2\\,\\mathrm{m}$이므로 경로 차 $4\\,\\mathrm{m}=2\\lambda$이다. 파장의 정수 배이므로 보강 간섭이 일어난다.",
+  "distractor_reasons": "①경로 차가 파장의 정수 배이다. ②두 소리가 만나면 간섭이 일어난다. ④진동수는 그대로이다. ⑤보강되어 크게 들린다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 진동수 $170\\,\\mathrm{Hz}$의 소리를 내는 두 스피커에서 점 P까지의 경로 차가 $4\\,\\mathrm{m}$이다. P에서 일어나는 간섭은? (음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "경로 차가 파장의 정수 배이다.",
+    "두 소리가 만나면 간섭이 일어난다.",
+    "진동수는 그대로이다.",
+    "보강되어 크게 들린다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

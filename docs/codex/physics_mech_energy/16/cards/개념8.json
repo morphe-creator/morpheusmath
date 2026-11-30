@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "공명에 대한 설명으로 옳은 것은?",
+  "options": [
+    "진동수가 다른 두 소리가 겹쳐 진동수가 두 배가 되는 현상이다",
+    "물체에 고유 진동수와 같은 진동수의 진동을 가할 때 진폭이 크게 커지는 현상이다",
+    "소리가 벽에서 반사되어 되돌아오는 현상이다",
+    "음원이 움직일 때 진동수가 다르게 들리는 현상이다",
+    "두 소리가 만나 항상 작아지는 현상이다"
+  ],
+  "answer": "②",
+  "solution": "물체마다 잘 진동하는 고유 진동수가 있고, 같은 진동수로 진동을 가하면 에너지가 잘 전달되어 진폭이 커진다. 악기의 몸통과 공명 상자가 이를 이용한다.",
+  "distractor_reasons": "①진동수는 바뀌지 않는다. ③반사이다. ④도플러 효과이다. ⑤상쇄 간섭이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공명에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동수는 바뀌지 않는다.",
+    "반사이다.",
+    "도플러 효과이다.",
+    "상쇄 간섭이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,46 @@
+{
+  "id": "M2-08",
+  "printed_label": "8",
+  "goal": "현상과 기체 법칙",
+  "stem": "밀봉한 과자 봉지를 높은 산 위로 가져가면 바깥 기압이 낮아진다. 온도가 일정할 때 봉지 속 기체의 부피는?",
+  "options": [
+    "감소한다",
+    "변하지 않는다",
+    "증가한다",
+    "처음에 증가하다가 감소한다",
+    "처음에 감소하다가 증가한다"
+  ],
+  "answer": "③",
+  "solution": "바깥 압력이 낮아지면 봉지 속 기체가 팽창한다(보일 법칙).",
+  "distractor_reasons": "①바깥 압력이 낮아지면 기체는 팽창한다. ②봉지는 바깥 압력에 따라 부피가 변한다. ④압력이 계속 낮아지므로 부피도 계속 늘어난다. ⑤압력이 낮아지는 동안 부피가 줄지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "밀봉한 과자 봉지를 높은 산 위로 가져가면 바깥 기압이 낮아진다. 온도가 일정할 때 봉지 속 기체의 부피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "바깥 압력이 낮아지면 기체는 팽창한다.",
+    "봉지는 바깥 압력에 따라 부피가 변한다.",
+    "압력이 계속 낮아지므로 부피도 계속 늘어난다.",
+    "압력이 낮아지는 동안 부피가 줄지 않는다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08B",
+    "07"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

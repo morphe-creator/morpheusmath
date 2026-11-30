@@ -33,6 +33,7 @@ class EmotionVerbQuizBuilder {
             exampleKo: item.cloze.exampleKo,
             targetLemma: item.lemma,
             vocabMode: vocabMode,
+            pos: item.cloze.agreement.wordClass,
           ),
         )
         .toList();

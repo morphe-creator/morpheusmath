@@ -1,0 +1,45 @@
+{
+  "id": "M1-15",
+  "printed_label": "15",
+  "goal": "상쇄 간섭의 경로 차",
+  "stem": "같은 위상으로 진동수 $340\\,\\mathrm{Hz}$의 소리를 내는 두 스피커가 있다. 상쇄 간섭이 일어나는 가장 작은 경로 차는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$1\\,\\mathrm{m}$",
+    "$0.25\\,\\mathrm{m}$",
+    "$0.5\\,\\mathrm{m}$",
+    "$2\\,\\mathrm{m}$",
+    "$1.5\\,\\mathrm{m}$"
+  ],
+  "answer": "③",
+  "solution": "$\\lambda=\\dfrac{340}{340}=1\\,\\mathrm{m}$이고 가장 작은 상쇄 조건은 $\\dfrac{\\lambda}{2}=0.5\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①보강 간섭 조건이다. ②파장의 4분의 1로 보았다. ④두 파장으로 보았다. ⑤세 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 진동수 $340\\,\\mathrm{Hz}$의 소리를 내는 두 스피커가 있다. 상쇄 간섭이 일어나는 가장 작은 경로 차는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "보강 간섭 조건이다.",
+    "파장의 4분의 1로 보았다.",
+    "두 파장으로 보았다.",
+    "세 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "15"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

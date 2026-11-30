@@ -21,15 +21,19 @@ class EquationSkillTreeSection {
   const EquationSkillTreeSection({
     required this.branch,
     required this.levelIds,
+    this.legacyLevelIdSegments = const [],
   });
 
   final EquationSkillBranch branch;
   final List<String> levelIds;
+
+  /// 줄을 합치기 전 순서. 예전 순서로 열려 있던 칸은 잠그지 않는다.
+  final List<List<String>> legacyLevelIdSegments;
 }
 
 extension EquationSkillBranchL10n on EquationSkillBranch {
   String label(AppLocalizations l10n) => switch (this) {
-        EquationSkillBranch.elementaryBoxAddition => '네모와 덧셈',
+        EquationSkillBranch.elementaryBoxAddition => '네모와 덧셈·뺄셈',
         EquationSkillBranch.elementaryBoxSubtraction => '네모와 뺄셈',
         EquationSkillBranch.elementaryBoxMulDiv => '네모 곱·나눗·혼합',
         EquationSkillBranch.elementaryBoxBridge => '네모와 문자',
@@ -65,14 +69,22 @@ final _elementaryInequalityIds = <String>[
   for (var i = 1; i <= 7; i++) _levelId('E-INEQ', i),
 ];
 
+/// 초등 방정식 탭은 5줄 이하로 둔다. 네모와 덧셈·뺄셈을 한 줄로 합쳤다.
 final elementaryEquationSkillTreeSections = [
   const EquationSkillTreeSection(
     branch: EquationSkillBranch.elementaryBoxAddition,
-    levelIds: ['E-EQ-01', 'E-EQ-10', 'E-EQ-13'],
-  ),
-  const EquationSkillTreeSection(
-    branch: EquationSkillBranch.elementaryBoxSubtraction,
-    levelIds: ['E-EQ-02', 'E-EQ-11', 'E-EQ-14'],
+    levelIds: [
+      'E-EQ-01',
+      'E-EQ-02',
+      'E-EQ-10',
+      'E-EQ-11',
+      'E-EQ-13',
+      'E-EQ-14',
+    ],
+    legacyLevelIdSegments: [
+      ['E-EQ-01', 'E-EQ-10', 'E-EQ-13'],
+      ['E-EQ-02', 'E-EQ-11', 'E-EQ-14'],
+    ],
   ),
   const EquationSkillTreeSection(
     branch: EquationSkillBranch.elementaryBoxMulDiv,
@@ -99,6 +111,15 @@ final elementaryEquationSkillTreeSections = [
     levelIds: _elementaryInequalityIds,
   ),
 ];
+
+/// 초등 「네모와 덧셈·뺄셈」 줄 안 표시 레벨 (1부터). ID는 그대로 둔다.
+int? elementaryBoxAdditionDisplayLevel(String levelId) {
+  final ids = elementaryEquationSkillTreeSections
+      .firstWhere((s) => s.branch == EquationSkillBranch.elementaryBoxAddition)
+      .levelIds;
+  final index = ids.indexOf(levelId);
+  return index < 0 ? null : index + 1;
+}
 
 final equationSkillTreeSections = [
   EquationSkillTreeSection(
@@ -161,31 +182,45 @@ final equationSkillTreeSections = [
   ),
   EquationSkillTreeSection(
     branch: EquationSkillBranch.linearInequality,
-    levelIds: [
-      'M-INEQ-01',
-      'M-INEQ-02',
-      'M-INEQ-03',
-      'M-INEQ-04',
-      'M-INEQ-05',
-      'M-INEQ-06',
-      'M-INEQ-07',
-      'M-INEQ-08',
-      'M-INEQ-09',
-      'M-INEQ-10',
-      'M-INEQ-11',
-      'M-INEQ-12',
-      'M-INEQ-13',
-      'M-INEQ-18', // 절댓값 부등식
-      'M-INEQ-19', // 연립부등식
-      'M-INEQ-14',
-      'M-INEQ-15',
-      'M-INEQ-16',
-      'M-INEQ-17',
-    ],
+    levelIds: middleLinearInequalityLevelIds,
   ),
   EquationSkillTreeSection(
     branch: EquationSkillBranch.quadraticEquation,
-    levelIds: [
+    levelIds: middleQuadraticEquationLevelIds,
+  ),
+];
+
+/// 중등 일차부등식 학습 순서. 개념별·진도별 보기가 함께 쓴다.
+const middleLinearInequalityLevelIds = <String>[
+  'M-INEQ-01',
+  'M-INEQ-02',
+  'M-INEQ-03',
+  'M-INEQ-04',
+  'M-INEQ-05',
+  'M-INEQ-06',
+  'M-INEQ-07',
+  'M-INEQ-08',
+  'M-INEQ-09',
+  'M-INEQ-10',
+  'M-INEQ-11',
+  'M-INEQ-12',
+  'M-INEQ-13',
+  'M-INEQ-18', // 절댓값 부등식
+  'M-INEQ-19', // 연립부등식
+  'M-INEQ-14',
+  'M-INEQ-15',
+  'M-INEQ-16',
+  'M-INEQ-17',
+];
+
+/// 일차부등식 줄 안 표시 레벨 (1부터). 없으면 null.
+int? middleLinearInequalityDisplayLevel(String levelId) {
+  final index = middleLinearInequalityLevelIds.indexOf(levelId);
+  return index < 0 ? null : index + 1;
+}
+
+/// 중등 이차방정식 학습 순서. 개념별·진도별 보기가 함께 쓴다.
+const middleQuadraticEquationLevelIds = <String>[
       'M-QUAD-01',
       'M-QUAD-02',
       'M-QUAD-03',
@@ -213,7 +248,5 @@ final equationSkillTreeSections = [
       'M-QUAD-22',
       'M-QUAD-23',
       'M-QUAD-24',
-      'M-QUAD-25',
-    ],
-  ),
+  'M-QUAD-25',
 ];

@@ -80,6 +80,20 @@ class MathHomeworkCatalog {
     _ => tab.labelKo,
   };
 
+  static const _elementaryExtraLaneTitles = {'심화', '중학 맛보기'};
+
+  static String _elementaryTabGrade(CurriculumProgressTab tab, String laneTitle) {
+    if (_elementaryExtraLaneTitles.contains(laneTitle)) {
+      return elementaryMixedGrade;
+    }
+    return switch (tab.elementaryGrade) {
+      1 || 2 => '초등 1~2학년',
+      3 || 4 => '초등 3~4학년',
+      5 || 6 => '초등 5~6학년',
+      _ => elementaryMixedGrade,
+    };
+  }
+
   static String? _termPrefix(CurriculumProgressTab tab) => switch (tab) {
     CurriculumProgressTab.middle1Term1 ||
     CurriculumProgressTab.middle2Term1 ||
@@ -134,14 +148,17 @@ class MathHomeworkCatalog {
     for (final tab in CurriculumProgressTab.values) {
       final term = _termPrefix(tab);
       for (final lane in CurriculumProgressTree.lanesFor(tab)) {
-        final unit = term == null ? lane.title : '$term · ${lane.title}';
+        final unit = tab.isElementary
+            ? '${tab.labelKo} · ${lane.title}'
+            : term == null
+            ? lane.title
+            : '$term · ${lane.title}';
         for (final l in lane.levels) {
           if (!_usable(l) || !seen.add(l.id)) continue;
           var grade = _tabGrade(tab);
-          if (tab == CurriculumProgressTab.elementary) {
-            grade =
-                _elementaryGrade(curriculumPlacementFor(l.id)) ??
-                elementaryMixedGrade;
+          if (tab.isElementary) {
+            // 초1~초6 탭 → 학년군 갈래. 교육과정 밖 줄(심화·중학 맛보기)은 통합·심화.
+            grade = _elementaryTabGrade(tab, lane.title);
           } else if (tab.gradeBand == GradeBand.high &&
               curriculumPlacementFor(l.id)?.course == '미적분Ⅱ') {
             grade = '미적분Ⅱ';

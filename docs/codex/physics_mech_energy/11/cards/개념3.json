@@ -1,0 +1,20 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "외부에서 일을 하지 않아도 열은 저온의 물체에서 고온의 물체로 저절로 이동할 수 있다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "열은 저절로 고온의 물체에서 저온의 물체로만 이동한다(열역학 제2법칙). 반대로 옮기려면 냉장고처럼 외부에서 일을 해야 한다.",
+  "distractor_reasons": "열이 어느 방향으로든 저절로 이동한다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "외부에서 일을 하지 않아도 열은 저온의 물체에서 고온의 물체로 저절로 이동할 수 있다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

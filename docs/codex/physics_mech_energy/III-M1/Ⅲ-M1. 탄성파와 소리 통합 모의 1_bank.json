@@ -1,0 +1,1790 @@
+{
+  "code": "P-EY-III-M1",
+  "title": "탄성파와 소리 통합 모의 1",
+  "seed_printed": 20261321,
+  "printed_ids": [
+    "M1-01",
+    "M1-02",
+    "M1-03",
+    "M1-04",
+    "M1-05",
+    "M1-06",
+    "M1-07",
+    "M1-08",
+    "M1-09",
+    "M1-10",
+    "M1-11",
+    "M1-12",
+    "M1-13",
+    "M1-14",
+    "M1-15",
+    "M1-16",
+    "M1-17",
+    "M1-18",
+    "M1-19",
+    "M1-20"
+  ],
+  "authoring_bundle_not_student_payload": true,
+  "slots": [
+    {
+      "id": "M1-01",
+      "units": [
+        "12"
+      ],
+      "goal": "변위와 가속도",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "용수철 상수가 $100\\,\\mathrm{N/m}$인 용수철에 질량 $2\\,\\mathrm{kg}$인 물체를 매달아 수평면에서 단진동시킨다. 물체의 변위가 $0.1\\,\\mathrm{m}$일 때 가속도의 크기는? (마찰은 무시한다.)",
+          "correct": "$5\\,\\mathrm{m/s^{2}}$",
+          "wrongs": [
+            {
+              "text": "$10\\,\\mathrm{m/s^{2}}$",
+              "reason": "힘의 크기를 답으로 보았다."
+            },
+            {
+              "text": "$50\\,\\mathrm{m/s^{2}}$",
+              "reason": "변위를 곱하지 않았다."
+            },
+            {
+              "text": "$20\\,\\mathrm{m/s^{2}}$",
+              "reason": "질량으로 나누지 않고 곱하였다."
+            },
+            {
+              "text": "$2.5\\,\\mathrm{m/s^{2}}$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "$a=\\dfrac{k}{m}x=\\dfrac{100}{2}\\times 0.1=5\\,\\mathrm{m/s^{2}}$이고, 방향은 평형 위치 쪽이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "용수철 상수가 $200\\,\\mathrm{N/m}$인 용수철에 질량 $0.5\\,\\mathrm{kg}$인 물체를 매달아 수평면에서 단진동시킨다. 물체의 변위가 $0.05\\,\\mathrm{m}$일 때 가속도의 크기는? (마찰은 무시한다.)",
+          "correct": "$20\\,\\mathrm{m/s^{2}}$",
+          "wrongs": [
+            {
+              "text": "$10\\,\\mathrm{m/s^{2}}$",
+              "reason": "힘의 크기를 답으로 보았다."
+            },
+            {
+              "text": "$400\\,\\mathrm{m/s^{2}}$",
+              "reason": "변위를 곱하지 않았다."
+            },
+            {
+              "text": "$5\\,\\mathrm{m/s^{2}}$",
+              "reason": "질량으로 나누지 않고 곱하였다."
+            },
+            {
+              "text": "$40\\,\\mathrm{m/s^{2}}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$a=\\dfrac{k}{m}x=\\dfrac{200}{0.5}\\times 0.05=20\\,\\mathrm{m/s^{2}}$이고, 방향은 평형 위치 쪽이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "용수철 상수가 $50\\,\\mathrm{N/m}$인 용수철에 질량 $1\\,\\mathrm{kg}$인 물체를 매달아 수평면에서 단진동시킨다. 물체의 변위가 $0.2\\,\\mathrm{m}$일 때 가속도의 크기는? (마찰은 무시한다.)",
+          "correct": "$10\\,\\mathrm{m/s^{2}}$",
+          "wrongs": [
+            {
+              "text": "$50\\,\\mathrm{m/s^{2}}$",
+              "reason": "변위를 곱하지 않았다."
+            },
+            {
+              "text": "$20\\,\\mathrm{m/s^{2}}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$5\\,\\mathrm{m/s^{2}}$",
+              "reason": "절반으로 계산하였다."
+            },
+            {
+              "text": "$30\\,\\mathrm{m/s^{2}}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "$a=\\dfrac{k}{m}x=\\dfrac{50}{1}\\times 0.2=10\\,\\mathrm{m/s^{2}}$이고, 방향은 평형 위치 쪽이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-02",
+      "units": [
+        "12"
+      ],
+      "goal": "용수철 진자의 주기",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "질량 $1\\,\\mathrm{kg}$인 물체를 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달아 단진동시킬 때 주기는?",
+          "correct": "$0.2\\pi\\,\\mathrm{s}$",
+          "wrongs": [
+            {
+              "text": "$0.1\\pi\\,\\mathrm{s}$",
+              "reason": "$2$를 곱하지 않았다."
+            },
+            {
+              "text": "$20\\pi\\,\\mathrm{s}$",
+              "reason": "$\\dfrac{k}{m}$을 썼다."
+            },
+            {
+              "text": "$0.02\\pi\\,\\mathrm{s}$",
+              "reason": "제곱근을 구하지 않았다."
+            },
+            {
+              "text": "$0.4\\pi\\,\\mathrm{s}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$T=2\\pi\\sqrt{\\dfrac{m}{k}}=2\\pi\\sqrt{\\dfrac{1}{100}}=0.2\\pi\\,\\mathrm{s}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "질량 $0.4\\,\\mathrm{kg}$인 물체를 용수철 상수 $10\\,\\mathrm{N/m}$인 용수철에 매달아 단진동시킬 때 주기는?",
+          "correct": "$0.4\\pi\\,\\mathrm{s}$",
+          "wrongs": [
+            {
+              "text": "$0.2\\pi\\,\\mathrm{s}$",
+              "reason": "$2$를 곱하지 않았다."
+            },
+            {
+              "text": "$10\\pi\\,\\mathrm{s}$",
+              "reason": "$\\dfrac{k}{m}$을 썼다."
+            },
+            {
+              "text": "$0.08\\pi\\,\\mathrm{s}$",
+              "reason": "제곱근을 구하지 않았다."
+            },
+            {
+              "text": "$0.8\\pi\\,\\mathrm{s}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$T=2\\pi\\sqrt{\\dfrac{m}{k}}=2\\pi\\sqrt{\\dfrac{0.4}{10}}=0.4\\pi\\,\\mathrm{s}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "질량 $2.5\\,\\mathrm{kg}$인 물체를 용수철 상수 $10\\,\\mathrm{N/m}$인 용수철에 매달아 단진동시킬 때 주기는?",
+          "correct": "$\\pi\\,\\mathrm{s}$",
+          "wrongs": [
+            {
+              "text": "$0.5\\pi\\,\\mathrm{s}$",
+              "reason": "$2$를 곱하지 않았다."
+            },
+            {
+              "text": "$4\\pi\\,\\mathrm{s}$",
+              "reason": "$\\dfrac{k}{m}$을 썼다."
+            },
+            {
+              "text": "$0.25\\pi\\,\\mathrm{s}$",
+              "reason": "제곱근을 구하지 않고 반으로 나누었다."
+            },
+            {
+              "text": "$2\\pi\\,\\mathrm{s}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$T=2\\pi\\sqrt{\\dfrac{m}{k}}=2\\pi\\sqrt{\\dfrac{2.5}{10}}=\\pi\\,\\mathrm{s}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-03",
+      "units": [
+        "12"
+      ],
+      "goal": "단진동의 위치별 운동 상태",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "수평면에서 단진동하는 용수철 진자에서 가속도의 크기가 가장 큰 곳은?",
+          "correct": "진동의 양 끝 지점",
+          "wrongs": [
+            {
+              "text": "평형 위치",
+              "reason": "평형 위치에서는 알짜힘이 0이다."
+            },
+            {
+              "text": "평형 위치와 양 끝의 한가운데",
+              "reason": "변위가 최대가 아니다."
+            },
+            {
+              "text": "모든 곳에서 같다",
+              "reason": "가속도는 변위에 비례한다."
+            },
+            {
+              "text": "속력이 가장 큰 곳",
+              "reason": "속력이 가장 큰 곳은 평형 위치이다."
+            }
+          ],
+          "solution": "$a=-\\dfrac{k}{m}x$이므로 변위가 가장 큰 양 끝에서 가속도의 크기가 가장 크다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "수평면에서 단진동하는 용수철 진자에서 속력이 가장 큰 곳은?",
+          "correct": "평형 위치",
+          "wrongs": [
+            {
+              "text": "진동의 양 끝 지점",
+              "reason": "양 끝에서는 속력이 0이다."
+            },
+            {
+              "text": "평형 위치와 양 끝의 한가운데",
+              "reason": "아직 가속되고 있다."
+            },
+            {
+              "text": "모든 곳에서 같다",
+              "reason": "속력은 위치에 따라 다르다."
+            },
+            {
+              "text": "가속도의 크기가 가장 큰 곳",
+              "reason": "그곳은 양 끝이다."
+            }
+          ],
+          "solution": "양 끝에서 평형 위치까지 오는 동안 평형 위치 쪽으로 가속되므로 평형 위치에서 속력이 가장 크다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "단진동하는 물체의 가속도 방향에 대한 설명으로 옳은 것은?",
+          "correct": "항상 평형 위치를 향한다",
+          "wrongs": [
+            {
+              "text": "항상 운동 방향과 같다",
+              "reason": "평형 위치에서 멀어질 때는 반대이다."
+            },
+            {
+              "text": "항상 평형 위치에서 멀어지는 쪽이다",
+              "reason": "복원력은 평형 위치를 향한다."
+            },
+            {
+              "text": "변위와 같은 방향이다",
+              "reason": "변위와 반대 방향이다."
+            },
+            {
+              "text": "방향이 변하지 않는다",
+              "reason": "변위의 부호에 따라 바뀐다."
+            }
+          ],
+          "solution": "$a=-\\dfrac{k}{m}x$에서 가속도는 변위와 반대, 곧 평형 위치를 향한다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-04",
+      "units": [
+        "12"
+      ],
+      "goal": "주기를 바꾸는 조건",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "용수철 진자에서 용수철은 그대로 두고 물체의 질량만 4배로 하였다. 주기는 처음의 몇 배인가?",
+          "correct": "2배",
+          "wrongs": [
+            {
+              "text": "4배",
+              "reason": "제곱근을 구하지 않았다."
+            },
+            {
+              "text": "$\\dfrac{1}{2}$배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            },
+            {
+              "text": "1배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            },
+            {
+              "text": "$\\dfrac{1}{4}$배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            }
+          ],
+          "solution": "$T\\propto\\sqrt{m}$이므로 $\\sqrt{4}=2$배이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "용수철 진자에서 물체는 그대로 두고 용수철 상수만 4배인 용수철로 바꾸었다. 주기는 처음의 몇 배인가?",
+          "correct": "$\\dfrac{1}{2}$배",
+          "wrongs": [
+            {
+              "text": "2배",
+              "reason": "용수철 상수에 비례한다고 보았다."
+            },
+            {
+              "text": "4배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            },
+            {
+              "text": "1배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            },
+            {
+              "text": "$\\dfrac{1}{4}$배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            }
+          ],
+          "solution": "$T\\propto\\dfrac{1}{\\sqrt{k}}$이므로 $\\dfrac{1}{2}$배이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "용수철 진자에서 물체와 용수철은 그대로 두고 진폭만 2배로 하였다. 주기는 처음의 몇 배인가?",
+          "correct": "1배",
+          "wrongs": [
+            {
+              "text": "2배",
+              "reason": "진폭에 비례한다고 보았다."
+            },
+            {
+              "text": "4배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            },
+            {
+              "text": "$\\dfrac{1}{2}$배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            },
+            {
+              "text": "$\\dfrac{1}{4}$배",
+              "reason": "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+            }
+          ],
+          "solution": "주기는 질량과 용수철 상수로만 정해지고 진폭과 관계없다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-05",
+      "units": [
+        "12"
+      ],
+      "goal": "단진동의 역학적 에너지",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "용수철 상수 $100\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.2\\,\\mathrm{m}$로 단진동한다. 이 진자의 역학적 에너지는? (마찰은 무시한다.)",
+          "correct": "$2\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$20\\,\\mathrm{J}$",
+              "reason": "변위를 한 번만 곱하였다."
+            },
+            {
+              "text": "$4\\,\\mathrm{J}$",
+              "reason": "$\\dfrac{1}{2}$을 곱하지 않았다."
+            },
+            {
+              "text": "$10\\,\\mathrm{J}$",
+              "reason": "제곱하지 않았다."
+            },
+            {
+              "text": "$1\\,\\mathrm{J}$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "양 끝에서 운동 에너지가 0이므로 $E=\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 100\\times 0.2^{2}=2\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "용수철 상수 $200\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.1\\,\\mathrm{m}$로 단진동한다. 이 진자의 역학적 에너지는? (마찰은 무시한다.)",
+          "correct": "$1\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$20\\,\\mathrm{J}$",
+              "reason": "변위를 한 번만 곱하였다."
+            },
+            {
+              "text": "$2\\,\\mathrm{J}$",
+              "reason": "$\\dfrac{1}{2}$을 곱하지 않았다."
+            },
+            {
+              "text": "$10\\,\\mathrm{J}$",
+              "reason": "제곱하지 않았다."
+            },
+            {
+              "text": "$0.5\\,\\mathrm{J}$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "양 끝에서 운동 에너지가 0이므로 $E=\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 200\\times 0.1^{2}=1\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "용수철 상수 $50\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.4\\,\\mathrm{m}$로 단진동한다. 이 진자의 역학적 에너지는? (마찰은 무시한다.)",
+          "correct": "$4\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$20\\,\\mathrm{J}$",
+              "reason": "변위를 한 번만 곱하였다."
+            },
+            {
+              "text": "$8\\,\\mathrm{J}$",
+              "reason": "$\\dfrac{1}{2}$을 곱하지 않았다."
+            },
+            {
+              "text": "$10\\,\\mathrm{J}$",
+              "reason": "제곱하지 않았다."
+            },
+            {
+              "text": "$2\\,\\mathrm{J}$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "양 끝에서 운동 에너지가 0이므로 $E=\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 50\\times 0.4^{2}=4\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-06",
+      "units": [
+        "13"
+      ],
+      "goal": "파동의 속력(파형 그래프)",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "그림은 줄을 따라 오른쪽으로 진행하는 파동의 어느 순간 모습을 나타낸 것이다. 파동의 진동수가 $50\\,\\mathrm{Hz}$일 때, 파동의 진행 속력은?",
+          "correct": "$200\\,\\mathrm{m/s}$",
+          "wrongs": [
+            {
+              "text": "$100\\,\\mathrm{m/s}$",
+              "reason": "같은 모양의 절반(2 m)을 파장으로 읽었다."
+            },
+            {
+              "text": "$400\\,\\mathrm{m/s}$",
+              "reason": "그래프 전체 길이(8 m)를 파장으로 읽었다."
+            },
+            {
+              "text": "$5\\,\\mathrm{m/s}$",
+              "reason": "진폭(0.1 m)을 파장으로 읽었다."
+            },
+            {
+              "text": "$600\\,\\mathrm{m/s}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "그래프에서 같은 모양이 한 번 반복되는 길이가 파장이므로 $\\lambda=4\\,\\mathrm{m}$이다. $v=f\\lambda=50\\times 4=200\\,\\mathrm{m/s}$이다.",
+          "resource_id": "IIIM-wave"
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "그림은 줄을 따라 오른쪽으로 진행하는 파동의 어느 순간 모습을 나타낸 것이다. 파동의 진행 속력이 $20\\,\\mathrm{m/s}$일 때, 파동의 진동수는?",
+          "correct": "$5\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$10\\,\\mathrm{Hz}$",
+              "reason": "같은 모양의 절반(2 m)을 파장으로 읽었다."
+            },
+            {
+              "text": "$2.5\\,\\mathrm{Hz}$",
+              "reason": "그래프 전체 길이(8 m)를 파장으로 읽었다."
+            },
+            {
+              "text": "$80\\,\\mathrm{Hz}$",
+              "reason": "속력에 파장을 곱하였다."
+            },
+            {
+              "text": "$15\\,\\mathrm{Hz}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "그래프에서 $\\lambda=4\\,\\mathrm{m}$이다. $f=\\dfrac{v}{\\lambda}=\\dfrac{20}{4}=5\\,\\mathrm{Hz}$이다.",
+          "resource_id": "IIIM-wave"
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "그림은 줄을 따라 오른쪽으로 진행하는 파동의 어느 순간 모습을 나타낸 것이다. 줄의 한 점이 한 번 진동하는 데 $0.2\\,\\mathrm{s}$가 걸릴 때, 파동의 진행 속력은?",
+          "correct": "$20\\,\\mathrm{m/s}$",
+          "wrongs": [
+            {
+              "text": "$10\\,\\mathrm{m/s}$",
+              "reason": "같은 모양의 절반(2 m)을 파장으로 읽었다."
+            },
+            {
+              "text": "$40\\,\\mathrm{m/s}$",
+              "reason": "그래프 전체 길이(8 m)를 파장으로 읽었다."
+            },
+            {
+              "text": "$0.8\\,\\mathrm{m/s}$",
+              "reason": "파장에 주기를 곱하였다."
+            },
+            {
+              "text": "$60\\,\\mathrm{m/s}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "한 번 진동하는 시간이 주기 $T$이고, 그동안 파동은 한 파장 $\\lambda=4\\,\\mathrm{m}$만큼 진행한다. $v=\\dfrac{\\lambda}{T}=\\dfrac{4}{0.2}=20\\,\\mathrm{m/s}$이다.",
+          "resource_id": "IIIM-wave"
+        }
+      ]
+    },
+    {
+      "id": "M1-07",
+      "units": [
+        "13"
+      ],
+      "goal": "종파와 횡파",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "공기 중에서 전달되는 소리는 어떤 파동인가?",
+          "correct": "종파",
+          "wrongs": [
+            {
+              "text": "횡파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "정상파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "전자기파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "표면파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            }
+          ],
+          "solution": "공기 분자가 진행 방향과 나란하게 진동하며 밀한 곳과 소한 곳이 전달되는 종파이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "지진파 중 고체만 지나고 액체는 지나지 못하는 S파는 어떤 파동인가?",
+          "correct": "횡파",
+          "wrongs": [
+            {
+              "text": "종파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "정상파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "전자기파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "표면파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            }
+          ],
+          "solution": "S파는 진동 방향이 진행 방향에 수직인 횡파이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "줄의 한끝을 위아래로 흔들 때 줄을 따라 진행하는 파동은 어떤 파동인가?",
+          "correct": "횡파",
+          "wrongs": [
+            {
+              "text": "종파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "정상파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "전자기파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            },
+            {
+              "text": "표면파",
+              "reason": "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+            }
+          ],
+          "solution": "줄의 각 부분은 위아래로, 파동은 줄을 따라 진행하므로 횡파이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-08",
+      "units": [
+        "13"
+      ],
+      "goal": "반사를 이용한 거리 측정",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "바다 위 배의 음파 탐지기에서 속력 $1500\\,\\mathrm{m/s}$인 파동을 보내고 $0.4\\,\\mathrm{s}$ 뒤에 반사파를 받았다. 반사면까지의 거리는?",
+          "correct": "$300\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$600\\,\\mathrm{m}$",
+              "reason": "왕복 거리를 답으로 보았다."
+            },
+            {
+              "text": "$150\\,\\mathrm{m}$",
+              "reason": "네 번 나누었다."
+            },
+            {
+              "text": "$1200\\,\\mathrm{m}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$900\\,\\mathrm{m}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "파동이 왕복하므로 $d=\\dfrac{vt}{2}=\\dfrac{1500\\times 0.4}{2}=300\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "절벽 앞에서 속력 $340\\,\\mathrm{m/s}$인 파동을 보내고 $2\\,\\mathrm{s}$ 뒤에 반사파를 받았다. 반사면까지의 거리는?",
+          "correct": "$340\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$680\\,\\mathrm{m}$",
+              "reason": "왕복 거리를 답으로 보았다."
+            },
+            {
+              "text": "$170\\,\\mathrm{m}$",
+              "reason": "네 번 나누었다."
+            },
+            {
+              "text": "$1360\\,\\mathrm{m}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$1020\\,\\mathrm{m}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "파동이 왕복하므로 $d=\\dfrac{vt}{2}=\\dfrac{340\\times 2}{2}=340\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "초음파 검사 장치에서 속력 $1500\\,\\mathrm{m/s}$인 파동을 보내고 $2\\times 10^{-4}\\,\\mathrm{s}$ 뒤에 반사파를 받았다. 반사면까지의 거리는?",
+          "correct": "$0.15\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$0.3\\,\\mathrm{m}$",
+              "reason": "왕복 거리를 답으로 보았다."
+            },
+            {
+              "text": "$0.075\\,\\mathrm{m}$",
+              "reason": "네 번 나누었다."
+            },
+            {
+              "text": "$0.6\\,\\mathrm{m}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$0.45\\,\\mathrm{m}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "파동이 왕복하므로 $d=\\dfrac{vt}{2}=\\dfrac{1500\\times 2\\times 10^{-4}}{2}=0.15\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-09",
+      "units": [
+        "13"
+      ],
+      "goal": "경계에서의 반사와 투과",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "줄의 고정된 끝에서 반사된 펄스에 대한 설명으로 옳은 것은?",
+          "correct": "위상이 반대가 되어 뒤집혀 반사된다",
+          "wrongs": [
+            {
+              "text": "같은 위상으로 반사된다",
+              "reason": "자유단 반사의 경우이다."
+            },
+            {
+              "text": "반사되지 않고 모두 사라진다",
+              "reason": "반사된다."
+            },
+            {
+              "text": "진동수가 두 배가 된다",
+              "reason": "진동수는 변하지 않는다."
+            },
+            {
+              "text": "속력이 두 배가 된다",
+              "reason": "같은 줄에서 속력은 같다."
+            }
+          ],
+          "solution": "고정단에서는 줄이 움직일 수 없으므로 반사파의 위상이 반대가 된다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "줄의 자유롭게 움직이는 끝에서 반사된 펄스에 대한 설명으로 옳은 것은?",
+          "correct": "같은 위상으로 반사된다",
+          "wrongs": [
+            {
+              "text": "위상이 반대가 되어 뒤집혀 반사된다",
+              "reason": "고정단 반사의 경우이다."
+            },
+            {
+              "text": "반사되지 않고 모두 사라진다",
+              "reason": "반사된다."
+            },
+            {
+              "text": "진동수가 반이 된다",
+              "reason": "진동수는 변하지 않는다."
+            },
+            {
+              "text": "진폭이 두 배가 된다",
+              "reason": "진폭은 커지지 않는다."
+            }
+          ],
+          "solution": "자유단에서는 끝이 자유롭게 움직이므로 반사파가 같은 위상으로 되돌아온다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "파동이 한 매질에서 다른 매질로 투과할 때 변하지 않는 물리량은?",
+          "correct": "진동수",
+          "wrongs": [
+            {
+              "text": "속력",
+              "reason": "매질에 따라 속력이 달라진다."
+            },
+            {
+              "text": "파장",
+              "reason": "$\\lambda=\\dfrac{v}{f}$에서 속력이 바뀌면 파장도 바뀐다."
+            },
+            {
+              "text": "진행 방향",
+              "reason": "비스듬히 들어가면 방향이 바뀔 수 있다."
+            },
+            {
+              "text": "진폭",
+              "reason": "일부가 반사되므로 진폭이 달라질 수 있다."
+            }
+          ],
+          "solution": "진동수는 파원이 정하므로 경계를 지나도 변하지 않는다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-10",
+      "units": [
+        "14"
+      ],
+      "goal": "다가오는 음원",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "진동수 $600\\,\\mathrm{Hz}$의 소리를 내는 음원이 $40\\,\\mathrm{m/s}$의 속력으로 정지한 관찰자에게 다가온다. 관찰자가 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$680\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$600\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$640\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에 더하였다."
+            },
+            {
+              "text": "$560\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에서 뺐다."
+            },
+            {
+              "text": "$1360\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}}{v_{\\text{소리}}-v_{\\text{음원}}}=600\\times\\dfrac{340}{300}=680\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "진동수 $320\\,\\mathrm{Hz}$의 소리를 내는 음원이 $20\\,\\mathrm{m/s}$의 속력으로 정지한 관찰자에게 다가온다. 관찰자가 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$340\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$320\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$300\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에서 뺐다."
+            },
+            {
+              "text": "$680\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$170\\,\\mathrm{Hz}$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}}{v_{\\text{소리}}-v_{\\text{음원}}}=320\\times\\dfrac{340}{320}=340\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "진동수 $900\\,\\mathrm{Hz}$의 소리를 내는 음원이 $40\\,\\mathrm{m/s}$의 속력으로 정지한 관찰자에게 다가온다. 관찰자가 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$1020\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$900\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$940\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에 더하였다."
+            },
+            {
+              "text": "$860\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에서 뺐다."
+            },
+            {
+              "text": "$2040\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}}{v_{\\text{소리}}-v_{\\text{음원}}}=900\\times\\dfrac{340}{300}=1020\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-11",
+      "units": [
+        "14"
+      ],
+      "goal": "멀어지는 음원",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "진동수 $800\\,\\mathrm{Hz}$의 소리를 내는 음원이 $60\\,\\mathrm{m/s}$의 속력으로 정지한 관찰자에게서 멀어진다. 관찰자가 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$680\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$800\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$740\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에서 뺐다."
+            },
+            {
+              "text": "$860\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에 더하였다."
+            },
+            {
+              "text": "$1360\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}}{v_{\\text{소리}}+v_{\\text{음원}}}=800\\times\\dfrac{340}{400}=680\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "진동수 $400\\,\\mathrm{Hz}$의 소리를 내는 음원이 $60\\,\\mathrm{m/s}$의 속력으로 정지한 관찰자에게서 멀어진다. 관찰자가 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$340\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$400\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$460\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에 더하였다."
+            },
+            {
+              "text": "$680\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$170\\,\\mathrm{Hz}$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}}{v_{\\text{소리}}+v_{\\text{음원}}}=400\\times\\dfrac{340}{400}=340\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "진동수 $1000\\,\\mathrm{Hz}$의 소리를 내는 음원이 $60\\,\\mathrm{m/s}$의 속력으로 정지한 관찰자에게서 멀어진다. 관찰자가 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$850\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$1000\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$940\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에서 뺐다."
+            },
+            {
+              "text": "$1060\\,\\mathrm{Hz}$",
+              "reason": "음원의 속력을 진동수에 더하였다."
+            },
+            {
+              "text": "$1700\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}}{v_{\\text{소리}}+v_{\\text{음원}}}=1000\\times\\dfrac{340}{400}=850\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-12",
+      "units": [
+        "14"
+      ],
+      "goal": "다가가는 관찰자",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "정지한 음원이 진동수 $500\\,\\mathrm{Hz}$의 소리를 낸다. 관찰자가 $34\\,\\mathrm{m/s}$의 속력으로 음원을 향해 다가갈 때 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$550\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$500\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$534\\,\\mathrm{Hz}$",
+              "reason": "관찰자의 속력을 진동수에 더하였다."
+            },
+            {
+              "text": "$450\\,\\mathrm{Hz}$",
+              "reason": "멀어질 때의 식을 썼다."
+            },
+            {
+              "text": "$1100\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}+v_{\\text{관찰자}}}{v_{\\text{소리}}}=500\\times\\dfrac{374}{340}=550\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "정지한 음원이 진동수 $1000\\,\\mathrm{Hz}$의 소리를 낸다. 관찰자가 $34\\,\\mathrm{m/s}$의 속력으로 음원을 향해 다가갈 때 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$1100\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$1000\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$1034\\,\\mathrm{Hz}$",
+              "reason": "관찰자의 속력을 진동수에 더하였다."
+            },
+            {
+              "text": "$900\\,\\mathrm{Hz}$",
+              "reason": "멀어질 때의 식을 썼다."
+            },
+            {
+              "text": "$2200\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}+v_{\\text{관찰자}}}{v_{\\text{소리}}}=1000\\times\\dfrac{374}{340}=1100\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "정지한 음원이 진동수 $200\\,\\mathrm{Hz}$의 소리를 낸다. 관찰자가 $34\\,\\mathrm{m/s}$의 속력으로 음원을 향해 다가갈 때 듣는 소리의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$220\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$200\\,\\mathrm{Hz}$",
+              "reason": "진동수가 그대로라고 보았다."
+            },
+            {
+              "text": "$234\\,\\mathrm{Hz}$",
+              "reason": "관찰자의 속력을 진동수에 더하였다."
+            },
+            {
+              "text": "$180\\,\\mathrm{Hz}$",
+              "reason": "멀어질 때의 식을 썼다."
+            },
+            {
+              "text": "$440\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$f_{\\text{관측}}=f\\dfrac{v_{\\text{소리}}+v_{\\text{관찰자}}}{v_{\\text{소리}}}=200\\times\\dfrac{374}{340}=220\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-13",
+      "units": [
+        "14"
+      ],
+      "goal": "도플러 효과의 이해와 이용",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "음원이 관찰자를 향해 움직일 때, 음원 앞쪽(관찰자 쪽)에서 소리의 파장은 음원이 정지해 있을 때와 비교하여 어떠한가?",
+          "correct": "짧아진다",
+          "wrongs": [
+            {
+              "text": "길어진다",
+              "reason": "음원 뒤쪽의 경우이다."
+            },
+            {
+              "text": "같다",
+              "reason": "파면 사이 간격이 달라진다."
+            },
+            {
+              "text": "0이 된다",
+              "reason": "파장은 0이 되지 않는다."
+            },
+            {
+              "text": "진동수와 관계없이 두 배가 된다",
+              "reason": "두 배가 되지 않는다."
+            }
+          ],
+          "solution": "음원이 앞서 낸 파면을 따라가며 다음 파면을 내므로 앞쪽에서 파면 사이 간격이 좁아진다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "구급차가 사이렌을 울리며 정지한 관찰자에게서 멀어질 때, 관찰자에게 들리는 소리로 옳은 것은?",
+          "correct": "원래보다 낮은 소리가 들린다",
+          "wrongs": [
+            {
+              "text": "원래보다 높은 소리가 들린다",
+              "reason": "다가올 때의 경우이다."
+            },
+            {
+              "text": "원래와 같은 높이로 들린다",
+              "reason": "진동수가 달라진다."
+            },
+            {
+              "text": "소리가 전혀 들리지 않는다",
+              "reason": "소리는 들린다."
+            },
+            {
+              "text": "점점 높아지는 소리가 들린다",
+              "reason": "멀어지는 동안 낮게 들린다."
+            }
+          ],
+          "solution": "음원이 멀어지면 관찰자 쪽 파장이 길어져 관측 진동수가 작아지므로 낮은 소리가 들린다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "스피드건이 자동차의 속력을 재는 원리로 옳은 것은?",
+          "correct": "자동차에서 반사된 파동의 진동수 변화로 속력을 구한다",
+          "wrongs": [
+            {
+              "text": "자동차가 내는 엔진 소리의 크기를 잰다",
+              "reason": "소리의 크기와 관계없다."
+            },
+            {
+              "text": "반사파의 진폭만으로 속력을 구한다",
+              "reason": "진동수 변화를 이용한다."
+            },
+            {
+              "text": "자동차의 색깔에 따른 반사율을 잰다",
+              "reason": "관계없다."
+            },
+            {
+              "text": "파동이 자동차를 통과하는 시간을 잰다",
+              "reason": "반사파를 이용한다."
+            }
+          ],
+          "solution": "움직이는 물체에서 반사된 파동은 도플러 효과로 진동수가 바뀌므로, 그 변화량으로 속력을 구한다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-14",
+      "units": [
+        "15"
+      ],
+      "goal": "경로 차와 간섭 조건",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "같은 위상으로 진동수 $170\\,\\mathrm{Hz}$의 소리를 내는 두 스피커에서 점 P까지의 경로 차가 $4\\,\\mathrm{m}$이다. P에서 일어나는 간섭은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "보강 간섭이 일어난다",
+          "wrongs": [
+            {
+              "text": "상쇄 간섭이 일어난다",
+              "reason": "경로 차가 파장의 몇 배인지 다시 확인한다."
+            },
+            {
+              "text": "간섭이 일어나지 않는다",
+              "reason": "두 소리가 만나면 간섭이 일어난다."
+            },
+            {
+              "text": "진동수가 두 배가 된다",
+              "reason": "간섭은 진동수와 속력을 바꾸지 않는다."
+            },
+            {
+              "text": "소리의 속력이 빨라진다",
+              "reason": "간섭은 진동수와 속력을 바꾸지 않는다."
+            }
+          ],
+          "solution": "$\\lambda=\\dfrac{340}{170}=2\\,\\mathrm{m}$이고 경로 차는 파장의 $2$배이므로 보강 간섭이 일어난다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "같은 위상으로 진동수 $340\\,\\mathrm{Hz}$의 소리를 내는 두 스피커에서 점 P까지의 경로 차가 $1.5\\,\\mathrm{m}$이다. P에서 일어나는 간섭은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "상쇄 간섭이 일어난다",
+          "wrongs": [
+            {
+              "text": "보강 간섭이 일어난다",
+              "reason": "경로 차가 파장의 몇 배인지 다시 확인한다."
+            },
+            {
+              "text": "간섭이 일어나지 않는다",
+              "reason": "두 소리가 만나면 간섭이 일어난다."
+            },
+            {
+              "text": "진동수가 두 배가 된다",
+              "reason": "간섭은 진동수와 속력을 바꾸지 않는다."
+            },
+            {
+              "text": "소리의 속력이 빨라진다",
+              "reason": "간섭은 진동수와 속력을 바꾸지 않는다."
+            }
+          ],
+          "solution": "$\\lambda=\\dfrac{340}{340}=1\\,\\mathrm{m}$이고 경로 차는 파장의 $1.5$배이므로 상쇄 간섭이 일어난다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "같은 위상으로 진동수 $85\\,\\mathrm{Hz}$의 소리를 내는 두 스피커에서 점 P까지의 경로 차가 $2\\,\\mathrm{m}$이다. P에서 일어나는 간섭은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "상쇄 간섭이 일어난다",
+          "wrongs": [
+            {
+              "text": "보강 간섭이 일어난다",
+              "reason": "경로 차가 파장의 몇 배인지 다시 확인한다."
+            },
+            {
+              "text": "간섭이 일어나지 않는다",
+              "reason": "두 소리가 만나면 간섭이 일어난다."
+            },
+            {
+              "text": "진동수가 두 배가 된다",
+              "reason": "간섭은 진동수와 속력을 바꾸지 않는다."
+            },
+            {
+              "text": "소리의 속력이 빨라진다",
+              "reason": "간섭은 진동수와 속력을 바꾸지 않는다."
+            }
+          ],
+          "solution": "$\\lambda=\\dfrac{340}{85}=4\\,\\mathrm{m}$이고 경로 차는 파장의 $0.5$배이므로 상쇄 간섭이 일어난다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-15",
+      "units": [
+        "15"
+      ],
+      "goal": "상쇄 간섭의 경로 차",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "같은 위상으로 진동수 $340\\,\\mathrm{Hz}$의 소리를 내는 두 스피커가 있다. 상쇄 간섭이 일어나는 가장 작은 경로 차는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$0.5\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$1\\,\\mathrm{m}$",
+              "reason": "보강 간섭 조건이다."
+            },
+            {
+              "text": "$0.25\\,\\mathrm{m}$",
+              "reason": "파장의 4분의 1로 보았다."
+            },
+            {
+              "text": "$2\\,\\mathrm{m}$",
+              "reason": "두 파장으로 보았다."
+            },
+            {
+              "text": "$1.5\\,\\mathrm{m}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "$\\lambda=\\dfrac{340}{340}=1\\,\\mathrm{m}$이고 가장 작은 상쇄 조건은 $\\dfrac{\\lambda}{2}=0.5\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "같은 위상으로 진동수 $170\\,\\mathrm{Hz}$의 소리를 내는 두 스피커가 있다. 상쇄 간섭이 일어나는 가장 작은 경로 차는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$1\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$2\\,\\mathrm{m}$",
+              "reason": "보강 간섭 조건이다."
+            },
+            {
+              "text": "$0.5\\,\\mathrm{m}$",
+              "reason": "파장의 4분의 1로 보았다."
+            },
+            {
+              "text": "$4\\,\\mathrm{m}$",
+              "reason": "두 파장으로 보았다."
+            },
+            {
+              "text": "$3\\,\\mathrm{m}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "$\\lambda=\\dfrac{340}{170}=2\\,\\mathrm{m}$이고 가장 작은 상쇄 조건은 $\\dfrac{\\lambda}{2}=1\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "같은 위상으로 진동수 $680\\,\\mathrm{Hz}$의 소리를 내는 두 스피커가 있다. 상쇄 간섭이 일어나는 가장 작은 경로 차는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$0.25\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$0.5\\,\\mathrm{m}$",
+              "reason": "보강 간섭 조건이다."
+            },
+            {
+              "text": "$0.125\\,\\mathrm{m}$",
+              "reason": "파장의 4분의 1로 보았다."
+            },
+            {
+              "text": "$1\\,\\mathrm{m}$",
+              "reason": "두 파장으로 보았다."
+            },
+            {
+              "text": "$0.75\\,\\mathrm{m}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "$\\lambda=\\dfrac{340}{680}=0.5\\,\\mathrm{m}$이고 가장 작은 상쇄 조건은 $\\dfrac{\\lambda}{2}=0.25\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-16",
+      "units": [
+        "15"
+      ],
+      "goal": "간섭의 이용과 에너지",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "소음 제거 이어폰의 원리로 옳은 것은?",
+          "correct": "바깥 소음과 위상이 반대인 소리를 만들어 상쇄 간섭을 일으킨다",
+          "wrongs": [
+            {
+              "text": "바깥 소음과 같은 위상의 소리로 보강 간섭을 일으킨다",
+              "reason": "소음이 더 커진다."
+            },
+            {
+              "text": "소음의 진동수를 두 배로 바꾼다",
+              "reason": "진동수를 바꾸지 않는다."
+            },
+            {
+              "text": "소음의 속력을 줄인다",
+              "reason": "음속은 매질이 정한다."
+            },
+            {
+              "text": "소음을 모두 반사시킨다",
+              "reason": "반사가 아니라 간섭을 이용한다."
+            }
+          ],
+          "solution": "마이크로 받은 소음과 위상이 반대인 소리를 내보내 귀 근처에서 상쇄 간섭이 일어나게 한다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "두 소리가 만나 상쇄 간섭이 일어난 곳에 대한 설명으로 옳은 것은?",
+          "correct": "그곳에서 소리가 작아지는 대신 보강 간섭이 일어나는 곳에서 소리가 커진다",
+          "wrongs": [
+            {
+              "text": "두 소리의 에너지가 완전히 사라진다",
+              "reason": "에너지는 사라지지 않는다."
+            },
+            {
+              "text": "두 소리의 진동수가 0이 된다",
+              "reason": "진동수는 그대로이다."
+            },
+            {
+              "text": "두 소리의 속력이 0이 된다",
+              "reason": "속력은 그대로이다."
+            },
+            {
+              "text": "소리가 그 자리에 멈춰 쌓인다",
+              "reason": "소리는 계속 진행한다."
+            }
+          ],
+          "solution": "간섭은 에너지를 없애지 않고 공간에 다르게 나눈다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "같은 위상으로 같은 진동수의 소리를 내는 두 스피커로부터 같은 거리에 있는 점에서 일어나는 간섭은?",
+          "correct": "보강 간섭이 일어난다",
+          "wrongs": [
+            {
+              "text": "상쇄 간섭이 일어난다",
+              "reason": "경로 차가 0이다."
+            },
+            {
+              "text": "간섭이 일어나지 않는다",
+              "reason": "간섭이 일어난다."
+            },
+            {
+              "text": "진동수가 두 배가 된다",
+              "reason": "진동수는 그대로이다."
+            },
+            {
+              "text": "소리가 들리지 않는다",
+              "reason": "보강되어 크게 들린다."
+            }
+          ],
+          "solution": "경로 차가 0으로 파장의 정수 배이므로 보강 간섭이 일어난다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-17",
+      "units": [
+        "16"
+      ],
+      "goal": "줄의 기본 진동수",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "길이가 $0.5\\,\\mathrm{m}$이고 양 끝이 고정된 줄에서 파동의 속력이 $200\\,\\mathrm{m/s}$이다. 이 줄의 기본 진동수는?",
+          "correct": "$200\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$400\\,\\mathrm{Hz}$",
+              "reason": "파장을 줄 길이로 보았다."
+            },
+            {
+              "text": "$100\\,\\mathrm{Hz}$",
+              "reason": "한쪽 닫힌 관의 식을 썼다."
+            },
+            {
+              "text": "$600\\,\\mathrm{Hz}$",
+              "reason": "세 번째 정상파의 진동수이다."
+            },
+            {
+              "text": "$800\\,\\mathrm{Hz}$",
+              "reason": "네 배로 계산하였다."
+            }
+          ],
+          "solution": "기본 진동에서 $\\lambda=2l=1\\,\\mathrm{m}$이므로 $f=\\dfrac{v}{\\lambda}=200\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "길이가 $0.4\\,\\mathrm{m}$이고 양 끝이 고정된 줄에서 파동의 속력이 $320\\,\\mathrm{m/s}$이다. 이 줄의 기본 진동수는?",
+          "correct": "$400\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$800\\,\\mathrm{Hz}$",
+              "reason": "파장을 줄 길이로 보았다."
+            },
+            {
+              "text": "$200\\,\\mathrm{Hz}$",
+              "reason": "한쪽 닫힌 관의 식을 썼다."
+            },
+            {
+              "text": "$1200\\,\\mathrm{Hz}$",
+              "reason": "세 번째 정상파의 진동수이다."
+            },
+            {
+              "text": "$1600\\,\\mathrm{Hz}$",
+              "reason": "네 배로 계산하였다."
+            }
+          ],
+          "solution": "기본 진동에서 $\\lambda=2l=0.8\\,\\mathrm{m}$이므로 $f=\\dfrac{v}{\\lambda}=400\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "길이가 $0.6\\,\\mathrm{m}$이고 양 끝이 고정된 줄에서 파동의 속력이 $300\\,\\mathrm{m/s}$이다. 이 줄의 기본 진동수는?",
+          "correct": "$250\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$500\\,\\mathrm{Hz}$",
+              "reason": "파장을 줄 길이로 보았다."
+            },
+            {
+              "text": "$125\\,\\mathrm{Hz}$",
+              "reason": "한쪽 닫힌 관의 식을 썼다."
+            },
+            {
+              "text": "$750\\,\\mathrm{Hz}$",
+              "reason": "세 번째 정상파의 진동수이다."
+            },
+            {
+              "text": "$1000\\,\\mathrm{Hz}$",
+              "reason": "네 배로 계산하였다."
+            }
+          ],
+          "solution": "기본 진동에서 $\\lambda=2l=1.2\\,\\mathrm{m}$이므로 $f=\\dfrac{v}{\\lambda}=250\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-18",
+      "units": [
+        "16"
+      ],
+      "goal": "줄의 정상파 진동수",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "양 끝이 고정된 줄의 기본 진동수가 $100\\,\\mathrm{Hz}$이다. 배가 $3$개인 정상파의 진동수는?",
+          "correct": "$300\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$200\\,\\mathrm{Hz}$",
+              "reason": "배의 수보다 하나 작게 곱하였다."
+            },
+            {
+              "text": "$900\\,\\mathrm{Hz}$",
+              "reason": "배의 수를 제곱하였다."
+            },
+            {
+              "text": "$400\\,\\mathrm{Hz}$",
+              "reason": "배의 수보다 하나 크게 곱하였다."
+            },
+            {
+              "text": "$600\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "배가 $n$개이면 진동수는 기본 진동수의 $n$배이므로 $3\\times 100=300\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "양 끝이 고정된 줄의 기본 진동수가 $150\\,\\mathrm{Hz}$이다. 배가 $4$개인 정상파의 진동수는?",
+          "correct": "$600\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$450\\,\\mathrm{Hz}$",
+              "reason": "배의 수보다 하나 작게 곱하였다."
+            },
+            {
+              "text": "$2400\\,\\mathrm{Hz}$",
+              "reason": "배의 수를 제곱하였다."
+            },
+            {
+              "text": "$750\\,\\mathrm{Hz}$",
+              "reason": "배의 수보다 하나 크게 곱하였다."
+            },
+            {
+              "text": "$1200\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "배가 $n$개이면 진동수는 기본 진동수의 $n$배이므로 $4\\times 150=600\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "양 끝이 고정된 줄의 기본 진동수가 $120\\,\\mathrm{Hz}$이다. 배가 $3$개인 정상파의 진동수는?",
+          "correct": "$360\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$240\\,\\mathrm{Hz}$",
+              "reason": "배의 수보다 하나 작게 곱하였다."
+            },
+            {
+              "text": "$1080\\,\\mathrm{Hz}$",
+              "reason": "배의 수를 제곱하였다."
+            },
+            {
+              "text": "$480\\,\\mathrm{Hz}$",
+              "reason": "배의 수보다 하나 크게 곱하였다."
+            },
+            {
+              "text": "$720\\,\\mathrm{Hz}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "배가 $n$개이면 진동수는 기본 진동수의 $n$배이므로 $3\\times 120=360\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-19",
+      "units": [
+        "16"
+      ],
+      "goal": "관의 기본 진동수",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "길이가 $0.85\\,\\mathrm{m}$이고 양 끝이 열린 관의 기본 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$200\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$100\\,\\mathrm{Hz}$",
+              "reason": "열린 관과 닫힌 관의 식을 바꾸어 썼다."
+            },
+            {
+              "text": "$400\\,\\mathrm{Hz}$",
+              "reason": "파장을 관 길이로 보았다."
+            },
+            {
+              "text": "$600\\,\\mathrm{Hz}$",
+              "reason": "세 번째 정상파의 진동수이다."
+            },
+            {
+              "text": "$170\\,\\mathrm{Hz}$",
+              "reason": "관 길이를 넣지 않고 음속만 반으로 나누었다."
+            }
+          ],
+          "solution": "양 끝이 배이므로 $\\lambda=2l$$=1.7\\,\\mathrm{m}$이고 $f=\\dfrac{340}{\\lambda}=200\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "길이가 $0.85\\,\\mathrm{m}$이고 한쪽 끝이 닫힌 관의 기본 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$100\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$200\\,\\mathrm{Hz}$",
+              "reason": "열린 관과 닫힌 관의 식을 바꾸어 썼다."
+            },
+            {
+              "text": "$400\\,\\mathrm{Hz}$",
+              "reason": "파장을 관 길이로 보았다."
+            },
+            {
+              "text": "$300\\,\\mathrm{Hz}$",
+              "reason": "두 번째로 낮은 정상파(기본 진동수의 3배)의 진동수이다."
+            },
+            {
+              "text": "$170\\,\\mathrm{Hz}$",
+              "reason": "관 길이를 넣지 않고 음속만 반으로 나누었다."
+            }
+          ],
+          "solution": "닫힌 끝이 마디, 열린 끝이 배이므로 $\\lambda=4l$$=3.4\\,\\mathrm{m}$이고 $f=\\dfrac{340}{\\lambda}=100\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "길이가 $0.5\\,\\mathrm{m}$이고 한쪽 끝이 닫힌 관의 기본 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+          "correct": "$170\\,\\mathrm{Hz}$",
+          "wrongs": [
+            {
+              "text": "$340\\,\\mathrm{Hz}$",
+              "reason": "열린 관과 닫힌 관의 식을 바꾸어 썼다."
+            },
+            {
+              "text": "$680\\,\\mathrm{Hz}$",
+              "reason": "파장을 관 길이로 보았다."
+            },
+            {
+              "text": "$510\\,\\mathrm{Hz}$",
+              "reason": "두 번째로 낮은 정상파(기본 진동수의 3배)의 진동수이다."
+            },
+            {
+              "text": "$85\\,\\mathrm{Hz}$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "닫힌 끝이 마디, 열린 끝이 배이므로 $\\lambda=4l$$=2\\,\\mathrm{m}$이고 $f=\\dfrac{340}{\\lambda}=170\\,\\mathrm{Hz}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M1-20",
+      "units": [
+        "16"
+      ],
+      "goal": "마디·배와 파장",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "정상파에서 이웃한 두 마디 사이의 거리가 $0.4\\,\\mathrm{m}$이다. 정상파를 만드는 파동의 파장은?",
+          "correct": "$0.8\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$0.4\\,\\mathrm{m}$",
+              "reason": "마디 사이를 한 파장으로 보았다."
+            },
+            {
+              "text": "$0.2\\,\\mathrm{m}$",
+              "reason": "반으로 나누었다."
+            },
+            {
+              "text": "$1.6\\,\\mathrm{m}$",
+              "reason": "네 배로 계산하였다."
+            },
+            {
+              "text": "$2.4\\,\\mathrm{m}$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "이웃한 마디 사이는 $\\dfrac{\\lambda}{2}$이므로 $\\lambda=0.8\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "정상파에서 마디와 이웃한 배 사이의 거리가 $0.2\\,\\mathrm{m}$이다. 정상파를 만드는 파동의 파장은?",
+          "correct": "$0.8\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$0.4\\,\\mathrm{m}$",
+              "reason": "마디와 배 사이를 반파장으로 보았다."
+            },
+            {
+              "text": "$0.2\\,\\mathrm{m}$",
+              "reason": "마디와 배 사이를 한 파장으로 보았다."
+            },
+            {
+              "text": "$0.1\\,\\mathrm{m}$",
+              "reason": "반으로 나누었다."
+            },
+            {
+              "text": "$1.6\\,\\mathrm{m}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "마디와 이웃한 배 사이는 $\\dfrac{\\lambda}{4}$이므로 $\\lambda=4\\times 0.2=0.8\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "길이가 $1.5\\,\\mathrm{m}$이고 양 끝이 고정된 줄에 배가 3개인 정상파가 생겼다. 이 정상파의 파장은?",
+          "correct": "$1\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$1.5\\,\\mathrm{m}$",
+              "reason": "줄 길이를 한 파장으로 보았다."
+            },
+            {
+              "text": "$0.5\\,\\mathrm{m}$",
+              "reason": "반파장을 구하였다."
+            },
+            {
+              "text": "$3\\,\\mathrm{m}$",
+              "reason": "기본 진동의 파장이다."
+            },
+            {
+              "text": "$2\\,\\mathrm{m}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "반파장 3개가 줄에 들어가므로 $1.5=3\\times\\dfrac{\\lambda}{2}$, $\\lambda=1\\,\\mathrm{m}$이다.",
+          "resource_id": null
+        }
+      ]
+    }
+  ]
+}

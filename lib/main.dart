@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io' show Platform;
 
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -187,11 +188,17 @@ class _BootstrapState extends ConsumerState<_Bootstrap>
     signOut: () => ref.read(googleAuthServiceProvider).signOut(),
   );
 
+  StreamSubscription<User?>? _authSub;
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    _subscribeAuthChanges();
     Future.microtask(() async {
+      // 광고·결제 초기화를 기다리지 않고 세션 복원을 바로 시작한다.
+      // 앱 업데이트 직후 currentUser가 잠시 null이어도 로비 경고가 먼저 뜨지 않게 한다.
+      final restoreFuture = _restoreAuthSession();
       try {
         if (AdConfig.isMobileAdsSupported) {
           await ref
@@ -214,44 +221,58 @@ class _BootstrapState extends ConsumerState<_Bootstrap>
       } catch (e, st) {
         debugPrint('_Bootstrap.IAP: $e\n$st');
       }
-      try {
-        await ref
-            .read(googleAuthServiceProvider)
-            .restoreSession()
-            .timeout(const Duration(seconds: 10));
-        if (ref.read(googleAuthServiceProvider).isSignedIn) {
-          // 오프라인이면 서버 쓰기가 끝나지 않으므로 오래 기다리지 않는다(이후 초기화는 계속한다).
-          try {
-            await ref
-                .read(cloudSyncServiceProvider)
-                .onSignedIn()
-                .timeout(const Duration(seconds: 10));
-          } on TimeoutException {
-            debugPrint('_Bootstrap.onSignedIn: timeout (offline?)');
-          }
-          // 기기 확인은 다이얼로그를 기다리지 않고 판정만 받는다.
-          // 다른 기기에 밀려난 계정이면 푸시 등록을 건너뛴다.
-          final proceed = await _deviceGate.startupCheck(
-            isMounted: () => mounted,
-            isSignedIn: () => ref.read(googleAuthServiceProvider).isSignedIn,
-            onSignedOut: () {
-              if (mounted) ref.invalidate(googleAccountProvider);
-            },
-          );
-          if (proceed) {
-            await PushNotificationService.initializeForCurrentUser().timeout(
-              const Duration(seconds: 10),
-            );
-          }
+      await restoreFuture;
+    });
+  }
+
+  void _subscribeAuthChanges() {
+    if (!FirebaseBootstrap.isReady) return;
+    _authSub = FirebaseAuth.instance.authStateChanges().listen((_) {
+      if (!mounted) return;
+      ref.invalidate(googleAccountProvider);
+    });
+  }
+
+  Future<void> _restoreAuthSession() async {
+    try {
+      await ref
+          .read(googleAuthServiceProvider)
+          .restoreSession()
+          .timeout(const Duration(seconds: 10));
+      if (ref.read(googleAuthServiceProvider).isSignedIn) {
+        // 오프라인이면 서버 쓰기가 끝나지 않으므로 오래 기다리지 않는다(이후 초기화는 계속한다).
+        try {
+          await ref
+              .read(cloudSyncServiceProvider)
+              .onSignedIn()
+              .timeout(const Duration(seconds: 10));
+        } on TimeoutException {
+          debugPrint('_Bootstrap.onSignedIn: timeout (offline?)');
         }
-      } catch (e, st) {
-        debugPrint('_Bootstrap.Google: $e\n$st');
+        // 기기 확인은 다이얼로그를 기다리지 않고 판정만 받는다.
+        // 다른 기기에 밀려난 계정이면 푸시 등록을 건너뛴다.
+        final proceed = await _deviceGate.startupCheck(
+          isMounted: () => mounted,
+          isSignedIn: () => ref.read(googleAuthServiceProvider).isSignedIn,
+          onSignedOut: () {
+            if (mounted) ref.invalidate(googleAccountProvider);
+          },
+        );
+        if (proceed) {
+          await PushNotificationService.initializeForCurrentUser().timeout(
+            const Duration(seconds: 10),
+          );
+        }
       }
+    } catch (e, st) {
+      debugPrint('_Bootstrap.Google: $e\n$st');
+    } finally {
       if (mounted) {
+        ref.read(authRestoreFinishedProvider.notifier).markFinished();
         // ignore: unused_result
         ref.invalidate(googleAccountProvider);
       }
-    });
+    }
   }
 
   /// 확인 중이거나 다이얼로그가 떠 있으면 [DeviceSessionGate]가 겹친 호출을 무시한다.
@@ -266,6 +287,7 @@ class _BootstrapState extends ConsumerState<_Bootstrap>
 
   @override
   void dispose() {
+    _authSub?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }

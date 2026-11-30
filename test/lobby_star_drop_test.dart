@@ -25,7 +25,7 @@ void main() {
 
   test('별 배치 방 ID는 서로 겹치지 않는다', () {
     expect(LobbyStarRooms.all.toSet().length, LobbyStarRooms.all.length);
-    expect(LobbyStarRooms.all.length, 11);
+    expect(LobbyStarRooms.all.length, 12);
   });
 
   test('로비 별은 바닥 한 줄에만 붙지 않는다', () {

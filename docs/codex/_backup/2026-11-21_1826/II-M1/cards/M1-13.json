@@ -1,0 +1,45 @@
+{
+  "id": "M1-13",
+  "printed_label": "13",
+  "goal": "열역학 제1법칙",
+  "stem": "기체가 $500\\,\\mathrm{J}$의 열을 흡수하는 동안 외부에 $200\\,\\mathrm{J}$의 일을 하였다. 기체의 내부 에너지 변화로 옳은 것은?",
+  "options": [
+    "$700\\,\\mathrm{J}$ 증가",
+    "$300\\,\\mathrm{J}$ 감소",
+    "$300\\,\\mathrm{J}$ 증가",
+    "$500\\,\\mathrm{J}$ 증가",
+    "$200\\,\\mathrm{J}$ 증가"
+  ],
+  "answer": "③",
+  "solution": "$\\Delta U=Q-W=(500)-(200)=300\\,\\mathrm{J}$이다. 흡수 $Q>0$, 팽창 $W>0$이다.",
+  "distractor_reasons": "①일을 더하였다. ②부호를 반대로 적었다. ④일을 빼지 않았다. ⑤일을 내부 에너지 변화로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기체가 $500\\,\\mathrm{J}$의 열을 흡수하는 동안 외부에 $200\\,\\mathrm{J}$의 일을 하였다. 기체의 내부 에너지 변화로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "일을 더하였다.",
+    "부호를 반대로 적었다.",
+    "일을 빼지 않았다.",
+    "일을 내부 에너지 변화로 보았다."
+  ],
+  "_fresh": true,
+  "units": [
+    "09"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

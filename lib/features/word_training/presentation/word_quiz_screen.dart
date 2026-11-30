@@ -20,6 +20,7 @@ import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/an
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_control_bar.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_pad.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/cloze_quiz_explanation_panel.dart';
+import 'package:morpheusmath/features/word_training/presentation/widgets/prep_adverb_contrast_card.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/cloze_sentence_text.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_mc_quiz_panel.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_study_font_scale.dart';
@@ -138,8 +139,25 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
     );
     if (!mounted) return;
     if (!enter) return;
+    await _resumeTestAfterTopUp();
+  }
+
+  Future<void> _openShopAndRetry() async {
+    await context.push(AppRoutes.shop);
+    if (!mounted) return;
+    final blue = ref.read(gamificationRepositoryProvider).blueStars;
+    if (blue < StarEconomy.wordTestAttemptCost) return;
+    await _resumeTestAfterTopUp();
+  }
+
+  Future<void> _resumeTestAfterTopUp() async {
     setState(() => _blockedNoStars = false);
     await _chargeStarForTest();
+    if (!mounted || _blockedNoStars || !_starCharged) return;
+    if (!_timer.isRunning) {
+      _startTiming();
+      _startQuestionTiming();
+    }
   }
 
   Future<void> _refundStarIfHighGrade(MathGrade grade) async {
@@ -323,7 +341,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
     final wrongRepo = ref.read(wordWrongRepositoryProvider);
     final isMc = widget.testFormat == WordTestFormat.multipleChoice;
     // 객관식·주관식 모두 대소문자·공백 완화 채점 (선택지는 원문 유지)
-    final isCorrect = ClozeSurfaceForm.matchesAnswer(choice, q.correctEn);
+    final isCorrect = _matchesQuestionAnswer(q, choice);
 
     // await 전에 동기 잠금 — 연타 시 이중 채점·문항 스킵 방지
     _answered = true;
@@ -425,7 +443,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
   Future<void> _submitInk() async {
     if (_inkAnswer.trim().isEmpty || _answered) return;
     final q = _questions![_index];
-    if (!ClozeSurfaceForm.matchesAnswer(_inkAnswer, q.correctEn)) {
+    if (!_matchesQuestionAnswer(q, _inkAnswer)) {
       final lemma = q.targetLemma ?? q.correctEn;
       final group = _theme?.groupFor(lemma);
       final cloze = group?.cloze;
@@ -450,6 +468,14 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
     }
     setState(() => _agreementHint = null);
     await _resolveAnswer(_inkAnswer);
+  }
+
+  bool _matchesQuestionAnswer(WordQuizQuestion question, String answer) {
+    if (ClozeSurfaceForm.matchesAnswer(answer, question.correctEn)) return true;
+    if (widget.testFormat != WordTestFormat.subjective) return false;
+    return WordGradingPolicy.subjectiveAlternativesFor(
+      question.correctEn,
+    ).any((alternative) => ClozeSurfaceForm.matchesAnswer(answer, alternative));
   }
 
   void _next() {
@@ -519,6 +545,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
       exampleKo: q.exampleKo,
       exampleEn: q.exampleEn,
       targetLemma: q.targetLemma,
+      pos: q.pos,
     );
   }
 
@@ -643,7 +670,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             ),
             const SizedBox(height: 12),
             StarBurstButton(
-              onPressed: () => context.push(AppRoutes.shop),
+              onPressed: _openShopAndRetry,
               child: const Text('매점으로 이동'),
             ),
             const SizedBox(height: 12),
@@ -1069,6 +1096,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                       const SizedBox(width: 4),
                       Text(
                         '${_elapsedDisplay}s',
+                        key: const ValueKey('word-quiz-elapsed'),
                         style: quizSecondaryTextStyle(
                           context,
                           baseFontSize: 13,
@@ -1279,6 +1307,13 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
         : Column(
             children: [
               meaningText,
+              SizedBox(height: quizSpacing(context, 8)),
+              PrepAdverbQuestionHint(
+                lemma: q.targetLemma ?? q.correctEn,
+                pos: q.pos,
+                clozeSentence: q.clozeSentence,
+                fontSize: metrics.fs(12),
+              ),
               if (hintCard != null) ...[
                 SizedBox(height: quizSpacing(context, 12)),
                 hintCard,
@@ -1294,6 +1329,15 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             child: Column(
               children: [
                 promptAndHint,
+                if (isPracticeTest) ...[
+                  SizedBox(height: quizSpacing(context, 8)),
+                  PrepAdverbQuestionHint(
+                    lemma: q.targetLemma ?? q.correctEn,
+                    pos: q.pos,
+                    clozeSentence: q.clozeSentence,
+                    fontSize: metrics.fs(12),
+                  ),
+                ],
                 if (_answered) ...[
                   SizedBox(height: quizSpacing(context, 12)),
                   Text(
@@ -1331,6 +1375,14 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                         ),
                       ),
                     ],
+                  ),
+                  SizedBox(height: quizSpacing(context, 10)),
+                  PrepAdverbContrastCard(
+                    lemma: q.targetLemma ?? q.correctEn,
+                    pos: q.pos,
+                    clozeSentence: q.clozeSentence,
+                    metrics: metrics,
+                    compact: true,
                   ),
                 ],
               ],
@@ -1562,6 +1614,14 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                   ),
                 ],
               ],
+              SizedBox(height: metrics.sp(16)),
+              PrepAdverbContrastCard(
+                lemma: q.targetLemma ?? q.correctEn,
+                pos: q.pos,
+                clozeSentence: q.clozeSentence,
+                metrics: metrics,
+                compact: true,
+              ),
             ],
           ),
         ),
@@ -1655,6 +1715,9 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             wordEn: q.correctEn,
             wordKo: q.promptKo,
             isCorrect: isCorrect,
+            pos: q.pos,
+            clozeSentence: q.clozeSentence,
+            targetLemma: q.targetLemma,
           );
         }
 
@@ -1920,6 +1983,13 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             );
           },
         ),
+        SizedBox(height: quizSpacing(context, 6)),
+        PrepAdverbQuestionHint(
+          lemma: q.targetLemma ?? q.correctEn,
+          pos: q.pos,
+          clozeSentence: q.clozeSentence,
+          fontSize: metrics.fs(isPhone ? 11.5 : 12),
+        ),
       ],
     );
   }
@@ -1931,6 +2001,9 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
     required String wordEn,
     required String wordKo,
     bool isCorrect = false,
+    String? pos,
+    String? clozeSentence,
+    String? targetLemma,
   }) {
     return DecoratedBox(
       decoration: BoxDecoration(
@@ -1966,6 +2039,14 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                 fontWeight: FontWeight.w700,
                 height: 1.35,
               ),
+            ),
+            SizedBox(height: metrics.sp(10)),
+            PrepAdverbContrastCard(
+              lemma: targetLemma ?? wordEn,
+              pos: pos,
+              clozeSentence: clozeSentence,
+              metrics: metrics,
+              compact: true,
             ),
           ],
         ),

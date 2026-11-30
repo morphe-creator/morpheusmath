@@ -1,0 +1,69 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "그림은 두 장의 유리 사이에 공기층이 있는 이중창의 단면을 나타낸 것이다. 이중창에 대한 설명으로 옳은 것은?",
+  "options": [
+    "공기층은 열전도율이 작아 전도로 전달되는 열을 줄인다",
+    "공기층은 열전도율이 커서 열을 빨리 전달한다",
+    "공기층이 두꺼울수록 대류가 줄어들므로 두께에는 제한이 없다",
+    "이중창은 겨울에만 에너지를 줄인다",
+    "창틀은 열전도율이 큰 금속일수록 단열에 유리하다"
+  ],
+  "answer": "①",
+  "solution": "두 유리 사이의 좁은 공기층은 열전도율이 작고 대류도 잘 일어나지 않아, 유리 한 장일 때보다 전도로 전달되는 열을 크게 줄인다. 이 효과는 난방과 냉방 모두의 에너지를 줄인다.",
+  "distractor_reasons": "②공기는 열전도율이 작다. ③공기층이 너무 두꺼우면 그 안에서 대류가 일어나 단열 효과가 줄어든다. ④여름에는 바깥의 열이 들어오는 것을 줄여 냉방 에너지도 줄인다. ⑤열전도율이 큰 창틀은 열이 새는 통로가 된다.",
+  "kind": "선택",
+  "resource_id": "P-T03",
+  "function_domain": "",
+  "given_conditions": "그림은 두 장의 유리 사이에 공기층이 있는 이중창의 단면을 나타낸 것이다. 이중창에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "공기는 열전도율이 작다.",
+    "공기층이 너무 두꺼우면 그 안에서 대류가 일어나 단열 효과가 줄어든다.",
+    "여름에는 바깥의 열이 들어오는 것을 줄여 냉방 에너지도 줄인다.",
+    "열전도율이 큰 창틀은 열이 새는 통로가 된다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "set": "double_glazing"
+    },
+    "params": {
+      "set": "double_glazing"
+    },
+    "answer_rule": "air layer low conductivity"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T03.png",
+      "alt_text": "두 장의 유리, 사이의 공기층, 창틀",
+      "caption": "이중창의 단면. 두 장의 유리 사이에 공기층이 있어요.",
+      "sha256": "1bfc97feee94d29cbd50f8244893a1965c03ac2aa8f2841cc530af10391a510e",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "이중창의 단면. 두 장의 유리 사이에 공기층이 있어요.",
+      "given_conditions": "두 장의 유리, 사이의 공기층, 창틀",
+      "construction_only": {},
+      "sha256": "1bfc97feee94d29cbd50f8244893a1965c03ac2aa8f2841cc530af10391a510e",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

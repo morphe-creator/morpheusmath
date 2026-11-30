@@ -1,0 +1,52 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "속력을 그대로 두고 반지름만 $\\dfrac{1}{2}$로 줄이면 구심 가속도의 크기는 어떻게 되는가?",
+  "options": [
+    "$\\dfrac{1}{2}$배가 된다",
+    "$2$배가 된다",
+    "그대로이다",
+    "$4$배가 된다",
+    "$\\dfrac{1}{4}$배가 된다"
+  ],
+  "answer": "②",
+  "solution": "속력이 그대로이면 $a_{c}=\\dfrac{v^{2}}{r}$에서 반지름이 절반일 때 가속도는 $2$배이다. $a=r\\omega^{2}$를 쓸 때는 $\\omega=\\dfrac{v}{r}$가 먼저 바뀐다는 점에 주의한다.",
+  "distractor_reasons": "①$a\\propto r$이라고 보았다. $a_{c}=\\dfrac{v^{2}}{r}$이다. ③속력이 같으면 가속도도 같다고 보았다. ④$a=r\\omega^{2}$에 $\\omega$가 그대로라고 두었다. 속력이 그대로이면 $\\omega$가 달라진다. ⑤$r^{2}$에 비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "속력을 그대로 두고 반지름만 $\\dfrac{1}{2}$로 줄이면 구심 가속도의 크기는 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$a\\propto r$이라고 보았다. $a_{c}=\\dfrac{v^{2}}{r}$이다.",
+    "속력이 같으면 가속도도 같다고 보았다.",
+    "$a=r\\omega^{2}$에 $\\omega$가 그대로라고 두었다. 속력이 그대로이면 $\\omega$가 달라진다.",
+    "$r^{2}$에 비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r_factor": 0.5
+    },
+    "params": {
+      "r_factor": [
+        0.5
+      ]
+    },
+    "answer_rule": "v fixed, a scales as 1/r"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

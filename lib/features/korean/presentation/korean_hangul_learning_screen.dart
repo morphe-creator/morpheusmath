@@ -12,33 +12,39 @@ import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/features/korean/data/annex_grade12_vocab_album.dart';
 import 'package:morpheusmath/features/korean/data/annex_grade12_vocabulary.dart';
+import 'package:morpheusmath/features/korean/data/grade_vocab_display_title.dart';
 import 'package:morpheusmath/features/korean/data/korean_foundation_vocabulary.dart';
-import 'package:morpheusmath/features/korean/data/korean_hangul_concept_levels.dart';
 import 'package:morpheusmath/features/korean/data/korean_hangul_level_progress.dart';
 import 'package:morpheusmath/features/korean/data/korean_hangul_pronunciation.dart';
 import 'package:morpheusmath/features/korean/data/korean_hangul_wrong_note.dart';
+import 'package:morpheusmath/features/korean/data/korean_sentence_dictation_bank.dart';
 import 'package:morpheusmath/features/korean/presentation/annex_grade12_vocab_album_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/annex_grade12_vocab_play_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/elementary_sound_settings_sheet.dart';
 import 'package:morpheusmath/features/korean/presentation/hangul_level_list_screen.dart';
 import 'package:morpheusmath/features/korean/data/korean_dictation_sub_levels.dart';
-import 'package:morpheusmath/features/korean/presentation/korean_dictation_start_dialog.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_dictation_word_quiz_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_hangul_pronunciation_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_hangul_vocabulary_stats_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_hangul_wrong_screen.dart';
+import 'package:morpheusmath/features/korean/presentation/korean_sequential_dictation_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_situation_speech_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_word_choice_screen.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_elementary.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_word_choice_levels.dart';
 import 'package:morpheusmath/features/korean_grammar/presentation/korean_elementary_topic_screen.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
+import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
+
 
 /// 한글학습소 첫 화면.
 ///
-/// 활동 판을 먼저 보여 주고, 활동을 누르면 그 활동의 단계 목록을 연다.
-/// 1단계는 늘 열려 있고, 앞 단계를 80% 이상 맞히면 다음 단계가 열린다.
-/// 틀린문제·개념 진행 저장은 예전 레벨 식별자(preschool, grade1, grade2)를
+/// 1·2학년 한글 길을 위에서 아래로 보여 준다.
+/// 활동 사이의 잠금은 없고, 각 활동 안에서는 앞 단계를 80% 이상 맞히면
+/// 다음 단계가 열린다.
+/// 개념학습(이론 설명) 화면은 이 길에서 열지 않는다. 저장 키 'concept'와
+/// 개념 자료 파일은 기존 기록·이용권 동기화를 위해 그대로 둔다.
+/// 틀린문제 저장은 예전 레벨 식별자(preschool, grade1, grade2)를
 /// 그대로 써서 기존 기록과 이어진다.
 /// 3~4학년군 주제는 이 교실에 넣지 않는다.
 class KoreanHangulLearningScreen extends StatefulWidget {
@@ -52,7 +58,6 @@ class KoreanHangulLearningScreen extends StatefulWidget {
 /// 단계 화면에 넘길 예전 레벨 식별자. 틀린문제·개념 진행 기록에 쓴다.
 String _legacyAgeFor(String activity, int level) {
   return switch (activity) {
-    KoreanHangulActivity.concept => level <= 4 ? 'grade1' : 'grade2',
     KoreanHangulActivity.pronounce =>
       level <= 2
           ? 'preschool'
@@ -67,6 +72,10 @@ String _legacyAgeFor(String activity, int level) {
       <= 3 => 'grade1',
       _ => 'grade2',
     },
+    KoreanHangulActivity.sentenceDictation =>
+      level <= 4
+          ? 'grade1'
+          : 'grade2',
     KoreanHangulActivity.word =>
       level <= 1
           ? 'preschool'
@@ -82,6 +91,24 @@ const _speechLevels = <HangulLevelSpec>[
   HangulLevelSpec(title: '상대에 맞는 말', subtitle: '누구에게 어떤 상황에서 말하는지 살펴 골라요.'),
   HangulLevelSpec(title: '심화 상황', subtitle: '사과·부탁·위로처럼 조금 더 어려운 상황이에요.'),
 ];
+
+/// 글자 놀이: 자음·모음 문자카드만 연다(설명 페이지와 문제 없음).
+KoreanElementaryTopicScreen hangulLetterPlayScreen() {
+  final topic = _topicById('EL12-SOUND-01');
+  return KoreanElementaryTopicScreen(
+    topic: topic,
+    titleText: '글자 놀이',
+    conceptPages: const [],
+    interactiveCards: _cards(topic, const ['가', '나', '모', '밥', '집', '공']),
+    commonMistakes: const [],
+    conceptQuestions: const [],
+    practiceQuestions: const [],
+    showPracticeTab: false,
+    spacious: true,
+    wrongAgeId: 'preschool',
+    wrongSource: KoreanHangulWrongSource.concept,
+  );
+}
 
 class _KoreanHangulLearningScreenState
     extends State<KoreanHangulLearningScreen> {
@@ -145,87 +172,14 @@ class _KoreanHangulLearningScreenState
     setState(() {});
   }
 
-  // ── 개념학습 ──────────────────────────────────────────────
-
-  /// 개념학습 목록의 글자 놀이: 문자카드만 연다.
-  KoreanElementaryTopicScreen _letterPlayScreen() {
-    final topic = _topicById('EL12-SOUND-01');
-    return KoreanElementaryTopicScreen(
-      topic: topic,
-      titleText: '글자 놀이',
-      conceptPages: const [],
-      interactiveCards: _cards(topic, const ['가', '나', '모', '밥', '집', '공']),
-      commonMistakes: const [],
-      conceptQuestions: const [],
-      practiceQuestions: const [],
-      showPracticeTab: false,
-      spacious: true,
-      wrongAgeId: 'preschool',
-      wrongSource: KoreanHangulWrongSource.concept,
-    );
-  }
-
-  /// 개념학습 [level]단계(1~6). 저장된 진도 숫자가 범위를 넘어도 마지막 단계를 연다.
-  KoreanElementaryTopicScreen _conceptLevelScreen(
-    int level, {
-    void Function(int correct, int total)? onFinished,
-  }) {
-    final levels = KoreanHangulConceptLevels.levels;
-    final index = (level - 1).clamp(0, levels.length - 1);
-    final spec = levels[index];
-    final topic = _topicById(spec.topicId);
-    return KoreanElementaryTopicScreen(
-      topic: topic,
-      titleText: spec.title,
-      conceptPages: spec.pages,
-      interactiveCards: _cards(topic, spec.cardResults),
-      commonMistakes: spec.mistakes,
-      // 한 번 열 때마다 탭별로 문제 은행에서 10문제를 섞어 낸다.
-      conceptQuestions: KoreanHangulConceptLevels.session(spec.concepts),
-      practiceQuestions: KoreanHangulConceptLevels.session(spec.practices),
-      showPracticeTab: true,
-      spacious: true,
-      wrongAgeId: _legacyAgeFor(KoreanHangulActivity.concept, index + 1),
-      wrongSource: KoreanHangulWrongSource.concept,
-      onFinished: onFinished,
-    );
-  }
-
-  void _openConcept() {
-    const activity = KoreanHangulActivity.concept;
-    _openActivity(
-      HangulLevelListScreen(
-        activityId: activity,
-        title: '개념학습',
-        description: '글자와 소리, 낱말과 문장, 문장 부호를 차례로 배워요.',
-        icon: Icons.menu_book_rounded,
-        levels: [
-          for (final item in KoreanHangulConceptLevels.levels)
-            HangulLevelSpec(title: item.title, subtitle: item.subtitle),
-        ],
-        extras: [
-          HangulLevelExtra(
-            label: '글자 놀이',
-            icon: Icons.extension_rounded,
-            extraKey: const Key('hangul-extra-letter-play'),
-            onTap: () => _pushLevel(_letterPlayScreen()),
-          ),
-        ],
-        onOpenLevel: (level) => _pushLevel(
-          _conceptLevelScreen(level, onFinished: _recorder(activity, level)),
-        ),
-      ),
-    );
-  }
-
-  // ── 발음 연습 ─────────────────────────────────────────────
+  // ── 소리 듣기 ─────────────────────────────────────────────
 
   void _openPronunciation() {
     const activity = KoreanHangulActivity.pronounce;
     _openActivity(
       HangulLevelListScreen(
         activityId: activity,
-        title: '발음 연습',
+        title: '소리 듣기',
         description: '소리를 듣고 같은 글자를 골라요. 한 판은 최대 12문제예요.',
         icon: Icons.hearing_rounded,
         levels: [
@@ -251,15 +205,14 @@ class _KoreanHangulLearningScreenState
     );
   }
 
-  // ── 받아쓰기 ──────────────────────────────────────────────
+  // ── 받아쓰기 낱말 ──────────────────────────────────────────
 
   void _openDictation() {
     const activity = KoreanHangulActivity.dictation;
-    const count = KoreanDictationSubLevels.wordLevelCount;
     _openActivity(
       HangulLevelListScreen(
         activityId: activity,
-        title: '받아쓰기',
+        title: '받아쓰기 낱말',
         description:
             '낱말을 듣고 맞는 글자를 찾아요. 2단계부터는 20문제씩 2-1, 2-2처럼 작은 단계로 나뉘어요.',
         icon: Icons.menu_book_rounded,
@@ -277,20 +230,6 @@ class _KoreanHangulLearningScreenState
                   ) ??
                   KoreanDictationLevel.values[stage.level - 1].description,
             ),
-        ],
-        extras: [
-          HangulLevelExtra(
-            label: '문장 받아쓰기',
-            icon: Icons.short_text_rounded,
-            extraKey: const Key('hangul-extra-sentence-dictation'),
-            onTap: () => openKoreanDictation(
-              context,
-              maxWordLevel: count,
-              maxSentenceLevel: 12,
-              wrongAgeId: 'grade2',
-              oneSyllableCatalog: true,
-            ),
-          ),
         ],
         onOpenLevel: (level) => _pushLevel(
           KoreanDictationWordQuizScreen(
@@ -339,32 +278,6 @@ class _KoreanHangulLearningScreenState
 
   // ── 상황에 맞는 말 ────────────────────────────────────────
 
-  KoreanElementaryTopicScreen _speechConceptScreen() {
-    final topic = _topicById('EL12-EXPR-01');
-    return KoreanElementaryTopicScreen(
-      topic: topic,
-      titleText: '상황에 맞는 말',
-      subtitleText: '상대와 상황에 맞는 말을 골라 봐요.',
-      conceptPages: [
-        KoreanElementaryGrammar.greetingPage,
-        KoreanElementaryGrammar.thanksPage,
-        ..._pages(topic, const [
-          '상황을 먼저 살펴봐',
-          '상대에 맞게 말해 봐',
-          '부탁과 감사의 말을 함께 써 봐',
-          '인사말도 때와 장소에 따라 달라',
-          '말투와 표정도 함께 살펴봐',
-        ]),
-      ],
-      showPracticeTab: true,
-      conceptQuestions: KoreanElementaryGrammar.questionsForTopic(topic.id),
-      practiceQuestions: KoreanElementaryGrammar.practiceForTopic(topic.id),
-      wrongAgeId: 'grade2',
-      wrongSource: KoreanHangulWrongSource.speech,
-      situationLevel: KoreanHangulLearningLevel.grade2,
-    );
-  }
-
   void _openSpeech() {
     const activity = KoreanHangulActivity.speech;
     _openActivity(
@@ -374,14 +287,6 @@ class _KoreanHangulLearningScreenState
         description: '말을 듣고 그 상황에 어울리는 대답을 골라요.',
         icon: Icons.forum_rounded,
         levels: _speechLevels,
-        extras: [
-          HangulLevelExtra(
-            label: '개념 배우기',
-            icon: Icons.lightbulb_outline_rounded,
-            extraKey: const Key('hangul-extra-speech-concept'),
-            onTap: () => _pushLevel(_speechConceptScreen()),
-          ),
-        ],
         onOpenLevel: (level) => _pushLevel(
           KoreanSituationSpeechScreen(
             level: level == 1
@@ -410,7 +315,10 @@ class _KoreanHangulLearningScreenState
         footer: AnnexGrade12Vocab.sourceLine,
         levels: [
           for (final level in AnnexGrade12Vocab.playableLevels)
-            HangulLevelSpec(title: level.title, subtitle: level.subtitle),
+            HangulLevelSpec(
+              title: annexGrade12VocabDisplayTitle(level.title),
+              subtitle: level.subtitle,
+            ),
         ],
         extras: [
           HangulLevelExtra(
@@ -471,6 +379,38 @@ class _KoreanHangulLearningScreenState
     }
   }
 
+  // ── 문장 받아쓰기 ────────────────────────────────────────
+
+  void _openSentenceDictation() {
+    const activity = KoreanHangulActivity.sentenceDictation;
+    const count = KoreanHangulActivity.annexSentenceDictationLevelCount;
+    _openActivity(
+      HangulLevelListScreen(
+        activityId: activity,
+        title: '문장 받아쓰기',
+        description:
+            '짧은 문장을 듣고 알맞은 말을 골라요. 1단계는 2어절이고, 이 길에서는 $count단계까지 열려 있어요.',
+        icon: Icons.short_text_rounded,
+        levels: [
+          for (var level = 1; level <= count; level++)
+            HangulLevelSpec(
+              title: '${KoreanSentenceDictationBank.eojeolCount(level)}어절 문장',
+              subtitle:
+                  '한 단계 ${KoreanSequentialDictationScreen.hangulRoundSize}문제예요.',
+            ),
+        ],
+        onOpenLevel: (level) => _pushLevel(
+          KoreanSequentialDictationScreen(
+            sentenceLevel: level,
+            wrongAgeId: _legacyAgeFor(activity, level),
+            roundSize: KoreanSequentialDictationScreen.hangulRoundSize,
+            onFinished: _recorder(activity, level),
+          ),
+        ),
+      ),
+    );
+  }
+
   // ── 단계 없는 활동 ────────────────────────────────────────
 
   void _openWrong() {
@@ -494,55 +434,107 @@ class _KoreanHangulLearningScreenState
     return '$label · ${progress.clearedLevel(activity)}/$total';
   }
 
-  List<_DoorSpec> _doors() => [
-    _DoorSpec(
-      _doorLabel('개념학습', KoreanHangulActivity.concept),
-      Icons.play_arrow_rounded,
-      _openConcept,
-      filled: true,
-      doorKey: const Key('hangul-door-concept'),
+  List<_PathGroupSpec> _groups() => [
+    _PathGroupSpec(
+      number: 1,
+      title: '소리 듣기',
+      ageHint: '6~7세',
+      nextHint: '글자 놀이',
+      doors: [
+        _DoorSpec(
+          _doorLabel('소리 듣기', KoreanHangulActivity.pronounce),
+          Icons.hearing_rounded,
+          _openPronunciation,
+          filled: true,
+          doorKey: const Key('hangul-door-pronounce'),
+        ),
+      ],
     ),
-    _DoorSpec(
-      _doorLabel('발음 연습', KoreanHangulActivity.pronounce),
-      Icons.hearing_rounded,
-      _openPronunciation,
-      doorKey: const Key('hangul-door-pronounce'),
+    _PathGroupSpec(
+      number: 2,
+      title: '글자 놀이',
+      ageHint: '6~7세',
+      nextHint: '받아쓰기 낱말',
+      doors: [
+        _DoorSpec(
+          '글자 놀이',
+          Icons.extension_rounded,
+          () => _pushLevel(hangulLetterPlayScreen()),
+          doorKey: const Key('hangul-door-letter-play'),
+        ),
+      ],
     ),
-    _DoorSpec(
-      _doorLabel('받아쓰기', KoreanHangulActivity.dictation),
-      Icons.menu_book_rounded,
-      _openDictation,
-      doorKey: const Key('hangul-door-dictation'),
+    _PathGroupSpec(
+      number: 3,
+      title: '받아쓰기 낱말',
+      ageHint: '1학년부터',
+      nextHint: '낱말 익히기',
+      doors: [
+        _DoorSpec(
+          _doorLabel('받아쓰기 낱말', KoreanHangulActivity.dictation),
+          Icons.menu_book_rounded,
+          _openDictation,
+          doorKey: const Key('hangul-door-dictation'),
+        ),
+      ],
     ),
-    _DoorSpec(
-      _doorLabel('낱말찾기', KoreanHangulActivity.word),
-      Icons.search_rounded,
-      _openWordChoice,
-      doorKey: const Key('hangul-door-word'),
+    _PathGroupSpec(
+      number: 4,
+      title: '낱말 익히기',
+      ageHint: '1~2학년',
+      nextHint: '문장',
+      doors: [
+        _DoorSpec(
+          _doorLabel('낱말찾기', KoreanHangulActivity.word),
+          Icons.search_rounded,
+          _openWordChoice,
+          doorKey: const Key('hangul-door-word'),
+        ),
+        _DoorSpec(
+          _doorLabel('1·2학년 어휘', KoreanHangulActivity.annexVocab),
+          Icons.auto_stories_rounded,
+          _openAnnexVocab,
+          doorKey: const Key('hangul-door-annex_vocab'),
+        ),
+      ],
     ),
-    _DoorSpec(
-      _doorLabel('상황에 맞는 말', KoreanHangulActivity.speech),
-      Icons.forum_rounded,
-      _openSpeech,
-      doorKey: const Key('hangul-door-speech'),
+    _PathGroupSpec(
+      number: 5,
+      title: '문장',
+      ageHint: '2학년 무렵',
+      nextHint: '틀린문제·어휘 통계',
+      doors: [
+        _DoorSpec(
+          _doorLabel('문장 받아쓰기', KoreanHangulActivity.sentenceDictation),
+          Icons.short_text_rounded,
+          _openSentenceDictation,
+          doorKey: const Key('hangul-door-sentence_dictation'),
+        ),
+        _DoorSpec(
+          _doorLabel('상황에 맞는 말', KoreanHangulActivity.speech),
+          Icons.forum_rounded,
+          _openSpeech,
+          doorKey: const Key('hangul-door-speech'),
+        ),
+      ],
     ),
-    _DoorSpec(
-      _doorLabel('1·2학년 어휘', KoreanHangulActivity.annexVocab),
-      Icons.auto_stories_rounded,
-      _openAnnexVocab,
-      doorKey: const Key('hangul-door-annex_vocab'),
-    ),
-    _DoorSpec(
-      '틀린문제',
-      Icons.replay_rounded,
-      _openWrong,
-      doorKey: const Key('hangul-door-wrong'),
-    ),
-    _DoorSpec(
-      '어휘 통계',
-      Icons.bar_chart_rounded,
-      _openVocabularyStats,
-      doorKey: const Key('hangul-door-vocab-stats'),
+    _PathGroupSpec(
+      number: 6,
+      title: '도구',
+      doors: [
+        _DoorSpec(
+          '틀린문제',
+          Icons.replay_rounded,
+          _openWrong,
+          doorKey: const Key('hangul-door-wrong'),
+        ),
+        _DoorSpec(
+          '어휘 통계',
+          Icons.bar_chart_rounded,
+          _openVocabularyStats,
+          doorKey: const Key('hangul-door-vocab-stats'),
+        ),
+      ],
     ),
   ];
 
@@ -601,14 +593,17 @@ class _KoreanHangulLearningScreenState
             padding: const EdgeInsets.fromLTRB(12, 6, 12, 8),
             child: LayoutBuilder(
               builder: (context, constraints) {
-                final wide = useSideBySideLearningLayout(context, constraints.maxWidth);
-                final card = _UnitCard(
-                  title: '활동을 골라 봐',
-                  subtitle: '활동마다 단계가 있어요. 80% 이상 맞히면 다음 단계가 열려요.',
-                  example: 'ㄱ  +  ㅏ  =  가',
-                  scroll: wide,
+                final wide = useSideBySideLearningLayout(
+                  context,
+                  constraints.maxWidth,
                 );
-                final board = _DoorBoard(scroll: !wide, doors: _doors());
+                final card = const _UnitCard(
+                  title: '1·2학년 한글 길',
+                  subtitle:
+                      '위에서부터 차례로 해 보면 좋아요. 활동마다 80% 이상 맞히면 다음 단계가 열려요.',
+                  example: '소리 듣기 → 글자 놀이 → 받아쓰기 → 낱말 → 문장',
+                );
+                final board = _PathBoard(groups: _groups());
                 if (wide) {
                   return Row(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -638,18 +633,17 @@ class _KoreanHangulLearningScreenState
 KoreanElementaryTopic _topicById(String id) {
   return KoreanElementaryGrammar.topics.firstWhere((topic) => topic.id == id);
 }
+
 class _UnitCard extends StatelessWidget {
   const _UnitCard({
     required this.title,
     required this.subtitle,
     required this.example,
-    required this.scroll,
   });
 
   final String title;
   final String subtitle;
   final String example;
-  final bool scroll;
 
   @override
   Widget build(BuildContext context) {
@@ -708,73 +702,159 @@ class _UnitCard extends StatelessWidget {
       ),
       child: Padding(
         padding: EdgeInsets.all(short ? 8 : 12),
-        child: scroll ? SingleChildScrollView(child: body) : body,
+        child: short ? body : SingleChildScrollView(child: body),
       ),
     );
   }
 }
 
-class _DoorBoard extends StatelessWidget {
-  const _DoorBoard({required this.scroll, required this.doors});
+/// 한글 길 활동 묶음의 추천 나이. 틀린문제 저장용 예전 레벨 식별자
+/// (preschool → 6~7세, grade1 → 1학년, grade2 → 2학년)와 어긋나지 않게
+/// 각 묶음의 첫 단계 기준으로 적는다. 도구 묶음은 표시하지 않는다.
+const hangulPathAgeHints = <String, String>{
+  '소리 듣기': '6~7세',
+  '글자 놀이': '6~7세',
+  '받아쓰기 낱말': '1학년부터',
+  '낱말 익히기': '1~2학년',
+  '문장': '2학년 무렵',
+};
 
-  final bool scroll;
+class _PathGroupSpec {
+  const _PathGroupSpec({
+    required this.number,
+    required this.title,
+    required this.doors,
+    this.ageHint,
+    this.nextHint,
+  });
+
+  final int number;
+  final String title;
+
+  /// 작은 「추천 나이」 표시. 없으면 표시하지 않는다.
+  final String? ageHint;
+  final String? nextHint;
   final List<_DoorSpec> doors;
+}
+
+class _PathBoard extends StatelessWidget {
+  const _PathBoard({required this.groups});
+
+  final List<_PathGroupSpec> groups;
 
   @override
   Widget build(BuildContext context) {
-    if (scroll) {
-      return ListView.separated(
-        itemCount: doors.length,
-        separatorBuilder: (_, _) => const SizedBox(height: 8),
-        itemBuilder: (context, index) => _DoorTile(spec: doors[index]),
-      );
-    }
-    final rows = <List<_DoorSpec>>[];
-    for (var index = 0; index < doors.length; index += 2) {
-      rows.add(doors.sublist(index, (index + 2).clamp(0, doors.length)));
-    }
-    final tablet = MediaQuery.sizeOf(context).shortestSide >= 600;
-    if (tablet) {
-      return Center(
+    return ListView.separated(
+      key: const Key('hangul-path-board'),
+      itemCount: groups.length,
+      separatorBuilder: (_, _) => const SizedBox(height: 8),
+      itemBuilder: (context, index) => _PathGroupCard(spec: groups[index]),
+    );
+  }
+}
+
+class _PathGroupCard extends StatelessWidget {
+  const _PathGroupCard({required this.spec});
+
+  final _PathGroupSpec spec;
+
+  @override
+  Widget build(BuildContext context) {
+    final short = MediaQuery.sizeOf(context).height < 520;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.94),
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: const Color(0xFF9ED7F2), width: 2),
+      ),
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(10, short ? 8 : 10, 10, short ? 8 : 10),
         child: Column(
-          mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            for (var row = 0; row < rows.length; row++) ...[
-              if (row > 0) const SizedBox(height: 12),
-              Row(
-                children: [
-                  for (var column = 0; column < rows[row].length; column++) ...[
-                    if (column > 0) const SizedBox(width: 12),
-                    Expanded(
-                      child: _DoorTile(spec: rows[row][column], tablet: true),
-                    ),
-                  ],
-                ],
-              ),
-            ],
-          ],
-        ),
-      );
-    }
-    return Column(
-      children: [
-        for (var row = 0; row < rows.length; row++) ...[
-          if (row > 0) const SizedBox(height: 8),
-          Expanded(
-            child: Row(
+            Row(
               children: [
-                for (var column = 0; column < rows[row].length; column++) ...[
-                  if (column > 0) const SizedBox(width: 8),
-                  Expanded(
-                    child: _DoorTile(spec: rows[row][column], expand: true),
+                CircleAvatar(
+                  radius: short ? 13 : 15,
+                  backgroundColor: const Color(0xFF287BC1),
+                  child: Text(
+                    '${spec.number}',
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontWeight: FontWeight.w900,
+                      fontSize: short ? 13 : 14,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    spec.title,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: const Color(0xFF12345B),
+                      fontWeight: FontWeight.w900,
+                      fontSize: short ? 15 : 17,
+                    ),
+                  ),
+                ),
+                if (spec.ageHint != null) ...[
+                  const SizedBox(width: 6),
+                  _AgeHintTag(
+                    key: Key('hangul-age-hint-${spec.number}'),
+                    text: spec.ageHint!,
                   ),
                 ],
               ],
             ),
-          ),
-        ],
-      ],
+            SizedBox(height: short ? 6 : 8),
+            for (var i = 0; i < spec.doors.length; i++) ...[
+              if (i > 0) SizedBox(height: short ? 6 : 8),
+              _DoorTile(spec: spec.doors[i]),
+            ],
+            if (spec.nextHint != null) ...[
+              SizedBox(height: short ? 6 : 8),
+              Text(
+                '다음에 하면 좋아요 · ${spec.nextHint}',
+                style: const TextStyle(
+                  color: Color(0xFF52708C),
+                  fontWeight: FontWeight.w700,
+                  fontSize: 12,
+                ),
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// 학습지 여백에 붙인 작은 「추천 나이」 표시.
+class _AgeHintTag extends StatelessWidget {
+  const _AgeHintTag({super.key, required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
+      decoration: BoxDecoration(
+        color: SocialStudyChrome.paper,
+        borderRadius: BorderRadius.circular(6),
+        border: Border.all(color: SocialStudyChrome.line),
+      ),
+      child: Text(
+        '추천 $text',
+        maxLines: 1,
+        style: const TextStyle(
+          color: SocialStudyChrome.inkSoft,
+          fontSize: 11,
+          fontWeight: FontWeight.w800,
+        ),
+      ),
     );
   }
 }
@@ -796,112 +876,76 @@ class _DoorSpec {
 }
 
 class _DoorTile extends StatelessWidget {
-  const _DoorTile({
-    required this.spec,
-    this.expand = false,
-    this.tablet = false,
-  });
+  const _DoorTile({required this.spec});
 
   final _DoorSpec spec;
-  final bool expand;
-  final bool tablet;
 
   @override
   Widget build(BuildContext context) {
+    final tablet = MediaQuery.sizeOf(context).shortestSide >= 600;
     final style = spec.filled
         ? FilledButton.styleFrom(
             backgroundColor: const Color(0xFF287BC1),
             foregroundColor: Colors.white,
-            minimumSize: Size(0, tablet ? 104 : 36),
+            minimumSize: Size(0, tablet ? 56 : 40),
             tapTargetSize: MaterialTapTargetSize.shrinkWrap,
             padding: EdgeInsets.symmetric(
-              horizontal: tablet ? 16 : 8,
-              vertical: tablet ? 14 : 6,
+              horizontal: tablet ? 16 : 10,
+              vertical: tablet ? 10 : 8,
             ),
             textStyle: TextStyle(
               fontWeight: FontWeight.w900,
-              fontSize: tablet ? 20 : null,
+              fontSize: tablet ? 18 : 14,
             ),
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(tablet ? 28 : 20),
+              borderRadius: BorderRadius.circular(tablet ? 22 : 16),
             ),
           )
         : OutlinedButton.styleFrom(
             foregroundColor: const Color(0xFF173D67),
             backgroundColor: Colors.white.withValues(alpha: 0.92),
             side: const BorderSide(color: Color(0xFF9ED7F2), width: 2),
-            minimumSize: Size(0, tablet ? 104 : 36),
+            minimumSize: Size(0, tablet ? 56 : 40),
             tapTargetSize: MaterialTapTargetSize.shrinkWrap,
             padding: EdgeInsets.symmetric(
-              horizontal: tablet ? 16 : 8,
-              vertical: tablet ? 14 : 6,
+              horizontal: tablet ? 16 : 10,
+              vertical: tablet ? 10 : 8,
             ),
             textStyle: TextStyle(
               fontWeight: FontWeight.w900,
-              fontSize: tablet ? 20 : null,
+              fontSize: tablet ? 18 : 14,
             ),
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(tablet ? 28 : 20),
+              borderRadius: BorderRadius.circular(tablet ? 22 : 16),
             ),
           );
-    final button = spec.filled
-        ? FilledButton.icon(
-            key: spec.doorKey,
-            onPressed: spec.onTap,
-            icon: Icon(spec.icon, size: tablet ? 26 : 18),
-            label: Text(
-              spec.label,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-              textAlign: TextAlign.center,
-            ),
-            style: style,
-          )
-        : OutlinedButton.icon(
-            key: spec.doorKey,
-            onPressed: spec.onTap,
-            icon: Icon(spec.icon, size: tablet ? 26 : 18),
-            label: Text(
-              spec.label,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-              textAlign: TextAlign.center,
-            ),
-            style: style,
-          );
-    final decorated = tablet
-        ? Stack(
-            clipBehavior: Clip.none,
-            children: [
-              button,
-              Positioned(
-                right: 10,
-                top: 7,
-                child: Icon(
-                  Icons.auto_awesome_rounded,
-                  size: 18,
-                  color: spec.filled
-                      ? Colors.white.withValues(alpha: 0.72)
-                      : const Color(0xFF9ED7F2),
-                ),
-              ),
-            ],
-          )
-        : button;
-    if (!expand) return decorated;
-    return SizedBox.expand(child: decorated);
+    if (spec.filled) {
+      return FilledButton.icon(
+        key: spec.doorKey,
+        onPressed: spec.onTap,
+        icon: Icon(spec.icon, size: tablet ? 24 : 18),
+        label: Text(
+          spec.label,
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+          textAlign: TextAlign.center,
+        ),
+        style: style,
+      );
+    }
+    return OutlinedButton.icon(
+      key: spec.doorKey,
+      onPressed: spec.onTap,
+      icon: Icon(spec.icon, size: tablet ? 24 : 18),
+      label: Text(
+        spec.label,
+        maxLines: 2,
+        overflow: TextOverflow.ellipsis,
+        textAlign: TextAlign.center,
+      ),
+      style: style,
+    );
   }
-}
-
-
-List<KoreanElementaryConceptPage> _pages(
-  KoreanElementaryTopic topic,
-  List<String> titles,
-) {
-  return [
-    for (final title in titles)
-      topic.conceptPages.firstWhere((page) => page.title == title),
-  ];
 }
 
 List<KoreanJamoAssemblyCard> _cards(

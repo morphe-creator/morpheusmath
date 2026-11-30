@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동하는 물체의 가속도의 크기는? (단위 $\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$20$",
+    "$0$",
+    "$2$",
+    "$50$",
+    "$10$"
+  ],
+  "answer": "①",
+  "solution": "$a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{100}{5}=20\\,\\mathrm{m\\,s^{-2}}$이다.",
+  "distractor_reasons": "②속력이 일정하면 가속도가 $0$이라고 보았다. ③각속도를 적었다. ④$v^{2}$만 구했다. ⑤속력을 그대로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동하는 물체의 가속도의 크기는? (단위 $\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속력이 일정하면 가속도가 $0$이라고 보았다.",
+    "각속도를 적었다.",
+    "$v^{2}$만 구했다.",
+    "속력을 그대로 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

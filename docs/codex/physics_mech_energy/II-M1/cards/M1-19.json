@@ -1,0 +1,45 @@
+{
+  "id": "M1-19",
+  "printed_label": "19",
+  "goal": "열의 이동과 엔트로피",
+  "stem": "$600\\,\\mathrm{K}$인 물체에서 $300\\,\\mathrm{K}$인 물체로 $600\\,\\mathrm{J}$의 열이 이동하였다(두 물체는 매우 커서 온도가 거의 변하지 않는다). 두 물체 전체의 엔트로피 변화량은?",
+  "options": [
+    "$0\\,\\mathrm{J/K}$",
+    "$3\\,\\mathrm{J/K}$",
+    "$1\\,\\mathrm{J/K}$",
+    "$2\\,\\mathrm{J/K}$",
+    "$0.5\\,\\mathrm{J/K}$"
+  ],
+  "answer": "③",
+  "solution": "고온 물체의 엔트로피 변화는 $-\\dfrac{Q}{T_{\\text{고}}}$, 저온 물체는 $+\\dfrac{Q}{T_{\\text{저}}}$이다. 여기서 $Q$는 이동한 열, $T_{\\text{고}}$, $T_{\\text{저}}$는 두 물체의 절대 온도이다. 전체는 $-\\dfrac{600}{600}+\\dfrac{600}{300}=1\\,\\mathrm{J/K}$로 증가한다.",
+  "distractor_reasons": "①주고받은 열이 같으므로 상쇄된다고 보았다. ②두 크기를 더하였다. ④저온 물체만 계산하였다. ⑤절반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$600\\,\\mathrm{K}$인 물체에서 $300\\,\\mathrm{K}$인 물체로 $600\\,\\mathrm{J}$의 열이 이동하였다(두 물체는 매우 커서 온도가 거의 변하지 않는다). 두 물체 전체의 엔트로피 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "주고받은 열이 같으므로 상쇄된다고 보았다.",
+    "두 크기를 더하였다.",
+    "저온 물체만 계산하였다.",
+    "절반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "11"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

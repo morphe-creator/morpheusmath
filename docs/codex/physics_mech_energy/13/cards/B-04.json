@@ -1,0 +1,59 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "그림은 어느 순간 줄을 따라 진행하는 파동의 변위를 위치에 따라 나타낸 것이다. 파장과 진폭을 바르게 짝지은 것은? (가로 눈금 1칸은 $1\\,\\mathrm{m}$, 세로 눈금 1칸은 $0.1\\,\\mathrm{m}$이다.)",
+  "options": [
+    "$2\\,\\mathrm{m}$, $0.1\\,\\mathrm{m}$",
+    "$4\\,\\mathrm{m}$, $0.2\\,\\mathrm{m}$",
+    "$8\\,\\mathrm{m}$, $0.1\\,\\mathrm{m}$",
+    "$4\\,\\mathrm{m}$, $0.1\\,\\mathrm{m}$",
+    "$2\\,\\mathrm{m}$, $0.2\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "이웃한 마루와 마루 사이의 거리가 파장 $4\\,\\mathrm{m}$이고, 평형 위치에서 마루까지가 진폭 $0.1\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①마루에서 이웃한 골까지를 파장으로 보았다. ②마루에서 골까지를 진폭으로 보았다. ③그래프 전체 길이를 파장으로 보았다. ⑤파장과 진폭을 모두 반만큼 또는 두 배로 읽었다.",
+  "kind": "선택",
+  "resource_id": "P-B04",
+  "function_domain": "",
+  "given_conditions": "그림은 어느 순간 줄을 따라 진행하는 파동의 변위를 위치에 따라 나타낸 것이다. 파장과 진폭을 바르게 짝지은 것은? (가로 눈금 1칸은 $1\\,\\mathrm{m}$, 세로 눈금 1칸은 $0.1\\,\\mathrm{m}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "마루에서 이웃한 골까지를 파장으로 보았다.",
+    "마루에서 골까지를 진폭으로 보았다.",
+    "그래프 전체 길이를 파장으로 보았다.",
+    "파장과 진폭을 모두 반만큼 또는 두 배로 읽었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-B04.png",
+      "alt_text": "가로 1칸 1 m, 세로 1칸 0.1 m",
+      "caption": "어느 순간 줄을 따라 진행하는 파동의 변위-위치 그래프(가로 눈금 1칸 1 m, 세로 눈금 1칸 0.1 m)",
+      "sha256": "24756be3749433ea2a37912c089ab5e8b9a78d4bab3d35562625fbcc637951cf",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-B04.png",
+      "description": "어느 순간 줄을 따라 진행하는 파동의 변위-위치 그래프(가로 눈금 1칸 1 m, 세로 눈금 1칸 0.1 m)",
+      "given_conditions": "가로 1칸 1 m, 세로 1칸 0.1 m",
+      "construction_only": {},
+      "sha256": "24756be3749433ea2a37912c089ab5e8b9a78d4bab3d35562625fbcc637951cf",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

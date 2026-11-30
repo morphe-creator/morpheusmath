@@ -29,19 +29,19 @@ abstract final class EnglishStudioHelpTexts {
       title: '문제 생성',
       where:
           '「지문생산」 화면의 「문제 유형 선택」에서 유형을 고르고 「AI 생성」을 눌러요. '
-          'AI 유형은 1개당 노랑별 ${StarEconomy.aiProblemTypeGenerate}개예요.',
+          '지문 DB를 처음 받아올 때만 노랑별 ${StarEconomy.aiProblemTypeGenerate}개(DB 한 묶음당)가 쓰이고, 이후 세트는 하늘별 ${StarEconomy.englishAiSetBlueCost}개예요(만점이면 돌려받아요).',
     ),
     StudioHelpStep(
       title: '지문 복합문제 연습',
       where:
           '「문제 유형 선택」 맨 위 「종합 유형」에서 유형과 문항 수를 골라 섞어 풀어요. '
-          '(노랑별 ${StarEconomy.examAttempt}, 만점이면 돌려받아요)',
+          '(하늘별 ${StarEconomy.englishAiSetBlueCost}개, 만점이면 돌려받아요)',
     ),
     StudioHelpStep(
       title: '전체 지문을 선택해서 시험처럼 풀기',
       where:
           '「문제 생산소」 오른쪽 아래 「실전 시험」 → 지문 체크 → 「선택완료」 → 문제 수를 골라요. '
-          '(노랑별 ${StarEconomy.examAttempt}, 만점이면 돌려받아요)',
+          '(하늘별 ${StarEconomy.englishAiSetBlueCost}개, 만점이면 돌려받아요)',
     ),
   ];
 
@@ -129,7 +129,7 @@ abstract final class EnglishStudioHelpTexts {
       StudioHelpSection(
         heading: '알아두면 좋은 점',
         body:
-            '· 실전 시험은 노랑별 ${StarEconomy.examAttempt}개가 사용되고, 만점이면 돌려받아요.\n'
+            '· 실전 시험은 하늘별 ${StarEconomy.englishAiSetBlueCost}개가 사용되고, 만점이면 돌려받아요.\n'
             '· 시험 전에 각 지문에서 2~4단계(분석·문제 생성·종합 유형)를 해 두면 좋아요.\n'
             '· 별이 부족하면 상점·교환 안내가 나와요.\n'
             '· Word 파일은 기기에 저장한 뒤 공유할 수 있어요.',
@@ -155,18 +155,19 @@ abstract final class EnglishStudioHelpTexts {
             '처음 전체 분석은 노랑별 ${StarEconomy.passageFullAnalysis}개예요. '
             '분석이 끝나면 「지문 학습」 또는 「지문 암기」를 고를 수 있어요.\n'
             '3. 「문제 유형 선택」에서 유형을 고르고 「AI 생성」을 눌러요. '
-            'AI 유형은 1개당 노랑별 ${StarEconomy.aiProblemTypeGenerate}개예요.\n'
+            '지문 DB를 처음 받아올 때만 노랑별 ${StarEconomy.aiProblemTypeGenerate}개(DB 한 묶음당)가 쓰이고, 이후 세트는 하늘별 ${StarEconomy.englishAiSetBlueCost}개예요(만점이면 돌려받아요).\n'
             '4. 같은 창 맨 위 「종합 유형」에서 여러 유형을 섞어 복합문제를 풀어요. '
-            '(노랑별 ${StarEconomy.examAttempt}, 만점이면 돌려받아요)\n'
+            '(하늘별 ${StarEconomy.englishAiSetBlueCost}개, 만점이면 돌려받아요)\n'
             '5. 「Word 문제지」로 정답·해설이 담긴 문서를 만들 수 있어요.',
       ),
       StudioHelpSection(
         heading: '유형별 한 줄 설명',
         body:
             '· 문법 오류: 밑줄 친 부분 중 틀린 곳을 골라요.\n'
-            '· 어휘 변형: 밑줄 낱말 중 문맥에 안 맞는 것을 골라요.\n'
-            '· 제목·내용 일치: 지문과 맞는지 판단해요.\n'
-            '· 문장 순서·삽입·배열·무관 문장: 지문만으로 바로 만들어져요.',
+            '· 어휘 변형 찾기: 밑줄 낱말 중 문맥에 안 맞는 것을 골라요(짧은 지문은 밑줄 5개).\n'
+            '· 주제 찾기·내용 일치: 지문과 맞는지 판단해요.\n'
+            '· 문장 순서·삽입·배열: 지문만으로 바로 만들어져요.\n'
+            '· 무관한 문장 찾기: 핵심 문장별 유사·무관 문장 DB로 만들어요(짧은 지문도 가능).',
       ),
       StudioHelpSection(
         heading: '알아두면 좋은 점',

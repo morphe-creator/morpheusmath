@@ -1,0 +1,69 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 단열된 용기의 칸막이 왼쪽에 기체를 넣고 오른쪽은 진공으로 둔 뒤 칸막이를 없앴다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 기체가 용기 전체로 퍼지는 것은 비가역 현상이다.\nㄴ. 기체의 엔트로피는 증가한다.\nㄷ. 퍼진 기체가 다시 왼쪽에 모두 모일 확률은 0은 아니지만 매우 작다.",
+  "options": [
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. 퍼진 기체는 저절로 다시 모이지 않는다. ㄴ. 퍼진 상태의 경우의 수가 훨씬 많다. ㄷ. 분자 수가 매우 많아 확률이 극히 작으므로 실제로는 관찰되지 않는다.",
+  "distractor_reasons": "②ㄴ, ㄷ도 옳다. ③ㄱ, ㄷ도 옳다. ④ㄷ도 옳다. 확률은 매우 작지만 0은 아니다. ⑤ㄴ도 옳다.",
+  "kind": "선택",
+  "resource_id": "P-T05",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 단열된 용기의 칸막이 왼쪽에 기체를 넣고 오른쪽은 진공으로 둔 뒤 칸막이를 없앴다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 기체가 용기 전체로 퍼지는 것은 비가역 현상이다.\nㄴ. 기체의 엔트로피는 증가한다.\nㄷ. 퍼진 기체가 다시 왼쪽에 모두 모일 확률은 0은 아니지만 매우 작다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ, ㄷ도 옳다.",
+    "ㄱ, ㄷ도 옳다.",
+    "ㄷ도 옳다. 확률은 매우 작지만 0은 아니다.",
+    "ㄴ도 옳다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "free expansion"
+    },
+    "params": {
+      "case": "free expansion"
+    },
+    "answer_rule": "all true"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T05.png",
+      "alt_text": "단열 용기, 왼쪽 기체, 오른쪽 진공",
+      "caption": "단열된 용기의 칸막이 왼쪽에 기체, 오른쪽은 진공인 상태.",
+      "sha256": "bdfc21d579d9979b67ace0cc8296702cf58840979d8624e04293c521849b1620",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "단열된 용기의 칸막이 왼쪽에 기체, 오른쪽은 진공인 상태.",
+      "given_conditions": "단열 용기, 왼쪽 기체, 오른쪽 진공",
+      "construction_only": {},
+      "sha256": "bdfc21d579d9979b67ace0cc8296702cf58840979d8624e04293c521849b1620",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

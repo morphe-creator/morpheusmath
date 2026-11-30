@@ -1,0 +1,61 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "크기 $6\\,\\mathrm{N}$인 힘 $\\vec{F}$를 수평 성분과 연직 성분으로 나누었더니 수평 성분이 $3\\sqrt{3}\\,\\mathrm{N}$, 연직 성분이 $3\\,\\mathrm{N}$이었다. 두 성분을 다시 합성한 힘의 크기는?",
+  "options": [
+    "$3\\sqrt{3}+3\\,\\mathrm{N}$",
+    "$6\\,\\mathrm{N}$",
+    "$9\\,\\mathrm{N}$",
+    "$3\\,\\mathrm{N}$",
+    "$3\\sqrt{3}\\,\\mathrm{N}$"
+  ],
+  "answer": "②",
+  "solution": "합성과 분해는 서로를 되돌리는 일이다. $\\sqrt{(3\\sqrt{3})^{2}+3^{2}}=\\sqrt{27+9}=\\sqrt{36}=6\\,\\mathrm{N}$으로, 원래 힘과 같다. $\\tan\\theta=\\dfrac{3}{3\\sqrt{3}}=\\dfrac{1}{\\sqrt{3}}$이므로 $\\theta=30^{\\circ}$임도 확인할 수 있다.",
+  "distractor_reasons": "①성분을 스칼라처럼 더했다. ③원래 힘에 성분을 또 더했다. ④연직 성분만 남겼다. ⑤수평 성분만 남겼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기 $6\\,\\mathrm{N}$인 힘 $\\vec{F}$를 수평 성분과 연직 성분으로 나누었더니 수평 성분이 $3\\sqrt{3}\\,\\mathrm{N}$, 연직 성분이 $3\\,\\mathrm{N}$이었다. 두 성분을 다시 합성한 힘의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "성분을 스칼라처럼 더했다.",
+    "원래 힘에 성분을 또 더했다.",
+    "연직 성분만 남겼다.",
+    "수평 성분만 남겼다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F": 6,
+      "theta": 30
+    },
+    "params": {
+      "F": {
+        "values": [
+          6,
+          8,
+          10
+        ],
+        "theta": [
+          30,
+          60
+        ]
+      }
+    },
+    "answer_rule": "sqrt((F cos theta)^2+(F sin theta)^2)=F"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

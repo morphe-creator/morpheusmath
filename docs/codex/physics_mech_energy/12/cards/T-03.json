@@ -1,0 +1,52 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "질량 $0.4\\,\\mathrm{kg}$인 물체를 용수철 상수 $10\\,\\mathrm{N/m}$인 용수철에 매달아 단진동시켰다. 주기는?",
+  "options": [
+    "$0.2\\pi\\,\\mathrm{s}$",
+    "$0.4\\pi\\,\\mathrm{s}$",
+    "$10\\pi\\,\\mathrm{s}$",
+    "$0.08\\pi\\,\\mathrm{s}$",
+    "$0.4\\,\\mathrm{s}$"
+  ],
+  "answer": "②",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{0.4}{10}}=2\\pi\\times 0.2=0.4\\pi\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①$2$를 곱하지 않았다. ③질량과 용수철 상수를 바꾸어 넣었다. ④제곱근을 구하지 않았다. ⑤$\\pi$를 빠뜨렸다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $0.4\\,\\mathrm{kg}$인 물체를 용수철 상수 $10\\,\\mathrm{N/m}$인 용수철에 매달아 단진동시켰다. 주기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$2$를 곱하지 않았다.",
+    "질량과 용수철 상수를 바꾸어 넣었다.",
+    "제곱근을 구하지 않았다.",
+    "$\\pi$를 빠뜨렸다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 0.4,
+      "k": 10
+    },
+    "params": {
+      "m": 0.4,
+      "k": 10
+    },
+    "answer_rule": "T=2pi sqrt(m/k)"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

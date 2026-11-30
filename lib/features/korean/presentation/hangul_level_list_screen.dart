@@ -7,6 +7,7 @@ import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/features/korean/data/korean_hangul_level_progress.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
+import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 
 /// 단계 목록의 한 칸.
 class HangulLevelSpec {
@@ -123,19 +124,18 @@ class _HangulLevelListScreenState extends ConsumerState<HangulLevelListScreen> {
     final sync = ref.read(cloudSyncServiceProvider);
     if (stars.yellowStars < _paidUnlockCost) {
       messenger.hideCurrentSnackBar();
-      messenger.showSnackBar(
-        SnackBar(
-          content: Text(
-            '노랑별이 부족해요. 다음 레벨을 열려면 $_paidUnlockCost개가 필요해요. '
-            '(현재 ${stars.yellowStars}개)',
-          ),
-        ),
+      final filled = await WalletStarGate.ensureEnough(
+        context: context,
+        ref: ref,
+        kind: StarKind.yellow,
+        needed: _paidUnlockCost,
       );
-      return;
+      if (!filled || !mounted) return;
     }
 
     setState(() => _unlocking = true);
-    final spent = await stars.spendStars(
+    final starsReady = ref.read(gamificationRepositoryProvider);
+    final spent = await starsReady.spendStars(
       StarKind.yellow,
       _paidUnlockCost,
       category: StarLedgerCategory.other,

@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "압력-부피 그래프에서 순환 과정의 닫힌 곡선으로 둘러싸인 넓이는 한 번 순환하는 동안 기체가 한 알짜 일과 같다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "팽창할 때의 일(양)과 압축될 때의 일(음)을 더하면, 닫힌 곡선으로 둘러싸인 넓이만 남는다.",
+  "distractor_reasons": "그래프 아래 전체 넓이가 알짜 일이라고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력-부피 그래프에서 순환 과정의 닫힌 곡선으로 둘러싸인 넓이는 한 번 순환하는 동안 기체가 한 알짜 일과 같다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

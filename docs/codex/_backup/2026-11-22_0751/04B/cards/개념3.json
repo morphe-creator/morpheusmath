@@ -1,0 +1,40 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "질량 $M$인 행성 주위를 반지름 $r$인 원 궤도로 도는 위성의 궤도 속력은?",
+  "options": [
+    "$v=\\sqrt{\\dfrac{GM}{r^{2}}}$",
+    "$v=\\dfrac{GM}{r}$",
+    "$v=\\sqrt{GMr}$",
+    "$v=\\sqrt{\\dfrac{GM}{r}}$",
+    "$v=\\sqrt{\\dfrac{GMm}{r}}$"
+  ],
+  "answer": "④",
+  "solution": "$G\\dfrac{Mm}{r^{2}}=\\dfrac{mv^{2}}{r}$에서 $v=\\sqrt{\\dfrac{GM}{r}}$이다. 궤도 속력은 위성 질량에 의존하지 않는다.",
+  "distractor_reasons": "①만유인력과 구심력을 맞출 때 $r$은 한 번만 남는다. ②제곱근이 빠졌다. ③$r$은 분모에 있다. ⑤위성 질량 $m$은 약분되어 속력에 남지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $M$인 행성 주위를 반지름 $r$인 원 궤도로 도는 위성의 궤도 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "만유인력과 구심력을 맞출 때 $r$은 한 번만 남는다.",
+    "제곱근이 빠졌다.",
+    "$r$은 분모에 있다.",
+    "위성 질량 $m$은 약분되어 속력에 남지 않는다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

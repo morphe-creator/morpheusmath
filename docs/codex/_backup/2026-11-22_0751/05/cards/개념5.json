@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "행성 중심에서 거리 $r$인 지점의 탈출 속력은?",
+  "options": [
+    "$v_{\\text{탈출}}=\\sqrt{\\dfrac{GM}{r}}$",
+    "$v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{r^{2}}}$",
+    "$v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{r}}$",
+    "$v_{\\text{탈출}}=\\dfrac{2GM}{r}$",
+    "$v_{\\text{탈출}}=\\sqrt{\\dfrac{2GMm}{r}}$"
+  ],
+  "answer": "③",
+  "solution": "$E=\\dfrac{1}{2}mv^{2}-G\\dfrac{Mm}{r}=0$에서 $v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{r}}$이다.",
+  "distractor_reasons": "①그것은 원 궤도 속력이다. 탈출 속력은 $\\sqrt{2}$배이다. ②거리의 제곱이 아니다. ④제곱근이 빠졌다. ⑤질량 $m$은 약분된다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "행성 중심에서 거리 $r$인 지점의 탈출 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그것은 원 궤도 속력이다. 탈출 속력은 $\\sqrt{2}$배이다.",
+    "거리의 제곱이 아니다.",
+    "제곱근이 빠졌다.",
+    "질량 $m$은 약분된다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

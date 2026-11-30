@@ -14,6 +14,7 @@ class ScienceLabForest {
     return switch (domain) {
       PhysicsDomain.physics => physicsZones,
       PhysicsDomain.chemistry => chemistryZones,
+      PhysicsDomain.mechEnergy ||
       PhysicsDomain.biology ||
       PhysicsDomain.earth ||
       PhysicsDomain.general =>

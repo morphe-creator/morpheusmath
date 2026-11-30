@@ -21,6 +21,21 @@ class InboxNotifications {
     return '$count';
   }
 
+  /// 우편함 탭의 새 항목: 받지 않은 선물, 읽지 않은 진도 메일, 진행 중 숙제.
+  static int inboxTabCount({
+    required int unclaimedGifts,
+    required int unreadMails,
+    int assignedHomework = 0,
+  }) {
+    final n = unclaimedGifts + unreadMails + assignedHomework;
+    return n < 0 ? 0 : n;
+  }
+
+  /// 연결 탭의 새 항목: 받은 친구·선생님 신청.
+  static int connectCount({required int incomingRequests}) {
+    return incomingRequests < 0 ? 0 : incomingRequests;
+  }
+
   static bool isUnclaimedGift(
     GiftMail gift, {
     Set<String> locallyClaimed = const {},
@@ -46,6 +61,32 @@ class InboxNotifications {
   }) {
     return canDeleteGift(gift, locallyClaimed: locallyClaimed);
   }
+}
+
+/// 로비 소셜 배지용으로 합계를 우편함·연결로 나눈 값.
+class InboxNotificationCounts {
+  const InboxNotificationCounts({
+    this.incomingRequests = 0,
+    this.unclaimedGifts = 0,
+    this.unreadMails = 0,
+    this.assignedHomework = 0,
+  });
+
+  final int incomingRequests;
+  final int unclaimedGifts;
+  final int unreadMails;
+  final int assignedHomework;
+
+  int get connect =>
+      InboxNotifications.connectCount(incomingRequests: incomingRequests);
+
+  int get inbox => InboxNotifications.inboxTabCount(
+    unclaimedGifts: unclaimedGifts,
+    unreadMails: unreadMails,
+    assignedHomework: assignedHomework,
+  );
+
+  int get social => connect + inbox;
 }
 
 /// 우편함 일괄삭제 계획. 받지 않은 보상이 있는 선물은 제외하고 개수만 센다.

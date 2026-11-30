@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위 $r=2R$ 원 궤도에서 운동 에너지, 위치 에너지, 역학적 에너지의 비 $E_{k}:E_{p}:E$로 옳은 것은?",
+  "options": [
+    "$1:1:2$",
+    "$2:(-1):1$",
+    "$1:(-1):0$",
+    "$1:(-2):0$",
+    "$1:(-2):(-1)$"
+  ],
+  "answer": "⑤",
+  "solution": "원 궤도에서 $E_{k}=G\\dfrac{Mm}{2r}$, $E_{p}=-G\\dfrac{Mm}{r}=-2E_{k}$, $E=-E_{k}$이다. 따라서 비는 $1:(-2):(-1)$이다.",
+  "distractor_reasons": "①위치 에너지의 부호와 크기를 잘못 적었다. ②운동 에너지와 위치 에너지를 바꾸어 적었다. ③그것은 탈출의 경계이다. ④합이 $0$이 되려면 위치 에너지가 $-1$이어야 한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위 $r=2R$ 원 궤도에서 운동 에너지, 위치 에너지, 역학적 에너지의 비 $E_{k}:E_{p}:E$로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "위치 에너지의 부호와 크기를 잘못 적었다.",
+    "운동 에너지와 위치 에너지를 바꾸어 적었다.",
+    "그것은 탈출의 경계이다.",
+    "합이 $0$이 되려면 위치 에너지가 $-1$이어야 한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "circ_ratio": true
+    },
+    "params": {
+      "circ_ratio": true
+    },
+    "answer_rule": "Ek:Ep:E = 1:-2:-1"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

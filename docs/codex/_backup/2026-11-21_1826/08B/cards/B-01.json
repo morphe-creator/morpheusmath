@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "넓이 $0.01\\,\\mathrm{m^{2}}$인 면에 수직으로 $200\\,\\mathrm{N}$의 힘이 작용할 때 압력은?",
+  "options": [
+    "$2\\,\\mathrm{Pa}$",
+    "$2\\times 10^{4}\\,\\mathrm{Pa}$",
+    "$2\\times 10^{2}\\,\\mathrm{Pa}$",
+    "$2\\times 10^{3}\\,\\mathrm{Pa}$",
+    "$5\\times 10^{-5}\\,\\mathrm{Pa}$"
+  ],
+  "answer": "②",
+  "solution": "$P=\\dfrac{F}{A}=\\dfrac{200}{0.01}=2\\times 10^{4}\\,\\mathrm{Pa}$이다.",
+  "distractor_reasons": "①힘과 넓이를 곱하였다. ③넓이로 나누지 않았다. ④지수를 한 자리 잘못 계산하였다. ⑤넓이를 힘으로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "넓이 $0.01\\,\\mathrm{m^{2}}$인 면에 수직으로 $200\\,\\mathrm{N}$의 힘이 작용할 때 압력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "힘과 넓이를 곱하였다.",
+    "넓이로 나누지 않았다.",
+    "지수를 한 자리 잘못 계산하였다.",
+    "넓이를 힘으로 나누었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

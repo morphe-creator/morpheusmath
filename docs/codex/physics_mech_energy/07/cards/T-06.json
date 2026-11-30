@@ -1,0 +1,52 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "앞 문항과 같은 실험에서 20분 동안 A의 물이 내려간 온도는 C의 물이 내려간 온도의 몇 배인가?",
+  "options": [
+    "$\\dfrac{3}{2}$배",
+    "$\\dfrac{6}{5}$배",
+    "$2$배",
+    "$1$배",
+    "$\\dfrac{2}{3}$배"
+  ],
+  "answer": "⑤",
+  "solution": "내려간 온도는 A가 $80-60=20\\,\\mathrm{K}$, C가 $80-50=30\\,\\mathrm{K}$이므로 $\\dfrac{20}{30}=\\dfrac{2}{3}$배이다. 비교하는 양은 나중 온도가 아니라 온도 변화이다.",
+  "distractor_reasons": "①비를 거꾸로 적었다. ②나중 온도의 비 $60:50$을 적었다. ③처음 온도와 나중 온도를 섞어 계산하였다. ④두 단열재의 효과가 같다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "앞 문항과 같은 실험에서 20분 동안 A의 물이 내려간 온도는 C의 물이 내려간 온도의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "비를 거꾸로 적었다.",
+    "나중 온도의 비 $60:50$을 적었다.",
+    "처음 온도와 나중 온도를 섞어 계산하였다.",
+    "두 단열재의 효과가 같다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "A": 60,
+      "C": 50
+    },
+    "params": {
+      "A": 60,
+      "C": 50
+    },
+    "answer_rule": "20/30"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

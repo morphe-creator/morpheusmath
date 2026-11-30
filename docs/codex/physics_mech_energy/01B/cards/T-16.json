@@ -1,0 +1,48 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "가벼운 실로 이어진 두 물체가 팽팽한 채로 함께 움직일 때, 옳은 것은?",
+  "options": [
+    "두 물체 가속도의 크기는 같고, 실의 장력의 크기도 (실의 질량을 무시하면) 양쪽이 같다",
+    "무거운 물체의 가속도가 더 크다",
+    "무거운 쪽 장력이 더 크다",
+    "두 물체의 알짜힘 크기는 항상 같다",
+    "실이 연결되어 있으면 두 물체의 속력은 항상 $0$이다"
+  ],
+  "answer": "①",
+  "solution": "실 길이가 일정하면 같은 시간 동안 같은 거리를 움직이므로 가속도의 크기가 같다. 질량을 무시하는 실의 장력 크기는 양쪽이 같다. 다만 질량이 다르면 각 물체의 알짜힘 크기는 다르다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "가벼운 실로 이어진 두 물체가 팽팽한 채로 함께 움직일 때, 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "실 길이가 변하지 않으면 가속도 크기는 같다.",
+    "질량 없는 실에서는 장력 크기가 같다.",
+    "질량이 다르면 같은 가속도라도 알짜힘 $ma$는 다르다.",
+    "함께 가속할 수 있다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "focus": "가속도·장력"
+    },
+    "params": {
+      "focus": [
+        "가속도 크기",
+        "장력 크기",
+        "알짜힘 크기"
+      ]
+    },
+    "answer_rule": "가속도·장력 크기는 같고 알짜힘 ma는 다를 수 있다"
+  },
+  "resource": null,
+  "app_import_or_render_verified": false
+}

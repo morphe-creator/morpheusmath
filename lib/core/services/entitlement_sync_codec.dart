@@ -17,6 +17,7 @@ abstract final class EntitlementSyncCodec {
     StorageKeys.historyWorldTreeOwned: 'historyWorld',
     StorageKeys.historyFoundationTreeOwned: 'historyFoundation',
     StorageKeys.historyStandardTreeOwned: 'historyStandard',
+    StorageKeys.nonfictionTreeOwned: 'nonfiction',
     StorageKeys.englishGrammarCoreTreeOwned: 'englishGrammarCore',
     StorageKeys.englishGrammarModifiersTreeOwned: 'englishGrammarModifiers',
     StorageKeys.englishGrammarApplicationsTreeOwned:
@@ -39,6 +40,7 @@ abstract final class EntitlementSyncCodec {
     KoreanHangulActivity.word,
     KoreanHangulActivity.speech,
     KoreanHangulActivity.annexVocab,
+    KoreanHangulActivity.sentenceDictation,
   ];
 
   static Set<String> pendingBoolFields({
@@ -127,6 +129,22 @@ abstract final class EntitlementSyncCodec {
     ...normalizeDirectUnlocks(server),
   };
 
+  /// 수학학습소 소단원 트리 이용권 id. 직접 해금과 같은 합집합·정규화.
+  static Set<String> normalizeElemLabTrees(Iterable<Object?>? values) =>
+      normalizeDirectUnlocks(values);
+
+  static Set<String> mergeElemLabTrees(
+    Iterable<Object?> local,
+    Iterable<Object?> server,
+  ) => mergeDirectUnlocks(local, server);
+
+  static Set<String> pendingElemLabTrees({
+    required Iterable<Object?> local,
+    required Iterable<Object?> synced,
+  }) =>
+      normalizeElemLabTrees(local).difference(normalizeElemLabTrees(synced));
+
+
   static EntitlementSetSyncState decodeSyncState(String? raw) {
     if (raw == null || raw.trim().isEmpty) {
       return const EntitlementSetSyncState();
@@ -141,6 +159,11 @@ abstract final class EntitlementSyncCodec {
               ? decoded['directUnlocks'] as Iterable<Object?>
               : null,
         ),
+        elemLabTrees: normalizeElemLabTrees(
+          decoded['elemLabTrees'] is Iterable
+              ? decoded['elemLabTrees'] as Iterable<Object?>
+              : null,
+        ),
       );
     } catch (_) {
       return const EntitlementSetSyncState();
@@ -149,9 +172,11 @@ abstract final class EntitlementSyncCodec {
 
   static String encodeSyncState(EntitlementSetSyncState state) {
     final direct = state.directUnlocks.toList()..sort();
+    final trees = state.elemLabTrees.toList()..sort();
     return jsonEncode(<String, Object>{
       'hangulPaid': normalizeHangulPaid(state.hangulPaid),
       'directUnlocks': direct,
+      'elemLabTrees': trees,
     });
   }
 
@@ -160,6 +185,7 @@ abstract final class EntitlementSyncCodec {
     required Map<String, int> localHangulPaid,
     required Set<String> localDirectUnlocks,
     required Map<String, dynamic> serverData,
+    Set<String> localElemLabTrees = const <String>{},
   }) {
     final rawTreePasses = serverData['treePasses'];
     final treePasses = rawTreePasses is Map
@@ -184,11 +210,18 @@ abstract final class EntitlementSyncCodec {
           ? serverDirectRaw.cast<Object?>()
           : const <Object?>[],
     );
+    final mergedElemLab = mergeElemLabTrees(
+      localElemLabTrees,
+      treePasses['elemLabTrees'] is Iterable
+          ? treePasses['elemLabTrees'] as Iterable<Object?>
+          : const <Object?>[],
+    );
     return EntitlementRestorePlan(
       ownedByStorageKey: owned,
       restoredBoolFields: restoredFields,
       hangulPaid: mergedHangul,
       directUnlocks: mergedDirect,
+      elemLabTrees: mergedElemLab,
     );
   }
 }
@@ -197,10 +230,12 @@ class EntitlementSetSyncState {
   const EntitlementSetSyncState({
     this.hangulPaid = const <String, int>{},
     this.directUnlocks = const <String>{},
+    this.elemLabTrees = const <String>{},
   });
 
   final Map<String, int> hangulPaid;
   final Set<String> directUnlocks;
+  final Set<String> elemLabTrees;
 }
 
 class EntitlementRestorePlan {
@@ -209,10 +244,12 @@ class EntitlementRestorePlan {
     required this.restoredBoolFields,
     required this.hangulPaid,
     required this.directUnlocks,
+    this.elemLabTrees = const <String>{},
   });
 
   final Map<String, bool> ownedByStorageKey;
   final Set<String> restoredBoolFields;
   final Map<String, int> hangulPaid;
   final Set<String> directUnlocks;
+  final Set<String> elemLabTrees;
 }

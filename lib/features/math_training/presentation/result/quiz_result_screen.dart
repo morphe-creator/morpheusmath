@@ -1,6 +1,8 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
@@ -8,15 +10,49 @@ import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/core/widgets/starry_background.dart';
 import 'package:morpheusmath/core/widgets/star_burst_button.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
+import 'package:morpheusmath/features/study_plan/data/study_plan_repository.dart';
+import 'package:morpheusmath/features/study_plan/domain/study_plan_progress.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/chalkboard_frame.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
-class QuizResultScreen extends StatelessWidget {
+class QuizResultScreen extends ConsumerStatefulWidget {
   const QuizResultScreen({super.key, required this.result});
 
   final QuizSessionResult result;
+
+  @override
+  ConsumerState<QuizResultScreen> createState() => _QuizResultScreenState();
+}
+
+class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      unawaited(_syncStudyPlan());
+    });
+  }
+
+  Future<void> _syncStudyPlan() async {
+    try {
+      final repo = ref.read(studyPlanRepositoryProvider);
+      final plan = repo.load();
+      if (plan == null) return;
+      final update = applyQuizSessionToStudyPlan(
+        plan: plan,
+        now: DateTime.now(),
+        levelId: widget.result.levelId,
+        passed: studyPlanQuizSessionPassed(widget.result.grade),
+      );
+      if (!update.changed) return;
+      await repo.save(update.plan);
+      ref.read(studyPlanRefreshProvider.notifier).refresh();
+    } catch (_) {
+      // 학습 계획이 없거나, prefs를 못 읽는 테스트에서는 건너뛴다.
+    }
+  }
 
   Color _gradeColor(String grade) => switch (grade) {
     'S' => const Color(0xFFFFD54F),
@@ -27,6 +63,7 @@ class QuizResultScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final result = widget.result;
     final l10n = AppLocalizations.of(context)!;
     final level = findSkillLevel(result.levelId);
     final locale = Localizations.localeOf(context).languageCode;

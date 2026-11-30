@@ -1,0 +1,52 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 주위 $r=2R$ 원 궤도를 도는 질량 $2\\,\\mathrm{kg}$ 위성의 운동 에너지는?",
+  "options": [
+    "$2.5\\times 10^{7}\\,\\mathrm{J}$",
+    "$-2.5\\times 10^{7}\\,\\mathrm{J}$",
+    "$5.0\\times 10^{7}\\,\\mathrm{J}$",
+    "$-5.0\\times 10^{7}\\,\\mathrm{J}$",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "$E_{k}=G\\dfrac{Mm}{2r}=G\\dfrac{Mm}{4R}=\\dfrac{1}{4}mgR=2.5\\times 10^{7}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "②역학적 에너지를 적었다. 운동 에너지는 $0$보다 크다. ③위치 에너지의 크기를 적었다. 원 궤도에서 $E_{k}$는 위치 에너지 크기의 절반이다. ④위치 에너지를 적었다. ⑤원 궤도에서 속력은 $0$이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 주위 $r=2R$ 원 궤도를 도는 질량 $2\\,\\mathrm{kg}$ 위성의 운동 에너지는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "역학적 에너지를 적었다. 운동 에너지는 $0$보다 크다.",
+    "위치 에너지의 크기를 적었다. 원 궤도에서 $E_{k}$는 위치 에너지 크기의 절반이다.",
+    "위치 에너지를 적었다.",
+    "원 궤도에서 속력은 $0$이 아니다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": "2R",
+      "m": 2
+    },
+    "params": {
+      "r": "2R",
+      "m": 2
+    },
+    "answer_rule": "Ek=2.5e7 at r=2R"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,62 @@
+social_integrated1_unit01.dart: sections=10 한눈에=1 기억할점=0 해요=30
+social_integrated1_unit02.dart: sections=7 한눈에=1 기억할점=0 해요=42
+social_integrated1_unit03.dart: sections=6 한눈에=0 기억할점=0 해요=31
+social_integrated1_unit04.dart: sections=7 한눈에=0 기억할점=0 해요=29
+social_integrated1_unit05.dart: sections=6 한눈에=0 기억할점=0 해요=26
+social_integrated1_unit06.dart: sections=6 한눈에=0 기억할점=0 해요=38
+social_integrated1_unit07.dart: sections=6 한눈에=0 기억할점=0 해요=48
+social_integrated1_unit08.dart: sections=9 한눈에=1 기억할점=0 해요=32
+social_integrated1_unit09.dart: sections=7 한눈에=0 기억할점=0 해요=27
+social_integrated1_unit10.dart: sections=7 한눈에=0 기억할점=0 해요=32
+social_integrated1_unit11.dart: sections=7 한눈에=0 기억할점=0 해요=24
+social_integrated1_unit12.dart: sections=7 한눈에=0 기억할점=0 해요=26
+===== other social data =====
+assignment_repository.dart
+cloud_sync_service.dart
+friend_repository.dart
+guest_iap_vault.dart
+homework_bulk_sender.dart
+inbox_notification_provider.dart
+private_progress_uploader.dart
+progress_ownership.dart
+school_record_repository.dart
+school_record_service.dart
+social_assessment.dart
+social_integrated1_catalog.dart
+social_integrated1_unit01.dart
+social_integrated1_unit02.dart
+social_integrated1_unit03.dart
+social_integrated1_unit04.dart
+social_integrated1_unit05.dart
+social_integrated1_unit06.dart
+social_integrated1_unit07.dart
+social_integrated1_unit08.dart
+social_integrated1_unit09.dart
+social_integrated1_unit10.dart
+social_integrated1_unit11.dart
+social_integrated1_unit12.dart
+social_integrated2_catalog.dart
+social_integrated_books.dart
+social_integrated_exam.dart
+social_integrated_p2_additions.dart
+social_integrated_unit02.dart
+social_integrated_unit03.dart
+social_integrated_unit04.dart
+social_integrated_unit05.dart
+social_integrated_unit06.dart
+social_integrated_unit07.dart
+social_integrated_unit07b.dart
+social_integrated_unit08.dart
+social_integrated_unit09.dart
+social_integrated_unit1.dart
+social_integrated_unit10.dart
+social_integrated_unit11.dart
+social_integrated_unit12.dart
+social_integrated_unit13.dart
+social_integrated_unit14.dart
+social_integrated_unit15.dart
+social_integrated_unit16.dart
+social_integrated_unit2.dart
+social_manuscript_files.dart
+social_packed_manuscripts.dart
+teacher_roster_tags.dart

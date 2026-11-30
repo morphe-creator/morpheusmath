@@ -11,12 +11,17 @@ import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/widgets/box_aware_math_text.dart';
 import 'package:morpheusmath/core/widgets/starry_background.dart';
 import 'package:morpheusmath/features/duel/data/duel_repository.dart';
+import 'package:morpheusmath/features/duel/domain/duel_answer_mode.dart';
 import 'package:morpheusmath/features/duel/domain/duel_math_layout.dart';
+import 'package:morpheusmath/features/duel/domain/duel_pane_ratio.dart';
 import 'package:morpheusmath/features/duel/domain/duel_models.dart';
 import 'package:morpheusmath/features/duel/presentation/duel_theme.dart';
 import 'package:morpheusmath/features/duel/data/duel_function_codec.dart';
+import 'package:morpheusmath/features/duel/presentation/widgets/duel_answer_mode_badge.dart';
 import 'package:morpheusmath/features/duel/presentation/widgets/duel_choice_view.dart';
 import 'package:morpheusmath/features/duel/presentation/widgets/duel_function_graph.dart';
+import 'package:morpheusmath/features/duel/presentation/widgets/duel_handwriting_pane.dart';
+import 'package:morpheusmath/features/duel/presentation/widgets/duel_visual_choice_layout.dart';
 import 'package:morpheusmath/features/duel/presentation/widgets/duel_word_cards.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_dual_pane_view.dart';
 import 'package:morpheusmath/features/duel/data/duel_geometry_codec.dart';
@@ -180,6 +185,13 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
     await _afterAnswer(room, ok, ok ? _holdCorrectBuild : _holdWrongBuild);
   }
 
+  /// 필기 대결 채점. 시간·점수 규칙은 객관식과 같다.
+  Future<void> _submitWritten(DuelRoom room, DuelQuestion q, String text) async {
+    if (_answered || _submitting || text.trim().isEmpty) return;
+    final ok = DuelWrittenAnswer.accepts(text, DuelWrittenAnswer.answersOf(q));
+    await _afterAnswer(room, ok, ok ? _holdCorrect : _holdWrongChoice);
+  }
+
   Future<void> _afterAnswer(DuelRoom room, bool ok, Duration hold) async {
     _playAnswerSound(ok);
     setState(() {
@@ -262,7 +274,31 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
             backgroundColor: Colors.transparent,
             appBar: AppBar(
               toolbarHeight: 44,
-              title: const Text('대전 중'),
+              title: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Flexible(
+                    child: Text(
+                      '대전 중',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ),
+                  if (room != null &&
+                      DuelAnswerModeBadge.shows(room.answerMode)) ...[
+                    const SizedBox(width: 8),
+                    Flexible(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: DuelAnswerModeBadge(
+                          mode: room.answerMode,
+                          compact: true,
+                        ),
+                      ),
+                    ),
+                  ],
+                ],
+              ),
               backgroundColor: DuelTheme.bg,
               automaticallyImplyLeading: false,
               actions: [
@@ -370,6 +406,10 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
 
     final pad = responsivePadding(context);
     final gap = quizPaneGap(context);
+    // 필기 대결(국어 어휘·영어 단어): 왼쪽 발문, 오른쪽 필기판.
+    if (room.answerMode.isHandwriting && !q.isBuild) {
+      return _handwritingBody(context, room, q, pad: pad, gap: gap);
+    }
     // 수학 객관식은 연산 풀이와 같은 좌우 칸. 친구 대결과 온라인 대결이 이 화면을 같이 쓴다.
     if (isMath && !q.isBuild) {
       return _mathQuizBody(context, room, q, pad: pad, gap: gap);
@@ -386,15 +426,19 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
       context,
       _answerPane(context, room, q, isMath, revealOnChoices: !q.isBuild),
     );
+    // 역사는 보기가 길어 발문 2 : 보기 3. 다른 과목은 11 : 10.
+    final (questionFlex, choiceFlex) = DuelPaneRatio.questionChoices(
+      room.subject,
+    );
     return Container(
       color: DuelTheme.bg.withValues(alpha: 0.72),
       padding: pad,
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Expanded(flex: 11, child: left),
+          Expanded(flex: questionFlex, child: left),
           SizedBox(width: gap),
-          Expanded(flex: 10, child: right),
+          Expanded(flex: choiceFlex, child: right),
         ],
       ),
     );
@@ -416,10 +460,13 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
     );
     final fn = DuelFunctionCodec.decode(q.function.isEmpty ? null : q.function);
     final showGraph = fn != null && fn.showGraph;
-    final visual = DuelMathLayout.visualOnRight(
-      hasGeometry: geo != null,
-      showGraph: showGraph,
-    );
+    // 그림 자료(figureAsset)도 자료다. 발문 아래가 아니라 오른쪽 칸에 둔다.
+    final visual =
+        DuelMathLayout.visualOnRight(
+          hasGeometry: geo != null,
+          showGraph: showGraph,
+        ) ||
+        q.figureAsset.isNotEmpty;
     final highTablet = DuelMathLayout.isHighSchoolTablet(
       tablet: deviceLayoutOf(context) == DeviceLayout.tablet,
       stageIds: room.stageIds,
@@ -432,7 +479,11 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
     final right = _pane(
       context,
       visual
-          ? _mathVisualPane(geo: geo, graph: showGraph ? fn : null)
+          ? _mathVisualPane(
+              geo: geo,
+              graph: showGraph ? fn : null,
+              figureAsset: q.figureAsset,
+            )
           : _answerPane(context, room, q, true, revealOnChoices: true),
     );
     return Container(
@@ -470,48 +521,30 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
     final style = room.subject == HomeworkSubject.grammar
         ? DuelChoiceStyle.quizPanel
         : DuelChoiceStyle.practiceBook;
+    final phone = deviceLayoutOf(context) == DeviceLayout.phone;
     final left = _pane(
       context,
-      Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Expanded(
-            child: SingleChildScrollView(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  _questionPane(
-                    context,
-                    room,
-                    q,
-                    isMath,
-                    omitFigure: true,
-                  ),
-                  gapW,
-                  DuelChoiceView(
-                    options: q.options,
-                    correctIndex: q.correctIndex,
-                    style: style,
-                    selected: _picked,
-                    answered: _answered,
-                    onSelect: _answered || _submitting
-                        ? null
-                        : (i) => _pickChoice(room, q, i),
-                  ),
-                  if (reveal) ...[
-                    gapW,
-                    _answerReveal(context, q.answerLabel),
-                  ],
-                ],
-              ),
+      DuelVisualChoiceColumn(
+        gap: quizSpacing(context, 10),
+        stem: _questionPane(context, room, q, isMath, omitFigure: true),
+        choices: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            DuelChoiceView(
+              options: q.options,
+              correctIndex: q.correctIndex,
+              style: style,
+              selected: _picked,
+              answered: _answered,
+              onSelect: _answered || _submitting
+                  ? null
+                  : (i) => _pickChoice(room, q, i),
+              dense: phone,
             ),
-          ),
-          if (!_answered)
-            Align(
-              alignment: Alignment.center,
-              child: _confirmPad(context, room, q),
-            ),
-        ],
+            if (reveal) ...[gapW, _answerReveal(context, q.answerLabel)],
+          ],
+        ),
+        confirm: _answered ? null : _confirmPad(context, room, q),
       ),
     );
     final right = _pane(context, ScienceRefImage(asset: q.figureAsset));
@@ -521,11 +554,78 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Expanded(flex: 10, child: left),
+          // 폰 가로는 높이가 낮아 보기가 두 줄로 꺾이면 넘친다. 왼쪽을 넓힌다.
+          Expanded(flex: phone ? 3 : 10, child: left),
           SizedBox(width: gap),
-          Expanded(flex: 11, child: right),
+          Expanded(flex: phone ? 2 : 11, child: right),
         ],
       ),
+    );
+  }
+
+  Widget _handwritingBody(
+    BuildContext context,
+    DuelRoom room,
+    DuelQuestion q, {
+    required EdgeInsets pad,
+    required double gap,
+  }) {
+    final gapH = SizedBox(height: quizSpacing(context, 10));
+    final hint = DuelWrittenAnswer.hintOf(q.answerLabel, room.subject);
+    final left = _pane(
+      context,
+      SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            _questionPane(context, room, q, false),
+            if (hint.isNotEmpty) ...[
+              gapH,
+              Text(
+                '도움말  $hint',
+                key: const Key('duel-hw-hint'),
+                style: TextStyle(
+                  color: DuelTheme.gold,
+                  fontWeight: FontWeight.w900,
+                  fontSize: scaledFont(context, 17),
+                  letterSpacing: 1.5,
+                ),
+              ),
+            ],
+            if (_answered) ...[
+              gapH,
+              _lastCorrect
+                  ? Text(
+                      '정답이에요!',
+                      style: TextStyle(
+                        color: const Color(0xFF81C784),
+                        fontWeight: FontWeight.w900,
+                        fontSize: scaledFont(context, 16),
+                      ),
+                    )
+                  : _answerReveal(
+                      context,
+                      DuelWrittenAnswer.answersOf(q).join(' / '),
+                    ),
+            ],
+          ],
+        ),
+      ),
+    );
+    final right = _pane(
+      context,
+      DuelHandwritingPane(
+        key: ValueKey('duel-hw-$_index-${q.id}'),
+        korean: room.subject == HomeworkSubject.koreanVocab,
+        enabled: !_answered && !_submitting,
+        onSubmit: (text) => _submitWritten(room, q, text),
+      ),
+    );
+    // 어휘학습소와 같은 필기판. 칸 너비·높이는 화면에 맞게 묶는다.
+    return Container(
+      color: DuelTheme.bg.withValues(alpha: 0.72),
+      padding: pad,
+      child: DuelHandwritingArena(question: left, pad: right, gap: gap),
     );
   }
 
@@ -546,37 +646,33 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
   ) {
     final gap = SizedBox(height: quizSpacing(context, 10));
     final reveal = _answered && !_lastCorrect && q.answerLabel.isNotEmpty;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Expanded(
-          child: SingleChildScrollView(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                ..._mathReadChildren(context, q),
-                gap,
-                _mathChoices(room, q),
-                if (reveal) ...[gap, _answerRevealMath(context, q.answerLabel)],
-              ],
-            ),
-          ),
-        ),
-        if (!_answered)
-          Align(
-            alignment: Alignment.center,
-            child: _confirmPad(context, room, q),
-          ),
-      ],
+    return DuelVisualChoiceColumn(
+      gap: quizSpacing(context, 10),
+      stem: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: _mathReadChildren(context, q, omitFigure: true),
+      ),
+      choices: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _mathChoices(room, q),
+          if (reveal) ...[gap, _answerRevealMath(context, q.answerLabel)],
+        ],
+      ),
+      confirm: _answered ? null : _confirmPad(context, room, q),
     );
   }
 
-  List<Widget> _mathReadChildren(BuildContext context, DuelQuestion q) {
+  List<Widget> _mathReadChildren(
+    BuildContext context,
+    DuelQuestion q, {
+    bool omitFigure = false,
+  }) {
     final gap = SizedBox(height: quizSpacing(context, 10));
     final text = <Widget>[
       BoxAwareMathText(text: q.prompt, style: _promptStyle(context)),
     ];
-    final figure = _figureImage(context, q);
+    final figure = omitFigure ? null : _figureImage(context, q);
     if (figure != null) {
       text
         ..add(gap)
@@ -623,6 +719,7 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
   Widget _mathVisualPane({
     required GeometryDiagramExtras? geo,
     required FunctionProblemExtras? graph,
+    String figureAsset = '',
   }) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -630,6 +727,8 @@ class _DuelPlayScreenState extends ConsumerState<DuelPlayScreen> {
         if (geo != null)
           Expanded(child: GeometryDiagramPanel(extras: geo, expand: true)),
         if (graph != null) Expanded(child: DuelFunctionGraph(extras: graph)),
+        if (figureAsset.isNotEmpty)
+          Expanded(child: ScienceRefImage(asset: figureAsset)),
       ],
     );
   }

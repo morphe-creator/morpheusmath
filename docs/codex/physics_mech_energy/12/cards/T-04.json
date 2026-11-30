@@ -1,0 +1,50 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "용수철 진자가 평형 위치를 지난 뒤 다시 같은 방향으로 평형 위치를 지날 때까지 $0.25\\,\\mathrm{s}$가 걸렸다. 진동수는?",
+  "options": [
+    "$2\\,\\mathrm{Hz}$",
+    "$4\\,\\mathrm{Hz}$",
+    "$0.25\\,\\mathrm{Hz}$",
+    "$8\\,\\mathrm{Hz}$",
+    "$1\\,\\mathrm{Hz}$"
+  ],
+  "answer": "②",
+  "solution": "같은 점을 같은 방향으로 다시 지날 때까지가 한 주기이므로 $T=0.25\\,\\mathrm{s}$, $f=\\dfrac{1}{T}=4\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①반 주기로 보았다. ③주기를 그대로 적었다. ④같은 방향으로 지나는 시간을 반 주기로 보았다. ⑤역수를 잘못 구하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 진자가 평형 위치를 지난 뒤 다시 같은 방향으로 평형 위치를 지날 때까지 $0.25\\,\\mathrm{s}$가 걸렸다. 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반 주기로 보았다.",
+    "주기를 그대로 적었다.",
+    "같은 방향으로 지나는 시간을 반 주기로 보았다.",
+    "역수를 잘못 구하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "T": 0.25
+    },
+    "params": {
+      "T": 0.25
+    },
+    "answer_rule": "f=1/T"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

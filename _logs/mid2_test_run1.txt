@@ -1,0 +1,51 @@
+﻿00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart
+00:00 +0: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 과정 구조: grade 8, 중2-… ID, 초등·중1 ID와 겹치지 않음
+00:00 +1: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 기존 레벨 연결은 실제 구현된 M-* 레벨만
+00:00 +2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 아랫단계 연결: 중1 정수와 유리수 · 소인수분해
+00:00 +3: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 모든 단계가 10·20·30문제를 같은 문항 없이 만든다
+00:00 +4: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 정답을 긴 나눗셈·전수 조사로 다시 계산해 대조한다
+00:00 +4 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 정답을 긴 나눗셈·전수 조사로 다시 계산해 대조한다 [E]
+  Expected: a value greater than <3000>
+    Actual: <2640>
+     Which: is not a value greater than <3000>
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\middle2_course_test.dart 295:5                 main.<fn>
+  
+00:00 +4 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 문항 글: 수는 깔끔하고, 분수는 쌓는 표기, 지수는 위첨자 표기
+00:00 +4 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 문항 글: 수는 깔끔하고, 분수는 쌓는 표기, 지수는 위첨자 표기 [E]
+  Expected: false
+    Actual: <true>
+  중2-순환-02/compute: 순환소수 1.011111…의 순환마디는? | 1 | 소수점 아래 둘째 자리부터 1이 되풀이돼요. 점으로 나타내면 1.0\dot{1}
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\middle2_course_test.dart 302:7                 main.<fn>
+  
+00:00 +4 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 읽어주기: 문제와 보기를 어색한 기호 없이 읽는다
+00:00 +5 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +6 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +7 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +8 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +9 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +10 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +11 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +12 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +13 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +14 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +15 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +16 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +17 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:00 +18 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:01 +19 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:02 +20 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:02 +21 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 모든 개념 화면이 넘치지 않는다
+00:04 +22 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 그림이 모두 오류 없이 그려진다
+00:04 +23 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 중2-순환-01: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:06 +24 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_screens_test.dart: 초8 중2-순환-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+00:07 +25 -2: Some tests failed.
+
+Failing tests:
+  C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 문항 글: 수는 깔끔하고, 분수는 쌓는 표기, 지수는 위첨자 표기
+  C:/Users/janghwi/StudioProjects/morpheusmath/test/middle2_course_test.dart: 중2 정답을 긴 나눗셈·전수 조사로 다시 계산해 대조한다

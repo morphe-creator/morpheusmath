@@ -41,6 +41,7 @@ class ProgressOwnership {
     StorageKeys.studyPlan,
     StorageKeys.studyPlansBySubject,
     StorageKeys.mathDiagnostic,
+    StorageKeys.studyPlanUnitDiagnosticFreeUsed,
     StorageKeys.learnerSchoolGrade,
     StorageKeys.koreanVocabFavorites,
     StorageKeys.koreanVocabWrongUpdatedAt,

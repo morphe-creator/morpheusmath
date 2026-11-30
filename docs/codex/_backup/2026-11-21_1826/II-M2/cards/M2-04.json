@@ -1,0 +1,45 @@
+{
+  "id": "M2-04",
+  "printed_label": "4",
+  "goal": "열량계로 비열 구하기",
+  "stem": "$90\\,^{\\circ}\\mathrm{C}$로 가열한 금속 $1\\,\\mathrm{kg}$을 $20\\,^{\\circ}\\mathrm{C}$의 물 $1.2\\,\\mathrm{kg}$에 넣었더니 $30\\,^{\\circ}\\mathrm{C}$에서 열평형이 되었다. 금속의 비열은? (물의 비열 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 외부와 용기의 열 출입은 무시한다.)",
+  "options": [
+    "$4200\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$3.024\\times 10^{4}\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$840\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$1680\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$5040\\,\\mathrm{J/(kg\\cdot K)}$"
+  ],
+  "answer": "③",
+  "solution": "금속이 잃은 열 = 물이 얻은 열: $1\\,c\\,(60)=1.2\\times 4.2\\times 10^{3}\\times 10$에서 $c=840\\,\\mathrm{J/(kg\\cdot K)}$이다. $c$는 금속의 비열이다.",
+  "distractor_reasons": "①금속의 비열이 물과 같다고 보았다. ②두 온도 변화를 바꾸어 넣었다. ④두 배로 계산하였다. ⑤온도 변화를 고려하지 않았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$90\\,^{\\circ}\\mathrm{C}$로 가열한 금속 $1\\,\\mathrm{kg}$을 $20\\,^{\\circ}\\mathrm{C}$의 물 $1.2\\,\\mathrm{kg}$에 넣었더니 $30\\,^{\\circ}\\mathrm{C}$에서 열평형이 되었다. 금속의 비열은? (물의 비열 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 외부와 용기의 열 출입은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "금속의 비열이 물과 같다고 보았다.",
+    "두 온도 변화를 바꾸어 넣었다.",
+    "두 배로 계산하였다.",
+    "온도 변화를 고려하지 않았다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

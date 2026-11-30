@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "행성이 근일점과 원일점을 지날 때 공전 속력의 크기를 바르게 비교한 것은?",
+  "options": [
+    "근일점에서가 원일점에서보다 크다",
+    "원일점에서가 근일점에서보다 크다",
+    "두 위치에서 같다",
+    "근일점에서 $0$이다",
+    "원일점에서 $0$이다"
+  ],
+  "answer": "①",
+  "solution": "제2법칙에 따라 태양에 가까울수록 속력이 크다. 근일점에서 가장 크고, 원일점에서 가장 작다.",
+  "distractor_reasons": "②반대로 비교하였다. 가까울수록 속력이 크다. ③타원 궤도에서는 위치에 따라 속력이 달라진다. ④근일점에서 속력이 가장 크다. ⑤원일점에서 속력은 가장 작을 뿐, $0$은 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "행성이 근일점과 원일점을 지날 때 공전 속력의 크기를 바르게 비교한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반대로 비교하였다. 가까울수록 속력이 크다.",
+    "타원 궤도에서는 위치에 따라 속력이 달라진다.",
+    "근일점에서 속력이 가장 크다.",
+    "원일점에서 속력은 가장 작을 뿐, $0$은 아니다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,68 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "질량이 $4\\,\\mathrm{kg}$인 물체에 알짜힘 $20\\,\\mathrm{N}$이 작용할 때, 가속도의 크기는?",
+  "options": [
+    "$20\\,\\mathrm{m/s^{2}}$",
+    "$4\\,\\mathrm{m/s^{2}}$",
+    "$80\\,\\mathrm{m/s^{2}}$",
+    "$5\\,\\mathrm{m/s^{2}}$",
+    "$10\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "④",
+  "solution": "$a=\\dfrac{20}{4}=5\\,\\mathrm{m/s^{2}}$이다.",
+  "distractor_reasons": "①질량으로 나누지 않았다. ②질량을 그대로 답했다. ③곱했다. ⑤$g$를 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량이 $4\\,\\mathrm{kg}$인 물체에 알짜힘 $20\\,\\mathrm{N}$이 작용할 때, 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량으로 나누지 않았다.",
+    "질량을 그대로 답했다.",
+    "곱했다.",
+    "$g$를 답했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 4,
+      "Fnet": 20
+    },
+    "params": {
+      "m": {
+        "values": [
+          2,
+          3,
+          4
+        ],
+        "unit": "kg"
+      },
+      "Fnet": {
+        "values": [
+          8,
+          12,
+          16,
+          20
+        ],
+        "unit": "N"
+      },
+      "constraint": "Fnet/m 이 정수"
+    },
+    "answer_rule": "Fnet/m"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

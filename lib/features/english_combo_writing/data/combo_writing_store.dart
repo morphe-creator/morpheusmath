@@ -43,7 +43,7 @@ class ComboAcceptedCandidate {
   }
 }
 
-/// 복합작문 진도. 단계별 최고 별, 풀어 본 문항(첫 시도 힌트용), 슬롯 약점, 인정 답안 후보.
+/// 실전영작훈련 진도. 단계별 최고 별, 풀어 본 문항(첫 시도 힌트용), 슬롯 약점, 인정 답안 후보.
 class ComboWritingStore {
   ComboWritingStore(this._prefs);
 

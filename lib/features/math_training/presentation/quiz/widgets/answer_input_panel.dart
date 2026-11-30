@@ -31,6 +31,7 @@ class AnswerInputPanel extends StatelessWidget {
     this.showVariableKeys = false,
     this.variableKeysAtTop = false,
     this.trailingInkActions,
+    this.showSpecialSolutionKeys = false,
   });
 
   final String value;
@@ -52,6 +53,7 @@ class AnswerInputPanel extends StatelessWidget {
   final bool showVariableKeys;
   final bool variableKeysAtTop;
   final Widget? trailingInkActions;
+  final bool showSpecialSolutionKeys;
 
   static const _toolbarHeightBase = 28.0;
 
@@ -130,6 +132,9 @@ class AnswerInputPanel extends StatelessWidget {
               onEnterPressed: _handleEnterPressed,
               onRecognized: _handleInkRecognized,
               trailingActions: trailingInkActions,
+              showSpecialSolutionKeys: showSpecialSolutionKeys,
+              specialAnswerValue: value,
+              onSpecialSolution: onChanged,
             ),
           ),
         ],
@@ -168,6 +173,7 @@ class AnswerInputPanel extends StatelessWidget {
                 sequenceA1dInput: sequenceA1dInput,
                 onSequenceA1dChanged: onSequenceA1dChanged,
                 onSequenceA1dConfirm: onSequenceA1dConfirm,
+                showSpecialSolutionKeys: showSpecialSolutionKeys,
               );
             },
           ),

@@ -1,0 +1,50 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "공기 저항을 무시할 때, 포물선 운동에서 역학적 에너지가 보존되지 않는 경우는?",
+  "options": [
+    "속도의 방향이 바뀌는 경우",
+    "최고점을 지나는 경우",
+    "질량이 $2\\,\\mathrm{kg}$인 경우",
+    "공기 저항을 무시할 수 없어 일이 역학적 에너지 밖으로 새는 경우",
+    "기준면을 지면으로 정한 경우"
+  ],
+  "answer": "④",
+  "solution": "역학적 에너지 보존은 공기 저항처럼 위치 에너지로 적지 않는 힘이 일을 하지 않을 때 성립한다. 방향이 바뀌는 것만으로는 보존이 깨지지 않는다.",
+  "distractor_reasons": "①방향이 바뀌어도 $E_{k}$는 속력만으로 정한다. ②최고점에서도 $E_{k}+E_{p}$는 같다. ③질량은 보존 여부와 무관하다. ⑤기준면은 $E_{p}$의 영점일 뿐, 보존을 깨지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공기 저항을 무시할 때, 포물선 운동에서 역학적 에너지가 보존되지 않는 경우는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방향이 바뀌어도 $E_{k}$는 속력만으로 정한다.",
+    "최고점에서도 $E_{k}+E_{p}$는 같다.",
+    "질량은 보존 여부와 무관하다.",
+    "기준면은 $E_{p}$의 영점일 뿐, 보존을 깨지 않는다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "condition": "air"
+    },
+    "params": {
+      "condition": "air resistance"
+    },
+    "answer_rule": "E not conserved if non-conservative work"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

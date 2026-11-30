@@ -1,0 +1,71 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "그림은 같은 점에 도달한 두 음파 A, B의 변위를 시간에 따라 나타낸 것이다. A와 B의 진동수는 같고, A의 진폭은 $2a$, B의 진폭은 $a$이며, A가 마루일 때 B는 골이다. ($a$: 진폭의 기준 크기) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 두 음파가 겹친 합성파의 진폭은 $a$이다.\nㄴ. 합성파의 진동수는 A의 진동수와 같다.\nㄷ. B의 위상만 반대로 바꾸면 합성파의 진폭은 $3a$가 된다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 위상이 반대이므로 상쇄 간섭하여 진폭은 $2a-a=a$이다. ㄴ. 진동수가 같은 두 파동을 더하면 같은 진동수로 진동한다. ㄷ. 위상이 같아지면 보강 간섭하여 진폭은 $2a+a=3a$이다.",
+  "distractor_reasons": "①ㄷ도 옳다. 위상이 같아지면 보강 간섭하여 진폭은 $2a+a=3a$이다. ③ㄴ도 옳다. 진동수가 같은 두 파동을 더하면 같은 진동수로 진동한다. ④ㄱ도 옳다. 위상이 반대이므로 상쇄 간섭하여 진폭은 $2a-a=a$이다. ⑤ㄴ도 옳다. 진동수가 같은 두 파동을 더하면 같은 진동수로 진동한다. ㄷ도 옳다. 위상이 같아지면 보강 간섭하여 진폭은 $2a+a=3a$이다.",
+  "kind": "선택",
+  "resource_id": "P-T12",
+  "function_domain": "",
+  "given_conditions": "그림은 같은 점에 도달한 두 음파 A, B의 변위를 시간에 따라 나타낸 것이다. A와 B의 진동수는 같고, A의 진폭은 $2a$, B의 진폭은 $a$이며, A가 마루일 때 B는 골이다. ($a$: 진폭의 기준 크기) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 두 음파가 겹친 합성파의 진폭은 $a$이다.\\nㄴ. 합성파의 진동수는 A의 진동수와 같다.\\nㄷ. B의 위상만 반대로 바꾸면 합성파의 진폭은 $3a$가 된다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 위상이 같아지면 보강 간섭하여 진폭은 $2a+a=3a$이다.",
+    "ㄴ도 옳다. 진동수가 같은 두 파동을 더하면 같은 진동수로 진동한다.",
+    "ㄱ도 옳다. 위상이 반대이므로 상쇄 간섭하여 진폭은 $2a-a=a$이다.",
+    "ㄴ도 옳다. 진동수가 같은 두 파동을 더하면 같은 진동수로 진동한다. ㄷ도 옳다. 위상이 같아지면 보강 간섭하여 진폭은 $2a+a=3a$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "A": "2a",
+      "B": "a"
+    },
+    "params": {
+      "A": 2,
+      "B": 1
+    },
+    "answer_rule": "반대 위상: 차, 같은 위상: 합"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T12.png",
+      "alt_text": "두 파형의 중첩",
+      "caption": "같은 점에 도달한 두 음파의 변위-시간 그래프: A 진폭 2a, B 진폭 a, 진동수 같고 위상 반대.",
+      "sha256": "1ee71ec8e7f4703a2c4563f43c3dbe1b8d0d3feaba8f8cc5b446ed1c3ad27d54",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T12.png",
+      "description": "같은 점에 도달한 두 음파의 변위-시간 그래프: A 진폭 2a, B 진폭 a, 진동수 같고 위상 반대.",
+      "given_conditions": "두 파형의 중첩",
+      "construction_only": {},
+      "sha256": "1ee71ec8e7f4703a2c4563f43c3dbe1b8d0d3feaba8f8cc5b446ed1c3ad27d54",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -477,17 +477,21 @@ void main() {
             final number = a.homonymNumber.compareTo(b.homonymNumber);
             return number != 0 ? number : a.id.compareTo(b.id);
           });
-    final batch = elementary.take(1112).toList();
+    final expectedKeys = KoreanVocabularySenseLessons.batchKeys
+        .take(1112)
+        .where((key) => key != '가이|0')
+        .toList();
+    expect(elementary.length, 1111);
     expect(
-      batch.map((entry) => '${entry.word}|${entry.homonymNumber}').toList(),
-      KoreanVocabularySenseLessons.batchKeys.take(1112).toList(),
+      elementary.map((entry) => '${entry.word}|${entry.homonymNumber}').toList(),
+      expectedKeys,
     );
-    expect(elementary.length, 1112);
-    expect(elementary[1100].word, '화제');
-    expect(elementary[1100].homonymNumber, 7);
-    expect(elementary[1100].senseLessons, isNotEmpty);
+    expect(elementary[1099].word, '화제');
+    expect(elementary[1099].homonymNumber, 7);
+    expect(elementary[1099].senseLessons, isNotEmpty);
     expect(elementary.last.word, '희귀');
     expect(elementary.last.homonymNumber, 0);
+    final batch = elementary;
     expect(KoreanVocabularySenseLessons.batchKeys.first, '가동|7');
     expect(KoreanVocabularySenseLessons.batchKeys[99], '구호|4');
     expect(KoreanVocabularySenseLessons.batchKeys[100], '궤|3');
@@ -810,7 +814,7 @@ void main() {
           .take(100)
           .where((entry) => entry.senseLessons.length > 1)
           .length,
-      35,
+      34,
     );
     expect(
       batch
@@ -842,7 +846,7 @@ void main() {
           .take(100)
           .where((entry) => entry.senseLessons.length > 1)
           .length,
-      29,
+      30,
     );
     expect(
       batch
@@ -850,7 +854,7 @@ void main() {
           .take(100)
           .where((entry) => entry.senseLessons.length > 1)
           .length,
-      36,
+      35,
     );
     expect(
       batch
@@ -874,7 +878,7 @@ void main() {
           .take(100)
           .where((entry) => entry.senseLessons.length > 1)
           .length,
-      28,
+      29,
     );
     expect(
       batch
@@ -890,7 +894,7 @@ void main() {
           .take(100)
           .where((entry) => entry.senseLessons.length > 1)
           .length,
-      7,
+      6,
     );
     final speech = batch.firstWhere((entry) => entry.word == '말씨');
     expect(speech.senseLessons, hasLength(3));
@@ -1554,6 +1558,15 @@ void main() {
       final bar = key.lastIndexOf('|');
       final word = key.substring(0, bar);
       final number = int.parse(key.substring(bar + 1));
+      if (word == '가이' && number == 0) {
+        expect(
+          KoreanVocabularyTrainingRepository.isExcludedFromStudy(
+            'official-4-00079',
+          ),
+          isTrue,
+        );
+        continue;
+      }
       final entry = entries.firstWhere(
         (item) =>
             item.word == word &&

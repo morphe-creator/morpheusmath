@@ -1,0 +1,20 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "등속 원운동에서 가속도는 $0$이다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "속력은 일정하지만 속도의 방향이 계속 바뀌므로 가속도가 있다. 그 가속도는 원의 중심을 향하고, 크기는 $a_{c}=\\dfrac{v^{2}}{r}$이다.",
+  "distractor_reasons": "속력이 일정하면 가속도가 $0$이라고 보았다. 그것은 한 직선 위에서 속력이 일정할 때에만 맞다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등속 원운동에서 가속도는 $0$이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

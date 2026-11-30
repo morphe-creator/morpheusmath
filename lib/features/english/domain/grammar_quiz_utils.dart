@@ -1,6 +1,8 @@
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:morpheusmath/features/english/domain/answer_balancer.dart';
+
 /// 고등 모의고사 스타일 「문법」 — 지문 5문장, 문장마다 ①~⑤ 밑줄, 오류 1개 선택.
 class GrammarQuizUtils {
   GrammarQuizUtils._();
@@ -309,6 +311,39 @@ class GrammarQuizUtils {
     return best ?? (words.isNotEmpty ? words[words.length ~/ 2] : sentence);
   }
 
+  static String _normSentence(String s) =>
+      s.replaceAll(RegExp(r'\s+'), ' ').trim().toLowerCase();
+
+  /// 구두점·공백 차이를 무시하고 [needle]이 [hay]에 들어 있는지 확인.
+  static bool _looseContains(String hay, String needle) {
+    String n(String s) => s
+        .toLowerCase()
+        .replaceAll(RegExp(r'[^\w\s]'), '')
+        .replaceAll(RegExp(r'\s+'), ' ')
+        .trim();
+    final h = n(hay);
+    final nd = n(needle);
+    return nd.isNotEmpty && h.contains(nd);
+  }
+
+  /// 저장된 문항의 원문 문장이 현재 지문과 같은지 확인한다.
+  /// (지문을 고친 뒤 예전 문항이 그대로 출력되는 것을 막는다. 정보가 없는 옛 문항은 통과)
+  static bool matchesCurrentSentences(Map<String, dynamic> q, List<String> sentences) {
+    final idx = (q['trapSentenceIndex'] as num?)?.toInt();
+    final original = (q['originalSentence'] ?? '').toString().trim();
+    if (idx == null || original.isEmpty) return true;
+    if (idx < 0 || idx >= sentences.length) return false;
+    if (_normSentence(sentences[idx]) != _normSentence(original)) return false;
+    final ordered = q['orderedSentenceIndices'];
+    if (ordered is List) {
+      for (final e in ordered) {
+        final i = (e as num?)?.toInt() ?? -1;
+        if (i < 0 || i >= sentences.length) return false;
+      }
+    }
+    return true;
+  }
+
   static List<Map<String, dynamic>> buildQuestions(
     List<String> sentences,
     dynamic bank, {
@@ -317,18 +352,51 @@ class GrammarQuizUtils {
   }) {
     final limit = maxCount ?? quizCountForPassage(sentences);
     final cached = questionsFromBank(bank);
-    final freshCached = cached.where(isMarkedPassageQuestion).toList();
+    final freshCached = cached
+        .where((q) => isMarkedPassageQuestion(q) && matchesCurrentSentences(q, sentences))
+        .toList();
     if (freshCached.isNotEmpty) return freshCached.take(limit).toList();
 
     final pool = poolFromBank(bank);
     if (pool.isEmpty) return [];
 
     final rnd = random ?? Random();
+    // 정답 위치는 앱이 순열로 균형 있게 정한다 (AI·랜덤에 맡기지 않음).
+    final wantedPos = AnswerBalancer.positions(limit, slots: optionCount, seed: rnd.nextInt(1 << 30));
+    // 원문 오타 의심 문장(문장 DB의 suspicious)은 밑줄 창에도 넣지 않는다.
+    final skipIdx = <int>{
+      if (bank is Map)
+        for (final e in (bank['skipSentences'] as List? ?? const []))
+          if (e is num) e.toInt(),
+    };
     final questions = <Map<String, dynamic>>[];
     final usedTraps = <String>{};
     final shuffledPool = List<Map<String, dynamic>>.from(pool)..shuffle(rnd);
 
-    for (final item in shuffledPool) {
+    // 정답 위치(wantedPos)를 만들 수 있고 아직 안 쓴 문장의 항목부터 차례로 고른다.
+    final orderedPool = <Map<String, dynamic>>[];
+    final remaining = List<Map<String, dynamic>>.from(shuffledPool);
+    final usedSentences = <int>{};
+    for (var q = 0; q < limit && remaining.isNotEmpty; q++) {
+      final w = wantedPos[q];
+      bool feasible(Map<String, dynamic> it) {
+        final ti = (it['sentenceIndex'] as num?)?.toInt() ?? -1;
+        final s = ti - w;
+        return ti >= 0 && s >= 0 && s + optionCount <= sentences.length;
+      }
+      bool fresh(Map<String, dynamic> it) =>
+          !usedSentences.contains((it['sentenceIndex'] as num?)?.toInt() ?? -1);
+      var idx = remaining.indexWhere((it) => feasible(it) && fresh(it));
+      if (idx < 0) idx = remaining.indexWhere(feasible);
+      if (idx < 0) idx = remaining.indexWhere(fresh);
+      if (idx < 0) idx = 0;
+      final picked = remaining.removeAt(idx);
+      usedSentences.add((picked['sentenceIndex'] as num?)?.toInt() ?? -1);
+      orderedPool.add(picked);
+    }
+    orderedPool.addAll(remaining);
+
+    for (final item in orderedPool) {
       if (questions.length >= limit) break;
 
       final trapIndex = item['sentenceIndex'] as int? ?? -1;
@@ -337,6 +405,8 @@ class GrammarQuizUtils {
       if (trapIndex < 0 || trapIndex >= sentences.length || wrongSentence.isEmpty) continue;
 
       final originalSentence = sentences[trapIndex];
+      // AI가 원문을 그대로 돌려준 항목(변형 없음, 원문 오타를 "오류"로 취급)은 건너뛴다.
+      if (_normSentence(wrongSentence) == _normSentence(originalSentence)) continue;
       var errorPhrase = (item['errorPhrase'] ?? '').toString().trim();
       var correctPhraseTrap = (item['correctPhrase'] ?? '').toString().trim();
       final diff = diffPhrases(originalSentence, wrongSentence);
@@ -344,6 +414,9 @@ class GrammarQuizUtils {
       if (correctPhraseTrap.isEmpty && diff != null) correctPhraseTrap = diff.$1;
       if (errorPhrase.isEmpty || correctPhraseTrap.isEmpty) continue;
       if (!wrongSentence.toLowerCase().contains(errorPhrase.toLowerCase())) continue;
+      // 현재 원문과 맞지 않는 옛 풀 항목은 건너뛴다.
+      if (!_looseContains(originalSentence, correctPhraseTrap)) continue;
+      if ((wordCount(wrongSentence) - wordCount(originalSentence)).abs() > 4) continue;
 
       final trapKey = '$trapIndex::$wrongSentence';
       if (usedTraps.contains(trapKey)) continue;
@@ -352,9 +425,16 @@ class GrammarQuizUtils {
       final maxStart = min(trapIndex, sentences.length - optionCount);
       if (maxStart < minStart) continue;
 
-      final windowStarts = <int>[
-        for (var s = minStart; s <= maxStart; s++) s,
+      if (skipIdx.contains(trapIndex)) continue;
+      final allStarts = <int>[
+        for (var s = minStart; s <= maxStart; s++)
+          if (![for (var k = 0; k < optionCount; k++) s + k].any(skipIdx.contains)) s,
       ]..shuffle(rnd);
+      final wanted = wantedPos[questions.length < wantedPos.length ? questions.length : 0];
+      final windowStarts = <int>[
+        ...allStarts.where((s) => trapIndex - s == wanted),
+        ...allStarts.where((s) => trapIndex - s != wanted),
+      ];
 
       var built = false;
       for (final windowStart in windowStarts) {

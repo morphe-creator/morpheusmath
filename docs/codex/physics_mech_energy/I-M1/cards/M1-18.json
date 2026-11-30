@@ -1,0 +1,45 @@
+{
+  "id": "M1-18",
+  "printed_label": "18",
+  "goal": "$E<0$은 속박, 대기 구성은 정성",
+  "stem": "만유인력만 작용할 때, 역학적 에너지 $E$가 $0$보다 작다는 뜻으로 옳은 것은?",
+  "options": [
+    "반드시 표면에 되돌아온다",
+    "무한대까지 가서 속력이 $0$이 된다",
+    "무한대에서도 속력이 남는다",
+    "중력에 속박되어 있다",
+    "위치 에너지가 $0$보다 크다"
+  ],
+  "answer": "④",
+  "solution": "$E<0$은 중력에 속박되어 있다는 뜻이다. 언제나 표면에 되돌아온다는 뜻은 아니다.",
+  "distractor_reasons": "①$E<0$은 속박을 뜻한다. 연직 위로 던진 경우에만 유한한 높이까지 갔다가 되돌아온다. ②그것은 $E=0$이다. ③그것은 $E>0$이다. ⑤기준점을 무한대에 두면 $E_{p}<0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "만유인력만 작용할 때, 역학적 에너지 $E$가 $0$보다 작다는 뜻으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$E<0$은 속박을 뜻한다. 연직 위로 던진 경우에만 유한한 높이까지 갔다가 되돌아온다.",
+    "그것은 $E=0$이다.",
+    "그것은 $E>0$이다.",
+    "기준점을 무한대에 두면 $E_{p}<0$이다."
+  ],
+  "_fresh": true,
+  "units": [
+    "05"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

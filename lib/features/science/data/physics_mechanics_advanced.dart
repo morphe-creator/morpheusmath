@@ -171,7 +171,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['등속', '점점 빨라짐', '정지에서 출발만', '낙하만'],
       correctIndex: 0,
       why: '고르게 가면 s-t가 직선이다. 휘면 박자가 바뀐다.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-02-A-2',
@@ -210,7 +210,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['9 m', '3 m', '6 m', '27 m'],
       correctIndex: 0,
       why: 's=t²=9 m. 시각 3을 자리로 적으면 안 된다. 곱하면 27.',
-      imageAsset: 'assets/science/practice/st_quad.png',
+      imageAsset: 'assets/science/practice/st_quad.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-03-A-2',
@@ -222,7 +222,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['ㄱ, ㄷ', 'ㄱ, ㄴ', 'ㄴ, ㄷ', 'ㄱ, ㄴ, ㄷ'],
       correctIndex: 0,
       why: '박자가 빨라지면 s-t는 휜다. ㄱ·ㄷ만 옳다. ㄴ은 등속의 직선이다.',
-      imageAsset: 'assets/science/practice/st_quad.png',
+      imageAsset: 'assets/science/practice/st_quad.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-03-A-3',
@@ -230,7 +230,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['2 m/s²', '16 m/s²', '18 m/s²', '8 m/s²'],
       correctIndex: 0,
       why: '(18-2)÷8=2. 빼기만 하면 16이다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-03-A-4',
@@ -238,7 +238,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['80 m', '144 m', '16 m', '18 m'],
       correctIndex: 0,
       why: '(2+18)/2×8=80. 끝속력×시간은 144.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-03-A-5',
@@ -256,7 +256,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['30 m/s, 45 m', '30 m/s, 30 m', '15 m/s, 45 m', '30 m/s, 15 m'],
       correctIndex: 0,
       why: 'v=10×3=30. h=5×9=45. 속력을 거리로 읽으면 30 m가 된다.',
-      imageAsset: 'assets/science/practice/vt_fall_g10.png',
+      imageAsset: 'assets/science/practice/vt_fall_g10.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-04-A-2',
@@ -289,7 +289,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['ㄱ, ㄴ, ㄷ', 'ㄱ, ㄷ', 'ㄴ, ㄷ', 'ㄱ, ㄴ'],
       correctIndex: 0,
       why: 'v=20, h=5×4=20, 기울기 10. 이 시각에서는 ㄱㄴㄷ이 모두 맞다.',
-      imageAsset: 'assets/science/practice/vt_fall_g10.png',
+      imageAsset: 'assets/science/practice/vt_fall_g10.webp',
     ),
   ];
 
@@ -304,7 +304,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['ㄱ, ㄴ', 'ㄱ, ㄷ', 'ㄴ, ㄷ', 'ㄱ, ㄴ, ㄷ'],
       correctIndex: 0,
       why: '4×8=32 m는 자리다. 기울기 8이 빠름이다. ㄷ은 높이를 속력으로 읽은 함정.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-A-2',
@@ -331,7 +331,7 @@ class PhysicsMechanicsAdvanced {
       ],
       correctIndex: 0,
       why: '고른 박자면 x-t는 곧은 오름, v-t는 가로 평평. 같은 창밖의 다른 그림.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-A-5',
@@ -343,7 +343,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['ㄱ, ㄴ', 'ㄱ, ㄴ, ㄷ', 'ㄴ, ㄷ', 'ㄱ, ㄷ'],
       correctIndex: 0,
       why: '가팔라지면 지금 빠름이 커진다. ㄷ은 휘는 선을 등속으로 읽은 함정.',
-      imageAsset: 'assets/science/practice/st_accel.png',
+      imageAsset: 'assets/science/practice/st_accel.webp',
     ),
   ];
 
@@ -358,7 +358,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['ㄱ, ㄴ', 'ㄱ, ㄷ', 'ㄴ, ㄷ', 'ㄱ, ㄴ, ㄷ'],
       correctIndex: 0,
       why: '(18-2)÷8=2. 넓이 (2+18)/2×8=80. ㄷ은 끝속력을 거리로 읽었다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-A-2',
@@ -366,7 +366,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['32 m', '8 m', '4 m', '12 m'],
       correctIndex: 0,
       why: '8×4=32. 더하면 12, 끝점 8을 거리로 읽으면 안 된다.',
-      imageAsset: 'assets/science/practice/vt_uniform.png',
+      imageAsset: 'assets/science/practice/vt_uniform.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-A-3',
@@ -378,7 +378,7 @@ class PhysicsMechanicsAdvanced {
       choices: ['ㄱ, ㄷ', 'ㄱ, ㄴ, ㄷ', 'ㄱ, ㄴ', 'ㄴ, ㄷ'],
       correctIndex: 0,
       why: '앞 칸 삼각형 ½×4×12=24, 뒤 칸 직사각형 12×4=48, 합 72 m. ㄴ은 끝속력을 거리로 읽었다.',
-      imageAsset: 'assets/science/practice/vt_then_coast.png',
+      imageAsset: 'assets/science/practice/vt_then_coast.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-A-4',

@@ -14,7 +14,17 @@ import 'package:morpheusmath/features/counsel/domain/counsel_character.dart';
 import 'package:morpheusmath/features/counsel/presentation/counsel_desk_screen.dart';
 import 'package:morpheusmath/features/counsel/presentation/counsel_room_screen.dart';
 import 'package:morpheusmath/features/counsel/presentation/floor3_hub_screen.dart';
+import 'package:morpheusmath/features/floor4/presentation/floor4_hub_screen.dart';
+import 'package:morpheusmath/features/lounge/presentation/lounge_screen.dart';
+import 'package:morpheusmath/features/iq_lab/domain/iq_result.dart';
+import 'package:morpheusmath/features/iq_lab/domain/iq_session.dart';
+import 'package:morpheusmath/features/iq_lab/presentation/iq_lab_screen.dart';
+import 'package:morpheusmath/features/iq_lab/presentation/iq_session_screen.dart';
+import 'package:morpheusmath/features/iq_lab/presentation/iq_result_screen.dart';
+import 'package:morpheusmath/features/memory_archive/presentation/memory_archive_screen.dart';
 import 'package:morpheusmath/features/counsel/presentation/teachers_office_screen.dart';
+import 'package:morpheusmath/features/counsel/presentation/developer_inbox_screen.dart';
+import 'package:morpheusmath/features/settings/presentation/developer_tts_voices_screen.dart';
 import 'package:morpheusmath/features/counsel/presentation/study_psych_test_screen.dart';
 import 'package:morpheusmath/features/counsel/presentation/supporter_lounge_screen.dart';
 import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart';
@@ -65,6 +75,8 @@ import 'package:morpheusmath/features/science/presentation/titration_lab_screen.
 import 'package:morpheusmath/features/science/domain/electric_lab.dart';
 import 'package:morpheusmath/features/science/domain/heat_flow.dart';
 import 'package:morpheusmath/features/science/presentation/science_topic_screen.dart';
+import 'package:morpheusmath/features/science/data/mech_energy/mech_energy_catalog.dart';
+import 'package:morpheusmath/features/science/presentation/mech_energy/ey_topic_screen.dart';
 import 'package:morpheusmath/features/science/presentation/science_statement_screen.dart';
 import 'package:morpheusmath/features/korean_grammar/presentation/korean_grammar_topic_screen.dart';
 import 'package:morpheusmath/features/korean_grammar/presentation/korean_grammar_training_screen.dart';
@@ -86,6 +98,21 @@ import 'package:morpheusmath/features/history/presentation/history_world_classro
 import 'package:morpheusmath/features/social/presentation/social_integrated_notes_screen.dart';
 import 'package:morpheusmath/features/social/presentation/social_integrated_quiz_screen.dart';
 import 'package:morpheusmath/features/social/presentation/social_integrated_training_screen.dart';
+import 'package:morpheusmath/features/nonfiction/presentation/nonfiction_training_screen.dart';
+import 'package:morpheusmath/features/nonfiction/presentation/nonfiction_notes_screen.dart';
+import 'package:morpheusmath/features/nonfiction/presentation/nonfiction_quiz_screen.dart';
+import 'package:morpheusmath/features/nonfiction/data/nonfiction_wrong_repository.dart';
+import 'package:morpheusmath/features/nonfiction/presentation/nonfiction_wrong_note_screen.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/nonfiction_corner_hub_screen.dart';
+import 'package:morpheusmath/features/staged_reading/data/staged_reading_routes.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_daily_screen.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_field_screen.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_quiz_screen.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_stage_diagnostic_screen.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_stairs_screen.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_unit_list_screen.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_unit_screen.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_writing_screen.dart';
 import 'package:morpheusmath/features/science/presentation/science_training_screen.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
@@ -143,6 +170,12 @@ abstract final class AppRoutes {
   static const lobbyStudyHub = '/lobby/study-hub';
   static const lobbyFloor2 = '/lobby/floor2';
   static const lobbyFloor3 = '/lobby/floor3';
+  static const lobbyFloor4 = '/lobby/floor4';
+  static const lounge = '/lobby/floor4/lounge';
+  static const iqLab = '/lobby/floor4/iq';
+  static const iqSession = '/lobby/floor4/iq/session';
+  static const iqResult = '/lobby/floor4/iq/result';
+  static const memoryArchive = '/lobby/floor4/archive';
   static const teachersOffice = '/lobby/teachers-office';
   static const lobbyDorm = '/lobby/dorm';
   static const dormMine = '/lobby/dorm/mine';
@@ -167,6 +200,7 @@ abstract final class AppRoutes {
 
   /// 역사학습소에서 들어가는 세계사 교실. 중등·고등 과정을 고른다.
   static const historyWorldClassroom = '/history-training/world-class';
+
   /// 중등 세계사(HST3-) 학습 지도. 통합사회 화면을 world: true로 재사용한다.
   static const historyWorld = '/history-training/world';
   static const historyTopic = '/history-training/topic';
@@ -202,11 +236,23 @@ abstract final class AppRoutes {
   static const verbConjIntro = '/word-training/conj-intro';
   static const grammarTraining = '/grammar-training';
 
-  /// 본관 영어 「복합작문」(여러 문법을 한 문장에).
+  /// 본관 영어 「실전영작훈련」(여러 문법을 한 문장에).
   static const englishComboWriting = '/english-combo-writing';
   static const koreanGrammar = '/korean-grammar';
   static const koreanHangul = '/korean-hangul';
   static const koreanVocabulary = '/korean-vocabulary';
+
+  /// 고등 비문학 훈련소 허브. 국어 칠판 입구는 계보(/nonfiction-training/lineage)로 바로 간다. 이 라우트는 유지한다.
+  static const nonfictionTraining = '/nonfiction-training';
+
+  /// 고등 비문학 훈련소 「철학 계보」 트리.
+  static const nonfictionLineage = '/nonfiction-training/lineage';
+  static const nonfictionNotes = '/nonfiction-training/notes';
+  static const nonfictionQuiz = '/nonfiction-training/quiz';
+  static const nonfictionWrongNote = '/nonfiction-training/wrong-note';
+
+  /// 초등·중등 독해 훈련소 분야 선택. query track=elementary|middle.
+  static const stagedReading = '/nonfiction-training/staged';
   static const childrenLearning = '/children-learning';
   static const koreanGrammarTopic = '/korean-grammar/topic';
   static const scienceTraining = '/science-training';
@@ -246,6 +292,8 @@ abstract final class AppRoutes {
   static String duelResultOf(String roomId) => '/duel/result/$roomId';
   static const adminGift = '/admin/gift';
   static const adminStarAnomalies = '/admin/star-anomalies';
+  static const adminDeveloperInbox = '/admin/developer-inbox';
+  static const adminTtsVoices = '/admin/tts-voices';
   static const aiWrongNote = '/ai-wrong-note';
   static const aiWrongNoteStudio = '/ai-wrong-note/studio';
 }
@@ -378,6 +426,43 @@ final routerProvider = Provider<GoRouter>((ref) {
           key: state.pageKey,
           child: const Floor3HubScreen(),
         ),
+      ),
+      GoRoute(
+        path: AppRoutes.lobbyFloor4,
+        pageBuilder: (context, state) => classroomHubPage(
+          key: state.pageKey,
+          child: const Floor4HubScreen(),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.lounge,
+        builder: (context, state) => const LoungeScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.iqLab,
+        builder: (context, state) => const IqLabScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.iqSession,
+        builder: (context, state) {
+          final extra = state.extra;
+          final args = extra is IqSessionArgs ? extra : IqSessionArgs.fresh();
+          return IqSessionScreen(args: args);
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.iqResult,
+        builder: (context, state) {
+          final extra = state.extra;
+          if (extra is IqResult) {
+            return IqResultScreen(result: extra);
+          }
+          return const IqLabScreen();
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.memoryArchive,
+        builder: (context, state) => const MemoryArchiveScreen(),
       ),
       GoRoute(
         path: AppRoutes.teachersOffice,
@@ -543,6 +628,126 @@ final routerProvider = Provider<GoRouter>((ref) {
             builder: (context, state) => SocialIntegratedNotesScreen(
               unitId: state.uri.queryParameters['unit'] ?? '',
             ),
+          ),
+        ],
+      ),
+      GoRoute(
+        path: AppRoutes.nonfictionTraining,
+        pageBuilder: (context, state) => classroomHubPage(
+          key: state.pageKey,
+          child: const NonfictionCornerHubScreen(),
+        ),
+        routes: [
+          GoRoute(
+            path: 'notes/:unitId',
+            builder: (context, state) => NonfictionNotesScreen(
+              unitId: state.pathParameters['unitId'] ?? '',
+            ),
+          ),
+          GoRoute(
+            path: 'quiz/:unitId',
+            builder: (context, state) {
+              final extra = state.extra;
+              return NonfictionQuizScreen(
+                unitId: state.pathParameters['unitId'] ?? '',
+                layerName: state.uri.queryParameters['layer'],
+                retryRecords: extra is List<NonfictionWrongRecord>
+                    ? extra
+                    : null,
+              );
+            },
+          ),
+          GoRoute(
+            path: 'wrong-note',
+            builder: (context, state) => const NonfictionWrongNoteScreen(),
+          ),
+          GoRoute(
+            path: 'lineage',
+            pageBuilder: (context, state) => classroomHubPage(
+              key: state.pageKey,
+              child: const NonfictionTrainingScreen(),
+            ),
+          ),
+          GoRoute(
+            path: 'staged',
+            redirect: (context, state) {
+              final track = StagedReadingRoutes.trackOf(state);
+              if (state.uri.path == StagedReadingRoutes.root && track != null) {
+                return StagedReadingRoutes.trainingOf(track: track);
+              }
+              return null;
+            },
+            builder: (context, state) => StagedReadingFieldScreen(
+              track: StagedReadingRoutes.trackOf(state),
+            ),
+            routes: [
+              GoRoute(
+                path: ':field',
+                builder: (context, state) {
+                  final track = StagedReadingRoutes.trackOf(state);
+                  final field = state.pathParameters['field'] ?? '';
+                  return StagedReadingStairsScreen(
+                    fieldId: field,
+                    track: track,
+                  );
+                },
+                routes: [
+                  GoRoute(
+                    path: 'today',
+                    builder: (context, state) => StagedReadingDailyScreen(
+                      fieldId: state.pathParameters['field'] ?? '',
+                      track: StagedReadingRoutes.trackOf(state),
+                    ),
+                  ),
+                  GoRoute(
+                    path: 'stage-diagnostic/:completedStage',
+                    builder: (context, state) =>
+                        StagedReadingStageDiagnosticScreen(
+                          fieldId: state.pathParameters['field'] ?? '',
+                          completedStage:
+                              int.tryParse(
+                                state.pathParameters['completedStage'] ?? '',
+                              ) ??
+                              1,
+                          track: StagedReadingRoutes.trackOf(state),
+                        ),
+                  ),
+                  GoRoute(
+                    path: 'stage/:stage',
+                    builder: (context, state) => StagedReadingUnitListScreen(
+                      fieldId: state.pathParameters['field'] ?? '',
+                      stage:
+                          int.tryParse(state.pathParameters['stage'] ?? '') ??
+                          1,
+                      track: StagedReadingRoutes.trackOf(state),
+                    ),
+                  ),
+                  GoRoute(
+                    path: 'unit/:unitId',
+                    builder: (context, state) => StagedReadingUnitScreen(
+                      fieldId: state.pathParameters['field'] ?? '',
+                      unitId: state.pathParameters['unitId'] ?? '',
+                    ),
+                    routes: [
+                      GoRoute(
+                        path: 'quiz',
+                        builder: (context, state) => StagedReadingQuizScreen(
+                          fieldId: state.pathParameters['field'] ?? '',
+                          unitId: state.pathParameters['unitId'] ?? '',
+                        ),
+                      ),
+                      GoRoute(
+                        path: 'writing',
+                        builder: (context, state) => StagedReadingWritingScreen(
+                          fieldId: state.pathParameters['field'] ?? '',
+                          unitId: state.pathParameters['unitId'] ?? '',
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ],
           ),
         ],
       ),
@@ -801,8 +1006,7 @@ final routerProvider = Provider<GoRouter>((ref) {
         routes: [
           GoRoute(
             path: 'world-class',
-            builder: (context, state) =>
-                const HistoryWorldClassroomScreen(),
+            builder: (context, state) => const HistoryWorldClassroomScreen(),
           ),
           GoRoute(
             path: 'world',
@@ -873,7 +1077,8 @@ final routerProvider = Provider<GoRouter>((ref) {
                       extra.items.isNotEmpty) {
                     return CurriculumExamSessionScreen(args: extra);
                   }
-                  if (extra is HistoryExamSessionArgs && extra.items.isNotEmpty) {
+                  if (extra is HistoryExamSessionArgs &&
+                      extra.items.isNotEmpty) {
                     return HistoryExamSessionScreen(args: extra);
                   }
                   final tree = historyExamTreeFromName(
@@ -924,6 +1129,9 @@ final routerProvider = Provider<GoRouter>((ref) {
             builder: (context, state) {
               final levelId =
                   state.uri.queryParameters['levelId'] ?? 'P-ME-C1-01-T';
+              if (MechEnergyCatalog.isEyLevel(levelId)) {
+                return EyTopicScreen(levelId: levelId);
+              }
               return ScienceTopicScreen(levelId: levelId);
             },
           ),
@@ -1050,6 +1258,23 @@ final routerProvider = Provider<GoRouter>((ref) {
           return null;
         },
         builder: (context, state) => const AdminStarAnomaliesScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.adminDeveloperInbox,
+        redirect: (context, state) {
+          final email = ref.read(googleAccountProvider)?.email;
+          if (!AdminConfig.isAdminEmail(email)) return AppRoutes.main;
+          return null;
+        },
+        builder: (context, state) => const DeveloperInboxScreen(),
+      ),      GoRoute(
+        path: AppRoutes.adminTtsVoices,
+        redirect: (context, state) {
+          final email = ref.read(googleAccountProvider)?.email;
+          if (!AdminConfig.isAdminEmail(email)) return AppRoutes.main;
+          return null;
+        },
+        builder: (context, state) => const DeveloperTtsVoicesScreen(),
       ),
       GoRoute(
         path: AppRoutes.shop,

@@ -1,0 +1,52 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "양 끝이 고정된 줄에 생기는 정상파 중 이웃한 두 진동수가 $300\\,\\mathrm{Hz}$와 $450\\,\\mathrm{Hz}$이다. 이 줄의 기본 진동수는?",
+  "options": [
+    "$300\\,\\mathrm{Hz}$",
+    "$75\\,\\mathrm{Hz}$",
+    "$450\\,\\mathrm{Hz}$",
+    "$150\\,\\mathrm{Hz}$",
+    "$750\\,\\mathrm{Hz}$"
+  ],
+  "answer": "④",
+  "solution": "정상파의 진동수는 기본 진동수의 정수 배이므로 이웃한 두 진동수의 차가 기본 진동수이다. $450-300=150\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①작은 쪽 진동수를 기본 진동수로 보았다. ②차를 반으로 나누었다. ③큰 쪽 진동수이다. ⑤두 진동수를 더하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "양 끝이 고정된 줄에 생기는 정상파 중 이웃한 두 진동수가 $300\\,\\mathrm{Hz}$와 $450\\,\\mathrm{Hz}$이다. 이 줄의 기본 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "작은 쪽 진동수를 기본 진동수로 보았다.",
+    "차를 반으로 나누었다.",
+    "큰 쪽 진동수이다.",
+    "두 진동수를 더하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "f1": 300,
+      "f2": 450
+    },
+    "params": {
+      "f1": 300,
+      "f2": 450
+    },
+    "answer_rule": "difference"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

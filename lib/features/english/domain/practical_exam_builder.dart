@@ -19,13 +19,13 @@ class PracticalExamBuilder {
   static const maxQuestions = 30;
 
   static const _typeLabels = <String, String>{
-    'title': '제목 찾기',
-    'title_ko': '한글 주제 찾기',
-    'title_en': '영어 주제 찾기',
+    'title': '주제 찾기',
+    'title_ko': '주제 찾기 (한글)',
+    'title_en': '주제 찾기 (영어)',
     'grammar': '문법 오류 찾기',
-    'content_ko': '내용 일치 한글형',
-    'content_en': '내용 일치 영문형',
-    'vocab_transform': '어휘 변형',
+    'content_ko': '내용 일치 (한글)',
+    'content_en': '내용 일치 (영어)',
+    'vocab_transform': '어휘 변형 찾기',
     'reorder': '문장순서배열',
     'insertion': '문장삽입형',
     'word_arrangement': '작문배열',

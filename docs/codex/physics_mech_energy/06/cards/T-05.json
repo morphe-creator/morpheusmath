@@ -1,0 +1,50 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "정지해 있을 때 저울 눈금이 $mg$이다. 같은 저울의 눈금이 $2mg$가 되려면, 엘리베이터의 가속도로 옳은 것은? ($g$는 중력 가속도)",
+  "options": [
+    "연직 아래로 크기가 $g$",
+    "연직 위로 크기가 $g$",
+    "연직 위로 크기가 $2g$",
+    "속력이 $0$으로 일정",
+    "연직 아래로 크기가 $g/2$"
+  ],
+  "answer": "②",
+  "solution": "$N=m(g+a)=2mg$이면 $a=g$이고, 눈금이 커지려면 연직 위로 가속해야 한다.",
+  "distractor_reasons": "①그때는 $N=0$이다. ③$N=m(g+2g)=3mg$가 된다. ④그때는 $N=mg$이다. ⑤그때는 $N=m(g-g/2)=mg/2$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정지해 있을 때 저울 눈금이 $mg$이다. 같은 저울의 눈금이 $2mg$가 되려면, 엘리베이터의 가속도로 옳은 것은? ($g$는 중력 가속도)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그때는 $N=0$이다.",
+    "$N=m(g+2g)=3mg$가 된다.",
+    "그때는 $N=mg$이다.",
+    "그때는 $N=m(g-g/2)=mg/2$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "N": "2mg"
+    },
+    "params": {
+      "N": "2mg"
+    },
+    "answer_rule": "a=g upward"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

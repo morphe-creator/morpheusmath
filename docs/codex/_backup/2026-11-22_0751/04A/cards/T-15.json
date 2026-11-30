@@ -1,0 +1,50 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "지구 표면에서 질량 $m$인 물체가 받는 중력의 크기는 $mg$이다. 이를 만유인력으로 나타낼 때 옳은 것은? (지구 반지름 $R$, 지구 질량 $M$)",
+  "options": [
+    "$mg=G\\dfrac{Mm}{R}$",
+    "$mg=G\\dfrac{M}{R^{2}}$",
+    "$mg=GMmR^{2}$",
+    "$mg=\\dfrac{GMm}{gR^{2}}$",
+    "$mg=G\\dfrac{Mm}{R^{2}}$"
+  ],
+  "answer": "⑤",
+  "solution": "지구 표면에서 만유인력의 크기가 곧 중력 $mg$이다. $mg=G\\dfrac{Mm}{R^{2}}$이고, 이로부터 $GM=gR^{2}$을 얻는다.",
+  "distractor_reasons": "①거리는 제곱에 반비례한다. ②물체의 질량 $m$이 빠졌다. ③거리의 제곱은 분모에 들어간다. ④$g$를 분모에 한 번 더 넣었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지구 표면에서 질량 $m$인 물체가 받는 중력의 크기는 $mg$이다. 이를 만유인력으로 나타낼 때 옳은 것은? (지구 반지름 $R$, 지구 질량 $M$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "거리는 제곱에 반비례한다.",
+    "물체의 질량 $m$이 빠졌다.",
+    "거리의 제곱은 분모에 들어간다.",
+    "$g$를 분모에 한 번 더 넣었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "surface": true
+    },
+    "params": {
+      "surface": true
+    },
+    "answer_rule": "mg = GMm/R^2"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

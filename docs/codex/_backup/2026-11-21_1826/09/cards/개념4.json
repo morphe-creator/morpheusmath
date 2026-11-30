@@ -1,0 +1,20 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "이상 기체의 등온 과정에서는 내부 에너지가 변하지 않으므로, 기체가 흡수한 열은 기체가 외부에 한 일과 같다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "등온 과정에서는 온도가 일정하므로 $\\Delta U=0$이다. $Q=\\Delta U+W$에서 $Q=W$이다.",
+  "distractor_reasons": "등온 과정에서 열을 주고받지 않는다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "이상 기체의 등온 과정에서는 내부 에너지가 변하지 않으므로, 기체가 흡수한 열은 기체가 외부에 한 일과 같다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

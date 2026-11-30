@@ -18,7 +18,7 @@ class CartPracticeItems {
       why: '가로수가 점점 빨리 스치면, 속도가 불어나는 빠르기가 가속도다. '
           '끝점 18만 보면 안 된다.\n'
           '(18-2)÷8=2. 단위는 m/s². 16은 18-2만 뺀 함정이다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'CART-G2',
@@ -32,7 +32,7 @@ class CartPracticeItems {
       correctIndex: 0,
       why: '창밖 가로수가 스친 만큼이 이동이다. 속력×시간이 아니라, 변하는 속력은 사다리꼴 넓이다.\n'
           '(2+18)/2×8=80 m. 144는 끝속력 18×8, 16은 18-2만 본 함정이다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'CART-G5',
@@ -49,7 +49,7 @@ class CartPracticeItems {
       correctIndex: 0,
       why: '처음 속력은 출발점 2 m/s다. 18은 8 s의 끝점이다.\n'
           'ㄱ은 기울기 (18-2)÷8=2라 옳고, ㄷ은 사다리꼴 넓이 80 m라 옳다. ㄴ만 틀리다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'CART-G3',
@@ -63,7 +63,7 @@ class CartPracticeItems {
       correctIndex: 0,
       why: '처음 4 s는 가로수가 점점 빨리 스친다. 속력이 0에서 12로 불어난 빠르기가 가속도다.\n'
           '12÷4=3 m/s². 12는 나중 속력이고, 4는 시간만 본 함정이다.',
-      imageAsset: 'assets/science/practice/vt_then_coast.png',
+      imageAsset: 'assets/science/practice/vt_then_coast.webp',
     ),
     SciencePredictItem(
       id: 'CART-G4',
@@ -77,7 +77,7 @@ class CartPracticeItems {
       correctIndex: 0,
       why: '빨라지는 구간은 삼각형 넓이, 같은 박자 구간은 직사각형 넓이다.\n'
           '½×4×12=24, 12×4=48, 합 72 m. 96은 12×8, 48과 24는 한쪽만 센 함정이다.',
-      imageAsset: 'assets/science/practice/vt_then_coast.png',
+      imageAsset: 'assets/science/practice/vt_then_coast.webp',
     ),
     SciencePredictItem(
       id: 'CART-G6',
@@ -94,7 +94,7 @@ class CartPracticeItems {
       correctIndex: 0,
       why: '4 s 뒤 가로수는 같은 박자라 속력이 12로 고정이다. 가속도는 0이지 12가 아니다.\n'
           'ㄱ은 12÷4=3이라 옳고, ㄷ은 24+48=72라 옳다. ㄴ만 틀리다.',
-      imageAsset: 'assets/science/practice/vt_then_coast.png',
+      imageAsset: 'assets/science/practice/vt_then_coast.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-03-P-1',

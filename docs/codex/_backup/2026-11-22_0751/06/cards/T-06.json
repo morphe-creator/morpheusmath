@@ -1,0 +1,72 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "그림은 어느 엘리베이터의 속도–시간 그래프이다. 위 방향을 양으로 두었다. 저울 위에 서 있는 사람의 겉보기 무게가 가장 큰 구간은? (중력 가속도는 일정)",
+  "options": [
+    "(나)",
+    "(가)",
+    "(다)",
+    "(라)",
+    "(가)와 (다)"
+  ],
+  "answer": "②",
+  "solution": "겉보기 무게 $N=m(g\\pm a)$는 위로 가속할 때 가장 크다. (가)에서만 속도 그래프의 기울기가 양(위 방향 가속)이다. (나)·(라)는 속력이 일정하고, (다)는 기울기가 음이다.",
+  "distractor_reasons": "①속력이 일정하므로 가속도가 $0$이고 $N=mg$이다. ③위 방향 속력이 줄어 가속도가 아래이다. $N=m(g-a)$로 작다. ④아래 방향으로 속력이 일정하므로 가속도가 $0$이고 $N=mg$이다. ⑤(다)에서는 겉보기 무게가 작다. 가장 큰 구간은 위로 가속하는 (가)뿐이다.",
+  "kind": "선택",
+  "resource_id": "P-T06",
+  "function_domain": "",
+  "given_conditions": "그림은 어느 엘리베이터의 속도–시간 그래프이다. 위 방향을 양으로 두었다. 저울 위에 서 있는 사람의 겉보기 무게가 가장 큰 구간은? (중력 가속도는 일정)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속력이 일정하므로 가속도가 $0$이고 $N=mg$이다.",
+    "위 방향 속력이 줄어 가속도가 아래이다. $N=m(g-a)$로 작다.",
+    "아래 방향으로 속력이 일정하므로 가속도가 $0$이고 $N=mg$이다.",
+    "(다)에서는 겉보기 무게가 작다. 가장 큰 구간은 위로 가속하는 (가)뿐이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "graph": "heaviest"
+    },
+    "params": {
+      "graph": "heaviest"
+    },
+    "answer_rule": "interval (가) a up"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T06.png",
+      "alt_text": "v-t 그래프, 구간 (가)(나)(다)(라), 위 방향이 양.",
+      "caption": "엘리베이터의 속도–시간 그래프예요. 위 방향을 양으로 두었어요. (가)는 속력이 위 방향으로 커지고, (나)는 속력이 일정하며, (다)는 기울기가 음이고, (라)는 아래 방향으로 속력이 일정해요.",
+      "sha256": "4bfdad8a4fe524c794cdc531a836d17ff8bfbc36f67e27e5259bbf34abae4027",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-T06.png",
+      "description": "엘리베이터의 속도–시간 그래프예요. 위 방향을 양으로 두었어요. (가)는 속력이 위 방향으로 커지고, (나)는 속력이 일정하며, (다)는 기울기가 음이고, (라)는 아래 방향으로 속력이 일정해요.",
+      "given_conditions": "v-t 그래프, 구간 (가)(나)(다)(라), 위 방향이 양.",
+      "construction_only": {},
+      "sha256": "4bfdad8a4fe524c794cdc531a836d17ff8bfbc36f67e27e5259bbf34abae4027",
+      "question_refs": [
+        "T-06",
+        "T-07"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

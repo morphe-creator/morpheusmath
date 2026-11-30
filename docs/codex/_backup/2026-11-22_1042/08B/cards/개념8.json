@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "$27\\,^{\\circ}\\mathrm{C}$를 절대 온도로 나타낸 것은?",
+  "options": [
+    "$300\\,\\mathrm{K}$",
+    "$27\\,\\mathrm{K}$",
+    "$246\\,\\mathrm{K}$",
+    "$-246\\,\\mathrm{K}$",
+    "$327\\,\\mathrm{K}$"
+  ],
+  "answer": "①",
+  "solution": "$T=t+273=27+273=300\\,\\mathrm{K}$이다.",
+  "distractor_reasons": "②섭씨 온도 값을 그대로 적었다. ③273을 빼야 한다고 보았다. ④27에서 273을 뺐다. ⑤300을 더하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$27\\,^{\\circ}\\mathrm{C}$를 절대 온도로 나타낸 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "섭씨 온도 값을 그대로 적었다.",
+    "273을 빼야 한다고 보았다.",
+    "27에서 273을 뺐다.",
+    "300을 더하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "주기가 $\\pi\\,\\mathrm{s}$인 등속 원운동에서, 두 바퀴를 도는 데 걸리는 시간은?",
+  "options": [
+    "$\\pi\\,\\mathrm{s}$",
+    "$\\dfrac{\\pi}{2}\\,\\mathrm{s}$",
+    "$2\\pi\\,\\mathrm{s}$",
+    "$4\\pi\\,\\mathrm{s}$",
+    "$2\\,\\mathrm{s}$"
+  ],
+  "answer": "③",
+  "solution": "두 바퀴의 시간은 $2T=2\\pi\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①한 바퀴 시간을 적었다. ②반 바퀴 시간을 적었다. ④네 배로 적었다. ⑤$\\pi$를 빼 버렸다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "주기가 $\\pi\\,\\mathrm{s}$인 등속 원운동에서, 두 바퀴를 도는 데 걸리는 시간은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한 바퀴 시간을 적었다.",
+    "반 바퀴 시간을 적었다.",
+    "네 배로 적었다.",
+    "$\\pi$를 빼 버렸다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

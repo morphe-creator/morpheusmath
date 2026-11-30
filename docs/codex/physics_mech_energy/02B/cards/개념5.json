@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체의 속력이 $10\\,\\mathrm{m/s}$일 때, 운동 에너지는?",
+  "options": [
+    "$20\\,\\mathrm{J}$",
+    "$100\\,\\mathrm{J}$",
+    "$50\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$",
+    "$10\\,\\mathrm{J}$"
+  ],
+  "answer": "②",
+  "solution": "$E_{k}=\\dfrac{1}{2}mv^{2}=\\dfrac{1}{2}\\cdot 2\\cdot 10^{2}=100\\,\\mathrm{J}$이다. 운동 에너지는 속력으로 정하고, 방향은 들어가지 않는다.",
+  "distractor_reasons": "①$mv$로 계산했다. ③$\\dfrac{1}{2}mv$로 계산했다. ④$mv^{2}$에서 $\\dfrac{1}{2}$을 빠뜨렸다. ⑤속력만 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체의 속력이 $10\\,\\mathrm{m/s}$일 때, 운동 에너지는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$mv$로 계산했다.",
+    "$\\dfrac{1}{2}mv$로 계산했다.",
+    "$mv^{2}$에서 $\\dfrac{1}{2}$을 빠뜨렸다.",
+    "속력만 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

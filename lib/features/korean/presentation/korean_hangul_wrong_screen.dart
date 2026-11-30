@@ -11,6 +11,7 @@ import 'package:morpheusmath/features/korean/data/korean_hangul_wrong_note.dart'
 /// 저장된 틀린 문항을 다시 푼다.
 ///
 /// [ageId]가 있으면 그 레벨의 문항만, 없으면 모든 문항을 낸다.
+/// 옛 개념학습(source: concept) 문항은 저장만 남기고 내지 않는다.
 class KoreanHangulWrongScreen extends ConsumerStatefulWidget {
   const KoreanHangulWrongScreen({
     super.key,
@@ -56,9 +57,15 @@ class _KoreanHangulWrongScreenState
     unawaited(_load());
   }
 
+  /// 별관에서 개념학습을 뺐으므로 옛 개념학습 문항은 목록과 다시 풀기에서 거른다.
+  /// 저장된 기록은 지우지 않는다.
   List<KoreanHangulWrongItem> _itemsFrom(KoreanHangulWrongNote note) {
     final ageId = widget.ageId;
-    return ageId == null ? note.loadAll() : note.forAge(ageId);
+    final all = ageId == null ? note.loadAll() : note.forAge(ageId);
+    return [
+      for (final item in all)
+        if (item.source != KoreanHangulWrongSource.concept) item,
+    ];
   }
 
   Future<void> _load() async {

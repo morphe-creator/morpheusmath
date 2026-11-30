@@ -83,11 +83,14 @@ class EnglishPassage {
 
   static const _protectedDot = '\uE000';
 
+  // 단어 중간(professional. / problems. 의 al. / ms.)은 약어가 아니다: 앞 글자가 영문이면 매칭하지 않는다.
   static final _abbrevDotPattern = RegExp(
-    (List<String>.of(_nonTerminalAbbrevs)
+    r'(?<![A-Za-z])(?:' +
+        ((List<String>.of(_nonTerminalAbbrevs)
           ..sort((a, b) => b.length.compareTo(a.length)))
         .map(RegExp.escape)
-        .join('|'),
+        .join('|')) +
+    r')',
     caseSensitive: false,
   );
 

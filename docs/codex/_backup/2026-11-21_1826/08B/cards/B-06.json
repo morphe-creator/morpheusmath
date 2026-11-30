@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "부피가 일정한 용기 속 기체의 온도가 $300\\,\\mathrm{K}$에서 $360\\,\\mathrm{K}$로 올라갔다. 처음 압력이 $1.0\\times 10^{5}\\,\\mathrm{Pa}$이면 나중 압력은?",
+  "options": [
+    "$1.0\\times 10^{5}\\,\\mathrm{Pa}$",
+    "$1.2\\times 10^{5}\\,\\mathrm{Pa}$",
+    "$0.83\\times 10^{5}\\,\\mathrm{Pa}$",
+    "$6.0\\times 10^{6}\\,\\mathrm{Pa}$",
+    "$1.44\\times 10^{5}\\,\\mathrm{Pa}$"
+  ],
+  "answer": "②",
+  "solution": "부피가 일정하면 $\\dfrac{P}{T}$가 일정하다. $P_{2}=1.0\\times 10^{5}\\times\\dfrac{360}{300}=1.2\\times 10^{5}\\,\\mathrm{Pa}$이다.",
+  "distractor_reasons": "①부피가 일정하면 압력도 일정하다고 보았다. ③압력이 절대 온도에 반비례한다고 보았다. ④온도 차를 곱하였다. ⑤온도 비를 두 번 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "부피가 일정한 용기 속 기체의 온도가 $300\\,\\mathrm{K}$에서 $360\\,\\mathrm{K}$로 올라갔다. 처음 압력이 $1.0\\times 10^{5}\\,\\mathrm{Pa}$이면 나중 압력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부피가 일정하면 압력도 일정하다고 보았다.",
+    "압력이 절대 온도에 반비례한다고 보았다.",
+    "온도 차를 곱하였다.",
+    "온도 비를 두 번 곱하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

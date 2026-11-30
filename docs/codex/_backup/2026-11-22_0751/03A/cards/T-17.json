@@ -1,0 +1,110 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "같은 실과 같은 질량의 물체가 연직면 원의 최고점을 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 지난다. 실의 길이는 $5\\,\\mathrm{m}$일 때 장력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$60\\,\\mathrm{N}$",
+    "$40\\,\\mathrm{N}$",
+    "$20\\,\\mathrm{N}$",
+    "$0$",
+    "$80\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "최고점에서 장력과 중력이 모두 아래(중심)를 향하므로 $F_{\\text{장력}}+mg=\\dfrac{mv^{2}}{r}$, $F_{\\text{장력}}=40-20=20\\,\\mathrm{N}$이다. 최하점의 $F_{\\text{장력}}-mg$와 부호가 다르다.",
+  "distractor_reasons": "①최하점 공식을 그대로 썼다. ②$\\dfrac{mv^{2}}{r}$만 적었다. 최고점에서는 $F_{\\text{장력}}+mg=\\dfrac{mv^{2}}{r}$이다. ④최고점에서 장력이 $0$이라고 보았다. 속력 $10\\,\\mathrm{m\\,s^{-1}}$이면 $0$이 아니다. ⑤$F_{\\text{장력}}+mg$를 장력으로 적었다.",
+  "kind": "선택",
+  "resource_id": "P-T17",
+  "function_domain": "",
+  "given_conditions": "같은 실과 같은 질량의 물체가 연직면 원의 최고점을 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 지난다. 실의 길이는 $5\\,\\mathrm{m}$일 때 장력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최하점 공식을 그대로 썼다.",
+    "$\\dfrac{mv^{2}}{r}$만 적었다. 최고점에서는 $F_{\\text{장력}}+mg=\\dfrac{mv^{2}}{r}$이다.",
+    "최고점에서 장력이 $0$이라고 보았다. 속력 $10\\,\\mathrm{m\\,s^{-1}}$이면 $0$이 아니다.",
+    "$F_{\\text{장력}}+mg$를 장력으로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "r": 5,
+      "v": 10
+    },
+    "params": {
+      "m": [
+        2
+      ],
+      "r": [
+        5
+      ],
+      "v": [
+        10
+      ]
+    },
+    "answer_rule": "F_{\\text{장력}}+mg=mv^2/r at top"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T17.png",
+      "alt_text": "실에 매달린 추, 최고점, F_{\\text{장력}}와 mg 아래 (좌우로 조금 벌림).",
+      "caption": "연직면 원의 최고점을 지날 때 자유물체도예요. 장력과 중력이 모두 아래(중심)를 향해요.",
+      "sha256": "bc2d05fda10c6452b35b54c76fed3cfd5c7d3f4402940553ae09dda17a7d06f6",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T17.png",
+      "description": "연직면 원의 최고점을 지날 때 자유물체도예요. 장력과 중력이 모두 아래(중심)를 향해요.",
+      "given_conditions": "실에 매달린 추, 최고점, F_{\\text{장력}}와 mg 아래 (좌우로 조금 벌림).",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              1.56,
+              1.5499999999999998
+            ],
+            "tip": [
+              1.56,
+              0.7499999999999998
+            ],
+            "mag": 8.0,
+            "deg": -90.0,
+            "scale": 0.1,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.8399999999999999,
+              1.5499999999999998
+            ],
+            "tip": [
+              1.8399999999999999,
+              0.9499999999999997
+            ],
+            "mag": 6.0,
+            "deg": -90.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "bc2d05fda10c6452b35b54c76fed3cfd5c7d3f4402940553ae09dda17a7d06f6",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

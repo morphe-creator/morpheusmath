@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위에서 궤도 반지름이 $2$배가 되면, 위성에 작용하는 만유인력의 크기는 어떻게 되는가? (위성 질량은 같다)",
+  "options": [
+    "처음의 $\\dfrac{1}{2}$이 된다",
+    "처음의 $\\dfrac{1}{4}$이 된다",
+    "처음의 $\\dfrac{1}{8}$이 된다",
+    "$2$배가 된다",
+    "그대로이다"
+  ],
+  "answer": "②",
+  "solution": "$F=G\\dfrac{Mm}{r^{2}}$이므로 $r$이 $2$배가 되면 $F$는 $\\dfrac{1}{4}$이 된다.",
+  "distractor_reasons": "①거리에 반비례한다고 보았다. ③$F=\\dfrac{mv^{2}}{r}$에서 $v$의 비까지 중복으로 넣었다. $F=G\\dfrac{Mm}{r^{2}}$이다. ④거리에 비례한다고 보았다. ⑤거리가 바뀌면 만유인력의 크기도 바뀐다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위에서 궤도 반지름이 $2$배가 되면, 위성에 작용하는 만유인력의 크기는 어떻게 되는가? (위성 질량은 같다)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "거리에 반비례한다고 보았다.",
+    "$F=\\dfrac{mv^{2}}{r}$에서 $v$의 비까지 중복으로 넣었다. $F=G\\dfrac{Mm}{r^{2}}$이다.",
+    "거리에 비례한다고 보았다.",
+    "거리가 바뀌면 만유인력의 크기도 바뀐다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

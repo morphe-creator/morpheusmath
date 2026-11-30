@@ -148,4 +148,27 @@ void main() {
       expect(theme.groups.every((g) => g.cloze != null), isTrue);
     }
   });
+
+  test('file concept intro explains preposition vs adverb', () {
+    expect(root['concept_intro'], isA<Map>());
+    final intro = (root['concept_intro'] as Map).cast<String, dynamic>();
+    expect(intro['form'] as String, contains('전치사'));
+    expect(intro['note_ko'] as String, contains('부사'));
+    expect(intro['note_ko'] as String, contains('명사'));
+  });
+
+  test('about and around glosses stay prepositional', () {
+    for (final t in themes) {
+      for (final w in (t['words'] as List).cast<Map<String, dynamic>>()) {
+        final en = (w['en'] as String).toLowerCase();
+        final ko = w['ko'] as String;
+        if (en == 'about') {
+          expect(ko, isNot(contains('대략')), reason: 'about adverb sense mixed');
+        }
+        if (en == 'around') {
+          expect(ko, isNot(contains('여기저기')), reason: 'around adverb sense mixed');
+        }
+      }
+    }
+  });
 }

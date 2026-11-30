@@ -1,0 +1,50 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "위성 항법 장치(GPS)의 시간 보정에 대한 설명으로 옳은 것은?",
+  "options": [
+    "위성의 시계는 지표면보다 중력이 약한 곳에 있어 더 빨리 가므로 보정이 필요하다",
+    "위성의 시계는 중력이 더 강한 곳에 있어 더 느리게 가므로 보정한다",
+    "전파의 속력이 진공에서 $0$이므로 시간을 고친다",
+    "GPS는 뉴턴 중력만으로 위치를 구하므로 시간 보정이 필요 없다",
+    "보정이 필요한 이유는 블랙홀이 지구 곁에 있기 때문이다"
+  ],
+  "answer": "①",
+  "solution": "GPS 위성은 지표면보다 중력이 약해 시계가 더 빨리 간다. 이 차이를 보정하지 않으면 위치 계산에 오차가 생긴다. 위성 속력에 따른 효과도 함께 보정하지만, 이 단원에서 다루는 핵심은 중력 시간 지연이다.",
+  "distractor_reasons": "②위성은 지표면보다 지구에서 멀어 중력이 약하다. ③진공에서 빛의 속력은 $0$이 아니다. ④요구하는 정확도에서는 중력 시간 지연을 보정해야 한다. ⑤지구의 중력 자체에 의한 시간 지연이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "위성 항법 장치(GPS)의 시간 보정에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "위성은 지표면보다 지구에서 멀어 중력이 약하다.",
+    "진공에서 빛의 속력은 $0$이 아니다.",
+    "요구하는 정확도에서는 중력 시간 지연을 보정해야 한다.",
+    "지구의 중력 자체에 의한 시간 지연이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "gps": true
+    },
+    "params": {
+      "gps": true
+    },
+    "answer_rule": "weaker g, clock runs faster, correct it"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

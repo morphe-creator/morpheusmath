@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "진동수가 $5\\,\\mathrm{Hz}$인 파동의 주기는?",
+  "options": [
+    "$5\\,\\mathrm{s}$",
+    "$2\\,\\mathrm{s}$",
+    "$0.2\\,\\mathrm{s}$",
+    "$0.5\\,\\mathrm{s}$",
+    "$0.1\\,\\mathrm{s}$"
+  ],
+  "answer": "③",
+  "solution": "$T=\\dfrac{1}{f}=0.2\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①진동수를 그대로 적었다. ②한 자리를 잘못 계산하였다. ④역수를 잘못 구하였다. ⑤반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수가 $5\\,\\mathrm{Hz}$인 파동의 주기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동수를 그대로 적었다.",
+    "한 자리를 잘못 계산하였다.",
+    "역수를 잘못 구하였다.",
+    "반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

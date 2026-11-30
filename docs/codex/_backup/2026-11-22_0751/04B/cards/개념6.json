@@ -1,0 +1,40 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위에서 궤도 반지름이 커지면 원 궤도 속력과 주기는 어떻게 되는가?",
+  "options": [
+    "속력은 커지고 주기는 짧아진다",
+    "속력은 작아지고 주기는 길어진다",
+    "속력과 주기가 모두 커진다",
+    "속력과 주기가 모두 작아진다",
+    "속력은 그대로이고 주기만 길어진다"
+  ],
+  "answer": "②",
+  "solution": "$v=\\sqrt{\\dfrac{GM}{r}}$이므로 $r$이 커지면 속력은 작아진다. $T=2\\pi\\sqrt{\\dfrac{r^{3}}{GM}}$이므로 주기는 길어진다.",
+  "distractor_reasons": "①반대로 적었다. $v=\\sqrt{\\dfrac{GM}{r}}$, $T\\propto r^{3/2}$이다. ③속력은 작아진다. ④주기는 길어진다. ⑤속력도 반지름에 따라 달라진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위에서 궤도 반지름이 커지면 원 궤도 속력과 주기는 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반대로 적었다. $v=\\sqrt{\\dfrac{GM}{r}}$, $T\\propto r^{3/2}$이다.",
+    "속력은 작아진다.",
+    "주기는 길어진다.",
+    "속력도 반지름에 따라 달라진다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

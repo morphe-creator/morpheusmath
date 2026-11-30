@@ -1,0 +1,50 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "질량 $m=2\\,\\mathrm{kg}$인 물체를 표면에서 던져 역학적 에너지가 $0$이 되게 하려면 운동 에너지는 얼마인가? ($R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$5.0\\times 10^{7}\\,\\mathrm{J}$",
+    "$1.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$2.5\\times 10^{7}\\,\\mathrm{J}$",
+    "$-1.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "표면에서 $E_{p}=-1.0\\times 10^{8}\\,\\mathrm{J}$이다. $E=0$이 되려면 $E_{k}=1.0\\times 10^{8}\\,\\mathrm{J}$이어야 한다.",
+  "distractor_reasons": "①위치 에너지의 절반만 메웠다. ③$r=2R$ 원 궤도 운동 에너지이다. ④위치 에너지를 적었다. 운동 에너지는 $0$보다 크다. ⑤$E_{k}=0$이면 $E=E_{p}<0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=2\\,\\mathrm{kg}$인 물체를 표면에서 던져 역학적 에너지가 $0$이 되게 하려면 운동 에너지는 얼마인가? ($R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "위치 에너지의 절반만 메웠다.",
+    "$r=2R$ 원 궤도 운동 에너지이다.",
+    "위치 에너지를 적었다. 운동 에너지는 $0$보다 크다.",
+    "$E_{k}=0$이면 $E=E_{p}<0$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2
+    },
+    "params": {
+      "m": 2
+    },
+    "answer_rule": "Ek = -Ep at surface for E=0"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "만유인력의 위치 에너지로 옳은 것은? (기준점은 무한대에서 $E_{p}=0$)",
+  "options": [
+    "$E_{p}=-G\\dfrac{Mm}{r}$",
+    "$E_{p}=G\\dfrac{Mm}{r}$",
+    "$E_{p}=-G\\dfrac{Mm}{r^{2}}$",
+    "$E_{p}=mgh$",
+    "$E_{p}=-G\\dfrac{Mm}{2r}$"
+  ],
+  "answer": "①",
+  "solution": "기준점을 무한대에서 $E_{p}=0$으로 두면 $E_{p}=-G\\dfrac{Mm}{r}$이다. $r$이 커질수록 $E_{p}$는 $0$에 가까워진다.",
+  "distractor_reasons": "②기준점을 무한대로 두면 위치 에너지는 $0$보다 작다. ③위치 에너지는 거리의 제곱이 아니라 거리에 반비례한다. ④높이 변화가 작을 때만 쓰는 근사식이다. ⑤그것은 원 궤도의 역학적 에너지이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "만유인력의 위치 에너지로 옳은 것은? (기준점은 무한대에서 $E_{p}=0$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기준점을 무한대로 두면 위치 에너지는 $0$보다 작다.",
+    "위치 에너지는 거리의 제곱이 아니라 거리에 반비례한다.",
+    "높이 변화가 작을 때만 쓰는 근사식이다.",
+    "그것은 원 궤도의 역학적 에너지이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

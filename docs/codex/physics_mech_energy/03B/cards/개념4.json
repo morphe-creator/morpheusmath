@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "실에 매달린 추가 양 끝 사이에서 왕복할 때, 속력이 $0$인 위치와 가장 큰 위치는?",
+  "options": [
+    "양 끝에서 가장 크고, 최하점에서 $0$",
+    "모든 위치에서 같다",
+    "양 끝에서 $0$, 최하점에서 가장 크다",
+    "양 끝과 최하점에서 모두 $0$",
+    "속력은 정할 수 없다"
+  ],
+  "answer": "③",
+  "solution": "양 끝은 가장 높은 곳이므로 위치 에너지가 가장 크고 속력은 $0$이다. 최하점은 가장 낮아 운동 에너지와 속력이 가장 크다.",
+  "distractor_reasons": "①관계를 반대로 적었다. ②진자는 등속 원운동이 아니다. ④최하점에서 운동 에너지가 가장 크다. ⑤역학적 에너지 보존으로 속력을 구할 수 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "실에 매달린 추가 양 끝 사이에서 왕복할 때, 속력이 $0$인 위치와 가장 큰 위치는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "관계를 반대로 적었다.",
+    "진자는 등속 원운동이 아니다.",
+    "최하점에서 운동 에너지가 가장 크다.",
+    "역학적 에너지 보존으로 속력을 구할 수 있다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

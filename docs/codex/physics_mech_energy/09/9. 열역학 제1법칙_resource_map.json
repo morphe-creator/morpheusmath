@@ -1,0 +1,600 @@
+{
+  "temporary_filename": "9. 열역학 제1법칙.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-09 · [12역학02-03]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "펌프를 빠르게 누르면 열을 가하지 않아도 속의 공기 온도가 올라가요.",
+      "given_conditions": "단열 압축의 예",
+      "construction_only": {},
+      "sha256": "4e89ba55f1835a6caf05601593c151863097c3611229fad97ec8c895576d0508",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "단열 압축의 예",
+        "caption": "펌프를 빠르게 누르면 열을 가하지 않아도 속의 공기 온도가 올라가요.",
+        "sha256": "4e89ba55f1835a6caf05601593c151863097c3611229fad97ec8c895576d0508",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "기체가 흡수한 열 Q는 내부 에너지 증가 ΔU와 외부에 한 일 W로 나뉘어요.",
+      "given_conditions": "Q = ΔU + W",
+      "construction_only": {},
+      "sha256": "4209ebe571139e7fedaf8a9af2601985fff65550dccbb4cb454ff69e10fd0dbd",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "Q = ΔU + W",
+        "caption": "기체가 흡수한 열 Q는 내부 에너지 증가 ΔU와 외부에 한 일 W로 나뉘어요.",
+        "sha256": "4209ebe571139e7fedaf8a9af2601985fff65550dccbb4cb454ff69e10fd0dbd",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "압력이 일정할 때 압력-부피 그래프 아래 직사각형의 넓이가 기체가 한 일이에요.",
+      "given_conditions": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+      "construction_only": {},
+      "sha256": "635de358296bb0ca145b3185877853d87be89b4821c195cb940ffc877a2fa067",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+        "caption": "압력이 일정할 때 압력-부피 그래프 아래 직사각형의 넓이가 기체가 한 일이에요.",
+        "sha256": "635de358296bb0ca145b3185877853d87be89b4821c195cb940ffc877a2fa067",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "압력 2×10⁵ Pa로 일정하게 A(1×10⁻³ m³)에서 B(4×10⁻³ m³)로 변하는 과정.",
+      "given_conditions": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+      "construction_only": {},
+      "sha256": "b95440b3d3ca8023d9d5b5fd08b2c62e8141270f10485863539ad418291bb2ff",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+        "caption": "압력 2×10⁵ Pa로 일정하게 A(1×10⁻³ m³)에서 B(4×10⁻³ m³)로 변하는 과정.",
+        "sha256": "b95440b3d3ca8023d9d5b5fd08b2c62e8141270f10485863539ad418291bb2ff",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "네 가지 과정의 압력-부피 그래프. 단열 곡선은 등온 곡선보다 기울기가 가팔라요.",
+      "given_conditions": "등압, 등적, 등온, 단열",
+      "construction_only": {},
+      "sha256": "f3ad85378cd7dd50af9307982ffe18814afd1052dc0938ffee339c931ba9b516",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "등압, 등적, 등온, 단열",
+        "caption": "네 가지 과정의 압력-부피 그래프. 단열 곡선은 등온 곡선보다 기울기가 가팔라요.",
+        "sha256": "f3ad85378cd7dd50af9307982ffe18814afd1052dc0938ffee339c931ba9b516",
+        "plot_x_range": null
+      }
+    },
+    "P-T03": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "A(1×10⁻³ m³, 1×10⁵ Pa) → B(1×10⁻³ m³, 3×10⁵ Pa) → C(3×10⁻³ m³, 3×10⁵ Pa) 과정의 압력-부피 그래프.",
+      "given_conditions": "A→B 등적, B→C 등압",
+      "construction_only": {},
+      "sha256": "ded190dba0d8c26cb3f10148b5487f89c3c1cfc6bfcd54b7fd7de6444e464c4b",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T03.png",
+        "alt_text": "A→B 등적, B→C 등압",
+        "caption": "A(1×10⁻³ m³, 1×10⁵ Pa) → B(1×10⁻³ m³, 3×10⁵ Pa) → C(3×10⁻³ m³, 3×10⁵ Pa) 과정의 압력-부피 그래프.",
+        "sha256": "ded190dba0d8c26cb3f10148b5487f89c3c1cfc6bfcd54b7fd7de6444e464c4b",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "산을 타고 오르는 공기는 단열 팽창해서 온도가 내려가고, 수증기가 응결해 구름이 생겨요.",
+      "given_conditions": "공기 덩어리의 단열 팽창",
+      "construction_only": {},
+      "sha256": "b490b7e69a0dd58969de0acf36c847e226bf4627efc9cdcb8198b620a1503260",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "공기 덩어리의 단열 팽창",
+        "caption": "산을 타고 오르는 공기는 단열 팽창해서 온도가 내려가고, 수증기가 응결해 구름이 생겨요.",
+        "sha256": "b490b7e69a0dd58969de0acf36c847e226bf4627efc9cdcb8198b620a1503260",
+        "plot_x_range": null
+      }
+    },
+    "P-T13": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "A(압력 1×10⁵ Pa, 부피 2×10⁻³ m³) → B(3×10⁵ Pa, 2×10⁻³ m³) 부피 일정 → C(1×10⁵ Pa, 6×10⁻³ m³) 등온 → A 압력 일정.",
+      "given_conditions": "A → B → C → A 순환",
+      "construction_only": {},
+      "sha256": "42deaac072cf033aac42f637922e2b4c6db70fe5de9ba890b6bb58ef2abb75bb",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T13.png",
+        "alt_text": "A → B → C → A 순환",
+        "caption": "A(압력 1×10⁵ Pa, 부피 2×10⁻³ m³) → B(3×10⁵ Pa, 2×10⁻³ m³) 부피 일정 → C(1×10⁵ Pa, 6×10⁻³ m³) 등온 → A 압력 일정.",
+        "sha256": "42deaac072cf033aac42f637922e2b4c6db70fe5de9ba890b6bb58ef2abb75bb",
+        "plot_x_range": null
+      }
+    },
+    "P-T14": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T14.png",
+      "description": "A(1×10⁵ Pa, 1×10⁻³ m³)에서 C(3×10⁵ Pa, 3×10⁻³ m³)로 가는 경로 (가)(부피 일정 → 압력 일정)과 경로 (나)(압력 일정 → 부피 일정).",
+      "given_conditions": "같은 처음·나중 상태, 두 경로",
+      "construction_only": {},
+      "sha256": "80dd3afb7484018657cf5e93eba45404e02c5bd0e81c4f97599fb08b373c6e37",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T14.png",
+        "alt_text": "같은 처음·나중 상태, 두 경로",
+        "caption": "A(1×10⁵ Pa, 1×10⁻³ m³)에서 C(3×10⁵ Pa, 3×10⁻³ m³)로 가는 경로 (가)(부피 일정 → 압력 일정)과 경로 (나)(압력 일정 → 부피 일정).",
+        "sha256": "80dd3afb7484018657cf5e93eba45404e02c5bd0e81c4f97599fb08b373c6e37",
+        "plot_x_range": null
+      }
+    },
+    "P-T15": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15.png",
+      "description": "같은 상태 A에서 부피 V₀ → 2V₀로 등온 팽창(A → B)과 단열 팽창(A → C). C의 압력이 B보다 낮아요.",
+      "given_conditions": "등온 곡선과 단열 곡선",
+      "construction_only": {},
+      "sha256": "c55fc3ba496c4d5b9bfd45cbf76a610de232c437a9cd8af2f5c71b4566b2915f",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15.png",
+        "alt_text": "등온 곡선과 단열 곡선",
+        "caption": "같은 상태 A에서 부피 V₀ → 2V₀로 등온 팽창(A → B)과 단열 팽창(A → C). C의 압력이 B보다 낮아요.",
+        "sha256": "c55fc3ba496c4d5b9bfd45cbf76a610de232c437a9cd8af2f5c71b4566b2915f",
+        "plot_x_range": null
+      }
+    },
+    "P-T16": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16.png",
+      "description": "A(3×10⁵ Pa, 1×10⁻³ m³) → B(3×10⁵ Pa, 4×10⁻³ m³) → C(1×10⁵ Pa, 4×10⁻³ m³) → D(1×10⁵ Pa, 2×10⁻³ m³).",
+      "given_conditions": "팽창 구간과 압축 구간",
+      "construction_only": {},
+      "sha256": "1f38cf431fcb3d9ce8f9a78c99438bab8ad9afff9bdb6793aef78734f880646b",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T16.png",
+        "alt_text": "팽창 구간과 압축 구간",
+        "caption": "A(3×10⁵ Pa, 1×10⁻³ m³) → B(3×10⁵ Pa, 4×10⁻³ m³) → C(1×10⁵ Pa, 4×10⁻³ m³) → D(1×10⁵ Pa, 2×10⁻³ m³).",
+        "sha256": "1f38cf431fcb3d9ce8f9a78c99438bab8ad9afff9bdb6793aef78734f880646b",
+        "plot_x_range": null
+      }
+    },
+    "P-T17": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T17.png",
+      "description": "점선은 등온 곡선. A(4×10⁵ Pa, 1×10⁻³ m³)와 B(1×10⁵ Pa, 4×10⁻³ m³)는 같은 등온 곡선 위, B → C(2×10⁵ Pa, 4×10⁻³ m³)는 부피 일정.",
+      "given_conditions": "등온 곡선 두 개",
+      "construction_only": {},
+      "sha256": "7f3e1bdb9e22abff93c3f5301c9ee33ba79a4ce6cc90873a6b0f0986663c2205",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T17.png",
+        "alt_text": "등온 곡선 두 개",
+        "caption": "점선은 등온 곡선. A(4×10⁵ Pa, 1×10⁻³ m³)와 B(1×10⁵ Pa, 4×10⁻³ m³)는 같은 등온 곡선 위, B → C(2×10⁵ Pa, 4×10⁻³ m³)는 부피 일정.",
+        "sha256": "7f3e1bdb9e22abff93c3f5301c9ee33ba79a4ce6cc90873a6b0f0986663c2205",
+        "plot_x_range": null
+      }
+    },
+    "P-T18": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T18.png",
+      "description": "압력 2×10⁵ Pa로 일정하게 부피 1×10⁻³ m³ → 3×10⁻³ m³로 팽창하는 과정 A → B.",
+      "given_conditions": "등압 팽창",
+      "construction_only": {},
+      "sha256": "d57c309a53552eaf762c6fe0954147af8c5ea0a7182b903bc60c69928448c32c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T18.png",
+        "alt_text": "등압 팽창",
+        "caption": "압력 2×10⁵ Pa로 일정하게 부피 1×10⁻³ m³ → 3×10⁻³ m³로 팽창하는 과정 A → B.",
+        "sha256": "d57c309a53552eaf762c6fe0954147af8c5ea0a7182b903bc60c69928448c32c",
+        "plot_x_range": null
+      }
+    },
+    "P-T19": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T19.png",
+      "description": "A(1×10⁵ Pa, 2×10⁻³ m³) → B(3×10⁵ Pa, 2×10⁻³ m³) 부피 일정 → C(3×10⁵ Pa, 4×10⁻³ m³) 압력 일정.",
+      "given_conditions": "등적 가열 뒤 등압 팽창",
+      "construction_only": {},
+      "sha256": "1705edef61c6eeaa0a60b364d531c79e8c59ea085345eb0cb320bfc9ea75a98c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T19.png",
+        "alt_text": "등적 가열 뒤 등압 팽창",
+        "caption": "A(1×10⁵ Pa, 2×10⁻³ m³) → B(3×10⁵ Pa, 2×10⁻³ m³) 부피 일정 → C(3×10⁵ Pa, 4×10⁻³ m³) 압력 일정.",
+        "sha256": "1705edef61c6eeaa0a60b364d531c79e8c59ea085345eb0cb320bfc9ea75a98c",
+        "plot_x_range": null
+      }
+    },
+    "P-T20": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T20.png",
+      "description": "부피-절대 온도 그래프. A(T₀, V₀) → B(2T₀, 2V₀)는 원점을 지나는 직선 위, B → C는 온도 2T₀로 일정하게 부피가 V₀로 줄어요.",
+      "given_conditions": "A → B → C의 부피-온도 그래프",
+      "construction_only": {},
+      "sha256": "6bdb9a67c618f925d87eeb8f3bdce6d5418fcdd87637d09355a18d4c6660c88d",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T20.png",
+        "alt_text": "A → B → C의 부피-온도 그래프",
+        "caption": "부피-절대 온도 그래프. A(T₀, V₀) → B(2T₀, 2V₀)는 원점을 지나는 직선 위, B → C는 온도 2T₀로 일정하게 부피가 V₀로 줄어요.",
+        "sha256": "6bdb9a67c618f925d87eeb8f3bdce6d5418fcdd87637d09355a18d4c6660c88d",
+        "plot_x_range": null
+      }
+    },
+    "P-T20-1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T20-1.png",
+      "description": "압력-부피 그래프: A → B 압력 P₀ 수평선, B → C 압력이 2P₀까지 커지는 곡선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "8c0a0501564fd011ecb7089a9c8eabc3ac9a9d7be1103e9e971bba6a68c58894",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T20-1.png",
+        "alt_text": "보기 그래프",
+        "caption": "압력-부피 그래프: A → B 압력 P₀ 수평선, B → C 압력이 2P₀까지 커지는 곡선.",
+        "sha256": "8c0a0501564fd011ecb7089a9c8eabc3ac9a9d7be1103e9e971bba6a68c58894",
+        "plot_x_range": null
+      }
+    },
+    "P-T20-2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T20-2.png",
+      "description": "압력-부피 그래프: A → B 압력 P₀ 수평선, B → C 부피 2V₀에서 압력이 커지는 수직선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "c9aad01771d159bf664841e12f64b26d7ec7f5627ff31b40df79bca238646501",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T20-2.png",
+        "alt_text": "보기 그래프",
+        "caption": "압력-부피 그래프: A → B 압력 P₀ 수평선, B → C 부피 2V₀에서 압력이 커지는 수직선.",
+        "sha256": "c9aad01771d159bf664841e12f64b26d7ec7f5627ff31b40df79bca238646501",
+        "plot_x_range": null
+      }
+    },
+    "P-T20-3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T20-3.png",
+      "description": "압력-부피 그래프: A → B 부피 V₀에서 압력이 커지는 수직선, B → C 압력이 작아지는 곡선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "0f5633cc2c4708e02f376257549d69f57015762658fb5c351dc463a8f763b922",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T20-3.png",
+        "alt_text": "보기 그래프",
+        "caption": "압력-부피 그래프: A → B 부피 V₀에서 압력이 커지는 수직선, B → C 압력이 작아지는 곡선.",
+        "sha256": "0f5633cc2c4708e02f376257549d69f57015762658fb5c351dc463a8f763b922",
+        "plot_x_range": null
+      }
+    },
+    "P-T20-4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T20-4.png",
+      "description": "압력-부피 그래프: A → B 압력 P₀ 수평선, B → C 압력이 P₀/2까지 작아지는 곡선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "f5c00f1a6a8b7c4a6dec317d1d32f87b98e96e212b7df3d4a4d3acf87c82bcf5",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T20-4.png",
+        "alt_text": "보기 그래프",
+        "caption": "압력-부피 그래프: A → B 압력 P₀ 수평선, B → C 압력이 P₀/2까지 작아지는 곡선.",
+        "sha256": "f5c00f1a6a8b7c4a6dec317d1d32f87b98e96e212b7df3d4a4d3acf87c82bcf5",
+        "plot_x_range": null
+      }
+    },
+    "P-T20-5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T20-5.png",
+      "description": "압력-부피 그래프: A → B 원점을 향하는 기울어진 직선, B → C 압력 2P₀ 수평선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "9c1df0920fc18b7158cac308c8ba7f68a7cef9ee67a8bbfdb7fb6cd243d53db8",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T20-5.png",
+        "alt_text": "보기 그래프",
+        "caption": "압력-부피 그래프: A → B 원점을 향하는 기울어진 직선, B → C 압력 2P₀ 수평선.",
+        "sha256": "9c1df0920fc18b7158cac308c8ba7f68a7cef9ee67a8bbfdb7fb6cd243d53db8",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T16"
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T03"
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T03"
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T14"
+    },
+    {
+      "id": "T-19",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T19"
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T15"
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T17"
+    },
+    {
+      "id": "T-20",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T20"
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T18"
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T13"
+    }
+  ]
+}

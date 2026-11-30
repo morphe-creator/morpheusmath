@@ -11,8 +11,9 @@ enum AnnexVocabActivityKind {
   /// 낱말을 보고 짧은 뜻을 고른다.
   meaningChoice,
 
-  /// 초성 블록을 끌어 순서를 맞춘다.
-  choseongBlocks,
+  /// 뜻을 보고 글자(음절) 카드를 순서대로 놓아 낱말을 만든다.
+  /// 예: 스승 → 보기 선·생·스·승.
+  syllableBlocks,
 
   /// 낱말 카드와 뜻 카드를 뒤집어 짝을 찾는다.
   cardMatch,
@@ -27,8 +28,8 @@ enum AnnexVocabActivityKind {
 extension AnnexVocabActivityKindInfo on AnnexVocabActivityKind {
   String get instruction => switch (this) {
     AnnexVocabActivityKind.meaningChoice => '낱말을 보고, 알맞은 뜻을 골라 봐요.',
-    AnnexVocabActivityKind.choseongBlocks =>
-      '이 뜻에 맞는 낱말의 초성을 순서대로 놓아 봐요.',
+    AnnexVocabActivityKind.syllableBlocks =>
+      '이 뜻에 맞는 낱말을 글자 카드로 만들어 봐요.',
     AnnexVocabActivityKind.cardMatch => '낱말과 뜻을 뒤집어 짝을 찾아 봐요.',
     AnnexVocabActivityKind.blankDrag => '빈칸에 알맞은 낱말을 끌어다 놓아 봐요.',
     AnnexVocabActivityKind.listenChoice => '소리를 듣고 알맞은 낱말을 골라 봐요.',
@@ -82,10 +83,58 @@ String annexBlankPrompt(String word, String example) {
   return example.replaceFirst(span, '____');
 }
 
-List<String> annexChoseongBlocks(String word) {
-  final hint = koreanVocabChoseong(word).trim();
-  if (hint.isEmpty) return const [];
-  return hint.split(RegExp(r'\s+'));
+/// 낱말을 글자(음절) 카드로 나눈다. 띄어쓰기는 뺀다.
+List<String> annexSyllableBlocks(String word) => [
+  for (final rune in word.trim().runes)
+    if (String.fromCharCode(rune).trim().isNotEmpty) String.fromCharCode(rune),
+];
+
+/// 낱말이 얼마나 닮았는지. 헷갈리는 글자 카드를 고를 때 쓴다.
+/// 앞에서부터 초성이 같을수록(스승·선생님) 닮았고, 초성이 모두 같으면 더 닮았다.
+/// 글자 수가 같거나 같은 글자가 있으면 조금 더 준다.
+int annexSyllableLookalikeScore(String target, String other) {
+  final targetHint = koreanVocabChoseong(target).trim();
+  final otherHint = koreanVocabChoseong(other).trim();
+  final targetBlocks = annexSyllableBlocks(target);
+  final otherBlocks = annexSyllableBlocks(other);
+  var score = 0;
+  if (targetHint.isNotEmpty && otherHint.isNotEmpty) {
+    final a = targetHint.split(' ');
+    final b = otherHint.split(' ');
+    var prefix = 0;
+    while (prefix < a.length && prefix < b.length && a[prefix] == b[prefix]) {
+      prefix++;
+    }
+    score += prefix * 2;
+    if (targetHint == otherHint) score += 2;
+  }
+  if (targetBlocks.length == otherBlocks.length) score += 1;
+  if (otherBlocks.any(targetBlocks.contains)) score += 1;
+  return score;
+}
+
+/// 글자 카드 하나를 [slot]에 놓은 뒤의 칸 상태.
+///
+/// 같은 글자가 두 번 나오는 낱말(반짝반짝처럼)은 보기에도 그 글자가 두 장 있다.
+/// 이미 놓인 같은 글자를 지우지 않는다. 보기에 있는 개수를 넘길 때만
+/// 앞에 놓인 것을 옮긴다.
+List<String?> annexPlaceSyllableBlock({
+  required List<String?> placed,
+  required List<String> pool,
+  required int slot,
+  required String block,
+}) {
+  final next = List<String?>.of(placed);
+  if (slot < 0 || slot >= next.length) return next;
+  next[slot] = null;
+  final available = pool.where((item) => item == block).length;
+  final used = next.where((item) => item == block).length;
+  if (available > 0 && used >= available) {
+    final already = next.indexOf(block);
+    if (already >= 0) next[already] = null;
+  }
+  next[slot] = block;
+  return next;
 }
 
 List<String> annexMeaningChoices({
@@ -169,8 +218,8 @@ class AnnexVocabQuestion {
     required this.answer,
     required this.prompt,
     this.speakText = '',
-    this.choseongSlots = const [],
-    this.choseongPool = const [],
+    this.syllableSlots = const [],
+    this.syllablePool = const [],
     this.pairs = const [],
     this.isRetry = false,
   });
@@ -182,8 +231,8 @@ class AnnexVocabQuestion {
   final String answer;
   final String prompt;
   final String speakText;
-  final List<String> choseongSlots;
-  final List<String> choseongPool;
+  final List<String> syllableSlots;
+  final List<String> syllablePool;
   final List<AnnexGrade12VocabEntry> pairs;
   final bool isRetry;
 
@@ -202,8 +251,8 @@ class AnnexVocabQuestion {
     answer: answer,
     prompt: prompt,
     speakText: speakText,
-    choseongSlots: choseongSlots,
-    choseongPool: choseongPool,
+    syllableSlots: syllableSlots,
+    syllablePool: syllablePool,
     pairs: pairs,
     isRetry: true,
   );
@@ -342,36 +391,27 @@ class AnnexVocabActivities {
           prompt: annexBlankPrompt(target.word, target.example),
           speakText: target.example,
         );
-      case AnnexVocabActivityKind.choseongBlocks:
-        final slots = annexChoseongBlocks(target.word);
+      case AnnexVocabActivityKind.syllableBlocks:
+        final slots = annexSyllableBlocks(target.word);
         if (slots.isEmpty) return null;
-        final decoys = <String>[];
-        final others = _wordDistractors(
-          answer: target,
+        final decoys = _syllableDecoys(
+          target: target,
+          slots: slots,
           pool: pool,
+          fallback: fallback,
           random: random,
-          limit: 4,
         );
-        for (final entry in others) {
-          for (final block in annexChoseongBlocks(entry.word)) {
-            if (!slots.contains(block) && !decoys.contains(block)) {
-              decoys.add(block);
-            }
-            if (decoys.length >= (slots.length == 1 ? 3 : 2)) break;
-          }
-          if (decoys.length >= (slots.length == 1 ? 3 : 2)) break;
-        }
         final poolBlocks = [...slots, ...decoys]..shuffle(random);
         return AnnexVocabQuestion(
-          id: '${target.id}-choseong',
+          id: '${target.id}-syllable',
           kind: kind,
           target: target,
           choices: const [],
           answer: slots.join(' '),
           prompt: target.childMeaning,
           speakText: target.childMeaning,
-          choseongSlots: slots,
-          choseongPool: poolBlocks,
+          syllableSlots: slots,
+          syllablePool: poolBlocks,
         );
       case AnnexVocabActivityKind.cardMatch:
         final others = _wordDistractors(
@@ -392,6 +432,44 @@ class AnnexVocabActivities {
           pairs: pairs,
         );
     }
+  }
+
+  /// 헷갈리는 글자 카드. 닮은 낱말(스승이면 선생)의 글자를 먼저 쓴다.
+  /// 정답 글자와 같은 글자는 넣지 않는다.
+  static List<String> _syllableDecoys({
+    required AnnexGrade12VocabEntry target,
+    required List<String> slots,
+    required List<AnnexGrade12VocabEntry> pool,
+    required List<AnnexGrade12VocabEntry> fallback,
+    required Random random,
+  }) {
+    final want = slots.length == 1 ? 3 : (slots.length <= 3 ? 2 : 3);
+    final answerBlocks = slots.toSet();
+    final seenWords = <String>{target.word};
+    final candidates = <AnnexGrade12VocabEntry>[
+      for (final entry in [...pool, ...fallback])
+        if (entry.id != target.id && seenWords.add(entry.word)) entry,
+    ]..shuffle(random);
+    final scored = [
+      for (var i = 0; i < candidates.length; i++)
+        (
+          entry: candidates[i],
+          score: annexSyllableLookalikeScore(target.word, candidates[i].word),
+          order: i,
+        ),
+    ]..sort((a, b) {
+        final byScore = b.score.compareTo(a.score);
+        return byScore != 0 ? byScore : a.order.compareTo(b.order);
+      });
+    final decoys = <String>[];
+    for (final item in scored) {
+      for (final block in annexSyllableBlocks(item.entry.word)) {
+        if (answerBlocks.contains(block) || decoys.contains(block)) continue;
+        decoys.add(block);
+        if (decoys.length >= want) return decoys;
+      }
+    }
+    return decoys;
   }
 
   /// 테스트나 미리보기용. 한 유형만 가능한지 확인한다.
@@ -450,11 +528,11 @@ class AnnexVocabSession {
   bool get passed =>
       AnnexGrade12Vocab.passesRound(firstTryCorrect, total: scoredTotal);
 
-  /// 객관식·빈칸·초성 제출. 맞으면 다음으로 갈 수 있고, 틀리면 같은 문항을 다시 푼다.
+  /// 객관식·빈칸·글자 카드 제출. 맞으면 다음으로 갈 수 있고, 틀리면 같은 문항을 다시 푼다.
   bool submit(String value) {
     if (finished || resolved || _queue.isEmpty) return false;
     final ok = switch (current.kind) {
-      AnnexVocabActivityKind.choseongBlocks =>
+      AnnexVocabActivityKind.syllableBlocks =>
         _normalize(value) == _normalize(current.answer),
       _ => value == current.answer,
     };

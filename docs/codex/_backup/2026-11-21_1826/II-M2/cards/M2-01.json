@@ -1,0 +1,45 @@
+{
+  "id": "M2-01",
+  "printed_label": "1",
+  "goal": "열팽창의 적용",
+  "stem": "한쪽 끝이 고정된 길이 $25\\,\\mathrm{m}$의 철로(선팽창 계수 $1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$)가 있다. 온도가 $40\\,\\mathrm{K}$ 올라도 다른 쪽 끝이 벽에 닿지 않으려면 그 끝과 벽 사이의 틈은 최소 얼마여야 하는가?",
+  "options": [
+    "$0.012\\,\\mathrm{m}$",
+    "$0.12\\,\\mathrm{m}$",
+    "$1.2\\times 10^{-3}\\,\\mathrm{m}$",
+    "$6\\times 10^{-3}\\,\\mathrm{m}$",
+    "$1.2\\,\\mathrm{m}$"
+  ],
+  "answer": "①",
+  "solution": "고정되지 않은 끝이 $\\Delta l=\\alpha l_{0}\\Delta T=0.012\\,\\mathrm{m}$만큼 움직이므로 틈도 그만큼 필요하다.",
+  "distractor_reasons": "②지수를 한 자리 크게 계산하였다. ③지수를 한 자리 작게 계산하였다. ④늘어난 길이의 절반만 고려하였다. ⑤센티미터 값을 미터로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "한쪽 끝이 고정된 길이 $25\\,\\mathrm{m}$의 철로(선팽창 계수 $1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$)가 있다. 온도가 $40\\,\\mathrm{K}$ 올라도 다른 쪽 끝이 벽에 닿지 않으려면 그 끝과 벽 사이의 틈은 최소 얼마여야 하는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지수를 한 자리 크게 계산하였다.",
+    "지수를 한 자리 작게 계산하였다.",
+    "늘어난 길이의 절반만 고려하였다.",
+    "센티미터 값을 미터로 적었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "07"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

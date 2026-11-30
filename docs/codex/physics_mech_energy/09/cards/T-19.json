@@ -1,0 +1,69 @@
+{
+  "id": "T-19",
+  "printed_label": "T-19",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체가 A(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $2\\times 10^{-3}\\,\\mathrm{m^{3}}$)에서 부피가 일정한 채로 B(압력 $3\\times 10^{5}\\,\\mathrm{Pa}$)가 된 뒤, 압력이 일정한 채로 C(부피 $4\\times 10^{-3}\\,\\mathrm{m^{3}}$)까지 팽창하는 과정을 나타낸 것이다. A → B → C 동안 기체가 흡수한 열은? (단, 기체는 단원자 분자 이상 기체이고, 내부 에너지는 $U=\\dfrac{3}{2}PV$이다.)",
+  "options": [
+    "$1500\\,\\mathrm{J}$",
+    "$2100\\,\\mathrm{J}$",
+    "$600\\,\\mathrm{J}$",
+    "$1600\\,\\mathrm{J}$",
+    "$2400\\,\\mathrm{J}$"
+  ],
+  "answer": "②",
+  "solution": "$\\Delta U=\\dfrac{3}{2}(P_{\\mathrm{C}}V_{\\mathrm{C}}-P_{\\mathrm{A}}V_{\\mathrm{A}})=\\dfrac{3}{2}(1200-200)=1500\\,\\mathrm{J}$이다. 일은 B → C에서만 하므로 $W=3\\times 10^{5}\\times 2\\times 10^{-3}=600\\,\\mathrm{J}$이다. $Q=1500+600=2100\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①내부 에너지 증가량만 구하고 일을 더하지 않았다. ③기체가 한 일만 구하였다. ④$\\Delta U$에 $\\dfrac{3}{2}$을 곱하지 않았다. ⑤처음 내부 에너지를 빼지 않았다.",
+  "kind": "선택",
+  "resource_id": "P-T19",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체가 A(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $2\\times 10^{-3}\\,\\mathrm{m^{3}}$)에서 부피가 일정한 채로 B(압력 $3\\times 10^{5}\\,\\mathrm{Pa}$)가 된 뒤, 압력이 일정한 채로 C(부피 $4\\times 10^{-3}\\,\\mathrm{m^{3}}$)까지 팽창하는 과정을 나타낸 것이다. A → B → C 동안 기체가 흡수한 열은? (단, 기체는 단원자 분자 이상 기체이고, 내부 에너지는 $U=\\dfrac{3}{2}PV$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "내부 에너지 증가량만 구하고 일을 더하지 않았다.",
+    "기체가 한 일만 구하였다.",
+    "$\\Delta U$에 $\\dfrac{3}{2}$을 곱하지 않았다.",
+    "처음 내부 에너지를 빼지 않았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "path": "V-P"
+    },
+    "params": {
+      "path": "V-P"
+    },
+    "answer_rule": "Q=3/2Δ(PV)+W"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T19.png",
+      "alt_text": "등적 가열 뒤 등압 팽창",
+      "caption": "A(1×10⁵ Pa, 2×10⁻³ m³) → B(3×10⁵ Pa, 2×10⁻³ m³) 부피 일정 → C(3×10⁵ Pa, 4×10⁻³ m³) 압력 일정.",
+      "sha256": "1705edef61c6eeaa0a60b364d531c79e8c59ea085345eb0cb320bfc9ea75a98c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T19.png",
+      "description": "A(1×10⁵ Pa, 2×10⁻³ m³) → B(3×10⁵ Pa, 2×10⁻³ m³) 부피 일정 → C(3×10⁵ Pa, 4×10⁻³ m³) 압력 일정.",
+      "given_conditions": "등적 가열 뒤 등압 팽창",
+      "construction_only": {},
+      "sha256": "1705edef61c6eeaa0a60b364d531c79e8c59ea085345eb0cb320bfc9ea75a98c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

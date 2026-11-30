@@ -491,7 +491,7 @@ class ForceKindsPages {
           '밀고 당기는 손은 보여도, 중력은 잘 안 보여. '
           '그래서 그림에 화살표를 그려. '
           '시작은 힘이 닿는 자리, 끝은 그 힘이 가리키는 쪽이야.',
-      illustAsset: 'assets/science/practice/arrow_one.png',
+      illustAsset: 'assets/science/practice/arrow_one.webp',
     ),
     ScienceDualPage(
       title: '2. 길이가 크기',
@@ -504,7 +504,7 @@ class ForceKindsPages {
           '같은 아래여도, 긴 화살표는 더 세게 당긴다는 뜻이야. '
           '3 과 6 처럼 정수로만 생각하면 돼. '
           '길이가 정확하게 표현되면 크기를 정확히 비교할 수 있다.',
-      illustAsset: 'assets/science/practice/arrow_length.png',
+      illustAsset: 'assets/science/practice/arrow_length.webp',
     ),
     ScienceDualPage(
       title: '3. 끝이 방향',
@@ -517,7 +517,7 @@ class ForceKindsPages {
           '오른쪽으로 민 것과 왼쪽으로 민 것은, 길이가 같아도 다른 이야기야. '
           '끝만 보면 방향을 읽을 수 있어. '
           '‘힘의 느낌’에서 말한 ‘어느 쪽’이 여기 화살표 끝이야.',
-      illustAsset: 'assets/science/practice/arrow_dir.png',
+      illustAsset: 'assets/science/practice/arrow_dir.webp',
     ),
     ScienceDualPage(
       title: '4. 중력과 반대로 미는 힘',
@@ -531,7 +531,7 @@ class ForceKindsPages {
           '그 이유는 반대 방향으로 지면이 우리를 밀고 있기 때문이야. '
           '중력이 있어도 우리는 움직이지 않아. '
           '대신 바닥이 없으면 중력만 남아서 떨어지게 돼.',
-      illustAsset: 'assets/science/practice/arrow_gravity_ground.png',
+      illustAsset: 'assets/science/practice/arrow_gravity_ground.webp',
     ),
     ScienceDualPage(
       title: '5. 여러 화살표',
@@ -543,7 +543,7 @@ class ForceKindsPages {
       story:
           '한 물체를 서로 동시에 잡아당기면 어떻게 될까? '
           '어디로 가는지 알고 싶다면 모든 화살표의 시작과 끝점을 연결하면 알 수 있어.',
-      illustAsset: 'assets/science/practice/arrow_many.png',
+      illustAsset: 'assets/science/practice/arrow_many.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -558,7 +558,7 @@ class ForceKindsPages {
       glossary:
           'N (뉴턴): 힘의 단위.\n'
           '운동 법칙과 만유인력 법칙을 정리한 아이작 뉴턴의 이름을 붙였다.',
-      illustAsset: 'assets/science/practice/force_12_4.png',
+      illustAsset: 'assets/science/practice/force_12_4.webp',
     ),
   ];
 }

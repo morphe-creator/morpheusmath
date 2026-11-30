@@ -730,6 +730,23 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                 ),
                                 const SizedBox(height: 8),
                                 StarBurstButton(
+                                  onPressed: () {
+                                    Navigator.of(context).pop();
+                                    context.push(AppRoutes.adminDeveloperInbox);
+                                  },
+                                  scale: ButtonScale.small,
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 18,
+                                    vertical: 10,
+                                  ),
+                                  borderRadius: 20,
+                                  backgroundColor: Colors.white.withValues(
+                                    alpha: 0.08,
+                                  ),
+                                  child: const Text('관리자 · 받은 쪽지함'),
+                                ),
+                                const SizedBox(height: 8),
+                                StarBurstButton(
                                   onPressed: () =>
                                       showAdminStarSpendSummary(context, ref),
                                   scale: ButtonScale.small,
@@ -742,6 +759,22 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                     alpha: 0.08,
                                   ),
                                   child: const Text('관리자 · 별 사용 요약'),
+                                ),                                const SizedBox(height: 8),
+                                StarBurstButton(
+                                  onPressed: () {
+                                    Navigator.of(context).pop();
+                                    context.push(AppRoutes.adminTtsVoices);
+                                  },
+                                  scale: ButtonScale.small,
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 18,
+                                    vertical: 10,
+                                  ),
+                                  borderRadius: 20,
+                                  backgroundColor: Colors.white.withValues(
+                                    alpha: 0.08,
+                                  ),
+                                  child: const Text('관리자 · TTS 목소리 확인'),
                                 ),
                               ],
                               const SizedBox(height: 12),

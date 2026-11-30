@@ -1,0 +1,58 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "기체 A는 압력 $P$, 부피 $V$, 온도 $T$이고, 기체 B는 압력 $2P$, 부피 $2V$, 온도 $T$이다. 두 기체의 몰수의 비 $n_{\\mathrm{A}}:n_{\\mathrm{B}}$는? (두 기체 모두 이상 기체이다.)",
+  "options": [
+    "$1:4$",
+    "$1:2$",
+    "$1:1$",
+    "$4:1$",
+    "$2:1$"
+  ],
+  "answer": "①",
+  "solution": "$n=\\dfrac{PV}{RT}$이므로 $n_{\\mathrm{A}}:n_{\\mathrm{B}}=PV:(2P)(2V)=1:4$이다.",
+  "distractor_reasons": "②압력이나 부피 하나만 비교하였다. ③온도가 같으면 몰수가 같다고 보았다. ④비를 거꾸로 적었다. ⑤비를 거꾸로 적고 하나만 비교하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기체 A는 압력 $P$, 부피 $V$, 온도 $T$이고, 기체 B는 압력 $2P$, 부피 $2V$, 온도 $T$이다. 두 기체의 몰수의 비 $n_{\\mathrm{A}}:n_{\\mathrm{B}}$는? (두 기체 모두 이상 기체이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "압력이나 부피 하나만 비교하였다.",
+    "온도가 같으면 몰수가 같다고 보았다.",
+    "비를 거꾸로 적었다.",
+    "비를 거꾸로 적고 하나만 비교하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "B": [
+        2,
+        2,
+        1
+      ]
+    },
+    "params": {
+      "B": [
+        2,
+        2,
+        1
+      ]
+    },
+    "answer_rule": "n ∝ PV/T"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

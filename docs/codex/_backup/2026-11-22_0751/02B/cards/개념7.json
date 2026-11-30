@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "위치 에너지의 기준면을 바꾸면, 같은 지점을 지날 때의 속력도 달라진다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "기준면을 바꾸면 $E_{p}$의 값은 모두 같은 만큼 바뀐다. 두 지점의 $E_{p}$ 차이는 그대로이므로, 역학적 에너지 보존으로 구한 속력은 바뀌지 않는다.",
+  "distractor_reasons": "기준면은 $E_{p}$의 영점을 정할 뿐, 속력을 바꾸지 않는다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "위치 에너지의 기준면을 바꾸면, 같은 지점을 지날 때의 속력도 달라진다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

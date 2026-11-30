@@ -28,7 +28,7 @@ Select-String -Path lib,test,docs -Pattern 'M-GEO-34' -Recurse -Include *.dart,*
 
 ## 미완료·주의
 
-- **`M-GEO-82`(피타고라스 심화), `M-GEO-83`(무게중심 심화)** 는 2026-11-12 레벨·트리에 **잠금 칸(`implemented: false`)** 으로 등록했다(삼각형 Lv35·Lv36, 진도 트리 「피타고라스2」·「삼각형의 성질」 줄 끝). 개정 Word는 `docs\` 루트에 있다. **개념·문항 Dart는 아직 없다** — 이식하면 `implemented: false`를 지우고 `test\middle_geometry_display_order_test.dart`의 `pendingPort`, `test\middle_geometry_theory_coverage_test.dart`의 82·83 제외를 같이 푼다.
+- **`M-GEO-82`(피타고라스 심화), `M-GEO-83`(무게중심 심화)** 는 2026-11-12 레벨·트리에 **잠금 칸(`implemented: false`)** 으로 등록했다(삼각형 Lv35·Lv36, 진도 트리 「피타고라스2」·「삼각형의 성질」 줄 끝). 개정 Word는 `docs\` 루트에 있다. **개념·문항 Dart는 아직 없다**(2026-11-30: M-GEO-83의 2 · 3번 유형만 `m2-similar` 응용 문항으로 들어갔고, 레벨 칸은 그대로 잠금 `implemented: false` — 응용 트리는 기존 레벨 드릴을 쓰지 않으므로 레벨을 열 필요가 없다) — 이식하면 `implemented: false`를 지우고 `test\middle_geometry_display_order_test.dart`의 `pendingPort`, `test\middle_geometry_theory_coverage_test.dart`의 82·83 제외를 같이 푼다.
 - **개정 Word 반영(2026-11-12)**: `M-GEO-30`, `31`, `34`, `35`, `36`, `67`, `76` 의 docs Word를 개정본으로 바꿨다(기존 파일명 유지, 구판은 `docs\math_operations\levels\창고\20261112_M-GEO_피타고라스_무게중심\` 로 이동). **앱 Dart(개념 페이지·문항 생성기)는 아직 구판 내용**이므로 Word와 앱이 다를 수 있다. 기록: `docs\codex\worklog_M-GEO_pyth_centroid_20261112.md`.
 - `M-GEO-16`, `M-GEO-17`, `M-GEO-33` 은 레벨 정의에 없다(번호가 비어 있음).
 - 미분 23단원 Word는 ID가 파일명에 없다. 기준본은 `C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\Word_20261110\미분_23단원`, 보조 복사본은 `docs\math_operations\levels\고등\미분\` 아래 **진도순 번호**로 있다. 구판→신판 ID 대응은 `docs\codex\derivative_word_meta\구판_신판_대응표.md`를 본다. 신판 은행이 연결된 단원은 현재 `H-DER-01`, `02`, `03`, `17`, `18`, `04`(지도 1~6)뿐이고, 나머지 미분 단원은 아직 `high_calculus_derivative_theory_pages.dart` / `high_calculus_problem_generator.dart` 구판 경로다.
@@ -522,7 +522,7 @@ Select-String -Path lib,test,docs -Pattern 'M-GEO-34' -Recurse -Include *.dart,*
 | `H-DER-03` | 미분3 (미분가능과 연속) | 3 | `docs\math_operations\levels\고등\미분\3. 미분가능과 연속.docx` | `lib\features\math_training\data\derivative_theory_p1.dart`<br>`lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\derivative_fixed_p1.dart`<br>`lib\features\math_training\domain\derivative_practice.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_diversity_p1_test.dart`<br>`test\derivative_map_order_test.dart`<br>`test\derivative_unlock_test.dart`<br>`test\high_calculus_continuity_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_derivative_test.dart`<br>…외 3개 |
 | `H-DER-04` | 미분6 (다항함수의 미분법) | 6 | `docs\math_operations\levels\고등\미분\6. 다항함수의 미분법.docx` | `lib\features\math_training\data\derivative_theory_p1.dart`<br>`lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\derivative_fixed_p1.dart`<br>`lib\features\math_training\data\high_calculus_derivative_find_bank.dart`<br>`lib\features\math_training\data\high_calculus_problem_generator.dart`<br>`lib\features\math_training\domain\derivative_practice.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_diversity_p1_test.dart`<br>`test\derivative_map_order_test.dart`<br>`test\derivative_unlock_test.dart`<br>`test\high_calculus_continuity_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_derivative_test.dart`<br>…외 6개 |
 | `H-DER-05` | 미분5 (곱의 미분법) | 7 | `docs\math_operations\levels\고등\미분\7. 곱의 미분법.docx` | `lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\high_calculus_derivative_find_bank.dart`<br>`lib\features\math_training\data\high_calculus_problem_generator.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_map_order_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_derivative_test.dart`<br>`test\high_calculus_generator_tone_test.dart`<br>`test\high_calculus_notation_regression_test.dart`<br>`test\high_der_find_bank_test.dart`<br>…외 1개 |
-| `H-DER-06` | 미분6 (몫의 미분법) | 19 | `docs\math_operations\levels\고등\미분\19. 몫의 미분법 [심화·미적분Ⅰ 선행].docx` | `lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\high_calculus_derivative_find_bank.dart`<br>`lib\features\math_training\data\high_calculus_problem_generator.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_map_order_test.dart`<br>`test\high_calculus_continuity_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_derivative_test.dart`<br>`test\high_calculus_generator_tone_test.dart`<br>`test\high_calculus_notation_regression_test.dart`<br>…외 3개 |
+| `H-DER-06` | 미분21 (몫의 미분법) [심화·미적분Ⅰ 선행] | 21 | `docs\math_operations\levels\고등\미분\21. 몫의 미분법 [심화·미적분Ⅰ 선행].docx` | `lib\features\math_training\data\derivative_unit21_theory_p1.dart`<br>`lib\features\math_training\data\derivative_theory_p1.dart` | `lib\features\math_training\data\derivative_unit21_fixed_p1.dart`<br>`lib\features\math_training\data\derivative_unit21_generators_p1.dart`<br>`lib\features\math_training\data\derivative_fixed_p1.dart`<br>`lib\features\math_training\data\derivative_generators_p1.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_diversity_p1_test.dart`<br>`test\derivative_map_order_test.dart`<br>`test\derivative_unlock_test.dart`<br>`test\high_calculus_continuity_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_derivative_test.dart`<br>`test\high_calculus_theory_dual_test.dart`<br>…외 2개 |
 | `H-DER-06-H3` | 미분6-고3 (몫의 미분법 응용) | 22 | 미확인 | `lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\high_calculus_derivative_find_bank.dart`<br>`lib\features\math_training\data\high_calculus_problem_generator.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_map_order_test.dart`<br>`test\high_calculus_continuity_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_generator_tone_test.dart`<br>`test\high_calculus_notation_regression_test.dart`<br>`test\high_calculus_scope_test.dart`<br>…외 1개 |
 | `H-DER-07` | 미분7 (합성함수의 미분법) | 8 | `docs\math_operations\levels\고등\미분\8. 다항식 합성의 미분.docx` | `lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\high_calculus_derivative_find_bank.dart`<br>`lib\features\math_training\data\high_calculus_problem_generator.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_map_order_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_derivative_test.dart`<br>`test\high_calculus_generator_tone_test.dart`<br>`test\high_calculus_notation_regression_test.dart`<br>`test\high_calculus_scope_test.dart`<br>…외 2개 |
 | `H-DER-07-H3` | 미분7-고3 (합성함수 미분 응용) | 23 | 미확인 | `lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\high_calculus_derivative_find_bank.dart`<br>`lib\features\math_training\data\high_calculus_problem_generator.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_map_order_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_generator_tone_test.dart`<br>`test\high_calculus_notation_regression_test.dart`<br>`test\high_calculus_scope_test.dart`<br>`test\high_calculus_theory_tone_test.dart`<br>…외 1개 |
@@ -538,8 +538,8 @@ Select-String -Path lib,test,docs -Pattern 'M-GEO-34' -Recurse -Include *.dart,*
 | `H-DER-17` | 미분4 (그래프에서 극한·연속·미분가능 판정) | 4 | `docs\math_operations\levels\고등\미분\4. 그래프에서 극한·연속·미분가능 판정.docx` | `lib\features\math_training\data\derivative_theory_p1.dart`<br>`lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\derivative_fixed_p1.dart`<br>`lib\features\math_training\data\high_calculus_problem_generator.dart`<br>`lib\features\math_training\domain\derivative_practice.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_diversity_p1_test.dart`<br>`test\derivative_map_order_test.dart`<br>`test\derivative_unlock_test.dart`<br>`test\high_calculus_continuity_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_derivative_test.dart`<br>…외 4개 |
 | `H-DER-18` | 미분5 (그래프로 보는 변화율 비교) | 5 | `docs\math_operations\levels\고등\미분\5. 그래프로 보는 변화율 비교.docx` | `lib\features\math_training\data\derivative_theory_p1.dart`<br>`lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | `lib\features\math_training\data\derivative_fixed_p1.dart`<br>`lib\features\math_training\data\high_calculus_problem_generator.dart`<br>`lib\features\math_training\domain\derivative_practice.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_diversity_p1_test.dart`<br>`test\derivative_map_order_test.dart`<br>`test\derivative_unlock_test.dart`<br>`test\high_calculus_continuity_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_derivative_test.dart`<br>…외 5개 |
 | `H-DER-19` | 미분19 (변화율 비교 ㄱㄴㄷ · 심화) | 18 | `docs\math_operations\levels\고등\미분\18. 변화율 비교 종합 [심화].docx` | `lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | 미확인 | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_map_order_test.dart`<br>`test\high_calculus_continuity_test.dart`<br>`test\high_calculus_derivative_examples_test.dart`<br>`test\high_calculus_generator_tone_test.dart`<br>`test\high_calculus_notation_regression_test.dart`<br>`test\high_calculus_rate_graph_test.dart` |
-| `H-DER-20` | 미분20 (미분 기본 통합 모의) | 20 | `docs\math_operations\levels\고등\미분\20. 미분 기본 통합 모의.docx` | `lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | 미확인 | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_map_order_test.dart`<br>`test\high_calculus_continuity_test.dart` |
-| `H-DER-21` | 미분21 (미분 심화 통합 모의) | 21 | `docs\math_operations\levels\고등\미분\21. 미분 심화 통합 모의.docx` | `lib\features\math_training\data\high_calculus_derivative_theory_pages.dart` | 미확인 | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_map_order_test.dart`<br>`test\high_calculus_continuity_test.dart` |
+| `H-DER-20` | 미분22 (미분 기본 통합 모의) | 22 | `docs\math_operations\levels\고등\미분\22. 미분 기본 통합 모의.docx` | `lib\features\math_training\data\derivative_unit22_theory_p1.dart`<br>`lib\features\math_training\data\derivative_theory_p1.dart` | `lib\features\math_training\data\derivative_unit22_fixed_p1.dart`<br>`lib\features\math_training\data\derivative_unit22_generators_p1.dart`<br>`lib\features\math_training\data\derivative_fixed_p1.dart`<br>`lib\features\math_training\data\derivative_generators_p1.dart`<br>`lib\features\math_training\domain\derivative_practice.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_mock_quality_p1_test.dart`<br>`test\derivative_answer_check_p1_test.dart`<br>`test\derivative_map_order_test.dart`<br>`test\derivative_unlock_test.dart`<br>`test\high_calculus_continuity_test.dart` |
+| `H-DER-21` | 미분23 (미분 심화 통합 모의) [심화] | 23 | `docs\math_operations\levels\고등\미분\23. 미분 심화 통합 모의.docx` | `lib\features\math_training\data\derivative_unit23_theory_p1.dart`<br>`lib\features\math_training\data\derivative_theory_p1.dart` | `lib\features\math_training\data\derivative_unit23_fixed_p1.dart`<br>`lib\features\math_training\data\derivative_unit23_generators_p1.dart`<br>`lib\features\math_training\data\derivative_fixed_p1.dart`<br>`lib\features\math_training\data\derivative_generators_p1.dart`<br>`lib\features\math_training\domain\derivative_practice.dart` | `lib\features\math_training\data\high_calculus_levels.dart` | `test\derivative_mock_quality_p1_test.dart`<br>`test\derivative_answer_check_p1_test.dart`<br>`test\derivative_map_order_test.dart`<br>`test\derivative_unlock_test.dart`<br>`test\high_calculus_continuity_test.dart` |
 
 ## 고등 미적분 — 적분 (H-INT)
 
@@ -903,3 +903,211 @@ Word는 docs\math_operations\levels\고등\등차수열, 등비수열, 시그마
 | 고등 수열 (SEQ·SIG, H- 접두사 아님) | 51 | — | — |
 
 스캔한 Dart 파일 수(lib+test, .bak 제외): 2087. 단위 정의는 *levels.dart 헬퍼·리터럴에서 추출했다.
+
+## 초등 1학년 개념정리·연산 (2026-11-24 추가)
+
+- 앱 안에서 그리는 콘텐츠다(Word 없음). 그림은 `CustomPainter`·아이콘·위젯으로 그리고, 본문 옆 그림 칸 + 「크게 보기」 팝업으로 보여 준다.
+- 들어가는 길: 연산학습소(수학 훈련) → 진도별 보기에서 초등 1학년을 고르면 위에 「초1 개념정리·연산」 띠 버튼(`elem-course-entry`) → 과정 화면.
+- 구조: 대단원마다 **1순환(기초)** 트리 여러 개 + **2순환(응용·심화)** 트리 1개.
+  - 1순환 트리 = 단원 소개 → 개념(학생 왼쪽·선생님 오른쪽 말풍선, 빨강 핵심 문답·초록 왜 그럴까?·노랑 기억할 것) → 유형 예제 → 연산 반복(10문항, 9개 이상 + 평균 시간 기준) → 문장제 3단계(그림 8초 → 힌트 10초 → 문장만 12초, 2·3단계 짝수 번 문항은 식 고르기).
+  - 2순환 트리 = 짧은 떠올리기 1화면 + 5단계: □ 앞(`-A1`) · 거꾸로(`-A2`) · 세 수 섞기(`-A3`) · 두 단계 문장제(`-A4`) · 시간 단축(`-A5`).
+  - 잠금은 부드러운 잠금이다(확인 창 뒤 들어갈 수 있음). 진행 기록 키: `elem_course_v1:stage:<stageId>`, `elem_course_v1:seen:<treeId>`.
+- 단계 ID 형식: `<트리ID>/<단계>` (예: `초1-덧뺄-01/compute`, `초1-덧뺄-01/word1`, `초1-덧뺄-응용1/blank`). 유형 ID는 연산 `…-C`, 문장제 `…-W1~W3`, 2순환 `…X-A1~A5`.
+
+| 학기 | 대단원 (단원 ID) | 1순환 트리 ID · 제목 | 2순환 트리 ID | 유형 ID 접두사 | 데이터 Dart |
+|---|---|---|---|---|---|
+| 1 | 9까지의 수 (`g1-num9`) | `초1-수9-01` 수 세기 · `초1-수9-02` 순서와 1 큰/작은 수 · `초1-수9-03` 크기 비교 | `초1-수9-응용` | `E1-N9-0n-C`, `E1-N9X` | `elementary\data\grade1_numbers.dart` |
+| 1 | 여러 가지 모양 (`g1-shape3d`) | `초1-모양-01` 모양 찾기 · `초1-모양-02` 모양의 특징 | `초1-모양-응용` | `E1-SH3-0n-C`, `E1-SH3X` | `elementary\data\grade1_shapes_measure.dart` |
+| 1 | 덧셈과 뺄셈 (`g1-addsub1`) | `초1-덧뺄-01` 모으기와 가르기(사양서 그대로) · `초1-덧뺄-02` 한 자리 덧셈 · `초1-덧뺄-03` 한 자리 뺄셈 | `초1-덧뺄-응용1` | `E1-AS01~03`, `E1-AS1X` | `elementary\data\grade1_addsub.dart` |
+| 1 | 비교하기 (`g1-compare`) | `초1-비교-01` 길이·키 · `초1-비교-02` 무게·들이·넓이 | `초1-비교-응용` | `E1-CMP-0n-C`, `E1-CMPX` | `elementary\data\grade1_shapes_measure.dart` |
+| 1 | 50까지의 수 (`g1-num50`) | `초1-수50-01` 10과 십몇 · `초1-수50-02` 묶음과 낱개 · `초1-수50-03` 순서와 크기 | `초1-수50-응용` | `E1-N50-0n-C`, `E1-N50X` | `elementary\data\grade1_numbers.dart` |
+| 2 | 100까지의 수 (`g1-num100`) | `초1-수100-01` 몇십과 100 · `초1-수100-02` 99까지의 수 · `초1-수100-03` 순서와 크기 | `초1-수100-응용` | `E1-N100-0n-C`, `E1-N100X` | `elementary\data\grade1_numbers.dart` |
+| 2 | 덧셈과 뺄셈(1) (`g1-addsub2`) | `초1-덧뺄-04` 10 만들기와 10 가르기 · `초1-덧뺄-05` 세 수 계산과 □ 찾기 | `초1-덧뺄-응용2` | `E1-AS04~05`, `E1-AS2X` | `elementary\data\grade1_addsub.dart` |
+| 2 | 모양과 시각 (`g1-shapetime`) | `초1-모양시각-01` 삼각형·사각형·원 · `초1-모양시각-02` 몇 시와 몇 시 30분 | `초1-모양시각-응용` | `E1-SH2-01-C`, `E1-TIME-01-C`, `E1-SH2X` | `elementary\data\grade1_shapes_measure.dart` |
+| 2 | 덧셈과 뺄셈(2) (`g1-addsub3`) | `초1-덧뺄-06` 두 자리 수의 덧셈과 뺄셈 | `초1-덧뺄-응용3` | `E1-AS06`, `E1-AS3X` | `elementary\data\grade1_addsub.dart` |
+| 2 | 규칙 찾기 (`g1-pattern`) | `초1-규칙-01` 무늬의 규칙 · `초1-규칙-02` 수 배열의 규칙 | `초1-규칙-응용` | `E1-PAT-0n-C`, `E1-PATX` | `elementary\data\grade1_shapes_measure.dart` |
+| 2 | 덧셈과 뺄셈(3) (`g1-addsub4`) | `초1-덧뺄-07` 받아올림이 있는 덧셈 · `초1-덧뺄-08` 받아내림이 있는 뺄셈 | `초1-덧뺄-응용4` | `E1-AS07~08`, `E1-AS4X` | `elementary\data\grade1_addsub.dart` |
+
+- 덧셈·뺄셈 트리는 기존 연산 레벨과 `legacyLevelIds`로 이어져 있고, 카드의 「기존 연산 칸」 버튼이 `AppRoutes.mathQuiz?levelId=…`로 기존 퀴즈를 연다(기존 `quiz_screen.dart`는 고치지 않음).
+- 파일 (경로는 `lib\features\math_training\elementary\` 기준):
+  - 모델: `domain\elem_course.dart`(순환·트리·단계·통과 기준), `domain\elem_figure.dart`(그림 데이터).
+  - 데이터: `data\elem_courses.dart`(학년 과정·단원 순서), `data\elem_gen_kit.dart`(문장제 장면·조사·보기 도우미), `data\grade1_addsub.dart`, `data\grade1_numbers.dart`, `data\grade1_shapes_measure.dart`, `data\elem_progress_store.dart`.
+  - 화면: `presentation\elem_course_screen.dart`(과정), `presentation\elem_concept_screen.dart`(개념·예제), `presentation\elem_practice_screen.dart`(연산·문장제), `presentation\elem_figure_view.dart`(그림), `presentation\elem_widgets.dart`(역학과 에너지 `EyChrome` 디자인 재사용, 큰 글씨).
+  - 진입: `presentation\math_training_screen.dart`의 `_ElementaryCourseBanner`. 그림 팝업: `presentation\quiz\widgets\popup_figure_button.dart`(`figureBuilder` 추가).
+  - 테스트: `test\elementary_grade1_course_test.dart`, `test\elementary_course_screens_test.dart`.
+- 3~6학년은 아직 없다. 추가할 때 `data\gradeN_*.dart`를 만들고 `ElemCourses.forGrade`·`readyGrades`에 등록한 뒤 이 표를 늘린다.
+
+## 초등 2학년 개념정리·연산 (2026-11-24 추가)
+
+- 초1과 같은 틀이다(같은 화면·모델·진행 기록 키·잠금·단계 ID 규칙). 진도별 보기에서 초등 2학년을 고르면 「초2 개념정리·연산」 띠 버튼 → 과정 화면.
+- 단원 순서 근거: 경기도교육청 2024 2학년 1학기 평가계획 예시(1~6단원)·2학기 수업·평가계획 예시(1~6단원). 성취기준: 별책 8 [1∼2학년군].
+- 두 「길이 재기」 단원은 자료 이름 그대로 두었고, 2순환 트리 제목에 (1학기)/(2학기)를 붙여 구분한다.
+
+| 학기 | 대단원 (단원 ID) | 1순환 트리 ID · 제목 | 2순환 트리 ID | 유형 ID 접두사 | 성취기준 |
+|---|---|---|---|---|---|
+| 1 | 세 자리 수 (`g2-num3`) | `초2-세자리-01` 백과 몇백 · `-02` 세 자리 수와 자릿값 · `-03` 뛰어 세기와 크기 비교 | `초2-세자리-응용` | `E2-N3-0n-C`, `E2-N3X` | 2수01-02, 03 |
+| 1 | 여러 가지 도형 (`g2-shapes`) | `초2-도형-01` 삼각형, 사각형, 원 · `-02` 쌓기나무로 만든 모양 | `초2-도형-응용` | `E2-SH2-0n-C`, `E2-SH2X` | 2수03-02~05 |
+| 1 | 덧셈과 뺄셈 (`g2-addsub`) | `초2-덧뺄-01` 받아올림이 있는 덧셈 · `-02` 받아내림이 있는 뺄셈 · `-03` 덧셈과 뺄셈의 관계, □가 있는 식 · `-04` 세 수의 덧셈과 뺄셈 | `초2-덧뺄-응용` | `E2-AS01~04`, `E2-AS1X` | 2수01-06~09 |
+| 1 | 길이 재기 (`g2-len1`) | `초2-길이1-01` 여러 가지 단위로 재기 · `-02` 1 cm와 자로 재기 | `초2-길이1-응용` | `E2-LEN1-0n-C`, `E2-LEN1X` | 2수03-10 |
+| 1 | 분류하기 (`g2-sort`) | `초2-분류-01` 기준을 정해 분류하기 · `-02` 분류하여 세고 결과 말하기 | `초2-분류-응용` | `E2-SORT-0n-C`, `E2-SORTX` | 2수04-01 |
+| 1 | 곱셈 (`g2-mul`) | `초2-곱셈-01` 묶어 세기와 뛰어 세기 · `-02` 몇의 몇 배 · `-03` 곱셈식으로 나타내기 | `초2-곱셈-응용` | `E2-MUL-0n-C`, `E2-MULX` | 2수01-10 |
+| 2 | 네 자리 수 (`g2-num4`) | `초2-네자리-01` 천과 몇천 · `-02` 네 자리 수와 자릿값 · `-03` 뛰어 세기와 크기 비교 | `초2-네자리-응용` | `E2-N4-0n-C`, `E2-N4X` | 2수01-02, 03 |
+| 2 | 곱셈구구 (`g2-gugu`) | `초2-구구-01` 2단과 5단 · `-02` 3단과 6단 · `-03` 4단과 8단 · `-04` 7단과 9단 · `-05` 1단, 0의 곱, 곱셈표 | `초2-구구-응용` | `E2-GUGU-25-C` 등, `E2-GUGUX` | 2수01-11 |
+| 2 | 길이 재기 (`g2-len2`) | `초2-길이2-01` 1 m와 몇 m 몇 cm · `-02` 길이 어림하기 · `-03` 길이의 덧셈과 뺄셈 | `초2-길이2-응용` | `E2-LEN2-0n-C`, `E2-LEN2X` | 2수03-10~13 |
+| 2 | 시각과 시간 (`g2-time`) | `초2-시각-01` 몇 시 몇 분 읽기 · `-02` 몇 시 몇 분 전 · `-03` 1시간과 걸린 시간 · `-04` 하루, 1주일, 1개월, 1년 | `초2-시각-응용` | `E2-TIME-0n-C`, `E2-TIMEX` | 2수03-07~09 |
+| 2 | 표와 그래프 (`g2-data`) | `초2-표그래프-01` 자료를 표로 나타내기 · `-02` ○ 그래프로 나타내기 | `초2-표그래프-응용` | `E2-DATA-0n-C`, `E2-DATAX` | 2수04-02, 03 |
+| 2 | 규칙 찾기 (`g2-pattern`) | `초2-규칙-01` 무늬와 쌓은 모양의 규칙 · `-02` 덧셈표와 곱셈표의 규칙 · `-03` 생활 속 수의 규칙 | `초2-규칙-응용` | `E2-PAT-0n-C`, `E2-PATX` | 2수02-01 |
+
+- 기존 연산 레벨 연결(`legacyLevelIds`): 덧셈·뺄셈 add_06·08·10, sub_06·07·08·10, E-ADD-22·24·26·27, E-SUB-21~23, E-EQ-01·02·10·11·13·14, E-INEQ-03~06 / 곱셈구구 mul_02~09 / 도형 E-GEO-01 / 길이 E-UNIT-04 / 시각 E-TIME-01·03 / 분류·표 E-DATA-01·02 / 규칙 E-PAT-01.
+- 근거 자료에 배치가 없는 것(앱 설계): 2수02-02(규칙 만들기)·짝수와 홀수(별책 8 「20 이하」, 단원 없음)·2수01-05는 따로 단원을 두지 않았다. 단원 안 트리 순서와 구구단 묶음(2·5 → 3·6 → 4·8 → 7·9 → 1단·0)은 기존 mul 레벨에 맞춘 설계다.
+- 파일 (경로는 `lib\features\math_training\elementary\` 기준):
+  - 새 데이터: `data\grade2_numbers.dart`, `data\grade2_addsub.dart`, `data\grade2_mul.dart`, `data\grade2_shapes_measure.dart`, `data\grade2_data_pattern.dart`.
+  - 고친 파일: `data\elem_courses.dart`(`grade2Course`, `forGrade(2)`), `data\elem_gen_kit.dart`(× 기호·곱셈 문장제·식 고르기·`raseo` 조사), `domain\elem_figure.dart`·`presentation\elem_figure_view.dart`(자릿값 모눈·쌓기나무·자·단위 재기·줄자·분류·표·○ 그래프·배열·달력 그림, 사각형·열린 모양), `presentation\elem_practice_screen.dart`(숫자판 4자리까지).
+  - 테스트: `test\elementary_grade2_course_test.dart`, `test\elementary_grade2_screens_test.dart`(초1 테스트의 `readyGrades`를 [1, 2]로).
+
+
+## 초등 3학년 개념정리·연산 (2026-11-24 추가)
+
+- 초1·초2와 같은 틀(같은 화면·모델·진행 기록 키·잠금·단계 ID 규칙·문제 수 10/20/30). 진도별 보기에서 초등 3학년을 고르면 「초3 개념정리·연산」 띠 버튼 → 과정 화면.
+- 3학년부터는 `data\elem_upper_kit.dart`의 `conceptTree`·`appliedTree`·`upperWordStages`로 트리를 만든다. 1순환 = 개념정리 → 연산 반복 → 문장제 3단계(식 고르기 포함), 2순환 = 빈칸·거꾸로·섞기·두 단계·시간 단축 5단계.
+- 단원 순서 근거: 경기도교육청 초3~4 수업·평가계획 예시 연결표. 성취기준: 별책 8 [3∼4학년군](4수…).
+- 단원 안 트리 순서는 근거 자료에 없어 성취기준 문장 순서와 기존 레벨 묶음에 맞춘 앱 설계다.
+
+| 학기 | 대단원 (단원 ID) | 1순환 트리 ID · 제목 | 2순환 트리 ID | 유형 ID 접두사 | 성취기준 | 기존 연산 레벨 연결 |
+|---|---|---|---|---|---|---|
+| 1 | 덧셈과 뺄셈 (`g3-addsub`) | `초3-덧뺄-01` 세 자리 수의 덧셈 · `초3-덧뺄-02` 세 자리 수의 뺄셈 · `초3-덧뺄-03` 덧셈과 뺄셈 어림하기 | `초3-덧뺄-응용` | `E3-ADD-01`, `E3-SUB-01`, `E3-EST-01`, `E3-ASX` | 4수01-03, 4수01-08 | add_12, add_11, sub_12, sub_11, E-SUB-20, E-ADD-20 |
+| 1 | 평면도형 (`g3-plane`) | `초3-평면-01` 선분, 반직선, 직선 · `초3-평면-02` 각과 직각, 예각과 둔각 · `초3-평면-03` 직각삼각형, 직사각형, 정사각형 | `초3-평면-응용` | `E3-GEO-01`, `E3-GEO-01-K`, `E3-ANG-01`, `E3-ANG-01-K`, `E3-GEO-02`, `E3-GEO-02-S`, `E3-GEOX` | 4수03-01, 4수03-02, 4수03-09, 4수03-10 | E-GEO-11, E-ANG-01 |
+| 1 | 나눗셈 (`g3-div1`) | `초3-나눗-01` 똑같이 나누기 · `초3-나눗-02` 곱셈과 나눗셈의 관계 · `초3-나눗-03` 곱셈구구로 몫 구하기 | `초3-나눗-응용` | `E3-DIV-01`, `E3-DIV-02`, `E3-DIV-03`, `E3-DIVX` | 4수01-05, 4수01-06 | div_02, E-EQ-03, E-EQ-04, E-EQ-12, div_03, div_04, div_05, div_06, div_07, div_08, div_09, E-INEQ-07, E-EQ-15, E-EQ-16 |
+| 1 | 곱셈 (`g3-mul1`) | `초3-곱셈1-01` (두 자리 수) × (한 자리 수) · `초3-곱셈1-02` 곱셈 어림하기 | `초3-곱셈1-응용` | `E3-MUL-01`, `E3-MUL-01-T`, `E3-MUL-02`, `E3-MUL1X` | 4수01-04, 4수01-08 | E-MUL-10 |
+| 1 | 길이와 시간 (`g3-lentime`) | `초3-길이시간-01` 1 mm와 1 km · `초3-길이시간-02` 1초와 시간의 단위 · `초3-길이시간-03` 시간의 덧셈과 뺄셈 | `초3-길이시간-응용` | `E3-LEN-01`, `E3-TIME-01`, `E3-TIME-02`, `E3-LTX` | 4수03-13, 4수03-14, 4수03-15, 4수03-16 | E-UNIT-01, E-TIME-02, E-TIME-04, E-TIME-05 |
+| 1 | 분수와 소수 (`g3-fracdec`) | `초3-분소-01` 똑같이 나누기와 분수 · `초3-분소-02` 단위분수와 분수의 크기 · `초3-분소-03` 소수 알아보기 | `초3-분소-응용` | `E3-FR-01`, `E3-FR-02`, `E3-DEC-01`, `E3-DEC-01-K`, `E3-FDX` | 4수01-09, 4수01-10, 4수01-11, 4수01-12, 4수01-14 | 없음 |
+| 2 | 곱셈 (`g3-mul2`) | `초3-곱셈2-01` (세 자리 수) × (한 자리 수) · `초3-곱셈2-02` (두 자리 수) × (두 자리 수) | `초3-곱셈2-응용` | `E3-MUL-03`, `E3-MUL-04-T`, `E3-MUL-04`, `E3-MUL2X` | 4수01-04, 4수01-08 | E-MUL-10, mul_10 |
+| 2 | 나눗셈 (`g3-div2`) | `초3-나눗2-01` (몇십) ÷ (몇), (두 자리 수) ÷ (한 자리 수) · `초3-나눗2-02` 나머지가 있는 나눗셈 · `초3-나눗2-03` (세 자리 수) ÷ (한 자리 수) | `초3-나눗2-응용` | `E3-DIV-04`, `E3-DIV-05`, `E3-DIV-06`, `E3-DIV2X` | 4수01-05, 4수01-06 | div_adv_01, div_adv_02, E-DIV-10, div_adv_03, div_adv_04, div_10 |
+| 2 | 원 (`g3-circle`) | `초3-원-01` 원의 중심, 반지름, 지름 · `초3-원-02` 원을 이용한 길이 구하기 | `초3-원-응용` | `E3-CIR-01`, `E3-CIR-02`, `E3-CIRX` | 4수03-06, 4수03-07 | E-GEO-12 |
+| 2 | 분수 (`g3-frac2`) | `초3-분수-01` 분수로 나타내기와 전체의 분수만큼 · `초3-분수-02` 진분수, 가분수, 대분수 · `초3-분수-03` 분모가 같은 분수의 크기 비교 | `초3-분수-응용` | `E3-FR-03`, `E3-FR-04`, `E3-FR-05`, `E3-FR2X` | 4수01-09, 4수01-10, 4수01-11 | 없음 |
+| 2 | 들이와 무게 (`g3-volwt`) | `초3-들이무게-01` 들이: L와 mL · `초3-들이무게-02` 무게: kg과 g, t | `초3-들이무게-응용` | `E3-VOL-01`, `E3-WT-01`, `E3-VWX` | 4수03-17, 4수03-18, 4수03-19, 4수03-20, 4수03-21, 4수03-22, 4수03-23 | E-UNIT-02, E-UNIT-05, E-UNIT-03, E-UNIT-06 |
+| 2 | 그림그래프 (`g3-picgraph`) | `초3-그림그래프-01` 그림그래프 읽고 나타내기 | `초3-그림그래프-응용` | `E3-PG-01`, `E3-PGX` | 4수04-01 | 없음 |
+
+- 파일 (경로는 `lib\features\math_training\elementary\` 기준): `data\grade3_term1.dart`, `data\grade3_term2.dart`, 등록 `data\elem_courses.dart`(`grade3Course`). 테스트 `test\elementary_grade3_course_test.dart`, `test\elementary_grade3_screens_test.dart`.
+
+## 초등 4학년 개념정리·연산 (2026-11-24 추가)
+
+- 초1·초2와 같은 틀(같은 화면·모델·진행 기록 키·잠금·단계 ID 규칙·문제 수 10/20/30). 진도별 보기에서 초등 4학년을 고르면 「초4 개념정리·연산」 띠 버튼 → 과정 화면.
+- 3학년부터는 `data\elem_upper_kit.dart`의 `conceptTree`·`appliedTree`·`upperWordStages`로 트리를 만든다. 1순환 = 개념정리 → 연산 반복 → 문장제 3단계(식 고르기 포함), 2순환 = 빈칸·거꾸로·섞기·두 단계·시간 단축 5단계.
+- 단원 순서 근거: 경기도교육청 초3~4 수업·평가계획 예시 연결표. 4-2는 같은 PDF 안에서 연결표(1 분수의 덧셈과 뺄셈 … 6 다각형)와 평가 계획(1 삼각형 … 6 꺾은선그래프) 순서가 달라 연결표 순서를 따랐다.
+- 단원 안 트리 순서는 근거 자료에 없어 성취기준 문장 순서와 기존 레벨 묶음에 맞춘 앱 설계다.
+
+| 학기 | 대단원 (단원 ID) | 1순환 트리 ID · 제목 | 2순환 트리 ID | 유형 ID 접두사 | 성취기준 | 기존 연산 레벨 연결 |
+|---|---|---|---|---|---|---|
+| 1 | 큰 수 (`g4-bignum`) | `초4-큰수-01` 만과 다섯 자리 수 · `초4-큰수-02` 억과 조 · `초4-큰수-03` 뛰어 세기와 큰 수의 크기 비교 | `초4-큰수-응용` | `E4-NUM-01`, `E4-NUM-02`, `E4-NUM-03`, `E4-NUMX` | 4수01-01, 4수01-02 | E-NUM-01, E-NUM-06 |
+| 1 | 각도 (`g4-angle`) | `초4-각도-01` 각의 크기와 각도의 합·차 · `초4-각도-02` 삼각형과 사각형의 각의 합 | `초4-각도-응용` | `E4-ANG-01`, `E4-ANG-02`, `E4-ANGX` | 4수03-02, 4수03-24, 4수03-25 | E-ANG-01, E-ANG-02, E-ANG-03, E-ANG-04, E-GEO-03 |
+| 1 | 곱셈과 나눗셈 (`g4-muldiv`) | `초4-곱나-01` (세 자리 수) × (두 자리 수) · `초4-곱나-02` (세 자리 수) ÷ (두 자리 수) | `초4-곱나-응용` | `E4-MUL-01-T`, `E4-MUL-01`, `E4-DIV-01`, `E4-MDX` | 4수01-04, 4수01-05, 4수01-06, 4수01-07, 4수01-08 | E-MUL-10, div_10, E-DIV-10 |
+| 1 | 평면도형의 이동 (`g4-move`) | `초4-이동-01` 점의 이동 · `초4-이동-02` 밀기, 뒤집기, 돌리기 | `초4-이동-응용` | `E4-MOV-01`, `E4-MOV-02`, `E4-MOVX` | 4수03-04, 4수03-05 | E-GEO-16 |
+| 1 | 막대그래프 (`g4-bar`) | `초4-막대-01` 막대그래프 읽기 | `초4-막대-응용` | `E4-BAR-01`, `E4-BARX` | 4수04-01, 4수04-03 | E-DATA-03 |
+| 1 | 규칙과 관계 (`g4-rule`) | `초4-규칙-01` 수의 배열에서 규칙 찾기 · `초4-규칙-02` 계산식의 규칙 · `초4-규칙-03` 등호(=)로 같은 값 나타내기 | `초4-규칙-응용` | `E4-PAT-01`, `E4-PAT-02`, `E4-EQ-01`, `E4-PATX` | 4수02-01, 4수02-02, 4수02-03 | E-PAT-01, E-PAT-02, E-EX-01, E-EQ-05 |
+| 2 | 분수의 덧셈과 뺄셈 (`g4-fracadd`) | `초4-분수덧뺄-01` 분모가 같은 진분수의 덧셈과 뺄셈 · `초4-분수덧뺄-02` 대분수의 덧셈과 뺄셈 | `초4-분수덧뺄-응용` | `E4-FRA-01`, `E4-FRA-02`, `E4-FRA-02-W`, `E4-FRAX` | 4수01-15 | add_16, sub_16, add_20, sub_20, add_17, sub_17 |
+| 2 | 삼각형 (`g4-tri`) | `초4-삼각형-01` 이등변삼각형과 정삼각형 · `초4-삼각형-02` 예각삼각형과 둔각삼각형 | `초4-삼각형-응용` | `E4-TRI-01`, `E4-TRI-02`, `E4-TRIX` | 4수03-08, 4수03-09 | E-GEO-13 |
+| 2 | 소수의 덧셈과 뺄셈 (`g4-decadd`) | `초4-소수덧뺄-01` 소수 두 자리 수와 세 자리 수 · `초4-소수덧뺄-02` 소수의 덧셈과 뺄셈 | `초4-소수덧뺄-응용` | `E4-DEC-01`, `E4-DEC-02`, `E4-DEC-02-W`, `E4-DECX` | 4수01-13, 4수01-14, 4수01-16 | E-NUM-02, add_13, add_14, add_15, sub_13, sub_14, sub_15 |
+| 2 | 사각형 (`g4-quad`) | `초4-사각형-01` 수직과 평행 · `초4-사각형-02` 여러 가지 사각형 | `초4-사각형-응용` | `E4-QUAD-01`, `E4-QUAD-02`, `E4-QUADX` | 4수03-03, 4수03-10 | E-ANG-05, E-GEO-14 |
+| 2 | 꺾은선그래프 (`g4-linegraph`) | `초4-꺾은선-01` 꺾은선그래프 | `초4-꺾은선-응용` | `E4-LINE-01`, `E4-LINEX` | 4수04-02, 4수04-03 | E-DATA-04 |
+| 2 | 다각형 (`g4-poly`) | `초4-다각형-01` 다각형과 정다각형 | `초4-다각형-응용` | `E4-POLY-01`, `E4-POLYX` | 4수03-11, 4수03-12 | E-GEO-15 |
+
+- 파일 (경로는 `lib\features\math_training\elementary\` 기준): `data\grade4_term1.dart`, `data\grade4_term2.dart`, 등록 `data\elem_courses.dart`(`grade4Course`). 테스트 `test\elementary_grade4_course_test.dart`, `test\elementary_grade4_screens_test.dart`.
+
+## 초등 5학년 개념정리·연산 (2026-11-24 추가)
+
+- 초1·초2와 같은 틀(같은 화면·모델·진행 기록 키·잠금·단계 ID 규칙·문제 수 10/20/30). 진도별 보기에서 초등 5학년을 고르면 「초5 개념정리·연산」 띠 버튼 → 과정 화면.
+- 3학년부터는 `data\elem_upper_kit.dart`의 `conceptTree`·`appliedTree`·`upperWordStages`로 트리를 만든다. 1순환 = 개념정리 → 연산 반복 → 문장제 3단계(식 고르기 포함), 2순환 = 빈칸·거꾸로·섞기·두 단계·시간 단축 5단계.
+- 단원 순서 근거: 2026 경기도교육청 초5~6 1·2학기 수업·평가계획 예시 연결표. 성취기준: 별책 8 [5∼6학년군](6수…). 5-2 5단원 이름은 연결표에 「5. 직육면체와」까지만 보여 성취기준에 맞춰 「직육면체와 정육면체」로 두었다.
+- 단원 안 트리 순서는 근거 자료에 없어 성취기준 문장 순서와 기존 레벨 묶음에 맞춘 앱 설계다.
+
+| 학기 | 대단원 (단원 ID) | 1순환 트리 ID · 제목 | 2순환 트리 ID | 유형 ID 접두사 | 성취기준 | 기존 연산 레벨 연결 |
+|---|---|---|---|---|---|---|
+| 1 | 자연수의 혼합 계산 (`g5-mix`) | `초5-혼합-01` 계산 순서 알기 · `초5-혼합-02` 덧셈, 뺄셈, 곱셈, 나눗셈이 섞인 식 | `초5-혼합-응용` | `E5-MIX-01`, `E5-MIX-02`, `E5-MIXX` | 6수01-01 | E-ADD-23, E-ADD-21, E-MIX-01, E-MIX-02, E-MIX-03, E-EX-07, E-EQ-05, E-EQ-17, E-EX-16 |
+| 1 | 약수와 배수 (`g5-factor`) | `초5-약배-01` 약수와 배수 · `초5-약배-02` 최대공약수와 최소공배수 | `초5-약배-응용` | `E5-FAC-01`, `E5-FAC-02`, `E5-FACX` | 6수01-04, 6수01-05 | E-MUL-11, E-MUL-12 |
+| 1 | 대응 관계 (`g5-corr`) | `초5-대응-01` 대응 관계를 식으로 나타내기 | `초5-대응-응용` | `E5-COR-01`, `E5-COR-01-R`, `E5-CORX` | 6수02-01 | E-EQ-06, E-EX-02, E-EX-03, E-EX-04, E-EX-05, E-EX-06, E-EX-09, E-EX-12, E-EX-14, E-EX-17, E-EX-20 |
+| 1 | 약분과 통분 (`g5-reduce`) | `초5-약통-01` 크기가 같은 분수와 약분 · `초5-약통-02` 통분과 분수 · 소수의 크기 비교 | `초5-약통-응용` | `E5-RED-01`, `E5-RED-02`, `E5-REDX` | 6수01-06, 6수01-07, 6수01-12 | E-NUM-03, E-NUM-07, E-NUM-08 |
+| 1 | 분수의 덧셈과 뺄셈 (`g5-fracadd`) | `초5-분덧-01` 분모가 다른 진분수의 덧셈과 뺄셈 · `초5-분덧-02` 분모가 다른 대분수의 덧셈과 뺄셈 | `초5-분덧-응용` | `E5-FRA-01`, `E5-FRA-02`, `E5-FRAX` | 6수01-08 | add_18, sub_18, add_19, sub_19 |
+| 1 | 다각형의 둘레와 넓이 (`g5-area`) | `초5-넓이-01` 둘레와 직사각형의 넓이 · `초5-넓이-02` 평행사변형과 삼각형의 넓이 · `초5-넓이-03` 마름모와 사다리꼴의 넓이 | `초5-넓이-응용` | `E5-AREA-01`, `E5-AREA-02`, `E5-AREA-03`, `E5-AREAX` | 6수03-11, 6수03-12, 6수03-13, 6수03-14 | E-QUAD-01, E-QUAD-02, E-QUAD-03, E-QUAD-04, E-QUAD-05, E-QUAD-06, E-QUAD-07, E-QUAD-08, E-TRM-01, E-TRM-02, E-TRM-03, E-TRM-04, E-TRM-05, E-QUAD-09, E-QUAD-10, E-QUAD-11, E-QUAD-12, E-QUAD-13, E-QUAD-14, E-QUAD-15, E-TRM-06, E-TRM-07, E-TRM-08, E-TRM-09, E-TRM-10 |
+| 2 | 수의 범위와 어림하기 (`g5-round`) | `초5-어림-01` 이상, 이하, 초과, 미만 · `초5-어림-02` 올림, 버림, 반올림 | `초5-어림-응용` | `E5-RND-01`, `E5-RND-02`, `E5-RNDX` | 6수01-02, 6수01-03 | E-RND-01, E-RND-02, E-RND-03, E-RND-04, E-RND-05 |
+| 2 | 분수의 곱셈 (`g5-fracmul`) | `초5-분곱-01` (분수) × (자연수), (자연수) × (분수) · `초5-분곱-02` (분수) × (분수) | `초5-분곱-응용` | `E5-FM-01`, `E5-FM-02`, `E5-FMX` | 6수01-09 | E-FM-01, E-FM-07, E-FM-02, E-FM-05, E-FM-03, E-FM-04, E-FM-06 |
+| 2 | 합동과 대칭 (`g5-sym`) | `초5-합동-01` 도형의 합동 · `초5-합동-02` 선대칭도형과 점대칭도형 | `초5-합동-응용` | `E5-SYM-01`, `E5-SYM-02`, `E5-SYMX` | 6수03-01, 6수03-02 | E-SYM-01, E-SYM-02, E-SYM-03 |
+| 2 | 소수의 곱셈 (`g5-decmul`) | `초5-소곱-01` (소수) × (자연수), (자연수) × (소수) · `초5-소곱-02` (소수) × (소수) | `초5-소곱-응용` | `E5-DM-01`, `E5-DM-02`, `E5-DMX` | 6수01-13 | E-DM-01, E-DM-03, E-DM-02 |
+| 2 | 직육면체와 정육면체 (`g5-cuboid`) | `초5-직육-01` 직육면체와 정육면체의 구성 요소 · `초5-직육-02` 겨냥도와 전개도 | `초5-직육-응용` | `E5-SOL-01`, `E5-SOL-02`, `E5-SOLX` | 6수03-03, 6수03-04 | E-SOL-13, E-SOL-14 |
+| 2 | 평균과 가능성 (`g5-avg`) | `초5-평균-01` 평균 · `초5-평균-02` 일이 일어날 가능성 | `초5-평균-응용` | `E5-AVG-01`, `E5-AVG-02`, `E5-AVGX` | 6수04-01, 6수04-04, 6수04-05, 6수04-06 | E-DATA-05, E-DATA-06, E-DATA-07, E-DATA-08 |
+
+- 파일 (경로는 `lib\features\math_training\elementary\` 기준): `data\grade5_term1.dart`, `data\grade5_term2.dart`, 등록 `data\elem_courses.dart`(`grade5Course`). 테스트 `test\elementary_grade5_course_test.dart`, `test\elementary_grade5_screens_test.dart`.
+
+## 초등 6학년 개념정리·연산 (2026-11-24 추가)
+
+- 초1·초2와 같은 틀(같은 화면·모델·진행 기록 키·잠금·단계 ID 규칙·문제 수 10/20/30). 진도별 보기에서 초등 6학년을 고르면 「초6 개념정리·연산」 띠 버튼 → 과정 화면.
+- 3학년부터는 `data\elem_upper_kit.dart`의 `conceptTree`·`appliedTree`·`upperWordStages`로 트리를 만든다. 1순환 = 개념정리 → 연산 반복 → 문장제 3단계(식 고르기 포함), 2순환 = 빈칸·거꾸로·섞기·두 단계·시간 단축 5단계.
+- 단원 순서 근거: 2026 경기도교육청 초5~6 연결표(6-1, 6-2). 분수의 나눗셈·소수의 나눗셈은 두 학기에 모두 나와 단원 ID를 `g6-fracdiv1/2`, `g6-decdiv1/2`로 나누고 2순환 제목에 (1학기)/(2학기)를 붙였다. 원주율은 3.14. 원기둥의 부피·겉넓이(E-SOL-04·08)는 중학교 내용이라 넣지 않았다.
+- 단원 안 트리 순서는 근거 자료에 없어 성취기준 문장 순서와 기존 레벨 묶음에 맞춘 앱 설계다.
+
+| 학기 | 대단원 (단원 ID) | 1순환 트리 ID · 제목 | 2순환 트리 ID | 유형 ID 접두사 | 성취기준 | 기존 연산 레벨 연결 |
+|---|---|---|---|---|---|---|
+| 1 | 분수의 나눗셈 (`g6-fracdiv1`) | `초6-분나1-01` 나눗셈의 몫을 분수로 · `초6-분나1-02` (분수) ÷ (자연수) | `초6-분나1-응용` | `E6-FD-01`, `E6-FD-02`, `E6-FD1X` | 6수01-10, 6수01-11 | E-FD-02, E-FD-03 |
+| 1 | 각기둥과 각뿔 (`g6-prism`) | `초6-각기둥-01` 각기둥과 전개도 · `초6-각기둥-02` 각뿔 | `초6-각기둥-응용` | `E6-SOL-01`, `E6-SOL-02`, `E6-SOLX` | 6수03-05, 6수03-06 | E-SOL-15 |
+| 1 | 소수의 나눗셈 (`g6-decdiv1`) | `초6-소나1-01` (소수) ÷ (자연수) · `초6-소나1-02` 나눗셈의 몫을 소수로 | `초6-소나1-응용` | `E6-DD-01`, `E6-DD-02`, `E6-DD1X` | 6수01-14, 6수01-15 | E-DD-01 |
+| 1 | 비와 비율 (`g6-ratio`) | `초6-비율-01` 비와 비율 · `초6-비율-02` 백분율 | `초6-비율-응용` | `E6-RT-01`, `E6-PCT-01`, `E6-RTX` | 6수02-02, 6수02-03 | E-RT-01, E-RT-02, E-RT-05, E-PCT-01, E-PCT-06, E-PCT-02, E-PCT-03, E-PCT-04, E-PCT-05, E-RT-07, E-RT-08, E-RT-11, E-PCT-11, E-PCT-13, E-PCT-14, E-PCT-09, E-PCT-10 |
+| 1 | 여러 가지 그래프 (`g6-graph`) | `초6-그래프-01` 띠그래프와 원그래프 | `초6-그래프-응용` | `E6-GR-01`, `E6-GRX` | 6수04-02, 6수04-03 | 없음 |
+| 1 | 직육면체의 부피와 겉넓이 (`g6-volume`) | `초6-부피-01` 직육면체의 겉넓이 · `초6-부피-02` 직육면체의 부피 | `초6-부피-응용` | `E6-VOL-01`, `E6-VOL-02`, `E6-VOLX` | 6수03-17, 6수03-18, 6수03-19 | E-SOL-03, E-SOL-01, E-SOL-02, E-SOL-05, E-SOL-18, E-SOL-06, E-SOL-07, E-SOL-09, E-SOL-10, E-SOL-11, E-SOL-12 |
+| 2 | 분수의 나눗셈 (`g6-fracdiv2`) | `초6-분나2-01` 분모가 같은 분수의 나눗셈 · `초6-분나2-02` 분모가 다른 (분수) ÷ (분수) | `초6-분나2-응용` | `E6-FD-11`, `E6-FD-12`, `E6-FD2X` | 6수01-11 | E-FD-01, E-FD-04, E-FD-05, E-FD-06 |
+| 2 | 공간과 입체 (`g6-space`) | `초6-공간-01` 쌓기나무의 개수 · `초6-공간-02` 앞과 옆에서 본 모양 | `초6-공간-응용` | `E6-SOL-17`, `E6-SOL-18`, `E6-SPCX` | 6수03-09, 6수03-10 | E-SOL-17 |
+| 2 | 소수의 나눗셈 (`g6-decdiv2`) | `초6-소나2-01` (소수) ÷ (소수) · `초6-소나2-02` 몫의 반올림과 나머지 | `초6-소나2-응용` | `E6-DD-11`, `E6-DD-12`, `E6-DD2X` | 6수01-15 | E-DD-02, E-DD-03 |
+| 2 | 비례식과 비례배분 (`g6-proportion`) | `초6-비례-01` 비의 성질과 간단한 자연수의 비 · `초6-비례-02` 비례식과 비례배분 | `초6-비례-응용` | `E6-RT-11`, `E6-RT-12`, `E6-PRPX` | 6수02-04, 6수02-05 | E-RT-03, E-RT-04, E-RT-06, E-RT-09, E-RT-10, E-RT-12 |
+| 2 | 원의 둘레와 넓이 (`g6-circle`) | `초6-원-01` 원주와 원주율 · `초6-원-02` 원의 넓이 | `초6-원-응용` | `E6-CIR-01`, `E6-CIR-06`, `E6-CIRX` | 6수03-15, 6수03-16 | E-CIR-01, E-CIR-02, E-CIR-03, E-CIR-04, E-CIR-05, E-CIR-06, E-CIR-07, E-CIR-08, E-CIR-09, E-CIR-10, E-CIR-11 |
+| 2 | 원기둥, 원뿔, 구 (`g6-round`) | `초6-원기둥-01` 원기둥, 원뿔, 구의 구성 요소 · `초6-원기둥-02` 원기둥의 전개도와 회전체 | `초6-원기둥-응용` | `E6-SOL-16`, `E6-SOL-19`, `E6-SOL16X` | 6수03-07, 6수03-08 | E-SOL-16 |
+
+- 파일 (경로는 `lib\features\math_training\elementary\` 기준): `data\grade6_term1.dart`, `data\grade6_term2.dart`, 등록 `data\elem_courses.dart`(`grade6Course`). 테스트 `test\elementary_grade6_course_test.dart`, `test\elementary_grade6_screens_test.dart`.
+
+## 중1 과정 (중등 수학학습소, grade 7) — 구조 요약 (2026-11-30 기록)
+
+- 등록 `data\elem_courses.dart`의 `middle1Course`(grade 7). 단원 ID `m1-prime`, `m1-integer`, `m1-letter`, `m1-equation`, `m1-coord`, `m1-geo`, `m1-construct`, `m1-plane`, `m1-stat`. 데이터 `data\mid1_term1.dart`, `data\mid1_term1_algebra.dart`, `data\mid1_term2.dart`, 개념 원고 `docs\elementary_concepts\m1-*.md`.
+- 트리 ID는 `중1-…`, 진행 기록은 `elem_course_v1`(초등과 같은 저장소, ID가 달라 겹치지 않음). 1순환 = 원고 개념(`manuscriptTree`) + 연산 2단계, 2순환 = `appliedTree` 5단계(빈칸·거꾸로·섞기·두 단계·시간 단축). 선수 연결은 `data\elem_prereq_map.dart`.
+
+## 중2 과정 (중등 수학학습소, grade 8) (2026-11-30 추가)
+
+- 근거: 교육부 고시 제2022-33호 [별책 8] 중학교 1~3학년군 성취기준. 단원 나눔·순서는 기존 앱 진도 트리(`curriculum_progress_tree.dart`의 `_m2t1`·`_m2t2`) 순서에 맞춘 앱 설계다.
+- 1단계로 「유리수와 순환소수」, 2단계(2026-11-30)로 「식의 계산」 · 「일차부등식」, 3단계(2026-11-30)로 「연립일차방정식」 · 「일차함수와 그 그래프」, 4~6단계(2026-11-30)로 나머지 6개 단원을 완성해 중2 11단원이 모두 들어 있다.
+- 순환소수 표기: 화면 글 `0.3\dot{45}` → `elem_math_text.dart`의 `ElemRepeatingBlock`이 마디 양 끝 위에 점, `elem_speech.dart`의 `elemRepeatingSpoken`이 「영 점 삼사오사오」로 읽음.
+
+| 학기 | 대단원 (단원 ID) | 1순환 트리 ID · 제목 | 2순환 트리 ID | 유형 ID 접두사 | 성취기준 | 기존 연산 레벨 연결 | 상태 |
+|---|---|---|---|---|---|---|---|
+| 1 | 유리수와 순환소수 (`m2-rational`) | `중2-순환-01` 유한소수와 무한소수 · `중2-순환-02` 순환소수와 순환마디 · `중2-순환-03` 순환소수를 분수로 | `중2-순환-응용` | `M2-RAT-01`, `M2-RAT-02`, `M2-RAT-03`, `M2-RATX` | 9수01-06 | M-ADD-12 (03·응용) | 완성 |
+| 1 | 식의 계산 (`m2-expr`) | `중2-식-01` 지수법칙 · `중2-식-02` 단항식의 곱셈과 나눗셈 · `중2-식-03` 다항식의 계산 | `중2-식-응용` | `M2-EXP-01`, `M2-EXP-02`, `M2-EXP-03`, `M2-EXPX` | 9수02-08, 9수02-09, 9수02-10 | 01: M-EXP-02·03·04·05·07 / 02: M-MONO-02~06 / 03: M-POLY-07·08·09·11 / 응용: M-MONO-08 | 완성 |
+| 1 | 일차부등식 (`m2-ineq`) | `중2-부등식-01` 부등식과 그 성질 · `중2-부등식-02` 일차부등식의 풀이 · `중2-부등식-03` 일차부등식의 활용 | `중2-부등식-응용` | `M2-INQ-01`, `M2-INQ-02`, `M2-INQ-03`, `M2-INQX` | 9수02-11, 9수02-12 | 01: M-INEQ-01·03·04·05 / 02: M-INEQ-06~13 / 03: M-INEQ-16·17 / 응용: M-INEQ-14·15 | 완성 |
+| 1 | 연립일차방정식 (`m2-system`) | `중2-연립-01` 미지수가 2개인 연립일차방정식 · `중2-연립-02` 연립방정식의 풀이 · `중2-연립-03` 연립방정식의 활용 | `중2-연립-응용` | `M2-SYS-01`, `M2-SYS-02`, `M2-SYS-03`, `M2-SYSX` | 9수02-13 | 01: M-EQ-08 / 02: M-EQ-16·17·09·10 / 03 · 응용: 없음 | 완성 |
+| 1 | 일차함수와 그 그래프 (`m2-linfn`) | `중2-일차함수-01` 함수와 일차함수 · `중2-일차함수-02` 일차함수의 그래프 · `중2-일차함수-03` 일차함수의 식 구하기와 활용 | `중2-일차함수-응용` | `M2-LIN-01`, `M2-LIN-02`, `M2-LIN-03`, `M2-LINX` | 9수02-14, 9수02-15, 9수02-16 | 01: M-FN-05·34 / 02: M-FN-04·06·07·08·10 / 03: M-FN-09·11·33·36 / 응용: M-FN-37·40·41 (M-FN-03·47·31·32 제외, M-FN-35·39·42는 `m2-fneq`로 남김) | 완성 |
+| 1 | 일차함수와 일차방정식 (`m2-fneq`) | `중2-함수방정식-01` 일차방정식의 그래프 · `중2-함수방정식-02` 연립방정식의 해와 그래프 · `중2-함수방정식-03` 해의 개수와 두 그래프의 위치 | `중2-함수방정식-응용` | `M2-FEQ-01`, `M2-FEQ-02`, `M2-FEQ-03`, `M2-FEQX` | 9수02-17, 9수02-18 | 02: M-FN-35 / 응용: M-FN-39·42·31·32 (31·32는 중1 정비례·반비례 내용으로 중1에도 이미 이어져 있음 — 확인 필요) | 완성 |
+| 2 | 삼각형의 성질 (`m2-triangle`) | `중2-삼각형-01` 이등변삼각형의 성질 · `중2-삼각형-02` 직각삼각형의 합동 · `중2-삼각형-03` 삼각형의 외심 · `중2-삼각형-04` 삼각형의 내심 | `중2-삼각형-응용` | `M2-TRI-01`~`M2-TRI-04`, `M2-TRIX` | 9수03-09, 9수03-10 | 01: M-GEO-18~21 / 02: M-GEO-15·61 / 03: M-GEO-22~25 / 04: M-GEO-27~29 / 응용: M-GEO-81 (무게중심 M-GEO-30·31·76은 `m2-similar`로 미룸, 외심과 원주각 M-GEO-26은 중3이라 제외) | 완성 |
+| 2 | 사각형의 성질 (`m2-quad`) | `중2-사각형-01` 평행사변형의 성질 · `중2-사각형-02` 평행사변형이 되는 조건 · `중2-사각형-03` 여러 가지 사각형 · `중2-사각형-04` 여러 사각형 사이의 관계와 넓이 | `중2-사각형-응용` | `M2-QUAD-01`~`M2-QUAD-04`, `M2-QUADX` | 9수03-11 | 01: M-GEO-42 / 02: M-GEO-43 / 03: M-GEO-44·45 / 04: M-GEO-46 / 응용: M-GEO-80 | 완성 |
+| 2 | 도형의 닮음 (`m2-similar`) | `중2-닮음-01` 닮음의 뜻과 닮음비 · `중2-닮음-02` 삼각형의 닮음 조건 · `중2-닮음-03` 평행선과 선분의 길이의 비 · `중2-닮음-04` 삼각형의 무게중심 | `중2-닮음-응용` | `M2-SIM-01`~`M2-SIM-04`, `M2-SIMX` | 9수03-12, 9수03-13, 9수03-14 | 01: M-GEO-40 / 02: M-GEO-39 / 03: M-GEO-75·31 / 04: M-GEO-30·76 / 응용: M-GEO-74 (무게중심 심화 M-GEO-83은 `implemented: false` 잠금 레벨이라 연결하지 않음) | 완성 |
+| 2 | 피타고라스 정리 (`m2-pyth`) | `중2-피타고라스-01` 피타고라스 정리 · `중2-피타고라스-02` 피타고라스 정리의 역 · `중2-피타고라스-03` 평면도형에서의 활용 · `중2-피타고라스-04` 입체도형과 최단 거리 | `중2-피타고라스-응용` | `M2-PYT-01`~`M2-PYT-04`, `M2-PYTX` | 9수03-15 | 01: M-GEO-34 / 02: M-GEO-35 / 03 · 04 · 응용: 없음 (M-GEO-36 특수 직각삼각형 · M-GEO-67 피타고라스2는 답에 √가 나와 중3 제곱근 뒤로 미룸, M-GEO-82는 잠금이라 제외) | 완성 |
+| 2 | 경우의 수와 확률 (`m2-prob`) | `중2-확률-01` 사건과 경우의 수 · `중2-확률-02` 한 줄로 세우기와 대표 뽑기 · `중2-확률-03` 확률의 뜻과 성질 · `중2-확률-04` 확률의 계산 | `중2-확률-응용` | `M2-PRB-01`~`M2-PRB-04`, `M2-PRBX` | 9수04-05, 9수04-06 | 01: M-PR-01~04 / 02: M-PR-05·06·18 / 03: M-PR-07~10 / 04: M-PR-11·14·16 / 응용: M-PR-12·13·15·19 (M-PR-17 기댓값은 현 교육과정 중2 범위 밖이라 제외) | 완성 |
+
+- 「유리수와 순환소수」 범위: 순환소수를 분수로 고치는 것은 「순환소수도 유리수」임을 이해하는 데까지. 유한소수를 순환소수로 바꾸는 것은 다루지 않는다. 개념 3트리 각 인트로 + Step 6개, 오개념 대화(약분 전 분모로 판단, 순환마디 착각, 0.\dot{9} = 1 등).
+- 선수 연결: `m2-rational` ← `m1-integer`(중1 정수와 유리수), `m1-prime`(중1 소인수분해).
+- 「식의 계산」 범위: 구성안의 네 갈래(지수법칙 · 단항식 곱셈과 나눗셈 · 다항식 덧셈과 뺄셈 · 다항식 곱셈과 나눗셈)를 성취기준 08 · 09 · 10에 맞춰 3트리로 묶었다(다항식의 덧셈 · 뺄셈 · (단항식)×(다항식) · (다항식)÷(단항식)은 `중2-식-03`). 지수 0 · 음의 지수(M-EXP-06 · 12)와 (다항식)×(다항식)(M-POLY-10, 중3 곱셈 공식)은 2022 교육과정 중2 범위 밖이라 잇지 않았다. 개념 트리마다 인트로 + Step 5~6개, 오개념 대화(지수를 곱할까 더할까, (−2a)^{2}의 계수, 분수 계수로 나누기, 괄호 앞 −).
+- 「일차부등식」 범위: 부등식의 뜻과 해 · 성질, 일차부등식 풀이(괄호 · 분수 · 소수 계수 포함), 활용(개수 · 금액 · 거리 · 평균). 해의 수직선 표시는 수직선 그림(`ElemIneqLineFigure`: 눈금 숫자 · 속이 찬 점/빈 점 · 화살표)으로 보여 준다. 개념 `중2-부등식-02` Step 3 「해를 수직선에」 · Step 4 「수직선 읽기」에 그림, 문제 `M2-INQ-02-C`에 「해를 보고 맞는 그림 고르기」(보기가 그림인 그림 객관식, `ElemProblem.choiceFigures`)와 「그림을 보고 해 고르기」를 번갈아 낸다(2026-11-30, 글 보기 「4에 속이 찬 점, 오른쪽」은 없앰). M-INEQ-02(수직선)는 `중2-부등식-02`에 잇는다. 절댓값 부등식(M-INEQ-18)과 연립부등식(M-INEQ-19)은 범위 밖. 오개념 대화(음수로 나눌 때 방향, 식의 값의 범위, 반올림하면 안 되는 개수).
+- 표기: 지수는 늘 중괄호 `a^{2}b`(중괄호 없는 `^3b`는 문자까지 지수로 먹는다), 단항식 나눗셈의 분수는 `{12a^{5}/4a^{2}}`처럼 분자 · 분모 안에 지수를 써도 쌓아 그린다. 식은 보기, 수 답(지수 · 계수 · 개수 · 상수)은 숫자판(음수는 − 키).
+- 읽어주기: 문자가 든 부등식만 말로 바꾼다. `2x − 1 < 5` → 「2엑스 빼기 1은 5보다 작다」, `a < b일 때` → 「에이가 비보다 작을 때」, `−1 < x ≤ 4` → 「엑스는 마이너스 1보다 크고 4보다 작거나 같다」, `부등식 … ≥ 10의 해는?` → 「… 크거나 같다, 이 부등식의 해는?」. 수끼리 비교(초등 `3 > 2`)는 그대로. 부호 붙은 단항식 `(−2ab^{3})`은 괄호 없이 「마이너스 2에이비의 세제곱」. 괄호 뒤 조사는 교과서처럼 괄호 안 마지막 글자의 받침을 따른다(`(x − 2y)를`, `(a + 3)을`, 2026-11-30 변경). 읽어주기도 닫는 괄호를 읽지 않고 조사를 앞말에 붙인다(「괄호 열고 엑스 빼기 2와이를」). 거듭제곱 `(a^{2})^{3}`은 그대로 「괄호 닫은 식의 세제곱」. 생성기의 `_eul` · `_ga` 등은 이 규칙으로 고른다.
+- 지수법칙 개념 `중2-식-01` Step 6 「호롱과 대화: 나누는 식의 지수가 더 크면?」: a^{2} ÷ a^{5} = {1/a^{3}}을 약분으로 설명하고, 「a^{−3}처럼 쓰기도 하지만 중2 교과에서는 직접 쓰지 않는다」고 참고로만 소개한다. 문제는 {1/a^{n}} 꼴까지만, 음의 지수 꼴 답은 내지 않는다(테스트로 막음).
+- 선수 연결: `m2-expr` ← `m1-letter`(중1 문자와 식), `m1-prime`(중1 소인수분해). `m2-ineq` ← `m1-equation`(중1 일차방정식), `m1-integer`(중1 정수와 유리수).
+- 「연립일차방정식」 범위: 미지수가 2개인 일차방정식과 그 해(자연수 해의 개수 · 순서쌍), 연립방정식의 해와 상수 구하기, 가감법 · 대입법, 괄호 · 분수 · 소수 계수 · A = B = C 꼴, 활용(수 · 개수와 금액 · 닭과 토끼 · 나이 · 거리 · 자릿수 · 점수 · 소금물 농도). 응용에 해가 무수히 많거나 없는 경우(계수 비교)를 넣었다. 개념 3트리, 인트로 + Step 5~6개, 오개념 대화(한 식만 맞는 순서쌍, 한쪽 변에만 곱하기, x · y를 무엇으로 놓았는지).
+- 「일차함수와 그 그래프」 범위: 함수의 뜻 · 함숫값 f(x) · 일차함수 판별(정리한 뒤 판단), 평행이동, x절편 · y절편 · 기울기(두 점 · 증가량 · 그래프 읽기), 그래프의 성질(방향 · 지나지 않는 사분면 · 평행), 식 구하기(기울기와 y절편 · 한 점 · 두 점 · 두 절편), 활용(용수철 · 물통 · 온도). 응용: □ 계수, 평행 조건, 절편으로 만든 삼각형의 넓이, 세 점이 한 직선 위. 오개념 대화(x가 보이면 일차함수?, 기울기를 거꾸로 나누기, 두 절편과 기울기의 부호).
+- 그래프 그림: `ElemPlaneFigure.lines`(일차함수 y = ax + b의 (a, b), 눈금 밖은 잘라 그림). 원고 `그림: plane:5,lin=2/3:1,A:0:1,B:3:3`. 문제 그림은 「그래프가 다음과 같은 일차함수의 …」 문항에만 넣는다(이름표 점 A, B는 직선 위 격자점).
+- 표기 · 읽기: 연립방정식은 화면에 `x + y = 5, 2x − y = 1`처럼 쉼표로 이어 쓰고 「… 13, 이 식을 풀었을 때」로 읽는다. 해는 `x = 2, y = 3` 또는 순서쌍 `(2, 3)`(「2 콤마 3」, 문자 순서쌍 `(x, y)` · `(−4, k)`도 같다). 함숫값 `f(3)`은 「에프 3」. `y = …의 그래프`는 「와이 이퀄 …」. `… = 20의 해인`은 「…는 20, 이 방정식의 해인」. 단위 기호는 수 뒤에만 쓴다(문자 뒤 `x km`는 쓰지 않음).
+- 선수 연결: `m2-system` ← `m1-equation`(중1 일차방정식), `m1-letter`(중1 문자와 식). `m2-linfn` ← `m1-coord`(중1 좌표평면과 그래프), `m1-equation`(중1 일차방정식).
+- 파일: `data\mid2_term1_linear.dart`(연립일차방정식 · 일차함수), 원고 `m2-system.md`, `m2-linfn.md`. 테스트 `test\middle2_linear_test.dart`(화면 글을 다시 풀어 정답 전수 대조: 크라메르 공식 · 완전 탐색 · 그림의 직선 읽기, 표기 · 읽어주기 · 조사 검사).
+- 「연립방정식의 풀이」 `중2-연립-02` Step 7 「해가 없거나 무수히 많을 때」(2026-11-30 추가): 가감법에서 0 = 0 / 0 = 1이 남는 경우, 오해 대화(「0 = 1이면 x가 0일 때가 해?」), 계수의 비(1 : 2 = 2 : 4 = 3 : 6), 확인 문제. 그래프(평행 · 일치) 해석은 `m2-fneq` `중2-함수방정식-03`에서 다시 잇는다. 응용 단계는 그대로.
+- 「일차함수와 일차방정식」(`m2-fneq`, 2026-11-30): `data\mid2_term1_linear.dart` 뒤쪽, 원고 `m2-fneq.md`(트리마다 Step 5 · 오개념 대화 · 그래프 그림, x = p 직선은 `plane:…,vlin=p`). 문제의 그림은 「그림의 …」로 시작하는 문항에만 넣는다. 읽어주기: 「두 일차방정식 x + y = 4, x − y = 2의 그래프」처럼 쉼표로 이은 식 이름 뒤에 「의 그래프 / 의 교점」이 오면 두 식 모두 「이퀄」로 읽는다(연립방정식 「…의 해」 읽기는 그대로). 선수: `m2-fneq` ← `m2-linfn`, `m2-system`. 테스트 `test\middle2_fneq_test.dart`.
+- 「삼각형의 성질」(`m2-triangle`, 2026-11-30): `data\mid2_term2_triangle.dart`, 원고 `m2-triangle.md`. 증명형 개념은 「왜 그런지」 대화 Step(학생 질문 → 호롱이 합동으로 설명), 모든 Step에 도형 그림(`geo:`). 각은 정수(도), 길이는 정수(cm)만. 문제 그림은 실제 좌표로 그려 표시한 각 · 길이 · 외접원 · 내접원이 실제 모양과 맞고(테스트로 잼), 글에 없는 그림 모양 값도 글의 수로 정해 같은 글이면 같은 그림이다. 위치 판별(「세 내각의 크기가 각각 …」)과 시간 단축 문항만 그림 없이 낸다. 읽어주기는 기존 도형 방식(「AB = AC인」 → 「AB가 AC인」) 그대로. 선수: `m2-triangle` ← `m1-construct`, `m1-geo`. 테스트 `test\middle2_triangle_test.dart`(화면 글의 수로 삼각형을 좌표로 직접 만들어 각 · 길이를 재어 대조, 외심 · 내심 문항은 정수 각 삼각형 전수 탐색).
+- 「사각형의 성질」(`m2-quad`, 2026-11-30): `data\mid2_term2_quad.dart`, 원고 `m2-quad.md`. 삼각형 단원과 같은 방식(「왜 그런지」 대화 Step, 모든 Step에 `geo:` 그림, 정수 각 · 정수 길이 · 정수 넓이). 좌표 도구는 새 공용 파일 `data\mid2_geo_kit.dart`(사각형 · 닮음이 함께 씀, 삼각형 파일은 그대로). 평행사변형이 되는지 고르는 문항 · 사각형 이름 고르기 · 까닭 고르기 · 시간 단축은 그림 없이 낸다. 선수: `m2-quad` ← `m2-triangle`, `m1-geo`. 테스트 `test\middle2_quad_test.dart`(화면 글의 수로 사각형을 좌표로 만들어 각 · 길이 · 넓이를 재고, 「평행사변형이라고 할 수 없다」는 조건을 만족하면서 평행사변형이 아닌 볼록사각형을 실제로 찾아 확인).
+- 「도형의 닮음」(`m2-similar`, 2026-11-30): `data\mid2_term2_similar.dart`, 원고 `m2-similar.md`. 같은 방식. 닮음비 · 넓이의 비 · 부피의 비(직육면체 · 정육면체 겨냥도 그림), SSS · SAS · AA 닮음, 겹친 닮음 · 직각삼각형의 닮음, 평행선과 선분의 비, 중점연결, 무게중심(길이 2 : 1, 넓이 6등분). 닮음 조건 고르기 · 평행 판별 · 축척 · 시간 단축만 그림 없이 낸다. M-GEO-83(무게중심 심화)은 잠금 레벨이라 레벨 연결(`legacy`)은 하지 않았고, 사용자 승인(2026-11-30)으로 그 중 2번 「△GBC의 무게중심 G′」(GG′ : G′M = 2 : 1, AG′ = AM의 9분의 8; AG′ · GG′ · AM 묻기)과 3번 「중점연결과 중선을 한 문제에」(MN이 AD를 이등분 → PG = AD의 6분의 1; PG · AD · MN+PG 묻기)만 응용 Step 4 「무게중심과 닮음」(`twoStep`, i % 4 = 2 · 3)에 문항 유형으로 넣었다. 1번 「좌표로 무게중심 구하기」(고1 범위)는 넣지 않았다. 점 이름 G′은 그림에 그대로 쓰고, 읽어주기는 `domain\elem_speech.dart`에서 「G 프라임」. 선수: `m2-similar` ← `m2-triangle`, `m1-construct`. 테스트 `test\middle2_similar_test.dart`(모르는 길이 · 각은 이분법으로 맞춰 도형을 직접 만들고 재어 대조, 비례식 공식을 쓰지 않음). 공용 테스트 도구 `test\mid2_geo_test_kit.dart`.
+- 「피타고라스 정리」(`m2-pyth`, 2026-11-30 6단계): `data\mid2_term2_pyth.dart`, 원고 `m2-pyth.md`. 같은 방식. 제곱근이 중3이라 모든 답은 자연수(정수 피타고라스 수와 그 배수만 쓰고 √ 답 없음) — 정삼각형의 높이 · 넓이는 √가 나와 넣지 않았다. 대신 `중2-피타고라스-01` Step 4에 무리수 예고(빗변의 제곱이 2 · 5처럼 제곱수가 아니면 무리수, 순환하지 않아 분수로 못 씀, 그래서 √ 기호, 자세한 것은 중3)를 호롱 대사 2개 + 칠판 `√{2}` · `√{5}`(`ElemRadical` 윗줄 근호, 읽기 「루트」)로 넣었다. 문제 정답 · 풀이에는 √를 쓰지 않는다. 세 변 위의 정사각형 넓이, 수선의 발, 직각삼각형 판별 · 직각인 각 찾기, 예각 · 둔각삼각형(가장 긴 변의 제곱과 비교, 자연수 x 세기는 「x가 b보다 클 때」로 가장 긴 변을 분명히), 직사각형 대각선 · 이등변삼각형 높이 · 마름모 · 사다리꼴 · 사다리 · 깃대 · 공원 지름길, 직육면체 대각선 · 원뿔 · 정사각뿔, 전개도 위 최단 거리 · 원기둥 실 감기(1 · 2 · 3바퀴, 반 바퀴) · 강가 대칭. 고르기 · 자연수 x 세기 · 시간 단축만 그림 없이 낸다. 원고 증명 대화: 네 조각 옮기기, 닮음(수선 CH), 역(SSS 합동), 각을 벌리면 대변이 길어짐 등 12개. 선수: `m2-pyth` ← `m2-similar`, `m2-triangle`. 테스트 `test\middle2_pyth_test.dart`(화면 글의 수로 세 변 관계를 직접 계산해 전수 대조, 완전제곱수만 허용).
+- 「경우의 수와 확률」(`m2-prob`, 2026-11-30 6단계): `data\mid2_term2_prob.dart`, 원고 `m2-prob.md`. 합 · 곱의 법칙(표 · 길 · 나뭇가지 그림), 한 줄로 세우기 · 이웃 · 카드로 수 만들기(0 포함), 대표 뽑기(2명 · 3명, 선분 · 삼각형 · 악수 · 경기), 상대도수와 확률, 0 ≤ p ≤ 1, 일어나지 않을 확률 1 − p, 적어도, 확률의 덧셈(동시에 일어나지 않을 때) · 곱셈(영향을 주지 않을 때), 다시 넣을 때 · 넣지 않을 때, 칸 색칠. 확률 답은 기약분수 `a/b`(분수 입력판), 화면 글은 쌓는 분수 `{a/b}`, 분수 뒤 조사는 분자 소리를 따른다. 선수: `m2-prob` ← `m1-stat`, `g6-ratio`. 테스트 `test\middle2_prob_test.dart`(경우를 하나하나 늘어놓고 세어 전수 대조).
+- 읽어주기 추가(2026-11-30, `elem_speech.dart`): `△ABC ∽ △DEF` → 「삼각형 ABC와 삼각형 DEF가 닮음」, 남은 `∽` → 「닮음」, `⊥` → 「수직」, `□ABCD` → 「사각형 ABCD」(빈칸 □ 는 그대로 「네모」), `l // m // n` 처럼 이어 쓴 평행 기호도 모두 「평행」.
+- 파일 (경로는 `lib\features\math_training\elementary\` 기준): `data\mid2_term1_algebra.dart`(식의 계산 · 일차부등식), 원고 `docs\elementary_concepts\m2-expr.md`, `m2-ineq.md`. 테스트 `test\middle2_algebra_test.dart`(화면 글을 다항식으로 다시 계산해 정답 전수 대조, 읽어주기 · 표기 검사).
+- 파일 (경로는 `lib\features\math_training\elementary\` 기준): `data\mid2_term1.dart`, 등록 `data\elem_courses.dart`(`middle2Course`), 개념 원고 `docs\elementary_concepts\m2-rational.md`. 테스트 `test\middle2_course_test.dart`, `test\middle2_screens_test.dart`.

@@ -1,0 +1,50 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "보온병의 구조에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 두 겹 유리 사이의 진공층은 전도와 대류를 줄인다.\nㄴ. 유리 면을 은도금하면 복사로 전달되는 열을 줄인다.\nㄷ. 마개를 닫으면 병 입구로 일어나는 대류를 줄인다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "③",
+  "solution": "진공층은 물질이 필요한 전도와 대류를 줄이고, 은도금한 면은 복사를 반사하며, 마개는 병 입구로 공기가 드나드는 대류를 막는다. 보온병은 세 가지 열 전달을 모두 줄이는 구조이다.",
+  "distractor_reasons": "①ㄴ, ㄷ도 옳다. ②ㄷ도 옳다. 마개는 공기의 흐름을 막는다. ④ㄱ도 옳다. ⑤ㄴ도 옳다. 은도금한 면은 복사를 반사한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "보온병의 구조에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 두 겹 유리 사이의 진공층은 전도와 대류를 줄인다.\nㄴ. 유리 면을 은도금하면 복사로 전달되는 열을 줄인다.\nㄷ. 마개를 닫으면 병 입구로 일어나는 대류를 줄인다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ, ㄷ도 옳다.",
+    "ㄷ도 옳다. 마개는 공기의 흐름을 막는다.",
+    "ㄱ도 옳다.",
+    "ㄴ도 옳다. 은도금한 면은 복사를 반사한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "set": "thermos"
+    },
+    "params": {
+      "set": "thermos"
+    },
+    "answer_rule": "all three"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

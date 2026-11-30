@@ -1,0 +1,46 @@
+{
+  "id": "M2-04",
+  "printed_label": "4",
+  "goal": "같은 속력에서 $30^{\\circ}$와 $60^{\\circ}$의 도달 거리는 같다",
+  "stem": "같은 속력으로 지면에서 비스듬히 던질 때(같은 높이로 돌아옴, 공기 저항 없음), 수평 도달 거리에 대한 설명으로 옳은 것은?",
+  "options": [
+    "$30^{\\circ}$일 때 가장 멀다",
+    "$60^{\\circ}$일 때 가장 멀다",
+    "던지는 각과 관계없이 도달 거리는 항상 같다",
+    "역학적 에너지가 같으면 도달 거리도 항상 같다",
+    "$30^{\\circ}$와 $60^{\\circ}$로 던지면 도달 거리가 같다"
+  ],
+  "answer": "⑤",
+  "solution": "도달 거리는 $v_{0}\\cos\\theta$와 체공 시간의 곱이다. $\\theta$와 $90^{\\circ}-\\theta$는 서로 보각이라 같은 속력이면 도달 거리가 같다. $45^{\\circ}$일 때 가장 멀다.",
+  "distractor_reasons": "①같은 속력이면 $45^{\\circ}$일 때 가장 멀고, $30^{\\circ}$와 $60^{\\circ}$는 같다. ②각이 클수록 체공 시간은 길지만, 수평 성분은 작아져 $60^{\\circ}$와 $30^{\\circ}$의 도달 거리는 같다. ③$45^{\\circ}$와 $30^{\\circ}$는 다르다. ④같은 속력이어도 각에 따라 도달 거리는 달라질 수 있다. 다만 $30^{\\circ}$와 $60^{\\circ}$는 같다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 속력으로 지면에서 비스듬히 던질 때(같은 높이로 돌아옴, 공기 저항 없음), 수평 도달 거리에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 속력이면 $45^{\\circ}$일 때 가장 멀고, $30^{\\circ}$와 $60^{\\circ}$는 같다.",
+    "각이 클수록 체공 시간은 길지만, 수평 성분은 작아져 $60^{\\circ}$와 $30^{\\circ}$의 도달 거리는 같다.",
+    "$45^{\\circ}$와 $30^{\\circ}$는 다르다.",
+    "같은 속력이어도 각에 따라 도달 거리는 달라질 수 있다. 다만 $30^{\\circ}$와 $60^{\\circ}$는 같다."
+  ],
+  "_fresh": true,
+  "units": [
+    "02A",
+    "02B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,27 @@
+[2026-11-29 13:38 KST] mid_lab_fix2 — 중1 남은 보완 항목 7개
+
+백업: _backup\mid_lab_fix2_20261129\
+원고 동기화: dart run tool/sync_elem_concepts.dart — 검증 OK (m1-geo 18장, m1-plane 27장 포함)
+analyze(변경 Dart만): 0 error (info 6: unnecessary braces / string concat — 동작 무관)
+flutter test: middle1_course_test, middle1_screens_test, mid_lab_template_preview_test, classroom_social_board_test — 38 passed (0 failed)
+커밋/flutter run/install 안 함. ColorBurst 미수정. 진도 키·ID 유지.
+
+1. 문자와 식: 문식-01·03에 식 전체 고르기 객관식(새 문제 틀). 예: 「어떤 수의 2배에 9를 더한 식은?」 보기 [−2x+9, 2x−9, 2x+9] 답 2x+9. 「(−7x−4)−(−9x−8)을 정리한 식은?」 답 2x+4.
+2. 수선의 발: 중1-도형-01 원고 Step 6 + 그림 lines:foot,A,H,l. 연습도 객관식(답 H).
+3. π: 중등 키패드 extraKeys에 π. 연습 생성기는 24π 꼴(piQ). isCorrect는 24π=24pi=24*π, 3.14는 불인정. 개념 원고 모선 등은 기존처럼 「π 앞의 수」.
+4. 전개도: ElemNetFigure + 식별자 net:cube / net:prism:5 / net:cylinder / net:cone. 중1-평면-03 원고 Step 6 및 연습(전개도 보고 입체 고르기, case 0).
+5. Histogram: ElemBarGraphFigure(histogram:true), 식별자 hist:140~150=3,… 인접 막대·계급 경계. 통계-02·응용.
+6. 정유-응용: 분수/소수 혼합. 검산 예 (−5/2)×□=−5/14 → 1/7, (1/4)×□=−1/20 → −1/5.
+7. 성취기준: 교육부 고시 제2022-33호 [별책 8] 원문과 대조해 중1 코드(9수01-01..05, 02-01..05·07, 03-01..08, 04-01..03) 모두 확인. (확인필요) 제거. 9수02-06(그래프 해석)은 고시에 있으나 과정에 미사용(미확인이 아님).
+
+생성 문항(시드 20261129) 다수 isCorrect 검증 + 손계산 표본:
+- 부채꼴 호: r=20, 90° → 10π; r=30, 72° → 12π
+- 부채꼴 넓이: r=18, 60° → 54π
+- 원기둥 겉넓이: r=12,h=3 → 360π
+- 원뿔 겉넓이: r=8,l=12 → 160π; r=3,l=5 → 24π
+- 구 부피: r=12 → 2304π
+- 히스토그램: 계급 크기 5, 도수 합 33 → 넓이 합 165
+- 수선의 발 H
+피셜 키패드 중1-평면-02(π 포함) 통과.
+
+남긴 것: 개념 화면의 「π 앞의 수」 문항은 계수만 받음(의도). 커밋/실행 없음.

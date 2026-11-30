@@ -1,0 +1,135 @@
+Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.77 (1.4.0 available)
+  archive 3.6.1 (4.7.1 available)
+  audio_session 0.1.25 (0.2.4 available)
+  cel 0.6.0 (0.6.1 available)
+  cloud_firestore 6.10.0 (7.2.0 available)
+  cloud_firestore_platform_interface 8.0.7 (8.2.0 available)
+  cloud_firestore_web 5.7.3 (5.9.0 available)
+  cloud_functions 6.5.0 (7.1.0 available)
+  cloud_functions_platform_interface 6.0.7 (6.2.0 available)
+  cloud_functions_web 5.1.13 (5.2.0 available)
+  code_assets 2.1.0 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  equatable 2.1.0 (3.0.0 available)
+  fake_cloud_firestore 4.3.0 (4.5.0 available)
+  fetch_api 2.3.1 (2.3.2 available)
+  file_selector_macos 0.9.5+1 (0.9.5+2 available)
+  firebase_auth 6.7.0 (7.1.0 available)
+  firebase_auth_mocks 0.15.2 (0.16.0 available)
+  firebase_auth_platform_interface 9.1.0 (9.2.0 available)
+  firebase_auth_web 6.3.0 (6.4.0 available)
+  firebase_core 4.15.0 (5.2.0 available)
+  firebase_core_platform_interface 8.1.1 (8.2.0 available)
+  firebase_core_web 3.12.0 (4.2.0 available)
+  firebase_messaging 16.7.0 (17.1.0 available)
+  firebase_messaging_platform_interface 4.10.0 (4.12.0 available)
+  firebase_messaging_web 4.2.5 (4.4.0 available)
+  firebase_storage 13.6.0 (14.1.0 available)
+  firebase_storage_platform_interface 6.0.7 (6.1.0 available)
+  firebase_storage_web 3.11.13 (3.12.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  freezed_annotation 2.4.4 (3.1.0 available)
+  go_router 17.5.0 (18.1.4 available)
+  google_mlkit_commons 0.13.0 (1.0.3 available)
+  google_mlkit_digital_ink_recognition 0.16.1 (1.0.3 available)
+  google_mlkit_text_recognition 0.17.1 (1.0.3 available)
+  google_mlkit_translation 0.15.1 (1.0.3 available)
+  google_mobile_ads 9.1.0 (9.2.0 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.19 available)
+  google_sign_in_ios 5.9.0 (6.4.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.3 available)
+  image_picker_ios 0.8.13+12 (0.8.13+16 available)
+  in_app_purchase_android 0.5.4 (0.5.5 available)
+  in_app_purchase_storekit 0.4.14 (0.4.17 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  just_audio 0.9.46 (0.10.6 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  more 4.7.0 (4.10.0 available)
+  objective_c 9.6.2 (9.6.4 available)
+  openai_dart 0.4.5 (13.0.0 available)
+  permission_handler 11.4.0 (13.0.2 available)
+  permission_handler_android 12.1.0 (14.1.1 available)
+  permission_handler_apple 9.6.2 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  record 7.1.2 (7.2.0 available)
+  record_android 2.2.0 (2.3.0 available)
+  record_linux 2.1.3 (2.2.0 available)
+  record_platform_interface 2.1.0 (2.2.0 available)
+  record_web 2.1.3 (2.2.0 available)
+  record_windows 2.3.0 (2.4.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  shared_preferences_android 2.4.28 (2.5.5 available)
+  shared_preferences_foundation 2.6.0 (2.6.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_math 2.4.3 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter_wkwebview 3.27.0 (3.27.2 available)
+Got dependencies!
+72 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart
+00:00 +0: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고는 모든 이론 단원을 덮는다
+00:00 +1: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고는 모든 이론 단원을 덮는다
+00:00 +2: C:/Users/janghwi/StudioProjects/morpheusmath/test/integral_word_manuscripts_test.dart: 매핑된 자산이 pubspec과 디스크에 있다
+00:00 +3: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +4: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +5: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +6: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +7: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +8: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +9: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +10: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +11: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +12: C:/Users/janghwi/StudioProjects/morpheusmath/test/grammar_manuscripts_test.dart: 반영 원고 에셋이 docx zip이고 워드 받기가 그 바이트를 저장한다
+00:00 +13: C:/Users/janghwi/StudioProjects/morpheusmath/test/korean_grammar_manuscripts_test.dart: 반영 원고 43개가 앱 자산으로 열린다
+00:00 +14: C:/Users/janghwi/StudioProjects/morpheusmath/test/korean_grammar_manuscripts_test.dart: 복원된 연습 선지는 다섯 개이고 메타 문장이 없다
+00:01 +14 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/korean_grammar_manuscripts_test.dart: 복원된 연습 선지는 다섯 개이고 메타 문장이 없다 [E]
+  Expected: <656>
+    Actual: <662>
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\korean_grammar_manuscripts_test.dart 103:5     main.<fn>
+  
+00:01 +14 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_asset_bundle_test.dart: 물리 DualPane이 쓰는 하위 폴더 그림이 번들에 있다
+00:05 +15 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_figure_assets_test.dart: pubspec.yaml에 그림 폴더 두 곳이 등록되어 있다
+00:05 +16 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_figure_assets_test.dart: 밀도 10장·부력 15장 그림 파일이 모두 번들에 있고 1600×1000 WebP다
+00:05 +17 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_figure_assets_test.dart: 그림 폴더에 목록에 없는 파일이 없다(번들에 불필요한 파일이 섞이지 않는다)
+00:37 +18 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/social_capitalism_app_test.dart: 07B keeps old IDs, follows 07, and joins the same assessment
+00:39 +19 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: (setUpAll)
+00:39 +20 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: (setUpAll)
+00:39 +20 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 정적 데이터 모든 단계 문항의 보기 수·정답 번호·표·그림 경로가 정상이다
+00:39 +21 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 정적 데이터 원본 JSON: 그림 참조·옵션 5개·정답 일치·라벨·자산 등록
+00:39 +22 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 정적 데이터 pubspec이 고1 자산 폴더를 등록하고 백업 파일이 번들에 섞이지 않는다
+번들에 들어간 science 백업 파일 0개
+00:39 +23 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 정적 데이터 figureRequired가 그림 표시를 결정한다(없으면 false=그림 숨김)
+그림 있는 문항 189개 중 그림 필요(figureRequired) 0개
+00:39 +24 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 정적 데이터 단원별 인포그래픽 목록이 있고 모든 파일이 번들에 있다
+00:39 +25 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 정적 데이터 개념 쪽: 그림 참조와 짧은 점검이 비어 있지 않다
+00:39 +26 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 단원 배너의 인포그래픽 모아보기 버튼이 눌린다
+00:40 +27 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 단원 배너의 인포그래픽 모아보기 버튼이 눌린다
+00:41 +28 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 문제 화면(SciencePracticeBook) 모든 문항 · phone-portrait
+01:11 +29 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 인포그래픽 모아보기 U01~U07 열기·그림 크게 보기·넘기기 · phone-portrait
+01:13 +30 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 개념 화면(ScienceConceptBook) 모든 쪽 + 그림 보기 · phone-portrait
+01:28 +31 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 실제 화면(ScienceTopicScreen)에서 연습·실전·심화를 끝까지 푼다 · phone-portrait
+02:15 +32 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 문제 화면(SciencePracticeBook) 모든 문항 · phone-landscape
+02:39 +33 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 인포그래픽 모아보기 U01~U07 열기·그림 크게 보기·넘기기 · phone-landscape
+02:40 +34 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 개념 화면(ScienceConceptBook) 모든 쪽 + 그림 보기 · phone-landscape
+02:50 +35 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 실제 화면(ScienceTopicScreen)에서 연습·실전·심화를 끝까지 푼다 · phone-landscape
+03:21 +36 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 문제 화면(SciencePracticeBook) 모든 문항 · tablet
+03:39 +37 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 인포그래픽 모아보기 U01~U07 열기·그림 크게 보기·넘기기 · tablet
+03:41 +38 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 개념 화면(ScienceConceptBook) 모든 쪽 + 그림 보기 · tablet
+03:51 +39 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: 실제 화면(ScienceTopicScreen)에서 연습·실전·심화를 끝까지 푼다 · tablet
+04:35 +40 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/science_high1_runtime_smoke_test.dart: (tearDownAll)
+04:35 +40 -1: Some tests failed.
+
+Failing tests:
+  C:/Users/janghwi/StudioProjects/morpheusmath/test/korean_grammar_manuscripts_test.dart: 복원된 연습 선지는 다섯 개이고 메타 문장이 없다

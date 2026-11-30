@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -6,6 +8,7 @@ import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/constants/google_oauth_config.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/account_entitlement_guard.dart';
+import 'package:morpheusmath/core/services/auth_session.dart';
 import 'package:morpheusmath/features/social/data/progress_ownership.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
 import 'package:morpheusmath/core/services/google_sign_in_diagnosis.dart';
@@ -20,6 +23,20 @@ final googleAuthServiceProvider = Provider<GoogleAuthService>(
 final googleAccountProvider = Provider<GoogleAccountSnapshot?>((ref) {
   return ref.watch(googleAuthServiceProvider).currentAccount;
 });
+
+/// 앱 기동 시 [GoogleAuthService.restoreSession]이 끝나면 true.
+/// 끝나기 전에는 로비 로그인 경고를 띄우지 않는다.
+final authRestoreFinishedProvider =
+    NotifierProvider<AuthRestoreFinishedNotifier, bool>(
+      AuthRestoreFinishedNotifier.new,
+    );
+
+class AuthRestoreFinishedNotifier extends Notifier<bool> {
+  @override
+  bool build() => false;
+
+  void markFinished() => state = true;
+}
 
 /// Google 계정 연동.
 ///
@@ -80,10 +97,22 @@ class GoogleAuthService {
   bool get isSignedIn => currentAccount != null;
 
   /// 앱 기동 시 silent 복원 시도.
-  Future<GoogleAccountSnapshot?> restoreSession() async {
+  ///
+  /// Firebase [currentUser]는 앱 업데이트 직후 등에서 로컬 세션이
+  /// 복원되기 전까지 잠시 null일 수 있다. 첫 [authStateChanges]를
+  /// 기다린 뒤, 그래도 없으면 Google silent sign-in을 시도한다.
+  Future<GoogleAccountSnapshot?> restoreSession({
+    Duration persistedAuthTimeout = const Duration(seconds: 5),
+    Stream<User?>? authStateChanges,
+  }) async {
     try {
       if (FirebaseBootstrap.isReady) {
-        final existing = FirebaseAuth.instance.currentUser;
+        final existing = await waitForPersistedAuthState<User>(
+          current: FirebaseAuth.instance.currentUser,
+          authStateChanges:
+              authStateChanges ?? FirebaseAuth.instance.authStateChanges(),
+          timeout: persistedAuthTimeout,
+        );
         if (existing != null) {
           await _persistFirebase(existing);
           return currentAccount;

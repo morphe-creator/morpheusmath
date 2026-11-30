@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "열기관은 고온의 열원에서 열을 흡수하여 그 일부를 일로 바꾸고, 나머지 열을 저온의 열원으로 방출한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "열기관은 고온 열원에서 $Q_{\\text{흡수}}$를 흡수하여 일 $W$를 하고, 나머지 $Q_{\\text{방출}}$를 저온 열원으로 방출한다. $Q_{\\text{흡수}}=W+Q_{\\text{방출}}$이다.",
+  "distractor_reasons": "흡수한 열이 모두 일로 바뀐다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열기관은 고온의 열원에서 열을 흡수하여 그 일부를 일로 바꾸고, 나머지 열을 저온의 열원으로 방출한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,224 @@
+﻿00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart
+00:00 +0: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모으기와 가르기 개념 7화면을 넘기고 점검 답을 확인한다
+00:03 +1: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 초등 과정 화면은 학기 줄과 단원 원형 노드(아래 단원명, 위 별)로 보인다
+00:03 +2: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 초등 과정 화면은 학기 줄과 단원 원형 노드(아래 단원명, 위 별)로 보인다
+00:03 +3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 초등 과정 화면은 학기 줄과 단원 원형 노드(아래 단원명, 위 별)로 보인다
+00:03 +4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습 출처: 쓸 수 있는 레벨만 남고 문항은 모두 숫자판으로 풀 수 있다
+DRILL 소단원 입구 37 / 숨김 124, 대단원 입구 20 / 숨김 51
+00:04 +5: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 연산 반복 10문항을 다 맞히면 통과가 저장된다
+00:04 +6: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 연산 반복 10문항을 다 맞히면 통과가 저장된다
+00:05 +7: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 연산 반복 10문항을 다 맞히면 통과가 저장된다
+00:05 +8: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 연산 반복 10문항을 다 맞히면 통과가 저장된다
+00:05 +9: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 연산 반복 10문항을 다 맞히면 통과가 저장된다
+00:06 +10: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 연산 반복 10문항을 다 맞히면 통과가 저장된다
+00:06 +11: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습: 맞히면 바로 다음, 틀리면 정답을 보여 준 뒤 다음, 결과와 최고 기록 저장
+00:06 +12: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습: 맞히면 바로 다음, 틀리면 정답을 보여 준 뒤 다음, 결과와 최고 기록 저장
+00:06 +13: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습: 맞히면 바로 다음, 틀리면 정답을 보여 준 뒤 다음, 결과와 최고 기록 저장
+00:06 +14: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습: 맞히면 바로 다음, 틀리면 정답을 보여 준 뒤 다음, 결과와 최고 기록 저장
+00:07 +15: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습: 맞히면 바로 다음, 틀리면 정답을 보여 준 뒤 다음, 결과와 최고 기록 저장
+00:07 +16: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 소단원 노드가 대단원 옆에 줄지어 보이고, 누르면 유형 팝업이 열린다
+00:07 +17: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 과정 화면: 대단원을 고르면 1순환 트리와 2순환 카드가 보이고, 2순환은 확인 뒤 연다
+00:08 +18: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습 입구: 대단원 줄 끝 노드와 소단원 팝업 줄, 연산 생성기가 없는 곳은 숨김
+00:09 +19: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습 입구: 대단원 줄 끝 노드와 소단원 팝업 줄, 연산 생성기가 없는 곳은 숨김
+00:09 +20: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +21: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +22: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +23: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +24: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +25: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +26: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +27: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +28: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:10 +29: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:11 +30: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:11 +31: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:11 +32: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:11 +33: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:11 +34: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:11 +35: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+00:12 +36: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_course_test.dart: 초2 모든 단계가 깔끔한 문항 10개를 만든다(여러 시드)
+00:12 +37: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:12 +38: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:12 +39: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:12 +40: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:12 +41: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:13 +42: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:13 +43: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:13 +44: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:13 +45: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:13 +46: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:13 +47: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+00:15 +48: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:16 +49: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:19 +49: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5 혼합 계산 개념은 제목 중복 없이 정보 판과 Step으로 진행한다
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing ① 25 − 12 = 13: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      _expectExprKept (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart:41:5)
+#5      main.<anonymous closure> (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart:88:5)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart line 41
+The test description was:
+  초5 혼합 계산 개념은 제목 중복 없이 정보 판과 Step으로 진행한다
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +49 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:19 +49 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5 혼합 계산 개념은 제목 중복 없이 정보 판과 Step으로 진행한다 [E]
+  Test failed. See exception logs above.
+  The test description was: 초5 혼합 계산 개념은 제목 중복 없이 정보 판과 Step으로 진행한다
+  
+00:19 +50 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+00:20 +51 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+00:21 +51 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 단계 입력은 오답 3회 뒤 정답과 풀이를 보여 주고 다음으로 갈 수 있다
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing ① 25 − 12 = 13: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      _expectExprKept (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart:41:5)
+#5      main.<anonymous closure> (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart:117:5)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart line 41
+The test description was:
+  단계 입력은 오답 3회 뒤 정답과 풀이를 보여 주고 다음으로 갈 수 있다
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +51 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+00:21 +51 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 단계 입력은 오답 3회 뒤 정답과 풀이를 보여 주고 다음으로 갈 수 있다 [E]
+  Test failed. See exception logs above.
+  The test description was: 단계 입력은 오답 3회 뒤 정답과 풀이를 보여 주고 다음으로 갈 수 있다
+  
+00:22 +52 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+00:23 +53 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+00:24 +53 -2: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5-혼합-01 모든 단계 입력에서 전체 식이 유지된다
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing ① 25 − 12 = 13: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      _expectExprKept (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart:41:5)
+#5      main.<anonymous closure> (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart:170:5)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart line 41
+The test description was:
+  초5-혼합-01 모든 단계 입력에서 전체 식이 유지된다
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +53 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+00:24 +53 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5-혼합-01 모든 단계 입력에서 전체 식이 유지된다 [E]
+  Test failed. See exception logs above.
+  The test description was: 초5-혼합-01 모든 단계 입력에서 전체 식이 유지된다
+  
+00:24 +54 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:24 +55 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:24 +56 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:24 +57 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:24 +58 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:25 +59 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:25 +60 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:25 +61 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:26 +61 -3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5-혼합-02 모든 단계 입력에서 전체 식이 유지된다
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing ① 3 × 4 = 12: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      _expectExprKept (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart:41:5)
+#5      main.<anonymous closure> (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart:218:5)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart line 41
+The test description was:
+  초5-혼합-02 모든 단계 입력에서 전체 식이 유지된다
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +61 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:26 +61 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5-혼합-02 모든 단계 입력에서 전체 식이 유지된다 [E]
+  Test failed. See exception logs above.
+  The test description was: 초5-혼합-02 모든 단계 입력에서 전체 식이 유지된다
+  
+00:27 +62 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:27 +63 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:27 +64 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:29 +65 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:29 +66 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:29 +67 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:31 +68 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:33 +69 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +70 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +71 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +72 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +73 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +74 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +75 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +76 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +77 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:34 +78 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:35 +79 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:35 +80 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:36 +81 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:37 +82 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:37 +83 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:37 +84 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:37 +85 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:37 +86 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:37 +87 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:37 +88 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:38 +89 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 애니메이션 중 다시 하기 · 목록으로(뒤로) 눌러도 오류 없음
+00:38 +90 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:38 +91 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:38 +92 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:38 +93 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:39 +94 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:39 +95 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:39 +96 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:39 +97 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:39 +98 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:39 +99 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elem_grade_flow_test.dart: 결과 화면 C · 720×320 넘침 없음
+00:39 +100 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 네 자리 답을 숫자판으로 입력해 맞힐 수 있다
+00:40 +101 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 네 자리 답을 숫자판으로 입력해 맞힐 수 있다
+00:41 +102 -4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 곱셈 문장제 식 고르기: 보기 한 줄
+00:41 +103 -4: Some tests failed.
+
+Failing tests:
+  C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 단계 입력은 오답 3회 뒤 정답과 풀이를 보여 주고 다음으로 갈 수 있다
+  C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5 혼합 계산 개념은 제목 중복 없이 정보 판과 Step으로 진행한다
+  C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5-혼합-01 모든 단계 입력에서 전체 식이 유지된다
+  C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5-혼합-02 모든 단계 입력에서 전체 식이 유지된다

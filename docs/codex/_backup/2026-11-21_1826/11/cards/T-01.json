@@ -1,0 +1,71 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 상자 속에 서로 구별되는 분자 4개가 있다. 왼쪽에 3개, 오른쪽에 1개가 있을 확률은?",
+  "options": [
+    "$\\dfrac{1}{4}$",
+    "$\\dfrac{1}{16}$",
+    "$\\dfrac{3}{8}$",
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{1}{2}$"
+  ],
+  "answer": "①",
+  "solution": "오른쪽에 있을 1개를 고르는 경우가 4가지이므로 확률은 $\\dfrac{4}{16}=\\dfrac{1}{4}$이다.",
+  "distractor_reasons": "②한 가지 배열만 세었다. ③2개씩 나뉘는 확률을 구하였다. ④왼쪽에 있는 분자 수의 비율을 확률로 보았다. ⑤왼쪽·오른쪽 두 가지로만 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 상자 속에 서로 구별되는 분자 4개가 있다. 왼쪽에 3개, 오른쪽에 1개가 있을 확률은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한 가지 배열만 세었다.",
+    "2개씩 나뉘는 확률을 구하였다.",
+    "왼쪽에 있는 분자 수의 비율을 확률로 보았다.",
+    "왼쪽·오른쪽 두 가지로만 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "n": 4,
+      "L": 3
+    },
+    "params": {
+      "n": 4,
+      "L": 3
+    },
+    "answer_rule": "C(4,3)/16"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "서로 구별되는 분자 4개",
+      "caption": "상자 속 서로 구별되는 분자 4개(A, B, C, D). 가운데 점선으로 왼쪽과 오른쪽을 나누어 생각해요.",
+      "sha256": "937b117576d8071319843125e8c67d899043d1a5e6c79a11dc8c21e693a6a47a",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "상자 속 서로 구별되는 분자 4개(A, B, C, D). 가운데 점선으로 왼쪽과 오른쪽을 나누어 생각해요.",
+      "given_conditions": "서로 구별되는 분자 4개",
+      "construction_only": {},
+      "sha256": "937b117576d8071319843125e8c67d899043d1a5e6c79a11dc8c21e693a6a47a",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

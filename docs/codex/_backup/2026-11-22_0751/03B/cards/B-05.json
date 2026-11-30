@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 추를 길이 $5\\,\\mathrm{m}$인 실에 매달고 연직과 $60^{\\circ}$인 곳에서 가만히 놓았다. 최하점을 지날 때 운동 에너지는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시, 최하점을 위치 에너지의 기준면으로 한다.)",
+  "options": [
+    "$0$",
+    "$50\\,\\mathrm{J}$",
+    "$100\\,\\mathrm{J}$",
+    "$20\\,\\mathrm{J}$",
+    "$25\\,\\mathrm{J}$"
+  ],
+  "answer": "②",
+  "solution": "양 끝에서 $E_{k}=0$, $E_{p}=mgh=2\\cdot 10\\cdot 2.5=50\\,\\mathrm{J}$이다. 최하점에서 $E_{p}=0$이므로 $E_{k}=50\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①최하점에서 $E_{k}=0$이라고 보았다. ③$mgL$로 계산했다. ④무게만 적었다. ⑤질량 또는 높이를 반으로 두었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 추를 길이 $5\\,\\mathrm{m}$인 실에 매달고 연직과 $60^{\\circ}$인 곳에서 가만히 놓았다. 최하점을 지날 때 운동 에너지는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시, 최하점을 위치 에너지의 기준면으로 한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최하점에서 $E_{k}=0$이라고 보았다.",
+    "$mgL$로 계산했다.",
+    "무게만 적었다.",
+    "질량 또는 높이를 반으로 두었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "실에 매달린 추가 호를 따라 왕복할 때, 실의 장력은 위치와 관계없이 일정하다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "반지름 방향의 알짜힘은 $\\dfrac{mv^{2}}{L}$이다. 속력이 위치에 따라 바뀌고, 중력의 실 방향 성분도 각에 따라 바뀌므로 장력은 위치마다 다르다. 최하점에서 장력이 가장 크다.",
+  "distractor_reasons": "장력을 무게와 같거나 일정한 값으로 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "실에 매달린 추가 호를 따라 왕복할 때, 실의 장력은 위치와 관계없이 일정하다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

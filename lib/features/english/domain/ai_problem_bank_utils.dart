@@ -6,7 +6,7 @@ class AiProblemBankUtils {
   static bool isTitleBankKey(String key) =>
       key == 'title' || key == 'title_ko' || key == 'title_en';
 
-  static const writingCardMinItems = 4;
+  static const writingCardMinItems = 3;
 
   /// (a)text(a) → (a)[text] 변환. 기존 DB 호환용.
   static String normalizeGrammarSentence(String sent) {

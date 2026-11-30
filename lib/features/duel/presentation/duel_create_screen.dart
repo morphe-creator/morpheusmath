@@ -6,6 +6,7 @@ import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/widgets/starry_background.dart';
 import 'package:morpheusmath/features/duel/data/duel_repository.dart';
 import 'package:morpheusmath/features/duel/data/duel_stage_trees.dart';
+import 'package:morpheusmath/features/duel/domain/duel_answer_mode.dart';
 import 'package:morpheusmath/features/duel/presentation/duel_theme.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
@@ -30,6 +31,7 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
   int _maxPlayers = 4;
   int _questionCount = 20;
   int _timeLimitMinutes = 5;
+  DuelAnswerMode _answerMode = DuelAnswerMode.choice;
 
   static const _allowed = DuelStageTrees.createSubjects;
 
@@ -94,6 +96,7 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
             maxPlayers: _maxPlayers,
             questionCount: _questionCount,
             timeLimitMinutes: _timeLimitMinutes,
+            answerMode: DuelAnswerMode.effective(_subject, _answerMode),
             characterId: profile.effectiveCharacterId,
             backgroundId: profile.effectiveBackgroundId,
             frameId: profile.effectiveFrameId,
@@ -277,6 +280,7 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
                     setState(() {
                       _subject = s;
                       _questionCount = _defaultCountFor(s);
+                      _answerMode = DuelAnswerMode.effective(s, _answerMode);
                     });
                     _loadTree();
                   },
@@ -314,6 +318,13 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
                   },
                 ),
             ],
+          ),
+        ],
+        if (DuelAnswerMode.supports(_subject)) ...[
+          const SizedBox(height: 10),
+          DuelAnswerModePicker(
+            value: _answerMode,
+            onChanged: (mode) => setState(() => _answerMode = mode),
           ),
         ],
         _SettingLabel('인원', '대기실에 입장할 최대 인원'),
@@ -448,6 +459,48 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
         _busy ? '대기실을 여는 중…' : '이 범위로 대결방 만들기',
         style: const TextStyle(fontWeight: FontWeight.w900),
       ),
+    );
+  }
+}
+
+/// 국어 어휘·영어 단어 대결에서만 보이는 답하기 방식 고르기.
+class DuelAnswerModePicker extends StatelessWidget {
+  const DuelAnswerModePicker({
+    super.key,
+    required this.value,
+    required this.onChanged,
+  });
+
+  final DuelAnswerMode value;
+  final ValueChanged<DuelAnswerMode> onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      key: const Key('duel-answer-mode-picker'),
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const _SettingLabel('답하기', '필기 입력은 정답 낱말을 직접 써서 겨뤄요'),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            for (final mode in DuelAnswerMode.values)
+              ChoiceChip(
+                key: Key('duel-answer-mode-${mode.name}'),
+                label: Text(mode.labelKo),
+                selected: value == mode,
+                onSelected: (_) => onChanged(mode),
+                selectedColor: DuelTheme.gold,
+                backgroundColor: DuelTheme.slotEmpty,
+                labelStyle: TextStyle(
+                  color: value == mode ? DuelTheme.bg : DuelTheme.ink,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+          ],
+        ),
+      ],
     );
   }
 }

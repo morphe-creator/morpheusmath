@@ -14,7 +14,7 @@ import 'package:morpheusmath/features/korean/presentation/elementary_study_theme
 import 'package:morpheusmath/features/korean/presentation/korean_vocabulary_paper.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
 
-/// 복합작문 한 판. 국어학습실 학습지 테마(우주 테마·캐릭터 말풍선 없음).
+/// 실전영작훈련 한 판. 국어학습실 학습지 테마(우주 테마·캐릭터 말풍선 없음).
 ///
 /// 한글 문장 → 덩어리와 「이 부분은 어떤 문법?」(첫 시도만 문법 이름) →
 /// 세 묶음 카드로 조립 → 확인(문장 + 문법 슬롯 피드백) → 오답이면 이의 제기.
@@ -125,10 +125,9 @@ class _ComboWritingPlayScreenState
   Future<void> _submit() async {
     if (_attempt != null || _built.isEmpty) return;
     final item = _current;
-    final attempt = item.grade(
-      [for (final c in _built) c.text],
-      extraAccepted: _store.acceptedAnswersFor(item.id),
-    );
+    final attempt = item.grade([
+      for (final c in _built) c.text,
+    ], extraAccepted: _store.acceptedAnswersFor(item.id));
     _playSound(attempt.sentenceCorrect);
     setState(() {
       _attempt = attempt;
@@ -136,7 +135,8 @@ class _ComboWritingPlayScreenState
     });
     await _store.markSeen([item.id]);
     await _store.addSlotResults([
-      for (final c in item.chunks) (c.grammarId, attempt.slotResults[c.id] ?? false),
+      for (final c in item.chunks)
+        (c.grammarId, attempt.slotResults[c.id] ?? false),
     ]);
   }
 
@@ -215,7 +215,11 @@ class _ComboWritingPlayScreenState
       child: Scaffold(
         backgroundColor: SocialStudyChrome.paper,
         appBar: KoreanVocabularyPaper.appBar(
-          '복합작문 · ${widget.level.number}단계 ${widget.level.titleKo}',
+          '실전영작훈련 · ${widget.level.number}단계 ${widget.level.titleKo}',
+          onBack: () => Navigator.of(context).maybePop(),
+          trailingAction: !_finished && _items.isNotEmpty && _attempt == null
+              ? _topAnswerActions()
+              : null,
         ),
         body: KoreanVocabularyPaper(
           child: SafeArea(
@@ -244,54 +248,85 @@ class _ComboWritingPlayScreenState
       alignment: Alignment.topCenter,
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 860),
-        child: ListView(
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-          children: [
-            Row(
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            final maxPinned = (constraints.maxHeight * 0.42).clamp(
+              120.0,
+              280.0,
+            );
+            return Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(
-                  '${_index + 1}/${_items.length}',
-                  key: const Key('combo-progress'),
-                  style: const TextStyle(
-                    color: SocialStudyChrome.seal,
-                    fontWeight: FontWeight.w900,
-                    fontSize: 16,
-                  ),
-                ),
-                const SizedBox(width: 10),
-                const Expanded(
-                  child: Text(
-                    '한글 뜻을 덩어리로 나누어 읽고, 카드를 놓아 영어 문장을 세워 봐요.',
-                    style: TextStyle(
-                      color: SocialStudyChrome.ink,
-                      fontWeight: FontWeight.w800,
+                ConstrainedBox(
+                  key: const Key('combo-prompt-pin'),
+                  constraints: BoxConstraints(maxHeight: maxPinned),
+                  child: SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Row(
+                          children: [
+                            Text(
+                              '${_index + 1}/${_items.length}',
+                              key: const Key('combo-progress'),
+                              style: const TextStyle(
+                                color: SocialStudyChrome.seal,
+                                fontWeight: FontWeight.w900,
+                                fontSize: 16,
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                            const Expanded(
+                              child: Text(
+                                '한글 뜻을 덩어리로 나누어 읽고, 카드를 놓아 영어 문장을 세워 봐요.',
+                                style: TextStyle(
+                                  color: SocialStudyChrome.ink,
+                                  fontWeight: FontWeight.w800,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 8),
+                        _Panel(
+                          child: Text(
+                            item.promptKo,
+                            key: const Key('combo-prompt'),
+                            style: const TextStyle(
+                              color: SocialStudyChrome.ink,
+                              fontSize: 20,
+                              fontWeight: FontWeight.w900,
+                              height: 1.4,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ),
-              ],
-            ),
-            const SizedBox(height: 8),
-            _Panel(
-              child: Text(
-                item.promptKo,
-                key: const Key('combo-prompt'),
-                style: const TextStyle(
-                  color: SocialStudyChrome.ink,
-                  fontSize: 20,
-                  fontWeight: FontWeight.w900,
-                  height: 1.4,
+                Expanded(
+                  child: ListView(
+                    key: const Key('combo-lesson-scroll'),
+                    padding: const EdgeInsets.fromLTRB(16, 2, 16, 24),
+                    children: [
+                      _chunkPanel(item),
+                      const SizedBox(height: 10),
+                      _answerLine(),
+                      const SizedBox(height: 10),
+                      if (attempt == null)
+                        ..._cardGroups()
+                      else
+                        _feedback(item, attempt),
+                      const SizedBox(height: 12),
+                      _actions(attempt),
+                    ],
+                  ),
                 ),
-              ),
-            ),
-            const SizedBox(height: 10),
-            _chunkPanel(item),
-            const SizedBox(height: 10),
-            _answerLine(),
-            const SizedBox(height: 10),
-            if (attempt == null) ..._cardGroups() else _feedback(item, attempt),
-            const SizedBox(height: 12),
-            _actions(attempt),
-          ],
+              ],
+            );
+          },
         ),
       ),
     );
@@ -400,7 +435,10 @@ class _ComboWritingPlayScreenState
 
   List<Widget> _cardGroups() {
     return [
-      for (final group in ComboCardGroup.values)
+      for (final group in const [
+        ComboCardGroup.content,
+        ComboCardGroup.grammar,
+      ])
         if ((_groups[group] ?? const []).isNotEmpty)
           Padding(
             padding: const EdgeInsets.only(bottom: 8),
@@ -499,7 +537,10 @@ class _ComboWritingPlayScreenState
               child: Text(
                 'AI 판정: ${review.verdict.labelKo}\n${review.reason}'
                 '${review.verdict == ComboAppealVerdict.accepted ? '\n노랑별 1개를 돌려받았어요.' : ''}',
-                style: const TextStyle(color: SocialStudyChrome.ink, height: 1.4),
+                style: const TextStyle(
+                  color: SocialStudyChrome.ink,
+                  height: 1.4,
+                ),
               ),
             ),
           ],
@@ -515,31 +556,45 @@ class _ComboWritingPlayScreenState
     );
   }
 
+  Widget _topAnswerActions() {
+    final hasAnswer = _built.isNotEmpty;
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        IconButton(
+          key: const Key('combo-undo'),
+          onPressed: hasAnswer ? _undo : null,
+          tooltip: '되돌리기',
+          visualDensity: VisualDensity.compact,
+          icon: const Icon(Icons.undo, size: 20),
+        ),
+        IconButton(
+          key: const Key('combo-reset'),
+          onPressed: hasAnswer ? _clear : null,
+          tooltip: '리셋',
+          visualDensity: VisualDensity.compact,
+          icon: const Icon(Icons.refresh, size: 20),
+        ),
+        const SizedBox(width: 2),
+        FilledButton.icon(
+          key: const Key('combo-submit'),
+          onPressed: hasAnswer ? _submit : null,
+          style: FilledButton.styleFrom(
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+            minimumSize: const Size(0, 36),
+            visualDensity: VisualDensity.compact,
+            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+          ),
+          icon: const Icon(Icons.check, size: 18),
+          label: const Text('확인'),
+        ),
+      ],
+    );
+  }
+
   Widget _actions(ComboWritingAttempt? attempt) {
     if (attempt == null) {
-      return Wrap(
-        alignment: WrapAlignment.end,
-        spacing: 8,
-        runSpacing: 6,
-        children: [
-          OutlinedButton.icon(
-            onPressed: _built.isEmpty ? null : _undo,
-            icon: const Icon(Icons.undo),
-            label: const Text('하나 빼기'),
-          ),
-          OutlinedButton.icon(
-            onPressed: _built.isEmpty ? null : _clear,
-            icon: const Icon(Icons.refresh),
-            label: const Text('다시 놓기'),
-          ),
-          FilledButton.icon(
-            key: const Key('combo-submit'),
-            onPressed: _built.isEmpty ? null : _submit,
-            icon: const Icon(Icons.check),
-            label: const Text('확인'),
-          ),
-        ],
-      );
+      return const SizedBox.shrink();
     }
     final last = _index + 1 >= _items.length;
     return Wrap(
@@ -558,9 +613,7 @@ class _ComboWritingPlayScreenState
                     child: CircularProgressIndicator(strokeWidth: 2),
                   )
                 : const Icon(Icons.gavel_outlined),
-            label: Text(
-              _appealBusy ? 'AI 판정 중…' : '이의 제기 (노랑별 1 · 인정되면 환급)',
-            ),
+            label: Text(_appealBusy ? 'AI 판정 중…' : '이의 제기 (노랑별 1 · 인정되면 환급)'),
           ),
         FilledButton.icon(
           key: const Key('combo-next'),
@@ -601,7 +654,6 @@ class _CardChip extends StatelessWidget {
   Widget build(BuildContext context) {
     final accent = switch (group) {
       ComboCardGroup.grammar => SocialStudyChrome.rights,
-      ComboCardGroup.trap => SocialStudyChrome.market,
       _ => SocialStudyChrome.seal,
     };
     return Container(
@@ -674,7 +726,9 @@ class _ResultView extends StatelessWidget {
                   children: [
                     for (var i = 0; i < 3; i++)
                       Icon(
-                        i < stars ? Icons.star_rounded : Icons.star_border_rounded,
+                        i < stars
+                            ? Icons.star_rounded
+                            : Icons.star_border_rounded,
                         color: const Color(0xFFE0A106),
                         size: 34,
                       ),

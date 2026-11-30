@@ -1,0 +1,45 @@
+{
+  "id": "M1-07",
+  "printed_label": "7",
+  "goal": "종파와 횡파",
+  "stem": "공기 중에서 전달되는 소리는 어떤 파동인가?",
+  "options": [
+    "횡파",
+    "정상파",
+    "전자기파",
+    "종파",
+    "표면파"
+  ],
+  "answer": "④",
+  "solution": "공기 분자가 진행 방향과 나란하게 진동하며 밀한 곳과 소한 곳이 전달되는 종파이다.",
+  "distractor_reasons": "①진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다. ②진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다. ③진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다. ⑤진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공기 중에서 전달되는 소리는 어떤 파동인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다.",
+    "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다.",
+    "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다.",
+    "진동 방향과 진행 방향의 관계로 보면 이 파동이 아니다."
+  ],
+  "_fresh": true,
+  "units": [
+    "13"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

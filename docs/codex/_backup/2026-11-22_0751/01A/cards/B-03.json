@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "서로 직각인 두 힘 $6\\,\\mathrm{N}$과 $8\\,\\mathrm{N}$의 합력의 크기는?",
+  "options": [
+    "$14\\,\\mathrm{N}$",
+    "$2\\,\\mathrm{N}$",
+    "$48\\,\\mathrm{N}$",
+    "$8\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "$\\sqrt{6^{2}+8^{2}}=\\sqrt{100}=10\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①더했다. ②뺐다. ③곱했다. ④큰 힘만 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 직각인 두 힘 $6\\,\\mathrm{N}$과 $8\\,\\mathrm{N}$의 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "더했다.",
+    "뺐다.",
+    "곱했다.",
+    "큰 힘만 답했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

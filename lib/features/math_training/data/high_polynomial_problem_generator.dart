@@ -602,7 +602,10 @@ class HighPolynomialProblemGenerator {
         answer: '$mid',
         explanation: HighGeometryExplanation.build(
           formula: formula,
-          steps: ['x 항은 ${_term(a, 1)} × ($cc) 와 ($bb) × x', '$a×($cc) + ($bb) = $mid'],
+          steps: [
+            'x 항은 ${_term(a, 1)} × ($cc) 와 ($bb) × x',
+            '$a×($cc) + ($bb) = $mid',
+          ],
           solutionSteps: 'x 항: $a×($cc) + ($bb)×1 = $mid\n$fullExp',
         ),
         horizontalLayout: true,
@@ -1655,7 +1658,11 @@ class HighPolynomialProblemGenerator {
             'x+y=$sum일 때, (x-k)${_sup(2)} - (y-k)${_sup(2)} 가\n'
             'k의 값과 관계없이 일정하려면 순서쌍 (x, y)는?',
         correct: '($half, $half)',
-        distractors: ['(1, ${sum - 1})', '(${sum - 1}, 1)', '(${half - 1}, ${half + 1})'],
+        distractors: [
+          '(1, ${sum - 1})',
+          '(${sum - 1}, 1)',
+          '(${half - 1}, ${half + 1})',
+        ],
         explanation:
             '전개하면 x²-y²-2k(x-y)이다.\n'
             'k의 값과 관계없이 일정하려면 k의 계수 x-y가 0이어야 하므로 x=y.\n'
@@ -2109,7 +2116,7 @@ class HighPolynomialProblemGenerator {
     }
 
     if (mode == 2) {
-      // 가능한 유리근 후보에서 f(k)=0 인 k
+      // 인수정리의 표준 객관식: 실제 인수와 아닌 식을 구별한다.
       final roots = <int>[1, 2, -1];
       final alpha = roots[r.nextInt(3)];
       final beta = 2 + r.nextInt(3);
@@ -2120,19 +2127,29 @@ class HighPolynomialProblemGenerator {
       final s2 = alpha * beta + beta * gamma + gamma * alpha;
       final s3 = alpha * beta * gamma;
       final poly = _polyDesc([(1, 3), (-s1, 2), (s2, 1), (-s3, 0)]);
-      // ask which of candidates makes f=0 - ask f(alpha)=0 so alpha is factor
+      final actualRoots = {alpha, beta, gamma};
+      final wrongRoots = <int>[];
+      for (final candidate in [-4, -3, -2, 0, 1, 2, 3, 4, 5]) {
+        if (!actualRoots.contains(candidate)) wrongRoots.add(candidate);
+        if (wrongRoots.length == 3) break;
+      }
+      final correct = '(${_linearDivisor(alpha)})';
+      final options = <String>[
+        correct,
+        for (final root in wrongRoots) '(${_linearDivisor(root)})',
+      ]..shuffle(r);
+      final answerIndex = options.indexOf(correct) + 1;
       return MathProblem(
         question:
             'f(x) = $poly 이다.\n'
-            '고차식은 곱셈공식의 역만으로 부족하므로\n'
-            'f(k)=0 이 되는 k 를 찾는다.\n'
-            'f($alpha) 의 값은?',
-        answer: '0',
+            '다음 중 f(x)의 인수인 것은?\n'
+            '1. ${options[0]}\n2. ${options[1]}\n3. ${options[2]}\n4. ${options[3]}',
+        answer: '$answerIndex',
         explanation:
-            '직접 대입: f($alpha)=0\n'
-            '→ 인수정리: (x−$alpha) 는 인수\n'
-            '→ 다음 단계: (x−$alpha)(x²+px+q) 가정 후 계수비교',
-        horizontalLayout: false,
+            '인수정리에 따라 f($alpha)=0 이므로 '
+            '$correct 는 f(x)의 인수이다. 다른 보기는 대입한 값이 0이 아니다.',
+        horizontalLayout: true,
+        multipleChoiceGridLayout: true,
       );
     }
 
@@ -2887,7 +2904,10 @@ class HighPolynomialProblemGenerator {
           answer: '1',
           explanation: HighGeometryExplanation.build(
             formula: formula,
-            steps: ['상수항 2 = m × n, x의 계수 5 = 2n + m', 'm=1, n=2 이면 2×2 + 1 = 5 이므로 성립'],
+            steps: [
+              '상수항 2 = m × n, x의 계수 5 = 2n + m',
+              'm=1, n=2 이면 2×2 + 1 = 5 이므로 성립',
+            ],
             solutionSteps: '(2x+1)(x+2) 전개 = 2x²+4x+x+2 = 2x²+5x+2\nm = 1',
           ),
           horizontalLayout: true,
@@ -2898,7 +2918,10 @@ class HighPolynomialProblemGenerator {
         answer: '2',
         explanation: HighGeometryExplanation.build(
           formula: formula,
-          steps: ['상수항 2 = m × n, x의 계수 5 = 2n + m', 'm=1, n=2 이면 2×2 + 1 = 5 이므로 성립'],
+          steps: [
+            '상수항 2 = m × n, x의 계수 5 = 2n + m',
+            'm=1, n=2 이면 2×2 + 1 = 5 이므로 성립',
+          ],
           solutionSteps: '(2x+1)(x+2) 전개 = 2x²+4x+x+2 = 2x²+5x+2\nn = 2',
         ),
         horizontalLayout: true,

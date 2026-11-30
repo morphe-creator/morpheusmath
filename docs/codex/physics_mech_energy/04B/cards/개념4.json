@@ -1,0 +1,20 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "같은 원 궤도에서 질량이 큰 위성일수록 궤도 속력이 크다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "$v=\\sqrt{\\dfrac{GM}{r}}$이므로 궤도 속력은 행성 질량과 궤도 반지름에만 의존하고, 위성 질량에는 의존하지 않는다.",
+  "distractor_reasons": "무거우면 더 빨리 돌아야 한다고 보았다. $m$은 식에서 약분된다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 원 궤도에서 질량이 큰 위성일수록 궤도 속력이 크다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

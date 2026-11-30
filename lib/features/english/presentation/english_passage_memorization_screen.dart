@@ -178,7 +178,7 @@ class _EnglishPassageMemorizationScreenState extends ConsumerState<EnglishPassag
 
   Future<void> _supplementMissingWithAi() async {
     if (!_plan.hasGaps || _supplementing) return;
-    if (!await ensurePassageAnalysisSignedIn(context)) return;
+    if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return;
     if (!mounted) return;
     setState(() => _supplementing = true);
     try {

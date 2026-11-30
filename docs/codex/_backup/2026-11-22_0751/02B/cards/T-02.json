@@ -1,0 +1,65 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$로 던졌다. 던진 직후의 역학적 에너지는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$200\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$",
+    "$100\\,\\mathrm{J}$",
+    "$40\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "지면에서 $E_{p}=0$이므로 $E=E_{k}=\\dfrac{1}{2}\\cdot 2\\cdot 20^{2}=400\\,\\mathrm{J}$이다. 던진 각은 처음 역학적 에너지에 들어가지 않는다.",
+  "distractor_reasons": "①지면에서는 역학적 에너지가 $0$이라고 보았다. ②$\\dfrac{1}{2}mv$로 계산했다. ④높이가 $0$이라 위치 에너지만 생각했다. ⑤$mv$로 계산했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$로 던졌다. 던진 직후의 역학적 에너지는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지면에서는 역학적 에너지가 $0$이라고 보았다.",
+    "$\\dfrac{1}{2}mv$로 계산했다.",
+    "높이가 $0$이라 위치 에너지만 생각했다.",
+    "$mv$로 계산했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "v0": 20
+    },
+    "params": {
+      "m": {
+        "values": [
+          2,
+          4
+        ],
+        "unit": "kg"
+      },
+      "v0": {
+        "values": [
+          10,
+          20
+        ],
+        "unit": "m s^{-1}"
+      },
+      "constraint": "E_{k}=1/2 m v0^2 tidy"
+    },
+    "answer_rule": "E=E_{k}=1/2 m v0^2 at h=0"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

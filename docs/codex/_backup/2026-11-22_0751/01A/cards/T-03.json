@@ -1,0 +1,69 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "서로 직각인 두 힘 $9\\,\\mathrm{N}$과 $12\\,\\mathrm{N}$의 합력의 크기는?",
+  "options": [
+    "$21\\,\\mathrm{N}$",
+    "$15\\,\\mathrm{N}$",
+    "$3\\,\\mathrm{N}$",
+    "$108\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$"
+  ],
+  "answer": "②",
+  "solution": "$\\sqrt{9^{2}+12^{2}}=\\sqrt{225}=15\\,\\mathrm{N}$이다. $3$-$4$-$5$의 세 배이다.",
+  "distractor_reasons": "①더했다. ③뺐다. ④곱했다. ⑤큰 힘만 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 직각인 두 힘 $9\\,\\mathrm{N}$과 $12\\,\\mathrm{N}$의 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "더했다.",
+    "뺐다.",
+    "곱했다.",
+    "큰 힘만 답했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F1": 9,
+      "F2": 12
+    },
+    "params": {
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          5,
+          12
+        ]
+      ],
+      "relation": "perpendicular"
+    },
+    "answer_rule": "sqrt(F1^2+F2^2)  (3-4-5 또는 5-12-13 계열)"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

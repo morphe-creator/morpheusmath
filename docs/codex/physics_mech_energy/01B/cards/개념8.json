@@ -1,0 +1,20 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "등가속도 운동 공식은 알짜힘을 구하기 전에 먼저 쓰는 것이 순서이다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "먼저 한 물체에 힘을 빠짐없이 그리고 알짜힘을 구한다. 그다음 $a=\\dfrac{F_{\\mathrm{net}}}{m}$으로 가속도를 알고 나서, 필요할 때 등가속도 식을 쓴다.",
+  "distractor_reasons": "식을 외워 숫자만 넣기 전에, 힘부터 정리한다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등가속도 운동 공식은 알짜힘을 구하기 전에 먼저 쓰는 것이 순서이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

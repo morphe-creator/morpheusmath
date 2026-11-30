@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "길이가 $0.85\\,\\mathrm{m}$이고 양 끝이 열린 관의 기본 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$100\\,\\mathrm{Hz}$",
+    "$400\\,\\mathrm{Hz}$",
+    "$800\\,\\mathrm{Hz}$",
+    "$50\\,\\mathrm{Hz}$",
+    "$200\\,\\mathrm{Hz}$"
+  ],
+  "answer": "⑤",
+  "solution": "양 끝이 배이므로 $\\lambda=2l=1.7\\,\\mathrm{m}$이고 $f=\\dfrac{340}{1.7}=200\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①한쪽 닫힌 관의 식을 썼다. ②두 번째 정상파의 진동수이다. ③파장을 관 길이의 반으로 보았다. ④파장을 관 길이의 8배로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이가 $0.85\\,\\mathrm{m}$이고 양 끝이 열린 관의 기본 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한쪽 닫힌 관의 식을 썼다.",
+    "두 번째 정상파의 진동수이다.",
+    "파장을 관 길이의 반으로 보았다.",
+    "파장을 관 길이의 8배로 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

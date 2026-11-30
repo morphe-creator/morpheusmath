@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m/s}$로 등속 원운동하는 물체의 가속도의 크기는?",
+  "options": [
+    "$0$",
+    "$2\\,\\mathrm{m/s^{2}}$",
+    "$20\\,\\mathrm{m/s^{2}}$",
+    "$50\\,\\mathrm{m/s^{2}}$",
+    "$10\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "③",
+  "solution": "구심 가속도의 크기는 $a_{c}=\\dfrac{v^{2}}{r}=\\dfrac{10^{2}}{5}=20\\,\\mathrm{m/s^{2}}$이다. $a=r\\omega^{2}$로 확인해도 $5\\cdot 2^{2}=20$이다.",
+  "distractor_reasons": "①속력이 일정하므로 가속도가 $0$이라고 보았다. ②각속도 값을 가속도에 적었다. ④$v^{2}$만 구하고 $r$로 나누지 않았다. ⑤$v$ 또는 $\\dfrac{v}{r}\\cdot r$를 혼동했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m/s}$로 등속 원운동하는 물체의 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속력이 일정하므로 가속도가 $0$이라고 보았다.",
+    "각속도 값을 가속도에 적었다.",
+    "$v^{2}$만 구하고 $r$로 나누지 않았다.",
+    "$v$ 또는 $\\dfrac{v}{r}\\cdot r$를 혼동했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

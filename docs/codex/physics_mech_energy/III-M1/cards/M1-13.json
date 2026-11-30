@@ -1,0 +1,45 @@
+{
+  "id": "M1-13",
+  "printed_label": "13",
+  "goal": "도플러 효과의 이해와 이용",
+  "stem": "음원이 관찰자를 향해 움직일 때, 음원 앞쪽(관찰자 쪽)에서 소리의 파장은 음원이 정지해 있을 때와 비교하여 어떠한가?",
+  "options": [
+    "짧아진다",
+    "길어진다",
+    "같다",
+    "0이 된다",
+    "진동수와 관계없이 두 배가 된다"
+  ],
+  "answer": "①",
+  "solution": "음원이 앞서 낸 파면을 따라가며 다음 파면을 내므로 앞쪽에서 파면 사이 간격이 좁아진다.",
+  "distractor_reasons": "②음원 뒤쪽의 경우이다. ③파면 사이 간격이 달라진다. ④파장은 0이 되지 않는다. ⑤두 배가 되지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "음원이 관찰자를 향해 움직일 때, 음원 앞쪽(관찰자 쪽)에서 소리의 파장은 음원이 정지해 있을 때와 비교하여 어떠한가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "음원 뒤쪽의 경우이다.",
+    "파면 사이 간격이 달라진다.",
+    "파장은 0이 되지 않는다.",
+    "두 배가 되지 않는다."
+  ],
+  "_fresh": true,
+  "units": [
+    "14"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "정지한 관찰자가 듣는 경적 소리의 진동수가 자동차가 실제로 내는 진동수보다 낮았다. 자동차의 운동으로 옳은 것은?",
+  "options": [
+    "관찰자에게서 멀어지고 있다",
+    "관찰자에게 다가오고 있다",
+    "관찰자 앞에 정지해 있다",
+    "관찰자 둘레를 같은 거리로 돈다",
+    "관찰자에게 다가오면서 속력이 빨라진다"
+  ],
+  "answer": "①",
+  "solution": "관측 진동수가 낮으면 음원과 관찰자가 서로 멀어지고 있다.",
+  "distractor_reasons": "②다가오면 높게 들린다. ③정지하면 진동수가 같다. ④거리가 변하지 않으면 진동수가 같다. ⑤다가오면 높게 들린다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정지한 관찰자가 듣는 경적 소리의 진동수가 자동차가 실제로 내는 진동수보다 낮았다. 자동차의 운동으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "다가오면 높게 들린다.",
+    "정지하면 진동수가 같다.",
+    "거리가 변하지 않으면 진동수가 같다.",
+    "다가오면 높게 들린다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

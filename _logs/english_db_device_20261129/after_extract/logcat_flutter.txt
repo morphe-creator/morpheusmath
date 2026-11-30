@@ -1,0 +1,32 @@
+﻿--------- beginning of main
+11-29 16:03:37.775  8769  8984 I flutter : The Dart VM service is listening on http://127.0.0.1:43323/wFlMbKI1Sco=/
+11-29 16:03:37.921  8769  8970 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+11-29 16:03:38.725  8769  8769 I flutter : main._configureQuizAudio: platform=android, kIsWeb=false (just_audio - no special context needed for assets)
+11-29 16:03:39.274  8769  8769 I flutter : FirebaseBootstrap: ready
+11-29 16:03:39.911  8769  8769 I flutter : QuizSoundService: init platform=android, kIsWeb=false
+11-29 16:03:40.170  8769  8769 I flutter : CloudSyncService.onSignedIn: uid=RloNTgvWHXRQXdjiuihw2EMEANj1 email=morpheschool@gmail.com
+11-29 16:03:40.181  8769  8769 I flutter : AdMob: testDeviceIds=1 registered
+11-29 16:03:40.816  8769  8769 I flutter : AdMob initialized · preferTestAds=true useTestAds=false unit=ca-app-pub-3940256099942544/5224354917
+11-29 16:03:41.471  8769  8769 I flutter : CloudSyncService.onSignedIn: inviteCode=Z4VVXU
+11-29 16:03:41.987  8769  8769 I flutter : CloudSyncService.saveProgressToSettings: math=3 word=13 grammar=0
+11-29 16:03:42.558  8769  8769 I flutter : IapService restore: seatPackSeen=false packs=0
+11-29 16:03:42.559  8769  8769 I flutter : IapService ready: 6 products (stars_75, stars_150, stars_300, stars_600, teacher_monthly, teacher_seats_10) teacherSub=false
+11-29 16:04:20.121  8769  8769 I flutter : CloudSyncService.flushPushNow: ok (piggyback-star-claim)
+11-29 16:07:10.141  8769  8769 I flutter : QuizSoundService: BG playing assets/sound/background_morning_sunlight.mp3 (foreground)
+11-29 16:07:37.917  8769  8769 I flutter : CloudSyncService.flushPushNow: ok (resume)
+11-29 16:08:17.235  8769  8769 I flutter : [AI 개발자 진단] 지문 이미지 분석 · Grok 성공
+11-29 16:08:45.596  8769  8769 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 16:08:45.596  8769  8769 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 16:08:45.596  8769  8769 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 16:08:45.596  8769  8769 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 16:08:45.596  8769  8769 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 16:08:45.596  8769  8769 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 16:08:45.596  8769  8769 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 16:08:45.596  8769  8769 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 16:08:45.596  8769  8769 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 16:08:45.596  8769  8769 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 16:08:45.596  8769  8769 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 16:08:45.596  8769  8769 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 16:08:45.596  8769  8769 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 16:08:45.596  8769  8769 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 16:08:45.596  8769  8769 I flutter : 

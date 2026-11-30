@@ -1,0 +1,50 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위 두 원 궤도의 반지름 비가 $1:4$일 때, 주기 비로 옳은 것은?",
+  "options": [
+    "$1:4$",
+    "$1:2$",
+    "$1:16$",
+    "$1:8$",
+    "$8:1$"
+  ],
+  "answer": "④",
+  "solution": "$T\\propto r^{3/2}$이므로 주기 비는 $1:8$이다. 이는 케플러 제3법칙과 같다.",
+  "distractor_reasons": "①$T\\propto r$로 보았다. ②제곱근만 취하였다. ③$T\\propto r^{2}$로 보았다. ⑤비를 거꾸로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위 두 원 궤도의 반지름 비가 $1:4$일 때, 주기 비로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$T\\propto r$로 보았다.",
+    "제곱근만 취하였다.",
+    "$T\\propto r^{2}$로 보았다.",
+    "비를 거꾸로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r_ratio": 4
+    },
+    "params": {
+      "r_ratio": 4
+    },
+    "answer_rule": "T ratio = 1:8"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

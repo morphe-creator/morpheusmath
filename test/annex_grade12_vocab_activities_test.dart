@@ -23,9 +23,10 @@ void main() {
       expect(annexExampleBlankSpan('재밌다', '이 놀이가 재밌어요.'), '재밌');
     });
 
-    test('초성 블록은 기존 초성 함수와 같다', () {
-      expect(annexChoseongBlocks('떡국'), koreanVocabChoseong('떡국').split(' '));
-      expect(annexChoseongBlocks('학교'), ['ㅎ', 'ㄱ']);
+    test('글자 카드는 낱말을 한 글자씩 나눈다', () {
+      expect(annexSyllableBlocks('떡국'), ['떡', '국']);
+      expect(annexSyllableBlocks('학교'), ['학', '교']);
+      expect(annexSyllableBlocks(' 선생님 '), ['선', '생', '님']);
     });
 
     test('한 판은 6문항, 서로 다른 낱말, 활동은 세 가지이며 민감 어휘가 없다', () {
@@ -86,11 +87,11 @@ void main() {
             expect(question.choices, hasLength(4));
             expect(question.choices, contains('떡국'));
             expect(question.prompt, contains('____'));
-          case AnnexVocabActivityKind.choseongBlocks:
-            expect(question.choseongSlots, ['ㄸ', 'ㄱ']);
-            expect(question.choseongPool, containsAll(['ㄸ', 'ㄱ']));
-            expect(question.choseongPool.length, greaterThan(2));
-            expect(question.answer, 'ㄸ ㄱ');
+          case AnnexVocabActivityKind.syllableBlocks:
+            expect(question.syllableSlots, ['떡', '국']);
+            expect(question.syllablePool, containsAll(['떡', '국']));
+            expect(question.syllablePool.length, greaterThan(2));
+            expect(question.answer, '떡 국');
           case AnnexVocabActivityKind.cardMatch:
             expect(question.pairs, hasLength(4));
             expect(question.pairs.first.word, '떡국');

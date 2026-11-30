@@ -334,7 +334,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '①은 나란하고 같은 쪽. 속력 이야기다. F=ma 이름은 아직이다.',
-      imageAsset: 'assets/science/practice/net_force_three_numbers.png',
+      imageAsset: 'assets/science/practice/net_force_three_numbers.webp',
       whyPoints:
           '① 나란 → 속력\n'
           '② 수직 → 방향만\n'
@@ -351,7 +351,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 1,
       why: '②는 수직. 선풍기 날개처럼 원을 그릴 수 있다.',
-      imageAsset: 'assets/science/practice/net_force_three_numbers.png',
+      imageAsset: 'assets/science/practice/net_force_three_numbers.webp',
       whyPoints:
           '① 나란 → 속력\n'
           '② 수직 → 방향만\n'
@@ -368,7 +368,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 2,
       why: '③은 비스듬. 나란한 조각은 속력을, 직각인 조각은 방향을 바꾼다.',
-      imageAsset: 'assets/science/practice/net_force_three_numbers.png',
+      imageAsset: 'assets/science/practice/net_force_three_numbers.webp',
       whyPoints:
           '① 나란 → 속력\n'
           '② 수직 → 방향만\n'
@@ -385,7 +385,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '나란·수직·비스듬을 한 말로 두지 마라. 남는 힘이 어느 쪽인지가 갈래다.',
-      imageAsset: 'assets/science/practice/net_force_three_numbers.png',
+      imageAsset: 'assets/science/practice/net_force_three_numbers.webp',
       whyPoints:
           '① 나란 → 속력\n'
           '② 수직 → 방향만\n'
@@ -715,7 +715,7 @@ class PhysicsTopicPractice {
       why:
           '고르게 가면 자리는 빠르기×시간이다. 8×2=16 m. '
           't만 적거나 제곱하면 등가속 함정이다.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-02-P-G2',
@@ -727,7 +727,7 @@ class PhysicsTopicPractice {
       choices: ['ㄱ, ㄴ, ㄷ', 'ㄱ, ㄴ', 'ㄴ, ㄷ', 'ㄱ, ㄷ'],
       correctIndex: 0,
       why: 'v=8 m/s로 고르면 s=8t라 2 s→16 m, 4 s→32 m이고 그래프는 직선이다.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-02-P-1',
@@ -775,7 +775,7 @@ class PhysicsTopicPractice {
       why:
           '가만히 놓으면 속력이 매 초 10씩 불어난다. 시각 3을 속력으로 적으면 안 된다.\n'
           'v=gt=10×3=30 m/s. 15는 5×3 함정이다.',
-      imageAsset: 'assets/science/practice/vt_fall_g10.png',
+      imageAsset: 'assets/science/practice/vt_fall_g10.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-04-P-G2',
@@ -785,7 +785,7 @@ class PhysicsTopicPractice {
       why:
           '속력 그래프의 끝점 20을 거리로 읽으면 안 된다. 떨어진 칸은 넓이, h=5t²이다.\n'
           '5×2²=5×4=20 m. 40은 10×4, 10은 5×2만 곱한 함정이다.',
-      imageAsset: 'assets/science/practice/vt_fall_g10.png',
+      imageAsset: 'assets/science/practice/vt_fall_g10.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-04-P-G3',
@@ -799,7 +799,7 @@ class PhysicsTopicPractice {
       why:
           '기울기는 속력이 불어나는 빠르기라 g=10이다. 거리는 끝속력 30이 아니라 넓이 5×3²=45 m다.\n'
           'ㄱ과 ㄴ만 옳다. ㄷ은 속력을 거리로 읽은 함정이다.',
-      imageAsset: 'assets/science/practice/vt_fall_g10.png',
+      imageAsset: 'assets/science/practice/vt_fall_g10.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-04-P-1',
@@ -847,7 +847,7 @@ class PhysicsTopicPractice {
       why:
           '고르게 가면 자리는 빠르기×시간이다. 8×2=16 m. '
           't만 적거나 세로 끝점을 시각으로만 읽으면 안 된다.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-P-G2',
@@ -859,7 +859,7 @@ class PhysicsTopicPractice {
       choices: ['ㄱ, ㄴ', 'ㄱ, ㄴ, ㄷ', 'ㄴ, ㄷ', 'ㄱ, ㄷ'],
       correctIndex: 0,
       why: '2 s에 자리 16 m, 기울기 8이 빠름이다. ㄷ은 세로 값을 속력으로 읽은 함정.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-P-G3',
@@ -872,8 +872,8 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '곧으면 박자가 고르고, 평평하면 창밖이 안 스친다. 가팔라지면 지금 빠름이 커진다.',
-      imageAsset: 'assets/science/practice/st_linear.png',
-      sceneAsset: 'assets/science/practice/st_quad.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
+      sceneAsset: 'assets/science/practice/st_quad.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-P-G4',
@@ -881,7 +881,7 @@ class PhysicsTopicPractice {
       choices: ['점점 가팔라짐 — 가로수 박자가 촘촘해진다', '곧은 오름 — 박자가 한결같다', '가로로 평평 — 멈춰 있음', '세로 끝점이 속력이다'],
       correctIndex: 0,
       why: '선이 점점 가파르면 지금 빠름이 커진다. 등속의 곧은 선으로 읽지 마.',
-      imageAsset: 'assets/science/practice/st_accel.png',
+      imageAsset: 'assets/science/practice/st_accel.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-P-1',
@@ -889,7 +889,7 @@ class PhysicsTopicPractice {
       choices: ['지금 빠름(속력)', '지금 자리', '질량', '온도'],
       correctIndex: 0,
       why: '세로가 자리다. 기울기는 같은 시간에 자리가 얼마나 올랐는지, 곧 지금 빠름이다.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-P-2',
@@ -897,7 +897,7 @@ class PhysicsTopicPractice {
       choices: ['가로수가 안 스친다(멈춰 있음)', '박자가 점점 빨라진다', '반드시 등가속이다', '질량이 0 이다'],
       correctIndex: 0,
       why: '시간이 가도 자리가 안 바뀌면 기울기 0. 멈춰 있으면 창밖이 스치지 않는다.',
-      imageAsset: 'assets/science/practice/st_rest.png',
+      imageAsset: 'assets/science/practice/st_rest.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-P-3',
@@ -905,7 +905,7 @@ class PhysicsTopicPractice {
       choices: ['점점 촘촘해진다(빨라지는 중)', '한결같다', '즉시 멈춘다', '질량이 줄어든다'],
       correctIndex: 0,
       why: '기울기가 커지면 지금 빠름이 커진다. 곧은 등속 선이 아니다.',
-      imageAsset: 'assets/science/practice/st_quad.png',
+      imageAsset: 'assets/science/practice/st_quad.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-P-4',
@@ -913,7 +913,7 @@ class PhysicsTopicPractice {
       choices: ['8 m/s', '32 m/s', '4 m/s', '36 m/s'],
       correctIndex: 0,
       why: '32÷4=8 m/s. 세로 32를 그대로 빠르기라 적으면 틀린다.',
-      imageAsset: 'assets/science/practice/st_linear.png',
+      imageAsset: 'assets/science/practice/st_linear.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-05-P-5',
@@ -938,7 +938,7 @@ class PhysicsTopicPractice {
       choices: ['40 m', '8 m', '5 m', '13 m'],
       correctIndex: 0,
       why: '평평한 선의 아래 칸은 직사각형. 8×5=40 m. 끝속력 8을 거리로 읽으면 안 된다.',
-      imageAsset: 'assets/science/practice/vt_uniform.png',
+      imageAsset: 'assets/science/practice/vt_uniform.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-G2',
@@ -946,7 +946,7 @@ class PhysicsTopicPractice {
       choices: ['18 m/s', '16 m/s', '8 m/s', '2 m/s'],
       correctIndex: 0,
       why: '2+2×8=18 m/s. 빼기만 하면 16, 시각 8을 속력으로 적으면 안 된다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-G3',
@@ -958,7 +958,7 @@ class PhysicsTopicPractice {
       choices: ['ㄱ, ㄴ', 'ㄱ, ㄴ, ㄷ', 'ㄴ, ㄷ', 'ㄱ, ㄷ'],
       correctIndex: 0,
       why: '½×4×12=24, 12×4=48, 합 72 m. ㄷ은 끝속력을 거리로 읽었다.',
-      imageAsset: 'assets/science/practice/vt_then_coast.png',
+      imageAsset: 'assets/science/practice/vt_then_coast.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-G4',
@@ -966,7 +966,7 @@ class PhysicsTopicPractice {
       choices: ['16 m + 64 m = 80 m', '18×8 = 144 m', '2×8 = 16 m만', '18 m'],
       correctIndex: 0,
       why: '아래 2×8=16(직사각형)과 불어난 (16×8)/2=64(삼각형)를 더하면 80. 18×8=144는 칸을 네모로만 센 함정.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-1',
@@ -974,7 +974,7 @@ class PhysicsTopicPractice {
       choices: ['불어남(가속도)', '지금 자리', '아래 넓이', '질량'],
       correctIndex: 0,
       why: '세로가 빠름이다. 기울기는 그 빠름이 얼마나 불어나나, 곧 가속도다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-2',
@@ -982,7 +982,7 @@ class PhysicsTopicPractice {
       choices: ['옮긴 자리(이동)', '지금 빠름', '가속도', '질량'],
       correctIndex: 0,
       why: '빠름이 쌓인 시간이 간 거리다. 끝점 숫자를 거리로 읽지 마라.',
-      imageAsset: 'assets/science/practice/vt_uniform.png',
+      imageAsset: 'assets/science/practice/vt_uniform.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-3',
@@ -990,7 +990,7 @@ class PhysicsTopicPractice {
       choices: ['등속(불어남 0)', '점점 빨라짐', '반드시 정지', '낙하만'],
       correctIndex: 0,
       why: '세로가 그대로면 빠름이 안 불어난다. 이미 빨라도 가속도는 0.',
-      imageAsset: 'assets/science/practice/vt_uniform.png',
+      imageAsset: 'assets/science/practice/vt_uniform.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-4',
@@ -998,7 +998,7 @@ class PhysicsTopicPractice {
       choices: ['어색하다. 끝점은 지금 빠름, 자리는 아래 넓이', '항상 맞다', '질량이 18이라서다', '기울기가 18이라서다'],
       correctIndex: 0,
       why: '세로 끝은 지금 속력이다. 칸의 넓이가 이동이다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-5',
@@ -1006,7 +1006,7 @@ class PhysicsTopicPractice {
       choices: ['가로로 평평 — 등속(불어남 0)', '오르는 직선 — 등가속', '점점 가팔라지는 x-t', '끝점이 이동 거리'],
       correctIndex: 0,
       why: '세로가 그대로면 빠름이 안 불어난다. 이미 빨라도 가속도는 0.',
-      imageAsset: 'assets/science/practice/vt_uniform.png',
+      imageAsset: 'assets/science/practice/vt_uniform.webp',
     ),
     SciencePredictItem(
       id: 'P-ME-C2-06-P-6',
@@ -1014,7 +1014,7 @@ class PhysicsTopicPractice {
       choices: ['오르는 직선 — 빨라지는 중(등가속)', '가로로 평평 — 등속', '가로로 평평 — 정지', '끝점 18이 이동 거리'],
       correctIndex: 0,
       why: '세로가 올라가는 직선이면 매 초 같은 크기로 불어난다. 평평한 등속이 아니다.',
-      imageAsset: 'assets/science/practice/vt_a2.png',
+      imageAsset: 'assets/science/practice/vt_a2.webp',
     ),
   ];
 
@@ -2428,7 +2428,7 @@ class PhysicsTopicPractice {
           '② 그 자리에서 그래프까지 올라간다\n'
           '③ 세로축에서 결과를 읽는다 (출력 y)\n'
           '이 그래프 가로 = 부피, 세로 = 압력',
-      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-26',
@@ -2443,7 +2443,7 @@ class PhysicsTopicPractice {
           '② 점선을 따라 점 A까지 올라간다\n'
           '③ 세로를 읽으면 4\n'
           '곱을 계산하는 일이 아니라 x를 넣고 y를 읽는 일이다',
-      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-27',
@@ -2457,7 +2457,7 @@ class PhysicsTopicPractice {
           '① 가로에서 2를 고른다\n'
           '② 점 B까지 올라간다\n'
           '③ 세로를 읽으면 2',
-      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-28',
@@ -2476,7 +2476,7 @@ class PhysicsTopicPractice {
           '① A의 가로 1을 넣고 세로 4를 읽는다\n'
           '② B의 가로 2를 넣고 세로 2를 읽는다\n'
           '③ 가로가 커지면 세로가 작아진다',
-      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-29',
@@ -2495,7 +2495,7 @@ class PhysicsTopicPractice {
           '① 전제(무엇을 붙잡았나)를 먼저 읽는다\n'
           '② 가로에 무엇을 넣나 본다\n'
           '③ 세로가 반대로 가는지 같이 가는지 본다',
-      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-04-P-30',
@@ -2514,7 +2514,7 @@ class PhysicsTopicPractice {
           '① 가로축 = 넣는 값 x\n'
           '② 세로축 = 나오는 값 y\n'
           '③ 점선은 그 둘을 잇는 읽기 길이다',
-      imageAsset: 'assets/science/practice/boyle_pv_plain.png',
+      imageAsset: 'assets/science/practice/boyle_pv_plain.webp',
     ),
   ];
 
@@ -2820,7 +2820,7 @@ class PhysicsTopicPractice {
           '② 그 자리에서 그래프까지 올라간다\n'
           '③ 세로축에서 결과를 읽는다 (출력 y)\n'
           '이 그래프 가로 = 온도, 세로 = 부피',
-      imageAsset: 'assets/science/practice/charles_vt_plain.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-26',
@@ -2834,7 +2834,7 @@ class PhysicsTopicPractice {
           '① 가로에서 1을 고른다\n'
           '② 점 C까지 올라간다\n'
           '③ 세로를 읽으면 1',
-      imageAsset: 'assets/science/practice/charles_vt_plain.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-27',
@@ -2848,7 +2848,7 @@ class PhysicsTopicPractice {
           '① 가로에서 3을 고른다\n'
           '② 점 D까지 올라간다\n'
           '③ 세로를 읽으면 3',
-      imageAsset: 'assets/science/practice/charles_vt_plain.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-28',
@@ -2867,7 +2867,7 @@ class PhysicsTopicPractice {
           '① C의 가로 1을 넣고 세로 1을 읽는다\n'
           '② D의 가로 3을 넣고 세로 3을 읽는다\n'
           '③ 가로가 커지면 세로도 커진다',
-      imageAsset: 'assets/science/practice/charles_vt_plain.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-29',
@@ -2886,7 +2886,7 @@ class PhysicsTopicPractice {
           '① 전제(무엇을 붙잡았나)를 먼저 읽는다\n'
           '② 가로에 무엇을 넣나 본다\n'
           '③ 세로가 같이 가는지 반대로 가는지 본다',
-      imageAsset: 'assets/science/practice/charles_vt_plain.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-FL-05-P-30',
@@ -2900,7 +2900,7 @@ class PhysicsTopicPractice {
           '① 가로에서 2를 고른다\n'
           '② 직선까지 올라간다\n'
           '③ 세로를 읽으면 2',
-      imageAsset: 'assets/science/practice/charles_vt_plain.png',
+      imageAsset: 'assets/science/practice/charles_vt_plain.webp',
     ),
   ];
 
@@ -2961,7 +2961,7 @@ class PhysicsTopicPractice {
       why:
           '빽빽한 길이 저항이다. 한 점의 V나 I만 보면 안 되고, V를 I로 나눈다.\n'
           '예: 8÷4=2 Ω. 8은 전압, 0.5는 I/V를 뒤집은 함정이다.',
-      imageAsset: 'assets/science/practice/vi_ohm2.png',
+      imageAsset: 'assets/science/practice/vi_ohm2.webp',
     ),
     SciencePredictItem(
       id: 'P-EM-03-P-G2',
@@ -2975,7 +2975,7 @@ class PhysicsTopicPractice {
       why:
           '기울기 V/I가 저항이다. V=2I이므로 I=4면 V=8이고 R=2다.\n'
           'ㄱ과 ㄴ만 옳다. ㄷ은 전압 숫자를 저항으로 읽은 함정이다.',
-      imageAsset: 'assets/science/practice/vi_ohm2.png',
+      imageAsset: 'assets/science/practice/vi_ohm2.webp',
     ),
     SciencePredictItem(
       id: 'P-EM-03-P-1',
@@ -3168,7 +3168,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '온도가 오르면 움직임이 활발해져 사이가 보통 멀어진다.',
-      imageAsset: 'assets/science/practice/heat_particles_plain.png',
+      imageAsset: 'assets/science/practice/heat_particles_plain.webp',
     ),
     SciencePredictItem(
       id: 'P-TH-01-P-2',
@@ -3723,7 +3723,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '①은 손잡이다. 금속은 빠르고 나무는 느리다.',
-      imageAsset: 'assets/science/practice/heat_three_paths_numbers.png',
+      imageAsset: 'assets/science/practice/heat_three_paths_numbers.webp',
       whyPoints:
           '① 전도 (손잡이)\n'
           '② 대류 (국)\n'
@@ -3740,7 +3740,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 1,
       why: '②는 국 안의 순환이다. 고체 이웃 넘김이 아니다.',
-      imageAsset: 'assets/science/practice/heat_three_paths_numbers.png',
+      imageAsset: 'assets/science/practice/heat_three_paths_numbers.webp',
       whyPoints:
           '① 전도 (손잡이)\n'
           '② 대류 (국)\n'
@@ -3757,7 +3757,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 2,
       why: '③은 햇볕이다. 진공에서도 가능한 길.',
-      imageAsset: 'assets/science/practice/heat_three_paths_numbers.png',
+      imageAsset: 'assets/science/practice/heat_three_paths_numbers.webp',
       whyPoints:
           '① 전도 (손잡이)\n'
           '② 대류 (국)\n'
@@ -3774,7 +3774,7 @@ class PhysicsTopicPractice {
       ],
       correctIndex: 0,
       why: '한 냄비에도 일이 다르면 길이 여럿이다. 이름을 먼저 외우지 마라.',
-      imageAsset: 'assets/science/practice/heat_three_paths_numbers.png',
+      imageAsset: 'assets/science/practice/heat_three_paths_numbers.webp',
       whyPoints:
           '① 전도 (손잡이)\n'
           '② 대류 (국)\n'

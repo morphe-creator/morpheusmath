@@ -1,0 +1,40 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "물체의 열용량에 대한 설명으로 옳은 것은?",
+  "options": [
+    "물질 $1\\,\\mathrm{kg}$의 온도를 $1\\,\\mathrm{K}$ 높이는 데 필요한 열이다",
+    "물체가 가지고 있는 열의 양이다",
+    "물체의 질량과 관계없는 값이다",
+    "물체의 온도를 $1\\,\\mathrm{K}$ 높이는 데 필요한 열이다",
+    "상태가 변할 때 흡수하는 열이다"
+  ],
+  "answer": "④",
+  "solution": "열용량 $C$는 물체의 온도를 $1\\,\\mathrm{K}$ 높이는 데 필요한 열이며, $C=mc$이다. 같은 물질이라도 질량이 클수록 열용량이 크다.",
+  "distractor_reasons": "①이것은 비열의 뜻이다. 열용량은 물체 전체에 대한 값이다. ②열은 물체가 가진 양이 아니라 이동하는 에너지이다. ③열용량은 $C=mc$이므로 질량에 비례한다. ⑤이것은 잠열의 뜻이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "물체의 열용량에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이것은 비열의 뜻이다. 열용량은 물체 전체에 대한 값이다.",
+    "열은 물체가 가진 양이 아니라 이동하는 에너지이다.",
+    "열용량은 $C=mc$이므로 질량에 비례한다.",
+    "이것은 잠열의 뜻이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

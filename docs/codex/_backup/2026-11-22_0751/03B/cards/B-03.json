@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "길이 $5\\,\\mathrm{m}$인 실에 매달린 추를 연직과 $60^{\\circ}$인 곳에서 가만히 놓았다. 최하점과의 높이 차는?",
+  "options": [
+    "$5\\,\\mathrm{m}$",
+    "$0$",
+    "$2\\,\\mathrm{m}$",
+    "$10\\,\\mathrm{m}$",
+    "$2.5\\,\\mathrm{m}$"
+  ],
+  "answer": "⑤",
+  "solution": "$h=L(1-\\cos 60^{\\circ})=5\\cdot\\dfrac{1}{2}=2.5\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①실의 길이를 높이로 적었다. ②높이가 같다고 보았다. ③값을 어림하거나 $L\\cos\\theta$만 적었다. ④$2L$을 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이 $5\\,\\mathrm{m}$인 실에 매달린 추를 연직과 $60^{\\circ}$인 곳에서 가만히 놓았다. 최하점과의 높이 차는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "실의 길이를 높이로 적었다.",
+    "높이가 같다고 보았다.",
+    "값을 어림하거나 $L\\cos\\theta$만 적었다.",
+    "$2L$을 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

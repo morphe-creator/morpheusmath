@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "길이가 $25\\,\\mathrm{m}$인 철로 한 구간의 온도가 겨울 $-10\\,^{\\circ}\\mathrm{C}$에서 여름 $40\\,^{\\circ}\\mathrm{C}$까지 변한다. 철의 선팽창 계수가 $1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$일 때, 겨울에 두어야 할 이음매 틈의 최솟값은?",
+  "options": [
+    "$9\\,\\mathrm{mm}$",
+    "$12\\,\\mathrm{mm}$",
+    "$15\\,\\mathrm{mm}$",
+    "$1.5\\,\\mathrm{mm}$",
+    "$30\\,\\mathrm{mm}$"
+  ],
+  "answer": "③",
+  "solution": "$\\Delta T=40-(-10)=50\\,\\mathrm{K}$이다. $\\Delta l=1.2\\times 10^{-5}\\times 25\\times 50=1.5\\times 10^{-2}\\,\\mathrm{m}=15\\,\\mathrm{mm}$이므로 겨울에 적어도 $15\\,\\mathrm{mm}$의 틈을 둔다.",
+  "distractor_reasons": "①온도 변화를 $30\\,\\mathrm{K}$로 계산하였다. $-10$에서 $40$까지는 $50\\,\\mathrm{K}$이다. ②온도 변화를 $40\\,\\mathrm{K}$로 계산하였다. ④단위를 바꿀 때 자리를 잘못 옮겼다. ⑤늘어난 길이를 두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이가 $25\\,\\mathrm{m}$인 철로 한 구간의 온도가 겨울 $-10\\,^{\\circ}\\mathrm{C}$에서 여름 $40\\,^{\\circ}\\mathrm{C}$까지 변한다. 철의 선팽창 계수가 $1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$일 때, 겨울에 두어야 할 이음매 틈의 최솟값은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "온도 변화를 $30\\,\\mathrm{K}$로 계산하였다. $-10$에서 $40$까지는 $50\\,\\mathrm{K}$이다.",
+    "온도 변화를 $40\\,\\mathrm{K}$로 계산하였다.",
+    "단위를 바꿀 때 자리를 잘못 옮겼다.",
+    "늘어난 길이를 두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

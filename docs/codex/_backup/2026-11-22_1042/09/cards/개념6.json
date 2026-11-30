@@ -1,0 +1,20 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "압력-부피 그래프에서 그래프 아래의 넓이는 기체의 내부 에너지 변화량을 나타낸다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "압력-부피 그래프 아래의 넓이는 기체가 외부에 한 일(또는 받은 일)의 크기이다.",
+  "distractor_reasons": "그래프 아래 넓이를 내부 에너지로 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력-부피 그래프에서 그래프 아래의 넓이는 기체의 내부 에너지 변화량을 나타낸다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

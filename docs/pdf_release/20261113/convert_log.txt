@@ -1,0 +1,543 @@
+﻿2026-11-13 23:06:13  START jobs=49 trial=False
+2026-11-13 23:06:18  Word version=16.0
+2026-11-13 23:06:18  CONVERT 미분01_미분계수의 뜻.pdf
+2026-11-13 23:06:18    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\1. 미분계수의 뜻.docx
+2026-11-13 23:06:20    footer
+2026-11-13 23:06:23    ending
+2026-11-13 23:06:26    fields
+2026-11-13 23:06:26    save docx
+2026-11-13 23:06:26    export pdf
+2026-11-13 23:06:36  OK 미분01_미분계수의 뜻.pdf pages=16 size=1004589 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:06:36  CONVERT 미분02_도함수.pdf
+2026-11-13 23:06:36    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\2. 도함수.docx
+2026-11-13 23:06:38    footer
+2026-11-13 23:06:38    ending
+2026-11-13 23:06:40    fields
+2026-11-13 23:06:40    save docx
+2026-11-13 23:06:40    export pdf
+2026-11-13 23:06:51  OK 미분02_도함수.pdf pages=10 size=706592 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:06:51  CONVERT 미분03_미분가능과 연속.pdf
+2026-11-13 23:06:51    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\3. 미분가능과 연속.docx
+2026-11-13 23:06:52    footer
+2026-11-13 23:06:53    ending
+2026-11-13 23:06:54    fields
+2026-11-13 23:06:55    save docx
+2026-11-13 23:06:55    export pdf
+2026-11-13 23:07:13  OK 미분03_미분가능과 연속.pdf pages=14 size=842887 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:07:13  CONVERT 미분04_그래프에서 극한·연속·미분가능 판정.pdf
+2026-11-13 23:07:13    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\4. 그래프에서 극한·연속·미분가능 판정.docx
+2026-11-13 23:07:14    footer
+2026-11-13 23:07:15    ending
+2026-11-13 23:07:16    fields
+2026-11-13 23:07:16    save docx
+2026-11-13 23:07:17    export pdf
+2026-11-13 23:07:32  OK 미분04_그래프에서 극한·연속·미분가능 판정.pdf pages=15 size=865117 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:07:32  CONVERT 미분05_그래프로 보는 변화율 비교.pdf
+2026-11-13 23:07:32    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\5. 그래프로 보는 변화율 비교.docx
+2026-11-13 23:07:33    footer
+2026-11-13 23:07:34    ending
+2026-11-13 23:07:36    fields
+2026-11-13 23:07:36    save docx
+2026-11-13 23:07:36    export pdf
+2026-11-13 23:07:50  OK 미분05_그래프로 보는 변화율 비교.pdf pages=11 size=913641 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:07:50  CONVERT 미분06_다항함수의 미분법.pdf
+2026-11-13 23:07:50    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\6. 다항함수의 미분법.docx
+2026-11-13 23:07:52    footer
+2026-11-13 23:07:53    ending
+2026-11-13 23:07:54    fields
+2026-11-13 23:07:54    save docx
+2026-11-13 23:07:55    export pdf
+2026-11-13 23:08:15  OK 미분06_다항함수의 미분법.pdf pages=13 size=756155 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:08:15  CONVERT 미분07_곱의 미분법.pdf
+2026-11-13 23:08:15    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\7. 곱의 미분법.docx
+2026-11-13 23:08:16    footer
+2026-11-13 23:08:17    ending
+2026-11-13 23:08:19    fields
+2026-11-13 23:08:19    save docx
+2026-11-13 23:08:19    export pdf
+2026-11-13 23:08:41  OK 미분07_곱의 미분법.pdf pages=12 size=839918 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:08:41  CONVERT 미분08_다항식 합성의 미분.pdf
+2026-11-13 23:08:41    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\8. 다항식 합성의 미분.docx
+2026-11-13 23:08:43    footer
+2026-11-13 23:08:44    ending
+2026-11-13 23:08:46    fields
+2026-11-13 23:08:46    save docx
+2026-11-13 23:08:46    export pdf
+2026-11-13 23:09:09  OK 미분08_다항식 합성의 미분.pdf pages=13 size=866209 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:09:09  CONVERT 미분09_접선의 방정식과 접하는 조건.pdf
+2026-11-13 23:09:09    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\9. 접선의 방정식과 접하는 조건.docx
+2026-11-13 23:09:11    footer
+2026-11-13 23:09:12    ending
+2026-11-13 23:09:13    fields
+2026-11-13 23:09:14    save docx
+2026-11-13 23:09:14    export pdf
+2026-11-13 23:09:36  OK 미분09_접선의 방정식과 접하는 조건.pdf pages=15 size=1008166 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:09:36  CONVERT 미분10_롤의 정리와 평균값 정리.pdf
+2026-11-13 23:09:36    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\10. 롤의 정리와 평균값 정리.docx
+2026-11-13 23:09:37    footer
+2026-11-13 23:09:38    ending
+2026-11-13 23:09:40    fields
+2026-11-13 23:09:40    save docx
+2026-11-13 23:09:40    export pdf
+2026-11-13 23:09:47  OK 미분10_롤의 정리와 평균값 정리.pdf pages=10 size=785496 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:09:47  CONVERT 미분11_증가·감소와 극대·극소.pdf
+2026-11-13 23:09:48    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\11. 증가·감소와 극대·극소.docx
+2026-11-13 23:09:49    footer
+2026-11-13 23:09:50    ending
+2026-11-13 23:09:51    fields
+2026-11-13 23:09:51    save docx
+2026-11-13 23:09:52    export pdf
+2026-11-13 23:10:15  OK 미분11_증가·감소와 극대·극소.pdf pages=16 size=1170244 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:10:15  CONVERT 미분12_삼차함수의 그래프와 계수.pdf
+2026-11-13 23:10:15    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\12. 삼차함수의 그래프와 계수.docx
+2026-11-13 23:10:16    footer
+2026-11-13 23:10:17    ending
+2026-11-13 23:10:19    fields
+2026-11-13 23:10:19    save docx
+2026-11-13 23:10:21    export pdf
+2026-11-13 23:11:16  OK 미분12_삼차함수의 그래프와 계수.pdf pages=37 size=2505410 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:11:16  CONVERT 미분13_사차함수의 그래프와 계수.pdf
+2026-11-13 23:11:16    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\13. 사차함수의 그래프와 계수.docx
+2026-11-13 23:11:20    footer
+2026-11-13 23:11:21    ending
+2026-11-13 23:11:22    fields
+2026-11-13 23:11:23    save docx
+2026-11-13 23:11:24    export pdf
+2026-11-13 23:12:21  OK 미분13_사차함수의 그래프와 계수.pdf pages=38 size=2782005 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:12:21  CONVERT 미분14_그래프와 실근의 개수.pdf
+2026-11-13 23:12:21    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\14. 그래프와 실근의 개수.docx
+2026-11-13 23:12:23    footer
+2026-11-13 23:12:24    ending
+2026-11-13 23:12:25    fields
+2026-11-13 23:12:25    save docx
+2026-11-13 23:12:25    export pdf
+2026-11-13 23:12:41  OK 미분14_그래프와 실근의 개수.pdf pages=12 size=995439 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:12:41  CONVERT 미분15_최대·최소와 방정식·부등식 활용.pdf
+2026-11-13 23:12:41    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\15. 최대·최소와 방정식·부등식 활용.docx
+2026-11-13 23:12:43    footer
+2026-11-13 23:12:44    ending
+2026-11-13 23:12:45    fields
+2026-11-13 23:12:45    save docx
+2026-11-13 23:12:45    export pdf
+2026-11-13 23:13:02  OK 미분15_최대·최소와 방정식·부등식 활용.pdf pages=13 size=854586 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:13:02  CONVERT 미분16_속도·가속도와 미분 종합.pdf
+2026-11-13 23:13:02    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\16. 속도·가속도와 미분 종합.docx
+2026-11-13 23:13:03    footer
+2026-11-13 23:13:04    ending
+2026-11-13 23:13:05    fields
+2026-11-13 23:13:05    save docx
+2026-11-13 23:13:05    export pdf
+2026-11-13 23:13:21  OK 미분16_속도·가속도와 미분 종합.pdf pages=12 size=775077 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:13:21  CONVERT 미분17_곡선 밖 점에서의 접선 [심화].pdf
+2026-11-13 23:13:21    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\17. 곡선 밖 점에서의 접선 [심화].docx
+2026-11-13 23:13:23    footer
+2026-11-13 23:13:24    ending
+2026-11-13 23:13:26    fields
+2026-11-13 23:13:26    save docx
+2026-11-13 23:13:26    export pdf
+2026-11-13 23:13:38  OK 미분17_곡선 밖 점에서의 접선 [심화].pdf pages=8 size=651993 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:13:38  CONVERT 미분18_접선의 개수와 기울기 조건 [심화].pdf
+2026-11-13 23:13:38    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\18. 접선의 개수와 기울기 조건 [심화].docx
+2026-11-13 23:13:39    footer
+2026-11-13 23:13:40    ending
+2026-11-13 23:13:42    fields
+2026-11-13 23:13:42    save docx
+2026-11-13 23:13:42    export pdf
+2026-11-13 23:13:54  OK 미분18_접선의 개수와 기울기 조건 [심화].pdf pages=8 size=728607 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:13:54  CONVERT 미분19_삼차함수 조건과 그래프 종합 [심화].pdf
+2026-11-13 23:13:55    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\19. 삼차함수 조건과 그래프 종합 [심화].docx
+2026-11-13 23:13:56    footer
+2026-11-13 23:13:58    ending
+2026-11-13 23:13:59    fields
+2026-11-13 23:13:59    save docx
+2026-11-13 23:13:59    export pdf
+2026-11-13 23:14:17  OK 미분19_삼차함수 조건과 그래프 종합 [심화].pdf pages=10 size=745202 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:14:17  CONVERT 미분20_변화율 비교 종합 [심화].pdf
+2026-11-13 23:14:17    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\20. 변화율 비교 종합 [심화].docx
+2026-11-13 23:14:18    footer
+2026-11-13 23:14:19    ending
+2026-11-13 23:14:20    fields
+2026-11-13 23:14:20    save docx
+2026-11-13 23:14:21    export pdf
+2026-11-13 23:14:36  OK 미분20_변화율 비교 종합 [심화].pdf pages=9 size=752829 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:14:36  CONVERT 미분21_몫의 미분법 [심화·미적분Ⅰ 선행].pdf
+2026-11-13 23:14:36    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\21. 몫의 미분법 [심화·미적분Ⅰ 선행].docx
+2026-11-13 23:14:38    footer
+2026-11-13 23:14:39    ending
+2026-11-13 23:14:41    fields
+2026-11-13 23:14:41    save docx
+2026-11-13 23:14:41    export pdf
+2026-11-13 23:15:03  OK 미분21_몫의 미분법 [심화·미적분Ⅰ 선행].pdf pages=12 size=835677 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:15:03  CONVERT 미분22_미분 기본 통합 모의.pdf
+2026-11-13 23:15:03    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\22. 미분 기본 통합 모의.docx
+2026-11-13 23:15:05    footer
+2026-11-13 23:15:06    ending
+2026-11-13 23:15:08    fields
+2026-11-13 23:15:08    save docx
+2026-11-13 23:15:08    export pdf
+2026-11-13 23:15:27  OK 미분22_미분 기본 통합 모의.pdf pages=11 size=740434 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:15:27  CONVERT 미분23_미분 심화 통합 모의.pdf
+2026-11-13 23:15:27    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\23. 미분 심화 통합 모의.docx
+2026-11-13 23:15:29    footer
+2026-11-13 23:15:30    ending
+2026-11-13 23:15:32    fields
+2026-11-13 23:15:32    save docx
+2026-11-13 23:15:32    export pdf
+2026-11-13 23:15:51  OK 미분23_미분 심화 통합 모의.pdf pages=8 size=691901 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:15:51  CONVERT 적분01_부정적분의 뜻.pdf
+2026-11-13 23:15:51    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\01. 부정적분의 뜻.docx
+2026-11-13 23:15:53    footer
+2026-11-13 23:15:53    ending
+2026-11-13 23:15:55    fields
+2026-11-13 23:15:55    save docx
+2026-11-13 23:15:56    export pdf
+2026-11-13 23:16:14  OK 적분01_부정적분의 뜻.pdf pages=16 size=653373 prefix=[모페스쿨 · 부정적분의 뜻   |   ] deleted=3
+2026-11-13 23:16:14  CONVERT 적분02_다항함수의 부정적분.pdf
+2026-11-13 23:16:14    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\02. 다항함수의 부정적분.docx
+2026-11-13 23:16:17    footer
+2026-11-13 23:16:18    ending
+2026-11-13 23:16:19    fields
+2026-11-13 23:16:19    save docx
+2026-11-13 23:16:20    export pdf
+2026-11-13 23:16:40  OK 적분02_다항함수의 부정적분.pdf pages=15 size=604640 prefix=[모페스쿨 · 다항함수의 부정적분   |   ] deleted=3
+2026-11-13 23:16:40  CONVERT 적분03_부정적분의 성질.pdf
+2026-11-13 23:16:40    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\03. 부정적분의 성질.docx
+2026-11-13 23:16:43    footer
+2026-11-13 23:16:45    ending
+2026-11-13 23:16:46    fields
+2026-11-13 23:16:46    save docx
+2026-11-13 23:16:47    export pdf
+2026-11-13 23:17:11  OK 적분03_부정적분의 성질.pdf pages=15 size=640139 prefix=[모페스쿨 · 부정적분의 성질   |   ] deleted=3
+2026-11-13 23:17:11  CONVERT 적분04_도함수로 함수 구하기.pdf
+2026-11-13 23:17:11    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\04. 도함수로 함수 구하기.docx
+2026-11-13 23:17:11    footer
+2026-11-13 23:17:12    ending
+2026-11-13 23:17:14    fields
+2026-11-13 23:17:14    save docx
+2026-11-13 23:17:15    export pdf
+2026-11-13 23:17:32  OK 적분04_도함수로 함수 구하기.pdf pages=15 size=662753 prefix=[모페스쿨 · 도함수로 함수 구하기   |   ] deleted=3
+2026-11-13 23:17:32  CONVERT 적분05_관계식 구간식으로 함수 구하기.pdf
+2026-11-13 23:17:32    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\05. 관계식 구간식으로 함수 구하기.docx
+2026-11-13 23:17:33    footer
+2026-11-13 23:17:34    ending
+2026-11-13 23:17:36    fields
+2026-11-13 23:17:36    save docx
+2026-11-13 23:17:37    export pdf
+2026-11-13 23:17:53  OK 적분05_관계식 구간식으로 함수 구하기.pdf pages=15 size=627683 prefix=[모페스쿨 · 관계식·구간식으로 함수 구하기   |   ] deleted=3
+2026-11-13 23:17:53  CONVERT 적분06_부정적분과 함수 결정 [심화].pdf
+2026-11-13 23:17:53    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\06. 부정적분과 함수 결정 [심화].docx
+2026-11-13 23:17:55    footer
+2026-11-13 23:17:56    ending
+2026-11-13 23:17:57    fields
+2026-11-13 23:17:57    save docx
+2026-11-13 23:17:59    export pdf
+2026-11-13 23:18:19  OK 적분06_부정적분과 함수 결정 [심화].pdf pages=15 size=691289 prefix=[모페스쿨 · 부정적분과 함수 결정 [심화]   |   ] deleted=3
+2026-11-13 23:18:19  CONVERT 적분07_정적분의 뜻.pdf
+2026-11-13 23:18:19    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\07. 정적분의 뜻.docx
+2026-11-13 23:18:21    footer
+2026-11-13 23:18:22    ending
+2026-11-13 23:18:23    fields
+2026-11-13 23:18:23    save docx
+2026-11-13 23:18:24    export pdf
+2026-11-13 23:18:43  OK 적분07_정적분의 뜻.pdf pages=17 size=700448 prefix=[모페스쿨 · 정적분의 뜻   |   ] deleted=3
+2026-11-13 23:18:43  CONVERT 적분08_다항함수의 정적분.pdf
+2026-11-13 23:18:43    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\08. 다항함수의 정적분.docx
+2026-11-13 23:18:45    footer
+2026-11-13 23:18:46    ending
+2026-11-13 23:18:48    fields
+2026-11-13 23:18:48    save docx
+2026-11-13 23:18:49    export pdf
+2026-11-13 23:19:04  OK 적분08_다항함수의 정적분.pdf pages=13 size=516283 prefix=[모페스쿨 · 다항함수의 정적분   |   ] deleted=3
+2026-11-13 23:19:04  CONVERT 적분09_미적분학의 기본정리.pdf
+2026-11-13 23:19:04    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\09. 미적분학의 기본정리.docx
+2026-11-13 23:19:05    footer
+2026-11-13 23:19:06    ending
+2026-11-13 23:19:07    fields
+2026-11-13 23:19:07    save docx
+2026-11-13 23:19:08    export pdf
+2026-11-13 23:19:23  OK 적분09_미적분학의 기본정리.pdf pages=14 size=523797 prefix=[모페스쿨 · 미적분학의 기본정리   |   ] deleted=3
+2026-11-13 23:19:23  CONVERT 적분10_정적분의 성질.pdf
+2026-11-13 23:19:23    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\10. 정적분의 성질.docx
+2026-11-13 23:19:25    footer
+2026-11-13 23:19:26    ending
+2026-11-13 23:19:27    fields
+2026-11-13 23:19:27    save docx
+2026-11-13 23:19:29    export pdf
+2026-11-13 23:19:44  OK 적분10_정적분의 성질.pdf pages=13 size=550167 prefix=[모페스쿨 · 정적분의 성질   |   ] deleted=3
+2026-11-13 23:19:44  CONVERT 적분11_구간별 절댓값 대칭 주기 함수의 정적분.pdf
+2026-11-13 23:19:44    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\11. 구간별 절댓값 대칭 주기 함수의 정적분.docx
+2026-11-13 23:19:46    footer
+2026-11-13 23:19:47    ending
+2026-11-13 23:19:48    fields
+2026-11-13 23:19:48    save docx
+2026-11-13 23:19:49    export pdf
+2026-11-13 23:20:06  OK 적분11_구간별 절댓값 대칭 주기 함수의 정적분.pdf pages=15 size=546725 prefix=[모페스쿨 · 구간별·절댓값·대칭·주기 함수의 정적분   |   ] deleted=3
+2026-11-13 23:20:06  CONVERT 적분12_정적분 계산 종합 [심화].pdf
+2026-11-13 23:20:06    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\12. 정적분 계산 종합 [심화].docx
+2026-11-13 23:20:07    footer
+2026-11-13 23:20:08    ending
+2026-11-13 23:20:09    fields
+2026-11-13 23:20:09    save docx
+2026-11-13 23:20:10    export pdf
+2026-11-13 23:20:28  OK 적분12_정적분 계산 종합 [심화].pdf pages=15 size=651608 prefix=[모페스쿨 · 정적분 계산 종합 [심화]   |   ] deleted=3
+2026-11-13 23:20:28  CONVERT 적분13_정적분으로 정의된 함수.pdf
+2026-11-13 23:20:28    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\13. 정적분으로 정의된 함수.docx
+2026-11-13 23:20:30    footer
+2026-11-13 23:20:31    ending
+2026-11-13 23:20:33    fields
+2026-11-13 23:20:33    save docx
+2026-11-13 23:20:34    export pdf
+2026-11-13 23:20:50  OK 적분13_정적분으로 정의된 함수.pdf pages=14 size=579358 prefix=[모페스쿨 · 정적분으로 정의된 함수   |   ] deleted=3
+2026-11-13 23:20:50  CONVERT 적분14_정적분을 포함한 등식.pdf
+2026-11-13 23:20:50    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\14. 정적분을 포함한 등식.docx
+2026-11-13 23:20:52    footer
+2026-11-13 23:20:53    ending
+2026-11-13 23:20:54    fields
+2026-11-13 23:20:54    save docx
+2026-11-13 23:20:55    export pdf
+2026-11-13 23:21:11  OK 적분14_정적분을 포함한 등식.pdf pages=14 size=601581 prefix=[모페스쿨 · 정적분을 포함한 등식   |   ] deleted=3
+2026-11-13 23:21:11  CONVERT 적분15_정의된 함수의 극값 최대최소 극한.pdf
+2026-11-13 23:21:11    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\15. 정의된 함수의 극값 최대최소 극한.docx
+2026-11-13 23:21:13    footer
+2026-11-13 23:21:14    ending
+2026-11-13 23:21:15    fields
+2026-11-13 23:21:16    save docx
+2026-11-13 23:21:17    export pdf
+2026-11-13 23:21:30  OK 적분15_정의된 함수의 극값 최대최소 극한.pdf pages=14 size=595833 prefix=[모페스쿨 · 정의된 함수의 극값·최대최소·극한   |   ] deleted=3
+2026-11-13 23:21:30  CONVERT 적분16_정적분으로 정의된 함수 [심화].pdf
+2026-11-13 23:21:30    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\16. 정적분으로 정의된 함수 [심화].docx
+2026-11-13 23:21:31    footer
+2026-11-13 23:21:32    ending
+2026-11-13 23:21:33    fields
+2026-11-13 23:21:33    save docx
+2026-11-13 23:21:34    export pdf
+2026-11-13 23:21:43  OK 적분16_정적분으로 정의된 함수 [심화].pdf pages=14 size=617011 prefix=[모페스쿨 · 정적분으로 정의된 함수 [심화]   |   ] deleted=3
+2026-11-13 23:21:43  CONVERT 적분17_곡선과 x축 사이의 넓이.pdf
+2026-11-13 23:21:43    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\17. 곡선과 x축 사이의 넓이.docx
+2026-11-13 23:21:44    footer
+2026-11-13 23:21:44    ending
+2026-11-13 23:21:45    fields
+2026-11-13 23:21:45    save docx
+2026-11-13 23:21:46    export pdf
+2026-11-13 23:21:54  OK 적분17_곡선과 x축 사이의 넓이.pdf pages=15 size=636813 prefix=[모페스쿨 · 곡선과 x축 사이의 넓이   |   ] deleted=3
+2026-11-13 23:21:54  CONVERT 적분18_두 곡선 사이의 넓이.pdf
+2026-11-13 23:21:54    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\18. 두 곡선 사이의 넓이.docx
+2026-11-13 23:21:55    footer
+2026-11-13 23:21:55    ending
+2026-11-13 23:21:56    fields
+2026-11-13 23:21:56    save docx
+2026-11-13 23:21:57    export pdf
+2026-11-13 23:22:06  OK 적분18_두 곡선 사이의 넓이.pdf pages=15 size=627132 prefix=[모페스쿨 · 두 곡선 사이의 넓이   |   ] deleted=3
+2026-11-13 23:22:06  CONVERT 적분19_접선과 넓이 넓이가 같은 경우.pdf
+2026-11-13 23:22:06    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\19. 접선과 넓이 넓이가 같은 경우.docx
+2026-11-13 23:22:07    footer
+2026-11-13 23:22:07    ending
+2026-11-13 23:22:08    fields
+2026-11-13 23:22:08    save docx
+2026-11-13 23:22:08    export pdf
+2026-11-13 23:22:15  OK 적분19_접선과 넓이 넓이가 같은 경우.pdf pages=15 size=642866 prefix=[모페스쿨 · 접선과 넓이·넓이가 같은 경우   |   ] deleted=3
+2026-11-13 23:22:15  CONVERT 적분20_넓이 활용 [심화].pdf
+2026-11-13 23:22:15    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\20. 넓이 활용 [심화].docx
+2026-11-13 23:22:16    footer
+2026-11-13 23:22:17    ending
+2026-11-13 23:22:17    fields
+2026-11-13 23:22:17    save docx
+2026-11-13 23:22:18    export pdf
+2026-11-13 23:22:25  OK 적분20_넓이 활용 [심화].pdf pages=15 size=672371 prefix=[모페스쿨 · 넓이 활용 [심화]   |   ] deleted=3
+2026-11-13 23:22:25  CONVERT 적분21_속도와 거리.pdf
+2026-11-13 23:22:25    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\21. 속도와 거리.docx
+2026-11-13 23:22:26    footer
+2026-11-13 23:22:27    ending
+2026-11-13 23:22:27    fields
+2026-11-13 23:22:27    save docx
+2026-11-13 23:22:28    export pdf
+2026-11-13 23:22:35  OK 적분21_속도와 거리.pdf pages=14 size=581437 prefix=[모페스쿨 · 속도와 거리   |   ] deleted=3
+2026-11-13 23:22:35  CONVERT 적분22_방향 전환 되돌아옴 속도 그래프 던진 물체.pdf
+2026-11-13 23:22:35    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\22. 방향 전환 되돌아옴 속도 그래프 던진 물체.docx
+2026-11-13 23:22:36    footer
+2026-11-13 23:22:36    ending
+2026-11-13 23:22:37    fields
+2026-11-13 23:22:37    save docx
+2026-11-13 23:22:37    export pdf
+2026-11-13 23:22:43  OK 적분22_방향 전환 되돌아옴 속도 그래프 던진 물체.pdf pages=15 size=543376 prefix=[모페스쿨 · 방향 전환·되돌아옴·속도 그래프·던진 물체   |   ] deleted=3
+2026-11-13 23:22:43  CONVERT 적분23_속도와 거리 [심화].pdf
+2026-11-13 23:22:43    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\23. 속도와 거리 [심화].docx
+2026-11-13 23:22:44    footer
+2026-11-13 23:22:45    ending
+2026-11-13 23:22:46    fields
+2026-11-13 23:22:46    save docx
+2026-11-13 23:22:46    export pdf
+2026-11-13 23:22:52  OK 적분23_속도와 거리 [심화].pdf pages=14 size=535803 prefix=[모페스쿨 · 속도와 거리 [심화]   |   ] deleted=3
+2026-11-13 23:22:52  CONVERT 적분24_적분 종합.pdf
+2026-11-13 23:22:52    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\24. 적분 종합.docx
+2026-11-13 23:22:53    footer
+2026-11-13 23:22:54    ending
+2026-11-13 23:22:55    fields
+2026-11-13 23:22:55    save docx
+2026-11-13 23:22:55    export pdf
+2026-11-13 23:23:02  OK 적분24_적분 종합.pdf pages=14 size=544169 prefix=[모페스쿨 · 적분 종합   |   ] deleted=3
+2026-11-13 23:23:02  CONVERT 적분25_적분 통합 모의 (기본 20문항).pdf
+2026-11-13 23:23:02    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\25. 적분 통합 모의 (기본 20문항).docx
+2026-11-13 23:23:03    footer
+2026-11-13 23:23:04    ending
+2026-11-13 23:23:05    fields
+2026-11-13 23:23:05    save docx
+2026-11-13 23:23:05    export pdf
+2026-11-13 23:23:09  OK 적분25_적분 통합 모의 (기본 20문항).pdf pages=5 size=327671 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:23:09  CONVERT 적분26_적분 통합 모의 [심화 15문항].pdf
+2026-11-13 23:23:09    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\26. 적분 통합 모의 [심화 15문항].docx
+2026-11-13 23:23:10    footer
+2026-11-13 23:23:11    ending
+2026-11-13 23:23:12    fields
+2026-11-13 23:23:12    save docx
+2026-11-13 23:23:12    export pdf
+2026-11-13 23:23:15  OK 적분26_적분 통합 모의 [심화 15문항].pdf pages=5 size=303793 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:23:18  DONE ok=49 fail=0 manifest=C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\manifest.tsv
+2026-11-13 23:30:53  START jobs=1 trial=False
+2026-11-13 23:30:57  Word version=16.0
+2026-11-13 23:30:57  CONVERT 미분01_미분계수의 뜻.pdf
+2026-11-13 23:30:57    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\1. 미분계수의 뜻.docx
+2026-11-13 23:30:59    footer
+2026-11-13 23:31:02    ending
+2026-11-13 23:31:06    fields
+2026-11-13 23:31:06    save docx
+2026-11-13 23:31:06    export pdf
+2026-11-13 23:31:19  OK 미분01_미분계수의 뜻.pdf pages=16 size=1004954 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:31:22  DONE ok=1 fail=0 manifest=C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\manifest.tsv
+2026-11-13 23:32:44  START jobs=5 trial=False
+2026-11-13 23:32:46  Word version=16.0
+2026-11-13 23:32:46  CONVERT 적분01_부정적분의 뜻.pdf
+2026-11-13 23:32:46    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\01. 부정적분의 뜻.docx
+2026-11-13 23:32:49    footer
+2026-11-13 23:32:52    ending
+2026-11-13 23:32:53    fields
+2026-11-13 23:32:53    save docx
+2026-11-13 23:32:54    export pdf
+2026-11-13 23:33:04  OK 적분01_부정적분의 뜻.pdf pages=16 size=653254 prefix=[모페스쿨 · 부정적분의 뜻   |   ] deleted=3
+2026-11-13 23:33:04  CONVERT 적분07_정적분의 뜻.pdf
+2026-11-13 23:33:04    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\07. 정적분의 뜻.docx
+2026-11-13 23:33:05    footer
+2026-11-13 23:33:06    ending
+2026-11-13 23:33:07    fields
+2026-11-13 23:33:07    save docx
+2026-11-13 23:33:07    export pdf
+2026-11-13 23:33:17  OK 적분07_정적분의 뜻.pdf pages=17 size=715811 prefix=[모페스쿨 · 정적분의 뜻   |   ] deleted=3
+2026-11-13 23:33:17  CONVERT 적분09_미적분학의 기본정리.pdf
+2026-11-13 23:33:17    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\09. 미적분학의 기본정리.docx
+2026-11-13 23:33:18    footer
+2026-11-13 23:33:19    ending
+2026-11-13 23:33:20    fields
+2026-11-13 23:33:20    save docx
+2026-11-13 23:33:21    export pdf
+2026-11-13 23:33:28  OK 적분09_미적분학의 기본정리.pdf pages=14 size=523742 prefix=[모페스쿨 · 미적분학의 기본정리   |   ] deleted=3
+2026-11-13 23:33:28  CONVERT 적분25_적분 통합 모의 (기본 20문항).pdf
+2026-11-13 23:33:28    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\25. 적분 통합 모의 (기본 20문항).docx
+2026-11-13 23:33:29    footer
+2026-11-13 23:33:30    ending
+2026-11-13 23:33:31    fields
+2026-11-13 23:33:31    save docx
+2026-11-13 23:33:31    export pdf
+2026-11-13 23:33:35  OK 적분25_적분 통합 모의 (기본 20문항).pdf pages=5 size=328288 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:33:35  CONVERT 적분26_적분 통합 모의 [심화 15문항].pdf
+2026-11-13 23:33:35    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\26. 적분 통합 모의 [심화 15문항].docx
+2026-11-13 23:33:36    footer
+2026-11-13 23:33:37    ending
+2026-11-13 23:33:38    fields
+2026-11-13 23:33:38    save docx
+2026-11-13 23:33:38    export pdf
+2026-11-13 23:33:42  OK 적분26_적분 통합 모의 [심화 15문항].pdf pages=5 size=304363 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:33:45  DONE ok=5 fail=0 manifest=C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\manifest.tsv
+2026-11-13 23:55:59  START jobs=6 trial=False
+2026-11-13 23:56:02  Word version=16.0
+2026-11-13 23:56:02  CONVERT 미분01_미분계수의 뜻.pdf
+2026-11-13 23:56:02    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\1. 미분계수의 뜻.docx
+2026-11-13 23:56:04    footer
+2026-11-13 23:56:06    ending
+2026-11-13 23:56:08    fields
+2026-11-13 23:56:08    save docx
+2026-11-13 23:56:08    export pdf
+2026-11-13 23:56:20  OK 미분01_미분계수의 뜻.pdf pages=16 size=1004954 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:56:20  CONVERT 미분02_도함수.pdf
+2026-11-13 23:56:20    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\2. 도함수.docx
+2026-11-13 23:56:22    footer
+2026-11-13 23:56:22    ending
+2026-11-13 23:56:25    fields
+2026-11-13 23:56:25    save docx
+2026-11-13 23:56:26    export pdf
+2026-11-13 23:56:36  OK 미분02_도함수.pdf pages=10 size=707736 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:56:36  CONVERT 미분03_미분가능과 연속.pdf
+2026-11-13 23:56:36    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\3. 미분가능과 연속.docx
+2026-11-13 23:56:37    footer
+2026-11-13 23:56:38    ending
+2026-11-13 23:56:39    fields
+2026-11-13 23:56:39    save docx
+2026-11-13 23:56:40    export pdf
+2026-11-13 23:56:58  OK 미분03_미분가능과 연속.pdf pages=14 size=843744 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:56:58  CONVERT 미분04_그래프에서 극한·연속·미분가능 판정.pdf
+2026-11-13 23:56:58    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\4. 그래프에서 극한·연속·미분가능 판정.docx
+2026-11-13 23:57:00    footer
+2026-11-13 23:57:01    ending
+2026-11-13 23:57:02    fields
+2026-11-13 23:57:02    save docx
+2026-11-13 23:57:03    export pdf
+2026-11-13 23:57:17  OK 미분04_그래프에서 극한·연속·미분가능 판정.pdf pages=15 size=865245 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:57:17  CONVERT 미분14_그래프와 실근의 개수.pdf
+2026-11-13 23:57:17    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\14. 그래프와 실근의 개수.docx
+2026-11-13 23:57:18    footer
+2026-11-13 23:57:19    ending
+2026-11-13 23:57:21    fields
+2026-11-13 23:57:21    save docx
+2026-11-13 23:57:21    export pdf
+2026-11-13 23:57:37  OK 미분14_그래프와 실근의 개수.pdf pages=12 size=995706 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:57:37  CONVERT 미분15_최대·최소와 방정식·부등식 활용.pdf
+2026-11-13 23:57:37    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\15. 최대·최소와 방정식·부등식 활용.docx
+2026-11-13 23:57:38    footer
+2026-11-13 23:57:39    ending
+2026-11-13 23:57:41    fields
+2026-11-13 23:57:41    save docx
+2026-11-13 23:57:42    export pdf
+2026-11-13 23:57:50  OK 미분15_최대·최소와 방정식·부등식 활용.pdf pages=13 size=855220 prefix=[모페스쿨 · ] deleted=3
+2026-11-13 23:57:53  DONE ok=6 fail=0 manifest=C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\manifest.tsv
+2026-11-14 00:26:21  START jobs=5 trial=False
+2026-11-14 00:26:26  Word version=16.0
+2026-11-14 00:26:26  CONVERT 미분12_삼차함수의 그래프와 계수.pdf
+2026-11-14 00:26:26    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\12. 삼차함수의 그래프와 계수.docx
+2026-11-14 00:26:29    footer
+2026-11-14 00:26:34    ending
+2026-11-14 00:26:38    fields
+2026-11-14 00:26:38    save docx
+2026-11-14 00:26:39    export pdf
+2026-11-14 00:27:12  OK 미분12_삼차함수의 그래프와 계수.pdf pages=37 size=2505428 prefix=[모페스쿨 · ] deleted=3
+2026-11-14 00:27:12  CONVERT 미분13_사차함수의 그래프와 계수.pdf
+2026-11-14 00:27:12    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\미분\13. 사차함수의 그래프와 계수.docx
+2026-11-14 00:27:15    footer
+2026-11-14 00:27:17    ending
+2026-11-14 00:27:19    fields
+2026-11-14 00:27:20    save docx
+2026-11-14 00:27:21    export pdf
+2026-11-14 00:28:20  OK 미분13_사차함수의 그래프와 계수.pdf pages=38 size=2731421 prefix=[모페스쿨 · ] deleted=3
+2026-11-14 00:28:20  CONVERT 적분20_넓이 활용 [심화].pdf
+2026-11-14 00:28:20    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\20. 넓이 활용 [심화].docx
+2026-11-14 00:28:22    footer
+2026-11-14 00:28:23    ending
+2026-11-14 00:28:25    fields
+2026-11-14 00:28:25    save docx
+2026-11-14 00:28:26    export pdf
+2026-11-14 00:28:35  OK 적분20_넓이 활용 [심화].pdf pages=15 size=672378 prefix=[모페스쿨 · 넓이 활용 [심화]   |   ] deleted=3
+2026-11-14 00:28:35  CONVERT 적분25_적분 통합 모의 (기본 20문항).pdf
+2026-11-14 00:28:35    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\25. 적분 통합 모의 (기본 20문항).docx
+2026-11-14 00:28:37    footer
+2026-11-14 00:28:39    ending
+2026-11-14 00:28:40    fields
+2026-11-14 00:28:40    save docx
+2026-11-14 00:28:41    export pdf
+2026-11-14 00:28:49  OK 적분25_적분 통합 모의 (기본 20문항).pdf pages=5 size=328331 prefix=[모페스쿨 · ] deleted=3
+2026-11-14 00:28:49  CONVERT 적분26_적분 통합 모의 [심화 15문항].pdf
+2026-11-14 00:28:49    open C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\_docx\적분\26. 적분 통합 모의 [심화 15문항].docx
+2026-11-14 00:28:51    footer
+2026-11-14 00:28:53    ending
+2026-11-14 00:28:55    fields
+2026-11-14 00:28:55    save docx
+2026-11-14 00:28:55    export pdf
+2026-11-14 00:29:00  OK 적분26_적분 통합 모의 [심화 15문항].pdf pages=5 size=304366 prefix=[모페스쿨 · ] deleted=3
+2026-11-14 00:29:03  DONE ok=5 fail=0 manifest=C:\Users\janghwi\StudioProjects\morpheusmath\docs\pdf_release\20261113\manifest.tsv

@@ -1,0 +1,52 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "지면에서 $20\\,\\mathrm{m/s}$로 던질 때, 최고점에서 운동 에너지가 $0$이 되는 던진 각은? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$30^{\\circ}$",
+    "$45^{\\circ}$",
+    "$60^{\\circ}$",
+    "$0^{\\circ}$(수평)",
+    "연직 위, $90^{\\circ}$"
+  ],
+  "answer": "⑤",
+  "solution": "최고점에서 $E_{k}=0$이려면 수평 속력이 $0$이어야 한다. 그것은 연직 위로만 던진 경우이다. 비스듬히 던지면 최고점에도 운동 에너지가 남는다.",
+  "distractor_reasons": "①이 각에서는 수평 속력이 남아 있다. ②이 각에서는 $E_{k}=E_{p}\\neq 0$이다. ③이 각에서도 수평 속력이 남아 있다. ④수평으로 던지면 최고점이 던진 높이이고, 속력은 처음과 같다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 $20\\,\\mathrm{m/s}$로 던질 때, 최고점에서 운동 에너지가 $0$이 되는 던진 각은? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이 각에서는 수평 속력이 남아 있다.",
+    "이 각에서는 $E_{k}=E_{p}\\neq 0$이다.",
+    "이 각에서도 수평 속력이 남아 있다.",
+    "수평으로 던지면 최고점이 던진 높이이고, 속력은 처음과 같다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20
+    },
+    "params": {
+      "v0": [
+        20
+      ]
+    },
+    "answer_rule": "K_apex=0 only if theta=90"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

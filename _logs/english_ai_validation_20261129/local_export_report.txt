@@ -1,0 +1,3 @@
+고1 g1_2025_10_q21 sentences=6 docx=_logs/english_ai_validation_20261129\g1_2025_10_q21_로컬검증_문제지.docx insertN=2 reorderN=3
+고2 g2_2025_10_q20 sentences=9 docx=_logs/english_ai_validation_20261129\g2_2025_10_q20_로컬검증_문제지.docx insertN=3 reorderN=4
+고3 g3_2025_10_q21 sentences=5 docx=_logs/english_ai_validation_20261129\g3_2025_10_q21_로컬검증_문제지.docx insertN=1 reorderN=2

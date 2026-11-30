@@ -2,30 +2,30 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_teacher_request_badge.dart';
-import 'package:morpheusmath/features/main/presentation/widgets/lobby_wall_plaque_button.dart';
 
-/// 1층 로비 설정 버튼과 같은 패 모양. 설정 왼쪽에 두며 학습 허브를 연다.
-class LobbyStudyHubButton extends ConsumerWidget {
-  const LobbyStudyHubButton({super.key, this.enabled = true});
+/// 1층 로비 성적표 게시판. 그림 위를 누르며, 선생님 요청이 있으면 모서리에 배지를 단다.
+class LobbyReportBoardButton extends ConsumerWidget {
+  const LobbyReportBoardButton({super.key, this.enabled = true});
 
   final bool enabled;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final requestCount = ref.watch(lobbyTeacherRequestCountProvider);
-    final plaque = LobbyWallPlaqueButton(
-      tapKey: const ValueKey('lobby-study-hub-open'),
-      icon: Icons.menu_book_outlined,
-      label: '학습 허브',
+    final hit = HubTapObject(
+      key: const ValueKey('lobby-report-board-open'),
       enabled: enabled,
+      haptic: HubHapticKind.selection,
       onTap: () => context.push(AppRoutes.lobbyStudyHub),
+      child: const SizedBox.expand(),
     );
-    if (requestCount <= 0) return plaque;
+    if (requestCount <= 0) return hit;
     return Stack(
       clipBehavior: Clip.none,
       children: [
-        Positioned.fill(child: plaque),
+        Positioned.fill(child: hit),
         Positioned(
           top: -8,
           right: 0,

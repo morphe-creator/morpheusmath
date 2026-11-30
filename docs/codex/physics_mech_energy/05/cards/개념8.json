@@ -1,0 +1,20 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "로켓은 공기를 밀어야만 가속할 수 있다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "로켓은 기체를 뒤로 밀어 내는 작용에 대한 반작용으로 앞으로 가속한다. 공기가 없는 우주에서도 추진할 수 있다.",
+  "distractor_reasons": "추진에는 바깥 공기가 필요하다고 보았다. 밀어 내는 대상은 로켓이 내보낸 기체이다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "로켓은 공기를 밀어야만 가속할 수 있다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

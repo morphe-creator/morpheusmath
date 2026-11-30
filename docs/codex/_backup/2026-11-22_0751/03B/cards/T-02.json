@@ -1,0 +1,58 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "연직과 이루는 각이 $30^{\\circ}$에서 $60^{\\circ}$로 커질 때, 복원력의 크기는 어떻게 되는가? (질량은 같다.)",
+  "options": [
+    "그대로이다",
+    "$\\dfrac{1}{2}$배가 된다",
+    "$\\sin$값의 비 $1:\\sqrt{3}$으로 커진다",
+    "$\\cos$값의 비로 작아진다",
+    "$0$이 된다"
+  ],
+  "answer": "③",
+  "solution": "복원력은 $mg\\sin\\theta$이다. $\\sin 30^{\\circ}:\\sin 60^{\\circ}=1:\\sqrt{3}$이므로 크기는 그 비로 커진다.",
+  "distractor_reasons": "①복원력은 $mg\\sin\\theta$이므로 각에 따라 변한다. ②각이 커지면 $\\sin\\theta$는 커진다. ④$\\cos$는 실 방향 성분이다. ⑤$60^{\\circ}$에서도 복원력은 $0$이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "연직과 이루는 각이 $30^{\\circ}$에서 $60^{\\circ}$로 커질 때, 복원력의 크기는 어떻게 되는가? (질량은 같다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "복원력은 $mg\\sin\\theta$이므로 각에 따라 변한다.",
+    "각이 커지면 $\\sin\\theta$는 커진다.",
+    "$\\cos$는 실 방향 성분이다.",
+    "$60^{\\circ}$에서도 복원력은 $0$이 아니다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "pair": [
+        30,
+        60
+      ]
+    },
+    "params": {
+      "pair": [
+        [
+          30,
+          60
+        ]
+      ]
+    },
+    "answer_rule": "F_t = mg sinθ, ratio sin30:sin60"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

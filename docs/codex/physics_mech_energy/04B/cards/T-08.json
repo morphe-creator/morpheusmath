@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "같은 원 궤도에서 위성의 질량이 $3$배가 되면, 위성에 작용하는 만유인력의 크기와 궤도 속력은 어떻게 되는가?",
+  "options": [
+    "만유인력은 $3$배가 되고, 속력은 그대로이다",
+    "만유인력과 속력이 모두 $3$배가 된다",
+    "만유인력은 그대로이고, 속력은 $3$배가 된다",
+    "만유인력과 속력이 모두 그대로이다",
+    "만유인력은 $9$배가 되고, 속력은 $\\sqrt{3}$배가 된다"
+  ],
+  "answer": "①",
+  "solution": "$F=G\\dfrac{Mm}{r^{2}}$이므로 $m$이 $3$배가 되면 $F$도 $3$배가 된다. $v=\\sqrt{\\dfrac{GM}{r}}$이므로 속력은 그대로이다.",
+  "distractor_reasons": "②속력은 $m$에 의존하지 않는다. ③만유인력은 $m$에 비례한다. ④만유인력은 $m$에 비례한다. ⑤거리와 행성 질량은 그대로이므로 $F\\propto m$, $v$는 불변이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 원 궤도에서 위성의 질량이 $3$배가 되면, 위성에 작용하는 만유인력의 크기와 궤도 속력은 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속력은 $m$에 의존하지 않는다.",
+    "만유인력은 $m$에 비례한다.",
+    "만유인력은 $m$에 비례한다.",
+    "거리와 행성 질량은 그대로이므로 $F\\propto m$, $v$는 불변이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m_factor": 3
+    },
+    "params": {
+      "m_factor": 3
+    },
+    "answer_rule": "F×3, v same"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

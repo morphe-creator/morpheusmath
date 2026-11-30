@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "중력 질량과 관성 질량에 대한 설명으로 옳은 것은?",
+  "options": [
+    "중력 질량만 있고 관성 질량은 없다",
+    "관성 질량이 클수록 같은 힘에 대해 가속도가 크다",
+    "두 질량이 같기 때문에 모든 물체가 같은 중력 가속도 $g$로 떨어진다",
+    "등가 원리는 두 질량이 서로 다르다는 뜻이다",
+    "무게는 관성 질량에만 비례하고 중력 질량과는 관계없다"
+  ],
+  "answer": "③",
+  "solution": "무게를 정하는 것이 중력 질량, $F_{\\mathrm{net}}=ma$의 가속도를 정하는 것이 관성 질량이다. 두 질량이 같으므로 모든 물체의 중력 가속도가 $g$로 같다.",
+  "distractor_reasons": "①관성 질량은 $F_{\\mathrm{net}}=ma$에서 가속도를 정하는 질량이다. ②관성 질량이 클수록 같은 힘에 대해 가속도가 작다. ④등가 원리는 두 질량이 같다는 것을 원리로 올린 것이다. ⑤무게 $mg$의 $m$은 중력 질량이다. 두 질량이 같아 같은 문자로 적는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "중력 질량과 관성 질량에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "관성 질량은 $F_{\\mathrm{net}}=ma$에서 가속도를 정하는 질량이다.",
+    "관성 질량이 클수록 같은 힘에 대해 가속도가 작다.",
+    "등가 원리는 두 질량이 같다는 것을 원리로 올린 것이다.",
+    "무게 $mg$의 $m$은 중력 질량이다. 두 질량이 같아 같은 문자로 적는다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "masses": true
+    },
+    "params": {
+      "masses": true
+    },
+    "answer_rule": "m_g = m_i so same g"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

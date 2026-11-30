@@ -1,0 +1,73 @@
+{
+  "id": "T-21",
+  "printed_label": "T-21",
+  "goal": "보강 유형",
+  "stem": "그림은 행성을 한 초점으로 하는 타원 궤도를 도는 위성이 같은 시간 동안 행성에 가장 가까운 점 A 부근과 가장 먼 점 C 부근을 지날 때, 위성과 행성을 잇는 선분이 쓸고 지나간 넓이를 각각 $S_{1}$, $S_{2}$로 나타낸 것이다. 행성 중심에서 A까지의 거리는 $r$, C까지의 거리는 $3r$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. $S_{1}=S_{2}$이다.\nㄴ. 같은 시간 동안 위성이 지나간 거리는 A 부근에서가 C 부근에서보다 길다.\nㄷ. A에서 위성의 속력은 C에서의 3배이다.",
+  "options": [
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. 케플러 제2법칙에 따라 같은 시간 동안 쓸고 지나간 넓이는 같다. ㄴ. 행성에 가까운 A 부근에서 더 빨리 움직이므로 같은 시간 동안 더 긴 거리를 지난다. ㄷ. A와 C에서 속도는 행성을 잇는 선분에 수직이므로, 짧은 시간 $\\Delta t$ 동안 쓸고 지나간 넓이는 $\\dfrac{1}{2}rv_{\\mathrm{A}}\\Delta t=\\dfrac{1}{2}(3r)v_{\\mathrm{C}}\\Delta t$이고 $v_{\\mathrm{A}}=3v_{\\mathrm{C}}$이다. ($v_{\\mathrm{A}}$, $v_{\\mathrm{C}}$: A, C에서의 속력)",
+  "distractor_reasons": "②ㄷ도 옳다. A와 C에서 속도는 행성을 잇는 선분에 수직이므로, 짧은 시간 $\\Delta t$ 동안 쓸고 지나간 넓이는 $\\dfrac{1}{2}rv_{\\mathrm{A}}\\Delta t=\\dfrac{1}{2}(3r)v_{\\mathrm{C}}\\Delta t$이고 $v_{\\mathrm{A}}=3v_{\\mathrm{C}}$이다. ($v_{\\mathrm{A}}$, $v_{\\mathrm{C}}$: A, C에서의 속력) ③ㄴ도 옳다. 행성에 가까운 A 부근에서 더 빨리 움직이므로 같은 시간 동안 더 긴 거리를 지난다. ④ㄱ도 옳다. 케플러 제2법칙에 따라 같은 시간 동안 쓸고 지나간 넓이는 같다. ⑤ㄴ도 옳다. 행성에 가까운 A 부근에서 더 빨리 움직이므로 같은 시간 동안 더 긴 거리를 지난다. ㄷ도 옳다. A와 C에서 속도는 행성을 잇는 선분에 수직이므로, 짧은 시간 $\\Delta t$ 동안 쓸고 지나간 넓이는 $\\dfrac{1}{2}rv_{\\mathrm{A}}\\Delta t=\\dfrac{1}{2}(3r)v_{\\mathrm{C}}\\Delta t$이고 $v_{\\mathrm{A}}=3v_{\\mathrm{C}}$이다. ($v_{\\mathrm{A}}$, $v_{\\mathrm{C}}$: A, C에서의 속력)",
+  "kind": "선택",
+  "resource_id": "P-T21",
+  "function_domain": "",
+  "given_conditions": "그림은 행성을 한 초점으로 하는 타원 궤도를 도는 위성이 같은 시간 동안 행성에 가장 가까운 점 A 부근과 가장 먼 점 C 부근을 지날 때, 위성과 행성을 잇는 선분이 쓸고 지나간 넓이를 각각 $S_{1}$, $S_{2}$로 나타낸 것이다. 행성 중심에서 A까지의 거리는 $r$, C까지의 거리는 $3r$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. $S_{1}=S_{2}$이다.\\nㄴ. 같은 시간 동안 위성이 지나간 거리는 A 부근에서가 C 부근에서보다 길다.\\nㄷ. A에서 위성의 속력은 C에서의 3배이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. A와 C에서 속도는 행성을 잇는 선분에 수직이므로, 짧은 시간 $\\Delta t$ 동안 쓸고 지나간 넓이는 $\\dfrac{1}{2}rv_{\\mathrm{A}}\\Delta t=\\dfrac{1}{2}(3r)v_{\\mathrm{C}}\\Delta t$이고 $v_{\\mathrm{A}}=3v_{\\mathrm{C}}$이다. ($v_{\\mathrm{A}}$, $v_{\\mathrm{C}}$: A, C에서의 속력)",
+    "ㄴ도 옳다. 행성에 가까운 A 부근에서 더 빨리 움직이므로 같은 시간 동안 더 긴 거리를 지난다.",
+    "ㄱ도 옳다. 케플러 제2법칙에 따라 같은 시간 동안 쓸고 지나간 넓이는 같다.",
+    "ㄴ도 옳다. 행성에 가까운 A 부근에서 더 빨리 움직이므로 같은 시간 동안 더 긴 거리를 지난다. ㄷ도 옳다. A와 C에서 속도는 행성을 잇는 선분에 수직이므로, 짧은 시간 $\\Delta t$ 동안 쓸고 지나간 넓이는 $\\dfrac{1}{2}rv_{\\mathrm{A}}\\Delta t=\\dfrac{1}{2}(3r)v_{\\mathrm{C}}\\Delta t$이고 $v_{\\mathrm{A}}=3v_{\\mathrm{C}}$이다. ($v_{\\mathrm{A}}$, $v_{\\mathrm{C}}$: A, C에서의 속력)"
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "rA": "r",
+      "rC": "3r"
+    },
+    "params": {
+      "rA": 1,
+      "rC": 3
+    },
+    "answer_rule": "면적 속도 일정"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T21.png",
+      "alt_text": "면적 속도 그림",
+      "caption": "타원 궤도의 한 초점에 행성. 가장 가까운 점 A 부근과 가장 먼 점 C 부근에서 같은 시간 동안 쓸고 지나간 넓이 S₁, S₂(A 쪽은 짧고 넓은 부채꼴, C 쪽은 길고 좁은 부채꼴).",
+      "sha256": "d388fe776bb1ccb6b3ca5ebe926b0bf22177c246895c47c901cb0a425b6ab6ae",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T21.png",
+      "description": "타원 궤도의 한 초점에 행성. 가장 가까운 점 A 부근과 가장 먼 점 C 부근에서 같은 시간 동안 쓸고 지나간 넓이 S₁, S₂(A 쪽은 짧고 넓은 부채꼴, C 쪽은 길고 좁은 부채꼴).",
+      "given_conditions": "면적 속도 그림",
+      "construction_only": {},
+      "sha256": "d388fe776bb1ccb6b3ca5ebe926b0bf22177c246895c47c901cb0a425b6ab6ae",
+      "question_refs": [
+        "T-21"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

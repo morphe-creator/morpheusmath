@@ -64,11 +64,18 @@ void main() {
             'H-DER-18',
             'H-DER-04',
             'H-DER-05',
+            'H-DER-06',
             'H-DER-07',
             'H-DER-08',
             'H-DER-09',
             'H-DER-10',
             'H-DER-16',
+            'H-DER-11',
+            'H-DER-12',
+            'H-DER-13',
+            'H-DER-14',
+            'H-DER-15',
+            'H-DER-19',
           }.contains(id)) {
             expect(
               TheoryChatPage.looksLike(p) || TheoryMcPage.looksLike(p),
@@ -81,7 +88,7 @@ void main() {
         }
       }
 
-      for (final id in const ['H-DER-22', 'H-DER-23', 'H-DER-16']) {
+      for (final id in const ['H-DER-22', 'H-DER-23', 'H-DER-16', 'H-DER-11', 'H-DER-12', 'H-DER-13', 'H-DER-14', 'H-DER-15']) {
         expect(HighCalculusDerivativeTheoryPages.hasTheory(id), isTrue);
         final pages = HighCalculusDerivativeTheoryPages.pagesFor(id);
         expect(pages.length, greaterThanOrEqualTo(4));
@@ -296,6 +303,9 @@ void main() {
       ];
       for (final id in ids) {
         if (IntegralTheoryP1.handles(id)) continue;
+        // 신판 21단원 몫의 미분법 Word에는 그래프 자료가 없고,
+        // 공식 유도·정의역·약분 범위만 다룬다.
+        if (id == 'H-DER-06') continue;
         final pages = pagesOf(id);
         expect(pages.any((p) => p.contains('__DIAGRAM:')), isTrue, reason: id);
       }
@@ -325,11 +335,16 @@ void main() {
       final motion = HighCalculusDerivativeTheoryPages.pagesFor(
         'H-DER-12',
       ).join('\n');
-      expect(motion, contains('__DIAGRAM:calc_motion__'));
-      expect(
-        CalculusTheoryDiagrams.extrasFor('__DIAGRAM:calc_motion__'),
-        isNotNull,
-      );
+      for (final marker in const [
+        'der16_motion_quantities',
+        'der16_direction_change',
+        'der16_speed_acceleration',
+        'der16_displacement_distance',
+      ]) {
+        final token = '__DIAGRAM:${marker}__';
+        expect(motion, contains(token));
+        expect(CalculusTheoryDiagrams.extrasFor(token), isNotNull);
+      }
     });
 
     test('미적분 개념정리: lim (x→ 괄호 표기 없이 lim_{} 사용', () {

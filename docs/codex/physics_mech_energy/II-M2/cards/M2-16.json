@@ -1,0 +1,45 @@
+{
+  "id": "M2-16",
+  "printed_label": "16",
+  "goal": "열효율 주장 판단",
+  "stem": "$500\\,\\mathrm{K}$와 $300\\,\\mathrm{K}$의 열원 사이에서 작동한다고 주장하는 열기관의 열효율이 $0.5$이다. 이 주장을 열역학 제2법칙으로 판단한 것으로 옳은 것은?",
+  "options": [
+    "최대 열효율 $0.4$보다 크므로 제2법칙에 어긋나지 않는다",
+    "최대 열효율 $0.4$보다 크므로 제2법칙에 어긋난다",
+    "최대 열효율 $0.4$보다 작으므로 제2법칙에 어긋난다",
+    "열효율이 1보다 작으므로 언제나 제2법칙에 어긋나지 않는다",
+    "저온 열원이 있으므로 언제나 제2법칙에 어긋난다"
+  ],
+  "answer": "②",
+  "solution": "최대 열효율은 $1-\\dfrac{300}{500}=0.4$이다.",
+  "distractor_reasons": "①최대 열효율을 넘을 수 없다. ③최대 열효율보다 작으면 제2법칙에 어긋나지 않는다. ④1보다 작아도 최대 열효율을 넘을 수 없다. ⑤저온 열원은 열기관에 필요하다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$500\\,\\mathrm{K}$와 $300\\,\\mathrm{K}$의 열원 사이에서 작동한다고 주장하는 열기관의 열효율이 $0.5$이다. 이 주장을 열역학 제2법칙으로 판단한 것으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최대 열효율을 넘을 수 없다.",
+    "최대 열효율보다 작으면 제2법칙에 어긋나지 않는다.",
+    "1보다 작아도 최대 열효율을 넘을 수 없다.",
+    "저온 열원은 열기관에 필요하다."
+  ],
+  "_fresh": true,
+  "units": [
+    "10"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

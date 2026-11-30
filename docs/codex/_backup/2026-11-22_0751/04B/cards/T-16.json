@@ -1,0 +1,50 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위 두 원 궤도에서 만유인력의 크기 비가 $16:1$이고 위성 질량이 같을 때, 궤도 반지름 비는?",
+  "options": [
+    "$16:1$",
+    "$1:4$",
+    "$1:16$",
+    "$4:1$",
+    "$1:2$"
+  ],
+  "answer": "②",
+  "solution": "$F\\propto 1/r^{2}$이므로 $r$ 비는 $1/\\sqrt{16}:1/\\sqrt{1}$의 역, 곧 $\\dfrac{1}{4}:1=1:4$이다.",
+  "distractor_reasons": "①힘의 비를 반지름 비로 적었다. ③$F\\propto 1/r$로 보았다. ④비를 거꾸로 적었다. 힘이 큰 쪽이 반지름이 작다. ⑤제곱근만 취하고 비를 거꾸로 적지 않았다. $r\\propto 1/\\sqrt{F}$이므로 $1:4$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위 두 원 궤도에서 만유인력의 크기 비가 $16:1$이고 위성 질량이 같을 때, 궤도 반지름 비는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "힘의 비를 반지름 비로 적었다.",
+    "$F\\propto 1/r$로 보았다.",
+    "비를 거꾸로 적었다. 힘이 큰 쪽이 반지름이 작다.",
+    "제곱근만 취하고 비를 거꾸로 적지 않았다. $r\\propto 1/\\sqrt{F}$이므로 $1:4$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F_ratio": "16:1"
+    },
+    "params": {
+      "F_ratio": "16:1"
+    },
+    "answer_rule": "r ratio = 1:4"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

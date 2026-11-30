@@ -1,0 +1,86 @@
+======== INT2-01 ========
+--- 1.   body=0c  hayo=0 hada=0
+BODY: 
+--- 2.   body=0c  hayo=0 hada=0
+BODY: 
+--- 3.   body=0c  hayo=0 hada=0
+BODY: 
+--- 4.   body=0c  hayo=0 hada=0
+BODY: 
+--- 5.   body=0c  hayo=0 hada=0
+BODY: 
+--- 6.   body=0c  hayo=0 hada=0
+BODY: 
+--- 7.   body=0c  hayo=0 hada=0
+BODY: 
+COUNT 7
+======== INT2-03 ========
+--- 1.   body=0c  hayo=0 hada=0
+BODY: 
+--- 2.   body=0c  hayo=0 hada=0
+BODY: 
+--- 3.   body=0c  hayo=0 hada=0
+BODY: 
+--- 4.   body=0c  hayo=0 hada=0
+BODY: 
+--- 5.   body=0c  hayo=0 hada=0
+BODY: 
+--- 6.   body=0c  hayo=0 hada=0
+BODY: 
+--- 7.   body=0c  hayo=0 hada=0
+BODY: 
+--- 8.   body=0c  hayo=0 hada=0
+BODY: 
+--- 9.   body=0c  hayo=0 hada=0
+BODY: 
+COUNT 9
+======== INT2-07 ========
+--- 1. INTRO. 모두 똑같이 나누면 언제나 공정할까?  body=0c  hayo=0 hada=0
+BODY: 
+--- 2. 한눈에 보기  body=0c  hayo=0 hada=0
+BODY: 
+--- 3. PART 1. 사회 정의는 무엇을 묻는가?  body=0c  hayo=0 hada=0
+BODY: 
+--- 4. PART 2. 분배 기준은 무엇이 있을까?  body=0c  hayo=0 hada=0
+BODY: 
+--- 5. PART 3. 정의를 보는 두 관점  body=0c  hayo=0 hada=0
+BODY: 
+--- 6. PART 4. 형식적 평등과 실질적 평등  body=0c  hayo=0 hada=0
+BODY: 
+--- 7. PART 5. 불평등은 어떤 모습으로 나타날까?  body=0c  hayo=0 hada=0
+BODY: 
+--- 8. PART 6. 불평등은 왜 생길까?  body=0c  hayo=0 hada=0
+BODY: 
+--- 9. PART 7. 불평등을 완화하는 방법  body=0c  hayo=0 hada=0
+BODY: 
+--- 10. PART 8. 자료에서 공정성을 판단하는 순서  body=0c  hayo=0 hada=0
+BODY: 
+--- 11.   body=0c  hayo=0 hada=0
+BODY: 
+COUNT 11
+======== INT2-08 ========
+--- 1. INTRO. ‘공짜’라고 정말 비용이 없는 걸까?  body=0c  hayo=0 hada=0
+BODY: 
+--- 2. 한눈에 보기  body=0c  hayo=0 hada=0
+BODY: 
+--- 3. PART 1. 희소성 때문에 선택이 생긴다  body=0c  hayo=0 hada=0
+BODY: 
+--- 4. PART 2. 편익과 기회비용  body=0c  hayo=0 hada=0
+BODY: 
+--- 5. PART 3. 매몰비용은 왜 현재 선택에서 빼야 할까?  body=0c  hayo=0 hada=0
+BODY: 
+--- 6. PART 4. 합리적 선택은 가장 싼 것이 아니다  body=0c  hayo=0 hada=0
+BODY: 
+--- 7. PART 5. 선택 당시 정보와 나중 결과를 구분한다  body=0c  hayo=0 hada=0
+BODY: 
+--- 8. PART 6. 경제 주체는 같은 사건을 다르게 본다  body=0c  hayo=0 hada=0
+BODY: 
+--- 9. PART 7. 가격표 밖의 비용과 편익  body=0c  hayo=0 hada=0
+BODY: 
+--- 10. PART 8. 정부 개입을 볼 때도 조건을 읽는다  body=0c  hayo=0 hada=0
+BODY: 
+--- 11. PART 9. 자료 문제를 읽는 순서  body=0c  hayo=0 hada=0
+BODY: 
+--- 12.   body=0c  hayo=0 hada=0
+BODY: 
+COUNT 12

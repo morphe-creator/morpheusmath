@@ -1,0 +1,50 @@
+{
+  "id": "T-18",
+  "printed_label": "T-18",
+  "goal": "보강 유형",
+  "stem": "민서는 「마찰이 없는 빗면에서 물체의 가속도는 항상 $g$이다.」라고 적었다. 바르게 고친 것은? (단, 기울기를 $\\theta$, 중력가속도를 $g$라 한다.)",
+  "options": [
+    "빗면을 따르는 가속도의 크기는 $g\\sin\\theta$이다",
+    "민서의 말이 맞다.",
+    "가속도의 크기는 $g\\cos\\theta$이다.",
+    "가속도의 크기는 $g\\tan\\theta$이다.",
+    "질량이 $m$이면 가속도는 $mg\\sin\\theta$이다."
+  ],
+  "answer": "①",
+  "solution": "중력은 연직 아래이고, 빗면 방향 성분이 $mg\\sin\\theta$이다. 질량 $m$으로 나누면 $a=g\\sin\\theta$이다. $\\theta=90^{\\circ}$(자유 낙하)일 때만 $a=g$가 된다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "민서는 「마찰이 없는 빗면에서 물체의 가속도는 항상 $g$이다.」라고 적었다. 바르게 고친 것은? (단, 기울기를 $\\theta$, 중력가속도를 $g$라 한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "연직 낙하와 혼동했다.",
+    "수직항력 쪽 성분을 가속도에 썼다.",
+    "수직 성분과 수평 성분의 비를 가속도로 보았다.",
+    "알짜힘을 가속도로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "theta_symbol": "θ"
+    },
+    "params": {
+      "theta": {
+        "values": [
+          30,
+          45,
+          60
+        ]
+      }
+    },
+    "answer_rule": "a=g sinθ"
+  },
+  "resource": null,
+  "app_import_or_render_verified": false
+}

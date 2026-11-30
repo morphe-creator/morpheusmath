@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "초음파 혈류 측정기로 혈관에 초음파를 보냈더니, 혈액에서 반사되어 돌아온 초음파의 진동수가 보낸 초음파보다 작았다. 이 결과로 알 수 있는 것은?",
+  "options": [
+    "혈액이 측정기를 향해 흐른다",
+    "혈액이 측정기에서 멀어지는 방향으로 흐른다",
+    "혈액이 흐르지 않는다",
+    "초음파의 속력이 빨라졌다",
+    "혈관이 막혀 반사가 없다"
+  ],
+  "answer": "②",
+  "solution": "반사파의 진동수가 작아졌으므로 반사체(혈액)가 측정기에서 멀어지고 있다.",
+  "distractor_reasons": "①다가오면 진동수가 커진다. ③정지하면 진동수가 같다. ④속력이 아니라 진동수 변화이다. ⑤반사파가 돌아왔다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "초음파 혈류 측정기로 혈관에 초음파를 보냈더니, 혈액에서 반사되어 돌아온 초음파의 진동수가 보낸 초음파보다 작았다. 이 결과로 알 수 있는 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "다가오면 진동수가 커진다.",
+    "정지하면 진동수가 같다.",
+    "속력이 아니라 진동수 변화이다.",
+    "반사파가 돌아왔다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "shift": "down"
+    },
+    "params": {
+      "shift": "down"
+    },
+    "answer_rule": "receding"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

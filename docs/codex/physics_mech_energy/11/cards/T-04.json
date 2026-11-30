@@ -1,0 +1,52 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "T-03의 상황에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. B의 엔트로피는 증가한다.\nㄴ. 열이 이동하는 동안 전체 엔트로피는 증가한다.\nㄷ. 같은 양의 열이 B에서 A로 저절로 이동해도 전체 엔트로피는 증가한다.",
+  "options": [
+    "ㄱ",
+    "ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ"
+  ],
+  "answer": "⑤",
+  "solution": "ㄱ. 열을 흡수하므로 증가한다. ㄴ. 전체 $+2\\,\\mathrm{J/K}$이다. ㄷ. 거꾸로 이동하면 전체가 $-2\\,\\mathrm{J/K}$가 되므로 저절로 일어나지 않는다.",
+  "distractor_reasons": "①ㄴ도 옳다. ②거꾸로 이동하면 전체 엔트로피가 감소하므로 저절로 일어나지 않는다. ③ㄷ은 옳지 않다. ④ㄷ은 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "T-03의 상황에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. B의 엔트로피는 증가한다.\nㄴ. 열이 이동하는 동안 전체 엔트로피는 증가한다.\nㄷ. 같은 양의 열이 B에서 A로 저절로 이동해도 전체 엔트로피는 증가한다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다.",
+    "거꾸로 이동하면 전체 엔트로피가 감소하므로 저절로 일어나지 않는다.",
+    "ㄷ은 옳지 않다.",
+    "ㄷ은 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "TH": 400,
+      "TL": 200
+    },
+    "params": {
+      "TH": 400,
+      "TL": 200
+    },
+    "answer_rule": "2nd law"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,59 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 수평면의 A($4\\,\\mathrm{kg}$)와 연직으로 매달린 B($4\\,\\mathrm{kg}$)가 가벼운 실로 연결되어 있다. 실의 장력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$40\\,\\mathrm{N}$",
+    "$20\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$80\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$"
+  ],
+  "answer": "②",
+  "solution": "$a=\\dfrac{4g}{8}=5\\,\\mathrm{m\\,s^{-2}}$이다. A에 대해 $F_{\\text{장력}}=4a=20\\,\\mathrm{N}$, B에 대해 $4g-F_{\\text{장력}}=4a$에서도 $F_{\\text{장력}}=20\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①장력을 B의 무게와 같다고 보았다. ③가속도만 적었다. ④두 무게를 더했다. ⑤가속도를 힘으로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 수평면의 A($4\\,\\mathrm{kg}$)와 연직으로 매달린 B($4\\,\\mathrm{kg}$)가 가벼운 실로 연결되어 있다. 실의 장력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "장력을 B의 무게와 같다고 보았다.",
+    "가속도만 적었다.",
+    "두 무게를 더했다.",
+    "가속도를 힘으로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "mA": 4,
+      "mB": 4
+    },
+    "params": {
+      "mA": [
+        2,
+        4
+      ],
+      "mB": [
+        2,
+        4
+      ],
+      "constraint": "F_{\\text{장력}}= mA * mB g/(mA+mB) 깨끗한 수"
+    },
+    "answer_rule": "F_{\\text{장력}} = mA mB g / (mA+mB)"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

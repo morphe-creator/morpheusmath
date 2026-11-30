@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "같은 항성을 도는 두 행성 A, B의 주기 비가 $1:8$일 때, 긴반지름 비 $a_{\\mathrm{A}}:a_{\\mathrm{B}}$는?",
+  "options": [
+    "$1:8$",
+    "$1:2$",
+    "$1:16$",
+    "$1:64$",
+    "$1:4$"
+  ],
+  "answer": "⑤",
+  "solution": "$a^{3}\\propto T^{2}$이므로 $\\dfrac{a_{\\mathrm{B}}}{a_{\\mathrm{A}}}=\\left(\\dfrac{T_{\\mathrm{B}}}{T_{\\mathrm{A}}}\\right)^{2/3}=8^{2/3}=4$이다.",
+  "distractor_reasons": "①$a\\propto T$로 보았다. ②제곱근만 취하였다. ③$T^{2}$을 $a$로 보았다. ④$T^{3}$에 비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 항성을 도는 두 행성 A, B의 주기 비가 $1:8$일 때, 긴반지름 비 $a_{\\mathrm{A}}:a_{\\mathrm{B}}$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$a\\propto T$로 보았다.",
+    "제곱근만 취하였다.",
+    "$T^{2}$을 $a$로 보았다.",
+    "$T^{3}$에 비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

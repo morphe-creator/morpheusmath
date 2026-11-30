@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "두 파동이 만나는 곳에서 매질의 변위는 각 파동의 변위를 더한 것과 같다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "이것을 중첩 원리라고 한다. 만난 뒤 두 파동은 서로 영향을 받지 않고 원래 모양대로 진행한다.",
+  "distractor_reasons": "두 파동이 만나면 한쪽이 사라진다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "두 파동이 만나는 곳에서 매질의 변위는 각 파동의 변위를 더한 것과 같다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

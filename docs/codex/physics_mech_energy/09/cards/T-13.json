@@ -1,0 +1,69 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체의 상태가 A → B → C → A로 변할 때 압력과 부피의 관계를 나타낸 것이다. A는 압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $2\\times 10^{-3}\\,\\mathrm{m^{3}}$이고, A → B는 부피가 일정한 과정으로 B의 압력은 $3\\times 10^{5}\\,\\mathrm{Pa}$이다. B → C는 등온 과정으로 C의 압력은 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피는 $6\\times 10^{-3}\\,\\mathrm{m^{3}}$이고, C → A는 압력이 일정한 과정이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. A → B 과정에서 기체는 열을 흡수한다.\nㄴ. B → C 과정에서 기체가 흡수한 열은 기체가 외부에 한 일과 같다.\nㄷ. C → A 과정에서 기체의 내부 에너지는 증가한다.",
+  "options": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "④",
+  "solution": "ㄱ. A → B는 $W=0$이고 $PV$가 $200\\,\\mathrm{J}$에서 $600\\,\\mathrm{J}$로 커져 온도가 오르므로 $\\Delta U>0$, $Q=\\Delta U+W>0$이다. ㄴ. B → C는 등온이므로 $\\Delta U=0$, $Q=W$이다. ㄷ. C → A는 $PV$가 $600\\,\\mathrm{J}$에서 $200\\,\\mathrm{J}$로 줄어 온도가 내려가므로 내부 에너지가 감소한다. 이때 외부가 기체에 한 일은 $1\\times 10^{5}\\times 4\\times 10^{-3}=400\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①ㄴ도 옳다. 등온 과정은 $\\Delta U=0$이므로 $Q=W$이다. ②ㄱ도 옳다. 부피가 일정한 채 압력이 커지면 온도가 올라 열을 흡수한다. ③ㄷ은 옳지 않다. C → A에서 $PV$가 줄어 온도가 내려간다. ⑤ㄷ은 옳지 않다. 압력이 일정한 채 부피가 줄면 온도가 내려간다.",
+  "kind": "선택",
+  "resource_id": "P-T13",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체의 상태가 A → B → C → A로 변할 때 압력과 부피의 관계를 나타낸 것이다. A는 압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $2\\times 10^{-3}\\,\\mathrm{m^{3}}$이고, A → B는 부피가 일정한 과정으로 B의 압력은 $3\\times 10^{5}\\,\\mathrm{Pa}$이다. B → C는 등온 과정으로 C의 압력은 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피는 $6\\times 10^{-3}\\,\\mathrm{m^{3}}$이고, C → A는 압력이 일정한 과정이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. A → B 과정에서 기체는 열을 흡수한다.\\nㄴ. B → C 과정에서 기체가 흡수한 열은 기체가 외부에 한 일과 같다.\\nㄷ. C → A 과정에서 기체의 내부 에너지는 증가한다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 등온 과정은 $\\Delta U=0$이므로 $Q=W$이다.",
+    "ㄱ도 옳다. 부피가 일정한 채 압력이 커지면 온도가 올라 열을 흡수한다.",
+    "ㄷ은 옳지 않다. C → A에서 $PV$가 줄어 온도가 내려간다.",
+    "ㄷ은 옳지 않다. 압력이 일정한 채 부피가 줄면 온도가 내려간다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "cycle": "V-iso-P"
+    },
+    "params": {
+      "cycle": "V-iso-P"
+    },
+    "answer_rule": "process signs"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T13.png",
+      "alt_text": "A → B → C → A 순환",
+      "caption": "A(압력 1×10⁵ Pa, 부피 2×10⁻³ m³) → B(3×10⁵ Pa, 2×10⁻³ m³) 부피 일정 → C(1×10⁵ Pa, 6×10⁻³ m³) 등온 → A 압력 일정.",
+      "sha256": "42deaac072cf033aac42f637922e2b4c6db70fe5de9ba890b6bb58ef2abb75bb",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "A(압력 1×10⁵ Pa, 부피 2×10⁻³ m³) → B(3×10⁵ Pa, 2×10⁻³ m³) 부피 일정 → C(1×10⁵ Pa, 6×10⁻³ m³) 등온 → A 압력 일정.",
+      "given_conditions": "A → B → C → A 순환",
+      "construction_only": {},
+      "sha256": "42deaac072cf033aac42f637922e2b4c6db70fe5de9ba890b6bb58ef2abb75bb",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

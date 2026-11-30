@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "열기관이 $800\\,\\mathrm{J}$의 열을 흡수하고 $600\\,\\mathrm{J}$의 열을 방출한다. 열효율은?",
+  "options": [
+    "$0.75$",
+    "$0.25$",
+    "$0.33$",
+    "$1.33$",
+    "$0.5$"
+  ],
+  "answer": "②",
+  "solution": "$e=1-\\dfrac{Q_{\\text{방출}}}{Q_{\\text{흡수}}}=1-\\dfrac{600}{800}=0.25$이다.",
+  "distractor_reasons": "①방출한 열의 비율을 구하였다. ③일을 방출한 열로 나누었다. ④흡수한 열을 방출한 열로 나누었다. ⑤일을 잘못 구하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열기관이 $800\\,\\mathrm{J}$의 열을 흡수하고 $600\\,\\mathrm{J}$의 열을 방출한다. 열효율은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방출한 열의 비율을 구하였다.",
+    "일을 방출한 열로 나누었다.",
+    "흡수한 열을 방출한 열로 나누었다.",
+    "일을 잘못 구하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

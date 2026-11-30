@@ -1,0 +1,18 @@
+[2026-11-29 15:20 KST] 배수 판정법 — 별도 트리가 아니라 본편 옆 보충학습
+
+백업: _backup\divisibility_20261129\
+원고 동기화: dart run tool/sync_elem_concepts.dart — g5-factor 본편 14장+보충 4장, m1-prime 본편 19장+보충 2장
+analyze(변경 Dart만): 0 error (info 4, 동작 무관)
+flutter test: elem_divisibility_test, elementary_concept_markdown_test, elementary_grade5_course_test, middle1_course_test, middle1_screens_test — 42 passed
+커밋/flutter run/install 안 함. ColorBurst 미수정. 진도 키·트리 ID 유지(새 트리 없음).
+
+화면: 초5-약배-01은 본편 Step 5(배수는 반대 방향)부터 하단 「이전」과 Step 칩 사이에 「보충학습」 단추가 나타난다. 누르면 맨 위에 보충학습 띠, 왼쪽 칠판·오른쪽 호롱 대화, 칩은 보충 1~4, 제목 오른쪽은 「보충 n / 4」. 「본편으로」로 본편 Step에 돌아온다. 중1-소인-01은 본편 Step 6부터 같은 단추(보충 2장).
+
+초5 원고(g5-factor, 초5-약배-01) 보충 4쪽: 2·5·10(끝자리), 4(끝 두 자리, 오개념「끝자리 4」), 3·9(자리 합, 이유 10=9+1, 오개념「자리 합 6 → 6의 배수?」), 6·8·25와 52□4.
+중1 원고(m1-prime, 중1-소인-01) 보충 2쪽: 판정법 복습+5□2가 9의 배수, 12=3×4와 3□6.
+
+연습은 기존 트리에만 추가: 초5-약배-01 홀수 문항, 중1-소인-01의 i%5가 3·4, 중1-소인-응용 mix 홀수. 답은 실제 나눗셈으로 검증.
+
+표본: 52□4 → 가장 작은 수 1 (5214÷3=1738). 5□2 → 2 (522÷9=58). 3□6 → 3 (336÷12=28). 375는 5의 배수. 1314는 4의 배수 아님(끝 두 자리 14). 126은 9의 배수(1+2+6=9).
+
+새 페이지 형식: supplement = 보충학습 (붙임: N).

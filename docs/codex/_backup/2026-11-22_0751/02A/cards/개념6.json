@@ -1,0 +1,40 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 떨어질 때, 수평 도달 거리는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$40\\,\\mathrm{m}$",
+    "$20\\,\\mathrm{m}$",
+    "$20\\sqrt{3}\\,\\mathrm{m}$",
+    "$10\\sqrt{3}\\,\\mathrm{m}$",
+    "$40\\sqrt{3}\\,\\mathrm{m}$"
+  ],
+  "answer": "③",
+  "solution": "$v_{0x}=20\\cos 30^{\\circ}=10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$, 체공 시간 $2\\,\\mathrm{s}$이므로 $R=v_{0x}t=20\\sqrt{3}\\,\\mathrm{m}$이다. 공식 $R=\\dfrac{v_{0}^{2}\\sin 2\\theta}{g}=\\dfrac{400\\sin 60^{\\circ}}{10}=20\\sqrt{3}\\,\\mathrm{m}$와 같다.",
+  "distractor_reasons": "①$45^{\\circ}$의 사거리를 구했다. ②수평 속력을 $10\\,\\mathrm{m\\,s^{-1}}$로 보았다. ④최고점까지 시간만 곱했다. ⑤체공 시간을 $4\\,\\mathrm{s}$로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 떨어질 때, 수평 도달 거리는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$45^{\\circ}$의 사거리를 구했다.",
+    "수평 속력을 $10\\,\\mathrm{m\\,s^{-1}}$로 보았다.",
+    "최고점까지 시간만 곱했다.",
+    "체공 시간을 $4\\,\\mathrm{s}$로 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

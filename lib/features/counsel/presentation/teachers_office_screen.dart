@@ -5,7 +5,13 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/constants/app_launch_config.dart';
+import 'package:morpheusmath/core/services/display_name_helper.dart';
+import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:morpheusmath/features/counsel/data/developer_message_repository.dart';
+import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/core/layout/app_portrait_lock.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
@@ -102,22 +108,51 @@ class TeachersOfficeScreen extends ConsumerWidget {
                   left: content.width * 0.018,
                   bottom: content.height * 0.03,
                 ),
-                child: FilledButton.icon(
-                  onPressed: () => _openDeveloperMessage(context),
-                  style: FilledButton.styleFrom(
-                    backgroundColor: const Color(0xCC3A2A18),
-                    foregroundColor: const Color(0xFFFFE7B3),
-                    side: const BorderSide(color: Color(0xFFD4A574)),
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 14,
-                      vertical: 10,
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (AdminConfig.isAdminEmail(
+                      ref.watch(googleAccountProvider)?.email,
+                    )) ...[
+                      FilledButton.icon(
+                        onPressed: () =>
+                            context.push(AppRoutes.adminDeveloperInbox),
+                        style: FilledButton.styleFrom(
+                          backgroundColor: const Color(0xCC3A2A18),
+                          foregroundColor: const Color(0xFFFFE7B3),
+                          side: const BorderSide(color: Color(0xFFD4A574)),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 14,
+                            vertical: 10,
+                          ),
+                        ),
+                        icon: const Icon(Icons.inbox_rounded, size: 20),
+                        label: const Text(
+                          '받은 쪽지함',
+                          style: TextStyle(fontWeight: FontWeight.w800),
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                    ],
+                    FilledButton.icon(
+                      onPressed: () => _openDeveloperMessage(context, ref),
+                      style: FilledButton.styleFrom(
+                        backgroundColor: const Color(0xCC3A2A18),
+                        foregroundColor: const Color(0xFFFFE7B3),
+                        side: const BorderSide(color: Color(0xFFD4A574)),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 14,
+                          vertical: 10,
+                        ),
+                      ),
+                      icon: const Icon(Icons.edit_note_rounded, size: 20),
+                      label: const Text(
+                        principalNoteTitle,
+                        style: TextStyle(fontWeight: FontWeight.w800),
+                      ),
                     ),
-                  ),
-                  icon: const Icon(Icons.edit_note_rounded, size: 20),
-                  label: const Text(
-                    principalNoteTitle,
-                    style: TextStyle(fontWeight: FontWeight.w800),
-                  ),
+                  ],
                 ),
               ),
             ),
@@ -174,10 +209,8 @@ class TeachersOfficeScreen extends ConsumerWidget {
 }
 
 const principalNoteTitle = '교장선생님에게 쪽지';
-const principalNoteLead =
-    '불편한 점이나 개발해 주었으면 하는 내용을 적어 주세요.';
-const principalNotePromise =
-    '교장선생님(개발자)가 업데이트에 최대한 빠르게 반영하도록 노력하겠습니다.';
+const principalNoteLead = '불편한 점이나 개발해 주었으면 하는 내용을 적어 주세요.';
+const principalNotePromise = '교장선생님(개발자)가 업데이트에 최대한 빠르게 반영하도록 노력하겠습니다.';
 
 /// 핸드폰은 세로 화면에서 적는다. 태블릿은 가로 창을 유지한다.
 Future<String?> openPrincipalNote(BuildContext context) {
@@ -194,22 +227,56 @@ Future<String?> openPrincipalNote(BuildContext context) {
   );
 }
 
-Future<void> _openDeveloperMessage(BuildContext context) async {
+Future<void> _openDeveloperMessage(BuildContext context, WidgetRef ref) async {
   final message = await openPrincipalNote(context);
   if (message == null || message.trim().isEmpty || !context.mounted) return;
+
+  final body = message.trim();
+  final prefs = ref.read(sharedPreferencesProvider);
+  final nickname = resolveDisplayName(prefs);
+  final grade = LearnerGradeRepository(prefs).load()?.labelKo ?? '학년 미선택';
+  final version = AppLaunchConfig.versionLabel;
+  final email = ref.read(googleAccountProvider)?.email;
+
+  var sentToServer = false;
+  try {
+    await ref
+        .read(developerMessageRepositoryProvider)
+        .send(
+          body: body,
+          nickname: nickname,
+          grade: grade,
+          appVersion: version,
+          senderEmail: email,
+        );
+    sentToServer = true;
+  } catch (_) {
+    sentToServer = false;
+  }
+
+  if (sentToServer) {
+    if (!context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('쪽지를 보냈어요. 교장선생님이 앱에서 확인할 수 있어요.')),
+    );
+    return;
+  }
 
   final uri = Uri(
     scheme: 'mailto',
     path: AppLaunchConfig.supportEmail,
-    queryParameters: {
-      'subject': '[모르페스쿨] 교장선생님께 쪽지',
-      'body': message.trim(),
-    },
+    queryParameters: {'subject': '[모르페스쿨] 교장선생님께 쪽지', 'body': body},
   );
-  if (await launchUrl(uri, mode: LaunchMode.externalApplication)) return;
+  if (await launchUrl(uri, mode: LaunchMode.externalApplication)) {
+    if (!context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('앱으로 보내지 못해 메일 앱을 열었어요. 보내기만 눌러 주세요.')),
+    );
+    return;
+  }
   if (!context.mounted) return;
   ScaffoldMessenger.of(context).showSnackBar(
-    const SnackBar(content: Text('메일 앱을 열 수 없어요. 메일 앱을 확인해 주세요.')),
+    const SnackBar(content: Text('쪽지를 보내지 못했어요. 구글 로그인과 인터넷 연결을 확인해 주세요.')),
   );
 }
 

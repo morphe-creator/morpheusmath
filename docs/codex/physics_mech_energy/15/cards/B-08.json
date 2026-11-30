@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "소음 제거 장치가 내보내는 소리의 조건으로 옳은 것은?",
+  "options": [
+    "소음과 진동수와 진폭이 같고 위상이 반대인 소리",
+    "소음과 진동수가 같고 위상도 같은 소리",
+    "소음보다 진동수가 두 배인 소리",
+    "소음보다 진폭이 훨씬 큰 같은 위상의 소리",
+    "진동수가 아주 낮은 아무 소리"
+  ],
+  "answer": "①",
+  "solution": "같은 진동수와 진폭, 반대 위상이어야 변위가 상쇄되어 소음이 줄어든다.",
+  "distractor_reasons": "②보강되어 소음이 커진다. ③상쇄되지 않는다. ④더 시끄러워진다. ⑤상쇄되지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "소음 제거 장치가 내보내는 소리의 조건으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "보강되어 소음이 커진다.",
+    "상쇄되지 않는다.",
+    "더 시끄러워진다.",
+    "상쇄되지 않는다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

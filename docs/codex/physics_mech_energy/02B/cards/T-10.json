@@ -1,0 +1,62 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "지면에서 $20\\,\\mathrm{m/s}$로 던진 두 물체의 각이 $30^{\\circ}$와 $60^{\\circ}$이다. 다시 지면에 닿을 때 두 물체의 속력을 비교하면? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$30^{\\circ}$로 던진 쪽이 더 크다",
+    "$60^{\\circ}$로 던진 쪽이 더 크다",
+    "두 속력은 같고 $0$이다",
+    "두 속력은 같고, 그 값은 $20\\,\\mathrm{m/s}$이다",
+    "두 속력은 같고 $10\\,\\mathrm{m/s}$이다"
+  ],
+  "answer": "④",
+  "solution": "같은 높이에서 위치 에너지가 처음과 같으므로 운동 에너지와 속력도 처음과 같다. 각이 달라도 처음 속력이 같으면 착지 속력은 $20\\,\\mathrm{m/s}$로 같다. 체공 시간과 최고점 높이는 $60^{\\circ}$ 쪽이 더 크다.",
+  "distractor_reasons": "①같은 높이이면 속력은 각과 무관하게 처음과 같다. ②더 높이 올라가도, 돌아와 같은 높이이면 속력은 같다. ③땅에 닿아도 속력은 $0$이 아니다. ⑤처음 연직 성분 또는 반값으로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 $20\\,\\mathrm{m/s}$로 던진 두 물체의 각이 $30^{\\circ}$와 $60^{\\circ}$이다. 다시 지면에 닿을 때 두 물체의 속력을 비교하면? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 높이이면 속력은 각과 무관하게 처음과 같다.",
+    "더 높이 올라가도, 돌아와 같은 높이이면 속력은 같다.",
+    "땅에 닿아도 속력은 $0$이 아니다.",
+    "처음 연직 성분 또는 반값으로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "pair": [
+        30,
+        60
+      ]
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "pair": [
+        [
+          30,
+          60
+        ]
+      ]
+    },
+    "answer_rule": "same launch speed and height => same landing speed"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

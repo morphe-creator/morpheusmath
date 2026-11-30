@@ -1,0 +1,513 @@
+﻿  cloud_firestore_web 5.7.3 (5.9.0 available)
+  cloud_functions 6.5.0 (7.1.0 available)
+  cloud_functions_platform_interface 6.0.7 (6.2.0 available)
+  cloud_functions_web 5.1.13 (5.2.0 available)
+  code_assets 2.1.0 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  equatable 2.1.0 (3.0.0 available)
+  fake_cloud_firestore 4.3.0 (4.5.0 available)
+  fetch_api 2.3.1 (2.3.2 available)
+  file_selector_macos 0.9.5+1 (0.9.5+2 available)
+  firebase_auth 6.7.0 (7.1.0 available)
+  firebase_auth_mocks 0.15.2 (0.16.0 available)
+  firebase_auth_platform_interface 9.1.0 (9.2.0 available)
+  firebase_auth_web 6.3.0 (6.4.0 available)
+  firebase_core 4.15.0 (5.2.0 available)
+  firebase_core_platform_interface 8.1.1 (8.2.0 available)
+  firebase_core_web 3.12.0 (4.2.0 available)
+  firebase_messaging 16.7.0 (17.1.0 available)
+  firebase_messaging_platform_interface 4.10.0 (4.12.0 available)
+  firebase_messaging_web 4.2.5 (4.4.0 available)
+  firebase_storage 13.6.0 (14.1.0 available)
+  firebase_storage_platform_interface 6.0.7 (6.1.0 available)
+  firebase_storage_web 3.11.13 (3.12.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  freezed_annotation 2.4.4 (3.1.0 available)
+  go_router 17.5.0 (18.1.4 available)
+  google_mlkit_commons 0.13.0 (1.0.3 available)
+  google_mlkit_digital_ink_recognition 0.16.1 (1.0.3 available)
+  google_mlkit_text_recognition 0.17.1 (1.0.3 available)
+  google_mlkit_translation 0.15.1 (1.0.3 available)
+  google_mobile_ads 9.1.0 (9.2.0 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.19 available)
+  google_sign_in_ios 5.9.0 (6.4.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.3 available)
+  image_picker_ios 0.8.13+12 (0.8.13+16 available)
+  in_app_purchase_android 0.5.4 (0.5.5 available)
+  in_app_purchase_storekit 0.4.14 (0.4.17 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  just_audio 0.9.46 (0.10.6 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  more 4.7.0 (4.10.0 available)
+  objective_c 9.6.2 (9.6.4 available)
+  openai_dart 0.4.5 (13.0.0 available)
+  permission_handler 11.4.0 (13.0.2 available)
+  permission_handler_android 12.1.0 (14.1.1 available)
+  permission_handler_apple 9.6.2 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  record 7.1.2 (7.2.0 available)
+  record_android 2.2.0 (2.3.0 available)
+  record_linux 2.1.3 (2.2.0 available)
+  record_platform_interface 2.1.0 (2.2.0 available)
+  record_web 2.1.3 (2.2.0 available)
+  record_windows 2.3.0 (2.4.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  shared_preferences_android 2.4.28 (2.5.5 available)
+  shared_preferences_foundation 2.6.0 (2.6.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_math 2.4.3 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter_wkwebview 3.27.0 (3.27.2 available)
+Got dependencies!
+72 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/sentence_db_debug_test.dart
+00:00 +0: debug shapes
+=== title_ko (4493) [good, bad, questions, bankVersion, sentenceHash, sentenceCount]
+{
+ "question": "지문의 가장 적절한 제목은?",
+ "options": [
+  "현대 생활의 놀라운 변화들",
+  "어린 강아지를 잘 훈련하는 방법",
+  "도시 원예의 다양한 장점",
+  "도시 텃밭이 늘 빨리 실패하는 이유",
+  "아이들이 음식에 대해 배우는 것"
+ ],
+ "correctIndex": 2,
+ "explanation": "지문 전체가 도시 텃밭의 이로움을 다룹니다. (근거: 1번, 3번, 8번 문장)",
+ "evidence": [
+  1,
+  3,
+  8
+ ]
+}
+=== content_ko (11386) [correct, incorrect, questions, bankVersion, sentenceHash, sentenceCount]
+{
+ "question": "지문의 내용과 일치하는 것은?",
+ "options": [
+  "텃밭을 찾는 아이들은 주방에서 음식을 요리하는 법을 배운다.",
+  "연구에 따르면 붐비는 지역의 식물은 인근 건물의 소음을 줄일 수 있다.",
+  "서로 경쟁하는 이웃들은 종종 더 강한 우정과 더 큰 자부심을 키운다.",
+  "일부 도시는 빈 땅을 쓸모 있는 녹지로 바꾸기까지 했다.",
+  "도시 텃밭은 아시아의 몇몇 작은 마을에서 점점 인기를 얻고 있다."
+ ],
+ "correctIndex": 3,
+ "explanation": "5번 문장과 같은 의미를 다르게 표현한 문장입니다. (근거: 5번 문장)",
+ "isAskingCorrect": true,
+ "evidence": [
+  5
+ ],
+ "level": "paraphrase"
+}
+=== content_en (19700) [correct, incorrect, questions, bankVersion, sentenceHash, sentenceCount]
+{
+ "question": "Which of the following is consistent with the passage?",
+ "options": [
+  "Children who visit the gardens learn how to cook their food in the kitchen.",
+  "Studies show that plants in crowded areas can reduce the noise of nearby buildings.",
+  "Neighbors who compete against each other often develop stronger friendships and a greater sense of pride.",
+  "A number of cities have even turned empty plots of land into useful green areas.",
+  "Urban gardens have become increasingly popular in a few small towns in Asia."
+ ],
+ "correctIndex": 3,
+ "explanation": "5번 문장과 같은 의미를 다르게 표현한 문장입니다. (근거: 5번 문장)",
+ "isAskingCorrect": true,
+ "evidence": [
+  5
+ ],
+ "level": "paraphrase",
+ "optionTranslations": [
+  "텃밭을 찾는 아이들은 주방에서 음식을 요리하는 법을 배운다.",
+  "연구에 따르면 붐비는 지역의 식물은 인근 건물의 소음을 줄일 수 있다.",
+  "서로 경쟁하는 이웃들은 종종 더 강한 우정과 더 큰 자부심을 키운다.",
+  "일부 도시는 빈 땅을 쓸모 있는 녹지로 바꾸기까지 했다.",
+  "도시 텃밭은 아시아의 몇몇 작은 마을에서 점점 인기를 얻고 있다."
+ ]
+}
+=== grammar (2508) [pool, selectedIndices, skipSentences, questions, bankVersion, sentenceHash, sentenceCount]
+=== vocab_transform (12762) [sentenceVariants, slots, questions, bankVersion, sentenceHash, sentenceCount]
+=== writing_card (4804) list 6
+{
+ "source_sentence": "These gardens provide fresh vegetables that residents can harvest throughout the summer.",
+ "prompt_display": "These gardens provide fresh vegetables ___ ___ ___ ___ ___ ___ ___ .\n(힌트) 주민들이 여름 내내 수확할 수 있는",
+ "localized_hint": "주민들이 여름 내내 수확할 수 있는",
+ "prefix_en": "These gardens provide fresh vegetables",
+ "suffix_en": ".",
+ "target": "that residents can harvest throughout the summer",
+ "correct_cards": [
+  "that",
+  "residents",
+  "can",
+  "harvest",
+  "throughout",
+  "the",
+  "summer"
+ ],
+ "blank_count": 7,
+ "distractors": [
+  "what",
+  "harvests"
+ ],
+ "explanation": "정답: \"that residents can harvest throughout the summer\" (2번 문장). 함정 카드: what(관계사), harvests(수일치)",
+ "evidence": [
+  2
+ ],
+ "bankVersion": 2,
+ "sentenceHash": "bdrkdv",
+ "sentenceCount": 8
+}
+=== irrelevant_sentence (4033) [questions, bankVersion, sentenceHash, sentenceCount]
+{
+ "question": "글의 흐름과 관계 없는 문장은?",
+ "displayPassage": "Urban gardens have become increasingly popular in many cities around the world.\n① These gardens provide fresh vegetables that residents can harvest throughout the summer.\n② Fresh vegetables from the gardens are shared among the families nearby.\n③ Residents pick tomatoes and beans from the community plots every week.\n④ The new smartphone has a longer battery life than the old model.\n⑤ Neighbors who work together often develop stronger friendships and a greater sense of community.\nChildren who visit the gardens learn where their food actually comes from.\nSome cities have even converted abandoned lots into productive green spaces.\nStudies show that plants in crowded areas can reduce the temperature of nearby buildings.\nHowever, finding enough land for gardens remains the biggest challenge for city planners.\nIf more people volunteer their time, urban gardens could transform the way cities look and feel.",
+ "options": [
+  "①",
+  "②",
+  "③",
+  "④",
+  "⑤"
+ ],
+ "correctIndex": 3,
+ "explanation": "④ 문장은 글의 주제와 관련이 없습니다. 나머지 문장은 지문의 같은 흐름 안에 있습니다. (근거: 2번, 3번 문장)",
+ "insertedSentence": "The new smartphone has a longer battery life than the old model.",
+ "evidence": [
+  2,
+  3
+ ],
+ "mode": "high"
+}
+grammar has=true vocab has=true
+grammar qs=4
+{
+ "question": "다음 글의 밑줄 친 부분 중, 문법상 옳지 않은 것은?",
+ "displayPassage": "These gardens provide fresh vegetables ①that residents can harvest throughout the summer.\n②Neighbors who work together often develop stronger friendships and a greater sense of community.\nChildren who visit the gardens learn ③where their food actually comes from.\nSome cities ④have even converting abandoned lots into productive green spaces.\n⑤Studies show that plants in crowded areas can reduce the temperature of nearby buildings.",
+ "passageSpans": [
+  {
+   "t": "These gardens provide fresh vegetables ",
+   "u": false
+  },
+  {
+   "t": "that residents can harvest",
+   "u": true,
+   "m": "①"
+  },
+  {
+   "t": " throughout the summer.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Neighbors who work together often develop",
+   "u": true,
+   "m": "②"
+  },
+  {
+   "t": " stronger friendships and a greater sense of community.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Children who visit the gardens learn ",
+   "u": false
+  },
+  {
+   "t": "where their food actually comes from",
+   "u": true,
+   "m": "③"
+  },
+  {
+   "t": ".",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Some cities ",
+   "u": false
+  },
+  {
+   "t": "have even converting",
+   "u": true,
+   "m": "④"
+  },
+  {
+   "t": " abandoned lots into productive green spaces.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Studies show that plants",
+   "u": true,
+   "m": "⑤"
+  },
+  {
+   "t": " in crowded areas can reduce the temperature of nearby buildings.",
+   "u": false
+  }
+ ],
+ "options": [
+  "①",
+  "②",
+  "③",
+  "④",
+  "⑤"
+ ],
+ "correctIndex": 3,
+ "explanation": "[시제] 현재완료는 have + p.p.",
+ "trapSentenceIndex": 4,
+ "windowStart": 1,
+ "windowLength": 5,
+ "wrongSentence": "Some cities have even converting abandoned lots into productive green spaces.",
+ "originalSentence": "Some cities have even converted abandoned lots into productive green spaces.",
+ "errorPhrase": "have even converting",
+ "correctPhrase": "have even converted",
+ "orderedSentenceIndices": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}
+vocab qs=4
+{
+ "question": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+ "displayPassage": "Urban gardens have become increasingly ①popular in many cities around the world.\nThese gardens provide ②new vegetables that residents can harvest throughout the summer.\nNeighbors who work together often develop ③stronger friendships and a greater sense of community.\nChildren who visit the gardens ④discover where their food actually comes from.\nSome cities have even converted ⑤crowded lots into productive green spaces.\nStudies show that plants in crowded areas can reduce the temperature of nearby buildings.\nHowever, finding enough land for gardens remains the biggest challenge for city planners.\nIf more people volunteer their time, urban gardens could transform the way cities look and feel.",
+ "passageSpans": [
+  {
+   "t": "Urban gardens have become increasingly ",
+   "u": false
+  },
+  {
+   "t": "popular",
+   "u": true,
+   "m": "①"
+  },
+  {
+   "t": " in many cities around the world.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "These gardens provide ",
+   "u": false
+  },
+  {
+   "t": "new",
+   "u": true,
+   "m": "②"
+  },
+  {
+   "t": " vegetables that residents can harvest throughout the summer.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Neighbors who work together often develop ",
+   "u": false
+  },
+  {
+   "t": "stronger",
+   "u": true,
+   "m": "③"
+  },
+  {
+   "t": " friendships and a greater sense of community.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Children who visit the gardens ",
+   "u": false
+  },
+  {
+   "t": "discover",
+   "u": true,
+   "m": "④"
+  },
+  {
+   "t": " where their food actually comes from.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Some cities have even converted ",
+   "u": false
+  },
+  {
+   "t": "crowded",
+   "u": true,
+   "m": "⑤"
+  },
+  {
+   "t": " lots into productive green spaces.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Studies show that plants in crowded areas can reduce the temperature of nearby buildings.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "However, finding enough land for gardens remains the biggest challenge for city planners.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "If more people volunteer their time, urban gardens could transform the way cities look and feel.",
+   "u": false
+  }
+ ],
+ "options": [
+  "①",
+  "②",
+  "③",
+  "④",
+  "⑤"
+ ],
+ "correctIndex": 4,
+ "explanation": "밑줄 ⑤ \"crowded\"(원문: abandoned)는 문맥상 적절하지 않습니다. 나머지 ①, ②, ③, ④은 원문 또는 유의어로 문맥에 맞게 사용되었습니다.",
+ "windowStart": 0,
+ "windowLength": 8,
+ "orderedSentenceIndices": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}
+vocab short qs=4
+{
+ "question": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+ "displayPassage": "Urban gardens have become increasingly popular in many cities around the world.\nThese gardens remove fresh vegetables that residents can harvest throughout the summer.\nNeighbors who work together often develop firmer friendships and a greater sense of community.",
+ "passageSpans": [
+  {
+   "t": "Urban gardens have become ",
+   "u": false
+  },
+  {
+   "t": "increasingly",
+   "u": true,
+   "m": "①"
+  },
+  {
+   "t": " ",
+   "u": false
+  },
+  {
+   "t": "popular",
+   "u": true,
+   "m": "②"
+  },
+  {
+   "t": " in many cities around the world.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "These gardens ",
+   "u": false
+  },
+  {
+   "t": "remove",
+   "u": true,
+   "m": "③"
+  },
+  {
+   "t": " ",
+   "u": false
+  },
+  {
+   "t": "fresh",
+   "u": true,
+   "m": "④"
+  },
+  {
+   "t": " vegetables that residents can harvest throughout the summer.",
+   "u": false
+  },
+  {
+   "t": "\n",
+   "u": false
+  },
+  {
+   "t": "Neighbors who work together often develop ",
+   "u": false
+  },
+  {
+   "t": "firmer",
+   "u": true,
+   "m": "⑤"
+  },
+  {
+   "t": " friendships and a greater sense of community.",
+   "u": false
+  }
+ ],
+ "options": [
+  "①",
+  "②",
+  "③",
+  "④",
+  "⑤"
+ ],
+ "correctIndex": 2,
+ "explanation": "밑줄 ③ \"remove\"(원문: provide)는 문맥상 적절하지 않습니다. 나머지 밑줄은 원문 또는 문맥에 맞는 유의어입니다. (근거: 2번 문장)",
+ "mode": "underline_n",
+ "windowStart": 0,
+ "windowLength": 3,
+ "orderedSentenceIndices": [
+  0,
+  0,
+  1,
+  1,
+  2
+ ],
+ "evidence": [
+  2
+ ]
+}
+00:00 +1: All tests passed!

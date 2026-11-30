@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "행성 표면에서 물체를 연직 위로 던져 $r=2R$인 곳에서 속력이 $0$이 되게 하려면, 던질 때의 속력은? ($R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$, 저항 없음)",
+  "options": [
+    "$5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$",
+    "$5.0\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$2.5\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "에너지 보존에서 $\\dfrac{1}{2}v^{2}-G\\dfrac{M}{R}=-G\\dfrac{M}{2R}$이므로 $\\dfrac{1}{2}v^{2}=\\dfrac{GM}{2R}=\\dfrac{gR}{2}$, $v^{2}=gR$, $v=\\sqrt{gR}=5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "②탈출 속력을 적었다. 탈출이면 무한대까지 간다. ③$\\dfrac{1}{2}v^{2}=\\dfrac{gR}{2}$에서 $v=\\sqrt{\\dfrac{gR}{2}}$로 잘못 구하였다. $v^{2}=gR$이다. ④에너지 차를 잘못 구하였다. ⑤속력이 $0$이면 표면을 떠나지 못한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "행성 표면에서 물체를 연직 위로 던져 $r=2R$인 곳에서 속력이 $0$이 되게 하려면, 던질 때의 속력은? ($R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$, 저항 없음)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "탈출 속력을 적었다. 탈출이면 무한대까지 간다.",
+    "$\\dfrac{1}{2}v^{2}=\\dfrac{gR}{2}$에서 $v=\\sqrt{\\dfrac{gR}{2}}$로 잘못 구하였다. $v^{2}=gR$이다.",
+    "에너지 차를 잘못 구하였다.",
+    "속력이 $0$이면 표면을 떠나지 못한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

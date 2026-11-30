@@ -1,0 +1,976 @@
+{
+  "temporary_filename": "1A. 벡터와 힘의 합성.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-01A · [12역학01-01]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "같은 직선 위에서는 3 N과 4 N을 더해 7 N이 되지만, 중력이 수평 힘과 직각이면 합력은 7 N도 1 N도 아닌 5 N이에요.",
+      "given_conditions": "왼쪽: 같은 방향 3 N, 4 N, 합력 7 N. 오른쪽: 수평 3 N, 중력 4 N, 합력 5 N.",
+      "construction_only": {
+        "F_same": [
+          3,
+          4
+        ],
+        "R_same": 7,
+        "F_h": 3,
+        "F_g": 4,
+        "R_perp": 5,
+        "forces_left": [
+          {
+            "start": [
+              0.25,
+              1.55
+            ],
+            "tip": [
+              1.4500000000000002,
+              1.55
+            ],
+            "mag": 3,
+            "deg": 0,
+            "scale": 0.4
+          },
+          {
+            "start": [
+              1.4500000000000002,
+              1.55
+            ],
+            "tip": [
+              3.0500000000000003,
+              1.55
+            ],
+            "mag": 4,
+            "deg": 0,
+            "scale": 0.4
+          },
+          {
+            "start": [
+              0.25,
+              0.55
+            ],
+            "tip": [
+              3.0500000000000003,
+              0.55
+            ],
+            "mag": 7,
+            "deg": 0,
+            "scale": 0.4
+          }
+        ],
+        "forces_right": [
+          {
+            "start": [
+              1.15,
+              2.35
+            ],
+            "tip": [
+              2.29,
+              2.35
+            ],
+            "mag": 3,
+            "deg": 0,
+            "scale": 0.38
+          },
+          {
+            "start": [
+              1.15,
+              2.35
+            ],
+            "tip": [
+              1.15,
+              0.8300000000000001
+            ],
+            "mag": 4,
+            "deg": 270,
+            "scale": 0.38
+          },
+          {
+            "start": [
+              1.15,
+              2.35
+            ],
+            "tip": [
+              2.29,
+              0.8300000000000001
+            ],
+            "mag": 5,
+            "deg": -53.13010235415598,
+            "scale": 0.38
+          }
+        ]
+      },
+      "sha256": "0c4d0e65d40d38a81f82c3381d716f3f5eb93a3df5bdd9fa4284ee3c0d406c88",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "왼쪽: 같은 방향 3 N, 4 N, 합력 7 N. 오른쪽: 수평 3 N, 중력 4 N, 합력 5 N.",
+        "caption": "같은 직선 위에서는 3 N과 4 N을 더해 7 N이 되지만, 중력이 수평 힘과 직각이면 합력은 7 N도 1 N도 아닌 5 N이에요.",
+        "sha256": "0c4d0e65d40d38a81f82c3381d716f3f5eb93a3df5bdd9fa4284ee3c0d406c88",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "스칼라는 크기만, 벡터는 크기와 방향이 함께 있는 양이에요.",
+      "given_conditions": "왼쪽 3 kg, 오른쪽 5 N 화살표.",
+      "construction_only": {
+        "mass": 3,
+        "F": 5,
+        "forces": [
+          {
+            "start": [
+              1.3,
+              0.7
+            ],
+            "tip": [
+              2.7,
+              0.7
+            ],
+            "mag": 5.0,
+            "deg": 0.0,
+            "scale": 0.28,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "5dff901584f01b0f71b2f4fb37fdc8548b057e55ad86b14e805ef02dcd7367b2",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "왼쪽 3 kg, 오른쪽 5 N 화살표.",
+        "caption": "스칼라는 크기만, 벡터는 크기와 방향이 함께 있는 양이에요.",
+        "sha256": "5dff901584f01b0f71b2f4fb37fdc8548b057e55ad86b14e805ef02dcd7367b2",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "힘의 방향은 화살표가 가리키는 쪽, 크기는 화살표의 길이로 나타내요. 6 N은 3 N의 두 배 길이예요.",
+      "given_conditions": "같은 방향 3 N, 6 N 화살표. 길이 비 1:2.",
+      "construction_only": {
+        "mags": [
+          3,
+          6
+        ],
+        "scale": 0.55,
+        "forces": [
+          {
+            "start": [
+              1.5,
+              1.45
+            ],
+            "tip": [
+              3.1500000000000004,
+              1.45
+            ],
+            "mag": 3,
+            "deg": 0,
+            "scale": 0.55
+          },
+          {
+            "start": [
+              1.5,
+              0.95
+            ],
+            "tip": [
+              4.800000000000001,
+              0.95
+            ],
+            "mag": 6,
+            "deg": 0,
+            "scale": 0.55
+          }
+        ]
+      },
+      "sha256": "a227e4a8c88253329b08b62ebea8d78dc533753b6382ff4ecbb4a2747cfb51f4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "같은 방향 3 N, 6 N 화살표. 길이 비 1:2.",
+        "caption": "힘의 방향은 화살표가 가리키는 쪽, 크기는 화살표의 길이로 나타내요. 6 N은 3 N의 두 배 길이예요.",
+        "sha256": "a227e4a8c88253329b08b62ebea8d78dc533753b6382ff4ecbb4a2747cfb51f4",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "같은 방향이면 화살표를 이어 붙입니다. 3 N + 4 N = 7 N이에요.",
+      "given_conditions": "같은 방향 3 N, 4 N, 합력 7 N.",
+      "construction_only": {
+        "F1": 3,
+        "F2": 4,
+        "R": 7,
+        "forces": [
+          {
+            "start": [
+              0.4,
+              1.3
+            ],
+            "tip": [
+              1.6,
+              1.3
+            ],
+            "mag": 3,
+            "deg": 0,
+            "scale": 0.4
+          },
+          {
+            "start": [
+              1.6,
+              1.3
+            ],
+            "tip": [
+              3.2,
+              1.3
+            ],
+            "mag": 4,
+            "deg": 0,
+            "scale": 0.4
+          },
+          {
+            "start": [
+              0.4,
+              0.55
+            ],
+            "tip": [
+              3.2,
+              0.55
+            ],
+            "mag": 7,
+            "deg": 0,
+            "scale": 0.4
+          }
+        ]
+      },
+      "sha256": "4e27630044fde30816c337215b8c8ca8c9eb10bfe4e9cb4e03f78032fe6665ab",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "같은 방향 3 N, 4 N, 합력 7 N.",
+        "caption": "같은 방향이면 화살표를 이어 붙입니다. 3 N + 4 N = 7 N이에요.",
+        "sha256": "4e27630044fde30816c337215b8c8ca8c9eb10bfe4e9cb4e03f78032fe6665ab",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "반대 방향이면 큰 쪽에서 작은 쪽을 빼요. 8 N − 3 N = 5 N이고, 방향은 큰 힘 쪽이에요.",
+      "given_conditions": "반대 방향 8 N, 3 N, 합력 5 N.",
+      "construction_only": {
+        "F1": 8,
+        "F2": 3,
+        "R": 5,
+        "forces": [
+          {
+            "start": [
+              0.5,
+              1.5
+            ],
+            "tip": [
+              3.3,
+              1.5
+            ],
+            "mag": 8,
+            "deg": 0,
+            "scale": 0.35
+          },
+          {
+            "start": [
+              0.5,
+              1.5
+            ],
+            "tip": [
+              -0.5499999999999998,
+              1.5
+            ],
+            "mag": 3,
+            "deg": 180,
+            "scale": 0.35
+          },
+          {
+            "start": [
+              0.5,
+              0.55
+            ],
+            "tip": [
+              2.25,
+              0.55
+            ],
+            "mag": 5,
+            "deg": 0,
+            "scale": 0.35
+          }
+        ]
+      },
+      "sha256": "6d403a2b16f6d09a4a19a5f00f18600bd8bdbc89589948b354c75d97296ce01d",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "반대 방향 8 N, 3 N, 합력 5 N.",
+        "caption": "반대 방향이면 큰 쪽에서 작은 쪽을 빼요. 8 N − 3 N = 5 N이고, 방향은 큰 힘 쪽이에요.",
+        "sha256": "6d403a2b16f6d09a4a19a5f00f18600bd8bdbc89589948b354c75d97296ce01d",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "직각이면 평행사변형이 곧 직사각형이고, 합력은 대각선이에요. 3, 4, 5가 그대로 나와요.",
+      "given_conditions": "직각인 3 N, 4 N의 평행사변형, 합력 5 N.",
+      "construction_only": {
+        "F1": 3,
+        "F2": 4,
+        "R": 5,
+        "forces": [
+          {
+            "start": [
+              0.5,
+              0.5
+            ],
+            "tip": [
+              1.85,
+              0.5
+            ],
+            "mag": 3,
+            "deg": 0,
+            "scale": 0.45
+          },
+          {
+            "start": [
+              0.5,
+              0.5
+            ],
+            "tip": [
+              0.5,
+              2.3
+            ],
+            "mag": 4,
+            "deg": 90,
+            "scale": 0.45
+          },
+          {
+            "start": [
+              0.5,
+              0.5
+            ],
+            "tip": [
+              1.85,
+              2.3
+            ],
+            "mag": 5,
+            "deg": 53.13010235415598,
+            "scale": 0.45
+          }
+        ]
+      },
+      "sha256": "c04be3a23d723d1d8d880b015a9ef07eb5060b852a5f9e61a658d7b24d8e6785",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "직각인 3 N, 4 N의 평행사변형, 합력 5 N.",
+        "caption": "직각이면 평행사변형이 곧 직사각형이고, 합력은 대각선이에요. 3, 4, 5가 그대로 나와요.",
+        "sha256": "c04be3a23d723d1d8d880b015a9ef07eb5060b852a5f9e61a658d7b24d8e6785",
+        "plot_x_range": null
+      }
+    },
+    "E7": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E7.png",
+      "description": "10 N을 30°로 나누면 수평은 10 cos 30° = 5√3 N, 연직은 10 sin 30° = 5 N이에요. 두 성분을 다시 합치면 10 N이에요.",
+      "given_conditions": "10 N, 30°. Fx=5√3 N, Fy=5 N.",
+      "construction_only": {
+        "F": 10,
+        "deg": 30,
+        "Fx": 8.660254037844386,
+        "Fy": 5,
+        "forces": [
+          {
+            "start": [
+              0.4,
+              0.5
+            ],
+            "tip": [
+              2.8248711305964287,
+              1.9
+            ],
+            "mag": 10,
+            "deg": 30,
+            "scale": 0.28
+          },
+          {
+            "start": [
+              0.4,
+              0.5
+            ],
+            "tip": [
+              2.8248711305964287,
+              0.5
+            ],
+            "mag": 8.660254037844386,
+            "deg": 0,
+            "scale": 0.28
+          },
+          {
+            "start": [
+              0.4,
+              0.5
+            ],
+            "tip": [
+              0.4,
+              1.9
+            ],
+            "mag": 5,
+            "deg": 90,
+            "scale": 0.28
+          }
+        ]
+      },
+      "sha256": "f033c5642f36626a9910f7e291b41a333e8736db9d5e583d547daa631c026c58",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E7.png",
+        "alt_text": "10 N, 30°. Fx=5√3 N, Fy=5 N.",
+        "caption": "10 N을 30°로 나누면 수평은 10 cos 30° = 5√3 N, 연직은 10 sin 30° = 5 N이에요. 두 성분을 다시 합치면 10 N이에요.",
+        "sha256": "f033c5642f36626a9910f7e291b41a333e8736db9d5e583d547daa631c026c58",
+        "plot_x_range": null
+      }
+    },
+    "E6": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E6.png",
+      "description": "같은 10 N을 30°, 45°, 60°로 나눈 성분이에요. 두 성분을 다시 합치면 언제나 원래 10 N이에요.",
+      "given_conditions": "표: F=10 N, θ=30/45/60의 성분.",
+      "construction_only": {
+        "F": 10,
+        "angles": [
+          30,
+          45,
+          60
+        ],
+        "Fx": [
+          8.660254037844386,
+          7.0710678118654755,
+          5
+        ],
+        "Fy": [
+          5,
+          7.0710678118654755,
+          8.660254037844386
+        ]
+      },
+      "sha256": "d8b56789e67e09ce6f65671c571591374c24a1bfc2375a0517ea04256d8417e4",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E6.png",
+        "alt_text": "표: F=10 N, θ=30/45/60의 성분.",
+        "caption": "같은 10 N을 30°, 45°, 60°로 나눈 성분이에요. 두 성분을 다시 합치면 언제나 원래 10 N이에요.",
+        "sha256": "d8b56789e67e09ce6f65671c571591374c24a1bfc2375a0517ea04256d8417e4",
+        "plot_x_range": null
+      }
+    },
+    "P-T04": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T04.png",
+      "description": "모눈 한 칸이 1 N. A는 오른쪽으로 3칸, B는 위쪽으로 4칸.",
+      "given_conditions": "모눈, A=3 N 동쪽, B=4 N 북쪽.",
+      "construction_only": {
+        "Ax": 3,
+        "By": 4,
+        "R": 5,
+        "forces": [
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              3.0,
+              0.0
+            ],
+            "mag": 3,
+            "deg": 0.0,
+            "scale": 1.0
+          },
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              0.0,
+              4.0
+            ],
+            "mag": 4,
+            "deg": 90.0,
+            "scale": 1.0
+          }
+        ],
+        "grid_unit": 1
+      },
+      "sha256": "92cf261fab235260e36b8eb09d16c3f7935fcc0e3e27aa4b54690d147239a153",
+      "question_refs": [
+        "T-04"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T04.png",
+        "alt_text": "모눈, A=3 N 동쪽, B=4 N 북쪽.",
+        "caption": "모눈 한 칸이 1 N. A는 오른쪽으로 3칸, B는 위쪽으로 4칸.",
+        "sha256": "92cf261fab235260e36b8eb09d16c3f7935fcc0e3e27aa4b54690d147239a153",
+        "plot_x_range": null
+      }
+    },
+    "P-T05": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T05.png",
+      "description": "모눈 한 칸이 1 N. 오른쪽 2 N, 위 3 N, 왼쪽 2 N.",
+      "given_conditions": "모눈, F1=2 N 동, F2=3 N 북, F3=2 N 서.",
+      "construction_only": {
+        "Feast": 2,
+        "Fnorth": 3,
+        "Fwest": 2,
+        "R": 3,
+        "forces": [
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              2.0,
+              0.0
+            ],
+            "mag": 2,
+            "deg": 0.0,
+            "scale": 1.0
+          },
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              0.0,
+              3.0
+            ],
+            "mag": 3,
+            "deg": 90.0,
+            "scale": 1.0
+          },
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              -2.0,
+              0.0
+            ],
+            "mag": 2,
+            "deg": 180.0,
+            "scale": 1.0
+          }
+        ],
+        "grid_unit": 1
+      },
+      "sha256": "d17b1716bffd299033865931c0061fc7dccdf49eed366c7d50000446e968f7ab",
+      "question_refs": [
+        "T-05"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T05.png",
+        "alt_text": "모눈, F1=2 N 동, F2=3 N 북, F3=2 N 서.",
+        "caption": "모눈 한 칸이 1 N. 오른쪽 2 N, 위 3 N, 왼쪽 2 N.",
+        "sha256": "d17b1716bffd299033865931c0061fc7dccdf49eed366c7d50000446e968f7ab",
+        "plot_x_range": null
+      }
+    },
+    "P-T15": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T15.png",
+      "description": "모눈 한 칸이 1 N. 힘 F는 오른쪽으로 3칸, 위로 4칸.",
+      "given_conditions": "모눈, F의 성분이 Fx=3 N, Fy=4 N, |F|=5 N.",
+      "construction_only": {
+        "Fx": 3,
+        "Fy": 4,
+        "F": 5,
+        "forces": [
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              3.0,
+              4.0
+            ],
+            "mag": 5,
+            "deg": 53.13010235415598,
+            "scale": 1.0
+          }
+        ],
+        "grid_unit": 1
+      },
+      "sha256": "9a347ce9c7726a5fbf3dcef817c055cf13fb7aa1d13a7cea95c148458b23e432",
+      "question_refs": [
+        "T-15"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15.png",
+        "alt_text": "모눈, F의 성분이 Fx=3 N, Fy=4 N, |F|=5 N.",
+        "caption": "모눈 한 칸이 1 N. 힘 F는 오른쪽으로 3칸, 위로 4칸.",
+        "sha256": "9a347ce9c7726a5fbf3dcef817c055cf13fb7aa1d13a7cea95c148458b23e432",
+        "plot_x_range": null
+      }
+    },
+    "E8": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E8.png",
+      "description": "크기가 같은 두 힘 6 N이 60°를 이루면, 합력의 크기는 6√3 N이고 방향은 각의 이등분선이에요.",
+      "given_conditions": "두 힘 6 N, 각 60°, 합력 6√3 N.",
+      "construction_only": {
+        "F": 6,
+        "deg": 60,
+        "R": 10.392304845413264,
+        "forces": [
+          {
+            "start": [
+              0.6,
+              0.6
+            ],
+            "tip": [
+              3.0000000000000004,
+              0.6
+            ],
+            "mag": 6,
+            "deg": 0,
+            "scale": 0.4
+          },
+          {
+            "start": [
+              0.6,
+              0.6
+            ],
+            "tip": [
+              1.8000000000000003,
+              2.678460969082653
+            ],
+            "mag": 6,
+            "deg": 60,
+            "scale": 0.4
+          },
+          {
+            "start": [
+              0.6,
+              0.6
+            ],
+            "tip": [
+              4.2,
+              2.678460969082653
+            ],
+            "mag": 10.392304845413264,
+            "deg": 30,
+            "scale": 0.4
+          }
+        ]
+      },
+      "sha256": "be655774e68f7b16a2ac117dab2aad877c2922cf7a75b3cc249607e48299227a",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E8.png",
+        "alt_text": "두 힘 6 N, 각 60°, 합력 6√3 N.",
+        "caption": "크기가 같은 두 힘 6 N이 60°를 이루면, 합력의 크기는 6√3 N이고 방향은 각의 이등분선이에요.",
+        "sha256": "be655774e68f7b16a2ac117dab2aad877c2922cf7a75b3cc249607e48299227a",
+        "plot_x_range": null
+      }
+    },
+    "P-T19": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T19.png",
+      "description": "모눈종이(한 칸 1 N) 위의 세 힘: F₁ 오른쪽 4칸, F₂ 위쪽 3칸, F₃ 왼쪽 4칸·위쪽 1칸, 모두 한 점에서 시작.",
+      "given_conditions": "세 힘 F1(4,0), F2(0,3), F3(-4,1)",
+      "construction_only": {
+        "F1": [
+          4,
+          0
+        ],
+        "F2": [
+          0,
+          3
+        ],
+        "F3": [
+          -4,
+          1
+        ]
+      },
+      "sha256": "1da8a6fee071bf085b6d94b31e6ac307a774020b71dabf87e9974f6d8e66594b",
+      "question_refs": [
+        "T-19"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T19.png",
+        "alt_text": "세 힘 F1(4,0), F2(0,3), F3(-4,1)",
+        "caption": "모눈종이(한 칸 1 N) 위의 세 힘: F₁ 오른쪽 4칸, F₂ 위쪽 3칸, F₃ 왼쪽 4칸·위쪽 1칸, 모두 한 점에서 시작.",
+        "sha256": "1da8a6fee071bf085b6d94b31e6ac307a774020b71dabf87e9974f6d8e66594b",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T04"
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-19",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T19"
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T15"
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    }
+  ]
+}

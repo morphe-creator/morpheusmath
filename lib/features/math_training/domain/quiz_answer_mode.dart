@@ -49,6 +49,36 @@ bool hidesAnswerInputTabs(MathProblem problem) {
   return false;
 }
 
+/// O/X 선택 버튼이 따로 있으므로 문제 끝의 입력 안내는 본문에서 제거한다.
+/// 남겨 두면 수식 표시기가 `O/X`를 분수로 해석해 0/x처럼 보일 수 있다.
+String visibleQuestionStem(MathProblem problem) {
+  if (!problem.isOxQuiz) return problem.question;
+  return problem.question
+      .replaceFirst(
+        RegExp(
+          r'\s*\((?:O|0|○)\s*/\s*(?:X|×)\)\s*$',
+          caseSensitive: false,
+        ),
+        '',
+      )
+      .replaceFirst(
+        RegExp(
+          r'\s*(?:→|:)\s*(?:O|0|○)\s*/\s*(?:X|×)\s*$',
+          caseSensitive: false,
+        ),
+        '',
+      )
+      .trimRight();
+}
+
+/// 보기를 고르는 문항(객관식·OX)인지.
+///
+/// 이런 문항에 수직선·그림 같은 자료가 있으면 자료는 오른쪽 칠판(참고 탭)에
+/// 두고, 왼쪽은 발문 바로 아래에 보기를 둔다. 자료가 보기를 밀어내려
+/// 스크롤해야 보기가 보이는 일을 막는다.
+bool choiceVisualGoesRight(MathProblem problem) =>
+    problem.isOxQuiz || multipleChoiceOptionCount(problem) != null;
+
 bool isDualInterceptSequential(MathProblem problem) {
   if (problem.functionExtras?.kind != FunctionQuizKind.interceptFromEquation) {
     return false;

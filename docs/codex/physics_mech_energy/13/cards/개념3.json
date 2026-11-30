@@ -1,0 +1,20 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "파동의 진행 속력 $v$, 진동수 $f$, 파장 $\\lambda$ 사이에는 $v=f\\lambda$의 관계가 있다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "파동은 한 주기 $T$ 동안 한 파장 $\\lambda$만큼 진행하므로 $v=\\dfrac{\\lambda}{T}=f\\lambda$이다.",
+  "distractor_reasons": "속력이 진동수에만 비례한다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "파동의 진행 속력 $v$, 진동수 $f$, 파장 $\\lambda$ 사이에는 $v=f\\lambda$의 관계가 있다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "같은 철로 만든 두 막대 가운데 처음 길이가 2배인 막대를 같은 온도만큼 가열할 때, 늘어난 길이는 짧은 막대의 몇 배인가?",
+  "options": [
+    "$2$배",
+    "$1$배",
+    "$4$배",
+    "$\\dfrac{1}{2}$배",
+    "$\\sqrt{2}$배"
+  ],
+  "answer": "①",
+  "solution": "$\\Delta l=\\alpha l_{0}\\Delta T$에서 $\\alpha$와 $\\Delta T$가 같으므로 $\\Delta l$은 $l_{0}$에 비례한다. 따라서 $2$배이다.",
+  "distractor_reasons": "②늘어난 길이가 처음 길이와 관계없다고 보았다. ③길이의 제곱에 비례한다고 보았다. ④비를 거꾸로 적었다. ⑤제곱근에 비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 철로 만든 두 막대 가운데 처음 길이가 2배인 막대를 같은 온도만큼 가열할 때, 늘어난 길이는 짧은 막대의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "늘어난 길이가 처음 길이와 관계없다고 보았다.",
+    "길이의 제곱에 비례한다고 보았다.",
+    "비를 거꾸로 적었다.",
+    "제곱근에 비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

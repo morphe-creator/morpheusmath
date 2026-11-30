@@ -1,0 +1,110 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "지면에서 $20\\,\\mathrm{m/s}$, $30^{\\circ}$로 던진 물체가 올라갈 때와 내려올 때, 같은 높이 $3\\,\\mathrm{m}$를 지나는 두 지점 P, Q에 대한 설명으로 옳은 것은? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "두 지점에서 속력은 같고, 속도의 연직 성분 방향은 반대이다",
+    "두 지점에서 속도가 같다",
+    "P에서만 속력이 $0$이다",
+    "Q에서 속력이 더 크다",
+    "두 지점에서 운동 에너지의 합은 $0$이다"
+  ],
+  "answer": "①",
+  "solution": "같은 높이이면 $E_{p}$가 같으므로 $E_{k}$와 속력이 같다. 연직 속도의 크기는 같고 부호만 반대이며, 수평 속도는 그대로이다.",
+  "distractor_reasons": "②속도는 벡터이므로 연직 성분 방향이 다르다. ③같은 높이이면 속력은 같다. ④위치 에너지가 같으면 운동 에너지도 같다. ⑤각 지점의 운동 에너지는 $0$이 아니다.",
+  "kind": "선택",
+  "resource_id": "P-T08",
+  "function_domain": "",
+  "given_conditions": "지면에서 $20\\,\\mathrm{m/s}$, $30^{\\circ}$로 던진 물체가 올라갈 때와 내려올 때, 같은 높이 $3\\,\\mathrm{m}$를 지나는 두 지점 P, Q에 대한 설명으로 옳은 것은? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속도는 벡터이므로 연직 성분 방향이 다르다.",
+    "같은 높이이면 속력은 같다.",
+    "위치 에너지가 같으면 운동 에너지도 같다.",
+    "각 지점의 운동 에너지는 $0$이 아니다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 30,
+      "h": 3
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30
+      ],
+      "h": [
+        3,
+        5
+      ]
+    },
+    "answer_rule": "same height => same speed, vy opposite"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T08.png",
+      "alt_text": "20 m/s 30°, 높이 3 m 두 지점.",
+      "caption": "같은 높이 3 m인 P(올라갈 때)와 Q(내려올 때). 속력은 같고 연직 속도 방향은 반대예요.",
+      "sha256": "abc1e24f1b687ce183023e7748cc244b472b38394c26c2ba826d948fb65614c0",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T08.png",
+      "description": "같은 높이 3 m인 P(올라갈 때)와 Q(내려올 때). 속력은 같고 연직 속도 방향은 반대예요.",
+      "given_conditions": "20 m/s 30°, 높이 3 m 두 지점.",
+      "construction_only": {
+        "h": 3,
+        "forces": [
+          {
+            "start": [
+              6.366056925585451,
+              2.999999999999999
+            ],
+            "tip": [
+              7.751697571640554,
+              3.50596442562694
+            ],
+            "mag": 18.439088914585778,
+            "deg": 20.05958344920257,
+            "scale": 0.08
+          },
+          {
+            "start": [
+              28.2749592257921,
+              2.9999999999999964
+            ],
+            "tip": [
+              29.6605998718472,
+              2.4940355743730556
+            ],
+            "mag": 18.439088914585778,
+            "deg": -20.059583449202574,
+            "scale": 0.08
+          }
+        ]
+      },
+      "sha256": "abc1e24f1b687ce183023e7748cc244b472b38394c26c2ba826d948fb65614c0",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

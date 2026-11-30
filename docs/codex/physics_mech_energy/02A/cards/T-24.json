@@ -1,0 +1,79 @@
+{
+  "id": "T-24",
+  "printed_label": "T-24",
+  "goal": "보강 유형",
+  "stem": "그림은 수평면 위의 같은 점에서 비스듬히 던진 물체 A, B의 운동 경로를 나타낸 것이다. A, B가 올라간 최고점의 높이는 $20\\,\\mathrm{m}$로 같고, 수평 도달 거리는 A가 $40\\,\\mathrm{m}$, B가 $80\\,\\mathrm{m}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항은 무시한다.)\n<보기>\nㄱ. A와 B가 공중에 머무는 시간은 같다.\nㄴ. 던진 순간 속도의 수평 성분은 B가 A의 2배이다.\nㄷ. 던진 순간 물체의 속력은 B가 A의 2배이다.",
+  "options": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "④",
+  "solution": "ㄱ. 최고점 높이가 같으면 연직 성분이 $v_{0y}=\\sqrt{2gh}=20\\,\\mathrm{m/s}$로 같으므로, 공중에 머무는 시간도 $\\dfrac{2v_{0y}}{g}=4\\,\\mathrm{s}$로 같다. ㄴ. 수평 성분은 A가 $\\dfrac{40}{4}=10\\,\\mathrm{m/s}$, B가 $\\dfrac{80}{4}=20\\,\\mathrm{m/s}$이다. ㄷ. A는 $\\sqrt{10^{2}+20^{2}}=10\\sqrt{5}\\,\\mathrm{m/s}$, B는 $\\sqrt{20^{2}+20^{2}}=20\\sqrt{2}\\,\\mathrm{m/s}$이므로 2배가 아니다.",
+  "distractor_reasons": "①ㄴ도 옳다. 수평 성분은 A가 $\\dfrac{40}{4}=10\\,\\mathrm{m/s}$, B가 $\\dfrac{80}{4}=20\\,\\mathrm{m/s}$이다. ②ㄱ도 옳다. 최고점 높이가 같으면 연직 성분이 $v_{0y}=\\sqrt{2gh}=20\\,\\mathrm{m/s}$로 같으므로, 공중에 머무는 시간도 $\\dfrac{2v_{0y}}{g}=4\\,\\mathrm{s}$로 같다. ③ㄷ은 옳지 않다. A는 $\\sqrt{10^{2}+20^{2}}=10\\sqrt{5}\\,\\mathrm{m/s}$, B는 $\\sqrt{20^{2}+20^{2}}=20\\sqrt{2}\\,\\mathrm{m/s}$이므로 2배가 아니다. ⑤ㄴ도 옳다. 수평 성분은 A가 $\\dfrac{40}{4}=10\\,\\mathrm{m/s}$, B가 $\\dfrac{80}{4}=20\\,\\mathrm{m/s}$이다. ㄷ은 옳지 않다. A는 $\\sqrt{10^{2}+20^{2}}=10\\sqrt{5}\\,\\mathrm{m/s}$, B는 $\\sqrt{20^{2}+20^{2}}=20\\sqrt{2}\\,\\mathrm{m/s}$이므로 2배가 아니다.",
+  "kind": "선택",
+  "resource_id": "P-T24",
+  "function_domain": "",
+  "given_conditions": "그림은 수평면 위의 같은 점에서 비스듬히 던진 물체 A, B의 운동 경로를 나타낸 것이다. A, B가 올라간 최고점의 높이는 $20\\,\\mathrm{m}$로 같고, 수평 도달 거리는 A가 $40\\,\\mathrm{m}$, B가 $80\\,\\mathrm{m}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항은 무시한다.)\\n<보기>\\nㄱ. A와 B가 공중에 머무는 시간은 같다.\\nㄴ. 던진 순간 속도의 수평 성분은 B가 A의 2배이다.\\nㄷ. 던진 순간 물체의 속력은 B가 A의 2배이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 수평 성분은 A가 $\\dfrac{40}{4}=10\\,\\mathrm{m/s}$, B가 $\\dfrac{80}{4}=20\\,\\mathrm{m/s}$이다.",
+    "ㄱ도 옳다. 최고점 높이가 같으면 연직 성분이 $v_{0y}=\\sqrt{2gh}=20\\,\\mathrm{m/s}$로 같으므로, 공중에 머무는 시간도 $\\dfrac{2v_{0y}}{g}=4\\,\\mathrm{s}$로 같다.",
+    "ㄷ은 옳지 않다. A는 $\\sqrt{10^{2}+20^{2}}=10\\sqrt{5}\\,\\mathrm{m/s}$, B는 $\\sqrt{20^{2}+20^{2}}=20\\sqrt{2}\\,\\mathrm{m/s}$이므로 2배가 아니다.",
+    "ㄴ도 옳다. 수평 성분은 A가 $\\dfrac{40}{4}=10\\,\\mathrm{m/s}$, B가 $\\dfrac{80}{4}=20\\,\\mathrm{m/s}$이다. ㄷ은 옳지 않다. A는 $\\sqrt{10^{2}+20^{2}}=10\\sqrt{5}\\,\\mathrm{m/s}$, B는 $\\sqrt{20^{2}+20^{2}}=20\\sqrt{2}\\,\\mathrm{m/s}$이므로 2배가 아니다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "h": 20,
+      "R": [
+        40,
+        80
+      ]
+    },
+    "params": {
+      "h": 20,
+      "R": [
+        40,
+        80
+      ]
+    },
+    "answer_rule": "같은 최고점 → 같은 체공 시간"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T24.png",
+      "alt_text": "두 포물선 경로",
+      "caption": "같은 점에서 던진 A, B의 경로. 최고점 높이 20 m로 같고, 수평 도달 거리 A 40 m, B 80 m.",
+      "sha256": "f2c9bf3800552b4aaf074a69677d3df10178068eb4fe297036d9b1eb2914197f",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T24.png",
+      "description": "같은 점에서 던진 A, B의 경로. 최고점 높이 20 m로 같고, 수평 도달 거리 A 40 m, B 80 m.",
+      "given_conditions": "두 포물선 경로",
+      "construction_only": {},
+      "sha256": "f2c9bf3800552b4aaf074a69677d3df10178068eb4fe297036d9b1eb2914197f",
+      "question_refs": [
+        "T-24"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

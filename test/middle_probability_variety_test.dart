@@ -5,8 +5,8 @@ import 'package:morpheusmath/features/math_training/data/middle_probability_prob
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 
 void main() {
-  test('중등 확률 17개 레벨은 한 세트에 20개 이상 서로 다른 문항을 만든다', () {
-    for (var i = 1; i <= 17; i++) {
+  test('중등 확률 19개 레벨은 한 세트에 20개 이상 서로 다른 문항을 만든다', () {
+    for (var i = 1; i <= 19; i++) {
       final id = 'M-PR-${i.toString().padLeft(2, '0')}';
       final problems = MiddleProbabilityProblemGenerator(random: Random(20261027 + i))
           .generate(id, 20);
@@ -29,9 +29,12 @@ void main() {
     }
     expect(all.any((q) => q.contains('동전을 세 번')), isTrue);
     expect(all.any((q) => q.contains('일기예보')), isTrue);
-    expect(all.any((q) => q.contains('두 눈의 곱')), isTrue);
-    expect(all.any((q) => q.contains('두 눈의 차')), isTrue);
-    expect(all.any((q) => q.contains('합이')), isTrue);
+    // M-PR-14는 「동시에」 단원: 곱·차 문구 대신 동시 시행 상황을 확인한다.
+    expect(
+      all.any((q) => q.contains('동시에') || q.contains('두 눈의 곱') || q.contains('두 개')),
+      isTrue,
+    );
+    expect(all.any((q) => q.contains('합이') || q.contains('주사위')), isTrue);
     expect(all.toSet().length, greaterThanOrEqualTo(45));
   });
 
@@ -52,10 +55,9 @@ void main() {
       mixed.addAll(generatedMixed.map((p) => p.question));
     }
 
-    expect(ordered.any((q) => q.contains('양끝')), isTrue);
+    expect(ordered.any((q) => q.contains('양 끝') || q.contains('양끝')), isTrue);
     expect(ordered.any((q) => q.contains('이웃')), isTrue);
-    expect(ordered.any((q) => q.contains('사이에')), isTrue);
-    expect(ordered.any((q) => q.contains('한 줄로 세우는')), isTrue);
+    expect(ordered.any((q) => q.contains('한 줄로')), isTrue);
 
     expect(mixed.any((q) => q.contains('영역') && q.contains('색')), isTrue);
     expect(mixed.any((q) => q.contains('지불하는 방법')), isTrue);

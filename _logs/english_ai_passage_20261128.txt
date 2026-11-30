@@ -1,0 +1,20 @@
+﻿[2026-11-28 23:53:51] Stage1 start: backup to _backup\english_ai_passage_20261128 (exporter, grammar_quiz_utils, insertion_quiz_utils)
+[2026-11-28 23:55:51] Stage1 edits: exporter (sharedSentences=원본, O/X seeded mix, 무관 위치 셔플, copyright), insertion_quiz_utils (composite 위치 셔플), grammar_quiz_utils (캐시/풀 원문 일치 검사)
+[2026-11-28 23:55:51] flutter analyze (3 files): 0 error, 0 warning, 2 info(기존 doc comment). No commit, no run, no tests. Stage 2 not started.
+[2026-11-29 00:05:24] Doc-only update: 7장 무관 문장 독해형 개정 (t2283u, t2284u). No code changes.
+[2026-11-29 00:05:51] Doc-only update: 7장 무관 문장 독해형 개정 (t2283u, t2284u). No code changes at this step.
+[2026-11-29 00:13:37] Doc updated (7장 무관 문장 독해형). No app code changes this turn.
+[2026-11-29 00:13:37] Validation: AI path not run (ServerAiProxy needs Firebase login; no morpheusmath Windows prefs/env keys).
+[2026-11-29 00:13:37] Local export check on 3 public 2025-10 passages (고1 21, 고2 20, 고3 21): flutter test passed. Word in _logs\\english_ai_validation_20261129\\. Do not commit.
+[2026-11-29 11:12:50] flutter run -d R3CW10NYYET (debug) started; user approved device install
+[2026-11-29 11:17:41] Device R3CW10NYYET: debug app installed/running (flutter run bg, log _logs\english_device_check_20261129.txt). pull_state.ps1 in _logs\english_ai_validation_20261129\device. No commit.
+
+[2026-11-29 기기 실검증 (SM-S918N, 고1 2025-10 Q21)]
+- 폰 디버그 앱에서 지문 입력 -> 분석 -> AI 유형 전체 생성 -> Word 내보내기 -> 상태 pull(_logs\english_ai_validation_20261129\device\after_gen, after_export).
+- 발견/수정(코드, 미커밋, 백업 _backup\english_ai_passage_20261128\):
+  1) english_models.dart: 약어 패턴(al./ms./dr. 등)이 단어 중간에도 매칭되어 'problems.' 'professional.' 뒤 문장이 합쳐지던 버그 -> (?<![A-Za-z]) 추가. 고1 5->6문장, 고2 8->9문장. (백업 english_models.dart.bak_20261129)
+  2) grammar_quiz_utils.dart: wrongSentence가 원문과 동일한 풀 항목 건너뜀 (백업 grammar_quiz_utils.dart.bak2_20261129)
+  3) test\english_sentence_split_test.dart: 회귀 테스트 1건 추가 (백업 .bak_20261129)
+  flutter analyze 오류 0(기존 info 1건), flutter test 통과. 폰 앱에는 아직 미반영(재빌드 필요).
+- 미해결: 문법 세트 5개 전부 원문 오타(these neighbourhood)로 정답 2개, SET2 정답키 오답. AI 프롬프트/스키마(2단계)는 미착수.
+[2026-11-29] 읽기전용 분석 문서 작성: docs\codex_instructions\영어_AI문제유형_문제점_방향_20261129.md (코드 변경 없음)

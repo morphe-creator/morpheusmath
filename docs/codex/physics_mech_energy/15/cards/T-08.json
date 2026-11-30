@@ -1,0 +1,52 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "두 스피커가 서로 반대 위상으로 파장 $\\lambda$인 소리를 낸다. 경로 차가 $\\dfrac{\\lambda}{2}$인 점에서 일어나는 간섭은?",
+  "options": [
+    "상쇄 간섭이 일어난다",
+    "보강 간섭이 일어난다",
+    "간섭이 일어나지 않는다",
+    "진동수가 반이 된다",
+    "언제나 소리가 들리지 않는다"
+  ],
+  "answer": "②",
+  "solution": "처음 위상이 반대인데, 경로 차 반파장이 위상을 한 번 더 반대로 만든다. 결국 같은 위상으로 만나 보강 간섭이 일어난다.",
+  "distractor_reasons": "①같은 위상 음원일 때의 판단을 그대로 썼다. ③간섭이 일어난다. ④진동수는 그대로이다. ⑤보강되어 크게 들린다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "두 스피커가 서로 반대 위상으로 파장 $\\lambda$인 소리를 낸다. 경로 차가 $\\dfrac{\\lambda}{2}$인 점에서 일어나는 간섭은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 위상 음원일 때의 판단을 그대로 썼다.",
+    "간섭이 일어난다.",
+    "진동수는 그대로이다.",
+    "보강되어 크게 들린다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "phase": "opposite",
+      "diff": "lambda/2"
+    },
+    "params": {
+      "phase": "opposite",
+      "diff": "lambda/2"
+    },
+    "answer_rule": "constructive"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

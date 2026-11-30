@@ -1,0 +1,45 @@
+{
+  "id": "M2-20",
+  "printed_label": "20",
+  "goal": "경우의 수와 엔트로피",
+  "stem": "서로 구별되는 분자 $4$개가 각각 상자의 왼쪽 또는 오른쪽에 있을 수 있다. 경우의 수가 가장 큰 배치는?",
+  "options": [
+    "왼쪽 2개, 오른쪽 2개",
+    "왼쪽 4개, 오른쪽 0개",
+    "왼쪽 3개, 오른쪽 1개",
+    "왼쪽 0개, 오른쪽 4개",
+    "모든 배치의 경우의 수가 같다"
+  ],
+  "answer": "①",
+  "solution": "왼쪽 2, 오른쪽 2는 6가지로 가장 많다.",
+  "distractor_reasons": "②1가지뿐이다. ③4가지이다. ④1가지뿐이다. ⑤배치마다 다르다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 구별되는 분자 $4$개가 각각 상자의 왼쪽 또는 오른쪽에 있을 수 있다. 경우의 수가 가장 큰 배치는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "1가지뿐이다.",
+    "4가지이다.",
+    "1가지뿐이다.",
+    "배치마다 다르다."
+  ],
+  "_fresh": true,
+  "units": [
+    "11"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

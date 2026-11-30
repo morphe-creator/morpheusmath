@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "같은 위상으로 파장이 $2\\,\\mathrm{m}$인 소리를 내는 두 스피커에서 점 Q까지의 경로 차가 $1\\,\\mathrm{m}$이다. Q에서 일어나는 간섭은?",
+  "options": [
+    "보강 간섭이 일어난다",
+    "상쇄 간섭이 일어난다",
+    "간섭이 일어나지 않는다",
+    "진동수가 반이 된다",
+    "소리가 두 배로 크게 들린다"
+  ],
+  "answer": "②",
+  "solution": "경로 차 $1\\,\\mathrm{m}=\\dfrac{\\lambda}{2}$이므로 상쇄 간섭이 일어난다.",
+  "distractor_reasons": "①경로 차가 반파장이다. ③두 소리가 만나면 간섭이 일어난다. ④진동수는 그대로이다. ⑤상쇄되어 작게 들린다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 파장이 $2\\,\\mathrm{m}$인 소리를 내는 두 스피커에서 점 Q까지의 경로 차가 $1\\,\\mathrm{m}$이다. Q에서 일어나는 간섭은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "경로 차가 반파장이다.",
+    "두 소리가 만나면 간섭이 일어난다.",
+    "진동수는 그대로이다.",
+    "상쇄되어 작게 들린다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

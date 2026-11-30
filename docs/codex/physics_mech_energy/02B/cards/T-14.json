@@ -1,0 +1,60 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "지면에서 $20\\,\\mathrm{m/s}$, $45^{\\circ}$로 던진 물체가 높이 $5\\,\\mathrm{m}$를 지날 때 속력을, 수평·연직 성분 계산 없이 구하려면 어떤 양이 필요한가?",
+  "options": [
+    "던진 뒤 지난 시간만",
+    "처음 속력과 그 지점의 높이(그리고 $g$)",
+    "수평 도달 거리만",
+    "최고점의 시각만",
+    "물체의 질량만"
+  ],
+  "answer": "②",
+  "solution": "$\\dfrac{1}{2}mv^{2}+mgh=\\dfrac{1}{2}mv_{0}^{2}$에서 $m$이 약분되므로 $v=\\sqrt{v_{0}^{2}-2gh}$이다. 한 점의 속력만 필요하면 성분을 시간에 따라 따라가지 않아도 된다.",
+  "distractor_reasons": "①시간만으로는 속력의 크기를 바로 말하지 못한다. ③도달 거리는 땅에 닿을 때의 수평 변위이다. ④시각만으로는 그 높이의 속력이 정해지지 않는다. ⑤속력을 구할 때 질량은 약분된다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 $20\\,\\mathrm{m/s}$, $45^{\\circ}$로 던진 물체가 높이 $5\\,\\mathrm{m}$를 지날 때 속력을, 수평·연직 성분 계산 없이 구하려면 어떤 양이 필요한가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "시간만으로는 속력의 크기를 바로 말하지 못한다.",
+    "도달 거리는 땅에 닿을 때의 수평 변위이다.",
+    "시각만으로는 그 높이의 속력이 정해지지 않는다.",
+    "속력을 구할 때 질량은 약분된다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 45,
+      "h": 5
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        45
+      ],
+      "h": [
+        5
+      ]
+    },
+    "answer_rule": "v=sqrt(v0^2-2gh); mass cancels"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

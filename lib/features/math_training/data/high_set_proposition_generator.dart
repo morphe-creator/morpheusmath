@@ -1911,7 +1911,7 @@ class HighSetPropositionGenerator {
     ];
     final t = bank[_random.nextInt(bank.length)];
     return MathProblem(
-      question: '“${t.$1}” 이 문장은 명제인가? (O/X)',
+      question: '“${t.$1}” 이 문장은 명제인가?',
       answer: t.$2 ? 'O' : 'X',
       explanation: _story('명제인지', t.$3),
       hint: 'O는 명제, X는 명제가 아니야.',

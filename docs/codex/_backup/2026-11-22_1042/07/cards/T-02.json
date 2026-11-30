@@ -1,0 +1,50 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "다음 (가)~(다)와 관계있는 열의 전달 방법을 바르게 짝지은 것은?\n(가) 냉방기를 방의 위쪽에 설치한다.\n(나) 열화상 카메라로 사람의 체온 분포를 측정한다.\n(다) 프라이팬의 손잡이를 열전도율이 작은 플라스틱으로 만든다.",
+  "options": [
+    "(가) 전도, (나) 복사, (다) 대류",
+    "(가) 대류, (나) 전도, (다) 복사",
+    "(가) 복사, (나) 대류, (다) 전도",
+    "(가) 대류, (나) 대류, (다) 전도",
+    "(가) 대류, (나) 복사, (다) 전도"
+  ],
+  "answer": "⑤",
+  "solution": "찬 공기는 밀도가 커서 내려오므로 냉방기는 위쪽에 둔다(대류). 열화상 카메라는 물체가 방출하는 적외선을 측정한다(복사). 손잡이는 열이 전달되는 정도를 줄이려고 열전도율이 작은 물질로 만든다(전도).",
+  "distractor_reasons": "①(가)는 찬 공기가 내려오는 대류, (다)는 손잡이를 따라 전달되는 전도이다. ②열화상 카메라는 물체가 방출하는 적외선, 곧 복사를 측정한다. ③(가)는 공기의 순환이다. ④(나)는 복사이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 (가)~(다)와 관계있는 열의 전달 방법을 바르게 짝지은 것은?\n(가) 냉방기를 방의 위쪽에 설치한다.\n(나) 열화상 카메라로 사람의 체온 분포를 측정한다.\n(다) 프라이팬의 손잡이를 열전도율이 작은 플라스틱으로 만든다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "(가)는 찬 공기가 내려오는 대류, (다)는 손잡이를 따라 전달되는 전도이다.",
+    "열화상 카메라는 물체가 방출하는 적외선, 곧 복사를 측정한다.",
+    "(가)는 공기의 순환이다.",
+    "(나)는 복사이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "set": "match"
+    },
+    "params": {
+      "set": "match"
+    },
+    "answer_rule": "convection, radiation, conduction"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

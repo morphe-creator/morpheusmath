@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "수평면 위에 질량 $3\\,\\mathrm{kg}$인 물체가 있다. 수평으로 $18\\,\\mathrm{N}$의 힘을 가할 때 마찰력이 $6\\,\\mathrm{N}$이면, 가속도의 크기는?",
+  "options": [
+    "$6\\,\\mathrm{m/s^{2}}$",
+    "$2\\,\\mathrm{m/s^{2}}$",
+    "$4\\,\\mathrm{m/s^{2}}$",
+    "$8\\,\\mathrm{m/s^{2}}$",
+    "$10\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "③",
+  "solution": "알짜힘 $18-6=12\\,\\mathrm{N}$, $a=\\dfrac{12}{3}=4\\,\\mathrm{m/s^{2}}$이다. 방향은 미는 힘과 같다.",
+  "distractor_reasons": "①마찰을 빼지 않았다. ②알짜힘을 $6\\,\\mathrm{N}$으로 보았다. ④두 힘을 더해 나누었다. ⑤$g$로 나누거나 $g$를 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "수평면 위에 질량 $3\\,\\mathrm{kg}$인 물체가 있다. 수평으로 $18\\,\\mathrm{N}$의 힘을 가할 때 마찰력이 $6\\,\\mathrm{N}$이면, 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "마찰을 빼지 않았다.",
+    "알짜힘을 $6\\,\\mathrm{N}$으로 보았다.",
+    "두 힘을 더해 나누었다.",
+    "$g$로 나누거나 $g$를 답했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

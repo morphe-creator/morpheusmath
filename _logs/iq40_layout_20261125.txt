@@ -1,0 +1,23 @@
+IQ측정실 화면 가로 배치·디자인 정리
+일시: 2026-11-25 12:16:55 Asia/Seoul (UTC+9)
+프로젝트: C:\Users\janghwi\StudioProjects\morpheusmath
+백업: _backup\iq40_layout_20261125\
+
+작업
+1) 문항 화면을 왼쪽 문제(질문+그림, FittedBox contain 축소)·오른쪽 보기 2행2열로 배치. 1024x480 가로에서 스크롤 없이 한 화면에 담김. 좁은 세로 화면만 위·아래로 나눔.
+2) 다른 것 찾기는 보기 ①~④ 안에 해당 도형을 그림. 왼쪽 지문에는 네 칸을 반복하지 않음.
+3) 입구의 유형 목록·설명, 문항의 '행렬 · 1단계' 라벨을 제거. 단계는 앱바 제목과 진행 바에만 표시해 앱바에 가리던 문제를 해소.
+4) 갈색 톤 유지. 카드 그림자·여백, 보기 누름 강조, 도형 크기 균형, 앱바 아래 진행 바. 결과 화면은 점수·도달 단계·단계별/유형별 막대를 카드로 정돈.
+
+파일
+- lib/features/iq_lab/presentation/iq_question_view.dart (신규)
+- lib/features/iq_lab/presentation/iq_session_screen.dart
+- lib/features/iq_lab/presentation/iq_lab_screen.dart
+- lib/features/iq_lab/presentation/iq_result_screen.dart
+- test/iq_lab_layout_test.dart (신규)
+
+테스트
+- flutter test test/iq_lab_layout_test.dart test/iq_lab_test.dart → 18개 통과
+  (레이아웃 6: 1024x480 overflow 없음·2x2, 다른 것 찾기 보기 도형, 숫자 규칙, 세션 스크롤 없음·앱바 아래 배치, 입구 유형 설명 없음, 결과 화면 / 기존 12)
+- flutter analyze (변경 파일 5개) → No issues found
+- flutter run / install / git commit 하지 않음

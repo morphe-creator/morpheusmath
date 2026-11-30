@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "파동이 한 매질에서 다른 매질로 진행할 때 변하지 않는 것은?",
+  "options": [
+    "진행 속력",
+    "파장",
+    "진행 속력과 파장",
+    "진동수와 파장",
+    "진동수"
+  ],
+  "answer": "⑤",
+  "solution": "진동수는 파원이 정하므로 경계를 지나도 변하지 않는다. 속력이 바뀌므로 $v=f\\lambda$에서 파장이 속력에 비례하여 바뀐다.",
+  "distractor_reasons": "①매질에 따라 달라진다. ②속력이 바뀌면 함께 바뀐다. ③둘 다 달라진다. ④파장은 달라진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "파동이 한 매질에서 다른 매질로 진행할 때 변하지 않는 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "매질에 따라 달라진다.",
+    "속력이 바뀌면 함께 바뀐다.",
+    "둘 다 달라진다.",
+    "파장은 달라진다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

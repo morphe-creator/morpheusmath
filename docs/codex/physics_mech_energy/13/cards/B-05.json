@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "진행 속력 $20\\,\\mathrm{m/s}$, 파장 $4\\,\\mathrm{m}$인 파동의 진동수는?",
+  "options": [
+    "$80\\,\\mathrm{Hz}$",
+    "$5\\,\\mathrm{Hz}$",
+    "$0.2\\,\\mathrm{Hz}$",
+    "$16\\,\\mathrm{Hz}$",
+    "$24\\,\\mathrm{Hz}$"
+  ],
+  "answer": "②",
+  "solution": "$f=\\dfrac{v}{\\lambda}=\\dfrac{20}{4}=5\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①곱하였다. ③비를 거꾸로 하였다. ④뺐다. ⑤더하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진행 속력 $20\\,\\mathrm{m/s}$, 파장 $4\\,\\mathrm{m}$인 파동의 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "곱하였다.",
+    "비를 거꾸로 하였다.",
+    "뺐다.",
+    "더하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

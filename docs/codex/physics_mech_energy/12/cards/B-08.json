@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "용수철 상수 $200\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.1\\,\\mathrm{m}$로 단진동한다. 역학적 에너지는?",
+  "options": [
+    "$2\\,\\mathrm{J}$",
+    "$10\\,\\mathrm{J}$",
+    "$20\\,\\mathrm{J}$",
+    "$0.5\\,\\mathrm{J}$",
+    "$1\\,\\mathrm{J}$"
+  ],
+  "answer": "⑤",
+  "solution": "$E=\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 200\\times 0.1^{2}=1\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①$\\dfrac{1}{2}$을 빠뜨렸다. ②진폭을 제곱하지 않았다. ③진폭을 제곱하지 않고 1/2도 빠뜨렸다. ④한 번 더 반으로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 상수 $200\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.1\\,\\mathrm{m}$로 단진동한다. 역학적 에너지는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$\\dfrac{1}{2}$을 빠뜨렸다.",
+    "진폭을 제곱하지 않았다.",
+    "진폭을 제곱하지 않고 1/2도 빠뜨렸다.",
+    "한 번 더 반으로 나누었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

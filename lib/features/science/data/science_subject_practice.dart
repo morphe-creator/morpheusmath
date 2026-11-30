@@ -501,7 +501,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '①은 격자처럼 붙잡혀 있다. 고체.',
-      imageAsset: 'assets/science/practice/state_particles_plain_numbers.png',
+      imageAsset: 'assets/science/practice/state_particles_plain_numbers.webp',
       whyPoints:
           '① 고체 (자리 고정)\n'
           '② 액체 (흐른다)\n'
@@ -518,7 +518,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '②는 액체. 가깝지만 자리가 바뀐다. 그래도 잘 압축되지 않는다.',
-      imageAsset: 'assets/science/practice/state_particles_plain_numbers.png',
+      imageAsset: 'assets/science/practice/state_particles_plain_numbers.webp',
       whyPoints:
           '① 고체 (자리 고정)\n'
           '② 액체 (흐른다)\n'
@@ -535,7 +535,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '③은 기체. 고체·액체는 사이가 가까워 잘 안 눌린다.',
-      imageAsset: 'assets/science/practice/state_particles_plain_numbers.png',
+      imageAsset: 'assets/science/practice/state_particles_plain_numbers.webp',
       whyPoints:
           '① 고체 (자리 고정)\n'
           '② 액체 (흐른다)\n'
@@ -793,7 +793,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '②는 첫 평평함. 녹는 동안이다. 열이 사라진 자리가 아니다.',
-      imageAsset: 'assets/science/practice/heating_curve_numbers.png',
+      imageAsset: 'assets/science/practice/heating_curve_numbers.webp',
       whyPoints:
           '① 고체 가열 (온도 오름)\n'
           '② 융해 (평평)\n'
@@ -806,7 +806,7 @@ class ScienceSubjectPractice {
       choices: ['융해', '응고', '기화. 열이 액체를 기체로 바꾸는 데 쓰여 온도가 일정하다', '고체 가열'],
       correctIndex: 2,
       why: '④는 더 높은 평평함. 끓는 동안이다. ②의 융해와 구별한다.',
-      imageAsset: 'assets/science/practice/heating_curve_numbers.png',
+      imageAsset: 'assets/science/practice/heating_curve_numbers.webp',
       whyPoints:
           '① 고체 가열 (온도 오름)\n'
           '② 융해 (평평)\n'
@@ -824,7 +824,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 1,
       why: '고개를 든 자리는 배열이 아니라 빠르기를 올리는 자리다.',
-      imageAsset: 'assets/science/practice/heating_curve_numbers.png',
+      imageAsset: 'assets/science/practice/heating_curve_numbers.webp',
       whyPoints:
           '① 고체 가열 (온도 오름)\n'
           '② 융해 (평평)\n'
@@ -842,7 +842,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 1,
       why: '평평함은 같지만 바뀌는 모습이 다르다. 융해와 기화를 구별한다.',
-      imageAsset: 'assets/science/practice/heating_curve_numbers.png',
+      imageAsset: 'assets/science/practice/heating_curve_numbers.webp',
       whyPoints:
           '① 고체 가열 (온도 오름)\n'
           '② 융해 (평평)\n'
@@ -905,7 +905,7 @@ class ScienceSubjectPractice {
       choices: ['① 물', '② 소금물', '둘 다 같다', '둘 다 계속 오른다'],
       correctIndex: 0,
       why: '순물질인 물은 끓는점이 일정하다. 소금물은 끓는 동안 온도가 계속 올라간다.',
-      imageAsset: 'assets/science/practice/prop_heat_curves_numbers.png',
+      imageAsset: 'assets/science/practice/prop_heat_curves_numbers.webp',
       whyPoints:
           '① 물 (순물질, 평평)\n'
           '② 소금물 (혼합물, 계속 오름)',
@@ -921,7 +921,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '물이 날아가 소금 비율이 커지면 끓는점이 더 밀린다.',
-      imageAsset: 'assets/science/practice/prop_heat_curves_numbers.png',
+      imageAsset: 'assets/science/practice/prop_heat_curves_numbers.webp',
       whyPoints:
           '① 물 (평평)\n'
           '② 소금물 (농도↑, 온도↑)',
@@ -1002,7 +1002,7 @@ class ScienceSubjectPractice {
       choices: ['⑤ 물엿', '① 코르크', '② 식용유', '③ 물'],
       correctIndex: 0,
       why: '아래로 갈수록 밀도가 크다. ⑤가 맨 아래다.',
-      imageAsset: 'assets/science/practice/prop_density_layers_numbers.png',
+      imageAsset: 'assets/science/practice/prop_density_layers_numbers.webp',
       whyPoints:
           '① 코르크 (가장 작음)\n'
           '② 식용유\n'
@@ -1016,7 +1016,7 @@ class ScienceSubjectPractice {
       choices: ['밀도가 ③보다 작아서', '질량이 없어서', '끓는점이 높아서', '용해도가 무한대라서'],
       correctIndex: 0,
       why: '밀도가 작은 물질은 위에 뜬다.',
-      imageAsset: 'assets/science/practice/prop_density_layers_numbers.png',
+      imageAsset: 'assets/science/practice/prop_density_layers_numbers.webp',
       whyPoints: '① 코르크\n② 식용유\n③ 물\n④ 포도\n⑤ 물엿',
     ),
     SciencePredictItem(
@@ -1025,7 +1025,7 @@ class ScienceSubjectPractice {
       choices: ['밀도가 같다', '질량이 같다', '부피가 같다', '끓는점이 0이다'],
       correctIndex: 0,
       why: '질량-부피 그래프의 기울기는 밀도다. 기울기가 같으면 밀도가 같지만, 밀도만으로 같은 물질이라고 단정할 수는 없다.',
-      imageAsset: 'assets/science/practice/prop_mv_graph_numbers.png',
+      imageAsset: 'assets/science/practice/prop_mv_graph_numbers.webp',
       whyPoints:
           '①과 ②: 기울기 같음 → 밀도 같음\n'
           '③: 기울기가 더 완만 → 밀도 작음',
@@ -1036,7 +1036,7 @@ class ScienceSubjectPractice {
       choices: ['③', '①', '②', '①과 ②'],
       correctIndex: 0,
       why: '같은 부피에서 질량이 작을수록 기울기가 완만하고 밀도가 작다.',
-      imageAsset: 'assets/science/practice/prop_mv_graph_numbers.png',
+      imageAsset: 'assets/science/practice/prop_mv_graph_numbers.webp',
       whyPoints:
           '①·② 기울기 큼\n'
           '③ 기울기 작음',
@@ -1128,7 +1128,7 @@ class ScienceSubjectPractice {
       choices: ['끓는점이 더 낮은 성분', '끓는점이 더 높은 성분', '밀도가 더 큰 성분', '질량이 더 큰 성분'],
       correctIndex: 0,
       why: '증류는 끓는점이 낮은 쪽이 먼저 기체가 된다.',
-      imageAsset: 'assets/science/practice/prop_distill_numbers.png',
+      imageAsset: 'assets/science/practice/prop_distill_numbers.webp',
       whyPoints:
           '① 혼합물\n'
           '② 증기\n'
@@ -1148,7 +1148,7 @@ class ScienceSubjectPractice {
       choices: ['② 물', '① 식용유', '①과 ②가 동시에', '증기만'],
       correctIndex: 0,
       why: '섞이지 않는 액체는 밀도 큰 아래층을 먼저 뺀다. 물과 식용유에서 물은 아래.',
-      imageAsset: 'assets/science/practice/prop_funnel_numbers.png',
+      imageAsset: 'assets/science/practice/prop_funnel_numbers.webp',
       whyPoints:
           '① 식용유 (위, 밀도 작음)\n'
           '② 물 (아래, 밀도 큼)\n'
@@ -1327,7 +1327,7 @@ class ScienceSubjectPractice {
       choices: ['①', '②', '③', '④'],
       correctIndex: 0,
       why: '맨 왼쪽 세로줄이 1족이다. 리튬·나트륨·칼륨.',
-      imageAsset: 'assets/science/practice/atom_periodic_numbers.png',
+      imageAsset: 'assets/science/practice/atom_periodic_numbers.webp',
       whyPoints:
           '① 1족 (Li, Na, K)\n'
           '② 가운데 원소들\n'
@@ -1340,7 +1340,7 @@ class ScienceSubjectPractice {
       choices: ['③ 18족', '① 1족', '②', '④ 가로줄 전체'],
       correctIndex: 0,
       why: '18족은 헬륨·네온·아르곤. 화합물을 잘 만들지 않는다.',
-      imageAsset: 'assets/science/practice/atom_periodic_numbers.png',
+      imageAsset: 'assets/science/practice/atom_periodic_numbers.webp',
       whyPoints:
           '① 1족: 물과 잘 반응\n'
           '③ 18족: 안정',
@@ -1377,7 +1377,7 @@ class ScienceSubjectPractice {
       choices: ['① 나트륨', '② 염소', '③ 전자', '둘 다 전자를 얻는다'],
       correctIndex: 0,
       why: '나트륨은 전자 하나를 내주어 Na⁺. 염소는 받아 Cl⁻.',
-      imageAsset: 'assets/science/practice/atom_ion_numbers.png',
+      imageAsset: 'assets/science/practice/atom_ion_numbers.webp',
       whyPoints:
           '① Na → Na⁺ + e⁻\n'
           '② Cl + e⁻ → Cl⁻',
@@ -1479,7 +1479,7 @@ class ScienceSubjectPractice {
       choices: ['② PbI₂', '① AgCl', '③ 앙금 없음', '물만'],
       correctIndex: 0,
       why: '아이오딘화 납은 노랑, 염화 은은 흰색.',
-      imageAsset: 'assets/science/practice/atom_precip_numbers.png',
+      imageAsset: 'assets/science/practice/atom_precip_numbers.webp',
       whyPoints:
           '① AgCl 흰색\n'
           '② PbI₂ 노랑\n'
@@ -2387,7 +2387,7 @@ class ScienceSubjectPractice {
       choices: ['원핵생물계', '원생생물계', '식물계', '동물계'],
       correctIndex: 0,
       why: '①은 핵이 없고 한 세포다. 세균.',
-      imageAsset: 'assets/science/practice/diversity_5kingdoms_numbers.png',
+      imageAsset: 'assets/science/practice/diversity_5kingdoms_numbers.webp',
       whyPoints:
           '① 원핵(세균)  ② 원생(아메바)\n'
           '③ 식물  ④ 균  ⑤ 동물',
@@ -2398,7 +2398,7 @@ class ScienceSubjectPractice {
       choices: ['원핵생물계', '원생생물계', '균계', '동물계'],
       correctIndex: 1,
       why: '②는 핵이 있고 한 세포다. 아메바.',
-      imageAsset: 'assets/science/practice/diversity_5kingdoms_numbers.png',
+      imageAsset: 'assets/science/practice/diversity_5kingdoms_numbers.webp',
       whyPoints:
           '① 원핵(세균)  ② 원생(아메바)\n'
           '③ 식물  ④ 균  ⑤ 동물',
@@ -2409,7 +2409,7 @@ class ScienceSubjectPractice {
       choices: ['①', '②', '③', '④'],
       correctIndex: 2,
       why: '③은 식물. 유글레나가 빛을 쓴다고 식물계에 두지 않는다.',
-      imageAsset: 'assets/science/practice/diversity_5kingdoms_numbers.png',
+      imageAsset: 'assets/science/practice/diversity_5kingdoms_numbers.webp',
       whyPoints:
           '① 원핵(세균)  ② 원생(아메바)\n'
           '③ 식물  ④ 균  ⑤ 동물',
@@ -2420,7 +2420,7 @@ class ScienceSubjectPractice {
       choices: ['핵이 있는지', '한 세포인지', '밖에서 흡수하는지, 다른 생물을 먹는지', '대륙의 이름'],
       correctIndex: 2,
       why: '둘 다 핵이 있고 세포가 많다. 양분을 얻는 법이 계를 가른다.',
-      imageAsset: 'assets/science/practice/diversity_5kingdoms_numbers.png',
+      imageAsset: 'assets/science/practice/diversity_5kingdoms_numbers.webp',
       whyPoints:
           '① 원핵(세균)  ② 원생(아메바)\n'
           '③ 식물  ④ 균  ⑤ 동물',
@@ -2793,7 +2793,7 @@ class ScienceSubjectPractice {
       choices: ['③과 ④', '①과 ②', '①만', '빛만'],
       correctIndex: 0,
       why: '들어가는 쪽이 물과 이산화 탄소, 나오는 쪽이 포도당과 산소.',
-      imageAsset: 'assets/science/practice/plant_photo_numbers.png',
+      imageAsset: 'assets/science/practice/plant_photo_numbers.webp',
       whyPoints:
           '① 물\n'
           '② 이산화 탄소\n'
@@ -2839,7 +2839,7 @@ class ScienceSubjectPractice {
       choices: ['②', '①', '③ 온도 급감', '처음부터 0'],
       correctIndex: 0,
       why: '엽록체 수가 정해져 있어 어느 선에서 멈춘다. 이산화 탄소도 같다.',
-      imageAsset: 'assets/science/practice/plant_factors_numbers.png',
+      imageAsset: 'assets/science/practice/plant_factors_numbers.webp',
       whyPoints:
           '① 늘고 있는 구간\n'
           '② 더 이상 안 느는 구간\n'
@@ -2908,7 +2908,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '광합성량이 호흡량보다 크다. 밤에는 반대.',
-      imageAsset: 'assets/science/practice/plant_gas_numbers.png',
+      imageAsset: 'assets/science/practice/plant_gas_numbers.webp',
       whyPoints:
           '① 강한 빛: 광합성 > 호흡\n'
           '② 약한 빛: 둘이 같아 겉으로 출입이 안 보임\n'
@@ -2920,7 +2920,7 @@ class ScienceSubjectPractice {
       choices: ['② 약한 빛', '① 강한 빛', '③ 밤', '항상'],
       correctIndex: 0,
       why: '광합성량과 호흡량이 같으면 들어가고 나오는 양이 상쇄된다.',
-      imageAsset: 'assets/science/practice/plant_gas_numbers.png',
+      imageAsset: 'assets/science/practice/plant_gas_numbers.webp',
       whyPoints:
           '① 광합성 > 호흡\n'
           '② 광합성 = 호흡\n'
@@ -2970,7 +2970,7 @@ class ScienceSubjectPractice {
       choices: ['줄기', '뿌리', '꽃잎', '기공'],
       correctIndex: 0,
       why: '감자는 줄기, 고구마는 뿌리, 사탕수수는 줄기의 설탕, 양파는 비늘잎.',
-      imageAsset: 'assets/science/practice/plant_store_numbers.png',
+      imageAsset: 'assets/science/practice/plant_store_numbers.webp',
       whyPoints:
           '① 잎(낮의 녹말)\n'
           '② 줄기(감자)\n'
@@ -2983,7 +2983,7 @@ class ScienceSubjectPractice {
       choices: ['③', '①', '②', '④ 씨만'],
       correctIndex: 0,
       why: '남은 산물은 기관마다 다른 모습으로 남는다.',
-      imageAsset: 'assets/science/practice/plant_store_numbers.png',
+      imageAsset: 'assets/science/practice/plant_store_numbers.webp',
       whyPoints: '① 잎\n② 줄기\n③ 뿌리\n④ 씨',
     ),
     SciencePredictItem(
@@ -3063,7 +3063,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '내뿜는 것은 낭비가 아니라 펌프다. 수증기가 나가면 물관의 물기둥이 당겨진다.',
-      imageAsset: 'assets/science/practice/plant_transpire_numbers.png',
+      imageAsset: 'assets/science/practice/plant_transpire_numbers.webp',
       whyPoints:
           '① 땅의 물\n'
           '② 뿌리·물관\n'
@@ -3179,7 +3179,7 @@ class ScienceSubjectPractice {
       choices: ['좌심실', '우심실', '우심방', '폐포'],
       correctIndex: 0,
       why: '좌심실 → 대동맥 → 몸 → 대정맥 → 우심방.',
-      imageAsset: 'assets/science/practice/animal_circuit_numbers.png',
+      imageAsset: 'assets/science/practice/animal_circuit_numbers.webp',
       whyPoints:
           '① 좌심실(온몸으로)\n'
           '② 우심실(폐로)\n'
@@ -3192,7 +3192,7 @@ class ScienceSubjectPractice {
       choices: ['② 우심실', '① 좌심실', '④ 몸', '소장'],
       correctIndex: 0,
       why: '폐순환: 우심실 → 폐동맥 → 폐 → 폐정맥 → 좌심방.',
-      imageAsset: 'assets/science/practice/animal_circuit_numbers.png',
+      imageAsset: 'assets/science/practice/animal_circuit_numbers.webp',
       whyPoints: '① 좌심실\n② 우심실\n③ 폐\n④ 몸',
     ),
     SciencePredictItem(
@@ -3222,7 +3222,7 @@ class ScienceSubjectPractice {
       choices: ['내려간다', '올라간다', '사라진다', '혈액을 만든다'],
       correctIndex: 0,
       why: '갈비뼈는 올라가고 가로막은 내려가 부피가 커진다.',
-      imageAsset: 'assets/science/practice/animal_breath_numbers.png',
+      imageAsset: 'assets/science/practice/animal_breath_numbers.webp',
       whyPoints:
           '① 들숨: 가로막↓ 부피↑ 압력↓\n'
           '② 날숨: 가로막↑ 부피↓ 압력↑',
@@ -3233,7 +3233,7 @@ class ScienceSubjectPractice {
       choices: ['①', '②', '둘 다 날숨', '둘 다 정지'],
       correctIndex: 0,
       why: '부피가 커져 압력이 낮아지면 공기가 들어온다. 폐 스스로 근육으로 움직이지 않는다.',
-      imageAsset: 'assets/science/practice/animal_breath_numbers.png',
+      imageAsset: 'assets/science/practice/animal_breath_numbers.webp',
       whyPoints: '① 들숨\n② 날숨',
     ),
     SciencePredictItem(
@@ -3287,7 +3287,7 @@ class ScienceSubjectPractice {
       choices: ['세포호흡으로 에너지', '광합성', '일식', '판의 경계'],
       correctIndex: 0,
       why: '소화·순환·호흡·배설이 포도당과 산소를 세포에 모은다.',
-      imageAsset: 'assets/science/practice/animal_integrate_numbers.png',
+      imageAsset: 'assets/science/practice/animal_integrate_numbers.webp',
       whyPoints: '① 소화\n② 순환\n③ 호흡\n④ 배설 → 세포호흡',
     ),
     SciencePredictItem(
@@ -3296,7 +3296,7 @@ class ScienceSubjectPractice {
       choices: ['② 순환과 ③ 호흡', '① 소화만', '④ 배설만', '엽록체'],
       correctIndex: 0,
       why: '호흡이 산소를 들이고, 순환이 적혈구로 나른다.',
-      imageAsset: 'assets/science/practice/animal_integrate_numbers.png',
+      imageAsset: 'assets/science/practice/animal_integrate_numbers.webp',
       whyPoints: '① 소화: 양분\n② 순환: 운반\n③ 호흡: 산소\n④ 배설: 노폐물',
     ),
     SciencePredictItem(
@@ -3637,7 +3637,7 @@ class ScienceSubjectPractice {
       choices: ['지구형. 가깝고 작으며 바위 (수금지화)', '목성형. 멀고 크며 기체', '왜소 행성만', '혜성만'],
       correctIndex: 0,
       why: '수성·금성·지구·화성. 화성을 목성형에 두지 않는다.',
-      imageAsset: 'assets/science/practice/planet_types_plain.png',
+      imageAsset: 'assets/science/practice/planet_types_plain.webp',
     ),
     SciencePredictItem(
       id: 'E-SUN-01-P-26',
@@ -3645,7 +3645,7 @@ class ScienceSubjectPractice {
       choices: ['지구형', '목성형. 목토천해, 고리와 위성이 두드러짐', '소행성 띠만', '위성만'],
       correctIndex: 1,
       why: '목성·토성·천왕성·해왕성. 멀고 기체가 두껍다.',
-      imageAsset: 'assets/science/practice/planet_types_plain.png',
+      imageAsset: 'assets/science/practice/planet_types_plain.webp',
     ),
   ];
 
@@ -4162,7 +4162,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '①은 삭. 매번 삭마다 일식이 있는 것은 아니다.',
-      imageAsset: 'assets/science/practice/moon_phases_numbers.png',
+      imageAsset: 'assets/science/practice/moon_phases_numbers.webp',
       whyPoints: '① 삭  ② 상현  ③ 망  ④ 하현',
     ),
     SciencePredictItem(
@@ -4171,7 +4171,7 @@ class ScienceSubjectPractice {
       choices: ['삭', '망. 밝은 면이 지구를 향해 보름이 된다', '초승', '그믐'],
       correctIndex: 1,
       why: '③은 망. 월식은 이때 일직선이 맞을 때만.',
-      imageAsset: 'assets/science/practice/moon_phases_numbers.png',
+      imageAsset: 'assets/science/practice/moon_phases_numbers.webp',
       whyPoints: '① 삭  ② 상현  ③ 망  ④ 하현',
     ),
     SciencePredictItem(
@@ -4180,7 +4180,7 @@ class ScienceSubjectPractice {
       choices: ['월식. 태양-지구-달', '일식. 태양-달-지구 (삭)', '연주 운동', '자전'],
       correctIndex: 1,
       why: '달이 해와 지구 사이에 있다. 태양-달-지구.',
-      imageAsset: 'assets/science/practice/eclipse_align_numbers.png',
+      imageAsset: 'assets/science/practice/eclipse_align_numbers.webp',
       whyPoints:
           '① 일식: 태양-달-지구\n'
           '② 월식: 태양-지구-달',
@@ -4191,7 +4191,7 @@ class ScienceSubjectPractice {
       choices: ['일식', '삭', '월식. 태양-지구-달 (망)', '일주 운동'],
       correctIndex: 2,
       why: '지구가 해와 달 사이에 있다. 달이 지구 그림자에 들어간다.',
-      imageAsset: 'assets/science/practice/eclipse_align_numbers.png',
+      imageAsset: 'assets/science/practice/eclipse_align_numbers.webp',
       whyPoints:
           '① 일식: 태양-달-지구\n'
           '② 월식: 태양-지구-달',
@@ -4583,7 +4583,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 0,
       why: '①은 현미와 백미. 가설이 가리키므로 일부러 바꾼다.',
-      imageAsset: 'assets/science/practice/inquiry_numbers.png',
+      imageAsset: 'assets/science/practice/inquiry_numbers.webp',
       whyPoints:
           '① 먹이 = 독립(조작)\n'
           '② 각기병 여부 = 종속\n'
@@ -4601,7 +4601,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 1,
       why: '②는 각기병에 걸렸는지. 먹이에 따라 달라져서 잰다.',
-      imageAsset: 'assets/science/practice/inquiry_numbers.png',
+      imageAsset: 'assets/science/practice/inquiry_numbers.webp',
       whyPoints:
           '① 먹이 = 독립(조작)\n'
           '② 각기병 여부 = 종속\n'
@@ -4619,7 +4619,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 2,
       why: '③은 집, 물, 닭의 상태. 결과에 끼어들 수 있어 같게 둔다.',
-      imageAsset: 'assets/science/practice/inquiry_numbers.png',
+      imageAsset: 'assets/science/practice/inquiry_numbers.webp',
       whyPoints:
           '① 먹이 = 독립(조작)\n'
           '② 각기병 여부 = 종속\n'
@@ -4637,7 +4637,7 @@ class ScienceSubjectPractice {
       ],
       correctIndex: 2,
       why: '현미만 있으면 나았다가 시간 탓인지 가릴 수 없다. 백미 무리가 비교의 기준이다.',
-      imageAsset: 'assets/science/practice/inquiry_numbers.png',
+      imageAsset: 'assets/science/practice/inquiry_numbers.webp',
       whyPoints:
           '① 먹이 = 독립(조작)\n'
           '② 각기병 여부 = 종속\n'

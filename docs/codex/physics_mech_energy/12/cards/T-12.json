@@ -1,0 +1,71 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 반지름 $0.1\\,\\mathrm{m}$인 원 위를 각속도 $5\\,\\mathrm{rad/s}$로 등속 원운동하는 물체의 그림자가 스크린 위에서 단진동한다. 그림자의 주기와 진폭을 바르게 짝지은 것은?",
+  "options": [
+    "$0.4\\pi\\,\\mathrm{s}$, $0.2\\,\\mathrm{m}$",
+    "$0.2\\pi\\,\\mathrm{s}$, $0.1\\,\\mathrm{m}$",
+    "$10\\pi\\,\\mathrm{s}$, $0.1\\,\\mathrm{m}$",
+    "$0.4\\pi\\,\\mathrm{s}$, $0.1\\,\\mathrm{m}$",
+    "$5\\,\\mathrm{s}$, $0.1\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "그림자의 주기는 원운동의 주기 $\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{5}=0.4\\pi\\,\\mathrm{s}$, 진폭은 원의 반지름 $0.1\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①진폭을 지름으로 보았다. ②주기를 반으로 계산하였다. ③각속도와 주기의 관계를 거꾸로 적었다. ⑤각속도를 주기로 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T12",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 반지름 $0.1\\,\\mathrm{m}$인 원 위를 각속도 $5\\,\\mathrm{rad/s}$로 등속 원운동하는 물체의 그림자가 스크린 위에서 단진동한다. 그림자의 주기와 진폭을 바르게 짝지은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진폭을 지름으로 보았다.",
+    "주기를 반으로 계산하였다.",
+    "각속도와 주기의 관계를 거꾸로 적었다.",
+    "각속도를 주기로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": 0.1,
+      "omega": 5
+    },
+    "params": {
+      "r": 0.1,
+      "omega": 5
+    },
+    "answer_rule": "T=2pi/omega, A=r"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T12.png",
+      "alt_text": "등속 원운동과 그림자",
+      "caption": "반지름 r인 원 위를 등속 원운동하는 물체와 스크린 위 그림자",
+      "sha256": "2f92663675b203f546dd5901ecc3060bf89b6f53aaf1a4193c1dc849086ecc8e",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T12.png",
+      "description": "반지름 r인 원 위를 등속 원운동하는 물체와 스크린 위 그림자",
+      "given_conditions": "등속 원운동과 그림자",
+      "construction_only": {},
+      "sha256": "2f92663675b203f546dd5901ecc3060bf89b6f53aaf1a4193c1dc849086ecc8e",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

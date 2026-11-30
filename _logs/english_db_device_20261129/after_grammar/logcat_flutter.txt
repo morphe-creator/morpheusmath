@@ -1,0 +1,26 @@
+﻿--------- beginning of main
+11-29 16:48:43.606 18478 18478 I flutter : [AI 개발자 진단] GPT 성공
+11-29 16:48:43.621 18478 18478 I flutter : [AI 개발자 진단] [시도=1] 문장DB[grammar1-3] 프롬프트=1881자(≈537토큰) 응답=514자(≈147토큰, 요청 maxTokens=4096) 끝문자="}" 닫힘=true JSON 키=[slots,suspicious] 슬롯원본=2 통과=2 제외=0 최소=2 의심문장=[]
+11-29 16:48:43.621 18478 18478 I flutter : [AI 개발자 진단] raw[grammar]#0 {"slots":[{"n":1,"gid":"G02","span":"have been promoted as","correct":"have been promoted as","wrong":[{"text":"has been promoted as","type":"수일치"}],"allowed":[],"note":"주어 'projects'가 복수형이므로 'have been'이 맞고, 'has been'은 수일치 오류입니다."},{"n":2,"gid":"G01","span":"environmental improvements in","correct":"environmental improvements in","wrong":[{"text":"environmental improvement in","type":"수일치"}],"allowed":[],"note":"복수형 'improvements'에 대응하여 복수형 동사나 표현이 적합하며, 단수형 'improvement'는 문맥상 어울리지 않습니다."}],"suspicious":[]}
+11-29 16:48:45.447 18478 18478 I flutter : [AI 개발자 진단] GPT 성공
+11-29 16:48:45.449 18478 18478 I flutter : [AI 개발자 진단] [시도=1] 문장DB[grammar4-6] 프롬프트=1891자(≈540토큰) 응답=254자(≈73토큰, 요청 maxTokens=4096) 끝문자="}" 닫힘=true JSON 키=[slots,suspicious] 슬롯원본=1 통과=1 제외=0 최소=2 의심문장=[]
+11-29 16:48:45.449 18478 18478 I flutter : [AI 개발자 진단] raw[grammar]#0 {"slots":[{"n":2,"gid":"G01","span":"who were intended to benefit","correct":"who were intended to benefit","wrong":[{"text":"who was intended to benefit","type":"수일치"}],"allowed":[],"note":"주어가 복수 residents이므로 were가 맞고 was는 수일치 오류이다."}],"suspicious":[]}
+11-29 16:48:49.747 18478 18478 I flutter : [AI 개발자 진단] GPT 성공
+11-29 16:48:49.749 18478 18478 I flutter : [AI 개발자 진단] [시도=2] 문장DB[grammar4-6] 프롬프트=1948자(≈557토큰) 응답=912자(≈261토큰, 요청 maxTokens=4096) 끝문자="}" 닫힘=true JSON 키=[slots,suspicious] 슬롯원본=3 통과=3 제외=1 최소=2 의심문장=[]
+11-29 16:48:49.749 18478 18478 I flutter : [AI 개발자 진단] raw[grammar]#0 {"slots":[{"n":1,"gid":"S04","span":"may not be able to afford","correct":"may not be able to afford","wrong":[{"text":"may not able to afford","type":"조동사+have p.p."},{"text":"might not be able to afford","type":"조동사+have p.p."}],"allowed":["can not be able to afford","could not be able to afford"],"note":"조동사 'may' 뒤에는 반드시 'be able to' 형태가 와야 합니다."},{"n":2,"gid":"G07","span":"who were intended to benefit","correct":"who were intended to benefit","wrong":[{"text":"who was intended to benefit","type":"수일치"}],"allowed":["that were intended to benefit"],"note":"'Residents'에 맞춰 관계대명사 뒤 동사는 복수형 'were'로 써야 합니다."},{"n":3,"gid":"G05","span":"to afford to live","correct":"to afford to live","wrong":
+11-29 16:48:49.749 18478 18478 I flutter : [AI 개발자 진단] raw[grammar]#1 [{"text":"to afford living","type":"동명사/to부정사"},{"text":"to afford live","type":"동명사/to부정사"}],"allowed":["to afford living"],"note":"'afford' 동사는 보통 'to부정사'와 함께 쓰이므로 'to afford to live'가 맞습니다."}],"suspicious":[]}
+11-29 16:49:54.568 18478 18478 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 16:49:54.568 18478 18478 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 16:49:54.568 18478 18478 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 16:49:54.568 18478 18478 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 16:49:54.568 18478 18478 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 16:49:54.568 18478 18478 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 16:49:54.568 18478 18478 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 16:49:54.568 18478 18478 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 16:49:54.568 18478 18478 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 16:49:54.568 18478 18478 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 16:49:54.568 18478 18478 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 16:49:54.568 18478 18478 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 16:49:54.568 18478 18478 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 16:49:54.568 18478 18478 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 16:49:54.568 18478 18478 I flutter : 

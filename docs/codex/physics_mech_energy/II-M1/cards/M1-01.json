@@ -1,0 +1,45 @@
+{
+  "id": "M1-01",
+  "printed_label": "1",
+  "goal": "선팽창 계산",
+  "stem": "선팽창 계수가 $1.2\\times 10^{-5}\\mathrm{/K}$인 막대의 처음 길이가 $10\\,\\mathrm{m}$이다. 온도가 $50\\,\\mathrm{K}$ 오를 때 늘어난 길이는?",
+  "options": [
+    "$0.06\\,\\mathrm{m}$",
+    "$6\\times 10^{-4}\\,\\mathrm{m}$",
+    "$1.2\\times 10^{-4}\\,\\mathrm{m}$",
+    "$6\\times 10^{-3}\\,\\mathrm{m}$",
+    "$0.6\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "$\\Delta l=\\alpha l_{0}\\Delta T=1.2\\times 10^{-5}\\times 10\\times 50=6\\times 10^{-3}\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①지수를 한 자리 크게 계산하였다. ②지수를 한 자리 작게 계산하였다. ③온도 변화를 곱하지 않았다. ⑤센티미터 값을 미터로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "선팽창 계수가 $1.2\\times 10^{-5}\\mathrm{/K}$인 막대의 처음 길이가 $10\\,\\mathrm{m}$이다. 온도가 $50\\,\\mathrm{K}$ 오를 때 늘어난 길이는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지수를 한 자리 크게 계산하였다.",
+    "지수를 한 자리 작게 계산하였다.",
+    "온도 변화를 곱하지 않았다.",
+    "센티미터 값을 미터로 적었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "07"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

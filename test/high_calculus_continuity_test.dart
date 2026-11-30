@@ -50,7 +50,7 @@ void main() {
       expect(l.category, OperationCategory.derivative);
       expect(
         l.implemented,
-        !const {'H-DER-20', 'H-DER-21'}.contains(l.id),
+        isTrue,
         reason: l.id,
       );
     }
@@ -59,7 +59,7 @@ void main() {
     for (var i = 0; i < byN.length; i++) {
       expect(byN[i].levelNumber, i + 1);
     }
-    // 신판 기본 1~14 뒤에 심화 15~19, 모의 20~21, 고3 확장이 이어진다.
+    // 신판 기본 1~14 뒤에 심화 15~21, 모의 22~23(구현 완료), 고3 확장이 이어진다.
     expect(ids.indexOf('H-DER-03'), lessThan(ids.indexOf('H-DER-17')));
     expect(ids.indexOf('H-DER-17'), lessThan(ids.indexOf('H-DER-04')));
     expect(ids.indexOf('H-DER-17'), lessThan(ids.indexOf('H-DER-18')));

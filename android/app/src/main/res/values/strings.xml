@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">모페스쿨</string>
+    <string name="homework_notification_channel">homework</string>
+</resources>

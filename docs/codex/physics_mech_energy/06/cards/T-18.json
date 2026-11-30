@@ -1,0 +1,50 @@
+{
+  "id": "T-18",
+  "printed_label": "T-18",
+  "goal": "보강 유형",
+  "stem": "질량 $m=50\\,\\mathrm{kg}$인 사람이 저울 위에 서 있을 때 눈금이 $700\\,\\mathrm{N}$이었다. 엘리베이터의 가속도로 옳은 것은? ($g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "연직 아래로 $4\\,\\mathrm{m/s^{2}}$",
+    "연직 위로 $2\\,\\mathrm{m/s^{2}}$",
+    "속력이 일정한 운동",
+    "연직 위로 $4\\,\\mathrm{m/s^{2}}$",
+    "연직 아래로 $14\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "④",
+  "solution": "$N=m(g+a)=700\\,\\mathrm{N}$이면 $50(10+a)=700$, $a=4\\,\\mathrm{m/s^{2}}$이고 방향은 연직 위이다.",
+  "distractor_reasons": "①그때는 $N=50\\times 6=300\\,\\mathrm{N}$이다. ②그때는 $N=600\\,\\mathrm{N}$이다. ③그때는 $N=500\\,\\mathrm{N}$이다. ⑤$a>g$로 아래로 가속하면 사람이 바닥에서 떨어진다. 눈금 $700\\,\\mathrm{N}$은 위로 가속한 결과이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=50\\,\\mathrm{kg}$인 사람이 저울 위에 서 있을 때 눈금이 $700\\,\\mathrm{N}$이었다. 엘리베이터의 가속도로 옳은 것은? ($g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그때는 $N=50\\times 6=300\\,\\mathrm{N}$이다.",
+    "그때는 $N=600\\,\\mathrm{N}$이다.",
+    "그때는 $N=500\\,\\mathrm{N}$이다.",
+    "$a>g$로 아래로 가속하면 사람이 바닥에서 떨어진다. 눈금 $700\\,\\mathrm{N}$은 위로 가속한 결과이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "N": 700
+    },
+    "params": {
+      "N": 700
+    },
+    "answer_rule": "a=4 up"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

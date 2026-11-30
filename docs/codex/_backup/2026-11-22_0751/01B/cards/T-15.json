@@ -1,0 +1,86 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 기울기 $30^{\\circ}$ 빗면 위의 A($4\\,\\mathrm{kg}$)가 도르래를 넘어 연직으로 매달린 B($2\\,\\mathrm{kg}$)와 가벼운 실로 연결되어 있다. 두 물체의 가속도에 대한 설명으로 옳은 것은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "A가 빗면 아래로 $5\\,\\mathrm{m\\,s^{-2}}$로 가속한다",
+    "두 물체는 가속하지 않고 정지한 채 있을 수 있다",
+    "B가 $10\\,\\mathrm{m\\,s^{-2}}$로 낙하한다",
+    "A가 빗면 위로 $5\\,\\mathrm{m\\,s^{-2}}$로 가속한다",
+    "두 물체가 $10/3\\,\\mathrm{m\\,s^{-2}}$로 가속한다"
+  ],
+  "answer": "②",
+  "solution": "A를 빗면 아래로 당기는 힘 $4g\\sin 30^{\\circ}=20\\,\\mathrm{N}$과 B의 무게 $20\\,\\mathrm{N}$이 같다. 알짜힘이 $0$이므로 가속도는 $0$이다. 처음 정지해 있었다면 그대로 정지한다.",
+  "distractor_reasons": "①B의 무게를 빠뜨렸다. ③실이 없다고 보았다. ④어느 쪽이 큰지 반대로 보았다. ⑤아트우드 공식에 질량만 넣었다.",
+  "kind": "선택",
+  "resource_id": "P-T15",
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 기울기 $30^{\\circ}$ 빗면 위의 A($4\\,\\mathrm{kg}$)가 도르래를 넘어 연직으로 매달린 B($2\\,\\mathrm{kg}$)와 가벼운 실로 연결되어 있다. 두 물체의 가속도에 대한 설명으로 옳은 것은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "B의 무게를 빠뜨렸다.",
+    "실이 없다고 보았다.",
+    "어느 쪽이 큰지 반대로 보았다.",
+    "아트우드 공식에 질량만 넣었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "mA": 4,
+      "mB": 2,
+      "theta": 30
+    },
+    "params": {
+      "mA": [
+        4
+      ],
+      "mB": [
+        2
+      ],
+      "theta": [
+        30
+      ],
+      "constraint": "mA sinθ = mB"
+    },
+    "answer_rule": "a=0 when mA sinθ = mB"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T15.png",
+      "alt_text": "빗면 30°, A=4 kg, B=2 kg 상황.",
+      "caption": "30° 빗면의 A(4 kg)와 매달린 B(2 kg). 힘 화살표 없음.",
+      "sha256": "3fa749cbdf2b865d983a165f04547551b6e91fe449fea9479925b8848d8e2d7e",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T15.png",
+      "description": "30° 빗면의 A(4 kg)와 매달린 B(2 kg). 힘 화살표 없음.",
+      "given_conditions": "빗면 30°, A=4 kg, B=2 kg 상황.",
+      "construction_only": {
+        "mA": 4,
+        "mB": 2,
+        "theta": 30
+      },
+      "sha256": "3fa749cbdf2b865d983a165f04547551b6e91fe449fea9479925b8848d8e2d7e",
+      "question_refs": [
+        "T-15"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -7578,45 +7578,100 @@ class MiddleEquationGenerator {
     return problems;
   }
 
-  /// M-EQ-14 특수해 — 해 없음 / 모든 실수 (양변 정리 후 0=k 또는 0=0)
+  /// M-EQ-14 일차방정식+특수해: 유일해·해가 없음·해가 무수히 많음을 섞은 4지선다.
   List<MathProblem> _generateSpecialSolutionEquation(int count) {
+    const noSol = '해가 없다';
+    const infSol = '해가 무수히 많다';
     final used = <String>{};
     final problems = <MathProblem>[];
     var attempts = 0;
     final baseSeed = levelIdSeed('M-EQ-14');
 
-    while (problems.length < count && attempts < count * 50) {
+    int anotherInt(Random rng, Set<int> usedVals, List<int> preferred) {
+      for (final v in preferred) {
+        if (!usedVals.contains(v)) return v;
+      }
+      const fallbacks = <int>[
+        0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6, 7, -7, 8, 9, 10,
+      ];
+      for (final v in fallbacks) {
+        if (!usedVals.contains(v)) return v;
+      }
+      var v = 11;
+      while (usedVals.contains(v)) {
+        v++;
+      }
+      return v;
+    }
+
+    List<int> twoXs(Random rng, List<int> preferred) {
+      final first = anotherInt(rng, <int>{}, preferred);
+      final second = anotherInt(rng, {first}, preferred);
+      return [first, second];
+    }
+
+    String xEq(int value) => 'x = ${_uNum(value)}';
+
+    while (problems.length < count && attempts < count * 80) {
       attempts++;
       final rng = Random(baseSeed + problems.length * 71 + attempts);
       final a = 2 + rng.nextInt(6);
       var b = rng.nextInt(9) - 4;
       if (b == 0) b = 3;
-      final isIdentity = rng.nextBool(); // true: 모든 수, false: 해 없음
+      // 0–3 유일해(40%), 4–6 해 없음(30%), 7–9 무수히 많음(30%)
+      final roll = rng.nextInt(10);
       late final String question;
-      late final String answer;
+      late final String correct;
+      late final List<String> options;
       late final String summary;
       late final String detail;
 
-      if (isIdentity) {
-        final mode = rng.nextInt(3);
-        if (mode == 0) {
-          final bTerm = _sgnTerm(b);
-          question = '${a}x$bTerm = ${a}x$bTerm 의 해는?';
-          detail = '양변이 똑같은 식이야. ${a}x를 이항하면 0·x = 0이야.\n'
-              'x에 어떤 수를 넣어도 성립하니까 해는 모든 수야.';
-        } else if (mode == 1) {
-          final k = 2 + rng.nextInt(4);
-          question = '$k(x${_sgnTerm(b)}) = ${k}x${_sgnTerm(k * b)} 의 해는?';
-          detail = '좌변을 전개하면 ${k}x${_sgnTerm(k * b)}야. 우변과 똑같아.\n'
-              '이항하면 0·x = 0이니까 해는 모든 수야.';
+      if (roll < 4) {
+        final sol = rng.nextInt(9) - 4;
+        if (sol == 0) continue;
+        if (rng.nextBool()) {
+          var c = 1 + rng.nextInt(6);
+          if (c == a) c = a + 1;
+          final d = (a - c) * sol + b;
+          question = '${a}x${_sgnTerm(b)} = ${c}x${_sgnTerm(d)} 의 해는?';
+          final coeff = a - c;
+          final rhs = d - b;
+          final preferred = <int>[-sol];
+          if (a != 0 && rhs % a == 0) preferred.add(rhs ~/ a);
+          if (coeff != 0 && (d + b) % coeff == 0) {
+            preferred.add((d + b) ~/ coeff);
+          }
+          final sumAc = a + c;
+          if (sumAc != 0 && rhs % sumAc == 0) preferred.add(rhs ~/ sumAc);
+          preferred.addAll([b, d, rhs]);
+          final wrong = anotherInt(rng, {sol}, preferred);
+          correct = xEq(sol);
+          options = [correct, xEq(wrong), noSol, infSol];
+          summary = '정리했더니 ${_uNum(coeff)}x = ${_uNum(rhs)}\n'
+              '→ x = ${_uNum(sol)}';
+          detail = '양변에서 ${c}x${_sgnTerm(b)}를 정리하면 '
+              '${_uNum(coeff)}x = ${_uNum(rhs)}야.\n'
+              '따라서 x = ${_uNum(sol)}이야.';
         } else {
-          question = '${a}x${_sgnTerm(b)} − ${a}x = ${_uNum(b)} 의 해는?';
-          detail = '좌변에서 ${a}x − ${a}x = 0이니까 좌변은 ${_uNum(b)}야.\n'
-              '${_uNum(b)} = ${_uNum(b)}는 x에 상관없이 늘 참이니까 해는 모든 수야.';
+          final k = 2 + rng.nextInt(4);
+          var m = 1 + rng.nextInt(5);
+          if (m == k) m = k + 1;
+          final n = (k - m) * sol + k * b;
+          question = '$k(x${_sgnTerm(b)}) = ${m}x${_sgnTerm(n)} 의 해는?';
+          final coeff = k - m;
+          final rhs = n - k * b;
+          final preferred = <int>[-sol, b, n];
+          if (k != 0 && rhs % k == 0) preferred.add(rhs ~/ k);
+          final wrong = anotherInt(rng, {sol}, preferred);
+          correct = xEq(sol);
+          options = [correct, xEq(wrong), noSol, infSol];
+          summary = '전개·이항하면 ${_uNum(coeff)}x = ${_uNum(rhs)}\n'
+              '→ x = ${_uNum(sol)}';
+          detail = '좌변을 전개하면 ${k}x${_sgnTerm(k * b)}야.\n'
+              '${m}x를 이항해서 정리하면 ${_uNum(coeff)}x = ${_uNum(rhs)}이므로 '
+              'x = ${_uNum(sol)}이야.';
         }
-        answer = '모든 수';
-        summary = '정리했더니 0·x = 0\n→ 항상 참\n해: 모든 수';
-      } else {
+      } else if (roll < 7) {
         var c = b + (rng.nextBool() ? 1 : -1) * (1 + rng.nextInt(5));
         if (c == b) c = b + 2;
         final mode = rng.nextInt(2);
@@ -7635,15 +7690,41 @@ class MiddleEquationGenerator {
               '${k}x를 이항해서 정리하면 0·x = ${_uNum(gap)}야.\n'
               'x에 어떤 수를 넣어도 0 = ${_uNum(gap)}${_iGa(gap)} 될 수 없으니까 해가 없어.';
         }
-        answer = '해 없음';
+        correct = noSol;
+        final xs = twoXs(rng, [0, b, c, c - b, b - c, a, -b]);
+        options = [correct, xEq(xs[0]), xEq(xs[1]), infSol];
         summary = '정리했더니 0·x = k (k ≠ 0)\n→ 항상 거짓\n해: 없음';
+      } else {
+        final mode = rng.nextInt(3);
+        if (mode == 0) {
+          final bTerm = _sgnTerm(b);
+          question = '${a}x$bTerm = ${a}x$bTerm 의 해는?';
+          detail = '양변이 똑같은 식이야. ${a}x를 이항하면 0·x = 0이야.\n'
+              'x에 어떤 수를 넣어도 성립하니까 해는 모든 수야.';
+        } else if (mode == 1) {
+          final k = 2 + rng.nextInt(4);
+          question = '$k(x${_sgnTerm(b)}) = ${k}x${_sgnTerm(k * b)} 의 해는?';
+          detail = '좌변을 전개하면 ${k}x${_sgnTerm(k * b)}야. 우변과 똑같아.\n'
+              '이항하면 0·x = 0이니까 해는 모든 수야.';
+        } else {
+          final minus = _uNum(-1)[0];
+          question =
+              '${a}x${_sgnTerm(b)} $minus ${a}x = ${_uNum(b)} 의 해는?';
+          detail = '좌변에서 ${a}x $minus ${a}x = 0이니까 좌변은 ${_uNum(b)}야.\n'
+              '${_uNum(b)} = ${_uNum(b)}는 x에 상관없이 늘 참이니까 해는 모든 수야.';
+        }
+        correct = infSol;
+        final xs = twoXs(rng, [0, b, -b, a, -a]);
+        options = [correct, xEq(xs[0]), xEq(xs[1]), noSol];
+        summary = '정리했더니 0·x = 0\n→ 항상 참\n해: 모든 수';
       }
 
       if (!used.add(question)) continue;
       problems.add(
-        MathProblem(
-          question: '$question\n(답: 모든 수 또는 해 없음)',
-          answer: answer,
+        _ineqMc(
+          question: question,
+          answer: 1,
+          options: options,
           explanation: DualPaneText.encode(summary, detail),
         ),
       );
@@ -9118,12 +9199,18 @@ MathProblem polishMiddleEquationProblem(MathProblem p) {
 }
 
 /// 중등 방정식 라인 글 다듬기 (반말·기호·조사).
+/// 객관식 보기 '해가 없다'·'해가 무수히 많다'는 보기 문구를 그대로 둔다.
 String polishMiddleEquationText(String text) {
   if (text.isEmpty) return text;
-  var t = _middleInformal(text);
+  const keepNo = '<<HAE_EOPDA>>';
+  const keepInf = '<<HAE_MUSU>>';
+  var t = text
+      .replaceAll('해가 없다', keepNo)
+      .replaceAll('해가 무수히 많다', keepInf);
+  t = _middleInformal(t);
   t = _middleNotation(t);
   t = fixMiddleMathJosa(t);
-  return t;
+  return t.replaceAll(keepNo, '해가 없다').replaceAll(keepInf, '해가 무수히 많다');
 }
 
 const _middleEnd = r'''(?=$|[\s,.?!)\]:;'"~…])''';

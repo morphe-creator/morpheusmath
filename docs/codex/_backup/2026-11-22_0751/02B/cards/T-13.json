@@ -1,0 +1,64 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $45^{\\circ}$로 던졌다. 높이 $5\\,\\mathrm{m}$인 지점을 지날 때 운동 에너지는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "options": [
+    "$400\\,\\mathrm{J}$",
+    "$300\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$",
+    "$100\\,\\mathrm{J}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "처음 $E=400\\,\\mathrm{J}$, $E_{p}=2\\cdot 10\\cdot 5=100\\,\\mathrm{J}$이므로 $E_{k}=300\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①처음 $E_{k}$가 그대로라고 보았다. ③최고점의 $E_{k}$를 적었다. ④그 높이의 $E_{p}$를 $E_{k}$로 적었다. ⑤그 높이에서 멈춘다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $45^{\\circ}$로 던졌다. 높이 $5\\,\\mathrm{m}$인 지점을 지날 때 운동 에너지는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "처음 $E_{k}$가 그대로라고 보았다.",
+    "최고점의 $E_{k}$를 적었다.",
+    "그 높이의 $E_{p}$를 $E_{k}$로 적었다.",
+    "그 높이에서 멈춘다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "v0": 20,
+      "theta": 45,
+      "h": 5
+    },
+    "params": {
+      "m": [
+        2
+      ],
+      "v0": [
+        20
+      ],
+      "theta": [
+        45
+      ],
+      "h": [
+        5
+      ]
+    },
+    "answer_rule": "E_{k}=E-mgh"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,45 @@
+{
+  "id": "M2-18",
+  "printed_label": "18",
+  "goal": "이웃한 진동수와 기본 진동수",
+  "stem": "양 끝이 고정된 줄에 생기는 정상파 중 이웃한 두 진동수가 $300\\,\\mathrm{Hz}$와 $450\\,\\mathrm{Hz}$이다. 기본 진동수는?",
+  "options": [
+    "$150\\,\\mathrm{Hz}$",
+    "$300\\,\\mathrm{Hz}$",
+    "$75\\,\\mathrm{Hz}$",
+    "$750\\,\\mathrm{Hz}$",
+    "$450\\,\\mathrm{Hz}$"
+  ],
+  "answer": "①",
+  "solution": "정수 배이므로 이웃한 두 진동수의 차가 기본 진동수이다. $450-300=150\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "②작은 쪽 진동수를 기본 진동수로 보았다. ③열린 관(줄)과 닫힌 관의 규칙을 바꾸었다. ④두 진동수를 더하였다. ⑤세 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "양 끝이 고정된 줄에 생기는 정상파 중 이웃한 두 진동수가 $300\\,\\mathrm{Hz}$와 $450\\,\\mathrm{Hz}$이다. 기본 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "작은 쪽 진동수를 기본 진동수로 보았다.",
+    "열린 관(줄)과 닫힌 관의 규칙을 바꾸었다.",
+    "두 진동수를 더하였다.",
+    "세 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "16"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

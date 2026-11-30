@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "온도가 $273\\,\\mathrm{K}$로 일정한 상태에서 얼음이 녹으며 $2730\\,\\mathrm{J}$의 열을 흡수하였다. 얼음의 엔트로피 변화량은?",
+  "options": [
+    "$10\\,\\mathrm{J/K}$ 증가",
+    "$10\\,\\mathrm{J/K}$ 감소",
+    "$2730\\,\\mathrm{J/K}$ 증가",
+    "$0.1\\,\\mathrm{J/K}$ 증가",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "$\\Delta S=\\dfrac{Q}{T}=\\dfrac{2730}{273}=10\\,\\mathrm{J/K}$ 증가이다.",
+  "distractor_reasons": "②열을 흡수하면 엔트로피가 증가한다. ③온도로 나누지 않았다. ④비를 거꾸로 구하였다. ⑤온도가 일정하면 엔트로피도 일정하다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "온도가 $273\\,\\mathrm{K}$로 일정한 상태에서 얼음이 녹으며 $2730\\,\\mathrm{J}$의 열을 흡수하였다. 얼음의 엔트로피 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "열을 흡수하면 엔트로피가 증가한다.",
+    "온도로 나누지 않았다.",
+    "비를 거꾸로 구하였다.",
+    "온도가 일정하면 엔트로피도 일정하다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

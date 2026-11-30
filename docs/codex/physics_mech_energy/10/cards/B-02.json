@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "열기관이 한 번 순환하는 동안 $2000\\,\\mathrm{J}$의 열을 흡수하고 $1500\\,\\mathrm{J}$의 열을 방출하였다. 한 일은?",
+  "options": [
+    "$3500\\,\\mathrm{J}$",
+    "$2000\\,\\mathrm{J}$",
+    "$1500\\,\\mathrm{J}$",
+    "$500\\,\\mathrm{J}$",
+    "$0\\,\\mathrm{J}$"
+  ],
+  "answer": "④",
+  "solution": "한 번 순환하면 $\\Delta U=0$이므로 $W=Q_{\\text{흡수}}-Q_{\\text{방출}}=2000-1500=500\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①두 열을 더하였다. ②흡수한 열을 모두 일로 보았다. ③방출한 열을 일로 보았다. ⑤순환하면 일도 0이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열기관이 한 번 순환하는 동안 $2000\\,\\mathrm{J}$의 열을 흡수하고 $1500\\,\\mathrm{J}$의 열을 방출하였다. 한 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 열을 더하였다.",
+    "흡수한 열을 모두 일로 보았다.",
+    "방출한 열을 일로 보았다.",
+    "순환하면 일도 0이라고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "질량 $M$인 행성 주위 반지름 $r$인 원 궤도의 역학적 에너지로 옳은 것은?",
+  "options": [
+    "$E=-G\\dfrac{Mm}{r}$",
+    "$E=G\\dfrac{Mm}{2r}$",
+    "$E=-G\\dfrac{Mm}{2r}$",
+    "$E=0$",
+    "$E=-G\\dfrac{Mm}{r^{2}}$"
+  ],
+  "answer": "③",
+  "solution": "원 궤도에서 $E_{k}=\\dfrac{1}{2}mv^{2}=G\\dfrac{Mm}{2r}$, $E_{p}=-G\\dfrac{Mm}{r}$이므로 $E=-G\\dfrac{Mm}{2r}$이다.",
+  "distractor_reasons": "①그것은 그 위치의 위치 에너지이다. 운동 에너지 $G\\dfrac{Mm}{2r}$를 더해야 한다. ②부호가 반대이다. 원 궤도는 속박되어 있어 $E<0$이다. ④$E=0$은 탈출의 경계이다. 원 궤도는 $E<0$이다. ⑤역학적 에너지는 $1/r$에 비례한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $M$인 행성 주위 반지름 $r$인 원 궤도의 역학적 에너지로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그것은 그 위치의 위치 에너지이다. 운동 에너지 $G\\dfrac{Mm}{2r}$를 더해야 한다.",
+    "부호가 반대이다. 원 궤도는 속박되어 있어 $E<0$이다.",
+    "$E=0$은 탈출의 경계이다. 원 궤도는 $E<0$이다.",
+    "역학적 에너지는 $1/r$에 비례한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

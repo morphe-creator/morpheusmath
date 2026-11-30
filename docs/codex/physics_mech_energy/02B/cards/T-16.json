@@ -1,0 +1,57 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "연직 위로 $20\\,\\mathrm{m/s}$로 던진 물체의 최고점에서 운동 에너지는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "처음 운동 에너지와 같다",
+    "처음 운동 에너지의 $\\dfrac{1}{2}$",
+    "위치 에너지와 같다",
+    "$0$",
+    "정할 수 없다"
+  ],
+  "answer": "④",
+  "solution": "연직 위로만 던지면 수평 속력이 $0$이다. 최고점에서 $v=0$이므로 $E_{k}=0$이고, 처음 운동 에너지가 모두 위치 에너지로 바뀐다. 비스듬히 던진 경우와 구별해야 한다.",
+  "distractor_reasons": "①연직 위로 던지면 최고점에서 속력이 $0$이다. ②수평 성분이 없으므로 남은 운동 에너지가 없다. ③최고점에서 $E_{k}=0$, $E_{p}=E$이다. $E_{k}=E_{p}$가 아니다. ⑤연직 투척이면 최고점 속력이 $0$이라 값이 정해진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "연직 위로 $20\\,\\mathrm{m/s}$로 던진 물체의 최고점에서 운동 에너지는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "연직 위로 던지면 최고점에서 속력이 $0$이다.",
+    "수평 성분이 없으므로 남은 운동 에너지가 없다.",
+    "최고점에서 $E_{k}=0$, $E_{p}=E$이다. $E_{k}=E_{p}$가 아니다.",
+    "연직 투척이면 최고점 속력이 $0$이라 값이 정해진다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 90
+    },
+    "params": {
+      "v0": [
+        10,
+        20
+      ],
+      "theta": [
+        90
+      ]
+    },
+    "answer_rule": "vertical throw => K_apex=0"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

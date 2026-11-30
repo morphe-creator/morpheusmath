@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "실에 매달린 추가 연직과 $60^{\\circ}$를 이룰 때, 복원력의 방향으로 옳은 것은?",
+  "options": [
+    "호의 접선을 따라 최하점을 향한다",
+    "실을 따라 고정점을 향한다",
+    "연직 아래",
+    "호의 접선을 따라 양 끝을 향한다",
+    "방향이 없다($0$)"
+  ],
+  "answer": "①",
+  "solution": "복원력은 중력의 접선 성분이고, 최하점을 향한다.",
+  "distractor_reasons": "②그것은 장력의 방향이다. ③중력의 방향이지, 접선 성분의 방향이 아니다. ④복원력은 최하점으로 되돌린다. ⑤각이 $0$이 아니면 복원력이 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "실에 매달린 추가 연직과 $60^{\\circ}$를 이룰 때, 복원력의 방향으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그것은 장력의 방향이다.",
+    "중력의 방향이지, 접선 성분의 방향이 아니다.",
+    "복원력은 최하점으로 되돌린다.",
+    "각이 $0$이 아니면 복원력이 있다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

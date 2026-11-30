@@ -1,0 +1,69 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "그림은 처음 길이가 $2\\,\\mathrm{m}$로 같은 금속 막대 A, B의 온도 변화 $\\Delta T$에 따른 늘어난 길이 $\\Delta l$을 나타낸 것이다. 두 그래프는 원점을 지나는 직선이고, $\\Delta T=50\\,\\mathrm{K}$일 때 A는 $2.4\\,\\mathrm{mm}$, B는 $1.2\\,\\mathrm{mm}$ 늘어난다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. A의 선팽창 계수는 $2.4\\times 10^{-5}\\mathrm{/K}$이다.\nㄴ. 선팽창 계수는 A가 B의 2배이다.\nㄷ. B의 온도를 $100\\,\\mathrm{K}$ 높이면 B는 $2.4\\,\\mathrm{mm}$ 늘어난다.",
+  "options": [
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. $\\alpha=\\dfrac{\\Delta l}{l_{0}\\Delta T}=\\dfrac{2.4\\times 10^{-3}}{2\\times 50}=2.4\\times 10^{-5}\\mathrm{/K}$이다. ㄴ. B는 $\\dfrac{1.2\\times 10^{-3}}{2\\times 50}=1.2\\times 10^{-5}\\mathrm{/K}$이므로 A가 B의 2배이다. 처음 길이가 같으면 그래프의 기울기가 클수록 선팽창 계수가 크다. ㄷ. $\\Delta l=1.2\\times 10^{-5}\\times 2\\times 100=2.4\\times 10^{-3}\\,\\mathrm{m}=2.4\\,\\mathrm{mm}$이다.",
+  "distractor_reasons": "②ㄷ도 옳다. $\\Delta l=1.2\\times 10^{-5}\\times 2\\times 100=2.4\\times 10^{-3}\\,\\mathrm{m}$이다. ③ㄴ도 옳다. 처음 길이가 같으므로 기울기의 비가 선팽창 계수의 비이다. ④ㄱ도 옳다. $\\alpha=\\dfrac{2.4\\times 10^{-3}}{2\\times 50}$이다. ⑤ㄱ, ㄷ도 옳다.",
+  "kind": "선택",
+  "resource_id": "P-T16",
+  "function_domain": "",
+  "given_conditions": "그림은 처음 길이가 $2\\,\\mathrm{m}$로 같은 금속 막대 A, B의 온도 변화 $\\Delta T$에 따른 늘어난 길이 $\\Delta l$을 나타낸 것이다. 두 그래프는 원점을 지나는 직선이고, $\\Delta T=50\\,\\mathrm{K}$일 때 A는 $2.4\\,\\mathrm{mm}$, B는 $1.2\\,\\mathrm{mm}$ 늘어난다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. A의 선팽창 계수는 $2.4\\times 10^{-5}\\mathrm{/K}$이다.\\nㄴ. 선팽창 계수는 A가 B의 2배이다.\\nㄷ. B의 온도를 $100\\,\\mathrm{K}$ 높이면 B는 $2.4\\,\\mathrm{mm}$ 늘어난다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. $\\Delta l=1.2\\times 10^{-5}\\times 2\\times 100=2.4\\times 10^{-3}\\,\\mathrm{m}$이다.",
+    "ㄴ도 옳다. 처음 길이가 같으므로 기울기의 비가 선팽창 계수의 비이다.",
+    "ㄱ도 옳다. $\\alpha=\\dfrac{2.4\\times 10^{-3}}{2\\times 50}$이다.",
+    "ㄱ, ㄷ도 옳다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "l0": 2
+    },
+    "params": {
+      "l0": 2
+    },
+    "answer_rule": "α = slope / l0"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T16.png",
+      "alt_text": "늘어난 길이-온도 변화 그래프",
+      "caption": "처음 길이 2 m인 막대 A, B의 늘어난 길이-온도 변화 그래프. 50 K에서 A 2.4 mm, B 1.2 mm.",
+      "sha256": "8e33ac69ffa0c06bda41aa7288ecc2dd5c9361bd156fb4f38b65fda4ab29c0fa",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16.png",
+      "description": "처음 길이 2 m인 막대 A, B의 늘어난 길이-온도 변화 그래프. 50 K에서 A 2.4 mm, B 1.2 mm.",
+      "given_conditions": "늘어난 길이-온도 변화 그래프",
+      "construction_only": {},
+      "sha256": "8e33ac69ffa0c06bda41aa7288ecc2dd5c9361bd156fb4f38b65fda4ab29c0fa",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

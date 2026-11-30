@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "음원이나 관찰자가 움직이면 관찰자가 듣는 소리의 진동수가 음원의 진동수와 달라지는데, 이를 도플러 효과라고 한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "음원과 관찰자가 서로 가까워지면 더 높은 진동수로, 멀어지면 더 낮은 진동수로 들린다.",
+  "distractor_reasons": "진동수가 달라지는 까닭을 소리의 세기 변화로 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "음원이나 관찰자가 움직이면 관찰자가 듣는 소리의 진동수가 음원의 진동수와 달라지는데, 이를 도플러 효과라고 한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

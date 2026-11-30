@@ -1,0 +1,47 @@
+{
+  "id": "M2-19",
+  "printed_label": "19",
+  "goal": "여러 단원을 이은 종합 선지",
+  "stem": "다음 설명 중 옳은 것만을 고른 것은?\nㄱ. 같은 위치에서 탈출 속력은 원 궤도 속력의 $\\sqrt{2}$배이다.\nㄴ. 원 궤도를 도는 위성 안에는 만유인력이 없으므로 떠 있다.\nㄷ. 닫힌 방 안에서는 중력이 세진 것과 방이 위로 가속한 것을 국소적으로 구별할 수 없다.",
+  "options": [
+    "ㄱ, ㄷ",
+    "ㄱ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ은 4B·5의 관계이다. ㄷ은 등가 원리이다. ㄴ은 겉보기 무중량을 중력이 $0$으로 오해한 설명이다.",
+  "distractor_reasons": "②ㄷ도 옳다. ③ㄴ은 옳지 않다. 만유인력은 있고 받치는 힘이 거의 없을 뿐이다. ④ㄴ이 옳지 않다. ⑤ㄴ이 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 설명 중 옳은 것만을 고른 것은?\nㄱ. 같은 위치에서 탈출 속력은 원 궤도 속력의 $\\sqrt{2}$배이다.\nㄴ. 원 궤도를 도는 위성 안에는 만유인력이 없으므로 떠 있다.\nㄷ. 닫힌 방 안에서는 중력이 세진 것과 방이 위로 가속한 것을 국소적으로 구별할 수 없다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다.",
+    "ㄴ은 옳지 않다. 만유인력은 있고 받치는 힘이 거의 없을 뿐이다.",
+    "ㄴ이 옳지 않다.",
+    "ㄴ이 옳지 않다."
+  ],
+  "_fresh": true,
+  "units": [
+    "04B",
+    "05",
+    "06"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "중력 가속도 $g$로 자유 낙하하는 엘리베이터 안에서, 바닥에 놓은 저울의 눈금은 $0$이다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "엘리베이터가 $a=g$로 아래로 가속하면 $N=m(g-a)=0$이다. 사람과 저울이 함께 떨어지므로 저울이 사람을 받치는 힘이 없다. 이것을 겉보기 무중량이라고 한다.",
+  "distractor_reasons": "자유 낙하해도 무게 $mg$가 그대로 저울에 나타난다고 보았다. 저울이 가리키는 것은 수직항력이다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "중력 가속도 $g$로 자유 낙하하는 엘리베이터 안에서, 바닥에 놓은 저울의 눈금은 $0$이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "압력은 단위 넓이에 수직으로 작용하는 힘의 크기이다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "압력은 $P=\\dfrac{F}{A}$로, 면에 수직으로 작용하는 힘 $F$를 넓이 $A$로 나눈 값이다. 단위는 $\\mathrm{Pa}$($=\\mathrm{N/m^{2}}$)이다.",
+  "distractor_reasons": "압력을 힘과 같은 양으로 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력은 단위 넓이에 수직으로 작용하는 힘의 크기이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

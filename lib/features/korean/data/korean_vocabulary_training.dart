@@ -163,6 +163,14 @@ abstract final class KoreanVocabularyTrainingRepository {
       'assets/words/korean_basic_vocabulary_grade4_5.json';
   static List<KoreanVocabularyTrainingEntry>? _cache;
 
+  /// 공식 목록에는 있으나 학습·퀴즈·복습·진단 출제에는 넣지 않는 표제어.
+  /// 원본 엑셀·JSON은 그대로 두고, 묶음 경계를 지키기 위해 자리만 남겨 둔다.
+  static const excludedStudyIds = {'official-4-00079'};
+
+  static final List<KoreanVocabularyTrainingEntry> _heldOut = [];
+
+  static bool isExcludedFromStudy(String id) => excludedStudyIds.contains(id);
+
   static Future<List<KoreanVocabularyTrainingEntry>> load() async {
     final cached = _cache;
     if (cached != null) return cached;
@@ -294,7 +302,12 @@ abstract final class KoreanVocabularyTrainingRepository {
       final band = bands[(i * bands.length) ~/ hard.length];
       placed.add(_toEntry(hard[i], band));
     }
-    return placed;
+    _heldOut
+      ..clear()
+      ..addAll(placed.where((entry) => isExcludedFromStudy(entry.id)));
+    return placed
+        .where((entry) => !isExcludedFromStudy(entry.id))
+        .toList(growable: false);
   }
 
   /// 뜻풀이 없이 사전 등재 메모만 있는 표제어는 학생 목록에 넣지 않는다.
@@ -382,6 +395,39 @@ abstract final class KoreanVocabularyTrainingRepository {
     );
   }
 
+  /// 공식 자료를 나눌 때만, 학습에서 뺀 낱말의 자리를 다시 끼운다.
+  /// 시험용 가짜 목록에는 손을 대지 않는다.
+  static List<KoreanVocabularyTrainingEntry> _withReservedSlots(
+    Iterable<KoreanVocabularyTrainingEntry> entries,
+  ) {
+    final provided = entries.toList();
+    if (provided.isEmpty || _heldOut.isEmpty) return provided;
+    final ids = provided.map((entry) => entry.id).toSet();
+    final officialBands = provided
+        .where(
+          (entry) =>
+              entry.id.startsWith('official-') ||
+              entry.source.startsWith('국립국어원'),
+        )
+        .map((entry) => entry.band)
+        .toSet();
+    if (officialBands.isEmpty) return provided;
+    final reserved = _heldOut.where(
+      (entry) => officialBands.contains(entry.band) && !ids.contains(entry.id),
+    );
+    if (reserved.isEmpty) return provided;
+    return [...provided, ...reserved];
+  }
+
+  static List<KoreanVocabularyTrainingEntry> _withoutHeldOut(
+    Iterable<KoreanVocabularyTrainingEntry> entries,
+  ) {
+    return [
+      for (final entry in entries)
+        if (!isExcludedFromStudy(entry.id)) entry,
+    ];
+  }
+
   static const treeInitials = [
     'ㄱ',
     'ㄴ',
@@ -445,6 +491,7 @@ abstract final class KoreanVocabularyTrainingRepository {
   /// 한 학년의 어휘를 초성 가지와 10개 묶음으로 나눈다.
   /// 한 초성의 마지막 묶음이 [minTailSize]개보다 적고 묶음이 둘 이상이면
   /// 바로 앞 묶음에 합친다. 앞 묶음들의 번호는 그대로다.
+  /// 학습에서 뺀 낱말은 칸을 나눌 때만 자리를 차지하고, 묶음 목록에서는 빠진다.
   static List<KoreanVocabularyTreeUnit> treeUnits(
     Iterable<KoreanVocabularyTrainingEntry> entries, {
     int chunkSize = 10,
@@ -454,7 +501,7 @@ abstract final class KoreanVocabularyTrainingRepository {
       throw ArgumentError.value(chunkSize, 'chunkSize', 'must be positive');
     }
     final buckets = <String, List<KoreanVocabularyTrainingEntry>>{};
-    for (final entry in entries) {
+    for (final entry in _withReservedSlots(entries)) {
       buckets.putIfAbsent(initialOf(entry.word), () => []).add(entry);
     }
     final units = <KoreanVocabularyTreeUnit>[];
@@ -473,11 +520,16 @@ abstract final class KoreanVocabularyTrainingRepository {
       });
       var index = 1;
       for (final range in _chunkRanges(list.length, chunkSize, minTailSize)) {
+        final chunk = _withoutHeldOut(list.sublist(range.$1, range.$2));
+        if (chunk.isEmpty) {
+          index++;
+          continue;
+        }
         units.add(
           KoreanVocabularyTreeUnit(
             initial: initial,
             index: index,
-            entries: List.unmodifiable(list.sublist(range.$1, range.$2)),
+            entries: List.unmodifiable(chunk),
           ),
         );
         index++;
@@ -559,7 +611,7 @@ abstract final class KoreanVocabularyTrainingRepository {
     int minTailSize = minTreeTailSize,
   }) {
     final counts = <String, int>{};
-    for (final entry in entries) {
+    for (final entry in _withReservedSlots(entries)) {
       final initial = initialOf(entry.word);
       counts[initial] = (counts[initial] ?? 0) + 1;
     }

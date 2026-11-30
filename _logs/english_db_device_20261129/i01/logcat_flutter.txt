@@ -1,0 +1,20 @@
+﻿--------- beginning of main
+11-29 17:18:47.694 26417 26417 I flutter : [세트] 선택 title_kox3
+11-29 17:18:47.696 26417 26417 I flutter : [세트] 자료 부족={} 사용=title_ko 건너뜀=[]
+11-29 17:18:47.705 26417 26417 I flutter : [세트] 문항=3 작문=null 건너뜀=[]
+11-29 17:18:47.705 26417 26417 I flutter : [세트] 하늘 별 단계 fetchedNow=false
+11-29 17:18:58.886 26417 26417 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 17:18:58.886 26417 26417 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 17:18:58.886 26417 26417 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 17:18:58.886 26417 26417 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 17:18:58.886 26417 26417 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 17:18:58.886 26417 26417 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 17:18:58.886 26417 26417 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 17:18:58.886 26417 26417 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 17:18:58.886 26417 26417 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 17:18:58.886 26417 26417 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 17:18:58.886 26417 26417 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 17:18:58.886 26417 26417 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 17:18:58.886 26417 26417 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 17:18:58.886 26417 26417 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 17:18:58.886 26417 26417 I flutter : 

@@ -1,0 +1,230 @@
+Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.77 (1.4.0 available)
+  archive 3.6.1 (4.7.1 available)
+  audio_session 0.1.25 (0.2.4 available)
+  cel 0.6.0 (0.6.1 available)
+  cloud_firestore 6.10.0 (7.2.0 available)
+  cloud_firestore_platform_interface 8.0.7 (8.2.0 available)
+  cloud_firestore_web 5.7.3 (5.9.0 available)
+  cloud_functions 6.5.0 (7.1.0 available)
+  cloud_functions_platform_interface 6.0.7 (6.2.0 available)
+  cloud_functions_web 5.1.13 (5.2.0 available)
+  code_assets 2.1.0 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  equatable 2.1.0 (3.0.0 available)
+  fake_cloud_firestore 4.3.0 (4.5.0 available)
+  fetch_api 2.3.1 (2.3.2 available)
+  file_selector_macos 0.9.5+1 (0.9.5+2 available)
+  firebase_auth 6.7.0 (7.1.0 available)
+  firebase_auth_mocks 0.15.2 (0.16.0 available)
+  firebase_auth_platform_interface 9.1.0 (9.2.0 available)
+  firebase_auth_web 6.3.0 (6.4.0 available)
+  firebase_core 4.15.0 (5.2.0 available)
+  firebase_core_platform_interface 8.1.1 (8.2.0 available)
+  firebase_core_web 3.12.0 (4.2.0 available)
+  firebase_messaging 16.7.0 (17.1.0 available)
+  firebase_messaging_platform_interface 4.10.0 (4.12.0 available)
+  firebase_messaging_web 4.2.5 (4.4.0 available)
+  firebase_storage 13.6.0 (14.1.0 available)
+  firebase_storage_platform_interface 6.0.7 (6.1.0 available)
+  firebase_storage_web 3.11.13 (3.12.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  freezed_annotation 2.4.4 (3.1.0 available)
+  go_router 17.5.0 (18.1.4 available)
+  google_mlkit_commons 0.13.0 (1.0.3 available)
+  google_mlkit_digital_ink_recognition 0.16.1 (1.0.3 available)
+  google_mlkit_text_recognition 0.17.1 (1.0.3 available)
+  google_mlkit_translation 0.15.1 (1.0.3 available)
+  google_mobile_ads 9.1.0 (9.2.0 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.19 available)
+  google_sign_in_ios 5.9.0 (6.4.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.3 available)
+  image_picker_ios 0.8.13+12 (0.8.13+16 available)
+  in_app_purchase_android 0.5.4 (0.5.5 available)
+  in_app_purchase_storekit 0.4.14 (0.4.17 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  just_audio 0.9.46 (0.10.6 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  more 4.7.0 (4.10.0 available)
+  objective_c 9.6.2 (9.6.4 available)
+  openai_dart 0.4.5 (13.0.0 available)
+  permission_handler 11.4.0 (13.0.2 available)
+  permission_handler_android 12.1.0 (14.1.1 available)
+  permission_handler_apple 9.6.2 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  record 7.1.2 (7.2.0 available)
+  record_android 2.2.0 (2.3.0 available)
+  record_linux 2.1.3 (2.2.0 available)
+  record_platform_interface 2.1.0 (2.2.0 available)
+  record_web 2.1.3 (2.2.0 available)
+  record_windows 2.3.0 (2.4.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  shared_preferences_android 2.4.28 (2.5.5 available)
+  shared_preferences_foundation 2.6.0 (2.6.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_math 2.4.3 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter_wkwebview 3.27.0 (3.27.2 available)
+Got dependencies!
+72 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart
+00:00 +0: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: angle set of 1 has one recall and no repeated common angles
+00:00 +1: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: angle set of 5 has one recall and no repeated common angles
+00:00 +2: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: angle set of 8 has one recall and no repeated common angles
+00:00 +3: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: angle set of 10 has one recall and no repeated common angles
+00:00 +4: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: angle set of 20 has one recall and no repeated common angles
+00:00 +5: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: angle set of 50 has one recall and no repeated common angles
+00:00 +6: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: angle set of 180 has one recall and no repeated common angles
+00:00 +7: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: angle set of 220 has one recall and no repeated common angles
+00:00 +8: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_angle_classification_test.dart: empty requests stay empty
+00:01 +9: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 정답 비교는 끝자리 0 표기와 무관 (15 = 15.0, 0.7 = 0.70)
+00:01 +10: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 검사기 자체 점검
+00:01 +11: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:04 +12: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:05 +13: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:10 +14: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:10 +15: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:10 +16: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:11 +17: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:12 +18: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:13 +19: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:18 +20: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:18 +21: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:18 +22: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:18 +23: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:18 +24: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:19 +25: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:19 +26: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:19 +27: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:19 +28: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:19 +29: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:22 +30: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:27 +31: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:27 +32: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:27 +33: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:27 +34: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:27 +35: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:27 +36: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:27 +37: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:34 +38: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:36 +39: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:36 +40: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:36 +41: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:36 +42: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:36 +43: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:38 +44: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:38 +45: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:38 +46: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:38 +47: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:38 +48: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:38 +49: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:48 +50: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:48 +51: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:48 +52: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:49 +53: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:51 +54: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:51 +55: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:51 +56: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:51 +57: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:53 +58: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:53 +59: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:54 +60: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:54 +61: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:54 +62: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:54 +63: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:54 +64: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+00:54 +65: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:06 +66: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:07 +67: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:09 +68: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:09 +69: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:11 +70: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:13 +71: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:14 +72: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:32 +73: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:38 +74: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:47 +75: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:54 +76: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+01:54 +77: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_answer_consistency_test.dart: 초등 전 레벨: 문제와 정답이 서로 맞음
+초등 레벨 303개, 문제 60600개 검사 | 재계산 일치 21330, 불일치 0, 낱말 추정 불일치(참고) 1251, 식으로 못 읽음 28520, 숫자 아닌 답 9376, 분자/분모 묻기 123
+01:56 +78: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+01:57 +79: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:04 +80: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:04 +81: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:05 +82: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:05 +83: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:05 +84: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:09 +85: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:09 +86: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:13 +87: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:16 +88: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:19 +89: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:19 +90: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:19 +91: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:19 +92: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:19 +93: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:22 +94: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:28 +95: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:29 +96: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:29 +97: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:29 +98: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:32 +99: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:35 +100: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:36 +101: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:38 +102: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:42 +103: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:46 +104: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:47 +105: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:48 +106: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:53 +107: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:53 +108: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:53 +109: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:53 +110: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:54 +111: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:54 +112: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:54 +113: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+02:59 +114: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:04 +115: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:05 +116: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:07 +117: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:08 +118: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:12 +119: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:16 +120: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:16 +121: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:16 +122: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:16 +123: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:21 +124: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:21 +125: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:28 +126: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:28 +127: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:28 +128: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:29 +129: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:29 +130: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:29 +131: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:29 +132: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:29 +133: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+03:29 +134: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_fraction_denominator_test.dart: 초등 분수: 분모 20 이하, 약분되는 분수 없이 깔끔하게
+초등 레벨 303개 × 400문제, 분수가 보이는 문제 11251개 | 위반 0건 
+03:32 +135: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+03:33 +136: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+03:35 +137: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+03:36 +138: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+03:37 +139: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+03:48 +140: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+03:49 +141: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+03:56 +142: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+04:02 +143: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+04:07 +144: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+04:09 +145: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+04:09 +146: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+04:12 +147: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+04:17 +148: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_josa_test.dart: 초등 전 레벨 문제·풀이에 조사·활용 오류가 없음
+04:31 +149: All tests passed!

@@ -1,0 +1,45 @@
+{
+  "id": "M1-04",
+  "printed_label": "4",
+  "goal": "주기를 바꾸는 조건",
+  "stem": "용수철 진자에서 용수철은 그대로 두고 물체의 질량만 4배로 하였다. 주기는 처음의 몇 배인가?",
+  "options": [
+    "2배",
+    "4배",
+    "$\\dfrac{1}{2}$배",
+    "1배",
+    "$\\dfrac{1}{4}$배"
+  ],
+  "answer": "①",
+  "solution": "$T\\propto\\sqrt{m}$이므로 $\\sqrt{4}=2$배이다.",
+  "distractor_reasons": "②제곱근을 구하지 않았다. ③주기와 질량, 용수철 상수의 관계를 잘못 적용하였다. ④주기와 질량, 용수철 상수의 관계를 잘못 적용하였다. ⑤주기와 질량, 용수철 상수의 관계를 잘못 적용하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 진자에서 용수철은 그대로 두고 물체의 질량만 4배로 하였다. 주기는 처음의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "제곱근을 구하지 않았다.",
+    "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다.",
+    "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다.",
+    "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "12"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

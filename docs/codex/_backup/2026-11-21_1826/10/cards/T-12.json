@@ -1,0 +1,50 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "자동차 엔진의 열효율을 높였을 때 기대할 수 있는 효과로 가장 적절한 것은?",
+  "options": [
+    "방출하는 열이 늘어난다",
+    "같은 거리를 가는 데 드는 연료가 줄어 이산화 탄소 배출이 줄어든다",
+    "연료 소비가 늘어난다",
+    "열효율이 1을 넘게 된다",
+    "엔진이 열을 흡수하지 않게 된다"
+  ],
+  "answer": "②",
+  "solution": "$Q_{\\text{흡수}}=\\dfrac{W}{e}$이므로 같은 일 $W$를 하는 데 필요한 열은 열효율이 클수록 작다. 연료가 덜 들어 배출 물질도 줄어든다.",
+  "distractor_reasons": "①같은 일에서 방출하는 열은 줄어든다. ③열효율이 높으면 연료가 적게 든다. ④열효율은 1을 넘을 수 없다. ⑤열기관은 열을 흡수해야 일을 한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "자동차 엔진의 열효율을 높였을 때 기대할 수 있는 효과로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 일에서 방출하는 열은 줄어든다.",
+    "열효율이 높으면 연료가 적게 든다.",
+    "열효율은 1을 넘을 수 없다.",
+    "열기관은 열을 흡수해야 일을 한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "topic": "efficiency"
+    },
+    "params": {
+      "topic": "efficiency"
+    },
+    "answer_rule": "less fuel"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

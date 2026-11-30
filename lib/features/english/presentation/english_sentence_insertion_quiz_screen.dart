@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'dart:math' show min;
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/quiz_answer_sound.dart';
 import 'package:morpheusmath/core/widgets/starry_background.dart';
 import 'package:morpheusmath/features/english/domain/english_models.dart';
@@ -45,7 +44,8 @@ class _EnglishSentenceInsertionQuizScreenState
   void initState() {
     super.initState();
 
-    _items = widget.items ??
+    _items =
+        widget.items ??
         InsertionQuizUtils.generateItems(
           widget.sentences,
           min(5, ((widget.sentences.length - 4) ~/ 2 + 1).clamp(1, 5)),
@@ -108,7 +108,8 @@ class _EnglishSentenceInsertionQuizScreenState
     final options = _currentItem.options;
     final isSelected = _selectedIndex == i;
     final isCorrectAnswer = _answered && i == _currentItem.correctIndex;
-    final isWrongSelection = _answered && isSelected && i != _currentItem.correctIndex;
+    final isWrongSelection =
+        _answered && isSelected && i != _currentItem.correctIndex;
 
     Color bgColor = const Color(0xFF2A4035);
     Color borderColor = const Color(0xFF81C784).withValues(alpha: 0.35);
@@ -126,35 +127,44 @@ class _EnglishSentenceInsertionQuizScreenState
       borderColor = const Color(0xFFFFEB3B);
     }
 
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 8),
-      child: InkWell(
-        onTap: _answered ? null : () => _selectOption(i),
-        borderRadius: BorderRadius.circular(8),
-        child: Container(
-          width: double.infinity,
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-          decoration: BoxDecoration(
-            color: bgColor,
-            borderRadius: BorderRadius.circular(8),
-            border: Border.all(color: borderColor, width: 1.5),
-          ),
-          child: Row(
-            children: [
-              Text(
-                '${String.fromCharCode(65 + i)}. ',
-                style: TextStyle(
-                  color: isSelected || isCorrectAnswer ? const Color(0xFFFFEB3B) : Colors.white70,
+    return InkWell(
+      key: ValueKey('insertion-option-$i'),
+      onTap: _answered ? null : () => _selectOption(i),
+      borderRadius: BorderRadius.circular(8),
+      child: Container(
+        width: double.infinity,
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+        decoration: BoxDecoration(
+          color: bgColor,
+          borderRadius: BorderRadius.circular(8),
+          border: Border.all(color: borderColor, width: 1.5),
+        ),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              '${String.fromCharCode(65 + i)}. ',
+              style: TextStyle(
+                color: isSelected || isCorrectAnswer
+                    ? const Color(0xFFFFEB3B)
+                    : Colors.white70,
+                fontWeight: FontWeight.bold,
+                fontSize: 13,
+              ),
+            ),
+            Flexible(
+              child: Text(
+                options[i],
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontSize: 13,
                   fontWeight: FontWeight.bold,
-                  fontSize: 14,
                 ),
               ),
-              Text(
-                options[i],
-                style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.bold),
-              ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );
@@ -185,27 +195,38 @@ class _EnglishSentenceInsertionQuizScreenState
         appBar: AppBar(
           title: Text('문장삽입형 - ${widget.passage.title}'),
           actions: [
+            const PassageFontScaleControls(
+              key: ValueKey('insertion-passage-font-controls'),
+              compact: true,
+            ),
+            const SizedBox(width: 6),
             const EnglishLearningSettingsButton(),
             Padding(
               padding: const EdgeInsets.only(right: 12),
-              child: Center(child: Text(progress, style: const TextStyle(fontWeight: FontWeight.bold))),
+              child: Center(
+                child: Text(
+                  progress,
+                  style: const TextStyle(fontWeight: FontWeight.bold),
+                ),
+              ),
             ),
           ],
         ),
         body: EnglishContentScaler(
           child: SafeArea(
             child: Padding(
-              padding: responsivePadding(context),
+              padding: const EdgeInsets.fromLTRB(8, 6, 8, 8),
               child: Column(
                 children: [
                   LinearProgressIndicator(
                     value: (_currentIndex + (_answered ? 1 : 0)) / _total,
                     color: Colors.amberAccent,
+                    minHeight: 4,
                   ),
-                  const SizedBox(height: 8),
+                  const SizedBox(height: 6),
                   Expanded(
                     child: ChalkboardFrame(
-                      padding: const EdgeInsets.all(14),
+                      padding: const EdgeInsets.all(10),
                       child: Row(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
@@ -214,23 +235,25 @@ class _EnglishSentenceInsertionQuizScreenState
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.stretch,
                               children: [
-                                PassagePanelHeader(
+                                const Text(
                                   '지문 (삽입 위치)',
-                                  labelStyle: const TextStyle(
+                                  style: TextStyle(
                                     color: Color(0xFFFFEB3B),
                                     fontWeight: FontWeight.bold,
-                                    fontSize: 13,
+                                    fontSize: 12,
                                   ),
                                 ),
-                                const SizedBox(height: 8),
+                                const SizedBox(height: 4),
                                 Expanded(
                                   child: Container(
-                                    padding: const EdgeInsets.all(12),
+                                    padding: const EdgeInsets.all(10),
                                     decoration: BoxDecoration(
                                       color: const Color(0xFF1F2E26),
                                       borderRadius: BorderRadius.circular(8),
                                       border: Border.all(
-                                        color: const Color(0xFF6B4C2A).withValues(alpha: 0.7),
+                                        color: const Color(
+                                          0xFF6B4C2A,
+                                        ).withValues(alpha: 0.7),
                                       ),
                                     ),
                                     child: SingleChildScrollView(
@@ -244,81 +267,101 @@ class _EnglishSentenceInsertionQuizScreenState
                               ],
                             ),
                           ),
-                          const SizedBox(width: 12),
+                          const SizedBox(width: 8),
                           Expanded(
                             flex: 5,
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.stretch,
                               children: [
-                                const Text(
-                                  '보기 (삽입할 문장)',
-                                  style: TextStyle(
-                                    color: Color(0xFFFFEB3B),
-                                    fontWeight: FontWeight.bold,
-                                    fontSize: 13,
-                                  ),
-                                ),
-                                const SizedBox(height: 8),
-                                Container(
-                                  width: double.infinity,
-                                  padding: const EdgeInsets.all(12),
-                                  decoration: BoxDecoration(
-                                    color: Colors.amber.withValues(alpha: 0.12),
-                                    borderRadius: BorderRadius.circular(8),
-                                    border: Border.all(color: Colors.amberAccent.withValues(alpha: 0.7)),
-                                  ),
-                                  child: Text(
-                                    _currentItem.insertSentence,
-                                    style: const TextStyle(color: Colors.white, fontSize: 13, height: 1.45),
-                                  ),
-                                ),
-                                const SizedBox(height: 12),
-                                Text(
-                                  _currentItem.question,
-                                  style: const TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 14,
-                                    fontWeight: FontWeight.bold,
-                                    height: 1.35,
-                                  ),
-                                ),
-                                const SizedBox(height: 8),
-                                Expanded(
-                                  child: SingleChildScrollView(
-                                    child: Column(
-                                      children: List.generate(
-                                        _currentItem.options.length,
-                                        _buildPositionOption,
+                                Flexible(
+                                  child: Container(
+                                    key: const ValueKey(
+                                      'insertion-sentence-panel',
+                                    ),
+                                    width: double.infinity,
+                                    padding: const EdgeInsets.all(10),
+                                    decoration: BoxDecoration(
+                                      color: Colors.amber.withValues(
+                                        alpha: 0.12,
+                                      ),
+                                      borderRadius: BorderRadius.circular(8),
+                                      border: Border.all(
+                                        color: Colors.amberAccent.withValues(
+                                          alpha: 0.7,
+                                        ),
+                                      ),
+                                    ),
+                                    child: SingleChildScrollView(
+                                      child: EnglishPassageText(
+                                        _currentItem.insertSentence,
+                                        base: 13,
+                                        height: 1.35,
                                       ),
                                     ),
                                   ),
                                 ),
+                                const SizedBox(height: 6),
+                                Text(
+                                  _currentItem.question,
+                                  style: const TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 13,
+                                    fontWeight: FontWeight.bold,
+                                    height: 1.35,
+                                  ),
+                                ),
+                                const SizedBox(height: 6),
+                                SizedBox(
+                                  key: const ValueKey('insertion-options-grid'),
+                                  height: 86,
+                                  child: GridView.builder(
+                                    padding: EdgeInsets.zero,
+                                    physics:
+                                        const NeverScrollableScrollPhysics(),
+                                    gridDelegate:
+                                        const SliverGridDelegateWithFixedCrossAxisCount(
+                                          crossAxisCount: 3,
+                                          crossAxisSpacing: 6,
+                                          mainAxisSpacing: 6,
+                                          mainAxisExtent: 40,
+                                        ),
+                                    itemCount: _currentItem.options.length,
+                                    itemBuilder: (context, i) =>
+                                        _buildPositionOption(i),
+                                  ),
+                                ),
                                 if (_answered) ...[
-                                  const SizedBox(height: 6),
+                                  const SizedBox(height: 4),
                                   Text(
                                     _isCorrect
                                         ? '정답입니다!'
                                         : '정답: ${_currentItem.correctPositionLabel}',
                                     style: TextStyle(
-                                      color: _isCorrect ? const Color(0xFF81C784) : const Color(0xFFE57373),
+                                      color: _isCorrect
+                                          ? const Color(0xFF81C784)
+                                          : const Color(0xFFE57373),
                                       fontWeight: FontWeight.bold,
-                                      fontSize: 13,
+                                      fontSize: 12,
                                     ),
                                   ),
                                 ],
-                                const SizedBox(height: 8),
+                                const SizedBox(height: 4),
                                 Align(
                                   alignment: Alignment.centerRight,
                                   child: _answered
                                       ? AnswerConfirmButton(
-                                          label: _currentIndex + 1 < _total ? '다음 문제' : '완료',
+                                          label: _currentIndex + 1 < _total
+                                              ? '다음 문제'
+                                              : '완료',
                                           enabled: true,
                                           onPressed: _goToNext,
+                                          compact: true,
                                         )
                                       : AnswerConfirmButton(
                                           label: '정답확인',
                                           enabled: _selectedIndex != null,
                                           onPressed: _confirmAnswer,
+                                          compact: true,
                                         ),
                                 ),
                               ],

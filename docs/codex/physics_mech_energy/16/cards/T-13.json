@@ -1,0 +1,71 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 진동하는 소리굽쇠를 한쪽이 수면으로 막힌 관 위에 대고 수면을 천천히 내렸더니, 관 입구에서 수면까지의 길이가 $0.125\\,\\mathrm{m}$일 때와 $0.375\\,\\mathrm{m}$일 때 소리가 크게 들렸다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 공기 중 음속은 $340\\,\\mathrm{m/s}$이고, 관 입구는 정상파의 배로 본다.)\n<보기>\nㄱ. 관 속 소리의 파장은 $0.5\\,\\mathrm{m}$이다.\nㄴ. 소리굽쇠의 진동수는 $680\\,\\mathrm{Hz}$이다.\nㄷ. 수면을 더 내리면 다음으로 소리가 크게 들리는 길이는 $0.625\\,\\mathrm{m}$이다.",
+  "options": [
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. 이웃한 두 공명 길이의 차 $0.375-0.125=0.25\\,\\mathrm{m}$가 반파장이므로 파장은 $0.5\\,\\mathrm{m}$이다. ㄴ. $f=\\dfrac{v}{\\lambda}=\\dfrac{340}{0.5}=680\\,\\mathrm{Hz}$이다. ($v$: 음속, $\\lambda$: 파장) ㄷ. 공명 길이는 반파장씩 늘어나므로 $0.375+0.25=0.625\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "②ㄷ도 옳다. 공명 길이는 반파장씩 늘어나므로 $0.375+0.25=0.625\\,\\mathrm{m}$이다. ③ㄴ도 옳다. $f=\\dfrac{v}{\\lambda}=\\dfrac{340}{0.5}=680\\,\\mathrm{Hz}$이다. ($v$: 음속, $\\lambda$: 파장) ④ㄱ도 옳다. 이웃한 두 공명 길이의 차 $0.375-0.125=0.25\\,\\mathrm{m}$가 반파장이므로 파장은 $0.5\\,\\mathrm{m}$이다. ⑤ㄴ도 옳다. $f=\\dfrac{v}{\\lambda}=\\dfrac{340}{0.5}=680\\,\\mathrm{Hz}$이다. ($v$: 음속, $\\lambda$: 파장) ㄷ도 옳다. 공명 길이는 반파장씩 늘어나므로 $0.375+0.25=0.625\\,\\mathrm{m}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T13",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 진동하는 소리굽쇠를 한쪽이 수면으로 막힌 관 위에 대고 수면을 천천히 내렸더니, 관 입구에서 수면까지의 길이가 $0.125\\,\\mathrm{m}$일 때와 $0.375\\,\\mathrm{m}$일 때 소리가 크게 들렸다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 공기 중 음속은 $340\\,\\mathrm{m/s}$이고, 관 입구는 정상파의 배로 본다.)\\n<보기>\\nㄱ. 관 속 소리의 파장은 $0.5\\,\\mathrm{m}$이다.\\nㄴ. 소리굽쇠의 진동수는 $680\\,\\mathrm{Hz}$이다.\\nㄷ. 수면을 더 내리면 다음으로 소리가 크게 들리는 길이는 $0.625\\,\\mathrm{m}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 공명 길이는 반파장씩 늘어나므로 $0.375+0.25=0.625\\,\\mathrm{m}$이다.",
+    "ㄴ도 옳다. $f=\\dfrac{v}{\\lambda}=\\dfrac{340}{0.5}=680\\,\\mathrm{Hz}$이다. ($v$: 음속, $\\lambda$: 파장)",
+    "ㄱ도 옳다. 이웃한 두 공명 길이의 차 $0.375-0.125=0.25\\,\\mathrm{m}$가 반파장이므로 파장은 $0.5\\,\\mathrm{m}$이다.",
+    "ㄴ도 옳다. $f=\\dfrac{v}{\\lambda}=\\dfrac{340}{0.5}=680\\,\\mathrm{Hz}$이다. ($v$: 음속, $\\lambda$: 파장) ㄷ도 옳다. 공명 길이는 반파장씩 늘어나므로 $0.375+0.25=0.625\\,\\mathrm{m}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "L1": 0.125,
+      "L2": 0.375
+    },
+    "params": {
+      "L1": 0.125,
+      "L2": 0.375
+    },
+    "answer_rule": "ΔL=λ/2"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T13.png",
+      "alt_text": "공명 실험 그림",
+      "caption": "소리굽쇠를 댄 관에서 수면을 내릴 때 공명이 일어난 두 위치: 관 입구에서 수면까지 0.125 m(배-마디), 0.375 m.",
+      "sha256": "11ddcd963cf485313285f34b06fb89cf386be47efea19e0d6a47eda14ee3b218",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "소리굽쇠를 댄 관에서 수면을 내릴 때 공명이 일어난 두 위치: 관 입구에서 수면까지 0.125 m(배-마디), 0.375 m.",
+      "given_conditions": "공명 실험 그림",
+      "construction_only": {},
+      "sha256": "11ddcd963cf485313285f34b06fb89cf386be47efea19e0d6a47eda14ee3b218",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

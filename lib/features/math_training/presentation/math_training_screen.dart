@@ -12,6 +12,10 @@ import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/widgets/star_burst_button.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/wallet_star_app_bar_action.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_progress_tree.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_course_screen.dart';
+import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
+import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/math_training/domain/math_skill_tab.dart';
 import 'package:morpheusmath/features/math_training/presentation/skill_tree/skill_tree_tab_panel.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
@@ -96,7 +100,40 @@ class _MathTrainingScreenState extends ConsumerState<MathTrainingScreen> {
       if (stored && mounted) {
         setState(() => _byProgress = true);
       }
+      // 초1~초6 학습자는 진도별 보기에서 자기 학년 탭을 먼저 보여 준다.
+      final gradeTab = _progressTabForLearnerGrade(
+        ref.read(learnerGradeRepositoryProvider).load(),
+      );
+      if (gradeTab != null && mounted) {
+        setState(() => _progressTab = gradeTab);
+      }
     });
+  }
+
+  static CurriculumProgressTab? _progressTabForLearnerGrade(
+    LearnerGradeChoice? grade,
+  ) => switch (grade) {
+    LearnerGradeChoice.e1 => CurriculumProgressTab.elementary1,
+    LearnerGradeChoice.e2 => CurriculumProgressTab.elementary2,
+    LearnerGradeChoice.e3 => CurriculumProgressTab.elementary3,
+    LearnerGradeChoice.e4 => CurriculumProgressTab.elementary4,
+    LearnerGradeChoice.e5 => CurriculumProgressTab.elementary5,
+    LearnerGradeChoice.e6 => CurriculumProgressTab.elementary6,
+    _ => null,
+  };
+
+  /// 진도별 보기에서 고른 초등 학년에 새 개념정리·연산 과정이 있으면 그 학년.
+  int? get _elementaryCourseGrade {
+    final g = _progressTab.elementaryGrade;
+    if (g == null || ElemCourses.forGrade(g) == null) return null;
+    return g;
+  }
+
+  /// 진도별 보기에서 중1 탭이면 중1 개념학습 과정(grade 7). 기존 M-* 연산 트리는 그대로 아래에 둔다.
+  int? get _middleCourseGrade {
+    final isMiddle1 = _progressTab == CurriculumProgressTab.middle1Term1 ||
+        _progressTab == CurriculumProgressTab.middle1Term2;
+    return isMiddle1 && ElemCourses.forGrade(7) != null ? 7 : null;
   }
 
   Future<void> _setByProgress(bool value) async {
@@ -239,6 +276,10 @@ class _MathTrainingScreenState extends ConsumerState<MathTrainingScreen> {
                   ),
                 ),
 
+                if (_byProgress && _elementaryCourseGrade != null)
+                  _ElementaryCourseBanner(grade: _elementaryCourseGrade!),
+                if (_byProgress && _middleCourseGrade != null)
+                  _ElementaryCourseBanner(grade: _middleCourseGrade!),
                 // Main content area (left buttons + tree)
                 Expanded(
                   child: _byProgress
@@ -491,6 +532,49 @@ class _TabContentPanel extends StatelessWidget {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// 초등 학년 탭 위의 「개념정리·연산」 과정 입구(단원 소개 → 개념 → 연산 → 문장제).
+class _ElementaryCourseBanner extends StatelessWidget {
+  const _ElementaryCourseBanner({required this.grade});
+
+  final int grade;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(12, 4, 12, 0),
+      child: Row(
+        children: [
+          FilledButton.icon(
+            key: ValueKey(grade >= 7 ? 'mid-course-entry' : 'elem-course-entry'),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => ElemCourseScreen(grade: grade),
+              ),
+            ),
+            icon: const Icon(Icons.auto_stories),
+            label: Text(grade >= 7 ? '중${grade - 6} 개념학습' : '초$grade 개념정리·연산'),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              grade >= 7
+                  ? '호롱이와 원리부터 → 연습 → 응용·심화 (아래 연산 트리 기록은 그대로)'
+                  : '단원 소개 → 개념정리 → 연산 반복 → 문장제 3단계, 대단원마다 응용·심화',
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                color: Colors.white.withValues(alpha: 0.85),
+                fontSize: scaledFont(context, 12),
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

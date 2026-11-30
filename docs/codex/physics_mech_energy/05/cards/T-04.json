@@ -1,0 +1,50 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "행성 표면에서 속력 $v_{\\text{탈출}}$로 던진 물체의 역학적 에너지와, 무한대에 도달했을 때의 속력으로 옳은 것은? (저항 없음)",
+  "options": [
+    "$E=0$이고, 무한대에서 속력은 $v_{\\text{탈출}}$이다",
+    "$E>0$이고, 무한대에서 속력은 $0$보다 크다",
+    "$E<0$이고, 유한한 거리에서 멈춘다",
+    "$E=0$이고, 무한대에서 속력은 $0$이다",
+    "$E=0$이고, 원 궤도에 들어간다"
+  ],
+  "answer": "④",
+  "solution": "표면에서 $E=\\dfrac{1}{2}m v_{\\text{탈출}}^{2}-G\\dfrac{Mm}{R}=0$이다. 보존되므로 무한대에서도 $E=0$이고, 그곳의 $E_{p}=0$이므로 속력은 $0$이다.",
+  "distractor_reasons": "①위치 에너지가 $0$에 가까워지며 운동 에너지도 $0$에 가까워진다. ②$v_{\\text{탈출}}$로 던지면 $E=0$이다. $E>0$은 그보다 빠를 때이다. ③$E<0$은 탈출 속력보다 느릴 때이다. ⑤원 궤도는 $E=-G\\dfrac{Mm}{2r}$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "행성 표면에서 속력 $v_{\\text{탈출}}$로 던진 물체의 역학적 에너지와, 무한대에 도달했을 때의 속력으로 옳은 것은? (저항 없음)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "위치 에너지가 $0$에 가까워지며 운동 에너지도 $0$에 가까워진다.",
+    "$v_{\\text{탈출}}$로 던지면 $E=0$이다. $E>0$은 그보다 빠를 때이다.",
+    "$E<0$은 탈출 속력보다 느릴 때이다.",
+    "원 궤도는 $E=-G\\dfrac{Mm}{2r}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "E0": true
+    },
+    "params": {
+      "E0": true
+    },
+    "answer_rule": "E=0, v→0 at infinity"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

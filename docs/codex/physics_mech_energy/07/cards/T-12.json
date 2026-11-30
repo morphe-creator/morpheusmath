@@ -1,0 +1,50 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "전기다리미의 자동 온도 조절 장치에 쓰이는 바이메탈에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 온도가 정해진 값보다 높아지면 바이메탈이 휘어 접점이 떨어지고 전류가 끊긴다.\nㄴ. 바이메탈은 선팽창 계수가 같은 두 금속으로 만든다.\nㄷ. 온도가 내려가면 바이메탈이 처음 모양으로 돌아와 다시 전류가 흐른다.",
+  "options": [
+    "ㄱ, ㄷ",
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "바이메탈은 선팽창 계수가 다른 두 금속을 붙여 만든다. 온도가 오르면 휘어 접점이 떨어지고, 온도가 내려가면 처음 모양으로 돌아와 접점이 다시 붙는다. 이 과정을 되풀이하여 온도를 일정한 범위로 유지한다.",
+  "distractor_reasons": "②ㄷ도 옳다. ③선팽창 계수가 다른 두 금속이어야 휜다. ④ㄴ이 옳지 않다. ⑤ㄴ이 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "전기다리미의 자동 온도 조절 장치에 쓰이는 바이메탈에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 온도가 정해진 값보다 높아지면 바이메탈이 휘어 접점이 떨어지고 전류가 끊긴다.\nㄴ. 바이메탈은 선팽창 계수가 같은 두 금속으로 만든다.\nㄷ. 온도가 내려가면 바이메탈이 처음 모양으로 돌아와 다시 전류가 흐른다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다.",
+    "선팽창 계수가 다른 두 금속이어야 휜다.",
+    "ㄴ이 옳지 않다.",
+    "ㄴ이 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "set": "thermostat"
+    },
+    "params": {
+      "set": "thermostat"
+    },
+    "answer_rule": "opens when hot, closes when cool"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

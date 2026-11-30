@@ -1,0 +1,50 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "열의 전달 방법에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 전도는 물질의 이동 없이 이웃한 입자 사이로 에너지가 전달되는 방법이다.\nㄴ. 대류는 주로 고체 안에서 일어난다.\nㄷ. 복사는 진공에서도 일어난다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄷ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ은 전도의 뜻이다. 대류는 유체가 직접 이동하여 열을 전달하므로 고체 안에서는 일어나지 않는다. 복사는 물질이 필요 없어 진공에서도 일어난다.",
+  "distractor_reasons": "①ㄷ도 옳다. 복사는 전자기파로 전달된다. ③대류는 액체와 기체(유체)에서 일어난다. ④ㄴ이 옳지 않다. ⑤ㄴ이 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열의 전달 방법에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 전도는 물질의 이동 없이 이웃한 입자 사이로 에너지가 전달되는 방법이다.\nㄴ. 대류는 주로 고체 안에서 일어난다.\nㄷ. 복사는 진공에서도 일어난다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 복사는 전자기파로 전달된다.",
+    "대류는 액체와 기체(유체)에서 일어난다.",
+    "ㄴ이 옳지 않다.",
+    "ㄴ이 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "set": "methods"
+    },
+    "params": {
+      "set": "methods"
+    },
+    "answer_rule": "conduction def, radiation in vacuum"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

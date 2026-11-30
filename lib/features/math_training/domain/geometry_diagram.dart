@@ -64,7 +64,8 @@ enum GeometryDiagramKind {
   middleCircleProperty,
 
   /// 중등 입체
-  /// labels[0]: prism | pyramid | cylinder | cone | sphere
+  /// labels[0]: prism | pyramid | cylinder | hollowCylinder | cylinderCone |
+  /// waterTransfer | rectangleRotation | cutSolid | cone | sphere
   middleSolid,
 
   /// 무게중심·중선(2:1)

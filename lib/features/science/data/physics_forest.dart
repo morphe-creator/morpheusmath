@@ -1,5 +1,6 @@
 import 'package:morpheusmath/features/science/data/force_kinds_cycle1.dart';
 import 'package:morpheusmath/features/science/data/force_mechanics_cycle2.dart';
+import 'package:morpheusmath/features/science/data/mech_energy/mech_energy_catalog.dart';
 import 'package:morpheusmath/features/science/data/science_subject_forest.dart';
 import 'package:morpheusmath/features/science/data/science_integrated2.dart';
 import 'package:morpheusmath/features/science/data/science_middle1_curriculum.dart';
@@ -61,6 +62,8 @@ class PhysicsForest {
       accentValue: 0xFF29B6F6,
       levels: _withAdvanced(_mechP2),
     ),
+    // 역학과 에너지(P-EY-*): 대단원 Ⅰ·Ⅱ·Ⅲ 존. _withAdvanced를 쓰지 않는다.
+    ...MechEnergyCatalog.zones,
     ScienceMapZone(
       id: 'fluid',
       titleKo: '압력·기체·부력',

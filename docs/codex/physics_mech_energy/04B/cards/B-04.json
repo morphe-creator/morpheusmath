@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위에서 궤도 반지름이 $4$배가 되면 주기는 어떻게 되는가?",
+  "options": [
+    "$4$배가 된다",
+    "$8$배가 된다",
+    "$2$배가 된다",
+    "$16$배가 된다",
+    "$64$배가 된다"
+  ],
+  "answer": "②",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{r^{3}}{GM}}$이므로 $T\\propto r^{3/2}$이다. $r$이 $4$배가 되면 $T$는 $8$배가 된다.",
+  "distractor_reasons": "①$T\\propto r$로 보았다. $T\\propto r^{3/2}$이다. ③제곱근만 취하였다. ④$r^{2}$에 비례한다고 보았다. ⑤$r^{3}$에 비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위에서 궤도 반지름이 $4$배가 되면 주기는 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$T\\propto r$로 보았다. $T\\propto r^{3/2}$이다.",
+    "제곱근만 취하였다.",
+    "$r^{2}$에 비례한다고 보았다.",
+    "$r^{3}$에 비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

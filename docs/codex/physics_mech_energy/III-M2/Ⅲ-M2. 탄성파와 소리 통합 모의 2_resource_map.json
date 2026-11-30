@@ -1,0 +1,150 @@
+{
+  "temporary_filename": "Ⅲ-M2. 탄성파와 소리 통합 모의 2.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-III-M2 · [12역학03-01]~[12역학03-05]",
+  "resources": {
+    "IIIM-shm-xt": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/IIIM-shm-xt.png",
+      "description": "단진동하는 물체의 위치 x-시간 t 그래프. 평형 위치가 0, 오른쪽이 +. 한 주기 T 동안 p(t = T/4, x = +A), q(t = T/2, x = 0, 왼쪽으로 지나는 중), r(t = 3T/4, x = −A).",
+      "given_conditions": "위치-시간 그래프: p는 +A, q는 평형 위치, r은 −A",
+      "construction_only": {},
+      "sha256": "b78c7dd7a5218b40f25730fa0b7cad69ab7bc395305a759eda2257eb872eb7b6",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/IIIM-shm-xt.png",
+        "alt_text": "위치-시간 그래프: p는 +A, q는 평형 위치, r은 −A",
+        "caption": "단진동하는 물체의 위치 x-시간 t 그래프. 평형 위치가 0, 오른쪽이 +. 한 주기 T 동안 p(t = T/4, x = +A), q(t = T/2, x = 0, 왼쪽으로 지나는 중), r(t = 3T/4, x = −A).",
+        "sha256": "b78c7dd7a5218b40f25730fa0b7cad69ab7bc395305a759eda2257eb872eb7b6",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "M2-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M2-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M2-03",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M2-04",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M2-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "IIIM-shm-xt"
+    },
+    {
+      "id": "M2-06",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M2-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M2-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M2-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M2-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M2-11",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M2-12",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M2-13",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M2-14",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M2-15",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M2-16",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M2-17",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M2-18",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M2-19",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M2-20",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    }
+  ]
+}

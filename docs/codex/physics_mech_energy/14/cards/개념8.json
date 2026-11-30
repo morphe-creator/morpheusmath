@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "도플러 효과를 이용하는 예가 아닌 것은?",
+  "options": [
+    "기상 레이더로 빗방울의 이동 속도를 측정하는 것",
+    "스피드건으로 자동차의 속력을 측정하는 것",
+    "초음파로 몸속 장기의 모양을 촬영하는 것",
+    "초음파로 혈액의 흐름 속력을 측정하는 것",
+    "별빛의 파장 변화로 별의 시선 방향 속력을 측정하는 것"
+  ],
+  "answer": "③",
+  "solution": "초음파 영상은 경계에서의 반사 시간과 세기를 쓰는 것이다. 나머지는 모두 반사되거나 도달한 파동의 진동수(파장) 변화를 쓴다.",
+  "distractor_reasons": "①도플러 효과를 이용한다. ②도플러 효과를 이용한다. ④도플러 효과를 이용한다. ⑤도플러 효과를 이용한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "도플러 효과를 이용하는 예가 아닌 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "도플러 효과를 이용한다.",
+    "도플러 효과를 이용한다.",
+    "도플러 효과를 이용한다.",
+    "도플러 효과를 이용한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,46 @@
+{
+  "id": "M2-10",
+  "printed_label": "10",
+  "goal": "원 궤도 에너지 $E=-GMm/(2r)$",
+  "stem": "가상 행성($g=10\\,\\mathrm{m\\,s^{-2}}$, $R=5.0\\times 10^{6}\\,\\mathrm{m}$) 주위 $r=2R$ 원 궤도에서 질량 $4\\,\\mathrm{kg}$인 위성의 역학적 에너지는? (기준점 무한대)",
+  "options": [
+    "$-1.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$5.0\\times 10^{7}\\,\\mathrm{J}$",
+    "$-5.0\\times 10^{7}\\,\\mathrm{J}$",
+    "$0$",
+    "$-2.5\\times 10^{7}\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "$E=-G\\dfrac{Mm}{2r}=-\\dfrac{GMm}{4R}=-mgR/4\\times 4/1$이 아니라, $GM=gR^{2}$이므로 $E=-gR^{2}m/(4R)=-\\dfrac{1}{4}mgR=-5.0\\times 10^{7}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①그 위치의 위치 에너지 $E_{p}=-GMm/r$이다. 역학적 에너지는 그 절반이다. ②부호가 반대이다. 원 궤도는 속박되어 $E<0$이다. ④$E=0$은 탈출의 경계이다. ⑤질량을 $2\\,\\mathrm{kg}$으로 계산한 값이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "가상 행성($g=10\\,\\mathrm{m\\,s^{-2}}$, $R=5.0\\times 10^{6}\\,\\mathrm{m}$) 주위 $r=2R$ 원 궤도에서 질량 $4\\,\\mathrm{kg}$인 위성의 역학적 에너지는? (기준점 무한대)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그 위치의 위치 에너지 $E_{p}=-GMm/r$이다. 역학적 에너지는 그 절반이다.",
+    "부호가 반대이다. 원 궤도는 속박되어 $E<0$이다.",
+    "$E=0$은 탈출의 경계이다.",
+    "질량을 $2\\,\\mathrm{kg}$으로 계산한 값이다."
+  ],
+  "_fresh": true,
+  "units": [
+    "04B",
+    "05"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -5341,6 +5341,16 @@ class _GeometryDiagramPainter extends CustomPainter {
         _drawPyramidSketch(canvas, size);
       case 'cylinder':
         _drawCylinderSketch(canvas, size);
+      case 'hollowCylinder':
+        _drawHollowCylinderSketch(canvas, size);
+      case 'cylinderCone':
+        _drawCylinderConeSketch(canvas, size);
+      case 'waterTransfer':
+        _drawWaterTransferSketch(canvas, size);
+      case 'rectangleRotation':
+        _drawRectangleRotationSketch(canvas, size);
+      case 'cutSolid':
+        _drawCutSolidSketch(canvas, size);
       case 'cone':
         _drawConeSketch(canvas, size);
       case 'coneRatio':
@@ -5557,6 +5567,413 @@ class _GeometryDiagramPainter extends CustomPainter {
       canvas,
       sides.length >= 2 ? '원기둥 · r=$rLabel, h=$hLabel' : '원기둥 (r · h)',
       Offset(size.width * 0.28, size.height * 0.9),
+      Colors.white70,
+      fontSize: 10,
+    );
+  }
+
+  void _drawHollowCylinderSketch(Canvas canvas, Size size) {
+    final cx = size.width * 0.5;
+    final top = size.height * 0.23;
+    final bot = size.height * 0.76;
+    final outerRx = size.width * 0.25;
+    final innerRx = size.width * 0.11;
+    final outerRy = size.height * 0.085;
+    final innerRy = outerRy * innerRx / outerRx;
+    final outer = Paint()
+      ..color = Colors.lightBlueAccent
+      ..strokeWidth = 2.2
+      ..style = PaintingStyle.stroke;
+    final inner = Paint()
+      ..color = Colors.orangeAccent
+      ..strokeWidth = 2
+      ..style = PaintingStyle.stroke;
+
+    canvas
+      ..drawOval(
+        Rect.fromCenter(
+          center: Offset(cx, top),
+          width: outerRx * 2,
+          height: outerRy * 2,
+        ),
+        outer,
+      )
+      ..drawOval(
+        Rect.fromCenter(
+          center: Offset(cx, top),
+          width: innerRx * 2,
+          height: innerRy * 2,
+        ),
+        inner,
+      )
+      ..drawOval(
+        Rect.fromCenter(
+          center: Offset(cx, bot),
+          width: outerRx * 2,
+          height: outerRy * 2,
+        ),
+        outer,
+      )
+      ..drawLine(Offset(cx - outerRx, top), Offset(cx - outerRx, bot), outer)
+      ..drawLine(Offset(cx + outerRx, top), Offset(cx + outerRx, bot), outer);
+    _drawDashedLine(
+      canvas,
+      Offset(cx - innerRx, top),
+      Offset(cx - innerRx, bot),
+      Colors.orangeAccent,
+    );
+    _drawDashedLine(
+      canvas,
+      Offset(cx + innerRx, top),
+      Offset(cx + innerRx, bot),
+      Colors.orangeAccent,
+    );
+    _drawDashedLine(
+      canvas,
+      Offset(cx - innerRx, bot),
+      Offset(cx + innerRx, bot),
+      Colors.orangeAccent.withValues(alpha: 0.65),
+    );
+
+    final sides = extras.markedSides;
+    final outerLabel = sides.isNotEmpty ? sides[0] : 'R';
+    final innerLabel = sides.length >= 2 ? sides[1] : 'r';
+    final heightLabel = sides.length >= 3 ? sides[2] : 'h';
+    _labelAtMidpoint(
+      canvas,
+      Offset(cx, bot),
+      Offset(cx + outerRx, bot),
+      'R=$outerLabel',
+      const Offset(0, 13),
+      Colors.lightBlueAccent,
+    );
+    _labelAtMidpoint(
+      canvas,
+      Offset(cx, top),
+      Offset(cx + innerRx, top),
+      'r=$innerLabel',
+      const Offset(0, -15),
+      Colors.orangeAccent,
+    );
+    _text(
+      canvas,
+      'h=$heightLabel',
+      Offset(cx + outerRx + 10, (top + bot) / 2),
+      Colors.lightGreenAccent,
+    );
+    _text(
+      canvas,
+      '구멍 뚫린 원기둥 · R=$outerLabel, r=$innerLabel, h=$heightLabel',
+      Offset(size.width * 0.16, size.height * 0.91),
+      Colors.white70,
+      fontSize: 10,
+    );
+  }
+
+  void _drawCylinderConeSketch(Canvas canvas, Size size) {
+    final cx = size.width * 0.5;
+    final apex = Offset(cx, size.height * 0.08);
+    final joinY = size.height * 0.45;
+    final bot = size.height * 0.80;
+    final rx = size.width * 0.22;
+    final ry = size.height * 0.065;
+    final cylinder = Paint()
+      ..color = Colors.lightBlueAccent
+      ..strokeWidth = 2.2
+      ..style = PaintingStyle.stroke;
+    final cone = Paint()
+      ..color = Colors.amberAccent
+      ..strokeWidth = 2.2
+      ..style = PaintingStyle.stroke;
+
+    canvas
+      ..drawOval(
+        Rect.fromCenter(
+          center: Offset(cx, joinY),
+          width: rx * 2,
+          height: ry * 2,
+        ),
+        cylinder,
+      )
+      ..drawOval(
+        Rect.fromCenter(center: Offset(cx, bot), width: rx * 2, height: ry * 2),
+        cylinder,
+      )
+      ..drawLine(Offset(cx - rx, joinY), Offset(cx - rx, bot), cylinder)
+      ..drawLine(Offset(cx + rx, joinY), Offset(cx + rx, bot), cylinder)
+      ..drawLine(apex, Offset(cx - rx, joinY), cone)
+      ..drawLine(apex, Offset(cx + rx, joinY), cone);
+    _drawDashedLine(canvas, apex, Offset(cx, joinY), Colors.amberAccent);
+    _drawDashedLine(
+      canvas,
+      Offset(cx, joinY),
+      Offset(cx, bot),
+      Colors.lightGreenAccent,
+    );
+
+    final sides = extras.markedSides;
+    final radiusLabel = sides.isNotEmpty ? sides[0] : 'r';
+    final cylinderHeight = sides.length >= 2 ? sides[1] : 'h₁';
+    final coneHeight = sides.length >= 3 ? sides[2] : 'h₂';
+    _labelAtMidpoint(
+      canvas,
+      Offset(cx, bot),
+      Offset(cx + rx, bot),
+      'r=$radiusLabel',
+      const Offset(0, 12),
+      Colors.lightBlueAccent,
+    );
+    _text(
+      canvas,
+      '원뿔 h=$coneHeight',
+      Offset(cx + 9, (apex.dy + joinY) / 2),
+      Colors.amberAccent,
+      fontSize: 11,
+    );
+    _text(
+      canvas,
+      '원기둥 h=$cylinderHeight',
+      Offset(cx + 9, (joinY + bot) / 2),
+      Colors.lightGreenAccent,
+      fontSize: 11,
+    );
+    _text(
+      canvas,
+      '원기둥 위 원뿔 · 공통 반지름 $radiusLabel',
+      Offset(size.width * 0.24, size.height * 0.93),
+      Colors.white70,
+      fontSize: 10,
+    );
+  }
+
+  void _drawWaterTransferSketch(Canvas canvas, Size size) {
+    final stroke = Paint()
+      ..color = Colors.lightBlueAccent
+      ..strokeWidth = 2
+      ..style = PaintingStyle.stroke;
+    final coneStroke = Paint()
+      ..color = Colors.amberAccent
+      ..strokeWidth = 2
+      ..style = PaintingStyle.stroke;
+    final top = size.height * 0.30;
+    final bot = size.height * 0.74;
+    final ry = size.height * 0.055;
+    final rx = size.width * 0.13;
+    final left = size.width * 0.27;
+    final right = size.width * 0.73;
+
+    canvas
+      ..drawOval(
+        Rect.fromCenter(
+          center: Offset(left, top),
+          width: rx * 2,
+          height: ry * 2,
+        ),
+        stroke,
+      )
+      ..drawOval(
+        Rect.fromCenter(
+          center: Offset(left, bot),
+          width: rx * 2,
+          height: ry * 2,
+        ),
+        stroke,
+      )
+      ..drawLine(Offset(left - rx, top), Offset(left - rx, bot), stroke)
+      ..drawLine(Offset(left + rx, top), Offset(left + rx, bot), stroke)
+      ..drawOval(
+        Rect.fromCenter(
+          center: Offset(right, bot),
+          width: rx * 2,
+          height: ry * 2,
+        ),
+        coneStroke,
+      )
+      ..drawLine(Offset(right, top), Offset(right - rx, bot), coneStroke)
+      ..drawLine(Offset(right, top), Offset(right + rx, bot), coneStroke);
+    _drawDashedLine(
+      canvas,
+      Offset(right, top),
+      Offset(right, bot),
+      Colors.lightGreenAccent,
+    );
+    _text(
+      canvas,
+      '원기둥 1개',
+      Offset(left - 34, size.height * 0.86),
+      Colors.lightBlueAccent,
+      fontSize: 11,
+    );
+    _text(
+      canvas,
+      '=',
+      Offset(size.width * 0.48, size.height * 0.50),
+      Colors.white,
+      fontSize: 20,
+    );
+    _text(
+      canvas,
+      '원뿔 3개',
+      Offset(right - 30, size.height * 0.86),
+      Colors.amberAccent,
+      fontSize: 11,
+    );
+    _text(
+      canvas,
+      '같은 밑면 · 같은 높이',
+      Offset(size.width * 0.33, size.height * 0.94),
+      Colors.white70,
+      fontSize: 10,
+    );
+  }
+
+  void _drawRectangleRotationSketch(Canvas canvas, Size size) {
+    final sides = extras.markedSides;
+    final widthLabel = sides.isNotEmpty ? sides[0] : 'a';
+    final heightLabel = sides.length >= 2 ? sides[1] : 'b';
+    final rect = Rect.fromLTRB(
+      size.width * 0.08,
+      size.height * 0.25,
+      size.width * 0.34,
+      size.height * 0.72,
+    );
+    final rectStroke = Paint()
+      ..color = Colors.amberAccent
+      ..strokeWidth = 2.2
+      ..style = PaintingStyle.stroke;
+    canvas.drawRect(rect, rectStroke);
+    _text(
+      canvas,
+      '가로 $widthLabel',
+      Offset(rect.center.dx - 24, rect.bottom + 10),
+      Colors.amberAccent,
+      fontSize: 10,
+    );
+    _text(
+      canvas,
+      '세로 $heightLabel',
+      Offset(rect.left - 2, rect.center.dy),
+      Colors.lightGreenAccent,
+      fontSize: 10,
+    );
+    _drawDashedLine(
+      canvas,
+      Offset(rect.left, rect.top - 12),
+      Offset(rect.right, rect.top - 12),
+      Colors.white70,
+    );
+    _text(
+      canvas,
+      '회전축',
+      Offset(rect.center.dx - 20, rect.top - 26),
+      Colors.white70,
+      fontSize: 10,
+    );
+    _text(
+      canvas,
+      '→',
+      Offset(size.width * 0.42, size.height * 0.47),
+      Colors.white,
+      fontSize: 24,
+    );
+
+    final cx = size.width * 0.70;
+    final top = size.height * 0.27;
+    final bot = size.height * 0.72;
+    final rx = size.width * 0.15;
+    final ry = size.height * 0.06;
+    final cylinder = Paint()
+      ..color = Colors.lightBlueAccent
+      ..strokeWidth = 2.2
+      ..style = PaintingStyle.stroke;
+    canvas
+      ..drawOval(
+        Rect.fromCenter(center: Offset(cx, top), width: rx * 2, height: ry * 2),
+        cylinder,
+      )
+      ..drawOval(
+        Rect.fromCenter(center: Offset(cx, bot), width: rx * 2, height: ry * 2),
+        cylinder,
+      )
+      ..drawLine(Offset(cx - rx, top), Offset(cx - rx, bot), cylinder)
+      ..drawLine(Offset(cx + rx, top), Offset(cx + rx, bot), cylinder);
+    _labelAtMidpoint(
+      canvas,
+      Offset(cx, bot),
+      Offset(cx + rx, bot),
+      'r=$heightLabel',
+      const Offset(0, 12),
+      Colors.amberAccent,
+    );
+    _text(
+      canvas,
+      'h=$widthLabel',
+      Offset(cx + rx + 4, (top + bot) / 2),
+      Colors.lightGreenAccent,
+      fontSize: 11,
+    );
+    _text(
+      canvas,
+      '생기는 원기둥',
+      Offset(cx - 38, size.height * 0.88),
+      Colors.white70,
+      fontSize: 10,
+    );
+  }
+
+  void _drawCutSolidSketch(Canvas canvas, Size size) {
+    final sides = extras.markedSides;
+    final widthLabel = sides.isNotEmpty ? sides[0] : 'a';
+    final depthLabel = sides.length >= 2 ? sides[1] : 'b';
+    final heightLabel = sides.length >= 3 ? sides[2] : 'c';
+    final front = Path()
+      ..moveTo(size.width * 0.20, size.height * 0.72)
+      ..lineTo(size.width * 0.70, size.height * 0.72)
+      ..lineTo(size.width * 0.70, size.height * 0.30)
+      ..lineTo(size.width * 0.52, size.height * 0.30)
+      ..lineTo(size.width * 0.52, size.height * 0.45)
+      ..lineTo(size.width * 0.38, size.height * 0.45)
+      ..lineTo(size.width * 0.38, size.height * 0.30)
+      ..lineTo(size.width * 0.20, size.height * 0.30)
+      ..close();
+    canvas.drawPath(
+      front,
+      Paint()
+        ..color = Colors.lightBlueAccent.withValues(alpha: 0.14)
+        ..style = PaintingStyle.fill,
+    );
+    canvas.drawPath(
+      front,
+      Paint()
+        ..color = Colors.lightBlueAccent
+        ..strokeWidth = 2.2
+        ..style = PaintingStyle.stroke,
+    );
+    _text(
+      canvas,
+      '가로 $widthLabel',
+      Offset(size.width * 0.39, size.height * 0.79),
+      Colors.amberAccent,
+      fontSize: 11,
+    );
+    _text(
+      canvas,
+      '세로 $depthLabel',
+      Offset(size.width * 0.70, size.height * 0.76),
+      Colors.white70,
+      fontSize: 11,
+    );
+    _text(
+      canvas,
+      '높이 $heightLabel',
+      Offset(size.width * 0.72, size.height * 0.48),
+      Colors.lightGreenAccent,
+      fontSize: 11,
+    );
+    _text(
+      canvas,
+      '작은 직육면체를 잘라 낸 입체',
+      Offset(size.width * 0.25, size.height * 0.91),
       Colors.white70,
       fontSize: 10,
     );
@@ -15207,8 +15624,308 @@ class _GeometryDiagramPainter extends CustomPainter {
         );
         dot(-2, -0.08, const Color(0xFFB9F6CA));
         dot(0, 0.4, const Color(0xFFB9F6CA));
+      case 'd15ClosedCandidates':
+        drawFn(
+          (x) => 0.18 * x * x * x - 0.72 * x + 0.3,
+          const Color(0xFF80D8FF),
+          x0: -2.7,
+          x1: 2.7,
+        );
+        dot(-2.7, -0.85, const Color(0xFFFFAB40));
+        dot(-1.15, 0.85, const Color(0xFFFFF59D));
+        dot(1.15, -0.25, const Color(0xFFFFF59D));
+        dot(2.7, 1.9, const Color(0xFFFFAB40));
+        label('끝점 + 내부 후보', toScreen(-2.9, 2.8), const Color(0xFFFFF59D));
+      case 'd15OpenInterval':
+        drawFn(
+          (x) => 0.36 * x * x + 0.2,
+          const Color(0xFF80D8FF),
+          x0: -2.3,
+          x1: 2.3,
+        );
+        dot(-2.3, 2.1, const Color(0xFFFF8A80), open: true);
+        dot(0, 0.2, const Color(0xFFFFF59D));
+        dot(2.3, 2.1, const Color(0xFFFF8A80), open: true);
+        label('최솟값은 달성', toScreen(-1.0, 0.75), const Color(0xFFFFF59D));
+        label('끝점은 제외', toScreen(-2.9, 2.8), const Color(0xFFFF8A80));
+      case 'd15RangeExistence':
+        drawFn(
+          (x) => -0.3 * x * x + 1.7,
+          const Color(0xFF80D8FF),
+          x0: -2.4,
+          x1: 2.4,
+        );
+        drawFn((x) => 0.8, const Color(0xFFFFF59D), x0: -2.8, x1: 2.8);
+        label('m ≤ k ≤ M', toScreen(-2.9, 2.8), const Color(0xFFFFF59D));
+        label('f(x)=k의 해 존재', toScreen(0.55, 1.15), const Color(0xFFB9F6CA));
+      case 'd15BoxOptimization':
+        drawFn(
+          (x) => 0.18 * (x + 2.4) * (2.4 - x) * (x + 1.2),
+          const Color(0xFF80D8FF),
+          x0: -1.2,
+          x1: 2.4,
+        );
+        dot(0.8, 2.05, const Color(0xFFFFF59D));
+        dot(-1.2, 0, const Color(0xFFFF8A80), open: true);
+        dot(2.4, 0, const Color(0xFFFF8A80), open: true);
+        label('허용 범위', toScreen(-2.9, 2.8), const Color(0xFF80D8FF));
+        label('최대 부피', toScreen(0.9, 2.35), const Color(0xFFFFF59D));
+      case 'd16MotionQuantities':
+        drawFn(
+          (x) => 0.35 * x * x - 0.8 * x - 0.2,
+          const Color(0xFF80D8FF),
+          x0: -2.6,
+          x1: 2.6,
+        );
+        drawFn(
+          (x) => 0.7 * x - 0.8,
+          const Color(0xFFFFF59D),
+          x0: -2.6,
+          x1: 2.6,
+        );
+        label('s(t)', toScreen(1.8, 1.65), const Color(0xFF80D8FF));
+        label('v(t)=s′(t)', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
+      case 'd16DirectionChange':
+        drawFn(
+          (x) => 0.28 * (x + 1) * (x + 1) * (x - 1.5),
+          const Color(0xFF80D8FF),
+          x0: -2.5,
+          x1: 2.5,
+        );
+        dot(-1, 0, const Color(0xFFFFF59D));
+        dot(1.5, 0, const Color(0xFFFF8A80));
+        label('정지·같은 방향', toScreen(-2.5, 1.3), const Color(0xFFFFF59D));
+        label('방향 전환', toScreen(1.0, 0.65), const Color(0xFFFF8A80));
+      case 'd16SpeedAcceleration':
+        drawFn(
+          (x) => 0.55 * x - 0.4,
+          const Color(0xFF80D8FF),
+          x0: -2.5,
+          x1: 2.5,
+        );
+        label('v<0, a>0', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
+        label('음의 방향·속력 감소', toScreen(-2.0, 1.25), const Color(0xFFB9F6CA));
+      case 'd16DisplacementDistance':
+        drawFn(
+          (x) => -0.45 * x * x + 1.8,
+          const Color(0xFF80D8FF),
+          x0: -2,
+          x1: 2,
+        );
+        dot(-2, 0, const Color(0xFFFFF59D));
+        dot(0, 1.8, const Color(0xFFFFAB40));
+        dot(2, 0, const Color(0xFFFFF59D));
+        label('변위 0', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
+        label('이동거리는 남아', toScreen(0.2, 2.1), const Color(0xFFB9F6CA));
+      case 'd17ExternalPoint':
+        drawFn(
+          (x) => 0.35 * x * x - 0.4,
+          const Color(0xFF80D8FF),
+          x0: -2.8,
+          x1: 2.8,
+        );
+        drawFn(
+          (x) => -0.98 * x - 1.086,
+          const Color(0xFFFFF59D),
+          x0: -2.8,
+          x1: 2.8,
+        );
+        drawFn(
+          (x) => 0.98 * x - 1.086,
+          const Color(0xFFFFAB40),
+          x0: -2.8,
+          x1: 2.8,
+        );
+        dot(0, -1.086, const Color(0xFFFF8A80));
+        dot(-1.4, 0.286, const Color(0xFFFFF59D));
+        dot(1.4, 0.286, const Color(0xFFFFAB40));
+        label('통과점 P', toScreen(0.15, -1.45), const Color(0xFFFF8A80));
+        label('접점은 곡선 위', toScreen(-2.8, 2.7), const Color(0xFFB9F6CA));
+      case 'd17RootCheck':
+        drawFn(
+          (x) => 0.18 * x * x * x - 0.45 * x * x + 0.55 * x + 0.3,
+          const Color(0xFF80D8FF),
+          x0: -2.5,
+          x1: 2.5,
+        );
+        drawFn(
+          (x) => 0.55 * x + 0.3,
+          const Color(0xFFFFF59D),
+          x0: -2.5,
+          x1: 2.5,
+        );
+        dot(0, 0.3, const Color(0xFFFF8A80));
+        label('t=0 후보', toScreen(0.15, 0.05), const Color(0xFFFF8A80));
+        label('나누기 전에 확인', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
+      case 'd17CandidateVerify':
+        drawFn(
+          (x) => 0.15 * (x * x * x + x * x - x) + 0.2,
+          const Color(0xFF80D8FF),
+          x0: -3,
+          x1: 2.4,
+        );
+        drawFn((x) => 0.6 * x - 0.1, const Color(0xFFFFF59D), x0: -3, x1: 2.4);
+        dot(1, 0.5, const Color(0xFFFF8A80));
+        dot(-3, -1.9, const Color(0xFFB9F6CA));
+        label('접점', toScreen(1.1, 0.2), const Color(0xFFFF8A80));
+        label('다른 교점', toScreen(-2.8, -2.15), const Color(0xFFB9F6CA));
+        label('기울기도 비교', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
         dot(2, 0.88, const Color(0xFFB9F6CA));
         label('차이함수의 영점 3개', toScreen(-2.9, 2.8), const Color(0xFFFFF59D));
+      case 'd18LineDedup':
+        drawFn(
+          (x) => 0.22 * (x * x - 1) * (x * x - 1) - 0.8,
+          const Color(0xFF80D8FF),
+          x0: -2.1,
+          x1: 2.1,
+        );
+        drawFn((x) => -0.58, const Color(0xFFFFF59D), x0: -2.3, x1: 2.3);
+        drawFn((x) => -0.8, const Color(0xFFFFAB40), x0: -2.3, x1: 2.3);
+        dot(-1, -0.8, const Color(0xFFFFAB40));
+        dot(0, -0.58, const Color(0xFFFFF59D));
+        dot(1, -0.8, const Color(0xFFFFAB40));
+        label('접점 3개', toScreen(-2.8, 2.7), const Color(0xFFB9F6CA));
+        label('서로 다른 접선 2개', toScreen(0.35, -1.2), const Color(0xFFFFF59D));
+      case 'd18SlopeRange':
+        drawFn(
+          (x) => -0.42 * x * x + 1.35,
+          const Color(0xFF80D8FF),
+          x0: -2.5,
+          x1: 2.5,
+        );
+        drawFn((x) => 0.55, const Color(0xFFFFF59D), x0: -2.8, x1: 2.8);
+        dot(-1.38, 0.55, const Color(0xFFFFAB40));
+        dot(1.38, 0.55, const Color(0xFFFFAB40));
+        label('y=f′(t)', toScreen(-2.8, 2.7), const Color(0xFF80D8FF));
+        label('y=m', toScreen(1.8, 0.85), const Color(0xFFFFF59D));
+        label('교점 2개', toScreen(-0.65, -0.05), const Color(0xFFB9F6CA));
+      case 'd18PointCondition':
+        drawFn(
+          (x) => -0.24 * x * x * x + 0.72 * x * x - 0.45,
+          const Color(0xFF80D8FF),
+          x0: -1.8,
+          x1: 3.2,
+        );
+        drawFn((x) => 0.25, const Color(0xFFFFF59D), x0: -2.0, x1: 3.2);
+        dot(-0.62, 0.25, const Color(0xFFFFAB40));
+        dot(1.2, 0.25, const Color(0xFFFFAB40));
+        dot(2.42, 0.25, const Color(0xFFFFAB40));
+        label('y=H(t)', toScreen(-2.8, 2.7), const Color(0xFF80D8FF));
+        label('y=k', toScreen(2.1, 0.55), const Color(0xFFFFF59D));
+        label('교점 3개', toScreen(-0.25, -0.15), const Color(0xFFB9F6CA));
+      case 'd19ConditionFamily':
+        drawFn(
+          (x) => 0.16 * x * x * x - 0.48 * x * x + 0.7,
+          const Color(0xFF80D8FF),
+          x0: -2.1,
+          x1: 3.0,
+        );
+        drawFn(
+          (x) => 0.28 * x * x * x - 0.84 * x * x + 0.7,
+          const Color(0xFFFFAB40),
+          x0: -2.1,
+          x1: 3.0,
+        );
+        dot(0, 0.7, const Color(0xFFFFF59D));
+        dot(2, 0.06, const Color(0xFF80D8FF));
+        dot(2, -0.42, const Color(0xFFFFAB40));
+        label('정지 위치는 같아', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
+        label('y값 차로 a를 정해', toScreen(0.45, -1.25), const Color(0xFFB9F6CA));
+      case 'd19ExtremaVerify':
+        drawFn(
+          (x) => 0.52 * (x + 1.2) * (x - 1.4),
+          const Color(0xFF80D8FF),
+          x0: -2.7,
+          x1: 2.7,
+        );
+        dot(-1.2, 0, const Color(0xFFFFAB40));
+        dot(1.4, 0, const Color(0xFFFFAB40));
+        label('f′>0', toScreen(-2.45, 1.6), const Color(0xFFB9F6CA));
+        label('f′<0', toScreen(-0.4, -0.65), const Color(0xFFFF8A80));
+        label('f′>0', toScreen(1.65, 1.25), const Color(0xFFB9F6CA));
+        label('영점 양쪽 부호 확인', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
+      case 'd19AbsoluteLevels':
+        drawFn(
+          (x) => 0.18 * x * x * x - 0.72 * x,
+          const Color(0xFF80D8FF),
+          x0: -2.8,
+          x1: 2.8,
+        );
+        drawFn((x) => 0.58, const Color(0xFFFFF59D), x0: -2.9, x1: 2.9);
+        drawFn((x) => -0.58, const Color(0xFFFFAB40), x0: -2.9, x1: 2.9);
+        label('y=A', toScreen(2.05, 0.9), const Color(0xFFFFF59D));
+        label('y=−A', toScreen(1.95, -0.25), const Color(0xFFFFAB40));
+        label('두 수준을 따로 세기', toScreen(-2.8, 2.7), const Color(0xFFB9F6CA));
+      case 'd19MinimumSlope':
+        drawFn(
+          (x) => 0.14 * x * x * x - 0.42 * x * x + 0.7 * x + 0.45,
+          const Color(0xFF80D8FF),
+          x0: -2.5,
+          x1: 2.5,
+        );
+        drawFn(
+          (x) => 0.42 * x + 0.73,
+          const Color(0xFFFFF59D),
+          x0: -2.5,
+          x1: 2.5,
+        );
+        dot(1, 1.15, const Color(0xFFFFAB40));
+        label('최소 기울기 접점', toScreen(0.85, 0.65), const Color(0xFFFFAB40));
+        label('f′의 꼭짓값부터', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
+      case 'd20ComparisonLines':
+        drawFn(
+          (x) => 0.2 * x * x + 0.55,
+          const Color(0xFF80D8FF),
+          x0: -2.6,
+          x1: 2.6,
+        );
+        drawFn((x) => 0.75 * x, const Color(0xFFFFAB40), x0: -2.4, x1: 2.4);
+        drawFn(
+          (x) => 0.95 * x - 0.2,
+          const Color(0xFFFFF59D),
+          x0: -2.4,
+          x1: 2.4,
+        );
+        drawFn(
+          (x) => 0.6 * x + 0.25,
+          const Color(0xFFB9F6CA),
+          x0: -1.8,
+          x1: 2.5,
+        );
+        dot(1, 0.75, const Color(0xFFFFAB40));
+        dot(2, 1.35, const Color(0xFFFFF59D));
+        label('원점 연결선', toScreen(-2.8, 2.7), const Color(0xFFFFAB40));
+        label('접선', toScreen(-2.8, 2.25), const Color(0xFFFFF59D));
+        label('할선', toScreen(-2.8, 1.8), const Color(0xFFB9F6CA));
+      case 'd20CounterexamplePair':
+        drawFn((x) => 0.7 * x * x, const Color(0xFF80D8FF), x0: -1.2, x1: 1.8);
+        drawFn(
+          (x) => 0.7 * (x * x + 2 * x * (x - 1) * (x - 1)),
+          const Color(0xFFFFAB40),
+          x0: -0.8,
+          x1: 1.5,
+        );
+        dot(0, 0, const Color(0xFFFFF59D));
+        dot(1, 0.7, const Color(0xFFFFF59D));
+        label('끝점 값은 같아', toScreen(-2.8, 2.7), const Color(0xFFFFF59D));
+        label('왼쪽 접선은 달라', toScreen(-2.8, 2.2), const Color(0xFFB9F6CA));
+      case 'd20TangentIntercept':
+        drawFn(
+          (x) => 0.55 * x + 0.75,
+          const Color(0xFF80D8FF),
+          x0: -2.8,
+          x1: 2.8,
+        );
+        drawFn((x) => -0.2 * x, const Color(0xFFFFAB40), x0: -2.6, x1: 0);
+        drawFn((x) => 0.92 * x, const Color(0xFFFFF59D), x0: 0, x1: 2.4);
+        dot(-1.5, -0.075, const Color(0xFFFFAB40));
+        dot(1.5, 1.575, const Color(0xFFFFF59D));
+        label(
+          't<0: 원점 연결선이 더 작아',
+          toScreen(-2.8, 2.7),
+          const Color(0xFFFFAB40),
+        );
+        label('t>0: 원점 연결선이 더 커', toScreen(-2.8, 2.2), const Color(0xFFFFF59D));
       default: // tangent
         drawFn((x) => x * x, const Color(0xFF80D8FF));
         canvas.drawLine(

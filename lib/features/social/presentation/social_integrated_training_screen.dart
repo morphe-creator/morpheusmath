@@ -28,6 +28,7 @@ import 'package:morpheusmath/features/social/data/social_manuscript_files.dart';
 import 'package:morpheusmath/features/social/presentation/social_assessment_dialog.dart';
 import 'package:morpheusmath/features/social/presentation/social_manuscript_save.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
+import 'package:morpheusmath/features/social/presentation/widgets/study_lock_dialog.dart';
 
 /// 사회학습소 맵. 통합사회1·2의 영역을 자료 지도처럼 가로로 잇는다.
 class SocialIntegratedTrainingScreen extends StatefulWidget {
@@ -232,42 +233,10 @@ class _SocialIntegratedTrainingScreenState
   }
 
   void _tell(String message) {
-    showDialog<void>(
-      context: context,
-      builder: (ctx) => Dialog(
-        backgroundColor: SocialStudyChrome.paperCard,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(18),
-          side: const BorderSide(color: SocialStudyChrome.line),
-        ),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 20, 20, 8),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Text(
-                message,
-                style: const TextStyle(
-                  color: SocialStudyChrome.ink,
-                  height: 1.45,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-              Align(
-                alignment: Alignment.centerRight,
-                child: TextButton(
-                  onPressed: () => Navigator.of(ctx).pop(),
-                  style: TextButton.styleFrom(
-                    foregroundColor: SocialStudyChrome.ink,
-                  ),
-                  child: const Text('확인'),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
+    StudyLockDialog.show(
+      context,
+      message: message,
+      confirmLabel: '확인',
     );
   }
 

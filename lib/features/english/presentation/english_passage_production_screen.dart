@@ -10,9 +10,11 @@ import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 import 'package:morpheusmath/core/services/ai_gap_fill_utils.dart';
 import 'package:morpheusmath/core/services/ai_request_runner.dart';
 import 'package:morpheusmath/core/services/cloud_ai_client.dart';
+import 'package:morpheusmath/core/services/server_ai_proxy.dart';
 import 'package:morpheusmath/core/services/cloud_ai_error_dialog.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/passage_analysis_mode.dart';
+import 'package:morpheusmath/core/services/passage_typo_fix.dart';
 import 'package:morpheusmath/core/services/passage_analysis_login_gate.dart';
 import 'package:morpheusmath/core/services/passage_analysis_complete_entry.dart';
 import 'package:morpheusmath/core/services/mlkit_translation_service.dart';
@@ -36,14 +38,19 @@ import 'package:morpheusmath/features/english/domain/english_option_translation_
 import 'package:morpheusmath/features/english/domain/translation_provider.dart';
 import 'package:morpheusmath/features/english/domain/insertion_quiz_utils.dart';
 import 'package:morpheusmath/features/english/domain/reorder_quiz_utils.dart';
+import 'package:morpheusmath/features/english/domain/choice_quiz_builder.dart';
 import 'package:morpheusmath/features/english/domain/grammar_quiz_utils.dart';
 import 'package:morpheusmath/features/english/domain/mc_question_utils.dart';
 import 'package:morpheusmath/features/english/domain/vocab_transform_quiz_utils.dart';
 import 'package:morpheusmath/features/english/domain/passage_correction_quiz_utils.dart';
 import 'package:morpheusmath/features/english/domain/writing_card_quiz_utils.dart';
+import 'package:morpheusmath/features/english/domain/irrelevant_quiz_builder.dart';
+import 'package:morpheusmath/features/english/domain/sentence_db.dart';
+import 'package:morpheusmath/features/english/domain/sentence_db_builders.dart';
+import 'package:morpheusmath/features/english/domain/sentence_db_materializer.dart';
 import 'package:morpheusmath/features/english/domain/passage_append_utils.dart';
 import 'package:morpheusmath/features/english/presentation/passage_ai_extract_capture.dart';
-import 'package:morpheusmath/features/english/presentation/widgets/composite_quiz_launch_dialog.dart';
+import 'package:morpheusmath/features/english/presentation/widgets/problem_set_builder_dialog.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/passage_append_source_dialog.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/english_studio_help_dialog.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/english_studio_help_texts.dart';
@@ -146,13 +153,6 @@ class _EnglishPassageProductionScreenState
     }
   }
 
-  List<(String, String)> _compositeAiSources(AppLocalizations l10n) => [
-    ('title', l10n.typeTitleFindingAi),
-    ('grammar', l10n.typeGrammarErrorAi),
-    ('content_ko', l10n.typeContentMatchKoAi),
-    ('content_en', l10n.typeContentMatchEnAi),
-    ('vocab_transform', l10n.typeVocabTransformAi),
-  ];
 
   // 클라우드 API 키 입력은 관리자만. 일반 사용자는 서버 AI.
 
@@ -297,14 +297,14 @@ class _EnglishPassageProductionScreenState
         await _launchAIVocabularyReinforcement();
         return; // dialog + save handled inside
 
-      case '한글 주제 찾기':
+      case '주제 찾기 (한글)':
         {
-          await _launchTitleFindingWithAI(koreanTitle: true);
+          await _handleAiTypeSelection('title_ko', '주제 찾기 (한글)');
           return;
         }
-      case '영어 주제 찾기':
+      case '주제 찾기 (영어)':
         {
-          await _launchTitleFindingWithAI(koreanTitle: false);
+          await _handleAiTypeSelection('title_en', '주제 찾기 (영어)');
           return;
         }
 
@@ -333,7 +333,7 @@ class _EnglishPassageProductionScreenState
         await _launchCompositeQuiz();
         return;
 
-      case '어휘 변형':
+      case '어휘 변형 찾기':
         {
           final l10n = AppLocalizations.of(context)!;
           await _handleAiTypeSelection(
@@ -344,7 +344,7 @@ class _EnglishPassageProductionScreenState
         }
       case '작문 카드':
         {
-          await _launchWritingCardType();
+          await _handleAiTypeSelection('writing_card', '작문 카드');
           return;
         }
 
@@ -382,13 +382,16 @@ class _EnglishPassageProductionScreenState
       );
       final incoming = extracted?.passage;
       if (!mounted || incoming == null || incoming.trim().isEmpty) return;
-      await _commitAppendedText(incoming);
+      await _commitAppendedText(incoming, typoFixes: extracted?.typoFixes ?? const []);
     } finally {
       if (mounted) setState(() => _isAppending = false);
     }
   }
 
-  Future<void> _commitAppendedText(String incoming) async {
+  Future<void> _commitAppendedText(
+    String incoming, {
+    List<PassageTypoFix> typoFixes = const [],
+  }) async {
     final before = List<String>.from(_sentences);
     final result = PassageAppendUtils.append(
       existingText: _passage.text,
@@ -442,6 +445,14 @@ class _EnglishPassageProductionScreenState
       banks: Map<String, dynamic>.from(_passage.aiProblemBanks ?? {}),
       changedFrom: changedFrom,
     );
+    // 자동 교정한 오타 기록을 이어 붙인다 (원래 → 수정).
+    if (typoFixes.isNotEmpty) {
+      final prev = banks[SentenceDb.typoFixesKey];
+      banks[SentenceDb.typoFixesKey] = [
+        if (prev is List) ...prev,
+        for (final f in typoFixes) f.toJson(),
+      ];
+    }
 
     await _persistPassage(
       _passage.copyWith(
@@ -451,6 +462,7 @@ class _EnglishPassageProductionScreenState
       ),
       savedSnack:
           '이어붙이기 ${result.addedCount}문장 · 총 ${result.totalCount}문장.'
+          '${typoFixes.isEmpty ? '' : ' 오타 ${typoFixes.length}곳 자동 교정: ${PassageTypoFixUtils.summary(typoFixes)}.'}'
           '${result.truncatedCount > 0 ? ' 최대 ${PassageAppendUtils.maxSentences}문장만 남겼습니다.' : ''}'
           '${result.totalCount > PassageAppendUtils.recommendedSentences ? ' 문제 생산은 앞 ${PassageAppendUtils.recommendedSentences}문장 기준입니다. 지문 분석은 전체에 대해 할 수 있습니다.' : ' 새 문장은 지문 분석에서 이어서 채울 수 있습니다.'}',
     );
@@ -548,111 +560,6 @@ class _EnglishPassageProductionScreenState
     return yes == true;
   }
 
-  Future<bool> _confirmEnterDialog(
-    String typeLabel, {
-    bool isAnalysis = false,
-  }) async {
-    final yes = await showDialog<bool>(
-      context: context,
-      builder: (ctx) {
-        final l10n = AppLocalizations.of(ctx)!;
-        final dest = isAnalysis
-            ? l10n.enterConfirmAnalysisScreen
-            : l10n.enterConfirmQuizScreen;
-        return CosmicDialogShell(
-          title: l10n.enterConfirmTitle,
-          accentColor: Colors.greenAccent,
-          maxWidth: 400,
-          child: Text(
-            l10n.enterConfirmMessage(typeLabel, dest),
-            style: const TextStyle(
-              color: Colors.white70,
-              fontSize: 14,
-              height: 1.45,
-            ),
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx, false),
-              child: Text(l10n.cancel),
-            ),
-            FilledButton(
-              onPressed: () => Navigator.pop(ctx, true),
-              style: FilledButton.styleFrom(
-                backgroundColor: Colors.greenAccent,
-                foregroundColor: Colors.black87,
-              ),
-              child: Text(l10n.enter),
-            ),
-          ],
-        );
-      },
-    );
-    return yes == true;
-  }
-
-  /// 생성 완료 후 [offerEnter]이 true면 바로 진입 여부를 묻고, true=진입 / false=나중에.
-  Future<bool> _showAiGenerationCompleteDialog(
-    String typeLabel, {
-    bool isAnalysis = false,
-    bool offerEnter = false,
-  }) async {
-    final enterNow = await showDialog<bool>(
-      context: context,
-      builder: (ctx) {
-        final l10n = AppLocalizations.of(ctx)!;
-        final message = offerEnter && !isAnalysis
-            ? l10n.aiGenerationCompleteEnterPrompt(typeLabel)
-            : l10n.aiGenerationCompleteMessage(
-                typeLabel,
-                isAnalysis
-                    ? l10n.aiGenerationCompleteHintAnalysis
-                    : l10n.aiGenerationCompleteHintProblem,
-              );
-        return CosmicDialogShell(
-          title: l10n.aiGenerationCompleteTitle,
-          accentColor: Colors.greenAccent,
-          maxWidth: 400,
-          child: Text(
-            message,
-            style: const TextStyle(
-              color: Colors.white70,
-              fontSize: 14,
-              height: 1.45,
-            ),
-          ),
-          actions: [
-            if (offerEnter && !isAnalysis) ...[
-              TextButton(
-                onPressed: () => Navigator.pop(ctx, false),
-                child: Text(l10n.aiGenerationEnterLater),
-              ),
-              FilledButton(
-                onPressed: () => Navigator.pop(ctx, true),
-                style: FilledButton.styleFrom(
-                  backgroundColor: Colors.greenAccent,
-                  foregroundColor: Colors.black87,
-                ),
-                child: Text(l10n.aiGenerationEnterNow),
-              ),
-            ] else
-              TextButton(
-                onPressed: () => Navigator.pop(ctx, false),
-                child: Text(
-                  l10n.confirm,
-                  style: const TextStyle(
-                    color: Colors.greenAccent,
-                    fontWeight: FontWeight.bold,
-                  ),
-                ),
-              ),
-          ],
-        );
-      },
-    );
-    return enterNow == true;
-  }
-
   static const _bulkAiTypeKeys = [
     'title_ko',
     'title_en',
@@ -665,6 +572,11 @@ class _EnglishPassageProductionScreenState
 
   bool _aiTypeHasBank(String aiKey, [dynamic bank]) {
     bank ??= _passage.aiProblemBanks?[aiKey];
+    // 구버전·지문이 바뀐 뱅크는 「미생성」으로 본다 (기존 데이터는 지우지 않고, 다시 만들 때 새로 쓴다).
+    if (SentenceDb.sectionsForType.containsKey(aiKey) &&
+        !SentenceDb.isCurrent(bank, _productionSentences)) {
+      return false;
+    }
     if (aiKey == 'vocab_transform') {
       return VocabTransformQuizUtils.hasBankData(bank, _productionSentences);
     }
@@ -677,11 +589,11 @@ class _EnglishPassageProductionScreenState
   String _aiTypeLabel(String aiKey, AppLocalizations l10n) {
     switch (aiKey) {
       case 'title_ko':
-        return '한글 주제 찾기 (AI)';
+        return '주제 찾기 (한글)';
       case 'title_en':
-        return '영어 주제 찾기 (AI)';
+        return '주제 찾기 (영어)';
       case 'writing_card':
-        return '작문 (어휘카드 작문)';
+        return '작문 카드';
       case 'grammar':
         return l10n.typeGrammarErrorAi;
       case 'content_ko':
@@ -690,6 +602,8 @@ class _EnglishPassageProductionScreenState
         return l10n.typeContentMatchEnAi;
       case 'vocab_transform':
         return l10n.typeVocabTransformAi;
+      case 'irrelevant_sentence':
+        return '무관한 문장 찾기';
       default:
         return aiKey;
     }
@@ -712,7 +626,8 @@ class _EnglishPassageProductionScreenState
       return;
     }
 
-    final totalCost = pending.length * StarEconomy.aiProblemTypeGenerate;
+    // 노랑 별은 AI에서 새로 받아야 하는 DB 섹션 수만큼 (내용 일치 한글/영문, 제목 한글/영문은 같은 DB를 함께 쓴다).
+    final totalCost = _dbFetchYellowCost(pending);
     final typeList = pending
         .map((k) => '• ${_aiTypeLabel(k, l10n)}')
         .join('\n');
@@ -766,6 +681,7 @@ class _EnglishPassageProductionScreenState
     var succeeded = 0;
     var failed = 0;
     final total = pending.length;
+    final bulkSectionsCharged = _missingDbSections(pending);
     final progress = ValueNotifier<(int done, int total, String label)>((
       0,
       total,
@@ -858,6 +774,18 @@ class _EnglishPassageProductionScreenState
       progress.dispose();
     }
 
+    // 끝내 받지 못한 DB 섹션 몫의 노랑 별은 돌려준다.
+    _passage = _reloadPassageFromRepo();
+    final stillMissing = bulkSectionsCharged.where((s) => !_dbHasSection(s)).length;
+    if (stillMissing > 0) {
+      await WalletStarGate.refundStars(
+        ref,
+        StarKind.yellow,
+        stillMissing * StarEconomy.aiProblemTypeGenerate,
+        labelKo: '일괄 생성 실패분 환급',
+      );
+    }
+
     if (!mounted) return;
     ScaffoldMessenger.of(context).clearSnackBars();
     ScaffoldMessenger.of(context).showSnackBar(
@@ -866,115 +794,19 @@ class _EnglishPassageProductionScreenState
     setState(() {});
   }
 
+  /// 유형별 버튼(주제·내용 일치·문법·어휘 변형·작문 카드·무관한 문장)의 공통 진입.
+  /// 종합 유형과 같은 「문제 세트 만들기」 화면(유형·난이도·문항 수)을 열고, 누른 유형만 체크해 둔다.
+  /// 별 규칙은 세트 만들기와 같다: 자료(문장 DB)를 처음 받을 때만 노랑 별, 이후 세트마다 하늘 별 1개(만점이면 환급).
+  /// [displayTitle]은 이전 호출 형태 호환용(화면에는 유형 라벨이 쓰인다).
   Future<void> _handleAiTypeSelection(String aiKey, String displayTitle) async {
     _passage = _reloadPassageFromRepo();
-    final has = _aiTypeHasBank(aiKey);
-    if (has) {
-      if (!await _confirmEnterDialog(displayTitle)) return;
-      await _openAiQuizFromDb(aiKey, displayTitle);
-      return;
-    }
-    if (!await _confirmGenerateDialog(displayTitle)) return;
-    if (!await WalletStarGate.trySpend(
-      context: context,
-      ref: ref,
-      cost: StarEconomy.aiProblemTypeGenerate,
-      actionLabel: displayTitle,
-      requireConfirm: true,
-      category: StarLedgerCategory.enAiGenerate,
-    )) {
-      return;
-    }
-    final ok = await _generateAiTypeByKey(aiKey);
-    if (!mounted) return;
-    if (!ok) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('$displayTitle AI 생성에 실패했습니다. 다시 시도해 주세요.')),
-      );
-      return;
-    }
-    _passage = _reloadPassageFromRepo();
-    final enterNow = await _showAiGenerationCompleteDialog(
-      displayTitle,
-      offerEnter: true,
-    );
-    if (!mounted) return;
-    setState(() {});
-    if (enterNow) {
-      await _openAiQuizFromDb(aiKey, displayTitle);
-    }
+    _quizBlueCharged = false;
+    await _launchCompositeQuiz(only: aiKey);
   }
-
   Future<bool> _generateAiTypeByKey(
     String aiKey, {
     bool showProgress = true,
-  }) async {
-    switch (aiKey) {
-      case 'title':
-      case 'title_ko':
-        return _launchTitleFindingWithAI(
-          koreanTitle: true,
-          generateOnly: true,
-          showProgress: showProgress,
-        );
-      case 'title_en':
-        return _launchTitleFindingWithAI(
-          koreanTitle: false,
-          generateOnly: true,
-          showProgress: showProgress,
-        );
-      case 'writing_card':
-        return _launchWritingCardType(
-          generateOnly: true,
-          showProgress: showProgress,
-        );
-      case 'grammar':
-        return _launchGrammarErrorFindingWithAI(
-          generateOnly: true,
-          showProgress: showProgress,
-        );
-      case 'content_ko':
-        return _launchContentMatchWithAI(
-          isKorean: true,
-          generateOnly: true,
-          showProgress: showProgress,
-        );
-      case 'content_en':
-        return _launchContentMatchWithAI(
-          isKorean: false,
-          generateOnly: true,
-          showProgress: showProgress,
-        );
-      case 'vocab_transform':
-        return _launchVocabTransformWithAI(
-          generateOnly: true,
-          showProgress: showProgress,
-        );
-      default:
-        return false;
-    }
-  }
-
-  Future<void> _openAiQuizFromDb(String aiKey, String displayTitle) async {
-    switch (aiKey) {
-      case 'title':
-      case 'title_ko':
-        await _launchTitleFindingWithAI(koreanTitle: true, openOnly: true);
-      case 'title_en':
-        await _launchTitleFindingWithAI(koreanTitle: false, openOnly: true);
-      case 'writing_card':
-        await _launchWritingCardType(openOnly: true);
-      case 'grammar':
-        await _launchGrammarErrorFindingWithAI(openOnly: true);
-      case 'content_ko':
-        await _launchContentMatchWithAI(isKorean: true, openOnly: true);
-      case 'content_en':
-        await _launchContentMatchWithAI(isKorean: false, openOnly: true);
-      case 'vocab_transform':
-        await _launchVocabTransformWithAI(openOnly: true);
-    }
-  }
-
+  }) => _generateBankFromDb(aiKey, showProgress: showProgress);
   Future<void> _confirmAndShowProblemTypeDialog() async {
     final yes = await showDialog<bool>(
       context: context,
@@ -1377,7 +1209,7 @@ class _EnglishPassageProductionScreenState
       final dest = await _showAnalysisDestinationDialog();
       if (!mounted || dest == null) return;
       if (dest == 'learn') {
-        if (!await ensurePassageAnalysisSignedIn(context)) return;
+        if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return;
         if (!mounted) return;
         final mode = await showPassageAnalysisModeDialog(context);
         if (mode == null) return;
@@ -1396,7 +1228,7 @@ class _EnglishPassageProductionScreenState
 
   /// 새 분석 또는 재분석: 로그인 확인, 별 차감 안내, 분석 방식 선택 후 AI 파이프라인.
   Future<void> _startPaidAnalysisFlow({bool forceRegenerate = false}) async {
-    if (!await ensurePassageAnalysisSignedIn(context)) return;
+    if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return;
     if (!mounted) return;
 
     final l10n = AppLocalizations.of(context)!;
@@ -1528,298 +1360,217 @@ class _EnglishPassageProductionScreenState
     );
   }
 
-  List<Map<String, dynamic>> _buildContentQuestionsFromLists(
-    List<Map<String, String>> correctList,
-    List<Map<String, String>> incorrectList, {
-    required bool isKorean,
-    int count = 8,
-  }) {
-    if (correctList.isEmpty || incorrectList.isEmpty) return [];
+  // ───────────── 문장 DB (2단계): 지문당 한 번 받아 캐시 ─────────────
+  //
+  // AI는 문장 단위 DB(섹션)만 주고, 문제·보기·정답 위치는 앱이 만든다.
+  // 별 정책: 노랑 별은 DB 섹션을 AI에서 처음 받아올 때만(섹션당 [StarEconomy.aiProblemTypeGenerate]),
+  // 이미 받은 DB로 다시 만들거나 푸는 세트는 하늘 별 [StarEconomy.englishAiSetBlueCost]개(만점이면 환급).
 
-    const questionKoCorrect = '지문의 내용과 일치하는 것은?';
-    const questionEnCorrect =
-        'Which of the following is consistent with the passage?';
-    const questionKoIncorrect = '지문의 내용과 일치하지 않는 것은?';
-    const questionEnIncorrect =
-        'Which of the following is NOT consistent with the passage?';
+  /// 지금 열려는 세트를 하늘 별로 이미 냈는지 (EnglishAIQuestionScreen.examStarCharged → 만점 환급).
+  bool _quizBlueCharged = false;
 
-    final questions = <Map<String, dynamic>>[];
-    final rnd = Random();
-    final allPools = [...correctList, ...incorrectList];
+  ProblemDifficulty get _dbDifficulty =>
+      SentenceDbMaterializer.difficultyFromBandName(_analysisDifficulty.name);
 
-    for (var i = 0; i < count; i++) {
-      final isAskingCorrect = i % 2 == 0;
-      final target = isAskingCorrect
-          ? correctList[rnd.nextInt(correctList.length)]
-          : incorrectList[rnd.nextInt(incorrectList.length)];
-      final distractorsSource = isAskingCorrect ? incorrectList : correctList;
-      final built = McQuestionUtils.buildFiveChoices(
-        correct: target['text'] ?? '',
-        distractorPool: distractorsSource.map((d) => d['text'] ?? ''),
-        random: rnd,
-      );
-      if (built == null) continue;
+  Map<String, dynamic>? _currentDb() =>
+      SentenceDb.currentDb(_passage.aiProblemBanks, _productionSentences);
 
-      final baseQ = isKorean
-          ? (isAskingCorrect ? questionKoCorrect : questionKoIncorrect)
-          : (isAskingCorrect ? questionEnCorrect : questionEnIncorrect);
+  bool _dbHasSection(String section) =>
+      SentenceDb.hasSection(_currentDb(), section);
 
-      final entry = <String, dynamic>{
-        'question': baseQ,
-        'options': built.options,
-        'correctIndex': built.correctIndex,
-        'explanation':
-            target['explanation'] ??
-            (isAskingCorrect
-                ? (isKorean
-                      ? '지문 내용과 일치합니다.'
-                      : 'This is consistent with the passage.')
-                : (isKorean
-                      ? '지문 내용과 일치하지 않습니다.'
-                      : 'This is NOT consistent with the passage.')),
-        'isAskingCorrect': isAskingCorrect,
-      };
-      if (!isKorean) {
-        entry['optionTranslations'] = EnglishOptionTranslationUtils.forOptions(
-          built.options,
-          allPools,
-        );
-      }
-      questions.add(entry);
-    }
-    return questions;
+  /// 이 유형을 만들려면 AI에서 DB 섹션을 새로 받아야 하나? (이미 받았으면 false)
+  bool _aiTypeNeedsDbFetch(String aiKey) {
+    final need = SentenceDb.sectionsForType[aiKey] ?? const <String>[];
+    return need.any((s) => !_dbHasSection(s));
   }
 
-  List<Map<String, dynamic>> _contentQuestionsFromBank(
-    dynamic bank, {
-    required bool isKorean,
-  }) {
-    if (bank is Map) {
-      final correct = (bank['correct'] as List? ?? bank['good'] as List? ?? [])
-          .map((e) => Map<String, String>.from(e as Map))
-          .toList();
-      final incorrect =
-          (bank['incorrect'] as List? ?? bank['bad'] as List? ?? [])
-              .map((e) => Map<String, String>.from(e as Map))
-              .toList();
-      if (correct.isNotEmpty && incorrect.isNotEmpty) {
-        final rebuilt = _buildContentQuestionsFromLists(
-          correct,
-          incorrect,
-          isKorean: isKorean,
-        );
-        if (rebuilt.isNotEmpty) return rebuilt;
-      }
-    }
+  /// [keys] 유형들을 만들려고 새로 받아야 하는 DB 섹션 (섹션 1개 = AI 호출 1번).
+  Set<String> _missingDbSections(Iterable<String> keys) => {
+    for (final k in keys)
+      for (final s in SentenceDb.sectionsForType[k] ?? const <String>[])
+        if (!_dbHasSection(s)) s,
+  };
 
-    return McQuestionUtils.normalizeQuestions(
-      AiProblemBankUtils.questionsFromBank(bank),
+  int _dbFetchYellowCost(Iterable<String> keys) =>
+      _missingDbSections(keys).length * StarEconomy.aiProblemTypeGenerate;
+
+  /// 하늘 별 1세트 비용을 내고 [_quizBlueCharged]를 켠다.
+  Future<bool> _spendBlueForSet(String displayTitle) async {
+    final ok = await WalletStarGate.trySpend(
+      context: context,
+      ref: ref,
+      cost: StarEconomy.englishAiSetBlueCost,
+      actionLabel: '$displayTitle 문제 세트 (만점이면 환급)',
+      kind: StarKind.blue,
+      requireConfirm: true,
+      category: StarLedgerCategory.enExam,
     );
+    _quizBlueCharged = ok;
+    return ok;
   }
 
-  Future<bool> _launchTitleFindingWithAI({
-    bool openOnly = false,
-    bool generateOnly = false,
-    bool koreanTitle = true,
+  /// 개발자 진단 로그(관리자 계정만): 프롬프트·응답 크기, JSON 끝 모양, 검증 요약, 응답 본문.
+  void _logDbFetch(
+    String section,
+    String prompt,
+    String raw,
+    Map<String, dynamic>? json,
+    List<String> sentences,
+    Map<String, dynamic>? db,
+    int attempt, {
+    String range = '',
+  }) {
+    final t = raw.trimRight();
+    ServerAiProxy.developerLog(
+      '문장DB[$section$range] 프롬프트=${prompt.length}자(≈${(prompt.length / 3.5).round()}토큰) '
+      '응답=${raw.length}자(≈${(raw.length / 3.5).round()}토큰, 요청 maxTokens=${CloudAiClient.problemGenerationMaxTokens}) '
+      '끝문자="${t.isEmpty ? '' : t.substring(t.length - 1)}" 닫힘=${t.endsWith('}')} '
+      '${SentenceDbFetch.diagnose(section, json, sentences, db: db)}',
+      attempt: attempt,
+    );
+    for (final line in SentenceDbFetch.diagnoseDetail(section, json, sentences).take(60)) {
+      ServerAiProxy.developerLog('  ↳ $line', attempt: attempt);
+    }
+    for (var i = 0; i < raw.length; i += 700) {
+      ServerAiProxy.developerLog(
+        'raw[$section]#${i ~/ 700} ${raw.substring(i, i + 700 > raw.length ? raw.length : i + 700).replaceAll('\n', ' ')}',
+      );
+    }
+  }
+
+  /// DB 섹션 하나를 확보한다. 이미 저장돼 있으면 AI 호출 없이 true.
+  Future<bool> _ensureDbSection(
+    String section, {
     bool showProgress = true,
   }) async {
-    if (_productionText.trim().isEmpty) return false;
-
-    final bankKey = koreanTitle ? 'title_ko' : 'title_en';
-    final displayTitle = koreanTitle ? '한글 주제 찾기' : '영어 주제 찾기';
-    final bank = _passage.aiProblemBanks?[bankKey];
-    final hasData = _aiTypeHasBank(bankKey, bank);
-
-    if (hasData && !generateOnly) {
-      final useQuestions = _titleQuestionsFromBank(bankKey, bank);
-      if (useQuestions.isEmpty) {
-        if (openOnly && mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            SnackBar(content: Text('$displayTitle 저장 데이터가 비어 있습니다.')),
-          );
-        }
-        return false;
-      }
-      final toUse = List<Map<String, dynamic>>.from(useQuestions)..shuffle();
-      if (mounted) {
-        await Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => EnglishAIQuestionScreen(
-              title: '$displayTitle [데이터O]',
-              passage: _productionPassage,
-              questions: toUse.take(5).toList(),
-              questionType: bankKey,
-            ),
-          ),
-        );
-      }
-      return true;
-    }
-    if (openOnly) return false;
+    _passage = _reloadPassageFromRepo();
+    if (_dbHasSection(section)) return true;
+    final sentences = _productionSentences;
+    if (sentences.isEmpty) return false;
 
     final provider = _activeCloudProvider();
     if (!await _ensureCloudApiKey(provider)) return false;
     final apiKey = _keyFor(provider)!;
+    final hintName = WritingCardQuizUtils.hintLanguageName(
+      Localizations.localeOf(context).languageCode,
+    );
+    final db = _currentDb();
 
     setState(() => _isTranslating = true);
-
     try {
-      final fullText = _productionText;
-      final goodList = <Map<String, String>>[];
-      final badList = <Map<String, String>>[];
-      final seenGood = <String>{};
-      final seenBad = <String>{};
-
-      await AiRequestRunner.runWithProgress<void>(
+      final parsed = await AiRequestRunner.runWithProgress<Map<String, dynamic>>(
         context: context,
         taskTitle: 'AI 분석 중',
+        maxAttempts: 1,
         showProgress: showProgress,
         onStep: (step) async {
-          final prompt = step.attempt == 1
-              ? AiGapFillUtils.titleInitialPrompt(
-                  fullText,
-                  _analysisDifficulty,
-                  koreanTitle: koreanTitle,
-                )
-              : AiGapFillUtils.titleGapFillPrompt(
-                  passageText: fullText,
-                  difficulty: _analysisDifficulty,
-                  good: goodList,
-                  bad: badList,
-                  needGood: (AiGapFillUtils.titleTargetGood - goodList.length)
-                      .clamp(0, AiGapFillUtils.titleTargetGood),
-                  needBad: (AiGapFillUtils.titleTargetBad - badList.length)
-                      .clamp(0, AiGapFillUtils.titleTargetBad),
-                  koreanTitle: koreanTitle,
+          // 긴 지문은 5문장 안팎의 묶음으로 나눠 한 묶음씩 요청한다 (청크 안에서 최대 2번 시도).
+          final ranges = SentenceDbFetch.ranges(section, sentences.length);
+          final parts = <Map<String, dynamic>>[];
+          for (final (s, e) in ranges) {
+            Map<String, dynamic>? best;
+            String? feedback;
+            Object? lastError;
+            // 1·2차: 지금 고른 AI(GPT). 그래도 쓸 만한 항목이 없으면 3차로 이미 설정된 서버 xAI(Grok) 한 번.
+            final canFallbackToGrok = provider != CloudAIProvider.grok;
+            final maxA = canFallbackToGrok ? 3 : 2;
+            for (var a = 1; a <= maxA; a++) {
+              if (a == 3 && best != null) break;
+              final useProvider = a == 3 ? CloudAIProvider.grok : provider;
+              final prompt = SentenceDbFetch.promptRange(
+                section,
+                sentences,
+                s,
+                e,
+                db: db,
+                hintLanguageName: hintName,
+                feedback: feedback,
+              );
+              final String raw;
+              try {
+                raw = await _generateWithProvider(
+                  useProvider,
+                  useProvider == provider ? apiKey : '',
+                  prompt,
+                  maxTokens: 6144,
                 );
-
-          final raw = await _generateWithProvider(provider, apiKey, prompt);
-          final bulk = _parseTitleBulk(raw);
-          AiGapFillUtils.mergeTextItems(
-            goodList,
-            bulk['good'] ?? [],
-            'title',
-            seenGood,
-          );
-          AiGapFillUtils.mergeTextItems(
-            badList,
-            bulk['bad'] ?? [],
-            'title',
-            seenBad,
-          );
-
-          final gaps = [
-            AiRequestGap(
-              label: '적합한 제목',
-              current: goodList.length,
-              target: AiGapFillUtils.titleTargetGood,
-            ),
-            AiRequestGap(
-              label: '부적절한 제목',
-              current: badList.length,
-              target: AiGapFillUtils.titleTargetBad,
-            ),
-          ];
-
-          final meetsMin =
-              goodList.length >= AiGapFillUtils.titleMinGood &&
-              badList.length >= AiGapFillUtils.titleMinBad;
-          final meetsTarget =
-              goodList.length >= AiGapFillUtils.titleTargetGood &&
-              badList.length >= AiGapFillUtils.titleTargetBad;
-          final isComplete =
-              meetsTarget || (step.attempt >= step.maxAttempts && meetsMin);
-
-          return AiRequestStepResult(
-            value: null,
-            isComplete: isComplete,
-            shouldRetry: !isComplete && step.attempt < step.maxAttempts,
-            gaps: gaps,
-            statusMessage: meetsTarget
-                ? '목표 수량 달성 (적합 ${goodList.length}, 부적절 ${badList.length})'
-                : '${step.attempt}차 완료 — 적합 ${goodList.length}/${AiGapFillUtils.titleTargetGood}, '
-                      '부적절 ${badList.length}/${AiGapFillUtils.titleTargetBad}',
+              } catch (err) {
+                lastError = err;
+                ServerAiProxy.developerLog(
+                  '문장DB[$section] ${useProvider.name} 호출 실패 → ${a < maxA ? '다시 시도' : '포기'}: $err',
+                  attempt: a,
+                );
+                continue;
+              }
+              final json = EnglishAiJsonUtils.object(raw);
+              final p = SentenceDbFetch.parseRange(
+                section,
+                json,
+                sentences,
+                s,
+                e,
+                db: db,
+              );
+              _logDbFetch(
+                section,
+                prompt,
+                raw,
+                json,
+                sentences.sublist(s, e),
+                db,
+                a,
+                range: '${s + 1}-$e',
+              );
+              final kept = (p?['kept'] as num?)?.toInt() ?? 0;
+              final bestKept = (best?['kept'] as num?)?.toInt() ?? 0;
+              if (p != null && kept > bestKept) best = p;
+              // 문장 수에 비해 너무 적게 돌려줬으면 한 번 더 요청한다.
+              final enough = best != null &&
+                  (section != SentenceDb.secGrammar ||
+                      (best['kept'] as num) >= ((e - s) / 2).ceil());
+              if (enough) break;
+              feedback = best == null
+                  ? '※ 앞선 응답은 검증을 통과한 항목이 하나도 없었습니다. 위 규칙대로 문장마다 빠짐없이 다시 작성하세요.'
+                  : '※ 앞선 응답은 항목이 너무 적었습니다(통과 $kept개). 문장마다 하나 이상 빠짐없이 다시 작성하세요.';
+            }
+            if (best != null) {
+              parts.add(best);
+            } else if (lastError != null && ranges.length == 1) {
+              throw lastError;
+            }
+          }
+          final merged = SentenceDbFetch.merge(section, parts);
+          final ok = merged != null;
+          return AiRequestStepResult<Map<String, dynamic>>(
+            value: merged ?? const <String, dynamic>{},
+            isComplete: ok,
+            shouldRetry: false,
+            gaps: [
+              AiRequestGap(label: '문장 DB', current: ok ? 1 : 0, target: 1),
+            ],
+            statusMessage: ok
+                ? '문장 DB 확인 완료 (통과 ${merged['kept']}개, 제외 ${merged['rejected']}개)'
+                : '검증을 통과한 항목이 부족합니다',
           );
         },
-      );
-
-      // 제목 길이 밴드 후처리 (중앙값 대비 극단값 제거)
-      final filteredGood = AiGapFillUtils.filterSimilarLength(
-        goodList,
-        textKey: 'title',
-        useChars: koreanTitle,
-        minKeep: AiGapFillUtils.titleMinGood,
-      );
-      final filteredBad = AiGapFillUtils.filterSimilarLength(
-        badList,
-        textKey: 'title',
-        useChars: koreanTitle,
-        minKeep: AiGapFillUtils.titleMinBad,
-      );
-      goodList
-        ..clear()
-        ..addAll(filteredGood);
-      badList
-        ..clear()
-        ..addAll(filteredBad);
-
-      if (goodList.length < AiGapFillUtils.titleMinGood ||
-          badList.length < AiGapFillUtils.titleMinBad) {
-        throw Exception('AI가 충분한 제목 후보를 주지 못했습니다.');
+      );      if (parsed == null || parsed.isEmpty) {
+        throw Exception('AI가 쓸 수 있는 문장 데이터를 주지 못했습니다.');
       }
-
-      var questions = _buildTitleQuestionsFromGoodBad(
-        goodList,
-        badList,
-        englishTitle: !koreanTitle,
-      );
-      if (questions.length < 5) {
-        questions.addAll(_fallbackTitleQuestions().take(5 - questions.length));
-      }
-
-      // Attach source good/bad so that on "save" confirmation we can persist the editable title lists
-      // for the improved AI Data Preview (correct titles + incorrect titles + augmentation).
-      final titleSources = {'good': goodList, 'bad': badList};
-      if (questions.isNotEmpty) {
-        final first = Map<String, dynamic>.from(questions[0]);
-        first['_title_sources'] = titleSources;
-        questions[0] = first;
-      }
-
-      final cleanQuestions = questions.map((q) {
-        final m = Map<String, dynamic>.from(q);
-        m.remove('_title_sources');
-        return m;
-      }).toList();
-
-      final sources =
-          (questions.isNotEmpty ? questions[0]['_title_sources'] : null)
-              as Map<String, dynamic>? ??
-          titleSources;
+      _passage = _reloadPassageFromRepo();
       final banks = Map<String, dynamic>.from(_passage.aiProblemBanks ?? {});
-      banks[bankKey] = {
-        'questions': cleanQuestions,
-        'good': sources['good'] ?? goodList,
-        'bad': sources['bad'] ?? badList,
-      };
-
+      final existing = banks[SentenceDb.bankKey] is Map
+          ? Map<String, dynamic>.from(banks[SentenceDb.bankKey] as Map)
+          : null;
+      banks[SentenceDb.bankKey] = SentenceDb.withSection(
+        existing,
+        sentences,
+        section,
+        parsed,
+      );
       await _persistPassage(
         _passage.copyWith(aiProblemBanks: banks),
         showSnack: false,
       );
-
-      if (!generateOnly && mounted) {
-        await Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => EnglishAIQuestionScreen(
-              title: '$displayTitle (AI)',
-              passage: _productionPassage,
-              questions: cleanQuestions,
-              questionType: bankKey,
-            ),
-          ),
-        );
-      }
       return true;
     } catch (e) {
       if (mounted) {
@@ -1827,13 +1578,57 @@ class _EnglishPassageProductionScreenState
           context,
           e,
           provider: _activeCloudProvider(),
-          actionLabel: '제목 찾기 문제 생성',
+          actionLabel: '문장 DB 생성',
         );
       }
       return false;
     } finally {
       if (mounted) setState(() => _isTranslating = false);
     }
+  }
+
+  /// 유형 키 하나의 뱅크를 문장 DB에서 조립해 저장한다 (필요한 DB 섹션이 없을 때만 AI 호출).
+  Future<bool> _generateBankFromDb(
+    String aiKey, {
+    bool showProgress = true,
+  }) async {
+    final key = aiKey == 'title' ? 'title_ko' : aiKey;
+    final sentences = _productionSentences;
+    if (sentences.isEmpty) return false;
+    for (final section in SentenceDb.sectionsForType[key] ?? const <String>[]) {
+      if (!await _ensureDbSection(section, showProgress: showProgress)) {
+        return false;
+      }
+    }
+    _passage = _reloadPassageFromRepo();
+    final db = _currentDb();
+    if (db == null) return false;
+    final bank = SentenceDbMaterializer.bank(
+      key,
+      db,
+      sentences,
+      difficulty: _dbDifficulty,
+      seed: DateTime.now().microsecondsSinceEpoch & 0x3fffffff,
+    );
+    if (bank == null) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              '${_aiTypeLabel(key, AppLocalizations.of(context)!)}: 이 지문에서 만들 수 있는 문제가 부족합니다.',
+            ),
+          ),
+        );
+      }
+      return false;
+    }
+    final banks = Map<String, dynamic>.from(_passage.aiProblemBanks ?? {});
+    banks[key] = bank;
+    await _persistPassage(
+      _passage.copyWith(aiProblemBanks: banks),
+      showSnack: false,
+    );
+    return true;
   }
 
   Map<String, List<Map<String, String>>> _parseTitleBulk(String raw) {
@@ -1860,23 +1655,6 @@ class _EnglishPassageProductionScreenState
     return {'good': [], 'bad': []};
   }
 
-  List<Map<String, dynamic>> _fallbackTitleQuestions() {
-    return [
-      {
-        'question': '지문의 가장 적절한 제목은?',
-        'options': [
-          'The Central Idea of the Passage',
-          'A Small Detail Mentioned',
-          'An Unrelated Event',
-          'The Author\'s Personal Story',
-          'A Comparison With Another Topic',
-        ],
-        'correctIndex': 0,
-        'explanation':
-            '정답 제목이 지문의 전체 주제를 가장 잘 요약합니다. 다른 것들은 범위가 너무 좁거나 지문 내용과 무관합니다.',
-      },
-    ];
-  }
 
   List<Map<String, dynamic>> _writingCardQuestionsFromBank(dynamic bank) {
     final raw = bank is List
@@ -1888,337 +1666,16 @@ class _EnglishPassageProductionScreenState
     return WritingCardQuizUtils.normalizeItems(raw);
   }
 
-  Future<bool> _launchWritingCardType({
-    bool openOnly = false,
-    bool generateOnly = false,
-    bool showProgress = true,
-  }) async {
-    if (_productionText.trim().isEmpty) return false;
-
-    final bankKey = 'writing_card';
-    final bank = _passage.aiProblemBanks?[bankKey];
-    final hasData = _aiTypeHasBank(bankKey, bank);
-
-    if (hasData && !generateOnly) {
-      final items = _writingCardQuestionsFromBank(bank);
-      if (items.isEmpty) {
-        if (openOnly && mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(content: Text('작문(어휘카드) 저장 데이터가 비어 있습니다.')),
-          );
-        }
-        return false;
-      }
-      if (mounted) {
-        await Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => EnglishAIQuestionScreen(
-              title: '작문 (어휘카드 작문)',
-              passage: _productionPassage,
-              questions: items.take(8).toList(),
-              questionType: 'writing_card',
-            ),
-          ),
-        );
-      }
-      return true;
-    }
-    if (openOnly) return false;
-
-    final provider = _activeCloudProvider();
-    if (!await _ensureCloudApiKey(provider)) return false;
-    final apiKey = _keyFor(provider)!;
-
-    setState(() => _isTranslating = true);
-
-    try {
-      final locale = Localizations.localeOf(context);
-      final hintLangInstr = WritingCardQuizUtils.hintLanguageInstruction(
-        locale.languageCode,
-      );
-
-      final prompt =
-          '''
-다음 영어 지문을 문장 단위로 나누어, 핵심 의미·문법 포인트(수일치, 시제, 관계사, 능동/수동, 분사, 숙어 등)가 풍부한 문장 6~8개를 골라 어휘카드 작문 문제를 만드세요.
-
-각 문제는 원문 문장에서 작문 대상이 되는 핵심 영어 구(절)를 빈칸으로 두고, 앞뒤 영어 구조는 유지한 채 빈칸만 사용자 언어 힌트로 치환합니다.
-
-예시 원문:
-"Let's look at what is occurring in your brain when scrolling on social media, a quick dopamine activity."
-→ prompt_display: "Let's look at 너의 뇌가 소셜미디어를 스크롤할 때 발생하는 것을, a quick dopamine activity."
-→ target: "what is occurring in your brain when scrolling on social media"
-→ correct_cards: ["what", "is", "occurring", "in", "your", "brain", "when", "scrolling", "on", "social", "media"] (단어 단위)
-→ distractors: ["are", "was", "that", "where"] (문법·어법 함정 2~3개, 단어 단위)
-
-필드:
-- source_sentence: 지문에서 가져온 원문 문장 전체
-- prompt_display: 앞·뒤 영어 + ${WritingCardQuizUtils.hintLanguageName(locale.languageCode)} 힌트가 섞인 문제 문장 (A). 빈칸에 해당하는 영어는 힌트로 대체
-- localized_hint: 빈칸에 해당하는 ${WritingCardQuizUtils.hintLanguageName(locale.languageCode)} 해석만
-- prefix_en: 빈칸 앞 영어 부분 (선택)
-- suffix_en: 빈칸 뒤 영어 부분 (선택)
-- target: 학습자가 카드로 조립할 정확한 영어 구/절 (지문 원문과 일치)
-- correct_cards: target을 단어 단위로 나눈 리스트 (3개 이상)
-- distractors: 문법·어법 함정 단어 2~3개 (what/is/are/was/that/where 등)
-- explanation: 문법 포인트·정답 이유 (간단히)
-
-$hintLangInstr
-문제 수 4~10개. JSON만:
-{
-  "items": [
-    {
-      "source_sentence": "...",
-      "prompt_display": "...",
-      "localized_hint": "...",
-      "prefix_en": "...",
-      "suffix_en": "...",
-      "target": "...",
-      "correct_cards": ["what", "is", "..."],
-      "distractors": ["are", "was", "that"],
-      "explanation": "..."
-    }
-  ]
-}
-
-지문:
-$_productionText
-''';
-
-      final raw = await _generateWithProvider(provider, apiKey, prompt);
-      final items = _parseWritingCardItems(raw);
-
-      if (items.length < 4) {
-        if (mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(content: Text('작문 문제 생성에 실패했습니다. 다시 시도하세요.')),
-          );
-        }
-        return false;
-      }
-
-      final banks = Map<String, dynamic>.from(_passage.aiProblemBanks ?? {});
-      banks[bankKey] = items;
-
-      await _persistPassage(
-        _passage.copyWith(aiProblemBanks: banks),
-        showSnack: false,
-      );
-
-      if (!generateOnly && mounted) {
-        await Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => EnglishAIQuestionScreen(
-              title: '작문 (어휘카드 작문)',
-              passage: _productionPassage,
-              questions: items.take(8).toList(),
-              questionType: 'writing_card',
-            ),
-          ),
-        );
-      }
-      return true;
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text('작문 유형 생성 실패: $e')));
-      }
-      return false;
-    } finally {
-      if (mounted) setState(() => _isTranslating = false);
-    }
-  }
-
   List<Map<String, dynamic>> _parseWritingCardItems(String raw) {
     try {
       final decoded = EnglishAiJsonUtils.object(raw);
       if (decoded == null) return [];
-      return WritingCardQuizUtils.normalizeItems(
-        EnglishAiJsonUtils.mapList(decoded['items']),
-      );
+      return [
+        for (final it in WritingCardQuizUtils.normalizeItems(EnglishAiJsonUtils.mapList(decoded['items'])))
+          if (WritingCardQuizUtils.validatePhraseItem(it) case final ok?) ok,
+      ];
     } catch (_) {
       return [];
-    }
-  }
-
-  Future<bool> _launchGrammarErrorFindingWithAI({
-    bool openOnly = false,
-    bool generateOnly = false,
-    bool showProgress = true,
-  }) async {
-    final sentences = _productionSentences;
-    if (sentences.isEmpty) return false;
-
-    final bank = _passage.aiProblemBanks?['grammar'];
-    final hasData = GrammarQuizUtils.hasBankData(bank, sentences);
-
-    if (!generateOnly && hasData) {
-      if (openOnly) {
-        final useQ = PassageCorrectionQuizUtils.appendDescriptiveToGrammar(
-          GrammarQuizUtils.buildQuestions(
-            sentences,
-            bank,
-            maxCount: GrammarQuizUtils.quizCountForPassage(sentences),
-          ),
-          sentences,
-          bank,
-        );
-        if (useQ.isNotEmpty && mounted) {
-          await Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (_) => EnglishAIQuestionScreen(
-                title: '문법 오류 찾기 [데이터O]',
-                passage: _productionPassage,
-                questions: useQ,
-                questionType: 'grammar',
-              ),
-            ),
-          );
-        }
-        return true;
-      }
-      return true;
-    }
-    if (openOnly) return false;
-
-    final provider = _activeCloudProvider();
-    if (!await _ensureCloudApiKey(provider)) return false;
-    final apiKey = _keyFor(provider)!;
-
-    setState(() => _isTranslating = true);
-
-    try {
-      final selected = GrammarQuizUtils.selectSentencesByLength(sentences);
-      if (selected.isEmpty) {
-        if (mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(content: Text('문법 생성: 사용 가능한 문장이 없습니다.')),
-          );
-        }
-        return false;
-      }
-
-      final selectedPairs = [for (final i in selected) (i, sentences[i])];
-      final pool = <Map<String, dynamic>>[];
-      if (bank is Map) {
-        pool.addAll(GrammarQuizUtils.poolFromBank(bank));
-      }
-
-      await AiRequestRunner.runWithProgress<void>(
-        context: context,
-        taskTitle: 'AI 분석 중',
-        showProgress: showProgress,
-        onStep: (step) async {
-          final missingSlots = GrammarQuizUtils.missingPoolSlots(
-            selected,
-            pool,
-          );
-
-          final prompt = step.attempt == 1
-              ? AiGapFillUtils.grammarInitialPrompt(
-                  selected: selectedPairs,
-                  difficulty: _analysisDifficulty,
-                )
-              : AiGapFillUtils.grammarGapFillPrompt(
-                  missing: [
-                    for (final slot in missingSlots)
-                      (slot.$1, sentences[slot.$1], slot.$2),
-                  ],
-                  difficulty: _analysisDifficulty,
-                  alreadyCovered: pool
-                      .map((p) => (p['wrongSentence'] ?? '').toString())
-                      .where((s) => s.isNotEmpty)
-                      .toList(),
-                );
-
-          final raw = await _generateWithProvider(provider, apiKey, prompt);
-          GrammarQuizUtils.mergePoolItems(
-            pool,
-            GrammarQuizUtils.parsePoolItems(raw),
-          );
-
-          final coveredSentences = GrammarQuizUtils.poolCoverageCount(
-            selected,
-            pool,
-          );
-          final gaps = [
-            AiRequestGap(
-              label: '변형 문장 풀',
-              current: pool.length,
-              target: GrammarQuizUtils.targetPoolSize,
-            ),
-            AiRequestGap(
-              label: '선별 문장 커버',
-              current: coveredSentences,
-              target: selected.length,
-            ),
-          ];
-
-          final meetsMin = pool.length >= GrammarQuizUtils.minPoolSize;
-          final meetsTarget =
-              pool.length >= GrammarQuizUtils.targetPoolSize &&
-              coveredSentences >= selected.length;
-          final isComplete =
-              meetsTarget || (step.attempt >= step.maxAttempts && meetsMin);
-
-          return AiRequestStepResult(
-            value: null,
-            isComplete: isComplete,
-            shouldRetry: !isComplete && step.attempt < step.maxAttempts,
-            gaps: gaps,
-            statusMessage: meetsTarget
-                ? '문법 변형 풀 ${pool.length}개 · 선별 ${selected.length}문장 완료'
-                : '${step.attempt}차 — 풀 ${pool.length}/${GrammarQuizUtils.targetPoolSize}, '
-                      '선별 ${coveredSentences}/${selected.length}문장',
-          );
-        },
-      );
-
-      if (pool.length < GrammarQuizUtils.minPoolSize) {
-        throw Exception('AI가 충분한 문법 변형 풀을 생성하지 못했습니다.');
-      }
-
-      final questions = GrammarQuizUtils.buildQuestions(sentences, {
-        'pool': pool,
-      }, maxCount: GrammarQuizUtils.quizCountForPassage(sentences));
-
-      if (questions.isEmpty) {
-        throw Exception('문법 문제 조립에 실패했습니다. (풀 ${pool.length}개)');
-      }
-
-      await _saveGrammarToDb(selected, pool, questions);
-
-      final withDescriptive =
-          PassageCorrectionQuizUtils.appendDescriptiveToGrammar(
-            questions,
-            sentences,
-            {'pool': pool},
-          );
-
-      if (!generateOnly && mounted) {
-        await Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => EnglishAIQuestionScreen(
-              title: '문법 오류 찾기 (AI)',
-              passage: _productionPassage,
-              questions: withDescriptive,
-              questionType: 'grammar',
-            ),
-          ),
-        );
-      }
-      return true;
-    } catch (e) {
-      if (mounted) {
-        await showCloudAiErrorDialog(
-          context,
-          e,
-          provider: _activeCloudProvider(),
-          actionLabel: '문법 오류 문제 생성',
-        );
-      }
-      return false;
-    } finally {
-      if (mounted) setState(() => _isTranslating = false);
     }
   }
 
@@ -2239,192 +1696,6 @@ $_productionText
     );
   }
 
-  Future<bool> _launchVocabTransformWithAI({
-    bool openOnly = false,
-    bool generateOnly = false,
-    bool showProgress = true,
-  }) async {
-    final sentences = _productionSentences;
-    if (sentences.isEmpty) return false;
-
-    final bank = _passage.aiProblemBanks?['vocab_transform'];
-    final hasData = VocabTransformQuizUtils.hasBankData(bank, sentences);
-
-    if (!generateOnly && hasData) {
-      if (openOnly) {
-        final questions = PassageCorrectionQuizUtils.appendDescriptiveToVocab(
-          VocabTransformQuizUtils.buildQuestions(
-            sentences,
-            bank,
-            maxCount: VocabTransformQuizUtils.quizCountForPassage(sentences),
-          ),
-          sentences,
-          bank,
-        );
-        if (questions.isNotEmpty && mounted) {
-          await Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (_) => EnglishAIQuestionScreen(
-                title: '어휘 변형 [데이터O]',
-                passage: _productionPassage,
-                questions: questions,
-                questionType: 'vocab_transform',
-              ),
-            ),
-          );
-        }
-        return true;
-      }
-      return true;
-    }
-    if (openOnly) return false;
-
-    final eligible = VocabTransformQuizUtils.eligibleIndices(sentences);
-    if (eligible.isEmpty) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(
-            content: Text('어휘 변형: 단어 6개 이상인 문장이 없습니다. (제목 추정 문장은 제외)'),
-          ),
-        );
-      }
-      return false;
-    }
-
-    final provider = _activeCloudProvider();
-    if (!await _ensureCloudApiKey(provider)) return false;
-    final apiKey = _keyFor(provider)!;
-
-    setState(() => _isTranslating = true);
-
-    try {
-      final allVariants = <Map<String, dynamic>>[];
-      if (bank is Map && bank['sentenceVariants'] is List) {
-        allVariants.addAll(
-          VocabTransformQuizUtils.sentenceVariantsFromBank(bank),
-        );
-      }
-
-      final eligiblePairs = [for (final i in eligible) (i, sentences[i])];
-
-      await AiRequestRunner.runWithProgress<void>(
-        context: context,
-        taskTitle: 'AI 분석 중',
-        showProgress: showProgress,
-        onStep: (step) async {
-          final missing = VocabTransformQuizUtils.missingVariantIndices(
-            sentences,
-            allVariants,
-          );
-          final targetPairs = missing.isEmpty
-              ? eligiblePairs
-              : [
-                  for (final idx in missing)
-                    if (idx < sentences.length) (idx, sentences[idx]),
-                ];
-
-          final prompt = step.attempt == 1
-              ? AiGapFillUtils.vocabTransformInitialPrompt(
-                  eligible: targetPairs,
-                  difficulty: _analysisDifficulty,
-                )
-              : AiGapFillUtils.vocabTransformGapFillPrompt(
-                  missing: targetPairs,
-                  difficulty: _analysisDifficulty,
-                  alreadyCovered: allVariants
-                      .map((s) => (s['original'] ?? '').toString())
-                      .where((s) => s.isNotEmpty)
-                      .toList(),
-                );
-
-          final raw = await _generateWithProvider(provider, apiKey, prompt);
-          VocabTransformQuizUtils.mergeSentenceVariants(
-            allVariants,
-            VocabTransformQuizUtils.parseSentenceVariants(raw),
-          );
-
-          final stillMissing = VocabTransformQuizUtils.missingVariantIndices(
-            sentences,
-            allVariants,
-          );
-          final covered = eligible.length - stillMissing.length;
-          final gaps = [
-            AiRequestGap(
-              label: '변형 문장 DB',
-              current: covered,
-              target: eligible.length,
-            ),
-          ];
-
-          final meetsMin =
-              covered >=
-              (eligible.length * 0.5).ceil().clamp(1, eligible.length);
-          final meetsTarget = stillMissing.isEmpty;
-          final isComplete =
-              meetsTarget || (step.attempt >= step.maxAttempts && meetsMin);
-
-          return AiRequestStepResult(
-            value: null,
-            isComplete: isComplete,
-            shouldRetry: !isComplete && step.attempt < step.maxAttempts,
-            gaps: gaps,
-            statusMessage: meetsTarget
-                ? '어휘 변형 DB ${allVariants.length}문장 완료'
-                : '${step.attempt}차 — ${covered}/${eligible.length}문장 (누락 ${stillMissing.length})',
-          );
-        },
-      );
-
-      final questions = VocabTransformQuizUtils.buildQuestions(sentences, {
-        'sentenceVariants': allVariants,
-      }, maxCount: VocabTransformQuizUtils.quizCountForPassage(sentences));
-
-      if (allVariants.isEmpty) {
-        if (mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(content: Text('어휘 변형 AI 생성 결과가 없습니다.')),
-          );
-        }
-        return false;
-      }
-
-      await _saveVocabTransformToDb(allVariants, questions);
-
-      final withDescriptive =
-          PassageCorrectionQuizUtils.appendDescriptiveToVocab(
-            questions,
-            sentences,
-            {'sentenceVariants': allVariants},
-          );
-
-      if (!generateOnly && withDescriptive.isNotEmpty && mounted) {
-        await Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => EnglishAIQuestionScreen(
-              title: '어휘 변형 (AI)',
-              passage: _productionPassage,
-              questions: withDescriptive,
-              questionType: 'vocab_transform',
-            ),
-          ),
-        );
-      }
-      return true;
-    } catch (e) {
-      if (mounted) {
-        await showCloudAiErrorDialog(
-          context,
-          e,
-          provider: _activeCloudProvider(),
-          actionLabel: '어휘 변형 AI 생성',
-        );
-      }
-      return false;
-    } finally {
-      if (mounted) setState(() => _isTranslating = false);
-    }
-  }
-
   Future<void> _saveVocabTransformToDb(
     List<Map<String, dynamic>> sentenceVariants,
     List<Map<String, dynamic>> questions,
@@ -2438,222 +1709,6 @@ $_productionText
       _passage.copyWith(aiProblemBanks: banks),
       showSnack: false,
     );
-  }
-
-  Future<bool> _launchContentMatchWithAI({
-    required bool isKorean,
-    bool openOnly = false,
-    bool generateOnly = false,
-    bool showProgress = true,
-  }) async {
-    if (_productionSentences.isEmpty) return false;
-
-    final bankKey = isKorean ? 'content_ko' : 'content_en';
-    final typeLabel = isKorean ? '내용 일치 한글형' : '내용 일치 영문형';
-    final bank = _passage.aiProblemBanks?[bankKey];
-    final existingQs = _contentQuestionsFromBank(bank, isKorean: isKorean);
-    if (!generateOnly && existingQs.length >= 4) {
-      if (openOnly) {
-        final toUse = List<Map<String, dynamic>>.from(existingQs)..shuffle();
-        if (mounted) {
-          await Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (_) => EnglishAIQuestionScreen(
-                title: '$typeLabel [데이터O]',
-                passage: _productionPassage,
-                questions: toUse.take(8).toList(),
-                questionType: bankKey,
-              ),
-            ),
-          );
-        }
-        return true;
-      }
-      return true;
-    }
-    if (openOnly) return false;
-
-    final provider = _activeCloudProvider();
-    if (!await _ensureCloudApiKey(provider)) return false;
-    final apiKey = _keyFor(provider)!;
-
-    setState(() => _isTranslating = true);
-
-    try {
-      final fullText = _productionText;
-
-      final correctList = <Map<String, String>>[];
-      final incorrectList = <Map<String, String>>[];
-      final seenCorrect = <String>{};
-      final seenIncorrect = <String>{};
-
-      await AiRequestRunner.runWithProgress<void>(
-        context: context,
-        taskTitle: 'AI 분석 중',
-        showProgress: showProgress,
-        onStep: (step) async {
-          final prompt = step.attempt == 1
-              ? AiGapFillUtils.contentInitialPrompt(
-                  passageText: fullText,
-                  difficulty: _analysisDifficulty,
-                  isKorean: isKorean,
-                )
-              : AiGapFillUtils.contentGapFillPrompt(
-                  passageText: fullText,
-                  difficulty: _analysisDifficulty,
-                  isKorean: isKorean,
-                  correct: correctList,
-                  incorrect: incorrectList,
-                  needCorrect:
-                      (AiGapFillUtils.contentTargetEach - correctList.length)
-                          .clamp(0, AiGapFillUtils.contentTargetEach),
-                  needIncorrect:
-                      (AiGapFillUtils.contentTargetEach - incorrectList.length)
-                          .clamp(0, AiGapFillUtils.contentTargetEach),
-                );
-
-          final raw = await _generateWithProvider(provider, apiKey, prompt);
-          final bulk = _parseContentMatchBulk(raw);
-          AiGapFillUtils.mergeTextItems(
-            correctList,
-            bulk['correct'] ?? [],
-            'text',
-            seenCorrect,
-          );
-          AiGapFillUtils.mergeTextItems(
-            incorrectList,
-            bulk['incorrect'] ?? [],
-            'text',
-            seenIncorrect,
-          );
-
-          final gaps = [
-            AiRequestGap(
-              label: '일치 문장',
-              current: correctList.length,
-              target: AiGapFillUtils.contentTargetEach,
-            ),
-            AiRequestGap(
-              label: '불일치 문장',
-              current: incorrectList.length,
-              target: AiGapFillUtils.contentTargetEach,
-            ),
-          ];
-
-          final meetsMin =
-              correctList.length >= AiGapFillUtils.contentMinEach &&
-              incorrectList.length >= AiGapFillUtils.contentMinEach;
-          final meetsTarget =
-              correctList.length >= AiGapFillUtils.contentTargetEach &&
-              incorrectList.length >= AiGapFillUtils.contentTargetEach;
-          final isComplete =
-              meetsTarget || (step.attempt >= step.maxAttempts && meetsMin);
-
-          return AiRequestStepResult(
-            value: null,
-            isComplete: isComplete,
-            shouldRetry: !isComplete && step.attempt < step.maxAttempts,
-            gaps: gaps,
-            statusMessage: meetsTarget
-                ? '목표 수량 달성 (일치 ${correctList.length}, 불일치 ${incorrectList.length})'
-                : '${step.attempt}차 완료 — 일치 ${correctList.length}/${AiGapFillUtils.contentTargetEach}, '
-                      '불일치 ${incorrectList.length}/${AiGapFillUtils.contentTargetEach}',
-          );
-        },
-      );
-
-      // 내용일치 보기 길이 밴드 후처리
-      final filteredCorrect = AiGapFillUtils.filterSimilarLength(
-        correctList,
-        textKey: 'text',
-        useChars: isKorean,
-        minKeep: AiGapFillUtils.contentMinEach,
-      );
-      final filteredIncorrect = AiGapFillUtils.filterSimilarLength(
-        incorrectList,
-        textKey: 'text',
-        useChars: isKorean,
-        minKeep: AiGapFillUtils.contentMinEach,
-      );
-      correctList
-        ..clear()
-        ..addAll(filteredCorrect);
-      incorrectList
-        ..clear()
-        ..addAll(filteredIncorrect);
-
-      if (correctList.length < AiGapFillUtils.contentMinEach ||
-          incorrectList.length < AiGapFillUtils.contentMinEach) {
-        throw Exception('AI가 충분한 일치/비일치 후보를 생성하지 못했습니다.');
-      }
-
-      final questions = _buildContentQuestionsFromLists(
-        correctList,
-        incorrectList,
-        isKorean: isKorean,
-      );
-
-      final banks = Map<String, dynamic>.from(_passage.aiProblemBanks ?? {});
-      banks[bankKey] = {
-        'questions': questions,
-        'correct': correctList,
-        'incorrect': incorrectList,
-      };
-
-      await _persistPassage(
-        _passage.copyWith(aiProblemBanks: banks),
-        showSnack: false,
-      );
-
-      if (!generateOnly && mounted) {
-        await Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => EnglishAIQuestionScreen(
-              title: isKorean ? '내용 일치 찾기 (한글형)' : '내용 일치 찾기 (영문형)',
-              passage: _productionPassage,
-              questions: questions,
-              questionType: bankKey,
-            ),
-          ),
-        );
-      }
-      return true;
-    } catch (e) {
-      if (mounted) {
-        await showCloudAiErrorDialog(
-          context,
-          e,
-          provider: _activeCloudProvider(),
-          actionLabel: '내용 일치 문제 생성',
-        );
-      }
-      return false;
-    } finally {
-      if (mounted) setState(() => _isTranslating = false);
-    }
-  }
-
-  Map<String, List<Map<String, String>>> _parseContentMatchBulk(String raw) {
-    try {
-      final dec = EnglishAiJsonUtils.object(raw);
-      if (dec != null) {
-        List<Map<String, String>> parseList(dynamic src) {
-          return EnglishAiJsonUtils.mapList(src).map((m) {
-            return {
-              'text': (m['text'] ?? '').toString(),
-              'explanation': (m['explanation'] ?? '').toString(),
-              'translation': (m['translation'] ?? '').toString(),
-            };
-          }).toList();
-        }
-
-        return {
-          'correct': parseList(dec['correct']),
-          'incorrect': parseList(dec['incorrect']),
-        };
-      }
-    } catch (_) {}
-    return {'correct': [], 'incorrect': []};
   }
 
   Future<void> _launchAIVocabularyReinforcement() async {
@@ -3143,138 +2198,286 @@ $fullText
   }
 
   bool _canBuildCompositeQuiz(AppLocalizations l10n) =>
-      _compositePoolsByType(l10n).values.any((list) => list.isNotEmpty);
+      _productionSentences.isNotEmpty;
 
-  Map<String, List<Map<String, dynamic>>> _compositePoolsByType(
-    AppLocalizations l10n,
-  ) {
-    final pools = <String, List<Map<String, dynamic>>>{};
-    final banks = _passage.aiProblemBanks ?? {};
+  static const _builderAiKeys = [
+    'title_ko',
+    'title_en',
+    'content_ko',
+    'content_en',
+    'grammar',
+    'vocab_transform',
+    'writing_card',
+    'irrelevant_sentence',
+  ];
 
-    for (final (key, label) in _compositeAiSources(l10n)) {
-      final list = <Map<String, dynamic>>[];
-      if (key == 'vocab_transform') {
-        if (VocabTransformQuizUtils.hasBankData(
-          banks[key],
-          _productionSentences,
-        )) {
-          list.addAll(
-            VocabTransformQuizUtils.generateCompositeMaps(
-              _productionSentences,
-              banks[key],
-              maxCount: 12,
-            ),
-          );
-          final descriptive = PassageCorrectionQuizUtils.buildFromVocabBank(
-            _productionSentences,
-            banks[key],
-          );
-          if (descriptive != null) list.add(descriptive);
-        }
-      } else if (key == 'grammar') {
-        if (GrammarQuizUtils.hasBankData(banks[key], _productionSentences)) {
-          list.addAll(
-            GrammarQuizUtils.generateCompositeMaps(
-              _productionSentences,
-              banks[key],
-              maxCount: 10,
-            ),
-          );
-          final descriptive = PassageCorrectionQuizUtils.buildFromGrammarPool(
-            _productionSentences,
-            GrammarQuizUtils.poolFromBank(banks[key]),
-          );
-          if (descriptive != null) list.add(descriptive);
-        }
-      } else if (AiProblemBankUtils.hasBankData(key, banks[key])) {
-        for (final q in McQuestionUtils.normalizeQuestions(
-          AiProblemBankUtils.questionsFromBank(banks[key]),
-        )) {
-          list.add({
-            ...Map<String, dynamic>.from(q),
-            '_compositeType': key,
-            '_typeLabel': label,
-          });
-        }
+  /// 문제 세트 만들기 (종합 유형). 유형 체크 + 유형별 난이도 + 유형별 문항 수.
+  /// 고른 유형 중 자료(문장 DB)가 없는 것만 AI에서 받는다(노랑 별, 처음 한 번). 이후엔 저장본으로 만들고 세트마다 하늘 별 1개(만점 환급).
+  Future<void> _launchCompositeQuiz({String? only}) async {
+    _saveTranslations();
+    _passage = _reloadPassageFromRepo();
+    final l10n = AppLocalizations.of(context)!;
+    final sentences = _productionSentences;
+    if (sentences.isEmpty) return;
+
+    ProblemSetRow aiRow(String key) {
+      String? why;
+      if (key == 'irrelevant_sentence' &&
+          sentences.length < IrrelevantQuizBuilder.minSentences) {
+        why = '3문장 이상 필요';
       }
-      pools[key] = list;
+      return ProblemSetRow(
+        id: key,
+        label: _aiTypeLabel(key, l10n),
+        needsFetch: _aiTypeNeedsDbFetch(key),
+        supportsDifficulty:
+            key == 'content_ko' ||
+            key == 'content_en' ||
+            key == 'grammar' ||
+            key == 'vocab_transform' ||
+            key == 'irrelevant_sentence',
+        maxCount: key == 'writing_card' ? 8 : 10,
+        exclusive: key == 'writing_card',
+        disabledReason: why,
+      );
     }
 
-    pools['reorder'] = ReorderQuizUtils.generateCompositeMaps(
-      _productionSentences,
-      maxCount: 8,
-    );
-    pools['insertion'] = InsertionQuizUtils.generateCompositeMaps(
-      _productionSentences,
-      maxCount: 8,
-    );
-    return pools;
-  }
-
-  List<CompositeQuizTypeOption> _compositeTypeOptions(AppLocalizations l10n) {
-    final pools = _compositePoolsByType(l10n);
-    return [
-      CompositeQuizTypeOption(
-        id: 'title',
-        label: l10n.typeTitleFindingAi,
-        available: pools['title']?.length ?? 0,
-        requiresAi: true,
-      ),
-      CompositeQuizTypeOption(
-        id: 'grammar',
-        label: l10n.typeGrammarErrorAi,
-        available: pools['grammar']?.length ?? 0,
-        requiresAi: true,
-      ),
-      CompositeQuizTypeOption(
-        id: 'content_ko',
-        label: l10n.typeContentMatchKoAi,
-        available: pools['content_ko']?.length ?? 0,
-        requiresAi: true,
-      ),
-      CompositeQuizTypeOption(
-        id: 'content_en',
-        label: l10n.typeContentMatchEnAi,
-        available: pools['content_en']?.length ?? 0,
-        requiresAi: true,
-      ),
-      CompositeQuizTypeOption(
-        id: 'vocab_transform',
-        label: l10n.typeVocabTransformAi,
-        available: pools['vocab_transform']?.length ?? 0,
-        requiresAi: true,
-      ),
-      CompositeQuizTypeOption(
+    final rows = <ProblemSetRow>[
+      for (final k in _builderAiKeys) aiRow(k),
+      ProblemSetRow(
         id: 'reorder',
         label: l10n.typeReorder,
-        available: pools['reorder']?.length ?? 0,
+        isAi: false,
+        maxCount: 8,
+        disabledReason: sentences.length >= 4 ? null : '4문장 이상 필요',
       ),
-      CompositeQuizTypeOption(
+      ProblemSetRow(
         id: 'insertion',
         label: l10n.typeInsertion,
-        available: pools['insertion']?.length ?? 0,
+        isAi: false,
+        maxCount: 8,
+        disabledReason: sentences.length >= 5 ? null : '5문장 이상 필요',
       ),
     ];
-  }
 
-  List<Map<String, dynamic>> _pickCompositeQuestions(
-    Map<String, List<Map<String, dynamic>>> pools,
-    CompositeQuizSelection selection,
-  ) {
+    final selection = await showProblemSetBuilderDialog(
+      context: context,
+      rows: rows,
+      yellowCostFor: (ids) =>
+          _dbFetchYellowCost(ids.where((id) => _builderAiKeys.contains(id))),
+      defaultDifficulty: _dbDifficulty,
+      initiallyChecked: only == null ? const {} : {only},
+    );
+    if (selection == null || selection.isEmpty || !mounted) return;
+
+    _quizBlueCharged = false;
+    final aiKeys = [
+      for (final e in selection.entries)
+        if (_builderAiKeys.contains(e.id)) e.id,
+    ];
+
+    // 1) 자료가 없는 유형만 AI에서 받는다 (섹션당 노랑 별, 실패하면 환급).
+    var fetchedNow = false;
+    final missing = _missingDbSections(aiKeys);
+    if (missing.isNotEmpty) {
+      final yellow = missing.length * StarEconomy.aiProblemTypeGenerate;
+      if (!await WalletStarGate.trySpend(
+        context: context,
+        ref: ref,
+        cost: yellow,
+        actionLabel: '문제 세트 · 새 지문 자료 받기 (처음 한 번, 이후 세트는 하늘 별)',
+        requireConfirm: true,
+        category: StarLedgerCategory.enAiGenerate,
+      )) {
+        return;
+      }
+      fetchedNow = true;
+      for (final sec in missing) {
+        if (!mounted) return;
+        await _ensureDbSection(sec);
+      }
+      _passage = _reloadPassageFromRepo();
+      final stillMissing = missing.where((s) => !_dbHasSection(s)).length;
+      if (stillMissing > 0) {
+        await WalletStarGate.refundStars(
+          ref,
+          StarKind.yellow,
+          stillMissing * StarEconomy.aiProblemTypeGenerate,
+          labelKo: '문제 세트 자료 받기 실패분 환급',
+        );
+      }
+      if (!mounted) return;
+    }
+
+    // 2) 저장된 자료로 유형별 문제를 만든다 (난이도·문항 수 반영).
+    final db = _currentDb();
+    final entries = <ProblemSetEntry>[];
+    final skipped = <String>[];
+    for (final e in selection.entries) {
+      final isAi = _builderAiKeys.contains(e.id);
+      if (isAi && _aiTypeNeedsDbFetch(e.id)) {
+        skipped.add('${_aiTypeLabel(e.id, l10n)}(자료 못 받음)');
+      } else {
+        entries.add(e);
+      }
+    }
+    final banksNew = Map<String, dynamic>.from(_passage.aiProblemBanks ?? {});
+    var banksChanged = false;
     final rnd = Random();
     final picked = <Map<String, dynamic>>[];
+    List<Map<String, dynamic>>? writingItems;
     var qi = 0;
 
-    for (final entry in selection.countsByType.entries) {
-      final list = List<Map<String, dynamic>>.from(pools[entry.key] ?? [])
-        ..shuffle(rnd);
-      if (list.isEmpty) continue;
-      for (var i = 0; i < entry.value; i++) {
-        final q = Map<String, dynamic>.from(list[i % list.length]);
-        final type = (q['_compositeType'] ?? entry.key).toString();
+    for (final e in entries) {
+      var pool = <Map<String, dynamic>>[];
+      final label = _aiTypeLabel(e.id, l10n);
+      final seed = rnd.nextInt(0x3fffffff);
+      switch (e.id) {
+        case 'reorder':
+          pool = ReorderQuizUtils.generateCompositeMaps(sentences, maxCount: 8);
+        case 'insertion':
+          pool = InsertionQuizUtils.generateCompositeMaps(sentences, maxCount: 8);
+        case 'irrelevant_sentence':
+          final u = SentenceDb.section(db, SentenceDb.secUnrelated);
+          if (u != null) {
+            final qs = IrrelevantQuizBuilder.build(
+              sentences,
+              u,
+              difficulty: e.difficulty,
+              count: e.count,
+              seed: seed,
+            );
+            pool = [
+              for (final q in qs)
+                {
+                  ...Map<String, dynamic>.from(q),
+                  '_compositeType': 'irrelevant_sentence',
+                  '_typeLabel': label,
+                },
+            ];
+          }
+        default:
+          if (db == null) break;
+          final bank = SentenceDbMaterializer.bank(
+            e.id,
+            db,
+            sentences,
+            difficulty: e.difficulty,
+            seed: seed,
+          );
+          if (bank == null) break;
+          if (!_aiTypeHasBank(e.id)) {
+            banksNew[e.id] = bank;
+            banksChanged = true;
+          }
+          switch (e.id) {
+            case 'writing_card':
+              writingItems = _writingCardQuestionsFromBank(bank);
+            case 'title_ko':
+            case 'title_en':
+              pool = [
+                for (final q in _titleQuestionsFromBank(e.id, bank))
+                  {
+                    ...Map<String, dynamic>.from(q),
+                    '_compositeType': e.id,
+                    '_typeLabel': label,
+                  },
+              ];
+            case 'content_ko':
+            case 'content_en':
+              pool = [
+                for (final q in McQuestionUtils.normalizeQuestions(
+                  AiProblemBankUtils.questionsFromBank(bank),
+                ))
+                  {
+                    ...Map<String, dynamic>.from(q),
+                    '_compositeType': e.id,
+                    '_typeLabel': label,
+                  },
+              ];
+            case 'grammar':
+              // 일반: (A)(B)(C) 자리별 고르기, 고난도: 틀린 밑줄 개수/조합. 재료가 모자라면 예전 방식으로.
+              final gSec = SentenceDb.section(db, SentenceDb.secGrammar);
+              if (ChoiceQuizBuilder.canBuild(
+                ChoiceQuizBuilder.grammar,
+                sentences,
+                gSec,
+                e.difficulty,
+              )) {
+                pool = [
+                  for (final q in ChoiceQuizBuilder.build(
+                    kind: ChoiceQuizBuilder.grammar,
+                    sentences: sentences,
+                    section: gSec,
+                    difficulty: e.difficulty,
+                    count: e.count,
+                    seed: seed,
+                  ))
+                    {...q, '_compositeType': 'grammar', '_typeLabel': label},
+                ];
+                break;
+              }
+              pool = GrammarQuizUtils.generateCompositeMaps(
+                sentences,
+                bank,
+                maxCount: 12,
+              );
+              final d = PassageCorrectionQuizUtils.buildFromGrammarPool(
+                sentences,
+                GrammarQuizUtils.poolFromBank(bank),
+              );
+              if (d != null) pool.add(d);
+            case 'vocab_transform':
+              final vSec = SentenceDb.section(db, SentenceDb.secVocab);
+              if (ChoiceQuizBuilder.canBuild(
+                ChoiceQuizBuilder.vocab,
+                sentences,
+                vSec,
+                e.difficulty,
+              )) {
+                pool = [
+                  for (final q in ChoiceQuizBuilder.build(
+                    kind: ChoiceQuizBuilder.vocab,
+                    sentences: sentences,
+                    section: vSec,
+                    difficulty: e.difficulty,
+                    count: e.count,
+                    seed: seed,
+                  ))
+                    {...q, '_compositeType': 'vocab_transform', '_typeLabel': label},
+                ];
+                break;
+              }
+              pool = VocabTransformQuizUtils.generateCompositeMaps(
+                sentences,
+                bank,
+                maxCount: 12,
+              );
+              final d = PassageCorrectionQuizUtils.buildFromVocabBank(
+                sentences,
+                bank,
+              );
+              if (d != null) pool.add(d);
+          }
+      }
+      if (e.id == 'writing_card') {
+        if (writingItems == null || writingItems.isEmpty) {
+          skipped.add('$label(만들 수 없음)');
+        }
+        continue;
+      }
+      if (pool.isEmpty) {
+        skipped.add('$label(만들 수 없음)');
+        continue;
+      }
+      pool.shuffle(rnd);
+      for (final q0 in pool.take(e.count)) {
+        final q = Map<String, dynamic>.from(q0);
+        final type = (q['_compositeType'] ?? e.id).toString();
+        q['_typeLabel'] ??= label;
         q['_passageId'] ??= _passage.id;
         q['_passageTitle'] ??= _passage.title;
-        q['_examQuestionId'] ??= '${_passage.id}_composite_${qi++}_$type';
+        q['_examQuestionId'] ??= '${_passage.id}_set_${qi++}_$type';
         q['_passageSnapshot'] ??= {
           'id': _passage.id,
           'title': _passage.title,
@@ -3287,113 +2490,63 @@ $fullText
       }
     }
 
-    picked.shuffle(rnd);
-    return picked;
-  }
-
-  Future<void> _launchCompositeQuiz() async {
-    _saveTranslations();
-
-    final l10n = AppLocalizations.of(context)!;
-    var pools = _compositePoolsByType(l10n);
-    if (!_canBuildCompositeQuiz(l10n)) {
+    if (banksChanged) {
+      await _persistPassage(
+        _passage.copyWith(aiProblemBanks: banksNew),
+        showSnack: false,
+      );
+      _passage = _reloadPassageFromRepo();
+    }
+    if (!mounted) return;
+    if (skipped.isNotEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('빠진 유형: ${skipped.join(', ')}')),
+      );
+    }
+    final isWritingOnly = writingItems != null && picked.isEmpty;
+    final writingCount = selection.entries
+        .where((e) => e.id == 'writing_card')
+        .fold<int>(0, (a, e) => a + e.count);
+    if (picked.isEmpty && !isWritingOnly) {
       if (mounted) {
         ScaffoldMessenger.of(
           context,
-        ).showSnackBar(SnackBar(content: Text(l10n.noCompositeProblems)));
+        ).showSnackBar(SnackBar(content: Text(l10n.noProblemsForSelectedTypes)));
       }
       return;
     }
 
-    final selection = await showCompositeQuizLaunchDialog(
-      context: context,
-      types: _compositeTypeOptions(l10n),
-      defaultPerType: 2,
-    );
-    if (selection == null || selection.isEmpty || !mounted) return;
-
-    if ((selection.countsByType['vocab_transform'] ?? 0) > 0 &&
-        (pools['vocab_transform']?.isEmpty ?? true)) {
-      final gen = await showDialog<bool>(
-        context: context,
-        builder: (ctx) {
-          final dialogL10n = AppLocalizations.of(ctx)!;
-          return CosmicDialogShell(
-            title: dialogL10n.vocabTransformDbNeededTitle,
-            accentColor: Colors.deepPurpleAccent,
-            maxWidth: 400,
-            child: Text(
-              dialogL10n.vocabTransformDbNeededMessage,
-              style: const TextStyle(
-                color: Colors.white70,
-                fontSize: 14,
-                height: 1.45,
-              ),
-            ),
-            actions: [
-              TextButton(
-                onPressed: () => Navigator.pop(ctx, false),
-                child: Text(dialogL10n.skip),
-              ),
-              FilledButton(
-                onPressed: () => Navigator.pop(ctx, true),
-                style: FilledButton.styleFrom(
-                  backgroundColor: Colors.deepPurpleAccent,
-                ),
-                child: Text(dialogL10n.aiGenerate),
-              ),
-            ],
-          );
-        },
-      );
-      if (gen == true) {
-        if (!await WalletStarGate.trySpend(
-          context: context,
-          ref: ref,
-          cost: StarEconomy.aiProblemTypeGenerate,
-          actionLabel: l10n.typeVocabTransformAi,
-          requireConfirm: true,
-          category: StarLedgerCategory.enAiGenerate,
-        )) {
-          return;
-        }
-        final ok = await _launchVocabTransformWithAI(generateOnly: true);
-        if (!mounted) return;
-        if (ok) setState(() => _passage = _reloadPassageFromRepo());
-        pools = _compositePoolsByType(l10n);
-      }
+    // 3) 하늘 별 1개 (이번에 자료를 새로 받았다면 이 첫 세트는 무료). 만점이면 환급.
+    if (!fetchedNow) {
+      if (!await _spendBlueForSet('영어 AI')) return;
+    } else {
+      _quizBlueCharged = false;
     }
-
-    final questions = _pickCompositeQuestions(pools, selection);
-    if (questions.isEmpty) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(l10n.noProblemsForSelectedTypes)),
-        );
-      }
-      return;
-    }
-
-    if (!await WalletStarGate.spendForExam(
-      context: context,
-      ref: ref,
-      actionLabel: l10n.compositeType,
-    )) {
-      return;
-    }
+    if (!mounted) return;
 
     await Navigator.of(context).push(
       MaterialPageRoute(
-        builder: (_) => EnglishAIQuestionScreen(
-          title: l10n.compositeType,
-          passage: _productionPassage,
-          questions: questions,
-          questionType: 'composite',
-          trackWrongAnswers: true,
-          examStarCharged: true,
-        ),
+        builder: (_) => isWritingOnly
+            ? EnglishAIQuestionScreen(
+                title: '작문 카드',
+                passage: _productionPassage,
+                questions: writingItems!.take(writingCount).toList(),
+                questionType: 'writing_card',
+                examStarCharged: _quizBlueCharged,
+              )
+            : EnglishAIQuestionScreen(
+                title: '문제 세트',
+                passage: _productionPassage,
+                questions: picked.length > 1 && entries.length > 1
+                    ? (picked..shuffle(rnd))
+                    : picked,
+                questionType: 'composite',
+                trackWrongAnswers: true,
+                examStarCharged: _quizBlueCharged,
+              ),
       ),
     );
+    _quizBlueCharged = false;
 
     if (mounted) {
       ref.read(englishWrongRefreshProvider.notifier).refresh();
@@ -3433,7 +2586,10 @@ $fullText
             return InkWell(
               onTap: () {
                 Navigator.pop(ctx);
-                if (aiKey != null && localEdit && has) {
+                if (aiKey != null &&
+                    localEdit &&
+                    has &&
+                    aiKey != 'irrelevant_sentence') {
                   _confirmAndOpenAiDbEdit(aiKey, title);
                 } else if (aiKey != null) {
                   _handleAiTypeSelection(aiKey, title);
@@ -3647,19 +2803,19 @@ $fullText
                   ),
                   const SizedBox(height: 12),
                   typeCard(
-                    '한글 주제 찾기 (AI)',
+                    '주제 찾기 (한글)',
                     '지문에 적합한 한글 제목을 고르는 문제 (good/bad 제목)',
                     'title_ko',
-                    () => _launchProblemType('한글 주제 찾기'),
+                    () => _launchProblemType('주제 찾기 (한글)'),
                   ),
                   typeCard(
-                    '영어 주제 찾기 (AI)',
+                    '주제 찾기 (영어)',
                     '지문에 적합한 영어 제목을 고르는 문제',
                     'title_en',
-                    () => _launchProblemType('영어 주제 찾기'),
+                    () => _launchProblemType('주제 찾기 (영어)'),
                   ),
                   typeCard(
-                    '작문 (어휘카드 작문)',
+                    '작문 카드',
                     '문장별 핵심 구를 앱 언어 힌트로 제시하고, 단어 카드(함정 2~3개)로 영어 작문',
                     'writing_card',
                     () => _launchProblemType('작문 카드'),
@@ -3686,7 +2842,13 @@ $fullText
                     dialogL10n.typeVocabTransformAi,
                     dialogL10n.typeVocabTransformDesc,
                     'vocab_transform',
-                    () => _launchProblemType('어휘 변형'),
+                    () => _launchProblemType('어휘 변형 찾기'),
+                  ),
+                  typeCard(
+                    '무관한 문장 찾기',
+                    '핵심 문장마다 유사·무관 문장 DB로 만듭니다. 일반: 문장 사이에 무관한 문장 1개 삽입(①~⑤ 중 선택). 고난도: 원문 2 + 유사 2 + 무관 1. 짧은 지문도 가능.',
+                    'irrelevant_sentence',
+                    () => _handleAiTypeSelection('irrelevant_sentence', '무관한 문장 찾기'),
                   ),
                   typeCard(
                     dialogL10n.typeAiVocabReinforcement,
@@ -4150,6 +3312,8 @@ ${problemTypeDifficultyBlock(_analysisDifficulty)}
 - 기존 target과 중복되지 않는 문장·구를 선택하세요.
 - 기존 target 목록: ${existingTargets.take(15).join(' | ')}
 - 필드: source_sentence, prompt_display, localized_hint, prefix_en, suffix_en, target, correct_cards, distractors, explanation
+- correct_cards는 단어 하나씩이 아니라 자연스러운 어구(예: "in degraded areas", "have been promoted") 3~6개로 끊고, 관사·전치사·접속사·조동사로 끝나는 카드·한 단어 카드 2개 이상 금지.
+- distractors는 정답 카드 하나에서 한 낱말만 바꾼 어구 2~3개이며 동사 형태·수일치·요구되는 전치사가 분명히 틀린 것만(바꿔 써도 맞는 문장이 되는 것 금지). 정답 순서는 하나여야 한다.
 $hintLangInstr
 JSON만: {"items":[...]}
 

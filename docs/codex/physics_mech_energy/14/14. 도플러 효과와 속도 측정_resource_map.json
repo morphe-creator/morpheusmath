@@ -1,0 +1,318 @@
+{
+  "temporary_filename": "14. 도플러 효과와 속도 측정.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-14 · [12역학03-03]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "음원이 움직이면 앞쪽 파면 간격은 좁아지고(파장 짧음), 뒤쪽 파면 간격은 넓어져요(파장 김).",
+      "given_conditions": "정지한 음원과 움직이는 음원의 파면",
+      "construction_only": {},
+      "sha256": "21617f403dffe45092f8f77c49a8fa595005a8f27110e32d27275f5bd911d4cc",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "정지한 음원과 움직이는 음원의 파면",
+        "caption": "음원이 움직이면 앞쪽 파면 간격은 좁아지고(파장 짧음), 뒤쪽 파면 간격은 넓어져요(파장 김).",
+        "sha256": "21617f403dffe45092f8f77c49a8fa595005a8f27110e32d27275f5bd911d4cc",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "관찰자가 음원 쪽으로 다가가면 파장은 그대로이지만 1초 동안 만나는 파면의 수가 늘어나 진동수가 커져요.",
+      "given_conditions": "관찰자가 다가갈 때",
+      "construction_only": {},
+      "sha256": "f614a6acfdc92a821d9b92ca9c4f19a955f806036674f1e8b832ee8d233bb344",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "관찰자가 다가갈 때",
+        "caption": "관찰자가 음원 쪽으로 다가가면 파장은 그대로이지만 1초 동안 만나는 파면의 수가 늘어나 진동수가 커져요.",
+        "sha256": "f614a6acfdc92a821d9b92ca9c4f19a955f806036674f1e8b832ee8d233bb344",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "스피드건이 보낸 파동(파란색)이 다가오는 자동차에서 반사되면, 돌아오는 파동(빨간색)은 진동수가 커져요.",
+      "given_conditions": "스피드건",
+      "construction_only": {},
+      "sha256": "0453aa42037c46d4cf50363dc01e0e2cc1a9b898969d164e11ed3766e1435e57",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "스피드건",
+        "caption": "스피드건이 보낸 파동(파란색)이 다가오는 자동차에서 반사되면, 돌아오는 파동(빨간색)은 진동수가 커져요.",
+        "sha256": "0453aa42037c46d4cf50363dc01e0e2cc1a9b898969d164e11ed3766e1435e57",
+        "plot_x_range": null
+      }
+    },
+    "P-T05": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "오른쪽으로 움직이는 음원에서 나온 파면. 정지한 관찰자 A는 왼쪽, B는 오른쪽에 있어요.",
+      "given_conditions": "움직이는 음원, 관찰자 A·B",
+      "construction_only": {},
+      "sha256": "8bbbab5eec3afdc3cff11d2324714bb4ff57954ad61fb62d48b973ff91dafefd",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T05.png",
+        "alt_text": "움직이는 음원, 관찰자 A·B",
+        "caption": "오른쪽으로 움직이는 음원에서 나온 파면. 정지한 관찰자 A는 왼쪽, B는 오른쪽에 있어요.",
+        "sha256": "8bbbab5eec3afdc3cff11d2324714bb4ff57954ad61fb62d48b973ff91dafefd",
+        "plot_x_range": null
+      }
+    },
+    "P-T07": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T07.png",
+      "description": "정지한 스피드건이 다가오는 자동차를 향해 파동을 보내고 반사파를 받는 모습",
+      "given_conditions": "스피드건과 다가오는 자동차",
+      "construction_only": {},
+      "sha256": "0453aa42037c46d4cf50363dc01e0e2cc1a9b898969d164e11ed3766e1435e57",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T07.png",
+        "alt_text": "스피드건과 다가오는 자동차",
+        "caption": "정지한 스피드건이 다가오는 자동차를 향해 파동을 보내고 반사파를 받는 모습",
+        "sha256": "0453aa42037c46d4cf50363dc01e0e2cc1a9b898969d164e11ed3766e1435e57",
+        "plot_x_range": null
+      }
+    },
+    "P-T11": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T11.png",
+      "description": "정지한 관찰자가 측정한 진동수-시간 그래프: 음원이 다가오는 동안 1100 Hz, 지나간 뒤 멀어지는 동안 900 Hz.",
+      "given_conditions": "진동수-시간 그래프",
+      "construction_only": {},
+      "sha256": "1e098c0a4d7a1100aeee6a9440913c7c524241e436504859f5ccce5277ded097",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T11.png",
+        "alt_text": "진동수-시간 그래프",
+        "caption": "정지한 관찰자가 측정한 진동수-시간 그래프: 음원이 다가오는 동안 1100 Hz, 지나간 뒤 멀어지는 동안 900 Hz.",
+        "sha256": "1e098c0a4d7a1100aeee6a9440913c7c524241e436504859f5ccce5277ded097",
+        "plot_x_range": null
+      }
+    },
+    "P-T12": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T12.png",
+      "description": "관찰자와 정지한 음원 사이 거리-시간 그래프: 0초 200 m → 10초 0 → 20초 200 m, 모두 직선.",
+      "given_conditions": "거리-시간 그래프",
+      "construction_only": {},
+      "sha256": "01a1f143fcf1b5a9f502bbff78f4b5fc7ca1aaf4017377cedbfb04056a199f7d",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T12.png",
+        "alt_text": "거리-시간 그래프",
+        "caption": "관찰자와 정지한 음원 사이 거리-시간 그래프: 0초 200 m → 10초 0 → 20초 200 m, 모두 직선.",
+        "sha256": "01a1f143fcf1b5a9f502bbff78f4b5fc7ca1aaf4017377cedbfb04056a199f7d",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T11"
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T12"
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T07"
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    }
+  ]
+}

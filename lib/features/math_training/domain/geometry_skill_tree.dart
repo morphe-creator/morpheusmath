@@ -144,6 +144,20 @@ const middleSolidLevelIds = <String>[
   'M-GEO-63',
 ];
 
+/// 개념별 원 줄 끝에 이어 보이는 중1 부채꼴 보강 레벨.
+/// 기존 원 줄 순서(M-GEO-79까지)는 그대로 두고 뒤에 붙인다.
+const middleCircleConceptExtraLevelIds = <String>[
+  'M-GEO-69', // 부채꼴 중심각의 성질
+  'M-GEO-70', // 색칠한 부분
+];
+
+/// 개념별 입체 줄 끝에 이어 보이는 중1 입체 보강 레벨.
+const middleSolidConceptExtraLevelIds = <String>[
+  'M-GEO-68', // 다면체의 구성
+  'M-GEO-71', // 원뿔 전개도·원뿔대
+  'M-GEO-72', // 구와 원기둥
+];
+
 /// 중등 도형 줄기 안 표시 레벨 (1부터). 없으면 null.
 int? middleGeometryDisplayLevel(String levelId) {
   for (final order in [
@@ -156,6 +170,10 @@ int? middleGeometryDisplayLevel(String levelId) {
     final idx = order.indexOf(levelId);
     if (idx >= 0) return idx + 1;
   }
+  final circleExtra = middleCircleConceptExtraLevelIds.indexOf(levelId);
+  if (circleExtra >= 0) return middleCircleLevelIds.length + circleExtra + 1;
+  final solidExtra = middleSolidConceptExtraLevelIds.indexOf(levelId);
+  if (solidExtra >= 0) return middleSolidLevelIds.length + solidExtra + 1;
   return null;
 }
 
@@ -296,11 +314,11 @@ const geometrySkillTreeSections = [
   ),
   GeometrySkillTreeSection(
     branch: GeometrySkillBranch.circle,
-    levelIds: [...middleCircleLevelIds],
+    levelIds: [...middleCircleLevelIds, ...middleCircleConceptExtraLevelIds],
   ),
   GeometrySkillTreeSection(
     branch: GeometrySkillBranch.solid,
-    levelIds: [...middleSolidLevelIds],
+    levelIds: [...middleSolidLevelIds, ...middleSolidConceptExtraLevelIds],
   ),
 ];
 

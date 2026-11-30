@@ -1,0 +1,54 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "$400\\,\\mathrm{K}$인 물체 A에서 $200\\,\\mathrm{K}$인 물체 B로 $800\\,\\mathrm{J}$의 열이 이동하였다. 두 물체의 온도는 거의 변하지 않았다. A와 B 전체의 엔트로피 변화량은?",
+  "options": [
+    "$0$",
+    "$6\\,\\mathrm{J/K}$ 증가",
+    "$2\\,\\mathrm{J/K}$ 감소",
+    "$4\\,\\mathrm{J/K}$ 증가",
+    "$2\\,\\mathrm{J/K}$ 증가"
+  ],
+  "answer": "⑤",
+  "solution": "A: $-\\dfrac{800}{400}=-2\\,\\mathrm{J/K}$, B: $+\\dfrac{800}{200}=+4\\,\\mathrm{J/K}$. 전체는 $+2\\,\\mathrm{J/K}$이다.",
+  "distractor_reasons": "①주고받은 열이 같으므로 상쇄된다고 보았다. ②두 크기를 더하였다. ③부호를 반대로 적었다. ④B만 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$400\\,\\mathrm{K}$인 물체 A에서 $200\\,\\mathrm{K}$인 물체 B로 $800\\,\\mathrm{J}$의 열이 이동하였다. 두 물체의 온도는 거의 변하지 않았다. A와 B 전체의 엔트로피 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "주고받은 열이 같으므로 상쇄된다고 보았다.",
+    "두 크기를 더하였다.",
+    "부호를 반대로 적었다.",
+    "B만 계산하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "TH": 400,
+      "TL": 200,
+      "Q": 800
+    },
+    "params": {
+      "TH": 400,
+      "TL": 200,
+      "Q": 800
+    },
+    "answer_rule": "-Q/TH+Q/TL"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

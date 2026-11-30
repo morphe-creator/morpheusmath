@@ -1,0 +1,69 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "T-01의 과정에서 기체가 흡수한 열이 $1500\\,\\mathrm{J}$이면, 내부 에너지 변화량은?",
+  "options": [
+    "$2100\\,\\mathrm{J}$ 증가",
+    "$900\\,\\mathrm{J}$ 증가",
+    "$900\\,\\mathrm{J}$ 감소",
+    "$1500\\,\\mathrm{J}$ 증가",
+    "$600\\,\\mathrm{J}$ 증가"
+  ],
+  "answer": "②",
+  "solution": "$\\Delta U=Q-W=1500-600=900\\,\\mathrm{J}$ 증가이다. 등압 팽창에서는 온도가 오르므로 내부 에너지가 증가한다.",
+  "distractor_reasons": "①한 일을 더하였다. ③부호를 반대로 적었다. ④한 일을 빼지 않았다. ⑤한 일을 내부 에너지 변화로 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "T-01의 과정에서 기체가 흡수한 열이 $1500\\,\\mathrm{J}$이면, 내부 에너지 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한 일을 더하였다.",
+    "부호를 반대로 적었다.",
+    "한 일을 빼지 않았다.",
+    "한 일을 내부 에너지 변화로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Q": 1500
+    },
+    "params": {
+      "Q": 1500
+    },
+    "answer_rule": "Q-W"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+      "caption": "압력 2×10⁵ Pa로 일정하게 A(1×10⁻³ m³)에서 B(4×10⁻³ m³)로 변하는 과정.",
+      "sha256": "b95440b3d3ca8023d9d5b5fd08b2c62e8141270f10485863539ad418291bb2ff",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "압력 2×10⁵ Pa로 일정하게 A(1×10⁻³ m³)에서 B(4×10⁻³ m³)로 변하는 과정.",
+      "given_conditions": "P = 2×10⁵ Pa, V 1→4 ×10⁻³ m³",
+      "construction_only": {},
+      "sha256": "b95440b3d3ca8023d9d5b5fd08b2c62e8141270f10485863539ad418291bb2ff",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,64 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "$\\vec{A}$의 크기는 $4\\,\\mathrm{N}$이고 동쪽, $\\vec{B}$의 크기는 $3\\,\\mathrm{N}$이고 북쪽이다. $\\vec{A}-\\vec{B}$의 크기는?",
+  "options": [
+    "$1\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$",
+    "$7\\,\\mathrm{N}$",
+    "$4\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "$\\vec{A}-\\vec{B}=\\vec{A}+(-\\vec{B})$이다. $-\\vec{B}$는 남쪽으로 $3\\,\\mathrm{N}$이므로, 동쪽 $4\\,\\mathrm{N}$과 남쪽 $3\\,\\mathrm{N}$의 합이다. $\\sqrt{4^{2}+3^{2}}=5\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①크기만 뺐다. ③더했다. ④$\\vec{A}$만 남겼다. ⑤빼면 0이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$\\vec{A}$의 크기는 $4\\,\\mathrm{N}$이고 동쪽, $\\vec{B}$의 크기는 $3\\,\\mathrm{N}$이고 북쪽이다. $\\vec{A}-\\vec{B}$의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "크기만 뺐다.",
+    "더했다.",
+    "$\\vec{A}$만 남겼다.",
+    "빼면 0이라고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "A": 4,
+      "B": 3
+    },
+    "params": {
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          5,
+          12
+        ]
+      ]
+    },
+    "answer_rule": "sqrt(A^2+B^2) when perpendicular"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

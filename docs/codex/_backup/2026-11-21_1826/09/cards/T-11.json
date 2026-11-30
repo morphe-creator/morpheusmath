@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "실린더 속 이상 기체가 온도를 일정하게 유지하며 압축되었다. $Q$, $W$, $\\Delta U$의 부호를 바르게 짝지은 것은?",
+  "options": [
+    "$Q>0$, $W>0$, $\\Delta U=0$",
+    "$Q=0$, $W<0$, $\\Delta U>0$",
+    "$Q<0$, $W=0$, $\\Delta U<0$",
+    "$Q<0$, $W<0$, $\\Delta U=0$",
+    "$Q<0$, $W<0$, $\\Delta U<0$"
+  ],
+  "answer": "④",
+  "solution": "온도가 일정하므로 $\\Delta U=0$이다. 압축되므로 기체가 한 일은 $W<0$이고, $Q=W$이므로 $Q<0$이다. 받은 일만큼 열을 방출한다.",
+  "distractor_reasons": "①이것은 등온 팽창이다. ②이것은 단열 압축이다. ③이것은 부피가 일정할 때 냉각되는 과정이다. ⑤온도가 일정하므로 내부 에너지는 변하지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "실린더 속 이상 기체가 온도를 일정하게 유지하며 압축되었다. $Q$, $W$, $\\Delta U$의 부호를 바르게 짝지은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이것은 등온 팽창이다.",
+    "이것은 단열 압축이다.",
+    "이것은 부피가 일정할 때 냉각되는 과정이다.",
+    "온도가 일정하므로 내부 에너지는 변하지 않는다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "process": "isothermal compress"
+    },
+    "params": {
+      "process": "isothermal compress"
+    },
+    "answer_rule": "signs"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

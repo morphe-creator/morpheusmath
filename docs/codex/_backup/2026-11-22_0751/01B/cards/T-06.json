@@ -1,0 +1,65 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "수평면 위에 질량 $4\\,\\mathrm{kg}$인 물체가 정지해 있다. 최대 정지 마찰력이 $10\\,\\mathrm{N}$일 때, 수평으로 $8\\,\\mathrm{N}$의 힘을 가하면?",
+  "options": [
+    "물체는 정지해 있고, 정지 마찰력의 크기는 $8\\,\\mathrm{N}$이다",
+    "물체는 정지해 있고, 정지 마찰력의 크기는 $10\\,\\mathrm{N}$이다",
+    "물체는 $2\\,\\mathrm{m\\,s^{-2}}$로 가속한다",
+    "물체는 $0.5\\,\\mathrm{m\\,s^{-2}}$로 가속한다",
+    "물체는 정지해 있고, 마찰력이 $0$이다"
+  ],
+  "answer": "①",
+  "solution": "가한 힘 $8\\,\\mathrm{N}$이 최대 정지 마찰력 $10\\,\\mathrm{N}$보다 작으므로 물체는 움직이지 않는다. 정지하므로 알짜힘이 0이고, 정지 마찰력은 가한 힘과 같은 $8\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "②정지 마찰력이 항상 최댓값이라고 보았다. ③최대 정지 마찰보다 작은 힘인데도 움직인다고 보았다. ④$(10-8)/4$로 계산했다. ⑤힘을 가해도 마찰이 없다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "수평면 위에 질량 $4\\,\\mathrm{kg}$인 물체가 정지해 있다. 최대 정지 마찰력이 $10\\,\\mathrm{N}$일 때, 수평으로 $8\\,\\mathrm{N}$의 힘을 가하면?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "정지 마찰력이 항상 최댓값이라고 보았다.",
+    "최대 정지 마찰보다 작은 힘인데도 움직인다고 보았다.",
+    "$(10-8)/4$로 계산했다.",
+    "힘을 가해도 마찰이 없다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 4,
+      "fs_max": 10,
+      "F": 8
+    },
+    "params": {
+      "m": [
+        2,
+        3,
+        4
+      ],
+      "fs_max": [
+        10,
+        12
+      ],
+      "F": [
+        6,
+        8
+      ],
+      "constraint": "F < fs_max"
+    },
+    "answer_rule": "rest, f_s = F"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

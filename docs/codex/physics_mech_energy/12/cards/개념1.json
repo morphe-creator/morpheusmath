@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "용수철 진자에서 물체에 작용하는 복원력은 언제나 평형 위치를 향한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "복원력 $F=-kx$의 음(−)의 부호는 힘이 변위와 반대 방향, 곧 평형 위치를 향한다는 뜻이다.",
+  "distractor_reasons": "복원력이 물체의 운동 방향을 향한다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 진자에서 물체에 작용하는 복원력은 언제나 평형 위치를 향한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

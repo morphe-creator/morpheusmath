@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "길이가 같은 두 관이 있다. 하나는 양 끝이 열려 있고, 다른 하나는 한쪽 끝이 닫혀 있다. 열린 관과 닫힌 관의 기본 진동수의 비(열린 관 : 닫힌 관)는?",
+  "options": [
+    "1 : 2",
+    "1 : 1",
+    "4 : 1",
+    "1 : 4",
+    "2 : 1"
+  ],
+  "answer": "⑤",
+  "solution": "기본 진동의 파장은 열린 관 $2l$, 닫힌 관 $4l$이다. 음속이 같으므로 진동수의 비는 파장의 역수의 비 $\\dfrac{1}{2l}:\\dfrac{1}{4l}=2:1$이다.",
+  "distractor_reasons": "①반대로 적었다. ②두 관의 기본 파장이 같다고 보았다. ③파장의 비를 제곱하였다. ④파장의 비를 진동수의 비로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이가 같은 두 관이 있다. 하나는 양 끝이 열려 있고, 다른 하나는 한쪽 끝이 닫혀 있다. 열린 관과 닫힌 관의 기본 진동수의 비(열린 관 : 닫힌 관)는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반대로 적었다.",
+    "두 관의 기본 파장이 같다고 보았다.",
+    "파장의 비를 제곱하였다.",
+    "파장의 비를 진동수의 비로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "open:closed"
+    },
+    "params": {
+      "case": "open:closed"
+    },
+    "answer_rule": "2:1"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

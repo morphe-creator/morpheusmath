@@ -170,7 +170,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('활동 판의 마지막 문이 어휘 통계를 연다', (tester) async {
+  testWidgets('한글 길의 마지막 문이 어휘 통계를 연다', (tester) async {
     SharedPreferences.setMockInitialValues({});
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
@@ -182,10 +182,20 @@ void main() {
       ),
     );
     await tester.pump();
-    final doors = find.byType(OutlinedButton);
-    expect(doors, findsNWidgets(6));
+    final stats = find.byKey(const Key('hangul-door-vocab-stats'));
+    await tester.scrollUntilVisible(
+      stats,
+      80,
+      scrollable: find
+          .descendant(
+            of: find.byKey(const Key('hangul-path-board')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
+    await tester.pump();
     expect(find.widgetWithText(OutlinedButton, '어휘 통계'), findsOneWidget);
-    await tester.tap(find.byKey(const Key('hangul-door-vocab-stats')));
+    await tester.tap(stats);
     await tester.pump();
     await tester.runAsync(() async {
       await Future<void>.delayed(const Duration(milliseconds: 800));

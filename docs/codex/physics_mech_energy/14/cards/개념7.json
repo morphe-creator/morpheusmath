@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "초음파 혈류 측정기는 움직이는 혈액에서 반사된 초음파의 진동수 변화를 이용해 혈액의 속력을 측정한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "다가오는 혈액에서 반사된 초음파는 진동수가 커지고, 멀어지는 혈액에서 반사되면 작아진다.",
+  "distractor_reasons": "혈류 측정에 반사파의 세기만 쓴다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "초음파 혈류 측정기는 움직이는 혈액에서 반사된 초음파의 진동수 변화를 이용해 혈액의 속력을 측정한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

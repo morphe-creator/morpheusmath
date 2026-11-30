@@ -1,0 +1,69 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체가 상태 A(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$)에서 상태 C(압력 $3\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $3\\times 10^{-3}\\,\\mathrm{m^{3}}$)로 변하는 두 경로를 나타낸 것이다. 경로 (가)은 부피가 일정한 채로 압력을 $3\\times 10^{5}\\,\\mathrm{Pa}$까지 높인 뒤 압력이 일정한 채로 팽창하고, 경로 (나)는 압력이 일정한 채로 $3\\times 10^{-3}\\,\\mathrm{m^{3}}$까지 팽창한 뒤 부피가 일정한 채로 압력을 높인다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 기체는 단원자 분자 이상 기체이고, 내부 에너지는 $U=\\dfrac{3}{2}PV$이다.)\n<보기>\nㄱ. A → C에서 기체의 내부 에너지 증가량은 $1200\\,\\mathrm{J}$이다.\nㄴ. 경로 (가)에서 기체가 외부에 한 일은 $600\\,\\mathrm{J}$이다.\nㄷ. 경로 (나)에서 기체가 흡수한 열은 $1400\\,\\mathrm{J}$이다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 내부 에너지는 처음과 나중 상태로만 정해지므로 두 경로에서 같고, $\\Delta U=\\dfrac{3}{2}(P_{\\mathrm{C}}V_{\\mathrm{C}}-P_{\\mathrm{A}}V_{\\mathrm{A}})=\\dfrac{3}{2}(900-100)=1200\\,\\mathrm{J}$이다. ㄴ. 일은 그래프 아래 넓이이다. 경로 (가)은 $3\\times 10^{5}\\times 2\\times 10^{-3}=600\\,\\mathrm{J}$이다. ㄷ. 경로 (나)의 일은 $1\\times 10^{5}\\times 2\\times 10^{-3}=200\\,\\mathrm{J}$이므로 $Q=\\Delta U+W=1400\\,\\mathrm{J}$이다. 경로 (가)은 $1800\\,\\mathrm{J}$이라서 같은 처음·나중 상태라도 열과 일은 경로에 따라 다르다.",
+  "distractor_reasons": "①ㄷ도 옳다. 경로 (나)의 일은 $200\\,\\mathrm{J}$이므로 $Q=1200+200=1400\\,\\mathrm{J}$이다. ③ㄴ도 옳다. 경로 (가)은 압력 $3\\times 10^{5}\\,\\mathrm{Pa}$에서 팽창한다. ④ㄱ도 옳다. $\\Delta U=\\dfrac{3}{2}(900-100)=1200\\,\\mathrm{J}$이다. ⑤ㄴ, ㄷ도 옳다.",
+  "kind": "선택",
+  "resource_id": "P-T14",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체가 상태 A(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$)에서 상태 C(압력 $3\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $3\\times 10^{-3}\\,\\mathrm{m^{3}}$)로 변하는 두 경로를 나타낸 것이다. 경로 (가)은 부피가 일정한 채로 압력을 $3\\times 10^{5}\\,\\mathrm{Pa}$까지 높인 뒤 압력이 일정한 채로 팽창하고, 경로 (나)는 압력이 일정한 채로 $3\\times 10^{-3}\\,\\mathrm{m^{3}}$까지 팽창한 뒤 부피가 일정한 채로 압력을 높인다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 기체는 단원자 분자 이상 기체이고, 내부 에너지는 $U=\\dfrac{3}{2}PV$이다.)\\n<보기>\\nㄱ. A → C에서 기체의 내부 에너지 증가량은 $1200\\,\\mathrm{J}$이다.\\nㄴ. 경로 (가)에서 기체가 외부에 한 일은 $600\\,\\mathrm{J}$이다.\\nㄷ. 경로 (나)에서 기체가 흡수한 열은 $1400\\,\\mathrm{J}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 경로 (나)의 일은 $200\\,\\mathrm{J}$이므로 $Q=1200+200=1400\\,\\mathrm{J}$이다.",
+    "ㄴ도 옳다. 경로 (가)은 압력 $3\\times 10^{5}\\,\\mathrm{Pa}$에서 팽창한다.",
+    "ㄱ도 옳다. $\\Delta U=\\dfrac{3}{2}(900-100)=1200\\,\\mathrm{J}$이다.",
+    "ㄴ, ㄷ도 옳다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "paths": 2
+    },
+    "params": {
+      "paths": 2
+    },
+    "answer_rule": "ΔU same, W area"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T14.png",
+      "alt_text": "같은 처음·나중 상태, 두 경로",
+      "caption": "A(1×10⁵ Pa, 1×10⁻³ m³)에서 C(3×10⁵ Pa, 3×10⁻³ m³)로 가는 경로 (가)(부피 일정 → 압력 일정)과 경로 (나)(압력 일정 → 부피 일정).",
+      "sha256": "80dd3afb7484018657cf5e93eba45404e02c5bd0e81c4f97599fb08b373c6e37",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T14.png",
+      "description": "A(1×10⁵ Pa, 1×10⁻³ m³)에서 C(3×10⁵ Pa, 3×10⁻³ m³)로 가는 경로 (가)(부피 일정 → 압력 일정)과 경로 (나)(압력 일정 → 부피 일정).",
+      "given_conditions": "같은 처음·나중 상태, 두 경로",
+      "construction_only": {},
+      "sha256": "80dd3afb7484018657cf5e93eba45404e02c5bd0e81c4f97599fb08b373c6e37",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "4행정 기관의 압축 행정에서 기체의 온도가 올라가는 까닭으로 가장 적절한 것은?",
+  "options": [
+    "연료가 이미 연소하고 있기 때문이다",
+    "빠르게 압축되어 단열 압축에 가까우므로, 받은 일만큼 내부 에너지가 늘어나기 때문이다",
+    "기체가 열을 방출하기 때문이다",
+    "기체가 외부에 일을 하기 때문이다",
+    "기체의 양이 늘어나기 때문이다"
+  ],
+  "answer": "②",
+  "solution": "압축이 빠르게 일어나 열 출입이 거의 없으므로 $Q\\approx 0$이다. $\\Delta U=-W$이고 $W<0$이므로 내부 에너지가 늘어 온도가 오른다.",
+  "distractor_reasons": "①점화는 압축 행정 끝에 일어난다. ③열을 방출하면 온도가 내려간다. ④압축될 때는 외부가 기체에 일을 한다. ⑤압축 행정에서 기체의 양은 그대로이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "4행정 기관의 압축 행정에서 기체의 온도가 올라가는 까닭으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "점화는 압축 행정 끝에 일어난다.",
+    "열을 방출하면 온도가 내려간다.",
+    "압축될 때는 외부가 기체에 일을 한다.",
+    "압축 행정에서 기체의 양은 그대로이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "stroke": "compression"
+    },
+    "params": {
+      "stroke": "compression"
+    },
+    "answer_rule": "adiabatic compression"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

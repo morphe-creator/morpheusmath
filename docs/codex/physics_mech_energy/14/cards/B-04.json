@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "진동수 $500\\,\\mathrm{Hz}$의 소리를 내는 정지한 음원에서 관찰자가 $34\\,\\mathrm{m/s}$로 멀어진다. 관찰자가 듣는 진동수는? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "options": [
+    "$450\\,\\mathrm{Hz}$",
+    "$550\\,\\mathrm{Hz}$",
+    "$500\\,\\mathrm{Hz}$",
+    "$466\\,\\mathrm{Hz}$",
+    "$250\\,\\mathrm{Hz}$"
+  ],
+  "answer": "①",
+  "solution": "$f\\,\\dfrac{v_{\\text{소리}}-v_{\\text{관찰자}}}{v_{\\text{소리}}}=500\\times\\dfrac{306}{340}=450\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "②다가가는 경우로 계산하였다. ③진동수가 그대로라고 보았다. ④진동수에서 속력을 뺐다. ⑤반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $500\\,\\mathrm{Hz}$의 소리를 내는 정지한 음원에서 관찰자가 $34\\,\\mathrm{m/s}$로 멀어진다. 관찰자가 듣는 진동수는? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "다가가는 경우로 계산하였다.",
+    "진동수가 그대로라고 보았다.",
+    "진동수에서 속력을 뺐다.",
+    "반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

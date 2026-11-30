@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "속력이 일정한 엘리베이터 안에도 관성력이 작용한다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "관성력은 가속되는 좌표계에서 쓰는 가상의 힘이다. 정지해 있거나 속력이 일정한 엘리베이터는 관성 좌표계이므로 관성력을 두지 않는다.",
+  "distractor_reasons": "운동하고 있으면 언제나 관성력이 있다고 보았다. 가속이 있을 때만 쓴다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "속력이 일정한 엘리베이터 안에도 관성력이 작용한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

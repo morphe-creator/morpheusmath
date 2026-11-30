@@ -1,0 +1,102 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "그림의 힘 $\\vec{F}$는 모눈종이 위에 그려져 있다. 한 칸이 $1\\,\\mathrm{N}$일 때, $\\vec{F}$의 연직 성분 $F_{y}$의 크기는?",
+  "options": [
+    "$3\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$",
+    "$7\\,\\mathrm{N}$",
+    "$4\\,\\mathrm{N}$",
+    "$1\\,\\mathrm{N}$"
+  ],
+  "answer": "④",
+  "solution": "그림에서 힘은 오른쪽으로 $3$칸, 위로 $4$칸이다. 연직 성분의 크기는 $4\\,\\mathrm{N}$이다. 힘의 크기는 $5\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①수평 칸 수를 답했다. ②빗변(힘의 크기)을 답했다. ③가로와 세로 칸을 더했다. ⑤칸 수의 차로 구했다.",
+  "kind": "선택",
+  "resource_id": "P-T15",
+  "function_domain": "",
+  "given_conditions": "그림의 힘 $\\vec{F}$는 모눈종이 위에 그려져 있다. 한 칸이 $1\\,\\mathrm{N}$일 때, $\\vec{F}$의 연직 성분 $F_{y}$의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "수평 칸 수를 답했다.",
+    "빗변(힘의 크기)을 답했다.",
+    "가로와 세로 칸을 더했다.",
+    "칸 수의 차로 구했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Fx": 3,
+      "Fy": 4
+    },
+    "params": {
+      "grid_unit": "1 N",
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          8
+        ]
+      ]
+    },
+    "answer_rule": "Fy (칸 수)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T15.png",
+      "alt_text": "모눈, F의 성분이 Fx=3 N, Fy=4 N, |F|=5 N.",
+      "caption": "모눈 한 칸이 1 N. 힘 F는 오른쪽으로 3칸, 위로 4칸.",
+      "sha256": "9a347ce9c7726a5fbf3dcef817c055cf13fb7aa1d13a7cea95c148458b23e432",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T15.png",
+      "description": "모눈 한 칸이 1 N. 힘 F는 오른쪽으로 3칸, 위로 4칸.",
+      "given_conditions": "모눈, F의 성분이 Fx=3 N, Fy=4 N, |F|=5 N.",
+      "construction_only": {
+        "Fx": 3,
+        "Fy": 4,
+        "F": 5,
+        "forces": [
+          {
+            "start": [
+              0,
+              0
+            ],
+            "tip": [
+              3.0,
+              4.0
+            ],
+            "mag": 5,
+            "deg": 53.13010235415598,
+            "scale": 1.0
+          }
+        ],
+        "grid_unit": 1
+      },
+      "sha256": "9a347ce9c7726a5fbf3dcef817c055cf13fb7aa1d13a7cea95c148458b23e432",
+      "question_refs": [
+        "T-15"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

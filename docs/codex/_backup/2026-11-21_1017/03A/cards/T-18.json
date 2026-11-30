@@ -1,0 +1,50 @@
+{
+  "id": "T-18",
+  "printed_label": "T-18",
+  "goal": "보강 유형",
+  "stem": "매끄러운 수평면 위에서 실에 묶인 물체가 등속 원운동한다. 장력을 구하는 식으로 옳은 것은?",
+  "options": [
+    "$F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{r}$",
+    "$F_{\\text{장력}}+mg=\\dfrac{mv^{2}}{r}$",
+    "$F_{\\text{장력}}=mg$",
+    "$F_{\\text{장력}}=0$",
+    "$F_{\\text{장력}}=\\dfrac{mv^{2}}{r}$"
+  ],
+  "answer": "⑤",
+  "solution": "수평면에서는 중력과 수직항력이 상쇄되고, 장력만이 중심을 향한다. 따라서 $F_{\\text{장력}}=\\dfrac{mv^{2}}{r}$이다. 연직면의 최고점·최하점 식과 구별해야 한다.",
+  "distractor_reasons": "①최하점(연직면)의 식이다. 수평면에서는 중력이 반지름 방향에 있지 않다. ②최고점(연직면)의 식이다. ③장력을 무게와 같다고 보았다. ④수평면에서 장력이 필요 없다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "매끄러운 수평면 위에서 실에 묶인 물체가 등속 원운동한다. 장력을 구하는 식으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최하점(연직면)의 식이다. 수평면에서는 중력이 반지름 방향에 있지 않다.",
+    "최고점(연직면)의 식이다.",
+    "장력을 무게와 같다고 보았다.",
+    "수평면에서 장력이 필요 없다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "plane": "horizontal"
+    },
+    "params": {
+      "plane": "horizontal"
+    },
+    "answer_rule": "horizontal: F_{\text{장력}}=mv^2/r"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

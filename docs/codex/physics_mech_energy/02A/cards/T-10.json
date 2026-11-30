@@ -1,0 +1,57 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "속력 $20\\,\\mathrm{m/s}$로 같은 높이의 지면에 떨어지게 던질 때, 수평 도달 거리의 최댓값은? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "options": [
+    "$20\\,\\mathrm{m}$",
+    "$20\\sqrt{3}\\,\\mathrm{m}$",
+    "$80\\,\\mathrm{m}$",
+    "$40\\,\\mathrm{m}$",
+    "$10\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "최댓값은 $\\theta=45^{\\circ}$일 때 $R_{\\max}=\\dfrac{v_{0}^{2}}{g}=\\dfrac{400}{10}=40\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①$v_{0}$만 적었다. ②$30^{\\circ}$ 또는 $60^{\\circ}$의 사거리를 답했다. ③$g$를 $5$로 나누었다. ⑤$v_{0}^{2}/4g$를 구했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "속력 $20\\,\\mathrm{m/s}$로 같은 높이의 지면에 떨어지게 던질 때, 수평 도달 거리의 최댓값은? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v_{0}$만 적었다.",
+    "$30^{\\circ}$ 또는 $60^{\\circ}$의 사거리를 답했다.",
+    "$g$를 $5$로 나누었다.",
+    "$v_{0}^{2}/4g$를 구했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 45
+    },
+    "params": {
+      "v0": {
+        "values": [
+          10,
+          20
+        ],
+        "unit": "m/s"
+      }
+    },
+    "answer_rule": "v0^2 / g"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

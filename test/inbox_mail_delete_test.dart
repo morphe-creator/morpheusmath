@@ -39,6 +39,35 @@ void main() {
       expect(InboxNotifications.badgeLabel(250), '99+');
     });
 
+    test('inbox and connect counts are split and homework stays in inbox', () {
+      expect(
+        InboxNotifications.inboxTabCount(
+          unclaimedGifts: 2,
+          unreadMails: 3,
+          assignedHomework: 4,
+        ),
+        9,
+      );
+      expect(InboxNotifications.connectCount(incomingRequests: 5), 5);
+      const counts = InboxNotificationCounts(
+        incomingRequests: 5,
+        unclaimedGifts: 2,
+        unreadMails: 3,
+        assignedHomework: 4,
+      );
+      expect(counts.connect, 5);
+      expect(counts.inbox, 9);
+      expect(counts.social, 14);
+      expect(
+        InboxNotifications.total(
+          incomingRequests: 5,
+          unclaimedGifts: 2,
+          unreadMails: 3,
+        ),
+        10,
+      );
+    });
+
     test('unclaimed gifts cannot be deleted, claimed or local ones can', () {
       const unclaimed = GiftMail(
         id: 'g1',
@@ -154,28 +183,37 @@ void main() {
       prefs = await SharedPreferences.getInstance();
     });
 
-    test('countUnreadNotifications sums requests, gifts, and unread mail', () async {
-      final me = await repository('me');
-      expect(await me.countUnreadNotifications(), 0);
-      await seedRequest('r1');
-      await seedMail(id: 'u1', toUid: 'me', read: false);
-      await seedMail(id: 'rmail', toUid: 'me', read: true);
-      await seedGift(id: 'gOpen', toUid: 'me', claimed: false);
-      await seedGift(id: 'gDone', toUid: 'me', claimed: true);
-      expect(await me.countUnreadNotifications(), 3);
-      expect(
-        await me.countUnreadNotifications(locallyClaimed: const {'gOpen'}),
-        2,
-      );
-    });
+    test(
+      'countUnreadNotifications sums requests, gifts, and unread mail',
+      () async {
+        final me = await repository('me');
+        expect(await me.countUnreadNotifications(), 0);
+        await seedRequest('r1');
+        await seedMail(id: 'u1', toUid: 'me', read: false);
+        await seedMail(id: 'rmail', toUid: 'me', read: true);
+        await seedGift(id: 'gOpen', toUid: 'me', claimed: false);
+        await seedGift(id: 'gDone', toUid: 'me', claimed: true);
+        expect(await me.countUnreadNotifications(), 3);
+        expect(
+          await me.countUnreadNotifications(locallyClaimed: const {'gOpen'}),
+          2,
+        );
+      },
+    );
 
     test('deleteProgressMail removes the document and it stays gone', () async {
       final me = await repository('me');
       await seedMail(id: 'keep', toUid: 'me', read: true);
       await seedMail(id: 'gone', toUid: 'me', read: false);
       expect(await me.deleteProgressMail('gone'), isNull);
-      expect((await db.collection('progressMails').doc('gone').get()).exists, isFalse);
-      expect((await db.collection('progressMails').doc('keep').get()).exists, isTrue);
+      expect(
+        (await db.collection('progressMails').doc('gone').get()).exists,
+        isFalse,
+      );
+      expect(
+        (await db.collection('progressMails').doc('keep').get()).exists,
+        isTrue,
+      );
       expect((await me.listInbox()).map((m) => m.id), ['keep']);
     });
 
@@ -184,14 +222,23 @@ void main() {
       await seedGift(id: 'open', toUid: 'me', claimed: false);
       await seedGift(id: 'done', toUid: 'me', claimed: true);
       expect(await me.deleteGiftMail('open'), '아직 받지 않은 선물은 지울 수 없습니다');
-      expect((await db.collection('giftMails').doc('open').get()).exists, isTrue);
+      expect(
+        (await db.collection('giftMails').doc('open').get()).exists,
+        isTrue,
+      );
       expect(await me.deleteGiftMail('done'), isNull);
-      expect((await db.collection('giftMails').doc('done').get()).exists, isFalse);
+      expect(
+        (await db.collection('giftMails').doc('done').get()).exists,
+        isFalse,
+      );
       expect(
         await me.deleteGiftMail('open', locallyClaimed: const {'open'}),
         isNull,
       );
-      expect((await db.collection('giftMails').doc('open').get()).exists, isFalse);
+      expect(
+        (await db.collection('giftMails').doc('open').get()).exists,
+        isFalse,
+      );
     });
 
     test('deleteReadInbox removes only read mail and claimed gifts', () async {
@@ -213,8 +260,14 @@ void main() {
       await seedGift(id: 'otherGift', toUid: 'someone', claimed: true);
       expect(await me.deleteProgressMail('other'), '이 우편을 지울 수 없습니다');
       expect(await me.deleteGiftMail('otherGift'), '이 우편을 지울 수 없습니다');
-      expect((await db.collection('progressMails').doc('other').get()).exists, isTrue);
-      expect((await db.collection('giftMails').doc('otherGift').get()).exists, isTrue);
+      expect(
+        (await db.collection('progressMails').doc('other').get()).exists,
+        isTrue,
+      );
+      expect(
+        (await db.collection('giftMails').doc('otherGift').get()).exists,
+        isTrue,
+      );
     });
 
     test('count falls after markMailRead', () async {

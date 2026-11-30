@@ -1,0 +1,40 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "지구 정지 위성의 조건으로 옳지 않은 것은?",
+  "options": [
+    "궤도면이 적도면과 같아야 한다",
+    "주기가 지구의 자전 주기와 같아야 한다",
+    "궤도 반지름이 지구 반지름과 같아야 한다",
+    "지구 자전과 같은 방향으로 돌아야 한다",
+    "지구에서 보면 한 지점 위에 머무르는 것처럼 보여야 한다"
+  ],
+  "answer": "③",
+  "solution": "정지 위성은 적도면에서, 자전과 같은 방향으로, 자전 주기와 같은 주기로 돈다. 궤도 반지름은 지구 반지름보다 훨씬 크다.",
+  "distractor_reasons": "①이 조건은 옳다. 위도가 바뀌면 한 지점 위에 머무르지 못한다. ②이 조건은 옳다. ④이 조건은 옳다. ⑤이것이 정지 위성의 뜻이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지구 정지 위성의 조건으로 옳지 않은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이 조건은 옳다. 위도가 바뀌면 한 지점 위에 머무르지 못한다.",
+    "이 조건은 옳다.",
+    "이 조건은 옳다.",
+    "이것이 정지 위성의 뜻이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

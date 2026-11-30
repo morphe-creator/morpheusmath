@@ -1,0 +1,50 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "같은 항성을 도는 행성 A, B의 긴반지름 비가 $1:4$, 행성 C의 주기가 A의 $27$배일 때, $a_{\\mathrm{C}}:a_{\\mathrm{A}}$는?",
+  "options": [
+    "$27:1$",
+    "$3:1$",
+    "$4:1$",
+    "$9:1$",
+    "$81:1$"
+  ],
+  "answer": "④",
+  "solution": "C와 A만 보면 $\\dfrac{a_{\\mathrm{C}}}{a_{\\mathrm{A}}}=\\left(\\dfrac{27}{1}\\right)^{2/3}=9$이다. B의 긴반지름은 이 물음에 필요하지 않다.",
+  "distractor_reasons": "①$a\\propto T$로 보았다. ②제곱근만 취하였다. ③A와 B의 비를 C에 그대로 적었다. ⑤$T^{2}$을 $a$로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 항성을 도는 행성 A, B의 긴반지름 비가 $1:4$, 행성 C의 주기가 A의 $27$배일 때, $a_{\\mathrm{C}}:a_{\\mathrm{A}}$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$a\\propto T$로 보았다.",
+    "제곱근만 취하였다.",
+    "A와 B의 비를 C에 그대로 적었다.",
+    "$T^{2}$을 $a$로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Tc": 27
+    },
+    "params": {
+      "Tc": 27
+    },
+    "answer_rule": "aC/aA = 9; B is extra"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

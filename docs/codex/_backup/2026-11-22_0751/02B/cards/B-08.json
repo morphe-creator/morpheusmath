@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $45^{\\circ}$로 던진 물체가 높이 $5\\,\\mathrm{m}$인 지점을 지날 때 속력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$10\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "③",
+  "solution": "같은 질량 $m$에 대해 처음 $E=\\dfrac{1}{2}m\\cdot 20^{2}=200m$, 높이 $5\\,\\mathrm{m}$에서 $E_{p}=50m$이므로 $E_{k}=150m$이다. $v=\\sqrt{\\dfrac{2E_{k}}{m}}=\\sqrt{300}=10\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$이다. 올라갈 때와 내려올 때 속력은 같고, 속도의 방향은 다르다.",
+  "distractor_reasons": "①그 높이에서 멈춘다고 보았다. ②최고점 속력을 적었다. ④처음 속력이 그대로라고 보았다. ⑤위치 에너지만으로 속력을 어림했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $45^{\\circ}$로 던진 물체가 높이 $5\\,\\mathrm{m}$인 지점을 지날 때 속력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그 높이에서 멈춘다고 보았다.",
+    "최고점 속력을 적었다.",
+    "처음 속력이 그대로라고 보았다.",
+    "위치 에너지만으로 속력을 어림했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

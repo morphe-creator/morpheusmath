@@ -1,0 +1,84 @@
+역사 문항 유형 2·3·4 반영 기록
+일시: 2026-11-24 22:26 (Asia/Seoul)
+프로젝트: C:\Users\janghwi\StudioProjects\morpheusmath
+범위: 고려 이전 연습+기억 퀴즈 (history_practice/memory h1 111~121, h2 111~231)
+요청: 점검표 유형 2(「맞다.」 보기), 3(해설의 다른 단원 지칭), 4(정답만 유독 긴 보기)를 앱 데이터에 즉시 반영. 유형 1은 제외하고 잔여만 보고. 설치·실행·커밋 없음.
+
+[백업]
+C:\Users\janghwi\StudioProjects\morpheusmath\_backup\history_pre_goryeo_qa_20261124\types234\
+파일 19개, 277,895바이트 (수정 전 스냅샷. 1차 P-3 수정 이후 상태)
+
+[수정 개수]
+- 유형 2: 2문항. HST2-212-03-P-4, HST2-231-03-P-5. 잔여 0
+- 유형 3: 14문구 (문항 11 + history_memory_h2_121.dart 백제 팩 mustRemember 1). 잔여 0
+  HST2-111-02-P-7, HST2-111-03-P-2, HST2-111-03-P-4, HST2-122-01-P-5,
+  HST2-131-02-P-5, HST2-211-01-P-5, HST2-211-01-P-6, HST2-211-03-P-5,
+  HST2-212-02-P-1, HST2-221-01-P-5, HST2-111-02-M-1, 백제 팩 mustRemember
+- 유형 4: 37문항 (실측: 정답만 최장, 최장−최단 ≥ 8자). 잔여 0
+  보기 블록 교체 39곳 = 유형 4 37 + 유형 2 2 (겹침 없음)
+- correctIndex 불일치(백업 대비): 0
+- 정답 번호 분포는 변경하지 않음
+
+[대표 전후]
+1) HST2-212-03-P-4 정답 보기
+   전: 맞다. 고구려·백제 사람과 문화가 융합되었다
+   후: 고구려·백제 사람과 문화가 융합되었기 때문이다
+2) HST2-231-03-P-5 정답 보기
+   전: 맞다. 신라도를 통해 교류가 커졌다
+   후: 신라도를 통해 교류가 점차 커졌다
+3) HST2-111-03-P-2 해설
+   전: ③ 온조는 백제를 세운 인물입니다. 다음 단원입니다.
+   후: ③ 온조는 백제를 세운 인물입니다. 고조선의 왕이 아닙니다.
+4) HST1-112-03-P-2 보기 (정답 ④ 유지)
+   전: 짧은 잘못된 세 단계 왕호 / 정답만 다섯 단계
+   후: 오답도 다섯 단계 잘못된 순서로 길이를 맞춤
+5) HST1-111-02-P-6 보기 (정답 ④ 유지)
+   전: 궁궐만 지었다 / …원형 움집에 살았다 / 막집만 지었다 / (긴 정답)
+   후: 길이 25,27,25,29
+6) HST1-114-03-P-5 보기 (정답 ③ 유지)
+   후: 길이 23,24,26,23
+
+[점검]
+- 고려 이전 연습·기억 30개 파일에서 「맞다.」「다음 단원」「앞 단원」「이 단원」「전쟁 단원」: 0건
+- 유형 4 재집계: 0건
+
+[유형 1 잔여] 33문항 (보기 키워드 집계, 미적용)
+연습 24: HST1-111-01-P-4, HST1-111-01-P-5, HST1-111-02-P-3, HST1-111-02-P-4,
+HST1-112-03-P-5, HST1-113-01-P-6, HST1-113-02-P-6, HST1-113-03-P-2,
+HST1-114-01-P-2, HST1-114-02-P-1, HST1-114-02-P-2, HST1-114-03-P-2,
+HST1-121-01-P-1, HST1-121-01-P-3, HST1-121-01-P-4, HST1-121-01-P-6,
+HST1-121-03-P-1, HST1-121-03-P-6, HST2-111-02-P-8, HST2-111-02-P-9,
+HST2-111-03-P-3, HST2-112-01-P-2, HST2-131-01-P-5, HST2-231-03-P-1
+기억 9: HST1-114-02-M-1, HST1-121-01-M-1, HST1-121-03-M-1,
+HST2-221-01-M-3, HST2-221-02-M-3, HST2-222-01-M-2, HST2-222-01-M-3,
+HST2-222-02-M-3, HST2-231-02-M-2
+
+[flutter analyze]
+명령: C:\flutter\bin\flutter.bat analyze --no-fatal-infos --no-fatal-warnings lib\features\history\data
+결과: No issues found! (ran in 9.7s)  → 오류 0
+
+[flutter test]
+명령: flutter test
+  test\history_exam_test.dart
+  test\history_h2_choice_balance_test.dart
+  test\history_h2_choice_shuffle_test.dart
+  test\history_h2_additions_test.dart
+  test\history_concept_notes_test.dart
+  test\history_timeline_test.dart
+  test\entrance_subject_selection_test.dart
+  test\history_practice_star_sync_test.dart
+  test\history_korean_tree_pass_test.dart
+  test\history_h2_111_test.dart
+결과: +92 -2 (약 14초)
+- 통과 92 (위 파일 중 history_h2_111_test의 해당 2개 제외)
+- 실패 2 (기존, 이번 수정과 무관, 수정하지 않음)
+  * history_h2_111_test.dart: 3-2-2 함정: 거란≠여진, 강화도≠개경, 삼별초≠별무반
+  * history_h2_111_test.dart: 역사② 3-2-2 세 토픽이 개념·연습 쌍이다
+- 돌리지 않은 기존 실패: history_h1_source_addon_test.dart 20개 (근현대 DualPane)
+
+[Word]
+앱→Word 흐름. Word는 이번에도 수정하지 않음. 갱신이 필요한 파일은 점검표 5절.
+점검표 반영: C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\역사문제점검_고려이전_20261124.md
+
+[하지 않은 일]
+flutter run, 설치, 커밋 없음. entrance_exam 화면·storage_keys 미접촉. 유형 1 미적용.

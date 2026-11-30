@@ -6,10 +6,11 @@ abstract final class PracticeUnlockPolicy {
     required String? typeId,
     required int questionCount,
     required MathGrade grade,
+    bool perfectAccuracy = false,
     int minCount = 20,
   }) {
     if (typeId != null && typeId.trim().isNotEmpty) return false;
     if (questionCount < minCount) return false;
-    return grade == MathGrade.a || grade == MathGrade.s;
+    return perfectAccuracy || grade == MathGrade.a || grade == MathGrade.s;
   }
 }

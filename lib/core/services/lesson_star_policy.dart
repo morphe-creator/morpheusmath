@@ -4,7 +4,8 @@ import 'package:morpheusmath/core/constants/star_economy.dart';
 enum LessonStage { concept, practice, exam }
 
 /// 하늘 별이 빠지는 학습 트랙.
-/// [historyWorld]는 중등 세계사(HST3-) 트리. 새 값은 항상 맨 끝에 붙인다.
+/// [historyWorld]는 중등 세계사(HST3-) 트리. [stagedReading]는 비문학 훈련소 단계별 훈련.
+/// 새 값은 항상 맨 끝에 붙인다.
 enum LessonTrack {
   socialInt2,
   socialInt1,
@@ -12,6 +13,8 @@ enum LessonTrack {
   history,
   koreanGrammar,
   historyWorld,
+  nonfiction,
+  stagedReading,
 }
 
 /// 성취 별과 입장 요금. 화면과 저장소를 타지 않는다.

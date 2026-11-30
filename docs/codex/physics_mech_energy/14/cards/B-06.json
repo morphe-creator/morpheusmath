@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "진동수 $400\\,\\mathrm{Hz}$의 소리를 내는 음원이 $20\\,\\mathrm{m/s}$로 움직인다. 음원의 뒤쪽에서 소리의 파장은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "options": [
+    "$0.8\\,\\mathrm{m}$",
+    "$0.9\\,\\mathrm{m}$",
+    "$0.85\\,\\mathrm{m}$",
+    "$1.8\\,\\mathrm{m}$",
+    "$0.45\\,\\mathrm{m}$"
+  ],
+  "answer": "②",
+  "solution": "뒤쪽 파장은 $\\dfrac{v_{\\text{소리}}+v_{\\text{음원}}}{f}=\\dfrac{360}{400}=0.9\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①앞쪽의 파장이다. ③음원이 정지한 경우의 파장이다. ④두 배로 계산하였다. ⑤반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $400\\,\\mathrm{Hz}$의 소리를 내는 음원이 $20\\,\\mathrm{m/s}$로 움직인다. 음원의 뒤쪽에서 소리의 파장은? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "앞쪽의 파장이다.",
+    "음원이 정지한 경우의 파장이다.",
+    "두 배로 계산하였다.",
+    "반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

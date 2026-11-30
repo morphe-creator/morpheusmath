@@ -28,7 +28,7 @@ MathDiagnosticAssignment _assign(String id, {bool speed = false}) {
   return MathDiagnosticAssignment(
     candidate: MathDiagnosticCandidate(
       level: level,
-      tab: CurriculumProgressTab.elementary,
+      tab: elementaryDiagnosticTab,
       laneTitle: '덧셈',
       axis: MathDiagnosticAxis.number,
       difficulty: 1,

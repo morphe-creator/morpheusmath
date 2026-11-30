@@ -1,0 +1,61 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "한 점에 동쪽으로 $3\\,\\mathrm{N}$, 북쪽으로 $4\\,\\mathrm{N}$인 두 힘이 작용한다. 이 점을 평형으로 만들려면 크기가 얼마인 힘을 어느 쪽으로 추가해야 하는가?",
+  "options": [
+    "$5\\,\\mathrm{N}$, 북동쪽",
+    "$7\\,\\mathrm{N}$, 남서쪽",
+    "$1\\,\\mathrm{N}$, 남서쪽",
+    "$5\\,\\mathrm{N}$, 남서쪽",
+    "$4\\,\\mathrm{N}$, 남쪽"
+  ],
+  "answer": "④",
+  "solution": "두 힘의 합력은 북동쪽으로 $5\\,\\mathrm{N}$이다. 평형을 만드는 힘(평형력)은 합력과 크기가 같고 방향이 반대이므로, 남서쪽으로 $5\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①합력과 같은 방향을 골랐다. 평형이 되려면 합력의 반대이다. ②두 힘을 더해 크기를 구했다. ③두 힘을 뺐다. ⑤북쪽 힘만 상쇄하려 했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "한 점에 동쪽으로 $3\\,\\mathrm{N}$, 북쪽으로 $4\\,\\mathrm{N}$인 두 힘이 작용한다. 이 점을 평형으로 만들려면 크기가 얼마인 힘을 어느 쪽으로 추가해야 하는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "합력과 같은 방향을 골랐다. 평형이 되려면 합력의 반대이다.",
+    "두 힘을 더해 크기를 구했다.",
+    "두 힘을 뺐다.",
+    "북쪽 힘만 상쇄하려 했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Feast": 3,
+      "Fnorth": 4
+    },
+    "params": {
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "dirs": "east and north"
+    },
+    "answer_rule": "magnitude sqrt(Fx^2+Fy^2), direction opposite the resultant"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

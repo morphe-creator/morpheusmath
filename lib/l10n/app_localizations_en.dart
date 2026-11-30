@@ -1389,16 +1389,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get typeTitleFindingAi => 'Title finding (AI)';
 
   @override
-  String get typeGrammarErrorAi => 'Grammar error finding (AI)';
+  String get typeGrammarErrorAi => 'Find the grammar error';
 
   @override
-  String get typeContentMatchKoAi => 'Content match (Korean) (AI)';
+  String get typeContentMatchKoAi => 'Content match (Korean)';
 
   @override
-  String get typeContentMatchEnAi => 'Content match (English) (AI)';
+  String get typeContentMatchEnAi => 'Content match (English)';
 
   @override
-  String get typeVocabTransformAi => 'Vocabulary transformation (AI)';
+  String get typeVocabTransformAi => 'Find the wrong word';
 
   @override
   String get typeAiVocabReinforcement => 'AI vocabulary reinforcement';
@@ -1437,7 +1437,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiBulkGenerateSubtitle =>
-      'Generate all missing AI problem types at once. (2 stars per type)';
+      'Generate all missing AI problem types at once. (Yellow stars only when the passage DB is fetched the first time; later sets use blue stars.)';
 
   @override
   String get aiBulkGenerateAllDone =>

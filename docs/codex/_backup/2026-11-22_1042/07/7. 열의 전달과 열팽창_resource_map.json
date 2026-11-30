@@ -1,0 +1,420 @@
+{
+  "temporary_filename": "7. 열의 전달과 열팽창.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-07 · [12역학02-01]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "같은 실내 온도를 유지할 때 단열이 부족한 건물은 벽을 통해 빠져나가는 열이 많아요. 화살표의 굵기는 빠져나가는 열의 많고 적음을 나타내요.",
+      "given_conditions": "실내 20 °C, 바깥 −5 °C",
+      "construction_only": {
+        "arrow": "width ∝ heat flow (qualitative)"
+      },
+      "sha256": "2a62e68f5661a2327fd15f203f2283edb04f59afa88e99035151a02dcfbbd98e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "실내 20 °C, 바깥 −5 °C",
+        "caption": "같은 실내 온도를 유지할 때 단열이 부족한 건물은 벽을 통해 빠져나가는 열이 많아요. 화살표의 굵기는 빠져나가는 열의 많고 적음을 나타내요.",
+        "sha256": "2a62e68f5661a2327fd15f203f2283edb04f59afa88e99035151a02dcfbbd98e",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "접촉한 두 물체의 온도는 같아질 때까지 변해요. 같아진 뒤에는 알짜로 이동하는 열이 없어요.",
+      "given_conditions": "처음 80 °C, 10 °C, 열평형 30 °C(질량·비열이 같다고 가정)",
+      "construction_only": {
+        "model": "exponential approach"
+      },
+      "sha256": "0ee63fcb8281648aa2516432d841c2835516325e3bf01b4d50e0893af2b335d1",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "처음 80 °C, 10 °C, 열평형 30 °C(질량·비열이 같다고 가정)",
+        "caption": "접촉한 두 물체의 온도는 같아질 때까지 변해요. 같아진 뒤에는 알짜로 이동하는 열이 없어요.",
+        "sha256": "0ee63fcb8281648aa2516432d841c2835516325e3bf01b4d50e0893af2b335d1",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "전도는 이웃한 입자 사이로, 대류는 유체가 직접 이동하면서, 복사는 전자기파로 열이 전달돼요.",
+      "given_conditions": "세 가지 열 전달 방법 비교",
+      "construction_only": {},
+      "sha256": "a569dcdac0e42faee50cb6dcf14286607173451f97f37209c742d18b1019836d",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "세 가지 열 전달 방법 비교",
+        "caption": "전도는 이웃한 입자 사이로, 대류는 유체가 직접 이동하면서, 복사는 전자기파로 열이 전달돼요.",
+        "sha256": "a569dcdac0e42faee50cb6dcf14286607173451f97f37209c742d18b1019836d",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "보온병은 진공층으로 전도와 대류를, 은도금한 면으로 복사를, 마개로 입구의 대류를 줄여요.",
+      "given_conditions": "보온병 단면(단순화)",
+      "construction_only": {},
+      "sha256": "95470d1f76e2125d4cf80591e9e306ee5667379b798b31f5f454af81abdd05f5",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "보온병 단면(단순화)",
+        "caption": "보온병은 진공층으로 전도와 대류를, 은도금한 면으로 복사를, 마개로 입구의 대류를 줄여요.",
+        "sha256": "95470d1f76e2125d4cf80591e9e306ee5667379b798b31f5f454af81abdd05f5",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "이중창은 두 유리 사이에 갇힌 공기층으로 전도되는 열을 줄여요. 공기층이 너무 두꺼우면 그 안에서 대류가 일어날 수 있어요.",
+      "given_conditions": "두 장의 유리, 사이의 공기층, 창틀",
+      "construction_only": {},
+      "sha256": "1bfc97feee94d29cbd50f8244893a1965c03ac2aa8f2841cc530af10391a510e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "두 장의 유리, 사이의 공기층, 창틀",
+        "caption": "이중창은 두 유리 사이에 갇힌 공기층으로 전도되는 열을 줄여요. 공기층이 너무 두꺼우면 그 안에서 대류가 일어날 수 있어요.",
+        "sha256": "1bfc97feee94d29cbd50f8244893a1965c03ac2aa8f2841cc530af10391a510e",
+        "plot_x_range": null
+      }
+    },
+    "P-T03": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "이중창의 단면. 두 장의 유리 사이에 공기층이 있어요.",
+      "given_conditions": "두 장의 유리, 사이의 공기층, 창틀",
+      "construction_only": {},
+      "sha256": "1bfc97feee94d29cbd50f8244893a1965c03ac2aa8f2841cc530af10391a510e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T03.png",
+        "alt_text": "두 장의 유리, 사이의 공기층, 창틀",
+        "caption": "이중창의 단면. 두 장의 유리 사이에 공기층이 있어요.",
+        "sha256": "1bfc97feee94d29cbd50f8244893a1965c03ac2aa8f2841cc530af10391a510e",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "같은 시간 동안 온도가 적게 내려갈수록(그래프의 기울기가 완만할수록) 보온 효과가 커요.",
+      "given_conditions": "처음 80 °C, 20분 동안의 온도 변화(직선으로 단순화)",
+      "construction_only": {
+        "ends": [
+          60,
+          70,
+          50
+        ]
+      },
+      "sha256": "913559b7dadd63a577000cd81701528adfa435d4f391f5098ba0164ce16a0a9c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "처음 80 °C, 20분 동안의 온도 변화(직선으로 단순화)",
+        "caption": "같은 시간 동안 온도가 적게 내려갈수록(그래프의 기울기가 완만할수록) 보온 효과가 커요.",
+        "sha256": "913559b7dadd63a577000cd81701528adfa435d4f391f5098ba0164ce16a0a9c",
+        "plot_x_range": null
+      }
+    },
+    "P-T05": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "단열재 A, B, C로 감싼 물의 온도-시간 그래프. 20분 뒤 A 60 °C, B 70 °C, C 50 °C.",
+      "given_conditions": "처음 80 °C, 20분 동안의 온도 변화(직선으로 단순화)",
+      "construction_only": {
+        "ends": [
+          60,
+          70,
+          50
+        ]
+      },
+      "sha256": "913559b7dadd63a577000cd81701528adfa435d4f391f5098ba0164ce16a0a9c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T05.png",
+        "alt_text": "처음 80 °C, 20분 동안의 온도 변화(직선으로 단순화)",
+        "caption": "단열재 A, B, C로 감싼 물의 온도-시간 그래프. 20분 뒤 A 60 °C, B 70 °C, C 50 °C.",
+        "sha256": "913559b7dadd63a577000cd81701528adfa435d4f391f5098ba0164ce16a0a9c",
+        "plot_x_range": null
+      }
+    },
+    "E6": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E6.png",
+      "description": "고체 막대를 가열하면 길이가 늘어나요. 늘어난 길이는 처음 길이와 온도 변화에 비례해요(그림은 크게 과장).",
+      "given_conditions": "선팽창 모식도",
+      "construction_only": {
+        "exaggerated": true
+      },
+      "sha256": "5edf8249260f9e16ac113d4b0c91c63f4c45bc736cfe4510d21d9b7530582977",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E6.png",
+        "alt_text": "선팽창 모식도",
+        "caption": "고체 막대를 가열하면 길이가 늘어나요. 늘어난 길이는 처음 길이와 온도 변화에 비례해요(그림은 크게 과장).",
+        "sha256": "5edf8249260f9e16ac113d4b0c91c63f4c45bc736cfe4510d21d9b7530582977",
+        "plot_x_range": null
+      }
+    },
+    "E7": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E7.png",
+      "description": "선팽창 계수가 큰 금속(위)과 작은 금속(아래)을 붙인 바이메탈. 가열하면 큰 쪽이 바깥이 되어 아래로, 냉각하면 위로 휘어요.",
+      "given_conditions": "위 A(큼), 아래 B(작음)",
+      "construction_only": {},
+      "sha256": "ad2fa4b885d7deb3ea4c0d8d99202dd25af435760b1e3954c5a181cc2beabc1a",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E7.png",
+        "alt_text": "위 A(큼), 아래 B(작음)",
+        "caption": "선팽창 계수가 큰 금속(위)과 작은 금속(아래)을 붙인 바이메탈. 가열하면 큰 쪽이 바깥이 되어 아래로, 냉각하면 위로 휘어요.",
+        "sha256": "ad2fa4b885d7deb3ea4c0d8d99202dd25af435760b1e3954c5a181cc2beabc1a",
+        "plot_x_range": null
+      }
+    },
+    "P-T11": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T11.png",
+      "description": "구리(위)와 철(아래)을 붙인 곧은 바이메탈.",
+      "given_conditions": "위 구리, 아래 철, 처음에는 곧은 상태",
+      "construction_only": {},
+      "sha256": "2ddde8c0d2f892972786f2f55390e6c1e3cb5c0a39722870921b702e8a97386e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T11.png",
+        "alt_text": "위 구리, 아래 철, 처음에는 곧은 상태",
+        "caption": "구리(위)와 철(아래)을 붙인 곧은 바이메탈.",
+        "sha256": "2ddde8c0d2f892972786f2f55390e6c1e3cb5c0a39722870921b702e8a97386e",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T03"
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T11"
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    }
+  ]
+}

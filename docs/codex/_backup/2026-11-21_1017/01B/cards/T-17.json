@@ -1,0 +1,158 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 천장에 가벼운 실을 이어 질량 $4\\,\\mathrm{kg}$인 물체 A를 매달고, A 아래에 다시 가벼운 실로 질량 $2\\,\\mathrm{kg}$인 물체 B를 매달아 전체가 정지해 있다. 위쪽 실의 장력을 $F_{\\text{장력},1}$, 아래쪽 실의 장력을 $F_{\\text{장력},2}$라 할 때, $F_{\\text{장력},1}$의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$40\\,\\mathrm{N}$",
+    "$20\\,\\mathrm{N}$",
+    "$80\\,\\mathrm{N}$",
+    "$60\\,\\mathrm{N}$",
+    "$30\\,\\mathrm{N}$"
+  ],
+  "answer": "④",
+  "solution": "전체가 정지하므로 각 물체의 알짜힘은 $0$이다. B만 보면 $F_{\\text{장력},2}=2g=20\\,\\mathrm{N}$이다. A만 보면 위로 $F_{\\text{장력},1}$, 아래로 A의 중력 $40\\,\\mathrm{N}$과 아래 실이 당기는 $F_{\\text{장력},2}=20\\,\\mathrm{N}$이므로 $F_{\\text{장력},1}=60\\,\\mathrm{N}$이다. 두 물체를 한 계로 보아도 위쪽 실이 전체 무게 $60\\,\\mathrm{N}$을 감당한다.",
+  "distractor_reasons": "①A의 무게만 넣었다. ②$F_{\\text{장력},2}$를 답했다. ③숫자를 더하는 과정에서 $g$를 두 번 썼다. ⑤평균을 구했다.",
+  "kind": "선택",
+  "resource_id": "P-T17",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 천장에 가벼운 실을 이어 질량 $4\\,\\mathrm{kg}$인 물체 A를 매달고, A 아래에 다시 가벼운 실로 질량 $2\\,\\mathrm{kg}$인 물체 B를 매달아 전체가 정지해 있다. 위쪽 실의 장력을 $F_{\\text{장력},1}$, 아래쪽 실의 장력을 $F_{\\text{장력},2}$라 할 때, $F_{\\text{장력},1}$의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "A의 무게만 넣었다.",
+    "$F_{\\text{장력},2}$를 답했다.",
+    "숫자를 더하는 과정에서 $g$를 두 번 썼다.",
+    "평균을 구했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "mA": 4,
+      "mB": 2
+    },
+    "params": {
+      "mA": [
+        4,
+        3
+      ],
+      "mB": [
+        2
+      ],
+      "state": "at rest"
+    },
+    "answer_rule": "T1=(mA+mB)g, T2=mB g"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T17.png",
+      "alt_text": "천장-장력1-A(4 kg)-장력2-B(2 kg), 정지. 장력1=60 N, 장력2=20 N.",
+      "caption": "정지한 두 물체를 아래로 이어 매달았을 때. 위 실 장력 $F_{\text{장력},1}$, 아래 실 장력 $F_{\text{장력},2}$. FBD는 물체마다 따로.",
+      "sha256": "4c3cc28f9ba70914b21647f84afe35f0de7557807ff7b47665bbc96439675f49",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T17.png",
+      "description": "정지한 두 물체를 아래로 이어 매달았을 때. 위 실 장력 $F_{\text{장력},1}$, 아래 실 장력 $F_{\text{장력},2}$. FBD는 물체마다 따로.",
+      "given_conditions": "천장-장력1-A(4 kg)-장력2-B(2 kg), 정지. 장력1=60 N, 장력2=20 N.",
+      "construction_only": {
+        "mA": 4,
+        "mB": 2,
+        "F_장력1": 60,
+        "F_장력2": 20,
+        "forces_A": [
+          {
+            "start": [
+              1.2,
+              1.7799999999999998
+            ],
+            "tip": [
+              1.2000000000000002,
+              3.88
+            ],
+            "mag": 60.0,
+            "deg": 90.0,
+            "scale": 0.035,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              1.2,
+              1.02
+            ],
+            "tip": [
+              1.1999999999999997,
+              -0.3800000000000001
+            ],
+            "mag": 40.0,
+            "deg": 270.0,
+            "scale": 0.035,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              1.3499999999999999,
+              1.02
+            ],
+            "tip": [
+              1.3499999999999996,
+              0.31999999999999995
+            ],
+            "mag": 20.0,
+            "deg": 270.0,
+            "scale": 0.035,
+            "color": "#2e7d32"
+          }
+        ],
+        "forces_B": [
+          {
+            "start": [
+              1.2,
+              1.88
+            ],
+            "tip": [
+              1.2,
+              2.58
+            ],
+            "mag": 20.0,
+            "deg": 90.0,
+            "scale": 0.035,
+            "color": "#2e7d32"
+          },
+          {
+            "start": [
+              1.2,
+              1.12
+            ],
+            "tip": [
+              1.1999999999999997,
+              0.42000000000000004
+            ],
+            "mag": 20.0,
+            "deg": 270.0,
+            "scale": 0.035,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "4c3cc28f9ba70914b21647f84afe35f0de7557807ff7b47665bbc96439675f49",
+      "question_refs": [
+        "T-17"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

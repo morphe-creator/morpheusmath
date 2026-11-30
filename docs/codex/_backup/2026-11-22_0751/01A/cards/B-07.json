@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "크기가 같은 두 힘 $4\\,\\mathrm{N}$, $4\\,\\mathrm{N}$이 $120^{\\circ}$를 이룰 때, 합력의 크기는?",
+  "options": [
+    "$4\\,\\mathrm{N}$",
+    "$8\\,\\mathrm{N}$",
+    "$0$",
+    "$4\\sqrt{3}\\,\\mathrm{N}$",
+    "$4\\sqrt{2}\\,\\mathrm{N}$"
+  ],
+  "answer": "①",
+  "solution": "$R=\\sqrt{16+16+2\\cdot 16\\cos 120^{\\circ}}=\\sqrt{32+32(-\\frac{1}{2})}=\\sqrt{16}=4\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "②같은 방향으로 더했다. ③$120^{\\circ}$이면 완전히 상쇄된다고 보았다. ④$60^{\\circ}$일 때의 값을 썼다. ⑤직각인 경우의 식을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기가 같은 두 힘 $4\\,\\mathrm{N}$, $4\\,\\mathrm{N}$이 $120^{\\circ}$를 이룰 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 방향으로 더했다.",
+    "$120^{\\circ}$이면 완전히 상쇄된다고 보았다.",
+    "$60^{\\circ}$일 때의 값을 썼다.",
+    "직각인 경우의 식을 썼다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

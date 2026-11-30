@@ -7,6 +7,7 @@ import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/services/lesson_chapters.dart';
 import 'package:morpheusmath/core/services/lesson_mastery_store.dart';
+import 'package:morpheusmath/core/services/lesson_letter_grade.dart';
 import 'package:morpheusmath/core/services/lesson_star_policy.dart';
 import 'package:morpheusmath/core/services/quiz_answer_sound.dart';
 import 'package:morpheusmath/core/services/homework_play_session.dart';
@@ -405,6 +406,28 @@ class _SocialIntegratedQuizScreenState
     return LessonStarPolicy.starsFromWrongs(marks.length - correct);
   }
 
+  String? _sessionGrade() {
+    if (_marks.isEmpty) return null;
+    final correct = _marks.where((mark) => mark).length;
+    return LessonLetterGrade.fromScore(correct: correct, total: _marks.length);
+  }
+
+  Widget _gradeLine({Key? key}) {
+    final grade = _sessionGrade();
+    if (grade == null) return const SizedBox.shrink();
+    final correct = _marks.where((mark) => mark).length;
+    return Text(
+      '등급 $grade · $correct/${_marks.length}',
+      key: key ?? const ValueKey('social-result-grade'),
+      textAlign: TextAlign.right,
+      style: const TextStyle(
+        color: SocialStudyChrome.ink,
+        fontWeight: FontWeight.w900,
+        height: 1.35,
+      ),
+    );
+  }
+
   int? get _titleStars {
     final stage = _stage;
     if (stage == null) return null;
@@ -456,7 +479,10 @@ class _SocialIntegratedQuizScreenState
       unawaited(
         HistoryWrongRepository.applyCaptured(
           classroom: HistoryWrongClassroom.world,
-          item: HistoryWorldExam.facedPredictItem(facing.question, facing.order),
+          item: HistoryWorldExam.facedPredictItem(
+            facing.question,
+            facing.order,
+          ),
           pickedIndex: picked,
           correct: correct,
           levelId: widget.unitId,
@@ -560,6 +586,8 @@ class _SocialIntegratedQuizScreenState
       return Column(
         crossAxisAlignment: CrossAxisAlignment.end,
         children: [
+          _gradeLine(),
+          const SizedBox(height: 6),
           if (!practiceOk) ...[
             const Text(
               '별 2개 이상이 되면 연습문제로 갈 수 있어요.',
@@ -610,30 +638,34 @@ class _SocialIntegratedQuizScreenState
       );
     }
     if (layer == SocialProblemLayer.practice && examOk) {
-      return _nextFilled(
-        key: const ValueKey('social-next-exam'),
-        label: '실전문제로',
-        onPressed: () async {
-          await _flushStarSave();
-          if (!mounted) return;
-          context.push(
-            '${socialRouteBaseOf(unit.id)}/quiz?unit=${unit.id}&layer=exam',
-          );
-        },
+      return _withGrade(
+        _nextFilled(
+          key: const ValueKey('social-next-exam'),
+          label: '실전문제로',
+          onPressed: () async {
+            await _flushStarSave();
+            if (!mounted) return;
+            context.push(
+              '${socialRouteBaseOf(unit.id)}/quiz?unit=${unit.id}&layer=exam',
+            );
+          },
+        ),
       );
     }
     if (layer == SocialProblemLayer.exam &&
         nextOk &&
         next != null &&
         next.hasNotes) {
-      return _nextFilled(
-        key: const ValueKey('social-next-concept'),
-        label: '다음 개념',
-        onPressed: () async {
-          await _flushStarSave();
-          if (!mounted) return;
-          context.push('${socialRouteBaseOf(next.id)}/notes?unit=${next.id}');
-        },
+      return _withGrade(
+        _nextFilled(
+          key: const ValueKey('social-next-concept'),
+          label: '다음 개념',
+          onPressed: () async {
+            await _flushStarSave();
+            if (!mounted) return;
+            context.push('${socialRouteBaseOf(next.id)}/notes?unit=${next.id}');
+          },
+        ),
       );
     }
     final hint = switch (layer) {
@@ -647,6 +679,8 @@ class _SocialIntegratedQuizScreenState
     return Column(
       crossAxisAlignment: CrossAxisAlignment.end,
       children: [
+        _gradeLine(),
+        const SizedBox(height: 6),
         Text(
           hint,
           textAlign: TextAlign.right,
@@ -666,6 +700,14 @@ class _SocialIntegratedQuizScreenState
           child: const Text('목록으로'),
         ),
       ],
+    );
+  }
+
+  Widget _withGrade(Widget child) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.end,
+      mainAxisSize: MainAxisSize.min,
+      children: [_gradeLine(), const SizedBox(height: 6), child],
     );
   }
 
@@ -758,7 +800,7 @@ class _SocialIntegratedQuizScreenState
                     crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
                       Text(
-                        '$correctCount/${_items.length}문항을 맞혔어요.',
+                        '${LessonLetterGrade.fromScore(correct: correctCount, total: _items.length)}등급 · $correctCount/${_items.length}문항을 맞혔어요.',
                         key: const ValueKey('social-assess-score'),
                         style: const TextStyle(
                           color: SocialStudyChrome.ink,
@@ -1073,15 +1115,21 @@ class _QuestionCard extends StatelessWidget {
       child: ListView(
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 12),
         children: [
-          Text(
-            item.stem,
-            style: const TextStyle(
-              color: SocialStudyChrome.ink,
-              fontSize: 16,
-              fontWeight: FontWeight.w700,
-              height: 1.45,
-            ),
-          ),
+          if (!item.question.hasSourceTable)
+            Text(item.stem, style: _questionTextStyle)
+          else ...[
+            if (item.question.group.trim().isNotEmpty) ...[
+              Text(item.question.group.trim(), style: _questionTextStyle),
+              const SizedBox(height: 10),
+            ],
+            if (item.question.source?.trim().isNotEmpty == true) ...[
+              Text(item.question.source!.trim(), style: _questionTextStyle),
+              const SizedBox(height: 10),
+            ],
+            SocialQuestionSourceTable(rows: item.question.sourceTable),
+            const SizedBox(height: 12),
+            Text(item.question.prompt.trim(), style: _questionTextStyle),
+          ],
           const SizedBox(height: 14),
           for (var i = 0; i < item.question.choices.length; i++)
             Padding(
@@ -1096,6 +1144,80 @@ class _QuestionCard extends StatelessWidget {
               ),
             ),
         ],
+      ),
+    );
+  }
+
+  static const _questionTextStyle = TextStyle(
+    color: SocialStudyChrome.ink,
+    fontSize: 16,
+    fontWeight: FontWeight.w700,
+    height: 1.45,
+  );
+}
+
+class SocialQuestionSourceTable extends StatelessWidget {
+  const SocialQuestionSourceTable({super.key, required this.rows});
+
+  final List<List<String>> rows;
+
+  @override
+  Widget build(BuildContext context) {
+    final columnCount = rows.fold<int>(
+      0,
+      (count, row) => max(count, row.length),
+    );
+    if (columnCount == 0) return const SizedBox.shrink();
+    final width = 72.0 + max(0, columnCount - 1) * 88.0;
+    return SingleChildScrollView(
+      key: const ValueKey('social-question-source-table'),
+      scrollDirection: Axis.horizontal,
+      child: SizedBox(
+        width: width,
+        child: Table(
+          border: TableBorder.all(color: SocialStudyChrome.line),
+          defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+          columnWidths: {
+            0: const FixedColumnWidth(72),
+            for (var i = 1; i < columnCount; i++) i: const FixedColumnWidth(88),
+          },
+          children: [
+            for (var rowIndex = 0; rowIndex < rows.length; rowIndex++)
+              TableRow(
+                decoration: BoxDecoration(
+                  color: rowIndex == 0
+                      ? const Color(0xFFE5DDD0)
+                      : SocialStudyChrome.paper,
+                ),
+                children: [
+                  for (
+                    var columnIndex = 0;
+                    columnIndex < columnCount;
+                    columnIndex++
+                  )
+                    Padding(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 9,
+                      ),
+                      child: Text(
+                        columnIndex < rows[rowIndex].length
+                            ? rows[rowIndex][columnIndex]
+                            : '',
+                        textAlign: TextAlign.center,
+                        style: TextStyle(
+                          color: SocialStudyChrome.ink,
+                          fontSize: 13,
+                          fontWeight: rowIndex == 0 || columnIndex == 0
+                              ? FontWeight.w900
+                              : FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+          ],
+        ),
       ),
     );
   }

@@ -1,0 +1,45 @@
+{
+  "id": "M1-15",
+  "printed_label": "15",
+  "goal": "단열 과정의 예",
+  "stem": "자전거 펌프를 빠르게 누르면 펌프 아래쪽이 뜨거워진다. 이 현상과 가장 관계있는 과정은?",
+  "options": [
+    "단열 팽창",
+    "단열 압축",
+    "등온 압축",
+    "등적 가열",
+    "등압 팽창"
+  ],
+  "answer": "②",
+  "solution": "빠르게 압축하면 열이 빠져나갈 시간이 거의 없어 단열 압축에 가깝다. 받은 일만큼 내부 에너지가 늘어 온도가 오른다.",
+  "distractor_reasons": "①현상의 부피 변화와 열 출입을 바르게 판단하지 못하였다. ③현상의 부피 변화와 열 출입을 바르게 판단하지 못하였다. ④현상의 부피 변화와 열 출입을 바르게 판단하지 못하였다. ⑤현상의 부피 변화와 열 출입을 바르게 판단하지 못하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "자전거 펌프를 빠르게 누르면 펌프 아래쪽이 뜨거워진다. 이 현상과 가장 관계있는 과정은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "현상의 부피 변화와 열 출입을 바르게 판단하지 못하였다.",
+    "현상의 부피 변화와 열 출입을 바르게 판단하지 못하였다.",
+    "현상의 부피 변화와 열 출입을 바르게 판단하지 못하였다.",
+    "현상의 부피 변화와 열 출입을 바르게 판단하지 못하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "09"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

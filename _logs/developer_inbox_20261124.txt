@@ -1,0 +1,29 @@
+날짜: 2026-11-24 (Asia/Seoul)
+작업: 교무실 「교장선생님에게 쪽지」를 Firestore에 저장하고, 개발자 계정 앱 안에 받은 쪽지함 추가
+
+현재 구조(작업 전)
+- 화면: 3층 교무실 왼쪽 아래 「교장선생님에게 쪽지」(teachers_office_screen.dart)
+- 전송: 작성 후 mailto: morpheschool@gmail.com 로 메일 앱을 염 (url_launcher)
+- 저장 위치: 앱/서버에 저장하지 않음
+- 개발자 판별: AdminConfig.isAdminEmail / Firestore isAdmin() — 이메일 morpheschool@gmail.com 만
+
+구현
+- 컬렉션 developer_messages
+- 필드: senderUid, senderEmail, nickname, grade, appVersion, createdAt, body, read, (답장 메모) reply, repliedAt
+- 학생 전송은 Firestore 우선. 로그인·규칙·네트워크 문제로 실패하면 기존처럼 메일 앱으로 넘김
+- 받은 쪽지함: 목록, 읽음 표시, 상세, 개발자 메모 저장(학생 화면에는 아직 안 보임)
+- 입구: 교무실(개발자만 「받은 쪽지함」), 설정 「관리자 · 받은 쪽지함」, 생활기록부 관리자 칸 「받은 쪽지함」
+- 라우트: /admin/developer-inbox (관리자 아니면 로비로)
+- 일반 학생에게는 수신함 버튼·화면이 보이지 않음
+- firestore.rules 수정. 배포는 하지 않음
+
+테스트
+- flutter analyze(변경 파일 8개): No issues found
+- flutter test test/developer_message_repository_test.dart test/developer_inbox_screen_test.dart: 6개 통과
+- test/principal_note_page_test.dart: 2개 통과, 「핸드폰은 세로 화면에서…」 1개는 방향 복구 검증 실패. AppPortraitLock 로직은 이번 작업에서 바꾸지 않음
+
+배포(아직 실행하지 않음)
+프로젝트 폴더에서:
+  npx firebase-tools deploy --only firestore:rules
+기본 프로젝트: morphetrainning
+규칙 배포 전에는 앱 저장이 막혀 메일 앱으로 넘어갈 수 있음

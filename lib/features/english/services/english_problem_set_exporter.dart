@@ -6,6 +6,9 @@ import 'dart:math';
 
 import 'package:morpheusmath/features/english/domain/ai_bank_question_resolver.dart';
 import 'package:morpheusmath/features/english/domain/ai_problem_bank_utils.dart';
+import 'package:morpheusmath/features/english/domain/answer_balancer.dart';
+import 'package:morpheusmath/features/english/domain/sentence_db.dart';
+import 'package:morpheusmath/features/english/domain/sentence_db_builders.dart';
 import 'package:morpheusmath/features/english/domain/english_models.dart';
 import 'package:morpheusmath/features/english/domain/grammar_quiz_utils.dart';
 import 'package:morpheusmath/features/english/domain/insertion_quiz_utils.dart';
@@ -59,6 +62,12 @@ enum LayoutMode { singleColumn, twoColumnExam }
 /// );
 /// share_plus...
 class EnglishProblemSetExporter {
+  /// 문제지 맨 끝 저작권 안내 (문법학습소 문서와 같은 문구).
+  static const copyrightBlockText =
+      '이 자료는 모페스쿨(MorpheusMath)에서 작성한 학습 자료입니다.\n'
+      '© 2026 모페스쿨 (MorpheusMath). All rights reserved.\n'
+      '무단 복제·배포·게시·수정을 금지합니다.';
+
   /// AI 뱅크 유형
   static const exportableAiTypeKeys = <String>[
     'title',
@@ -110,6 +119,14 @@ class EnglishProblemSetExporter {
 
     for (final key in exportableAiTypeKeys) {
       if (!bankMap.containsKey(key)) continue;
+      // 예전 단어 단위 작문 카드 뱅크는 내보내지 않는다 (다시 만들면 어구 단위로 나온다).
+      if (SentenceDb.isStaleCardBank(bankMap[key])) continue;
+      // 신버전 뱅크인데 지문이 바뀌어 낡았으면 내보내지 않는다 (구버전 뱅크는 예전 방식대로 읽는다).
+      if (sents.isNotEmpty &&
+          SentenceDb.isVersioned(bankMap[key]) &&
+          !SentenceDb.isCurrent(bankMap[key], sents)) {
+        continue;
+      }
       if (key == 'grammar') {
         if (GrammarQuizUtils.hasBankData(bankMap[key], sents) ||
             AiProblemBankUtils.hasBankData(key, bankMap[key])) {
@@ -162,6 +179,14 @@ class EnglishProblemSetExporter {
           {'question': 'irrelevant', 'index': i},
       ];
     }
+    // 문장 DB로 만든 무관한 문장 문항이 있으면(3문장 이상 짧은 지문 포함) 그것을 쓴다.
+    final irrBank = bankMap['irrelevant_sentence'];
+    if (sents.length >= 3 &&
+        SentenceDb.isCurrent(irrBank, sents) &&
+        AiProblemBankUtils.questionsFromBank(irrBank).isNotEmpty) {
+      out['irrelevant_sentence'] =
+          AiProblemBankUtils.questionsFromBank(irrBank);
+    }
     final arrangementEligible = sents
         .where(WordArrangementQuizUtils.isEligibleSentence)
         .length;
@@ -173,7 +198,18 @@ class EnglishProblemSetExporter {
     }
 
     bankMap.forEach((k, v) {
-      if (k == 'analysis' || out.containsKey(k)) return;
+      if (k == 'analysis' ||
+          k == SentenceDb.bankKey ||
+          k == SentenceDb.typoFixesKey ||
+          out.containsKey(k)) {
+        return;
+      }
+      // 낡은 신버전 뱅크는 여기서도 제외.
+      if (sents.isNotEmpty &&
+          SentenceDb.isVersioned(v) &&
+          !SentenceDb.isCurrent(v, sents)) {
+        return;
+      }
       if (!AiProblemBankUtils.hasBankData(k, v)) return;
       final qs = _questionsForExport(k, v);
       if (qs.isNotEmpty) out[k] = qs;
@@ -303,9 +339,9 @@ class EnglishProblemSetExporter {
       }
     }
     final hasGrammar = grammarQs.isNotEmpty;
-    final sharedSentences = hasGrammar
-        ? _grammarBasedSentences(sentences, grammarQs)
-        : List<String>.from(sentences);
+    // 문법 세트는 문항마다 자체 지문(displayPassage)을 쓴다. 나머지 세트(제목·어휘·순서·삽입·
+    // 무관 문장 등)는 항상 원본 지문을 쓴다. (오류 변형문이 다른 세트 지문에 섞이던 문제 방지)
+    final sharedSentences = List<String>.from(sentences);
 
     // ── SET: 문법 FIRST (문항마다 Set, displayPassage/passageSpans, ①~⑤ OK) ──
     // Do not print pristine original shared passage before grammar (would spoil answers).
@@ -334,7 +370,10 @@ class EnglishProblemSetExporter {
       doc.blank();
 
       for (final k in titleKeys) {
-        final tf = _titleTfItems(bankMap[k] ?? problemSets[k]);
+        final tf = _titleTfItems(
+          bankMap[k] ?? problemSets[k],
+          seed: _stableSeed('$title|$k'),
+        );
         if (tf.isEmpty) continue;
         doc.heading3('A. ${_typeLabel(k)} — 제목이 지문에 적절한가? (O/X)');
         final ans = <String>[];
@@ -354,7 +393,10 @@ class EnglishProblemSetExporter {
       }
 
       for (final k in contentKeys) {
-        final tf = _contentTfItems(bankMap[k] ?? problemSets[k]);
+        final tf = _contentTfItems(
+          bankMap[k] ?? problemSets[k],
+          seed: _stableSeed('$title|$k'),
+        );
         if (tf.isEmpty) continue;
         final label = k == 'content_ko' ? '내용 일치 (한글)' : '내용 일치 (영어)';
         doc.heading3('B. $label — 지문과 일치하는가? (O/X)');
@@ -595,8 +637,17 @@ class EnglishProblemSetExporter {
     }
 
     // ── SET: 무관한 문장 (①~⑤) ──
-    if (keys.contains('irrelevant_sentence') && sharedSentences.length >= 5) {
-      final maps = _buildIrrelevantSentenceQuestions(sharedSentences, maxCount: 3);
+    if (keys.contains('irrelevant_sentence') && sharedSentences.length >= 3) {
+      // 문장 DB 문항이 최신이면 그것을, 아니면(구버전·DB 없음) 예전 로컬 방식(5문장 이상)을 쓴다.
+      final irrBank = bankMap['irrelevant_sentence'];
+      final dbMaps = SentenceDb.isCurrent(irrBank, sharedSentences)
+          ? AiProblemBankUtils.questionsFromBank(irrBank)
+          : const <Map<String, dynamic>>[];
+      final maps = dbMaps.isNotEmpty
+          ? dbMaps
+          : (sharedSentences.length >= 5
+                ? _buildIrrelevantSentenceQuestions(sharedSentences, maxCount: 3)
+                : <Map<String, dynamic>>[]);
       if (maps.isNotEmpty) {
         setNo++;
         doc.heading2('SET $setNo  무관한 문장');
@@ -615,10 +666,11 @@ class EnglishProblemSetExporter {
           }
           doc.blank();
           doc.paragraph('【문제: 글의 흐름과 관계 없는 문장을 고르세요.】', bold: true);
-          doc.paragraph('【번호】 ①  ②  ③  ④  ⑤');
+          final optCount = _optionsOf(q).length.clamp(2, 5);
+          doc.paragraph('【번호】 ${GrammarQuizUtils.markers.take(optCount).join('  ')}');
           doc.blank();
-          final ci = _correctIndex(q, 5);
-          final mark = GrammarQuizUtils.markers[ci.clamp(0, 4)];
+          final ci = _correctIndex(q, optCount);
+          final mark = GrammarQuizUtils.markers[ci.clamp(0, optCount - 1)];
           ans.add('${i + 1}-$mark');
           _appendExplanation(
             explanationLines,
@@ -725,6 +777,8 @@ class EnglishProblemSetExporter {
       }
     }
 
+    doc.copyrightBlock(copyrightBlockText);
+
     final safe =
         fileName ?? '${title.replaceAll(RegExp(r'[\\/:*?"<>|]'), '_')}_문제지.docx';
     return doc.save(fileName: safe, directory: directory);
@@ -769,6 +823,7 @@ class EnglishProblemSetExporter {
   }
 
   /// Apply grammar-trap wording onto original sentences (student-visible grammar base).
+  // ignore: unused_element
   static List<String> _grammarBasedSentences(
     List<String> original,
     List<Map<String, dynamic>> grammarQs,
@@ -890,7 +945,10 @@ class EnglishProblemSetExporter {
   }
 
   /// (text, isTrue, reason/explanation) for O/X
-  static List<(String, bool, String)> _titleTfItems(dynamic bank) {
+  static List<(String, bool, String)> _titleTfItems(dynamic bank, {int seed = 0}) {
+    if (bank is Map && SentenceDb.isVersioned(bank)) {
+      return SentenceDbBuilders.titleTf(Map<String, dynamic>.from(bank), seed: seed);
+    }
     final out = <(String, bool, String)>[];
     if (bank is Map) {
       for (final e in (bank['good'] as List? ?? const [])) {
@@ -916,21 +974,58 @@ class EnglishProblemSetExporter {
         }
       }
     }
-    // shuffle lightly: keep good first then bad is fine for key; mix for student
-    if (out.length > 2) {
-      final mid = out.length ~/ 2;
-      final mixed = <(String, bool, String)>[];
-      var a = 0, b = mid;
-      while (a < mid || b < out.length) {
-        if (a < mid) mixed.add(out[a++]);
-        if (b < out.length) mixed.add(out[b++]);
-      }
-      return mixed;
-    }
-    return out;
+    // 시드 셔플: O/X가 규칙적으로 교대하거나 한쪽이 몰리지 않게 섞는다.
+    return _seededMixTf(out, seed);
   }
 
-  static List<(String, bool, String)> _contentTfItems(dynamic bank) {
+  /// 문자열에서 항상 같은 값이 나오는 시드(같은 지문을 다시 내보내도 문제·정답이 어긋나지 않게).
+  static int _stableSeed(String s) {
+    var h = 17;
+    for (final u in s.codeUnits) {
+      h = (h * 31 + u) & 0x7fffffff;
+    }
+    return h;
+  }
+
+  static int _maxRunTf(List<(String, bool, String)> items) {
+    var best = 0, run = 0;
+    bool? prev;
+    for (final e in items) {
+      run = (prev == e.$2) ? run + 1 : 1;
+      prev = e.$2;
+      if (run > best) best = run;
+    }
+    return best;
+  }
+
+  static bool _isAlternatingTf(List<(String, bool, String)> items) {
+    if (items.length < 6) return false;
+    for (var i = 1; i < items.length; i++) {
+      if (items[i].$2 == items[i - 1].$2) return false;
+    }
+    return true;
+  }
+
+  /// O 비율 40~60%, 규칙 패턴(OXOX 등)·같은 답 연속을 피해 섞는다 (AnswerBalancer).
+  static List<(String, bool, String)> _seededMixTf(
+    List<(String, bool, String)> items,
+    int seed,
+  ) {
+    if (items.length <= 2) return items;
+    final goods = [for (final e in items) if (e.$2) e];
+    final bads = [for (final e in items) if (!e.$2) e];
+    if (goods.isEmpty || bads.isEmpty) return items;
+    final mixed = AnswerBalancer.mixTf<(String, bool, String)>(
+      goods,
+      bads,
+      seed: seed,
+    );
+    return [for (final m in mixed) (m.$1.$1, m.$2, m.$1.$3)];
+  }
+  static List<(String, bool, String)> _contentTfItems(dynamic bank, {int seed = 0}) {
+    if (bank is Map && SentenceDb.isVersioned(bank)) {
+      return SentenceDbBuilders.contentTf(Map<String, dynamic>.from(bank), seed: seed);
+    }
     final out = <(String, bool, String)>[];
     if (bank is Map) {
       final correct =
@@ -960,18 +1055,7 @@ class EnglishProblemSetExporter {
         }
       }
     }
-    if (out.length > 2) {
-      final mid = out.where((e) => e.$2).toList();
-      final falseItems = out.where((e) => !e.$2).toList();
-      final mixed = <(String, bool, String)>[];
-      var i = 0, j = 0;
-      while (i < mid.length || j < falseItems.length) {
-        if (i < mid.length) mixed.add(mid[i++]);
-        if (j < falseItems.length) mixed.add(falseItems[j++]);
-      }
-      return mixed;
-    }
-    return out;
+    return _seededMixTf(out, seed);
   }
 
   static List<Map<String, dynamic>> _grammarQuestions(
@@ -1113,7 +1197,7 @@ class EnglishProblemSetExporter {
   }) {
     if (wqs.isEmpty) return setNo;
     setNo++;
-    doc.heading2('SET $setNo  어휘카드 작문');
+    doc.heading2('SET $setNo  작문 카드');
     doc.paragraph('※ 한국어 해석만 보고 영어 구/절을 쓰세요. (영어 정답·카드는 정답란)');
     doc.blank();
     final ans = <String>[];
@@ -1191,6 +1275,15 @@ class EnglishProblemSetExporter {
     return out;
   }
 
+  /// [pool]의 값을 한 바퀴씩 섞어 번갈아 소진한다(정답 위치가 한쪽에 몰리지 않게).
+  static List<int> _balancedPositions(int count, List<int> pool, Random rnd) {
+    final out = <int>[];
+    while (out.length < count) {
+      out.addAll(List<int>.from(pool)..shuffle(rnd));
+    }
+    return out.take(count).toList();
+  }
+
   /// 연속 5문장 중 1문을 창 밖 문장으로 바꿔 「무관한 문장」 ①~⑤ 출제.
   static List<Map<String, dynamic>> _buildIrrelevantSentenceQuestions(
     List<String> sentences, {
@@ -1200,11 +1293,13 @@ class EnglishProblemSetExporter {
     final rnd = Random();
     final out = <Map<String, dynamic>>[];
     final maxStart = sentences.length - 5;
+    // 정답 위치(②~⑤)를 한 바퀴씩 섞어 소진: 문항 수가 적어도 한쪽으로 몰리지 않게 한다.
+    final trapOrder = _balancedPositions(maxCount, const [1, 2, 3, 4], rnd);
 
     for (var i = 0; i < maxCount && i <= maxStart; i++) {
       final start = (i * 2) % (maxStart + 1);
       final window = sentences.sublist(start, start + 5);
-      final trapPos = 1 + (i % 4);
+      final trapPos = trapOrder[i];
       // 창 밖 문장 후보
       final outside = <String>[
         for (var j = 0; j < sentences.length; j++)
@@ -1223,7 +1318,7 @@ class EnglishProblemSetExporter {
         'options': List<String>.from(GrammarQuizUtils.markers),
         'correctIndex': trapPos,
         'explanation':
-            '밑줄 ${GrammarQuizUtils.markers[trapPos]} 문장은 주변 문맥과 주제가 어긋납니다.',
+            '${GrammarQuizUtils.markers[trapPos]} 문장은 앞뒤 문맥의 흐름과 어긋납니다.',
       });
     }
     return out;
@@ -1489,11 +1584,11 @@ class EnglishProblemSetExporter {
   static String _typeLabel(String key) {
     switch (key) {
       case 'title':
-        return '제목 찾기';
+        return '주제 찾기';
       case 'title_ko':
-        return '제목 찾기 (한글)';
+        return '주제 찾기 (한글)';
       case 'title_en':
-        return '제목 찾기 (영어)';
+        return '주제 찾기 (영어)';
       case 'grammar':
         return '문법 오류 찾기';
       case 'content_ko':
@@ -1501,9 +1596,9 @@ class EnglishProblemSetExporter {
       case 'content_en':
         return '내용 일치 (영어)';
       case 'vocab_transform':
-        return '어휘 변형';
+        return '어휘 변형 찾기';
       case 'writing_card':
-        return '어휘카드 작문';
+        return '작문 카드';
       case 'vocab':
         return '어휘력 강화';
       case 'reorder':
@@ -1552,6 +1647,10 @@ class EnglishProblemSetExporter {
     <w:r><w:fldSimple w:instr=" PAGE "/></w:r>
     <w:r><w:t> / </w:t></w:r>
     <w:r><w:fldSimple w:instr=" NUMPAGES "/></w:r>
+  </w:p>
+  <w:p>
+    <w:pPr><w:jc w:val="center"/></w:pPr>
+    <w:r><w:rPr><w:sz w:val="16"/></w:rPr><w:t>© 2026 모페스쿨 (MorpheusMath). 무단 복제·배포 금지</w:t></w:r>
   </w:p>
 </w:ftr>''';
   }

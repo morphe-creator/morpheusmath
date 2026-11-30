@@ -1,16 +1,21 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
-import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
+import 'package:morpheusmath/core/services/google_sign_in_flow.dart';
 import 'package:morpheusmath/core/widgets/cosmic_dialog_shell.dart';
 
 /// 지문분석 AI를 시작하기 전에 Firebase 로그인 여부를 확인한다.
 ///
-/// 로그인되어 있으면 true. 아니면 안내창만 띄우고 false를 돌려 주며,
-/// 분석을 자동으로 이어 가지 않는다. [로그인하기]는 기존 매점 로그인 흐름으로 보낸다.
+/// 로그인되어 있으면 true. 아니면 안내창을 띄운다.
+/// [로그인하기]는 매점이 아니라 구글 로그인을 바로 실행하고,
+/// 성공하면 true를 돌려 주어 분석을 이어 갈 수 있게 한다.
+///
+/// 테스트에서는 [onLogin]으로 로그인 결과를 주입한다.
 Future<bool> ensurePassageAnalysisSignedIn(
   BuildContext context, {
   bool? isLoggedIn,
+  WidgetRef? ref,
+  Future<bool> Function()? onLogin,
 }) async {
   final signedIn = isLoggedIn ?? isServerAiAvailable();
   if (signedIn) return true;
@@ -47,7 +52,14 @@ Future<bool> ensurePassageAnalysisSignedIn(
   );
 
   if (goLogin == true && context.mounted) {
-    GoRouter.of(context).push(AppRoutes.shop);
+    var ok = false;
+    if (onLogin != null) {
+      ok = await onLogin();
+    } else if (ref != null) {
+      final result = await startAppGoogleSignIn(ref: ref, context: context);
+      ok = result.success;
+    }
+    return ok && context.mounted;
   }
   return false;
 }

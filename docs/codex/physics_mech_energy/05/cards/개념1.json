@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "지면에서 높이가 행성의 반지름만큼 커져도 위치 에너지 변화는 언제나 $mgh$로 구할 수 있다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "$mgh$는 높이 변화가 행성 반지름보다 훨씬 작아 $g$를 일정하다고 볼 수 있을 때만 쓴다. 거리가 행성 크기만큼 달라지면 만유인력의 위치 에너지 $E_{p}=-G\\dfrac{Mm}{r}$을 써야 한다.",
+  "distractor_reasons": "어디서나 $g$가 일정하다고 보았다. $g$는 거리에 따라 달라진다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 높이가 행성의 반지름만큼 커져도 위치 에너지 변화는 언제나 $mgh$로 구할 수 있다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

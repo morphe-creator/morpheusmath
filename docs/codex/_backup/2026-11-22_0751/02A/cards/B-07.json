@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 떨어질 때까지의 시간은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$1\\,\\mathrm{s}$",
+    "$4\\,\\mathrm{s}$",
+    "$2\\sqrt{3}\\,\\mathrm{s}$",
+    "$2\\,\\mathrm{s}$",
+    "$\\sqrt{5}\\,\\mathrm{s}$"
+  ],
+  "answer": "④",
+  "solution": "$t=\\dfrac{2v_{0y}}{g}=\\dfrac{20}{10}=2\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①최고점까지 시간만 구했다. ②$v_{0y}=20\\,\\mathrm{m\\,s^{-1}}$로 계산했다. ③$60^{\\circ}$의 체공 시간을 구했다. ⑤높이를 시간 공식에 잘못 넣었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던져 같은 높이의 지면에 떨어질 때까지의 시간은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점까지 시간만 구했다.",
+    "$v_{0y}=20\\,\\mathrm{m\\,s^{-1}}$로 계산했다.",
+    "$60^{\\circ}$의 체공 시간을 구했다.",
+    "높이를 시간 공식에 잘못 넣었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

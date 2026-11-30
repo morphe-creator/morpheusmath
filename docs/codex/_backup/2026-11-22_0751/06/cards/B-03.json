@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "질량 $m=50\\,\\mathrm{kg}$인 물체에, 연직 위로 가속하고 있는 엘리베이터 안에서 작용한다고 두는 관성력의 크기는? (가속도의 크기 $a=2\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$500\\,\\mathrm{N}$",
+    "$100\\,\\mathrm{N}$",
+    "$600\\,\\mathrm{N}$",
+    "$400\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "관성력의 크기는 $F_{\\text{관성}}=ma=50\\times 2=100\\,\\mathrm{N}$이다. 방향은 가속의 반대인 연직 아래이다.",
+  "distractor_reasons": "①그것은 무게 $mg$이다. ③그것은 이때의 수직항력 $N=m(g+a)$이다. ④그것은 아래로 가속할 때의 $N$이다. ⑤가속 중이므로 관성력의 크기는 $ma=100\\,\\mathrm{N}$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=50\\,\\mathrm{kg}$인 물체에, 연직 위로 가속하고 있는 엘리베이터 안에서 작용한다고 두는 관성력의 크기는? (가속도의 크기 $a=2\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그것은 무게 $mg$이다.",
+    "그것은 이때의 수직항력 $N=m(g+a)$이다.",
+    "그것은 아래로 가속할 때의 $N$이다.",
+    "가속 중이므로 관성력의 크기는 $ma=100\\,\\mathrm{N}$이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -125,13 +125,125 @@ void main() {
           KoreanHangulWrongScreen(ageId: 'preschool', note: note),
         );
         expect(find.byKey(const Key('hangul-wrong-empty')), findsOneWidget);
-        expect(find.text('이 나이에서 틀린 문제만 여기에 모여요.'), findsOneWidget);
+        expect(find.text('틀린 문제가 여기에 모여요.'), findsOneWidget);
         expect(find.textContaining('맞춤법'), findsNothing);
         expect(find.text('주격조사'), findsNothing);
         expect(tester.takeException(), isNull);
       },
     );
   }
+
+  testWidgets('옛 개념학습 틀린문제는 저장은 남고 목록·다시 풀기에는 나오지 않는다', (
+    tester,
+  ) async {
+    final note = await _note();
+    const conceptItem = KoreanHangulWrongItem(
+      ageId: 'grade2',
+      source: KoreanHangulWrongSource.concept,
+      questionId: 'OLD-CONCEPT-1',
+      prompt: '옛 개념학습 문제예요.',
+      choices: ['가', '나'],
+      correctIndex: 0,
+      explanation: '가가 맞아요.',
+    );
+    await note.recordWrong(conceptItem);
+    await note.recordWrong(speechItem);
+    await _show(
+      tester,
+      const Size(1280, 800),
+      KoreanHangulWrongScreen(note: note, playSounds: false),
+    );
+    expect(find.text(speechItem.prompt), findsOneWidget);
+    expect(find.text(conceptItem.prompt), findsNothing);
+    expect(
+      note.loadAll().where(
+        (item) => item.source == KoreanHangulWrongSource.concept,
+      ),
+      hasLength(1),
+    );
+    expect(tester.takeException(), isNull);
+  });
+
+  test('틀린문제 출처 이름은 지금 활동 이름을 쓰고 저장 값은 그대로다', () {
+    expect(
+      KoreanHangulWrongSource.label(KoreanHangulWrongSource.pronounce),
+      '소리 듣기',
+    );
+    expect(KoreanHangulWrongSource.pronounce, 'pronounce');
+    expect(
+      KoreanHangulWrongSource.label(KoreanHangulWrongSource.dictation),
+      '받아쓰기',
+    );
+    expect(
+      KoreanHangulWrongSource.label(KoreanHangulWrongSource.word),
+      '낱말찾기',
+    );
+    expect(
+      KoreanHangulWrongSource.label(KoreanHangulWrongSource.speech),
+      '상황에 맞는 말',
+    );
+    for (final source in [
+      KoreanHangulWrongSource.concept,
+      KoreanHangulWrongSource.dictation,
+      KoreanHangulWrongSource.word,
+      KoreanHangulWrongSource.pronounce,
+      KoreanHangulWrongSource.speech,
+    ]) {
+      expect(KoreanHangulWrongSource.label(source), isNot('발음 연습'));
+    }
+  });
+
+  testWidgets('소리 듣기에서 틀린 문제는 출처가 「소리 듣기」로 보인다', (tester) async {
+    final note = await _note();
+    await note.recordWrong(
+      const KoreanHangulWrongItem(
+        ageId: 'preschool',
+        source: KoreanHangulWrongSource.pronounce,
+        questionId: 'LISTEN-LABEL-1',
+        prompt: '소리를 듣고 같은 글자를 골라 봐.',
+        choices: ['가', '나', '다', '마'],
+        correctIndex: 0,
+        explanation: '들려준 소리는 가야.',
+        audioText: '가',
+      ),
+    );
+    await _show(
+      tester,
+      phone,
+      KoreanHangulWrongScreen(ageId: 'preschool', note: note, playSounds: false),
+    );
+    expect(find.textContaining('소리 듣기'), findsOneWidget);
+    expect(find.textContaining('발음 연습'), findsNothing);
+    expect(
+      note.forAge('preschool').single.source,
+      KoreanHangulWrongSource.pronounce,
+    );
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('개념학습 틀린문제만 있으면 빈 안내를 보여 준다', (tester) async {
+    final note = await _note();
+    await note.recordWrong(
+      const KoreanHangulWrongItem(
+        ageId: 'grade1',
+        source: KoreanHangulWrongSource.concept,
+        questionId: 'OLD-CONCEPT-2',
+        prompt: '옛 개념학습 문제 둘째예요.',
+        choices: ['가', '나'],
+        correctIndex: 1,
+        explanation: '나가 맞아요.',
+      ),
+    );
+    await _show(
+      tester,
+      phone,
+      KoreanHangulWrongScreen(ageId: 'grade1', note: note),
+    );
+    expect(find.byKey(const Key('hangul-wrong-empty')), findsOneWidget);
+    expect(find.text('옛 개념학습 문제 둘째예요.'), findsNothing);
+    expect(note.forAge('grade1'), hasLength(1));
+    expect(tester.takeException(), isNull);
+  });
 
   testWidgets('다른 나이의 틀린문제는 비어 있다', (tester) async {
     final note = await _note();
@@ -149,6 +261,18 @@ void main() {
   testWidgets('틀린문제 문은 빈 안내를 연다', (tester) async {
     await _note();
     await _show(tester, landscape, const KoreanHangulLearningScreen());
+    // 한글 길은 위에서 아래로 스크롤되고, 틀린문제는 맨 아래 「도구」에 있다.
+    await tester.scrollUntilVisible(
+      find.byKey(const Key('hangul-door-wrong')),
+      80,
+      scrollable: find
+          .descendant(
+            of: find.byKey(const Key('hangul-path-board')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
+    await tester.pump();
     await tester.tap(find.byKey(const Key('hangul-door-wrong')));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
@@ -357,7 +481,7 @@ void main() {
     expect(note.loadAll(), isEmpty);
   });
 
-  testWidgets('발음 연습에서 틀린 소리만 그 나이에 저장한다', (tester) async {
+  testWidgets('소리 듣기(발음)에서 틀린 소리만 그 나이에 저장한다', (tester) async {
     final note = await _note();
     const question = KoreanHangulPracticeQuestion(
       id: 'LISTEN-001',
@@ -398,7 +522,7 @@ void main() {
     expect(note.forAge('grade2'), isEmpty);
   });
 
-  test('발음 연습에서 틀린 소리는 그 나이 키로만 저장한다', () async {
+  test('소리 듣기(발음)에서 틀린 소리는 그 나이 키로만 저장한다', () async {
     final note = await _note();
     await KoreanHangulWrongNote.remember(
       ageId: 'preschool',

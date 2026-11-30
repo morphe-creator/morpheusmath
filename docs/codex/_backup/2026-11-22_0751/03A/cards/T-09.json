@@ -1,0 +1,52 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "같은 원 위에서 속력만 $2$배가 되면 구심 가속도의 크기는 어떻게 되는가?",
+  "options": [
+    "$2$배가 된다",
+    "그대로이다",
+    "$4$배가 된다",
+    "$\\dfrac{1}{2}$배가 된다",
+    "$\\dfrac{1}{4}$배가 된다"
+  ],
+  "answer": "③",
+  "solution": "$a_{c}=\\dfrac{v^{2}}{r}$이므로 속력이 $2$배가 되면 가속도는 $4$배가 된다.",
+  "distractor_reasons": "①$a\\propto v$라고 보았다. $a_{c}=\\dfrac{v^{2}}{r}$이다. ②반지름이 같으면 가속도도 같다고 보았다. ④관계를 반대로 보았다. ⑤$a\\propto 1/v^{2}$로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 원 위에서 속력만 $2$배가 되면 구심 가속도의 크기는 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$a\\propto v$라고 보았다. $a_{c}=\\dfrac{v^{2}}{r}$이다.",
+    "반지름이 같으면 가속도도 같다고 보았다.",
+    "관계를 반대로 보았다.",
+    "$a\\propto 1/v^{2}$로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "factor": 2
+    },
+    "params": {
+      "factor": [
+        2
+      ]
+    },
+    "answer_rule": "a scales as v^2"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

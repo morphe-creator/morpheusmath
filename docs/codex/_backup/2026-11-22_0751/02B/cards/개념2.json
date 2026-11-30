@@ -1,0 +1,20 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "비스듬히 던진 물체가 최고점에 있을 때 운동 에너지는 $0$이다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "최고점에서는 연직 속도만 $0$이다. 수평 속도는 남아 있으므로 속력이 $0$이 아니고, 운동 에너지 $\\dfrac{1}{2}mv^{2}$도 $0$이 아니다.",
+  "distractor_reasons": "최고점을 완전히 멈춘 곳으로 보지 않는다. 연직 위로만 던진 경우는 예외이다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "비스듬히 던진 물체가 최고점에 있을 때 운동 에너지는 $0$이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

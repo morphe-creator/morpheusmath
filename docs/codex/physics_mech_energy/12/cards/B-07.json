@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "진폭 $0.1\\,\\mathrm{m}$, 각진동수 $10\\,\\mathrm{rad/s}$로 단진동하는 물체의 최대 가속도의 크기는?",
+  "options": [
+    "$10\\,\\mathrm{m/s^{2}}$",
+    "$1\\,\\mathrm{m/s^{2}}$",
+    "$100\\,\\mathrm{m/s^{2}}$",
+    "$0.1\\,\\mathrm{m/s^{2}}$",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "최대 가속도는 양 끝에서 $A\\omega^{2}=0.1\\times 10^{2}=10\\,\\mathrm{m/s^{2}}$이다(구심 가속도 $r\\omega^{2}$와 같은 꼴).",
+  "distractor_reasons": "②최대 속력을 구하였다. ③진폭을 곱하지 않았다. ④각진동수를 곱하지 않았다. ⑤평형 위치의 가속도이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진폭 $0.1\\,\\mathrm{m}$, 각진동수 $10\\,\\mathrm{rad/s}$로 단진동하는 물체의 최대 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최대 속력을 구하였다.",
+    "진폭을 곱하지 않았다.",
+    "각진동수를 곱하지 않았다.",
+    "평형 위치의 가속도이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

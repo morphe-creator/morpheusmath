@@ -3,6 +3,7 @@ import 'package:morpheusmath/features/english_grammar/data/grammar_score_reposit
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/math_training/data/training_score_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_teacher_summary.dart';
 import 'package:morpheusmath/features/social/domain/social_models.dart';
 import 'package:morpheusmath/features/word_training/data/word_score_repository.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -44,6 +45,24 @@ void main() {
         CloudSyncService.isProgressSummaryEmpty(
           const ProgressSummary(
             koreanVocab: SubjectProgress(levelsCompleted: 1),
+          ),
+        ),
+        isFalse,
+      );
+      // 입학시험만 있어도 비어 있지 않다.
+      expect(
+        CloudSyncService.isProgressSummaryEmpty(
+          const ProgressSummary(
+            entranceExam: EntranceExamTeacherSummary(
+              subjects: [
+                EntranceExamTeacherSubject(
+                  subjectId: 'math',
+                  labelKo: '수학',
+                  completed: true,
+                  score: 80,
+                ),
+              ],
+            ),
           ),
         ),
         isFalse,

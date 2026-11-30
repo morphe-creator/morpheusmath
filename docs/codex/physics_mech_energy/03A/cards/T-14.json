@@ -1,0 +1,52 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "같은 질량, 같은 반지름에서 속력만 $2$배가 되면 알짜힘의 크기는?",
+  "options": [
+    "$4$배가 된다",
+    "$2$배가 된다",
+    "그대로이다",
+    "$\\dfrac{1}{2}$배가 된다",
+    "$\\dfrac{1}{4}$배가 된다"
+  ],
+  "answer": "①",
+  "solution": "$F=m\\dfrac{v^{2}}{r}$이므로 속력이 $2$배이면 알짜힘은 $4$배이다. 가속도가 $4$배가 되는 것과 같다.",
+  "distractor_reasons": "②$F\\propto v$라고 보았다. ③반지름과 질량이 같으면 힘도 같다고 보았다. ④관계를 반대로 보았다. ⑤$F\\propto 1/v^{2}$로 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 질량, 같은 반지름에서 속력만 $2$배가 되면 알짜힘의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$F\\propto v$라고 보았다.",
+    "반지름과 질량이 같으면 힘도 같다고 보았다.",
+    "관계를 반대로 보았다.",
+    "$F\\propto 1/v^{2}$로 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "factor": 2
+    },
+    "params": {
+      "factor": [
+        2
+      ]
+    },
+    "answer_rule": "F scales as v^2"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

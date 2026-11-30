@@ -1,0 +1,50 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "파동이 성질이 다른 두 매질의 경계에 도달하였다. 이에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 일부는 반사되고 일부는 투과한다.\nㄴ. 투과한 파동의 진동수는 입사파와 같다.\nㄷ. 투과한 파동의 파장은 입사파와 언제나 같다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "②",
+  "solution": "경계에서는 반사와 투과가 함께 일어난다. 진동수는 그대로이고, 속력이 달라지므로 파장도 달라진다.",
+  "distractor_reasons": "①ㄴ도 옳다. ③속력이 바뀌면 파장도 바뀐다. ④ㄷ은 옳지 않다. ⑤ㄷ은 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "파동이 성질이 다른 두 매질의 경계에 도달하였다. 이에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 일부는 반사되고 일부는 투과한다.\nㄴ. 투과한 파동의 진동수는 입사파와 같다.\nㄷ. 투과한 파동의 파장은 입사파와 언제나 같다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다.",
+    "속력이 바뀌면 파장도 바뀐다.",
+    "ㄷ은 옳지 않다.",
+    "ㄷ은 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "boundary"
+    },
+    "params": {
+      "case": "boundary"
+    },
+    "answer_rule": "ㄱ,ㄴ"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

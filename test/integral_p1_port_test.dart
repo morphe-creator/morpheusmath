@@ -10,7 +10,6 @@ import 'package:morpheusmath/features/math_training/data/integral_theory_p1.dart
 import 'package:morpheusmath/features/math_training/data/math_problem_generator.dart';
 import 'package:morpheusmath/features/math_training/domain/derivative_math.dart';
 import 'package:morpheusmath/features/math_training/domain/integral_practice.dart';
-import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/domain/theory_chat_page.dart';
 import 'package:morpheusmath/features/math_training/domain/theory_mc_page.dart';
 

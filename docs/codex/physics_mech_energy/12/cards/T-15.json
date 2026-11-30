@@ -1,0 +1,76 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "그림은 마찰이 없는 수평면에서 단진동하는 물체의 변위 $x$를 시간 $t$에 따라 나타낸 것이다. $t=0$일 때 $x=0$이고, 주기는 $0.4\\,\\mathrm{s}$, 진폭은 $0.1\\,\\mathrm{m}$이다. 0~0.4초 동안 물체의 운동 에너지 $E_{k}$를 시간에 따라 나타낸 그래프로 옳은 것은?",
+  "options": [
+    "$t=0$, $0.2\\,\\mathrm{s}$, $0.4\\,\\mathrm{s}$에서 $0$이고 $t=0.1\\,\\mathrm{s}$, $0.3\\,\\mathrm{s}$에서 가장 큰 그래프",
+    "$t=0$에서 가장 크고 $t=0.2\\,\\mathrm{s}$에서 $0$이 되는, 주기 $0.4\\,\\mathrm{s}$인 그래프",
+    "$t=0$, $0.2\\,\\mathrm{s}$, $0.4\\,\\mathrm{s}$에서 가장 크고 $t=0.1\\,\\mathrm{s}$, $0.3\\,\\mathrm{s}$에서 $0$인 그래프",
+    "변위처럼 양(+)과 음(−)을 오가는 그래프",
+    "시간에 관계없이 일정한 그래프"
+  ],
+  "answer": "③",
+  "solution": "$x=0$인 평형 위치를 지날 때($t=0$, $0.2\\,\\mathrm{s}$, $0.4\\,\\mathrm{s}$) 속력이 가장 커 운동 에너지가 최대이고, 양 끝($t=0.1\\,\\mathrm{s}$, $0.3\\,\\mathrm{s}$)에서는 속력이 $0$이라 운동 에너지가 $0$이다. 운동 에너지는 음(−)이 될 수 없고, 한 주기 동안 두 번 최대가 된다.",
+  "distractor_reasons": "①탄성 퍼텐셜 에너지의 그래프이다. 평형 위치($x=0$)에서 속력이 가장 크다. ②평형 위치를 한 주기에 두 번 지나므로 운동 에너지는 한 주기 동안 두 번 최대가 된다. ④운동 에너지는 $\\dfrac{1}{2}mv^{2}$이므로 음(−)이 될 수 없다. ⑤일정한 것은 운동 에너지와 탄성 퍼텐셜 에너지의 합인 역학적 에너지이다.",
+  "kind": "선택",
+  "resource_id": "P-T15",
+  "function_domain": "",
+  "given_conditions": "그림은 마찰이 없는 수평면에서 단진동하는 물체의 변위 $x$를 시간 $t$에 따라 나타낸 것이다. $t=0$일 때 $x=0$이고, 주기는 $0.4\\,\\mathrm{s}$, 진폭은 $0.1\\,\\mathrm{m}$이다. 0~0.4초 동안 물체의 운동 에너지 $E_{k}$를 시간에 따라 나타낸 그래프로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "탄성 퍼텐셜 에너지의 그래프이다. 평형 위치($x=0$)에서 속력이 가장 크다.",
+    "평형 위치를 한 주기에 두 번 지나므로 운동 에너지는 한 주기 동안 두 번 최대가 된다.",
+    "운동 에너지는 $\\dfrac{1}{2}mv^{2}$이므로 음(−)이 될 수 없다.",
+    "일정한 것은 운동 에너지와 탄성 퍼텐셜 에너지의 합인 역학적 에너지이다."
+  ],
+  "_fresh": true,
+  "choice_figs": [
+    "P-T15-2",
+    "P-T15-3",
+    "P-T15-1",
+    "P-T15-4",
+    "P-T15-5"
+  ],
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "T": 0.4
+    },
+    "params": {
+      "T": 0.4
+    },
+    "answer_rule": "Ek 최대는 x=0, 주기 T/2"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T15.png",
+      "alt_text": "x-t 그래프",
+      "caption": "단진동하는 물체의 변위-시간 그래프: t=0에서 x=0, 주기 0.4 s, 진폭 0.1 m.",
+      "sha256": "c94f03a4dee79f285a313b079690a45d5194b3e0db7b150e57a7a7eea611fa4a",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15.png",
+      "description": "단진동하는 물체의 변위-시간 그래프: t=0에서 x=0, 주기 0.4 s, 진폭 0.1 m.",
+      "given_conditions": "x-t 그래프",
+      "construction_only": {},
+      "sha256": "c94f03a4dee79f285a313b079690a45d5194b3e0db7b150e57a7a7eea611fa4a",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

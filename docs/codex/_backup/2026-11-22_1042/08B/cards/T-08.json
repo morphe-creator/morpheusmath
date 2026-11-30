@@ -1,0 +1,50 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "압력솥은 뚜껑을 닫고 가열한다. 압력솥에서 음식이 빨리 익는 까닭으로 옳은 것은?",
+  "options": [
+    "솥 안의 압력이 낮아져 물의 끓는점이 낮아지기 때문이다",
+    "솥 안의 기체 분자 수가 줄어들기 때문이다",
+    "솥의 비열이 작기 때문이다",
+    "솥 안의 기체 압력이 높아져 물의 끓는점이 높아지기 때문이다",
+    "솥 안에서 물이 끓지 않아 기화열이 필요 없기 때문이다"
+  ],
+  "answer": "④",
+  "solution": "부피가 일정한 솥 안에서 온도가 높아지고 수증기가 늘어나면 압력이 높아진다. 압력이 높으면 물의 끓는점이 높아져, 100 °C보다 높은 온도에서 음식을 익힐 수 있다.",
+  "distractor_reasons": "①뚜껑을 닫고 가열하면 압력이 높아진다. ②닫힌 솥 안의 수증기는 늘어난다. ③핵심은 압력과 끓는점이다. ⑤압력솥 안에서도 물은 높아진 끓는점에서 끓는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력솥은 뚜껑을 닫고 가열한다. 압력솥에서 음식이 빨리 익는 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "뚜껑을 닫고 가열하면 압력이 높아진다.",
+    "닫힌 솥 안의 수증기는 늘어난다.",
+    "핵심은 압력과 끓는점이다.",
+    "압력솥 안에서도 물은 높아진 끓는점에서 끓는다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "cooker"
+    },
+    "params": {
+      "case": "cooker"
+    },
+    "answer_rule": "higher P → higher bp"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

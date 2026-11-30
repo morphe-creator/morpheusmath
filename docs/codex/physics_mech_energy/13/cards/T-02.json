@@ -1,0 +1,54 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "파장이 $2\\,\\mathrm{m}$인 파동의 마루가 $0.1\\,\\mathrm{s}$ 동안 $0.5\\,\\mathrm{m}$ 이동하였다. 이 파동의 진동수는?",
+  "options": [
+    "$5\\,\\mathrm{Hz}$",
+    "$10\\,\\mathrm{Hz}$",
+    "$0.4\\,\\mathrm{Hz}$",
+    "$2.5\\,\\mathrm{Hz}$",
+    "$1.25\\,\\mathrm{Hz}$"
+  ],
+  "answer": "④",
+  "solution": "$v=\\dfrac{0.5}{0.1}=5\\,\\mathrm{m/s}$이고 $f=\\dfrac{v}{\\lambda}=\\dfrac{5}{2}=2.5\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①진행 속력을 진동수로 보았다. ②파장을 곱하였다. ③비를 거꾸로 하였다. ⑤반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "파장이 $2\\,\\mathrm{m}$인 파동의 마루가 $0.1\\,\\mathrm{s}$ 동안 $0.5\\,\\mathrm{m}$ 이동하였다. 이 파동의 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진행 속력을 진동수로 보았다.",
+    "파장을 곱하였다.",
+    "비를 거꾸로 하였다.",
+    "반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "d": 0.5,
+      "t": 0.1,
+      "lam": 2
+    },
+    "params": {
+      "d": 0.5,
+      "t": 0.1,
+      "lam": 2
+    },
+    "answer_rule": "f=(d/t)/lambda"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

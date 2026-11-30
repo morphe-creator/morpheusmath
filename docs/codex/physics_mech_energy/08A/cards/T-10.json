@@ -1,0 +1,50 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "해안 지역은 같은 위도의 내륙 지역보다 하루 동안의 기온 변화(일교차)가 작다. 그 까닭으로 옳은 것은?",
+  "options": [
+    "물의 비열이 작아서 바다의 온도가 빠르게 변하기 때문이다",
+    "바다는 햇빛의 에너지를 흡수하지 않기 때문이다",
+    "물의 비열이 커서 같은 열을 주고받아도 바다의 온도가 적게 변하기 때문이다",
+    "해안에는 대류가 일어나지 않기 때문이다",
+    "바다의 잠열이 0이기 때문이다"
+  ],
+  "answer": "③",
+  "solution": "물의 비열은 모래·흙보다 커서 같은 양의 열을 흡수하거나 방출해도 온도가 적게 변한다. 그래서 바다와 가까운 해안 지역의 기온 변화가 작다.",
+  "distractor_reasons": "①물의 비열은 크다. ②바다도 햇빛의 에너지를 흡수한다. ④해안에서도 대류(해풍·육풍)가 일어난다. ⑤일교차 차이의 주된 까닭은 물의 큰 비열이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "해안 지역은 같은 위도의 내륙 지역보다 하루 동안의 기온 변화(일교차)가 작다. 그 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "물의 비열은 크다.",
+    "바다도 햇빛의 에너지를 흡수한다.",
+    "해안에서도 대류(해풍·육풍)가 일어난다.",
+    "일교차 차이의 주된 까닭은 물의 큰 비열이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "coast"
+    },
+    "params": {
+      "case": "coast"
+    },
+    "answer_rule": "large c of water"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

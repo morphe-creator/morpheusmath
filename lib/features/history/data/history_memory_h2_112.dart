@@ -89,7 +89,7 @@ class HistoryMemoryH2112 {
       SciencePredictItem(
         id: 'HST2-112-02-M-3',
         question: '훔친 물건의 12배를 물리는 법은?',
-        choices: ['고조선 8조법', '책화', '소도', '부여의 1책 12법'],
+        choices: ['고조선의 8조법', '동예의 책화', '삼한의 소도', '부여의 1책 12법'],
         correctIndex: 3,
         whyPoints:
             '12배 = 부여 1책 12법.\n'

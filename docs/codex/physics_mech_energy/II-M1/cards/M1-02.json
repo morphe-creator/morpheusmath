@@ -1,0 +1,45 @@
+{
+  "id": "M1-02",
+  "printed_label": "2",
+  "goal": "열 전달 방법 구별",
+  "stem": "태양의 에너지가 거의 진공인 우주 공간을 지나 지구에 도달하는 열 전달 방법은?",
+  "options": [
+    "전도",
+    "복사",
+    "대류",
+    "전도와 대류",
+    "증발"
+  ],
+  "answer": "②",
+  "solution": "복사는 전자기파로 에너지가 전달되므로 물질이 없어도 일어난다.",
+  "distractor_reasons": "①전도는 물질이 필요하다. ③대류는 유체가 필요하다. ④이 현상의 주된 열 전달 방법이 아니다. ⑤이 현상의 주된 열 전달 방법이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "태양의 에너지가 거의 진공인 우주 공간을 지나 지구에 도달하는 열 전달 방법은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "전도는 물질이 필요하다.",
+    "대류는 유체가 필요하다.",
+    "이 현상의 주된 열 전달 방법이 아니다.",
+    "이 현상의 주된 열 전달 방법이 아니다."
+  ],
+  "_fresh": true,
+  "units": [
+    "07"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "열역학 제1법칙 $Q=\\Delta U+W$에서, 기체가 외부의 힘에 의해 압축될 때 $W$의 부호는?",
+  "options": [
+    "음(−)이다",
+    "양(+)이다",
+    "언제나 0이다",
+    "열의 부호와 언제나 같다",
+    "내부 에너지의 부호와 언제나 같다"
+  ],
+  "answer": "①",
+  "solution": "$W$는 기체가 외부에 한 일이다. 압축될 때는 외부가 기체에 일을 하므로 기체가 한 일은 음(−)이다.",
+  "distractor_reasons": "②양(+)은 기체가 팽창하며 외부에 일을 할 때이다. ③부피가 변하면 일이 있다. ④$W$의 부호는 부피 변화로 정해진다. ⑤$W$의 부호는 부피 변화로 정해진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "열역학 제1법칙 $Q=\\Delta U+W$에서, 기체가 외부의 힘에 의해 압축될 때 $W$의 부호는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "양(+)은 기체가 팽창하며 외부에 일을 할 때이다.",
+    "부피가 변하면 일이 있다.",
+    "$W$의 부호는 부피 변화로 정해진다.",
+    "$W$의 부호는 부피 변화로 정해진다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

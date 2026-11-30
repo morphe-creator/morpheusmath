@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "공연장의 벽과 천장을 설계할 때 음파의 간섭을 고려하는 까닭으로 가장 적절한 것은?",
+  "options": [
+    "반사된 소리가 겹쳐 특정 자리에서 소리가 지나치게 작거나 커지는 것을 막기 위해",
+    "소리의 속력을 빠르게 하기 위해",
+    "소리의 진동수를 높이기 위해",
+    "소리를 빛으로 바꾸기 위해",
+    "모든 반사를 없애 소리를 들리지 않게 하기 위해"
+  ],
+  "answer": "①",
+  "solution": "벽과 천장에서 반사된 소리가 서로 간섭하므로, 자리마다 고르게 들리도록 반사면의 모양과 흡음재를 설계한다.",
+  "distractor_reasons": "②음속은 공기가 정한다. ③진동수는 음원이 정한다. ④관계없다. ⑤알맞은 반사는 필요하다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공연장의 벽과 천장을 설계할 때 음파의 간섭을 고려하는 까닭으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "음속은 공기가 정한다.",
+    "진동수는 음원이 정한다.",
+    "관계없다.",
+    "알맞은 반사는 필요하다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,480 @@
+{
+  "temporary_filename": "12. 용수철 진자와 단진동.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-12 · [12역학03-01]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "물체가 평형 위치 O에서 벗어나면 복원력(빨간 화살표)이 언제나 O를 향해요. 평형 위치에서는 복원력이 0이에요.",
+      "given_conditions": "수평 용수철 진자, 세 위치",
+      "construction_only": {},
+      "sha256": "62439a08bf6d243eb725243184139c6e63a05e0d5fd0d4c0ec3893ec37659fac",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "수평 용수철 진자, 세 위치",
+        "caption": "물체가 평형 위치 O에서 벗어나면 복원력(빨간 화살표)이 언제나 O를 향해요. 평형 위치에서는 복원력이 0이에요.",
+        "sha256": "62439a08bf6d243eb725243184139c6e63a05e0d5fd0d4c0ec3893ec37659fac",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "반지름 A인 원 위를 등속 원운동하는 물체에 옆에서 빛을 비추면, 스크린 위 그림자는 진폭 A로 단진동해요.",
+      "given_conditions": "등속 원운동과 그림자",
+      "construction_only": {},
+      "sha256": "f45ab52714884547c69ebb3adf7e50b61ad47bf1060db53804f32dc4e3d33a96",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "등속 원운동과 그림자",
+        "caption": "반지름 A인 원 위를 등속 원운동하는 물체에 옆에서 빛을 비추면, 스크린 위 그림자는 진폭 A로 단진동해요.",
+        "sha256": "f45ab52714884547c69ebb3adf7e50b61ad47bf1060db53804f32dc4e3d33a96",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "변위가 최대일 때 속도는 0, 가속도는 반대 방향으로 최대예요. 변위가 0일 때 속도의 크기가 최대, 가속도는 0이에요.",
+      "given_conditions": "변위·속도·가속도-시간 그래프",
+      "construction_only": {},
+      "sha256": "cf2af7eaee31b8e3cf07ec58ae295ce1b15d79c298c44c62e1a44f271c21a524",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "변위·속도·가속도-시간 그래프",
+        "caption": "변위가 최대일 때 속도는 0, 가속도는 반대 방향으로 최대예요. 변위가 0일 때 속도의 크기가 최대, 가속도는 0이에요.",
+        "sha256": "cf2af7eaee31b8e3cf07ec58ae295ce1b15d79c298c44c62e1a44f271c21a524",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "변위에 따른 에너지. 두 에너지의 합은 일정해요.",
+      "given_conditions": "에너지-변위 그래프",
+      "construction_only": {},
+      "sha256": "afdae0df1989786018ac14cfe684fb037ba43ccfb54d75ee9d3b520664cedc63",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "에너지-변위 그래프",
+        "caption": "변위에 따른 에너지. 두 에너지의 합은 일정해요.",
+        "sha256": "afdae0df1989786018ac14cfe684fb037ba43ccfb54d75ee9d3b520664cedc63",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "마찰 없는 수평면 위의 용수철 진자. O는 평형 위치, P는 O에서 오른쪽에 있는 점이에요.",
+      "given_conditions": "평형 위치 O, 점 P",
+      "construction_only": {},
+      "sha256": "d5d5baf1b3be38f998686c8033331d1bab61e62fdac3049ee2609c756fc82702",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "평형 위치 O, 점 P",
+        "caption": "마찰 없는 수평면 위의 용수철 진자. O는 평형 위치, P는 O에서 오른쪽에 있는 점이에요.",
+        "sha256": "d5d5baf1b3be38f998686c8033331d1bab61e62fdac3049ee2609c756fc82702",
+        "plot_x_range": null
+      }
+    },
+    "P-T07": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T07.png",
+      "description": "단진동하는 물체의 변위-시간 그래프와 점 ㄱ~ㄹ",
+      "given_conditions": "변위-시간 그래프, 점 ㄱ~ㄹ",
+      "construction_only": {},
+      "sha256": "a31e5c87810f25c3c6c26e14b75647d0184e14b0da4d751cc387f35211d2100c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T07.png",
+        "alt_text": "변위-시간 그래프, 점 ㄱ~ㄹ",
+        "caption": "단진동하는 물체의 변위-시간 그래프와 점 ㄱ~ㄹ",
+        "sha256": "a31e5c87810f25c3c6c26e14b75647d0184e14b0da4d751cc387f35211d2100c",
+        "plot_x_range": null
+      }
+    },
+    "P-T12": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T12.png",
+      "description": "반지름 r인 원 위를 등속 원운동하는 물체와 스크린 위 그림자",
+      "given_conditions": "등속 원운동과 그림자",
+      "construction_only": {},
+      "sha256": "2f92663675b203f546dd5901ecc3060bf89b6f53aaf1a4193c1dc849086ecc8e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T12.png",
+        "alt_text": "등속 원운동과 그림자",
+        "caption": "반지름 r인 원 위를 등속 원운동하는 물체와 스크린 위 그림자",
+        "sha256": "2f92663675b203f546dd5901ecc3060bf89b6f53aaf1a4193c1dc849086ecc8e",
+        "plot_x_range": null
+      }
+    },
+    "P-T13": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "용수철 진자(100 N/m, 1 kg)의 변위-시간 그래프: −0.1 m와 0.1 m 사이에서 주기 0.2π s로 반복.",
+      "given_conditions": "x-t 그래프",
+      "construction_only": {},
+      "sha256": "6b5fa2a08ec6dec76937fcf8e666c4e943656291791dc5236c698b13d4dd100f",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T13.png",
+        "alt_text": "x-t 그래프",
+        "caption": "용수철 진자(100 N/m, 1 kg)의 변위-시간 그래프: −0.1 m와 0.1 m 사이에서 주기 0.2π s로 반복.",
+        "sha256": "6b5fa2a08ec6dec76937fcf8e666c4e943656291791dc5236c698b13d4dd100f",
+        "plot_x_range": null
+      }
+    },
+    "P-T14": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T14.png",
+      "description": "단진동하는 2 kg 물체의 속도-위치 그래프: x=±0.2 m에서 v=0, x=0에서 속력 2 m/s인 타원.",
+      "given_conditions": "v-x 그래프",
+      "construction_only": {},
+      "sha256": "727d25f0daa5d6ed9326311a714a16421f0bba8784f5f403cb0406686678fecb",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T14.png",
+        "alt_text": "v-x 그래프",
+        "caption": "단진동하는 2 kg 물체의 속도-위치 그래프: x=±0.2 m에서 v=0, x=0에서 속력 2 m/s인 타원.",
+        "sha256": "727d25f0daa5d6ed9326311a714a16421f0bba8784f5f403cb0406686678fecb",
+        "plot_x_range": null
+      }
+    },
+    "P-T15": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15.png",
+      "description": "단진동하는 물체의 변위-시간 그래프: t=0에서 x=0, 주기 0.4 s, 진폭 0.1 m.",
+      "given_conditions": "x-t 그래프",
+      "construction_only": {},
+      "sha256": "c94f03a4dee79f285a313b079690a45d5194b3e0db7b150e57a7a7eea611fa4a",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15.png",
+        "alt_text": "x-t 그래프",
+        "caption": "단진동하는 물체의 변위-시간 그래프: t=0에서 x=0, 주기 0.4 s, 진폭 0.1 m.",
+        "sha256": "c94f03a4dee79f285a313b079690a45d5194b3e0db7b150e57a7a7eea611fa4a",
+        "plot_x_range": null
+      }
+    },
+    "P-T15-1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15-1.png",
+      "description": "운동 에너지-시간 그래프: t=0, 0.2, 0.4 s에서 최대, 0.1, 0.3 s에서 0.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "385c9b5acf0da9ad6e7c5d3bff00b569a43197308bf1f3234f7999f449dab748",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15-1.png",
+        "alt_text": "보기 그래프",
+        "caption": "운동 에너지-시간 그래프: t=0, 0.2, 0.4 s에서 최대, 0.1, 0.3 s에서 0.",
+        "sha256": "385c9b5acf0da9ad6e7c5d3bff00b569a43197308bf1f3234f7999f449dab748",
+        "plot_x_range": null
+      }
+    },
+    "P-T15-2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15-2.png",
+      "description": "운동 에너지-시간 그래프: t=0, 0.2, 0.4 s에서 0, 0.1, 0.3 s에서 최대.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "cc258e796d4c003ae53590cab3bea54316923f703308a516e1c776a2a6f65679",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15-2.png",
+        "alt_text": "보기 그래프",
+        "caption": "운동 에너지-시간 그래프: t=0, 0.2, 0.4 s에서 0, 0.1, 0.3 s에서 최대.",
+        "sha256": "cc258e796d4c003ae53590cab3bea54316923f703308a516e1c776a2a6f65679",
+        "plot_x_range": null
+      }
+    },
+    "P-T15-3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15-3.png",
+      "description": "운동 에너지-시간 그래프: t=0에서 최대, 0.2 s에서 0, 주기 0.4 s.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "375210a65006bd19a871db2aecaf6d7a4c0ec1e056d4e01f543914442ade7173",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15-3.png",
+        "alt_text": "보기 그래프",
+        "caption": "운동 에너지-시간 그래프: t=0에서 최대, 0.2 s에서 0, 주기 0.4 s.",
+        "sha256": "375210a65006bd19a871db2aecaf6d7a4c0ec1e056d4e01f543914442ade7173",
+        "plot_x_range": null
+      }
+    },
+    "P-T15-4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15-4.png",
+      "description": "운동 에너지-시간 그래프: 양과 음을 오가는 곡선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "35a881e195f5181cf6b01a814bf3a06d5ae1d14bd57ede8857f24c30cbdc6196",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15-4.png",
+        "alt_text": "보기 그래프",
+        "caption": "운동 에너지-시간 그래프: 양과 음을 오가는 곡선.",
+        "sha256": "35a881e195f5181cf6b01a814bf3a06d5ae1d14bd57ede8857f24c30cbdc6196",
+        "plot_x_range": null
+      }
+    },
+    "P-T15-5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15-5.png",
+      "description": "운동 에너지-시간 그래프: 시간에 관계없이 일정한 수평선.",
+      "given_conditions": "보기 그래프",
+      "construction_only": {},
+      "sha256": "c8d56a26c6588b480b7ee769340323b82ae53dcbddd2f25731fe758fbc7e40a1",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T15-5.png",
+        "alt_text": "보기 그래프",
+        "caption": "운동 에너지-시간 그래프: 시간에 관계없이 일정한 수평선.",
+        "sha256": "c8d56a26c6588b480b7ee769340323b82ae53dcbddd2f25731fe758fbc7e40a1",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T07"
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T07"
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T13"
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T14"
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T15"
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T12"
+    }
+  ]
+}

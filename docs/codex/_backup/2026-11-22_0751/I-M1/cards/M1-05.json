@@ -1,0 +1,66 @@
+{
+  "id": "M1-05",
+  "printed_label": "5",
+  "goal": "수평으로 던진 물체의 체공 시간과 도달 거리",
+  "stem": "높이 $45\\,\\mathrm{m}$인 곳에서 수평으로 속력 $8\\,\\mathrm{m\\,s^{-1}}$로 던진 물체가 지면까지 가는 데 걸리는 시간은? (공기 저항 없음, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$3\\,\\mathrm{s}$",
+    "$5.6\\,\\mathrm{s}$",
+    "$4.5\\,\\mathrm{s}$",
+    "$9\\,\\mathrm{s}$",
+    "$1.5\\,\\mathrm{s}$"
+  ],
+  "answer": "①",
+  "solution": "연직은 정지에서 떨어진 것과 같다. $H=\\dfrac{1}{2}gt^{2}$에서 $t=\\sqrt{\\dfrac{2H}{g}}=\\sqrt{\\dfrac{90}{10}}=3\\,\\mathrm{s}$이다. 수평 속력은 체공 시간에 영향을 주지 않는다.",
+  "distractor_reasons": "②수평 속력으로 $45/8$을 구하였다. 체공 시간은 연직 운동만으로 정한다. ③$t=H/g$로 계산하였다. ④$t=2H/g$에서 제곱근을 빠뜨렸다. ⑤$t=\\sqrt{H/g}$로 $2$를 빠뜨렸다.",
+  "kind": "선택",
+  "resource_id": "P-M1-05",
+  "function_domain": "",
+  "given_conditions": "높이 $45\\,\\mathrm{m}$인 곳에서 수평으로 속력 $8\\,\\mathrm{m\\,s^{-1}}$로 던진 물체가 지면까지 가는 데 걸리는 시간은? (공기 저항 없음, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "수평 속력으로 $45/8$을 구하였다. 체공 시간은 연직 운동만으로 정한다.",
+    "$t=H/g$로 계산하였다.",
+    "$t=2H/g$에서 제곱근을 빠뜨렸다.",
+    "$t=\\sqrt{H/g}$로 $2$를 빠뜨렸다."
+  ],
+  "_fresh": true,
+  "units": [
+    "02A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-M1-05.png",
+      "alt_text": "높이 H에서 수평으로 던진 물체의 궤적",
+      "caption": "높이 $H$에서 수평으로 속력 $v$로 던진다. 체공 시간은 연직 운동만으로 구하고, 수평 도달 거리는 $R=vt$이다.",
+      "sha256": "c5f536d07c6459d2ab3dcf23806bfa99e44725c7858d7bbe82a0fedefd803c67",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-05.png",
+      "description": "높이 $H$에서 수평으로 속력 $v$로 던진다. 체공 시간은 연직 운동만으로 구하고, 수평 도달 거리는 $R=vt$이다.",
+      "given_conditions": "절벽 높이 H에서 수평으로 던진 물체의 궤적. 기호 H, v, R.",
+      "construction_only": {},
+      "sha256": "c5f536d07c6459d2ab3dcf23806bfa99e44725c7858d7bbe82a0fedefd803c67",
+      "question_refs": [
+        "P-M1-05"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

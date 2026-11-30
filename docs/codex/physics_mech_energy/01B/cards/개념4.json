@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 빗면의 기울기가 $30^{\\circ}$일 때, 빗면을 따라 미끄러지는 물체의 가속도의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "options": [
+    "$10\\,\\mathrm{m/s^{2}}$",
+    "$5\\sqrt{3}\\,\\mathrm{m/s^{2}}$",
+    "$0$",
+    "$5\\,\\mathrm{m/s^{2}}$",
+    "$10\\sqrt{3}\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "④",
+  "solution": "알짜힘은 빗면 아래 방향으로 $mg\\sin 30^{\\circ}$이므로 $a=g\\sin 30^{\\circ}=10\\times\\dfrac{1}{2}=5\\,\\mathrm{m/s^{2}}$이다. 질량에 관계없이 같다.",
+  "distractor_reasons": "①빗면에서도 가속도가 $g$라고 보았다. ②$g\\cos 30^{\\circ}$를 구했다. ③마찰이 없으면 움직이지 않는다고 보았다. ⑤$g\\tan 30^{\\circ}$ 등을 잘못 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 빗면의 기울기가 $30^{\\circ}$일 때, 빗면을 따라 미끄러지는 물체의 가속도의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "빗면에서도 가속도가 $g$라고 보았다.",
+    "$g\\cos 30^{\\circ}$를 구했다.",
+    "마찰이 없으면 움직이지 않는다고 보았다.",
+    "$g\\tan 30^{\\circ}$ 등을 잘못 썼다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "연직과 이루는 각이 $\\theta$일 때, 추를 최하점으로 되돌리는 힘의 크기는? (추의 질량 $m$)",
+  "options": [
+    "$mg\\sin\\theta$",
+    "$mg\\cos\\theta$",
+    "$mg$",
+    "$F_{\\text{장력}}$",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "중력을 실 방향과 접선 방향으로 분해한다. 접선 성분은 $mg\\sin\\theta$이고, 최하점을 향한다. 이것이 복원력이다. $\\theta$는 연직과 이루는 각이다.",
+  "distractor_reasons": "②실 방향(반지름 방향)의 중력 성분이다. 장력과 함께 구심력을 나눈다. ③중력을 분해하지 않았다. ④장력은 실 방향이라 접선 성분이 $0$이다. ⑤각이 $0$이 아니면 접선 성분이 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "연직과 이루는 각이 $\\theta$일 때, 추를 최하점으로 되돌리는 힘의 크기는? (추의 질량 $m$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "실 방향(반지름 방향)의 중력 성분이다. 장력과 함께 구심력을 나눈다.",
+    "중력을 분해하지 않았다.",
+    "장력은 실 방향이라 접선 성분이 $0$이다.",
+    "각이 $0$이 아니면 접선 성분이 있다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

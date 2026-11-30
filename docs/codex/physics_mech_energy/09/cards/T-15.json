@@ -1,0 +1,69 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "그림은 같은 상태 A에 있던 같은 양의 이상 기체를 부피 $V_{0}$에서 $2V_{0}$까지 등온 팽창시킨 과정(A → B)과 단열 팽창시킨 과정(A → C)을 압력-부피 그래프로 나타낸 것이다. C의 압력은 B보다 낮다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. C의 온도는 B보다 낮다.\nㄴ. 기체가 외부에 한 일은 A → B가 A → C보다 크다.\nㄷ. A → C 과정에서 기체는 열을 흡수한다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ",
+    "ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. B와 C는 부피가 같고 C의 압력이 낮으므로 $PV$가 작고, 온도가 더 낮다. ㄴ. 일은 그래프 아래 넓이이고 A → B 곡선이 A → C 곡선보다 위에 있으므로 A → B가 더 크다. ㄷ. 단열 과정은 $Q=0$이다. 단열 팽창에서는 한 일만큼 내부 에너지가 줄어 온도가 내려간다.",
+  "distractor_reasons": "②ㄴ도 옳다. A → B 곡선이 위에 있어 그래프 아래 넓이가 더 크다. ③ㄱ도 옳다. 부피가 같을 때 압력이 낮으면 $PV$가 작아 온도가 낮다. ④단열 과정은 열 출입이 없다. ⑤ㄷ은 옳지 않다. 단열 과정은 열 출입이 없다.",
+  "kind": "선택",
+  "resource_id": "P-T15",
+  "function_domain": "",
+  "given_conditions": "그림은 같은 상태 A에 있던 같은 양의 이상 기체를 부피 $V_{0}$에서 $2V_{0}$까지 등온 팽창시킨 과정(A → B)과 단열 팽창시킨 과정(A → C)을 압력-부피 그래프로 나타낸 것이다. C의 압력은 B보다 낮다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. C의 온도는 B보다 낮다.\\nㄴ. 기체가 외부에 한 일은 A → B가 A → C보다 크다.\\nㄷ. A → C 과정에서 기체는 열을 흡수한다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. A → B 곡선이 위에 있어 그래프 아래 넓이가 더 크다.",
+    "ㄱ도 옳다. 부피가 같을 때 압력이 낮으면 $PV$가 작아 온도가 낮다.",
+    "단열 과정은 열 출입이 없다.",
+    "ㄷ은 옳지 않다. 단열 과정은 열 출입이 없다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "curves": "iso-adi"
+    },
+    "params": {
+      "curves": "iso-adi"
+    },
+    "answer_rule": "isothermal above adiabatic"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T15.png",
+      "alt_text": "등온 곡선과 단열 곡선",
+      "caption": "같은 상태 A에서 부피 V₀ → 2V₀로 등온 팽창(A → B)과 단열 팽창(A → C). C의 압력이 B보다 낮아요.",
+      "sha256": "c55fc3ba496c4d5b9bfd45cbf76a610de232c437a9cd8af2f5c71b4566b2915f",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T15.png",
+      "description": "같은 상태 A에서 부피 V₀ → 2V₀로 등온 팽창(A → B)과 단열 팽창(A → C). C의 압력이 B보다 낮아요.",
+      "given_conditions": "등온 곡선과 단열 곡선",
+      "construction_only": {},
+      "sha256": "c55fc3ba496c4d5b9bfd45cbf76a610de232c437a9cd8af2f5c71b4566b2915f",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

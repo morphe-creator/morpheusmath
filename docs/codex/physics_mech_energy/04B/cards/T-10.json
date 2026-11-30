@@ -1,0 +1,50 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "다음 중 $G\\dfrac{Mm}{r^{2}}=\\dfrac{mv^{2}}{r}$로부터 바로 얻을 수 없는 것은?",
+  "options": [
+    "$v=\\sqrt{\\dfrac{GM}{r}}$",
+    "궤도 속력은 위성 질량에 의존하지 않는다",
+    "정지 위성은 적도면에 있어야 한다",
+    "$T=2\\pi\\sqrt{\\dfrac{r^{3}}{GM}}$",
+    "같은 행성이면 $T^{2}\\propto r^{3}$"
+  ],
+  "answer": "③",
+  "solution": "힘의 식은 속력·주기의 크기 관계를 준다. 정지 위성의 궤도면이 적도면이어야 한다는 것은 자전과 상대 위치에서 나오는 조건이다.",
+  "distractor_reasons": "①이 식에서 바로 얻는다. ②$m$이 약분되므로 얻는다. ④$T=\\dfrac{2\\pi r}{v}$를 결합하면 얻는다. ⑤주기 식에서 얻는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 중 $G\\dfrac{Mm}{r^{2}}=\\dfrac{mv^{2}}{r}$로부터 바로 얻을 수 없는 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이 식에서 바로 얻는다.",
+    "$m$이 약분되므로 얻는다.",
+    "$T=\\dfrac{2\\pi r}{v}$를 결합하면 얻는다.",
+    "주기 식에서 얻는다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "not_from": "eq"
+    },
+    "params": {
+      "not_from": "eq"
+    },
+    "answer_rule": "inclination is not from force equation"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

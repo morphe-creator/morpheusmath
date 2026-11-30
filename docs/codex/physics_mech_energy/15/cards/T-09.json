@@ -1,0 +1,50 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "소음 제거 이어폰에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 마이크로 바깥 소음을 받아 분석한다.\nㄴ. 소음과 위상이 반대인 소리를 내보낸다.\nㄷ. 소음의 에너지를 없애는 것이 아니라 귀 근처에서 상쇄 간섭을 일으킨다.",
+  "options": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+  ],
+  "answer": "③",
+  "solution": "마이크로 소음을 받아 반대 위상의 소리를 만들어 귀 근처에서 상쇄 간섭을 일으킨다. 에너지가 사라지는 것은 아니다.",
+  "distractor_reasons": "①ㄴ, ㄷ도 옳다. ②ㄱ, ㄷ도 옳다. ④ㄷ도 옳다. ⑤ㄱ도 옳다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "소음 제거 이어폰에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. 마이크로 바깥 소음을 받아 분석한다.\nㄴ. 소음과 위상이 반대인 소리를 내보낸다.\nㄷ. 소음의 에너지를 없애는 것이 아니라 귀 근처에서 상쇄 간섭을 일으킨다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ, ㄷ도 옳다.",
+    "ㄱ, ㄷ도 옳다.",
+    "ㄷ도 옳다.",
+    "ㄱ도 옳다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "anc"
+    },
+    "params": {
+      "case": "anc"
+    },
+    "answer_rule": "all"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

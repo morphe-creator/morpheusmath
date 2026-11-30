@@ -189,7 +189,21 @@ class DuelWordQuestionFactory {
       sentence: '',
       options: [word.en, ...distractors],
       correctIndex: 0,
+      // 필기 대결에서 같이 맞다고 보는 같은 뜻 낱말(객관식 오답에서 빠지는 낱말과 같다).
+      accepted: _alternates(word.en, extraSyns),
     );
+  }
+
+  static List<String> _alternates(String answer, List<String> synonyms) {
+    final key = answer.toLowerCase().trim();
+    final seen = <String>{key};
+    final out = <String>[];
+    for (final raw in synonyms) {
+      final t = raw.trim();
+      if (t.isEmpty || !seen.add(t.toLowerCase())) continue;
+      out.add(t);
+    }
+    return out;
   }
 
   static bool _allowed({

@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "크기 $12\\,\\mathrm{N}$인 힘을 수평면과 $30^{\\circ}$로 작용할 때, 수평 성분의 크기는?",
+  "options": [
+    "$6\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$",
+    "$4\\sqrt{3}\\,\\mathrm{N}$",
+    "$6\\sqrt{3}\\,\\mathrm{N}$",
+    "$6\\sqrt{2}\\,\\mathrm{N}$"
+  ],
+  "answer": "④",
+  "solution": "$12\\cos 30^{\\circ}=12\\times\\dfrac{\\sqrt{3}}{2}=6\\sqrt{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①연직 성분을 답했다. ②각을 무시했다. ③$\\dfrac{1}{3}$을 곱했다. ⑤$45^{\\circ}$ 값을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기 $12\\,\\mathrm{N}$인 힘을 수평면과 $30^{\\circ}$로 작용할 때, 수평 성분의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "연직 성분을 답했다.",
+    "각을 무시했다.",
+    "$\\dfrac{1}{3}$을 곱했다.",
+    "$45^{\\circ}$ 값을 썼다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

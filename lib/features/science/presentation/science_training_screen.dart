@@ -11,6 +11,7 @@ import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/features/science/data/mech_energy/mech_energy_catalog.dart';
 import 'package:morpheusmath/features/science/data/science_exam.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/wallet_star_app_bar_action.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
@@ -18,7 +19,7 @@ import 'package:morpheusmath/features/science/data/force_mechanics_cycle2.dart';
 import 'package:morpheusmath/features/science/data/physics_domains.dart';
 import 'package:morpheusmath/features/science/data/physics_forest.dart';
 import 'package:morpheusmath/features/science/data/science_lab_forest.dart';
-import 'package:morpheusmath/features/science/data/science_middle1.dart';
+import 'package:morpheusmath/features/science/data/science_grade.dart';
 import 'package:morpheusmath/features/science/data/science_subject_forest.dart';
 import 'package:morpheusmath/features/science/data/science_score_repository.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
@@ -27,10 +28,9 @@ import 'package:morpheusmath/features/science/domain/science_models.dart';
 import 'package:morpheusmath/features/science/presentation/science_infographic_gallery_screen.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_constellation.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
+import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 
 enum ScienceCampus { learning, lab }
-
-enum ScienceGradeFilter { all, middle1, middle2, high1IntegratedScience2 }
 
 enum ScienceBrowseMode { concept, grade }
 
@@ -72,51 +72,13 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
   Color get _mapAccent =>
       _isLabCampus ? _labDomain.mapAccent : _domain.mapAccent;
 
-  static const _middle2TopicIds = {
-    'C-PROP-01',
-    'C-ATOM-01',
-    'C-RXN-01',
-    'B-PLANT-01',
-    'B-ANIMAL-01',
-    'B-NERVE-01',
-    'B-GENE-01',
-    'E-GEO-01',
-    'E-STAR-01',
-    'E-WEATHER-01',
-    'E-OCEAN-01',
-  };
-
-  bool _matchesGrade(ScienceLevel level) {
-    if (_gradeFilter == ScienceGradeFilter.all) return true;
-    if (_gradeFilter == ScienceGradeFilter.high1IntegratedScience2) {
-      return level.isIntegratedScience2;
-    }
-    final middle1 = ScienceMiddle1.ofLevel(level);
-    if (_gradeFilter == ScienceGradeFilter.middle1) return middle1;
-    final topic = PhysicsForest.topicIdOf(level.id);
-    return !middle1 &&
-        (_middle2TopicIds.contains(topic) ||
-            topic.startsWith('P-EM-') ||
-            topic.startsWith('P-WV-'));
-  }
+  bool _matchesGrade(ScienceLevel level) =>
+      ScienceGradeView.matches(level, _gradeFilter);
 
   List<ScienceMapZone> get _zones {
     if (_isLabCampus) return ScienceLabForest.zonesFor(_labDomain);
     if (_browseMode == ScienceBrowseMode.grade || _showAllConcepts) {
-      return [
-        for (final zone in PhysicsForest.learningZones)
-          if (zone.levels.any(_matchesGrade))
-            ScienceMapZone(
-              id: zone.id,
-              titleKo: zone.titleKo,
-              subtitleKo: zone.subtitleKo,
-              accentValue: zone.accentValue,
-              levels: [
-                for (final level in zone.levels)
-                  if (_matchesGrade(level)) level,
-              ],
-            ),
-      ];
+      return ScienceGradeView.zonesFor(_gradeFilter);
     }
     final byId = {
       for (final zone in PhysicsForest.learningZones) zone.id: zone,
@@ -169,6 +131,7 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
         _gradeFilter = ScienceGradeFilter.all;
       } else {
         _showAllConcepts = true;
+        _gradeFilter = ScienceGradeFilter.all;
       }
     });
     if (_scrollController.hasClients) _scrollController.jumpTo(0);
@@ -188,6 +151,13 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
       duration: const Duration(seconds: 8),
     )..repeat();
     _scrollController = ScrollController();
+    // 역학과 에너지: 기본·유형을 한 노드에서 풀던 예전 연습 기록을 기본 노드에도 옮긴다.
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      final changed = await MechEnergyCatalog.migrateSplitPractice(
+        ref.read(scienceScoreRepositoryProvider),
+      );
+      if (changed && mounted) setState(() {});
+    });
   }
 
   @override
@@ -301,16 +271,24 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
               child: const Text('취소'),
             ),
             FilledButton(
-              onPressed: wallet.redStars < cost
-                  ? null
-                  : () => Navigator.of(dialogContext).pop(true),
+              onPressed: () => Navigator.of(dialogContext).pop(true),
               child: Text('만능별 $cost개로 열기'),
             ),
           ],
         ),
       );
       if (confirmed != true || !mounted) return;
-      final spent = await wallet.spendStars(
+      if (!await WalletStarGate.ensureEnough(
+        context: context,
+        ref: ref,
+        kind: StarKind.red,
+        needed: cost,
+      )) {
+        return;
+      }
+      if (!mounted) return;
+      final readyWallet = ref.read(gamificationRepositoryProvider);
+      final spent = await readyWallet.spendStars(
         StarKind.red,
         cost,
         category: StarLedgerCategory.scienceLesson,
@@ -507,12 +485,7 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
       Padding(
         padding: const EdgeInsets.only(right: 8),
         child: _DomainChip(
-          label: switch (grade) {
-            ScienceGradeFilter.all => '전체 학년',
-            ScienceGradeFilter.middle1 => '중1',
-            ScienceGradeFilter.middle2 => '중2',
-            ScienceGradeFilter.high1IntegratedScience2 => '고1 통합과학',
-          },
+          label: ScienceGradeView.labelKo(grade),
           selected: _gradeFilter == grade,
           onTap: () => _selectGrade(grade),
         ),
@@ -613,9 +586,7 @@ class _ScienceTrainingScreenState extends ConsumerState<ScienceTrainingScreen>
                           ),
                           const SizedBox(width: 8),
                         ],
-                        const WalletStarAppBarAction(
-                          focus: StarKind.blue,
-                        ),
+                        const WalletStarAppBarAction(focus: StarKind.blue),
                       ],
                     ),
                   ),

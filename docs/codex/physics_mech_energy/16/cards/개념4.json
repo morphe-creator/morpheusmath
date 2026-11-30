@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "양 끝이 고정된 줄에 기본 진동의 정상파가 생겼다. 줄의 길이 $l$과 파장 $\\lambda$의 관계로 옳은 것은?",
+  "options": [
+    "$l=\\lambda$",
+    "$l=\\dfrac{\\lambda}{2}$",
+    "$l=\\dfrac{\\lambda}{4}$",
+    "$l=2\\lambda$",
+    "$l=\\dfrac{3\\lambda}{4}$"
+  ],
+  "answer": "②",
+  "solution": "양 끝이 마디이고 가운데에 배가 하나이므로 줄에 반파장 하나가 들어간다.",
+  "distractor_reasons": "①두 번째 정상파이다. ③한쪽 닫힌 관의 기본 진동이다. ④네 번째 정상파이다. ⑤한쪽 닫힌 관의 경우이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "양 끝이 고정된 줄에 기본 진동의 정상파가 생겼다. 줄의 길이 $l$과 파장 $\\lambda$의 관계로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 번째 정상파이다.",
+    "한쪽 닫힌 관의 기본 진동이다.",
+    "네 번째 정상파이다.",
+    "한쪽 닫힌 관의 경우이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

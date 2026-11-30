@@ -1,0 +1,20 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "음원이 움직이면 음원이 진행하는 앞쪽에서는 파장이 짧아지고, 뒤쪽에서는 파장이 길어진다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "음원이 파면을 내보내면서 앞으로 움직이므로 앞쪽 파면 사이 간격은 좁아지고 뒤쪽은 넓어진다.",
+  "distractor_reasons": "음원이 움직여도 파장은 그대로라고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "음원이 움직이면 음원이 진행하는 앞쪽에서는 파장이 짧아지고, 뒤쪽에서는 파장이 길어진다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

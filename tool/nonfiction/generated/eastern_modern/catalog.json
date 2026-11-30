@@ -1,0 +1,67 @@
+{
+  "subject": "비문학 훈련소 · 철학 계보 · 동양철학 · 근대",
+  "eras": [
+    {
+      "id": "modern",
+      "id_ko": "근대",
+      "prefix": "PH-EK",
+      "units": [
+        {
+          "id": "PH-EK-01",
+          "title": "동양근대-1 조선 후기 실학",
+          "subtitle": "삶을 바꾸는 학문과 제도",
+          "kind": "philosopher",
+          "number": 1
+        },
+        {
+          "id": "PH-EK-02",
+          "title": "동양근대-2 동학의 출발",
+          "subtitle": "최제우와 최시형",
+          "kind": "philosopher",
+          "number": 2
+        },
+        {
+          "id": "PH-EK-03",
+          "title": "동양근대-3 동학의 발전",
+          "subtitle": "인내천과 사람을 존중하는 사회",
+          "kind": "philosopher",
+          "number": 3
+        },
+        {
+          "id": "PH-EK-04",
+          "title": "동양근대-4 위정척사와 개화사상",
+          "subtitle": "무엇을 지키고 무엇을 바꿀까",
+          "kind": "philosopher",
+          "number": 4
+        },
+        {
+          "id": "PH-EK-05",
+          "title": "동양근대-5 증산 사상과 근대 민족 종교",
+          "subtitle": "원한을 풀고 새로운 세상을 꿈꾸다",
+          "kind": "philosopher",
+          "number": 5
+        },
+        {
+          "id": "PH-EK-06",
+          "title": "동양근대-6 원불교와 소태산",
+          "subtitle": "생활 속에서 마음을 닦는 길",
+          "kind": "philosopher",
+          "number": 6
+        },
+        {
+          "id": "PH-EK-07",
+          "title": "동양근대-7 근대 동양철학 총정리",
+          "subtitle": "변화하는 사회에 어떤 답을 내놓았는가",
+          "kind": "summary",
+          "number": 7
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "units": 7,
+    "check_questions": 40,
+    "passage_questions": 28,
+    "questions": 68
+  }
+}

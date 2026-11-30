@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m/s^{2}}$인 행성 주위를 $r=8R$인 원 궤도로 도는 위성의 속력은?",
+  "options": [
+    "$2.5\\times 10^{3}\\,\\mathrm{m/s}$",
+    "$5.0\\times 10^{3}\\,\\mathrm{m/s}$",
+    "$5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m/s}$",
+    "$1.25\\times 10^{3}\\,\\mathrm{m/s}$",
+    "$1.0\\times 10^{4}\\,\\mathrm{m/s}$"
+  ],
+  "answer": "①",
+  "solution": "$v=\\sqrt{\\dfrac{GM}{8R}}=\\sqrt{\\dfrac{gR}{8}}=\\sqrt{\\dfrac{5.0\\times 10^{7}}{8}}=2.5\\times 10^{3}\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "②$r=2R$일 때의 값이다. ③$r=R$일 때의 값이다. ④$r$을 한 번 더 곱하였다. ⑤표면 탈출 속력을 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m/s^{2}}$인 행성 주위를 $r=8R$인 원 궤도로 도는 위성의 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$r=2R$일 때의 값이다.",
+    "$r=R$일 때의 값이다.",
+    "$r$을 한 번 더 곱하였다.",
+    "표면 탈출 속력을 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": "8R"
+    },
+    "params": {
+      "r": "8R"
+    },
+    "answer_rule": "v=2500 at r=8R"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

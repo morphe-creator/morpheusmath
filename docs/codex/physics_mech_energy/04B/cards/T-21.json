@@ -1,0 +1,73 @@
+{
+  "id": "T-21",
+  "printed_label": "T-21",
+  "goal": "보강 유형",
+  "stem": "그림은 행성 중심을 중심으로 원 궤도를 도는 인공위성 A, B를 나타낸 것이다. A의 궤도 반지름은 $r$, B의 궤도 반지름은 $4r$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. A의 속력은 B의 2배이다.\nㄴ. B의 공전 주기는 A의 8배이다.\nㄷ. A의 구심 가속도의 크기는 B의 16배이다.",
+  "options": [
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. $v=\\sqrt{\\dfrac{GM}{r}}$이므로 반지름이 $\\dfrac{1}{4}$배인 A의 속력은 B의 2배이다. ($G$: 만유인력 상수, $M$: 행성의 질량) ㄴ. 케플러 제3법칙 $T^{2}\\propto r^{3}$에서 주기의 제곱의 비가 $4^{3}=64$이므로 B의 주기는 A의 8배이다. ㄷ. 구심 가속도의 크기는 $\\dfrac{GM}{r^{2}}$이므로 A가 B의 $4^{2}=16$배이다.",
+  "distractor_reasons": "②ㄷ도 옳다. 구심 가속도의 크기는 $\\dfrac{GM}{r^{2}}$이므로 A가 B의 $4^{2}=16$배이다. ③ㄴ도 옳다. 케플러 제3법칙 $T^{2}\\propto r^{3}$에서 주기의 제곱의 비가 $4^{3}=64$이므로 B의 주기는 A의 8배이다. ④ㄱ도 옳다. $v=\\sqrt{\\dfrac{GM}{r}}$이므로 반지름이 $\\dfrac{1}{4}$배인 A의 속력은 B의 2배이다. ($G$: 만유인력 상수, $M$: 행성의 질량) ⑤ㄴ도 옳다. 케플러 제3법칙 $T^{2}\\propto r^{3}$에서 주기의 제곱의 비가 $4^{3}=64$이므로 B의 주기는 A의 8배이다. ㄷ도 옳다. 구심 가속도의 크기는 $\\dfrac{GM}{r^{2}}$이므로 A가 B의 $4^{2}=16$배이다.",
+  "kind": "선택",
+  "resource_id": "P-T21",
+  "function_domain": "",
+  "given_conditions": "그림은 행성 중심을 중심으로 원 궤도를 도는 인공위성 A, B를 나타낸 것이다. A의 궤도 반지름은 $r$, B의 궤도 반지름은 $4r$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. A의 속력은 B의 2배이다.\\nㄴ. B의 공전 주기는 A의 8배이다.\\nㄷ. A의 구심 가속도의 크기는 B의 16배이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 구심 가속도의 크기는 $\\dfrac{GM}{r^{2}}$이므로 A가 B의 $4^{2}=16$배이다.",
+    "ㄴ도 옳다. 케플러 제3법칙 $T^{2}\\propto r^{3}$에서 주기의 제곱의 비가 $4^{3}=64$이므로 B의 주기는 A의 8배이다.",
+    "ㄱ도 옳다. $v=\\sqrt{\\dfrac{GM}{r}}$이므로 반지름이 $\\dfrac{1}{4}$배인 A의 속력은 B의 2배이다. ($G$: 만유인력 상수, $M$: 행성의 질량)",
+    "ㄴ도 옳다. 케플러 제3법칙 $T^{2}\\propto r^{3}$에서 주기의 제곱의 비가 $4^{3}=64$이므로 B의 주기는 A의 8배이다. ㄷ도 옳다. 구심 가속도의 크기는 $\\dfrac{GM}{r^{2}}$이므로 A가 B의 $4^{2}=16$배이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "rA": "r",
+      "rB": "4r"
+    },
+    "params": {
+      "rA": 1,
+      "rB": 4
+    },
+    "answer_rule": "v∝r^-1/2, T∝r^3/2, a∝r^-2"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T21.png",
+      "alt_text": "두 위성의 원 궤도",
+      "caption": "행성 중심을 중심으로 하는 두 원 궤도: A 반지름 r, B 반지름 4r.",
+      "sha256": "7ba4585d2c634cc2bade070b76b64cede2f4983cd46fc7998d531a125b472c4a",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T21.png",
+      "description": "행성 중심을 중심으로 하는 두 원 궤도: A 반지름 r, B 반지름 4r.",
+      "given_conditions": "두 위성의 원 궤도",
+      "construction_only": {},
+      "sha256": "7ba4585d2c634cc2bade070b76b64cede2f4983cd46fc7998d531a125b472c4a",
+      "question_refs": [
+        "T-21"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

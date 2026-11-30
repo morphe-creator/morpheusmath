@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "표면 중력 가속도 $g$가 같고 반지름이 $4$배인 행성에서, 표면 탈출 속력은 어떻게 되는가?",
+  "options": [
+    "$4$배가 된다",
+    "$2$배가 된다",
+    "그대로이다",
+    "$\\dfrac{1}{2}$배가 된다",
+    "$16$배가 된다"
+  ],
+  "answer": "②",
+  "solution": "$v_{\\text{탈출}}=\\sqrt{2gR}$이고 $g$가 같으므로 $v_{\\text{탈출}}\\propto\\sqrt{R}$이다. $R$이 $4$배이면 탈출 속력은 $2$배가 된다.",
+  "distractor_reasons": "①$v_{\\text{탈출}}=\\sqrt{2gR}$이므로 $\\sqrt{4}=2$배이다. ③$g$가 같아도 $R$이 다르면 탈출 속력이 달라진다. ④비를 거꾸로 적었다. ⑤$R$에 비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "표면 중력 가속도 $g$가 같고 반지름이 $4$배인 행성에서, 표면 탈출 속력은 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v_{\\text{탈출}}=\\sqrt{2gR}$이므로 $\\sqrt{4}=2$배이다.",
+    "$g$가 같아도 $R$이 다르면 탈출 속력이 달라진다.",
+    "비를 거꾸로 적었다.",
+    "$R$에 비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

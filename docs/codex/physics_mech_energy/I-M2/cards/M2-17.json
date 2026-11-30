@@ -1,0 +1,67 @@
+{
+  "id": "M2-17",
+  "printed_label": "17",
+  "goal": "진자에서도 역학적 에너지가 보존된다",
+  "stem": "길이 $L=5\\,\\mathrm{m}$인 단진자를 연직과 $60^{\\circ}$인 위치에서 가만히 놓았다. 최하점을 지날 때 속력은? (저항 없음, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$5\\sqrt{2}\\,\\mathrm{m/s}$",
+    "$10\\,\\mathrm{m/s}$",
+    "$5\\,\\mathrm{m/s}$",
+    "$0$",
+    "$\\sqrt{10}\\,\\mathrm{m/s}$"
+  ],
+  "answer": "①",
+  "solution": "내려온 높이 $h=L/2=2.5\\,\\mathrm{m}$이다. $mgh=\\dfrac{1}{2}mv^{2}$에서 $v=\\sqrt{2gh}=\\sqrt{gL}=5\\sqrt{2}\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "②$v=\\sqrt{2gL}$로 계산하였다. 내려온 높이는 $L(1-\\cos 60^{\\circ})=L/2$이다. ③$v=\\sqrt{gL/2}$ 또는 $\\sqrt{gh}$로 계산하였다. ④양 끝의 속력을 최하점에 그대로 옮겼다. ⑤$v=\\sqrt{g}$처럼 길이를 빠뜨렸다.",
+  "kind": "선택",
+  "resource_id": "P-M2-17",
+  "function_domain": "",
+  "given_conditions": "길이 $L=5\\,\\mathrm{m}$인 단진자를 연직과 $60^{\\circ}$인 위치에서 가만히 놓았다. 최하점을 지날 때 속력은? (저항 없음, $g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v=\\sqrt{2gL}$로 계산하였다. 내려온 높이는 $L(1-\\cos 60^{\\circ})=L/2$이다.",
+    "$v=\\sqrt{gL/2}$ 또는 $\\sqrt{gh}$로 계산하였다.",
+    "양 끝의 속력을 최하점에 그대로 옮겼다.",
+    "$v=\\sqrt{g}$처럼 길이를 빠뜨렸다."
+  ],
+  "_fresh": true,
+  "units": [
+    "02B",
+    "03B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-M2-17.png",
+      "alt_text": "단진자의 한쪽 끝과 최하점, 내려온 높이",
+      "caption": "연직과 각 $\\theta$인 위치에서 최하점까지 내려온 높이는 $h=L(1-\\cos\\theta)$이다. 역학적 에너지가 보존되므로 $mgh=\\frac{1}{2}mv^{2}$이다.",
+      "sha256": "437a23575c26ce3165fa97be78e793f1a4494c1d6b7bd1650c2428e1f0caf621",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-17.png",
+      "description": "연직과 각 $\\theta$인 위치에서 최하점까지 내려온 높이는 $h=L(1-\\cos\\theta)$이다. 역학적 에너지가 보존되므로 $mgh=\\frac{1}{2}mv^{2}$이다.",
+      "given_conditions": "단진자의 한쪽 끝과 최하점, 내려온 높이 h.",
+      "construction_only": {},
+      "sha256": "437a23575c26ce3165fa97be78e793f1a4494c1d6b7bd1650c2428e1f0caf621",
+      "question_refs": [
+        "P-M2-17"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

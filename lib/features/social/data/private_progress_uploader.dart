@@ -58,6 +58,7 @@ class PrivateProgressUploader {
     'science',
     'school',
     'koreanVocab',
+    'nonfiction',
   ];
 
   final Duration writeTimeout;

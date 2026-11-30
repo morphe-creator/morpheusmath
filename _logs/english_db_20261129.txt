@@ -1,0 +1,28 @@
+[2026-11-29 15:15] 2단계(문장 DB 개편) 시작. 백업: _backup\english_db_20261129\
+[15:29] domain layer(answer_balancer, sentence_db, prompts, builders, irrelevant, vocab N) + typo fix(passage_typo_fix, extraction prompt, data screen persist) done; next: exporter, production screen wiring, labels, tests
+[15:33] t2311u: stars policy (yellow once at DB fetch, blue per later set, perfect refund blue) + vocab 2-3 antonym slots/sentence. Done so far: question screen irrelevant_sentence + refund tally, WalletStarGate.spendForExam->blue, StarEconomy.englishAiSetBlueCost
+[15:39] test\sentence_db_test.dart (33 tests, fake AI fixtures in test\fixtures) passing. materializer + SentenceDbFetch added. Next: production screen wiring (yellow once at DB fetch, blue per later set), exporter, labels, plan doc.
+[15:43] production screen wired: _ensureDbSection/_generateBankFromDb/_launchIrrelevantSentence, star logic (yellow per DB section once, blue per later set + perfect refund), launcher tails replaced (old per-type generation prompts removed). Next: type dialog card for irrelevant, labels, exporter, plan doc, tests for McQuestionUtils, help texts.
+[15:50] DONE: help texts updated, append-flow typo fixes, repo keepStamps, plan doc chapter 16; tests 5 files pass (sentence_db 33, export 6), analyze 0 errors.
+[15:59] t2312u: device verification start; building debug apk, install -r (no uninstall).
+
+[t2312u/t2319u] 문제 세트 빌더(problem_set_builder_dialog.dart)+유형별 지연 조회+청크+Grok 폴백+문법 파서 보정 구현. analyze 오류 0(info 32), sentence_db 테스트 48 통과. APK 빌드/설치(Success). 폰이 잠금화면(Keyguard)이라 빌더 실기기 검증 중단 - 사용자 잠금 해제 필요.
+
+[2026-11-29 t2326] 실기기 검증: 빌더 레이아웃·단일/혼합 세트·하늘별 차감/환급·편집저장 무과금 확인. 수정: 중첩 스크롤 제거, 비용 문구 상단 이동, 어휘 유사어 1개 제한, 하늘별 확인 라벨 중복 수정, 디버그 로그 제거. flutter analyze 오류 0, test 58 통과.
+
+[2026-11-29 t2330] 작문 카드 어구 단위화: 중단 시점엔 백업(t2328)과 소스가 동일(코드 미수정, 백업만 존재). 신규 writing_card_rules.dart(어구·함정 검증), parseChunks(parts/함정 검증, v=3), 프롬프트 재작성, 빌더(parts→카드, 재검증), chunksVersion=3로 작문 청크·작문 뱅크만 무효화(bankVersion 2 유지), 내보내기에서 옛 작문 뱅크 제외, DB편집 AI추가 프롬프트·검증 보강. flutter test sentence_db+docx_export+sentence_split 69 통과, analyze 오류 0(경고 2건은 기존 exporter 미사용 함수). 백업: _backup\english_db_20261129\t2330. 폰 설치·커밋 없음.
+
+[t2347u/t2348u] 작문 카드 살리기 개정: maxPartWords 15, minParts 2(각 4단어+) + 자동 나눔, 함정 보정(completeTrap), 규칙 보강(수일치 주어-동사·짝 전치사·to부정사/동명사·modal+be), 단어오용은 명사 자리 -ly만, minKept 4→3. 실제 응답 6건 통과 0→14 (test/fixtures/real_chunk_responses.dart). flutter test sentence_db_test+writing_card_quiz_utils 66 pass, analyze 0.
+
+[t2345u/t2348u/t2355u/t2356u] 진입 통일: 유형별 버튼(_handleAiTypeSelection) → 세트 만들기(_launchCompositeQuiz(only:)). 문법/어휘 일반=(A)(B)(C) 자리별 조합, 고난도=밑줄 개수형·조합형 (lib/features/english/domain/choice_quiz_builder.dart, test/choice_quiz_builder_test.dart 9 pass). 백업: _backup/english_db_20261129/t2330, t2345. 샘플: _logs/english_db_device_20261129/choice_samples.txt
+
+[2026-11-30 낱말 카드 재작업 t2350] 작문 카드를 낱말 단위로 다시 구현 (진입 경로 통일·문법/어휘 새 유형은 변경 없음)
+- 백업: _backup\english_db_20261129\t2350\
+- 변경: writing_card_rules.dart(낱말 규칙 전면 재작성), sentence_db.dart(parseChunks 낱말 단위, chunksVersion 3→4), sentence_db_prompts.dart(chunkBundle),
+  sentence_db_builders.dart(writingCardItems: distractor_points·grammar_point), writing_card_quiz_utils.dart(validatePhraseItem 낱말 규칙),
+  test\sentence_db_test.dart(작문 카드 그룹 재작성), test\fixtures\sentence_db_fake_ai.dart(fakeChunksJson 낱말 단위)
+- 기준: 카드 6~15개/낱말 하나/관사 포함, 함정 낱말 하나(+grammar_point), 순서 유일성 검사, 최소 통과 3 유지, 구 단위 응답은 낱말로 쪼개고 바뀐 낱말 추출
+- 실기기 응답 6건 통과: 1-3#1=2, 1-3#2=2, 1-3#3=1, 4-6#1=1, 4-6#2=2, 4-6#3=0 (합계 8항목)
+- 테스트: flutter test sentence_db_test/writing_card_quiz_utils_test/choice_quiz_builder_test/sentence_db_export_test 75개 통과. analyze: lib\features\english error 0
+  (warning 2건은 english_problem_set_exporter.dart 의 기존 미사용 선언, 이번 변경과 무관)
+- 설치·커밋·math_training 변경 없음. 폰: 핫 리스타트(R) 후 작문 카드 은행이 새로 만들어진다(옛 은행 무효화).

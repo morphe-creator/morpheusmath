@@ -1,0 +1,45 @@
+{
+  "id": "M1-04",
+  "printed_label": "4",
+  "goal": "열량 계산",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물의 온도를 $15\\,\\mathrm{K}$ 높이는 데 필요한 열은? (물의 비열 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$)",
+  "options": [
+    "$1.26\\times 10^{5}\\,\\mathrm{J}$",
+    "$8400\\,\\mathrm{J}$",
+    "$6.3\\times 10^{4}\\,\\mathrm{J}$",
+    "$1.26\\times 10^{6}\\,\\mathrm{J}$",
+    "$1.26\\times 10^{4}\\,\\mathrm{J}$"
+  ],
+  "answer": "①",
+  "solution": "$Q=mc\\Delta T=2\\times 4.2\\times 10^{3}\\times 15=1.26\\times 10^{5}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "②온도 변화를 곱하지 않았다. ③질량을 곱하지 않았다. ④지수를 한 자리 크게 계산하였다. ⑤지수를 한 자리 작게 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물의 온도를 $15\\,\\mathrm{K}$ 높이는 데 필요한 열은? (물의 비열 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "온도 변화를 곱하지 않았다.",
+    "질량을 곱하지 않았다.",
+    "지수를 한 자리 크게 계산하였다.",
+    "지수를 한 자리 작게 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

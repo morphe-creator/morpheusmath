@@ -1,0 +1,354 @@
+{
+  "temporary_filename": "15. 음파의 간섭과 소음 제어.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-15 · [12역학03-04]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "두 펄스가 겹친 순간의 변위는 두 변위의 합이고(보라색), 지나간 뒤에는 각자 원래 모양으로 진행해요.",
+      "given_conditions": "중첩 원리",
+      "construction_only": {},
+      "sha256": "b6ee292b7cacfdd2aa8e39434c1e5837b2e34b972388003c6ae42a40a6fd7a42",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "중첩 원리",
+        "caption": "두 펄스가 겹친 순간의 변위는 두 변위의 합이고(보라색), 지나간 뒤에는 각자 원래 모양으로 진행해요.",
+        "sha256": "b6ee292b7cacfdd2aa8e39434c1e5837b2e34b972388003c6ae42a40a6fd7a42",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "같은 위상으로 만나면 진폭이 커지고(보강), 반대 위상으로 만나면 진폭이 작아져요(상쇄). 두 파동의 진폭까지 같으면 완전히 상쇄되어 변위가 0이 될 수 있어요.",
+      "given_conditions": "보강 간섭과 상쇄 간섭",
+      "construction_only": {},
+      "sha256": "f07db2acabb6d5585f6c416c9c17d07b302e51948df1492bce85bb57bd8c5506",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "보강 간섭과 상쇄 간섭",
+        "caption": "같은 위상으로 만나면 진폭이 커지고(보강), 반대 위상으로 만나면 진폭이 작아져요(상쇄). 두 파동의 진폭까지 같으면 완전히 상쇄되어 변위가 0이 될 수 있어요.",
+        "sha256": "f07db2acabb6d5585f6c416c9c17d07b302e51948df1492bce85bb57bd8c5506",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "두 스피커에서 점 P까지의 거리 r₁, r₂의 차가 경로 차예요. 경로 차가 파장의 정수 배이면 보강, 반파장의 홀수 배이면 상쇄 간섭이 일어나요.",
+      "given_conditions": "두 스피커와 경로 차",
+      "construction_only": {},
+      "sha256": "76091339ebb0a9363795b4dd1b26e15bfdc4eea01b40cdea0efc79486df42285",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "두 스피커와 경로 차",
+        "caption": "두 스피커에서 점 P까지의 거리 r₁, r₂의 차가 경로 차예요. 경로 차가 파장의 정수 배이면 보강, 반파장의 홀수 배이면 상쇄 간섭이 일어나요.",
+        "sha256": "76091339ebb0a9363795b4dd1b26e15bfdc4eea01b40cdea0efc79486df42285",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "소음 제거 이어폰은 바깥 소음과 반대 위상의 소리를 만들어 귀 근처에서 상쇄 간섭이 일어나게 해요.",
+      "given_conditions": "소음 제거의 원리",
+      "construction_only": {},
+      "sha256": "d979d430718ffcdc3a466a9e953ab073ffe060cd488969d145b96409d2a00c52",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "소음 제거의 원리",
+        "caption": "소음 제거 이어폰은 바깥 소음과 반대 위상의 소리를 만들어 귀 근처에서 상쇄 간섭이 일어나게 해요.",
+        "sha256": "d979d430718ffcdc3a466a9e953ab073ffe060cd488969d145b96409d2a00c52",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "같은 줄에서 마주 보고 진행하는 펄스 A(위로 볼록)와 B(아래로 볼록)",
+      "given_conditions": "펄스 A·B",
+      "construction_only": {},
+      "sha256": "829f6c7d93f2a8144cc5eec298ecf0cf1d36ef8a8f27951f16f3e7aee6a5208c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "펄스 A·B",
+        "caption": "같은 줄에서 마주 보고 진행하는 펄스 A(위로 볼록)와 B(아래로 볼록)",
+        "sha256": "829f6c7d93f2a8144cc5eec298ecf0cf1d36ef8a8f27951f16f3e7aee6a5208c",
+        "plot_x_range": null
+      }
+    },
+    "P-T03": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "스피커 S₁, S₂와 점 P. S₁에서 P까지 5 m, S₂에서 P까지 6 m",
+      "given_conditions": "S₁P = 5 m, S₂P = 6 m",
+      "construction_only": {},
+      "sha256": "06f5fee081a8ac8d30c35bb89197ec9f09d056e95676699c241dab0aac2fc639",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T03.png",
+        "alt_text": "S₁P = 5 m, S₂P = 6 m",
+        "caption": "스피커 S₁, S₂와 점 P. S₁에서 P까지 5 m, S₂에서 P까지 6 m",
+        "sha256": "06f5fee081a8ac8d30c35bb89197ec9f09d056e95676699c241dab0aac2fc639",
+        "plot_x_range": null
+      }
+    },
+    "P-T05": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "마주 보는 두 스피커 사이의 직선 위를 이동하는 마이크",
+      "given_conditions": "두 스피커 사이의 직선",
+      "construction_only": {},
+      "sha256": "21841eb96e12cecdb8f3ec95be914c826f850864269dfd093e3f7f2db2d9eebc",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T05.png",
+        "alt_text": "두 스피커 사이의 직선",
+        "caption": "마주 보는 두 스피커 사이의 직선 위를 이동하는 마이크",
+        "sha256": "21841eb96e12cecdb8f3ec95be914c826f850864269dfd093e3f7f2db2d9eebc",
+        "plot_x_range": null
+      }
+    },
+    "P-T11": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T11.png",
+      "description": "두 스피커 사이 직선 위 위치에 따른 소리의 세기: 최대 지점이 0.5 m 간격으로 반복.",
+      "given_conditions": "소리 세기-위치 그래프",
+      "construction_only": {},
+      "sha256": "f4b5ea14eb316d7fe874a236a0dee020f637e5b2aecff74be0d0d607b1c65c28",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T11.png",
+        "alt_text": "소리 세기-위치 그래프",
+        "caption": "두 스피커 사이 직선 위 위치에 따른 소리의 세기: 최대 지점이 0.5 m 간격으로 반복.",
+        "sha256": "f4b5ea14eb316d7fe874a236a0dee020f637e5b2aecff74be0d0d607b1c65c28",
+        "plot_x_range": null
+      }
+    },
+    "P-T12": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T12.png",
+      "description": "같은 점에 도달한 두 음파의 변위-시간 그래프: A 진폭 2a, B 진폭 a, 진동수 같고 위상 반대.",
+      "given_conditions": "두 파형의 중첩",
+      "construction_only": {},
+      "sha256": "1ee71ec8e7f4703a2c4563f43c3dbe1b8d0d3feaba8f8cc5b446ed1c3ad27d54",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T12.png",
+        "alt_text": "두 파형의 중첩",
+        "caption": "같은 점에 도달한 두 음파의 변위-시간 그래프: A 진폭 2a, B 진폭 a, 진동수 같고 위상 반대.",
+        "sha256": "1ee71ec8e7f4703a2c4563f43c3dbe1b8d0d3feaba8f8cc5b446ed1c3ad27d54",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T12"
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T03"
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T11"
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    }
+  ]
+}

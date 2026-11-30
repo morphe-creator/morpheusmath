@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "부피가 일정한 용기 속 기체가 $400\\,\\mathrm{J}$의 열을 흡수하였다. 내부 에너지 변화량은?",
+  "options": [
+    "$0\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$ 증가",
+    "$400\\,\\mathrm{J}$ 감소",
+    "$200\\,\\mathrm{J}$ 증가",
+    "$800\\,\\mathrm{J}$ 증가"
+  ],
+  "answer": "②",
+  "solution": "부피가 일정하면 $W=0$이므로 $\\Delta U=Q=400\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①열을 흡수해도 내부 에너지가 그대로라고 보았다. ③부호를 반대로 적었다. ④반은 일로 바뀐다고 보았다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "부피가 일정한 용기 속 기체가 $400\\,\\mathrm{J}$의 열을 흡수하였다. 내부 에너지 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "열을 흡수해도 내부 에너지가 그대로라고 보았다.",
+    "부호를 반대로 적었다.",
+    "반은 일로 바뀐다고 보았다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,114 @@
+{
+  "subject": "비문학 훈련소 · 철학 계보 · 동양철학 · 중세",
+  "eras": [
+    {
+      "id": "medieval",
+      "id_ko": "중세",
+      "prefix": "PH-EM",
+      "units": [
+        {
+          "id": "PH-EM-01",
+          "title": "동양중세-1 대승불교의 전개",
+          "subtitle": "공과 보살의 길",
+          "kind": "philosopher",
+          "number": 1
+        },
+        {
+          "id": "PH-EM-02",
+          "title": "동양중세-2 유식 사상과 동아시아 불교",
+          "subtitle": "마음을 살피고 깨달음을 넓히다",
+          "kind": "philosopher",
+          "number": 2
+        },
+        {
+          "id": "PH-EM-03",
+          "title": "동양중세-3 원효와 의상",
+          "subtitle": "서로 다른 가르침을 어떻게 하나로 이해할까",
+          "kind": "philosopher",
+          "number": 3
+        },
+        {
+          "id": "PH-EM-04",
+          "title": "동양중세-4 의천과 지눌",
+          "subtitle": "가르침을 배우는 일과 마음을 닦는 일은 어떻게 이어질까",
+          "kind": "philosopher",
+          "number": 4
+        },
+        {
+          "id": "PH-EM-05",
+          "title": "동양중세-5 성리학의 형성과 주희",
+          "subtitle": "이치를 밝히고 마음을 닦다",
+          "kind": "philosopher",
+          "number": 5
+        },
+        {
+          "id": "PH-EM-06",
+          "title": "동양중세-6 왕수인의 양명학",
+          "subtitle": "옳음을 안다면 어떻게 행동할까",
+          "kind": "philosopher",
+          "number": 6
+        },
+        {
+          "id": "PH-EM-07",
+          "title": "동양중세-7 이황",
+          "subtitle": "도덕적 마음의 근원을 어떻게 살필까",
+          "kind": "philosopher",
+          "number": 7
+        },
+        {
+          "id": "PH-EM-08",
+          "title": "동양중세-8 이이",
+          "subtitle": "이치와 현실은 어떻게 함께 움직일까",
+          "kind": "philosopher",
+          "number": 8
+        },
+        {
+          "id": "PH-EM-09",
+          "title": "동양중세-9 조선 후기 성리학",
+          "subtitle": "예학과 호락논쟁",
+          "kind": "philosopher",
+          "number": 9
+        },
+        {
+          "id": "PH-EM-10",
+          "title": "동양중세-10 동양 중세철학 총정리",
+          "subtitle": "깨달음과 수양을 잇다",
+          "kind": "summary",
+          "number": 10
+        },
+        {
+          "id": "PH-EM-11",
+          "title": "보충-1 남명 조식",
+          "subtitle": "경으로 자신을 세우고 의로 행동하다",
+          "kind": "philosopher",
+          "number": 11
+        },
+        {
+          "id": "PH-EM-12",
+          "title": "보충-2 하곡 정제두",
+          "subtitle": "양지를 현실에서 드러내다",
+          "kind": "philosopher",
+          "number": 12
+        },
+        {
+          "id": "PH-EM-13",
+          "title": "보충-3 다산 정약용",
+          "subtitle": "선택하고 실천하며 덕을 이루다",
+          "kind": "philosopher",
+          "number": 13
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "units": 13,
+    "check_questions": 70,
+    "passage_questions": 52,
+    "questions": 122
+  },
+  "notes": {
+    "core_units": "PH-EM-01~10은 기존 중세편 번호를 유지한다.",
+    "supplements": "PH-EM-11~13은 남명 조식·하곡 정제두·다산 정약용 보충 단원이다.",
+    "activity": "성취기준 비교·성찰·실천 통합활동은 원자료로 보존하고 정규 문항 카탈로그에서는 제외한다."
+  }
+}

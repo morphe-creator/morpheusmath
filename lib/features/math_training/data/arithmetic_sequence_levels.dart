@@ -166,6 +166,11 @@ const highGeometricSequenceLevelIds = <String>[
   'SEQ-22',
   'SEQ-23',
   'SEQ-25',
+];
+
+/// 점화식·수학적 귀납법. 개념은 등차 줄(arithmeticSequence)에 있어서
+/// 등차 줄 마지막 번호 다음(Lv14, Lv15)으로 센다.
+const highSequenceRecurrenceLevelIds = <String>[
   'SEQ-26', // 점화식
   'SEQ-27', // 수학적 귀납법
 ];
@@ -206,6 +211,10 @@ int? highSequenceDisplayLevel(String levelId) {
   ]) {
     final idx = order.indexOf(levelId);
     if (idx >= 0) return idx + 1;
+  }
+  final recurrence = highSequenceRecurrenceLevelIds.indexOf(levelId);
+  if (recurrence >= 0) {
+    return highArithmeticSequenceLevelIds.length + recurrence + 1;
   }
   return null;
 }

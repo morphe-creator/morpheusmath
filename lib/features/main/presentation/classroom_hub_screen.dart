@@ -18,28 +18,32 @@ import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim
 import 'package:morpheusmath/features/main/presentation/widgets/school_nameplate.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/problem_studio_launch_dialog.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_passage_studio_launch_dialog.dart';
-import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
-import 'package:morpheusmath/features/math_diagnostic/presentation/learner_grade_prompt.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_auto_recommend_lobby_card.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_lab_entry_screen.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/mid_lab_entry_screen.dart';
 import 'package:morpheusmath/features/study_plan/data/steady_plan_courses.dart';
 import 'package:morpheusmath/features/study_plan/presentation/steady_plan_lobby_card.dart';
+import 'package:morpheusmath/features/nonfiction/data/nonfiction_labels.dart';
+import 'package:morpheusmath/features/staged_reading/data/staged_reading_routes.dart';
+import 'package:morpheusmath/features/staged_reading/data/staged_reading_track.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_lobby_card.dart';
 
 export 'package:morpheusmath/features/main/data/classroom_teachers.dart'
     show ClassroomSubject;
 
 class ClassroomHubScreen extends StatefulWidget {
   const ClassroomHubScreen.math({super.key})
-    : title = '수학교실',
+    : title = '수학학습실',
       subject = ClassroomSubject.math,
       imageAsset = 'assets/image/intro/classroom_math_empty.webp';
 
   const ClassroomHubScreen.english({super.key})
-    : title = '영어교실',
+    : title = '영어학습실',
       subject = ClassroomSubject.english,
       imageAsset = 'assets/image/intro/classroom_english_empty.webp';
 
   const ClassroomHubScreen.science({super.key})
-    : title = '과학실',
+    : title = '과학학습실',
       subject = ClassroomSubject.science,
       imageAsset = 'assets/image/intro/classroom_science_empty.webp';
 
@@ -63,6 +67,9 @@ class ClassroomHubScreen extends StatefulWidget {
   final String imageAsset;
 
   static const imageSize = Size(1536, 1024);
+
+  /// 수학교실 칠판에 실전학습소를 보일지. false여도 라우트와 진입 코드는 남긴다.
+  static const bool showMathPracticalExamDoor = false;
 
   /// Inner green of each chalkboard (inset from frame / tray / teacher).
   Rect get activeBoardNorm => switch (subject) {
@@ -102,11 +109,6 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
       vsync: this,
       duration: const Duration(milliseconds: 380),
     );
-    if (widget.subject == ClassroomSubject.math) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        unawaited(_maybePromptLearnerGrade());
-      });
-    }
     _exitScale = Tween<double>(
       begin: 1.0,
       end: 1.10,
@@ -123,15 +125,6 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
   void dispose() {
     _exitCtrl.dispose();
     super.dispose();
-  }
-
-  Future<void> _maybePromptLearnerGrade() async {
-    if (!mounted) return;
-    final prefs = await SharedPreferences.getInstance();
-    final repo = LearnerGradeRepository(prefs);
-    if (repo.load() != null) return;
-    if (!mounted) return;
-    await showLearnerGradePrompt(context, onSave: repo.save);
   }
 
   Future<void> _backToLobby() async {
@@ -201,25 +194,37 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
     final destinations = switch (widget.subject) {
       ClassroomSubject.math => [
         _BoardAction(
+          label: '초등 학습소',
+          icon: Icons.auto_stories_outlined,
+          onPressed: () async {
+            await Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const ElemLabEntryScreen(),
+              ),
+            );
+          },
+        ),
+        _BoardAction(
           label: '연산학습소',
           icon: Icons.calculate_outlined,
           onPressed: () async {
             context.go(AppRoutes.mathTraining);
           },
         ),
-        _BoardAction(
-          label: '실전학습소',
-          badge: '준비중',
-          icon: Icons.fact_check_outlined,
-          onPressed: () async {
-            if (!await _isAdminAccount()) {
-              await _showComingSoon();
-              return;
-            }
-            if (!context.mounted) return;
-            context.go(AppRoutes.mathPracticalExam);
-          },
-        ),
+        if (ClassroomHubScreen.showMathPracticalExamDoor)
+          _BoardAction(
+            label: '실전학습소',
+            badge: '준비중',
+            icon: Icons.fact_check_outlined,
+            onPressed: () async {
+              if (!await _isAdminAccount()) {
+                await _showComingSoon();
+                return;
+              }
+              if (!context.mounted) return;
+              context.go(AppRoutes.mathPracticalExam);
+            },
+          ),
         _BoardAction(
           label: '그래프 연구소',
           icon: Icons.show_chart_outlined,
@@ -232,6 +237,17 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
           icon: Icons.note_alt_outlined,
           onPressed: () async {
             context.push(AppRoutes.aiWrongNote);
+          },
+        ),
+        _BoardAction(
+          label: '중등 수학학습소',
+          icon: Icons.school_outlined,
+          onPressed: () async {
+            await Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const MidLabEntryScreen(),
+              ),
+            );
           },
         ),
       ],
@@ -251,7 +267,7 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
           },
         ),
         _BoardAction(
-          label: '복합작문',
+          label: '실전영작훈련',
           icon: Icons.edit_note_outlined,
           onPressed: () async {
             context.go(AppRoutes.englishComboWriting);
@@ -283,6 +299,17 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
       ],
       ClassroomSubject.korean => [
         _BoardAction(
+          label: '초등독해 훈련소',
+          icon: Icons.menu_book_outlined,
+          onPressed: () async {
+            context.go(
+              StagedReadingRoutes.trainingOf(
+                track: StagedReadingTrack.elementary,
+              ),
+            );
+          },
+        ),
+        _BoardAction(
           label: '어휘훈련소',
           icon: Icons.translate_rounded,
           onPressed: () async {
@@ -290,10 +317,26 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
           },
         ),
         _BoardAction(
+          label: '중등독해 훈련소',
+          icon: Icons.auto_stories_outlined,
+          onPressed: () async {
+            context.go(
+              StagedReadingRoutes.trainingOf(track: StagedReadingTrack.middle),
+            );
+          },
+        ),
+        _BoardAction(
           label: '문법학습소',
           icon: Icons.menu_book_outlined,
           onPressed: () async {
             context.go(AppRoutes.koreanGrammar);
+          },
+        ),
+        _BoardAction(
+          label: NonfictionLabels.highSchoolTraining,
+          icon: Icons.account_tree_outlined,
+          onPressed: () async {
+            context.go(AppRoutes.nonfictionLineage);
           },
         ),
         _BoardAction(
@@ -345,6 +388,7 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
         classroom: SteadyPlanClassroom.social,
         width: recommendationW,
       ),
+      ClassroomSubject.korean => StagedReadingLobbyCard(width: recommendationW),
       _ => null,
     };
 
@@ -385,17 +429,28 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
                   imageSize: ClassroomHubScreen.imageSize,
                 );
                 final board = _mapNormRect(painted, widget.activeBoardNorm);
+                // 국어 칠판은 칸이 여섯 개라, 커버 크롭된 좁은 폰에서도 글자가 화면 안에 남게 보이는 칠판 영역만 쓴다.
+                var menuRect = board;
+                if (widget.subject == ClassroomSubject.korean) {
+                  final visible = Rect.fromLTWH(
+                    0,
+                    0,
+                    constraints.maxWidth,
+                    constraints.maxHeight,
+                  );
+                  final clipped = board.intersect(visible);
+                  if (!clipped.isEmpty) menuRect = clipped;
+                }
+                final padL = menuRect.width * 0.035;
+                final padT = menuRect.height * 0.10;
+                final padR = menuRect.width * 0.035;
+                final padB = menuRect.height * 0.12;
                 return Stack(
                   children: [
                     Positioned.fromRect(
-                      rect: board,
+                      rect: menuRect,
                       child: Padding(
-                        padding: EdgeInsets.fromLTRB(
-                          board.width * 0.035,
-                          board.height * 0.10,
-                          board.width * 0.035,
-                          board.height * 0.12,
-                        ),
+                        padding: EdgeInsets.fromLTRB(padL, padT, padR, padB),
                         child: _ChalkBoardMenu(
                           actions: destinations,
                           enabled: !_announcing && !_leaving,
@@ -428,7 +483,12 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
                               width: plateW,
                             ),
                             if (recommendationCard != null) ...[
-                              SizedBox(height: (content.height * 0.004).clamp(2.0, 5.0)),
+                              SizedBox(
+                                height: (content.height * 0.004).clamp(
+                                  2.0,
+                                  5.0,
+                                ),
+                              ),
                               Padding(
                                 padding: EdgeInsets.only(left: plateW * 0.015),
                                 child: recommendationCard,
@@ -671,7 +731,7 @@ class _BoardAction {
   final Future<void> Function() onPressed;
 }
 
-/// Lays lesson lines on the wide chalkboard: 1 centered, 2 in a row, 3 as 2+1, 4 as 2×2, 5 as 2+2+1.
+/// Lays lesson lines on the wide chalkboard: 1 centered, 2 stacked, 3 as 2+1, 4 as 2×2, 5 as 2×2 plus a full-width last row.
 class _ChalkBoardMenu extends StatelessWidget {
   const _ChalkBoardMenu({
     required this.actions,
@@ -731,7 +791,10 @@ class _ChalkBoardMenu extends StatelessWidget {
         while (i < n) {
           final take = math.min(cols, n - i);
           if (rowIndex > 0) rowWidgets.add(SizedBox(height: gapY));
-          if (take < cols) {
+          if (take < cols && n >= 5) {
+            // 마지막 한 칸은 칠판 가로를 다 써서, '중등 수학학습소'처럼 긴 이름도 글자 크기를 유지한다.
+            rowWidgets.add(SizedBox(height: lineH, width: double.infinity, child: cell(i)));
+          } else if (take < cols) {
             rowWidgets.add(
               SizedBox(
                 height: lineH,

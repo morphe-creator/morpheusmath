@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "질량 $m=2\\,\\mathrm{kg}$인 물체의, 같은 행성 중심에서 $r=2R$인 곳의 위치 에너지는? (기준점 무한대, $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$-1.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$-2.5\\times 10^{7}\\,\\mathrm{J}$",
+    "$5.0\\times 10^{7}\\,\\mathrm{J}$",
+    "$0$",
+    "$-5.0\\times 10^{7}\\,\\mathrm{J}$"
+  ],
+  "answer": "⑤",
+  "solution": "$E_{p}=-G\\dfrac{Mm}{2R}=-\\dfrac{1}{2}mgR=-5.0\\times 10^{7}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①표면에서의 값이다. ②원 궤도 역학적 에너지를 적었다. ③부호를 빠뜨렸다. ④무한대에서만 $E_{p}=0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=2\\,\\mathrm{kg}$인 물체의, 같은 행성 중심에서 $r=2R$인 곳의 위치 에너지는? (기준점 무한대, $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "표면에서의 값이다.",
+    "원 궤도 역학적 에너지를 적었다.",
+    "부호를 빠뜨렸다.",
+    "무한대에서만 $E_{p}=0$이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,75 @@
+{
+  "id": "T-23",
+  "printed_label": "T-23",
+  "goal": "보강 유형",
+  "stem": "그림은 수평면으로부터 높이 $H$인 점 p에서 물체를 비스듬히 위로 던졌더니, 물체가 포물선 운동을 하여 3초 후 수평면의 점 q에 도달한 모습을 나타낸 것이다. 던진 순간 속도의 수평 성분 $v_{0x}$는 $15\\,\\mathrm{m/s}$, 연직 성분 $v_{0y}$는 위쪽으로 $10\\,\\mathrm{m/s}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항은 무시한다.)\n<보기>\nㄱ. $H$는 $15\\,\\mathrm{m}$이다.\nㄴ. 물체가 올라간 최고점의 높이는 수평면으로부터 $25\\,\\mathrm{m}$이다.\nㄷ. q에 도달하는 순간 물체의 속력은 $25\\,\\mathrm{m/s}$이다.",
+  "options": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ"
+  ],
+  "answer": "③",
+  "solution": "ㄱ. 연직 위쪽을 양으로 하면 $y=10t-5t^{2}$이고, $t=3\\,\\mathrm{s}$일 때 $y=30-45=-15\\,\\mathrm{m}$이므로 $H=15\\,\\mathrm{m}$이다. ㄴ. p보다 더 올라가는 높이는 $\\dfrac{v_{0y}^{2}}{2g}=\\dfrac{100}{20}=5\\,\\mathrm{m}$이므로 최고점은 수평면에서 $15+5=20\\,\\mathrm{m}$이다. ㄷ. q에서 $v_{y}=10-10\\times 3=-20\\,\\mathrm{m/s}$, $v_{x}=15\\,\\mathrm{m/s}$이므로 속력은 $\\sqrt{15^{2}+20^{2}}=25\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①ㄷ도 옳다. q에서 $v_{y}=10-10\\times 3=-20\\,\\mathrm{m/s}$, $v_{x}=15\\,\\mathrm{m/s}$이므로 속력은 $\\sqrt{15^{2}+20^{2}}=25\\,\\mathrm{m/s}$이다. ②ㄱ도 옳다. 연직 위쪽을 양으로 하면 $y=10t-5t^{2}$이고, $t=3\\,\\mathrm{s}$일 때 $y=30-45=-15\\,\\mathrm{m}$이므로 $H=15\\,\\mathrm{m}$이다. ④ㄴ은 옳지 않다. p보다 더 올라가는 높이는 $\\dfrac{v_{0y}^{2}}{2g}=\\dfrac{100}{20}=5\\,\\mathrm{m}$이므로 최고점은 수평면에서 $15+5=20\\,\\mathrm{m}$이다. ⑤ㄴ은 옳지 않다. p보다 더 올라가는 높이는 $\\dfrac{v_{0y}^{2}}{2g}=\\dfrac{100}{20}=5\\,\\mathrm{m}$이므로 최고점은 수평면에서 $15+5=20\\,\\mathrm{m}$이다. ㄷ도 옳다. q에서 $v_{y}=10-10\\times 3=-20\\,\\mathrm{m/s}$, $v_{x}=15\\,\\mathrm{m/s}$이므로 속력은 $\\sqrt{15^{2}+20^{2}}=25\\,\\mathrm{m/s}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T23",
+  "function_domain": "",
+  "given_conditions": "그림은 수평면으로부터 높이 $H$인 점 p에서 물체를 비스듬히 위로 던졌더니, 물체가 포물선 운동을 하여 3초 후 수평면의 점 q에 도달한 모습을 나타낸 것이다. 던진 순간 속도의 수평 성분 $v_{0x}$는 $15\\,\\mathrm{m/s}$, 연직 성분 $v_{0y}$는 위쪽으로 $10\\,\\mathrm{m/s}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항은 무시한다.)\\n<보기>\\nㄱ. $H$는 $15\\,\\mathrm{m}$이다.\\nㄴ. 물체가 올라간 최고점의 높이는 수평면으로부터 $25\\,\\mathrm{m}$이다.\\nㄷ. q에 도달하는 순간 물체의 속력은 $25\\,\\mathrm{m/s}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. q에서 $v_{y}=10-10\\times 3=-20\\,\\mathrm{m/s}$, $v_{x}=15\\,\\mathrm{m/s}$이므로 속력은 $\\sqrt{15^{2}+20^{2}}=25\\,\\mathrm{m/s}$이다.",
+    "ㄱ도 옳다. 연직 위쪽을 양으로 하면 $y=10t-5t^{2}$이고, $t=3\\,\\mathrm{s}$일 때 $y=30-45=-15\\,\\mathrm{m}$이므로 $H=15\\,\\mathrm{m}$이다.",
+    "ㄴ은 옳지 않다. p보다 더 올라가는 높이는 $\\dfrac{v_{0y}^{2}}{2g}=\\dfrac{100}{20}=5\\,\\mathrm{m}$이므로 최고점은 수평면에서 $15+5=20\\,\\mathrm{m}$이다.",
+    "ㄴ은 옳지 않다. p보다 더 올라가는 높이는 $\\dfrac{v_{0y}^{2}}{2g}=\\dfrac{100}{20}=5\\,\\mathrm{m}$이므로 최고점은 수평면에서 $15+5=20\\,\\mathrm{m}$이다. ㄷ도 옳다. q에서 $v_{y}=10-10\\times 3=-20\\,\\mathrm{m/s}$, $v_{x}=15\\,\\mathrm{m/s}$이므로 속력은 $\\sqrt{15^{2}+20^{2}}=25\\,\\mathrm{m/s}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0x": 15,
+      "v0y": 10,
+      "t": 3
+    },
+    "params": {
+      "v0x": 15,
+      "v0y": 10,
+      "t": 3
+    },
+    "answer_rule": "y=v0y t-gt^2/2"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T23.png",
+      "alt_text": "높이 H에서 비스듬히 던진 운동",
+      "caption": "높이 H인 점 p에서 비스듬히 위로 던진 물체가 포물선을 그리며 3초 뒤 수평면의 q에 도달.",
+      "sha256": "9acdb309fcbfa3c1bbf63e6e4e2d824c778f86cbe278c3397cf7b14ec62a8989",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T23.png",
+      "description": "높이 H인 점 p에서 비스듬히 위로 던진 물체가 포물선을 그리며 3초 뒤 수평면의 q에 도달.",
+      "given_conditions": "높이 H에서 비스듬히 던진 운동",
+      "construction_only": {},
+      "sha256": "9acdb309fcbfa3c1bbf63e6e4e2d824c778f86cbe278c3397cf7b14ec62a8989",
+      "question_refs": [
+        "T-23"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

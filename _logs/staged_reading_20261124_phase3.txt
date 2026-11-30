@@ -1,0 +1,33 @@
+단계별 훈련 (3)~(6) 작업 기록
+시각: 2026-11-24 18:56 KST (Asia/Seoul)
+프로젝트: C:\Users\janghwi\StudioProjects\morpheusmath
+
+[3] 별·잠금
+- LessonTrack.stagedReading을 enum 맨 끝에 추가.
+- 진도 키: stagedReading|philosophy|{unitId}|{concept|practice|exam}
+- 챕터 번호: 단계 안 단원 1~12, 통합평가 A·B는 13·14. 1·2는 무료, 3단원부터 읽기 하늘별 9, 단원 퀴즈(연습) 3, 평가는 0.
+- 다음 단원은 이전 퀴즈/평가 별 2개 이상. 다음 단계는 이전 단계 마지막 평가 클리어 후.
+- 트리자유이용권은 StorageKeys.nonfictionTreeOwned를 공유. 장부 칸은 nonfictionLesson.
+- 클라우드 별 동기화에 stagedReading| 접두어도 포함.
+
+[5] 입학시험
+- 초등·중등 국어 비문학: 권장 단계 통합평가 문항(초1·2→1, 초3·4→2~3, 초5·6→4~5, 중1→6, 중2·3→7).
+- 고등은 기존 철학 계보 유지.
+- 출제된 문항 ID는 staged_reading_diagnostic_used_v1에 저장되고 본 학습 퀴즈에서 제외.
+
+[설계 메모]
+- C:\Users\janghwi\StudioProjects\morpheusmath\docs\staged_reading\adaptive_plan_20261124.md
+- 국어 진단 후 순차 제시, 오답률·정답률 기준 시안. 이번 구현에는 넣지 않음.
+
+[백업]
+- C:\Users\janghwi\StudioProjects\morpheusmath\_backup\staged_reading_20261124_phase3\
+
+[검증]
+- flutter analyze (관련 파일): No issues found, error 0
+- flutter test staged_reading_catalog/progress, entrance_subject_selection, nonfiction_star_charge, nonfiction_lock_popup: All tests passed (45)
+- flutter build apk --debug: 성공
+  C:\Users\janghwi\StudioProjects\morpheusmath\build\app\outputs\flutter-apk\app-debug.apk
+
+[설치]
+- adb devices에 R3CW10NYYET가 보이지 않아 설치·logcat·screencap은 건너뜀.
+- flutter run / uninstall / commit 하지 않음.

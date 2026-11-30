@@ -1,0 +1,40 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "한쪽 끝이 닫힌 관 속 공기 기둥에 정상파가 생길 때, 닫힌 끝과 열린 끝에 대한 설명으로 옳은 것은?",
+  "options": [
+    "닫힌 끝은 배, 열린 끝은 마디가 된다",
+    "두 끝이 모두 마디가 된다",
+    "닫힌 끝은 마디, 열린 끝은 배가 된다",
+    "두 끝이 모두 배가 된다",
+    "두 끝 모두 마디도 배도 아니다"
+  ],
+  "answer": "③",
+  "solution": "닫힌 끝에서는 공기가 움직일 수 없어 마디가 되고, 열린 끝에서는 공기가 자유롭게 움직여 배가 된다.",
+  "distractor_reasons": "①반대이다. ②양 끝이 고정된 줄의 경우이다. ④양 끝이 열린 관의 경우이다. ⑤두 끝의 조건이 정해져 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "한쪽 끝이 닫힌 관 속 공기 기둥에 정상파가 생길 때, 닫힌 끝과 열린 끝에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반대이다.",
+    "양 끝이 고정된 줄의 경우이다.",
+    "양 끝이 열린 관의 경우이다.",
+    "두 끝의 조건이 정해져 있다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "맑은 날 낮에 해안 지방에서는 바다에서 육지 쪽으로 바람(해풍)이 분다. 이것은 물의 비열이 육지(모래·흙)보다 크기 때문이다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "낮에는 같은 햇빛을 받아도 비열이 작은 육지의 온도가 더 많이 오른다. 육지 위의 공기가 데워져 올라가면, 상대적으로 차가운 바다 쪽 공기가 육지로 불어온다.",
+  "distractor_reasons": "물의 비열이 육지보다 작다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "맑은 날 낮에 해안 지방에서는 바다에서 육지 쪽으로 바람(해풍)이 분다. 이것은 물의 비열이 육지(모래·흙)보다 크기 때문이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,100 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 원 위를 등속 원운동하는 물체가 P에 있을 때, 속도 $\\vec{v}$와 가속도 $\\vec{a}$의 방향으로 옳은 것은?",
+  "options": [
+    "$\\vec{v}$는 접선 방향, $\\vec{a}$는 중심을 향한다",
+    "둘 다 접선 방향이다",
+    "둘 다 중심을 향한다",
+    "$\\vec{v}$는 중심, $\\vec{a}$는 접선 방향이다",
+    "둘 다 $0$이다"
+  ],
+  "answer": "①",
+  "solution": "속도는 그 순간 궤적의 접선 방향이고, 가속도(구심 가속도)는 원의 중심을 향한다. 두 벡터는 서로 수직이다.",
+  "distractor_reasons": "②가속도는 접선이 아니라 중심을 향한다. ③속도는 접선 방향이다. ④두 방향을 바꾸어 적었다. ⑤속력이 일정해도 속도는 $0$이 아니고, 가속도도 $0$이 아니다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 원 위를 등속 원운동하는 물체가 P에 있을 때, 속도 $\\vec{v}$와 가속도 $\\vec{a}$의 방향으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "가속도는 접선이 아니라 중심을 향한다.",
+    "속도는 접선 방향이다.",
+    "두 방향을 바꾸어 적었다.",
+    "속력이 일정해도 속도는 $0$이 아니고, 가속도도 $0$이 아니다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "point": "P"
+    },
+    "params": {
+      "point": "P"
+    },
+    "answer_rule": "v tangent, a to center"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "원과 점 P, 접선 속도, 중심 가속도.",
+      "caption": "등속 원운동하는 물체가 P에 있을 때 속도와 가속도의 방향을 봐요.",
+      "sha256": "0e73927b075b6601e1c451da32877fa6937f115c227ffd532d61cde1ffedc8a1",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "등속 원운동하는 물체가 P에 있을 때 속도와 가속도의 방향을 봐요.",
+      "given_conditions": "원과 점 P, 접선 속도, 중심 가속도.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              3.051414644625435,
+              2.8212960763739043
+            ],
+            "tip": [
+              2.544272730536596,
+              3.908865420817884
+            ],
+            "mag": 10.0,
+            "deg": 115.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.90630778703665,
+              2.4226182617406997
+            ],
+            "tip": [
+              2.0,
+              2.0000000000000004
+            ],
+            "mag": 10.0,
+            "deg": 205.0,
+            "scale": 0.1,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "0e73927b075b6601e1c451da32877fa6937f115c227ffd532d61cde1ffedc8a1",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

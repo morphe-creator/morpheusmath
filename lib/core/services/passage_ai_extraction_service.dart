@@ -5,6 +5,7 @@ import 'dart:typed_data';
 import 'package:image_picker/image_picker.dart';
 import 'package:morpheusmath/core/services/cloud_ai_client.dart';
 import 'package:morpheusmath/core/services/passage_ocr_service.dart';
+import 'package:morpheusmath/core/services/passage_typo_fix.dart';
 import 'package:morpheusmath/core/services/passage_text_normalize.dart';
 import 'package:morpheusmath/features/settings/presentation/gemini_api_key_screen.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
@@ -19,7 +20,11 @@ class PassageAiExtractionResult {
     this.contentKind,
     this.answer,
     this.explanation,
+    this.typoFixes = const [],
   });
+
+  /// 자동 교정한 명백한 오타 기록 (원래 → 수정). 없으면 빈 목록.
+  final List<PassageTypoFix> typoFixes;
 
   final String passage;
   final String? titleHint;
@@ -77,6 +82,14 @@ If the image is a problem whose result is a solved sentence — NOT a multi-sent
 - source_type: "problem_solved"
 - If user marked an answer, use that; otherwise solve the problem yourself.
 
+## Obvious typo correction (CRITICAL — keep it minimal)
+The printed source may contain real typos (misspelling, missing plural -s, subject-verb agreement slip, doubled word).
+- Fix ONLY obvious typos inside the "passage" text. Example: "these neighbourhood more desirable" -> "these neighbourhoods more desirable"; "teh" -> "the".
+- Do NOT change style, word choice, British/American spelling, punctuation style or meaning. Never paraphrase.
+- If you are not sure, leave the text exactly as printed.
+- At most 6 fixes. Record each in "typo_fixes" as {"original": exact printed words, "fixed": corrected words, "reason": short Korean reason, "confidence": "high"}. Only report fixes with confidence "high".
+- If there is no typo, "typo_fixes" is [].
+
 ## Output rules
 - "passage" field: English text only (solved sentence for problem_item; passage body for reading_passage).
 - Remove question numbers, choice labels (①②③, A-E), page headers, watermarks from passage.
@@ -97,7 +110,7 @@ The app splits sentences on `//`, NOT on every period.
 - problem_item: if there is more than one sentence, still use `//`. A single solved sentence needs no `//`.
 
 Return JSON only (no markdown fences, no extra text):
-{"passage":"...","title_hint":"short English title or first words","source_type":"plain_passage|exam_checked|exam_fallback|problem_solved","content_kind":"reading_passage|problem_item","answer":"...","explanation":"..."}
+{"passage":"...","title_hint":"short English title or first words","source_type":"plain_passage|exam_checked|exam_fallback|problem_solved","content_kind":"reading_passage|problem_item","answer":"...","explanation":"...","typo_fixes":[{"original":"...","fixed":"...","reason":"...","confidence":"high"}]}
 ''';
 
   bool get isSupported => PassageOcrService.instance.isImagePickSupported;
@@ -193,9 +206,15 @@ Return JSON only (no markdown fences, no extra text):
       if (start != -1 && end > start) {
         final decoded = jsonDecode(text.substring(start, end + 1));
         if (decoded is Map) {
-          final passage = (decoded['passage'] ?? '').toString().trim();
+          final rawPassage = (decoded['passage'] ?? '').toString().trim();
+          // 명백한 오타 자동 교정 (검증을 통과한 작은 수정만; 애매하면 그대로)
+          final (passage, typoFixes) = PassageTypoFixUtils.apply(
+            rawPassage,
+            decoded['typo_fixes'],
+          );
           if (passage.isNotEmpty) {
             return PassageAiExtractionResult(
+              typoFixes: typoFixes,
               passage: _normalizePassageText(passage),
               titleHint: _normalizeHint(
                 (decoded['title_hint'] as String?)?.trim(),

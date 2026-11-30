@@ -1,0 +1,366 @@
+{
+  "temporary_filename": "8A. 비열과 잠열.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-08A · [12역학02-02]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "같은 햇빛을 같은 시간 동안 받아도 모래는 온도가 많이 오르고 물은 적게 올라요.",
+      "given_conditions": "같은 질량의 모래와 물, 같은 햇빛",
+      "construction_only": {},
+      "sha256": "112a90d3aa959ce75d2e234891f3003f94f2ed3963c23095aa0cc9272279bcdf",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "같은 질량의 모래와 물, 같은 햇빛",
+        "caption": "같은 햇빛을 같은 시간 동안 받아도 모래는 온도가 많이 오르고 물은 적게 올라요.",
+        "sha256": "112a90d3aa959ce75d2e234891f3003f94f2ed3963c23095aa0cc9272279bcdf",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "같은 열원으로 같은 질량을 가열하면, 같은 시간 동안 온도가 적게 오르는 물질(B)의 비열이 커요.",
+      "given_conditions": "A: 20→60 °C, B: 20→40 °C (10분)",
+      "construction_only": {},
+      "sha256": "87bef1e5b04337283fc15db8f1f636a42ee0fb71996081a0886d95e65c1954e5",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "A: 20→60 °C, B: 20→40 °C (10분)",
+        "caption": "같은 열원으로 같은 질량을 가열하면, 같은 시간 동안 온도가 적게 오르는 물질(B)의 비열이 커요.",
+        "sha256": "87bef1e5b04337283fc15db8f1f636a42ee0fb71996081a0886d95e65c1954e5",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "질량이 같은 A, B를 같은 열원으로 가열한 온도-시간 그래프. 10분 동안 A는 20 °C에서 60 °C로, B는 20 °C에서 40 °C로 온도가 올라간다.",
+      "given_conditions": "A: 20→60 °C, B: 20→40 °C (10분)",
+      "construction_only": {},
+      "sha256": "87bef1e5b04337283fc15db8f1f636a42ee0fb71996081a0886d95e65c1954e5",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "A: 20→60 °C, B: 20→40 °C (10분)",
+        "caption": "질량이 같은 A, B를 같은 열원으로 가열한 온도-시간 그래프. 10분 동안 A는 20 °C에서 60 °C로, B는 20 °C에서 40 °C로 온도가 올라간다.",
+        "sha256": "87bef1e5b04337283fc15db8f1f636a42ee0fb71996081a0886d95e65c1954e5",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "열량계: 단열 용기 속 물에 뜨거운 금속을 넣고 열평형 온도를 측정해요.",
+      "given_conditions": "단열 용기, 물, 금속, 온도계",
+      "construction_only": {},
+      "sha256": "955962b5cb5c17e3f93881cd6476dc55862db9b2fd02a2a8b31aa62eb6ec8171",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "단열 용기, 물, 금속, 온도계",
+        "caption": "열량계: 단열 용기 속 물에 뜨거운 금속을 넣고 열평형 온도를 측정해요.",
+        "sha256": "955962b5cb5c17e3f93881cd6476dc55862db9b2fd02a2a8b31aa62eb6ec8171",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "얼음에 일정하게 열을 공급할 때의 가열 곡선. 수평 구간에서는 상태가 변해요. 끓는 구간은 녹는 구간보다 약 7배 길어 앞부분만 그렸어요.",
+      "given_conditions": "0–2분 −20→0 °C, 2–18분 0 °C, 18–38분 0→100 °C",
+      "construction_only": {},
+      "sha256": "18a5f150f8abc14ec8f2b2d9a68c715c4ca905370a23ea01ebacb37c6879502b",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "0–2분 −20→0 °C, 2–18분 0 °C, 18–38분 0→100 °C",
+        "caption": "얼음에 일정하게 열을 공급할 때의 가열 곡선. 수평 구간에서는 상태가 변해요. 끓는 구간은 녹는 구간보다 약 7배 길어 앞부분만 그렸어요.",
+        "sha256": "18a5f150f8abc14ec8f2b2d9a68c715c4ca905370a23ea01ebacb37c6879502b",
+        "plot_x_range": null
+      }
+    },
+    "P-T05": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "−20 °C 얼음 1 kg에 1분마다 2.1×10⁴ J를 공급한 가열 곡선. 0~2분 얼음 온도 상승, 2~18분 0 °C 유지, 18~38분 물 온도 상승, 38분부터 100 °C 유지.",
+      "given_conditions": "0–2분 −20→0 °C, 2–18분 0 °C, 18–38분 0→100 °C",
+      "construction_only": {},
+      "sha256": "043949eaa36c2e31b7db8dbb7c05281dda2838eda9d44b545c8d7aa0edbd2d3d",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T05.png",
+        "alt_text": "0–2분 −20→0 °C, 2–18분 0 °C, 18–38분 0→100 °C",
+        "caption": "−20 °C 얼음 1 kg에 1분마다 2.1×10⁴ J를 공급한 가열 곡선. 0~2분 얼음 온도 상승, 2~18분 0 °C 유지, 18~38분 물 온도 상승, 38분부터 100 °C 유지.",
+        "sha256": "043949eaa36c2e31b7db8dbb7c05281dda2838eda9d44b545c8d7aa0edbd2d3d",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "맑은 날 낮에는 육지가 바다보다 많이 데워져 육지 위 공기가 올라가고, 바다에서 육지로 해풍이 불어요.",
+      "given_conditions": "낮의 해풍",
+      "construction_only": {},
+      "sha256": "a88823f8f13e26b73d8c79807d9b0281aa2109a60359ab0f74629b1eb2b1af4b",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "낮의 해풍",
+        "caption": "맑은 날 낮에는 육지가 바다보다 많이 데워져 육지 위 공기가 올라가고, 바다에서 육지로 해풍이 불어요.",
+        "sha256": "a88823f8f13e26b73d8c79807d9b0281aa2109a60359ab0f74629b1eb2b1af4b",
+        "plot_x_range": null
+      }
+    },
+    "P-T13": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "질량 0.5 kg 물질의 온도-가한 열량 그래프. 0~2×10⁴ J: −20 °C → 0 °C, 2×10⁴~1.2×10⁵ J: 0 °C 일정, 1.2×10⁵~2.8×10⁵ J: 0 °C → 80 °C.",
+      "given_conditions": "온도-열량 그래프",
+      "construction_only": {},
+      "sha256": "e4761fd2e6cd881bd892eb4269445d0f73bcb1d6165a233c79b2fad81626e08e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T13.png",
+        "alt_text": "온도-열량 그래프",
+        "caption": "질량 0.5 kg 물질의 온도-가한 열량 그래프. 0~2×10⁴ J: −20 °C → 0 °C, 2×10⁴~1.2×10⁵ J: 0 °C 일정, 1.2×10⁵~2.8×10⁵ J: 0 °C → 80 °C.",
+        "sha256": "e4761fd2e6cd881bd892eb4269445d0f73bcb1d6165a233c79b2fad81626e08e",
+        "plot_x_range": null
+      }
+    },
+    "P-T14": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T14.png",
+      "description": "같은 열원으로 가열한 질량이 같은 고체 A, B. A: 0~2분 20 °C → 80 °C, 2~5분 80 °C 일정. B: 0~3분 20 °C → 50 °C, 3~5분 50 °C 일정.",
+      "given_conditions": "같은 열원, 같은 질량",
+      "construction_only": {},
+      "sha256": "97585f1bbb4145f24530189b75e5d78b3fe5ee5742fdf7b53ce3ef272d5263fc",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T14.png",
+        "alt_text": "같은 열원, 같은 질량",
+        "caption": "같은 열원으로 가열한 질량이 같은 고체 A, B. A: 0~2분 20 °C → 80 °C, 2~5분 80 °C 일정. B: 0~3분 20 °C → 50 °C, 3~5분 50 °C 일정.",
+        "sha256": "97585f1bbb4145f24530189b75e5d78b3fe5ee5742fdf7b53ce3ef272d5263fc",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T14"
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T13"
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    }
+  ]
+}

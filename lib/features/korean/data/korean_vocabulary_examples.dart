@@ -280,7 +280,29 @@ abstract final class KoreanVocabularyExamples {
         .map((line) => line.trim())
         .where((line) => line.isNotEmpty && !_markerOnly(line));
     if (lines.isEmpty) return '';
-    var sense = _firstClause(lines.first);
+    final clauses = _splitClauses(lines.first);
+    var sense = _cleanSense(_pickFirstClause(clauses));
+    if (sense.contains('등재 예정') || sense.contains('표기 심의')) return '';
+    // '이(彝)의 하나'처럼 한자 괄호를 떼면 앞머리가 비는 경우에만
+    // 다음 문장의 실제 풀이를 쓴다.
+    if (_thinClassifier(sense) && clauses.length >= 2) {
+      final next = _cleanSense(clauses[1]);
+      if (next.length >= 8 &&
+          !next.contains('등재 예정') &&
+          !next.contains('표기 심의')) {
+        return next;
+      }
+    }
+    return sense;
+  }
+
+  /// 한자 괄호를 벗기면 '이의 하나'처럼 한 음절만 남는 분류 표현.
+  static bool _thinClassifier(String sense) {
+    return RegExp(r'^[가-힣]의 하나$').hasMatch(sense);
+  }
+
+  static String _cleanSense(String raw) {
+    var sense = raw;
     sense = sense.replaceAll(
       RegExp(r'\([^()]*[一-龥\u3400-\u4DBF\uF900-\uFAFF][^()]*\)'),
       '',
@@ -304,13 +326,11 @@ abstract final class KoreanVocabularyExamples {
     sense = sense.replaceAll('*', '');
     sense = sense.replaceAll(RegExp(r'\s+'), ' ').trim();
     sense = sense.replaceAll(RegExp(r'[.。,，;；:：]+$'), '').trim();
-    if (sense.contains('등재 예정') || sense.contains('표기 심의')) return '';
     return sense;
   }
 
   /// 마침표로 문장을 나누되, 0.01처럼 숫자 사이의 점은 문장 끝이 아니다.
-  /// 한 어절짜리 앞머리(병.) 뒤에는 풀이가 이어지면 그 풀이를 고른다.
-  static String _firstClause(String text) {
+  static List<String> _splitClauses(String text) {
     final parts = <String>[];
     final buffer = StringBuffer();
     final units = text.runes.toList();
@@ -329,6 +349,11 @@ abstract final class KoreanVocabularyExamples {
     }
     final tail = buffer.toString().trim();
     if (tail.isNotEmpty) parts.add(tail);
+    return parts;
+  }
+
+  /// 한 어절짜리 앞머리(병.) 뒤에는 풀이가 이어지면 그 풀이를 고른다.
+  static String _pickFirstClause(List<String> parts) {
     if (parts.isEmpty) return '';
     final first = parts.first;
     final words = first.split(' ').where((part) => part.isNotEmpty).length;
@@ -337,6 +362,7 @@ abstract final class KoreanVocabularyExamples {
     if (next.length >= 8) return next;
     return first;
   }
+
 
   static bool _digit(int code) => code >= 0x30 && code <= 0x39;
 

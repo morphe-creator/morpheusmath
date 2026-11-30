@@ -1,0 +1,38 @@
+역사 문항 품질 점검 (선사~남북국) — 2026-11-24 Asia/Seoul
+
+[범위]
+중등·고등 한국사 연습·기억 퀴즈 417문항 (연습 312, 기억 105).
+입학시험 역사 은행은 HistoryPractice.rawForTopic을 그대로 사용.
+고려 단원(HST2-311~, HST1-131~) 제외.
+
+[지적 문항]
+HST1-111-01-P-3 (history_practice_h1_111.dart)
+원인: 발문 "신석기 사람들이 스스로 식량을 생산한 일은?"이 비문이고,
+오답(명도전 주조, 청동 농기구 제작, 율령 반포)이 범주·시대가 다름.
+중등·기억 퀴즈에는 동일 발문 없음. 중등 HST2-111-01-P-7은 같은 개념을 더 분명히 물음.
+조치: ID·correctIndex(2) 유지, 발문·보기·해설만 수정.
+  발문: 신석기 시대 사람들이 농경과 목축으로 식량을 직접 생산하게 된 변화는?
+  정답: 신석기 혁명
+  오답: 철기 문화의 보급, 청동기 계급 사회의 성립, 율령 체제의 정비
+
+[등급]
+상 1 (위 문항, 앱 반영) / 중 28 (수정안만) / 하 40 (수정안만) / 이상 없음 348
+명백한 정답·사실 오류는 추가 발견 없음.
+청동기 시작 연대 기원전 2000~1500년경은 개념·연표와 일치, 이번 범위 문항이 다른 연대로 묻지 않음.
+내부 코드 노출 없음. 연습 정답 번호 분포는 약 25%로 고름.
+
+[파일]
+수정: lib\features\history\data\history_practice_h1_111.dart (문구만)
+백업: _backup\history_pre_goryeo_qa_20261124\history_practice_h1_111.dart
+점검표: C:\Users\janghwi\OneDrive\바탕 화면\모페스쿨\역사문제점검_고려이전_20261124.md (UTF-8 BOM 없음)
+입학시험 화면·storage_keys는 수정하지 않음.
+Word는 미갱신. HST1-111-01 원고 2부(고등한국사, 고등한국사 수정본) 추후 반영 필요.
+
+[테스트]
+flutter analyze lib/features/history/data/history_practice_h1_111.dart → No issues found (error 0)
+관련 테스트 통과: history_exam, history_h2_choice_balance, history_h2_choice_shuffle,
+  history_h2_additions, history_concept_notes, history_timeline, entrance_subject_selection(역사 은행).
+기존 실패(이번 수정과 무관, 미수정):
+  history_h1_source_addon_test 20개 — 근현대 DualPane 문구 불일치
+  history_h2_111_test 2개 — 고려 3-2-2 토픽 수·함정 보기
+flutter run / 설치 / 커밋 없음.

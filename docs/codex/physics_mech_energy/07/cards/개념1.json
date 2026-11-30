@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "온도가 서로 다른 두 물체를 접촉시키면 열은 온도가 높은 물체에서 낮은 물체로 이동한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "열은 온도 차 때문에 이동하는 에너지이며, 온도가 높은 물체에서 낮은 물체로 이동한다. 두 물체의 온도가 같아지면 더 이상 알짜로 이동하지 않는다.",
+  "distractor_reasons": "열이 온도가 낮은 쪽에서 높은 쪽으로도 저절로 이동한다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "온도가 서로 다른 두 물체를 접촉시키면 열은 온도가 높은 물체에서 낮은 물체로 이동한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "진동수 $500\\,\\mathrm{Hz}$인 소리가 공기에서 물로 들어갔다. 물속 음속이 $1500\\,\\mathrm{m/s}$일 때 물속에서 소리의 파장은?",
+  "options": [
+    "$3\\,\\mathrm{m}$",
+    "$0.68\\,\\mathrm{m}$",
+    "$\\dfrac{1}{3}\\,\\mathrm{m}$",
+    "$1500\\,\\mathrm{m}$",
+    "$6\\,\\mathrm{m}$"
+  ],
+  "answer": "①",
+  "solution": "진동수는 그대로 $500\\,\\mathrm{Hz}$이므로 $\\lambda=\\dfrac{1500}{500}=3\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "②공기 중 파장을 구하였다. ③비를 거꾸로 하였다. ④음속을 그대로 적었다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $500\\,\\mathrm{Hz}$인 소리가 공기에서 물로 들어갔다. 물속 음속이 $1500\\,\\mathrm{m/s}$일 때 물속에서 소리의 파장은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "공기 중 파장을 구하였다.",
+    "비를 거꾸로 하였다.",
+    "음속을 그대로 적었다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

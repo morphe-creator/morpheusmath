@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 표면에서 탈출 속력은?",
+  "options": [
+    "$1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$",
+    "$5.0\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$5.0\\sqrt{2}\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$2.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$",
+    "$1.0\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "①",
+  "solution": "$v_{\\text{탈출}}=\\sqrt{2gR}=\\sqrt{2\\cdot 10\\cdot 5.0\\times 10^{6}}=\\sqrt{1.0\\times 10^{8}}=1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "②$r=2R$ 원 궤도 속력을 적었다. ③표면 바로 위 원 궤도 속력 $\\sqrt{gR}$을 적었다. ④$2$를 제곱근 밖에 곱하였다. ⑤제곱근을 잘못 구하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 표면에서 탈출 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$r=2R$ 원 궤도 속력을 적었다.",
+    "표면 바로 위 원 궤도 속력 $\\sqrt{gR}$을 적었다.",
+    "$2$를 제곱근 밖에 곱하였다.",
+    "제곱근을 잘못 구하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

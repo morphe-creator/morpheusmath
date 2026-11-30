@@ -7,6 +7,10 @@ import 'package:morpheusmath/features/math_training/domain/math_utils.dart';
 /// 부호 실수, 분자·분모 뒤바꿈, ±1 계산 실수 순서로 고르고,
 /// 모자라면 같은 꼴의 다른 문항 답, 마지막으로 식 속 숫자 하나를 바꾼 꼴을 쓴다.
 /// 깔끔하지 않은 값(약분 안 된 분수, 1x, √4, x^1 등)은 버린다.
+///
+/// [allowNegative]가 false이면 생성 단계에서도 음수를 만들지 않는다.
+/// 초등 기초처럼 음수를 배우기 전 단원에서, 빼기 기호만으로 정답이
+/// 드러나지 않게 하기 위함이다.
 class DuelMathDistractors {
   DuelMathDistractors._();
 
@@ -16,6 +20,27 @@ class DuelMathDistractors {
   static final _radRe = RegExp(r'^(-?)(\d*)√(\d+)$');
   static final _digits = RegExp(r'\d+');
   static final _hangul = RegExp('[가-힣]');
+
+  /// ASCII/유니코드 빼기 기호를 앞세운 음수 꼴인지.
+  static bool looksNegative(String raw) {
+    final t = _plainMinus(raw.trim());
+    return t.startsWith('-');
+  }
+
+  /// 정수·분수·소수로 읽히면 그 값, 아니면 null.
+  static double? tryParseNumber(String raw) {
+    final t = _plainMinus(raw.trim());
+    if (_intRe.hasMatch(t)) return int.parse(t).toDouble();
+    final frac = _fracRe.firstMatch(t);
+    if (frac != null) {
+      final den = int.parse(frac.group(3)!);
+      if (den == 0) return null;
+      final v = int.parse(frac.group(2)!) / den;
+      return frac.group(1) == '-' ? -v : v;
+    }
+    if (_decRe.hasMatch(t)) return double.tryParse(t);
+    return null;
+  }
 
   /// [correct]와 같은 꼴의 오답 [count]개. 만들 수 없으면 null.
   static List<String>? pick(
@@ -39,7 +64,7 @@ class DuelMathDistractors {
         return;
       }
       if (!isClean(t)) return;
-      if (!allowNegative && t.startsWith('-') && !c.startsWith('-')) return;
+      if (!allowNegative && looksNegative(t)) return;
       if (_sameValue(c, t)) return;
       out.add(t);
     }
@@ -58,8 +83,13 @@ class DuelMathDistractors {
       }
     }
     if (out.length < count) {
-      for (final g in _genericCandidates(c, rng)) {
+      for (final g in _genericCandidates(c, rng, allowNegative)) {
         offer(g);
+      }
+    }
+    if (out.length < count) {
+      for (final f in _fallbackCandidates(c, allowNegative)) {
+        offer(f);
       }
     }
     if (out.length < count) return null;
@@ -103,17 +133,7 @@ class DuelMathDistractors {
 
   static List<String> _formCandidates(String c, Random rng, bool allowNeg) {
     if (_intRe.hasMatch(c)) {
-      final n = int.parse(c);
-      final near = <int>[
-        n + 1,
-        n - 1,
-        n + 2,
-        n - 2,
-        if (n.abs() >= 20) n + 10,
-        if (n.abs() >= 20) n - 10,
-        if (n != 0) n * 2,
-      ]..shuffle(rng);
-      return [if (allowNeg && n != 0) '${-n}', for (final v in near) '$v'];
+      return [for (final v in _integerNear(int.parse(c), rng, allowNeg)) '$v'];
     }
     final frac = _fracRe.firstMatch(c);
     if (frac != null) {
@@ -144,11 +164,13 @@ class DuelMathDistractors {
       final value = double.parse(c);
       final unit = 1 / pow(10, places);
       String f(double v) => v.toStringAsFixed(places);
+      bool ok(double v) => allowNeg || v >= 0;
       final near = <String>[
-        f(value + unit),
-        f(value - unit),
-        f(value + unit * 10),
-        f(value * 10),
+        if (ok(value + unit)) f(value + unit),
+        if (ok(value - unit)) f(value - unit),
+        if (ok(value + unit * 10)) f(value + unit * 10),
+        if (ok(value - unit * 10)) f(value - unit * 10),
+        if (ok(value * 10)) f(value * 10),
       ]..shuffle(rng);
       return [if (allowNeg && value != 0) f(-value), ...near];
     }
@@ -171,8 +193,80 @@ class DuelMathDistractors {
     return const [];
   }
 
+  /// ±1, ±2, ±10, 두 배, 자릿수 바꾸기 등. [allowNeg]가 false이면 0 미만은 넣지 않는다.
+  static List<int> _integerNear(int n, Random rng, bool allowNeg) {
+    bool ok(int v) => v != n && (allowNeg || v >= 0);
+    final vals = <int>{};
+    void add(int v) {
+      if (ok(v)) vals.add(v);
+    }
+
+    add(n + 1);
+    add(n - 1);
+    add(n + 2);
+    add(n - 2);
+    add(n + 10);
+    add(n - 10);
+    if (n != 0) add(n * 2);
+    if (n.abs() >= 2 && n % 2 == 0) add(n ~/ 2);
+    add(n + 3);
+    add(n + 4);
+    if (n != 0) add(0);
+    final swapped = _digitSwap(n);
+    if (swapped != null) add(swapped);
+    if (allowNeg && n != 0) add(-n);
+    final list = vals.toList()..shuffle(rng);
+    if (allowNeg && n != 0 && ok(-n)) {
+      list.remove(-n);
+      list.insert(0, -n);
+    }
+    return list;
+  }
+
+  /// 자릿수 뒤바꾸기. 앞자리가 0이 되면 버린다.
+  static int? _digitSwap(int n) {
+    final sign = n < 0 ? -1 : 1;
+    final s = n.abs().toString();
+    if (s.length < 2) return null;
+    final chars = s.split('');
+    final last = chars[chars.length - 1];
+    chars[chars.length - 1] = chars[chars.length - 2];
+    chars[chars.length - 2] = last;
+    if (chars.first == '0') return null;
+    final swapped = int.parse(chars.join());
+    if (swapped == n.abs()) return null;
+    return sign * swapped;
+  }
+
+  /// 같은 꼴을 더 채워, [allowNegative]가 false이면 음수를 만들지 않는다.
+  static List<String> _fallbackCandidates(String c, bool allowNeg) {
+    final out = <String>[];
+    if (_intRe.hasMatch(c)) {
+      final n = int.parse(c);
+      for (var k = 1; k <= 40; k++) {
+        out.add('${n + k}');
+        if (allowNeg || n - k >= 0) out.add('${n - k}');
+      }
+      return out;
+    }
+    final dec = _decRe.firstMatch(c);
+    if (dec != null) {
+      final places = dec.group(3)!.length;
+      final value = double.parse(c);
+      final unit = 1 / pow(10, places);
+      String f(double v) => v.toStringAsFixed(places);
+      for (var k = 1; k <= 20; k++) {
+        final up = value + unit * k;
+        final down = value - unit * k;
+        out.add(f(up));
+        if (allowNeg || down >= 0) out.add(f(down));
+      }
+    }
+    return out;
+  }
+
   /// 식 속 숫자 하나를 ±1·+2 하거나 +/− 하나를 뒤바꾼 꼴.
-  static List<String> _genericCandidates(String c, Random rng) {
+  static List<String> _genericCandidates(String c, Random rng, bool allowNeg) {
     final out = <String>[];
     final matches = _digits.allMatches(c).toList()..shuffle(rng);
     for (final m in matches) {
@@ -188,6 +282,12 @@ class DuelMathDistractors {
       if (plus > 0) out.add(c.replaceRange(plus, plus + 1, '-'));
       final minus = c.indexOf('-', 1);
       if (minus > 0) out.add(c.replaceRange(minus, minus + 1, '+'));
+    }
+    if (!allowNeg) {
+      return [
+        for (final s in out)
+          if (!looksNegative(s)) s,
+      ];
     }
     return out;
   }

@@ -1,0 +1,72 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "그림은 T-06과 같은 속도–시간 그래프이다. 겉보기 무게가 정지할 때보다 작은 구간으로 옳은 것은?",
+  "options": [
+    "(가)",
+    "(나)",
+    "(라)",
+    "(다)",
+    "(나)와 (라)"
+  ],
+  "answer": "④",
+  "solution": "겉보기 무게가 $mg$보다 작으려면 아래로 가속해야 한다. 그래프에서 기울기가 음인 구간은 (다)뿐이다.",
+  "distractor_reasons": "①(가)는 위로 가속하여 겉보기 무게가 더 크다. ②속력이 일정하면 $N=mg$이다. ③아래 방향으로 속력이 일정해도 가속도가 $0$이면 $N=mg$이다. ⑤두 구간 모두 등속이라 $N=mg$이다. 작아지는 구간은 (다)이다.",
+  "kind": "선택",
+  "resource_id": "P-T06",
+  "function_domain": "",
+  "given_conditions": "그림은 T-06과 같은 속도–시간 그래프이다. 겉보기 무게가 정지할 때보다 작은 구간으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "(가)는 위로 가속하여 겉보기 무게가 더 크다.",
+    "속력이 일정하면 $N=mg$이다.",
+    "아래 방향으로 속력이 일정해도 가속도가 $0$이면 $N=mg$이다.",
+    "두 구간 모두 등속이라 $N=mg$이다. 작아지는 구간은 (다)이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "graph": "lighter"
+    },
+    "params": {
+      "graph": "lighter"
+    },
+    "answer_rule": "interval (다) a down"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T06.png",
+      "alt_text": "v-t 그래프, 구간 (가)(나)(다)(라), 위 방향이 양.",
+      "caption": "엘리베이터의 속도–시간 그래프예요. 위 방향을 양으로 두었어요. (가)는 속력이 위 방향으로 커지고, (나)는 속력이 일정하며, (다)는 기울기가 음이고, (라)는 아래 방향으로 속력이 일정해요.",
+      "sha256": "4bfdad8a4fe524c794cdc531a836d17ff8bfbc36f67e27e5259bbf34abae4027",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-T06.png",
+      "description": "엘리베이터의 속도–시간 그래프예요. 위 방향을 양으로 두었어요. (가)는 속력이 위 방향으로 커지고, (나)는 속력이 일정하며, (다)는 기울기가 음이고, (라)는 아래 방향으로 속력이 일정해요.",
+      "given_conditions": "v-t 그래프, 구간 (가)(나)(다)(라), 위 방향이 양.",
+      "construction_only": {},
+      "sha256": "4bfdad8a4fe524c794cdc531a836d17ff8bfbc36f67e27e5259bbf34abae4027",
+      "question_refs": [
+        "T-06",
+        "T-07"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

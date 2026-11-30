@@ -1,0 +1,55 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "주기가 $\\pi\\,\\mathrm{s}$, 반지름이 $4\\,\\mathrm{m}$인 등속 원운동의 속력은?",
+  "options": [
+    "$4\\,\\mathrm{m\\,s^{-1}}$",
+    "$4\\pi\\,\\mathrm{m\\,s^{-1}}$",
+    "$2\\,\\mathrm{m\\,s^{-1}}$",
+    "$\\dfrac{4}{\\pi}\\,\\mathrm{m\\,s^{-1}}$",
+    "$8\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "⑤",
+  "solution": "$v=\\dfrac{2\\pi r}{T}=\\dfrac{2\\pi\\cdot 4}{\\pi}=8\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "①반지름만 적었다. ②$2$를 곱하지 않았다. ③각속도만 적었다. ④주기를 분자에 두었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "주기가 $\\pi\\,\\mathrm{s}$, 반지름이 $4\\,\\mathrm{m}$인 등속 원운동의 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반지름만 적었다.",
+    "$2$를 곱하지 않았다.",
+    "각속도만 적었다.",
+    "주기를 분자에 두었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": 4,
+      "T": "pi"
+    },
+    "params": {
+      "r": [
+        4,
+        5
+      ],
+      "T": "pi"
+    },
+    "answer_rule": "v=2πr/T"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

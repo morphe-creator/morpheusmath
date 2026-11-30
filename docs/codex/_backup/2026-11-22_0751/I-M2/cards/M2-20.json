@@ -1,0 +1,67 @@
+{
+  "id": "M2-20",
+  "printed_label": "20",
+  "goal": "$r=2R$에서 궤도 속력과 탈출 속력 비교",
+  "stem": "가상 행성 중심에서 $r=2R$인 지점의 원 궤도 속력 $v$와 탈출 속력 $v_{\\text{탈출}}$의 비 $v:v_{\\text{탈출}}$로 옳은 것은?",
+  "options": [
+    "$\\sqrt{2}:1$",
+    "$1:2$",
+    "$1:1$",
+    "$2:1$",
+    "$1:\\sqrt{2}$"
+  ],
+  "answer": "⑤",
+  "solution": "$v=\\sqrt{GM/(2R)}$, $v_{\\text{탈출}}=\\sqrt{GM/R}$이므로 비는 $1:\\sqrt{2}$이다. 같은 위치에서 항상 $v_{\\text{탈출}}=\\sqrt{2}\\,v$이다.",
+  "distractor_reasons": "①비를 거꾸로 적었다. ②제곱근이 빠졌다. ③같은 위치에서도 두 속력은 다르다. ④궤도 속력이 더 크다고 보았다.",
+  "kind": "선택",
+  "resource_id": "P-M2-20",
+  "function_domain": "",
+  "given_conditions": "가상 행성 중심에서 $r=2R$인 지점의 원 궤도 속력 $v$와 탈출 속력 $v_{\\text{탈출}}$의 비 $v:v_{\\text{탈출}}$로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "비를 거꾸로 적었다.",
+    "제곱근이 빠졌다.",
+    "같은 위치에서도 두 속력은 다르다.",
+    "궤도 속력이 더 크다고 보았다."
+  ],
+  "_fresh": true,
+  "units": [
+    "04B",
+    "05"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-M2-20.png",
+      "alt_text": "행성 주위 반지름 2R인 원 궤도",
+      "caption": "행성 주위 원 궤도이다. 궤도 반지름은 행성 중심에서 위성까지이고, 표면에서의 높이와 같다 두지 않는다.",
+      "sha256": "3bb350048b0845415121c37826983b506bba4aa4fc7012476e22542db848561d",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-20.png",
+      "description": "행성 주위 원 궤도이다. 궤도 반지름은 행성 중심에서 위성까지이고, 표면에서의 높이와 같다 두지 않는다.",
+      "given_conditions": "행성 반지름 R과 원 궤도. 궤도 반지름은 문항에 주어진 값을 쓴다.",
+      "construction_only": {},
+      "sha256": "3bb350048b0845415121c37826983b506bba4aa4fc7012476e22542db848561d",
+      "question_refs": [
+        "P-M2-20"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,52 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "두 질점 사이 거리가 $2$배가 되고, 한 질량만 $2$배가 될 때 만유인력의 크기는 어떻게 되는가?",
+  "options": [
+    "그대로이다",
+    "처음의 $\\dfrac{1}{2}$이 된다",
+    "$2$배가 된다",
+    "처음의 $\\dfrac{1}{4}$이 된다",
+    "$4$배가 된다"
+  ],
+  "answer": "②",
+  "solution": "$F\\propto\\dfrac{Mm}{r^{2}}$이므로 변하는 인자는 $\\dfrac{2}{2^{2}}=\\dfrac{1}{2}$이다.",
+  "distractor_reasons": "①$2$와 $\\dfrac{1}{4}$이 상쇄되지 않고, $\\dfrac{2}{4}=\\dfrac{1}{2}$이다. ③질량만 보고 거리를 빠뜨렸다. ④거리만 보고 질량을 빠뜨렸다. ⑤비를 거꾸로 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "두 질점 사이 거리가 $2$배가 되고, 한 질량만 $2$배가 될 때 만유인력의 크기는 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$2$와 $\\dfrac{1}{4}$이 상쇄되지 않고, $\\dfrac{2}{4}=\\dfrac{1}{2}$이다.",
+    "질량만 보고 거리를 빠뜨렸다.",
+    "거리만 보고 질량을 빠뜨렸다.",
+    "비를 거꾸로 곱하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m_factor": 2,
+      "r_factor": 2
+    },
+    "params": {
+      "m_factor": 2,
+      "r_factor": 2
+    },
+    "answer_rule": "F ratio = (2)/(2^2) = 1/2"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

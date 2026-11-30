@@ -23,6 +23,7 @@ import 'package:morpheusmath/features/math_training/data/middle_geometry_theory_
 import 'package:morpheusmath/features/math_training/data/middle_irrational_theory_pages.dart';
 import 'package:morpheusmath/features/math_training/data/middle_number_theory_pages.dart';
 import 'package:morpheusmath/features/math_training/data/middle_probability_theory_pages.dart';
+import 'package:morpheusmath/features/math_training/data/probability_theory_p1.dart';
 import 'package:morpheusmath/features/math_training/data/middle_statistics_theory_pages.dart';
 import 'package:morpheusmath/features/math_training/data/elementary_geometry_theory_pages.dart';
 
@@ -78,6 +79,9 @@ class MathTheoryPagesCatalog {
     if (MiddleStatisticsTheoryPages.hasTheory(levelId)) {
       return MiddleStatisticsTheoryPages.pagesFor(levelId);
     }
+    if (ProbabilityTheoryP1.handles(levelId)) {
+      return ProbabilityTheoryP1.pagesFor(levelId);
+    }
     if (levelId.startsWith('M-PR-')) {
       if (MiddleProbabilityTheoryPages.hasTheory(levelId)) {
         return MiddleProbabilityTheoryPages.pagesFor(levelId);
@@ -111,6 +115,9 @@ class MathTheoryPagesCatalog {
     if (MiddleEquationTheoryPages.hasTheory(levelId)) {
       final pages = MiddleEquationTheoryPages.pagesFor(levelId);
       if (pages.isNotEmpty) return pages;
+    }
+    if (ProbabilityTheoryP1.handles(levelId)) {
+      return ProbabilityTheoryP1.pagesFor(levelId);
     }
     if (MiddleProbabilityTheoryPages.hasTheory(levelId)) {
       return MiddleProbabilityTheoryPages.pagesFor(levelId);

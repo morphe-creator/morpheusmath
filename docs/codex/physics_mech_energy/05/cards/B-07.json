@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "같은 위치에서 원 궤도를 돌던 위성이 탈출하려면, 속력을 어떻게 바꾸어야 하는가?",
+  "options": [
+    "속력을 $2$배로 늘린다",
+    "속력을 그대로 둔다",
+    "속력을 $\\sqrt{2}$배로 늘린다",
+    "속력을 $\\dfrac{1}{\\sqrt{2}}$배로 줄인다",
+    "속력을 $0$으로 만든다"
+  ],
+  "answer": "③",
+  "solution": "같은 $r$에서 $v_{\\text{탈출}}=\\sqrt{2}\\,v$이다. 속력을 $\\sqrt{2}$배로 늘리면 $E=0$이 된다.",
+  "distractor_reasons": "①$v_{\\text{탈출}}=\\sqrt{2}\\,v$이다. ②원 궤도 에너지 $E=-G\\dfrac{Mm}{2r}$은 $0$보다 작다. ④줄이면 더 속박된다. ⑤속력이 $0$이면 행성을 향해 떨어진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위치에서 원 궤도를 돌던 위성이 탈출하려면, 속력을 어떻게 바꾸어야 하는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v_{\\text{탈출}}=\\sqrt{2}\\,v$이다.",
+    "원 궤도 에너지 $E=-G\\dfrac{Mm}{2r}$은 $0$보다 작다.",
+    "줄이면 더 속박된다.",
+    "속력이 $0$이면 행성을 향해 떨어진다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

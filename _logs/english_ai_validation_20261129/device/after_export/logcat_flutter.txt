@@ -1,0 +1,232 @@
+﻿--------- beginning of main
+11-29 11:16:25.422  9049  9163 I flutter : The Dart VM service is listening on http://127.0.0.1:45243/OEBljjIgKtg=/
+11-29 11:16:25.758  9049  9155 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+11-29 11:16:26.099  9049  9049 I flutter : main._configureQuizAudio: platform=android, kIsWeb=false (just_audio - no special context needed for assets)
+11-29 11:16:26.550  9049  9049 I flutter : FirebaseBootstrap: ready
+11-29 11:16:27.459  9049  9049 I flutter : QuizSoundService: init platform=android, kIsWeb=false
+11-29 11:16:27.751  9049  9049 I flutter : CloudSyncService.onSignedIn: uid=RloNTgvWHXRQXdjiuihw2EMEANj1 email=morpheschool@gmail.com
+11-29 11:16:27.779  9049  9049 I flutter : AdMob: testDeviceIds=1 registered
+11-29 11:16:28.185  9049  9049 I flutter : AdMob initialized · preferTestAds=true useTestAds=false unit=ca-app-pub-3940256099942544/5224354917
+11-29 11:16:28.942  9049  9049 I flutter : CloudSyncService.onSignedIn: inviteCode=Z4VVXU
+11-29 11:16:29.404  9049  9049 I flutter : CloudSyncService.saveProgressToSettings: math=3 word=13 grammar=0
+11-29 11:16:30.156  9049  9049 I flutter : IapService restore: seatPackSeen=false packs=0
+11-29 11:16:30.157  9049  9049 I flutter : IapService ready: 6 products (stars_75, stars_150, stars_300, stars_600, teacher_monthly, teacher_seats_10) teacherSub=false
+11-29 11:19:21.039  9049  9049 I flutter : CloudSyncService.flushPushNow: ok (piggyback-star-claim)
+11-29 11:20:44.762  9049  9049 I flutter : FlutterError: A RenderFlex overflowed by 9.8 pixels on the bottom.
+11-29 11:20:44.762  9049  9049 I flutter : null
+11-29 11:21:52.479  9049  9049 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 11:21:52.479  9049  9049 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 11:21:52.479  9049  9049 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 11:21:52.479  9049  9049 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 11:21:52.479  9049  9049 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 11:21:52.479  9049  9049 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 11:21:52.479  9049  9049 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 11:21:52.479  9049  9049 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 11:21:52.479  9049  9049 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 11:21:52.479  9049  9049 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 11:21:52.479  9049  9049 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 11:21:52.479  9049  9049 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 11:21:52.479  9049  9049 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 11:21:52.479  9049  9049 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 11:21:52.479  9049  9049 I flutter : 
+11-29 11:23:00.367  9049  9049 I flutter : FlutterError: A RenderFlex overflowed by 9.8 pixels on the bottom.
+11-29 11:23:00.367  9049  9049 I flutter : null
+11-29 11:24:09.031  9049  9049 I flutter : FlutterError: The PrimaryScrollController is attached to more than one ScrollPosition.
+11-29 11:24:09.031  9049  9049 I flutter : The Scrollbar requires a single ScrollPosition in order to be painted.
+11-29 11:24:09.031  9049  9049 I flutter : When Scrollbar.thumbVisibility is true, the associated ScrollController must only have one ScrollPosition attached.
+11-29 11:24:09.031  9049  9049 I flutter : If a ScrollController has not been provided, the PrimaryScrollController is used by default on mobile platforms for ScrollViews with an Axis.vertical scroll direction.
+11-29 11:24:09.031  9049  9049 I flutter : More than one ScrollView may have tried to use the PrimaryScrollController of the current context. ScrollView.primary can override this behavior.
+11-29 11:24:09.031  9049  9049 I flutter : #0      RawScrollbarState._debugCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1534:9)
+11-29 11:24:09.031  9049  9049 I flutter : #1      RawScrollbarState._debugCheckHasValidScrollPosition (package:flutter/src/widgets/scrollbar.dart:1562:6)
+11-29 11:24:09.031  9049  9049 I flutter : #2      RawScrollbarState._debugScheduleCheckHasValidScrollPosition.<anonymous closure> (package:flutter/src/widgets/scrollbar.dart:1450:14)
+11-29 11:24:09.031  9049  9049 I flutter : #3      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 11:24:09.031  9049  9049 I flutter : #4      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1357:11)
+11-29 11:24:09.031  9049  9049 I flutter : #5      SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 11:24:09.031  9049  9049 I flutter : #6      _invoke (dart:ui/hooks.dart:441:13)
+11-29 11:24:09.031  9049  9049 I flutter : #7      PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 11:24:09.031  9049  9049 I flutter : #8      _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 11:24:09.031  9049  9049 I flutter : 
+11-29 11:26:33.017  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:26:52.579  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:27:12.033  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:27:31.585  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:27:51.350  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:28:12.015  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:28:21.249  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:28:40.609  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:28:50.212  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:29:09.363  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:29:29.439  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:29:40.203  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:29:49.920  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:30:09.886  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:30:29.033  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:30:47.380  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:31:04.871  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:31:43.132  9049  9049 I flutter : FlutterError: Bad state: Using "ref" when a widget is about to or has been unmounted is unsafe.
+11-29 11:31:43.132  9049  9049 I flutter : Ref relies on BuildContext, and BuildContext is unsafe to use when the widget is deactivated.
+11-29 11:31:43.132  9049  9049 I flutter : To safely refer to the state of providers inside State.dispose(), save the provider state in a field of your State class.
+11-29 11:31:43.132  9049  9049 I flutter : #0      ConsumerStatefulElement._assertNotDisposed (package:flutter_riverpod/src/core/consumer.dart:471:7)
+11-29 11:31:43.132  9049  9049 I flutter : #1      ConsumerStatefulElement.read (package:flutter_riverpod/src/core/consumer.dart:562:5)
+11-29 11:31:43.132  9049  9049 I flutter : #2      _EnglishPassageAnalysisScreenState.dispose (package:morpheusmath/features/english/presentation/english_passage_analysis_screen.dart:520:9)
+11-29 11:31:43.132  9049  9049 I flutter : #3      StatefulElement.unmount (package:flutter/src/widgets/framework.dart:6043:11)
+11-29 11:31:43.132  9049  9049 I flutter : #4      ConsumerStatefulElement.unmount (package:flutter_riverpod/src/core/consumer.dart:517:13)
+11-29 11:31:43.132  9049  9049 I flutter : #5      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2119:13)
+11-29 11:31:43.132  9049  9049 I flutter : #6      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.132  9049  9049 I flutter : #7      SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.132  9049  9049 I flutter : #8      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.132  9049  9049 I flutter : #9      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.132  9049  9049 I flutter : #10     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.132  9049  9049 I flutter : #11     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.132  9049  9049 I flutter : #12     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.132  9049  9049 I flutter : #13     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.132  9049  9049 I flutter : #14     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.132  9049  9049 I flutter : #15     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.132  9049  9049 I flutter : #16     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.132  9049  9049 I flutter : #17     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #18     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #19     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.133  9049  9049 I flutter : #20     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #21     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #22     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.133  9049  9049 I flutter : #23     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #24     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #25     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.133  9049  9049 I flutter : #26     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #27     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #28     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.133  9049  9049 I flutter : #29     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #30     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #31     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.133  9049  9049 I flutter : #32     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #33     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #34     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.133  9049  9049 I flutter : #35     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #36     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #37     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.133  9049  9049 I flutter : #38     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #39     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #40     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.133  9049  9049 I flutter : #41     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #42     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #43     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.133  9049  9049 I flutter : #44     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #45     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #46     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.133  9049  9049 I flutter : #47     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #48     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #49     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.133  9049  9049 I flutter : #50     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #51     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #52     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.133  9049  9049 I flutter : #53     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.133  9049  9049 I flutter : #54     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.133  9049  9049 I flutter : #55     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.133  9049  9049 I flutter : #56     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #57     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #58     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.134  9049  9049 I flutter : #59     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #60     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #61     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #62     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #63     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #64     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.134  9049  9049 I flutter : #65     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #66     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #67     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #68     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #69     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #70     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #71     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #72     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #73     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #74     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #75     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #76     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #77     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #78     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #79     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #80     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #81     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #82     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.134  9049  9049 I flutter : #83     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #84     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #85     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #86     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #87     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #88     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.134  9049  9049 I flutter : #89     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #90     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #91     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #92     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #93     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #94     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #95     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #96     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #97     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #98     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #99     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #100    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #101    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #102    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.134  9049  9049 I flutter : #103    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.134  9049  9049 I flutter : #104    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.134  9049  9049 I flutter : #105    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.135  9049  9049 I flutter : #106    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.135  9049  9049 I flutter : #107    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.135  9049  9049 I flutter : #108    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.135  9049  9049 I flutter : #109    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:43.135  9049  9049 I flutter : #110    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.135  9049  9049 I flutter : #111    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.135  9049  9049 I flutter : #112    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.135  9049  9049 I flutter : #113    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.135  9049  9049 I flutter : #114    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.135  9049  9049 I flutter : #115    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.135  9049  9049 I flutter : #116    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.135  9049  9049 I flutter : #117    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.135  9049  9049 I flutter : #118    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.135  9049  9049 I flutter : #119    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.135  9049  9049 I flutter : #120    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:43.135  9049  9049 I flutter : #121    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:43.135  9049  9049 I flutter : #122    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:43.135  9049  9049 I flutter : #123    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:44.138  9049  9049 I flutter : #124    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:44.139  9049  9049 I flutter : #125    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:44.139  9049  9049 I flutter : #126    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:44.139  9049  9049 I flutter : #127    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7114:14)
+11-29 11:31:44.139  9049  9049 I flutter : #128    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:44.139  9049  9049 I flutter : #129    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:44.139  9049  9049 I flutter : #130    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:44.139  9049  9049 I flutter : #131    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:44.139  9049  9049 I flutter : #132    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:44.139  9049  9049 I flutter : #133    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:44.140  9049  9049 I flutter : #134    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:44.140  9049  9049 I flutter : #135    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:44.140  9049  9049 I flutter : #136    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:44.140  9049  9049 I flutter : #137    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:44.140  9049  9049 I flutter : #138    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:44.140  9049  9049 I flutter : #139    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:44.140  9049  9049 I flutter : #140    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:44.140  9049  9049 I flutter : #141    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2117:7)
+11-29 11:31:44.140  9049  9049 I flutter : #142    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5884:14)
+11-29 11:31:44.140  9049  9049 I flutter : #143    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2115:13)
+11-29 11:31:44.140  9049  9049 I flutter : #144    ListIterable.forEach (dart:_internal/iterable.dart:49:13)
+11-29 11:31:44.140  9049  9049 I flutter : #145    _InactiveElements._unmountAll (package:flutter/src/widgets/framework.dart:2128:25)
+11-29 11:31:44.140  9049  9049 I flutter : #146    BuildOwner.lockState (package:flutter/src/widgets/framework.dart:3033:15)
+11-29 11:31:44.140  9049  9049 I flutter : #147    BuildOwner.finalizeTree (package:flutter/src/widgets/framework.dart:3357:7)
+11-29 11:31:44.140  9049  9049 I flutter : #148    WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1578:19)
+11-29 11:31:44.140  9049  9049 I flutter : #149    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+11-29 11:31:44.141  9049  9049 I flutter : #150    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+11-29 11:31:44.141  9049  9049 I flutter : #151    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+11-29 11:31:44.141  9049  9049 I flutter : #152    SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+11-29 11:31:44.141  9049  9049 I flutter : #153    _invoke (dart:ui/hooks.dart:441:13)
+11-29 11:31:44.141  9049  9049 I flutter : #154    PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+11-29 11:31:44.141  9049  9049 I flutter : #155    _drawFrame (dart:ui/hooks.dart:413:31)
+11-29 11:31:44.141  9049  9049 I flutter : 
+11-29 11:33:24.583  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:35:25.081  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:37:11.839  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:40:06.569  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:40:21.955  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:40:38.322  9049  9049 I flutter : [AI 개발자 진단] GPT 성공
+11-29 11:40:55.621  9049  9049 I flutter : [AI 개발자 진단] GPT 성공

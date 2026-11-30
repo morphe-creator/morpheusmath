@@ -56,11 +56,12 @@ class _HubTapObjectState extends State<HubTapObject>
 
   Future<void> _onTap() async {
     if (!widget.enabled || widget.onTap == null) return;
+    widget.onTap!();
+    if (!mounted) return;
     await _fireHaptic();
     if (!mounted) return;
     await _bounce.forward(from: 0);
     if (mounted) _bounce.reset();
-    widget.onTap!();
   }
 
   @override

@@ -1,0 +1,66 @@
+{
+  "id": "M1-04",
+  "printed_label": "4",
+  "goal": "마찰 없는 빗면에서 알짜힘·가속도",
+  "stem": "마찰이 없는 빗면의 기울기가 $30^{\\circ}$일 때, 질량 $m$인 물체의 가속도의 크기는? ($g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$10\\,\\mathrm{m\\,s^{-2}}$",
+    "$5\\sqrt{3}\\,\\mathrm{m\\,s^{-2}}$",
+    "$0$",
+    "$5\\,\\mathrm{m\\,s^{-2}}$",
+    "$30\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "④",
+  "solution": "마찰이 없으면 빗면 아래 알짜힘은 $mg\\sin 30^{\\circ}=\\dfrac{1}{2}mg$이므로 $a=\\dfrac{g}{2}=5\\,\\mathrm{m\\,s^{-2}}$이다. 질량에는 의존하지 않는다.",
+  "distractor_reasons": "①빗면에서도 $g$로 자유 낙하한다고 보았다. 알짜힘은 $mg\\sin 30^{\\circ}$이다. ②$g\\cos 30^{\\circ}$를 가속도로 두었다. 그것은 수직항력과 관련된 성분이다. ③수직항력이 중력을 없앤다고 보았다. 빗면 방향 성분은 남아 있다. ⑤각의 값을 가속도에 그대로 넣었다.",
+  "kind": "선택",
+  "resource_id": "P-M1-04",
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 빗면의 기울기가 $30^{\\circ}$일 때, 질량 $m$인 물체의 가속도의 크기는? ($g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "빗면에서도 $g$로 자유 낙하한다고 보았다. 알짜힘은 $mg\\sin 30^{\\circ}$이다.",
+    "$g\\cos 30^{\\circ}$를 가속도로 두었다. 그것은 수직항력과 관련된 성분이다.",
+    "수직항력이 중력을 없앤다고 보았다. 빗면 방향 성분은 남아 있다.",
+    "각의 값을 가속도에 그대로 넣었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "01B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-M1-04.png",
+      "alt_text": "마찰 없는 빗면 위의 물체와 힘",
+      "caption": "마찰이 없는 빗면에서 알짜힘은 중력의 빗면 성분 $mg\\sin\\theta$이다. 가속도는 $g\\sin\\theta$이다.",
+      "sha256": "a32aa116b776142da49db8ace1db9ee281e5ac0db9eddebf830b6576066bf7d2",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-04.png",
+      "description": "마찰이 없는 빗면에서 알짜힘은 중력의 빗면 성분 $mg\\sin\\theta$이다. 가속도는 $g\\sin\\theta$이다.",
+      "given_conditions": "기울기 θ인 마찰 없는 빗면과 물체, 중력·수직항력·빗면 성분.",
+      "construction_only": {},
+      "sha256": "a32aa116b776142da49db8ace1db9ee281e5ac0db9eddebf830b6576066bf7d2",
+      "question_refs": [
+        "P-M1-04"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,69 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 같은 시간 동안 행성이 쓸고 간 두 면적 $S_{1}$, $S_{2}$의 관계로 옳은 것은?",
+  "options": [
+    "$S_{1}=S_{2}$",
+    "$S_{1}>S_{2}$",
+    "$S_{1}<S_{2}$",
+    "$S_{1}=2S_{2}$",
+    "비교할 수 없다"
+  ],
+  "answer": "①",
+  "solution": "케플러 제2법칙: 같은 시간 동안 태양과 행성을 잇는 선분이 쓸고 간 면적은 같다. 따라서 $S_{1}=S_{2}$이다.",
+  "distractor_reasons": "②근일점 쪽이 더 넓다고 보았다. 같은 시간이면 면적이 같다. ③원일점 쪽이 더 넓다고 보았다. 같은 시간이면 면적이 같다. ④거리 비로 면적을 적었다. ⑤제2법칙으로 비교할 수 있다.",
+  "kind": "선택",
+  "resource_id": "P-T04",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 같은 시간 동안 행성이 쓸고 간 두 면적 $S_{1}$, $S_{2}$의 관계로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "근일점 쪽이 더 넓다고 보았다. 같은 시간이면 면적이 같다.",
+    "원일점 쪽이 더 넓다고 보았다. 같은 시간이면 면적이 같다.",
+    "거리 비로 면적을 적었다.",
+    "제2법칙으로 비교할 수 있다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "equal_time": true
+    },
+    "params": {
+      "equal_time": true
+    },
+    "answer_rule": "equal time → equal area"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T04.png",
+      "alt_text": "타원과 한 초점, 같은 시간에 해당하는 두 면적 S1, S2.",
+      "caption": "같은 시간 동안 행성이 쓸고 간 두 면적 $S_{1}$, $S_{2}$를 비교하는 그림이에요.",
+      "sha256": "829a6faca3ac80bd4942bdbf3774a2d655d53f601b82104ddea7a3fe7db1c84d",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T04.png",
+      "description": "같은 시간 동안 행성이 쓸고 간 두 면적 $S_{1}$, $S_{2}$를 비교하는 그림이에요.",
+      "given_conditions": "타원과 한 초점, 같은 시간에 해당하는 두 면적 S1, S2.",
+      "construction_only": {},
+      "sha256": "829a6faca3ac80bd4942bdbf3774a2d655d53f601b82104ddea7a3fe7db1c84d",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -29,25 +29,28 @@ void main() {
     }
   });
 
-  test('중1 1학기는 소인수분해가 맨 앞, 정비례·반비례가 뒤에 온다', () {
-    final titles = CurriculumProgressTree.lanesFor(
+  test('중1 1학기는 소인수분해가 맨 앞, 정비례·반비례가 뒤에 온다 (5줄)', () {
+    final lanes = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle1Term1,
-    ).map((l) => l.title).toList();
+    );
+    final titles = lanes.map((l) => l.title).toList();
+    // 2026-11-13: 일차방정식+활용, 좌표평면과 그래프+정비례·반비례를 한 줄로 합쳐 5줄.
     expect(titles, [
       '소인수분해',
       '정수와 유리수',
       '문자와 식',
       '일차방정식',
-      '일차방정식의 활용',
       '좌표평면과 그래프',
-      '정비례와 반비례',
     ]);
+    final coordinate = lanes.last.levelIds;
+    expect(coordinate.indexOf('M-FN-03'), greaterThan(coordinate.indexOf('M-FN-30')));
+    expect(coordinate.last, 'M-FN-32');
   });
 
   test('정비례·반비례는 중1, 일차함수 본편은 중2', () {
     final m1 = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle1Term1,
-    ).firstWhere((l) => l.title == '정비례와 반비례');
+    ).firstWhere((l) => l.title == '좌표평면과 그래프');
     expect(m1.levelIds, containsAll(['M-FN-03', 'M-FN-31', 'M-FN-32']));
     final linear = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle2Term1,
@@ -59,19 +62,29 @@ void main() {
     expect(curriculumPlacementFor('M-FN-03')?.course, '중1 수학');
   });
 
-  test('중1 통계(대푯값·줄기와 잎)는 1학년 2학기, 분산은 중3', () {
+  test('중1 통계는 자료 정리, 대푯값·분산은 중3', () {
     final m1 = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle1Term2,
     );
     final stats = m1.firstWhere((l) => l.title.contains('자료'));
-    expect(stats.levelIds, contains('M-ST-05'));
+    expect(stats.levelIds, isNot(contains('M-ST-05')));
+    expect(stats.levelIds, isNot(contains('M-ST-06')));
+    expect(stats.levelIds, contains('M-ST-01'));
     expect(stats.levelIds, contains('M-ST-11'));
     expect(stats.levelIds, isNot(contains('M-ST-07')));
-    final m3 = CurriculumProgressTree.levelsFor(
+    final m3Lane = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle3Term2,
-    ).map((l) => l.id).toSet();
-    expect(m3.contains('M-ST-07'), isTrue);
-    expect(m3.contains('M-ST-10'), isTrue);
+    ).firstWhere((l) => l.title == '통계');
+    expect(m3Lane.levelIds.first, 'M-ST-05');
+    expect(m3Lane.levelIds, containsAll(['M-ST-05', 'M-ST-06', 'M-ST-07', 'M-ST-10']));
+    expect(
+      curriculumPlacementFor('M-ST-05')?.course,
+      '중3 수학',
+    );
+    expect(
+      curriculumPlacementFor('M-ST-01')?.course,
+      '중1 수학',
+    );
   });
 
   test('일차함수 39–42는 중2, 이차 12–28·38은 중3', () {
@@ -112,7 +125,12 @@ void main() {
     expect(
       CurriculumProgressTab.values.map((t) => t.labelKo).toList(),
       [
-        '초등',
+        '초1',
+        '초2',
+        '초3',
+        '초4',
+        '초5',
+        '초6',
         '중1 1학기',
         '중1 2학기',
         '중2 1학기',
@@ -155,16 +173,19 @@ void main() {
   });
 
   test('학년별에만 있던 레벨이 진도 행에 연결된다', () {
-    final elementary = CurriculumProgressTree.lanesFor(
-      CurriculumProgressTab.elementary,
-    );
-    final numbers = elementary.firstWhere((l) => l.title == '수와 연산');
-    expect(numbers.levelIds, containsAll(['E-MUL-11', 'E-MUL-12']));
-    expect(elementary.last.title, '자료와 가능성');
-    expect(
-      elementary.last.levelIds,
-      containsAll(['E-DATA-01', 'E-DATA-08']),
-    );
+    // 2026-11-17: 「초등」 탭을 초1~초6으로 나눔. 약수와 배수는 초5 1학기.
+    final e5t1 = CurriculumProgressTree.lanesFor(
+      CurriculumProgressTab.elementary5,
+    ).firstWhere((l) => l.title == '1학기');
+    expect(e5t1.levelIds, containsAll(['E-MUL-11', 'E-MUL-12']));
+    final e2t1 = CurriculumProgressTree.lanesFor(
+      CurriculumProgressTab.elementary2,
+    ).firstWhere((l) => l.title == '1학기');
+    expect(e2t1.levelIds.last, 'E-DATA-01');
+    final e5t2 = CurriculumProgressTree.lanesFor(
+      CurriculumProgressTab.elementary5,
+    ).firstWhere((l) => l.title == '2학기');
+    expect(e5t2.levelIds.last, 'E-DATA-08');
 
     final linear = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle1Term1,
@@ -175,7 +196,31 @@ void main() {
     final chance = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle2Term2,
     ).firstWhere((l) => l.title == '경우의 수와 확률');
-    expect(chance.levelIds, containsAll(['M-PR-16', 'M-PR-17']));
+    expect(chance.levelIds, containsAll(['M-PR-16', 'M-PR-17', 'M-PR-18', 'M-PR-19']));
+    expect(
+      chance.levelIds,
+      [
+        'M-PR-01',
+        'M-PR-02',
+        'M-PR-03',
+        'M-PR-04',
+        'M-PR-13',
+        'M-PR-05',
+        'M-PR-18',
+        'M-PR-06',
+        'M-PR-19',
+        'M-PR-07',
+        'M-PR-08',
+        'M-PR-09',
+        'M-PR-10',
+        'M-PR-11',
+        'M-PR-14',
+        'M-PR-16',
+        'M-PR-15',
+        'M-PR-12',
+        'M-PR-17',
+      ],
+    );
 
     final factors = CurriculumProgressTree.lanesFor(
       CurriculumProgressTab.middle1Term1,

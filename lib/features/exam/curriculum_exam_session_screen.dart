@@ -4,6 +4,7 @@ import 'package:morpheusmath/core/exam/curriculum_exam.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/lab_chrome.dart';
+import 'package:morpheusmath/features/science/presentation/widgets/science_figure_popup.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_practice_book.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
 
@@ -362,6 +363,19 @@ class _CurriculumExamSessionScreenState
                             height: 1.4,
                           ),
                         ),
+                        if (item.hasPopupFigure) ...[
+                          const SizedBox(height: 8),
+                          Align(
+                            alignment: Alignment.centerLeft,
+                            child: ScienceFigureButton(
+                              key: ValueKey('curriculum-exam-figure-${item.id}'),
+                              asset: item.popupFigureAsset!,
+                              caption: item.popupFigureCaption,
+                              foreground: _titleColor,
+                              border: border,
+                            ),
+                          ),
+                        ],
                         const SizedBox(height: 8),
                         Text(
                           '내가 고른 답: ${picked == null ? '없음' : item.choices[picked]}',

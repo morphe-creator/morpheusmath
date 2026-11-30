@@ -1,0 +1,69 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "그림은 $-20\\,^{\\circ}\\mathrm{C}$의 얼음 $1\\,\\mathrm{kg}$에 1분마다 $2.1\\times 10^{4}\\,\\mathrm{J}$의 열을 일정하게 공급할 때의 온도-시간 그래프이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (열 손실은 무시한다.)\n<보기>\nㄱ. 2분~18분 동안 얼음이 녹는다.\nㄴ. 2분~18분 동안 물질은 열을 흡수하지 않는다.\nㄷ. 18분~38분 동안 물의 온도가 오른다.",
+  "options": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "⑤",
+  "solution": "ㄱ. 2분~18분의 수평 구간은 얼음이 녹는 구간이다. ㄴ. 이 구간에서도 열을 흡수하며, 그 열이 융해에 쓰인다. ㄷ. 18분 이후 물의 온도가 오른다.",
+  "distractor_reasons": "①ㄷ도 옳다. 18분 뒤에는 녹은 물의 온도가 오른다. ②수평 구간에서도 열은 계속 흡수되며, 상태 변화에 쓰인다. ③ㄴ은 옳지 않다. 열을 흡수하므로 얼음이 녹는다. ④ㄴ은 옳지 않다.",
+  "kind": "선택",
+  "resource_id": "P-T05",
+  "function_domain": "",
+  "given_conditions": "그림은 $-20\\,^{\\circ}\\mathrm{C}$의 얼음 $1\\,\\mathrm{kg}$에 1분마다 $2.1\\times 10^{4}\\,\\mathrm{J}$의 열을 일정하게 공급할 때의 온도-시간 그래프이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (열 손실은 무시한다.)\n<보기>\nㄱ. 2분~18분 동안 얼음이 녹는다.\nㄴ. 2분~18분 동안 물질은 열을 흡수하지 않는다.\nㄷ. 18분~38분 동안 물의 온도가 오른다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 18분 뒤에는 녹은 물의 온도가 오른다.",
+    "수평 구간에서도 열은 계속 흡수되며, 상태 변화에 쓰인다.",
+    "ㄴ은 옳지 않다. 열을 흡수하므로 얼음이 녹는다.",
+    "ㄴ은 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "rate": 21000
+    },
+    "params": {
+      "rate": 21000
+    },
+    "answer_rule": "plateau=melting"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T05.png",
+      "alt_text": "0–2분 −20→0 °C, 2–18분 0 °C, 18–38분 0→100 °C",
+      "caption": "−20 °C 얼음 1 kg에 1분마다 2.1×10⁴ J를 공급한 가열 곡선. 0~2분 얼음 온도 상승, 2~18분 0 °C 유지, 18~38분 물 온도 상승, 38분부터 100 °C 유지.",
+      "sha256": "043949eaa36c2e31b7db8dbb7c05281dda2838eda9d44b545c8d7aa0edbd2d3d",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "−20 °C 얼음 1 kg에 1분마다 2.1×10⁴ J를 공급한 가열 곡선. 0~2분 얼음 온도 상승, 2~18분 0 °C 유지, 18~38분 물 온도 상승, 38분부터 100 °C 유지.",
+      "given_conditions": "0–2분 −20→0 °C, 2–18분 0 °C, 18–38분 0→100 °C",
+      "construction_only": {},
+      "sha256": "043949eaa36c2e31b7db8dbb7c05281dda2838eda9d44b545c8d7aa0edbd2d3d",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

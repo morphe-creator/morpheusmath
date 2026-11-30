@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 기울기 $30^{\\circ}$인 빗면에 질량 $2\\,\\mathrm{kg}$인 물체를 놓았다. 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$5\\,\\mathrm{m\\,s^{-2}}$",
+    "$10\\,\\mathrm{m\\,s^{-2}}$",
+    "$20\\,\\mathrm{m\\,s^{-2}}$",
+    "$5\\sqrt{3}\\,\\mathrm{m\\,s^{-2}}$",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "$a=g\\sin 30^{\\circ}=5\\,\\mathrm{m\\,s^{-2}}$이다. 질량 $2\\,\\mathrm{kg}$은 가속도에 영향을 주지 않는다.",
+  "distractor_reasons": "②$a=g$로 보았다. ③$mg\\sin\\theta$를 질량으로 나누지 않았다. ④$g\\cos 30^{\\circ}$를 구했다. ⑤가만히 둔 물체는 움직이지 않는다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 기울기 $30^{\\circ}$인 빗면에 질량 $2\\,\\mathrm{kg}$인 물체를 놓았다. 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$a=g$로 보았다.",
+    "$mg\\sin\\theta$를 질량으로 나누지 않았다.",
+    "$g\\cos 30^{\\circ}$를 구했다.",
+    "가만히 둔 물체는 움직이지 않는다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

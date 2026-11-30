@@ -1,0 +1,45 @@
+{
+  "id": "M1-13",
+  "printed_label": "13",
+  "goal": "태양은 타원의 한 초점에 있다",
+  "stem": "케플러 제1법칙에 따른 행성의 궤도와 태양의 위치로 옳은 것은?",
+  "options": [
+    "궤도는 타원이고, 태양은 타원의 중심에 있다",
+    "궤도는 항상 원이고, 태양은 중심에 있다",
+    "궤도는 타원이고, 태양은 한 초점에 있다",
+    "궤도는 포물선이고, 태양은 한 초점에 있다",
+    "궤도는 타원이고, 태양은 타원 밖에 있다"
+  ],
+  "answer": "③",
+  "solution": "케플러 제1법칙: 행성의 궤도는 타원이고, 태양은 그 한 초점에 있다.",
+  "distractor_reasons": "①태양은 중심이 아니라 한 초점이다. ②원은 타원의 특별한 경우일 수 있으나, 제1법칙은 타원과 초점을 말한다. ④행성 궤도는 타원이다. ⑤태양은 타원의 한 초점에 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "케플러 제1법칙에 따른 행성의 궤도와 태양의 위치로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "태양은 중심이 아니라 한 초점이다.",
+    "원은 타원의 특별한 경우일 수 있으나, 제1법칙은 타원과 초점을 말한다.",
+    "행성 궤도는 타원이다.",
+    "태양은 타원의 한 초점에 있다."
+  ],
+  "_fresh": true,
+  "units": [
+    "04A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

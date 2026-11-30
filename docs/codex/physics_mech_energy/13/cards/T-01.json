@@ -1,0 +1,71 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "그림은 진동수 $5\\,\\mathrm{Hz}$로 줄을 따라 진행하는 파동의 어느 순간 모습이다(가로 눈금 1칸은 $0.5\\,\\mathrm{m}$). 이 파동의 진행 속력은?",
+  "options": [
+    "$10\\,\\mathrm{m/s}$",
+    "$5\\,\\mathrm{m/s}$",
+    "$2.5\\,\\mathrm{m/s}$",
+    "$20\\,\\mathrm{m/s}$",
+    "$0.4\\,\\mathrm{m/s}$"
+  ],
+  "answer": "①",
+  "solution": "그림에서 마루와 마루 사이가 4칸이므로 $\\lambda=2\\,\\mathrm{m}$, $v=f\\lambda=5\\times 2=10\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "②반 파장을 파장으로 보았다. ③눈금 한 칸을 파장으로 보았다. ④두 파장을 파장으로 보았다. ⑤파장을 진동수로 나누었다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림은 진동수 $5\\,\\mathrm{Hz}$로 줄을 따라 진행하는 파동의 어느 순간 모습이다(가로 눈금 1칸은 $0.5\\,\\mathrm{m}$). 이 파동의 진행 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반 파장을 파장으로 보았다.",
+    "눈금 한 칸을 파장으로 보았다.",
+    "두 파장을 파장으로 보았다.",
+    "파장을 진동수로 나누었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "f": 5,
+      "lam": 2
+    },
+    "params": {
+      "f": 5,
+      "lam": 2
+    },
+    "answer_rule": "v=f lambda"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "가로 1칸 0.5 m",
+      "caption": "진동수 5 Hz인 파동의 어느 순간 모습(가로 눈금 1칸 0.5 m)",
+      "sha256": "a26f4cab8772c6c7e7ef12f5c37c8d9706c38afbaa5069b3ebfe7f1e76189edf",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "진동수 5 Hz인 파동의 어느 순간 모습(가로 눈금 1칸 0.5 m)",
+      "given_conditions": "가로 1칸 0.5 m",
+      "construction_only": {},
+      "sha256": "a26f4cab8772c6c7e7ef12f5c37c8d9706c38afbaa5069b3ebfe7f1e76189edf",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "만유인력만 작용할 때 역학적 에너지에 대한 설명으로 옳은 것은?",
+  "options": [
+    "운동 에너지와 위치 에너지의 합은 일정하다",
+    "운동 에너지가 항상 일정하다",
+    "위치 에너지가 항상 일정하다",
+    "역학적 에너지는 항상 $0$이다",
+    "위치 에너지는 항상 $0$보다 크다"
+  ],
+  "answer": "①",
+  "solution": "만유인력은 보존력이므로 역학적 에너지 $E=E_{k}+E_{p}$가 보존된다. 원 궤도에서는 $E<0$, 탈출의 경계에서는 $E=0$이다.",
+  "distractor_reasons": "②거리가 바뀌면 속력도 바뀐다. ③거리가 바뀌면 $E_{p}$도 바뀐다. ④$E=0$은 탈출의 경계일 뿐이다. ⑤기준점이 무한대이면 $E_{p}<0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "만유인력만 작용할 때 역학적 에너지에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "거리가 바뀌면 속력도 바뀐다.",
+    "거리가 바뀌면 $E_{p}$도 바뀐다.",
+    "$E=0$은 탈출의 경계일 뿐이다.",
+    "기준점이 무한대이면 $E_{p}<0$이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

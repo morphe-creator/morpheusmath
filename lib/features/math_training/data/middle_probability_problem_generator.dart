@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/domain/dual_pane_text.dart';
+import 'package:morpheusmath/features/math_training/data/probability_fixed_p1.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 
 /// 중등 경우의 수·확률 (M-PR-01~17) 생성기.
@@ -12,6 +13,13 @@ class MiddleProbabilityProblemGenerator {
   final Random _random;
 
   List<MathProblem> generate(String levelId, int count) {
+    if (ProbabilityFixedP1.handles(levelId)) {
+      return ProbabilityFixedP1.round(
+        levelId: levelId,
+        count: count,
+        random: _random,
+      );
+    }
     final problems = <MathProblem>[];
     final seen = <String>{};
     var attempts = 0;

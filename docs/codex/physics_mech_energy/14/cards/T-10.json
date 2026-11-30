@@ -1,0 +1,50 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "일정한 속력으로 달리며 경적을 울리는 기차가 철로 바로 옆에 서 있는 관찰자 앞을 지나간다. 관찰자가 듣는 진동수를 시간에 따라 나타낸 그래프의 모양으로 가장 적절한 것은?",
+  "options": [
+    "원래보다 낮은 값에서 높은 값으로 바뀐다",
+    "원래 진동수로 일정하다",
+    "다가오는 동안 계속 높아지다가 지나간 뒤 계속 낮아진다",
+    "원래보다 높은 일정한 값에서, 지나가는 동안 빠르게 낮아져 원래보다 낮은 일정한 값이 된다",
+    "지나가는 순간에만 높아졌다가 원래대로 돌아온다"
+  ],
+  "answer": "④",
+  "solution": "같은 속력으로 다가오는 동안은 높은 진동수가 거의 일정하고, 관찰자 앞을 지나는 동안 빠르게 낮아져 멀어지는 동안은 낮은 진동수가 거의 일정하다.",
+  "distractor_reasons": "①다가올 때 높고 멀어질 때 낮다. ②도플러 효과가 나타난다. ③같은 속력으로 거의 곧게 다가오면 진동수는 거의 일정하다. ⑤멀어질 때는 원래보다 낮다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "일정한 속력으로 달리며 경적을 울리는 기차가 철로 바로 옆에 서 있는 관찰자 앞을 지나간다. 관찰자가 듣는 진동수를 시간에 따라 나타낸 그래프의 모양으로 가장 적절한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "다가올 때 높고 멀어질 때 낮다.",
+    "도플러 효과가 나타난다.",
+    "같은 속력으로 거의 곧게 다가오면 진동수는 거의 일정하다.",
+    "멀어질 때는 원래보다 낮다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "pass-by"
+    },
+    "params": {
+      "case": "pass-by"
+    },
+    "answer_rule": "step down"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

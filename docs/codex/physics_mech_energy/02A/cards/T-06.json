@@ -1,0 +1,58 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "지면과 $60^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던져 같은 높이의 지면에 떨어질 때까지의 시간은? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "options": [
+    "$2\\sqrt{3}\\,\\mathrm{s}$",
+    "$\\sqrt{3}\\,\\mathrm{s}$",
+    "$2\\,\\mathrm{s}$",
+    "$4\\,\\mathrm{s}$",
+    "$3\\,\\mathrm{s}$"
+  ],
+  "answer": "①",
+  "solution": "$t=\\dfrac{2v_{0}\\sin 60^{\\circ}}{g}=\\dfrac{2\\cdot 20\\cdot \\sqrt{3}/2}{10}=2\\sqrt{3}\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "②최고점까지 시간만 구했다. ③$30^{\\circ}$의 체공 시간을 구했다. ④$v_{0y}=20$으로 계산했다. ⑤$\\sqrt{3}\\approx 1.5$로 어림한 값을 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $60^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던져 같은 높이의 지면에 떨어질 때까지의 시간은? (단, $g=10\\,\\mathrm{m/s^{2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점까지 시간만 구했다.",
+    "$30^{\\circ}$의 체공 시간을 구했다.",
+    "$v_{0y}=20$으로 계산했다.",
+    "$\\sqrt{3}\\approx 1.5$로 어림한 값을 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 60
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30,
+        45,
+        60
+      ]
+    },
+    "answer_rule": "2 v0 sin theta / g"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "닫힌 방에서 냉장고의 문을 열어 둔 채 오랫동안 작동시키면 방의 온도는 어떻게 되는가?",
+  "options": [
+    "내려간다",
+    "변하지 않는다",
+    "처음에는 내려갔다가 계속 내려간다",
+    "냉장고 내부와 같아진다",
+    "올라간다"
+  ],
+  "answer": "⑤",
+  "solution": "문을 열어 두면 냉장고는 방의 열을 흡수하여 다시 방으로 방출한다. 방출하는 열은 흡수한 열과 압축기가 한 일의 합이므로, 방 전체로 보면 압축기가 한 일만큼 에너지가 늘어 온도가 올라간다.",
+  "distractor_reasons": "①방출하는 열이 흡수하는 열보다 크다. ②압축기가 한 일만큼 에너지가 방에 더해진다. ③방 전체로 보면 에너지가 늘어난다. ④방 전체의 에너지가 늘어 온도가 오른다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "닫힌 방에서 냉장고의 문을 열어 둔 채 오랫동안 작동시키면 방의 온도는 어떻게 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "방출하는 열이 흡수하는 열보다 크다.",
+    "압축기가 한 일만큼 에너지가 방에 더해진다.",
+    "방 전체로 보면 에너지가 늘어난다.",
+    "방 전체의 에너지가 늘어 온도가 오른다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "open fridge"
+    },
+    "params": {
+      "case": "open fridge"
+    },
+    "answer_rule": "Q_out = Q_in + W"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

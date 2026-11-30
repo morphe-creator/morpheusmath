@@ -1,0 +1,270 @@
+{
+  "temporary_filename": "11. 비가역 현상과 엔트로피.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-11 · [12역학02-05]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "물에 떨어뜨린 잉크는 저절로 퍼지지만, 퍼진 잉크는 저절로 다시 모이지 않아요.",
+      "given_conditions": "잉크의 확산(시간 순서)",
+      "construction_only": {},
+      "sha256": "c3c1f5142125fba9026bf88eb844ef4ec1df28d47a7348df6903415a89cfd208",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "잉크의 확산(시간 순서)",
+        "caption": "물에 떨어뜨린 잉크는 저절로 퍼지지만, 퍼진 잉크는 저절로 다시 모이지 않아요.",
+        "sha256": "c3c1f5142125fba9026bf88eb844ef4ec1df28d47a7348df6903415a89cfd208",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "분자 4개를 두 칸에 나누는 경우의 수. 고르게 나뉜 2:2가 6가지로 가장 많아요(전체 16가지).",
+      "given_conditions": "분자 4개, 두 칸",
+      "construction_only": {},
+      "sha256": "fcb3774ae3bbacb47fdf995ae4d469cbd356c41477a89ddeab08ca8e3c1060bb",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "분자 4개, 두 칸",
+        "caption": "분자 4개를 두 칸에 나누는 경우의 수. 고르게 나뉜 2:2가 6가지로 가장 많아요(전체 16가지).",
+        "sha256": "fcb3774ae3bbacb47fdf995ae4d469cbd356c41477a89ddeab08ca8e3c1060bb",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "상자 속 서로 구별되는 분자 4개(A, B, C, D). 가운데 점선으로 왼쪽과 오른쪽을 나누어 생각해요.",
+      "given_conditions": "서로 구별되는 분자 4개",
+      "construction_only": {},
+      "sha256": "937b117576d8071319843125e8c67d899043d1a5e6c79a11dc8c21e693a6a47a",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "서로 구별되는 분자 4개",
+        "caption": "상자 속 서로 구별되는 분자 4개(A, B, C, D). 가운데 점선으로 왼쪽과 오른쪽을 나누어 생각해요.",
+        "sha256": "937b117576d8071319843125e8c67d899043d1a5e6c79a11dc8c21e693a6a47a",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "칸막이를 없애면 기체는 용기 전체로 퍼지고, 저절로 다시 한쪽에 모이지 않아요(자유 팽창).",
+      "given_conditions": "단열 용기, 왼쪽 기체, 오른쪽 진공",
+      "construction_only": {},
+      "sha256": "c07a5f320e0b26f12feb151118e064f4666756aa0b405d5693e0c9afe517b94e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "단열 용기, 왼쪽 기체, 오른쪽 진공",
+        "caption": "칸막이를 없애면 기체는 용기 전체로 퍼지고, 저절로 다시 한쪽에 모이지 않아요(자유 팽창).",
+        "sha256": "c07a5f320e0b26f12feb151118e064f4666756aa0b405d5693e0c9afe517b94e",
+        "plot_x_range": null
+      }
+    },
+    "P-T05": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "단열된 용기의 칸막이 왼쪽에 기체, 오른쪽은 진공인 상태.",
+      "given_conditions": "단열 용기, 왼쪽 기체, 오른쪽 진공",
+      "construction_only": {},
+      "sha256": "bdfc21d579d9979b67ace0cc8296702cf58840979d8624e04293c521849b1620",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T05.png",
+        "alt_text": "단열 용기, 왼쪽 기체, 오른쪽 진공",
+        "caption": "단열된 용기의 칸막이 왼쪽에 기체, 오른쪽은 진공인 상태.",
+        "sha256": "bdfc21d579d9979b67ace0cc8296702cf58840979d8624e04293c521849b1620",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T05"
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "M1-06",
+  "printed_label": "6",
+  "goal": "최고점에서 연직 속도는 $0$, 수평 속도는 남음",
+  "stem": "지면에서 속력 $40\\,\\mathrm{m\\,s^{-1}}$, 던지는 각 $30^{\\circ}$로 비스듬히 던진 물체가 최고점에 있을 때 속력의 크기는? (공기 저항 없음, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$0$",
+    "$40\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\,\\mathrm{m\\,s^{-1}}$",
+    "$40\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$",
+    "$20\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "⑤",
+  "solution": "최고점에서 연직 속도는 $0$이고 수평 속도 $v_{0}\\cos 30^{\\circ}=40\\times \\dfrac{\\sqrt{3}}{2}=20\\sqrt{3}\\,\\mathrm{m\\,s^{-1}}$가 남는다.",
+  "distractor_reasons": "①최고점에서 속력 전체가 $0$이라고 보았다. $0$이 되는 것은 연직 성분뿐이다. ②처음 속력이 그대로라고 보았다. 연직 성분은 $0$이 된다. ③처음 연직 성분 $v_{0}\\sin 30^{\\circ}$를 최고점 속력으로 두었다. ④$v_{0}/\\sin 30^{\\circ}$처럼 나누기를 잘못 하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 속력 $40\\,\\mathrm{m\\,s^{-1}}$, 던지는 각 $30^{\\circ}$로 비스듬히 던진 물체가 최고점에 있을 때 속력의 크기는? (공기 저항 없음, $g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점에서 속력 전체가 $0$이라고 보았다. $0$이 되는 것은 연직 성분뿐이다.",
+    "처음 속력이 그대로라고 보았다. 연직 성분은 $0$이 된다.",
+    "처음 연직 성분 $v_{0}\\sin 30^{\\circ}$를 최고점 속력으로 두었다.",
+    "$v_{0}/\\sin 30^{\\circ}$처럼 나누기를 잘못 하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "02A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

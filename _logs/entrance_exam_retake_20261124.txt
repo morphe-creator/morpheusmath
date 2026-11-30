@@ -1,0 +1,25 @@
+입학시험 진단평가 다시 보기 (2026-11-24, Asia/Seoul)
+
+[결과]
+- flutter test test/entrance_exam_retake_test.dart : 7개 모두 통과
+- flutter test (입학시험 관련 기존 테스트) : entrance_exam_test, entrance_step4_test, entrance_subject_selection_test, entrance_subject_leave_test 37개 통과
+- 처음 retake 테스트 로드 실패 원인: EntranceVerdict.above 는 없고 ahead 임. ahead 로 고친 뒤 통과
+- flutter analyze lib/features/entrance_exam lib/core/constants/storage_keys.dart test/entrance_exam_retake_test.dart : No issues found (error 0)
+- 설치/flutter run/커밋 하지 않음
+- app_router.dart, 개발자 메시지 관련 파일은 수정하지 않음
+
+[단계별 비문학 사용 가능 문항 수 (diagnosticEligible)]
+- 초1·2(e2): 20
+- 초3·4(e4): 40
+- 초5·6(e6): 40
+- 중1(m1): 20
+- 중2·3(m3): 20
+입학 국어 비문학 배정은 초1·2가 4문항, 그 외 초등·중등은 6문항.
+한 번 본 뒤 다시 보기 한 번은 보통 새 문항으로 채울 수 있음.
+이미 쓴 문항이 모두 소진되면 그 문항으로 채움(학생 화면에는 안내하지 않음).
+고등 국어 비문학은 단계별 훈련 문항이 아니라 기존 고등 지문 은행을 쓰므로, 이 제외 규칙은 초등·중등에만 적용.
+
+[저장]
+- 결과/완료: StorageKeys.entranceExam = entrance_exam_v1 (로컬 JSON, 기존과 동일)
+- 다시 보기 사용: StorageKeys.entranceExamRetakeUsedV1 = entrance_exam_retake_used_v1 (과목 id 목록 JSON, 입학시험과 같이 1차는 로컬만)
+- ProgressOwnership.progressKeys 에는 입학시험 키가 원래 없음. 같은 방식을 따름.

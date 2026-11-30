@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "온도가 일정할 때 압력 $1$기압, 부피 $6\\,\\mathrm{L}$인 기체의 압력을 $3$기압으로 높이면 부피는?",
+  "options": [
+    "$18\\,\\mathrm{L}$",
+    "$6\\,\\mathrm{L}$",
+    "$3\\,\\mathrm{L}$",
+    "$2\\,\\mathrm{L}$",
+    "$4\\,\\mathrm{L}$"
+  ],
+  "answer": "④",
+  "solution": "$P_{1}V_{1}=P_{2}V_{2}$에서 $1\\times 6=3\\times V_{2}$, $V_{2}=2\\,\\mathrm{L}$이다. $\\mathrm{L}$는 리터이다.",
+  "distractor_reasons": "①부피가 압력에 비례한다고 보았다. ②부피가 변하지 않는다고 보았다. ③압력의 차만큼 부피가 줄어든다고 보았다. ⑤압력이 늘어난 만큼 부피를 뺐다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "온도가 일정할 때 압력 $1$기압, 부피 $6\\,\\mathrm{L}$인 기체의 압력을 $3$기압으로 높이면 부피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부피가 압력에 비례한다고 보았다.",
+    "부피가 변하지 않는다고 보았다.",
+    "압력의 차만큼 부피가 줄어든다고 보았다.",
+    "압력이 늘어난 만큼 부피를 뺐다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

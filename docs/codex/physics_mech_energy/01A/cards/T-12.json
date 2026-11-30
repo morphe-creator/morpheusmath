@@ -1,0 +1,58 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "동쪽으로 $6\\,\\mathrm{N}$, 북쪽으로 $6\\,\\mathrm{N}$인 두 힘이 한 점에 작용한다. 합력의 방향은?",
+  "options": [
+    "북동쪽으로, 동쪽과 $30^{\\circ}$",
+    "북동쪽으로, 동쪽과 $60^{\\circ}$",
+    "동쪽",
+    "북쪽",
+    "북동쪽으로, 동쪽과 $45^{\\circ}$"
+  ],
+  "answer": "⑤",
+  "solution": "두 힘의 크기가 같고 직각이므로 합력은 각의 이등분선, 곧 동쪽과 $45^{\\circ}$를 이루는 북동쪽이다. 크기는 $6\\sqrt{2}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①두 힘의 크기가 같은데 30°로 착각했다. ②60°로 착각했다. ③가로 힘만 보았다. ④세로 힘만 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "동쪽으로 $6\\,\\mathrm{N}$, 북쪽으로 $6\\,\\mathrm{N}$인 두 힘이 한 점에 작용한다. 합력의 방향은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 힘의 크기가 같은데 30°로 착각했다.",
+    "60°로 착각했다.",
+    "가로 힘만 보았다.",
+    "세로 힘만 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Feast": 6,
+      "Fnorth": 6
+    },
+    "params": {
+      "F": {
+        "values": [
+          4,
+          6,
+          8
+        ],
+        "relation": "equal and perpendicular"
+      }
+    },
+    "answer_rule": "45° 북동, magnitude F√2"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

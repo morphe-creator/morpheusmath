@@ -1,0 +1,40 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "진동수 $f$와 주기 $T$의 관계로 옳은 것은?",
+  "options": [
+    "$f=T$",
+    "$f=2\\pi T$",
+    "$f=\\dfrac{2\\pi}{T}$",
+    "$f=\\dfrac{1}{T}$",
+    "$f=T^{2}$"
+  ],
+  "answer": "④",
+  "solution": "진동수는 1초 동안 진동하는 횟수이고, 주기는 한 번 진동하는 데 걸리는 시간이다. 따라서 $f=\\dfrac{1}{T}$이고 단위는 $\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①서로 역수이다. ②이것은 관계식이 아니다. ③이것은 각진동수이다. ⑤서로 역수이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $f$와 주기 $T$의 관계로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "서로 역수이다.",
+    "이것은 관계식이 아니다.",
+    "이것은 각진동수이다.",
+    "서로 역수이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

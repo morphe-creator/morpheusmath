@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/core/services/lesson_chapters.dart';
 import 'package:morpheusmath/core/services/lesson_mastery_store.dart';
@@ -30,7 +32,7 @@ Map<String, int> _counts(Iterable<String> words) {
 }
 
 void main() {
-  group('복합작문 은행', () {
+  group('실전영작훈련 은행', () {
     test('A띠 첫 두 조합, 조합마다 8문항 이상, id 고유', () {
       expect(comboWritingLevels.map((l) => l.id), ['E-CW-A-01', 'E-CW-A-02']);
       final ids = <String>{};
@@ -80,7 +82,11 @@ void main() {
             final attempt = item.grade(answer);
             expect(attempt.sentenceCorrect, isTrue, reason: item.id);
             for (final c in item.chunks) {
-              expect(c.matches(answer), isTrue, reason: '${item.id} ${c.id} $answer');
+              expect(
+                c.matches(answer),
+                isTrue,
+                reason: '${item.id} ${c.id} $answer',
+              );
             }
           }
         }
@@ -103,17 +109,61 @@ void main() {
             );
           }
           final groups = item.shuffledGroups();
-          for (final g in ComboCardGroup.values) {
-            expect(groups[g], isNotEmpty, reason: '${item.id} $g');
-          }
+          expect(groups[ComboCardGroup.content], isNotEmpty, reason: item.id);
+          expect(groups[ComboCardGroup.grammar], isNotEmpty, reason: item.id);
+          expect(groups[ComboCardGroup.trap], isEmpty, reason: item.id);
+          final mixed = <String>{
+            for (final c in groups[ComboCardGroup.content]!) c.text,
+            for (final c in groups[ComboCardGroup.grammar]!) c.text,
+          };
+          expect(mixed, containsAll(item.traps.toSet()), reason: item.id);
+          final cards = item.buildCards();
           expect(
-            groups[ComboCardGroup.trap]!.map((c) => c.text).toSet(),
-            item.traps.toSet(),
+            cards.where((c) => c.group == ComboCardGroup.trap),
+            isEmpty,
+            reason: item.id,
           );
           final total = groups.values.fold<int>(0, (s, l) => s + l.length);
-          expect(total, item.buildCards().length);
+          expect(total, cards.length);
         }
       }
+    });
+
+    test('traps inherit the group they imitate', () {
+      final a = _item('E-CW-A-01-01');
+      final ga = {for (final c in a.buildCards()) c.text: c.group};
+      expect(ga['stays'], ComboCardGroup.grammar);
+      expect(ga['is'], ComboCardGroup.grammar);
+      expect(ga['will'], ComboCardGroup.grammar);
+
+      final b = _item('E-CW-A-02-01');
+      final gb = {for (final c in b.buildCards()) c.text: c.group};
+      expect(gb['leaves'], ComboCardGroup.grammar);
+      expect(gb['for'], ComboCardGroup.grammar);
+      expect(gb['arriving'], ComboCardGroup.grammar);
+
+      final c = _item('E-CW-A-02-02');
+      final gc = {for (final c in c.buildCards()) c.text: c.group};
+      expect(gc['reads'], ComboCardGroup.grammar);
+      expect(gc['improving'], ComboCardGroup.grammar);
+      expect(gc['must'], ComboCardGroup.grammar);
+    });
+
+    test('traps are shuffled inside their group', () {
+      final item = _item('E-CW-A-01-01');
+      var sawNotLast = false;
+      for (var i = 0; i < 50; i++) {
+        final grammar = item.shuffledGroups(
+          math.Random(i),
+        )[ComboCardGroup.grammar]!;
+        final trapIdx = [
+          for (var k = 0; k < grammar.length; k++)
+            if (item.traps.contains(grammar[k].text)) k,
+        ];
+        expect(trapIdx, isNotEmpty);
+        if (trapIdx.last != grammar.length - 1) sawNotLast = true;
+      }
+      expect(sawNotLast, isTrue);
     });
 
     test('정답 영어는 대문자로 시작하고 마침표로 끝난다. 해설·힌트가 있다', () {
@@ -138,8 +188,14 @@ void main() {
   group('채점과 슬롯 피드백', () {
     test('대소문자·쉼표·끝 문장부호는 무시한다', () {
       final item = _item('E-CW-A-01-01');
-      expect(item.acceptsText('he stayed up all night so he must be tired'), isTrue);
-      expect(item.acceptsText('He stayed up all night, so he must be tired!'), isTrue);
+      expect(
+        item.acceptsText('he stayed up all night so he must be tired'),
+        isTrue,
+      );
+      expect(
+        item.acceptsText('He stayed up all night, so he must be tired!'),
+        isTrue,
+      );
     });
 
     test('시제만 흔들리면 「조동사는 맞았고, 시제가 흔들렸어요」', () {
@@ -168,7 +224,9 @@ void main() {
 
     test('두 슬롯이 맞아도 문장이 다르면 어순 안내', () {
       final item = _item('E-CW-A-01-08');
-      final attempt = item.grade('Mom is cooking soon so we can eat now'.split(' '));
+      final attempt = item.grade(
+        'Mom is cooking soon so we can eat now'.split(' '),
+      );
       expect(attempt.sentenceCorrect, isFalse);
       expect(comboSlotFeedback(item, attempt), contains('시제와 조동사는 맞게 썼어요'));
     });
@@ -216,11 +274,26 @@ void main() {
         prereqLevelIds: const [],
         items: const [],
       );
-      expect(comboEntryCost(level: at(1), bestStars: null, teacherTools: false), 0);
-      expect(comboEntryCost(level: at(2), bestStars: null, teacherTools: false), 0);
-      expect(comboEntryCost(level: at(3), bestStars: null, teacherTools: false), 3);
-      expect(comboEntryCost(level: at(3), bestStars: 1, teacherTools: false), 3);
-      expect(comboEntryCost(level: at(3), bestStars: 3, teacherTools: false), 0);
+      expect(
+        comboEntryCost(level: at(1), bestStars: null, teacherTools: false),
+        0,
+      );
+      expect(
+        comboEntryCost(level: at(2), bestStars: null, teacherTools: false),
+        0,
+      );
+      expect(
+        comboEntryCost(level: at(3), bestStars: null, teacherTools: false),
+        3,
+      );
+      expect(
+        comboEntryCost(level: at(3), bestStars: 1, teacherTools: false),
+        3,
+      );
+      expect(
+        comboEntryCost(level: at(3), bestStars: 3, teacherTools: false),
+        0,
+      );
       expect(comboEntryCost(level: at(3), bestStars: 0, teacherTools: true), 0);
     });
 
@@ -248,12 +321,22 @@ void main() {
         stage: LessonStage.practice,
         stars: 1,
       );
-      plan = comboEntryPlan(level: level, store: store, mastery: mastery, scores: scores);
+      plan = comboEntryPlan(
+        level: level,
+        store: store,
+        mastery: mastery,
+        scores: scores,
+      );
       expect(plan.missing.map((p) => p.levelId), ['E-GR-B-15-P']);
 
       // 별 기록 이전에 푼 사람: 문법 점수 기록으로 같은 공식을 적용한다.
       await scores.recordSession(levelId: 'E-GR-B-15-P', correct: 9, total: 10);
-      plan = comboEntryPlan(level: level, store: store, mastery: mastery, scores: scores);
+      plan = comboEntryPlan(
+        level: level,
+        store: store,
+        mastery: mastery,
+        scores: scores,
+      );
       expect(plan.unlocked, isTrue);
     });
 
@@ -294,7 +377,10 @@ void main() {
 
     test('한 판은 6문항, 처음 보는 문항을 먼저 뽑는다', () {
       final level = comboWritingLevels.first;
-      final seen = level.items.take(level.items.length - 3).map((i) => i.id).toSet();
+      final seen = level.items
+          .take(level.items.length - 3)
+          .map((i) => i.id)
+          .toSet();
       final round = sampleComboRound(level, seenItemIds: seen);
       expect(round.length, 6);
       expect(round.map((i) => i.id).toSet().length, 6);

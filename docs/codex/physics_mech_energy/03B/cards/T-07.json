@@ -1,0 +1,50 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "추가 최하점을 지날 때 속도의 방향으로 옳은 것은?",
+  "options": [
+    "실을 따라 위",
+    "호의 접선(수평) 방향",
+    "연직 아래",
+    "원의 중심",
+    "방향이 없다($0$)"
+  ],
+  "answer": "②",
+  "solution": "속도는 궤적의 접선 방향이다. 최하점에서 호는 수평이므로 속도도 수평이다. 구심 가속도는 위를 향한다.",
+  "distractor_reasons": "①그것은 장력의 방향이다. 속도는 궤적의 접선 방향이다. ③최하점에서 중력 방향과 속도 방향을 혼동했다. ④가속도의 반지름 성분은 중심을 향하지만, 속도는 접선이다. ⑤최하점에서 속력은 $0$이 아니라 가장 크다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "추가 최하점을 지날 때 속도의 방향으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그것은 장력의 방향이다. 속도는 궤적의 접선 방향이다.",
+    "최하점에서 중력 방향과 속도 방향을 혼동했다.",
+    "가속도의 반지름 성분은 중심을 향하지만, 속도는 접선이다.",
+    "최하점에서 속력은 $0$이 아니라 가장 크다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "pos": "bottom"
+    },
+    "params": {
+      "pos": "bottom"
+    },
+    "answer_rule": "velocity horizontal at bottom"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

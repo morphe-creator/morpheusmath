@@ -1,0 +1,45 @@
+{
+  "id": "M2-12",
+  "printed_label": "12",
+  "goal": "음원 앞뒤의 파장",
+  "stem": "진동수 $100\\,\\mathrm{Hz}$의 소리를 내는 음원이 $40\\,\\mathrm{m/s}$의 속력으로 움직인다. 음원 앞쪽(진행 방향)에서 측정한 소리의 파장은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$3.4\\,\\mathrm{m}$",
+    "$3.8\\,\\mathrm{m}$",
+    "$3\\,\\mathrm{m}$",
+    "$0.4\\,\\mathrm{m}$",
+    "$6\\,\\mathrm{m}$"
+  ],
+  "answer": "③",
+  "solution": "한 주기 동안 음원이 $40/100\\,\\mathrm{m}$ 움직이므로 앞쪽(진행 방향)의 파장은 $\\dfrac{340-40}{100}=3\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①음원이 정지해 있을 때의 파장이다. ②앞쪽과 뒤쪽을 바꾸었다. ④음원의 속력만 썼다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $100\\,\\mathrm{Hz}$의 소리를 내는 음원이 $40\\,\\mathrm{m/s}$의 속력으로 움직인다. 음원 앞쪽(진행 방향)에서 측정한 소리의 파장은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "음원이 정지해 있을 때의 파장이다.",
+    "앞쪽과 뒤쪽을 바꾸었다.",
+    "음원의 속력만 썼다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "14"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

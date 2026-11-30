@@ -1,0 +1,57 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "기울기 $30^{\\circ}$인 빗면에 질량 $2\\,\\mathrm{kg}$인 물체가 있다. 수직항력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$20\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$20\\sqrt{3}\\,\\mathrm{N}$",
+    "$5\\sqrt{3}\\,\\mathrm{N}$",
+    "$10\\sqrt{3}\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "$N=mg\\cos 30^{\\circ}=20\\times\\dfrac{\\sqrt{3}}{2}=10\\sqrt{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①중력 전체를 수직항력으로 보았다. ②$mg\\sin 30^{\\circ}$를 답했다. ③질량을 $4\\,\\mathrm{kg}$처럼 계산했다. ④반만 곱했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기울기 $30^{\\circ}$인 빗면에 질량 $2\\,\\mathrm{kg}$인 물체가 있다. 수직항력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "중력 전체를 수직항력으로 보았다.",
+    "$mg\\sin 30^{\\circ}$를 답했다.",
+    "질량을 $4\\,\\mathrm{kg}$처럼 계산했다.",
+    "반만 곱했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "theta": 30
+    },
+    "params": {
+      "m": [
+        2,
+        4
+      ],
+      "theta": [
+        30
+      ]
+    },
+    "answer_rule": "mg cos theta"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

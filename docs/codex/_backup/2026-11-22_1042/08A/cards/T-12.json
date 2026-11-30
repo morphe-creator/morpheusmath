@@ -1,0 +1,52 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "$0\\,^{\\circ}\\mathrm{C}$의 얼음 $0.1\\,\\mathrm{kg}$을 모두 녹여 $20\\,^{\\circ}\\mathrm{C}$의 물로 만드는 데 필요한 열은? (얼음의 융해열은 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$, 물의 비열은 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 열 손실은 무시한다.)",
+  "options": [
+    "$3.36\\times 10^{4}\\,\\mathrm{J}$",
+    "$8.4\\times 10^{3}\\,\\mathrm{J}$",
+    "$2.52\\times 10^{4}\\,\\mathrm{J}$",
+    "$4.2\\times 10^{4}\\,\\mathrm{J}$",
+    "$4.2\\times 10^{5}\\,\\mathrm{J}$"
+  ],
+  "answer": "④",
+  "solution": "녹이는 열 $mL=0.1\\times 3.36\\times 10^{5}=3.36\\times 10^{4}\\,\\mathrm{J}$과 온도를 올리는 열 $mc\\Delta T=0.1\\times 4.2\\times 10^{3}\\times 20=8.4\\times 10^{3}\\,\\mathrm{J}$을 더하면 $4.2\\times 10^{4}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①녹이는 열만 계산하였다. ②물의 온도를 올리는 열만 계산하였다. ③두 열의 차를 구하였다. ⑤질량을 곱하지 않았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$0\\,^{\\circ}\\mathrm{C}$의 얼음 $0.1\\,\\mathrm{kg}$을 모두 녹여 $20\\,^{\\circ}\\mathrm{C}$의 물로 만드는 데 필요한 열은? (얼음의 융해열은 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$, 물의 비열은 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 열 손실은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "녹이는 열만 계산하였다.",
+    "물의 온도를 올리는 열만 계산하였다.",
+    "두 열의 차를 구하였다.",
+    "질량을 곱하지 않았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 0.1,
+      "Tf": 20
+    },
+    "params": {
+      "m": 0.1,
+      "Tf": 20
+    },
+    "answer_rule": "mL+mcΔT"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

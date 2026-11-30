@@ -1,0 +1,40 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "다음 중 비가역 현상인 것은?",
+  "options": [
+    "퍼진 잉크가 저절로 한 점으로 모이는 현상",
+    "차가운 물체에서 뜨거운 물체로 열이 저절로 이동하는 현상",
+    "물에 떨어뜨린 잉크가 퍼져 나가는 현상",
+    "바닥에 정지한 공이 저절로 튀어 오르는 현상",
+    "섞인 두 기체가 저절로 다시 나뉘는 현상"
+  ],
+  "answer": "③",
+  "solution": "잉크가 퍼지는 것은 저절로 일어나지만, 그 반대는 저절로 일어나지 않는다. 나머지는 모두 저절로 일어나지 않는 현상이다.",
+  "distractor_reasons": "①이런 현상은 저절로 일어나지 않는다. ②열은 저절로 고온에서 저온으로만 이동한다. ④바닥의 열이 저절로 공의 운동 에너지로 모이지 않는다. ⑤섞인 기체는 저절로 나뉘지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 중 비가역 현상인 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이런 현상은 저절로 일어나지 않는다.",
+    "열은 저절로 고온에서 저온으로만 이동한다.",
+    "바닥의 열이 저절로 공의 운동 에너지로 모이지 않는다.",
+    "섞인 기체는 저절로 나뉘지 않는다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

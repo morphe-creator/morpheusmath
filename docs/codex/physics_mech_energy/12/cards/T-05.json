@@ -1,0 +1,50 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "용수철 진자에서 물체의 질량만 4배로 늘리면 주기는 처음의 몇 배가 되는가?",
+  "options": [
+    "$4$배",
+    "$\\dfrac{1}{2}$배",
+    "$16$배",
+    "$1$배",
+    "$2$배"
+  ],
+  "answer": "⑤",
+  "solution": "$T\\propto\\sqrt{m}$이므로 $\\sqrt{4}=2$배이다.",
+  "distractor_reasons": "①주기가 질량에 비례한다고 보았다. ②비를 거꾸로 하였다. ③제곱하였다. ④주기가 질량과 관계없다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 진자에서 물체의 질량만 4배로 늘리면 주기는 처음의 몇 배가 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "주기가 질량에 비례한다고 보았다.",
+    "비를 거꾸로 하였다.",
+    "제곱하였다.",
+    "주기가 질량과 관계없다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "ratio_m": 4
+    },
+    "params": {
+      "ratio_m": 4
+    },
+    "answer_rule": "T∝√m"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

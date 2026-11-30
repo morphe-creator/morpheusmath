@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "반지름 $0.2\\,\\mathrm{m}$인 원 위를 주기 $0.5\\,\\mathrm{s}$로 등속 원운동하는 물체의 그림자가 지름 위에서 단진동한다. 그림자의 각진동수는?",
+  "options": [
+    "$2\\,\\mathrm{rad/s}$",
+    "$\\pi\\,\\mathrm{rad/s}$",
+    "$4\\pi\\,\\mathrm{rad/s}$",
+    "$0.4\\pi\\,\\mathrm{rad/s}$",
+    "$8\\pi\\,\\mathrm{rad/s}$"
+  ],
+  "answer": "③",
+  "solution": "그림자의 각진동수는 원운동의 각속도와 같다. $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{0.5}=4\\pi\\,\\mathrm{rad/s}$이다.",
+  "distractor_reasons": "①진동수를 구하였다. ②$2\\pi$에 주기를 곱하였다. ④반지름에 2π를 곱하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $0.2\\,\\mathrm{m}$인 원 위를 주기 $0.5\\,\\mathrm{s}$로 등속 원운동하는 물체의 그림자가 지름 위에서 단진동한다. 그림자의 각진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "진동수를 구하였다.",
+    "$2\\pi$에 주기를 곱하였다.",
+    "반지름에 2π를 곱하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

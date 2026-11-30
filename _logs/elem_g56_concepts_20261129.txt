@@ -1,0 +1,63 @@
+start 00:38:36
+[00:41:57] wrote g5-factor.md
+[00:41:57] wrote g5-corr.md
+[00:42:20] conceptTree fallback edit
+[00:43:29] wrote g5-reduce.md
+[00:43:29] wrote g5-fracadd.md
+[00:43:29] wrote g5-area.md
+[00:45:21] wrote g5-round.md
+[00:45:21] wrote g5-fracmul.md
+[00:45:21] wrote g5-sym.md
+[00:46:16] wrote g5-decmul.md
+[00:46:16] wrote g5-cuboid.md
+[00:46:16] wrote g5-avg.md
+[00:47:52] wrote g6-fracdiv1.md
+[00:47:52] wrote g6-prism.md
+[00:47:52] wrote g6-decdiv1.md
+[00:50:33] added figure infographic steps to g5 (13 pages)
+[00:51:34] wrote g6-ratio.md
+[00:51:34] wrote g6-graph.md
+[00:51:34] wrote g6-volume.md
+[00:53:36] wrote g6-fracdiv2.md
+[00:53:36] wrote g6-space.md
+[00:53:36] wrote g6-decdiv2.md
+[00:53:36] wrote g6-proportion.md
+[00:54:24] wrote g6-circle.md
+[00:54:24] wrote g6-round.md
+[00:54:55] README figure table, g6 done (12 units)
+[00:57:57] done: tests 64 passed (g5/g6 screens+course, concept md, mix, course_screens, tree_entry, gap, param figures). total start 00:38:36
+[00:58:02] done: tests 64 passed. start 00:38:36
+stepA start 00:58:55
+resume 07:31:40 stepA tests
+[07:34:14] StepA tests all passed (93): fraction stack/input, g2-6 screens, course, drill, markdown. Step A total ~ 00:58-01:30 + resume 07:31-07:34
+[07:35:29] stage4 start (survey done; backups in _backup\mid1_20261129)
+[07:40:01] m1-prime manuscript start
+[07:40:48] m1-prime manuscript written (3 trees); m1-integer start
+[07:42:53] m1-prime+m1-integer manuscripts validated (6 trees, 59 pages); writing mid1_term1.dart
+[07:44:28] mid1_term1.dart + course registered; wiring entries (hub, lab entry, progress-tab banner)
+[07:48:54] running middle1 screens test
+[07:51:35] stage4 done: m1-prime(3 trees+applied) m1-integer(3 trees+applied), 121 tests pass, analyze clean
+[07:52:26] stage4b start (backup _backup\mid1b_20261129): 초5-넓이-02 fix + m1-letter/m1-equation/m1-coord
+[07:56:38] 초5-넓이-02 triangle infographic moved before explanation; ElemPlaneFigure added (analyze OK); m1-letter manuscript start
+[07:57:20] m1-letter validated (3 trees,19 pages); m1-equation start
+[07:58:03] m1-equation validated (3 trees,18 pages); m1-coord start
+[07:58:55] m1-coord validated (3 trees,18 pages); writing mid1_term1_algebra.dart
+[08:00:55] mid1_term1_algebra.dart written + registered (letter/equation/coord); analyze clean
+[08:03:45] stage4b done: analyze clean, middle1 + grade5 + elementary tests pass, README plane row
+[08:04:25] stage4c start: legacy id verification
+[08:06:49] legacy ids verified (allSkillLevels): 0 missing; M-FN-03 moved first for 중1-좌표-02; test added
+[08:08:34] stage4c part2 start: figures (lines/angle/circle/triangle/table params + transversal)
+[08:09:37] m1-geo manuscript written (exit=0)
+[08:10:41] m1-construct manuscript written (exit=0)
+[08:12:06] m1-plane manuscript written (4 trees) (exit=0)
+[08:12:55] m1-stat manuscript written (exit=0)
+[08:14:47] 4 manuscripts synced (table separator -> ';'); writing mid1_term2.dart
+[08:16:55] mid1_term2.dart written + registered 4 units; analyze done
+[08:20:37] stage4c done: analyze 0, middle1+elementary tests 47 pass, README rows
+[11:30:42] mid-lab supplement start (t2299u): 6-D then 유리수, 대푯값, mismatches, practice templates
+
+==== 2026-11-29 11:53:11 KST 보완 (2)(3)(4) 원고 동기화 ====
+
+==== 2026-11-29 11:58:29 KST 보완 (2)유리수 (3)대푯값 (4)불일치 채움 완료. analyze 0 errors, flutter test 37 passed. ====
+
+[2026-11-29 13:38 KST] mid_lab_fix2 완료. 상세는 _logs\mid_lab_fix2_20261129.txt. sync OK, analyze 0 error, flutter test 38 passed.

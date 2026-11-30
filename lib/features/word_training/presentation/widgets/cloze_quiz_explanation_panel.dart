@@ -7,6 +7,7 @@ import 'package:morpheusmath/features/word_training/domain/word_models.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/syn_ant_entry_tile.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_study_font_scale.dart';
 import 'package:morpheusmath/features/word_training/presentation/word_library_theme.dart';
+import 'package:morpheusmath/features/word_training/presentation/widgets/prep_adverb_contrast_card.dart';
 
 /// 주관식(cloze) 정답 제출 후 — 유의어·반의어·형태 분석 해설
 class ClozeQuizExplanationPanel extends ConsumerStatefulWidget {
@@ -120,6 +121,22 @@ class _ClozeQuizExplanationPanelState
                 Text(_colloquialKo(group), style: subStyle),
               ],
             ],
+            if (group.difference.trim().isNotEmpty) ...[
+              SizedBox(height: metrics.sp(8)),
+              Text('구분', style: sectionStyle),
+              SizedBox(height: metrics.sp(4)),
+              Text(group.difference.trim(), style: subStyle),
+            ],
+            Padding(
+              padding: EdgeInsets.only(top: metrics.sp(8)),
+              child: PrepAdverbContrastCard(
+                lemma: widget.wordEn,
+                pos: group.cloze?.agreement.wordClass,
+                clozeSentence: group.cloze?.sentence,
+                metrics: metrics,
+                compact: true,
+              ),
+            ),
             if (group.morpheme != null &&
                 group.morpheme!.structureKo.isNotEmpty) ...[
               SizedBox(height: metrics.sp(8)),

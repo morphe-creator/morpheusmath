@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "힘, 속도, 가속도는 모두 방향이 있는 양, 곧 벡터이다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "힘·속도·가속도는 크기와 방향을 함께 가져야 뜻을 갖는다. 이런 양을 벡터라고 한다.",
+  "distractor_reasons": "크기만 있는 양(질량, 시간, 온도 등)과 섞지 않는다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "힘, 속도, 가속도는 모두 방향이 있는 양, 곧 벡터이다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

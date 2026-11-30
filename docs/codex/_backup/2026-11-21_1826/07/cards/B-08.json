@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "태양 에너지가 우주 공간을 지나 지구에 도달하는 열의 전달 방법은?",
+  "options": [
+    "전도",
+    "대류",
+    "전도와 대류",
+    "복사",
+    "열팽창"
+  ],
+  "answer": "④",
+  "solution": "복사는 전자기파로 에너지가 전달되므로 진공에서도 일어난다.",
+  "distractor_reasons": "①우주 공간에는 에너지를 전달할 물질이 거의 없다. ②대류는 유체가 직접 이동해야 한다. ③두 방법 모두 물질이 필요하다. ⑤열팽창은 열 전달 방법이 아니다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "태양 에너지가 우주 공간을 지나 지구에 도달하는 열의 전달 방법은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "우주 공간에는 에너지를 전달할 물질이 거의 없다.",
+    "대류는 유체가 직접 이동해야 한다.",
+    "두 방법 모두 물질이 필요하다.",
+    "열팽창은 열 전달 방법이 아니다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

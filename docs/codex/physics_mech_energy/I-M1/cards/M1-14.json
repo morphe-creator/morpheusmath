@@ -1,0 +1,45 @@
+{
+  "id": "M1-14",
+  "printed_label": "14",
+  "goal": "케플러 제3법칙: 같은 중심에서 $T^{2}\\propto a^{3}$",
+  "stem": "같은 별을 도는 행성에서 긴반지름 $a$가 $4$배가 되면 공전 주기 $T$는 몇 배가 되는가? (행성 질량은 별에 비해 무시)",
+  "options": [
+    "$4$배",
+    "$16$배",
+    "$64$배",
+    "$8$배",
+    "$2$배"
+  ],
+  "answer": "④",
+  "solution": "같은 중심이면 $T^{2}\\propto a^{3}$이다. $a$가 $4$배이면 $T^{2}$는 $64$배, $T$는 $8$배이다.",
+  "distractor_reasons": "①$T\\propto a$로 두었다. $T^{2}\\propto a^{3}$이므로 $T\\propto a^{3/2}$이다. ②$T\\propto a^{2}$로 두었다. ③$T\\propto a^{3}$으로 두었다(제곱을 풀지 않음). ⑤$\\sqrt{4}$만 구하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 별을 도는 행성에서 긴반지름 $a$가 $4$배가 되면 공전 주기 $T$는 몇 배가 되는가? (행성 질량은 별에 비해 무시)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$T\\propto a$로 두었다. $T^{2}\\propto a^{3}$이므로 $T\\propto a^{3/2}$이다.",
+    "$T\\propto a^{2}$로 두었다.",
+    "$T\\propto a^{3}$으로 두었다(제곱을 풀지 않음).",
+    "$\\sqrt{4}$만 구하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "04A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

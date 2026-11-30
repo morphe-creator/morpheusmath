@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "엘리베이터가 중력 가속도 $g$와 같은 크기로 연직 아래로 가속하고 있다. 질량 $m$인 사람이 서 있는 저울의 눈금으로 옳은 것은?",
+  "options": [
+    "$mg$",
+    "$2mg$",
+    "$0$",
+    "$mg/2$",
+    "$ma$"
+  ],
+  "answer": "③",
+  "solution": "$N=m(g-a)$이고 $a=g$이므로 $N=0$이다. 사람과 저울이 함께 떨어져 받치는 힘이 없다.",
+  "distractor_reasons": "①정지·등속일 때의 값이다. 지금은 $a=g$이다. ②$N=m(g+a)$는 위로 가속할 때이다. ④$a=g$이면 $N=m(g-g)=0$이다. ⑤$a=g$이므로 $ma=mg$이지, 저울 눈금은 $0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "엘리베이터가 중력 가속도 $g$와 같은 크기로 연직 아래로 가속하고 있다. 질량 $m$인 사람이 서 있는 저울의 눈금으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "정지·등속일 때의 값이다. 지금은 $a=g$이다.",
+    "$N=m(g+a)$는 위로 가속할 때이다.",
+    "$a=g$이면 $N=m(g-g)=0$이다.",
+    "$a=g$이므로 $ma=mg$이지, 저울 눈금은 $0$이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

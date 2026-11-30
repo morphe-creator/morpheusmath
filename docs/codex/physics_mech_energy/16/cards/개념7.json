@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "한쪽 끝이 닫힌 관에서는 기본 진동수의 짝수 배인 진동수의 정상파도 생긴다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "한쪽 닫힌 관에서는 $l=\\dfrac{\\lambda}{4}$, $\\dfrac{3\\lambda}{4}$, $\\dfrac{5\\lambda}{4}$, …만 가능하므로 기본 진동수의 홀수 배인 진동수만 생긴다.",
+  "distractor_reasons": "열린 관처럼 모든 정수 배가 생긴다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "한쪽 끝이 닫힌 관에서는 기본 진동수의 짝수 배인 진동수의 정상파도 생긴다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

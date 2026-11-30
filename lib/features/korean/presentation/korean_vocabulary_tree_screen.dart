@@ -14,6 +14,7 @@ import 'package:morpheusmath/features/korean/data/korean_expression_methods.dart
 import 'package:morpheusmath/features/korean/data/korean_nonfiction_vocabulary.dart';
 import 'package:morpheusmath/features/korean/data/grade34_vocab_album.dart';
 import 'package:morpheusmath/features/korean/data/grade34_vocabulary.dart';
+import 'package:morpheusmath/features/korean/data/grade_vocab_display_title.dart';
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_homework.dart';
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_stars.dart';
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_study_record.dart';
@@ -37,11 +38,15 @@ class KoreanVocabularyTreeScreen extends StatefulWidget {
   const KoreanVocabularyTreeScreen({
     this.entries,
     this.initialBand = KoreanVocabularyTrainingBand.elementary5to6,
+    this.initialGrade34 = false,
     super.key,
   });
 
   final List<KoreanVocabularyTrainingEntry>? entries;
   final KoreanVocabularyTrainingBand initialBand;
+
+  /// 처음부터 3·4학년 어휘 길을 연다(별관 「3·4학년 국어 길」에서 씀).
+  final bool initialGrade34;
 
   @override
   State<KoreanVocabularyTreeScreen> createState() =>
@@ -80,6 +85,7 @@ class _KoreanVocabularyTreeScreenState
   void initState() {
     super.initState();
     _band = widget.initialBand;
+    _grade34 = widget.initialGrade34;
     final given = widget.entries;
     if (given != null) {
       _install(given);
@@ -945,7 +951,7 @@ class _KoreanVocabularyTreeScreenState
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          level.title,
+                          grade34VocabDisplayTitle(level.title),
                           style: const TextStyle(
                             color: SocialStudyChrome.ink,
                             fontWeight: FontWeight.w900,

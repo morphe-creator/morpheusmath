@@ -1,0 +1,20 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "빗면에 놓인 물체에서는 중력 $mg$ 전체를 빗면 아래 방향의 힘으로 두면 된다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "중력은 연직 아래(연직 아래)로 작용한다. 빗면과 빗면에 수직인 방향으로 나누면, 빗면 아래 성분은 $mg\\sin\\theta$, 빗면에 수직인 성분은 $mg\\cos\\theta$이다.",
+  "distractor_reasons": "$mg$를 통째로 빗면 방향으로 쓰지 않는다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "빗면에 놓인 물체에서는 중력 $mg$ 전체를 빗면 아래 방향의 힘으로 두면 된다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

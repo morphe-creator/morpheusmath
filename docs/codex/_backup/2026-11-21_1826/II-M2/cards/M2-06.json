@@ -1,0 +1,45 @@
+{
+  "id": "M2-06",
+  "printed_label": "6",
+  "goal": "보일·샤를 법칙의 결합",
+  "stem": "이상 기체의 상태가 압력 $1$기압, 부피 $2\\,\\mathrm{L}$, 온도 $300\\,\\mathrm{K}$에서 압력 $2$기압, 부피 $3\\,\\mathrm{L}$로 바뀌었다. 나중 온도는?",
+  "options": [
+    "$600\\,\\mathrm{K}$",
+    "$900\\,\\mathrm{K}$",
+    "$450\\,\\mathrm{K}$",
+    "$100\\,\\mathrm{K}$",
+    "$627\\,\\mathrm{K}$"
+  ],
+  "answer": "②",
+  "solution": "$\\dfrac{PV}{T}$가 일정하므로 $T_{2}=300\\times\\dfrac{2\\times 3}{1\\times 2}=900\\,\\mathrm{K}$이다.",
+  "distractor_reasons": "①부피 변화를 빠뜨렸다. ③압력 변화를 빠뜨렸다. ④비를 거꾸로 적용하였다. ⑤섭씨 온도로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "이상 기체의 상태가 압력 $1$기압, 부피 $2\\,\\mathrm{L}$, 온도 $300\\,\\mathrm{K}$에서 압력 $2$기압, 부피 $3\\,\\mathrm{L}$로 바뀌었다. 나중 온도는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부피 변화를 빠뜨렸다.",
+    "압력 변화를 빠뜨렸다.",
+    "비를 거꾸로 적용하였다.",
+    "섭씨 온도로 적었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

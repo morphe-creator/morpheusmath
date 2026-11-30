@@ -1,0 +1,61 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 수평면의 물체 A($2\\,\\mathrm{kg}$)와 연직으로 매달린 물체 B($2\\,\\mathrm{kg}$)가 가벼운 실로 연결되어 있다. 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$10\\,\\mathrm{m\\,s^{-2}}$",
+    "$0$",
+    "$20\\,\\mathrm{m\\,s^{-2}}$",
+    "$5\\,\\mathrm{m\\,s^{-2}}$",
+    "$2\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "④",
+  "solution": "알짜힘 $2g=20\\,\\mathrm{N}$, 움직임의 질량 $4\\,\\mathrm{kg}$, $a=\\dfrac{20}{4}=5\\,\\mathrm{m\\,s^{-2}}$이다. 수평면 물체는 중력이 실 방향 알짜힘에 들어가지 않는다.",
+  "distractor_reasons": "①B만 자유낙하한다고 보았다. ②질량이 같아서 움직이지 않는다고 보았다. ③알짜힘만 적었다. ⑤$g$를 쓰지 않았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 수평면의 물체 A($2\\,\\mathrm{kg}$)와 연직으로 매달린 물체 B($2\\,\\mathrm{kg}$)가 가벼운 실로 연결되어 있다. 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "B만 자유낙하한다고 보았다.",
+    "질량이 같아서 움직이지 않는다고 보았다.",
+    "알짜힘만 적었다.",
+    "$g$를 쓰지 않았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "mA": 2,
+      "mB": 2
+    },
+    "params": {
+      "mA": [
+        2,
+        3,
+        4
+      ],
+      "mB": [
+        2,
+        3,
+        4
+      ],
+      "constraint": "mB g / (mA+mB) 깨끗한 수"
+    },
+    "answer_rule": "mB g / (mA+mB)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

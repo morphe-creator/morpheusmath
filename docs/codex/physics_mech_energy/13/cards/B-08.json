@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "몸속에서 초음파의 속력이 $1500\\,\\mathrm{m/s}$이다. 피부에서 보낸 초음파가 장기 경계에서 반사되어 $4\\times 10^{-5}\\,\\mathrm{s}$ 뒤에 돌아왔다. 피부에서 경계까지의 거리는?",
+  "options": [
+    "$0.06\\,\\mathrm{m}$",
+    "$0.015\\,\\mathrm{m}$",
+    "$0.03\\,\\mathrm{m}$",
+    "$0.3\\,\\mathrm{m}$",
+    "$3\\,\\mathrm{m}$"
+  ],
+  "answer": "③",
+  "solution": "왕복한 거리가 $1500\\times 4\\times 10^{-5}=0.06\\,\\mathrm{m}$이므로 경계까지는 그 절반인 $0.03\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①왕복 거리를 구하였다. ②한 번 더 반으로 나누었다. ④한 자리를 잘못 계산하였다. ⑤두 자리를 잘못 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "몸속에서 초음파의 속력이 $1500\\,\\mathrm{m/s}$이다. 피부에서 보낸 초음파가 장기 경계에서 반사되어 $4\\times 10^{-5}\\,\\mathrm{s}$ 뒤에 돌아왔다. 피부에서 경계까지의 거리는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "왕복 거리를 구하였다.",
+    "한 번 더 반으로 나누었다.",
+    "한 자리를 잘못 계산하였다.",
+    "두 자리를 잘못 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "시공간의 휘어짐에 대한 기초 설명으로 옳지 않은 것은?",
+  "options": [
+    "고무막 위에 무거운 공을 올려 두는 모형이 시공간 휘어짐과 완전히 같다",
+    "질량이 있는 곳 주위로 시공간이 휜다",
+    "물질과 빛은 휘어진 시공간의 경로를 따라 간다",
+    "태양 근처를 지나는 빛이 휘어 보이는 관측은 이 생각과 이어진다",
+    "등가 원리로 가속계의 빛 경로와 이어 생각할 수 있다"
+  ],
+  "answer": "①",
+  "solution": "고무막 비유는 직관을 돕는 모형일 뿐, 시공간의 휘어짐과 완전히 같지 않다. 이 단원에서는 교과서식 표현(질량이 있는 곳 주위로 시공간이 휘고, 물질과 빛이 그 경로를 따른다)을 쓴다.",
+  "distractor_reasons": "②이것이 이 단원의 기초 설명이다. ③옳은 기초 설명이다. ④간단한 사례로 소개할 수 있는 관측이다. 이 단원에서 렌즈 공식은 다루지 않는다. ⑤6절의 줄거리이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "시공간의 휘어짐에 대한 기초 설명으로 옳지 않은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이것이 이 단원의 기초 설명이다.",
+    "옳은 기초 설명이다.",
+    "간단한 사례로 소개할 수 있는 관측이다. 이 단원에서 렌즈 공식은 다루지 않는다.",
+    "6절의 줄거리이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "spacetime": "not rubber"
+    },
+    "params": {
+      "spacetime": "not rubber"
+    },
+    "answer_rule": "rubber sheet not exact"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

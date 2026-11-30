@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 주위를 $r=2R$인 원 궤도로 도는 위성의 주기는?",
+  "options": [
+    "$2000\\pi\\,\\mathrm{s}$",
+    "$8000\\pi\\,\\mathrm{s}$",
+    "$2\\pi\\,\\mathrm{s}$",
+    "$4000\\pi\\,\\mathrm{s}$",
+    "$4000\\,\\mathrm{s}$"
+  ],
+  "answer": "④",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{(2R)^{3}}{gR^{2}}}=2\\pi\\sqrt{\\dfrac{8R}{g}}=2\\pi\\sqrt{\\dfrac{8\\cdot 5.0\\times 10^{6}}{10}}=2\\pi\\cdot 2000=4000\\pi\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①$2\\pi$가 아니라 $\\pi$만 곱하거나, $\\sqrt{r^{3}/GM}=2000$에서 $2\\pi$를 빼먹었다. ②$2$를 한 번 더 곱하였다. ③제곱근 안의 값을 빼먹었다. ⑤$2\\pi$ 대신 $2$만 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 주위를 $r=2R$인 원 궤도로 도는 위성의 주기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$2\\pi$가 아니라 $\\pi$만 곱하거나, $\\sqrt{r^{3}/GM}=2000$에서 $2\\pi$를 빼먹었다.",
+    "$2$를 한 번 더 곱하였다.",
+    "제곱근 안의 값을 빼먹었다.",
+    "$2\\pi$ 대신 $2$만 곱하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

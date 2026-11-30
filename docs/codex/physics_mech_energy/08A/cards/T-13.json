@@ -1,0 +1,69 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "그림은 질량 $0.5\\,\\mathrm{kg}$인 고체 물질에 열을 가할 때 가한 열량에 따른 온도를 나타낸 것이다. 가한 열량이 $0$에서 $2\\times 10^{4}\\,\\mathrm{J}$까지는 온도가 $-20\\,^{\\circ}\\mathrm{C}$에서 $0\\,^{\\circ}\\mathrm{C}$로 오르고, $2\\times 10^{4}\\,\\mathrm{J}$에서 $1.2\\times 10^{5}\\,\\mathrm{J}$까지는 $0\\,^{\\circ}\\mathrm{C}$로 일정하며, $1.2\\times 10^{5}\\,\\mathrm{J}$에서 $2.8\\times 10^{5}\\,\\mathrm{J}$까지는 액체 상태로 $0\\,^{\\circ}\\mathrm{C}$에서 $80\\,^{\\circ}\\mathrm{C}$로 오른다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (열 손실은 무시한다.)\n<보기>\nㄱ. 고체 상태의 비열은 $2000\\,\\mathrm{J/(kg\\cdot K)}$이다.\nㄴ. 이 물질의 융해열은 $2\\times 10^{5}\\,\\mathrm{J/kg}$이다.\nㄷ. 같은 열량을 가할 때 온도 변화는 액체 상태가 고체 상태보다 크다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. 고체 구간에서 $c=\\dfrac{Q}{m\\Delta T}=\\dfrac{2\\times 10^{4}}{0.5\\times 20}=2000\\,\\mathrm{J/(kg\\cdot K)}$이다. ㄴ. 온도가 일정한 구간에서 흡수한 열은 $1\\times 10^{5}\\,\\mathrm{J}$이므로 융해열은 $\\dfrac{1\\times 10^{5}}{0.5}=2\\times 10^{5}\\,\\mathrm{J/kg}$이다. ㄷ. 액체 구간의 비열은 $\\dfrac{1.6\\times 10^{5}}{0.5\\times 80}=4000\\,\\mathrm{J/(kg\\cdot K)}$로 고체보다 크므로, 같은 열량에서 온도 변화가 더 작다. 온도-열량 그래프에서는 기울기가 작을수록 비열이 크다.",
+  "distractor_reasons": "②ㄴ도 옳다. 녹는 동안 흡수한 $1\\times 10^{5}\\,\\mathrm{J}$을 $0.5\\,\\mathrm{kg}$으로 나눈다. ③ㄱ도 옳다. $c=\\dfrac{2\\times 10^{4}}{0.5\\times 20}$이다. ④액체의 비열($4000\\,\\mathrm{J/(kg\\cdot K)}$)이 더 커서 온도 변화가 작다. ⑤ㄷ은 옳지 않다. 그래프 기울기가 작은 액체 상태가 온도 변화가 작다.",
+  "kind": "선택",
+  "resource_id": "P-T13",
+  "function_domain": "",
+  "given_conditions": "그림은 질량 $0.5\\,\\mathrm{kg}$인 고체 물질에 열을 가할 때 가한 열량에 따른 온도를 나타낸 것이다. 가한 열량이 $0$에서 $2\\times 10^{4}\\,\\mathrm{J}$까지는 온도가 $-20\\,^{\\circ}\\mathrm{C}$에서 $0\\,^{\\circ}\\mathrm{C}$로 오르고, $2\\times 10^{4}\\,\\mathrm{J}$에서 $1.2\\times 10^{5}\\,\\mathrm{J}$까지는 $0\\,^{\\circ}\\mathrm{C}$로 일정하며, $1.2\\times 10^{5}\\,\\mathrm{J}$에서 $2.8\\times 10^{5}\\,\\mathrm{J}$까지는 액체 상태로 $0\\,^{\\circ}\\mathrm{C}$에서 $80\\,^{\\circ}\\mathrm{C}$로 오른다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (열 손실은 무시한다.)\\n<보기>\\nㄱ. 고체 상태의 비열은 $2000\\,\\mathrm{J/(kg\\cdot K)}$이다.\\nㄴ. 이 물질의 융해열은 $2\\times 10^{5}\\,\\mathrm{J/kg}$이다.\\nㄷ. 같은 열량을 가할 때 온도 변화는 액체 상태가 고체 상태보다 크다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 녹는 동안 흡수한 $1\\times 10^{5}\\,\\mathrm{J}$을 $0.5\\,\\mathrm{kg}$으로 나눈다.",
+    "ㄱ도 옳다. $c=\\dfrac{2\\times 10^{4}}{0.5\\times 20}$이다.",
+    "액체의 비열($4000\\,\\mathrm{J/(kg\\cdot K)}$)이 더 커서 온도 변화가 작다.",
+    "ㄷ은 옳지 않다. 그래프 기울기가 작은 액체 상태가 온도 변화가 작다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 0.5
+    },
+    "params": {
+      "m": 0.5
+    },
+    "answer_rule": "c=Q/mΔT, L=Q/m"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T13.png",
+      "alt_text": "온도-열량 그래프",
+      "caption": "질량 0.5 kg 물질의 온도-가한 열량 그래프. 0~2×10⁴ J: −20 °C → 0 °C, 2×10⁴~1.2×10⁵ J: 0 °C 일정, 1.2×10⁵~2.8×10⁵ J: 0 °C → 80 °C.",
+      "sha256": "e4761fd2e6cd881bd892eb4269445d0f73bcb1d6165a233c79b2fad81626e08e",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "질량 0.5 kg 물질의 온도-가한 열량 그래프. 0~2×10⁴ J: −20 °C → 0 °C, 2×10⁴~1.2×10⁵ J: 0 °C 일정, 1.2×10⁵~2.8×10⁵ J: 0 °C → 80 °C.",
+      "given_conditions": "온도-열량 그래프",
+      "construction_only": {},
+      "sha256": "e4761fd2e6cd881bd892eb4269445d0f73bcb1d6165a233c79b2fad81626e08e",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

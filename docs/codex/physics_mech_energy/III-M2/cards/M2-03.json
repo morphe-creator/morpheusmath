@@ -1,0 +1,45 @@
+{
+  "id": "M2-03",
+  "printed_label": "3",
+  "goal": "두 용수철 진자의 주기 비교",
+  "stem": "용수철 진자 A는 질량 $4m$인 물체와 용수철 상수 $k$인 용수철, B는 질량 $m$인 물체와 용수철 상수 $k$인 용수철로 되어 있다. A의 주기는 B의 몇 배인가?",
+  "options": [
+    "4배",
+    "2배",
+    "$\\dfrac{1}{2}$배",
+    "1배",
+    "$\\dfrac{1}{4}$배"
+  ],
+  "answer": "②",
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{m}{k}}$에서 질량이 4배이므로 주기는 $\\sqrt{4}=2$배이다.",
+  "distractor_reasons": "①제곱근을 구하지 않았다. ③주기와 질량, 용수철 상수의 관계를 잘못 적용하였다. ④주기와 질량, 용수철 상수의 관계를 잘못 적용하였다. ⑤주기와 질량, 용수철 상수의 관계를 잘못 적용하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 진자 A는 질량 $4m$인 물체와 용수철 상수 $k$인 용수철, B는 질량 $m$인 물체와 용수철 상수 $k$인 용수철로 되어 있다. A의 주기는 B의 몇 배인가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "제곱근을 구하지 않았다.",
+    "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다.",
+    "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다.",
+    "주기와 질량, 용수철 상수의 관계를 잘못 적용하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "12"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

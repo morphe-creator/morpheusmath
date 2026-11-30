@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "공기 중 음속이 $340\\,\\mathrm{m/s}$일 때 진동수 $170\\,\\mathrm{Hz}$인 소리의 파장은?",
+  "options": [
+    "$0.5\\,\\mathrm{m}$",
+    "$2\\,\\mathrm{m}$",
+    "$170\\,\\mathrm{m}$",
+    "$510\\,\\mathrm{m}$",
+    "$4\\,\\mathrm{m}$"
+  ],
+  "answer": "②",
+  "solution": "$\\lambda=\\dfrac{v}{f}=\\dfrac{340}{170}=2\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①비를 거꾸로 하였다. ③진동수를 그대로 적었다. ④더하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공기 중 음속이 $340\\,\\mathrm{m/s}$일 때 진동수 $170\\,\\mathrm{Hz}$인 소리의 파장은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "비를 거꾸로 하였다.",
+    "진동수를 그대로 적었다.",
+    "더하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

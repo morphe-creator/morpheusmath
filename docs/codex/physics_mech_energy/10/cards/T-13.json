@@ -1,0 +1,69 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "그림은 열기관 속 일정량의 기체가 A(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$) → B(압력 $3\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$) → C(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $3\\times 10^{-3}\\,\\mathrm{m^{3}}$) → A로 순환할 때의 압력-부피 그래프이다. B → C는 직선이다. 기체가 한 번 순환하는 동안 흡수한 열이 $1000\\,\\mathrm{J}$일 때, 이 열기관의 열효율은?",
+  "options": [
+    "$0.4$",
+    "$0.6$",
+    "$0.25$",
+    "$0.2$",
+    "$0.8$"
+  ],
+  "answer": "④",
+  "solution": "시계 방향으로 순환하므로 기체가 한 알짜 일은 삼각형의 넓이 $W=\\dfrac{1}{2}\\times(2\\times 10^{-3})\\times(2\\times 10^{5})=200\\,\\mathrm{J}$이다. 열효율 $e=\\dfrac{W}{Q_{\\text{흡수}}}=\\dfrac{200}{1000}=0.2$이다.",
+  "distractor_reasons": "①삼각형의 넓이를 직사각형으로 계산하였다. ②B → C 아래 넓이 전체 $600\\,\\mathrm{J}$을 알짜 일로 보았다. ③방출한 열로 나누었다. ⑤방출한 열의 비율을 구하였다.",
+  "kind": "선택",
+  "resource_id": "P-T13",
+  "function_domain": "",
+  "given_conditions": "그림은 열기관 속 일정량의 기체가 A(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$) → B(압력 $3\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$) → C(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $3\\times 10^{-3}\\,\\mathrm{m^{3}}$) → A로 순환할 때의 압력-부피 그래프이다. B → C는 직선이다. 기체가 한 번 순환하는 동안 흡수한 열이 $1000\\,\\mathrm{J}$일 때, 이 열기관의 열효율은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "삼각형의 넓이를 직사각형으로 계산하였다.",
+    "B → C 아래 넓이 전체 $600\\,\\mathrm{J}$을 알짜 일로 보았다.",
+    "방출한 열로 나누었다.",
+    "방출한 열의 비율을 구하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "cycle": "tri"
+    },
+    "params": {
+      "cycle": "tri"
+    },
+    "answer_rule": "triangle area / QH"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T13.png",
+      "alt_text": "삼각형 순환",
+      "caption": "A(1×10⁵ Pa, 1×10⁻³ m³) → B(3×10⁵ Pa, 1×10⁻³ m³) → C(1×10⁵ Pa, 3×10⁻³ m³) → A 삼각형 순환.",
+      "sha256": "e6cd23dc70e66ec910ff9bff662d0876fed6da9afea1e77634538ea7f263ca27",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "A(1×10⁵ Pa, 1×10⁻³ m³) → B(3×10⁵ Pa, 1×10⁻³ m³) → C(1×10⁵ Pa, 3×10⁻³ m³) → A 삼각형 순환.",
+      "given_conditions": "삼각형 순환",
+      "construction_only": {},
+      "sha256": "e6cd23dc70e66ec910ff9bff662d0876fed6da9afea1e77634538ea7f263ca27",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,536 @@
+{
+  "temporary_filename": "4B. 인공위성과 원 궤도.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-04B · [12역학01-04]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "위성을 원 궤도에 잡아 두는 새로운 힘이 생기는 것이 아니에요. 지구와 위성 사이 만유인력이 구심력의 역할을 해요. 앞에서 배운 등속 원운동과 만유인력 법칙을 이으면 돼요.",
+      "given_conditions": "왼쪽은 행성, 오른쪽은 원 궤도 위성, 접선 속도, 중심을 향하는 만유인력.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              2.71078386592177,
+              2.3290342501998342
+            ],
+            "tip": [
+              2.2923917867984778,
+              3.226278959366118
+            ],
+            "mag": 9.0,
+            "deg": 115.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              2.565677008332985,
+              1.9303564355666296
+            ],
+            "tip": [
+              1.6684322991667013,
+              1.5119643564433374
+            ],
+            "mag": 9.0,
+            "deg": 205.0,
+            "scale": 0.11,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "db8f67e6866c4e6b072d6256f1d8cc4792f2282fddf847442320642daae23a5b",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "왼쪽은 행성, 오른쪽은 원 궤도 위성, 접선 속도, 중심을 향하는 만유인력.",
+        "caption": "위성을 원 궤도에 잡아 두는 새로운 힘이 생기는 것이 아니에요. 지구와 위성 사이 만유인력이 구심력의 역할을 해요. 앞에서 배운 등속 원운동과 만유인력 법칙을 이으면 돼요.",
+        "sha256": "db8f67e6866c4e6b072d6256f1d8cc4792f2282fddf847442320642daae23a5b",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "원 궤도에서 알짜힘은 만유인력뿐이에요. $G\\dfrac{Mm}{r^{2}}=\\dfrac{mv^{2}}{r}$이므로 $v=\\sqrt{\\dfrac{GM}{r}}$이에요. 만유인력과 구심력을 두 힘으로 더하지 않아요.",
+      "given_conditions": "행성, 원 궤도 반지름 r, 접선 속도, 중심을 향하는 만유인력.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              3.5,
+              2.3699999999999997
+            ],
+            "tip": [
+              3.5,
+              3.5399999999999996
+            ],
+            "mag": 9.0,
+            "deg": 90.0,
+            "scale": 0.13,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              3.18,
+              2.05
+            ],
+            "tip": [
+              2.0100000000000002,
+              2.05
+            ],
+            "mag": 9.0,
+            "deg": 180.0,
+            "scale": 0.13,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "8140d42e5f1bd794447067d9d103715e989cd7399f60efff3e65db37c010f290",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "행성, 원 궤도 반지름 r, 접선 속도, 중심을 향하는 만유인력.",
+        "caption": "원 궤도에서 알짜힘은 만유인력뿐이에요. $G\\dfrac{Mm}{r^{2}}=\\dfrac{mv^{2}}{r}$이므로 $v=\\sqrt{\\dfrac{GM}{r}}$이에요. 만유인력과 구심력을 두 힘으로 더하지 않아요.",
+        "sha256": "8140d42e5f1bd794447067d9d103715e989cd7399f60efff3e65db37c010f290",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "같은 행성 주위에서 궤도 반지름이 $4$배가 되면 궤도 속력은 $\\dfrac{1}{2}$가 돼요. $v=\\sqrt{\\dfrac{GM}{r}}$이므로 $v\\propto\\dfrac{1}{\\sqrt{r}}$이에요. 주기는 $T\\propto r^{3/2}$이므로 $8$배가 돼요.",
+      "given_conditions": "같은 행성, 반지름 r과 4r인 원 궤도, 속도 화살표 길이 2:1.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              2.726162709284188,
+              2.5456028515367146
+            ],
+            "tip": [
+              2.4171457149092404,
+              3.4966593678318683
+            ],
+            "mag": 10.0,
+            "deg": 108.0,
+            "scale": 0.1,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              4.095684092749209,
+              2.990587323436639
+            ],
+            "tip": [
+              3.941175595561735,
+              3.4661155815842157
+            ],
+            "mag": 5.0,
+            "deg": 108.0,
+            "scale": 0.1,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "e59a6108e77cb48a3f30479a56ef1dd023066ce37e18d781e1038042dd3eb452",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "같은 행성, 반지름 r과 4r인 원 궤도, 속도 화살표 길이 2:1.",
+        "caption": "같은 행성 주위에서 궤도 반지름이 $4$배가 되면 궤도 속력은 $\\dfrac{1}{2}$가 돼요. $v=\\sqrt{\\dfrac{GM}{r}}$이므로 $v\\propto\\dfrac{1}{\\sqrt{r}}$이에요. 주기는 $T\\propto r^{3/2}$이므로 $8$배가 돼요.",
+        "sha256": "e59a6108e77cb48a3f30479a56ef1dd023066ce37e18d781e1038042dd3eb452",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "궤도 속력 $v=\\sqrt{\\dfrac{GM}{r}}$은 위성 질량 $m$에 의존하지 않아요. 같은 궤도에서는 가벼운 위성과 무거운 위성의 속력·주기가 같아요. 만유인력의 크기는 $m$에 비례해요.",
+      "given_conditions": "같은 반지름의 두 원 궤도, 질량 m과 2m, 같은 길이의 속도 화살표.",
+      "construction_only": {},
+      "sha256": "1aace9694aaace9ba701195671df18026e7bfb65c150dfee0784695c5432f7f7",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "같은 반지름의 두 원 궤도, 질량 m과 2m, 같은 길이의 속도 화살표.",
+        "caption": "궤도 속력 $v=\\sqrt{\\dfrac{GM}{r}}$은 위성 질량 $m$에 의존하지 않아요. 같은 궤도에서는 가벼운 위성과 무거운 위성의 속력·주기가 같아요. 만유인력의 크기는 $m$에 비례해요.",
+        "sha256": "1aace9694aaace9ba701195671df18026e7bfb65c150dfee0784695c5432f7f7",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "정지 위성은 우주에서 멈추어 있는 것이 아니에요. 적도면에서 자전과 같은 방향, 같은 주기로 돌아 적도 위 한 지점 위에 머무르는 것처럼 보여요. 궤도 반지름은 지구 반지름보다 커요.",
+      "given_conditions": "지구와 적도, 자전 방향, 적도 위 정지 위성, 점선 극궤도(정지 아님), r>R.",
+      "construction_only": {},
+      "sha256": "8461b2fb81c2c3a7b9eae2cb97d606adf2f7863e050446b5330d134f6617c76c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "지구와 적도, 자전 방향, 적도 위 정지 위성, 점선 극궤도(정지 아님), r>R.",
+        "caption": "정지 위성은 우주에서 멈추어 있는 것이 아니에요. 적도면에서 자전과 같은 방향, 같은 주기로 돌아 적도 위 한 지점 위에 머무르는 것처럼 보여요. 궤도 반지름은 지구 반지름보다 커요.",
+        "sha256": "8461b2fb81c2c3a7b9eae2cb97d606adf2f7863e050446b5330d134f6617c76c",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "가상 행성 $g=10\\,\\mathrm{m/s^{2}}$, $R=5.0\\times 10^{6}\\,\\mathrm{m}$에서 $GM=gR^{2}$을 씁니다. $r=2R$이면 $v=\\sqrt{\\dfrac{gR}{2}}=5.0\\times 10^{3}\\,\\mathrm{m/s}$, $T=4000\\pi\\,\\mathrm{s}$이에요.",
+      "given_conditions": "행성, 점선 r=R, 실선 r=2R 원 궤도, 가상 행성 값과 v, T.",
+      "construction_only": {},
+      "sha256": "d7515185eddc71e1f2a2c869b21cf8c1957f5d4c418d26133136bc00537aaa45",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "행성, 점선 r=R, 실선 r=2R 원 궤도, 가상 행성 값과 v, T.",
+        "caption": "가상 행성 $g=10\\,\\mathrm{m/s^{2}}$, $R=5.0\\times 10^{6}\\,\\mathrm{m}$에서 $GM=gR^{2}$을 씁니다. $r=2R$이면 $v=\\sqrt{\\dfrac{gR}{2}}=5.0\\times 10^{3}\\,\\mathrm{m/s}$, $T=4000\\pi\\,\\mathrm{s}$이에요.",
+        "sha256": "d7515185eddc71e1f2a2c869b21cf8c1957f5d4c418d26133136bc00537aaa45",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "원 궤도를 도는 위성 P에서 속도와 알짜힘의 방향을 보는 그림이에요.",
+      "given_conditions": "행성, 원 궤도, 점 P, 접선 속도, 중심을 향하는 힘.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              3.201137781523784,
+              2.9486708876186305
+            ],
+            "tip": [
+              2.637771906180715,
+              4.008207999049342
+            ],
+            "mag": 10.0,
+            "deg": 118.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              3.077094972501873,
+              2.5429451409251853
+            ],
+            "tip": [
+              2.017557861071161,
+              1.9795792655821163
+            ],
+            "mag": 10.0,
+            "deg": 208.0,
+            "scale": 0.12,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "93077d25a2b692f30bd6ef3d4c30c2be36b964588707fe866941f5b9b3442adf",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "행성, 원 궤도, 점 P, 접선 속도, 중심을 향하는 힘.",
+        "caption": "원 궤도를 도는 위성 P에서 속도와 알짜힘의 방향을 보는 그림이에요.",
+        "sha256": "93077d25a2b692f30bd6ef3d4c30c2be36b964588707fe866941f5b9b3442adf",
+        "plot_x_range": null
+      }
+    },
+    "P-T20": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T20.png",
+      "description": "질량 1 kg 물체가 받는 중력의 크기-거리 그래프: r=R에서 10 N, 2R에서 2.5 N, 거리의 제곱에 반비례하는 곡선.",
+      "given_conditions": "중력-거리 그래프",
+      "construction_only": {},
+      "sha256": "5b7b2ef7d8b86ce038d10bfdd07c08a3c4df0bfff1106bccc85e9edb356e7551",
+      "question_refs": [
+        "T-20"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T20.png",
+        "alt_text": "중력-거리 그래프",
+        "caption": "질량 1 kg 물체가 받는 중력의 크기-거리 그래프: r=R에서 10 N, 2R에서 2.5 N, 거리의 제곱에 반비례하는 곡선.",
+        "sha256": "5b7b2ef7d8b86ce038d10bfdd07c08a3c4df0bfff1106bccc85e9edb356e7551",
+        "plot_x_range": null
+      }
+    },
+    "P-T21": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T21.png",
+      "description": "행성 중심을 중심으로 하는 두 원 궤도: A 반지름 r, B 반지름 4r.",
+      "given_conditions": "두 위성의 원 궤도",
+      "construction_only": {},
+      "sha256": "7ba4585d2c634cc2bade070b76b64cede2f4983cd46fc7998d531a125b472c4a",
+      "question_refs": [
+        "T-21"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T21.png",
+        "alt_text": "두 위성의 원 궤도",
+        "caption": "행성 중심을 중심으로 하는 두 원 궤도: A 반지름 r, B 반지름 4r.",
+        "sha256": "7ba4585d2c634cc2bade070b76b64cede2f4983cd46fc7998d531a125b472c4a",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-20",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T20"
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-21",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T21"
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-19",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    }
+  ]
+}

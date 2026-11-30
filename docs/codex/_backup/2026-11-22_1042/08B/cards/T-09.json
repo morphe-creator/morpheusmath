@@ -1,0 +1,50 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "온도를 일정하게 유지하면서 실린더 속 기체를 압축하여 부피를 줄였다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 단위 시간 동안 벽에 충돌하는 분자 수가 많아진다.\nㄴ. 분자의 평균 운동 에너지가 커진다.\nㄷ. 기체의 압력이 커진다.",
+  "options": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "③",
+  "solution": "ㄱ. 부피가 줄면 분자가 벽에 더 자주 충돌한다. ㄴ. 온도가 일정하므로 평균 운동 에너지는 변하지 않는다. ㄷ. 보일 법칙에 따라 압력은 커진다.",
+  "distractor_reasons": "①ㄷ도 옳다. ②온도가 일정하므로 평균 운동 에너지는 그대로이다. ④ㄴ은 옳지 않다. ⑤ㄴ은 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "온도를 일정하게 유지하면서 실린더 속 기체를 압축하여 부피를 줄였다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 단위 시간 동안 벽에 충돌하는 분자 수가 많아진다.\nㄴ. 분자의 평균 운동 에너지가 커진다.\nㄷ. 기체의 압력이 커진다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다.",
+    "온도가 일정하므로 평균 운동 에너지는 그대로이다.",
+    "ㄴ은 옳지 않다.",
+    "ㄴ은 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "process": "isothermal compress"
+    },
+    "params": {
+      "process": "isothermal compress"
+    },
+    "answer_rule": "collision freq"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,45 @@
+{
+  "id": "M2-07",
+  "printed_label": "7",
+  "goal": "지진파의 시간 차",
+  "stem": "P파의 속력이 $6\\,\\mathrm{km/s}$, S파의 속력이 $4\\,\\mathrm{km/s}$이다. 어느 관측소에 P파가 도착하고 $10\\,\\mathrm{s}$ 뒤에 S파가 도착하였다. 진원까지의 거리는?",
+  "options": [
+    "$60\\,\\mathrm{km}$",
+    "$40\\,\\mathrm{km}$",
+    "$120\\,\\mathrm{km}$",
+    "$20\\,\\mathrm{km}$",
+    "$240\\,\\mathrm{km}$"
+  ],
+  "answer": "③",
+  "solution": "$\\dfrac{d}{4}-\\dfrac{d}{6}=10$에서 $d=120\\,\\mathrm{km}$이다.",
+  "distractor_reasons": "①P파 속력에 시간 차를 곱하였다. ②S파 속력에 시간 차를 곱하였다. ④속력 차에 시간 차를 곱하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "P파의 속력이 $6\\,\\mathrm{km/s}$, S파의 속력이 $4\\,\\mathrm{km/s}$이다. 어느 관측소에 P파가 도착하고 $10\\,\\mathrm{s}$ 뒤에 S파가 도착하였다. 진원까지의 거리는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "P파 속력에 시간 차를 곱하였다.",
+    "S파 속력에 시간 차를 곱하였다.",
+    "속력 차에 시간 차를 곱하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "13"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

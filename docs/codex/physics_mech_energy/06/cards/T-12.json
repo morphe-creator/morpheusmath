@@ -1,0 +1,50 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "블랙홀을 탈출 속력으로 이해한 설명으로 옳은 것은?",
+  "options": [
+    "탈출 속력이 $0$이 되면 블랙홀이 된다",
+    "원 궤도 속력이 빛의 속력과 같아지면 그때만 블랙홀이다",
+    "지구의 반지름만 커지면 지구가 블랙홀이 된다",
+    "빛은 언제나 벗어날 수 있고, 물질만 갇힌다",
+    "탈출 속력이 빛의 속력 이상이면 빛도 그 경계를 벗어나지 못한다"
+  ],
+  "answer": "⑤",
+  "solution": "어떤 위치의 탈출 속력이 빛의 속력 이상이면 빛도 무한대로 벗어나지 못한다. 그 경계를 사건의 지평선이라 하고, 이러한 천체를 블랙홀이라 한다. 일반 상대론의 자세한 식은 다루지 않는다.",
+  "distractor_reasons": "①탈출 속력이 커져 빛의 속력 이상이 되는 경우이다. ②원 궤도 속력이 아니라 탈출 속력으로 설명한다. ③반지름이 커지면 표면 탈출 속력은 오히려 작아질 수 있다. 기초 설명은 탈출 속력과 빛의 속력의 비교이다. ④사건의 지평선 안에서는 빛도 벗어나지 못한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "블랙홀을 탈출 속력으로 이해한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "탈출 속력이 커져 빛의 속력 이상이 되는 경우이다.",
+    "원 궤도 속력이 아니라 탈출 속력으로 설명한다.",
+    "반지름이 커지면 표면 탈출 속력은 오히려 작아질 수 있다. 기초 설명은 탈출 속력과 빛의 속력의 비교이다.",
+    "사건의 지평선 안에서는 빛도 벗어나지 못한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "bh": "vesc"
+    },
+    "params": {
+      "bh": "vesc"
+    },
+    "answer_rule": "vesc >= c, even light trapped"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

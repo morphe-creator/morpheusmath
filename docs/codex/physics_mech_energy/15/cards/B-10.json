@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "줄에서 마주 보고 진행하던 두 펄스가 겹쳤다가 지나간 뒤의 모습으로 옳은 것은?",
+  "options": [
+    "두 펄스는 각자 원래 모양과 속력으로 계속 진행한다",
+    "두 펄스가 합쳐져 하나의 큰 펄스가 된다",
+    "두 펄스 모두 사라진다",
+    "두 펄스가 서로 튕겨 되돌아간다",
+    "큰 펄스만 남고 작은 펄스는 사라진다"
+  ],
+  "answer": "①",
+  "solution": "파동은 서로 통과하며, 겹친 동안에만 변위가 더해진다(파동의 독립성).",
+  "distractor_reasons": "②만난 뒤에는 다시 나뉜다. ③영향을 받지 않고 진행한다. ④서로 통과한다. ⑤둘 다 남는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "줄에서 마주 보고 진행하던 두 펄스가 겹쳤다가 지나간 뒤의 모습으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "만난 뒤에는 다시 나뉜다.",
+    "영향을 받지 않고 진행한다.",
+    "서로 통과한다.",
+    "둘 다 남는다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

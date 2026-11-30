@@ -1,0 +1,73 @@
+{
+  "id": "T-19",
+  "printed_label": "T-19",
+  "goal": "보강 유형",
+  "stem": "그림은 지면에서 질량 $1\\,\\mathrm{kg}$인 물체를 연직 위로 $20\\,\\mathrm{m/s}$의 속력으로 던졌을 때, 높이 $h$에 따른 물체의 운동 에너지 $E_{k}$와 위치 에너지 $E_{p}$를 나타낸 것이다. 위치 에너지의 기준면은 지면이고, $h=0$에서 $E_{k}=200\\,\\mathrm{J}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항은 무시한다.)\n<보기>\nㄱ. 물체가 올라가는 최고점의 높이는 $20\\,\\mathrm{m}$이다.\nㄴ. 높이 $5\\,\\mathrm{m}$에서 운동 에너지는 위치 에너지의 3배이다.\nㄷ. 높이 $10\\,\\mathrm{m}$에서 물체의 속력은 $10\\,\\mathrm{m/s}$이다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 처음 운동 에너지 $200\\,\\mathrm{J}$이 모두 위치 에너지 $mgh$가 되는 높이는 $h=\\dfrac{200}{1\\times 10}=20\\,\\mathrm{m}$이다. ㄴ. 높이 $5\\,\\mathrm{m}$에서 $E_{p}=1\\times 10\\times 5=50\\,\\mathrm{J}$, $E_{k}=200-50=150\\,\\mathrm{J}$이다. ㄷ. 높이 $10\\,\\mathrm{m}$에서 $E_{k}=100\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 1\\times v^{2}=100$, $v=10\\sqrt{2}\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①ㄴ도 옳다. 높이 $5\\,\\mathrm{m}$에서 $E_{p}=1\\times 10\\times 5=50\\,\\mathrm{J}$, $E_{k}=200-50=150\\,\\mathrm{J}$이다. ③ㄱ도 옳다. 처음 운동 에너지 $200\\,\\mathrm{J}$이 모두 위치 에너지 $mgh$가 되는 높이는 $h=\\dfrac{200}{1\\times 10}=20\\,\\mathrm{m}$이다. ④ㄷ은 옳지 않다. 높이 $10\\,\\mathrm{m}$에서 $E_{k}=100\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 1\\times v^{2}=100$, $v=10\\sqrt{2}\\,\\mathrm{m/s}$이다. ⑤ㄴ도 옳다. 높이 $5\\,\\mathrm{m}$에서 $E_{p}=1\\times 10\\times 5=50\\,\\mathrm{J}$, $E_{k}=200-50=150\\,\\mathrm{J}$이다. ㄷ은 옳지 않다. 높이 $10\\,\\mathrm{m}$에서 $E_{k}=100\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 1\\times v^{2}=100$, $v=10\\sqrt{2}\\,\\mathrm{m/s}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T19",
+  "function_domain": "",
+  "given_conditions": "그림은 지면에서 질량 $1\\,\\mathrm{kg}$인 물체를 연직 위로 $20\\,\\mathrm{m/s}$의 속력으로 던졌을 때, 높이 $h$에 따른 물체의 운동 에너지 $E_{k}$와 위치 에너지 $E_{p}$를 나타낸 것이다. 위치 에너지의 기준면은 지면이고, $h=0$에서 $E_{k}=200\\,\\mathrm{J}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항은 무시한다.)\\n<보기>\\nㄱ. 물체가 올라가는 최고점의 높이는 $20\\,\\mathrm{m}$이다.\\nㄴ. 높이 $5\\,\\mathrm{m}$에서 운동 에너지는 위치 에너지의 3배이다.\\nㄷ. 높이 $10\\,\\mathrm{m}$에서 물체의 속력은 $10\\,\\mathrm{m/s}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 높이 $5\\,\\mathrm{m}$에서 $E_{p}=1\\times 10\\times 5=50\\,\\mathrm{J}$, $E_{k}=200-50=150\\,\\mathrm{J}$이다.",
+    "ㄱ도 옳다. 처음 운동 에너지 $200\\,\\mathrm{J}$이 모두 위치 에너지 $mgh$가 되는 높이는 $h=\\dfrac{200}{1\\times 10}=20\\,\\mathrm{m}$이다.",
+    "ㄷ은 옳지 않다. 높이 $10\\,\\mathrm{m}$에서 $E_{k}=100\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 1\\times v^{2}=100$, $v=10\\sqrt{2}\\,\\mathrm{m/s}$이다.",
+    "ㄴ도 옳다. 높이 $5\\,\\mathrm{m}$에서 $E_{p}=1\\times 10\\times 5=50\\,\\mathrm{J}$, $E_{k}=200-50=150\\,\\mathrm{J}$이다. ㄷ은 옳지 않다. 높이 $10\\,\\mathrm{m}$에서 $E_{k}=100\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 1\\times v^{2}=100$, $v=10\\sqrt{2}\\,\\mathrm{m/s}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 1,
+      "v0": 20
+    },
+    "params": {
+      "m": 1,
+      "v0": 20
+    },
+    "answer_rule": "Ek+Ep=200 J"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T19.png",
+      "alt_text": "높이-에너지 그래프",
+      "caption": "연직 위로 던진 1 kg 물체의 높이에 따른 운동 에너지(200 J→0)와 위치 에너지(0→200 J), 높이 0~20 m.",
+      "sha256": "4abfbd5d7ae20989506526419f6ee00f984d7add8501497f289119b150f59086",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T19.png",
+      "description": "연직 위로 던진 1 kg 물체의 높이에 따른 운동 에너지(200 J→0)와 위치 에너지(0→200 J), 높이 0~20 m.",
+      "given_conditions": "높이-에너지 그래프",
+      "construction_only": {},
+      "sha256": "4abfbd5d7ae20989506526419f6ee00f984d7add8501497f289119b150f59086",
+      "question_refs": [
+        "T-19"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

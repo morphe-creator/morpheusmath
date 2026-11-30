@@ -1,0 +1,260 @@
+﻿00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/_probe_tmp_test.dart
+00:00 +0: probe
+PROBE add_01 total=40 ok=0 sample=-
+PROBE add_02 total=40 ok=0 sample=-
+PROBE add_04 total=40 ok=40 sample=9 + 5 + 9 =  => 23
+PROBE add_05 total=40 ok=40 sample=64 + 1 =  => 65
+PROBE add_06 total=40 ok=40 sample=82 + 8 =  => 90
+PROBE add_08 total=40 ok=40 sample=52 + 1 + 8 =  => 61
+PROBE add_09 total=40 ok=40 sample=31 + 14 =  => 45
+PROBE add_10 total=40 ok=40 sample=88 + 64 =  => 152
+PROBE add_11 total=40 ok=40 sample=923 + 96 =  => 1019
+PROBE add_12 total=40 ok=40 sample=275 + 358 =  => 633
+PROBE add_13 total=40 ok=40 sample=60과 0.2는 합은 얼마인가요? => 60.2
+PROBE add_14 total=40 ok=40 sample=한 자리 소수끼리: 7.6 + 4.4 => 12
+PROBE add_15 total=40 ok=40 sample=□ + 0.5 = 0.87 일 때 □는? => 0.37
+PROBE add_16 total=40 ok=32 sample=□ + 2/3 = 1 일 때 □는? => 1/3
+PROBE add_17 total=40 ok=40 sample=가분수 결과: 20/9 + 11/9 = ? => 31/9
+PROBE add_18 total=40 ok=40 sample=7/10 + 1/10 = ? => 4/5
+PROBE add_19 total=40 ok=40 sample=통분 후 더하기: 2/3 + 1/4 (최소공배수 12) => 11/12
+PROBE add_20 total=40 ok=18 sample=리본이 4 1/5m 있었고 3 4/5m를 더했습니다. 모두 몇 m인가요? => 8
+PROBE div_02 total=40 ok=40 sample=18 ÷ 2 =  => 9
+PROBE div_03 total=40 ok=40 sample=12 ÷ 3 =  => 4
+PROBE div_04 total=40 ok=40 sample=12 ÷ 4 =  => 3
+PROBE div_05 total=40 ok=40 sample=15 ÷ 5 =  => 3
+PROBE div_06 total=40 ok=40 sample=42 ÷ 6 =  => 7
+PROBE div_07 total=40 ok=40 sample=7 ÷ 7 =  => 1
+PROBE div_08 total=40 ok=40 sample=56 ÷ 8 =  => 7
+PROBE div_09 total=40 ok=40 sample=63 ÷ 9 =  => 7
+PROBE div_10 total=40 ok=40 sample=40 ÷ 10 =  => 4
+PROBE div_adv_01 total=40 ok=40 sample=30 ÷ 3 =  => 10
+PROBE div_adv_02 total=40 ok=0 sample=-
+PROBE div_adv_03 total=40 ok=40 sample=826 ÷ 7 =  => 118
+PROBE div_adv_04 total=40 ok=0 sample=-
+PROBE E-ADD-20 total=40 ok=40 sample=4883과 5117의 합은 얼마인가요? => 10000
+PROBE E-ADD-21 total=40 ok=40 sample=(31 + 13)을 먼저 계산한 뒤 66에서 빼기 => 22
+PROBE E-ADD-22 total=40 ok=40 sample=17 + 83 + 5 = ? => 105
+PROBE E-ADD-23 total=40 ok=40 sample=왼쪽부터 차례대로: 81 + 13 − 18 + 16 => 92
+PROBE E-ADD-24 total=40 ok=40 sample=스티커가 65장 있었는데 20장을 더 샀습니다. 그중 10장을 친구에게 주었습니다. 남은 스티커는 몇 장인가요? => 75
+PROBE E-ADD-25 total=40 ok=40 sample=받아올림 연습: 77 + 5 => 82
+PROBE E-ADD-26 total=40 ok=40 sample=받아올림이 있는 덧셈: 62 + 45 => 107
+PROBE E-ADD-27 total=40 ok=40 sample=두 수의 합: 68, 43 => 111
+PROBE E-ADD-28 total=40 ok=40 sample=암산 연습: 67 + 39 => 106
+PROBE E-ANG-01 total=40 ok=1 sample=직각은 몇 도인가요? => 90
+PROBE E-ANG-02 total=40 ok=40 sample=62°와 37°를 이어 붙인 각의 크기는 몇 도인가요? => 99
+PROBE E-ANG-03 total=40 ok=40 sample=삼각형에서 두 내각이 62°, 83°일 때, 나머지 한 내각은 몇 도인가요? => 35
+PROBE E-ANG-04 total=40 ok=40 sample=사각형의 세 내각이 60°, 75°, 105°일 때, 나머지 한 내각은 몇 도인가요? => 120
+PROBE E-ANG-05 total=40 ok=0 sample=-
+PROBE E-CIR-01 total=40 ok=0 sample=-
+PROBE E-CIR-02 total=40 ok=0 sample=-
+PROBE E-CIR-03 total=40 ok=0 sample=-
+PROBE E-CIR-04 total=40 ok=0 sample=-
+PROBE E-CIR-05 total=40 ok=0 sample=-
+PROBE E-CIR-06 total=40 ok=0 sample=-
+PROBE E-CIR-07 total=40 ok=0 sample=-
+PROBE E-CIR-08 total=40 ok=0 sample=-
+PROBE E-CIR-09 total=40 ok=0 sample=-
+PROBE E-CIR-10 total=40 ok=0 sample=-
+PROBE E-CIR-11 total=40 ok=0 sample=-
+PROBE E-CMP-01 total=40 ok=0 sample=-
+PROBE E-DATA-01 total=40 ok=40 sample=구슬이 빨강 9개, 파랑 8개, 초록 1개 있어. 빨강과 파랑을 합치면 몇 개인가요? => 17
+PROBE E-DATA-02 total=40 ok=0 sample=-
+PROBE E-DATA-03 total=40 ok=0 sample=-
+PROBE E-DATA-04 total=40 ok=0 sample=-
+PROBE E-DATA-05 total=40 ok=40 sample=수 16, 2, 6 의 평균은? => 8
+PROBE E-DATA-06 total=40 ok=0 sample=-
+PROBE E-DATA-07 total=40 ok=40 sample=주머니에 빨간 공이 3개, 전체가 5개 있어. 하나를 꺼낼 때 빨간 공을 뽑을 가능성을 기약분수로 나타내면? => 3/5
+PROBE E-DATA-08 total=40 ok=22 sample=수 13, 12, 14 의 평균은? => 13
+PROBE E-DD-01 total=40 ok=40 sample=□ ÷ 7 = 0.3 일 때 □는? => 2.1
+PROBE E-DD-02 total=40 ok=40 sample=자연수 6을 소수 0.2로 나누면 얼마인가요? => 30
+PROBE E-DD-03 total=40 ok=40 sample=12.5 ÷ 2.5 = ? => 5
+PROBE E-DIV-10 total=40 ok=40 sample=71을 5로 나눈 나머지는 얼마인가요? => 1
+PROBE E-DM-01 total=40 ok=40 sample=□ × 0.1 = 1 일 때 □는? => 10
+PROBE E-DM-02 total=40 ok=40 sample=0.8 × 0.4 = ? => 0.32
+PROBE E-DM-03 total=40 ok=40 sample=0.55 × □ = 1.65 일 때 □는? => 3
+PROBE E-EQ-01 total=40 ok=0 sample=-
+PROBE E-EQ-02 total=40 ok=0 sample=-
+PROBE E-EQ-03 total=40 ok=0 sample=-
+PROBE E-EQ-04 total=40 ok=0 sample=-
+PROBE E-EQ-05 total=40 ok=0 sample=-
+PROBE E-EQ-06 total=40 ok=40 sample=△ + △ = 16 일 때, 두 △의 값이 같다면 한 △는? => 8
+PROBE E-EQ-10 total=40 ok=0 sample=-
+PROBE E-EQ-11 total=40 ok=0 sample=-
+PROBE E-EQ-12 total=40 ok=0 sample=-
+PROBE E-EQ-13 total=40 ok=40 sample=연필 7개 가지고 있었어. □개를 더 샀더니 전체가 10개가 됐어. □는? => 3
+PROBE E-EQ-14 total=40 ok=40 sample=연필 10개 가지고 있었어. 몇 개를 썼더니 4개가 남았어. 쓴 연필은 몇 개일까? (□) => 6
+PROBE E-EQ-15 total=40 ok=40 sample=모둠 4개에 연필이 4자루씩 있어. 전체 연필은 몇 자루일까? (□) => 16
+PROBE E-EQ-16 total=40 ok=40 sample=연필 20자루를 5자루씩 나누어 담았어. 묶음은 몇 개 필요할까? => 4
+PROBE E-EQ-17 total=40 ok=40 sample=연필 4개 가지고 있었어. 5개 더 샀어. 지금 연필은 몇 개일까? (□) => 9
+PROBE E-EX-01 total=40 ok=0 sample=-
+PROBE E-EX-02 total=40 ok=0 sample=-
+PROBE E-EX-03 total=40 ok=0 sample=-
+PROBE E-EX-04 total=40 ok=0 sample=-
+PROBE E-EX-05 total=40 ok=0 sample=-
+PROBE E-EX-06 total=40 ok=0 sample=-
+PROBE E-EX-07 total=40 ok=40 sample=2 + 8 × 6 = ? => 50
+PROBE E-EX-09 total=40 ok=0 sample=-
+PROBE E-EX-12 total=40 ok=0 sample=-
+PROBE E-EX-14 total=40 ok=0 sample=-
+PROBE E-EX-16 total=40 ok=40 sample=어떤 수 x에 9를 더한 후 5를 곱했더니 85가 나왔어. x는? => 8
+PROBE E-EX-17 total=40 ok=0 sample=-
+PROBE E-EX-20 total=40 ok=0 sample=-
+PROBE E-FD-01 total=40 ok=40 sample=역수를 곱하는 방법으로 9 ÷ 3/10을 계산해. => 30
+PROBE E-FD-02 total=40 ok=40 sample=6/7 ÷ 2의 몫을 기약분수로 나타내세요. => 3/7
+PROBE E-FD-03 total=40 ok=40 sample=가분수 11/5을 3으로 나누면 얼마인가요? => 11/15
+PROBE E-FD-04 total=40 ok=40 sample=7/10 ÷ 1/8을 역수의 곱셈으로 바꾸어 계산할 때, 약분하기 전 분자는 얼마인가요? => 56
+PROBE E-FD-05 total=40 ok=40 sample=2/3 ÷ 1/9 = ? (약분하여 답하세요) => 6
+PROBE E-FD-06 total=40 ok=40 sample=6 ÷ 1/4 = ? => 24
+PROBE E-FM-01 total=40 ok=31 sample=□ × 3/4 = 9/4일 때 □에 알맞은 수는? => 3
+PROBE E-FM-02 total=40 ok=0 sample=-
+PROBE E-FM-03 total=40 ok=40 sample=7/9 × 1/2 = ? (약분 전) => 7/18
+PROBE E-FM-04 total=40 ok=40 sample=2/3 × 1/6을 계산하면 분자가 2, 분모가 18이야. 기약분수로 나타내세요. => 1/9
+PROBE E-FM-05 total=40 ok=10 sample=자연수 7에 대분수 2 4/7를 곱하면 얼마인가요? => 18
+PROBE E-FM-06 total=40 ok=40 sample=4 × 2/7 = ? => 8/7
+PROBE E-FM-07 total=40 ok=40 sample=1/6이 7개 있으면 모두 얼마인가요? => 7/6
+PROBE E-GEO-01 total=40 ok=0 sample=-
+PROBE E-GEO-03 total=40 ok=0 sample=-
+PROBE E-GEO-11 total=40 ok=0 sample=-
+PROBE E-GEO-12 total=40 ok=0 sample=-
+PROBE E-GEO-13 total=40 ok=0 sample=-
+PROBE E-GEO-14 total=40 ok=0 sample=-
+PROBE E-GEO-15 total=40 ok=0 sample=-
+PROBE E-GEO-16 total=40 ok=0 sample=-
+PROBE E-INEQ-01 total=40 ok=10 sample=2와 4 중 더 큰 수는? (1의 자리) => 4
+PROBE E-INEQ-02 total=40 ok=6 sample=33과 23 중 더 큰 수는? (10의 자리) => 33
+PROBE E-INEQ-03 total=40 ok=8 sample=598과 690 중 더 큰 수는? (100의 자리) => 690
+PROBE E-INEQ-04 total=40 ok=0 sample=-
+PROBE E-INEQ-05 total=40 ok=0 sample=-
+PROBE E-INEQ-06 total=40 ok=0 sample=-
+PROBE E-INEQ-07 total=40 ok=0 sample=-
+PROBE E-MIX-01 total=40 ok=40 sample=4 × 8 ÷ 2 + 4 = ? => 20
+PROBE E-MIX-02 total=40 ok=40 sample=(11 + 8) × 6 = ? => 114
+PROBE E-MIX-03 total=40 ok=40 sample=한 개에 900원인 물건을 7개 사고 배송비 500원을 냈습니다. 낸 돈은 모두 얼마인가요? => 6800
+PROBE E-MUL-10 total=40 ok=40 sample=97 × 8 =  => 776
+PROBE E-MUL-11 total=40 ok=0 sample=-
+PROBE E-MUL-12 total=40 ok=0 sample=-
+PROBE E-NUM-01 total=40 ok=0 sample=-
+PROBE E-NUM-02 total=40 ok=40 sample=0.279에서 소수 셋째 자리 숫자는? => 9
+PROBE E-NUM-03 total=40 ok=40 sample=1/2을 소수로 나타내면? => 0.5
+PROBE E-NUM-06 total=40 ok=40 sample=19와 93 중에서 더 큰 수는 무엇인가요? => 93
+PROBE E-NUM-07 total=40 ok=40 sample=1 1/10을 소수로 나타내면? => 1.1
+PROBE E-NUM-08 total=40 ok=40 sample=9/5를 소수로 나타내면? => 1.8
+PROBE E-PAT-01 total=40 ok=40 sample=5, 10, 15, 20, ... 다음 수는? => 25
+PROBE E-PAT-02 total=40 ok=40 sample=n번째 수가 4 × n + 3인 규칙에서 5번째 수는? => 23
+PROBE E-PCT-01 total=40 ok=40 sample=전체가 100일 때 5%는 몇인가요? => 5
+PROBE E-PCT-02 total=40 ok=40 sample=정가 90000 원인 물건을 15% 할인하면 판매가는? => 76500
+PROBE E-PCT-03 total=40 ok=40 sample=원가 40000 원인 물건을 15% 인상하면 새로운 가격은? => 46000
+PROBE E-PCT-04 total=40 ok=40 sample=전체 120 g 용액 중 용질이 35%라면 용질은 몇 g? => 42
+PROBE E-PCT-05 total=40 ok=40 sample=책 200권 중 120권을 읽었습니다. 읽은 책은 몇 %인가요? => 60
+PROBE E-PCT-06 total=40 ok=40 sample=35%를 분수로 나타내면? (약분하세요) => 7/20
+PROBE E-PCT-09 total=40 ok=40 sample=40% 할인된 가격이 72000원이야. 원래 가격은? => 120000
+PROBE E-PCT-10 total=40 ok=40 sample=가격 60000 원이 10% 인상 후 15% 할인되면 최종 가격은? => 56100
+PROBE E-PCT-11 total=40 ok=0 sample=-
+PROBE E-PCT-13 total=40 ok=40 sample=정가 30000 원인 물건을 40% 할인하면 판매가는? => 18000
+PROBE E-PCT-14 total=40 ok=14 sample=40%는 분수로? => 2/5
+PROBE E-QUAD-01 total=40 ok=0 sample=-
+PROBE E-QUAD-02 total=40 ok=0 sample=-
+PROBE E-QUAD-03 total=40 ok=0 sample=-
+PROBE E-QUAD-04 total=40 ok=0 sample=-
+PROBE E-QUAD-05 total=40 ok=0 sample=-
+PROBE E-QUAD-06 total=40 ok=0 sample=-
+PROBE E-QUAD-07 total=40 ok=0 sample=-
+PROBE E-QUAD-08 total=40 ok=0 sample=-
+PROBE E-QUAD-09 total=40 ok=0 sample=-
+PROBE E-QUAD-10 total=40 ok=0 sample=-
+PROBE E-QUAD-11 total=40 ok=0 sample=-
+PROBE E-QUAD-12 total=40 ok=0 sample=-
+PROBE E-QUAD-13 total=40 ok=0 sample=-
+PROBE E-QUAD-14 total=40 ok=0 sample=-
+PROBE E-QUAD-15 total=40 ok=0 sample=-
+PROBE E-RND-01 total=40 ok=20 sample=16 초과 25 미만인 자연수는 모두 몇 개인가요? => 8
+PROBE E-RND-02 total=40 ok=40 sample=5852를 올림하여 천의 자리까지 나타내면 얼마인가요? => 6000
+PROBE E-RND-03 total=40 ok=40 sample=359를 버림하여 백의 자리까지 나타내면 얼마인가요? => 300
+PROBE E-RND-04 total=40 ok=40 sample=460을 반올림하여 백의 자리까지 나타내면 얼마인가요? => 500
+PROBE E-RND-05 total=40 ok=40 sample=3929를 올림하여 천의 자리까지 나타내면 얼마인가요? => 4000
+PROBE E-RT-01 total=40 ok=0 sample=-
+PROBE E-RT-02 total=40 ok=0 sample=-
+PROBE E-RT-03 total=40 ok=40 sample=7 : 5 = 11 : □ , □은? => 7
+PROBE E-RT-04 total=40 ok=0 sample=-
+PROBE E-RT-05 total=40 ok=40 sample=사과와 배 의 비가 3:2 이야. 전체 20 개 중 3에 해당하는 것은? => 12
+PROBE E-RT-06 total=40 ok=0 sample=-
+PROBE E-RT-07 total=40 ok=40 sample=시속 60km로 2시간 간 거리는 전체의 40%이다. 전체 거리는? => 300
+PROBE E-RT-08 total=40 ok=40 sample=지도 비율 1:50000 에서 지도상 거리 10cm는 실제로 몇 km인가? => 5
+PROBE E-RT-09 total=40 ok=40 sample=전체 270원을 2:3:4로 나누면 가장 많이 받는 사람은 얼마를 받나요? => 120
+PROBE E-RT-10 total=40 ok=33 sample=5 : 9 = 5 : □ , □은? => 9
+PROBE E-RT-11 total=40 ok=40 sample=이동거리 120 km가 전체 480 km의 몇 %인가? => 25
+PROBE E-RT-12 total=40 ok=40 sample=지도 비율 1:50000 에서 지도상 거리 6cm는 실제로 몇 km인가? => 3
+PROBE E-SHP-01 total=40 ok=0 sample=-
+PROBE E-SOL-01 total=40 ok=0 sample=-
+PROBE E-SOL-02 total=40 ok=40 sample=한 변의 길이가 8cm인 정육면체의 부피는? => 512
+PROBE E-SOL-03 total=40 ok=0 sample=-
+PROBE E-SOL-05 total=40 ok=40 sample=부피가 210cm³인 직육면체에서 가로 7cm, 세로 6cm일 때 높이는? => 5
+PROBE E-SOL-06 total=40 ok=40 sample=모든 변이 5cm인 정육면체의 겉넓이(cm²)는? => 150
+PROBE E-SOL-07 total=40 ok=0 sample=-
+PROBE E-SOL-09 total=40 ok=40 sample=정육면체 겉넓이 294cm² → 빠진 한 변(cm)? => 7
+PROBE E-SOL-10 total=40 ok=21 sample=한 변의 길이가 4cm인 정육면체의 부피는? => 64
+PROBE E-SOL-11 total=40 ok=21 sample=한 변의 길이가 4cm인 정육면체의 겉넓이는? => 96
+PROBE E-SOL-12 total=40 ok=0 sample=-
+PROBE E-SOL-13 total=40 ok=0 sample=-
+PROBE E-SOL-14 total=40 ok=0 sample=-
+PROBE E-SOL-15 total=40 ok=0 sample=-
+PROBE E-SOL-16 total=40 ok=0 sample=-
+PROBE E-SOL-17 total=40 ok=0 sample=-
+PROBE E-SOL-18 total=40 ok=0 sample=-
+PROBE E-SUB-20 total=40 ok=40 sample=우유 5500팩 중에서 218팩을 썼습니다. 남은 우유는 몇 팩인가요? => 5282
+PROBE E-SUB-21 total=40 ok=40 sample=빌림이 필요한 뺄셈: 52 − 40 => 12
+PROBE E-SUB-22 total=40 ok=40 sample=73 − 47 =  => 26
+PROBE E-SUB-23 total=40 ok=40 sample=받아내림을 머릿속으로: 93 − 64 => 29
+PROBE E-SYM-01 total=40 ok=0 sample=-
+PROBE E-SYM-02 total=40 ok=0 sample=-
+PROBE E-SYM-03 total=40 ok=0 sample=-
+PROBE E-TIME-01 total=40 ok=26 sample=5시간은 몇 분인가요? => 300
+PROBE E-TIME-02 total=40 ok=18 sample=4분 18초는 모두 몇 초인가요? => 258
+PROBE E-TIME-03 total=40 ok=0 sample=-
+PROBE E-TIME-04 total=40 ok=0 sample=-
+PROBE E-TIME-05 total=40 ok=21 sample=버스를 45분 타고 걸어 5분 걸었습니다. 이동에 걸린 시간은 모두 몇 분인가요? => 50
+PROBE E-TRM-01 total=40 ok=0 sample=-
+PROBE E-TRM-02 total=40 ok=0 sample=-
+PROBE E-TRM-03 total=40 ok=0 sample=-
+PROBE E-TRM-04 total=40 ok=0 sample=-
+PROBE E-TRM-05 total=40 ok=0 sample=-
+PROBE E-TRM-06 total=40 ok=0 sample=-
+PROBE E-TRM-07 total=40 ok=0 sample=-
+PROBE E-TRM-08 total=40 ok=0 sample=-
+PROBE E-TRM-09 total=40 ok=0 sample=-
+PROBE E-TRM-10 total=40 ok=0 sample=-
+PROBE E-UNIT-01 total=40 ok=33 sample=8km는 몇 m인가요? => 8000
+PROBE E-UNIT-02 total=40 ok=23 sample=4L는 몇 mL인가요? => 4000
+PROBE E-UNIT-03 total=40 ok=26 sample=4kg은 몇 g인가요? => 4000
+PROBE E-UNIT-04 total=40 ok=0 sample=-
+PROBE E-UNIT-05 total=40 ok=40 sample=3431g − 720g = 몇 g인가요? => 2711
+PROBE E-UNIT-06 total=40 ok=40 sample=길이가 2m인 리본을 37cm씩 자르면 몇 도막을 얻을 수 있나요? (나머지 없음) => 5
+PROBE mul_02 total=40 ok=40 sample=2 × 4 =  => 8
+PROBE mul_03 total=40 ok=40 sample=3 × 2 =  => 6
+PROBE mul_04 total=40 ok=40 sample=4 × 6 =  => 24
+PROBE mul_05 total=40 ok=40 sample=5 × 5 =  => 25
+PROBE mul_06 total=40 ok=40 sample=6 × 4 =  => 24
+PROBE mul_07 total=40 ok=40 sample=7 × 7 =  => 49
+PROBE mul_08 total=40 ok=40 sample=8 × 6 =  => 48
+PROBE mul_09 total=40 ok=40 sample=9 × 9 =  => 81
+PROBE mul_10 total=40 ok=40 sample=10 × 4 =  => 40
+PROBE sub_01 total=40 ok=40 sample=3 − 1 =  => 2
+PROBE sub_02 total=40 ok=40 sample=11 − 3 =  => 8
+PROBE sub_03 total=40 ok=40 sample=15 − 4 − 5 =  => 6
+PROBE sub_04 total=40 ok=40 sample=16 − 9 − 5 =  => 2
+PROBE sub_05 total=40 ok=40 sample=89 − 1 =  => 88
+PROBE sub_06 total=40 ok=40 sample=52 − 7 =  => 45
+PROBE sub_07 total=40 ok=40 sample=60 − 2 − 1 =  => 57
+PROBE sub_08 total=40 ok=40 sample=89 − 7 − 4 − 8 =  => 70
+PROBE sub_09 total=40 ok=40 sample=96 − 25 =  => 71
+PROBE sub_10 total=40 ok=40 sample=91 − 24 =  => 67
+PROBE sub_11 total=40 ok=40 sample=270 − 51 =  => 219
+PROBE sub_12 total=40 ok=40 sample=191 − 171 =  => 20
+PROBE sub_13 total=40 ok=40 sample=47 − □ = 46.8 일 때 □는? => 0.2
+PROBE sub_14 total=40 ok=40 sample=□ = ?   8.4 − 2.7 = □ => 5.7
+PROBE sub_15 total=40 ok=40 sample=사과 0.43kg 중에서 0.4kg을 사용했습니다. 남은 무게는 얼마인가요? => 0.03
+PROBE sub_16 total=40 ok=40 sample=2/9 − 1/9의 분자 차는? (분모 9) => 1
+PROBE sub_17 total=40 ok=40 sample=분모가 11인 가분수 뺄셈: 21/11, 20/11 => 1/11
+PROBE sub_18 total=40 ok=40 sample=수박 한 통의 19/20가 남아 있었는데 3/20을 먹었습니다. 남은 수박은 한 통의 몇 분의 몇인가요? => 4/5
+PROBE sub_19 total=40 ok=40 sample=1/4 − 1/8 = 2/8 − 1/8 = ? => 1/8
+PROBE sub_20 total=40 ok=19 sample=4 3/4 − 2 3/4 = ? => 2

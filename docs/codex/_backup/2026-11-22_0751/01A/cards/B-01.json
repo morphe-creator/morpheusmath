@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "같은 방향으로 크기 $6\\,\\mathrm{N}$과 $2\\,\\mathrm{N}$인 두 힘이 작용할 때, 합력의 크기는?",
+  "options": [
+    "$4\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$",
+    "$8\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$6\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "같은 방향이므로 $6+2=8\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①빼 버렸다. ②곱했다. ④직각 합력과 혼동했다. ⑤큰 힘만 남겼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 방향으로 크기 $6\\,\\mathrm{N}$과 $2\\,\\mathrm{N}$인 두 힘이 작용할 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "빼 버렸다.",
+    "곱했다.",
+    "직각 합력과 혼동했다.",
+    "큰 힘만 남겼다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

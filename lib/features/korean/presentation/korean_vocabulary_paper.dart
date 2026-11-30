@@ -20,6 +20,7 @@ class KoreanVocabularyPaper extends StatelessWidget {
     Color backgroundColor = Colors.transparent,
     Color foregroundColor = SocialStudyChrome.ink,
     Widget? trailingAction,
+    VoidCallback? onBack,
   }) {
     final titleStyle = TextStyle(
       color: foregroundColor,
@@ -31,8 +32,16 @@ class KoreanVocabularyPaper extends StatelessWidget {
       surfaceTintColor: Colors.transparent,
       foregroundColor: foregroundColor,
       elevation: 0,
+      leading: onBack == null
+          ? null
+          : IconButton(icon: const Icon(Icons.arrow_back), onPressed: onBack),
       titleTextStyle: titleStyle,
-      title: Text(title, style: titleStyle),
+      title: Text(
+        title,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: titleStyle,
+      ),
       actions: trailingAction == null
           ? null
           : [

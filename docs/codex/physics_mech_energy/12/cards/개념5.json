@@ -1,0 +1,20 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "등속 원운동하는 물체에 옆에서 빛을 비추어 생긴 그림자는 단진동을 한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "등속 원운동을 지름 위에 정사영하면 단진동이 된다. 그림자의 진폭은 원의 반지름, 주기는 원운동의 주기와 같다.",
+  "distractor_reasons": "그림자도 등속 운동을 한다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등속 원운동하는 물체에 옆에서 빛을 비추어 생긴 그림자는 단진동을 한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,43 @@
+초등 3·4학년 개념 원고 전환 로그
+날짜: 2026-11-29 (Asia/Seoul)
+백업: _backup\elem_g34_concepts_20261129\
+
+작업 요약
+- 초3·초4 본편 개념 트리 53개를 고학년과 같은 원고(docs/elementary_concepts/g3-*.md, g4-*.md) + 페이지 템플릿(인트로·대화 Step) 체계로 전환했다.
+- dart run tool/sync_elem_concepts.dart 로 elem_concept_sources.g.dart 및 assets 에 반영했다.
+- 트리 ID·진도 키·연습 스테이지는 기존 Dart 트리를 그대로 둔다. 응용·심화(떠올리기)는 전환하지 않았다.
+- 호롱이 해요체, 짧은 문장. 원리 설명(일상 예·그림) 뒤에 학생–호롱 오개념 대화. 분수는 {3/4} 겹분수도임.
+
+전환한 트리 53개
+우선 30개
+  분수: 초3-분소-01,02,03 / 초3-분수-01,02,03 / 초4-분수덧뺄-01,02 / 초4-소수덧뺄-01,02
+  세로셈: 초3-덧뺄-01,02,03 / 초3-곱셈1-01,02 / 초3-곱셈2-01,02 / 초3-나눗-01,02,03 / 초3-나눗2-01,02,03 / 초4-곱나-01,02
+  등식·규칙: 초4-규칙-01,02,03
+  사각형: 초4-사각형-01,02
+나머지 23개
+  초3-평면-01,02,03 / 초3-길이시간-01,02,03 / 초3-원-01,02 / 초3-들이무게-01,02 / 초3-그림그래프-01
+  초4-큰수-01,02,03 / 초4-각도-01,02 / 초4-이동-01,02 / 초4-막대-01 / 초4-삼각형-01,02 / 초4-다각형-01 / 초4-꺾은선-01
+
+새 그림 형식 (새 페이지 템플릿은 없음, 기존 인트로·대화 Step 사용)
+- ElemVerticalCalcFigure: vadd:385+467, vsub:652-287, vmul:325x24, vdiv:486/3
+  step 없으면 완성, step=0 은 식만, 1부터는 그 단계까지
+- 원고용 매개변수 추가: place:385, clock:9,40, gauge:beaker,600,1000, picgraph:…, groups:candy=5, tile:rot90, gridmove:6x4,1,3,4,1, linegraph:9시=12,…,unit=°C,step=2
+
+점검 난이도 조정(본편과 맞춤, 연습 생성기는 그대로)
+- 초3-곱셈2-01: 312×3(올림 없음) → 256×4, 246×3
+- 초3-곱셈2-02: 20×30 → 24×13, 36×12
+- 초3-나눗2-03: 369÷3(자리마다 나누어떨어짐) → 725÷5
+- 초4-곱나-02: 360÷40 → 736÷23
+- 초4-분수덧뺄-01: 합이 가분수가 되는 5/6+4/6 을 본편에서 다루고 확인
+
+검사
+- dart run tool/sync_elem_concepts.dart : 초3·초4 24개 파일 모두 검증 OK 후 반영
+- flutter analyze 변경 파일: 0 errors (처음 info 3건 prefer_contains 는 파서 정리 후 해소, 해당 파일 No issues)
+- flutter test --timeout 2x
+  test/elementary_concept_figures_param_test.dart
+  test/elementary_grade3_screens_test.dart
+  test/elementary_grade4_screens_test.dart
+  → 14 passed
+
+커밋·flutter run/install·ColorBurst 없음.
+남은 것: 초1·초2 본편, 초3·초4 응용·심화 떠올리기는 Dart 유지.

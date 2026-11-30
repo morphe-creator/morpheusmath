@@ -42,6 +42,13 @@ enum MathDiagnosticKind {
         MathDiagnosticKind.examRange => '이번 시험 대비 진단',
       };
 
+  String get descriptionKo => switch (this) {
+        MathDiagnosticKind.reviewAllPrior =>
+          '지금 학년을 배우기 전에 필요한 이전 교육과정 전체를 확인해요.',
+        MathDiagnosticKind.examRange =>
+          '이번 시험 범위를 배우기 전에 꼭 알아야 할 이전 학년 개념부터 차례로 확인해요.',
+      };
+
   static MathDiagnosticKind parse(String? raw) {
     if (raw == MathDiagnosticKind.examRange.id) {
       return MathDiagnosticKind.examRange;
@@ -410,7 +417,8 @@ CurriculumProgressTab _tabOf(String? raw) {
   for (final v in CurriculumProgressTab.values) {
     if (v.name == raw) return v;
   }
-  return CurriculumProgressTab.elementary;
+  // 예전 저장값 'elementary'(초등 탭 하나)와 알 수 없는 값은 진단의 초등 묶음으로 읽는다.
+  return elementaryDiagnosticTab;
 }
 
 Set<String> _stringSet(dynamic raw) {

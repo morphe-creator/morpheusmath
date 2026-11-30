@@ -270,8 +270,12 @@ void main() {
       expect(progress.clearedLevel(KoreanHangulActivity.word), 0);
     });
 
-    test('단계 수는 개념 6, 발음 6, 받아쓰기 17(1, 2-1~5-4), 낱말찾기 4, 상황 3이다', () {
+    test('단계 수는 개념 6(저장만), 발음 6, 받아쓰기 17(1, 2-1~5-4), 낱말찾기 4, 상황 3, 문장 받아쓰기 12다', () {
       expect(KoreanHangulActivity.levelCount(KoreanHangulActivity.concept), 6);
+      expect(
+        KoreanHangulActivity.levelCount(KoreanHangulActivity.sentenceDictation),
+        12,
+      );
       expect(
         KoreanHangulActivity.levelCount(KoreanHangulActivity.pronounce),
         6,

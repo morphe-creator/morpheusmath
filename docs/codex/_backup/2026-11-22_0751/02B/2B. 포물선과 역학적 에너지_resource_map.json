@@ -1,0 +1,573 @@
+{
+  "temporary_filename": "2B. 포물선과 역학적 에너지.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-02B · [12역학01-02]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "속도의 방향은 계속 바뀌어 성분 계산이 길어질 수 있어요. 같은 높이에서는 속력이 같고, 그 값은 에너지로 구할 수 있어요.",
+      "given_conditions": "왼쪽은 20 m/s 30° 궤적과 속도 화살표, 오른쪽은 같은 궤적에서 속력만 표시.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 30,
+        "forces_left": [
+          {
+            "start": [
+              0.0,
+              0.0
+            ],
+            "tip": [
+              1.0392304845413265,
+              0.5999999999999999
+            ],
+            "mag": 20.0,
+            "deg": 29.999999999999993,
+            "scale": 0.06
+          },
+          {
+            "start": [
+              8.660254037844387,
+              3.749999999999999
+            ],
+            "tip": [
+              9.699484522385713,
+              4.049999999999999
+            ],
+            "mag": 18.027756377319946,
+            "deg": 16.102113751986007,
+            "scale": 0.06
+          },
+          {
+            "start": [
+              17.320508075688775,
+              4.999999999999998
+            ],
+            "tip": [
+              18.359738560230102,
+              4.999999999999998
+            ],
+            "mag": 17.320508075688775,
+            "deg": -5.876141124848914e-15,
+            "scale": 0.06
+          },
+          {
+            "start": [
+              25.98076211353316,
+              3.7499999999999964
+            ],
+            "tip": [
+              27.019992598074488,
+              3.449999999999996
+            ],
+            "mag": 18.02775637731995,
+            "deg": -16.10211375198602,
+            "scale": 0.06
+          },
+          {
+            "start": [
+              34.64101615137755,
+              -3.552713678800501e-15
+            ],
+            "tip": [
+              35.68024663591888,
+              -0.6000000000000036
+            ],
+            "mag": 20.000000000000004,
+            "deg": -30.000000000000004,
+            "scale": 0.06
+          }
+        ]
+      },
+      "sha256": "0eb634d7e8eb2beb5a2ae0b8d0300176f32e31c198942175535b24cc6f77d498",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "왼쪽은 20 m/s 30° 궤적과 속도 화살표, 오른쪽은 같은 궤적에서 속력만 표시.",
+        "caption": "속도의 방향은 계속 바뀌어 성분 계산이 길어질 수 있어요. 같은 높이에서는 속력이 같고, 그 값은 에너지로 구할 수 있어요.",
+        "sha256": "0eb634d7e8eb2beb5a2ae0b8d0300176f32e31c198942175535b24cc6f77d498",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "운동 에너지 $E_{k}$와 위치 에너지 $E_{p}$를 막대의 높이로 봐요. 둘의 합은 세 위치에서 같아요.",
+      "given_conditions": "2 kg, 20 m/s, 45°: 던진 직후 E_{k}=400, 높이 5 m에서 E_{k}=300 E_{p}=100, 최고점 E_{k}=E_{p}=200.",
+      "construction_only": {
+        "m": 2,
+        "v0": 20,
+        "theta": 45,
+        "K0": 400,
+        "U_h5": 100,
+        "K_h5": 300,
+        "K_top": 200,
+        "U_top": 200
+      },
+      "sha256": "f886cc0a65f05ed07ca0fa251fbfee6d5d7aa3ea398b99fa2b70f7167f3473b6",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "2 kg, 20 m/s, 45°: 던진 직후 E_{k}=400, 높이 5 m에서 E_{k}=300 E_{p}=100, 최고점 E_{k}=E_{p}=200.",
+        "caption": "운동 에너지 $E_{k}$와 위치 에너지 $E_{p}$를 막대의 높이로 봐요. 둘의 합은 세 위치에서 같아요.",
+        "sha256": "f886cc0a65f05ed07ca0fa251fbfee6d5d7aa3ea398b99fa2b70f7167f3473b6",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "공기 저항을 무시하면 P, Q, R에서 운동 에너지와 위치 에너지의 합이 같아요. 방향이 바뀌어도 합은 그대로예요.",
+      "given_conditions": "20 m/s 45° 궤적 위 P(던진 곳), Q(높이 5 m), R(최고점)과 에너지 막대.",
+      "construction_only": {
+        "v0": 20,
+        "theta": 45,
+        "P": [
+          0,
+          0
+        ],
+        "Q": [
+          5.857864376269051,
+          5.000000000000001
+        ],
+        "R": [
+          20.000000000000004,
+          9.999999999999998
+        ]
+      },
+      "sha256": "96e869b3b7f857cb7dfe69b8356591a32c0e0eaadaf5b856222f3e9f3d3e78be",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "20 m/s 45° 궤적 위 P(던진 곳), Q(높이 5 m), R(최고점)과 에너지 막대.",
+        "caption": "공기 저항을 무시하면 P, Q, R에서 운동 에너지와 위치 에너지의 합이 같아요. 방향이 바뀌어도 합은 그대로예요.",
+        "sha256": "96e869b3b7f857cb7dfe69b8356591a32c0e0eaadaf5b856222f3e9f3d3e78be",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "최고점에서는 연직 속도만 $0$이에요. 수평 속도가 남아 있으므로 운동 에너지는 $0$이 아니에요.",
+      "given_conditions": "20 m/s 30°, 질량 2 kg, 최고점 E_{k}=300 J, E_{p}=100 J.",
+      "construction_only": {
+        "K_top": 300,
+        "U_top": 100,
+        "forces": [
+          {
+            "start": [
+              2.748076211353316,
+              0.7499999999999997
+            ],
+            "tip": [
+              4.133716857408418,
+              0.7499999999999997
+            ],
+            "mag": 17.32050807568877,
+            "deg": 0.0,
+            "scale": 0.08,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "c22db4afe4d95d4a5d611dcb321ba966c95fb1d956402172705906c26af4aeb6",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "20 m/s 30°, 질량 2 kg, 최고점 E_{k}=300 J, E_{p}=100 J.",
+        "caption": "최고점에서는 연직 속도만 $0$이에요. 수평 속도가 남아 있으므로 운동 에너지는 $0$이 아니에요.",
+        "sha256": "c22db4afe4d95d4a5d611dcb321ba966c95fb1d956402172705906c26af4aeb6",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "같은 높이의 P와 Q에서 속력은 같아요. 속도의 연직 성분 방향만 반대예요.",
+      "given_conditions": "20 m/s 30° 궤적, 높이 3 m인 두 지점의 속도 화살표.",
+      "construction_only": {
+        "h": 3,
+        "forces": [
+          {
+            "start": [
+              6.366056925585451,
+              2.999999999999999
+            ],
+            "tip": [
+              7.751697571640554,
+              3.50596442562694
+            ],
+            "mag": 18.439088914585778,
+            "deg": 20.05958344920257,
+            "scale": 0.08
+          },
+          {
+            "start": [
+              28.2749592257921,
+              2.9999999999999964
+            ],
+            "tip": [
+              29.6605998718472,
+              2.4940355743730556
+            ],
+            "mag": 18.439088914585778,
+            "deg": -20.059583449202574,
+            "scale": 0.08
+          }
+        ]
+      },
+      "sha256": "ff8d5467641ff89ae1d9c83d372508bf1e20a0d5977e7e545531f12ba0bafba5",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "20 m/s 30° 궤적, 높이 3 m인 두 지점의 속도 화살표.",
+        "caption": "같은 높이의 P와 Q에서 속력은 같아요. 속도의 연직 성분 방향만 반대예요.",
+        "sha256": "ff8d5467641ff89ae1d9c83d372508bf1e20a0d5977e7e545531f12ba0bafba5",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "기준면을 바꾸면 위치 에너지의 값은 바뀌지만, 두 지점의 차이와 속력은 그대로예요.",
+      "given_conditions": "왼쪽은 지면 기준, 오른쪽은 지면에서 5 m를 기준으로 한 높이.",
+      "construction_only": {
+        "h_ref": [
+          0,
+          5
+        ]
+      },
+      "sha256": "03217dbdba6479ff378635f1f58aa29a1dec47f1dce8cc3af27abaebdd6e07a0",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "왼쪽은 지면 기준, 오른쪽은 지면에서 5 m를 기준으로 한 높이.",
+        "caption": "기준면을 바꾸면 위치 에너지의 값은 바뀌지만, 두 지점의 차이와 속력은 그대로예요.",
+        "sha256": "03217dbdba6479ff378635f1f58aa29a1dec47f1dce8cc3af27abaebdd6e07a0",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "세 위치에서 $E_{k}+E_{p}$가 같아요.",
+      "given_conditions": "45° 20 m/s 2 kg 에너지 막대 P,Q,R.",
+      "construction_only": {
+        "E": 400
+      },
+      "sha256": "39bb31135b3cd8e54a175855d61ea43ff034960b6bfdbae9748a45a5740382f2",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "45° 20 m/s 2 kg 에너지 막대 P,Q,R.",
+        "caption": "세 위치에서 $E_{k}+E_{p}$가 같아요.",
+        "sha256": "39bb31135b3cd8e54a175855d61ea43ff034960b6bfdbae9748a45a5740382f2",
+        "plot_x_range": null
+      }
+    },
+    "P-T08": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T08.png",
+      "description": "같은 높이 3 m인 P(올라갈 때)와 Q(내려올 때). 속력은 같고 연직 속도 방향은 반대예요.",
+      "given_conditions": "20 m/s 30°, 높이 3 m 두 지점.",
+      "construction_only": {
+        "h": 3,
+        "forces": [
+          {
+            "start": [
+              6.366056925585451,
+              2.999999999999999
+            ],
+            "tip": [
+              7.751697571640554,
+              3.50596442562694
+            ],
+            "mag": 18.439088914585778,
+            "deg": 20.05958344920257,
+            "scale": 0.08
+          },
+          {
+            "start": [
+              28.2749592257921,
+              2.9999999999999964
+            ],
+            "tip": [
+              29.6605998718472,
+              2.4940355743730556
+            ],
+            "mag": 18.439088914585778,
+            "deg": -20.059583449202574,
+            "scale": 0.08
+          }
+        ]
+      },
+      "sha256": "abc1e24f1b687ce183023e7748cc244b472b38394c26c2ba826d948fb65614c0",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T08.png",
+        "alt_text": "20 m/s 30°, 높이 3 m 두 지점.",
+        "caption": "같은 높이 3 m인 P(올라갈 때)와 Q(내려올 때). 속력은 같고 연직 속도 방향은 반대예요.",
+        "sha256": "abc1e24f1b687ce183023e7748cc244b472b38394c26c2ba826d948fb65614c0",
+        "plot_x_range": null
+      }
+    },
+    "P-T17": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T17.png",
+      "description": "최고점의 에너지 막대예요. 짧은 쪽이 위치 에너지 $100\\,\\mathrm{J}$예요.",
+      "given_conditions": "2 kg, 20 m/s 30° 최고점 E_{k}=300 E_{p}=100.",
+      "construction_only": {
+        "E_{k}": 300,
+        "E_{p}": 100
+      },
+      "sha256": "fe5f24259e6feb32855e70836d8771d993cde56b0303d8093c33c75b1d3c78ff",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T17.png",
+        "alt_text": "2 kg, 20 m/s 30° 최고점 E_{k}=300 E_{p}=100.",
+        "caption": "최고점의 에너지 막대예요. 짧은 쪽이 위치 에너지 $100\\,\\mathrm{J}$예요.",
+        "sha256": "fe5f24259e6feb32855e70836d8771d993cde56b0303d8093c33c75b1d3c78ff",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T08"
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-T17"
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    }
+  ]
+}

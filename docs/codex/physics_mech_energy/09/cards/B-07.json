@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "압력이 $1\\times 10^{5}\\,\\mathrm{Pa}$로 일정할 때 기체의 부피가 $2\\times 10^{-3}\\,\\mathrm{m^{3}}$에서 $5\\times 10^{-3}\\,\\mathrm{m^{3}}$로 늘어났다. 압력-부피 그래프 아래의 넓이가 나타내는 일은?",
+  "options": [
+    "$500\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$",
+    "$300\\,\\mathrm{J}$",
+    "$700\\,\\mathrm{J}$",
+    "$3\\times 10^{5}\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "$W=P\\Delta V=1\\times 10^{5}\\times 3\\times 10^{-3}=300\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①나중 부피만 곱하였다. ②처음 부피만 곱하였다. ④두 부피를 더하여 곱하였다. ⑤부피 변화의 $10^{-3}$을 빠뜨렸다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력이 $1\\times 10^{5}\\,\\mathrm{Pa}$로 일정할 때 기체의 부피가 $2\\times 10^{-3}\\,\\mathrm{m^{3}}$에서 $5\\times 10^{-3}\\,\\mathrm{m^{3}}$로 늘어났다. 압력-부피 그래프 아래의 넓이가 나타내는 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "나중 부피만 곱하였다.",
+    "처음 부피만 곱하였다.",
+    "두 부피를 더하여 곱하였다.",
+    "부피 변화의 $10^{-3}$을 빠뜨렸다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

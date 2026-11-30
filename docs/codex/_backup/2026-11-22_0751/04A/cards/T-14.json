@@ -1,0 +1,50 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "두 질점 사이 만유인력의 크기가 처음의 $\\dfrac{1}{9}$이 되었다. 질량은 그대로일 때, 거리는 어떻게 되었는가?",
+  "options": [
+    "$9$배가 되었다",
+    "$\\dfrac{1}{3}$이 되었다",
+    "$3$배가 되었다",
+    "$\\dfrac{1}{9}$이 되었다",
+    "$81$배가 되었다"
+  ],
+  "answer": "③",
+  "solution": "$F\\propto\\dfrac{1}{r^{2}}$이므로 $r$이 $3$배가 되면 $F$는 $\\dfrac{1}{9}$이 된다.",
+  "distractor_reasons": "①$F\\propto 1/r$로 보았다. ②거리와 힘을 같은 방향으로 보았다. ④힘의 비와 거리의 비를 같다고 보았다. ⑤$r^{4}$에 반비례한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "두 질점 사이 만유인력의 크기가 처음의 $\\dfrac{1}{9}$이 되었다. 질량은 그대로일 때, 거리는 어떻게 되었는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$F\\propto 1/r$로 보았다.",
+    "거리와 힘을 같은 방향으로 보았다.",
+    "힘의 비와 거리의 비를 같다고 보았다.",
+    "$r^{4}$에 반비례한다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F_ratio": "1/9"
+    },
+    "params": {
+      "F_ratio": "1/9"
+    },
+    "answer_rule": "r factor = 3"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

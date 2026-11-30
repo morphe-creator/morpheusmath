@@ -1,0 +1,100 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 최하점을 지나는 추의 자유물체도에서, 반지름 방향의 식으로 옳은 것은?",
+  "options": [
+    "$F_{\\text{장력}}=\\dfrac{mv^{2}}{L}$",
+    "$F_{\\text{장력}}+mg=\\dfrac{mv^{2}}{L}$",
+    "$F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{L}$",
+    "$F_{\\text{장력}}=mg$",
+    "$F_{\\text{장력}}-mg=0$"
+  ],
+  "answer": "③",
+  "solution": "최하점에서 장력은 위(중심), 중력은 아래이므로 $F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{L}$이다. 물체마다 자유물체도를 하나만 그린다.",
+  "distractor_reasons": "①수평면 원운동의 식이다. 최하점에서는 중력을 빼야 한다. ②최고점(연직면 원)의 식이다. 진자의 최하점과 구별한다. ④속력이 있을 때 장력은 무게보다 크다. ⑤속력이 있으면 구심 가속도가 있어 알짜힘이 $0$이 아니다.",
+  "kind": "선택",
+  "resource_id": "P-T16",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 최하점을 지나는 추의 자유물체도에서, 반지름 방향의 식으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "수평면 원운동의 식이다. 최하점에서는 중력을 빼야 한다.",
+    "최고점(연직면 원)의 식이다. 진자의 최하점과 구별한다.",
+    "속력이 있을 때 장력은 무게보다 크다.",
+    "속력이 있으면 구심 가속도가 있어 알짜힘이 $0$이 아니다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "pos": "bottom"
+    },
+    "params": {
+      "pos": "bottom"
+    },
+    "answer_rule": "F_{\text{장력}}-mg=mv^2/L at bottom"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T16.png",
+      "alt_text": "F_{\text{장력}} 위, mg 아래.",
+      "caption": "최하점을 지날 때 자유물체도예요. 장력은 위, 중력은 아래예요.",
+      "sha256": "13a8e6789b2f55e2b1c7205d438830aadc5f1fb48ade32061d319831122b5cd4",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T16.png",
+      "description": "최하점을 지날 때 자유물체도예요. 장력은 위, 중력은 아래예요.",
+      "given_conditions": "F_{\text{장력}} 위, mg 아래.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              1.7,
+              1.85
+            ],
+            "tip": [
+              1.7,
+              3.17
+            ],
+            "mag": 12.0,
+            "deg": 90.0,
+            "scale": 0.11,
+            "color": "#276b9d"
+          },
+          {
+            "start": [
+              1.7,
+              1.15
+            ],
+            "tip": [
+              1.7,
+              0.4899999999999999
+            ],
+            "mag": 6.0,
+            "deg": -90.0,
+            "scale": 0.11,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "13a8e6789b2f55e2b1c7205d438830aadc5f1fb48ade32061d319831122b5cd4",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

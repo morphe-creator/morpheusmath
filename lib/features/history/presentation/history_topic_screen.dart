@@ -139,7 +139,9 @@ class _HistoryTopicScreenState extends ConsumerState<HistoryTopicScreen> {
     final classroom = HistoryWrongClassroom.ofLevelId(widget.levelId);
     if (classroom == null) return;
     unawaited(
-      ref.read(historyWrongRepositoryProvider).applyOne(
+      ref
+          .read(historyWrongRepositoryProvider)
+          .applyOne(
             classroom: classroom,
             item: item,
             pickedIndex: pickedIndex,
@@ -148,6 +150,7 @@ class _HistoryTopicScreenState extends ConsumerState<HistoryTopicScreen> {
           ),
     );
   }
+
   void _recordAnswer(bool correct, {bool practice = false, int total = 0}) {
     final memory = _memory;
     final count = practice ? total : memory?.quizzes.length ?? 0;
@@ -159,14 +162,8 @@ class _HistoryTopicScreenState extends ConsumerState<HistoryTopicScreen> {
     answers[index] = correct;
     if (answers.length < count) return;
     final correctCount = answers.values.where((v) => v).length;
-    final isHighSchoolPractice = practice && widget.levelId.startsWith('HST1-');
-    final stars = isHighSchoolPractice
+    final stars = practice
         ? HistoryQuizGrading.starsFromWrongs(count - correctCount)
-        : practice
-        ? LessonStarPolicy.starsFromAccuracy(
-            correct: correctCount,
-            total: count,
-          )
         : LessonStarPolicy.starsFromWrongs(count - correctCount);
     final store = ref.read(lessonMasteryStoreProvider);
     final container = lessonContainerOf(context);
@@ -277,7 +274,8 @@ class _HistoryTopicScreenState extends ConsumerState<HistoryTopicScreen> {
             homeRoute: AppRoutes.classroomHistory,
             leaveRoute: AppRoutes.historyTraining,
             kind: StarKind.blue,
-            message: '개념 정리와 연습문제는 하늘 별이 필요합니다.\n'
+            message:
+                '개념 정리와 연습문제는 하늘 별이 필요합니다.\n'
                 '만능별로 교환하거나 상점에서 충전하세요.',
           ),
         ),
@@ -358,7 +356,10 @@ class _HistoryTopicScreenState extends ConsumerState<HistoryTopicScreen> {
         title: '연습 · ${level?.titleKo ?? '역사'}',
         correct: correct,
         total: items.length,
-        grade: HistoryQuizGrading.gradeFromWrongs(wrong),
+        grade: HistoryQuizGrading.gradeFromResult(
+          correct: correct,
+          total: items.length,
+        ),
         stars: HistoryQuizGrading.starsFromWrongs(wrong),
         onNextUnit: _goNextUnit,
         hasNextUnit: _nextLevelId != null,
@@ -418,9 +419,7 @@ class _HistoryTopicScreenState extends ConsumerState<HistoryTopicScreen> {
       onNextUnit: _goNextUnit,
       hasNextUnit: _nextLevelId != null,
       nextUnitLabel: HistoryForest.nextCtaLabel(widget.levelId),
-      onShowResult: widget.levelId.startsWith('HST1-')
-          ? _showResultAfterStarSave
-          : null,
+      onShowResult: _showResultAfterStarSave,
     );
   }
 }

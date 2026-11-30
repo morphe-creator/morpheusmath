@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "만유인력의 방향으로 옳은 것은?",
+  "options": [
+    "두 질점을 잇는 선에 수직이다",
+    "무거운 질점만 가벼운 질점을 당긴다",
+    "궤도의 접선 방향이다",
+    "항상 원의 중심을 향한다",
+    "두 질점을 잇는 선을 따라 서로를 향한다"
+  ],
+  "answer": "⑤",
+  "solution": "만유인력은 두 질점을 잇는 선을 따라 서로를 향하는 힘이고, 크기는 같다.",
+  "distractor_reasons": "①만유인력은 두 질점을 잇는 선을 따른다. ②두 질점이 서로를 같은 크기로 당긴다. ③만유인력은 두 질점을 잇는 선을 따른다. 접선은 속도의 방향이다. ④일반적인 타원에서 중심이 아니라 상대 질점을 향한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "만유인력의 방향으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "만유인력은 두 질점을 잇는 선을 따른다.",
+    "두 질점이 서로를 같은 크기로 당긴다.",
+    "만유인력은 두 질점을 잇는 선을 따른다. 접선은 속도의 방향이다.",
+    "일반적인 타원에서 중심이 아니라 상대 질점을 향한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

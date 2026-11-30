@@ -14,6 +14,7 @@ import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_blu
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_difficulty.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_models.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_scope.dart';
+import 'package:morpheusmath/features/math_diagnostic/domain/math_exam_range_prerequisites.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_scoring.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_result_screen.dart';
@@ -53,14 +54,26 @@ class _MathDiagnosticSetupScreenState
     }
   }
 
+  MathExamRangePrerequisiteScope? _examScope() {
+    if (_kind != MathDiagnosticKind.examRange) return null;
+    return resolveExamRangePrerequisites(
+      levels: allSkillLevels,
+      lanes: mathDiagnosticLanesFromTree(),
+      target: _target,
+      selectedUnitIds: _units,
+      areaFilters: _areas,
+    );
+  }
+
   List<MathDiagnosticCandidate> _candidates() {
+    if (_kind == MathDiagnosticKind.examRange) {
+      return _examScope()!.candidates;
+    }
     return collectDiagnosticCandidates(
       levels: allSkillLevels,
       lanes: mathDiagnosticLanesFromTree(),
       kind: _kind,
       target: _target,
-      selectedUnitIds: _kind == MathDiagnosticKind.examRange ? _units : const {},
-      areaFilters: _kind == MathDiagnosticKind.examRange ? _areas : const {},
     );
   }
 
@@ -106,6 +119,14 @@ class _MathDiagnosticSetupScreenState
                         onSelected: (_) => setState(() => _kind = kind),
                       ),
                   ],
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  _kind.descriptionKo,
+                  style: const TextStyle(
+                    color: SocialStudyChrome.inkSoft,
+                    height: 1.45,
+                  ),
                 ),
               ],
             ),
@@ -168,8 +189,8 @@ class _MathDiagnosticSetupScreenState
                 const SizedBox(height: 8),
                 Text(
                   firstFree
-                      ? '첫 진단은 무료예요. 범위 단원 ${pool.length}개.'
-                      : '노랑별 $cost개가 필요해요. 범위 단원 ${pool.length}개.',
+                      ? '첫 진단은 무료예요. ${_poolHint(pool.length)}'
+                      : '노랑별 $cost개가 필요해요. ${_poolHint(pool.length)}',
                   style: const TextStyle(color: SocialStudyChrome.inkSoft),
                 ),
               ],
@@ -191,7 +212,7 @@ class _MathDiagnosticSetupScreenState
                   ),
                   const SizedBox(height: 4),
                   const Text(
-                    '비워 두면 고른 단원 전체를 봐요. 영역을 고르면 그 축만 출제해요.',
+                    '정규교과과정에서 시험 범위 단원을 고르면, 그 단원을 배우기 전에 꼭 알아야 할 이전 학년 하위개념만 연결해서 확인해요. 영역을 고르면 그 영역에 해당하는 시험 범위 단원의 하위개념만 봐요.',
                     style: TextStyle(color: SocialStudyChrome.inkSoft, height: 1.4),
                   ),
                   const SizedBox(height: 8),
@@ -217,10 +238,18 @@ class _MathDiagnosticSetupScreenState
                   ),
                   const SizedBox(height: 12),
                   const Text(
-                    '시험 범위 단원',
+                    '시험 범위 (정규교과과정)',
                     style: TextStyle(
                       color: SocialStudyChrome.ink,
                       fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    _examRangePreview(),
+                    style: const TextStyle(
+                      color: SocialStudyChrome.inkSoft,
+                      height: 1.45,
                     ),
                   ),
                   const SizedBox(height: 8),
@@ -234,13 +263,34 @@ class _MathDiagnosticSetupScreenState
     );
   }
 
+  String _poolHint(int count) {
+    if (_kind == MathDiagnosticKind.examRange) {
+      return '이전 학년 하위개념 단원 $count개.';
+    }
+    return '이전 교육과정 단원 $count개.';
+  }
+
+  String _examRangePreview() {
+    final scope = _examScope();
+    if (scope == null) return '';
+    final grades = scope.gradeChainLabels;
+    final chain = grades.isEmpty ? '' : '확인 순서: ${grades.join(' → ')}. ';
+    if (scope.fallback == MathExamRangeFallback.rangeLowestUnits) {
+      return '$chain' '연결된 이전 학년 하위개념이 없어, 고른 범위의 가장 앞 단원부터 확인해요.';
+    }
+    return '$chain' '이전 학년 개념부터 차례로 확인해요.';
+  }
+
   List<Widget> _lanePickers() {
+    final current = currentTabsFor(_target).toSet();
     final byTab = <CurriculumProgressTab, List<MathDiagnosticLane>>{};
     for (final lane in mathDiagnosticLanesFromTree()) {
+      if (!current.contains(lane.tab)) continue;
       byTab.putIfAbsent(lane.tab, () => []).add(lane);
     }
+    final tabs = byTab.keys.toList()..sort((a, b) => a.index.compareTo(b.index));
     return [
-      for (final tab in byTab.keys)
+      for (final tab in tabs)
         ExpansionTile(
           tilePadding: EdgeInsets.zero,
           title: Text(
@@ -283,7 +333,7 @@ class _MathDiagnosticSetupScreenState
         context: context,
         builder: (ctx) => KoreanChildDialog(
           title: '범위를 골라 주세요',
-          content: const Text('단원이나 영역 중 하나 이상을 선택해야 시험 대비 진단을 볼 수 있어요.'),
+          content: const Text('정규교과과정에서 시험 범위 단원이나 영역을 고르면, 그 단원의 이전 학년 하위개념을 확인해요.'),
           actions: [
             TextButton(
               style: KoreanChildDialog.filledButtonStyle(),
@@ -336,6 +386,7 @@ class _MathDiagnosticSetupScreenState
         target: _target,
         questionCount: _length.questionCount,
         seed: DateTime.now().millisecondsSinceEpoch,
+        orderByGradeProgression: _kind == MathDiagnosticKind.examRange,
       );
       final items = await buildDiagnosticItems(
         assignments: blueprint.items,

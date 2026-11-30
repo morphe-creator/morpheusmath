@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 금속에 $1.6\\times 10^{4}\\,\\mathrm{J}$의 열을 가하였더니 온도가 $20\\,\\mathrm{K}$ 올라갔다. 이 금속의 비열은? (열 손실은 무시한다.)",
+  "options": [
+    "$400\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$800\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$4000\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$200\\,\\mathrm{J/(kg\\cdot K)}$",
+    "$1.6\\times 10^{5}\\,\\mathrm{J/(kg\\cdot K)}$"
+  ],
+  "answer": "①",
+  "solution": "$c=\\dfrac{Q}{m\\Delta T}=\\dfrac{1.6\\times 10^{4}}{2\\times 20}=400\\,\\mathrm{J/(kg\\cdot K)}$이다.",
+  "distractor_reasons": "②질량으로 나누지 않았다. ③지수를 한 자리 잘못 계산하였다. ④질량을 두 번 나누었다. ⑤온도 변화를 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 금속에 $1.6\\times 10^{4}\\,\\mathrm{J}$의 열을 가하였더니 온도가 $20\\,\\mathrm{K}$ 올라갔다. 이 금속의 비열은? (열 손실은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량으로 나누지 않았다.",
+    "지수를 한 자리 잘못 계산하였다.",
+    "질량을 두 번 나누었다.",
+    "온도 변화를 곱하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

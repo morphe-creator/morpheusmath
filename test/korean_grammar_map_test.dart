@@ -146,7 +146,9 @@ void main() {
     );
     await tester.pump();
 
-    expect(find.text('한글 놀이'), findsOneWidget);
+    expect(find.text('1·2학년 한글 길'), findsOneWidget);
+    // 3·4학년은 본관 3·4학년 어휘 길로 잇는 카드만 두고, 개념 단원은 두지 않는다.
+    expect(find.text('3·4학년 국어 길'), findsOneWidget);
     // 수학 놀이 카드는 별관에서 무료로 함께 보인다.
     expect(find.text('수학 놀이'), findsOneWidget);
     expect(find.text('3~4학년 국어'), findsNothing);

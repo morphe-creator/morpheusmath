@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "연직으로 매단 용수철 진자에 대한 설명으로 옳은 것은?",
+  "options": [
+    "용수철이 늘어나지 않은 위치를 중심으로 단진동한다",
+    "주기가 중력 가속도에 비례한다",
+    "수평으로 놓을 때보다 주기가 길다",
+    "단진동하지 않는다",
+    "중력과 탄성력이 평형을 이루는 위치를 중심으로 단진동한다"
+  ],
+  "answer": "⑤",
+  "solution": "평형 위치에서 $kx_{0}=mg$이다. 이 위치를 중심으로 수평 용수철 진자와 같은 주기 $2\\pi\\sqrt{\\dfrac{m}{k}}$로 단진동한다. $x_{0}$은 평형 위치에서 용수철이 늘어난 길이이다.",
+  "distractor_reasons": "①평형 위치는 늘어난 위치이다. ②주기는 질량과 용수철 상수로만 정해진다. ③주기는 같다. ④평형 위치를 중심으로 단진동한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "연직으로 매단 용수철 진자에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "평형 위치는 늘어난 위치이다.",
+    "주기는 질량과 용수철 상수로만 정해진다.",
+    "주기는 같다.",
+    "평형 위치를 중심으로 단진동한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "엘리베이터가 연직 아래로 가속하고 있다. 관성력의 방향과 저울 눈금(겉보기 무게)으로 옳은 것은? (정지할 때의 눈금은 $mg$)",
+  "options": [
+    "관성력은 연직 아래, 눈금은 $mg$보다 크다",
+    "관성력은 연직 위, 눈금은 $mg$보다 크다",
+    "관성력은 연직 아래, 눈금은 $mg$보다 작다",
+    "관성력이 없고, 눈금은 $mg$이다",
+    "관성력은 연직 위, 눈금은 $mg$보다 작다"
+  ],
+  "answer": "⑤",
+  "solution": "아래로 가속하면 관성력은 연직 위이고 $N=m(g-a)$이므로 저울 눈금은 $mg$보다 작다.",
+  "distractor_reasons": "①아래로 가속할 때 관성력은 위이고, 눈금은 $m(g-a)$로 작다. ②눈금이 커지는 것은 위로 가속할 때이다. ③관성력의 방향이 반대이다. 아래로 가속하면 관성력은 위이다. ④가속 중이므로 관성력이 있다. 눈금이 $mg$인 것은 정지·등속이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "엘리베이터가 연직 아래로 가속하고 있다. 관성력의 방향과 저울 눈금(겉보기 무게)으로 옳은 것은? (정지할 때의 눈금은 $mg$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "아래로 가속할 때 관성력은 위이고, 눈금은 $m(g-a)$로 작다.",
+    "눈금이 커지는 것은 위로 가속할 때이다.",
+    "관성력의 방향이 반대이다. 아래로 가속하면 관성력은 위이다.",
+    "가속 중이므로 관성력이 있다. 눈금이 $mg$인 것은 정지·등속이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "dir": "down"
+    },
+    "params": {
+      "dir": "down"
+    },
+    "answer_rule": "Fin up, N smaller"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

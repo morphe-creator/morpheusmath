@@ -1,0 +1,50 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "4행정 가솔린 기관에서 기체가 피스톤을 밀어 외부에 일을 하는 행정은?",
+  "options": [
+    "폭발(팽창) 행정",
+    "흡입 행정",
+    "압축 행정",
+    "배기 행정",
+    "네 행정 모두"
+  ],
+  "answer": "①",
+  "solution": "점화로 연료가 연소하면 고온·고압의 기체가 팽창하며 피스톤을 밀어 일을 한다. 이 행정이 폭발(팽창) 행정이다.",
+  "distractor_reasons": "②흡입 행정에서는 연료와 공기를 들여온다. ③압축 행정에서는 피스톤이 기체에 일을 한다. ④배기 행정에서는 기체를 밖으로 내보낸다. ⑤외부에 일을 하는 것은 폭발(팽창) 행정이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "4행정 가솔린 기관에서 기체가 피스톤을 밀어 외부에 일을 하는 행정은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "흡입 행정에서는 연료와 공기를 들여온다.",
+    "압축 행정에서는 피스톤이 기체에 일을 한다.",
+    "배기 행정에서는 기체를 밖으로 내보낸다.",
+    "외부에 일을 하는 것은 폭발(팽창) 행정이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "engine": "gasoline"
+    },
+    "params": {
+      "engine": "gasoline"
+    },
+    "answer_rule": "power stroke"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

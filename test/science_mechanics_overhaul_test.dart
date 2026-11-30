@@ -45,9 +45,9 @@ void main() {
     final ps = PhysicsCurriculumPractice.forLevelId('P-ME-C2-02-P');
     for (final p in ps) {
       expect(p.question.contains('s=t²'), isFalse, reason: p.question);
-      expect(p.imageAsset, isNot('assets/science/practice/st_quad.png'));
+      expect(p.imageAsset, isNot('assets/science/practice/st_quad.webp'));
     }
-    expect(ps.any((p) => p.imageAsset == 'assets/science/practice/st_linear.png'), isTrue);
+    expect(ps.any((p) => p.imageAsset == 'assets/science/practice/st_linear.webp'), isTrue);
   });
 
   test('힘의 종류 개념은 요약으로 끝나고 삽화가 있다', () {
@@ -122,54 +122,54 @@ void main() {
       expect(pack!.quizzes.length, greaterThanOrEqualTo(3), reason: id);
     }
     final xt = PhysicsCurriculumPractice.forTopic('P-ME-C2-05');
-    expect(xt.any((p) => p.imageAsset == 'assets/science/practice/st_linear.png'), isTrue);
-    expect(xt.any((p) => p.imageAsset == 'assets/science/practice/st_accel.png'), isTrue);
+    expect(xt.any((p) => p.imageAsset == 'assets/science/practice/st_linear.webp'), isTrue);
+    expect(xt.any((p) => p.imageAsset == 'assets/science/practice/st_accel.webp'), isTrue);
     final g2 = xt.firstWhere((p) => p.id == 'P-ME-C2-05-P-G2');
     expect(g2.choices[g2.correctIndex].contains('ㄱ, ㄴ, ㄷ'), isFalse);
     expect(g2.question.contains('세로 값'), isTrue);
     expect(xt.any((p) => p.id == 'P-ME-C2-05-P-G3'), isTrue);
-    expect(xt.any((p) => p.id == 'P-ME-C2-05-P-G4' && p.imageAsset == 'assets/science/practice/st_accel.png'), isTrue);
+    expect(xt.any((p) => p.id == 'P-ME-C2-05-P-G4' && p.imageAsset == 'assets/science/practice/st_accel.webp'), isTrue);
     final vt = PhysicsCurriculumPractice.forTopic('P-ME-C2-06');
-    expect(vt.any((p) => p.imageAsset == 'assets/science/practice/vt_uniform.png'), isTrue);
-    expect(vt.any((p) => p.imageAsset == 'assets/science/practice/vt_a2.png'), isTrue);
-    expect(vt.any((p) => p.imageAsset == 'assets/science/practice/vt_fall_g10.png'), isFalse);
+    expect(vt.any((p) => p.imageAsset == 'assets/science/practice/vt_uniform.webp'), isTrue);
+    expect(vt.any((p) => p.imageAsset == 'assets/science/practice/vt_a2.webp'), isTrue);
+    expect(vt.any((p) => p.imageAsset == 'assets/science/practice/vt_fall_g10.webp'), isFalse);
     final g4 = vt.firstWhere((p) => p.id == 'P-ME-C2-06-P-G4');
     expect(g4.question.contains('직사각형') || g4.why.contains('16'), isTrue);
     expect(g4.choices.any((c) => c.contains('144')), isTrue);
-    expect(vt.any((p) => p.id == 'P-ME-C2-06-P-5' && p.imageAsset == 'assets/science/practice/vt_uniform.png'), isTrue);
-    expect(vt.any((p) => p.id == 'P-ME-C2-06-P-6' && p.imageAsset == 'assets/science/practice/vt_a2.png'), isTrue);
+    expect(vt.any((p) => p.id == 'P-ME-C2-06-P-5' && p.imageAsset == 'assets/science/practice/vt_uniform.webp'), isTrue);
+    expect(vt.any((p) => p.id == 'P-ME-C2-06-P-6' && p.imageAsset == 'assets/science/practice/vt_a2.webp'), isTrue);
     final xtPages = PhysicsCurriculumPages.forTopic('P-ME-C2-05');
     expect(xtPages.any((p) => p.title.contains('기울기')), isTrue);
     expect(xtPages.any((p) => p.motionGraph?.kind == ScienceMotionGraphKind.xt), isTrue);
     final curve = xtPages.firstWhere((p) => p.title.contains('휘는'));
-    expect(curve.illustAsset, 'assets/science/practice/st_accel.png');
+    expect(curve.illustAsset, 'assets/science/practice/st_accel.webp');
     expect(curve.motionGraph?.acceleration, 2);
     final vtPages = PhysicsCurriculumPages.forTopic('P-ME-C2-06');
     expect(vtPages.any((p) => p.title.contains('넓이')), isTrue);
     expect(vtPages.any((p) => p.motionGraph?.kind == ScienceMotionGraphKind.vt), isTrue);
     expect(vtPages.any((p) => p.story.contains('16') && p.story.contains('64')), isTrue);
     final vtAdv = PhysicsCurriculumPractice.forLevelId('P-ME-C2-06-A');
-    expect(vtAdv.any((p) => p.imageAsset == 'assets/science/practice/vt_fall_g10.png'), isFalse);
+    expect(vtAdv.any((p) => p.imageAsset == 'assets/science/practice/vt_fall_g10.webp'), isFalse);
     final a3 = vtAdv.firstWhere((p) => p.id == 'P-ME-C2-06-A-3');
     expect(a3.choices[a3.correctIndex].contains('ㄱ, ㄴ, ㄷ'), isFalse);
     final xtAdv = PhysicsCurriculumPractice.forLevelId('P-ME-C2-05-A');
-    expect(xtAdv.any((p) => p.id == 'P-ME-C2-05-A-5' && p.imageAsset == 'assets/science/practice/st_accel.png'), isTrue);
-    expect(xt.any((p) => p.id == 'P-ME-C2-05-P-3' && p.imageAsset == 'assets/science/practice/st_quad.png'), isTrue);
-    expect(xt.any((p) => p.id == 'P-ME-C2-05-P-2' && p.imageAsset == 'assets/science/practice/st_rest.png'), isTrue);
+    expect(xtAdv.any((p) => p.id == 'P-ME-C2-05-A-5' && p.imageAsset == 'assets/science/practice/st_accel.webp'), isTrue);
+    expect(xt.any((p) => p.id == 'P-ME-C2-05-P-3' && p.imageAsset == 'assets/science/practice/st_quad.webp'), isTrue);
+    expect(xt.any((p) => p.id == 'P-ME-C2-05-P-2' && p.imageAsset == 'assets/science/practice/st_rest.webp'), isTrue);
     final p4 = xt.firstWhere((p) => p.id == 'P-ME-C2-05-P-4');
     expect(p4.question.contains('32'), isTrue);
     expect(p4.question.contains('40'), isFalse);
     expect(xtPages.any((p) => p.title.contains('곧은 오름') && p.motionGraph?.initialVelocity == 8), isTrue);
     expect(xtPages.any((p) => p.title.contains('평평') && p.motionGraph?.initialVelocity == 0 && p.motionGraph?.acceleration == 0), isTrue);
-    expect(vt.any((p) => p.id == 'P-ME-C2-06-P-G3' && p.imageAsset == 'assets/science/practice/vt_then_coast.png'), isTrue);
-    expect(vtPages.any((p) => p.illustAsset == 'assets/science/practice/vt_then_coast.png' && p.motionGraph == null), isTrue);
+    expect(vt.any((p) => p.id == 'P-ME-C2-06-P-G3' && p.imageAsset == 'assets/science/practice/vt_then_coast.webp'), isTrue);
+    expect(vtPages.any((p) => p.illustAsset == 'assets/science/practice/vt_then_coast.webp' && p.motionGraph == null), isTrue);
     final a2 = vtAdv.firstWhere((p) => p.id == 'P-ME-C2-06-A-2');
     expect(a2.question.contains('8 m/s'), isTrue);
     expect(a2.question.contains('6 m/s'), isFalse);
-    expect(a3.imageAsset, 'assets/science/practice/vt_then_coast.png');
+    expect(a3.imageAsset, 'assets/science/practice/vt_then_coast.webp');
     for (final p in [...xt, ...vt, ...xtAdv, ...vtAdv]) {
       expect(p.question.contains('감속'), isFalse, reason: p.id);
-      expect(p.imageAsset, isNot('assets/science/practice/vt_fall_g10.png'), reason: p.id);
+      expect(p.imageAsset, isNot('assets/science/practice/vt_fall_g10.webp'), reason: p.id);
     }
   });
 

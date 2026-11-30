@@ -1,0 +1,79 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "그림은 같은 용기에 $80\\,^{\\circ}\\mathrm{C}$의 물을 같은 양 넣고 단열재 A, B, C로 각각 감싼 뒤, 물의 온도를 시간에 따라 나타낸 것이다. $20$분 동안 A는 $60\\,^{\\circ}\\mathrm{C}$, B는 $70\\,^{\\circ}\\mathrm{C}$, C는 $50\\,^{\\circ}\\mathrm{C}$까지 내려갔다. 보온 효과가 큰 것부터 순서대로 나열한 것은?",
+  "options": [
+    "C, A, B",
+    "A, B, C",
+    "B, C, A",
+    "B, A, C",
+    "A, C, B"
+  ],
+  "answer": "④",
+  "solution": "같은 시간 동안 내려간 온도는 A $20\\,\\mathrm{K}$, B $10\\,\\mathrm{K}$, C $30\\,\\mathrm{K}$이다. 온도-시간 그래프의 기울기가 완만할수록 빠져나간 열이 적으므로 보온 효과는 B, A, C 순이다.",
+  "distractor_reasons": "①온도가 많이 내려간 것을 효과가 크다고 보았다. ②B가 온도 변화가 가장 작다. ③C가 가장 많이 내려갔다. ⑤그래프의 기울기가 완만할수록 보온 효과가 크다.",
+  "kind": "선택",
+  "resource_id": "P-T05",
+  "function_domain": "",
+  "given_conditions": "그림은 같은 용기에 $80\\,^{\\circ}\\mathrm{C}$의 물을 같은 양 넣고 단열재 A, B, C로 각각 감싼 뒤, 물의 온도를 시간에 따라 나타낸 것이다. $20$분 동안 A는 $60\\,^{\\circ}\\mathrm{C}$, B는 $70\\,^{\\circ}\\mathrm{C}$, C는 $50\\,^{\\circ}\\mathrm{C}$까지 내려갔다. 보온 효과가 큰 것부터 순서대로 나열한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "온도가 많이 내려간 것을 효과가 크다고 보았다.",
+    "B가 온도 변화가 가장 작다.",
+    "C가 가장 많이 내려갔다.",
+    "그래프의 기울기가 완만할수록 보온 효과가 크다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "A": 60,
+      "B": 70,
+      "C": 50
+    },
+    "params": {
+      "A": 60,
+      "B": 70,
+      "C": 50
+    },
+    "answer_rule": "smaller drop better"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T05.png",
+      "alt_text": "처음 80 °C, 20분 동안의 온도 변화(직선으로 단순화)",
+      "caption": "단열재 A, B, C로 감싼 물의 온도-시간 그래프. 20분 뒤 A 60 °C, B 70 °C, C 50 °C.",
+      "sha256": "913559b7dadd63a577000cd81701528adfa435d4f391f5098ba0164ce16a0a9c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "단열재 A, B, C로 감싼 물의 온도-시간 그래프. 20분 뒤 A 60 °C, B 70 °C, C 50 °C.",
+      "given_conditions": "처음 80 °C, 20분 동안의 온도 변화(직선으로 단순화)",
+      "construction_only": {
+        "ends": [
+          60,
+          70,
+          50
+        ]
+      },
+      "sha256": "913559b7dadd63a577000cd81701528adfa435d4f391f5098ba0164ce16a0a9c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

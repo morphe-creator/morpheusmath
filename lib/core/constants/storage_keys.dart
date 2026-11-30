@@ -36,6 +36,10 @@ abstract final class StorageKeys {
 
   /// 역사학습소 오답노트. 교실(중등·고등 한국사, 세계사)별로 문항 id를 가른다.
   static const historyWrongPool = 'history_wrong_pool_v1';
+  static const nonfictionWrongPool = 'nonfiction_wrong_pool_v1';
+
+  /// 비문학 오답노트 마지막 변경 시각. 기기 간 병합에 쓴다.
+  static const nonfictionWrongUpdatedAt = 'nonfiction_wrong_updated_at_v1';
 
   /// 국어 어휘훈련소에서 개념학습·연습으로 본 낱말 id.
   static const koreanVocabLearned = 'korean_vocab_learned_v1';
@@ -111,7 +115,8 @@ abstract final class StorageKeys {
   static const lessonBestStarsV1 = 'lesson_best_stars_v1';
 
   /// 한국사 별 기록을 대단원 u키에서 주제 id 키로 한 번만 이전했는지.
-  static const historyUnlockTopicKeyMigrated = 'history_unlock_topic_key_migrated_v1';
+  static const historyUnlockTopicKeyMigrated =
+      'history_unlock_topic_key_migrated_v1';
 
   /// 통합사회1 트리자유이용권을 연 뒤인지.
   static const socialInt1TreeOwned = 'social_int1_tree_owned';
@@ -127,6 +132,8 @@ abstract final class StorageKeys {
 
   /// 고등한국사(HST1-) 트리자유이용권을 연 뒤인지.
   static const historyStandardTreeOwned = 'history_standard_tree_owned';
+
+  static const nonfictionTreeOwned = 'nonfiction_tree_owned';
 
   /// 영문법 3개 트리 이용권을 연 뒤인지.
   static const englishGrammarCoreTreeOwned = 'english_grammar_core_tree_owned';
@@ -144,6 +151,13 @@ abstract final class StorageKeys {
   static const koreanVocabTreeHigh1Owned = 'korean_vocab_tree_high1_owned';
   static const koreanVocabTreeHigh2Owned = 'korean_vocab_tree_high2_owned';
   static const koreanVocabTreeHigh3Owned = 'korean_vocab_tree_high3_owned';
+
+  /// 수학학습소(초등·중등) 소단원 트리 이용권 id 목록.
+  static const elemLabTreeOwnedIds = 'elem_lab_tree_owned_ids_v1';
+
+  /// 개념 보기에 하늘 별을 이미 낸 소단원 id 목록. 진도 키(elem_course_v1)와 별개.
+  static const elemLabConceptChargedIds =
+      'elem_lab_concept_charged_ids_v1';
 
   /// 국어 어휘 순차 해금을 넣기 전에 이미 공부한 묶음을 열어 두는 작업을 마쳤는지.
   static const koreanVocabSequentialMigratedV1 =
@@ -195,6 +209,9 @@ abstract final class StorageKeys {
 
   /// 선생님이 생활기록부에서 학생을 구분하기 위해 저장하는 선생님 전용 별칭.
   static const teacherStudentAliases = 'teacher_student_aliases_v1';
+
+  /// 선생님이 학생마다 붙이는 학년·반 표시(일괄 숙제 거르기용, 선생님 기기 전용).
+  static const teacherStudentRosterTags = 'teacher_student_roster_tags_v1';
 
   /// 프로필 온보딩 완료 여부
   static const profileSetupComplete = 'profile_setup_complete';
@@ -266,14 +283,33 @@ abstract final class StorageKeys {
   /// 무료 숙제 보내기 사용 횟수 로컬 캐시 (서버 users/{uid}.freeHomeworkSendsUsed 와 큰 값 병합).
   /// 실제 키는 계정 이메일을 붙여 사용: `free_homework_sends_used:<email>`.
   static const freeHomeworkSendsUsed = 'free_homework_sends_used';
+
   /// 학습 계획 JSON (계정 진도와 함께 격리). 수학·레거시 단일 문서.
   static const studyPlan = 'study_plan_v1';
+
   /// 과목별 학습 계획 맵. 역사·사회 계획이 수학 문서를 덮어쓰지 않게 한다.
   static const studyPlansBySubject = 'study_plans_by_subject_v1';
+
   /// 수학 진단평가·자동학습추천 JSON (최근 5회 + 계획, 계정 진도와 함께 격리).
   static const mathDiagnostic = 'math_diagnostic_v1';
-  /// 학습자 학년(m1..h3) 또는 none(보호자·일반 학습자). 역할 enum이 아님.
+
+  /// 학습계획 마법사 단원 진단 무료 사용 여부(과목별 JSON 맵, 계정 진도와 함께 격리).
+  static const studyPlanUnitDiagnosticFreeUsed =
+      'study_plan_unit_diagnostic_free_used_v1';
+
+  /// 학습자 학년(e1..e6, m1..h3) 또는 none(보호자·일반 학습자). 역할 enum이 아님.
   static const learnerSchoolGrade = 'learner_school_grade_v1';
+
+  /// 입학 원서를 최초 실행에서 이미 보여 주었는지. 교실 진입 때 반복 표시하지 않는다.
+  static const entranceApplicationPromptedV1 =
+      'entrance_application_prompted_v1';
+
+  /// 입학시험 과목별 진단 상태 JSON(진행·결과·시작 단계·편지·이야기 1화 해금). 1차는 로컬만.
+  static const entranceExam = 'entrance_exam_v1';
+
+  /// 입학시험 과목별 진단평가 다시 보기 사용 기록(과목 id 목록 JSON). 입학시험과 같이 1차는 로컬만.
+  static const entranceExamRetakeUsedV1 = 'entrance_exam_retake_used_v1';
+
   /// 로그아웃 상태에서 산 만능별 구매 기록(토큰·개수). 계정 진도와 분리한다.
   static const guestIapStarRecords = 'guest_iap_star_records_v1';
 
@@ -282,4 +318,41 @@ abstract final class StorageKeys {
 
   /// 이미 지급(기기 또는 서버)을 끝낸 구매 토큰. 재전달 시 중복 지급 방지.
   static const processedIapTokens = 'processed_iap_tokens_v1';
+
+  /// 호롱 매일 미션함(오늘 봉투·완료)과 기억의 구슬 개수.
+  static const horongDailyMissions = 'horong_daily_missions_v1';
+
+  /// 호롱 이야기 1화 읽기 스크롤 위치.
+  static const horongStoryEpisode1Offset = 'horong_story_episode1_offset_v1';
+
+  /// 호롱 이야기 1화 읽기 묶음 위치.
+  static const horongStoryEpisode1Beat = 'horong_story_episode1_beat_v1';
+
+  /// 입학시험 초등·중등 국어 비문학에 사용한 단계별 훈련 문항 ID 목록.
+  static const stagedReadingDiagnosticUsedV1 =
+      'staged_reading_diagnostic_used_v1';
+
+  /// 국어 진단으로 정한 단계별 훈련 출발점(분야·단계·속도).
+  static const stagedReadingPlacementV1 = 'staged_reading_placement_v1';
+
+  /// 1~3단계에서 제목을 열어 본 단원 ID 목록.
+  static const stagedReadingRevealedUnitsV1 =
+      'staged_reading_revealed_units_v1';
+
+  /// 최근 단계별 훈련 퀴즈 별(적응 제시에 사용).
+  static const stagedReadingRecentStarsV1 = 'staged_reading_recent_stars_v1';
+
+  /// 적응 학습이 다음에 안내하는 단원 ID. 아래 단계 복습 해금에 쓴다.
+  static const stagedReadingPendingCueUnitV1 =
+      'staged_reading_pending_cue_unit_v1';
+
+  /// 오늘 제안한 단계별 훈련 단원 ID(날짜와 함께 저장).
+  static const stagedReadingDailyPicksV1 = 'staged_reading_daily_picks_v1';
+
+  /// 출발점을 저장한 뒤 이어서 학습한 횟수. 같은 단계 복습 후 재진단에 쓴다.
+  static const stagedReadingReviewsSincePlacementV1 =
+      'staged_reading_reviews_since_placement_v1';
+
+  /// 기억보관소 화별 읽기 진행(열람·완독) JSON.
+  static const memoryArchiveProgressV1 = 'memory_archive_progress_v1';
 }

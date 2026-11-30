@@ -1,0 +1,50 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "저울 눈금이 정지할 때의 $\\dfrac{1}{2}mg$가 되려면, 엘리베이터의 가속도로 옳은 것은?",
+  "options": [
+    "연직 위로 크기가 $\\dfrac{g}{2}$",
+    "연직 아래로 크기가 $g$",
+    "연직 위로 크기가 $g$",
+    "연직 아래로 크기가 $\\dfrac{g}{2}$",
+    "속력이 일정한 운동"
+  ],
+  "answer": "④",
+  "solution": "$N=m(g-a)=\\dfrac{1}{2}mg$이면 $a=\\dfrac{g}{2}$이고, 눈금이 작아지려면 연직 아래로 가속해야 한다.",
+  "distractor_reasons": "①그때는 $N=m(g+g/2)=\\dfrac{3}{2}mg$이다. ②그때는 $N=0$이다. ③그때는 $N=2mg$이다. ⑤그때는 $N=mg$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "저울 눈금이 정지할 때의 $\\dfrac{1}{2}mg$가 되려면, 엘리베이터의 가속도로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그때는 $N=m(g+g/2)=\\dfrac{3}{2}mg$이다.",
+    "그때는 $N=0$이다.",
+    "그때는 $N=2mg$이다.",
+    "그때는 $N=mg$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "N": "0.5mg"
+    },
+    "params": {
+      "N": "0.5mg"
+    },
+    "answer_rule": "a=g/2 down"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

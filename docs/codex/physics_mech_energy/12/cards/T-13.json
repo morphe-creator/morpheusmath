@@ -1,0 +1,73 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "그림은 용수철 상수가 $100\\,\\mathrm{N/m}$인 용수철에 매달린 질량 $1\\,\\mathrm{kg}$인 물체가 마찰이 없는 수평면에서 단진동할 때, 변위 $x$를 시간 $t$에 따라 나타낸 것이다. $x$는 $-0.1\\,\\mathrm{m}$와 $0.1\\,\\mathrm{m}$ 사이에서 반복된다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 물체의 최대 속력은 $1\\,\\mathrm{m/s}$이다.\nㄴ. 물체의 가속도의 크기의 최댓값은 $10\\,\\mathrm{m/s^{2}}$이다.\nㄷ. 물체의 운동 에너지의 최댓값은 $1\\,\\mathrm{J}$이다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. 진폭을 $A$라 하면 탄성 퍼텐셜 에너지의 최댓값 $\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 100\\times 0.1^{2}=0.5\\,\\mathrm{J}$이 평형 위치에서 모두 운동 에너지가 되므로 $\\dfrac{1}{2}\\times 1\\times v^{2}=0.5$, $v=1\\,\\mathrm{m/s}$이다. ㄴ. 가속도는 양 끝에서 가장 크고, 크기는 $\\dfrac{k}{m}A=\\dfrac{100}{1}\\times 0.1=10\\,\\mathrm{m/s^{2}}$이다. ㄷ. 운동 에너지의 최댓값은 탄성 퍼텐셜 에너지의 최댓값과 같은 $0.5\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①ㄴ도 옳다. 가속도는 양 끝에서 가장 크고, 크기는 $\\dfrac{k}{m}A=\\dfrac{100}{1}\\times 0.1=10\\,\\mathrm{m/s^{2}}$이다. ③ㄱ도 옳다. 진폭을 $A$라 하면 탄성 퍼텐셜 에너지의 최댓값 $\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 100\\times 0.1^{2}=0.5\\,\\mathrm{J}$이 평형 위치에서 모두 운동 에너지가 되므로 $\\dfrac{1}{2}\\times 1\\times v^{2}=0.5$, $v=1\\,\\mathrm{m/s}$이다. ④ㄷ은 옳지 않다. 운동 에너지의 최댓값은 탄성 퍼텐셜 에너지의 최댓값과 같은 $0.5\\,\\mathrm{J}$이다. ⑤ㄴ도 옳다. 가속도는 양 끝에서 가장 크고, 크기는 $\\dfrac{k}{m}A=\\dfrac{100}{1}\\times 0.1=10\\,\\mathrm{m/s^{2}}$이다. ㄷ은 옳지 않다. 운동 에너지의 최댓값은 탄성 퍼텐셜 에너지의 최댓값과 같은 $0.5\\,\\mathrm{J}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T13",
+  "function_domain": "",
+  "given_conditions": "그림은 용수철 상수가 $100\\,\\mathrm{N/m}$인 용수철에 매달린 질량 $1\\,\\mathrm{kg}$인 물체가 마찰이 없는 수평면에서 단진동할 때, 변위 $x$를 시간 $t$에 따라 나타낸 것이다. $x$는 $-0.1\\,\\mathrm{m}$와 $0.1\\,\\mathrm{m}$ 사이에서 반복된다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 물체의 최대 속력은 $1\\,\\mathrm{m/s}$이다.\\nㄴ. 물체의 가속도의 크기의 최댓값은 $10\\,\\mathrm{m/s^{2}}$이다.\\nㄷ. 물체의 운동 에너지의 최댓값은 $1\\,\\mathrm{J}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. 가속도는 양 끝에서 가장 크고, 크기는 $\\dfrac{k}{m}A=\\dfrac{100}{1}\\times 0.1=10\\,\\mathrm{m/s^{2}}$이다.",
+    "ㄱ도 옳다. 진폭을 $A$라 하면 탄성 퍼텐셜 에너지의 최댓값 $\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 100\\times 0.1^{2}=0.5\\,\\mathrm{J}$이 평형 위치에서 모두 운동 에너지가 되므로 $\\dfrac{1}{2}\\times 1\\times v^{2}=0.5$, $v=1\\,\\mathrm{m/s}$이다.",
+    "ㄷ은 옳지 않다. 운동 에너지의 최댓값은 탄성 퍼텐셜 에너지의 최댓값과 같은 $0.5\\,\\mathrm{J}$이다.",
+    "ㄴ도 옳다. 가속도는 양 끝에서 가장 크고, 크기는 $\\dfrac{k}{m}A=\\dfrac{100}{1}\\times 0.1=10\\,\\mathrm{m/s^{2}}$이다. ㄷ은 옳지 않다. 운동 에너지의 최댓값은 탄성 퍼텐셜 에너지의 최댓값과 같은 $0.5\\,\\mathrm{J}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "k": 100,
+      "m": 1,
+      "A": 0.1
+    },
+    "params": {
+      "k": 100,
+      "m": 1,
+      "A": 0.1
+    },
+    "answer_rule": "kA^2/2=mv^2/2, a=kA/m"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T13.png",
+      "alt_text": "x-t 그래프",
+      "caption": "용수철 진자(100 N/m, 1 kg)의 변위-시간 그래프: −0.1 m와 0.1 m 사이에서 주기 0.2π s로 반복.",
+      "sha256": "6b5fa2a08ec6dec76937fcf8e666c4e943656291791dc5236c698b13d4dd100f",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "용수철 진자(100 N/m, 1 kg)의 변위-시간 그래프: −0.1 m와 0.1 m 사이에서 주기 0.2π s로 반복.",
+      "given_conditions": "x-t 그래프",
+      "construction_only": {},
+      "sha256": "6b5fa2a08ec6dec76937fcf8e666c4e943656291791dc5236c698b13d4dd100f",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -86,8 +86,7 @@ class StudyUnitStatus {
     'strength': strength.name,
     'updatedAt': updatedAt.toUtc().toIso8601String(),
     'source': source,
-    if (lastAccuracyPercent != null)
-      'lastAccuracyPercent': lastAccuracyPercent,
+    if (lastAccuracyPercent != null) 'lastAccuracyPercent': lastAccuracyPercent,
     if (lastExamScore != null) 'lastExamScore': lastExamScore,
     if (wrongCount != null) 'wrongCount': wrongCount,
   };
@@ -201,6 +200,7 @@ class StudyPlanTask {
     required this.problemCount,
     this.available = true,
     this.completed = false,
+    this.needsRetry = false,
   });
 
   final StudyTaskKind kind;
@@ -209,15 +209,23 @@ class StudyPlanTask {
   final int problemCount;
   final bool available;
   final bool completed;
+  final bool needsRetry;
 
-  StudyPlanTask copyWith({bool? completed, bool? available, int? problemCount}) {
+  StudyPlanTask copyWith({
+    bool? completed,
+    bool? available,
+    int? problemCount,
+    bool? needsRetry,
+  }) {
+    final nextCompleted = completed ?? this.completed;
     return StudyPlanTask(
       kind: kind,
       subjectId: subjectId,
       unitId: unitId,
       problemCount: problemCount ?? this.problemCount,
       available: available ?? this.available,
-      completed: completed ?? this.completed,
+      completed: nextCompleted,
+      needsRetry: nextCompleted ? false : (needsRetry ?? this.needsRetry),
     );
   }
 
@@ -228,6 +236,7 @@ class StudyPlanTask {
     'problemCount': problemCount,
     'available': available,
     'completed': completed,
+    'needsRetry': needsRetry,
   };
 
   static StudyPlanTask fromJson(Map<String, dynamic> json) {
@@ -238,6 +247,7 @@ class StudyPlanTask {
       problemCount: (json['problemCount'] as num?)?.toInt() ?? 0,
       available: json['available'] as bool? ?? true,
       completed: json['completed'] as bool? ?? false,
+      needsRetry: json['needsRetry'] as bool? ?? false,
     );
   }
 }

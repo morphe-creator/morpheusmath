@@ -1,0 +1,17 @@
+hs_lineage_direct_20261124 (t2185u)
+Asia/Seoul 2026-11-24
+
+1) 구현: 국어 칠판 「고등 비문학 훈련소」는 AppRoutes.nonfictionLineage 로 바로 이동.
+허브 화면 NonfictionCornerHubScreen 과 라우트 /nonfiction-training 은 삭제하지 않고 유지.
+백업: _backup\hs_lineage_direct_20261124\
+
+수정 파일
+- lib\features\main\presentation\classroom_hub_screen.dart (국어 고등 문만, 수학 미변경)
+- lib\core\router\app_router.dart (주석만)
+- test\classroom_korean_nonfiction_board_test.dart (탭 후 계보 경로 확인)
+
+테스트: flutter test test/classroom_korean_nonfiction_board_test.dart  3 passed
+analyze(변경 3파일): No issues found, error 0
+flutter run / 설치 / 커밋 안 함. ColorBurst·Word·수학 교실 미변경. UTF-8 BOM 없음.
+
+2) 검토만(코드 미수정): 국어 자동학습. 상세는 보고 본문에.

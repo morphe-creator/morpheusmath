@@ -5,7 +5,9 @@ import 'package:morpheusmath/features/duel/data/duel_geometry_codec.dart';
 import 'package:morpheusmath/features/duel/data/duel_math_distractors.dart';
 import 'package:morpheusmath/features/duel/domain/duel_models.dart';
 import 'package:morpheusmath/features/math_training/data/math_problem_generator.dart';
+import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/domain/function_problem.dart';
+import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 
 /// 수학 연산 레벨 문제를 대결용 객관식으로 바꾼다.
@@ -19,6 +21,21 @@ class DuelMathQuestionFactory {
   DuelMathQuestionFactory._();
 
   static const choiceCount = 4;
+
+  /// 음수 보기를 쓸 수 있는지.
+  /// 정답이 음수이거나, 단원이 음수를 다루는 경우(중1 정수 이상, 초등 음수 단원)만 true.
+  static bool allowsNegativeChoices(String stageId, String correct) {
+    if (DuelMathDistractors.looksNegative(correct)) return true;
+    return unitTeachesNegatives(stageId);
+  }
+
+  /// 중1 정수·초등 음수 단원처럼 부호를 배우는 단계인지.
+  static bool unitTeachesNegatives(String stageId) {
+    final level = findSkillLevel(stageId);
+    if (level == null) return false;
+    if (level.gradeBand != GradeBand.elementary) return true;
+    return level.category == OperationCategory.negativeNumber;
+  }
 
   static final _figureWords = RegExp(
     r'그림|아래 그래프|위 그래프|다음 그래프|그래프를 보고|표를 보고|좌표평면 위의 점을 보고',
@@ -62,7 +79,14 @@ class DuelMathQuestionFactory {
       final parsed = parsedList[i];
       final prompt = _promptFor(problem, parsed).trim();
       if (prompt.isEmpty) continue;
-      final built = _choicesFor(problem, parsed, prompt, answerPool, random);
+      final built = _choicesFor(
+        stageId,
+        problem,
+        parsed,
+        prompt,
+        answerPool,
+        random,
+      );
       if (built == null) continue;
       final stemKey =
           '${prompt.replaceAll(_space, '')}|${built.options[built.correctIndex]}|${problem.functionExtras?.kind.name ?? ''}';
@@ -123,58 +147,124 @@ class DuelMathQuestionFactory {
   }
 
   static ({List<String> options, int correctIndex})? _choicesFor(
+    String stageId,
     MathProblem problem,
     ({String prompt, List<String> options, int correctIndex})? parsed,
     String prompt,
     Set<String> answerPool,
     Random rng,
   ) {
-    final fromGraph = _functionChoices(problem, rng);
+    final fromGraph = _functionChoices(problem, rng, stageId: stageId);
     if (fromGraph != null) return fromGraph;
-    final allowNegative = RegExp(r'[-\u2212]|음수|정수|유리수|실수').hasMatch(prompt);
     final String correct;
     final wrong = <String>[];
     if (parsed != null) {
       correct = parsed.options[parsed.correctIndex].trim();
-      for (final o in parsed.options) {
-        final t = o.trim();
-        if (t.isNotEmpty && t != correct && !wrong.contains(t)) wrong.add(t);
-      }
     } else {
       correct = problem.answer.trim();
     }
     if (correct.isEmpty) return null;
+    final allowNegative = allowsNegativeChoices(stageId, correct);
+    if (parsed != null) {
+      for (final o in parsed.options) {
+        final t = o.trim();
+        if (t.isEmpty || t == correct || wrong.contains(t)) continue;
+        if (!allowNegative && DuelMathDistractors.looksNegative(t)) continue;
+        wrong.add(t);
+      }
+    }
+    for (final mistake in _operationMistakes(prompt, correct, allowNegative)) {
+      if (mistake != correct && !wrong.contains(mistake)) wrong.add(mistake);
+    }
     if (wrong.length < choiceCount - 1) {
       final extra = DuelMathDistractors.pick(
         correct,
         rng: rng,
         pool: answerPool,
         exclude: wrong,
-        allowNegative: allowNegative || correct.startsWith('-'),
+        allowNegative: allowNegative,
         count: choiceCount - 1 - wrong.length,
       );
       if (extra == null) return null;
       wrong.addAll(extra);
     }
-    return _packChoices(correct, wrong, rng);
+    return _packChoices(correct, wrong, rng, allowNegative: allowNegative);
+  }
+
+  /// 덧셈을 뺄셈으로, 곱셈을 덧셈으로 착각한 값처럼 흔한 연산 실수.
+  static Iterable<String> _operationMistakes(
+    String prompt,
+    String correct,
+    bool allowNegative,
+  ) sync* {
+    final m = RegExp(
+      r'^\s*(-?\d+)\s*([+\-−×x*÷/])\s*(-?\d+)\s*=',
+    ).firstMatch(prompt);
+    if (m == null) return;
+    final a = int.parse(m.group(1)!);
+    final b = int.parse(m.group(3)!);
+    final op = m.group(2)!;
+    final cands = <int>[];
+    if (op == '+') {
+      cands.add(a - b);
+      cands.add(b - a);
+      cands.add(a + b + 1);
+      cands.add(a + b - 1);
+      if (b != 0) cands.add(a * b);
+    } else if (op == '-' || op == '\u2212') {
+      cands.add(a + b);
+      cands.add(b - a);
+      cands.add(a - b + 1);
+      cands.add(a - b - 1);
+    } else if (op == '\u00d7' || op == '*' || op == 'x') {
+      cands.add(a + b);
+      cands.add((a - b).abs());
+      if (b != 0 && a % b == 0) cands.add(a ~/ b);
+      cands.add(a * b + a);
+      cands.add(a * (b + 1));
+      cands.add(a * (b - 1));
+    } else if (op == '\u00f7' || op == '/') {
+      cands.add(a * b);
+      cands.add(a + b);
+      cands.add((a - b).abs());
+      if (b != 0) cands.add(a ~/ b + 1);
+    }
+    final ans = int.tryParse(correct.replaceAll('\u2212', '-').trim());
+    for (final v in cands) {
+      if (ans != null && v == ans) continue;
+      if (!allowNegative && v < 0) continue;
+      yield '$v';
+    }
   }
 
   /// 그래프를 보고 고르는 문항. 연습의 탭·찍기는 객관식으로 바꾼다.
   static ({List<String> options, int correctIndex})? _functionChoices(
     MathProblem problem,
-    Random rng,
-  ) {
+    Random rng, {
+    required String stageId,
+  }) {
+    final allowNegative = allowsNegativeChoices(stageId, problem.answer);
     final extras = problem.functionExtras;
     if (extras == null) return null;
     switch (extras.kind) {
       case FunctionQuizKind.planeRegion:
         final region = extras.region;
         if (region == null) return null;
-        return _packChoices(region.labelKo, _regionPool(region), rng);
+        return _packChoices(
+          region.labelKo,
+          _regionPool(region),
+          rng,
+          allowNegative: allowNegative,
+        );
       case FunctionQuizKind.plotPoint:
         final point = extras.targetPoint;
         if (point == null) return null;
-        return _packChoices('(${point.x}, ${point.y})', _plotPool(point), rng);
+        return _packChoices(
+          '(${point.x}, ${point.y})',
+          _plotPool(point),
+          rng,
+          allowNegative: allowNegative,
+        );
       case FunctionQuizKind.slopeRank:
         if (extras.graphLines.length < 4) return null;
         final marks = [
@@ -203,6 +293,7 @@ class DuelMathQuestionFactory {
     List<String> distractors,
     Random rng, {
     int count = choiceCount,
+    bool allowNegative = true,
   }) {
     final c = correct.trim();
     if (c.isEmpty || count < 2) return null;
@@ -210,14 +301,66 @@ class DuelMathQuestionFactory {
     for (final raw in distractors) {
       final t = raw.trim();
       if (t.isEmpty || t == c || wrong.contains(t)) continue;
+      if (!allowNegative && DuelMathDistractors.looksNegative(t)) continue;
       wrong.add(t);
     }
-    wrong.sort();
     if (wrong.length < count - 1) return null;
-    final options = <String>[c, ...wrong.take(count - 1)];
+    final picked = _pickWrong(c, wrong, rng, count - 1);
+    if (picked.length < count - 1) return null;
+    final options = <String>[c, ...picked];
     if (options.toSet().length != count) return null;
     options.shuffle(rng);
     return (options: options, correctIndex: options.indexOf(c));
+  }
+
+  /// 정답이 항상 가운데(또는 항상 최댓값·최솟값)가 되지 않게 오답을 고른다.
+  static List<String> _pickWrong(
+    String correct,
+    List<String> distractors,
+    Random rng,
+    int need,
+  ) {
+    // 들어온 보기 순서가 생성기마다 달라도, 같은 씨앗이면 같게 고른다.
+    final pool = [...distractors]
+      ..sort()
+      ..shuffle(rng);
+    if (pool.length <= need) return pool;
+    final cNum = DuelMathDistractors.tryParseNumber(correct);
+    if (cNum == null) return pool.take(need).toList();
+
+    final below = <String>[];
+    final above = <String>[];
+    for (final d in pool) {
+      final n = DuelMathDistractors.tryParseNumber(d);
+      if (n == null) continue;
+      if (n < cNum) {
+        below.add(d);
+      } else if (n > cNum) {
+        above.add(d);
+      }
+    }
+    final mode = rng.nextInt(3);
+    final wantBelow = switch (mode) {
+      0 => need, // 정답이 가장 클 수 있음
+      1 => 0, // 정답이 가장 작을 수 있음
+      _ => 1 + rng.nextInt(need), // 섞음
+    };
+    final picked = <String>[];
+    void addFrom(List<String> src, int maxAdd) {
+      var added = 0;
+      for (final s in src) {
+        if (added >= maxAdd || picked.length >= need) return;
+        if (picked.contains(s)) continue;
+        picked.add(s);
+        added++;
+      }
+    }
+
+    addFrom(below, wantBelow);
+    addFrom(above, need - picked.length);
+    addFrom(below, need - picked.length);
+    addFrom(pool, need - picked.length);
+    return picked;
   }
 
   static List<String> _regionPool(PlaneRegion region) {

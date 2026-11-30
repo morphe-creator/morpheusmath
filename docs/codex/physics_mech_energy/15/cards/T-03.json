@@ -1,0 +1,73 @@
+{
+  "id": "T-03",
+  "printed_label": "T-03",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 같은 위상으로 진동수 $340\\,\\mathrm{Hz}$의 소리를 내는 스피커 $S_{1}$, $S_{2}$에서 점 P까지의 거리가 각각 $5\\,\\mathrm{m}$, $6\\,\\mathrm{m}$이다. P에서 일어나는 간섭과 그 까닭을 바르게 짝지은 것은? (음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "상쇄 간섭, 경로 차가 반파장이다",
+    "보강 간섭, 경로 차가 0이다",
+    "상쇄 간섭, 경로 차가 한 파장이다",
+    "보강 간섭, 경로 차가 한 파장이다",
+    "간섭이 일어나지 않는다"
+  ],
+  "answer": "④",
+  "solution": "$\\lambda=\\dfrac{340}{340}=1\\,\\mathrm{m}$이고 경로 차 $6-5=1\\,\\mathrm{m}=\\lambda$이므로 보강 간섭이다.",
+  "distractor_reasons": "①파장이 $1\\,\\mathrm{m}$이다. ②경로 차는 1 m이다. ③한 파장이면 보강이다. ⑤간섭이 일어난다.",
+  "kind": "선택",
+  "resource_id": "P-T03",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 같은 위상으로 진동수 $340\\,\\mathrm{Hz}$의 소리를 내는 스피커 $S_{1}$, $S_{2}$에서 점 P까지의 거리가 각각 $5\\,\\mathrm{m}$, $6\\,\\mathrm{m}$이다. P에서 일어나는 간섭과 그 까닭을 바르게 짝지은 것은? (음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "파장이 $1\\,\\mathrm{m}$이다.",
+    "경로 차는 1 m이다.",
+    "한 파장이면 보강이다.",
+    "간섭이 일어난다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "f": 340,
+      "d1": 5,
+      "d2": 6
+    },
+    "params": {
+      "f": 340,
+      "d1": 5,
+      "d2": 6
+    },
+    "answer_rule": "diff/lambda integer"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T03.png",
+      "alt_text": "S₁P = 5 m, S₂P = 6 m",
+      "caption": "스피커 S₁, S₂와 점 P. S₁에서 P까지 5 m, S₂에서 P까지 6 m",
+      "sha256": "06f5fee081a8ac8d30c35bb89197ec9f09d056e95676699c241dab0aac2fc639",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T03.png",
+      "description": "스피커 S₁, S₂와 점 P. S₁에서 P까지 5 m, S₂에서 P까지 6 m",
+      "given_conditions": "S₁P = 5 m, S₂P = 6 m",
+      "construction_only": {},
+      "sha256": "06f5fee081a8ac8d30c35bb89197ec9f09d056e95676699c241dab0aac2fc639",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

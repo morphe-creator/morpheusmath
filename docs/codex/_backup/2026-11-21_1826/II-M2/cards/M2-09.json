@@ -1,0 +1,64 @@
+{
+  "id": "M2-09",
+  "printed_label": "9",
+  "goal": "압력-부피 그래프와 일",
+  "stem": "그림과 같이 이상 기체가 A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$) → B(부피 일정, $P=3\\times 10^{5}\\,\\mathrm{Pa}$) → C(압력 일정, $V=0.03\\,\\mathrm{m^{3}}$)로 변하였다. A → B → C 동안 기체가 외부에 한 일은?",
+  "options": [
+    "$2000\\,\\mathrm{J}$",
+    "$6000\\,\\mathrm{J}$",
+    "$8000\\,\\mathrm{J}$",
+    "$9000\\,\\mathrm{J}$",
+    "$0\\,\\mathrm{J}$"
+  ],
+  "answer": "②",
+  "solution": "A → B는 부피가 일정하므로 $W=0$, B → C는 $W=P\\Delta V=3\\times 10^{5}\\times 0.02=6000\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①B → C의 압력 대신 A의 압력을 썼다. ③두 압력을 더하였다. ④처음 부피를 빼지 않았다. ⑤부피 일정 과정만 보았다.",
+  "kind": "선택",
+  "resource_id": "IIM-PV-step",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 이상 기체가 A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$) → B(부피 일정, $P=3\\times 10^{5}\\,\\mathrm{Pa}$) → C(압력 일정, $V=0.03\\,\\mathrm{m^{3}}$)로 변하였다. A → B → C 동안 기체가 외부에 한 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "B → C의 압력 대신 A의 압력을 썼다.",
+    "두 압력을 더하였다.",
+    "처음 부피를 빼지 않았다.",
+    "부피 일정 과정만 보았다."
+  ],
+  "_fresh": true,
+  "units": [
+    "09"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/IIM-PV-step.png",
+      "alt_text": "A→B 등적, B→C 등압",
+      "caption": "A → B는 부피 일정, B → C는 압력 일정인 과정의 압력-부피 그래프. 값은 문항에 있다.",
+      "sha256": "bca23ba47a79939ea5de3b60e383c0667d68885a84ee5ffd24f7bb11c8cedfaa",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/IIM-PV-step.png",
+      "description": "A → B는 부피 일정, B → C는 압력 일정인 과정의 압력-부피 그래프. 값은 문항에 있다.",
+      "given_conditions": "A→B 등적, B→C 등압",
+      "construction_only": {},
+      "sha256": "bca23ba47a79939ea5de3b60e383c0667d68885a84ee5ffd24f7bb11c8cedfaa",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

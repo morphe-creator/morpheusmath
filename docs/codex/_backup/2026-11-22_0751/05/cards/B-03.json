@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "질량 $m=2\\,\\mathrm{kg}$인 물체의, 반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 표면에서의 위치 에너지는? (기준점 무한대)",
+  "options": [
+    "$-1.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$1.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$-5.0\\times 10^{7}\\,\\mathrm{J}$",
+    "$-2.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "$E_{p}=-G\\dfrac{Mm}{R}=-mgR=-2\\cdot 10\\cdot 5.0\\times 10^{6}=-1.0\\times 10^{8}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "②부호를 빠뜨렸다. 기준점이 무한대이면 표면에서 $E_{p}<0$이다. ③$r=2R$에서의 값이다. ④$m$ 또는 $2$를 한 번 더 곱하였다. ⑤표면을 기준점으로 삼은 값이다. 이 단원의 기준점은 무한대이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=2\\,\\mathrm{kg}$인 물체의, 반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 표면에서의 위치 에너지는? (기준점 무한대)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부호를 빠뜨렸다. 기준점이 무한대이면 표면에서 $E_{p}<0$이다.",
+    "$r=2R$에서의 값이다.",
+    "$m$ 또는 $2$를 한 번 더 곱하였다.",
+    "표면을 기준점으로 삼은 값이다. 이 단원의 기준점은 무한대이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

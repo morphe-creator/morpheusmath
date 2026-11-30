@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체가 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달려 단진동한다. 변위가 $0.1\\,\\mathrm{m}$일 때 가속도의 크기는?",
+  "options": [
+    "$5\\,\\mathrm{m/s^{2}}$",
+    "$10\\,\\mathrm{m/s^{2}}$",
+    "$20\\,\\mathrm{m/s^{2}}$",
+    "$0.5\\,\\mathrm{m/s^{2}}$",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "$a=\\dfrac{k}{m}x=\\dfrac{100}{2}\\times 0.1=5\\,\\mathrm{m/s^{2}}$이다.",
+  "distractor_reasons": "②질량으로 나누지 않았다. ③질량을 곱하였다. ④한 자리를 잘못 계산하였다. ⑤단진동의 가속도가 0이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체가 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달려 단진동한다. 변위가 $0.1\\,\\mathrm{m}$일 때 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량으로 나누지 않았다.",
+    "질량을 곱하였다.",
+    "한 자리를 잘못 계산하였다.",
+    "단진동의 가속도가 0이라고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

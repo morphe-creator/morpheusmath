@@ -1,0 +1,54 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "우주에서 정지해 있던 발사체가 질량 $2\\,\\mathrm{kg}$의 기체를 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 뒤로 밀어 냈다. 남은 질량이 $8\\,\\mathrm{kg}$일 때 발사체의 속력의 크기는? (외력 없음)",
+  "options": [
+    "$10\\,\\mathrm{m\\,s^{-1}}$",
+    "$2\\,\\mathrm{m\\,s^{-1}}$",
+    "$2.5\\,\\mathrm{m\\,s^{-1}}$",
+    "$4\\,\\mathrm{m\\,s^{-1}}$",
+    "$0$"
+  ],
+  "answer": "③",
+  "solution": "운동량 보존에서 $2\\cdot 10=8\\cdot v$이므로 $v=2.5\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "①기체와 같은 속력이라고 보았다. ②$10/5$로 나누었다. ④$2\\times 10/5$로 계산하였다. 남은 질량은 $8\\,\\mathrm{kg}$이다. ⑤공기가 없으면 가속하지 못한다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "우주에서 정지해 있던 발사체가 질량 $2\\,\\mathrm{kg}$의 기체를 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 뒤로 밀어 냈다. 남은 질량이 $8\\,\\mathrm{kg}$일 때 발사체의 속력의 크기는? (외력 없음)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기체와 같은 속력이라고 보았다.",
+    "$10/5$로 나누었다.",
+    "$2\\times 10/5$로 계산하였다. 남은 질량은 $8\\,\\mathrm{kg}$이다.",
+    "공기가 없으면 가속하지 못한다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "mgas": 2,
+      "vg": 10,
+      "M": 8
+    },
+    "params": {
+      "mgas": 2,
+      "vg": 10,
+      "M": 8
+    },
+    "answer_rule": "v=mgas*vg/M=2.5"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

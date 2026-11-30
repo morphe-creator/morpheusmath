@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "정상파는 진폭과 진동수가 같은 두 파동이 서로 반대 방향으로 진행하며 겹칠 때 생긴다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "두 파동이 중첩되어 제자리에서 진동하는 것처럼 보이는 파동이 정상파이다. 줄의 양 끝에서 반사된 파동이 처음 파동과 겹쳐 생긴다.",
+  "distractor_reasons": "같은 방향으로 진행하는 두 파동이 겹쳐야 생긴다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정상파는 진폭과 진동수가 같은 두 파동이 서로 반대 방향으로 진행하며 겹칠 때 생긴다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

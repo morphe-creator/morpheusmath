@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "질량이 같은 두 물체에 같은 양의 열을 가하면, 비열이 큰 물체의 온도가 더 적게 변한다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "$Q=mc\\Delta T$에서 $Q$와 $m$이 같으면 $\\Delta T$는 비열 $c$에 반비례한다. 비열이 큰 물체일수록 온도가 적게 변한다.",
+  "distractor_reasons": "비열이 클수록 온도가 더 많이 변한다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량이 같은 두 물체에 같은 양의 열을 가하면, 비열이 큰 물체의 온도가 더 적게 변한다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

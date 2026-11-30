@@ -1,0 +1,52 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "두 스피커가 같은 진동수, 같은 진폭이지만 서로 반대 위상으로 소리를 낸다. 두 스피커로부터 같은 거리에 있는 점에서 일어나는 간섭은?",
+  "options": [
+    "보강 간섭이 일어난다",
+    "간섭이 일어나지 않는다",
+    "진동수가 두 배가 된다",
+    "상쇄 간섭이 일어난다",
+    "소리가 두 배로 커진다"
+  ],
+  "answer": "④",
+  "solution": "경로 차가 $0$이면 두 소리가 처음 위상 그대로 만나므로 반대 위상으로 만나 상쇄 간섭이 일어난다.",
+  "distractor_reasons": "①처음부터 위상이 반대이므로 경로 차 0에서 상쇄된다. ②간섭이 일어난다. ③진동수는 그대로이다. ⑤상쇄된다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "두 스피커가 같은 진동수, 같은 진폭이지만 서로 반대 위상으로 소리를 낸다. 두 스피커로부터 같은 거리에 있는 점에서 일어나는 간섭은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "처음부터 위상이 반대이므로 경로 차 0에서 상쇄된다.",
+    "간섭이 일어난다.",
+    "진동수는 그대로이다.",
+    "상쇄된다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "phase": "opposite",
+      "diff": 0
+    },
+    "params": {
+      "phase": "opposite",
+      "diff": 0
+    },
+    "answer_rule": "destructive"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

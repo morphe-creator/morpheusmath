@@ -10,73 +10,74 @@ class AbsInequalityDiagramPanel extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: EdgeInsets.only(bottom: scaledSpacing(context, 10)),
-      child: AspectRatio(
-        aspectRatio: 2.2,
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            color: Colors.black.withValues(alpha: 0.22),
-            borderRadius: BorderRadius.circular(10),
-            border: Border.all(color: Colors.white24),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Padding(
-                padding: EdgeInsets.fromLTRB(
-                  scaledSpacing(context, 10),
-                  scaledSpacing(context, 6),
-                  scaledSpacing(context, 10),
-                  0,
-                ),
-                child: Text(
-                  '그래프와 교점',
-                  style: TextStyle(
-                    color: Colors.white70,
-                    fontSize: scaledFont(context, 11),
-                    fontWeight: FontWeight.w600,
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final height = (constraints.maxWidth / 2.8)
+            .clamp(140.0, 200.0)
+            .toDouble();
+        return SizedBox(
+          height: height,
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              color: Colors.black.withValues(alpha: 0.22),
+              borderRadius: BorderRadius.circular(10),
+              border: Border.all(color: Colors.white24),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Padding(
+                  padding: EdgeInsets.fromLTRB(
+                    scaledSpacing(context, 10),
+                    scaledSpacing(context, 6),
+                    scaledSpacing(context, 10),
+                    0,
+                  ),
+                  child: Text(
+                    '그래프와 교점',
+                    style: TextStyle(
+                      color: Colors.white70,
+                      fontSize: scaledFont(context, 11),
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                 ),
-              ),
-              Expanded(
-                child: CustomPaint(
-                  painter: _AbsInequalityDiagramPainter(data),
-                  child: const SizedBox.expand(),
+                Expanded(
+                  child: CustomPaint(
+                    painter: _AbsInequalityDiagramPainter(data),
+                    child: const SizedBox.expand(),
+                  ),
                 ),
-              ),
-              Padding(
-                padding: EdgeInsets.fromLTRB(
-                  scaledSpacing(context, 10),
-                  0,
-                  scaledSpacing(context, 10),
-                  scaledSpacing(context, 6),
-                ),
-                child: Wrap(
-                  spacing: scaledSpacing(context, 12),
-                  runSpacing: 4,
-                  children: [
-                    _LegendDot(
-                      color: const Color(0xFF4FC3F7),
-                      label: 's(x)',
-                    ),
-                    _LegendDot(
-                      color: const Color(0xFFFFB74D),
-                      label: data.rhs.label,
-                    ),
-                    if (data.intersections.isNotEmpty)
+                Padding(
+                  padding: EdgeInsets.fromLTRB(
+                    scaledSpacing(context, 10),
+                    0,
+                    scaledSpacing(context, 10),
+                    scaledSpacing(context, 6),
+                  ),
+                  child: Wrap(
+                    spacing: scaledSpacing(context, 12),
+                    runSpacing: 4,
+                    children: [
+                      _LegendDot(color: const Color(0xFF4FC3F7), label: 's(x)'),
                       _LegendDot(
-                        color: const Color(0xFFFF8A80),
-                        label:
-                            '교점: ${data.intersections.map(_fmtX).join(', ')}',
+                        color: const Color(0xFFFFB74D),
+                        label: data.rhs.label,
                       ),
-                  ],
+                      if (data.intersections.isNotEmpty)
+                        _LegendDot(
+                          color: const Color(0xFFFF8A80),
+                          label:
+                              '교점: ${data.intersections.map(_fmtX).join(', ')}',
+                        ),
+                    ],
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
-        ),
-      ),
+        );
+      },
     );
   }
 }
@@ -154,11 +155,7 @@ class _AbsInequalityDiagramPainter extends CustomPainter {
       ..strokeWidth = 1;
     for (final c in data.centers) {
       final x = tx(c);
-      canvas.drawLine(
-        Offset(x, padT),
-        Offset(x, padT + plotH),
-        centerPaint,
-      );
+      canvas.drawLine(Offset(x, padT), Offset(x, padT + plotH), centerPaint);
       _drawLabel(canvas, Offset(x, padT + plotH + 4), 'x=${_fmtX(c)}', 9);
     }
 

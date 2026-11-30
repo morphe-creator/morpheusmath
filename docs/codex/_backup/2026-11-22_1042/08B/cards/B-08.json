@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "압력과 온도가 같을 때, 기체의 양(몰수)을 2배로 하면 부피는 몇 배가 되는가?",
+  "options": [
+    "$\\dfrac{1}{2}$배",
+    "$1$배",
+    "$2$배",
+    "$4$배",
+    "$\\dfrac{1}{4}$배"
+  ],
+  "answer": "③",
+  "solution": "$PV=nRT$에서 $P$와 $T$가 같으면 $V\\propto n$이다. 몰수가 2배이면 부피도 2배이다.",
+  "distractor_reasons": "①부피가 몰수에 반비례한다고 보았다. ②부피가 몰수와 관계없다고 보았다. ④몰수 비를 제곱하였다. ⑤몰수 비를 제곱하여 뒤집었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력과 온도가 같을 때, 기체의 양(몰수)을 2배로 하면 부피는 몇 배가 되는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부피가 몰수에 반비례한다고 보았다.",
+    "부피가 몰수와 관계없다고 보았다.",
+    "몰수 비를 제곱하였다.",
+    "몰수 비를 제곱하여 뒤집었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

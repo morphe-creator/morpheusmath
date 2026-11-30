@@ -1,3 +1,4 @@
+import 'package:morpheusmath/features/math_training/data/middle_statistics_levels.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 
 /// 스킬 트리 노드가 대응하는 교육과정 위치 (터치 시 팝업).
@@ -424,7 +425,11 @@ CurriculumPlacement? _fromPrefix(String id) {
     return const CurriculumPlacement(course: '중2~중3 수학', unit: '확률');
   }
   if (id.startsWith('M-ST-')) {
-    return const CurriculumPlacement(course: '중1~중3 수학', unit: '통계');
+    // 2022: 대푯값(평균·중앙값·최빈값)과 산포도는 중3.
+    if (middle3StatisticsLevelIds.contains(id)) {
+      return const CurriculumPlacement(course: '중3 수학', unit: '통계');
+    }
+    return const CurriculumPlacement(course: '중1 수학', unit: '자료의 정리와 해석');
   }
   if (id.startsWith('M-')) {
     return const CurriculumPlacement(

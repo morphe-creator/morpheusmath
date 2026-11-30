@@ -1,0 +1,64 @@
+{
+  "id": "M2-05",
+  "printed_label": "5",
+  "goal": "가열 곡선과 비열",
+  "stem": "그림은 얼음에 일정한 비율로 열을 공급할 때의 가열 곡선이다. 가 구간의 기울기가 다 구간보다 큰 까닭은?",
+  "options": [
+    "얼음의 비열이 물의 비열보다 크기 때문이다",
+    "얼음이 녹고 있기 때문이다",
+    "얼음의 질량이 더 크기 때문이다",
+    "공급하는 열이 더 많기 때문이다",
+    "얼음의 비열이 물의 비열보다 작기 때문이다"
+  ],
+  "answer": "⑤",
+  "solution": "같은 열을 받을 때 $\\Delta T=\\dfrac{Q}{mc}$이므로 비열이 작을수록 온도가 빨리 오른다.",
+  "distractor_reasons": "①비열이 크면 온도가 천천히 오른다. ②녹는 구간은 나이다. ③질량은 같다. ④일정한 비율로 공급한다.",
+  "kind": "선택",
+  "resource_id": "IIM-heat",
+  "function_domain": "",
+  "given_conditions": "그림은 얼음에 일정한 비율로 열을 공급할 때의 가열 곡선이다. 가 구간의 기울기가 다 구간보다 큰 까닭은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "비열이 크면 온도가 천천히 오른다.",
+    "녹는 구간은 나이다.",
+    "질량은 같다.",
+    "일정한 비율로 공급한다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/IIM-heat.png",
+      "alt_text": "시간에 따른 온도. 기울어진 구간 가·다(가의 기울기가 다의 약 2배), 수평 구간 나·라(라가 나의 약 7배)",
+      "caption": "얼음에 일정한 비율로 열을 공급할 때의 가열 곡선. 구간 가~라. 기울기와 수평 구간의 길이는 얼음과 물의 비열, 융해열과 기화열의 실제 비율에 맞게 그렸다.",
+      "sha256": "e0d0541b1c2d49c05d3a15deb9153917063518dbb1bb60e3f3551e4b6947109e",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/IIM-heat.png",
+      "description": "얼음에 일정한 비율로 열을 공급할 때의 가열 곡선. 구간 가~라. 기울기와 수평 구간의 길이는 얼음과 물의 비열, 융해열과 기화열의 실제 비율에 맞게 그렸다.",
+      "given_conditions": "시간에 따른 온도. 기울어진 구간 가·다(가의 기울기가 다의 약 2배), 수평 구간 나·라(라가 나의 약 7배)",
+      "construction_only": {},
+      "sha256": "e0d0541b1c2d49c05d3a15deb9153917063518dbb1bb60e3f3551e4b6947109e",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

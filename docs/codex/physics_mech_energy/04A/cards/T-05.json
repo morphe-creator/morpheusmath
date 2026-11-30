@@ -1,0 +1,50 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "한 행성이 면적 $S$를 쓰는 데 걸린 시간이 $t$일 때, 면적 $3S$를 쓰는 데 걸리는 시간은?",
+  "options": [
+    "$t$",
+    "$9t$",
+    "$\\dfrac{t}{3}$",
+    "$\\sqrt{3}\\,t$",
+    "$3t$"
+  ],
+  "answer": "⑤",
+  "solution": "제2법칙에서 쓸고 간 면적은 시간에 비례한다. 면적이 $3$배이면 시간도 $3$배이다.",
+  "distractor_reasons": "①면적과 관계없이 시간이 같다고 보았다. ②면적의 제곱에 비례한다고 보았다. ③면적에 반비례한다고 보았다. ④제곱근을 취하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "한 행성이 면적 $S$를 쓰는 데 걸린 시간이 $t$일 때, 면적 $3S$를 쓰는 데 걸리는 시간은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "면적과 관계없이 시간이 같다고 보았다.",
+    "면적의 제곱에 비례한다고 보았다.",
+    "면적에 반비례한다고 보았다.",
+    "제곱근을 취하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "k": 3
+    },
+    "params": {
+      "k": 3
+    },
+    "answer_rule": "t ∝ S"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

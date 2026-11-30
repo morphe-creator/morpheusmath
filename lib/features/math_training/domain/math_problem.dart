@@ -32,6 +32,7 @@ class MathProblem {
     this.blackboardPages = const [],
     this.multipleChoiceGridLayout = false,
     this.practiceTypeId,
+    this.popupFigureRef,
   });
 
   final String question;
@@ -61,6 +62,9 @@ class MathProblem {
   /// 유형 연습에서 이 문항이 속한 유형. 레벨 점수와 따로 집계한다.
   final String? practiceTypeId;
 
+  /// 문제 본문 대신 [도형 보기] 버튼으로 여는 그림 에셋 경로.
+  final String? popupFigureRef;
+
   bool get hasIntermediateHelper => intermediateSteps.isNotEmpty;
   bool get isFunctionQuiz => functionExtras != null;
   bool get isGeometryDiagramQuiz => geometryExtras != null;
@@ -88,6 +92,7 @@ class MathProblem {
       blackboardPages: blackboardPages,
       multipleChoiceGridLayout: multipleChoiceGridLayout,
       practiceTypeId: practiceTypeId,
+      popupFigureRef: popupFigureRef,
     );
   }
 }

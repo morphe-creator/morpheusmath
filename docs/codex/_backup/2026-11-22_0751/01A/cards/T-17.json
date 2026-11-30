@@ -1,0 +1,57 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "다음 중 벡터인 것만을 있는 대로 고른 것은?\nㄱ. 변위   ㄴ. 속력   ㄷ. 가속도   ㄹ. 질량",
+  "options": [
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄴ, ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ, ㄷ, ㄹ"
+  ],
+  "answer": "①",
+  "solution": "변위와 가속도는 방향이 있는 양(벡터)이다. 속력과 질량은 크기만 있는 양(스칼라)이다.",
+  "distractor_reasons": "",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 중 벡터인 것만을 있는 대로 고른 것은?\\nㄱ. 변위   ㄴ. 속력   ㄷ. 가속도   ㄹ. 질량",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "fixed_order": true,
+  "_wrong_reasons": [
+    "속력은 스칼라이다.",
+    "속력과 질량은 스칼라이다.",
+    "모두 벡터가 아니다.",
+    "질량은 스칼라이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "chosen": [
+        "변위",
+        "속력",
+        "가속도",
+        "질량"
+      ]
+    },
+    "params": {
+      "items": [
+        "변위",
+        "속력",
+        "가속도",
+        "질량",
+        "시간",
+        "힘",
+        "온도"
+      ]
+    },
+    "answer_rule": "벡터만 고른다"
+  },
+  "resource": null,
+  "app_import_or_render_verified": false
+}

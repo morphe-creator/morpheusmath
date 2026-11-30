@@ -1,0 +1,40 @@
+{
+  "id": "B-09",
+  "printed_label": "B-09",
+  "goal": "보강 유형",
+  "stem": "같은 높이의 왼쪽 위치와 오른쪽 위치를 지날 때, 추의 속력을 비교하면? (단, 공기 저항은 무시한다.)",
+  "options": [
+    "두 속력은 같다",
+    "왼쪽이 더 크다",
+    "오른쪽이 더 크다",
+    "둘 다 $0$이다",
+    "질량을 알아야 비교할 수 있다"
+  ],
+  "answer": "①",
+  "solution": "같은 높이이면 $E_{p}$가 같으므로 $E_{k}$와 속력이 같다. 속도의 접선 방향만 반대이다.",
+  "distractor_reasons": "②같은 높이이면 위치 에너지가 같아 속력도 같다. ③방향이 달라도 속력은 같다. ④양 끝이 아니면 속력이 $0$이 아니다. ⑤속력은 질량과 무관하다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 높이의 왼쪽 위치와 오른쪽 위치를 지날 때, 추의 속력을 비교하면? (단, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 높이이면 위치 에너지가 같아 속력도 같다.",
+    "방향이 달라도 속력은 같다.",
+    "양 끝이 아니면 속력이 $0$이 아니다.",
+    "속력은 질량과 무관하다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

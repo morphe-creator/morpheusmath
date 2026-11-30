@@ -1,0 +1,50 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "같은 행성 주위에서 궤도 반지름이 $2$배가 될 때, 궤도 속력과 주기의 변화로 옳은 것은?",
+  "options": [
+    "속력은 $\\dfrac{1}{2}$배, 주기는 $2$배가 된다",
+    "속력은 $\\sqrt{2}$배, 주기는 $\\dfrac{1}{2\\sqrt{2}}$배가 된다",
+    "속력은 $\\dfrac{1}{\\sqrt{2}}$배, 주기는 $2$배가 된다",
+    "속력과 주기가 모두 $2$배가 된다",
+    "속력은 $\\dfrac{1}{\\sqrt{2}}$배, 주기는 $2\\sqrt{2}$배가 된다"
+  ],
+  "answer": "⑤",
+  "solution": "$v\\propto r^{-1/2}$이므로 $r$이 $2$배가 되면 속력은 $\\dfrac{1}{\\sqrt{2}}$배가 된다. $T\\propto r^{3/2}$이므로 주기는 $2^{3/2}=2\\sqrt{2}$배가 된다.",
+  "distractor_reasons": "①$v\\propto 1/r$, $T\\propto r$로 보았다. ②비를 거꾸로 적었다. ③주기에서 $r^{3/2}$이 아니라 $r$로 계산하였다. ④두 양 모두 관계식이 다르다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 행성 주위에서 궤도 반지름이 $2$배가 될 때, 궤도 속력과 주기의 변화로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v\\propto 1/r$, $T\\propto r$로 보았다.",
+    "비를 거꾸로 적었다.",
+    "주기에서 $r^{3/2}$이 아니라 $r$로 계산하였다.",
+    "두 양 모두 관계식이 다르다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r_factor": 2
+    },
+    "params": {
+      "r_factor": 2
+    },
+    "answer_rule": "v /sqrt(2), T 2sqrt(2)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

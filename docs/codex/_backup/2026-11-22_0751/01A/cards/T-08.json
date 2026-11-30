@@ -1,0 +1,64 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "크기가 $6\\,\\mathrm{N}$으로 같은 두 힘이 $60^{\\circ}$를 이룰 때, 합력의 크기는?",
+  "options": [
+    "$6\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$",
+    "$6\\sqrt{3}\\,\\mathrm{N}$",
+    "$0$",
+    "$6\\sqrt{2}\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "$R=\\sqrt{6^{2}+6^{2}+2\\cdot 6\\cdot 6\\cdot\\cos 60^{\\circ}}=\\sqrt{108}=6\\sqrt{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①$120^{\\circ}$일 때의 값과 혼동했다. ②같은 방향으로 더했다. ④각이 있으면 상쇄된다고 보았다. ⑤직각 식을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기가 $6\\,\\mathrm{N}$으로 같은 두 힘이 $60^{\\circ}$를 이룰 때, 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$120^{\\circ}$일 때의 값과 혼동했다.",
+    "같은 방향으로 더했다.",
+    "각이 있으면 상쇄된다고 보았다.",
+    "직각 식을 썼다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F": 6,
+      "theta": 60
+    },
+    "params": {
+      "F": {
+        "values": [
+          4,
+          6,
+          8
+        ],
+        "unit": "N"
+      },
+      "theta": {
+        "values": [
+          60
+        ],
+        "unit": "deg"
+      }
+    },
+    "answer_rule": "sqrt(2F^2(1+cos theta)) = 2 F cos(theta/2)"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

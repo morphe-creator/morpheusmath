@@ -1,0 +1,50 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "이상 기체의 세 과정 (가), (나), (다)에서 각각 $Q=0$, $W=0$, $\\Delta U=0$이었다. (가), (나), (다)를 바르게 짝지은 것은?",
+  "options": [
+    "(가) 등온, (나) 등적, (다) 단열",
+    "(가) 단열, (나) 등온, (다) 등적",
+    "(가) 단열, (나) 등적, (다) 등온",
+    "(가) 등적, (나) 단열, (다) 등온",
+    "(가) 등압, (나) 등적, (다) 등온"
+  ],
+  "answer": "③",
+  "solution": "열 출입이 없으면($Q=0$) 단열, 부피가 일정하면($W=0$) 등적, 온도가 일정하면($\\Delta U=0$) 등온 과정이다.",
+  "distractor_reasons": "①$Q=0$은 단열, $\\Delta U=0$은 등온이다. ②$W=0$은 부피가 일정한 등적 과정이다. ④$Q=0$은 단열 과정이다. ⑤$Q=0$은 단열 과정이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "이상 기체의 세 과정 (가), (나), (다)에서 각각 $Q=0$, $W=0$, $\\Delta U=0$이었다. (가), (나), (다)를 바르게 짝지은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$Q=0$은 단열, $\\Delta U=0$은 등온이다.",
+    "$W=0$은 부피가 일정한 등적 과정이다.",
+    "$Q=0$은 단열 과정이다.",
+    "$Q=0$은 단열 과정이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "set": "QWU"
+    },
+    "params": {
+      "set": "QWU"
+    },
+    "answer_rule": "zero → process"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

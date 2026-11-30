@@ -255,6 +255,58 @@ class CalculusTheoryDiagrams {
           kind: GeometryDiagramKind.calcCurve,
           labels: ['d14LineIntersections', '기울어진 직선과는 차이함수로 비교해요.'],
         );
+      case 'der15_closed_candidates':
+        return const GeometryDiagramExtras(
+          kind: GeometryDiagramKind.calcCurve,
+          labels: ['d15ClosedCandidates', '끝점과 내부 후보의 함수값을 모두 비교해요.'],
+        );
+      case 'der15_open_interval':
+        return const GeometryDiagramExtras(
+          kind: GeometryDiagramKind.calcCurve,
+          labels: ['d15OpenInterval', '제외된 끝점의 값은 최대·최소로 세지 않아요.'],
+        );
+      case 'der15_range_existence':
+        return const GeometryDiagramExtras(
+          kind: GeometryDiagramKind.calcCurve,
+          labels: ['d15RangeExistence', '해가 존재하는 k의 범위는 함수의 치역이에요.'],
+        );
+      case 'der15_box_optimization':
+        return const GeometryDiagramExtras(
+          kind: GeometryDiagramKind.calcCurve,
+          labels: ['d15BoxOptimization', '허용 범위 안에서 부피가 가장 큰 점을 찾아요.'],
+        );
+      case 'der16_motion_quantities':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d16MotionQuantities', '위치·속도·가속도의 그래프 역할을 구별해요.']);
+      case 'der16_direction_change':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d16DirectionChange', '속도 0인 점의 양쪽 부호를 확인해요.']);
+      case 'der16_speed_acceleration':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d16SpeedAcceleration', '속도와 가속도의 부호로 속력 변화를 읽어요.']);
+      case 'der16_displacement_distance':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d16DisplacementDistance', '변위와 이동거리는 서로 다른 양이에요.']);
+      case 'der17_external_point':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d17ExternalPoint', '통과점과 곡선 위 접점을 구별해요.']);
+      case 'der17_root_check':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d17RootCheck', '인수로 나누기 전에 0인 후보를 확인해요.']);
+      case 'der17_candidate_verify':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d17CandidateVerify', '교점마다 기울기까지 비교해 접점을 찾아요.']);
+      case 'der18_line_dedup':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d18LineDedup', '서로 다른 접점에서 같은 직선이 나오는지 확인해요.']);
+      case 'der18_slope_range':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d18SlopeRange', '도함수 그래프와 높이 m인 직선의 교점 수를 세어요.']);
+      case 'der18_point_condition':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d18PointCondition', '조건 함수 H(t)와 높이 k의 교점 수를 세어요.']);
+      case 'der19_condition_family':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d19ConditionFamily', '정지 위치가 같아도 최고차항 계수에 따라 다른 함수가 돼요.']);
+      case 'der19_extrema_verify':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d19ExtremaVerify', '도함수의 영점 양쪽에서 부호가 바뀌는지 확인해요.']);
+      case 'der19_absolute_tangent':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d19AbsoluteLevels', 'f=A와 f=−A의 교점을 나누어 세어요.']);
+      case 'der20_three_comparisons':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d20ComparisonLines', '원점 연결선·접선·할선은 서로 다른 기울기예요.']);
+      case 'der20_counterexample_pair':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d20CounterexamplePair', '같은 끝점 자료에서도 접선 기울기 순서는 달라질 수 있어요.']);
+      case 'der20_tangent_intercept':
+        return const GeometryDiagramExtras(kind: GeometryDiagramKind.calcCurve, labels: ['d20TangentIntercept', '접선 절편과 접점의 부호로 원점 연결선과 비교해요.']);
       case 'rational_limit_infinity':
         return const GeometryDiagramExtras(
           kind: GeometryDiagramKind.rationalLimitGraph,

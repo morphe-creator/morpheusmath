@@ -1,0 +1,50 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "질량 $M$, $m$인 두 질점이 거리 $r$만큼 떨어져 있을 때, $M$이 $m$에 작용하는 만유인력의 크기와 $m$이 $M$에 작용하는 만유인력의 크기를 바르게 비교한 것은?",
+  "options": [
+    "$M$이 더 크면 $M$이 당기는 힘이 더 크다",
+    "$m$이 더 가벼우면 $m$이 받는 힘이 더 작다",
+    "두 힘의 크기는 같다",
+    "무거운 쪽만 힘을 받는다",
+    "거리 $r$을 알아야 비교할 수 있다"
+  ],
+  "answer": "③",
+  "solution": "만유인력은 작용 반작용으로 크기가 같고 방향은 반대이다. 두 힘의 크기는 모두 $G\\dfrac{Mm}{r^{2}}$이다.",
+  "distractor_reasons": "①두 힘의 크기는 모두 $G\\dfrac{Mm}{r^{2}}$로 같다. ②받는 힘의 크기도 같다. ④두 질점이 서로를 당긴다. ⑤크기는 식에 같이 들어가 항상 같다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $M$, $m$인 두 질점이 거리 $r$만큼 떨어져 있을 때, $M$이 $m$에 작용하는 만유인력의 크기와 $m$이 $M$에 작용하는 만유인력의 크기를 바르게 비교한 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "두 힘의 크기는 모두 $G\\dfrac{Mm}{r^{2}}$로 같다.",
+    "받는 힘의 크기도 같다.",
+    "두 질점이 서로를 당긴다.",
+    "크기는 식에 같이 들어가 항상 같다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "pair": true
+    },
+    "params": {
+      "pair": true
+    },
+    "answer_rule": "equal mutual forces"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

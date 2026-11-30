@@ -1,0 +1,52 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "길이가 $0.5\\,\\mathrm{m}$이고 양 끝이 열린 관에서 두 번째로 낮은 정상파의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$340\\,\\mathrm{Hz}$",
+    "$170\\,\\mathrm{Hz}$",
+    "$680\\,\\mathrm{Hz}$",
+    "$1020\\,\\mathrm{Hz}$",
+    "$510\\,\\mathrm{Hz}$"
+  ],
+  "answer": "③",
+  "solution": "열린 관은 $\\lambda_{n}=\\dfrac{2l}{n}$이다. $n=2$이면 $\\lambda=0.5\\,\\mathrm{m}$이므로 $f=\\dfrac{340}{0.5}=680\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①기본 진동수이다. ②한쪽 닫힌 관의 기본 진동수이다. ④세 번째 정상파의 진동수이다. ⑤한쪽 닫힌 관의 두 번째 진동수이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이가 $0.5\\,\\mathrm{m}$이고 양 끝이 열린 관에서 두 번째로 낮은 정상파의 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기본 진동수이다.",
+    "한쪽 닫힌 관의 기본 진동수이다.",
+    "세 번째 정상파의 진동수이다.",
+    "한쪽 닫힌 관의 두 번째 진동수이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "l": 0.5,
+      "n": 2
+    },
+    "params": {
+      "l": 0.5,
+      "n": 2
+    },
+    "answer_rule": "f=nv/2l"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

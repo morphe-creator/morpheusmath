@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "블랙홀은 아무리 멀리 있는 물체라도 모두 빨아들인다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "블랙홀은 탈출 속력이 빛의 속력 이상이 되어 빛도 벗어날 수 없는 천체이다. 멀리서는 같은 질량의 보통 천체처럼 중력을 주며, 거리와 관계없이 모든 물체를 끌어들이지는 않는다.",
+  "distractor_reasons": "블랙홀이면 거리와 관계없이 모든 물체를 끌어들인다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "블랙홀은 아무리 멀리 있는 물체라도 모두 빨아들인다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "기본 진동수가 $100\\,\\mathrm{Hz}$인 한쪽 닫힌 관에서 생길 수 없는 정상파의 진동수는?",
+  "options": [
+    "$100\\,\\mathrm{Hz}$",
+    "$300\\,\\mathrm{Hz}$",
+    "$200\\,\\mathrm{Hz}$",
+    "$500\\,\\mathrm{Hz}$",
+    "$700\\,\\mathrm{Hz}$"
+  ],
+  "answer": "③",
+  "solution": "한쪽 닫힌 관에서는 기본 진동수의 홀수 배만 생긴다. $200\\,\\mathrm{Hz}$는 짝수 배(2배)이다.",
+  "distractor_reasons": "①기본 진동수이다. ②기본 진동수의 3배로 생긴다. ④기본 진동수의 5배로 생긴다. ⑤기본 진동수의 7배로 생긴다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "기본 진동수가 $100\\,\\mathrm{Hz}$인 한쪽 닫힌 관에서 생길 수 없는 정상파의 진동수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기본 진동수이다.",
+    "기본 진동수의 3배로 생긴다.",
+    "기본 진동수의 5배로 생긴다.",
+    "기본 진동수의 7배로 생긴다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

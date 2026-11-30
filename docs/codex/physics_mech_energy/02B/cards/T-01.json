@@ -1,0 +1,71 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "공기 저항을 무시하고 던진 물체의 세 위치에서 운동 에너지와 위치 에너지의 합이 같다. 그 까닭으로 옳은 것은?",
+  "options": [
+    "중력만 일을 하고, 그에 해당하는 위치 에너지를 두었기 때문이다",
+    "속력이 세 위치에서 같기 때문이다",
+    "속도의 방향이 세 위치에서 같기 때문이다",
+    "질량이 $0$이기 때문이다",
+    "최고점에서 운동 에너지가 $0$이기 때문이다"
+  ],
+  "answer": "①",
+  "solution": "손을 떠난 뒤에는 중력이 일을 한다. 그 일을 위치 에너지 변화로 적으면 $E_{k}+E_{p}$는 일정하다. 방향이 바뀌어도 역학적 에너지는 속력과 높이만으로 정해진다.",
+  "distractor_reasons": "②높이가 다르면 속력도 다르다. ③포물선에서는 속도의 방향이 계속 바뀐다. ④질량은 $0$이 아니며, 보존의 이유도 되지 않는다. ⑤비스듬히 던지면 최고점에도 운동 에너지가 남아 있다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "공기 저항을 무시하고 던진 물체의 세 위치에서 운동 에너지와 위치 에너지의 합이 같다. 그 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "높이가 다르면 속력도 다르다.",
+    "포물선에서는 속도의 방향이 계속 바뀐다.",
+    "질량은 $0$이 아니며, 보존의 이유도 되지 않는다.",
+    "비스듬히 던지면 최고점에도 운동 에너지가 남아 있다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "air": "ignore"
+    },
+    "params": {
+      "air": "ignore"
+    },
+    "answer_rule": "E conserved because only gravity does work"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "45° 20 m/s 2 kg 에너지 막대 P,Q,R.",
+      "caption": "세 위치에서 $E_{k}+E_{p}$가 같아요.",
+      "sha256": "dab869c6fb52f18cbc1d28f776686e429d59ea86a3b39ed95cec63b66c7af1ae",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "세 위치에서 $E_{k}+E_{p}$가 같아요.",
+      "given_conditions": "45° 20 m/s 2 kg 에너지 막대 P,Q,R.",
+      "construction_only": {
+        "E": 400
+      },
+      "sha256": "dab869c6fb52f18cbc1d28f776686e429d59ea86a3b39ed95cec63b66c7af1ae",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

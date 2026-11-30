@@ -32,3 +32,25 @@ bool isMathLevelUnlocked({
   }
   return true;
 }
+
+/// 줄을 합치거나 순서를 바꾼 트리에서, 예전 줄 순서로 이미 열려 있던 칸은
+/// 계속 열어 둔다. [legacySegments]는 바꾸기 전의 줄(레벨 순서)들이다.
+bool isMathLevelUnlockedByLegacyOrder({
+  required String levelId,
+  required List<List<SkillLevelDefinition>> legacySegments,
+  required bool Function(String levelId) isCleared,
+}) {
+  for (final segment in legacySegments) {
+    final index = segment.indexWhere((level) => level.id == levelId);
+    if (index < 0) continue;
+    if (isMathLevelUnlocked(
+      levels: segment,
+      index: index,
+      unlockAll: false,
+      isCleared: isCleared,
+    )) {
+      return true;
+    }
+  }
+  return false;
+}

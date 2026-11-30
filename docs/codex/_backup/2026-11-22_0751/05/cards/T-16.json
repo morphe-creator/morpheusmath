@@ -1,0 +1,52 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 표면에서 $1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$로 던진 질량 $2\\,\\mathrm{kg}$ 물체의 역학적 에너지는?",
+  "options": [
+    "$-1.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$0$",
+    "$1.0\\times 10^{8}\\,\\mathrm{J}$",
+    "$-2.5\\times 10^{7}\\,\\mathrm{J}$",
+    "$2.0\\times 10^{8}\\,\\mathrm{J}$"
+  ],
+  "answer": "②",
+  "solution": "$E_{k}=\\dfrac{1}{2}\\cdot 2\\cdot(1.0\\times 10^{4})^{2}=1.0\\times 10^{8}\\,\\mathrm{J}$, $E_{p}=-1.0\\times 10^{8}\\,\\mathrm{J}$이므로 $E=0$이다. 이 속력은 표면 탈출 속력이다.",
+  "distractor_reasons": "①위치 에너지만 적었다. ③운동 에너지만 적었다. 둘의 합은 $0$이다. ④원 궤도 에너지를 적었다. ⑤운동 에너지를 두 배로 잡았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R=5.0\\times 10^{6}\\,\\mathrm{m}$, $g=10\\,\\mathrm{m\\,s^{-2}}$인 행성 표면에서 $1.0\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$로 던진 질량 $2\\,\\mathrm{kg}$ 물체의 역학적 에너지는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "위치 에너지만 적었다.",
+    "운동 에너지만 적었다. 둘의 합은 $0$이다.",
+    "원 궤도 에너지를 적었다.",
+    "운동 에너지를 두 배로 잡았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v": 10000.0,
+      "m": 2
+    },
+    "params": {
+      "v": 10000.0,
+      "m": 2
+    },
+    "answer_rule": "E=0 at vesc"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,69 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체의 압력-부피 그래프에 등온 곡선 두 개를 점선으로 그리고, 기체의 상태가 A → B → C로 변하는 과정을 나타낸 것이다. A(압력 $4\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$)와 B(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $4\\times 10^{-3}\\,\\mathrm{m^{3}}$)는 같은 등온 곡선 위에 있고, B → C는 부피가 일정한 과정으로 C의 압력은 $2\\times 10^{5}\\,\\mathrm{Pa}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 기체는 단원자 분자 이상 기체이고, 내부 에너지는 $U=\\dfrac{3}{2}PV$이다.)\n<보기>\nㄱ. A와 B의 온도는 같다.\nㄴ. C의 절대 온도는 A의 4배이다.\nㄷ. B → C 과정에서 기체가 흡수한 열은 $600\\,\\mathrm{J}$이다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "⑤",
+  "solution": "ㄱ. 같은 등온 곡선 위의 두 점은 온도가 같다($PV=400\\,\\mathrm{J}$). ㄴ. C의 $PV=800\\,\\mathrm{J}$로 A의 2배이므로 절대 온도도 2배이다. ㄷ. B → C는 $W=0$이므로 $Q=\\Delta U=\\dfrac{3}{2}(800-400)=600\\,\\mathrm{J}$이다. 원점에서 먼 등온 곡선일수록 온도가 높다.",
+  "distractor_reasons": "①ㄷ도 옳다. $Q=\\Delta U=\\dfrac{3}{2}(800-400)=600\\,\\mathrm{J}$이다. ②ㄴ은 옳지 않다. $PV$가 $400\\,\\mathrm{J}$에서 $800\\,\\mathrm{J}$로 2배이다. ③ㄴ은 옳지 않다. C의 온도는 A의 2배이다. ④ㄴ은 옳지 않다. 절대 온도는 $PV$에 비례한다.",
+  "kind": "선택",
+  "resource_id": "P-T17",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체의 압력-부피 그래프에 등온 곡선 두 개를 점선으로 그리고, 기체의 상태가 A → B → C로 변하는 과정을 나타낸 것이다. A(압력 $4\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$)와 B(압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $4\\times 10^{-3}\\,\\mathrm{m^{3}}$)는 같은 등온 곡선 위에 있고, B → C는 부피가 일정한 과정으로 C의 압력은 $2\\times 10^{5}\\,\\mathrm{Pa}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 기체는 단원자 분자 이상 기체이고, 내부 에너지는 $U=\\dfrac{3}{2}PV$이다.)\\n<보기>\\nㄱ. A와 B의 온도는 같다.\\nㄴ. C의 절대 온도는 A의 4배이다.\\nㄷ. B → C 과정에서 기체가 흡수한 열은 $600\\,\\mathrm{J}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. $Q=\\Delta U=\\dfrac{3}{2}(800-400)=600\\,\\mathrm{J}$이다.",
+    "ㄴ은 옳지 않다. $PV$가 $400\\,\\mathrm{J}$에서 $800\\,\\mathrm{J}$로 2배이다.",
+    "ㄴ은 옳지 않다. C의 온도는 A의 2배이다.",
+    "ㄴ은 옳지 않다. 절대 온도는 $PV$에 비례한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "iso": 2
+    },
+    "params": {
+      "iso": 2
+    },
+    "answer_rule": "T ∝ PV"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T17.png",
+      "alt_text": "등온 곡선 두 개",
+      "caption": "점선은 등온 곡선. A(4×10⁵ Pa, 1×10⁻³ m³)와 B(1×10⁵ Pa, 4×10⁻³ m³)는 같은 등온 곡선 위, B → C(2×10⁵ Pa, 4×10⁻³ m³)는 부피 일정.",
+      "sha256": "7f3e1bdb9e22abff93c3f5301c9ee33ba79a4ce6cc90873a6b0f0986663c2205",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T17.png",
+      "description": "점선은 등온 곡선. A(4×10⁵ Pa, 1×10⁻³ m³)와 B(1×10⁵ Pa, 4×10⁻³ m³)는 같은 등온 곡선 위, B → C(2×10⁵ Pa, 4×10⁻³ m³)는 부피 일정.",
+      "given_conditions": "등온 곡선 두 개",
+      "construction_only": {},
+      "sha256": "7f3e1bdb9e22abff93c3f5301c9ee33ba79a4ce6cc90873a6b0f0986663c2205",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

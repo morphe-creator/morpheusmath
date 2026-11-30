@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 물체가 반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m/s}$로 등속 원운동한다. 알짜힘의 크기는?",
+  "options": [
+    "$20\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$0$",
+    "$40\\,\\mathrm{N}$",
+    "$100\\,\\mathrm{N}$"
+  ],
+  "answer": "④",
+  "solution": "알짜힘(구심력)은 $F=m\\dfrac{v^{2}}{r}=2\\cdot\\dfrac{100}{5}=40\\,\\mathrm{N}$이고, 중심을 향한다.",
+  "distractor_reasons": "①가속도만 적거나 질량을 곱하지 않았다. ②속력을 힘으로 적었다. ③속력이 일정하면 알짜힘이 $0$이라고 보았다. ⑤$mv$ 또는 $mv^{2}$로 계산했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 물체가 반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m/s}$로 등속 원운동한다. 알짜힘의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "가속도만 적거나 질량을 곱하지 않았다.",
+    "속력을 힘으로 적었다.",
+    "속력이 일정하면 알짜힘이 $0$이라고 보았다.",
+    "$mv$ 또는 $mv^{2}$로 계산했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "한 힘을 서로 직각인 두 성분으로 나눈 뒤, 그 두 성분을 원래 힘에 다시 더하면 합력이 세 배가 된다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "분해는 한 힘을 다른 두 힘으로 다시 쓰는 일이다. 두 성분을 합성하면 원래 힘이 나오고, 원래 힘과 성분을 함께 더하면 같은 힘을 두 번 세게 된다.",
+  "distractor_reasons": "분해한 조각과 원래 힘을 동시에 더하지 않는다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "한 힘을 서로 직각인 두 성분으로 나눈 뒤, 그 두 성분을 원래 힘에 다시 더하면 합력이 세 배가 된다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -7,6 +7,7 @@ import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/features/korean/data/korean_hangul_level_progress.dart';
 import 'package:morpheusmath/features/korean/presentation/elementary_sound_settings_sheet.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_hangul_learning_screen.dart';
+import 'package:morpheusmath/features/korean/presentation/korean_vocabulary_tree_screen.dart';
 
 class ChildrenLearningAnnexScreen extends StatefulWidget {
   const ChildrenLearningAnnexScreen({super.key});
@@ -20,12 +21,15 @@ class _ChildrenLearningAnnexScreenState
     extends State<ChildrenLearningAnnexScreen> {
   static const bool _showMathCard = true;
 
+  /// 1·2학년 한글 길의 단계가 있는 활동. 개념학습은 합계에서 빼고,
+  /// 1·2학년 어휘와 문장 받아쓰기를 넣는다. 글자 놀이는 단계가 없다.
   static const _activities = [
-    KoreanHangulActivity.concept,
     KoreanHangulActivity.pronounce,
     KoreanHangulActivity.dictation,
     KoreanHangulActivity.word,
     KoreanHangulActivity.speech,
+    KoreanHangulActivity.annexVocab,
+    KoreanHangulActivity.sentenceDictation,
   ];
 
   int _cleared = 0;
@@ -58,6 +62,15 @@ class _ChildrenLearningAnnexScreenState
     await Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => const KoreanHangulLearningScreen(),
+      ),
+    );
+    if (mounted) await _loadProgress();
+  }
+
+  Future<void> _openGrade34() async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => const KoreanVocabularyTreeScreen(initialGrade34: true),
       ),
     );
     if (mounted) await _loadProgress();
@@ -123,19 +136,33 @@ class _ChildrenLearningAnnexScreenState
         child: SafeArea(
           child: LayoutBuilder(
             builder: (context, constraints) {
-              final compact = !useSideBySideLearningLayout(context, constraints.maxWidth);
+              final compact = !useSideBySideLearningLayout(
+                context,
+                constraints.maxWidth,
+              );
               final short = MediaQuery.sizeOf(context).height < 520;
               final cards = [
                 _AnnexCard(
-                  title: '한글 놀이',
-                  description: '자음과 모음을 눌러 보고 글자를 만들어 봐요.',
+                  key: const Key('annex-card-hangul-12'),
+                  title: '1·2학년 한글 길',
+                  description: '소리 듣기부터 낱말·문장까지 차례로 익혀 봐요.',
                   icon: Icons.translate_rounded,
                   color: const Color(0xFF75D1F5),
                   dense: short,
                   onTap: _openHangul,
                 ),
+                _AnnexCard(
+                  key: const Key('annex-card-korean-34'),
+                  title: '3·4학년 국어 길',
+                  description: '3·4학년 생활 어휘 14단계와 낱말 도감을 열어 봐요.',
+                  icon: Icons.auto_stories_rounded,
+                  color: const Color(0xFFB8E0C8),
+                  dense: short,
+                  onTap: _openGrade34,
+                ),
                 if (_showMathCard)
                   _AnnexCard(
+                    key: const Key('annex-card-math'),
                     title: '수학 놀이',
                     description: '수 세기·비교·모양·뛰어세기·시계 놀이를 해 봐요.',
                     icon: Icons.calculate_rounded,
@@ -177,7 +204,7 @@ class _ChildrenLearningAnnexScreenState
                   if (!short) ...[
                     const SizedBox(height: 8),
                     const Text(
-                      '하고 싶은 놀이를 골라 천천히 시작해 봐요.',
+                      '하고 싶은 길을 골라 천천히 시작해 봐요.',
                       textAlign: TextAlign.center,
                       style: TextStyle(color: Color(0xFF294966), fontSize: 16),
                     ),
@@ -196,7 +223,7 @@ class _ChildrenLearningAnnexScreenState
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
                           const Text(
-                            '오늘의 한글 놀이',
+                            '1·2학년 한글 길',
                             style: TextStyle(
                               color: Color(0xFF12345B),
                               fontSize: 21,
@@ -205,7 +232,7 @@ class _ChildrenLearningAnnexScreenState
                           ),
                           const SizedBox(height: 6),
                           const Text(
-                            '소리 듣기 → 자음·모음 구분 → 글자 만들기',
+                            '소리 듣기 → 글자 놀이 → 받아쓰기 → 낱말 → 문장',
                             style: TextStyle(
                               color: Color(0xFF294966),
                               fontSize: 15,
@@ -239,7 +266,7 @@ class _ChildrenLearningAnnexScreenState
                   ] else ...[
                     const SizedBox(height: 8),
                     const Text(
-                      '오늘의 한글 놀이 · 소리 듣기 → 자음·모음 구분 → 글자 만들기',
+                      '1·2학년 한글 길 · 소리 듣기 → 글자 놀이 → 받아쓰기 → 낱말 → 문장',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       textAlign: TextAlign.center,
@@ -278,6 +305,7 @@ class _ChildrenLearningAnnexScreenState
 
 class _AnnexCard extends StatelessWidget {
   const _AnnexCard({
+    super.key,
     required this.title,
     required this.description,
     required this.icon,

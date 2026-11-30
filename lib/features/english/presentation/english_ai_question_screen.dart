@@ -64,7 +64,7 @@ class EnglishAIQuestionScreen extends ConsumerStatefulWidget {
   /// true면 국어 오답 풀에 저장 (영어 exam wrong pool과 분리).
   final bool useKoreanWrongPool;
 
-  /// 시험 시작 시 별 1개를 선차감했으면 true. 만점 시 환급.
+  /// 세트 시작 시 하늘 별을 선차감했으면 true. 만점 시 환급.
   final bool examStarCharged;
 
   /// 국어처럼 문제 풀이 화면에서도 원문과 문제를 항상 함께 보여줄 때 사용.
@@ -100,6 +100,17 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
 
   bool get _isComposite =>
       widget.questionType == 'composite' || widget.questionType == 'practical_exam';
+
+  /// 무관한 문장 찾기 (문장 DB). 지문에 ①~⑤ 번호가 붙은 displayPassage를 쓴다.
+  bool get _isIrrelevant => _effectiveQuestionType == 'irrelevant_sentence';
+
+  /// 정답·오답 집계 (단일 유형 세트의 만점 환급 판정용).
+  int _answeredCount = 0;
+  int _correctCount = 0;
+  void _tally(bool ok) {
+    _answeredCount++;
+    if (ok) _correctCount++;
+  }
 
   EnglishPassage get _activePassage {
     final snap = _currentQ['_passageSnapshot'];
@@ -177,6 +188,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
     if (widget.forcePassageSplitLayout) return true;
     if (_effectiveQuestionType == 'reorder' ||
         _effectiveQuestionType == 'insertion' ||
+        _isIrrelevant ||
         _effectiveQuestionType == 'word_arrangement') {
       return (_currentQ['displayPassage'] as String?)?.isNotEmpty ?? false;
     }
@@ -196,7 +208,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
   bool get _vocabTransformUsesNumericChoices =>
       _effectiveQuestionType == 'vocab_transform' &&
       _options.length == 5 &&
-      _options.every((o) => RegExp(r'^[①②③④⑤]$').hasMatch(o.trim()));
+      (_currentQ['numericLabels'] == true ||
+          _options.every((o) => RegExp(r'^[①②③④⑤]$').hasMatch(o.trim())));
 
   /// 신형 문법: 지문 5문장 + ①~⑤ 밑줄, 보기 ①~⑤
   bool get _grammarUsesMarkedPassageChoices =>
@@ -693,6 +706,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
     final isFullyCorrect = scored.isFullyCorrect;
 
     playQuizAnswerSound(ref, isFullyCorrect);
+    _tally(isFullyCorrect);
 
     if (_isComposite) {
       _sessionAttempts.add(
@@ -771,6 +785,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
     final isCorrect = WritingCardQuizUtils.answersMatch(built, target);
 
     playQuizAnswerSound(ref, isCorrect);
+    _tally(isCorrect);
 
     if (_isComposite) {
       _sessionAttempts.add(
@@ -829,6 +844,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
 
     final isCorrect = _selectedIndex == _correctIndex;
     playQuizAnswerSound(ref, isCorrect);
+    _tally(isCorrect);
 
     if (_isComposite) {
       _sessionAttempts.add(
@@ -886,7 +902,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
         if (mounted) {
           ScaffoldMessenger.of(context).showSnackBar(
             const SnackBar(
-              content: Text('만점! 시험에 사용한 별 1개가 환급되었습니다.'),
+              content: Text('만점! 세트에 사용한 하늘 별 ${StarEconomy.englishAiSetBlueCost}개가 환급되었습니다.'),
               duration: Duration(seconds: 2),
             ),
           );
@@ -903,7 +919,19 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
       return;
     }
 
+    // 단일 유형 세트: 하늘 별을 냈고 전부 맞혔으면 환급 (종합·실전은 위에서 처리).
+    var refunded = false;
+    if (widget.examStarCharged && _total > 0 && _answeredCount == _total && _correctCount == _total) {
+      await WalletStarGate.refundExamOnPerfect(ref);
+      refunded = true;
+    }
+    if (!mounted) return;
     final l10n = AppLocalizations.of(context)!;
+    if (refunded) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('만점! 세트에 사용한 하늘 별 ${StarEconomy.englishAiSetBlueCost}개가 환급되었습니다.')),
+      );
+    }
     showDialog(
       context: context,
       builder: (_) => AlertDialog(
@@ -1074,7 +1102,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
     final grammarLegacy = _grammarUsesLegacyMarkedChoices;
     final grammarMarked = _grammarUsesMarkedPassageChoices;
     final grammarSentences = _grammarUsesSentenceChoices;
-    final useNumeric = numericOptions || grammarLegacy || grammarMarked;
+    final useNumeric =
+        numericOptions || grammarLegacy || grammarMarked || _isIrrelevant;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1460,7 +1489,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
       'grammar' || 'grammar_descriptive' => l10n.passageLabelGrammar,
       'vocab_descriptive' => l10n.passageLabelVocabTransform,
       'reorder' => l10n.presentedSentence,
-      'insertion' => l10n.passageLabelInsertion,
+      'insertion' || 'irrelevant_sentence' => l10n.passageLabelInsertion,
       'word_arrangement' => l10n.givenWords,
       'vocab_transform' => l10n.passageLabelVocabTransform,
       'writing_card' => l10n.passageLabelDefault,
@@ -1531,6 +1560,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
           .toString();
     } else if (_effectiveQuestionType == 'reorder' ||
         _effectiveQuestionType == 'insertion' ||
+        _isIrrelevant ||
         _effectiveQuestionType == 'vocab_transform') {
       rawPassageText = (_currentQ['displayPassage'] ?? widget.passage.displayText)
           .toString();

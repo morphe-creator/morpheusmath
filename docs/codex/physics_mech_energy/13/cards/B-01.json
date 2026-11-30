@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "진동수 $50\\,\\mathrm{Hz}$, 파장 $2\\,\\mathrm{m}$인 파동의 진행 속력은?",
+  "options": [
+    "$25\\,\\mathrm{m/s}$",
+    "$52\\,\\mathrm{m/s}$",
+    "$100\\,\\mathrm{m/s}$",
+    "$0.04\\,\\mathrm{m/s}$",
+    "$200\\,\\mathrm{m/s}$"
+  ],
+  "answer": "③",
+  "solution": "$v=f\\lambda=50\\times 2=100\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①나누었다. ②더하였다. ④파장을 진동수로 나누었다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동수 $50\\,\\mathrm{Hz}$, 파장 $2\\,\\mathrm{m}$인 파동의 진행 속력은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "나누었다.",
+    "더하였다.",
+    "파장을 진동수로 나누었다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

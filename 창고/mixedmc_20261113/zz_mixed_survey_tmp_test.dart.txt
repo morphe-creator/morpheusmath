@@ -1,0 +1,30 @@
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:morpheusmath/features/math_training/data/math_problem_generator.dart';
+import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
+import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
+
+void main() {
+  test('survey mixed answers after', () {
+    final g = MathProblemGenerator();
+    final mixedRe = RegExp(r'^\d+\s+\d+\s*/\s*\d+$');
+    final out = StringBuffer();
+    var remaining = 0;
+    for (final l in allSkillLevels) {
+      if (l.gradeBand != GradeBand.elementary) continue;
+      var mc = 0; final samples = <String>[];
+      for (var k = 0; k < 6; k++) {
+        for (final p in g.generate(l.id, 40)) {
+          if (mixedRe.hasMatch(p.answer.trim())) { remaining++; out.writeln('LEFT ${l.id} ${p.question}'); }
+          if (p.question.contains('(답: 번호만 1~5)') && p.explanation.startsWith('정답: ')) {
+            mc++;
+            if (samples.length < 3) samples.add('${p.question.replaceAll('\n', ' | ')}  [정답 ${p.answer}]');
+          }
+        }
+      }
+      if (mc > 0) { out.writeln('${l.id} mc=$mc/240'); for (final s in samples) out.writeln('    $s'); }
+    }
+    out.writeln('remaining mixed answers: $remaining');
+    File('build/mixed_survey_after.txt').writeAsStringSync(out.toString());
+  });
+}

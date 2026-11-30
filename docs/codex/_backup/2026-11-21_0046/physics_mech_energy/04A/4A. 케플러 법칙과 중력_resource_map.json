@@ -1,0 +1,442 @@
+{
+  "temporary_filename": "4A. 케플러 법칙과 중력.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-04A · [12역학01-04]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "원 궤도에서 속력이 일정하면 3단원의 등속 원운동으로 다룰 수 있어요. 실제 행성 궤도는 타원이고, 태양에 가까울수록 속력이 커요.",
+      "given_conditions": "왼쪽은 태양이 중심에 있는 원과 같은 길이의 속도 화살표. 오른쪽은 태양이 한 초점에 있는 타원, 근일점의 속도 화살표가 더 길다.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              3.4000000000000004,
+              1.83
+            ],
+            "tip": [
+              3.4000000000000004,
+              3.04
+            ],
+            "mag": 11.0,
+            "deg": 90.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              0.30000000000000004,
+              1.27
+            ],
+            "tip": [
+              0.3000000000000001,
+              0.61
+            ],
+            "mag": 6.0,
+            "deg": -90.0,
+            "scale": 0.11,
+            "color": "#c62828"
+          }
+        ]
+      },
+      "sha256": "2eb5dd907418762e52beb489d193d196fd6c6bfbaa7b98f84eb9b59a6f484af0",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "왼쪽은 태양이 중심에 있는 원과 같은 길이의 속도 화살표. 오른쪽은 태양이 한 초점에 있는 타원, 근일점의 속도 화살표가 더 길다.",
+        "caption": "원 궤도에서 속력이 일정하면 3단원의 등속 원운동으로 다룰 수 있어요. 실제 행성 궤도는 타원이고, 태양에 가까울수록 속력이 커요.",
+        "sha256": "2eb5dd907418762e52beb489d193d196fd6c6bfbaa7b98f84eb9b59a6f484af0",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "행성의 궤도는 타원이고, 태양은 한 초점 F에 있어요. 중심은 O, 태양에 가장 가까운 점이 근일점, 가장 먼 점이 원일점이에요. 긴반지름 $a$는 타원 긴지름의 절반이에요.",
+      "given_conditions": "타원, 초점 F(태양), 중심 O, 다른 초점 F', 근일점 P, 원일점 A, 긴반지름 a.",
+      "construction_only": {},
+      "sha256": "30ce7f2bf325e01bbff3c60336979245415ef19498dffa701d6d03403e9b4d40",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "타원, 초점 F(태양), 중심 O, 다른 초점 F', 근일점 P, 원일점 A, 긴반지름 a.",
+        "caption": "행성의 궤도는 타원이고, 태양은 한 초점 F에 있어요. 중심은 O, 태양에 가장 가까운 점이 근일점, 가장 먼 점이 원일점이에요. 긴반지름 $a$는 타원 긴지름의 절반이에요.",
+        "sha256": "30ce7f2bf325e01bbff3c60336979245415ef19498dffa701d6d03403e9b4d40",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "같은 시간 동안 태양과 행성을 잇는 선분이 쓸고 간 면적은 같아요. 근일점 근처에서는 짧고 넓은 부채, 원일점 근처에서는 길고 좁은 부채가 같은 면적 $S$가 돼요. 그래서 근일점에서 속력이 더 커요.",
+      "given_conditions": "타원과 한 초점(태양), 근일점·원일점 근처의 같은 면적 두 영역 S.",
+      "construction_only": {
+        "areas_equal": true
+      },
+      "sha256": "6f1497cfb4be7d3d0a7e1b4df447d70ec027c6d8d008e7c6a70423c06789e40d",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "타원과 한 초점(태양), 근일점·원일점 근처의 같은 면적 두 영역 S.",
+        "caption": "같은 시간 동안 태양과 행성을 잇는 선분이 쓸고 간 면적은 같아요. 근일점 근처에서는 짧고 넓은 부채, 원일점 근처에서는 길고 좁은 부채가 같은 면적 $S$가 돼요. 그래서 근일점에서 속력이 더 커요.",
+        "sha256": "6f1497cfb4be7d3d0a7e1b4df447d70ec027c6d8d008e7c6a70423c06789e40d",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "같은 항성을 도는 두 행성에서 긴반지름 비가 $1:4$이면 주기 비는 $1:8$이에요. $T^{2}\\propto a^{3}$이고, $\\dfrac{T^{2}}{a^{3}}$은 같아요. 원은 타원의 특별한 경우이므로 같은 관계가 성립해요.",
+      "given_conditions": "같은 중심의 두 원 궤도, 반지름 a와 4a, 주기 T와 8T.",
+      "construction_only": {},
+      "sha256": "f929568cb4cfc920e103aba43f01d11ef771b575f393778ce341e8ad55ee1d84",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "같은 중심의 두 원 궤도, 반지름 a와 4a, 주기 T와 8T.",
+        "caption": "같은 항성을 도는 두 행성에서 긴반지름 비가 $1:4$이면 주기 비는 $1:8$이에요. $T^{2}\\propto a^{3}$이고, $\\dfrac{T^{2}}{a^{3}}$은 같아요. 원은 타원의 특별한 경우이므로 같은 관계가 성립해요.",
+        "sha256": "f929568cb4cfc920e103aba43f01d11ef771b575f393778ce341e8ad55ee1d84",
+        "plot_x_range": null
+      }
+    },
+    "E4": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E4.png",
+      "description": "만유인력은 두 질점이 서로를 같은 크기로 당기는 힘이에요. 크기는 $F=G\\dfrac{Mm}{r^{2}}$이고, 방향은 두 질점을 잇는 선을 따라요.",
+      "given_conditions": "두 질점 M, m과 서로를 향하는 같은 길이의 힘 화살표, 거리 r.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              2.2,
+              1.63
+            ],
+            "tip": [
+              3.4800000000000004,
+              1.63
+            ],
+            "mag": 8.0,
+            "deg": 0.0,
+            "scale": 0.16,
+            "color": "#bd771b"
+          },
+          {
+            "start": [
+              4.0,
+              1.27
+            ],
+            "tip": [
+              2.7199999999999998,
+              1.2700000000000002
+            ],
+            "mag": 8.0,
+            "deg": 180.0,
+            "scale": 0.16,
+            "color": "#276b9d"
+          }
+        ]
+      },
+      "sha256": "b3ffbf373df66b020971fc68a6ea3f1ea3ec92da9195ab4e6fbb9bb38b1c7f9e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E4.png",
+        "alt_text": "두 질점 M, m과 서로를 향하는 같은 길이의 힘 화살표, 거리 r.",
+        "caption": "만유인력은 두 질점이 서로를 같은 크기로 당기는 힘이에요. 크기는 $F=G\\dfrac{Mm}{r^{2}}$이고, 방향은 두 질점을 잇는 선을 따라요.",
+        "sha256": "b3ffbf373df66b020971fc68a6ea3f1ea3ec92da9195ab4e6fbb9bb38b1c7f9e",
+        "plot_x_range": null
+      }
+    },
+    "E5": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E5.png",
+      "description": "질량이 그대로이고 거리가 $2$배가 되면 만유인력의 크기는 $\\dfrac{1}{4}$이 돼요. $F\\propto\\dfrac{1}{r^{2}}$이에요. 지구 표면에서는 $mg=G\\dfrac{Mm}{R^{2}}$이므로 $GM=gR^{2}$이에요.",
+      "given_conditions": "같은 두 질점, 거리 r에서 힘 F, 거리 2r에서 힘 F/4 (화살표 길이 1:4).",
+      "construction_only": {},
+      "sha256": "b4947475605fbfd85edcd46c6dd6b768daf5326ac1b9924e64285cd119785ab2",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E5.png",
+        "alt_text": "같은 두 질점, 거리 r에서 힘 F, 거리 2r에서 힘 F/4 (화살표 길이 1:4).",
+        "caption": "질량이 그대로이고 거리가 $2$배가 되면 만유인력의 크기는 $\\dfrac{1}{4}$이 돼요. $F\\propto\\dfrac{1}{r^{2}}$이에요. 지구 표면에서는 $mg=G\\dfrac{Mm}{R^{2}}$이므로 $GM=gR^{2}$이에요.",
+        "sha256": "b4947475605fbfd85edcd46c6dd6b768daf5326ac1b9924e64285cd119785ab2",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "행성이 타원 궤도를 돌 때 태양의 위치를 찾는 그림이에요. F는 한 초점, O는 중심, P는 근일점, A는 원일점이에요.",
+      "given_conditions": "타원, 초점 F, 중심 O, 근일점 P, 원일점 A.",
+      "construction_only": {},
+      "sha256": "04b2ab0fce8c554eebae1e1ea85e98da52e1b9cbc85a09f27700b6bb1bf1dc2e",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "타원, 초점 F, 중심 O, 근일점 P, 원일점 A.",
+        "caption": "행성이 타원 궤도를 돌 때 태양의 위치를 찾는 그림이에요. F는 한 초점, O는 중심, P는 근일점, A는 원일점이에요.",
+        "sha256": "04b2ab0fce8c554eebae1e1ea85e98da52e1b9cbc85a09f27700b6bb1bf1dc2e",
+        "plot_x_range": null
+      }
+    },
+    "P-T04": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T04.png",
+      "description": "같은 시간 동안 행성이 쓸고 간 두 면적 $S_{1}$, $S_{2}$를 비교하는 그림이에요.",
+      "given_conditions": "타원과 한 초점, 같은 시간에 해당하는 두 면적 S1, S2.",
+      "construction_only": {},
+      "sha256": "829a6faca3ac80bd4942bdbf3774a2d655d53f601b82104ddea7a3fe7db1c84d",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T04.png",
+        "alt_text": "타원과 한 초점, 같은 시간에 해당하는 두 면적 S1, S2.",
+        "caption": "같은 시간 동안 행성이 쓸고 간 두 면적 $S_{1}$, $S_{2}$를 비교하는 그림이에요.",
+        "sha256": "829a6faca3ac80bd4942bdbf3774a2d655d53f601b82104ddea7a3fe7db1c84d",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T04"
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-14",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-15",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-16",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-17",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-18",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-19",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    }
+  ]
+}

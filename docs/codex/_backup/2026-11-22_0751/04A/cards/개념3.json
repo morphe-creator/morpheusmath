@@ -1,0 +1,40 @@
+{
+  "id": "개념3",
+  "printed_label": "개념 3",
+  "goal": "보강 유형",
+  "stem": "태양은 행성 궤도의 어디에 있는가?",
+  "options": [
+    "타원의 한 초점에 있다",
+    "타원의 중심에 있다",
+    "타원의 가장 가까운 점에 있다",
+    "타원 밖에 있다",
+    "두 초점의 가운데에 있다"
+  ],
+  "answer": "①",
+  "solution": "케플러 제1법칙: 행성의 궤도는 타원이고, 태양은 그 타원의 한 초점에 있다.",
+  "distractor_reasons": "②태양은 중심이 아니라 한 초점에 있다. ③가장 가까운 점은 근일점이고, 태양은 한 초점에 있다. ④초점은 타원 안에 있다. ⑤두 초점에 모두 있지 않고, 한 초점에만 있다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "태양은 행성 궤도의 어디에 있는가?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "태양은 중심이 아니라 한 초점에 있다.",
+    "가장 가까운 점은 근일점이고, 태양은 한 초점에 있다.",
+    "초점은 타원 안에 있다.",
+    "두 초점에 모두 있지 않고, 한 초점에만 있다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

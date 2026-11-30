@@ -1,0 +1,352 @@
+﻿Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.77 (1.3.79 available)
+  archive 3.6.1 (4.7.1 available)
+  audio_session 0.1.25 (0.2.4 available)
+  cel 0.6.0 (0.6.1 available)
+  cloud_firestore 6.10.0 (7.1.0 available)
+  cloud_firestore_platform_interface 8.0.7 (8.1.0 available)
+  cloud_firestore_web 5.7.3 (5.8.0 available)
+  cloud_functions 6.5.0 (7.0.1 available)
+  cloud_functions_platform_interface 6.0.7 (6.1.1 available)
+  cloud_functions_web 5.1.13 (5.1.15 available)
+  code_assets 2.1.0 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  equatable 2.1.0 (3.0.0 available)
+  fake_cloud_firestore 4.3.0 (4.5.0 available)
+  file_selector_macos 0.9.5+1 (0.9.5+2 available)
+  firebase_auth 6.7.0 (7.0.1 available)
+  firebase_auth_mocks 0.15.2 (0.16.0 available)
+  firebase_auth_platform_interface 9.1.0 (9.1.2 available)
+  firebase_auth_web 6.3.0 (6.3.2 available)
+  firebase_core 4.15.0 (5.1.0 available)
+  firebase_core_web 3.12.0 (4.1.0 available)
+  firebase_messaging 16.7.0 (17.0.1 available)
+  firebase_messaging_platform_interface 4.10.0 (4.11.1 available)
+  firebase_messaging_web 4.2.5 (4.3.1 available)
+  firebase_storage 13.6.0 (14.0.1 available)
+  firebase_storage_platform_interface 6.0.7 (6.0.9 available)
+  firebase_storage_web 3.11.13 (3.11.15 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  freezed_annotation 2.4.4 (3.1.0 available)
+  go_router 17.5.0 (18.1.4 available)
+  google_mlkit_commons 0.13.0 (1.0.2 available)
+  google_mlkit_digital_ink_recognition 0.16.1 (1.0.2 available)
+  google_mlkit_text_recognition 0.17.1 (1.0.2 available)
+  google_mlkit_translation 0.15.1 (1.0.2 available)
+  google_mobile_ads 9.1.0 (9.2.0 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.19 available)
+  google_sign_in_ios 5.9.0 (6.4.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.3 available)
+  image_picker_ios 0.8.13+12 (0.8.13+15 available)
+  in_app_purchase_android 0.5.4 (0.5.5 available)
+  in_app_purchase_storekit 0.4.14 (0.4.17 available)
+  jni 1.1.0 (1.1.2 available)
+  just_audio 0.9.46 (0.10.6 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  more 4.7.0 (4.9.0 available)
+  objective_c 9.6.2 (9.6.4 available)
+  openai_dart 0.4.5 (12.0.0 available)
+  permission_handler 11.4.0 (13.0.2 available)
+  permission_handler_android 12.1.0 (14.1.1 available)
+  permission_handler_apple 9.6.2 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  record 7.1.2 (7.2.0 available)
+  record_android 2.2.0 (2.3.0 available)
+  record_linux 2.1.3 (2.2.0 available)
+  record_platform_interface 2.1.0 (2.2.0 available)
+  record_web 2.1.3 (2.2.0 available)
+  record_windows 2.3.0 (2.4.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  shared_preferences_android 2.4.28 (2.5.5 available)
+  shared_preferences_foundation 2.6.0 (2.6.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test_api 0.7.12 (0.7.15 available)
+  vector_math 2.4.3 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter_wkwebview 3.27.0 (3.27.2 available)
+Got dependencies!
+68 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart
+00:00 +0: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart: ?⑥썝? 29媛쒖씠怨?臾명빆? 304媛쒕떎
+00:00 +1: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart: ?쒕?蹂??⑥썝 ?섏? 吏꾨룄 踰덊샇媛 留욌떎
+00:00 +2: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart: 紐⑤뱺 臾명빆? 蹂닿린 5媛? ?뺣떟 踰붿쐞, ?댁꽕???덈떎
+00:00 +3: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart: 泥좏븰?먃룹킑?뺣━ 臾명빆 ?섍? ?쒕? 洹쒖튃???곕Ⅸ??00:00 +4: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart: 珥앷큵 ?명듃???뺣떟?쒓? ?먭퀬? 媛숇떎
+00:00 +5: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart: 珥앷큵 蹂듯빀 吏臾멸낵 3?먃룸낫湲?臾명빆??異붿텧?섏뼱 ?덈떎
+00:00 +6: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart: ?쒕? 諛곌꼍 asset 寃쎈줈媛 ?ㅼ꽢 ?μ씠??00:00 +7: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_catalog_test.dart: 紐⑤뱺 臾몄옄?댁뿉 U+FFFD媛 ?녾퀬, ??heading???쒓????덈떎
+00:30 +8: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 媛쒕뀗 ?붾㈃? ?볦? ?붾㈃?먯꽌 ?쇱そ ?붿젏 ?ㅻⅨ履??ㅻ챸?대떎
+00:37 +9: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 媛쒕뀗 ?붾㈃? ?볦? ?붾㈃?먯꽌 ?쇱そ ?붿젏 ?ㅻⅨ履??ㅻ챸?대떎
+00:37 +10: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 媛쒕뀗 ?붾㈃? ?볦? ?붾㈃?먯꽌 ?쇱そ ?붿젏 ?ㅻⅨ履??ㅻ챸?대떎
+00:37 +11: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 媛쒕뀗 ?붾㈃? ?볦? ?붾㈃?먯꽌 ?쇱そ ?붿젏 ?ㅻⅨ履??ㅻ챸?대떎
+00:37 +12: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 媛쒕뀗 ?붾㈃? ?볦? ?붾㈃?먯꽌 ?쇱そ ?붿젏 ?ㅻⅨ履??ㅻ챸?대떎
+00:37 +13: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 媛쒕뀗 ?붾㈃? ?볦? ?붾㈃?먯꽌 ?쇱そ ?붿젏 ?ㅻⅨ履??ㅻ챸?대떎
+00:37 +14: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_star_charge_test.dart: 3?⑥썝 媛쒕뀗 ?명듃??蹂꾩씠 紐⑥옄?쇰㈃ 留됯퀬, 異⑸텇?섎㈃ 李④컧 ?덈궡瑜?蹂댁뿬 以??00:38 +15: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_star_charge_test.dart: 3?⑥썝 媛쒕뀗 ?명듃??蹂꾩씠 紐⑥옄?쇰㈃ 留됯퀬, 異⑸텇?섎㈃ 李④컧 ?덈궡瑜?蹂댁뿬 以??00:39 +16: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_star_charge_test.dart: 3?⑥썝 媛쒕뀗 ?명듃??蹂꾩씠 紐⑥옄?쇰㈃ 留됯퀬, 異⑸텇?섎㈃ 李④컧 ?덈궡瑜?蹂댁뿬 以??00:39 +17: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_star_charge_test.dart: 3?⑥썝 媛쒕뀗 ?명듃??蹂꾩씠 紐⑥옄?쇰㈃ 留됯퀬, 異⑸텇?섎㈃ 李④컧 ?덈궡瑜?蹂댁뿬 以??00:42 +18: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_korean_nonfiction_board_test.dart: 援?뼱?숈뒿??移좏뙋??鍮꾨Ц???덈젴?뚯? 遺꾩꽍?ㅼ씠 ?④퍡 ?덈떎
+00:42 +19: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_korean_nonfiction_board_test.dart: 援?뼱?숈뒿??移좏뙋??鍮꾨Ц???덈젴?뚯? 遺꾩꽍?ㅼ씠 ?④퍡 ?덈떎
+00:42 +20: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 臾몄젣쨌媛쒕뀗쨌?몃━ ?붾㈃???곌낵 ?쒕툝由?媛濡쒖뿉???섏튂吏 ?딅뒗??00:43 +21: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 臾몄젣쨌媛쒕뀗쨌?몃━ ?붾㈃???곌낵 ?쒕툝由?媛濡쒖뿉???섏튂吏 ?딅뒗??00:44 +22: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 臾몄젣쨌媛쒕뀗쨌?몃━ ?붾㈃???곌낵 ?쒕툝由?媛濡쒖뿉???섏튂吏 ?딅뒗??00:44 +23: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: 臾몄젣쨌媛쒕뀗쨌?몃━ ?붾㈃???곌낵 ?쒕툝由?媛濡쒖뿉???섏튂吏 ?딅뒗??00:45 +24: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: ?먮룞?숈뒿異붿쿇? 湲곕뒫???덈뒗 援먯떎???삳쭚 諛붾줈 ?꾨옒???볦씤??00:46 +25: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: ?쒕? ??쓣 ?꾨Ⅴ硫?諛곌꼍怨??⑥썝 ?몃뱶媛 諛붾먮떎
+00:46 +26: C:/Users/janghwi/StudioProjects/morpheusmath/test/nonfiction_layout_test.dart: ?쒕? ??쓣 ?꾨Ⅴ硫?諛곌꼍怨??⑥썝 ?몃뱶媛 諛붾먮떎
+00:47 +27: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: ?묒? 媛濡??붾㈃?먯꽌??異붿쿇 移대뱶媛 ?붾㈃ ?덉뿉 ?ㅼ뼱?⑤떎
+00:47 +28: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: ?섑븰援먯떎 移좏뙋?먯꽌 ?섑븰 ??댁? 怨좊벑?숈뒿?뚮뒗 ?녾퀬 ?ㅼ쟾?숈뒿?뚮뒗 以鍮꾩쨷?대떎
+00:48 +29: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: ?쇰컲 怨꾩젙? 以鍮꾩쨷???ㅼ쟾?숈뒿?뚯뿉 ?ㅼ뼱媛吏 紐삵븳??00:49 +30: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: 媛쒕컻??怨꾩젙? 以鍮꾩쨷???ㅼ쟾?숈뒿?뚮줈 ?ㅼ뼱媛꾨떎
+00:50 +31: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: 媛쒕컻??怨꾩젙? 以鍮꾩쨷???ㅼ쟾?숈뒿?뚮줈 ?ㅼ뼱媛꾨떎
+00:50 +32: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: 媛쒕컻??怨꾩젙? 以鍮꾩쨷???ㅼ쟾?숈뒿?뚮줈 ?ㅼ뼱媛꾨떎
+00:50 +33: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: 媛쒕컻??怨꾩젙? 以鍮꾩쨷???ㅼ쟾?숈뒿?뚮줈 ?ㅼ뼱媛꾨떎
+00:50 +34: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: 媛쒕컻??怨꾩젙? 以鍮꾩쨷???ㅼ쟾?숈뒿?뚮줈 ?ㅼ뼱媛꾨떎
+00:50 +35: C:/Users/janghwi/StudioProjects/morpheusmath/test/entitlement_sync_codec_test.dart: 蹂듭썝怨?吏곸젒 ?닿툑 ?쒕쾭 ?댁슜沅뚯쓣 ?⑹쭛?⑹쑝濡?蹂듭썝?쒕떎
+00:51 +36: C:/Users/janghwi/StudioProjects/morpheusmath/test/entitlement_sync_codec_test.dart: 蹂듭썝怨?吏곸젒 ?닿툑 directUnlocks??李⑥쭛?㈑룻빀吏묓빀?대ŉ 鍮?id? 以묐났??踰꾨┛??00:51 +37: C:/Users/janghwi/StudioProjects/morpheusmath/test/entitlement_sync_codec_test.dart: 蹂듭썝怨?吏곸젒 ?닿툑 ?ㅽ뙣?섎㈃ synced瑜?諛붽씀吏 ?딆븘 pending?닿퀬 ?깃났 湲곕줉 ??鍮꾩썙吏꾨떎
+00:51 +38: C:/Users/janghwi/StudioProjects/morpheusmath/test/entitlement_sync_codec_test.dart: 蹂듭썝怨?吏곸젒 ?닿툑 ?숆린???곹깭 JSON???뺣났?쒕떎
+00:54 +39: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: 濡쒓렇?꾩썐?섎㈃ ?댁슜沅뚯씠 吏?뚯졇 ?ㅼ쓬 ?ъ슜?먯뿉寃??⑥? ?딅뒗??00:54 +40: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: ?ㅻⅨ 怨꾩젙??濡쒓렇?명빐??A???댁슜沅뚯? B?먭쾶 蹂댁씠吏 ?딄퀬 A媛 ?뚯븘?ㅻ㈃ ?섏궡?꾨궃??00:54 +41: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: 濡쒓렇?꾩썐 ?놁씠 怨꾩젙??諛붾뚯뼱???댁쟾 怨꾩젙 ?댁슜沅뚯쓣 寃⑸━?쒕떎
+00:54 +42: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: ?ㅽ봽?쇱씤?먯꽌 ??誘몄쟾???댁슜沅뚯? 濡쒓렇?꾩썐 ?ㅼ뿉??援щℓ??怨꾩젙?먯꽌 誘몄쟾?≪쑝濡??⑤뒗??00:54 +43: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: 怨꾩젙 ??젣??蹂닿?遺꾧퉴吏 踰꾨┛??00:54 +44: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: 吏곸젒 ?닿툑 紐⑸줉? 怨꾩젙蹂꾨줈 寃⑸━?섍퀬 媛?怨꾩젙?쇰줈 ?뚯븘?ㅻ㈃ 蹂듭썝?쒕떎
+00:54 +45: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: 怨꾩젙 ??젣??吏곸젒 ?닿툑 蹂닿?遺꾨룄 踰꾨┛??00:54 +46: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: 吏묓빀 ?숆린??湲곕줉怨??쒓? ?좊즺 ?④퀎??怨꾩젙蹂꾨줈 寃⑸━?쒕떎
+00:54 +47: C:/Users/janghwi/StudioProjects/morpheusmath/test/account_entitlement_guard_test.dart: 湲곌린 ?ㅼ튂 ID???댁슜沅?媛?쒓? 吏?곌굅??怨꾩젙蹂꾨줈 ??린吏 ?딅뒗??00:56 +48: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: 以묐벑 ?멸퀎?щ뒗 7媛???⑥썝 쨌 55媛??⑥썝?닿퀬 ?꾩씠?붽? 寃뱀튂吏 ?딅뒗??00:57 +49: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: 踰덊샇??吏???쒖꽌?濡?1遺??55源뚯? ?댁뼱吏꾨떎
+00:57 +50: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: 堉덈? ?⑥썝? ?댁슜쨌臾몄젣媛 鍮꾩뼱 ?덇퀬 ?쒕ぉ怨?踰붿쐞???덈떎
+00:57 +51: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: ?꾩꽦 ?⑥썝 55媛쒕뒗 堉덈?媛 ?꾨땲怨??댟룸Ц???섏? ?뺣떟??洹쒓꺽??留욌뒗??00:57 +52: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: ?듯빀?ы쉶 怨듯넻 議고쉶媛 ?멸퀎???⑥썝??李얘퀬 湲곗〈 ?꾩씠?붾뒗 洹몃?濡쒕떎
+00:57 +53: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: 梨뺥꽣 踰덊샇? 梨뺥꽣 ?ㅻ뒗 ?멸퀎???꾩씠?붾? ?대떎
+00:57 +54: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: 1쨌2?⑥썝留?臾대즺?닿퀬 ?댁슜沅?鍮꾩슜? ?듯빀?ы쉶? 媛숇떎
+00:57 +55: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: 留뚮뒫蹂?500媛쒕줈 ?멸퀎???몃━?먯쑀?댁슜沅뚯쓣 ?닿퀬, 紐⑥옄?쇰㈃ ?댁? ?딅뒗??00:58 +56: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: ?멸퀎???숈뒿 吏?꾨뒗 留덉?留??⑥썝???뚮윭 媛쒕뀗쨌?곗뒿쨌?ㅼ쟾??蹂댁뿬 二쇨퀬 二쎌? ?딅뒗???먥븧??EXCEPTION CAUGHT BY WIDGETS LIBRARY ?왿븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧
+The following StateError was thrown building HistoryWrongNoteHeaderButton(dirty, state:
+_ConsumerState#ecd04):
+Bad state: No ProviderScope found
+
+The relevant error-causing widget was:
+  HistoryWrongNoteHeaderButton
+  HistoryWrongNoteHeaderButton:file:///C:/Users/janghwi/StudioProjects/morpheusmath/lib/features/social/presentation/social_integrated_training_screen.dart:841:27
+
+When the exception was thrown, this was the stack:
+#0      ProviderScope.containerOf (package:flutter_riverpod/src/core/provider_scope.dart:105:7)
+#1      ConsumerStatefulElement.container (package:flutter_riverpod/src/core/consumer.dart:374:52)
+#2      ConsumerStatefulElement.container (package:flutter_riverpod/src/core/consumer.dart)
+#3      ConsumerStatefulElement.watch.<anonymous closure> (package:flutter_riverpod/src/core/consumer.dart:490:27)
+#4      _LinkedHashMapMixin.putIfAbsent (dart:_compact_hash:631:23)
+#5      ConsumerStatefulElement.watch (package:flutter_riverpod/src/core/consumer.dart:483:14)
+#6      HistoryWrongNoteHeaderButton.build (package:morpheusmath/features/history/presentation/history_wrong_note_screen.dart:393:9)
+#7      _ConsumerState.build (package:flutter_riverpod/src/core/consumer.dart:283:48)
+#8      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#9      ConsumerStatefulElement.build (package:flutter_riverpod/src/core/consumer.dart:460:20)
+#10     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#11     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#12     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#13     ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#14     StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5986:11)
+#15     ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#16     ConsumerStatefulElement.mount (package:flutter_riverpod/src/core/consumer.dart:389:11)
+#17     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#18     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#19     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#20     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#21     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#22     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (10 frames)
+#32     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#33     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#34     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (16 frames)
+#50     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#51     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#52     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (25 frames)
+#77     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#78     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#79     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (384 frames)
+#463    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#464    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#465    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (502 frames)
+#967    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#968    Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#969    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#970    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#971    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#972    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#973    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#974    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#975    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#976    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#977    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#978    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#979    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#980    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#981    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#982    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#983    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#984    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#985    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#986    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#987    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#988    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#989    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#990    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#991    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#992    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#993    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#994    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#995    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#996    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#997    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#998    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#999    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#1000   Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#1001   StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#1002   Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#1003   ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#1004   Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#1005   ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#1006   Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#1007   ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#1008   Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#1009   ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#1010   Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#1011   _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#1012   _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#1013   Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#1014   ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#1015   Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#1016   StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#1017   Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#1018   ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#1019   StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#1020   Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#1021   StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#1022   Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#1023   RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#1024   RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#1025   RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#1026   Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#1027   BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#1028   BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#1029   BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#1030   AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#1031   RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#1032   SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#1033   SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#1034   AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#1037   TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#1038   AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#1039   WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#1042   TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#1043   WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#1044   main.<anonymous closure> (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart:294:18)
+#1045   testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1046   TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧
+?먥븧??EXCEPTION CAUGHT BY RENDERING LIBRARY ?왿븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 99183 pixels on the right.
+
+The relevant error-causing widget was:
+  Row
+  Row:file:///C:/Users/janghwi/StudioProjects/morpheusmath/lib/features/social/presentation/social_integrated_training_screen.dart:1063:14
+
+The overflowing RenderFlex has an orientation of Axis.horizontal.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#92205 relayoutBoundary=up2 OVERFLOWING:
+  creator: Row ??Padding ??_AtlasHeader ??Column ??MediaQuery ??Padding ??SafeArea ??Stack ??    KeyedSubtree-[GlobalKey#c42e4] ??_BodyBuilder ??MediaQuery ??LayoutId-[<_ScaffoldSlot.body>] ????  parentData: offset=Offset(8.0, 8.0) (can use size)
+  constraints: BoxConstraints(w=1256.0, 0.0<=h<=Infinity)
+  size: Size(1256.0, 100000.0)
+  direction: horizontal
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: center
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤
+?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧
+?먥븧??EXCEPTION CAUGHT BY RENDERING LIBRARY ?왿븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 99112 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/Users/janghwi/StudioProjects/morpheusmath/lib/features/social/presentation/social_integrated_training_screen.dart:829:22
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#58c50 OVERFLOWING:
+  needs compositing
+  creator: Column ??MediaQuery ??Padding ??SafeArea ??Stack ??KeyedSubtree-[GlobalKey#c42e4] ??    _BodyBuilder ??MediaQuery ??LayoutId-[<_ScaffoldSlot.body>] ??CustomMultiChildLayout ??    _ActionsScope ??Actions ????  parentData: offset=Offset(0.0, 0.0) (can use size)
+  constraints: BoxConstraints(w=1280.0, h=900.0)
+  size: Size(1280.0, 900.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: stretch
+  verticalDirection: down
+  spacing: 0.0
+?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤?™뿤
+?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧
+
+Warning: A call to tap() with finder "Found 1 widget with key [<'social-unit-HST3-732'>]: [
+  SizedBox-[<'social-unit-HST3-732'>](width: 116.0, dependencies: [_ScrollableScope], renderObject: RenderConstrainedBox#19d5f relayoutBoundary=up1),
+]" derived an Offset (Offset(586.0, 100074.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+Indeed, Offset(586.0, 100074.0) is outside the bounds of the root of the render tree, Size(1280.0, 900.0).
+The finder corresponds to this RenderBox: RenderConstrainedBox#19d5f relayoutBoundary=up1
+The hit test result at that offset is: HitTestResult(HitTestEntry<HitTestTarget>#f50d5(_ReusableRenderView#23fca), HitTestEntry<HitTestTarget>#4765e(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2165:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      main.<anonymous closure> (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart:309:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#6      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+?먥븧??EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ?왿븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧??The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing 媛쒕뀗 ?뺣━: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart:312:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart line 312
+The test description was:
+  ?멸퀎???숈뒿 吏?꾨뒗 留덉?留??⑥썝???뚮윭 媛쒕뀗쨌?곗뒿쨌?ㅼ쟾??蹂댁뿬 二쇨퀬 二쎌? ?딅뒗???먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧
+?먥븧??EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ?왿븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧??The following message was thrown:
+Multiple exceptions (4) were detected during the running of the current test, and at least one was
+unexpected.
+?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧?먥븧
+01:06 +56 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: ?멸퀎???숈뒿 吏?꾨뒗 留덉?留??⑥썝???뚮윭 媛쒕뀗쨌?곗뒿쨌?ㅼ쟾??蹂댁뿬 二쇨퀬 二쎌? ?딅뒗??[E]
+  Test failed. See exception logs above.
+  The test description was: ?멸퀎???숈뒿 吏?꾨뒗 留덉?留??⑥썝???뚮윭 媛쒕뀗쨌?곗뒿쨌?ㅼ쟾??蹂댁뿬 二쇨퀬 二쎌? ?딅뒗??  
+01:06 +56 -1: C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: ?멸퀎??臾몄젣쨌媛쒕뀗 ?붾㈃ ?쒕ぉ?먮뒗 ?ы쉶?숈뒿?뚭? ?섏삤吏 ?딅뒗??01:07 +57 -1: Some tests failed.
+
+Failing tests:
+  C:/Users/janghwi/StudioProjects/morpheusmath/test/history_world_catalog_test.dart: ?멸퀎???숈뒿 吏?꾨뒗 留덉?留??⑥썝???뚮윭 媛쒕뀗쨌?곗뒿쨌?ㅼ쟾??蹂댁뿬 二쇨퀬 二쎌? ?딅뒗??

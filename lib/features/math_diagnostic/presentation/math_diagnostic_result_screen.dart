@@ -8,6 +8,7 @@ import 'package:morpheusmath/features/math_diagnostic/domain/math_diagnostic_dif
 import 'package:morpheusmath/features/math_diagnostic/domain/study_plan_from_diagnostic.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_progress_tree.dart';
+import 'package:morpheusmath/features/math_diagnostic/domain/math_exam_range_prerequisites.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/widgets/diagnostic_axis_bars.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/widgets/diagnostic_radar_chart.dart';
@@ -99,6 +100,15 @@ class _MathDiagnosticResultScreenState
                   widget.args.run.kind.labelKo,
                   style: const TextStyle(color: SocialStudyChrome.inkSoft),
                 ),
+                const SizedBox(height: 6),
+                Text(
+                  widget.args.run.kind.descriptionKo,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    color: SocialStudyChrome.inkSoft,
+                    height: 1.45,
+                  ),
+                ),
                 const SizedBox(height: 12),
                 DiagnosticRadarChart(
                   scores: card.axisScores,
@@ -134,14 +144,22 @@ class _MathDiagnosticResultScreenState
               ),
             ),
           ],
+          if (widget.args.run.kind == MathDiagnosticKind.examRange) ...[
+            const SizedBox(height: 14),
+            MathDiagnosticPaperCard(
+              child: _checkedPrerequisiteCard(widget.args.run),
+            ),
+          ],
           const SizedBox(height: 14),
           MathDiagnosticPaperCard(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text(
-                  '약한 단원',
-                  style: TextStyle(
+                Text(
+                  widget.args.run.kind == MathDiagnosticKind.examRange
+                      ? '학년별 약한 선수 개념'
+                      : '학년별 약한 단원',
+                  style: const TextStyle(
                     color: SocialStudyChrome.ink,
                     fontWeight: FontWeight.w900,
                     fontSize: 16,
@@ -154,17 +172,7 @@ class _MathDiagnosticResultScreenState
                     style: TextStyle(color: SocialStudyChrome.inkSoft),
                   )
                 else
-                  for (final w in card.weakUnits)
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 6),
-                      child: Text(
-                        '${findSkillLevel(w.levelId)?.titleKo ?? w.levelId}  ·  ${w.laneTitle}  ·  ${w.tab.labelKo}',
-                        style: const TextStyle(
-                          color: SocialStudyChrome.ink,
-                          height: 1.4,
-                        ),
-                      ),
-                    ),
+                  ..._weakUnitsByGrade(card.weakUnits),
               ],
             ),
           ),
@@ -214,4 +222,95 @@ class _MathDiagnosticResultScreenState
       ),
     );
   }
+
+  Widget _checkedPrerequisiteCard(MathDiagnosticRun run) {
+    final groups = _groupLinesByGrade([
+      for (final item in run.items)
+        if (!item.speedBlock)
+          _GradeLine(
+            tab: item.tab,
+            text:
+                '${findSkillLevel(item.levelId)?.titleKo ?? item.levelId}  ·  ${item.laneTitle}',
+          ),
+    ]);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Text(
+          '확인한 이전 학년 개념',
+          style: TextStyle(
+            color: SocialStudyChrome.ink,
+            fontWeight: FontWeight.w900,
+            fontSize: 16,
+          ),
+        ),
+        const SizedBox(height: 4),
+        const Text(
+          '고른 시험 범위의 하위개념을 이전 학년부터 차례로 확인했어요.',
+          style: TextStyle(color: SocialStudyChrome.inkSoft, height: 1.45),
+        ),
+        const SizedBox(height: 8),
+        if (groups.isEmpty)
+          const Text(
+            '확인한 단원 기록이 없어요.',
+            style: TextStyle(color: SocialStudyChrome.inkSoft),
+          )
+        else
+          ...groups,
+      ],
+    );
+  }
+
+  List<Widget> _weakUnitsByGrade(List<MathDiagnosticWeakUnit> weakUnits) {
+    return _groupLinesByGrade([
+      for (final w in weakUnits)
+        _GradeLine(
+          tab: w.tab,
+          text:
+              '${findSkillLevel(w.levelId)?.titleKo ?? w.levelId}  ·  ${w.laneTitle}',
+        ),
+    ]);
+  }
+
+  List<Widget> _groupLinesByGrade(List<_GradeLine> lines) {
+    final grouped = <int, List<_GradeLine>>{};
+    for (final line in lines) {
+      grouped
+          .putIfAbsent(diagnosticGradeGroupOrder(line.tab), () => [])
+          .add(line);
+    }
+    final orders = grouped.keys.toList()..sort();
+    return [
+      for (final order in orders) ...[
+        Padding(
+          padding: const EdgeInsets.only(top: 6, bottom: 4),
+          child: Text(
+            diagnosticGradeGroupLabel(grouped[order]!.first.tab),
+            style: const TextStyle(
+              color: SocialStudyChrome.ink,
+              fontWeight: FontWeight.w800,
+            ),
+          ),
+        ),
+        for (final line in grouped[order]!)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 6),
+            child: Text(
+              line.text,
+              style: const TextStyle(
+                color: SocialStudyChrome.ink,
+                height: 1.4,
+              ),
+            ),
+          ),
+      ],
+    ];
+  }
+}
+
+class _GradeLine {
+  const _GradeLine({required this.tab, required this.text});
+
+  final CurriculumProgressTab tab;
+  final String text;
 }

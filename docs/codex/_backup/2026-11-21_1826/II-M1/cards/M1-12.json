@@ -1,0 +1,45 @@
+{
+  "id": "M1-12",
+  "printed_label": "12",
+  "goal": "등압 과정의 일",
+  "stem": "압력 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정한 기체의 부피가 $0.03\\,\\mathrm{m^{3}}$ 늘었다. 기체가 외부에 한 일은?",
+  "options": [
+    "$6\\times 10^{4}\\,\\mathrm{J}$",
+    "$600\\,\\mathrm{J}$",
+    "$6000\\,\\mathrm{J}$",
+    "$0\\,\\mathrm{J}$",
+    "$6.667\\times 10^{6}\\,\\mathrm{J}$"
+  ],
+  "answer": "③",
+  "solution": "$W=P\\Delta V=2\\times 10^{5}\\times 0.03=6000\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①지수를 한 자리 크게 계산하였다. ②지수를 한 자리 작게 계산하였다. ④압력이 일정하면 일이 없다고 보았다. ⑤압력을 부피 변화로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정한 기체의 부피가 $0.03\\,\\mathrm{m^{3}}$ 늘었다. 기체가 외부에 한 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지수를 한 자리 크게 계산하였다.",
+    "지수를 한 자리 작게 계산하였다.",
+    "압력이 일정하면 일이 없다고 보았다.",
+    "압력을 부피 변화로 나누었다."
+  ],
+  "_fresh": true,
+  "units": [
+    "09"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

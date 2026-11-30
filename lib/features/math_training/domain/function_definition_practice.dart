@@ -111,10 +111,12 @@ abstract final class FunctionDefinitionPractice {
     required String? typeId,
     required int questionCount,
     required MathGrade grade,
+    bool perfectAccuracy = false,
   }) => PracticeUnlockPolicy.recordsLevelUnlock(
     typeId: typeId,
     questionCount: questionCount,
     grade: grade,
+    perfectAccuracy: perfectAccuracy,
     minCount: sessionCount,
   );
 

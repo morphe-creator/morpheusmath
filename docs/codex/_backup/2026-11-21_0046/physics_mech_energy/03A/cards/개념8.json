@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "매끄러운 수평면 위에서 실에 묶여 등속 원운동하는 물체에서, 구심력을 맡는 힘은?",
+  "options": [
+    "중력",
+    "수직항력",
+    "원심력",
+    "실의 장력",
+    "공기 저항"
+  ],
+  "answer": "④",
+  "solution": "수평면에서는 중력과 수직항력이 상쇄된다. 원을 유지하는 알짜힘은 실이 당기는 장력이고, 그 크기는 $F_{\\text{장력}}=\\dfrac{mv^{2}}{r}$이다.",
+  "distractor_reasons": "①수평면에서는 중력과 수직항력이 상쇄되고, 원의 반지름 방향에 있지 않다. ②수직항력은 연직 위 방향이다. ③원심력은 관성계의 실제 힘이 아니다. ⑤공기 저항을 무시하는 모형에서는 고려하지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "매끄러운 수평면 위에서 실에 묶여 등속 원운동하는 물체에서, 구심력을 맡는 힘은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "수평면에서는 중력과 수직항력이 상쇄되고, 원의 반지름 방향에 있지 않다.",
+    "수직항력은 연직 위 방향이다.",
+    "원심력은 관성계의 실제 힘이 아니다.",
+    "공기 저항을 무시하는 모형에서는 고려하지 않는다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "같은 위상으로 같은 진동수의 소리를 내는 두 스피커에서 어느 점까지의 거리의 차(경로 차)가 다음과 같을 때 보강 간섭이 일어나는 것은? ($\\lambda$는 파장)",
+  "options": [
+    "$\\dfrac{\\lambda}{2}$",
+    "$\\lambda$",
+    "$\\dfrac{3}{2}\\lambda$",
+    "$\\dfrac{\\lambda}{4}$",
+    "$\\dfrac{5}{2}\\lambda$"
+  ],
+  "answer": "②",
+  "solution": "경로 차가 파장의 정수 배($0$, $\\lambda$, $2\\lambda$, …)이면 보강, 반파장의 홀수 배($\\dfrac{\\lambda}{2}$, $\\dfrac{3}{2}\\lambda$, …)이면 상쇄 간섭이 일어난다.",
+  "distractor_reasons": "①상쇄 간섭 조건이다. ③상쇄 간섭 조건이다. ④보강도 상쇄도 완전하지 않다. ⑤상쇄 간섭 조건이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 같은 진동수의 소리를 내는 두 스피커에서 어느 점까지의 거리의 차(경로 차)가 다음과 같을 때 보강 간섭이 일어나는 것은? ($\\lambda$는 파장)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "상쇄 간섭 조건이다.",
+    "상쇄 간섭 조건이다.",
+    "보강도 상쇄도 완전하지 않다.",
+    "상쇄 간섭 조건이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

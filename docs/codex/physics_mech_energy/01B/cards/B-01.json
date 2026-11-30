@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "질량이 $2\\,\\mathrm{kg}$인 물체에 알짜힘 $8\\,\\mathrm{N}$이 작용할 때, 가속도의 크기는?",
+  "options": [
+    "$8\\,\\mathrm{m/s^{2}}$",
+    "$2\\,\\mathrm{m/s^{2}}$",
+    "$4\\,\\mathrm{m/s^{2}}$",
+    "$16\\,\\mathrm{m/s^{2}}$",
+    "$1/4\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "③",
+  "solution": "$a=\\dfrac{8}{2}=4\\,\\mathrm{m/s^{2}}$이다.",
+  "distractor_reasons": "①질량으로 나누지 않았다. ②질량을 그대로 답했다. ④곱했다. ⑤거꾸로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량이 $2\\,\\mathrm{kg}$인 물체에 알짜힘 $8\\,\\mathrm{N}$이 작용할 때, 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량으로 나누지 않았다.",
+    "질량을 그대로 답했다.",
+    "곱했다.",
+    "거꾸로 나누었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

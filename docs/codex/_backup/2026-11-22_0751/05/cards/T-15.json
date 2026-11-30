@@ -1,0 +1,50 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "다음 중 역학적 에너지가 $0$인 것은?",
+  "options": [
+    "탈출 속력으로 던져져 무한대로 향하는 물체",
+    "반지름 $r$인 원 궤도의 위성",
+    "행성 표면에 정지해 있는 물체",
+    "무한대에서 속력이 $0$이 아닌 물체",
+    "표면과 무한대 사이 한 지점에 정지해 있는 물체"
+  ],
+  "answer": "①",
+  "solution": "$E=0$은 탈출의 경계이다. 탈출 속력으로 던진 물체는 어디에 있든 $E=0$이고, 무한대에서 속력이 $0$이 된다.",
+  "distractor_reasons": "②원 궤도에서는 $E=-G\\dfrac{Mm}{2r}<0$이다. ③$E=E_{p}=-G\\dfrac{Mm}{R}<0$이다. ④그 경우 $E>0$이다. ⑤정지이면 $E=E_{p}<0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "다음 중 역학적 에너지가 $0$인 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "원 궤도에서는 $E=-G\\dfrac{Mm}{2r}<0$이다.",
+    "$E=E_{p}=-G\\dfrac{Mm}{R}<0$이다.",
+    "그 경우 $E>0$이다.",
+    "정지이면 $E=E_{p}<0$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Ezero": true
+    },
+    "params": {
+      "Ezero": true
+    },
+    "answer_rule": "E=0 at escape threshold"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -6,6 +6,7 @@ enum StarLedgerCategory {
   historyLesson,
   scienceLesson,
   socialLesson,
+  nonfictionLesson,
   wordTest,
   verbConjugation,
   enAppend,
@@ -28,6 +29,7 @@ enum StarLedgerCategory {
   refund,
   initial,
   syncMerge,
+  studyPlanDiagnostic,
   other;
 
   String get storageKey => switch (this) {
@@ -37,6 +39,7 @@ enum StarLedgerCategory {
     StarLedgerCategory.historyLesson => 'history_lesson',
     StarLedgerCategory.scienceLesson => 'science_lesson',
     StarLedgerCategory.socialLesson => 'social_lesson',
+    StarLedgerCategory.nonfictionLesson => 'nonfiction_lesson',
     StarLedgerCategory.wordTest => 'word_test',
     StarLedgerCategory.verbConjugation => 'verb_conjugation',
     StarLedgerCategory.enAppend => 'en_append',
@@ -59,6 +62,7 @@ enum StarLedgerCategory {
     StarLedgerCategory.refund => 'refund',
     StarLedgerCategory.initial => 'initial',
     StarLedgerCategory.syncMerge => 'sync_merge',
+    StarLedgerCategory.studyPlanDiagnostic => 'study_plan_diagnostic',
     StarLedgerCategory.other => 'other',
   };
 
@@ -69,6 +73,7 @@ enum StarLedgerCategory {
     StarLedgerCategory.historyLesson => '역사 학습',
     StarLedgerCategory.scienceLesson => '과학 학습',
     StarLedgerCategory.socialLesson => '사회 학습',
+    StarLedgerCategory.nonfictionLesson => '비문학 학습',
     StarLedgerCategory.wordTest => '단어 테스트',
     StarLedgerCategory.verbConjugation => '동사 변화',
     StarLedgerCategory.enAppend => '영어 이어붙이기',
@@ -91,6 +96,7 @@ enum StarLedgerCategory {
     StarLedgerCategory.refund => '환급',
     StarLedgerCategory.initial => '초기 지급',
     StarLedgerCategory.syncMerge => '클라우드 병합',
+    StarLedgerCategory.studyPlanDiagnostic => '학습계획 단원 진단',
     StarLedgerCategory.other => '기타',
   };
 

@@ -1,0 +1,203 @@
+﻿Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.77 (1.4.0 available)
+  archive 3.6.1 (4.7.1 available)
+  audio_session 0.1.25 (0.2.4 available)
+  cel 0.6.0 (0.6.1 available)
+  cloud_firestore 6.10.0 (7.2.0 available)
+  cloud_firestore_platform_interface 8.0.7 (8.2.0 available)
+  cloud_firestore_web 5.7.3 (5.9.0 available)
+  cloud_functions 6.5.0 (7.1.0 available)
+  cloud_functions_platform_interface 6.0.7 (6.2.0 available)
+  cloud_functions_web 5.1.13 (5.2.0 available)
+  code_assets 2.1.0 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  equatable 2.1.0 (3.0.0 available)
+  fake_cloud_firestore 4.3.0 (4.5.0 available)
+  fetch_api 2.3.1 (2.3.2 available)
+  file_selector_macos 0.9.5+1 (0.9.5+2 available)
+  firebase_auth 6.7.0 (7.1.0 available)
+  firebase_auth_mocks 0.15.2 (0.16.0 available)
+  firebase_auth_platform_interface 9.1.0 (9.2.0 available)
+  firebase_auth_web 6.3.0 (6.4.0 available)
+  firebase_core 4.15.0 (5.2.0 available)
+  firebase_core_platform_interface 8.1.1 (8.2.0 available)
+  firebase_core_web 3.12.0 (4.2.0 available)
+  firebase_messaging 16.7.0 (17.1.0 available)
+  firebase_messaging_platform_interface 4.10.0 (4.12.0 available)
+  firebase_messaging_web 4.2.5 (4.4.0 available)
+  firebase_storage 13.6.0 (14.1.0 available)
+  firebase_storage_platform_interface 6.0.7 (6.1.0 available)
+  firebase_storage_web 3.11.13 (3.12.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  freezed_annotation 2.4.4 (3.1.0 available)
+  go_router 17.5.0 (18.1.4 available)
+  google_mlkit_commons 0.13.0 (1.0.3 available)
+  google_mlkit_digital_ink_recognition 0.16.1 (1.0.3 available)
+  google_mlkit_text_recognition 0.17.1 (1.0.3 available)
+  google_mlkit_translation 0.15.1 (1.0.3 available)
+  google_mobile_ads 9.1.0 (9.2.0 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.19 available)
+  google_sign_in_ios 5.9.0 (6.4.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.3 available)
+  image_picker_ios 0.8.13+12 (0.8.13+16 available)
+  in_app_purchase_android 0.5.4 (0.5.5 available)
+  in_app_purchase_storekit 0.4.14 (0.4.17 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  just_audio 0.9.46 (0.10.6 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  more 4.7.0 (4.10.0 available)
+  objective_c 9.6.2 (9.6.4 available)
+  openai_dart 0.4.5 (13.0.0 available)
+  permission_handler 11.4.0 (13.0.2 available)
+  permission_handler_android 12.1.0 (14.1.1 available)
+  permission_handler_apple 9.6.2 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  record 7.1.2 (7.2.0 available)
+  record_android 2.2.0 (2.3.0 available)
+  record_linux 2.1.3 (2.2.0 available)
+  record_platform_interface 2.1.0 (2.2.0 available)
+  record_web 2.1.3 (2.2.0 available)
+  record_windows 2.3.0 (2.4.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  shared_preferences_android 2.4.28 (2.5.5 available)
+  shared_preferences_foundation 2.6.0 (2.6.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_math 2.4.3 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter_wkwebview 3.27.0 (3.27.2 available)
+Got dependencies!
+72 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_course_test.dart
+00:00 +0: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_course_test.dart: 중1 과정 구조: grade 7, 중1-… ID, 초등 ID와 겹치지 않음
+00:00 +1: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_course_test.dart: 중1 모든 연습 단계 문항이 만들어지고 정답을 정답으로 받는다
+00:00 +2: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_course_test.dart: 중1 모든 단계가 10·20·30문제를 같은 문항 없이 만든다
+00:00 +3: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_course_test.dart: 위첨자·근호·분수를 한 줄에 그린다
+00:01 +4: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:01 +5: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:02 +6: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:03 +7: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:03 +8: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:03 +9: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:03 +10: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:04 +11: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:05 +12: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:06 +13: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 과정 화면: 12개 대단원을 차례로 열어도 넘치지 않는다
+00:10 +14: C:/Users/janghwi/StudioProjects/morpheusmath/test/middle1_screens_test.dart: 초7 모든 개념 화면이 넘치지 않는다
+00:10 +15: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade3_screens_test.dart: 초3 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:10 +16: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade3_screens_test.dart: 초3 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:14 +17: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade3_screens_test.dart: 초3 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:15 +18: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:17 +19: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:18 +20: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:19 +21: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 모든 개념·예제 화면이 넘치지 않는다
+00:28 +22: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade3_screens_test.dart: 초3 모든 개념 화면이 넘치지 않는다
+00:30 +23: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade3_screens_test.dart: 초3 모든 개념 화면이 넘치지 않는다
+00:30 +24: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 과정 화면: 대단원을 차례로 열어도 넘치지 않는다
+00:31 +25: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:31 +26: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:32 +27: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade2_screens_test.dart: 초2 그림(자릿값·쌓기나무·자·표·그래프·달력·배열)이 오류 없이 그려진다
+00:33 +28: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:36 +29: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:36 +30: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:36 +31: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:37 +32: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:39 +33: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:39 +34: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:41 +35: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:42 +36: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:45 +37: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:45 +38: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:45 +39: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:45 +40: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:45 +41: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:45 +42: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:45 +43: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:45 +44: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:46 +45: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:46 +46: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:46 +47: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:47 +48: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:47 +49: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_screens_test.dart: 초5 모든 개념 화면이 넘치지 않는다
+00:47 +50: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade5_course_test.dart: 두 합동 도형이 학습 화면 크기에서 함께 그려진다
+00:48 +51: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:48 +52: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:50 +53: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:50 +54: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:50 +55: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:50 +56: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:50 +57: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:52 +58: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:55 +59: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:56 +60: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:57 +61: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:57 +62: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:57 +63: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:58 +64: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+00:58 +65: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+01:01 +66: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+01:01 +67: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+01:01 +68: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 모든 개념 화면이 넘치지 않는다
+01:01 +69: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5-혼합-01 모든 단계 입력에서 전체 식이 유지된다
+01:02 +70: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 초등 과정 화면은 학기 줄과 단원 원형 노드(아래 단원명, 위 별)로 보인다
+01:02 +71: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 초등 과정 화면은 학기 줄과 단원 원형 노드(아래 단원명, 위 별)로 보인다
+01:03 +72: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 초등 과정 화면은 학기 줄과 단원 원형 노드(아래 단원명, 위 별)로 보인다
+01:03 +73: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 초등 과정 화면은 학기 줄과 단원 원형 노드(아래 단원명, 위 별)로 보인다
+01:04 +74: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 초5-혼합-02 모든 단계 입력에서 전체 식이 유지된다
+01:06 +75: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+01:06 +76: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+01:06 +77: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 대단원 화면이 가로 화면에서 넘치지 않는다
+01:06 +78: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 좁은 화면(640×360, 560×320)에서 키패드·말풍선·힌트가 넘치지 않는다
+01:06 +79: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_mix_concept_screen_test.dart: 좁은 화면(640×360, 560×320)에서 키패드·말풍선·힌트가 넘치지 않는다
+01:07 +80: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 초6-소나2-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+01:07 +81: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 초6-소나2-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+01:07 +82: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 초6-소나2-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+01:08 +83: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 초6-소나2-02: 숫자판(점·빗금 포함)으로 입력해 통과한다
+01:09 +84: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 개념·예제 화면과 문항 그림이 오류 없이 그려진다
+01:10 +85: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_tree_entry_test.dart: 소단원 총괄평가는 모든 유형을 통과해야 열리고, 기존 진도 키는 그대로다
+01:10 +86: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 초6-원-01: 숫자판(점·빗금 포함)으로 입력해 통과한다
+01:11 +87: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 초6-원-01: 숫자판(점·빗금 포함)으로 입력해 통과한다
+01:11 +88: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_grade6_screens_test.dart: 초6 초6-원-01: 숫자판(점·빗금 포함)으로 입력해 통과한다
+01:12 +89: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:14 +89: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_drill_test.dart: 연산 연습 출처: 쓸 수 있는 레벨만 남고 문항은 모두 숫자판으로 풀 수 있다
+DRILL 소단원 입구 37 / 숨김 124, 대단원 입구 20 / 숨김 51
+01:14 +90: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:14 +91: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:14 +92: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:14 +93: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:14 +94: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:14 +95: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:14 +96: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:14 +97: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:15 +98: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:16 +99: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:18 +100: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:18 +101: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_course_screens_test.dart: 모든 트리 개념 화면이 넘치지 않는다
+01:19 +102: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_lab_entry_test.dart: 초등 학습소에서 학년을 고르면 그 학년 개념정리·연산 과정이 열린다
+01:19 +103: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_lab_entry_test.dart: 초등 학습소에서 학년을 고르면 그 학년 개념정리·연산 과정이 열린다
+01:19 +104: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_lab_entry_test.dart: 초등 학습소에서 학년을 고르면 그 학년 개념정리·연산 과정이 열린다
+01:20 +105: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_lab_entry_test.dart: 초등 학습소에서 학년을 고르면 그 학년 개념정리·연산 과정이 열린다
+01:20 +106: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_lab_entry_test.dart: 초등 학습소에서 학년을 고르면 그 학년 개념정리·연산 과정이 열린다
+01:21 +107: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_lab_entry_test.dart: 초등 학습소에서 학년을 고르면 그 학년 개념정리·연산 과정이 열린다
+01:21 +108: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_lab_entry_test.dart: 초등 학습소에서 학년을 고르면 그 학년 개념정리·연산 과정이 열린다
+01:21 +109: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 30문제로 늘려도 유형(보기·숫자 입력) 비율이 10문제와 같게 섞인다
+01:21 +110: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_lab_entry_test.dart: 학년 선택 화면이 가로 화면에서 넘치지 않는다
+01:22 +111: C:/Users/janghwi/StudioProjects/morpheusmath/test/classroom_social_board_test.dart: 사회학습실 칠판은 고등 통합사회이고 공사 안내가 없다
+01:23 +112: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 과정 화면에서 문제 수를 고르면 저장되고 연습이 그 수로 열린다
+01:23 +113: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 과정 화면에서 문제 수를 고르면 저장되고 연습이 그 수로 열린다
+01:23 +114: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 과정 화면에서 문제 수를 고르면 저장되고 연습이 그 수로 열린다
+01:23 +115: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 과정 화면에서 문제 수를 고르면 저장되고 연습이 그 수로 열린다
+01:23 +116: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 과정 화면에서 문제 수를 고르면 저장되고 연습이 그 수로 열린다
+01:24 +117: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 과정 화면에서 문제 수를 고르면 저장되고 연습이 그 수로 열린다
+01:24 +118: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 과정 화면에서 문제 수를 고르면 저장되고 연습이 그 수로 열린다
+01:24 +119: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 과정 화면에서 문제 수를 고르면 저장되고 연습이 그 수로 열린다
+01:24 +120: C:/Users/janghwi/StudioProjects/morpheusmath/test/elementary_question_count_test.dart: 20문제를 다 맞히면 통과, 결과 화면에서 다음 회 문제 수를 바꾼다
+01:28 +121: All tests passed!
+

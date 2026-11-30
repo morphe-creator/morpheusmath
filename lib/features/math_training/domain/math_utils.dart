@@ -1,5 +1,7 @@
 import 'dart:math' as math;
 
+import 'package:morpheusmath/features/math_training/domain/special_equation_answer.dart';
+
 int gcd(int a, int b) {
   a = a.abs();
   b = b.abs();
@@ -71,21 +73,19 @@ class NumericAnswerFormat {
   final bool requireImproper;
   final bool requireReduced;
 
-  bool get constrains =>
-      requireMixed || requireImproper || requireReduced;
+  bool get constrains => requireMixed || requireImproper || requireReduced;
 }
 
 NumericAnswerFormat? numericAnswerFormatFromQuestion(String question) {
   final q = question;
-  final skipReduce = q.contains('약분하기 전') ||
-      q.contains('약분하지') ||
-      q.contains('약분 전');
+  final skipReduce =
+      q.contains('약분하기 전') || q.contains('약분하지') || q.contains('약분 전');
   // 「대분수로」·「(대분수)」처럼 답의 꼴을 요구할 때만. 「대분수 2 1/6을 …」처럼
   // 주어진 수를 소개하는 말은 꼴 요구가 아니다.
   final mixed = q.contains('대분수로') || q.contains('(대분수)');
   final improper = q.contains('가분수') && !mixed;
-  final reduced = !skipReduce &&
-      (q.contains('기약분수') || q.contains('가장 간단한 분수'));
+  final reduced =
+      !skipReduce && (q.contains('기약분수') || q.contains('가장 간단한 분수'));
   if (!mixed && !improper && !reduced) return null;
   return NumericAnswerFormat(
     requireMixed: mixed,
@@ -104,6 +104,11 @@ bool numericAnswersEqual(
   final uRem = _parseRemainderAnswer(user);
   if (eRem != null || uRem != null) {
     return eRem != null && uRem != null && eRem == uRem;
+  }
+
+  if (specialEquationAnswersEqual(expected, user)) return true;
+  if (isSpecialEquationAnswer(expected) || isSpecialEquationAnswer(user)) {
+    return false;
   }
 
   final eRat = _parseRationalAnswer(expected);
@@ -163,9 +168,9 @@ bool _isMixedNumberLiteral(String raw) =>
   if (d != null) {
     return (int.parse(d.group(1)!), int.parse(d.group(2)!));
   }
-  final k = RegExp(r'^(-?\d+)\s*나머지\s*(-?\d+)$').firstMatch(
-    t.replaceAll('−', '-'),
-  );
+  final k = RegExp(
+    r'^(-?\d+)\s*나머지\s*(-?\d+)$',
+  ).firstMatch(t.replaceAll('−', '-'));
   if (k != null) {
     return (int.parse(k.group(1)!), int.parse(k.group(2)!));
   }
@@ -223,9 +228,9 @@ bool _matchesAnswerFormat(
   if (format.requireImproper && _isMixedNumberLiteral(user)) return false;
   if (format.requireReduced) {
     if (gcd(rat.$1.abs(), rat.$2.abs()) != 1) return false;
-    final mixed = RegExp(r'^-?\d+\s+(\d+)\s*/\s*(\d+)$').firstMatch(
-      user.trim(),
-    );
+    final mixed = RegExp(
+      r'^-?\d+\s+(\d+)\s*/\s*(\d+)$',
+    ).firstMatch(user.trim());
     if (mixed != null) {
       final n = int.parse(mixed.group(1)!);
       final d = int.parse(mixed.group(2)!);
@@ -333,12 +338,15 @@ Set<String> _answerEquivalenceKeys(String normalized) {
   }
 
   if (s.contains('=')) {
-    for (final part in s.split('=')) {
-      final segment = part.trim();
-      if (segment.isEmpty) continue;
-      add(segment);
-      final evaluated = _evalSimpleArithmetic(segment);
-      if (evaluated != null) add(_formatNumericResult(evaluated));
+    final parts = s.split('=');
+    if (parts.length == 2) {
+      final left = _evalSimpleArithmetic(parts[0]);
+      final right = _evalSimpleArithmetic(parts[1]);
+      // 등식 전체가 실제로 성립할 때만 그 값을 답 후보로 인정한다.
+      // `알 수 없는 식=정답`처럼 오른쪽 일부만 같은 입력은 정답이 아니다.
+      if (left != null && right != null && (left - right).abs() < 0.0001) {
+        add(_formatNumericResult(right));
+      }
     }
   } else {
     final evaluated = _evalSimpleArithmetic(s);
@@ -440,7 +448,10 @@ String _normalizeAnswer(String value, String? answerPrefix) {
   var s = _takeLastArrowSegment(value.trim()).replaceAll(' ', '');
   s = s.replaceAll('루트', '√').replaceAll('−', '-');
   // 호도법(라디안) 지원: pi/PI/Pi/π/Π/파이 → π (대소문자/한글 변형 허용, normalize 전에)
-  s = s.replaceAllMapped(RegExp(r'pi|π|Π|파이', caseSensitive: false), (_) => 'π');
+  s = s.replaceAllMapped(
+    RegExp(r'pi|π|Π|파이', caseSensitive: false),
+    (_) => 'π',
+  );
   var normalized = s.toUpperCase().replaceAll('PI', 'π');
   if (answerPrefix != null && answerPrefix.isNotEmpty) {
     final prefix = answerPrefix.trim().replaceAll(' ', '').toUpperCase();

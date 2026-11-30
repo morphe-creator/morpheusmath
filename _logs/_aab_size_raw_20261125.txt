@@ -1,0 +1,438 @@
+===== base.zip =====
+path=C:\Users\janghwi\StudioProjects\morpheusmath\build\app\intermediates\module_bundle\release\buildReleasePreBundle\base.zip
+file_size_MB=513.63  bytes=538580236  mtime=2026-11-25 15:34:15
+entries=2943  dirs=124
+sum_uncompressed_MB=514.15  sum_compressed_MB=513
+--- top-level folders (depth 1) ---
+    288.20 MB unc    288.20 MB comp  n=   21  lib/
+    208.68 MB unc    208.68 MB comp  n= 2276  assets/
+     15.39 MB unc     15.39 MB comp  n=    2  dex/
+      0.71 MB unc      0.21 MB comp  n=    1  resources.pb
+      0.57 MB unc      0.29 MB comp  n=  423  res/
+      0.54 MB unc      0.22 MB comp  n=  219  root/
+      0.05 MB unc      0.01 MB comp  n=    1  manifest/
+--- depth-2 folders ---
+    206.86 MB unc    206.86 MB comp  n= 2253  assets/flutter_assets/
+    101.71 MB unc    101.71 MB comp  n=    7  lib/x86_64/
+     95.94 MB unc     95.94 MB comp  n=    7  lib/arm64-v8a/
+     90.55 MB unc     90.55 MB comp  n=    7  lib/armeabi-v7a/
+      9.31 MB unc      9.31 MB comp  n=    1  dex/classes.dex
+      6.08 MB unc      6.08 MB comp  n=    1  dex/classes2.dex
+      1.42 MB unc      1.42 MB comp  n=   21  assets/mlkit-google-ocr-models/
+      0.71 MB unc      0.21 MB comp  n=    1  resources.pb
+      0.40 MB unc      0.14 MB comp  n=   74  root/google/
+      0.32 MB unc      0.32 MB comp  n=    1  assets/manifest.json
+      0.18 MB unc      0.04 MB comp  n=   60  res/layout/
+      0.08 MB unc      0.08 MB comp  n=    1  assets/packmapping.pb
+      0.08 MB unc      0.03 MB comp  n=   84  res/drawable/
+      0.05 MB unc      0.01 MB comp  n=    8  root/kotlin/
+      0.05 MB unc      0.01 MB comp  n=   24  res/anim/
+      0.05 MB unc      0.01 MB comp  n=    1  manifest/AndroidManifest.xml
+      0.04 MB unc      0.04 MB comp  n=    1  res/mipmap-xxxhdpi-v4/
+      0.04 MB unc      0.04 MB comp  n=    2  root/okhttp3/
+      0.04 MB unc      0.01 MB comp  n=   86  root/META-INF/
+      0.03 MB unc      0.03 MB comp  n=    1  res/mipmap-xxhdpi-v4/
+      0.03 MB unc      0.02 MB comp  n=   39  res/drawable-xxhdpi-v4/
+      0.02 MB unc      0.02 MB comp  n=   45  res/drawable-xhdpi-v4/
+      0.02 MB unc      0.02 MB comp  n=   46  res/drawable-hdpi-v4/
+      0.02 MB unc      0.01 MB comp  n=    2  res/raw/
+      0.01 MB unc      0.01 MB comp  n=    1  res/mipmap-xhdpi-v4/
+      0.01 MB unc      0.01 MB comp  n=   44  res/drawable-mdpi-v4/
+      0.01 MB unc      0.00 MB comp  n=    3  res/xml/
+      0.01 MB unc      0.01 MB comp  n=   13  res/drawable-xxxhdpi-v4/
+      0.01 MB unc      0.00 MB comp  n=   16  res/color/
+      0.01 MB unc      0.00 MB comp  n=    6  res/animator/
+      0.01 MB unc      0.01 MB comp  n=    1  res/mipmap-hdpi-v4/
+      0.01 MB unc      0.00 MB comp  n=    9  res/color-v23/
+      0.01 MB unc      0.00 MB comp  n=    6  res/drawable-v21/
+      0.01 MB unc      0.00 MB comp  n=    2  res/layout-watch-v20/
+      0.00 MB unc      0.00 MB comp  n=    1  res/mipmap-mdpi-v4/
+      0.00 MB unc      0.00 MB comp  n=    4  res/drawable-watch-v20/
+      0.00 MB unc      0.00 MB comp  n=    1  root/client_analytics.proto
+      0.00 MB unc      0.00 MB comp  n=    1  res/layout-v26/
+      0.00 MB unc      0.00 MB comp  n=    1  root/messaging_event.proto
+      0.00 MB unc      0.00 MB comp  n=    1  root/DebugProbesKt.bin
+--- depth-3 folders ---
+    188.48 MB unc    188.48 MB comp  n= 1945  assets/flutter_assets/assets/
+     60.45 MB unc     60.45 MB comp  n=    1  lib/armeabi-v7a/libapp.so
+     53.13 MB unc     53.13 MB comp  n=    1  lib/x86_64/libapp.so
+     51.88 MB unc     51.88 MB comp  n=    1  lib/arm64-v8a/libapp.so
+     17.95 MB unc     17.95 MB comp  n=  301  assets/flutter_assets/docs/
+     16.57 MB unc     16.57 MB comp  n=    1  lib/x86_64/libtranslate_jni.so
+     15.60 MB unc     15.60 MB comp  n=    1  lib/arm64-v8a/libtranslate_jni.so
+     12.45 MB unc     12.45 MB comp  n=    1  lib/x86_64/libflutter.so
+     11.20 MB unc     11.20 MB comp  n=    1  lib/arm64-v8a/libflutter.so
+     11.09 MB unc     11.09 MB comp  n=    1  lib/x86_64/libmlkit_google_ocr_pipeline.so
+     11.07 MB unc     11.07 MB comp  n=    1  lib/armeabi-v7a/libtranslate_jni.so
+     10.55 MB unc     10.55 MB comp  n=    1  lib/arm64-v8a/libmlkit_google_ocr_pipeline.so
+      9.31 MB unc      9.31 MB comp  n=    1  dex/classes.dex
+      8.37 MB unc      8.37 MB comp  n=    1  lib/x86_64/libdigitalink.so
+      8.22 MB unc      8.22 MB comp  n=    1  lib/armeabi-v7a/libflutter.so
+      6.57 MB unc      6.57 MB comp  n=    1  lib/arm64-v8a/libdigitalink.so
+      6.47 MB unc      6.47 MB comp  n=    1  lib/armeabi-v7a/libmlkit_google_ocr_pipeline.so
+      6.08 MB unc      6.08 MB comp  n=    1  dex/classes2.dex
+      4.26 MB unc      4.26 MB comp  n=    1  lib/armeabi-v7a/libdigitalink.so
+      0.87 MB unc      0.87 MB comp  n=    7  assets/mlkit-google-ocr-models/gocr/
+      0.71 MB unc      0.21 MB comp  n=    1  resources.pb
+      0.52 MB unc      0.52 MB comp  n=    7  assets/mlkit-google-ocr-models/taser/
+      0.32 MB unc      0.32 MB comp  n=    1  assets/manifest.json
+      0.24 MB unc      0.24 MB comp  n=    1  assets/flutter_assets/AssetManifest.bin
+      0.13 MB unc      0.05 MB comp  n=   28  root/google/api/
+      0.13 MB unc      0.13 MB comp  n=    1  lib/arm64-v8a/libdartjni.so
+      0.11 MB unc      0.11 MB comp  n=    1  lib/x86_64/libdartjni.so
+      0.11 MB unc      0.11 MB comp  n=    1  assets/flutter_assets/NOTICES.Z
+      0.09 MB unc      0.02 MB comp  n=    9  root/google/firestore/
+      0.09 MB unc      0.03 MB comp  n=   11  root/google/protobuf/
+      0.08 MB unc      0.08 MB comp  n=    1  assets/packmapping.pb
+      0.08 MB unc      0.08 MB comp  n=    1  lib/armeabi-v7a/libdartjni.so
+      0.05 MB unc      0.01 MB comp  n=    1  manifest/AndroidManifest.xml
+      0.04 MB unc      0.04 MB comp  n=    1  assets/flutter_assets/fonts/
+      0.04 MB unc      0.04 MB comp  n=    1  res/mipmap-xxxhdpi-v4/ic_launcher.png
+      0.04 MB unc      0.04 MB comp  n=    2  root/okhttp3/internal/
+      0.04 MB unc      0.01 MB comp  n=    4  root/META-INF/androidx/
+      0.04 MB unc      0.04 MB comp  n=    2  assets/flutter_assets/shaders/
+      0.03 MB unc      0.01 MB comp  n=   12  root/google/type/
+      0.03 MB unc      0.01 MB comp  n=    1  root/kotlin/kotlin.kotlin_builtins
+      0.03 MB unc      0.01 MB comp  n=    4  root/google/rpc/
+      0.03 MB unc      0.03 MB comp  n=    1  res/mipmap-xxhdpi-v4/ic_launcher.png
+      0.02 MB unc      0.00 MB comp  n=    1  res/layout/gnt_medium_template_view.xml
+      0.02 MB unc      0.00 MB comp  n=    1  res/raw/translate_models_metadata.json
+      0.02 MB unc      0.00 MB comp  n=    1  res/layout/gnt_small_template_view.xml
+      0.01 MB unc      0.01 MB comp  n=    1  res/mipmap-xhdpi-v4/ic_launcher.png
+      0.01 MB unc      0.01 MB comp  n=    4  root/google/firebase/
+      0.01 MB unc      0.01 MB comp  n=    1  assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_engine_ti.binarypb
+      0.01 MB unc      0.01 MB comp  n=    1  assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_engine.binarypb
+      0.01 MB unc      0.00 MB comp  n=    1  res/xml/rapid_response_client_defaults.xml
+--- native libs by ABI (paths containing /lib/ or starting lib/) ---
+    101.71 MB unc    101.71 MB comp  n=    7  x86_64
+     95.94 MB unc     95.94 MB comp  n=    7  arm64-v8a
+     90.55 MB unc     90.55 MB comp  n=    7  armeabi-v7a
+--- .so files (all) ---
+  so_count=21  so_unc_MB=288.2
+     60.45 MB unc     60.45 MB comp  lib/armeabi-v7a/libapp.so
+     53.13 MB unc     53.13 MB comp  lib/x86_64/libapp.so
+     51.88 MB unc     51.88 MB comp  lib/arm64-v8a/libapp.so
+     16.57 MB unc     16.57 MB comp  lib/x86_64/libtranslate_jni.so
+     15.60 MB unc     15.60 MB comp  lib/arm64-v8a/libtranslate_jni.so
+     12.45 MB unc     12.45 MB comp  lib/x86_64/libflutter.so
+     11.20 MB unc     11.20 MB comp  lib/arm64-v8a/libflutter.so
+     11.09 MB unc     11.09 MB comp  lib/x86_64/libmlkit_google_ocr_pipeline.so
+     11.07 MB unc     11.07 MB comp  lib/armeabi-v7a/libtranslate_jni.so
+     10.55 MB unc     10.55 MB comp  lib/arm64-v8a/libmlkit_google_ocr_pipeline.so
+      8.37 MB unc      8.37 MB comp  lib/x86_64/libdigitalink.so
+      8.22 MB unc      8.22 MB comp  lib/armeabi-v7a/libflutter.so
+      6.57 MB unc      6.57 MB comp  lib/arm64-v8a/libdigitalink.so
+      6.47 MB unc      6.47 MB comp  lib/armeabi-v7a/libmlkit_google_ocr_pipeline.so
+      4.26 MB unc      4.26 MB comp  lib/armeabi-v7a/libdigitalink.so
+      0.13 MB unc      0.13 MB comp  lib/arm64-v8a/libdartjni.so
+      0.11 MB unc      0.11 MB comp  lib/x86_64/libdartjni.so
+      0.08 MB unc      0.08 MB comp  lib/armeabi-v7a/libdartjni.so
+      0.01 MB unc      0.01 MB comp  lib/arm64-v8a/libdatastore_shared_counter.so
+      0.01 MB unc      0.01 MB comp  lib/x86_64/libdatastore_shared_counter.so
+      0.00 MB unc      0.00 MB comp  lib/armeabi-v7a/libdatastore_shared_counter.so
+  debug-like so count=0
+--- top 40 files by uncompressed size ---
+     60.45 MB unc     60.45 MB comp  lib/armeabi-v7a/libapp.so
+     53.13 MB unc     53.13 MB comp  lib/x86_64/libapp.so
+     51.88 MB unc     51.88 MB comp  lib/arm64-v8a/libapp.so
+     16.57 MB unc     16.57 MB comp  lib/x86_64/libtranslate_jni.so
+     15.60 MB unc     15.60 MB comp  lib/arm64-v8a/libtranslate_jni.so
+     14.47 MB unc     14.47 MB comp  assets/flutter_assets/assets/words/korean_basic_vocabulary_grade4_5.json
+     12.45 MB unc     12.45 MB comp  lib/x86_64/libflutter.so
+     11.20 MB unc     11.20 MB comp  lib/arm64-v8a/libflutter.so
+     11.09 MB unc     11.09 MB comp  lib/x86_64/libmlkit_google_ocr_pipeline.so
+     11.07 MB unc     11.07 MB comp  lib/armeabi-v7a/libtranslate_jni.so
+     10.55 MB unc     10.55 MB comp  lib/arm64-v8a/libmlkit_google_ocr_pipeline.so
+      9.31 MB unc      9.31 MB comp  dex/classes.dex
+      8.37 MB unc      8.37 MB comp  lib/x86_64/libdigitalink.so
+      8.22 MB unc      8.22 MB comp  lib/armeabi-v7a/libflutter.so
+      7.45 MB unc      7.45 MB comp  assets/flutter_assets/assets/words/korean_basic_vocabulary_grade1_3.json
+      6.57 MB unc      6.57 MB comp  lib/arm64-v8a/libdigitalink.so
+      6.47 MB unc      6.47 MB comp  lib/armeabi-v7a/libmlkit_google_ocr_pipeline.so
+      6.08 MB unc      6.08 MB comp  dex/classes2.dex
+      4.26 MB unc      4.26 MB comp  lib/armeabi-v7a/libdigitalink.so
+      4.14 MB unc      4.14 MB comp  assets/flutter_assets/assets/sound/background_morning_sunlight.mp3
+      0.81 MB unc      0.81 MB comp  assets/flutter_assets/assets/science/lab_car_side.webp
+      0.71 MB unc      0.21 MB comp  resources.pb
+      0.63 MB unc      0.63 MB comp  assets/flutter_assets/assets/social/int1/INT1-08_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.58 MB unc      0.58 MB comp  assets/flutter_assets/assets/science/projectile_school_broken.webp
+      0.58 MB unc      0.58 MB comp  assets/flutter_assets/assets/social/int1/INT1-09_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.57 MB unc      0.57 MB comp  assets/flutter_assets/assets/social/int2/INT2-02_%EA%B0%9C%EB%85%90.pdf
+      0.56 MB unc      0.56 MB comp  assets/flutter_assets/assets/social/int2/INT2-10_%EA%B0%9C%EB%85%90.pdf
+      0.56 MB unc      0.56 MB comp  assets/flutter_assets/assets/social/int2/INT2-10_%EA%B0%9C%EB%85%90.pdf.bak_20261103b
+      0.56 MB unc      0.56 MB comp  assets/flutter_assets/assets/social/int1/INT1-03_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.55 MB unc      0.55 MB comp  assets/flutter_assets/assets/social/int2/INT2-01_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf.bak_20261103a
+      0.54 MB unc      0.54 MB comp  assets/flutter_assets/assets/science/projectile_school.webp
+      0.54 MB unc      0.54 MB comp  assets/flutter_assets/assets/social/int1/INT1-07_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.53 MB unc      0.53 MB comp  assets/flutter_assets/assets/social/int1/INT1-01_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.51 MB unc      0.51 MB comp  assets/flutter_assets/assets/social/int2/INT2-03_%EA%B0%9C%EB%85%90.pdf.bak_20261103a
+      0.51 MB unc      0.51 MB comp  assets/flutter_assets/assets/social/int1/INT1-08_%EA%B0%9C%EB%85%90.pdf
+      0.50 MB unc      0.50 MB comp  assets/flutter_assets/assets/social/int1/INT1-11_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.50 MB unc      0.50 MB comp  assets/flutter_assets/assets/social/int1/INT1-12_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.50 MB unc      0.50 MB comp  assets/flutter_assets/assets/social/int2/INT2-02_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf.bak_20261103a
+      0.49 MB unc      0.49 MB comp  assets/flutter_assets/assets/social/int1/INT1-06_%EA%B0%9C%EB%85%90.pdf
+      0.49 MB unc      0.49 MB comp  assets/flutter_assets/assets/social/int1/INT1-10_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+--- flutter_assets by first folder under flutter_assets ---
+  flutter_assets files=2253 unc_MB=206.86 comp_MB=206.86
+    188.48 MB unc    188.48 MB comp  n= 1945  flutter_assets/assets
+     17.95 MB unc     17.95 MB comp  n=  301  flutter_assets/docs
+      0.24 MB unc      0.24 MB comp  n=    1  flutter_assets/AssetManifest.bin
+      0.11 MB unc      0.11 MB comp  n=    1  flutter_assets/NOTICES.Z
+      0.04 MB unc      0.04 MB comp  n=    1  flutter_assets/fonts
+      0.04 MB unc      0.04 MB comp  n=    2  flutter_assets/shaders
+      0.00 MB unc      0.00 MB comp  n=    1  flutter_assets/FontManifest.json
+      0.00 MB unc      0.00 MB comp  n=    1  flutter_assets/NativeAssetsManifest.json
+--- flutter_assets by assets/<subdir> or docs/<subdir> ---
+     85.13 MB unc     85.13 MB comp  n=  444  assets/social/
+     39.39 MB unc     39.39 MB comp  n=  771  assets/science/
+     30.95 MB unc     30.95 MB comp  n=  420  assets/image/
+     25.36 MB unc     25.36 MB comp  n=   84  assets/words/
+      8.59 MB unc      8.59 MB comp  n=   61  docs/history/
+      8.59 MB unc      8.59 MB comp  n=  185  docs/english_grammar/
+      4.22 MB unc      4.22 MB comp  n=    4  assets/sound/
+      3.02 MB unc      3.02 MB comp  n=  216  assets/questions/
+      0.77 MB unc      0.77 MB comp  n=   55  docs/korean_grammar/
+      0.40 MB unc      0.40 MB comp  n=    6  assets/math_docs/
+      0.24 MB unc      0.24 MB comp  n=    1  AssetManifest.bin
+      0.11 MB unc      0.11 MB comp  n=    1  NOTICES.Z
+      0.04 MB unc      0.04 MB comp  n=    1  fonts/MaterialIcons-Regular.otf
+      0.02 MB unc      0.02 MB comp  n=    1  shaders/ink_sparkle.frag
+      0.02 MB unc      0.02 MB comp  n=    1  shaders/stretch_effect.frag
+      0.00 MB unc      0.00 MB comp  n=    1  FontManifest.json
+      0.00 MB unc      0.00 MB comp  n=    1  NativeAssetsManifest.json
+--- unexpected names in flutter_assets (_backup, _logs, .bak, pdf/docx/zip, mp4, png/jpg) ---
+     60.24 MB unc     60.24 MB comp  n=  463  ext=.bak*
+     34.19 MB unc     34.19 MB comp  n=   87  ext=.pdf
+     18.05 MB unc     18.05 MB comp  n=  288  ext=.docx
+     11.71 MB unc     11.71 MB comp  n=  486  ext=.png
+      0.76 MB unc      0.76 MB comp  n=    4  ext=.jpg
+--- assets besides flutter_assets (mlkit/models etc) ---
+  other_assets files=23 unc_MB=1.82
+      1.42 MB unc      1.42 MB comp  n=   21  assets/mlkit-google-ocr-models
+      0.32 MB unc      0.32 MB comp  n=    1  assets/manifest.json
+      0.08 MB unc      0.08 MB comp  n=    1  assets/packmapping.pb
+    file     0.32 MB unc  assets/mlkit-google-ocr-models/taser/detector/rpn_text_detector_mobile_space_to_depth_quantized_mbv2_v1.tflite
+    file     0.32 MB unc  assets/manifest.json
+    file     0.30 MB unc  assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/tflite_langid.tflite
+    file     0.30 MB unc  assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/lstm_model.fb
+    file     0.15 MB unc  assets/mlkit-google-ocr-models/taser/segmenter/tflite_script_detector_0.3.lstm_model
+    file     0.12 MB unc  assets/mlkit-google-ocr-models/gocr/layout/line_clustering_custom_ops/model.tflite
+    file     0.11 MB unc  assets/mlkit-google-ocr-models/gocr/layout/line_splitting_custom_ops/model.tflite
+    file     0.08 MB unc  assets/packmapping.pb
+    file     0.04 MB unc  assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/conv_model.fb
+    file     0.04 MB unc  assets/mlkit-google-ocr-models/taser/segmenter/tflite_script_detector_0.3.conv_model
+    file     0.01 MB unc  assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_engine_ti.binarypb
+    file     0.01 MB unc  assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_engine.binarypb
+    file     0.00 MB unc  assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/assets.extra/LabelMap.pb
+    file     0.00 MB unc  assets/mlkit-google-ocr-models/taser/segmenter/tflite_script_detector_0.3.bincfg
+    file     0.00 MB unc  assets/mlkit-google-ocr-models/taser/detector/region_proposal_text_detector_tflite_vertical_mbv2_v1.bincfg
+    file     0.00 MB unc  assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_runner_ti.binarypb
+    file     0.00 MB unc  assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc_cpu.binarypb
+    file     0.00 MB unc  assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_runner.binarypb
+    file     0.00 MB unc  assets/mlkit-google-ocr-models/aksara/aksara_page_layout_analysis_ti_rpn_gcn.binarypb
+    file     0.00 MB unc  assets/mlkit-google-ocr-models/aksara/aksara_page_layout_analysis_rpn_gcn.binarypb
+===== intermediary-bundle.aab =====
+path=C:\Users\janghwi\StudioProjects\morpheusmath\build\app\intermediates\intermediary_bundle\release\packageReleaseBundle\intermediary-bundle.aab
+file_size_MB=868.81  bytes=911014775  mtime=2026-11-25 15:35:19
+entries=2964  dirs=0
+sum_uncompressed_MB=868.17  sum_compressed_MB=868.17
+--- top-level folders (depth 1) ---
+    514.15 MB unc    514.15 MB comp  n= 2945  base/
+    354.01 MB unc    354.01 MB comp  n=   18  BUNDLE-METADATA/
+      0.00 MB unc      0.00 MB comp  n=    1  BundleConfig.pb
+--- depth-2 folders ---
+    288.20 MB unc    288.20 MB comp  n=   21  base/lib/
+    265.17 MB unc    265.17 MB comp  n=   12  BUNDLE-METADATA/com.android.tools.build.debugsymbols/
+    208.68 MB unc    208.68 MB comp  n= 2276  base/assets/
+     88.82 MB unc     88.82 MB comp  n=    1  BUNDLE-METADATA/com.android.tools.build.obfuscation/
+     15.39 MB unc     15.39 MB comp  n=    2  base/dex/
+      0.71 MB unc      0.71 MB comp  n=    1  base/resources.pb
+      0.57 MB unc      0.57 MB comp  n=  423  base/res/
+      0.54 MB unc      0.54 MB comp  n=  219  base/root/
+      0.05 MB unc      0.05 MB comp  n=    1  base/manifest/
+      0.02 MB unc      0.02 MB comp  n=    1  BUNDLE-METADATA/com.android.tools.build.libraries/
+      0.01 MB unc      0.01 MB comp  n=    1  base/assets.pb
+      0.00 MB unc      0.00 MB comp  n=    2  BUNDLE-METADATA/com.android.tools.build.profiles/
+      0.00 MB unc      0.00 MB comp  n=    1  BUNDLE-METADATA/com.android.tools/
+      0.00 MB unc      0.00 MB comp  n=    1  BundleConfig.pb
+      0.00 MB unc      0.00 MB comp  n=    1  base/native.pb
+      0.00 MB unc      0.00 MB comp  n=    1  BUNDLE-METADATA/com.android.tools.build.gradle/
+--- depth-3 folders ---
+    206.86 MB unc    206.86 MB comp  n= 2253  base/assets/flutter_assets/
+    101.71 MB unc    101.71 MB comp  n=    7  base/lib/x86_64/
+     95.94 MB unc     95.94 MB comp  n=    7  base/lib/arm64-v8a/
+     90.55 MB unc     90.55 MB comp  n=    7  base/lib/armeabi-v7a/
+     89.63 MB unc     89.63 MB comp  n=    4  BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/
+     88.82 MB unc     88.82 MB comp  n=    1  BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map
+     88.32 MB unc     88.32 MB comp  n=    4  BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/
+     87.21 MB unc     87.21 MB comp  n=    4  BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/
+      9.31 MB unc      9.31 MB comp  n=    1  base/dex/classes.dex
+      6.08 MB unc      6.08 MB comp  n=    1  base/dex/classes2.dex
+      1.42 MB unc      1.42 MB comp  n=   21  base/assets/mlkit-google-ocr-models/
+      0.71 MB unc      0.71 MB comp  n=    1  base/resources.pb
+      0.40 MB unc      0.40 MB comp  n=   74  base/root/google/
+      0.32 MB unc      0.32 MB comp  n=    1  base/assets/manifest.json
+      0.18 MB unc      0.18 MB comp  n=   60  base/res/layout/
+      0.08 MB unc      0.08 MB comp  n=    1  base/assets/packmapping.pb
+      0.08 MB unc      0.08 MB comp  n=   84  base/res/drawable/
+      0.05 MB unc      0.05 MB comp  n=    8  base/root/kotlin/
+      0.05 MB unc      0.05 MB comp  n=   24  base/res/anim/
+      0.05 MB unc      0.05 MB comp  n=    1  base/manifest/AndroidManifest.xml
+      0.04 MB unc      0.04 MB comp  n=    1  base/res/mipmap-xxxhdpi-v4/
+      0.04 MB unc      0.04 MB comp  n=    2  base/root/okhttp3/
+      0.04 MB unc      0.04 MB comp  n=   86  base/root/META-INF/
+      0.03 MB unc      0.03 MB comp  n=    1  base/res/mipmap-xxhdpi-v4/
+      0.03 MB unc      0.03 MB comp  n=   39  base/res/drawable-xxhdpi-v4/
+      0.02 MB unc      0.02 MB comp  n=    1  BUNDLE-METADATA/com.android.tools.build.libraries/dependencies.pb
+      0.02 MB unc      0.02 MB comp  n=   45  base/res/drawable-xhdpi-v4/
+      0.02 MB unc      0.02 MB comp  n=   46  base/res/drawable-hdpi-v4/
+      0.02 MB unc      0.02 MB comp  n=    2  base/res/raw/
+      0.01 MB unc      0.01 MB comp  n=    1  base/res/mipmap-xhdpi-v4/
+      0.01 MB unc      0.01 MB comp  n=   44  base/res/drawable-mdpi-v4/
+      0.01 MB unc      0.01 MB comp  n=    3  base/res/xml/
+      0.01 MB unc      0.01 MB comp  n=   13  base/res/drawable-xxxhdpi-v4/
+      0.01 MB unc      0.01 MB comp  n=   16  base/res/color/
+      0.01 MB unc      0.01 MB comp  n=    6  base/res/animator/
+      0.01 MB unc      0.01 MB comp  n=    1  base/res/mipmap-hdpi-v4/
+      0.01 MB unc      0.01 MB comp  n=    9  base/res/color-v23/
+      0.01 MB unc      0.01 MB comp  n=    6  base/res/drawable-v21/
+      0.01 MB unc      0.01 MB comp  n=    1  base/assets.pb
+      0.01 MB unc      0.01 MB comp  n=    2  base/res/layout-watch-v20/
+      0.00 MB unc      0.00 MB comp  n=    1  base/res/mipmap-mdpi-v4/
+      0.00 MB unc      0.00 MB comp  n=    4  base/res/drawable-watch-v20/
+      0.00 MB unc      0.00 MB comp  n=    1  BUNDLE-METADATA/com.android.tools.build.profiles/baseline.prof
+      0.00 MB unc      0.00 MB comp  n=    1  base/root/client_analytics.proto
+      0.00 MB unc      0.00 MB comp  n=    1  base/res/layout-v26/
+      0.00 MB unc      0.00 MB comp  n=    1  base/root/messaging_event.proto
+      0.00 MB unc      0.00 MB comp  n=    1  base/root/DebugProbesKt.bin
+      0.00 MB unc      0.00 MB comp  n=    1  BUNDLE-METADATA/com.android.tools/r8.json
+      0.00 MB unc      0.00 MB comp  n=    7  base/res/interpolator/
+      0.00 MB unc      0.00 MB comp  n=    1  base/root/messaging_event_extension.proto
+--- native libs by ABI (paths containing /lib/ or starting lib/) ---
+    101.71 MB unc    101.71 MB comp  n=    7  x86_64
+     95.94 MB unc     95.94 MB comp  n=    7  arm64-v8a
+     90.55 MB unc     90.55 MB comp  n=    7  armeabi-v7a
+--- .so files (all) ---
+  so_count=21  so_unc_MB=288.2
+     60.45 MB unc     60.45 MB comp  base/lib/armeabi-v7a/libapp.so
+     53.13 MB unc     53.13 MB comp  base/lib/x86_64/libapp.so
+     51.88 MB unc     51.88 MB comp  base/lib/arm64-v8a/libapp.so
+     16.57 MB unc     16.57 MB comp  base/lib/x86_64/libtranslate_jni.so
+     15.60 MB unc     15.60 MB comp  base/lib/arm64-v8a/libtranslate_jni.so
+     12.45 MB unc     12.45 MB comp  base/lib/x86_64/libflutter.so
+     11.20 MB unc     11.20 MB comp  base/lib/arm64-v8a/libflutter.so
+     11.09 MB unc     11.09 MB comp  base/lib/x86_64/libmlkit_google_ocr_pipeline.so
+     11.07 MB unc     11.07 MB comp  base/lib/armeabi-v7a/libtranslate_jni.so
+     10.55 MB unc     10.55 MB comp  base/lib/arm64-v8a/libmlkit_google_ocr_pipeline.so
+      8.37 MB unc      8.37 MB comp  base/lib/x86_64/libdigitalink.so
+      8.22 MB unc      8.22 MB comp  base/lib/armeabi-v7a/libflutter.so
+      6.57 MB unc      6.57 MB comp  base/lib/arm64-v8a/libdigitalink.so
+      6.47 MB unc      6.47 MB comp  base/lib/armeabi-v7a/libmlkit_google_ocr_pipeline.so
+      4.26 MB unc      4.26 MB comp  base/lib/armeabi-v7a/libdigitalink.so
+      0.13 MB unc      0.13 MB comp  base/lib/arm64-v8a/libdartjni.so
+      0.11 MB unc      0.11 MB comp  base/lib/x86_64/libdartjni.so
+      0.08 MB unc      0.08 MB comp  base/lib/armeabi-v7a/libdartjni.so
+      0.01 MB unc      0.01 MB comp  base/lib/arm64-v8a/libdatastore_shared_counter.so
+      0.01 MB unc      0.01 MB comp  base/lib/x86_64/libdatastore_shared_counter.so
+      0.00 MB unc      0.00 MB comp  base/lib/armeabi-v7a/libdatastore_shared_counter.so
+  debug-like so count=0
+--- top 40 files by uncompressed size ---
+     88.82 MB unc     88.82 MB comp  BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map
+     62.82 MB unc     62.82 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libapp.so.sym
+     60.45 MB unc     60.45 MB comp  base/lib/armeabi-v7a/libapp.so
+     55.91 MB unc     55.91 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libapp.so.sym
+     54.66 MB unc     54.66 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libapp.so.sym
+     53.13 MB unc     53.13 MB comp  base/lib/x86_64/libapp.so
+     51.88 MB unc     51.88 MB comp  base/lib/arm64-v8a/libapp.so
+     17.91 MB unc     17.91 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libflutter.so.sym
+     17.03 MB unc     17.03 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libflutter.so.sym
+     16.57 MB unc     16.57 MB comp  base/lib/x86_64/libtranslate_jni.so
+     16.57 MB unc     16.57 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libtranslate_jni.so.sym
+     15.60 MB unc     15.60 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libtranslate_jni.so.sym
+     15.60 MB unc     15.60 MB comp  base/lib/arm64-v8a/libtranslate_jni.so
+     14.47 MB unc     14.47 MB comp  base/assets/flutter_assets/assets/words/korean_basic_vocabulary_grade4_5.json
+     13.22 MB unc     13.22 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libflutter.so.sym
+     12.45 MB unc     12.45 MB comp  base/lib/x86_64/libflutter.so
+     11.20 MB unc     11.20 MB comp  base/lib/arm64-v8a/libflutter.so
+     11.09 MB unc     11.09 MB comp  base/lib/x86_64/libmlkit_google_ocr_pipeline.so
+     11.07 MB unc     11.07 MB comp  BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libtranslate_jni.so.sym
+     11.07 MB unc     11.07 MB comp  base/lib/armeabi-v7a/libtranslate_jni.so
+     10.55 MB unc     10.55 MB comp  base/lib/arm64-v8a/libmlkit_google_ocr_pipeline.so
+      9.31 MB unc      9.31 MB comp  base/dex/classes.dex
+      8.37 MB unc      8.37 MB comp  base/lib/x86_64/libdigitalink.so
+      8.22 MB unc      8.22 MB comp  base/lib/armeabi-v7a/libflutter.so
+      7.45 MB unc      7.45 MB comp  base/assets/flutter_assets/assets/words/korean_basic_vocabulary_grade1_3.json
+      6.57 MB unc      6.57 MB comp  base/lib/arm64-v8a/libdigitalink.so
+      6.47 MB unc      6.47 MB comp  base/lib/armeabi-v7a/libmlkit_google_ocr_pipeline.so
+      6.08 MB unc      6.08 MB comp  base/dex/classes2.dex
+      4.26 MB unc      4.26 MB comp  base/lib/armeabi-v7a/libdigitalink.so
+      4.14 MB unc      4.14 MB comp  base/assets/flutter_assets/assets/sound/background_morning_sunlight.mp3
+      0.81 MB unc      0.81 MB comp  base/assets/flutter_assets/assets/science/lab_car_side.webp
+      0.71 MB unc      0.71 MB comp  base/resources.pb
+      0.63 MB unc      0.63 MB comp  base/assets/flutter_assets/assets/social/int1/INT1-08_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.58 MB unc      0.58 MB comp  base/assets/flutter_assets/assets/science/projectile_school_broken.webp
+      0.58 MB unc      0.58 MB comp  base/assets/flutter_assets/assets/social/int1/INT1-09_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.57 MB unc      0.57 MB comp  base/assets/flutter_assets/assets/social/int2/INT2-02_%EA%B0%9C%EB%85%90.pdf
+      0.56 MB unc      0.56 MB comp  base/assets/flutter_assets/assets/social/int2/INT2-10_%EA%B0%9C%EB%85%90.pdf
+      0.56 MB unc      0.56 MB comp  base/assets/flutter_assets/assets/social/int2/INT2-10_%EA%B0%9C%EB%85%90.pdf.bak_20261103b
+      0.56 MB unc      0.56 MB comp  base/assets/flutter_assets/assets/social/int1/INT1-03_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf
+      0.55 MB unc      0.55 MB comp  base/assets/flutter_assets/assets/social/int2/INT2-01_%EB%AC%B8%EC%A0%9C%EC%9D%80%ED%96%89.pdf.bak_20261103a
+--- flutter_assets by first folder under flutter_assets ---
+  flutter_assets files=2253 unc_MB=206.86 comp_MB=206.86
+    188.48 MB unc    188.48 MB comp  n= 1945  flutter_assets/assets
+     17.95 MB unc     17.95 MB comp  n=  301  flutter_assets/docs
+      0.24 MB unc      0.24 MB comp  n=    1  flutter_assets/AssetManifest.bin
+      0.11 MB unc      0.11 MB comp  n=    1  flutter_assets/NOTICES.Z
+      0.04 MB unc      0.04 MB comp  n=    1  flutter_assets/fonts
+      0.04 MB unc      0.04 MB comp  n=    2  flutter_assets/shaders
+      0.00 MB unc      0.00 MB comp  n=    1  flutter_assets/FontManifest.json
+      0.00 MB unc      0.00 MB comp  n=    1  flutter_assets/NativeAssetsManifest.json
+--- flutter_assets by assets/<subdir> or docs/<subdir> ---
+     85.13 MB unc     85.13 MB comp  n=  444  assets/social/
+     39.39 MB unc     39.39 MB comp  n=  771  assets/science/
+     30.95 MB unc     30.95 MB comp  n=  420  assets/image/
+     25.36 MB unc     25.36 MB comp  n=   84  assets/words/
+      8.59 MB unc      8.59 MB comp  n=   61  docs/history/
+      8.59 MB unc      8.59 MB comp  n=  185  docs/english_grammar/
+      4.22 MB unc      4.22 MB comp  n=    4  assets/sound/
+      3.02 MB unc      3.02 MB comp  n=  216  assets/questions/
+      0.77 MB unc      0.77 MB comp  n=   55  docs/korean_grammar/
+      0.40 MB unc      0.40 MB comp  n=    6  assets/math_docs/
+      0.24 MB unc      0.24 MB comp  n=    1  AssetManifest.bin
+      0.11 MB unc      0.11 MB comp  n=    1  NOTICES.Z
+      0.04 MB unc      0.04 MB comp  n=    1  fonts/MaterialIcons-Regular.otf
+      0.02 MB unc      0.02 MB comp  n=    1  shaders/ink_sparkle.frag
+      0.02 MB unc      0.02 MB comp  n=    1  shaders/stretch_effect.frag
+      0.00 MB unc      0.00 MB comp  n=    1  FontManifest.json
+      0.00 MB unc      0.00 MB comp  n=    1  NativeAssetsManifest.json
+--- unexpected names in flutter_assets (_backup, _logs, .bak, pdf/docx/zip, mp4, png/jpg) ---
+     60.24 MB unc     60.24 MB comp  n=  463  ext=.bak*
+     34.19 MB unc     34.19 MB comp  n=   87  ext=.pdf
+     18.05 MB unc     18.05 MB comp  n=  288  ext=.docx
+     11.71 MB unc     11.71 MB comp  n=  486  ext=.png
+      0.76 MB unc      0.76 MB comp  n=    4  ext=.jpg
+--- assets besides flutter_assets (mlkit/models etc) ---
+  other_assets files=23 unc_MB=1.82
+      1.42 MB unc      1.42 MB comp  n=   21  assets/mlkit-google-ocr-models
+      0.32 MB unc      0.32 MB comp  n=    1  assets/manifest.json
+      0.08 MB unc      0.08 MB comp  n=    1  assets/packmapping.pb
+    file     0.32 MB unc  base/assets/mlkit-google-ocr-models/taser/detector/rpn_text_detector_mobile_space_to_depth_quantized_mbv2_v1.tflite
+    file     0.32 MB unc  base/assets/manifest.json
+    file     0.30 MB unc  base/assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/tflite_langid.tflite
+    file     0.30 MB unc  base/assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/lstm_model.fb
+    file     0.15 MB unc  base/assets/mlkit-google-ocr-models/taser/segmenter/tflite_script_detector_0.3.lstm_model
+    file     0.12 MB unc  base/assets/mlkit-google-ocr-models/gocr/layout/line_clustering_custom_ops/model.tflite
+    file     0.11 MB unc  base/assets/mlkit-google-ocr-models/gocr/layout/line_splitting_custom_ops/model.tflite
+    file     0.08 MB unc  base/assets/packmapping.pb
+    file     0.04 MB unc  base/assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/conv_model.fb
+    file     0.04 MB unc  base/assets/mlkit-google-ocr-models/taser/segmenter/tflite_script_detector_0.3.conv_model
+    file     0.01 MB unc  base/assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_engine_ti.binarypb
+    file     0.01 MB unc  base/assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_engine.binarypb
+    file     0.00 MB unc  base/assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/assets.extra/LabelMap.pb
+    file     0.00 MB unc  base/assets/mlkit-google-ocr-models/taser/segmenter/tflite_script_detector_0.3.bincfg
+    file     0.00 MB unc  base/assets/mlkit-google-ocr-models/taser/detector/region_proposal_text_detector_tflite_vertical_mbv2_v1.bincfg
+    file     0.00 MB unc  base/assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_runner_ti.binarypb
+    file     0.00 MB unc  base/assets/mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc_cpu.binarypb
+    file     0.00 MB unc  base/assets/mlkit-google-ocr-models/taser_tflite_gocrlatin_mbv2_scriptid_aksara_layout_gcn_mobile_runner.binarypb
+    file     0.00 MB unc  base/assets/mlkit-google-ocr-models/aksara/aksara_page_layout_analysis_ti_rpn_gcn.binarypb
+    file     0.00 MB unc  base/assets/mlkit-google-ocr-models/aksara/aksara_page_layout_analysis_rpn_gcn.binarypb

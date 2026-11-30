@@ -135,7 +135,7 @@ class ScienceSubjectPages {
           '기체는 사이가 멀고 아주 활발해서 그릇 전체를 채우고, 누르면 부피가 줄어. '
           '모습이 다른 까닭은 알갱이 종류가 아니라 배열과 움직임이야. '
           '고체는 사이가 가까운 편이 보통이야. 얼음처럼 예외가 있어도, 지금은 세 모습의 배열부터 보자.',
-      illustAsset: 'assets/science/practice/state_particles.png',
+      illustAsset: 'assets/science/practice/state_particles.webp',
     ),
     ScienceDualPage(
       title: '2. 융해와 응고',
@@ -193,7 +193,7 @@ class ScienceSubjectPages {
           '알갱이를 더 활발하게 만드는 대신, 자리를 붙잡던 배열을 풀어 액체로 만드는 데 쓰여. '
           '다 녹은 뒤에야 다시 온도가 올라. 그래서 곡선에 평평한 구간이 생겨. '
           '끓는 동안에도 같아. 열이 액체를 기체로 바꾸는 데 쓰여서 온도가 한동안 제자리야.',
-      illustAsset: 'assets/science/practice/heating_curve.png',
+      illustAsset: 'assets/science/practice/heating_curve.webp',
     ),
     ScienceDualPage(
       title: '2. 식을 때도 평평한 구간',
@@ -298,7 +298,7 @@ class ScienceSubjectPages {
           '소금물은 물이 날아가며 진해져서, 끓는 동안 온도가 계속 올라가. '
           '어는 동안에도 한 온도에 안 머물러. 이걸로 순물질이랑 혼합물을 가를 수 있어. '
           '소금물은 물보다 더 낮은 온도에서 얼기 시작해. 그래서 겨울 도로에 염화 칼슘을 뿌리고, 자동차 냉각수에 부동액을 넣어.',
-      illustAsset: 'assets/science/practice/prop_heat_curves.png',
+      illustAsset: 'assets/science/practice/prop_heat_curves.webp',
     ),
     ScienceDualPage(
       title: '5. 끓는점',
@@ -340,7 +340,7 @@ class ScienceSubjectPages {
           '같은 물질은 보통 고체가 액체보다, 액체가 기체보다 밀도가 커. 얼음이 물 위에 뜨는 건 그 예외야. 고체가 항상 가라앉는다고 보면 안 돼. '
           '기체 밀도는 온도랑 압력에 따라 부피가 크게 변해. 그래서 그때의 온도랑 압력을 같이 적어. '
           '헬륨 풍선은 공기보다 가벼워 올라가고, LNG 경보기는 천장에, LPG 경보기는 바닥에 둬.',
-      illustAsset: 'assets/science/practice/prop_density_layers.png',
+      illustAsset: 'assets/science/practice/prop_density_layers.webp',
       glossary:
           '밀도: 단위 부피당 질량\n'
           '기울기가 같다 = 밀도가 같다 = 같은 물질로 본다',
@@ -388,7 +388,7 @@ class ScienceSubjectPages {
           '물이 옆에서 방해해서, 순수한 에탄올 끓는점보다 조금 높은 자리에서 나오기 시작해. '
           '바닷물을 데워 수증기를 받아 식수를 얻고, 소줏고리로 맑은 술을 받는 것도 같은 손이야. '
           '원유를 증류탑에 넣으면 끓는점이 낮은 물질일수록 위쪽에서 갈라져.',
-      illustAsset: 'assets/science/practice/prop_distill.png',
+      illustAsset: 'assets/science/practice/prop_distill.webp',
     ),
     ScienceDualPage(
       title: '11. 밀도 차로 가르기',
@@ -403,7 +403,7 @@ class ScienceSubjectPages {
           '소금물 밀도를 쭉정이랑 볍씨 사이에 맞추면 쭉정이는 뜨고 좋은 볍씨는 가라앉아. 너무 진하면 둘 다 떠. '
           '오래된 달걀은 뜨고 신선한 달걀은 가라앉아. 사금은 모래보다 무거워 물속에 남고, 바닷물 위 기름은 오일 펜스로 가둬. '
           '모래랑 소금물이면 먼저 걸러. 모래는 걸리고, 소금은 물에 녹아 있으니 물을 날려 남겨.',
-      illustAsset: 'assets/science/practice/prop_funnel.png',
+      illustAsset: 'assets/science/practice/prop_funnel.webp',
     ),
     ScienceDualPage(
       title: '12. 용해도 차로 가르기 — 재결정',
@@ -513,7 +513,7 @@ class ScienceSubjectPages {
           '118가지를 한 표에 올린 게 주기율표야. 왼쪽 위 수소부터 원자 번호 순이야. '
           '세로가 족, 가로가 주기야. 산소는 2주기 16족처럼 자리를 말할 수 있어. '
           '왜 같은 족이 비슷한지는 고등에서 열어. 지금은 비슷한 손이 한 줄에 모인다는 것만 보면 돼.',
-      illustAsset: 'assets/science/practice/atom_periodic.png',
+      illustAsset: 'assets/science/practice/atom_periodic.webp',
     ),
     ScienceDualPage(
       title: '6. 1족과 18족',
@@ -551,7 +551,7 @@ class ScienceSubjectPages {
           '중성 원자는 +랑 −가 같아. 전자 하나를 내주면 +가 남아서 Na⁺. 하나를 받으면 −가 되어 Cl⁻. '
           '양이온은 원소 이름 뒤에 ‘이온’, 음이온은 염화 이온·산화 이온처럼 읽어. '
           '여러 원자가 모여 전하를 띠면 다원자 이온이야. 수산화 이온, 암모늄 이온, 탄산 이온.',
-      illustAsset: 'assets/science/practice/atom_ion.png',
+      illustAsset: 'assets/science/practice/atom_ion.webp',
       glossary:
           '양이온: Na⁺, Ca²⁺, NH4⁺\n'
           '음이온: Cl⁻, O²⁻, OH⁻, NO3⁻, CO3²⁻',
@@ -620,7 +620,7 @@ class ScienceSubjectPages {
           '아이오딘화 납은 노란 앙금. 탄산 칼슘·황산 바륨은 흰색이야. '
           '나트륨·칼륨·질산 이온은 앙금을 잘 안 만들어. '
           '앙금 이름은 음이온 이름을 먼저 붙여 염화 은, 아이오딘화 납처럼 읽어. 은이랑 납 화합물은 피부에 닿지 않게 하고, 버린 액은 따로 모아.',
-      illustAsset: 'assets/science/practice/atom_precip.png',
+      illustAsset: 'assets/science/practice/atom_precip.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -735,7 +735,7 @@ class ScienceSubjectPages {
           '기관계: 관련 기관이 한 줄의 일을 이은 것\n'
           '개체: 독립적으로 살아가는 하나의 몸\n'
           '단세포: 한 칸이 곧 개체. 조직으로 쌓지 않음',
-      illustAsset: 'assets/science/practice/cell_levels.png',
+      illustAsset: 'assets/science/practice/cell_levels.webp',
     ),
     ScienceDualPage(
       title: '6. 식물이 조직계를 두는 이유',
@@ -759,7 +759,7 @@ class ScienceSubjectPages {
           '기본 조직계: 양분 저장, 광합성\n'
           '관다발 조직계: 물과 양분을 나름\n'
           '식물 기관: 뿌리·줄기·잎',
-      illustAsset: 'assets/science/practice/cell_levels.png',
+      illustAsset: 'assets/science/practice/cell_levels.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -833,7 +833,7 @@ class ScienceSubjectPages {
           '종: 자연 상태에서 짝지어 자손을 남길 수 있는 무리\n'
           '5계: 원핵생물계·원생생물계·식물계·균계·동물계\n'
           '기준: 핵의 유무, 세포의 수, 양분을 얻는 법',
-      illustAsset: 'assets/science/practice/diversity_5kingdoms.png',
+      illustAsset: 'assets/science/practice/diversity_5kingdoms.webp',
     ),
     ScienceDualPage(
       title: '6. 원생생물을 어디에 두나',
@@ -875,7 +875,7 @@ class ScienceSubjectPages {
           '종류가 많으면 실이 여러 갈래라, 한 종이 사라져도 다른 길이 남아. '
           '다양성을 지키는 일은 목록을 예쁘게 남기려는 게 아니라, '
           '생태계가 쉽게 안 무너지게 받치려는 거야.',
-      illustAsset: 'assets/science/practice/conservation_webs.png',
+      illustAsset: 'assets/science/practice/conservation_webs.webp',
     ),
     ScienceDualPage(
       title: '2. 다양성이 주는 혜택',
@@ -906,7 +906,7 @@ class ScienceSubjectPages {
           '남획에는 법률이랑 멸종 위기 지정이 맞아. '
           '외래종은 안 들이는 게 먼저고, 들어온 건 지켜보고 퇴치해. '
           '원인에 맞는 방법이 있어야 그물이 다시 이어져.',
-      illustAsset: 'assets/science/practice/conservation_corridor.png',
+      illustAsset: 'assets/science/practice/conservation_corridor.webp',
     ),
     ScienceDualPage(
       title: '5. 국제·사회·개인의 방법',
@@ -945,7 +945,7 @@ class ScienceSubjectPages {
           '물은 뿌리에서 물관으로, 이산화 탄소는 잎으로, 빛은 엽록소가 받아. '
           '처음으로 생기는 양분은 포도당이야. 여러 분자가 붙으면 물에 잘 안 녹는 녹말이 되어 엽록체에 잠시 쌓여. '
           '산소는 일부를 식물이 쓰고, 나머지는 공기 중으로 나가.',
-      illustAsset: 'assets/science/practice/plant_photo.png',
+      illustAsset: 'assets/science/practice/plant_photo.webp',
       glossary:
           '엽록체: 광합성이 일어나는 방\n'
           '엽록소: 빛을 흡수하는 초록 색소\n'
@@ -977,7 +977,7 @@ class ScienceSubjectPages {
           '그런데 빛을 끝없이 세게 한다고 끝없이 늘지는 않아. 엽록체 수가 정해져 있거든. 이산화 탄소도 같아. '
           '온도는 효소의 손이야. 너무 뜨거우면 단백질이 변해서 광합성이 급히 꺾여. '
           '탐구를 짤 때는 바꿀 요인 하나만 열고, 나머지는 붙잡아.',
-      illustAsset: 'assets/science/practice/plant_factors.png',
+      illustAsset: 'assets/science/practice/plant_factors.webp',
     ),
     ScienceDualPage(
       title: '4. 호흡은 밤낮 없이',
@@ -1009,7 +1009,7 @@ class ScienceSubjectPages {
           '아침저녁처럼 둘이 같으면 겉으로 기체가 안 드나드는 것처럼 보여. '
           '밤에는 호흡만 남아서 산소가 들어가고 이산화 탄소가 나와. '
           '촛불 실험도 같아. 빛을 주면 산소가 남아 불이 오래 가고, 가리면 빨리 꺼져.',
-      illustAsset: 'assets/science/practice/plant_gas.png',
+      illustAsset: 'assets/science/practice/plant_gas.webp',
     ),
     ScienceDualPage(
       title: '6. 만든 양분이 가는 길',
@@ -1034,7 +1034,7 @@ class ScienceSubjectPages {
           '지은 양분은 에너지의 재료야. 쓰고 남은 걸 여러 기관에 다른 모습으로 쌓아 둬. '
           '감자는 줄기, 고구마는 뿌리, 사탕수수는 줄기의 설탕, 포도는 열매의 포도당이야. '
           '식물이 지은 양분이랑 산소가 다른 생물의 숨과 밥이 돼.',
-      illustAsset: 'assets/science/practice/plant_store.png',
+      illustAsset: 'assets/science/practice/plant_store.webp',
     ),
     ScienceDualPage(
       title: '8. 더 알아보기: 물은 땅에 있다',
@@ -1061,7 +1061,7 @@ class ScienceSubjectPages {
           '그래서 땅의 물이 끊이지 않고 올라와. 내뿜는 건 낭비가 아니라, 전체를 적시는 펌프야. '
           '식물이 물을 필요로 하면서도 내보내는 이유가 여기 있어. '
           '기공이 열리면 이산화 탄소도 같은 문으로 들어와서 광합성을 도와.',
-      illustAsset: 'assets/science/practice/plant_transpire.png',
+      illustAsset: 'assets/science/practice/plant_transpire.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -1117,7 +1117,7 @@ class ScienceSubjectPages {
           '위에서는 펩신이 단백질을 자르고, 이자액의 트립신이 이어서 잘라. '
           '라이페이스가 지방을 지방산이랑 모노글리세리드로 끝내. '
           '이름은 이 네 개면 충분해. 나머지 기관 세부는 어떻게 이어지는지만 보면 돼.',
-      illustAsset: 'assets/science/practice/animal_enzyme.png',
+      illustAsset: 'assets/science/practice/animal_enzyme.webp',
     ),
     ScienceDualPage(
       title: '4. 융털이 거둬들인다',
@@ -1154,7 +1154,7 @@ class ScienceSubjectPages {
           '몸에서 쓰고 온 피는 우심실에서 폐로 가 산소를 받고, 좌심실에서 다시 몸으로 나가. '
           '두 바퀴는 심장에서 이어져. '
           '동맥·정맥은 혈관의 이름이고, 동맥혈·정맥혈은 산소의 양이야. 폐동맥은 정맥혈을 폐로 보내.',
-      illustAsset: 'assets/science/practice/animal_circuit.png',
+      illustAsset: 'assets/science/practice/animal_circuit.webp',
     ),
     ScienceDualPage(
       title: '7. 혈액이 나르는 손',
@@ -1189,7 +1189,7 @@ class ScienceSubjectPages {
       story:
           '유리병 아래 고무막을 당기면 풍선이 부풀어. 들숨 모형이야. '
           '부피가 커지면 압력이 낮아져서 공기가 들어와. 중1에서 본 기체의 압력·부피랑 같은 손이야. 식을 숙제로 풀지는 않아.',
-      illustAsset: 'assets/science/practice/animal_breath.png',
+      illustAsset: 'assets/science/practice/animal_breath.webp',
     ),
     ScienceDualPage(
       title: '10. 기체가 자리를 옮긴다',
@@ -1223,7 +1223,7 @@ class ScienceSubjectPages {
       story:
           '기관 이름을 나열하는 단원이 아니야. '
           '포도당이랑 산소가 마이토콘드리아에서 만나 에너지가 되는 한 줄로 네 계를 읽어.',
-      illustAsset: 'assets/science/practice/animal_integrate.png',
+      illustAsset: 'assets/science/practice/animal_integrate.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -1323,7 +1323,7 @@ class ScienceSubjectPages {
           '멀리서는 차갑고 기체가 두껍게 모여 목성·토성·천왕성·해왕성이 커. '
           '고리랑 위성이 많은 쪽도 목성형이야. '
           '화성을 목성형에 두면 자리가 틀려. 화성은 태양에 가깝고 바위라서 지구형이야.',
-      illustAsset: 'assets/science/practice/planet_types.png',
+      illustAsset: 'assets/science/practice/planet_types.webp',
     ),
     ScienceDualPage(
       title: '5. 태양이 지구에 하는 일',
@@ -1423,7 +1423,7 @@ class ScienceSubjectPages {
           '흑설이 공을 손전등에 비추고 자리를 옮겨. 공은 그대로인데 밝은 조각이 달라 보여. '
           '달도 같아. 공전하면서 태양·지구·달의 상대 위치가 바뀌니까, 지구에서 보는 밝은 면이 매일 조금 달라져. '
           '지구의 자전 탓으로 두면 하루마다 같은 모양으로 돌아와야 해서 안 맞아.',
-      illustAsset: 'assets/science/practice/moon_phases.png',
+      illustAsset: 'assets/science/practice/moon_phases.webp',
     ),
     ScienceDualPage(
       title: '3. 삭과 망',
@@ -1444,7 +1444,7 @@ class ScienceSubjectPages {
           '전부 가리는 자리에서 개기일식, 일부만 가리는 자리에서 부분일식이야. '
           '매번 삭마다 일식이 없는 까닭은, 달의 궤도가 기울어 그림자에 안 들어갈 때가 많아서야. '
           '태양-지구-달로 적으면 월식이랑 섞여.',
-      illustAsset: 'assets/science/practice/eclipse_align.png',
+      illustAsset: 'assets/science/practice/eclipse_align.webp',
     ),
     ScienceDualPage(
       title: '5. 월식은 지구 그림자에 달이 들어감',
@@ -1455,7 +1455,7 @@ class ScienceSubjectPages {
           '달은 지구의 밤 쪽에 있으니까, 그 밤에 해당하는 여러 곳에서 달을 가려 볼 수 있어. '
           '일식보다 보이는 자리가 넓어. '
           '달이 태양을 가리는 일이랑, 지구가 달의 빛을 막는 일을 한 말로 두면 안 돼.',
-      illustAsset: 'assets/science/practice/eclipse_align.png',
+      illustAsset: 'assets/science/practice/eclipse_align.webp',
     ),
     ScienceDualPage(
       title: '요약',
@@ -1599,7 +1599,7 @@ class ScienceSubjectPages {
           '변인을 나누는 이유는 이름을 외우려고가 아니라, '
           '결과가 무엇 때문에 나왔는지 가리려는 거야.',
       steps: ['무엇의 효과를 볼까', '그것만 바꿀까', '나머지는 같게 둘까'],
-      illustAsset: 'assets/science/practice/inquiry_mixed.png',
+      illustAsset: 'assets/science/practice/inquiry_mixed.webp',
     ),
     ScienceDualPage(
       title: '4. 세 가지 변인',
@@ -1624,7 +1624,7 @@ class ScienceSubjectPages {
           ],
         ),
       ],
-      illustAsset: 'assets/science/practice/inquiry_vars.png',
+      illustAsset: 'assets/science/practice/inquiry_vars.webp',
     ),
     ScienceDualPage(
       title: '5. 에이크만 설계를 읽다',
@@ -1647,7 +1647,7 @@ class ScienceSubjectPages {
           ],
         ),
       ],
-      illustAsset: 'assets/science/practice/inquiry_groups.png',
+      illustAsset: 'assets/science/practice/inquiry_groups.webp',
     ),
     ScienceDualPage(
       title: '6. 자료가 결론을 말한다',

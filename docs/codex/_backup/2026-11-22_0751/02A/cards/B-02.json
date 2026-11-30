@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "높이 $20\\,\\mathrm{m}$인 건물 옥상에서 수평으로 $10\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던진 물체의 수평 도달 거리는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$20\\,\\mathrm{m}$",
+    "$10\\,\\mathrm{m}$",
+    "$40\\,\\mathrm{m}$",
+    "$5\\,\\mathrm{m}$",
+    "$15\\,\\mathrm{m}$"
+  ],
+  "answer": "①",
+  "solution": "체공 시간 $t=2\\,\\mathrm{s}$, 수평은 등속 $10\\,\\mathrm{m\\,s^{-1}}$이므로 $R=10\\times 2=20\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "②시간 $1\\,\\mathrm{s}$로 보았다. ③시간 $4\\,\\mathrm{s}$로 보았다. ④높이를 반으로 나누었다. ⑤수평과 연직을 섞어 평균을 냈다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "높이 $20\\,\\mathrm{m}$인 건물 옥상에서 수평으로 $10\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던진 물체의 수평 도달 거리는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "시간 $1\\,\\mathrm{s}$로 보았다.",
+    "시간 $4\\,\\mathrm{s}$로 보았다.",
+    "높이를 반으로 나누었다.",
+    "수평과 연직을 섞어 평균을 냈다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

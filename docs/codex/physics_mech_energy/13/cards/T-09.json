@@ -1,0 +1,52 @@
+{
+  "id": "T-09",
+  "printed_label": "T-09",
+  "goal": "보강 유형",
+  "stem": "초음파 영상 장치에서 보낸 초음파가 피부에서 깊이 $d$인 장기 경계에서 반사되어 $2\\times 10^{-4}\\,\\mathrm{s}$ 뒤에 돌아왔다. 몸속 초음파의 속력이 $1500\\,\\mathrm{m/s}$일 때 $d$는?",
+  "options": [
+    "$0.3\\,\\mathrm{m}$",
+    "$0.075\\,\\mathrm{m}$",
+    "$1.5\\,\\mathrm{m}$",
+    "$0.15\\,\\mathrm{m}$",
+    "$0.015\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "$d=\\dfrac{vt}{2}=\\dfrac{1500\\times 2\\times 10^{-4}}{2}=0.15\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①왕복 거리를 구하였다. ②한 번 더 반으로 나누었다. ③한 자리를 잘못 계산하였다. ⑤한 자리를 잘못 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "초음파 영상 장치에서 보낸 초음파가 피부에서 깊이 $d$인 장기 경계에서 반사되어 $2\\times 10^{-4}\\,\\mathrm{s}$ 뒤에 돌아왔다. 몸속 초음파의 속력이 $1500\\,\\mathrm{m/s}$일 때 $d$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "왕복 거리를 구하였다.",
+    "한 번 더 반으로 나누었다.",
+    "한 자리를 잘못 계산하였다.",
+    "한 자리를 잘못 계산하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v": 1500,
+      "t": 0.0002
+    },
+    "params": {
+      "v": 1500,
+      "t": 0.0002
+    },
+    "answer_rule": "d=vt/2"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,68 @@
+{
+  "id": "T-16",
+  "printed_label": "T-16",
+  "goal": "보강 유형",
+  "stem": "어떤 힘의 수평 성분이 $5\\,\\mathrm{N}$, 연직 성분이 $12\\,\\mathrm{N}$이다. 원래 힘의 크기는?",
+  "options": [
+    "$17\\,\\mathrm{N}$",
+    "$13\\,\\mathrm{N}$",
+    "$7\\,\\mathrm{N}$",
+    "$60\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$"
+  ],
+  "answer": "②",
+  "solution": "두 성분은 서로 직각이므로 $F=\\sqrt{5^{2}+12^{2}}=13\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①더했다. ③뺐다. ④곱했다. ⑤큰 성분만 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "어떤 힘의 수평 성분이 $5\\,\\mathrm{N}$, 연직 성분이 $12\\,\\mathrm{N}$이다. 원래 힘의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "더했다.",
+    "뺐다.",
+    "곱했다.",
+    "큰 성분만 답했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Fx": 5,
+      "Fy": 12
+    },
+    "params": {
+      "pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    "answer_rule": "sqrt(Fx^2+Fy^2)"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

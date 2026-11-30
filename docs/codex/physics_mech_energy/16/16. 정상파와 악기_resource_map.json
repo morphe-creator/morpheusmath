@@ -1,0 +1,324 @@
+{
+  "temporary_filename": "16. 정상파와 악기.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-16 · [12역학03-05]",
+  "resources": {
+    "E0": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E0.png",
+      "description": "정상파의 여러 순간을 겹쳐 그린 모습이에요. 전혀 진동하지 않는 점이 마디, 가장 크게 진동하는 점이 배이고, 이웃한 마디 사이는 반파장이에요.",
+      "given_conditions": "정상파의 마디와 배",
+      "construction_only": {},
+      "sha256": "4345969c7ac8a8ac806f3903b08fc1b3a0f21524c2ddf7832f5c7f54cd7f86db",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E0.png",
+        "alt_text": "정상파의 마디와 배",
+        "caption": "정상파의 여러 순간을 겹쳐 그린 모습이에요. 전혀 진동하지 않는 점이 마디, 가장 크게 진동하는 점이 배이고, 이웃한 마디 사이는 반파장이에요.",
+        "sha256": "4345969c7ac8a8ac806f3903b08fc1b3a0f21524c2ddf7832f5c7f54cd7f86db",
+        "plot_x_range": null
+      }
+    },
+    "E1": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E1.png",
+      "description": "양 끝이 고정된 줄에는 양 끝이 마디인 정상파만 생겨요. 배가 1개, 2개, 3개이면 줄에 반파장이 1개, 2개, 3개 들어가요.",
+      "given_conditions": "양 끝이 고정된 줄의 정상파",
+      "construction_only": {},
+      "sha256": "f7dffa6f8adb49f1fbcf45f6d5983f11acd45c9da1f2abcfc4755bba24bb99b9",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E1.png",
+        "alt_text": "양 끝이 고정된 줄의 정상파",
+        "caption": "양 끝이 고정된 줄에는 양 끝이 마디인 정상파만 생겨요. 배가 1개, 2개, 3개이면 줄에 반파장이 1개, 2개, 3개 들어가요.",
+        "sha256": "f7dffa6f8adb49f1fbcf45f6d5983f11acd45c9da1f2abcfc4755bba24bb99b9",
+        "plot_x_range": null
+      }
+    },
+    "E2": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E2.png",
+      "description": "관 속 공기 기둥의 기본 진동이에요. 열린 끝은 배, 닫힌 끝은 마디예요. 열린 관에는 반파장, 한쪽 닫힌 관에는 4분의 1 파장이 들어가요.",
+      "given_conditions": "열린 관과 한쪽 닫힌 관",
+      "construction_only": {},
+      "sha256": "a864097f3285b33976041238af7ae5db18dbf5a6401fb06728c52a7780ac57d5",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E2.png",
+        "alt_text": "열린 관과 한쪽 닫힌 관",
+        "caption": "관 속 공기 기둥의 기본 진동이에요. 열린 끝은 배, 닫힌 끝은 마디예요. 열린 관에는 반파장, 한쪽 닫힌 관에는 4분의 1 파장이 들어가요.",
+        "sha256": "a864097f3285b33976041238af7ae5db18dbf5a6401fb06728c52a7780ac57d5",
+        "plot_x_range": null
+      }
+    },
+    "E3": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/E3.png",
+      "description": "진동하는 소리굽쇠를 관 입구에 대고 수면을 내리면, 공기 기둥의 길이가 4분의 1 파장, 4분의 3 파장일 때 공명해 소리가 커져요. 이웃한 두 공명 위치 사이는 반파장이에요.",
+      "given_conditions": "공명 실험",
+      "construction_only": {},
+      "sha256": "55ac8ea3386a5bc3e0d6f230d57dd9da5950bd8b74ec9c3c3c98a98ded776f1b",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/E3.png",
+        "alt_text": "공명 실험",
+        "caption": "진동하는 소리굽쇠를 관 입구에 대고 수면을 내리면, 공기 기둥의 길이가 4분의 1 파장, 4분의 3 파장일 때 공명해 소리가 커져요. 이웃한 두 공명 위치 사이는 반파장이에요.",
+        "sha256": "55ac8ea3386a5bc3e0d6f230d57dd9da5950bd8b74ec9c3c3c98a98ded776f1b",
+        "plot_x_range": null
+      }
+    },
+    "P-T01": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "길이 1.2 m인 줄의 양 끝이 고정되어 있고, 배가 3개인 정상파가 생겼다.",
+      "given_conditions": "배가 3개인 줄의 정상파",
+      "construction_only": {},
+      "sha256": "b9b669915ae42507cc152fb3cda3b7cc36b172048ae976e3bcdb128bfe2caf72",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T01.png",
+        "alt_text": "배가 3개인 줄의 정상파",
+        "caption": "길이 1.2 m인 줄의 양 끝이 고정되어 있고, 배가 3개인 정상파가 생겼다.",
+        "sha256": "b9b669915ae42507cc152fb3cda3b7cc36b172048ae976e3bcdb128bfe2caf72",
+        "plot_x_range": null
+      }
+    },
+    "P-T09": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T09.png",
+      "description": "소리굽쇠를 관 입구에 대고 수면을 내릴 때 소리가 크게 들린 두 수면 위치(관 입구에서 0.25 m, 0.75 m)",
+      "given_conditions": "공명관과 두 수면 위치",
+      "construction_only": {},
+      "sha256": "1638bea3879c80f759c23650f72360c6714fd9ae5334e9cc317826de45392b9c",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T09.png",
+        "alt_text": "공명관과 두 수면 위치",
+        "caption": "소리굽쇠를 관 입구에 대고 수면을 내릴 때 소리가 크게 들린 두 수면 위치(관 입구에서 0.25 m, 0.75 m)",
+        "sha256": "1638bea3879c80f759c23650f72360c6714fd9ae5334e9cc317826de45392b9c",
+        "plot_x_range": null
+      }
+    },
+    "P-T13": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "소리굽쇠를 댄 관에서 수면을 내릴 때 공명이 일어난 두 위치: 관 입구에서 수면까지 0.125 m(배-마디), 0.375 m.",
+      "given_conditions": "공명 실험 그림",
+      "construction_only": {},
+      "sha256": "11ddcd963cf485313285f34b06fb89cf386be47efea19e0d6a47eda14ee3b218",
+      "question_refs": [],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-T13.png",
+        "alt_text": "공명 실험 그림",
+        "caption": "소리굽쇠를 댄 관에서 수면을 내릴 때 공명이 일어난 두 위치: 관 입구에서 수면까지 0.125 m(배-마디), 0.375 m.",
+        "sha256": "11ddcd963cf485313285f34b06fb89cf386be47efea19e0d6a47eda14ee3b218",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "개념1",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념2",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "개념3",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념4",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "개념5",
+      "kind": "OX",
+      "answer": "O",
+      "resource_id": null
+    },
+    {
+      "id": "개념6",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "개념7",
+      "kind": "OX",
+      "answer": "X",
+      "resource_id": null
+    },
+    {
+      "id": "개념8",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-01",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-02",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "B-03",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "B-04",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-05",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "B-08",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "B-09",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "B-10",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-01",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-02",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-T01"
+    },
+    {
+      "id": "T-03",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "T-04",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-05",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "T-06",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-07",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "T-08",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "T-09",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": "P-T09"
+    },
+    {
+      "id": "T-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T09"
+    },
+    {
+      "id": "T-13",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-T13"
+    },
+    {
+      "id": "T-11",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "T-12",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    }
+  ]
+}

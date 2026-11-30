@@ -1,0 +1,35 @@
+과학학습소 학년별 보기 — 역학과 에너지 배치
+작성: 2026-11-25 13:43:20 (Asia/Seoul)
+
+1. 조사
+- 개념별/학년별 전환: science_training_screen.dart 의 ScienceBrowseMode (개념별 / 학년별).
+- 기존 학년 칩: 전체 학년, 중1, 중2, 고1 통합과학. 고등 선택과목 칸이 없었다.
+- 역학과 에너지: PhysicsDomain.mechEnergy, MechEnergyCatalog 존 mech-energy / mech-energy-heat / mech-energy-wave, 레벨 ID는 P-EY-*.
+- 개념별 「역학과 에너지」 갈래와 PhysicsForest.learningZones에는 이미 들어 있었다.
+- 학년별 「전체 학년」에는 보였지만, 중1·중2·고1 칸에는 없어서 학년을 골라 볼 자리가 없었다.
+- 편집 맵 docs\codex\science_mech_energy_edit_map.md 는 계획서에만 있고 파일이 없어 동기화하지 않았다.
+
+2. 배치
+- 학년 칩 「고2·3 선택」을 추가했다 (ScienceGradeFilter.high2High3Elective).
+- 근거: 2022 개정 고등학교 진로 선택 과목이고, 기존 칩에 고등 물리학/선택 칸이 없다. 고1 통합과학에 넣으면 과정이 다르다. 문서(grade_content_coverage_20261123.md)도 고2로 적어 두고 고3은 미확인이라, 고2·고3을 한 칸으로 묶었다.
+- 물리1 역학·물리2 역학 존은 학년 매핑이 아직 불확실해서 이번 칸에는 넣지 않았다.
+- 레벨/단원 ID는 바꾸지 않았다. 학년별 보기는 기존 learningZones를 걸러 보여줄 뿐이라 진도·별은 개념별 보기와 공유된다. 중복 등록 없음.
+
+3. 수정 파일
+- (신규) lib\features\science\data\science_grade.dart
+- (수정) lib\features\science\presentation\science_training_screen.dart
+  - 학년 필터·매칭을 ScienceGradeView로 옮김.
+  - 개념별로 돌아갈 때 학년 필터를 전체로 되돌려, 직전에 고른 학년이 개념별 「전체 개념」을 가리지 않게 함.
+- (신규) test\science_grade_view_test.dart
+- 백업: _backup\science_grade_view_20261125\
+
+4. 테스트
+- flutter analyze: error 0, warning 0 (기존 info 1000여 개는 그대로. 이번 파일에는 이슈 없음).
+- flutter test test\science_grade_view_test.dart : 4개 통과
+  (고2·3 선택 칸 ID·존 제목, 전체 학년 공유/다른 학년 제외, 복제 없음, 위젯에서 칩·존 표시).
+- 함께 돌린 관련 테스트:
+  physics_ey_map_order_test, science_infographic_gallery_test, science_training_header_layout 360·실험소: 통과.
+  science_training_header_layout 320px 2개(개념별/학년별 넘침 2.8px)는 이번 수정 전 백업본으로도 같은 실패. 기존 실패로 둠.
+
+5. 확인 경로
+과학학습소 → 학년별 → 고2·3 선택. 존 제목은 「역학과 에너지」, 부제는 시공간과 운동 / 열과 에너지 / 탄성파와 소리.

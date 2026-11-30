@@ -1,0 +1,252 @@
+{
+  "temporary_filename": "Ⅰ-M1. 시공간과 운동 통합 모의 1.docx",
+  "numbering_not_applied": true,
+  "do_not_update_official_map_yet": true,
+  "authoring_bundle_not_student_payload": true,
+  "category": "역학과 에너지",
+  "textbook_reference": "P-EY-I-M1 · [12역학01-01]~[12역학01-06]",
+  "resources": {
+    "P-M1-02": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-02.png",
+      "description": "서로 직각인 두 힘 $\\vec{F}_{1}$, $\\vec{F}_{2}$와 합력 $\\vec{F}$이다. 합력의 크기는 피타고라스 정리로 구한다.",
+      "given_conditions": "직각인 두 힘과 합력. 크기는 문항에 주어진 값을 쓴다.",
+      "construction_only": {},
+      "sha256": "bd643a662d05a3607aff6da575e11ca0559d9099eb5afe55dbeb84aeb64a6031",
+      "question_refs": [
+        "P-M1-02"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M1-02.png",
+        "alt_text": "서로 직각인 두 힘과 그 합력",
+        "caption": "서로 직각인 두 힘 $\\vec{F}_{1}$, $\\vec{F}_{2}$와 합력 $\\vec{F}$이다. 합력의 크기는 피타고라스 정리로 구한다.",
+        "sha256": "bd643a662d05a3607aff6da575e11ca0559d9099eb5afe55dbeb84aeb64a6031",
+        "plot_x_range": null
+      }
+    },
+    "P-M1-04": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-04.png",
+      "description": "마찰이 없는 빗면에서 알짜힘은 중력의 빗면 성분 $mg\\sin\\theta$이다. 가속도는 $g\\sin\\theta$이다.",
+      "given_conditions": "기울기 θ인 마찰 없는 빗면과 물체, 중력·수직항력·빗면 성분.",
+      "construction_only": {},
+      "sha256": "a32aa116b776142da49db8ace1db9ee281e5ac0db9eddebf830b6576066bf7d2",
+      "question_refs": [
+        "P-M1-04"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M1-04.png",
+        "alt_text": "마찰 없는 빗면 위의 물체와 힘",
+        "caption": "마찰이 없는 빗면에서 알짜힘은 중력의 빗면 성분 $mg\\sin\\theta$이다. 가속도는 $g\\sin\\theta$이다.",
+        "sha256": "a32aa116b776142da49db8ace1db9ee281e5ac0db9eddebf830b6576066bf7d2",
+        "plot_x_range": null
+      }
+    },
+    "P-M1-05": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-05.png",
+      "description": "높이 $H$에서 수평으로 속력 $v$로 던진다. 체공 시간은 연직 운동만으로 구하고, 수평 도달 거리는 $R=vt$이다.",
+      "given_conditions": "절벽 높이 H에서 수평으로 던진 물체의 궤적. 기호 H, v, R.",
+      "construction_only": {},
+      "sha256": "c5f536d07c6459d2ab3dcf23806bfa99e44725c7858d7bbe82a0fedefd803c67",
+      "question_refs": [
+        "P-M1-05"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M1-05.png",
+        "alt_text": "높이 H에서 수평으로 던진 물체의 궤적",
+        "caption": "높이 $H$에서 수평으로 속력 $v$로 던진다. 체공 시간은 연직 운동만으로 구하고, 수평 도달 거리는 $R=vt$이다.",
+        "sha256": "c5f536d07c6459d2ab3dcf23806bfa99e44725c7858d7bbe82a0fedefd803c67",
+        "plot_x_range": null
+      }
+    },
+    "P-M1-11": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-11.png",
+      "description": "복원력은 중력의 접선 성분이고, 호의 접선을 따라 최하점을 향한다. 크기는 $mg\\sin\\theta$이다.",
+      "given_conditions": "단진자가 연직과 각 θ를 이룰 때, 접선 방향 복원력.",
+      "construction_only": {},
+      "sha256": "b2b901c112948bbc129b4212a383a356252c16f2337e028386127622b6434158",
+      "question_refs": [
+        "P-M1-11"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M1-11.png",
+        "alt_text": "연직과 각을 이룬 단진자의 복원력",
+        "caption": "복원력은 중력의 접선 성분이고, 호의 접선을 따라 최하점을 향한다. 크기는 $mg\\sin\\theta$이다.",
+        "sha256": "b2b901c112948bbc129b4212a383a356252c16f2337e028386127622b6434158",
+        "plot_x_range": null
+      }
+    },
+    "P-M1-15": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-15.png",
+      "description": "행성 주위 원 궤도이다. 궤도 반지름은 행성 중심에서 위성까지이고, 표면에서의 높이와 같다 두지 않는다.",
+      "given_conditions": "행성 반지름 R과 원 궤도. 궤도 반지름은 문항에 주어진 값을 쓴다.",
+      "construction_only": {},
+      "sha256": "944101abf517291e536fbeb66a75dbfa10f513bfd1c54022b7579c9f025107a2",
+      "question_refs": [
+        "P-M1-15"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M1-15.png",
+        "alt_text": "행성 주위 원 궤도",
+        "caption": "행성 주위 원 궤도이다. 궤도 반지름은 행성 중심에서 위성까지이고, 표면에서의 높이와 같다 두지 않는다.",
+        "sha256": "944101abf517291e536fbeb66a75dbfa10f513bfd1c54022b7579c9f025107a2",
+        "plot_x_range": null
+      }
+    },
+    "P-M1-19": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M1-19.png",
+      "description": "저울 눈금은 수직항력 $N$이다. 가속의 방향을 읽고, 위로 가속이면 $N=m(g+a)$, 아래로 가속이면 $N=m(g-a)$이다.",
+      "given_conditions": "저울 위에 선 사람이 있는 엘리베이터. 가속도의 방향은 문항을 따른다.",
+      "construction_only": {},
+      "sha256": "f4ff24339979cdec4c0ad9b22bd2487ce8d2c1a9d36184d427ea1f334363fde2",
+      "question_refs": [
+        "P-M1-19"
+      ],
+      "student_visible": {
+        "kind": "image",
+        "file": "figures/P-M1-19.png",
+        "alt_text": "저울이 있는 엘리베이터",
+        "caption": "저울 눈금은 수직항력 $N$이다. 가속의 방향을 읽고, 위로 가속이면 $N=m(g+a)$, 아래로 가속이면 $N=m(g-a)$이다.",
+        "sha256": "f4ff24339979cdec4c0ad9b22bd2487ce8d2c1a9d36184d427ea1f334363fde2",
+        "plot_x_range": null
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "M1-01",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M1-02",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": "P-M1-02"
+    },
+    {
+      "id": "M1-03",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M1-04",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": "P-M1-04"
+    },
+    {
+      "id": "M1-05",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-M1-05"
+    },
+    {
+      "id": "M1-06",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M1-07",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M1-08",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M1-09",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M1-10",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": null
+    },
+    {
+      "id": "M1-11",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-M1-11"
+    },
+    {
+      "id": "M1-12",
+      "kind": "선택",
+      "answer": "⑤",
+      "resource_id": null
+    },
+    {
+      "id": "M1-13",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": null
+    },
+    {
+      "id": "M1-14",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M1-15",
+      "kind": "선택",
+      "answer": "①",
+      "resource_id": "P-M1-15"
+    },
+    {
+      "id": "M1-16",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M1-17",
+      "kind": "선택",
+      "answer": "②",
+      "resource_id": null
+    },
+    {
+      "id": "M1-18",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    },
+    {
+      "id": "M1-19",
+      "kind": "선택",
+      "answer": "③",
+      "resource_id": "P-M1-19"
+    },
+    {
+      "id": "M1-20",
+      "kind": "선택",
+      "answer": "④",
+      "resource_id": null
+    }
+  ]
+}

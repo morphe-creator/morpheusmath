@@ -1,0 +1,50 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "이상 기체가 등온 팽창할 때에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 내부 에너지가 일정하다.\nㄴ. 흡수한 열은 외부에 한 일과 같다.\nㄷ. 기체의 압력이 커진다.",
+  "options": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ"
+  ],
+  "answer": "⑤",
+  "solution": "ㄱ. 온도가 일정하므로 $\\Delta U=0$이다. ㄴ. $Q=W$이다. ㄷ. 보일 법칙에 따라 부피가 늘면 압력은 작아진다.",
+  "distractor_reasons": "①ㄴ도 옳다. ②등온 팽창에서 압력은 작아진다. ③ㄷ은 옳지 않다. ④ㄷ은 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "이상 기체가 등온 팽창할 때에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 내부 에너지가 일정하다.\nㄴ. 흡수한 열은 외부에 한 일과 같다.\nㄷ. 기체의 압력이 커진다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다.",
+    "등온 팽창에서 압력은 작아진다.",
+    "ㄷ은 옳지 않다.",
+    "ㄷ은 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "process": "isothermal"
+    },
+    "params": {
+      "process": "isothermal"
+    },
+    "answer_rule": "ΔU=0"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

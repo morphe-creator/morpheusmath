@@ -10,7 +10,11 @@ import 'package:morpheusmath/features/english_combo_writing/domain/combo_writing
 import 'package:morpheusmath/features/english_combo_writing/presentation/combo_writing_play_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-Future<void> _build(WidgetTester tester, ComboWritingItem item, List<String> words) async {
+Future<void> _build(
+  WidgetTester tester,
+  ComboWritingItem item,
+  List<String> words,
+) async {
   final cards = item.buildCards();
   final used = <int>{};
   for (final w in words) {
@@ -61,7 +65,7 @@ void main() {
     expect(find.byKey(const Key('combo-reveal-hint')), findsNothing);
     expect(find.text('① 내용어'), findsOneWidget);
     expect(find.text('② 문법 형태'), findsOneWidget);
-    expect(find.text('③ 함정·다른 표현'), findsOneWidget);
+    expect(find.text('③ 함정·다른 표현'), findsNothing);
 
     await _build(tester, first, first.correctTokens);
     await _tapKey(tester, 'combo-submit');
@@ -78,10 +82,7 @@ void main() {
     );
     await _tapKey(tester, 'combo-submit');
     expect(find.text('조금 달라요.'), findsOneWidget);
-    expect(
-      find.textContaining('조동사는 맞았고, to부정사가 흔들렸어요.'),
-      findsOneWidget,
-    );
+    expect(find.textContaining('조동사는 맞았고, to부정사가 흔들렸어요.'), findsOneWidget);
     expect(find.byKey(const Key('combo-appeal')), findsOneWidget);
 
     await _tapKey(tester, 'combo-next');
@@ -132,7 +133,11 @@ void main() {
     expect(find.textContaining('시제 · '), findsOneWidget);
 
     // will be는 함정: 조동사 슬롯이 흔들린다.
-    await _build(tester, item, 'He stayed up all night so he will be tired'.split(' '));
+    await _build(
+      tester,
+      item,
+      'He stayed up all night so he will be tired'.split(' '),
+    );
     await _tapKey(tester, 'combo-submit');
     expect(find.textContaining('시제는 맞았고, 조동사가 흔들렸어요.'), findsOneWidget);
 
@@ -154,5 +159,151 @@ void main() {
     expect(store.acceptedAnswersFor(item.id), [
       'He stayed up all night so he will be tired',
     ]);
+  });
+  testWidgets('prompt stays pinned after scrolling the lesson', (tester) async {
+    tester.view.physicalSize = const Size(360, 640);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    SharedPreferences.setMockInitialValues({
+      StorageKeys.soundEffectsEnabled: false,
+    });
+    final prefs = await SharedPreferences.getInstance();
+    final level = comboWritingLevels[0];
+    final item = level.items[0];
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        child: MaterialApp(
+          home: ComboWritingPlayScreen(level: level, items: [item]),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('\u2460 \uB0B4\uC6A9\uC5B4'), findsOneWidget);
+    expect(
+      find.text('\u2462 \uD568\uC815\u00B7\uB2E4\uB978 \uD45C\uD604'),
+      findsNothing,
+    );
+    expect(find.textContaining('\uD568\uC815'), findsNothing);
+
+    final prompt = find.byKey(const Key('combo-prompt'));
+    expect(prompt, findsOneWidget);
+    final topBefore = tester.getTopLeft(prompt).dy;
+    final scrollable = find.descendant(
+      of: find.byKey(const Key('combo-lesson-scroll')),
+      matching: find.byType(Scrollable),
+    );
+    final pixelsBefore = tester
+        .state<ScrollableState>(scrollable)
+        .position
+        .pixels;
+
+    await tester.drag(
+      find.byKey(const Key('combo-lesson-scroll')),
+      const Offset(0, -400),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.byKey(const Key('combo-prompt')), findsOneWidget);
+    expect(tester.getTopLeft(prompt).dy, closeTo(topBefore, 1));
+    expect(
+      tester.state<ScrollableState>(scrollable).position.pixels,
+      greaterThan(pixelsBefore),
+    );
+    expect(
+      find.text('\u2462 \uD568\uC815\u00B7\uB2E4\uB978 \uD45C\uD604'),
+      findsNothing,
+    );
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('되돌리기·리셋·확인은 뒤로가기와 같은 상단 행에 있다', (tester) async {
+    tester.view.physicalSize = const Size(390, 844);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    SharedPreferences.setMockInitialValues({
+      StorageKeys.soundEffectsEnabled: false,
+    });
+    final prefs = await SharedPreferences.getInstance();
+    final level = comboWritingLevels[0];
+    final item = level.items[0];
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        child: MaterialApp(
+          home: ComboWritingPlayScreen(level: level, items: [item]),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    final back = find.byIcon(Icons.arrow_back);
+    final undo = find.byKey(const Key('combo-undo'));
+    final reset = find.byKey(const Key('combo-reset'));
+    final submit = find.byKey(const Key('combo-submit'));
+    expect(back, findsOneWidget);
+    expect(undo, findsOneWidget);
+    expect(reset, findsOneWidget);
+    expect(submit, findsOneWidget);
+    final toolbarY = tester.getCenter(back).dy;
+    expect(tester.getCenter(undo).dy, closeTo(toolbarY, 1));
+    expect(tester.getCenter(reset).dy, closeTo(toolbarY, 1));
+    expect(tester.getCenter(submit).dy, closeTo(toolbarY, 1));
+    expect(
+      find.descendant(
+        of: find.byKey(const Key('combo-lesson-scroll')),
+        matching: submit,
+      ),
+      findsNothing,
+    );
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('long prompt does not overflow on a small landscape phone', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(640, 360);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    SharedPreferences.setMockInitialValues({
+      StorageKeys.soundEffectsEnabled: false,
+    });
+    final prefs = await SharedPreferences.getInstance();
+    final level = comboWritingLevels[0];
+    final base = level.items[0];
+    final item = ComboWritingItem(
+      id: base.id,
+      levelId: base.levelId,
+      promptKo: List.filled(8, base.promptKo).join(' '),
+      correct: base.correct,
+      accepted: base.accepted,
+      chunks: base.chunks,
+      traps: base.traps,
+      explanation: base.explanation,
+    );
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        child: MaterialApp(
+          home: ComboWritingPlayScreen(level: level, items: [item]),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(tester.takeException(), isNull);
+    expect(find.byKey(const Key('combo-prompt')), findsOneWidget);
+    expect(find.byKey(const Key('combo-prompt-pin')), findsOneWidget);
+    expect(
+      tester.getSize(find.byKey(const Key('combo-prompt-pin'))).height,
+      lessThanOrEqualTo(280),
+    );
   });
 }

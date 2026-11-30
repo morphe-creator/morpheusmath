@@ -1,0 +1,73 @@
+{
+  "id": "T-21",
+  "printed_label": "T-21",
+  "goal": "보강 유형",
+  "stem": "그림 (가)는 $xy$ 평면에서 운동하는 질량 $2\\,\\mathrm{kg}$인 물체의 위치의 $x$ 성분 $x$를, (나)는 속도의 $y$ 성분 $v_{y}$를 시간 $t$에 따라 나타낸 것이다. (가)에서 $x$는 0초일 때 $0$, 4초일 때 $12\\,\\mathrm{m}$인 직선이고, (나)에서 $v_{y}$는 0초일 때 $4\\,\\mathrm{m/s}$, 4초일 때 $-4\\,\\mathrm{m/s}$인 직선이다. ($+y$ 방향을 양으로 한다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 0초일 때 물체의 속력은 $5\\,\\mathrm{m/s}$이다.\nㄴ. 물체에 작용하는 알짜힘의 크기는 $4\\,\\mathrm{N}$이다.\nㄷ. 0~4초 동안 물체의 $y$ 방향 변위는 $8\\,\\mathrm{m}$이다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. (가)의 기울기에서 $v_{x}=\\dfrac{12}{4}=3\\,\\mathrm{m/s}$이고 0초일 때 $v_{y}=4\\,\\mathrm{m/s}$이므로 속력은 $\\sqrt{3^{2}+4^{2}}=5\\,\\mathrm{m/s}$이다. ㄴ. (나)의 기울기에서 $y$ 방향 가속도는 $\\dfrac{-4-4}{4}=-2\\,\\mathrm{m/s^{2}}$이고 $x$ 방향 가속도는 $0$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다. ㄷ. $v_{y}$-$t$ 그래프와 시간축 사이 넓이는 0~2초 $+4\\,\\mathrm{m}$, 2~4초 $-4\\,\\mathrm{m}$이므로 $y$ 방향 변위는 $0$이다.",
+  "distractor_reasons": "②ㄴ도 옳다. (나)의 기울기에서 $y$ 방향 가속도는 $\\dfrac{-4-4}{4}=-2\\,\\mathrm{m/s^{2}}$이고 $x$ 방향 가속도는 $0$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다. ③ㄱ도 옳다. (가)의 기울기에서 $v_{x}=\\dfrac{12}{4}=3\\,\\mathrm{m/s}$이고 0초일 때 $v_{y}=4\\,\\mathrm{m/s}$이므로 속력은 $\\sqrt{3^{2}+4^{2}}=5\\,\\mathrm{m/s}$이다. ④ㄷ은 옳지 않다. $v_{y}$-$t$ 그래프와 시간축 사이 넓이는 0~2초 $+4\\,\\mathrm{m}$, 2~4초 $-4\\,\\mathrm{m}$이므로 $y$ 방향 변위는 $0$이다. ⑤ㄴ도 옳다. (나)의 기울기에서 $y$ 방향 가속도는 $\\dfrac{-4-4}{4}=-2\\,\\mathrm{m/s^{2}}$이고 $x$ 방향 가속도는 $0$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다. ㄷ은 옳지 않다. $v_{y}$-$t$ 그래프와 시간축 사이 넓이는 0~2초 $+4\\,\\mathrm{m}$, 2~4초 $-4\\,\\mathrm{m}$이므로 $y$ 방향 변위는 $0$이다.",
+  "kind": "선택",
+  "resource_id": "P-T21",
+  "function_domain": "",
+  "given_conditions": "그림 (가)는 $xy$ 평면에서 운동하는 질량 $2\\,\\mathrm{kg}$인 물체의 위치의 $x$ 성분 $x$를, (나)는 속도의 $y$ 성분 $v_{y}$를 시간 $t$에 따라 나타낸 것이다. (가)에서 $x$는 0초일 때 $0$, 4초일 때 $12\\,\\mathrm{m}$인 직선이고, (나)에서 $v_{y}$는 0초일 때 $4\\,\\mathrm{m/s}$, 4초일 때 $-4\\,\\mathrm{m/s}$인 직선이다. ($+y$ 방향을 양으로 한다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 0초일 때 물체의 속력은 $5\\,\\mathrm{m/s}$이다.\\nㄴ. 물체에 작용하는 알짜힘의 크기는 $4\\,\\mathrm{N}$이다.\\nㄷ. 0~4초 동안 물체의 $y$ 방향 변위는 $8\\,\\mathrm{m}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. (나)의 기울기에서 $y$ 방향 가속도는 $\\dfrac{-4-4}{4}=-2\\,\\mathrm{m/s^{2}}$이고 $x$ 방향 가속도는 $0$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다.",
+    "ㄱ도 옳다. (가)의 기울기에서 $v_{x}=\\dfrac{12}{4}=3\\,\\mathrm{m/s}$이고 0초일 때 $v_{y}=4\\,\\mathrm{m/s}$이므로 속력은 $\\sqrt{3^{2}+4^{2}}=5\\,\\mathrm{m/s}$이다.",
+    "ㄷ은 옳지 않다. $v_{y}$-$t$ 그래프와 시간축 사이 넓이는 0~2초 $+4\\,\\mathrm{m}$, 2~4초 $-4\\,\\mathrm{m}$이므로 $y$ 방향 변위는 $0$이다.",
+    "ㄴ도 옳다. (나)의 기울기에서 $y$ 방향 가속도는 $\\dfrac{-4-4}{4}=-2\\,\\mathrm{m/s^{2}}$이고 $x$ 방향 가속도는 $0$이므로 알짜힘의 크기는 $2\\times 2=4\\,\\mathrm{N}$이다. ㄷ은 옳지 않다. $v_{y}$-$t$ 그래프와 시간축 사이 넓이는 0~2초 $+4\\,\\mathrm{m}$, 2~4초 $-4\\,\\mathrm{m}$이므로 $y$ 방향 변위는 $0$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "vx": 3,
+      "vy0": 4
+    },
+    "params": {
+      "vx": 3,
+      "vy0": 4
+    },
+    "answer_rule": "성분 그래프의 기울기·넓이"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T21.png",
+      "alt_text": "성분 그래프 두 개",
+      "caption": "(가) x-t 그래프: 0초 0, 4초 12 m인 직선. (나) v_y-t 그래프: 0초 4 m/s, 4초 −4 m/s인 직선.",
+      "sha256": "a6373f5999f44407fe1e6b7bf93a24d8a0fbb5bef992124267f93cc8afa18a18",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T21.png",
+      "description": "(가) x-t 그래프: 0초 0, 4초 12 m인 직선. (나) v_y-t 그래프: 0초 4 m/s, 4초 −4 m/s인 직선.",
+      "given_conditions": "성분 그래프 두 개",
+      "construction_only": {},
+      "sha256": "a6373f5999f44407fe1e6b7bf93a24d8a0fbb5bef992124267f93cc8afa18a18",
+      "question_refs": [
+        "T-21"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

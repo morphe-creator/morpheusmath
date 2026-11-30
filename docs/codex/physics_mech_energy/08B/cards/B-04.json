@@ -1,0 +1,40 @@
+{
+  "id": "B-04",
+  "printed_label": "B-04",
+  "goal": "보강 유형",
+  "stem": "압력이 일정할 때 $300\\,\\mathrm{K}$에서 부피가 $2\\,\\mathrm{L}$인 기체를 $450\\,\\mathrm{K}$로 가열하면 부피는?",
+  "options": [
+    "$2\\,\\mathrm{L}$",
+    "$\\dfrac{4}{3}\\,\\mathrm{L}$",
+    "$4.5\\,\\mathrm{L}$",
+    "$152\\,\\mathrm{L}$",
+    "$3\\,\\mathrm{L}$"
+  ],
+  "answer": "⑤",
+  "solution": "$\\dfrac{V}{T}$가 일정하므로 $V_{2}=2\\times\\dfrac{450}{300}=3\\,\\mathrm{L}$이다.",
+  "distractor_reasons": "①부피가 변하지 않는다고 보았다. ②부피가 절대 온도에 반비례한다고 보았다. ③온도 비를 두 번 곱하였다. ④온도 차만큼 부피가 늘어난다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력이 일정할 때 $300\\,\\mathrm{K}$에서 부피가 $2\\,\\mathrm{L}$인 기체를 $450\\,\\mathrm{K}$로 가열하면 부피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "부피가 변하지 않는다고 보았다.",
+    "부피가 절대 온도에 반비례한다고 보았다.",
+    "온도 비를 두 번 곱하였다.",
+    "온도 차만큼 부피가 늘어난다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

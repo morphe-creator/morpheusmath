@@ -1,0 +1,58 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "높이 $45\\,\\mathrm{m}$인 건물에서 수평으로 던진 물체가 지면에 닿을 때까지 걸린 시간은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$4.5\\,\\mathrm{s}$",
+    "$9\\,\\mathrm{s}$",
+    "$\\sqrt{45}\\,\\mathrm{s}$",
+    "$3\\,\\mathrm{s}$",
+    "$2\\,\\mathrm{s}$"
+  ],
+  "answer": "④",
+  "solution": "처음 연직 속력이 $0$이므로 $h=\\dfrac{1}{2}gt^{2}$, $45=5t^{2}$, $t=3\\,\\mathrm{s}$이다. 수평 속력은 시간에 영향을 주지 않는다.",
+  "distractor_reasons": "①$t=h/g$로 계산했다. ②$t=2h/g$로 계산했다. ③$g$를 빼먹었다. ⑤높이를 $20\\,\\mathrm{m}$로 착각했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "높이 $45\\,\\mathrm{m}$인 건물에서 수평으로 던진 물체가 지면에 닿을 때까지 걸린 시간은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$t=h/g$로 계산했다.",
+    "$t=2h/g$로 계산했다.",
+    "$g$를 빼먹었다.",
+    "높이를 $20\\,\\mathrm{m}$로 착각했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "h": 45
+    },
+    "params": {
+      "h": {
+        "values": [
+          20,
+          45,
+          80
+        ],
+        "unit": "m"
+      },
+      "constraint": "h=5 t^2, t 정수"
+    },
+    "answer_rule": "t=sqrt(2h/g)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

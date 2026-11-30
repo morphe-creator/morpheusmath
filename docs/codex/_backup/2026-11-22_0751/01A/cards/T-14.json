@@ -1,0 +1,64 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "한 점에 동쪽으로 $6\\,\\mathrm{N}$, 북쪽으로 $4\\,\\mathrm{N}$, 서쪽으로 $3\\,\\mathrm{N}$인 세 힘이 작용한다. 합력의 크기는?",
+  "options": [
+    "$5\\,\\mathrm{N}$",
+    "$13\\,\\mathrm{N}$",
+    "$3\\,\\mathrm{N}$",
+    "$7\\,\\mathrm{N}$",
+    "$1\\,\\mathrm{N}$"
+  ],
+  "answer": "①",
+  "solution": "$x$성분 $6-3=3\\,\\mathrm{N}$(동쪽), $y$성분 $4\\,\\mathrm{N}$(북쪽). 합력의 크기는 $\\sqrt{3^{2}+4^{2}}=5\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "②세 힘을 모두 더했다. ③동서 차만 답했다. ④동서 합과 북쪽을 더했다. ⑤성분 부호를 잘못 잡았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "한 점에 동쪽으로 $6\\,\\mathrm{N}$, 북쪽으로 $4\\,\\mathrm{N}$, 서쪽으로 $3\\,\\mathrm{N}$인 세 힘이 작용한다. 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "세 힘을 모두 더했다.",
+    "동서 차만 답했다.",
+    "동서 합과 북쪽을 더했다.",
+    "성분 부호를 잘못 잡았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Feast": 6,
+      "Fnorth": 4,
+      "Fwest": 3
+    },
+    "params": {
+      "triples": [
+        [
+          6,
+          4,
+          3
+        ],
+        [
+          8,
+          6,
+          4
+        ]
+      ],
+      "constraint": "east, north, west so that remaining is 3-4-5"
+    },
+    "answer_rule": "sqrt((Feast-Fwest)^2+Fnorth^2)"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

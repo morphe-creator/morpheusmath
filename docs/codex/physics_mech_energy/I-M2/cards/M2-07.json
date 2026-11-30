@@ -1,0 +1,46 @@
+{
+  "id": "M2-07",
+  "printed_label": "7",
+  "goal": "만유인력이 구심력 역할을 한다(두 힘으로 더하지 않음)",
+  "stem": "원 궤도를 도는 인공위성에 작용하는 알짜힘에 대한 설명으로 옳은 것은?",
+  "options": [
+    "만유인력과 구심력을 서로 다른 두 힘으로 더한다",
+    "위성에는 힘이 작용하지 않는다",
+    "만유인력과 반대 방향의 원심력이 실제로 작용한다",
+    "만유인력이 구심력 역할을 하며, 두 힘을 따로 더하지 않는다",
+    "알짜힘은 속도 방향이다"
+  ],
+  "answer": "④",
+  "solution": "만유인력이 구심력 역할을 한다. 만유인력과 구심력을 서로 다른 두 힘으로 더하면 안 된다.",
+  "distractor_reasons": "①구심력은 새로운 종류의 힘이 아니라, 중심을 향하는 알짜힘의 역할 이름이다. ②만유인력이 작용하여 궤도가 휘어진다. ③관성 좌표계에서 위성에 작용하는 힘은 만유인력이다. ⑤알짜힘은 그 순간 행성 중심을 향한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "원 궤도를 도는 인공위성에 작용하는 알짜힘에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "구심력은 새로운 종류의 힘이 아니라, 중심을 향하는 알짜힘의 역할 이름이다.",
+    "만유인력이 작용하여 궤도가 휘어진다.",
+    "관성 좌표계에서 위성에 작용하는 힘은 만유인력이다.",
+    "알짜힘은 그 순간 행성 중심을 향한다."
+  ],
+  "_fresh": true,
+  "units": [
+    "03A",
+    "04B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

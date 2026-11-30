@@ -1,0 +1,60 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 수평면의 A($3\\,\\mathrm{kg}$)와 매달린 B($2\\,\\mathrm{kg}$)가 실로 연결되어 움직이던 중 실이 끊겼다. 끊긴 직후 A의 가속도의 크기는?",
+  "options": [
+    "$4\\,\\mathrm{m\\,s^{-2}}$",
+    "$10\\,\\mathrm{m\\,s^{-2}}$",
+    "$0$",
+    "$2\\,\\mathrm{m\\,s^{-2}}$",
+    "$6\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "③",
+  "solution": "실이 끊기면 A에 작용하던 장력이 사라진다. 마찰이 없는 수평면이므로 A의 수평 알짜힘은 $0$이고, 가속도도 $0$이다(그 순간의 속도로 등속). B는 $g$로 떨어진다.",
+  "distractor_reasons": "①실이 이어져 있을 때의 가속도를 그대로 썼다. ②A도 자유낙하한다고 보았다. ④질량 값과 혼동했다. ⑤두 가속도를 섞었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 수평면의 A($3\\,\\mathrm{kg}$)와 매달린 B($2\\,\\mathrm{kg}$)가 실로 연결되어 움직이던 중 실이 끊겼다. 끊긴 직후 A의 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "실이 이어져 있을 때의 가속도를 그대로 썼다.",
+    "A도 자유낙하한다고 보았다.",
+    "질량 값과 혼동했다.",
+    "두 가속도를 섞었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "mA": 3,
+      "mB": 2
+    },
+    "params": {
+      "mA": [
+        2,
+        3,
+        4
+      ],
+      "mB": [
+        2,
+        3
+      ],
+      "surface": "frictionless horizontal"
+    },
+    "answer_rule": "a_A=0 after cut"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

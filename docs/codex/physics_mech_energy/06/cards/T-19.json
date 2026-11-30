@@ -1,0 +1,50 @@
+{
+  "id": "T-19",
+  "printed_label": "T-19",
+  "goal": "보강 유형",
+  "stem": "등가 원리와 시공간의 휘어짐에 대한 설명으로 옳은 것만을 고른 것은?\nㄱ. 닫힌 방 안에서는 중력과 그 방의 가속을 국소적으로 구별할 수 없다.\nㄴ. 블랙홀은 멀리 있는 모든 물체를 끌어들이므로, 멀리서도 뉴턴 중력과 전혀 다르게 행동한다.\nㄷ. 중력이 강한 곳에서 시계가 더 느리게 가는 현상은 GPS 시간 보정에 활용된다.",
+  "options": [
+    "ㄱ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "⑤",
+  "solution": "ㄱ은 등가 원리이다. ㄷ은 중력 시간 지연과 GPS이다. ㄴ은 블랙홀이 멀리 있는 모든 물체를 끌어들인다고 본 잘못된 설명이다.",
+  "distractor_reasons": "①ㄷ도 옳다. ㄱ만 고르면 중력 시간 지연을 빠뜨린다. ②ㄴ은 옳지 않다. 블랙홀은 멀리서는 같은 질량의 보통 천체처럼 중력을 준다. ③ㄴ이 옳지 않다. ④ㄴ이 옳지 않다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등가 원리와 시공간의 휘어짐에 대한 설명으로 옳은 것만을 고른 것은?\nㄱ. 닫힌 방 안에서는 중력과 그 방의 가속을 국소적으로 구별할 수 없다.\nㄴ. 블랙홀은 멀리 있는 모든 물체를 끌어들이므로, 멀리서도 뉴턴 중력과 전혀 다르게 행동한다.\nㄷ. 중력이 강한 곳에서 시계가 더 느리게 가는 현상은 GPS 시간 보정에 활용된다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. ㄱ만 고르면 중력 시간 지연을 빠뜨린다.",
+    "ㄴ은 옳지 않다. 블랙홀은 멀리서는 같은 질량의 보통 천체처럼 중력을 준다.",
+    "ㄴ이 옳지 않다.",
+    "ㄴ이 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "combo": "ㄱㄷ"
+    },
+    "params": {
+      "combo": "ㄱㄷ"
+    },
+    "answer_rule": "ㄱ and ㄷ, not ㄴ"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

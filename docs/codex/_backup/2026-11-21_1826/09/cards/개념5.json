@@ -1,0 +1,40 @@
+{
+  "id": "개념5",
+  "printed_label": "개념 5",
+  "goal": "보강 유형",
+  "stem": "이상 기체가 단열 팽창할 때의 변화로 옳은 것은?",
+  "options": [
+    "열을 흡수하므로 온도가 올라간다",
+    "열 출입 없이 외부에 일을 하므로 내부 에너지가 줄어 온도가 내려간다",
+    "외부에 일을 하지 않으므로 온도가 일정하다",
+    "내부 에너지가 늘어나 온도가 올라간다",
+    "압력이 커진다"
+  ],
+  "answer": "②",
+  "solution": "단열 과정에서는 $Q=0$이므로 $\\Delta U=-W$이다. 팽창하면 $W>0$이므로 내부 에너지가 줄어 온도가 내려간다.",
+  "distractor_reasons": "①단열 과정에서는 열 출입이 없다. ③팽창하면 기체는 외부에 일을 한다. ④$Q=0$, $W>0$이므로 $\\Delta U<0$이다. ⑤단열 팽창에서는 부피가 늘고 온도가 내려가므로 압력이 작아진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "이상 기체가 단열 팽창할 때의 변화로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "단열 과정에서는 열 출입이 없다.",
+    "팽창하면 기체는 외부에 일을 한다.",
+    "$Q=0$, $W>0$이므로 $\\Delta U<0$이다.",
+    "단열 팽창에서는 부피가 늘고 온도가 내려가므로 압력이 작아진다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,52 @@
+{
+  "id": "T-02",
+  "printed_label": "T-02",
+  "goal": "보강 유형",
+  "stem": "구급차가 $20\\,\\mathrm{m/s}$로 달리며 사이렌을 울린다. 구급차가 다가올 때 정지한 관찰자가 들은 진동수가 $720\\,\\mathrm{Hz}$였다면, 구급차가 지나간 뒤 멀어질 때 듣는 진동수는? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "options": [
+    "$720\\,\\mathrm{Hz}$",
+    "$680\\,\\mathrm{Hz}$",
+    "$600\\,\\mathrm{Hz}$",
+    "$640\\,\\mathrm{Hz}$",
+    "$760\\,\\mathrm{Hz}$"
+  ],
+  "answer": "④",
+  "solution": "다가올 때 $f\\,\\dfrac{340}{320}=720$, 멀어질 때 $f\\,\\dfrac{340}{360}$이다. 두 값의 비는 $\\dfrac{320}{360}$이므로 $720\\times\\dfrac{320}{360}=640\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①멀어져도 그대로라고 보았다. ②원래 진동수로 보았다. ③원래 진동수를 두 번 낮추었다. ⑤멀어질 때 높아진다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "구급차가 $20\\,\\mathrm{m/s}$로 달리며 사이렌을 울린다. 구급차가 다가올 때 정지한 관찰자가 들은 진동수가 $720\\,\\mathrm{Hz}$였다면, 구급차가 지나간 뒤 멀어질 때 듣는 진동수는? (음속 $v_{\\text{소리}}=340\\,\\mathrm{m/s}$, 바람은 없다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "멀어져도 그대로라고 보았다.",
+    "원래 진동수로 보았다.",
+    "원래 진동수를 두 번 낮추었다.",
+    "멀어질 때 높아진다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "vs": 20,
+      "f_in": 720
+    },
+    "params": {
+      "vs": 20,
+      "f_in": 720
+    },
+    "answer_rule": "ratio (c-vs)/(c+vs)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

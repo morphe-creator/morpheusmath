@@ -199,7 +199,7 @@ class _KoreanHangulPronunciationScreenState
     return Scaffold(
       backgroundColor: const Color(0xFFBFE8FF),
       appBar: AppBar(
-        title: const Text('발음 연습'),
+        title: const Text('소리 듣기'),
         backgroundColor: Colors.transparent,
         elevation: 0,
         foregroundColor: const Color(0xFF12345B),

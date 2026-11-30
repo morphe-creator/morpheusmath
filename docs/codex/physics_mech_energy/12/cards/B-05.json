@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "질량 $1\\,\\mathrm{kg}$인 물체가 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달려 단진동한다. 각진동수 $\\omega$는?",
+  "options": [
+    "$100\\,\\mathrm{rad/s}$",
+    "$10\\,\\mathrm{rad/s}$",
+    "$0.1\\,\\mathrm{rad/s}$",
+    "$1\\,\\mathrm{rad/s}$",
+    "$0.2\\pi\\,\\mathrm{rad/s}$"
+  ],
+  "answer": "②",
+  "solution": "$\\omega=\\sqrt{\\dfrac{k}{m}}=\\sqrt{100}=10\\,\\mathrm{rad/s}$이다. $\\omega$는 정사영한 원운동의 각속도와 같다.",
+  "distractor_reasons": "①제곱근을 구하지 않았다. ③비를 거꾸로 하였다. ④한 자리를 잘못 계산하였다. ⑤주기를 구하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $1\\,\\mathrm{kg}$인 물체가 용수철 상수 $100\\,\\mathrm{N/m}$인 용수철에 매달려 단진동한다. 각진동수 $\\omega$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "제곱근을 구하지 않았다.",
+    "비를 거꾸로 하였다.",
+    "한 자리를 잘못 계산하였다.",
+    "주기를 구하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

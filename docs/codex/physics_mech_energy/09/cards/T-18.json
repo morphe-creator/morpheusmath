@@ -1,0 +1,69 @@
+{
+  "id": "T-18",
+  "printed_label": "T-18",
+  "goal": "보강 유형",
+  "stem": "그림은 일정량의 이상 기체가 압력 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정한 채로 부피가 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$에서 $3\\times 10^{-3}\\,\\mathrm{m^{3}}$로 팽창하는 과정 A → B를 나타낸 것이다. 이 과정에서 기체가 외부에 한 일 $W$는 $400\\,\\mathrm{J}$이다. 이 과정의 내부 에너지 변화량 $\\Delta U$를 (가), 기체가 흡수한 열 $Q$를 (나)라 할 때, (가)와 (나)로 옳은 것은? (단, 기체는 단원자 분자 이상 기체이고, 내부 에너지는 $U=\\dfrac{3}{2}PV$이다.)",
+  "options": [
+    "(가) $600\\,\\mathrm{J}$, (나) $1000\\,\\mathrm{J}$",
+    "(가) $400\\,\\mathrm{J}$, (나) $800\\,\\mathrm{J}$",
+    "(가) $600\\,\\mathrm{J}$, (나) $200\\,\\mathrm{J}$",
+    "(가) $900\\,\\mathrm{J}$, (나) $1300\\,\\mathrm{J}$",
+    "(가) $0\\,\\mathrm{J}$, (나) $400\\,\\mathrm{J}$"
+  ],
+  "answer": "①",
+  "solution": "$\\Delta U=\\dfrac{3}{2}\\Delta(PV)=\\dfrac{3}{2}\\times 2\\times 10^{5}\\times 2\\times 10^{-3}=600\\,\\mathrm{J}$이다. $Q=\\Delta U+W=600+400=1000\\,\\mathrm{J}$이다. 등압 팽창에서는 흡수한 열의 $\\dfrac{3}{5}$이 내부 에너지 증가, $\\dfrac{2}{5}$가 일이 된다.",
+  "distractor_reasons": "②$\\Delta U$를 $\\Delta(PV)$로 보고 $\\dfrac{3}{2}$을 곱하지 않았다. ③$Q=\\Delta U-W$로 계산하였다. ④나중 상태의 내부 에너지를 변화량으로 보았다. ⑤압력이 일정하면 온도도 일정하다고 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T18",
+  "function_domain": "",
+  "given_conditions": "그림은 일정량의 이상 기체가 압력 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정한 채로 부피가 $1\\times 10^{-3}\\,\\mathrm{m^{3}}$에서 $3\\times 10^{-3}\\,\\mathrm{m^{3}}$로 팽창하는 과정 A → B를 나타낸 것이다. 이 과정에서 기체가 외부에 한 일 $W$는 $400\\,\\mathrm{J}$이다. 이 과정의 내부 에너지 변화량 $\\Delta U$를 (가), 기체가 흡수한 열 $Q$를 (나)라 할 때, (가)와 (나)로 옳은 것은? (단, 기체는 단원자 분자 이상 기체이고, 내부 에너지는 $U=\\dfrac{3}{2}PV$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$\\Delta U$를 $\\Delta(PV)$로 보고 $\\dfrac{3}{2}$을 곱하지 않았다.",
+    "$Q=\\Delta U-W$로 계산하였다.",
+    "나중 상태의 내부 에너지를 변화량으로 보았다.",
+    "압력이 일정하면 온도도 일정하다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "P": 200000.0
+    },
+    "params": {
+      "P": 200000.0
+    },
+    "answer_rule": "ΔU=3/2PΔV, Q=5/2PΔV"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T18.png",
+      "alt_text": "등압 팽창",
+      "caption": "압력 2×10⁵ Pa로 일정하게 부피 1×10⁻³ m³ → 3×10⁻³ m³로 팽창하는 과정 A → B.",
+      "sha256": "d57c309a53552eaf762c6fe0954147af8c5ea0a7182b903bc60c69928448c32c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T18.png",
+      "description": "압력 2×10⁵ Pa로 일정하게 부피 1×10⁻³ m³ → 3×10⁻³ m³로 팽창하는 과정 A → B.",
+      "given_conditions": "등압 팽창",
+      "construction_only": {},
+      "sha256": "d57c309a53552eaf762c6fe0954147af8c5ea0a7182b903bc60c69928448c32c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

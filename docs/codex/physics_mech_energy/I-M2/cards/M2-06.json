@@ -1,0 +1,67 @@
+{
+  "id": "M2-06",
+  "printed_label": "6",
+  "goal": "진자 최하점에서 $F_{\\text{장력}}-mg=mv^{2}/L$",
+  "stem": "길이가 $L=2\\,\\mathrm{m}$인 실에 매단 질량 $2\\,\\mathrm{kg}$인 추가 최하점을 속력 $4\\,\\mathrm{m/s}$로 지날 때, 장력의 크기는? ($g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$36\\,\\mathrm{N}$",
+    "$20\\,\\mathrm{N}$",
+    "$16\\,\\mathrm{N}$",
+    "$4\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "①",
+  "solution": "최하점에서 장력은 위, 중력은 아래이고 $F_{\\text{장력}}-mg=\\dfrac{mv^{2}}{L}$이다. $F_{\\text{장력}}=20+16=36\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "②무게 $mg$만 구하였다. 최하점에서는 구심력 역할 때문에 장력이 무게보다 크다. ③$mv^{2}/L$만 구하였다. 장력은 $mg+mv^{2}/L$이다. ④$F_{\\text{장력}}-mg$의 부호를 바꿔 $mg-mv^{2}/L$로 계산하였다. ⑤최하점에서 복원력이 $0$이므로 장력도 $0$이라고 보았다. 복원력과 장력은 다르다.",
+  "kind": "선택",
+  "resource_id": "P-M2-06",
+  "function_domain": "",
+  "given_conditions": "길이가 $L=2\\,\\mathrm{m}$인 실에 매단 질량 $2\\,\\mathrm{kg}$인 추가 최하점을 속력 $4\\,\\mathrm{m/s}$로 지날 때, 장력의 크기는? ($g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "무게 $mg$만 구하였다. 최하점에서는 구심력 역할 때문에 장력이 무게보다 크다.",
+    "$mv^{2}/L$만 구하였다. 장력은 $mg+mv^{2}/L$이다.",
+    "$F_{\\text{장력}}-mg$의 부호를 바꿔 $mg-mv^{2}/L$로 계산하였다.",
+    "최하점에서 복원력이 $0$이므로 장력도 $0$이라고 보았다. 복원력과 장력은 다르다."
+  ],
+  "_fresh": true,
+  "units": [
+    "03A",
+    "03B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-M2-06.png",
+      "alt_text": "최하점을 지나는 단진자의 장력과 중력",
+      "caption": "최하점에서 장력은 위, 중력은 아래이고 $F_{\\text{장력}}-mg=mv^{2}/L$이다. 따라서 장력은 무게보다 크다.",
+      "sha256": "ac3a264adab11481e5f76f6ae2ffb71ff7476250b258da1bf54c38f9ddbef443",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-06.png",
+      "description": "최하점에서 장력은 위, 중력은 아래이고 $F_{\\text{장력}}-mg=mv^{2}/L$이다. 따라서 장력은 무게보다 크다.",
+      "given_conditions": "단진자 추가 최하점을 지날 때 장력(위)과 중력(아래).",
+      "construction_only": {},
+      "sha256": "ac3a264adab11481e5f76f6ae2ffb71ff7476250b258da1bf54c38f9ddbef443",
+      "question_refs": [
+        "P-M2-06"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

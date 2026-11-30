@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "질량 $m=50\\,\\mathrm{kg}$인 사람이 저울 위에 서 있다. 엘리베이터가 연직 아래로 가속도의 크기 $a=2\\,\\mathrm{m\\,s^{-2}}$로 가속할 때, 저울이 가리키는 힘의 크기는? ($g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$500\\,\\mathrm{N}$",
+    "$600\\,\\mathrm{N}$",
+    "$100\\,\\mathrm{N}$",
+    "$400\\,\\mathrm{N}$",
+    "$0$"
+  ],
+  "answer": "④",
+  "solution": "아래로 가속하므로 $N=m(g-a)=50\\times 8=400\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①정지·등속일 때의 $mg$이다. ②위로 가속할 때의 값이다. ③관성력의 크기이다. ⑤$N=0$은 $a=g$로 자유 낙하할 때이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=50\\,\\mathrm{kg}$인 사람이 저울 위에 서 있다. 엘리베이터가 연직 아래로 가속도의 크기 $a=2\\,\\mathrm{m\\,s^{-2}}$로 가속할 때, 저울이 가리키는 힘의 크기는? ($g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "정지·등속일 때의 $mg$이다.",
+    "위로 가속할 때의 값이다.",
+    "관성력의 크기이다.",
+    "$N=0$은 $a=g$로 자유 낙하할 때이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

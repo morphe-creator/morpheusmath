@@ -13,7 +13,8 @@ import 'package:morpheusmath/features/study_plan/domain/study_plan_models.dart';
 import 'package:morpheusmath/features/study_plan/domain/study_plan_today.dart';
 import 'package:morpheusmath/features/study_plan/presentation/steady_plan_task_launcher.dart';
 
-/// 학습지 톤 학습 허브. 진단·자동추천/학습계획·오늘 할 일.
+/// 1층 성적표 게시판. 진단·자동추천/학습계획·오늘 할 일.
+/// 입학 원서와 매일 미션은 호롱·미션함에서 연다.
 class LobbyStudyHubScreen extends ConsumerWidget {
   const LobbyStudyHubScreen({super.key});
 
@@ -33,7 +34,7 @@ class LobbyStudyHubScreen extends ConsumerWidget {
     }
 
     return MathDiagnosticPaperScaffold(
-      title: '학습 허브',
+      title: '성적표',
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
         children: [

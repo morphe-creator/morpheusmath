@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "각속도가 $2\\,\\mathrm{rad\\,s^{-1}}$일 때, 한 바퀴를 도는 데 걸리는 시간(주기)은?",
+  "options": [
+    "$2\\,\\mathrm{s}$",
+    "$2\\pi\\,\\mathrm{s}$",
+    "$\\dfrac{1}{2}\\,\\mathrm{s}$",
+    "$\\pi\\,\\mathrm{s}$",
+    "$1\\,\\mathrm{s}$"
+  ],
+  "answer": "④",
+  "solution": "한 바퀴는 $2\\pi\\,\\mathrm{rad}$이므로 $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{2}=\\pi\\,\\mathrm{s}$이다.",
+  "distractor_reasons": "①각속도의 역수를 주기로 보았다. $T=\\dfrac{2\\pi}{\\omega}$이다. ②$T=\\dfrac{2\\pi}{\\omega}$에서 분모를 $1$로 두었다. ③$\\dfrac{1}{\\omega}$를 주기로 보았다. ⑤각속도와 주기의 관계를 쓰지 않았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "각속도가 $2\\,\\mathrm{rad\\,s^{-1}}$일 때, 한 바퀴를 도는 데 걸리는 시간(주기)은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "각속도의 역수를 주기로 보았다. $T=\\dfrac{2\\pi}{\\omega}$이다.",
+    "$T=\\dfrac{2\\pi}{\\omega}$에서 분모를 $1$로 두었다.",
+    "$\\dfrac{1}{\\omega}$를 주기로 보았다.",
+    "각속도와 주기의 관계를 쓰지 않았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

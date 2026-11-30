@@ -1,0 +1,71 @@
+{
+  "id": "T-13",
+  "printed_label": "T-13",
+  "goal": "보강 유형",
+  "stem": "그림 (가)는 $x$축을 따라 진행하는 파동의 $t=0$일 때 변위 $y$를 위치 $x$에 따라, (나)는 $x=0$인 점의 변위 $y$를 시간 $t$에 따라 나타낸 것이다. (가)에서 파장은 $4\\,\\mathrm{m}$이고 $x=0$에서 $y=0$, $x=1\\,\\mathrm{m}$에서 $y$가 가장 크다. (나)에서 주기는 $2\\,\\mathrm{s}$이고, $t=0$일 때 $y=0$이며 이후 $y$가 커진다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 파동의 속력은 $2\\,\\mathrm{m/s}$이다.\nㄴ. 파동의 진동수는 $0.5\\,\\mathrm{Hz}$이다.\nㄷ. 파동은 $+x$ 방향으로 진행한다.",
+  "options": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "②",
+  "solution": "ㄱ. $v=\\dfrac{\\lambda}{T}=\\dfrac{4}{2}=2\\,\\mathrm{m/s}$이다. ($\\lambda$: 파장, $T$: 주기) ㄴ. $f=\\dfrac{1}{T}=\\dfrac{1}{2}=0.5\\,\\mathrm{Hz}$이다. ㄷ. $x=0$인 점이 곧 올라가려면 오른쪽($x>0$, 변위가 양)의 모양이 다가와야 하므로, 파동은 $-x$ 방향으로 진행한다.",
+  "distractor_reasons": "①ㄴ도 옳다. $f=\\dfrac{1}{T}=\\dfrac{1}{2}=0.5\\,\\mathrm{Hz}$이다. ③ㄱ도 옳다. $v=\\dfrac{\\lambda}{T}=\\dfrac{4}{2}=2\\,\\mathrm{m/s}$이다. ($\\lambda$: 파장, $T$: 주기) ④ㄷ은 옳지 않다. $x=0$인 점이 곧 올라가려면 오른쪽($x>0$, 변위가 양)의 모양이 다가와야 하므로, 파동은 $-x$ 방향으로 진행한다. ⑤ㄴ도 옳다. $f=\\dfrac{1}{T}=\\dfrac{1}{2}=0.5\\,\\mathrm{Hz}$이다. ㄷ은 옳지 않다. $x=0$인 점이 곧 올라가려면 오른쪽($x>0$, 변위가 양)의 모양이 다가와야 하므로, 파동은 $-x$ 방향으로 진행한다.",
+  "kind": "선택",
+  "resource_id": "P-T13",
+  "function_domain": "",
+  "given_conditions": "그림 (가)는 $x$축을 따라 진행하는 파동의 $t=0$일 때 변위 $y$를 위치 $x$에 따라, (나)는 $x=0$인 점의 변위 $y$를 시간 $t$에 따라 나타낸 것이다. (가)에서 파장은 $4\\,\\mathrm{m}$이고 $x=0$에서 $y=0$, $x=1\\,\\mathrm{m}$에서 $y$가 가장 크다. (나)에서 주기는 $2\\,\\mathrm{s}$이고, $t=0$일 때 $y=0$이며 이후 $y$가 커진다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 파동의 속력은 $2\\,\\mathrm{m/s}$이다.\\nㄴ. 파동의 진동수는 $0.5\\,\\mathrm{Hz}$이다.\\nㄷ. 파동은 $+x$ 방향으로 진행한다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. $f=\\dfrac{1}{T}=\\dfrac{1}{2}=0.5\\,\\mathrm{Hz}$이다.",
+    "ㄱ도 옳다. $v=\\dfrac{\\lambda}{T}=\\dfrac{4}{2}=2\\,\\mathrm{m/s}$이다. ($\\lambda$: 파장, $T$: 주기)",
+    "ㄷ은 옳지 않다. $x=0$인 점이 곧 올라가려면 오른쪽($x>0$, 변위가 양)의 모양이 다가와야 하므로, 파동은 $-x$ 방향으로 진행한다.",
+    "ㄴ도 옳다. $f=\\dfrac{1}{T}=\\dfrac{1}{2}=0.5\\,\\mathrm{Hz}$이다. ㄷ은 옳지 않다. $x=0$인 점이 곧 올라가려면 오른쪽($x>0$, 변위가 양)의 모양이 다가와야 하므로, 파동은 $-x$ 방향으로 진행한다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "lam": 4,
+      "T": 2
+    },
+    "params": {
+      "lam": 4,
+      "T": 2
+    },
+    "answer_rule": "v=λ/T, 진행 방향은 y-t로 판단"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T13.png",
+      "alt_text": "y-x와 y-t 그래프",
+      "caption": "(가) t=0 파형: 파장 4 m, x=0에서 y=0, x=1 m에서 마루. (나) x=0인 점의 y-t: 주기 2 s, t=0에서 0이고 이후 증가.",
+      "sha256": "08d2ea70f5de6f383b01ec6ef0fe152960d6190bcb71c7483ad22e6296b2aeba",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T13.png",
+      "description": "(가) t=0 파형: 파장 4 m, x=0에서 y=0, x=1 m에서 마루. (나) x=0인 점의 y-t: 주기 2 s, t=0에서 0이고 이후 증가.",
+      "given_conditions": "y-x와 y-t 그래프",
+      "construction_only": {},
+      "sha256": "08d2ea70f5de6f383b01ec6ef0fe152960d6190bcb71c7483ad22e6296b2aeba",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

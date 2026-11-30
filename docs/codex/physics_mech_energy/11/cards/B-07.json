@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "B-05와 B-06처럼 $600\\,\\mathrm{K}$인 물체에서 $300\\,\\mathrm{K}$인 물체로 $600\\,\\mathrm{J}$의 열이 이동하였다. 두 물체 전체의 엔트로피 변화량은?",
+  "options": [
+    "$1\\,\\mathrm{J/K}$ 증가",
+    "$0$",
+    "$3\\,\\mathrm{J/K}$ 증가",
+    "$1\\,\\mathrm{J/K}$ 감소",
+    "$2\\,\\mathrm{J/K}$ 증가"
+  ],
+  "answer": "①",
+  "solution": "$-1+2=+1\\,\\mathrm{J/K}$이다. 열이 고온에서 저온으로 이동하면 전체 엔트로피가 증가한다.",
+  "distractor_reasons": "②열을 주고받은 양이 같으므로 엔트로피 변화도 상쇄된다고 보았다. ③두 크기를 더하였다. ④부호를 반대로 적었다. ⑤저온 물체만 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "B-05와 B-06처럼 $600\\,\\mathrm{K}$인 물체에서 $300\\,\\mathrm{K}$인 물체로 $600\\,\\mathrm{J}$의 열이 이동하였다. 두 물체 전체의 엔트로피 변화량은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "열을 주고받은 양이 같으므로 엔트로피 변화도 상쇄된다고 보았다.",
+    "두 크기를 더하였다.",
+    "부호를 반대로 적었다.",
+    "저온 물체만 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "$mgh$를 위치 에너지로 써도 좋은 경우는?",
+  "options": [
+    "언제나 쓸 수 있다",
+    "탈출 속력을 구할 때",
+    "원 궤도 역학적 에너지를 구할 때",
+    "기준점을 무한대로 둘 때",
+    "높이 변화가 행성 반지름보다 훨씬 작아 $g$를 일정하다고 볼 수 있을 때"
+  ],
+  "answer": "⑤",
+  "solution": "$mgh$는 $g$를 일정한 상수로 둘 수 있는 좁은 높이 구간에서만 쓰는 근사식이다.",
+  "distractor_reasons": "①거리가 행성 크기만큼 달라지면 $g$가 달라진다. ②탈출은 무한대까지 가는 과정이므로 $E_{p}=-G\\dfrac{Mm}{r}$을 쓴다. ③궤도 반지름이 행성 반지름과 비슷한 경우가 많아 $-G\\dfrac{Mm}{r}$을 쓴다. ④그 기준점에서는 $E_{p}=-G\\dfrac{Mm}{r}$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$mgh$를 위치 에너지로 써도 좋은 경우는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "거리가 행성 크기만큼 달라지면 $g$가 달라진다.",
+    "탈출은 무한대까지 가는 과정이므로 $E_{p}=-G\\dfrac{Mm}{r}$을 쓴다.",
+    "궤도 반지름이 행성 반지름과 비슷한 경우가 많아 $-G\\dfrac{Mm}{r}$을 쓴다.",
+    "그 기준점에서는 $E_{p}=-G\\dfrac{Mm}{r}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "approx": "mgh"
+    },
+    "params": {
+      "approx": "mgh"
+    },
+    "answer_rule": "mgh only if height << R"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,45 @@
+{
+  "id": "M1-14",
+  "printed_label": "14",
+  "goal": "경로 차와 간섭 조건",
+  "stem": "같은 위상으로 진동수 $170\\,\\mathrm{Hz}$의 소리를 내는 두 스피커에서 점 P까지의 경로 차가 $4\\,\\mathrm{m}$이다. P에서 일어나는 간섭은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "상쇄 간섭이 일어난다",
+    "간섭이 일어나지 않는다",
+    "진동수가 두 배가 된다",
+    "소리의 속력이 빨라진다",
+    "보강 간섭이 일어난다"
+  ],
+  "answer": "⑤",
+  "solution": "$\\lambda=\\dfrac{340}{170}=2\\,\\mathrm{m}$이고 경로 차는 파장의 $2$배이므로 보강 간섭이 일어난다.",
+  "distractor_reasons": "①경로 차가 파장의 몇 배인지 다시 확인한다. ②두 소리가 만나면 간섭이 일어난다. ③간섭은 진동수와 속력을 바꾸지 않는다. ④간섭은 진동수와 속력을 바꾸지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 진동수 $170\\,\\mathrm{Hz}$의 소리를 내는 두 스피커에서 점 P까지의 경로 차가 $4\\,\\mathrm{m}$이다. P에서 일어나는 간섭은? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "경로 차가 파장의 몇 배인지 다시 확인한다.",
+    "두 소리가 만나면 간섭이 일어난다.",
+    "간섭은 진동수와 속력을 바꾸지 않는다.",
+    "간섭은 진동수와 속력을 바꾸지 않는다."
+  ],
+  "_fresh": true,
+  "units": [
+    "15"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

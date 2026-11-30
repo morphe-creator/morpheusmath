@@ -1,0 +1,61 @@
+{
+  "id": "T-08",
+  "printed_label": "T-08",
+  "goal": "보강 유형",
+  "stem": "질량 $2\\,\\mathrm{kg}$인 추를 길이 $5\\,\\mathrm{m}$인 실에 매달고 연직과 $60^{\\circ}$인 곳에서 가만히 놓았다. 최하점의 운동 에너지는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 기준면은 최하점, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$100\\,\\mathrm{J}$",
+    "$25\\,\\mathrm{J}$",
+    "$50\\,\\mathrm{J}$",
+    "$20\\,\\mathrm{J}$"
+  ],
+  "answer": "④",
+  "solution": "$h=2.5\\,\\mathrm{m}$이므로 양 끝의 $E_{p}=50\\,\\mathrm{J}$가 최하점의 $E_{k}$가 된다.",
+  "distractor_reasons": "①최하점에서 $E_{k}=0$이라고 보았다. 그것은 양 끝이다. ②$mgL$로 계산했다. ③높이나 질량을 반으로 두었다. ⑤무게만 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $2\\,\\mathrm{kg}$인 추를 길이 $5\\,\\mathrm{m}$인 실에 매달고 연직과 $60^{\\circ}$인 곳에서 가만히 놓았다. 최하점의 운동 에너지는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 기준면은 최하점, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최하점에서 $E_{k}=0$이라고 보았다. 그것은 양 끝이다.",
+    "$mgL$로 계산했다.",
+    "높이나 질량을 반으로 두었다.",
+    "무게만 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "L": 5,
+      "theta": 60
+    },
+    "params": {
+      "m": [
+        2,
+        4
+      ],
+      "L": [
+        5
+      ],
+      "theta": [
+        60
+      ]
+    },
+    "answer_rule": "K_bottom=mgL(1-cosθ)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

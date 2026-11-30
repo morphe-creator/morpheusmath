@@ -1,0 +1,1797 @@
+{
+  "code": "P-EY-II-M2",
+  "title": "열과 에너지 통합 모의 2",
+  "seed_printed": 20261222,
+  "printed_ids": [
+    "M2-01",
+    "M2-02",
+    "M2-03",
+    "M2-04",
+    "M2-05",
+    "M2-06",
+    "M2-07",
+    "M2-08",
+    "M2-09",
+    "M2-10",
+    "M2-11",
+    "M2-12",
+    "M2-13",
+    "M2-14",
+    "M2-15",
+    "M2-16",
+    "M2-17",
+    "M2-18",
+    "M2-19",
+    "M2-20"
+  ],
+  "authoring_bundle_not_student_payload": true,
+  "slots": [
+    {
+      "id": "M2-01",
+      "units": [
+        "07"
+      ],
+      "goal": "열팽창의 적용",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "한쪽 끝이 고정된 길이 $25\\,\\mathrm{m}$의 철로(선팽창 계수 $1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$)가 있다. 온도가 $40\\,\\mathrm{K}$ 올라도 다른 쪽 끝이 벽에 닿지 않으려면 그 끝과 벽 사이의 틈은 최소 얼마여야 하는가?",
+          "correct": "$0.012\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$0.12\\,\\mathrm{m}$",
+              "reason": "지수를 한 자리 크게 계산하였다."
+            },
+            {
+              "text": "$1.2\\times 10^{-3}\\,\\mathrm{m}$",
+              "reason": "지수를 한 자리 작게 계산하였다."
+            },
+            {
+              "text": "$6\\times 10^{-3}\\,\\mathrm{m}$",
+              "reason": "늘어난 길이의 절반만 고려하였다."
+            },
+            {
+              "text": "$1.2\\,\\mathrm{m}$",
+              "reason": "센티미터 값을 미터로 적었다."
+            }
+          ],
+          "solution": "고정되지 않은 끝이 $\\Delta l=\\alpha l_{0}\\Delta T=0.012\\,\\mathrm{m}$만큼 움직이므로 틈도 그만큼 필요하다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "한쪽 끝이 고정된 길이 $25\\,\\mathrm{m}$의 철로(선팽창 계수 $1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$)가 있다. 온도가 $30\\,\\mathrm{K}$ 올라도 다른 쪽 끝이 벽에 닿지 않으려면 그 끝과 벽 사이의 틈은 최소 얼마여야 하는가?",
+          "correct": "$9\\times 10^{-3}\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$0.09\\,\\mathrm{m}$",
+              "reason": "지수를 한 자리 크게 계산하였다."
+            },
+            {
+              "text": "$9\\times 10^{-4}\\,\\mathrm{m}$",
+              "reason": "지수를 한 자리 작게 계산하였다."
+            },
+            {
+              "text": "$4.5\\times 10^{-3}\\,\\mathrm{m}$",
+              "reason": "늘어난 길이의 절반만 고려하였다."
+            },
+            {
+              "text": "$0.9\\,\\mathrm{m}$",
+              "reason": "센티미터 값을 미터로 적었다."
+            }
+          ],
+          "solution": "고정되지 않은 끝이 $\\Delta l=\\alpha l_{0}\\Delta T=9\\times 10^{-3}\\,\\mathrm{m}$만큼 움직이므로 틈도 그만큼 필요하다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "한쪽 끝이 고정된 길이 $30\\,\\mathrm{m}$의 철로(선팽창 계수 $1.0\\times 10^{-5}\\,\\mathrm{K^{-1}}$)가 있다. 온도가 $50\\,\\mathrm{K}$ 올라도 다른 쪽 끝이 벽에 닿지 않으려면 그 끝과 벽 사이의 틈은 최소 얼마여야 하는가?",
+          "correct": "$0.015\\,\\mathrm{m}$",
+          "wrongs": [
+            {
+              "text": "$0.15\\,\\mathrm{m}$",
+              "reason": "지수를 한 자리 크게 계산하였다."
+            },
+            {
+              "text": "$1.5\\times 10^{-3}\\,\\mathrm{m}$",
+              "reason": "지수를 한 자리 작게 계산하였다."
+            },
+            {
+              "text": "$7.5\\times 10^{-3}\\,\\mathrm{m}$",
+              "reason": "늘어난 길이의 절반만 고려하였다."
+            },
+            {
+              "text": "$1.5\\,\\mathrm{m}$",
+              "reason": "센티미터 값을 미터로 적었다."
+            }
+          ],
+          "solution": "고정되지 않은 끝이 $\\Delta l=\\alpha l_{0}\\Delta T=0.015\\,\\mathrm{m}$만큼 움직이므로 틈도 그만큼 필요하다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-02",
+      "units": [
+        "07"
+      ],
+      "goal": "바이메탈",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "선팽창 계수가 철보다 큰 구리와 철을 붙인 곧은 바이메탈을 가열하면?",
+          "correct": "철 쪽으로 휜다",
+          "wrongs": [
+            {
+              "text": "구리 쪽으로 휜다",
+              "reason": "더 많이 늘어나는 구리가 바깥쪽이 되므로 철 쪽으로 휜다."
+            },
+            {
+              "text": "휘지 않고 길어지기만 한다",
+              "reason": "두 금속이 늘어나는 정도가 달라 휜다."
+            },
+            {
+              "text": "휘지 않고 짧아지기만 한다",
+              "reason": "가열하면 두 금속 모두 늘어난다."
+            },
+            {
+              "text": "가열하든 냉각하든 같은 쪽으로 휜다",
+              "reason": "냉각하면 반대쪽으로 휜다."
+            }
+          ],
+          "solution": "구리가 더 많이 늘어나므로 구리가 바깥쪽(긴 쪽)이 되어 철 쪽으로 휜다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "선팽창 계수가 철보다 큰 구리와 철을 붙인 곧은 바이메탈을 냉각하면?",
+          "correct": "구리 쪽으로 휜다",
+          "wrongs": [
+            {
+              "text": "철 쪽으로 휜다",
+              "reason": "더 많이 줄어드는 구리가 안쪽이 되므로 구리 쪽으로 휜다."
+            },
+            {
+              "text": "휘지 않고 길어지기만 한다",
+              "reason": "냉각하면 두 금속 모두 줄어든다."
+            },
+            {
+              "text": "휘지 않고 짧아지기만 한다",
+              "reason": "두 금속이 줄어드는 정도가 달라 휜다."
+            },
+            {
+              "text": "가열하든 냉각하든 같은 쪽으로 휜다",
+              "reason": "가열하면 반대쪽으로 휜다."
+            }
+          ],
+          "solution": "구리가 더 많이 줄어드므로 구리가 안쪽(짧은 쪽)이 되어 구리 쪽으로 휜다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "선팽창 계수가 같은 두 금속 A, B를 붙인 곧은 막대를 가열하면?",
+          "correct": "휘지 않고 길어지기만 한다",
+          "wrongs": [
+            {
+              "text": "A 쪽으로 휜다",
+              "reason": "두 금속이 같은 비율로 늘어나므로 휘지 않는다."
+            },
+            {
+              "text": "B 쪽으로 휜다",
+              "reason": "두 금속이 같은 비율로 늘어나므로 휘지 않는다."
+            },
+            {
+              "text": "휘지 않고 짧아지기만 한다",
+              "reason": "가열하면 길이가 늘어난다."
+            },
+            {
+              "text": "처음에 휘었다가 다시 펴진다",
+              "reason": "늘어나는 정도가 늘 같아 휘지 않는다."
+            }
+          ],
+          "solution": "두 금속이 같은 비율로 늘어나므로 휘지 않고 길어지기만 한다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-03",
+      "units": [
+        "08A"
+      ],
+      "goal": "비열과 잠열의 연결",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "$-20\\,^{\\circ}\\mathrm{C}$의 얼음 $1\\,\\mathrm{kg}$을 모두 $0\\,^{\\circ}\\mathrm{C}$의 물로 만드는 데 필요한 열은? (얼음의 비열 $2.1\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$)",
+          "correct": "$3.78\\times 10^{5}\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$3.36\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "얼음의 온도를 높이는 열을 빠뜨렸다."
+            },
+            {
+              "text": "$4.2\\times 10^{4}\\,\\mathrm{J}$",
+              "reason": "녹이는 데 필요한 열을 빠뜨렸다."
+            },
+            {
+              "text": "$2.94\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "두 열의 차를 구하였다."
+            },
+            {
+              "text": "$4.2\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "얼음 대신 물의 비열을 썼다."
+            }
+          ],
+          "solution": "얼음 가열 $mc\\Delta T=4.2\\times 10^{4}\\,\\mathrm{J}$, 융해 $mL=3.36\\times 10^{5}\\,\\mathrm{J}$이므로 합은 $3.78\\times 10^{5}\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "$-10\\,^{\\circ}\\mathrm{C}$의 얼음 $2\\,\\mathrm{kg}$을 모두 $0\\,^{\\circ}\\mathrm{C}$의 물로 만드는 데 필요한 열은? (얼음의 비열 $2.1\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$)",
+          "correct": "$7.14\\times 10^{5}\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$6.72\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "얼음의 온도를 높이는 열을 빠뜨렸다."
+            },
+            {
+              "text": "$4.2\\times 10^{4}\\,\\mathrm{J}$",
+              "reason": "녹이는 데 필요한 열을 빠뜨렸다."
+            },
+            {
+              "text": "$6.3\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "두 열의 차를 구하였다."
+            },
+            {
+              "text": "$7.56\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "얼음 대신 물의 비열을 썼다."
+            }
+          ],
+          "solution": "얼음 가열 $mc\\Delta T=4.2\\times 10^{4}\\,\\mathrm{J}$, 융해 $mL=6.72\\times 10^{5}\\,\\mathrm{J}$이므로 합은 $7.14\\times 10^{5}\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "$-40\\,^{\\circ}\\mathrm{C}$의 얼음 $0.5\\,\\mathrm{kg}$을 모두 $0\\,^{\\circ}\\mathrm{C}$의 물로 만드는 데 필요한 열은? (얼음의 비열 $2.1\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$)",
+          "correct": "$2.1\\times 10^{5}\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$1.68\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "얼음의 온도를 높이는 열을 빠뜨렸다."
+            },
+            {
+              "text": "$4.2\\times 10^{4}\\,\\mathrm{J}$",
+              "reason": "녹이는 데 필요한 열을 빠뜨렸다."
+            },
+            {
+              "text": "$1.26\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "두 열의 차를 구하였다."
+            },
+            {
+              "text": "$2.52\\times 10^{5}\\,\\mathrm{J}$",
+              "reason": "얼음 대신 물의 비열을 썼다."
+            }
+          ],
+          "solution": "얼음 가열 $mc\\Delta T=4.2\\times 10^{4}\\,\\mathrm{J}$, 융해 $mL=1.68\\times 10^{5}\\,\\mathrm{J}$이므로 합은 $2.1\\times 10^{5}\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-04",
+      "units": [
+        "08A"
+      ],
+      "goal": "열량계로 비열 구하기",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "$90\\,^{\\circ}\\mathrm{C}$로 가열한 금속 $1\\,\\mathrm{kg}$을 $20\\,^{\\circ}\\mathrm{C}$의 물 $1.2\\,\\mathrm{kg}$에 넣었더니 $30\\,^{\\circ}\\mathrm{C}$에서 열평형이 되었다. 금속의 비열은? (물의 비열 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 외부와 용기의 열 출입은 무시한다.)",
+          "correct": "$840\\,\\mathrm{J/(kg\\cdot K)}$",
+          "wrongs": [
+            {
+              "text": "$4200\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "금속의 비열이 물과 같다고 보았다."
+            },
+            {
+              "text": "$3.024\\times 10^{4}\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "두 온도 변화를 바꾸어 넣었다."
+            },
+            {
+              "text": "$1680\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$5040\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "온도 변화를 고려하지 않았다."
+            }
+          ],
+          "solution": "금속이 잃은 열 = 물이 얻은 열: $1\\,c\\,(60)=1.2\\times 4.2\\times 10^{3}\\times 10$에서 $c=840\\,\\mathrm{J/(kg\\cdot K)}$이다. $c$는 금속의 비열이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "$100\\,^{\\circ}\\mathrm{C}$로 가열한 금속 $1\\,\\mathrm{kg}$을 $20\\,^{\\circ}\\mathrm{C}$의 물 $1.5\\,\\mathrm{kg}$에 넣었더니 $25\\,^{\\circ}\\mathrm{C}$에서 열평형이 되었다. 금속의 비열은? (물의 비열 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 외부와 용기의 열 출입은 무시한다.)",
+          "correct": "$420\\,\\mathrm{J/(kg\\cdot K)}$",
+          "wrongs": [
+            {
+              "text": "$4200\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "금속의 비열이 물과 같다고 보았다."
+            },
+            {
+              "text": "$9.45\\times 10^{4}\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "두 온도 변화를 바꾸어 넣었다."
+            },
+            {
+              "text": "$840\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$6300\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "온도 변화를 고려하지 않았다."
+            }
+          ],
+          "solution": "금속이 잃은 열 = 물이 얻은 열: $1\\,c\\,(75)=1.5\\times 4.2\\times 10^{3}\\times 5$에서 $c=420\\,\\mathrm{J/(kg\\cdot K)}$이다. $c$는 금속의 비열이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "$80\\,^{\\circ}\\mathrm{C}$로 가열한 금속 $0.5\\,\\mathrm{kg}$을 $20\\,^{\\circ}\\mathrm{C}$의 물 $1.5\\,\\mathrm{kg}$에 넣었더니 $24\\,^{\\circ}\\mathrm{C}$에서 열평형이 되었다. 금속의 비열은? (물의 비열 $4.2\\times 10^{3}\\,\\mathrm{J/(kg\\cdot K)}$, 외부와 용기의 열 출입은 무시한다.)",
+          "correct": "$900\\,\\mathrm{J/(kg\\cdot K)}$",
+          "wrongs": [
+            {
+              "text": "$4200\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "금속의 비열이 물과 같다고 보았다."
+            },
+            {
+              "text": "$1.764\\times 10^{5}\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "두 온도 변화를 바꾸어 넣었다."
+            },
+            {
+              "text": "$1800\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "두 배로 계산하였다."
+            },
+            {
+              "text": "$1.26\\times 10^{4}\\,\\mathrm{J/(kg\\cdot K)}$",
+              "reason": "온도 변화를 고려하지 않았다."
+            }
+          ],
+          "solution": "금속이 잃은 열 = 물이 얻은 열: $0.5\\,c\\,(56)=1.5\\times 4.2\\times 10^{3}\\times 4$에서 $c=900\\,\\mathrm{J/(kg\\cdot K)}$이다. $c$는 금속의 비열이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-05",
+      "units": [
+        "08A"
+      ],
+      "goal": "가열 곡선과 비열",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "그림은 얼음에 일정한 비율로 열을 공급할 때의 가열 곡선이다. 가 구간의 기울기가 다 구간보다 큰 까닭은?",
+          "correct": "얼음의 비열이 물의 비열보다 작기 때문이다",
+          "wrongs": [
+            {
+              "text": "얼음의 비열이 물의 비열보다 크기 때문이다",
+              "reason": "비열이 크면 온도가 천천히 오른다."
+            },
+            {
+              "text": "얼음이 녹고 있기 때문이다",
+              "reason": "녹는 구간은 나이다."
+            },
+            {
+              "text": "얼음의 질량이 더 크기 때문이다",
+              "reason": "질량은 같다."
+            },
+            {
+              "text": "공급하는 열이 더 많기 때문이다",
+              "reason": "일정한 비율로 공급한다."
+            }
+          ],
+          "solution": "같은 열을 받을 때 $\\Delta T=\\dfrac{Q}{mc}$이므로 비열이 작을수록 온도가 빨리 오른다.",
+          "resource_id": "IIM-heat"
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "그림은 얼음에 일정한 비율로 열을 공급할 때의 가열 곡선이다. 라 구간이 나 구간보다 긴 까닭은?",
+          "correct": "기화열이 융해열보다 크기 때문이다",
+          "wrongs": [
+            {
+              "text": "융해열이 기화열보다 크기 때문이다",
+              "reason": "크기가 반대이다."
+            },
+            {
+              "text": "물의 비열이 크기 때문이다",
+              "reason": "수평 구간은 비열과 관계없다."
+            },
+            {
+              "text": "물의 온도가 오르기 때문이다",
+              "reason": "수평 구간에서는 온도가 일정하다."
+            },
+            {
+              "text": "물이 열을 방출하기 때문이다",
+              "reason": "가열하고 있다."
+            }
+          ],
+          "solution": "수평 구간의 길이는 상태 변화에 필요한 열 $mL$에 비례한다.",
+          "resource_id": "IIM-heat"
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "그림은 얼음에 일정한 비율로 열을 공급할 때의 가열 곡선이다. 나 구간에서 공급된 열이 쓰이는 곳은?",
+          "correct": "분자 사이의 결합을 끊어 상태를 바꾸는 데",
+          "wrongs": [
+            {
+              "text": "분자의 평균 운동 에너지를 높이는 데",
+              "reason": "온도가 일정하다."
+            },
+            {
+              "text": "물의 온도를 높이는 데",
+              "reason": "나에서는 온도가 일정하다."
+            },
+            {
+              "text": "수증기를 만드는 데",
+              "reason": "끓음은 라 구간이다."
+            },
+            {
+              "text": "외부로 방출되는 데",
+              "reason": "가열하고 있다."
+            }
+          ],
+          "solution": "융해 동안 받은 열은 분자 사이의 위치 에너지를 늘려 상태를 바꾸는 데 쓰인다.",
+          "resource_id": "IIM-heat"
+        }
+      ]
+    },
+    {
+      "id": "M2-06",
+      "units": [
+        "08B"
+      ],
+      "goal": "보일·샤를 법칙의 결합",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "이상 기체의 상태가 압력 $1$기압, 부피 $2\\,\\mathrm{L}$, 온도 $300\\,\\mathrm{K}$에서 압력 $2$기압, 부피 $3\\,\\mathrm{L}$로 바뀌었다. 나중 온도는?",
+          "correct": "$900\\,\\mathrm{K}$",
+          "wrongs": [
+            {
+              "text": "$600\\,\\mathrm{K}$",
+              "reason": "부피 변화를 빠뜨렸다."
+            },
+            {
+              "text": "$450\\,\\mathrm{K}$",
+              "reason": "압력 변화를 빠뜨렸다."
+            },
+            {
+              "text": "$100\\,\\mathrm{K}$",
+              "reason": "비를 거꾸로 적용하였다."
+            },
+            {
+              "text": "$627\\,\\mathrm{K}$",
+              "reason": "섭씨 온도로 적었다."
+            }
+          ],
+          "solution": "$\\dfrac{PV}{T}$가 일정하므로 $T_{2}=300\\times\\dfrac{2\\times 3}{1\\times 2}=900\\,\\mathrm{K}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "이상 기체의 상태가 압력 $2$기압, 부피 $3\\,\\mathrm{L}$, 온도 $300\\,\\mathrm{K}$에서 압력 $1$기압, 부피 $4\\,\\mathrm{L}$로 바뀌었다. 나중 온도는?",
+          "correct": "$200\\,\\mathrm{K}$",
+          "wrongs": [
+            {
+              "text": "$150\\,\\mathrm{K}$",
+              "reason": "부피 변화를 빠뜨렸다."
+            },
+            {
+              "text": "$400\\,\\mathrm{K}$",
+              "reason": "압력 변화를 빠뜨렸다."
+            },
+            {
+              "text": "$450\\,\\mathrm{K}$",
+              "reason": "비를 거꾸로 적용하였다."
+            },
+            {
+              "text": "$600\\,\\mathrm{K}$",
+              "reason": "압력의 비를 거꾸로 넣고 부피 변화를 빠뜨렸다."
+            }
+          ],
+          "solution": "$\\dfrac{PV}{T}$가 일정하므로 $T_{2}=300\\times\\dfrac{1\\times 4}{2\\times 3}=200\\,\\mathrm{K}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "이상 기체의 상태가 압력 $3$기압, 부피 $2\\,\\mathrm{L}$, 온도 $400\\,\\mathrm{K}$에서 압력 $2$기압, 부피 $6\\,\\mathrm{L}$로 바뀌었다. 나중 온도는?",
+          "correct": "$800\\,\\mathrm{K}$",
+          "wrongs": [
+            {
+              "text": "$\\dfrac{800}{3}\\,\\mathrm{K}$",
+              "reason": "부피 변화를 빠뜨렸다."
+            },
+            {
+              "text": "$1200\\,\\mathrm{K}$",
+              "reason": "압력 변화를 빠뜨렸다."
+            },
+            {
+              "text": "$200\\,\\mathrm{K}$",
+              "reason": "비를 거꾸로 적용하였다."
+            },
+            {
+              "text": "$527\\,\\mathrm{K}$",
+              "reason": "섭씨 온도로 적었다."
+            }
+          ],
+          "solution": "$\\dfrac{PV}{T}$가 일정하므로 $T_{2}=400\\times\\dfrac{2\\times 6}{3\\times 2}=800\\,\\mathrm{K}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-07",
+      "units": [
+        "08B"
+      ],
+      "goal": "이상 기체 상태 방정식",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "온도가 같은 두 용기 A, B에 이상 기체가 들어 있다. A는 압력 $2$기압, 부피 $3\\,\\mathrm{L}$이고, B는 압력 $1$기압, 부피 $2\\,\\mathrm{L}$이다. A 속 기체의 몰수는 B 속 기체의 몇 배인가?",
+          "correct": "$3$",
+          "wrongs": [
+            {
+              "text": "$2$",
+              "reason": "부피를 고려하지 않았다."
+            },
+            {
+              "text": "$1.5$",
+              "reason": "압력을 고려하지 않았다."
+            },
+            {
+              "text": "$\\dfrac{1}{3}$",
+              "reason": "비를 거꾸로 구하였다."
+            },
+            {
+              "text": "$\\dfrac{4}{3}$",
+              "reason": "부피의 비를 거꾸로 넣었다."
+            }
+          ],
+          "solution": "$PV=nRT$에서 온도가 같으면 $n\\propto PV$이므로 $\\dfrac{n_{A}}{n_{B}}=\\dfrac{2\\times 3}{1\\times 2}=3$이다. $n$은 몰수, $R$은 기체 상수이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "온도가 같은 두 용기 A, B에 이상 기체가 들어 있다. A는 압력 $3$기압, 부피 $2\\,\\mathrm{L}$이고, B는 압력 $1$기압, 부피 $4\\,\\mathrm{L}$이다. A 속 기체의 몰수는 B 속 기체의 몇 배인가?",
+          "correct": "$1.5$",
+          "wrongs": [
+            {
+              "text": "$3$",
+              "reason": "부피를 고려하지 않았다."
+            },
+            {
+              "text": "$0.5$",
+              "reason": "압력을 고려하지 않았다."
+            },
+            {
+              "text": "$\\dfrac{2}{3}$",
+              "reason": "비를 거꾸로 구하였다."
+            },
+            {
+              "text": "$6$",
+              "reason": "부피의 비를 거꾸로 넣었다."
+            }
+          ],
+          "solution": "$PV=nRT$에서 온도가 같으면 $n\\propto PV$이므로 $\\dfrac{n_{A}}{n_{B}}=\\dfrac{3\\times 2}{1\\times 4}=1.5$이다. $n$은 몰수, $R$은 기체 상수이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "온도가 같은 두 용기 A, B에 이상 기체가 들어 있다. A는 압력 $4$기압, 부피 $1\\,\\mathrm{L}$이고, B는 압력 $1$기압, 부피 $2\\,\\mathrm{L}$이다. A 속 기체의 몰수는 B 속 기체의 몇 배인가?",
+          "correct": "$2$",
+          "wrongs": [
+            {
+              "text": "$4$",
+              "reason": "부피를 고려하지 않았다."
+            },
+            {
+              "text": "$0.5$",
+              "reason": "압력을 고려하지 않았다."
+            },
+            {
+              "text": "$8$",
+              "reason": "부피의 비를 거꾸로 넣었다."
+            },
+            {
+              "text": "$1$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "$PV=nRT$에서 온도가 같으면 $n\\propto PV$이므로 $\\dfrac{n_{A}}{n_{B}}=\\dfrac{4\\times 1}{1\\times 2}=2$이다. $n$은 몰수, $R$은 기체 상수이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-08",
+      "units": [
+        "08B",
+        "07"
+      ],
+      "goal": "현상과 기체 법칙",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "밀봉한 과자 봉지를 높은 산 위로 가져가면 바깥 기압이 낮아진다. 온도가 일정할 때 봉지 속 기체의 부피는?",
+          "correct": "증가한다",
+          "wrongs": [
+            {
+              "text": "감소한다",
+              "reason": "바깥 압력이 낮아지면 기체는 팽창한다."
+            },
+            {
+              "text": "변하지 않는다",
+              "reason": "봉지는 바깥 압력에 따라 부피가 변한다."
+            },
+            {
+              "text": "처음에 증가하다가 감소한다",
+              "reason": "압력이 계속 낮아지므로 부피도 계속 늘어난다."
+            },
+            {
+              "text": "처음에 감소하다가 증가한다",
+              "reason": "압력이 낮아지는 동안 부피가 줄지 않는다."
+            }
+          ],
+          "solution": "바깥 압력이 낮아지면 봉지 속 기체가 팽창한다(보일 법칙).",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "찌그러진 탁구공을 뜨거운 물에 넣어 공 속 기체의 온도가 높아졌다. 이때 공 속 기체 분자의 평균 운동 에너지는?",
+          "correct": "증가한다",
+          "wrongs": [
+            {
+              "text": "감소한다",
+              "reason": "온도가 오르면 평균 운동 에너지가 커진다."
+            },
+            {
+              "text": "변하지 않는다",
+              "reason": "평균 운동 에너지는 절대 온도에 비례한다."
+            },
+            {
+              "text": "처음에 증가하다가 감소한다",
+              "reason": "온도가 높아진 채로 유지된다."
+            },
+            {
+              "text": "처음에 감소하다가 증가한다",
+              "reason": "온도가 오르는 동안 줄지 않는다."
+            }
+          ],
+          "solution": "온도가 오르면 평균 운동 에너지가 커지고 압력이 커져 공이 펴진다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "부피가 거의 일정한 자동차 타이어 속 공기의 온도가 겨울철에 낮아졌다. 공기의 압력은?",
+          "correct": "감소한다",
+          "wrongs": [
+            {
+              "text": "증가한다",
+              "reason": "부피가 일정하면 압력은 절대 온도에 비례한다."
+            },
+            {
+              "text": "변하지 않는다",
+              "reason": "온도가 변하면 압력도 변한다."
+            },
+            {
+              "text": "처음에 증가하다가 감소한다",
+              "reason": "온도가 계속 낮아지므로 압력도 계속 작아진다."
+            },
+            {
+              "text": "처음에 감소하다가 증가한다",
+              "reason": "온도가 다시 오르지 않는다."
+            }
+          ],
+          "solution": "부피가 일정할 때 온도가 낮으면 압력이 작다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-09",
+      "units": [
+        "09"
+      ],
+      "goal": "압력-부피 그래프와 일",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "그림과 같이 이상 기체가 A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$) → B(부피 일정, $P=3\\times 10^{5}\\,\\mathrm{Pa}$) → C(압력 일정, $V=0.03\\,\\mathrm{m^{3}}$)로 변하였다. A → B → C 동안 기체가 외부에 한 일은?",
+          "correct": "$6000\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$2000\\,\\mathrm{J}$",
+              "reason": "B → C의 압력 대신 A의 압력을 썼다."
+            },
+            {
+              "text": "$8000\\,\\mathrm{J}$",
+              "reason": "두 압력을 더하였다."
+            },
+            {
+              "text": "$9000\\,\\mathrm{J}$",
+              "reason": "처음 부피를 빼지 않았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "부피 일정 과정만 보았다."
+            }
+          ],
+          "solution": "A → B는 부피가 일정하므로 $W=0$, B → C는 $W=P\\Delta V=3\\times 10^{5}\\times 0.02=6000\\,\\mathrm{J}$이다.",
+          "resource_id": "IIM-PV-step"
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "그림과 같이 이상 기체가 A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.02\\,\\mathrm{m^{3}}$) → B(부피 일정, $P=3\\times 10^{5}\\,\\mathrm{Pa}$) → C(압력 일정, $V=0.05\\,\\mathrm{m^{3}}$)로 변하였다. A → B → C 동안 기체가 외부에 한 일은?",
+          "correct": "$9000\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$3000\\,\\mathrm{J}$",
+              "reason": "B → C의 압력 대신 A의 압력을 썼다."
+            },
+            {
+              "text": "$1.2\\times 10^{4}\\,\\mathrm{J}$",
+              "reason": "두 압력을 더하였다."
+            },
+            {
+              "text": "$1.5\\times 10^{4}\\,\\mathrm{J}$",
+              "reason": "처음 부피를 빼지 않았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "부피 일정 과정만 보았다."
+            }
+          ],
+          "solution": "A → B는 부피가 일정하므로 $W=0$, B → C는 $W=P\\Delta V=3\\times 10^{5}\\times 0.03=9000\\,\\mathrm{J}$이다.",
+          "resource_id": "IIM-PV-step"
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "그림과 같이 이상 기체가 A($P=2\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$) → B(부피 일정, $P=4\\times 10^{5}\\,\\mathrm{Pa}$) → C(압력 일정, $V=0.02\\,\\mathrm{m^{3}}$)로 변하였다. A → B → C 동안 기체가 외부에 한 일은?",
+          "correct": "$4000\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$2000\\,\\mathrm{J}$",
+              "reason": "B → C의 압력 대신 A의 압력을 썼다."
+            },
+            {
+              "text": "$6000\\,\\mathrm{J}$",
+              "reason": "두 압력을 더하였다."
+            },
+            {
+              "text": "$8000\\,\\mathrm{J}$",
+              "reason": "처음 부피를 빼지 않았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "부피 일정 과정만 보았다."
+            }
+          ],
+          "solution": "A → B는 부피가 일정하므로 $W=0$, B → C는 $W=P\\Delta V=4\\times 10^{5}\\times 0.01=4000\\,\\mathrm{J}$이다.",
+          "resource_id": "IIM-PV-step"
+        }
+      ]
+    },
+    {
+      "id": "M2-10",
+      "units": [
+        "09",
+        "10"
+      ],
+      "goal": "순환 과정의 알짜 일",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "그림과 같이 이상 기체가 A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$) → B → C($P=3\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.03\\,\\mathrm{m^{3}}$) → D → A로 한 번 순환하였다. 한 번 순환하는 동안 기체가 외부에 한 알짜 일은?",
+          "correct": "$4000\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$6000\\,\\mathrm{J}$",
+              "reason": "D → A 동안 받은 일을 빼지 않았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "처음 상태로 돌아오면 일도 0이라고 보았다."
+            },
+            {
+              "text": "$2000\\,\\mathrm{J}$",
+              "reason": "D → A 동안 받은 일만 구하였다."
+            },
+            {
+              "text": "$8000\\,\\mathrm{J}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "알짜 일은 그래프로 둘러싸인 넓이 $(3\\times 10^{5}-1\\times 10^{5})\\times(0.03-0.01)=4000\\,\\mathrm{J}$이고, 시계 방향이므로 양(+)이다.",
+          "resource_id": "IIM-PV-rect"
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "그림과 같이 이상 기체가 A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.02\\,\\mathrm{m^{3}}$) → B → C($P=3\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.05\\,\\mathrm{m^{3}}$) → D → A로 한 번 순환하였다. 한 번 순환하는 동안 기체가 외부에 한 알짜 일은?",
+          "correct": "$6000\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$9000\\,\\mathrm{J}$",
+              "reason": "D → A 동안 받은 일을 빼지 않았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "처음 상태로 돌아오면 일도 0이라고 보았다."
+            },
+            {
+              "text": "$3000\\,\\mathrm{J}$",
+              "reason": "D → A 동안 받은 일만 구하였다."
+            },
+            {
+              "text": "$1.2\\times 10^{4}\\,\\mathrm{J}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "알짜 일은 그래프로 둘러싸인 넓이 $(3\\times 10^{5}-1\\times 10^{5})\\times(0.05-0.02)=6000\\,\\mathrm{J}$이고, 시계 방향이므로 양(+)이다.",
+          "resource_id": "IIM-PV-rect"
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "그림과 같이 이상 기체가 A($P=2\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$) → B → C($P=5\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.02\\,\\mathrm{m^{3}}$) → D → A로 한 번 순환하였다. 한 번 순환하는 동안 기체가 외부에 한 알짜 일은?",
+          "correct": "$3000\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$5000\\,\\mathrm{J}$",
+              "reason": "D → A 동안 받은 일을 빼지 않았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "처음 상태로 돌아오면 일도 0이라고 보았다."
+            },
+            {
+              "text": "$2000\\,\\mathrm{J}$",
+              "reason": "D → A 동안 받은 일만 구하였다."
+            },
+            {
+              "text": "$6000\\,\\mathrm{J}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "알짜 일은 그래프로 둘러싸인 넓이 $(5\\times 10^{5}-2\\times 10^{5})\\times(0.02-0.01)=3000\\,\\mathrm{J}$이고, 시계 방향이므로 양(+)이다.",
+          "resource_id": "IIM-PV-rect"
+        }
+      ]
+    },
+    {
+      "id": "M2-11",
+      "units": [
+        "09"
+      ],
+      "goal": "순환 과정의 열 출입",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "그림과 같이 이상 기체가 A → B → C → D → A로 시계 방향으로 순환한다. 기체의 온도가 가장 높은 상태는?",
+          "correct": "C",
+          "wrongs": [
+            {
+              "text": "A",
+              "reason": "압력과 부피가 모두 가장 작다."
+            },
+            {
+              "text": "B",
+              "reason": "부피가 C보다 작다."
+            },
+            {
+              "text": "D",
+              "reason": "압력이 C보다 작다."
+            },
+            {
+              "text": "네 상태의 온도가 같다",
+              "reason": "$PV$가 서로 다르다."
+            }
+          ],
+          "solution": "$T$는 $PV$에 비례하므로 $PV$가 가장 큰 C의 온도가 가장 높다.",
+          "resource_id": "IIM-PV-rect"
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "그림과 같이 이상 기체가 A → B → C → D → A로 시계 방향으로 순환한다. 한 번 순환하는 동안 내부 에너지 변화는?",
+          "correct": "0이다",
+          "wrongs": [
+            {
+              "text": "양(+)이다",
+              "reason": "처음 상태로 돌아온다."
+            },
+            {
+              "text": "음(−)이다",
+              "reason": "처음 상태로 돌아온다."
+            },
+            {
+              "text": "알짜 일과 같다",
+              "reason": "알짜 일은 0이 아니다."
+            },
+            {
+              "text": "흡수한 열과 같다",
+              "reason": "흡수한 열은 0이 아니다."
+            }
+          ],
+          "solution": "처음 상태로 돌아오므로 $\\Delta U=0$이고, 따라서 알짜 $Q$ = 알짜 $W$이다.",
+          "resource_id": "IIM-PV-rect"
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "그림과 같이 이상 기체가 A → B → C → D → A로 시계 방향으로 순환한다. A → B 과정에서 기체에 대한 설명으로 옳은 것은?",
+          "correct": "열을 흡수하고 일은 0이다",
+          "wrongs": [
+            {
+              "text": "열을 방출하고 일은 0이다",
+              "reason": "압력이 커지므로 온도가 오른다."
+            },
+            {
+              "text": "열을 흡수하고 외부에 일을 한다",
+              "reason": "부피가 일정하다."
+            },
+            {
+              "text": "열 출입이 없다",
+              "reason": "온도가 변한다."
+            },
+            {
+              "text": "외부로부터 일을 받는다",
+              "reason": "부피가 일정하다."
+            }
+          ],
+          "solution": "부피 일정($W=0$)에서 압력이 커지면 온도가 올라 $\\Delta U>0$이므로 $Q=\\Delta U>0$이다.",
+          "resource_id": "IIM-PV-rect"
+        }
+      ]
+    },
+    {
+      "id": "M2-12",
+      "units": [
+        "09",
+        "08B"
+      ],
+      "goal": "단열 과정과 온도",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "이상 기체가 단열 팽창할 때 기체의 온도는?",
+          "correct": "감소한다",
+          "wrongs": [
+            {
+              "text": "증가한다",
+              "reason": "외부에 일을 하므로 내부 에너지가 준다."
+            },
+            {
+              "text": "변하지 않는다",
+              "reason": "$Q=0$이어도 일을 하므로 $\\Delta U\\neq 0$이다."
+            },
+            {
+              "text": "0이 된다",
+              "reason": "절대 온도는 0이 되지 않는다."
+            },
+            {
+              "text": "알 수 없다",
+              "reason": "제1법칙으로 판단할 수 있다."
+            }
+          ],
+          "solution": "$Q=0$, $W>0$이므로 $\\Delta U=-W<0$이고 온도가 내려간다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "이상 기체를 단열 압축할 때 기체 분자의 평균 운동 에너지는?",
+          "correct": "증가한다",
+          "wrongs": [
+            {
+              "text": "감소한다",
+              "reason": "외부에서 일을 받으므로 내부 에너지가 는다."
+            },
+            {
+              "text": "변하지 않는다",
+              "reason": "$Q=0$이어도 일을 받으므로 $\\Delta U\\neq 0$이다."
+            },
+            {
+              "text": "0이 된다",
+              "reason": "분자는 계속 운동한다."
+            },
+            {
+              "text": "알 수 없다",
+              "reason": "제1법칙으로 판단할 수 있다."
+            }
+          ],
+          "solution": "$Q=0$, $W<0$이므로 $\\Delta U>0$이고 온도가 올라 평균 운동 에너지가 커진다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "이상 기체가 등온 팽창할 때 기체의 내부 에너지는?",
+          "correct": "변하지 않는다",
+          "wrongs": [
+            {
+              "text": "감소한다",
+              "reason": "온도가 일정하므로 내부 에너지도 일정하다."
+            },
+            {
+              "text": "증가한다",
+              "reason": "흡수한 열을 모두 일로 바꾼다."
+            },
+            {
+              "text": "0이 된다",
+              "reason": "내부 에너지는 0이 되지 않는다."
+            },
+            {
+              "text": "알 수 없다",
+              "reason": "온도가 일정하다는 조건으로 판단할 수 있다."
+            }
+          ],
+          "solution": "온도가 일정하므로 $\\Delta U=0$이고, 흡수한 열을 모두 외부에 한 일로 바꾼다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-13",
+      "units": [
+        "10"
+      ],
+      "goal": "방출하는 열",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "열효율이 $0.3$인 열기관이 한 번 순환하는 동안 $2000\\,\\mathrm{J}$의 열을 흡수한다. 저온 열원으로 방출하는 열은?",
+          "correct": "$1400\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$600\\,\\mathrm{J}$",
+              "reason": "한 일을 구하였다."
+            },
+            {
+              "text": "$2000\\,\\mathrm{J}$",
+              "reason": "흡수한 열을 그대로 적었다."
+            },
+            {
+              "text": "$2600\\,\\mathrm{J}$",
+              "reason": "효율만큼 더하였다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "모두 일로 바뀐다고 보았다."
+            }
+          ],
+          "solution": "$W=e\\,Q_{\\text{흡수}}=600\\,\\mathrm{J}$, $Q_{\\text{방출}}=Q_{\\text{흡수}}-W=1400\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "열효율이 $0.2$인 열기관이 한 번 순환하는 동안 $1500\\,\\mathrm{J}$의 열을 흡수한다. 저온 열원으로 방출하는 열은?",
+          "correct": "$1200\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$300\\,\\mathrm{J}$",
+              "reason": "한 일을 구하였다."
+            },
+            {
+              "text": "$1500\\,\\mathrm{J}$",
+              "reason": "흡수한 열을 그대로 적었다."
+            },
+            {
+              "text": "$1800\\,\\mathrm{J}$",
+              "reason": "효율만큼 더하였다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "모두 일로 바뀐다고 보았다."
+            }
+          ],
+          "solution": "$W=e\\,Q_{\\text{흡수}}=300\\,\\mathrm{J}$, $Q_{\\text{방출}}=Q_{\\text{흡수}}-W=1200\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "열효율이 $0.25$인 열기관이 한 번 순환하는 동안 $4000\\,\\mathrm{J}$의 열을 흡수한다. 저온 열원으로 방출하는 열은?",
+          "correct": "$3000\\,\\mathrm{J}$",
+          "wrongs": [
+            {
+              "text": "$1000\\,\\mathrm{J}$",
+              "reason": "한 일을 구하였다."
+            },
+            {
+              "text": "$4000\\,\\mathrm{J}$",
+              "reason": "흡수한 열을 그대로 적었다."
+            },
+            {
+              "text": "$5000\\,\\mathrm{J}$",
+              "reason": "효율만큼 더하였다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J}$",
+              "reason": "모두 일로 바뀐다고 보았다."
+            }
+          ],
+          "solution": "$W=e\\,Q_{\\text{흡수}}=1000\\,\\mathrm{J}$, $Q_{\\text{방출}}=Q_{\\text{흡수}}-W=3000\\,\\mathrm{J}$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-14",
+      "units": [
+        "09",
+        "10"
+      ],
+      "goal": "그래프에서 열효율",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "그림의 순환 과정(A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$), C($P=3\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.03\\,\\mathrm{m^{3}}$))으로 작동하는 열기관이 한 번 순환하는 동안 $1\\times 10^{4}\\,\\mathrm{J}$의 열을 흡수한다. 열효율은?",
+          "correct": "$0.4$",
+          "wrongs": [
+            {
+              "text": "$0.6$",
+              "reason": "방출한 열의 비율을 구하였다."
+            },
+            {
+              "text": "$2.5$",
+              "reason": "비를 거꾸로 구하였다."
+            },
+            {
+              "text": "$0.2$",
+              "reason": "절반으로 계산하였다."
+            },
+            {
+              "text": "$0.8$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "알짜 일 $W=4000\\,\\mathrm{J}$(직사각형 넓이)이므로 $e=\\dfrac{4000}{1\\times 10^{4}}=0.4$이다.",
+          "resource_id": "IIM-PV-rect"
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "그림의 순환 과정(A($P=1\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.02\\,\\mathrm{m^{3}}$), C($P=2\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.06\\,\\mathrm{m^{3}}$))으로 작동하는 열기관이 한 번 순환하는 동안 $8000\\,\\mathrm{J}$의 열을 흡수한다. 열효율은?",
+          "correct": "$0.5$",
+          "wrongs": [
+            {
+              "text": "$1$",
+              "reason": "알짜 일 대신 B → C의 일을 썼다."
+            },
+            {
+              "text": "$2$",
+              "reason": "비를 거꾸로 구하였다."
+            },
+            {
+              "text": "$0.25$",
+              "reason": "절반으로 계산하였다."
+            },
+            {
+              "text": "$1.5$",
+              "reason": "세 배로 계산하였다."
+            }
+          ],
+          "solution": "알짜 일 $W=4000\\,\\mathrm{J}$(직사각형 넓이)이므로 $e=\\dfrac{4000}{8000}=0.5$이다.",
+          "resource_id": "IIM-PV-rect"
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "그림의 순환 과정(A($P=2\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.01\\,\\mathrm{m^{3}}$), C($P=5\\times 10^{5}\\,\\mathrm{Pa}$, $V=0.02\\,\\mathrm{m^{3}}$))으로 작동하는 열기관이 한 번 순환하는 동안 $1.5\\times 10^{4}\\,\\mathrm{J}$의 열을 흡수한다. 열효율은?",
+          "correct": "$0.2$",
+          "wrongs": [
+            {
+              "text": "$0.8$",
+              "reason": "방출한 열의 비율을 구하였다."
+            },
+            {
+              "text": "$\\dfrac{1}{3}$",
+              "reason": "알짜 일 대신 B → C의 일을 썼다."
+            },
+            {
+              "text": "$5$",
+              "reason": "비를 거꾸로 구하였다."
+            },
+            {
+              "text": "$0.1$",
+              "reason": "절반으로 계산하였다."
+            }
+          ],
+          "solution": "알짜 일 $W=3000\\,\\mathrm{J}$(직사각형 넓이)이므로 $e=\\dfrac{3000}{1.5\\times 10^{4}}=0.2$이다.",
+          "resource_id": "IIM-PV-rect"
+        }
+      ]
+    },
+    {
+      "id": "M2-15",
+      "units": [
+        "10",
+        "11"
+      ],
+      "goal": "열역학 제2법칙",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "열역학 제2법칙과 맞는 설명은?",
+          "correct": "열을 모두 일로 바꾸는 순환 열기관은 만들 수 없다",
+          "wrongs": [
+            {
+              "text": "열효율이 1인 열기관을 만들 수 있다",
+              "reason": "열기관은 일부 열을 반드시 저온 열원으로 방출한다."
+            },
+            {
+              "text": "열은 저절로 저온에서 고온으로 이동한다",
+              "reason": "열은 저절로 고온에서 저온으로 이동한다."
+            },
+            {
+              "text": "냉장고는 일을 받지 않고도 작동한다",
+              "reason": "열을 저온에서 고온으로 옮기려면 일이 필요하다."
+            },
+            {
+              "text": "열기관은 저온 열원 없이 작동할 수 있다",
+              "reason": "열기관은 저온 열원으로 열을 방출해야 한다."
+            }
+          ],
+          "solution": "열기관은 반드시 일부 열을 저온 열원으로 방출하므로 열효율이 1보다 작다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "냉장고가 차가운 내부에서 더 따뜻한 실내로 열을 계속 옮기려면 필요한 조건은?",
+          "correct": "외부에서 일을 해 주어야 한다",
+          "wrongs": [
+            {
+              "text": "내부와 실내의 온도를 같게 해야 한다",
+              "reason": "온도가 같아도 열을 옮기려면 일이 필요하다."
+            },
+            {
+              "text": "냉매가 열을 모두 일로 바꾸어야 한다",
+              "reason": "열을 모두 일로 바꿀 수는 없다."
+            },
+            {
+              "text": "열이 저절로 실내로 이동하도록 두면 된다",
+              "reason": "열은 저절로 저온에서 고온으로 이동하지 않는다."
+            },
+            {
+              "text": "열효율이 1인 장치를 써야 한다",
+              "reason": "열효율이 1인 장치는 만들 수 없다."
+            }
+          ],
+          "solution": "열은 저절로 저온에서 고온으로 이동하지 않으므로 외부에서 일을 해 주어야 한다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "외부에서 일을 해 주지 않을 때 저절로 일어나는 열의 이동은?",
+          "correct": "고온의 물체에서 저온의 물체로 이동한다",
+          "wrongs": [
+            {
+              "text": "저온의 물체에서 고온의 물체로 이동한다",
+              "reason": "저절로는 일어나지 않는다."
+            },
+            {
+              "text": "온도가 같은 두 물체 사이에서 계속 이동한다",
+              "reason": "온도가 같으면 알짜 열 이동이 없다."
+            },
+            {
+              "text": "차가운 냉장고 안에서 따뜻한 실내로 이동한다",
+              "reason": "일을 해 주어야 일어난다."
+            },
+            {
+              "text": "질량이 작은 물체에서 큰 물체로 이동한다",
+              "reason": "열이 이동하는 방향은 온도로 정해진다."
+            }
+          ],
+          "solution": "열은 저절로 고온에서 저온으로 이동한다(열역학 제2법칙).",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-16",
+      "units": [
+        "10"
+      ],
+      "goal": "열효율 주장 판단",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "$500\\,\\mathrm{K}$와 $300\\,\\mathrm{K}$의 열원 사이에서 작동한다고 주장하는 열기관의 열효율이 $0.5$이다. 이 주장을 열역학 제2법칙으로 판단한 것으로 옳은 것은?",
+          "correct": "최대 열효율 $0.4$보다 크므로 제2법칙에 어긋난다",
+          "wrongs": [
+            {
+              "text": "최대 열효율 $0.4$보다 크므로 제2법칙에 어긋나지 않는다",
+              "reason": "최대 열효율을 넘을 수 없다."
+            },
+            {
+              "text": "최대 열효율 $0.4$보다 작으므로 제2법칙에 어긋난다",
+              "reason": "최대 열효율보다 작으면 가능하다."
+            },
+            {
+              "text": "열효율이 1보다 작으므로 언제나 제2법칙에 어긋나지 않는다",
+              "reason": "1보다 작아도 최대 열효율을 넘을 수 없다."
+            },
+            {
+              "text": "저온 열원이 있으므로 언제나 제2법칙에 어긋난다",
+              "reason": "저온 열원은 열기관에 필요하다."
+            }
+          ],
+          "solution": "최대 열효율은 $1-\\dfrac{300}{500}=0.4$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "$600\\,\\mathrm{K}$와 $300\\,\\mathrm{K}$의 열원 사이에서 작동한다고 주장하는 열기관의 열효율이 $0.4$이다. 이 주장을 열역학 제2법칙으로 판단한 것으로 옳은 것은?",
+          "correct": "최대 열효율 $0.5$보다 작으므로 제2법칙에 어긋나지 않는다",
+          "wrongs": [
+            {
+              "text": "최대 열효율 $0.5$보다 크므로 제2법칙에 어긋나지 않는다",
+              "reason": "최대 열효율을 넘을 수 없다."
+            },
+            {
+              "text": "최대 열효율 $0.5$보다 작으므로 제2법칙에 어긋난다",
+              "reason": "최대 열효율보다 작으면 가능하다."
+            },
+            {
+              "text": "열효율이 1보다 작으므로 언제나 제2법칙에 어긋나지 않는다",
+              "reason": "1보다 작아도 최대 열효율을 넘을 수 없다."
+            },
+            {
+              "text": "저온 열원이 있으므로 언제나 제2법칙에 어긋난다",
+              "reason": "저온 열원은 열기관에 필요하다."
+            }
+          ],
+          "solution": "최대 열효율은 $1-\\dfrac{300}{600}=0.5$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "$400\\,\\mathrm{K}$와 $300\\,\\mathrm{K}$의 열원 사이에서 작동한다고 주장하는 열기관의 열효율이 $0.3$이다. 이 주장을 열역학 제2법칙으로 판단한 것으로 옳은 것은?",
+          "correct": "최대 열효율 $0.25$보다 크므로 제2법칙에 어긋난다",
+          "wrongs": [
+            {
+              "text": "최대 열효율 $0.25$보다 크므로 제2법칙에 어긋나지 않는다",
+              "reason": "최대 열효율을 넘을 수 없다."
+            },
+            {
+              "text": "최대 열효율 $0.25$보다 작으므로 제2법칙에 어긋난다",
+              "reason": "최대 열효율보다 작으면 가능하다."
+            },
+            {
+              "text": "열효율이 1보다 작으므로 언제나 제2법칙에 어긋나지 않는다",
+              "reason": "1보다 작아도 최대 열효율을 넘을 수 없다."
+            },
+            {
+              "text": "저온 열원이 있으므로 언제나 제2법칙에 어긋난다",
+              "reason": "저온 열원은 열기관에 필요하다."
+            }
+          ],
+          "solution": "최대 열효율은 $1-\\dfrac{300}{400}=0.25$이다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-17",
+      "units": [
+        "11"
+      ],
+      "goal": "비가역 현상",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "잉크 방울이 물 전체로 퍼지는 현상에 대한 설명으로 옳은 것은?",
+          "correct": "퍼진 상태의 경우의 수가 훨씬 많아 다시 모일 확률이 매우 작다",
+          "wrongs": [
+            {
+              "text": "잉크 분자끼리 서로 밀어내는 힘 때문에 퍼진다",
+              "reason": "분자의 무작위 운동 때문에 퍼진다."
+            },
+            {
+              "text": "시간이 지나면 잉크가 저절로 다시 한곳에 모인다",
+              "reason": "다시 모일 확률이 매우 작다."
+            },
+            {
+              "text": "퍼지는 동안 잉크와 물 전체의 엔트로피가 감소한다",
+              "reason": "전체 엔트로피는 증가한다."
+            },
+            {
+              "text": "잉크가 퍼지는 현상은 에너지 보존 법칙에 어긋난다",
+              "reason": "에너지는 보존된다."
+            }
+          ],
+          "solution": "분자가 무작위로 움직이면 경우의 수가 훨씬 많은 퍼진 상태로 진행하고, 저절로 처음 상태로 되돌아가지 않는다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "마찰로 운동 에너지가 열로 바뀌는 과정에 대한 설명으로 옳은 것은?",
+          "correct": "전체 엔트로피가 증가하는 비가역 과정이다",
+          "wrongs": [
+            {
+              "text": "엔트로피가 변하지 않는 가역 과정이다",
+              "reason": "저절로 거꾸로 일어나지 않는다."
+            },
+            {
+              "text": "에너지가 사라지는 과정이다",
+              "reason": "에너지는 보존된다."
+            },
+            {
+              "text": "전체 엔트로피가 감소한다",
+              "reason": "고립계의 엔트로피는 줄지 않는다."
+            },
+            {
+              "text": "열이 저절로 다시 운동 에너지로 모두 바뀐다",
+              "reason": "제2법칙에 어긋난다."
+            }
+          ],
+          "solution": "흩어진 열을 다시 모두 일로 바꿀 수는 없다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "고립된 계에서 일어나는 자발적인 변화에 대한 설명으로 옳은 것은?",
+          "correct": "전체 엔트로피는 증가하거나 일정하다",
+          "wrongs": [
+            {
+              "text": "전체 엔트로피는 항상 감소한다",
+              "reason": "반대이다."
+            },
+            {
+              "text": "전체 에너지가 증가한다",
+              "reason": "에너지는 보존된다."
+            },
+            {
+              "text": "경우의 수가 적은 상태로 진행한다",
+              "reason": "많은 상태로 진행한다."
+            },
+            {
+              "text": "열은 저온에서 고온으로 이동한다",
+              "reason": "고온에서 저온으로 이동한다."
+            }
+          ],
+          "solution": "고립계의 엔트로피는 줄어들지 않는다(엔트로피 증가 법칙).",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-18",
+      "units": [
+        "11",
+        "08A"
+      ],
+      "goal": "상태 변화와 엔트로피",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "$0\\,^{\\circ}\\mathrm{C}$($273\\,\\mathrm{K}$)의 얼음 $0.273\\,\\mathrm{kg}$이 모두 녹을 때 얼음의 엔트로피 변화량은? (융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$, 녹는 동안 온도는 일정하다.)",
+          "correct": "$336\\,\\mathrm{J/K}$",
+          "wrongs": [
+            {
+              "text": "$-336\\,\\mathrm{J/K}$",
+              "reason": "열을 방출한다고 보았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J/K}$",
+              "reason": "온도가 일정하면 엔트로피도 일정하다고 보았다."
+            },
+            {
+              "text": "$9.173\\times 10^{4}\\,\\mathrm{J/K}$",
+              "reason": "절대 온도로 나누지 않았다."
+            },
+            {
+              "text": "$672\\,\\mathrm{J/K}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$\\Delta S=\\dfrac{Q}{T}=\\dfrac{mL}{T}=\\dfrac{9.173\\times 10^{4}}{273}= 336\\,\\mathrm{J/K}$로 증가한다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "$0\\,^{\\circ}\\mathrm{C}$($273\\,\\mathrm{K}$)의 얼음 $0.546\\,\\mathrm{kg}$이 모두 녹을 때 얼음의 엔트로피 변화량은? (융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$, 녹는 동안 온도는 일정하다.)",
+          "correct": "$672\\,\\mathrm{J/K}$",
+          "wrongs": [
+            {
+              "text": "$-672\\,\\mathrm{J/K}$",
+              "reason": "열을 방출한다고 보았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J/K}$",
+              "reason": "온도가 일정하면 엔트로피도 일정하다고 보았다."
+            },
+            {
+              "text": "$1.835\\times 10^{5}\\,\\mathrm{J/K}$",
+              "reason": "절대 온도로 나누지 않았다."
+            },
+            {
+              "text": "$1344\\,\\mathrm{J/K}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$\\Delta S=\\dfrac{Q}{T}=\\dfrac{mL}{T}=\\dfrac{1.835\\times 10^{5}}{273}= 672\\,\\mathrm{J/K}$로 증가한다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "$0\\,^{\\circ}\\mathrm{C}$($273\\,\\mathrm{K}$)의 얼음 $1.365\\,\\mathrm{kg}$이 모두 녹을 때 얼음의 엔트로피 변화량은? (융해열 $3.36\\times 10^{5}\\,\\mathrm{J/kg}$, 녹는 동안 온도는 일정하다.)",
+          "correct": "$1680\\,\\mathrm{J/K}$",
+          "wrongs": [
+            {
+              "text": "$-1680\\,\\mathrm{J/K}$",
+              "reason": "열을 방출한다고 보았다."
+            },
+            {
+              "text": "$0\\,\\mathrm{J/K}$",
+              "reason": "온도가 일정하면 엔트로피도 일정하다고 보았다."
+            },
+            {
+              "text": "$4.586\\times 10^{5}\\,\\mathrm{J/K}$",
+              "reason": "절대 온도로 나누지 않았다."
+            },
+            {
+              "text": "$3360\\,\\mathrm{J/K}$",
+              "reason": "두 배로 계산하였다."
+            }
+          ],
+          "solution": "$\\Delta S=\\dfrac{Q}{T}=\\dfrac{mL}{T}=\\dfrac{4.586\\times 10^{5}}{273}= 1680\\,\\mathrm{J/K}$로 증가한다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-19",
+      "units": [
+        "07",
+        "11"
+      ],
+      "goal": "열평형과 엔트로피",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "$400\\,\\mathrm{K}$인 물체와 $300\\,\\mathrm{K}$인 물체를 외부와 열을 주고받지 않는 용기 안에서 붙여 두었더니 열평형에 이르렀다. 이 과정에서 두 물체 전체의 엔트로피는?",
+          "correct": "증가한다",
+          "wrongs": [
+            {
+              "text": "감소한다",
+              "reason": "고립계에서는 줄지 않는다."
+            },
+            {
+              "text": "변하지 않는다",
+              "reason": "비가역 과정이다."
+            },
+            {
+              "text": "처음에 감소하다가 증가한다",
+              "reason": "열이 이동하는 동안 계속 증가한다."
+            },
+            {
+              "text": "0이 된다",
+              "reason": "엔트로피는 0이 되지 않는다."
+            }
+          ],
+          "solution": "열이 이동하는 매 순간 고온 물체의 온도가 저온 물체보다 높으므로, 고온 물체가 잃는 엔트로피 $\\dfrac{Q}{T_{\\text{고}}}$보다 저온 물체가 얻는 엔트로피 $\\dfrac{Q}{T_{\\text{저}}}$가 크다. 여기서 $Q$는 그동안 이동한 열이다. 따라서 전체 엔트로피는 증가한다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "$500\\,\\mathrm{K}$인 물체와 $250\\,\\mathrm{K}$인 물체를 외부와 열을 주고받지 않는 용기 안에서 붙여 두었더니 열평형에 이르렀다. 열이 이동하는 방향으로 옳은 것은?",
+          "correct": "$500\\,\\mathrm{K}$ 물체에서 $250\\,\\mathrm{K}$ 물체로",
+          "wrongs": [
+            {
+              "text": "$250\\,\\mathrm{K}$ 물체에서 $500\\,\\mathrm{K}$ 물체로",
+              "reason": "저절로 일어나지 않는다."
+            },
+            {
+              "text": "양쪽으로 같은 양",
+              "reason": "알짜 이동이 있다."
+            },
+            {
+              "text": "이동하지 않는다",
+              "reason": "온도가 다르다."
+            },
+            {
+              "text": "질량이 큰 물체에서 작은 물체로",
+              "reason": "온도로 정해진다."
+            }
+          ],
+          "solution": "열은 스스로 고온에서 저온으로 이동한다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "$360\\,\\mathrm{K}$인 물체와 $300\\,\\mathrm{K}$인 물체를 외부와 열을 주고받지 않는 용기 안에서 붙여 두었더니 열평형에 이르렀다. 열평형에 이른 뒤 두 물체에 대해 옳은 것은?",
+          "correct": "두 물체의 온도가 같다",
+          "wrongs": [
+            {
+              "text": "두 물체의 열량이 같다",
+              "reason": "열량은 이동한 에너지이다."
+            },
+            {
+              "text": "두 물체의 내부 에너지가 같다",
+              "reason": "질량·물질에 따라 다르다."
+            },
+            {
+              "text": "두 물체의 비열이 같아진다",
+              "reason": "비열은 물질의 성질이다."
+            },
+            {
+              "text": "열이 계속 고온 쪽으로 이동한다",
+              "reason": "알짜 이동이 멈춘다."
+            }
+          ],
+          "solution": "열평형에서는 온도가 같아져 알짜 열 이동이 없다.",
+          "resource_id": null
+        }
+      ]
+    },
+    {
+      "id": "M2-20",
+      "units": [
+        "11"
+      ],
+      "goal": "경우의 수와 엔트로피",
+      "print_ix": 0,
+      "variants": [
+        {
+          "index": 0,
+          "label": "대표",
+          "stem": "서로 구별되는 분자 $4$개가 각각 상자의 왼쪽 또는 오른쪽에 있을 수 있다. 경우의 수가 가장 큰 배치는?",
+          "correct": "왼쪽 2개, 오른쪽 2개",
+          "wrongs": [
+            {
+              "text": "왼쪽 4개, 오른쪽 0개",
+              "reason": "1가지뿐이다."
+            },
+            {
+              "text": "왼쪽 3개, 오른쪽 1개",
+              "reason": "4가지이다."
+            },
+            {
+              "text": "왼쪽 0개, 오른쪽 4개",
+              "reason": "1가지뿐이다."
+            },
+            {
+              "text": "모든 배치의 경우의 수가 같다",
+              "reason": "배치마다 다르다."
+            }
+          ],
+          "solution": "왼쪽 2, 오른쪽 2는 6가지로 가장 많다.",
+          "resource_id": null
+        },
+        {
+          "index": 1,
+          "label": "가",
+          "stem": "서로 구별되는 분자 $6$개가 각각 상자의 왼쪽 또는 오른쪽에 있을 수 있다. 왼쪽 3개, 오른쪽 3개인 경우의 수는?",
+          "correct": "$20$",
+          "wrongs": [
+            {
+              "text": "$6$",
+              "reason": "분자 수를 답으로 보았다."
+            },
+            {
+              "text": "$64$",
+              "reason": "전체 경우의 수이다."
+            },
+            {
+              "text": "$15$",
+              "reason": "2개를 고르는 경우의 수이다."
+            },
+            {
+              "text": "$9$",
+              "reason": "3을 제곱하였다."
+            }
+          ],
+          "solution": "6개 중 3개를 고르는 경우의 수는 $20$이다.",
+          "resource_id": null
+        },
+        {
+          "index": 2,
+          "label": "나",
+          "stem": "서로 구별되는 분자 $4$개가 각각 상자의 왼쪽 또는 오른쪽에 있을 수 있다. 전체 경우의 수는?",
+          "correct": "$16$",
+          "wrongs": [
+            {
+              "text": "$4$",
+              "reason": "분자 수를 답으로 보았다."
+            },
+            {
+              "text": "$8$",
+              "reason": "2를 세 번 곱하였다."
+            },
+            {
+              "text": "$6$",
+              "reason": "2:2 배치만 세었다."
+            },
+            {
+              "text": "$5$",
+              "reason": "배치의 종류 수를 세었다."
+            }
+          ],
+          "solution": "분자마다 2가지이므로 $2^{4}=16$이다.",
+          "resource_id": null
+        }
+      ]
+    }
+  ]
+}

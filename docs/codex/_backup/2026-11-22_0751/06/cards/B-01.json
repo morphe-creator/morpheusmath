@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "질량 $m=50\\,\\mathrm{kg}$인 사람이 저울 위에 서 있다. 엘리베이터가 연직 위로 가속도의 크기 $a=2\\,\\mathrm{m\\,s^{-2}}$로 가속할 때, 저울이 가리키는 힘의 크기는? ($g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "options": [
+    "$500\\,\\mathrm{N}$",
+    "$400\\,\\mathrm{N}$",
+    "$100\\,\\mathrm{N}$",
+    "$700\\,\\mathrm{N}$",
+    "$600\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "위로 가속하므로 $N=m(g+a)=50\\times 12=600\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①정지·등속일 때의 $mg$이다. ②아래로 $a=2\\,\\mathrm{m\\,s^{-2}}$로 가속할 때의 값이다. ③그것은 관성력의 크기 $ma$이다. 저울 눈금은 $m(g+a)$이다. ④$m(g+2a)$로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=50\\,\\mathrm{kg}$인 사람이 저울 위에 서 있다. 엘리베이터가 연직 위로 가속도의 크기 $a=2\\,\\mathrm{m\\,s^{-2}}$로 가속할 때, 저울이 가리키는 힘의 크기는? ($g=10\\,\\mathrm{m\\,s^{-2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "정지·등속일 때의 $mg$이다.",
+    "아래로 $a=2\\,\\mathrm{m\\,s^{-2}}$로 가속할 때의 값이다.",
+    "그것은 관성력의 크기 $ma$이다. 저울 눈금은 $m(g+a)$이다.",
+    "$m(g+2a)$로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

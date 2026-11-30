@@ -1,0 +1,45 @@
+{
+  "id": "M1-03",
+  "printed_label": "3",
+  "goal": "알짜힘과 가속도 $F=ma$",
+  "stem": "질량 $m=4\\,\\mathrm{kg}$인 물체에 알짜힘 $12\\,\\mathrm{N}$이 작용할 때, 가속도의 크기는?",
+  "options": [
+    "$48\\,\\mathrm{m/s^{2}}$",
+    "$8\\,\\mathrm{m/s^{2}}$",
+    "$3\\,\\mathrm{m/s^{2}}$",
+    "$16\\,\\mathrm{m/s^{2}}$",
+    "$0.33\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "③",
+  "solution": "$a=F_{\\mathrm{net}}/m=12/4=3\\,\\mathrm{m/s^{2}}$이다.",
+  "distractor_reasons": "①$F=ma$를 $a=Fm$으로 오해하였다. ②$12-4$를 가속도로 두었다. ④$12+4$를 가속도로 두었다. ⑤$a=m/F$로 나누기를 거꾸로 하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $m=4\\,\\mathrm{kg}$인 물체에 알짜힘 $12\\,\\mathrm{N}$이 작용할 때, 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$F=ma$를 $a=Fm$으로 오해하였다.",
+    "$12-4$를 가속도로 두었다.",
+    "$12+4$를 가속도로 두었다.",
+    "$a=m/F$로 나누기를 거꾸로 하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "01B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

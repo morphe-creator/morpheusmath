@@ -1,0 +1,69 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "그림은 단진동하는 물체의 변위를 시간에 따라 나타낸 것이다. 점 ㄱ~ㄹ 중 물체의 속력이 가장 큰 점을 모두 고른 것은? (ㄱ, ㄷ은 변위가 0인 점, ㄴ, ㄹ은 변위가 최대·최소인 점이다.)",
+  "options": [
+    "ㄴ, ㄹ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ",
+    "ㄹ"
+  ],
+  "answer": "③",
+  "solution": "변위-시간 그래프의 기울기가 속도이다. 변위가 0인 평형 위치(ㄱ, ㄷ)에서 기울기가 가장 크고, 변위가 최대·최소인 점(ㄴ, ㄹ)에서 기울기가 0이다.",
+  "distractor_reasons": "①변위가 가장 큰 점에서는 속력이 0이다. ②변위의 크기가 다른 두 점을 골랐다. ④변위가 가장 큰 점에서는 속력이 0이다. ⑤변위가 가장 작은 점에서도 속력이 0이다.",
+  "kind": "선택",
+  "resource_id": "P-T07",
+  "function_domain": "",
+  "given_conditions": "그림은 단진동하는 물체의 변위를 시간에 따라 나타낸 것이다. 점 ㄱ~ㄹ 중 물체의 속력이 가장 큰 점을 모두 고른 것은? (ㄱ, ㄷ은 변위가 0인 점, ㄴ, ㄹ은 변위가 최대·최소인 점이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "변위가 가장 큰 점에서는 속력이 0이다.",
+    "변위의 크기가 다른 두 점을 골랐다.",
+    "변위가 가장 큰 점에서는 속력이 0이다.",
+    "변위가 가장 작은 점에서도 속력이 0이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "graph": "x-t"
+    },
+    "params": {
+      "graph": "x-t"
+    },
+    "answer_rule": "max speed at x=0"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T07.png",
+      "alt_text": "변위-시간 그래프, 점 ㄱ~ㄹ",
+      "caption": "단진동하는 물체의 변위-시간 그래프와 점 ㄱ~ㄹ",
+      "sha256": "a31e5c87810f25c3c6c26e14b75647d0184e14b0da4d751cc387f35211d2100c",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T07.png",
+      "description": "단진동하는 물체의 변위-시간 그래프와 점 ㄱ~ㄹ",
+      "given_conditions": "변위-시간 그래프, 점 ㄱ~ㄹ",
+      "construction_only": {},
+      "sha256": "a31e5c87810f25c3c6c26e14b75647d0184e14b0da4d751cc387f35211d2100c",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

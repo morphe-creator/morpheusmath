@@ -1,0 +1,73 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "그림은 $+x$ 방향으로 진행하는 파동의 $t=0$일 때 모습(실선)과 $t=0.5\\,\\mathrm{s}$일 때 모습(점선)을 나타낸 것이다. 파장은 $4\\,\\mathrm{m}$이고, 실선의 마루는 $x=1\\,\\mathrm{m}$, 점선의 마루는 $x=2\\,\\mathrm{m}$에 있다. 0.5초 동안 파동이 진행한 거리는 한 파장보다 짧다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\n<보기>\nㄱ. 파동의 속력은 $2\\,\\mathrm{m/s}$이다.\nㄴ. 파동의 주기는 $2\\,\\mathrm{s}$이다.\nㄷ. $t=1\\,\\mathrm{s}$일 때 파동의 모습은 $t=0$일 때와 위아래가 뒤집힌 모양이다.",
+  "options": [
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. 0.5초 동안 마루가 $1\\,\\mathrm{m}$ 이동했으므로 $v=\\dfrac{1}{0.5}=2\\,\\mathrm{m/s}$이다. ㄴ. $T=\\dfrac{\\lambda}{v}=\\dfrac{4}{2}=2\\,\\mathrm{s}$이다. ($\\lambda$: 파장) ㄷ. 1초는 반주기이므로 파동이 반 파장($2\\,\\mathrm{m}$)만큼 진행해 마루와 골의 자리가 바뀐다.",
+  "distractor_reasons": "②ㄷ도 옳다. 1초는 반주기이므로 파동이 반 파장($2\\,\\mathrm{m}$)만큼 진행해 마루와 골의 자리가 바뀐다. ③ㄴ도 옳다. $T=\\dfrac{\\lambda}{v}=\\dfrac{4}{2}=2\\,\\mathrm{s}$이다. ($\\lambda$: 파장) ④ㄱ도 옳다. 0.5초 동안 마루가 $1\\,\\mathrm{m}$ 이동했으므로 $v=\\dfrac{1}{0.5}=2\\,\\mathrm{m/s}$이다. ⑤ㄴ도 옳다. $T=\\dfrac{\\lambda}{v}=\\dfrac{4}{2}=2\\,\\mathrm{s}$이다. ($\\lambda$: 파장) ㄷ도 옳다. 1초는 반주기이므로 파동이 반 파장($2\\,\\mathrm{m}$)만큼 진행해 마루와 골의 자리가 바뀐다.",
+  "kind": "선택",
+  "resource_id": "P-T14",
+  "function_domain": "",
+  "given_conditions": "그림은 $+x$ 방향으로 진행하는 파동의 $t=0$일 때 모습(실선)과 $t=0.5\\,\\mathrm{s}$일 때 모습(점선)을 나타낸 것이다. 파장은 $4\\,\\mathrm{m}$이고, 실선의 마루는 $x=1\\,\\mathrm{m}$, 점선의 마루는 $x=2\\,\\mathrm{m}$에 있다. 0.5초 동안 파동이 진행한 거리는 한 파장보다 짧다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?\\n<보기>\\nㄱ. 파동의 속력은 $2\\,\\mathrm{m/s}$이다.\\nㄴ. 파동의 주기는 $2\\,\\mathrm{s}$이다.\\nㄷ. $t=1\\,\\mathrm{s}$일 때 파동의 모습은 $t=0$일 때와 위아래가 뒤집힌 모양이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 1초는 반주기이므로 파동이 반 파장($2\\,\\mathrm{m}$)만큼 진행해 마루와 골의 자리가 바뀐다.",
+    "ㄴ도 옳다. $T=\\dfrac{\\lambda}{v}=\\dfrac{4}{2}=2\\,\\mathrm{s}$이다. ($\\lambda$: 파장)",
+    "ㄱ도 옳다. 0.5초 동안 마루가 $1\\,\\mathrm{m}$ 이동했으므로 $v=\\dfrac{1}{0.5}=2\\,\\mathrm{m/s}$이다.",
+    "ㄴ도 옳다. $T=\\dfrac{\\lambda}{v}=\\dfrac{4}{2}=2\\,\\mathrm{s}$이다. ($\\lambda$: 파장) ㄷ도 옳다. 1초는 반주기이므로 파동이 반 파장($2\\,\\mathrm{m}$)만큼 진행해 마루와 골의 자리가 바뀐다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "lam": 4,
+      "dx": 1,
+      "dt": 0.5
+    },
+    "params": {
+      "lam": 4,
+      "dx": 1,
+      "dt": 0.5
+    },
+    "answer_rule": "v=Δx/Δt"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T14.png",
+      "alt_text": "두 시각의 파형",
+      "caption": "+x 방향으로 진행하는 파동: t=0(실선, 마루 x=1 m)과 t=0.5 s(점선, 마루 x=2 m). 파장 4 m.",
+      "sha256": "50ce04c9e210946a97f0b9c7da14a3b67e462ec6204a141c1a2d0c20bd640068",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T14.png",
+      "description": "+x 방향으로 진행하는 파동: t=0(실선, 마루 x=1 m)과 t=0.5 s(점선, 마루 x=2 m). 파장 4 m.",
+      "given_conditions": "두 시각의 파형",
+      "construction_only": {},
+      "sha256": "50ce04c9e210946a97f0b9c7da14a3b67e462ec6204a141c1a2d0c20bd640068",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

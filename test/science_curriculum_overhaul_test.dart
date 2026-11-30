@@ -218,7 +218,7 @@ void main() {
     );
     expect(
       inquiryPs.any(
-        (p) => p.imageAsset == 'assets/science/practice/inquiry_numbers.png',
+        (p) => p.imageAsset == 'assets/science/practice/inquiry_numbers.webp',
       ),
       isTrue,
     );
@@ -285,7 +285,7 @@ void main() {
       PhysicsCurriculumPractice.forTopic('B-DIV-01').any(
         (p) =>
             p.imageAsset ==
-            'assets/science/practice/diversity_5kingdoms_numbers.png',
+            'assets/science/practice/diversity_5kingdoms_numbers.webp',
       ),
       isTrue,
     );
@@ -299,7 +299,7 @@ void main() {
     expect(cons.any((p) => p.points.contains('생태 통로')), isTrue);
     expect(
       PhysicsCurriculumPractice.forTopic('B-CONS-01').any(
-        (p) => p.imageAsset == 'assets/science/practice/conservation_webs.png',
+        (p) => p.imageAsset == 'assets/science/practice/conservation_webs.webp',
       ),
       isFalse,
     );
@@ -316,7 +316,7 @@ void main() {
     expect(t.any((p) => p.points.contains('열평형')), isTrue);
     expect(
       PhysicsCurriculumPractice.forTopic('P-TH-01').any(
-        (p) => p.imageAsset == 'assets/science/practice/heat_particles_plain.png',
+        (p) => p.imageAsset == 'assets/science/practice/heat_particles_plain.webp',
       ),
       isTrue,
     );
@@ -333,7 +333,7 @@ void main() {
       PhysicsCurriculumPractice.forTopic('P-TH-02').any(
         (p) =>
             p.imageAsset ==
-            'assets/science/practice/heat_three_paths_numbers.png',
+            'assets/science/practice/heat_three_paths_numbers.webp',
       ),
       isTrue,
     );
@@ -349,7 +349,7 @@ void main() {
     expect(
       PhysicsCurriculumPractice.forTopic(
         'P-TH-03',
-      ).any((p) => p.imageAsset == 'assets/science/practice/heat_bimetal.png'),
+      ).any((p) => p.imageAsset == 'assets/science/practice/heat_bimetal.webp'),
       isFalse,
     );
     expect(
@@ -375,7 +375,7 @@ void main() {
       PhysicsCurriculumPractice.forTopic('C-ST-01').any(
         (p) =>
             p.imageAsset ==
-            'assets/science/practice/state_particles_plain_numbers.png',
+            'assets/science/practice/state_particles_plain_numbers.webp',
       ),
       isTrue,
     );
@@ -390,7 +390,7 @@ void main() {
     expect(
       PhysicsCurriculumPractice.forTopic('C-ST-02').any(
         (p) =>
-            p.imageAsset == 'assets/science/practice/heating_curve_numbers.png',
+            p.imageAsset == 'assets/science/practice/heating_curve_numbers.webp',
       ),
       isTrue,
     );
@@ -409,7 +409,7 @@ void main() {
     expect(
       PhysicsCurriculumPractice.forTopic(
         'E-SUN-01',
-      ).any((p) => p.imageAsset == 'assets/science/practice/planet_types_plain.png'),
+      ).any((p) => p.imageAsset == 'assets/science/practice/planet_types_plain.webp'),
       isTrue,
     );
     expect(
@@ -440,14 +440,14 @@ void main() {
     expect(
       PhysicsCurriculumPractice.forTopic('E-SUN-03').any(
         (p) =>
-            p.imageAsset == 'assets/science/practice/moon_phases_numbers.png',
+            p.imageAsset == 'assets/science/practice/moon_phases_numbers.webp',
       ),
       isTrue,
     );
     expect(
       PhysicsCurriculumPractice.forTopic('E-SUN-03').any(
         (p) =>
-            p.imageAsset == 'assets/science/practice/eclipse_align_numbers.png',
+            p.imageAsset == 'assets/science/practice/eclipse_align_numbers.webp',
       ),
       isTrue,
     );
@@ -482,7 +482,7 @@ void main() {
     expect(
       pps.any(
         (x) =>
-            x.imageAsset == 'assets/science/practice/pressure_area_numbers.png',
+            x.imageAsset == 'assets/science/practice/pressure_area_numbers.webp',
       ),
       isFalse,
     );
@@ -516,13 +516,13 @@ void main() {
     expect(
       PhysicsCurriculumPractice.forTopic(
         'P-FL-04',
-      ).any((x) => x.imageAsset == 'assets/science/practice/boyle_pv_plain.png'),
+      ).any((x) => x.imageAsset == 'assets/science/practice/boyle_pv_plain.webp'),
       isTrue,
     );
     expect(
       PhysicsCurriculumPractice.forTopic(
         'P-FL-05',
-      ).any((x) => x.imageAsset == 'assets/science/practice/charles_vt_plain.png'),
+      ).any((x) => x.imageAsset == 'assets/science/practice/charles_vt_plain.webp'),
       isTrue,
     );
 
@@ -550,7 +550,7 @@ void main() {
       PhysicsCurriculumPractice.forTopic('P-ME-C1-06').any(
         (p) =>
             p.imageAsset ==
-            'assets/science/practice/net_force_three_numbers.png',
+            'assets/science/practice/net_force_three_numbers.webp',
       ),
       isTrue,
     );
@@ -571,7 +571,7 @@ void main() {
     expect(
       PhysicsCurriculumPractice.forTopic('P-ME-C1-02').any(
         (p) =>
-            p.imageAsset == 'assets/science/practice/gravity_mass_weight.png',
+            p.imageAsset == 'assets/science/practice/gravity_mass_weight.webp',
       ),
       isFalse,
     );
@@ -595,7 +595,7 @@ void main() {
     expect(pages.any((p) => p.story.contains('그 물질만의 차이')), isTrue);
     expect(
       pages.any(
-        (p) => p.illustAsset == 'assets/science/practice/prop_heat_curves.png',
+        (p) => p.illustAsset == 'assets/science/practice/prop_heat_curves.webp',
       ),
       isTrue,
     );
@@ -606,7 +606,7 @@ void main() {
     expect(
       ps.any(
         (p) =>
-            p.imageAsset == 'assets/science/practice/prop_funnel_numbers.png',
+            p.imageAsset == 'assets/science/practice/prop_funnel_numbers.webp',
       ),
       isTrue,
     );
@@ -668,7 +668,7 @@ void main() {
     expect(ps.every((p) => p.choices.length == 4), isTrue);
     expect(
       ps.any(
-        (p) => p.imageAsset == 'assets/science/practice/plant_gas_numbers.png',
+        (p) => p.imageAsset == 'assets/science/practice/plant_gas_numbers.webp',
       ),
       isTrue,
     );
@@ -695,7 +695,7 @@ void main() {
       ps.any(
         (p) =>
             p.imageAsset ==
-            'assets/science/practice/animal_circuit_numbers.png',
+            'assets/science/practice/animal_circuit_numbers.webp',
       ),
       isTrue,
     );

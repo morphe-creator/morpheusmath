@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "$100\\,^{\\circ}\\mathrm{C}$의 물 $0.1\\,\\mathrm{kg}$을 모두 $100\\,^{\\circ}\\mathrm{C}$의 수증기로 만드는 데 필요한 열은? (물의 기화열은 $2.3\\times 10^{6}\\,\\mathrm{J/kg}$)",
+  "options": [
+    "$2.3\\times 10^{6}\\,\\mathrm{J}$",
+    "$2.3\\times 10^{7}\\,\\mathrm{J}$",
+    "$4.2\\times 10^{4}\\,\\mathrm{J}$",
+    "$2.3\\times 10^{4}\\,\\mathrm{J}$",
+    "$2.3\\times 10^{5}\\,\\mathrm{J}$"
+  ],
+  "answer": "⑤",
+  "solution": "$Q=mL=0.1\\times 2.3\\times 10^{6}=2.3\\times 10^{5}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①질량을 곱하지 않았다. ②질량으로 나누었다. ③물의 온도를 올리는 열로 계산하였다. ④지수를 한 자리 잘못 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "$100\\,^{\\circ}\\mathrm{C}$의 물 $0.1\\,\\mathrm{kg}$을 모두 $100\\,^{\\circ}\\mathrm{C}$의 수증기로 만드는 데 필요한 열은? (물의 기화열은 $2.3\\times 10^{6}\\,\\mathrm{J/kg}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "질량을 곱하지 않았다.",
+    "질량으로 나누었다.",
+    "물의 온도를 올리는 열로 계산하였다.",
+    "지수를 한 자리 잘못 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

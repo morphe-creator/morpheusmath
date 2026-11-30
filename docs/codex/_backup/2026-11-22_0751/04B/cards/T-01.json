@@ -1,0 +1,100 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 원 궤도를 도는 위성 P에서 속도 $\\vec{v}$와 알짜힘 $\\vec{F}$의 방향으로 옳은 것은?",
+  "options": [
+    "$\\vec{v}$와 $\\vec{F}$가 모두 접선 방향이다",
+    "$\\vec{v}$는 접선 방향, $\\vec{F}$는 행성 중심을 향한다",
+    "$\\vec{v}$와 $\\vec{F}$가 모두 행성 중심을 향한다",
+    "$\\vec{v}$는 접선 방향, $\\vec{F}$는 바깥을 향한다",
+    "$\\vec{v}$는 중심 방향, $\\vec{F}$는 접선 방향이다"
+  ],
+  "answer": "②",
+  "solution": "원 궤도에서 속도는 접선 방향, 만유인력(알짜힘)은 행성 중심을 향한다. 두 벡터는 서로 수직이다.",
+  "distractor_reasons": "①만유인력은 접선이 아니라 중심을 향한다. ③속도는 접선 방향이다. ④만유인력은 서로를 향하므로 중심을 향한다. ⑤두 방향을 바꾸어 적었다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 원 궤도를 도는 위성 P에서 속도 $\\vec{v}$와 알짜힘 $\\vec{F}$의 방향으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "만유인력은 접선이 아니라 중심을 향한다.",
+    "속도는 접선 방향이다.",
+    "만유인력은 서로를 향하므로 중심을 향한다.",
+    "두 방향을 바꾸어 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "diag": "vF"
+    },
+    "params": {
+      "diag": "vF"
+    },
+    "answer_rule": "v tangent, F to center"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "행성, 원 궤도, 점 P, 접선 속도, 중심을 향하는 힘.",
+      "caption": "원 궤도를 도는 위성 P에서 속도와 알짜힘의 방향을 보는 그림이에요.",
+      "sha256": "93077d25a2b692f30bd6ef3d4c30c2be36b964588707fe866941f5b9b3442adf",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "원 궤도를 도는 위성 P에서 속도와 알짜힘의 방향을 보는 그림이에요.",
+      "given_conditions": "행성, 원 궤도, 점 P, 접선 속도, 중심을 향하는 힘.",
+      "construction_only": {
+        "forces": [
+          {
+            "start": [
+              3.201137781523784,
+              2.9486708876186305
+            ],
+            "tip": [
+              2.637771906180715,
+              4.008207999049342
+            ],
+            "mag": 10.0,
+            "deg": 118.0,
+            "scale": 0.12,
+            "color": "#c62828"
+          },
+          {
+            "start": [
+              3.077094972501873,
+              2.5429451409251853
+            ],
+            "tip": [
+              2.017557861071161,
+              1.9795792655821163
+            ],
+            "mag": 10.0,
+            "deg": 208.0,
+            "scale": 0.12,
+            "color": "#bd771b"
+          }
+        ]
+      },
+      "sha256": "93077d25a2b692f30bd6ef3d4c30c2be36b964588707fe866941f5b9b3442adf",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

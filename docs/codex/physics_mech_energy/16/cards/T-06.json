@@ -1,0 +1,54 @@
+{
+  "id": "T-06",
+  "printed_label": "T-06",
+  "goal": "보강 유형",
+  "stem": "진동하는 길이가 $0.8\\,\\mathrm{m}$인 기타 줄의 기본 진동수가 $200\\,\\mathrm{Hz}$이다. 손가락으로 줄을 눌러 진동하는 길이를 $0.5\\,\\mathrm{m}$로 하면 기본 진동수는? (줄에서 파동의 속력은 같다.)",
+  "options": [
+    "$125\\,\\mathrm{Hz}$",
+    "$200\\,\\mathrm{Hz}$",
+    "$400\\,\\mathrm{Hz}$",
+    "$320\\,\\mathrm{Hz}$",
+    "$160\\,\\mathrm{Hz}$"
+  ],
+  "answer": "④",
+  "solution": "$f=\\dfrac{v}{2l}$에서 $f$는 $l$에 반비례하므로 $200\\times\\dfrac{0.8}{0.5}=320\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①길이에 비례한다고 보았다. ②진동수가 그대로라고 보았다. ③길이가 절반이 되었다고 보았다. ⑤처음 진동수에 처음 길이를 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "진동하는 길이가 $0.8\\,\\mathrm{m}$인 기타 줄의 기본 진동수가 $200\\,\\mathrm{Hz}$이다. 손가락으로 줄을 눌러 진동하는 길이를 $0.5\\,\\mathrm{m}$로 하면 기본 진동수는? (줄에서 파동의 속력은 같다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "길이에 비례한다고 보았다.",
+    "진동수가 그대로라고 보았다.",
+    "길이가 절반이 되었다고 보았다.",
+    "처음 진동수에 처음 길이를 곱하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "l1": 0.8,
+      "l2": 0.5,
+      "f1": 200
+    },
+    "params": {
+      "l1": 0.8,
+      "l2": 0.5,
+      "f1": 200
+    },
+    "answer_rule": "f1*l1/l2"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

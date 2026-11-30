@@ -127,6 +127,7 @@ class HighGeometryExplanation {
             blackboardPages: p.blackboardPages,
             multipleChoiceGridLayout: p.multipleChoiceGridLayout,
             practiceTypeId: p.practiceTypeId,
+            popupFigureRef: p.popupFigureRef,
           )
         else
           p,

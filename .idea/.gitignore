@@ -1,3 +1,10 @@
 # Default ignored files
 /shelf/
 /workspace.xml
+/caches/
+/libraries/
+/modules.xml
+/gradle.xml
+/deploymentTargetSelector.xml
+/misc.xml
+/deviceManager.xml

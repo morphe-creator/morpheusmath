@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "같은 위상의 두 음원에서 어느 점까지의 경로 차가 $\\dfrac{3}{2}\\lambda$이다. 그 점에서 일어나는 간섭은?",
+  "options": [
+    "보강 간섭이 일어난다",
+    "간섭이 일어나지 않는다",
+    "보강과 상쇄가 번갈아 일어난다",
+    "진동수가 바뀐다",
+    "상쇄 간섭이 일어난다"
+  ],
+  "answer": "⑤",
+  "solution": "$\\dfrac{3}{2}\\lambda$는 반파장의 홀수 배(3배)이므로 상쇄 간섭이 일어난다.",
+  "distractor_reasons": "①반파장의 홀수 배이다. ②간섭이 일어난다. ③한 점에서는 정해진 간섭이 일어난다. ④진동수는 그대로이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상의 두 음원에서 어느 점까지의 경로 차가 $\\dfrac{3}{2}\\lambda$이다. 그 점에서 일어나는 간섭은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "반파장의 홀수 배이다.",
+    "간섭이 일어난다.",
+    "한 점에서는 정해진 간섭이 일어난다.",
+    "진동수는 그대로이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

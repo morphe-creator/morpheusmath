@@ -1,0 +1,75 @@
+{
+  "id": "T-20",
+  "printed_label": "T-20",
+  "goal": "보강 유형",
+  "stem": "그림은 지면에서 질량 $2\\,\\mathrm{kg}$인 물체를 $25\\,\\mathrm{m/s}$의 속력으로 비스듬히 던졌을 때의 운동 경로를 나타낸 것이다. 점 p와 r는 높이가 $5\\,\\mathrm{m}$로 같고, q는 높이 $20\\,\\mathrm{m}$인 최고점이다. 위치 에너지의 기준면은 지면이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항은 무시한다.)\n<보기>\nㄱ. p와 r에서 물체의 속력은 같다.\nㄴ. q에서 물체의 운동 에너지는 $0$이다.\nㄷ. q에서 물체의 속력은 $15\\,\\mathrm{m/s}$이다.",
+  "options": [
+    "ㄱ, ㄷ",
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄴ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. 역학적 에너지가 보존되고 p와 r의 위치 에너지가 같으므로 운동 에너지와 속력도 같다. ㄴ. 최고점에서도 물체는 수평 방향으로 움직이므로 운동 에너지는 $0$이 아니다. ㄷ. 처음 역학적 에너지 $\\dfrac{1}{2}\\times 2\\times 25^{2}=625\\,\\mathrm{J}$에서 q의 위치 에너지 $2\\times 10\\times 20=400\\,\\mathrm{J}$을 빼면 $E_{k}=225\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 2\\times v^{2}=225$, $v=15\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "②ㄷ도 옳다. 처음 역학적 에너지 $\\dfrac{1}{2}\\times 2\\times 25^{2}=625\\,\\mathrm{J}$에서 q의 위치 에너지 $2\\times 10\\times 20=400\\,\\mathrm{J}$을 빼면 $E_{k}=225\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 2\\times v^{2}=225$, $v=15\\,\\mathrm{m/s}$이다. ③ㄱ도 옳다. 역학적 에너지가 보존되고 p와 r의 위치 에너지가 같으므로 운동 에너지와 속력도 같다. ④ㄴ은 옳지 않다. 최고점에서도 물체는 수평 방향으로 움직이므로 운동 에너지는 $0$이 아니다. ⑤ㄴ은 옳지 않다. 최고점에서도 물체는 수평 방향으로 움직이므로 운동 에너지는 $0$이 아니다. ㄷ도 옳다. 처음 역학적 에너지 $\\dfrac{1}{2}\\times 2\\times 25^{2}=625\\,\\mathrm{J}$에서 q의 위치 에너지 $2\\times 10\\times 20=400\\,\\mathrm{J}$을 빼면 $E_{k}=225\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 2\\times v^{2}=225$, $v=15\\,\\mathrm{m/s}$이다.",
+  "kind": "선택",
+  "resource_id": "P-T20",
+  "function_domain": "",
+  "given_conditions": "그림은 지면에서 질량 $2\\,\\mathrm{kg}$인 물체를 $25\\,\\mathrm{m/s}$의 속력으로 비스듬히 던졌을 때의 운동 경로를 나타낸 것이다. 점 p와 r는 높이가 $5\\,\\mathrm{m}$로 같고, q는 높이 $20\\,\\mathrm{m}$인 최고점이다. 위치 에너지의 기준면은 지면이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항은 무시한다.)\\n<보기>\\nㄱ. p와 r에서 물체의 속력은 같다.\\nㄴ. q에서 물체의 운동 에너지는 $0$이다.\\nㄷ. q에서 물체의 속력은 $15\\,\\mathrm{m/s}$이다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다. 처음 역학적 에너지 $\\dfrac{1}{2}\\times 2\\times 25^{2}=625\\,\\mathrm{J}$에서 q의 위치 에너지 $2\\times 10\\times 20=400\\,\\mathrm{J}$을 빼면 $E_{k}=225\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 2\\times v^{2}=225$, $v=15\\,\\mathrm{m/s}$이다.",
+    "ㄱ도 옳다. 역학적 에너지가 보존되고 p와 r의 위치 에너지가 같으므로 운동 에너지와 속력도 같다.",
+    "ㄴ은 옳지 않다. 최고점에서도 물체는 수평 방향으로 움직이므로 운동 에너지는 $0$이 아니다.",
+    "ㄴ은 옳지 않다. 최고점에서도 물체는 수평 방향으로 움직이므로 운동 에너지는 $0$이 아니다. ㄷ도 옳다. 처음 역학적 에너지 $\\dfrac{1}{2}\\times 2\\times 25^{2}=625\\,\\mathrm{J}$에서 q의 위치 에너지 $2\\times 10\\times 20=400\\,\\mathrm{J}$을 빼면 $E_{k}=225\\,\\mathrm{J}$이므로 $\\dfrac{1}{2}\\times 2\\times v^{2}=225$, $v=15\\,\\mathrm{m/s}$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "v0": 25,
+      "H": 20
+    },
+    "params": {
+      "m": 2,
+      "v0": 25,
+      "H": 20
+    },
+    "answer_rule": "역학적 에너지 보존"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T20.png",
+      "alt_text": "포물선 경로 위의 세 점",
+      "caption": "지면에서 비스듬히 던진 물체의 경로. p, r 높이 5 m, q는 높이 20 m인 최고점.",
+      "sha256": "498f30454b2f606a1886652db9797b0a835be194ec38ec8ba8d4c2aea68000cc",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T20.png",
+      "description": "지면에서 비스듬히 던진 물체의 경로. p, r 높이 5 m, q는 높이 20 m인 최고점.",
+      "given_conditions": "포물선 경로 위의 세 점",
+      "construction_only": {},
+      "sha256": "498f30454b2f606a1886652db9797b0a835be194ec38ec8ba8d4c2aea68000cc",
+      "question_refs": [
+        "T-20"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

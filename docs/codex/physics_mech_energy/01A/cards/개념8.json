@@ -1,0 +1,40 @@
+{
+  "id": "개념8",
+  "printed_label": "개념 8",
+  "goal": "보강 유형",
+  "stem": "크기 $10\\,\\mathrm{N}$인 힘을 수평면과 $30^{\\circ}$ 방향으로 작용할 때, 수평 성분의 크기는?",
+  "options": [
+    "$5\\,\\mathrm{N}$",
+    "$10\\sqrt{3}\\,\\mathrm{N}$",
+    "$10\\,\\mathrm{N}$",
+    "$5\\sqrt{2}\\,\\mathrm{N}$",
+    "$5\\sqrt{3}\\,\\mathrm{N}$"
+  ],
+  "answer": "⑤",
+  "solution": "수평 성분은 $F\\cos\\theta=10\\cos 30^{\\circ}=10\\times\\dfrac{\\sqrt{3}}{2}=5\\sqrt{3}\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①$\\sin 30^{\\circ}$를 곱해 연직 성분을 구했다. ②각을 쓰지 않고 $\\sqrt{3}$만 곱했다. ③성분이 원래 힘과 같다고 보았다. ④$45^{\\circ}$의 값을 썼다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "크기 $10\\,\\mathrm{N}$인 힘을 수평면과 $30^{\\circ}$ 방향으로 작용할 때, 수평 성분의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$\\sin 30^{\\circ}$를 곱해 연직 성분을 구했다.",
+    "각을 쓰지 않고 $\\sqrt{3}$만 곱했다.",
+    "성분이 원래 힘과 같다고 보았다.",
+    "$45^{\\circ}$의 값을 썼다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

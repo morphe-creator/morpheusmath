@@ -1,0 +1,46 @@
+{
+  "id": "M2-02",
+  "printed_label": "2",
+  "goal": "손을 떠난 투사체의 알짜힘은 중력뿐",
+  "stem": "지면에서 비스듬히 던진 물체가 최고점에 있을 때, 물체에 작용하는 알짜힘으로 옳은 것은? (공기 저항 없음)",
+  "options": [
+    "알짜힘이 $0$이다",
+    "던진 힘이 비스듬히 남아 있다",
+    "수평 방향의 힘이 있다",
+    "연직 위 방향의 힘이 있다",
+    "연직 아래 방향의 중력이다"
+  ],
+  "answer": "⑤",
+  "solution": "손을 떠나면 던진 힘은 없다. 공기 저항이 없으면 알짜힘은 어느 위치에서든 연직 아래의 중력뿐이다. 최고점에서도 같다.",
+  "distractor_reasons": "①최고점에서도 중력이 작용하므로 가속도는 $g$이다. ②손을 떠나면 던진 힘은 더 이상 없다. ③공기 저항을 무시하면 수평 방향 힘은 없다. 그래서 수평 속도가 일정하다. ④중력은 연직 아래이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면에서 비스듬히 던진 물체가 최고점에 있을 때, 물체에 작용하는 알짜힘으로 옳은 것은? (공기 저항 없음)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점에서도 중력이 작용하므로 가속도는 $g$이다.",
+    "손을 떠나면 던진 힘은 더 이상 없다.",
+    "공기 저항을 무시하면 수평 방향 힘은 없다. 그래서 수평 속도가 일정하다.",
+    "중력은 연직 아래이다."
+  ],
+  "_fresh": true,
+  "units": [
+    "01B",
+    "02A"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -104,49 +104,47 @@ class MiddleStatisticsProblemGenerator {
     final width = _random.nextBool() ? 5 : 10;
     final start = width * (2 + _random.nextInt(3));
     final frequencies = _freqsWithUniqueMax(4);
-    final intervals = [
-      for (var i = 0; i < frequencies.length; i++)
-        '${start + i * width} 이상 ${start + (i + 1) * width} 미만: ${frequencies[i]}명',
-    ];
-    final table = intervals.join('\n');
-    final type = _random.nextInt(5);
+    final total = frequencies.fold<int>(0, (a, b) => a + b);
+    final table = _frequencyTableText(
+      start: start,
+      width: width,
+      frequencies: frequencies,
+    );
+    final reference = [table];
+    final type = _random.nextInt(6);
     if (type == 0) {
       final targetIndex = _random.nextInt(frequencies.length);
       final lo = start + targetIndex * width;
       final hi = start + (targetIndex + 1) * width;
       return MathProblem(
-        question:
-            '도수분포표\n$table\n'
-            '$lo 이상 $hi 미만인 학생은 몇 명인가?',
+        question: '$lo 이상 $hi 미만인 학생은 몇 명인가?',
         answer: '${frequencies[targetIndex]}',
         explanation:
             '【도수】 도수분포표에서 해당 계급 줄의 도수를 읽습니다.\n'
             '$lo 이상 $hi 미만 → ${frequencies[targetIndex]}명.\n'
             '도수는 그 구간에 들어간 자료의 개수입니다.',
+        blackboardPages: reference,
       );
     }
     if (type == 1) {
-      final total = frequencies.fold<int>(0, (a, b) => a + b);
       return MathProblem(
-        question:
-            '도수분포표\n$table\n'
-            '전체 학생 수(총 도수)는?',
+        question: '전체 학생 수(총 도수)는?',
         answer: '$total',
         explanation:
             '【총 도수】 각 계급 도수를 모두 더합니다.\n'
             '${frequencies.join(' + ')} = $total\n'
             '상대도수의 분모로 쓰입니다.',
+        blackboardPages: reference,
       );
     }
     if (type == 2) {
       return MathProblem(
-        question:
-            '도수분포표\n$table\n'
-            '계급의 크기는?',
+        question: '계급의 크기는?',
         answer: '$width',
         explanation:
             '【계급의 크기】 한 계급의 오른쪽 끝에서 왼쪽 끝을 뺍니다.\n'
             '${start + width} − $start = $width.',
+        blackboardPages: reference,
       );
     }
     if (type == 3) {
@@ -155,28 +153,80 @@ class MiddleStatisticsProblemGenerator {
       final hi = lo + width;
       final classValue = _decimalOrInt(lo + width / 2);
       return MathProblem(
-        question:
-            '도수분포표\n$table\n'
-            '$lo 이상 $hi 미만의 계급값은?',
+        question: '$lo 이상 $hi 미만의 계급값은?',
         answer: classValue,
         explanation:
             '【계급값】 계급의 한가운데 값입니다.\n'
             '($lo + $hi) ÷ 2 = $classValue.',
+        blackboardPages: reference,
       );
     }
-    final maxIdx = _onlyMaxIndex(frequencies);
-    final lo = start + maxIdx * width;
-    return MathProblem(
-      question:
-          '도수분포표\n$table\n'
-          '도수가 가장 큰 계급의 시작값(이상 쪽)은?',
-      answer: '$lo',
+    if (type == 4) {
+      final maxIdx = _onlyMaxIndex(frequencies);
+      final lo = start + maxIdx * width;
+      return MathProblem(
+        question: '도수가 가장 큰 계급의 시작값(이상 쪽)은?',
+        answer: '$lo',
+        explanation:
+            '【최빈 계급】 도수가 가장 큰 계급은 '
+            '${frequencies[maxIdx]}명인 '
+            '$lo 이상 ${lo + width} 미만입니다.\n'
+            '시작값(이상)은 $lo 입니다.',
+        blackboardPages: reference,
+      );
+    }
+
+    final rank = 1 + _random.nextInt(total);
+    var classIndex = frequencies.length - 1;
+    final cumulative = <String>[];
+    var runningTotal = 0;
+    for (var i = frequencies.length - 1; i >= 0; i--) {
+      runningTotal += frequencies[i];
+      cumulative.add('${start + i * width}점 이상 누적 $runningTotal명');
+      if (rank <= runningTotal) {
+        classIndex = i;
+        break;
+      }
+    }
+    final correctLo = start + classIndex * width;
+    final correctHi = correctLo + width;
+    final intervalOptions = [
+      for (var i = 0; i < frequencies.length; i++)
+        '${start + i * width} 이상 ${start + (i + 1) * width} 미만',
+    ];
+    return _mc(
+      stem: '점수가 높을수록 성적이 좋을 때, $rank번째로 잘하는 학생이 속하는 계급은?',
+      options: intervalOptions,
+      correctIndex: classIndex,
       explanation:
-          '【최빈 계급】 도수가 가장 큰 계급은 '
-          '${frequencies[maxIdx]}명인 '
-          '$lo 이상 ${lo + width} 미만입니다.\n'
-          '시작값(이상)은 $lo 입니다. 같은 도수가 둘이면 다시 뽑습니다.',
+          '【석차와 누적도수】 점수가 높은 계급부터 학생 수를 차례로 셉니다.\n'
+          '${cumulative.join(' → ')}\n'
+          '$rank번째 학생은 $correctLo 이상 $correctHi 미만인 계급에 속합니다.',
+      hint: '가장 높은 점수의 계급부터 도수를 누적하세요.',
+      blackboardPages: reference,
     );
+  }
+
+  String _frequencyTableText({
+    required int start,
+    required int width,
+    required List<int> frequencies,
+  }) {
+    final total = frequencies.fold<int>(0, (sum, value) => sum + value);
+    final buffer = StringBuffer(
+      '       계급        │ 도수(명)\n'
+      '───────────────────┼─────────\n',
+    );
+    for (var i = 0; i < frequencies.length; i++) {
+      final lo = start + i * width;
+      final hi = lo + width;
+      buffer.writeln('$lo 이상 $hi 미만 │    ${frequencies[i]}');
+    }
+    buffer.write(
+      '───────────────────┼─────────\n'
+      '       합계        │    $total',
+    );
+    return buffer.toString();
   }
 
   MathProblem _histogram() {
@@ -648,48 +698,169 @@ class MiddleStatisticsProblemGenerator {
   }
 
   MathProblem _stemLeaf() {
-    final stem = 3 + _random.nextInt(4);
-    final nLeaves = 3 + _random.nextInt(3);
-    final pool = [for (var i = 0; i <= 9; i++) i]..shuffle(_random);
-    final leaves = pool.take(nLeaves).toList()..sort();
-    final values = leaves.map((leaf) => stem * 10 + leaf).toList();
-    final shown = leaves.join(' ');
-    final kind = _random.nextInt(3);
-    if (kind == 0) {
-      return MathProblem(
-        question:
-            '줄기와 잎 그림에서 줄기 $stem, 잎 $shown 일 때 '
-            '이 줄기에서 가장 큰 자료값은?',
-        answer: '${values.last}',
-        explanation:
-            '【줄기와 잎 그림】 십의 자리가 줄기, 일의 자리가 잎입니다.\n'
-            '값: ${values.join(', ')}.\n'
-            '가장 큰 잎은 ${leaves.last} 이므로 ${values.last}.',
-        hint: '잎을 일의 자리로 붙여 원래 수를 만듭니다.',
-      );
+    final kind = _random.nextInt(6);
+    final dataCount = kind == 5 ? 20 : 10 + _random.nextInt(16);
+    final stemCount = 3 + _random.nextInt(3);
+    final firstStem = 2 + _random.nextInt(7 - stemCount);
+    final data = <int>[
+      for (var i = 0; i < stemCount; i++)
+        (firstStem + i) * 10 + _random.nextInt(10),
+    ];
+    while (data.length < dataCount) {
+      final stem = firstStem + _random.nextInt(stemCount);
+      data.add(stem * 10 + _random.nextInt(10));
     }
-    if (kind == 1) {
-      return MathProblem(
-        question:
-            '줄기와 잎 그림에서 줄기 $stem, 잎 $shown 일 때 '
-            '이 줄기에서 가장 작은 자료값은?',
-        answer: '${values.first}',
-        explanation:
-            '【줄기와 잎 그림】 잎이 작은 수부터 ${leaves.join(', ')} 입니다.\n'
-            '가장 작은 잎은 ${leaves.first} 이므로 ${values.first}.',
-        hint: '가장 작은 잎을 줄기에 붙입니다.',
-      );
-    }
-    return MathProblem(
-      question:
-          '줄기와 잎 그림에서 줄기 $stem, 잎 $shown 일 때 '
-          '이 줄기의 자료 개수는?',
-      answer: '$nLeaves',
-      explanation:
-          '【줄기와 잎 그림】 잎 하나가 자료 하나입니다.\n'
-          '잎 $shown 은 $nLeaves개입니다.',
-      hint: '잎의 개수를 셉니다.',
+    data.sort();
+
+    final table = _stemLeafTable(
+      data,
+      firstStem: firstStem,
+      stemCount: stemCount,
     );
+    final reference = [table];
+
+    switch (kind) {
+      case 0:
+        final correct = data.last;
+        return _mc(
+          stem: '오른쪽 줄기와 잎 그림에서 가장 큰 자료는?',
+          options: _nearbyNumberOptions(correct),
+          correctIndex: 0,
+          explanation:
+              '【가장 큰 자료】 가장 아래 줄기의 가장 오른쪽 잎을 읽습니다.\n'
+              '줄기 ${correct ~/ 10}과 잎 ${correct % 10}을 합치면 $correct입니다.',
+          hint: '가장 큰 줄기부터 보고, 그 줄기의 가장 큰 잎을 찾습니다.',
+          blackboardPages: reference,
+        );
+      case 1:
+        final correct = data.first;
+        return _mc(
+          stem: '오른쪽 줄기와 잎 그림에서 가장 작은 자료는?',
+          options: _nearbyNumberOptions(correct),
+          correctIndex: 0,
+          explanation:
+              '【가장 작은 자료】 가장 위 줄기의 가장 왼쪽 잎을 읽습니다.\n'
+              '줄기 ${correct ~/ 10}과 잎 ${correct % 10}을 합치면 $correct입니다.',
+          hint: '가장 작은 줄기부터 보고, 그 줄기의 가장 작은 잎을 찾습니다.',
+          blackboardPages: reference,
+        );
+      case 2:
+        final order = 2 + _random.nextInt(data.length - 2);
+        final correct = data[order - 1];
+        return _mc(
+          stem: '자료를 작은 수부터 나열할 때, $order번째 자료는?',
+          options: _nearbyNumberOptions(correct),
+          correctIndex: 0,
+          explanation:
+              '【$order번째 자료】 줄기는 위에서 아래로, 같은 줄기의 잎은 왼쪽에서 오른쪽으로 셉니다.\n'
+              '$order번째 자료는 $correct입니다.',
+          hint: '잎 하나가 자료 하나입니다. 위에서부터 차례로 세어 보세요.',
+          blackboardPages: reference,
+        );
+      case 3:
+        final firstOrder = 1 + _random.nextInt(data.length ~/ 2);
+        final secondOrder =
+            firstOrder + 1 + _random.nextInt(data.length - firstOrder);
+        final firstValue = data[firstOrder - 1];
+        final secondValue = data[secondOrder - 1];
+        final correct = firstValue + secondValue;
+        return _mc(
+          stem: '자료를 작은 수부터 나열할 때, $firstOrder번째 자료와 $secondOrder번째 자료의 합은?',
+          options: _nearbyNumberOptions(correct, step: 2),
+          correctIndex: 0,
+          explanation:
+              '【두 자료의 합】 $firstOrder번째 자료는 $firstValue, '
+              '$secondOrder번째 자료는 $secondValue입니다.\n'
+              '$firstValue + $secondValue = $correct.',
+          hint: '두 위치의 자료를 각각 찾은 뒤 더합니다.',
+          blackboardPages: reference,
+        );
+      case 4:
+        final lowIndex = 1 + _random.nextInt(data.length ~/ 3);
+        final highIndex =
+            data.length * 2 ~/ 3 +
+            _random.nextInt(data.length - data.length * 2 ~/ 3);
+        final low = data[lowIndex];
+        final high = data[highIndex];
+        final correct = data
+            .where((value) => value >= low && value <= high)
+            .length;
+        return _mc(
+          stem: '$low 이상 $high 이하인 자료의 개수는?',
+          options: _nearbyNumberOptions(correct, minimum: 1),
+          correctIndex: 0,
+          explanation:
+              '【구간의 자료 개수】 $low과 $high도 포함하여 잎을 셉니다.\n'
+              '$low 이상 $high 이하인 자료는 모두 $correct개입니다.',
+          hint: '‘이상’과 ‘이하’는 양 끝의 값도 포함합니다.',
+          blackboardPages: reference,
+        );
+      default:
+        final lowIndex = 2 + _random.nextInt(4);
+        final highIndex = 14 + _random.nextInt(4);
+        final low = data[lowIndex];
+        final high = data[highIndex];
+        final included = data
+            .where((value) => value >= low && value <= high)
+            .length;
+        final correct = included * 5;
+        return _mc(
+          stem: '전체 20개 자료 중 $low 이상 $high 이하인 자료는 전체의 몇 %인가?',
+          options: _nearbyNumberOptions(
+            correct,
+            step: 5,
+            minimum: 0,
+            maximum: 100,
+            suffix: '%',
+          ),
+          correctIndex: 0,
+          explanation:
+              '【백분율】 해당 자료는 $included개이고 전체는 20개입니다.\n'
+              '$included ÷ 20 × 100 = $correct%.',
+          hint: '전체가 20개이므로 자료 1개는 5%에 해당합니다.',
+          blackboardPages: reference,
+        );
+    }
+  }
+
+  String _stemLeafTable(
+    List<int> data, {
+    required int firstStem,
+    required int stemCount,
+  }) {
+    final buffer = StringBuffer('줄기 │ 잎\n─────┼────────────────────\n');
+    for (var stem = firstStem; stem < firstStem + stemCount; stem++) {
+      final leaves = data
+          .where((value) => value ~/ 10 == stem)
+          .map((value) => value % 10)
+          .join('  ');
+      buffer.writeln('  $stem  │ $leaves');
+    }
+    buffer.write(
+      '─────┴────────────────────\n'
+      '읽는 법: $firstStem │ ${data.first % 10} → ${data.first}\n'
+      '자료 수: ${data.length}개',
+    );
+    return buffer.toString();
+  }
+
+  List<String> _nearbyNumberOptions(
+    int correct, {
+    int step = 1,
+    int minimum = 0,
+    int? maximum,
+    String suffix = '',
+  }) {
+    final values = <int>{correct};
+    var distance = step;
+    while (values.length < 4) {
+      final upper = correct + distance;
+      final lower = correct - distance;
+      if (maximum == null || upper <= maximum) values.add(upper);
+      if (lower >= minimum) values.add(lower);
+      distance += step;
+    }
+    return values.take(4).map((value) => '$value$suffix').toList();
   }
 
   MathProblem _mc({
@@ -698,6 +869,7 @@ class MiddleStatisticsProblemGenerator {
     required int correctIndex,
     required String explanation,
     String? hint,
+    List<String> blackboardPages = const [],
   }) {
     final order = [0, 1, 2, 3]..shuffle(_random);
     final shuffled = [for (final i in order) options[i]];
@@ -711,6 +883,7 @@ class MiddleStatisticsProblemGenerator {
       answer: '${newCorrect + 1}',
       explanation: explanation,
       hint: hint,
+      blackboardPages: blackboardPages,
       multipleChoiceGridLayout: true,
     );
   }

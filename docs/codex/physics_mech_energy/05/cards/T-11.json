@@ -1,0 +1,50 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "행성 표면에서 연직 위로 던진 물체의 역학적 에너지가 $0$보다 작을 때, 물체의 운동으로 옳은 것은? (저항 없음)",
+  "options": [
+    "무한대까지 가서 속력이 $0$이 된다",
+    "무한대에서도 $0$보다 큰 속력을 유지한다",
+    "반드시 원 궤도에 들어간다",
+    "유한한 거리까지 올라갔다가 돌아온다",
+    "표면에서 바로 속력이 $0$이 된다"
+  ],
+  "answer": "④",
+  "solution": "이 문항은 연직 위로 던진 경우이다. $E<0$이면 중력에 속박되고, 연직 방향으로는 위치 에너지가 $E$와 같아지는 유한한 거리에서 속력이 $0$이 되어 되돌아온다. 무한대까지는 가지 못한다.",
+  "distractor_reasons": "①그것은 $E=0$일 때이다. ②그것은 $E>0$일 때이다. ③원 궤도에는 접선 방향의 속력 조건이 더 필요하다. 이 문항은 연직 방향이므로 왕복한다. ⑤$E<0$이어도 운동 에너지가 있으면 어느 높이까지는 올라간다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "행성 표면에서 연직 위로 던진 물체의 역학적 에너지가 $0$보다 작을 때, 물체의 운동으로 옳은 것은? (저항 없음)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "그것은 $E=0$일 때이다.",
+    "그것은 $E>0$일 때이다.",
+    "원 궤도에는 접선 방향의 속력 조건이 더 필요하다. 이 문항은 연직 방향이므로 왕복한다.",
+    "$E<0$이어도 운동 에너지가 있으면 어느 높이까지는 올라간다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "Eneg": true
+    },
+    "params": {
+      "Eneg": true
+    },
+    "answer_rule": "E<0 bound, vertical launch returns"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

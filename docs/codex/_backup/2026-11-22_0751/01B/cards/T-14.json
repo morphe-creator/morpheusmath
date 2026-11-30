@@ -1,0 +1,86 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 기울기 $30^{\\circ}$ 빗면 위의 A($2\\,\\mathrm{kg}$)가 도르래를 넘어 연직으로 매달린 B($4\\,\\mathrm{kg}$)와 가벼운 실로 연결되어 있다. A는 빗면 위쪽으로 끌려 올라간다. 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$10\\,\\mathrm{m\\,s^{-2}}$",
+    "$20/6\\,\\mathrm{m\\,s^{-2}}$",
+    "$0$",
+    "$2\\,\\mathrm{m\\,s^{-2}}$",
+    "$5\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "⑤",
+  "solution": "두 물체를 하나의 계로 보면, B의 중력 $40\\,\\mathrm{N}$이 A를 빗면 위로 당기고, A를 빗면 아래로 당기는 힘은 $mg\\sin 30^{\\circ}=10\\,\\mathrm{N}$이다. 알짜힘 $30\\,\\mathrm{N}$, 질량 $6\\,\\mathrm{kg}$이므로 $a=\\dfrac{30}{6}=5\\,\\mathrm{m\\,s^{-2}}$이다.",
+  "distractor_reasons": "①B가 자유낙하한다고 보았다. ②A의 무게 전체를 빼 버렸다. ③질량만 보고 평형이라고 보았다. ④빗면 각을 쓰지 않았다.",
+  "kind": "선택",
+  "resource_id": "P-T14",
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 기울기 $30^{\\circ}$ 빗면 위의 A($2\\,\\mathrm{kg}$)가 도르래를 넘어 연직으로 매달린 B($4\\,\\mathrm{kg}$)와 가벼운 실로 연결되어 있다. A는 빗면 위쪽으로 끌려 올라간다. 가속도의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "B가 자유낙하한다고 보았다.",
+    "A의 무게 전체를 빼 버렸다.",
+    "질량만 보고 평형이라고 보았다.",
+    "빗면 각을 쓰지 않았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "mA": 2,
+      "mB": 4,
+      "theta": 30
+    },
+    "params": {
+      "mA": [
+        2
+      ],
+      "mB": [
+        4
+      ],
+      "theta": [
+        30
+      ],
+      "friction": 0
+    },
+    "answer_rule": "(mB g - mA g sinθ)/(mA+mB)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T14.png",
+      "alt_text": "빗면 30°, A=2 kg, B=4 kg 상황.",
+      "caption": "30° 빗면의 A(2 kg)와 매달린 B(4 kg). 힘 화살표 없음.",
+      "sha256": "e5b9caaff378411b5d649950d5845c445118d8fd4942e289d6685bcf2ad19967",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T14.png",
+      "description": "30° 빗면의 A(2 kg)와 매달린 B(4 kg). 힘 화살표 없음.",
+      "given_conditions": "빗면 30°, A=2 kg, B=4 kg 상황.",
+      "construction_only": {
+        "mA": 2,
+        "mB": 4,
+        "theta": 30
+      },
+      "sha256": "e5b9caaff378411b5d649950d5845c445118d8fd4942e289d6685bcf2ad19967",
+      "question_refs": [
+        "T-14"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

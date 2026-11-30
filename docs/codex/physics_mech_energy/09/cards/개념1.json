@@ -1,0 +1,20 @@
+{
+  "id": "개념1",
+  "printed_label": "개념 1",
+  "goal": "보강 유형",
+  "stem": "일정량의 이상 기체의 내부 에너지는 온도에 따라 정해진다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "이상 기체는 분자 사이의 힘을 무시하므로 내부 에너지는 분자 운동 에너지의 합이다. 이것은 절대 온도에 따라 정해진다.",
+  "distractor_reasons": "내부 에너지가 부피나 압력으로 정해진다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "일정량의 이상 기체의 내부 에너지는 온도에 따라 정해진다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

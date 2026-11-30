@@ -24,6 +24,7 @@ import 'package:morpheusmath/features/science/domain/science_models.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/lab_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_constellation.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
+import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 
 /// 역사학습소 맵. 중등한국사 / 고등한국사 두 트리.
 class HistoryTrainingScreen extends ConsumerStatefulWidget {
@@ -247,10 +248,16 @@ class _HistoryTrainingScreenState extends ConsumerState<HistoryTrainingScreen> {
       ),
     );
     if (buy != true || !mounted) return;
-    final wallet = ref.read(gamificationRepositoryProvider);
+    var wallet = ref.read(gamificationRepositoryProvider);
     if (wallet.redStars < cost) {
-      _tell('만능별이 부족합니다. 광고보기 또는 상점에서 충전하세요.');
-      return;
+      final filled = await WalletStarGate.ensureEnough(
+        context: context,
+        ref: ref,
+        kind: StarKind.red,
+        needed: cost,
+      );
+      if (!filled || !mounted) return;
+      wallet = ref.read(gamificationRepositoryProvider);
     }
     final cloud = ref.read(cloudSyncServiceProvider);
     if (cloud.isCloudAvailable && !await cloud.isServerReachable()) {

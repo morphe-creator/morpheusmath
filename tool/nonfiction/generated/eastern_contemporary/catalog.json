@@ -1,0 +1,53 @@
+{
+  "subject": "비문학 훈련소 · 철학 계보 · 동양철학 · 현대",
+  "eras": [
+    {
+      "id": "contemporary",
+      "id_ko": "현대",
+      "prefix": "PH-EC",
+      "units": [
+        {
+          "id": "PH-EC-01",
+          "title": "동양현대-1 현대 신유학",
+          "subtitle": "도덕적 주체를 다시 묻다",
+          "kind": "philosopher",
+          "number": 1
+        },
+        {
+          "id": "PH-EC-02",
+          "title": "동양현대-2 니시다 기타로와 교토학파",
+          "subtitle": "나와 세계는 언제 나뉠까",
+          "kind": "philosopher",
+          "number": 2
+        },
+        {
+          "id": "PH-EC-03",
+          "title": "동양현대-3 현대 한국철학",
+          "subtitle": "함석헌의 씨알과 박종홍의 전통 재해석",
+          "kind": "philosopher",
+          "number": 3
+        },
+        {
+          "id": "PH-EC-04",
+          "title": "동양현대-4 자아·관계·공동체의 철학",
+          "subtitle": "나는 혼자 완성되는가",
+          "kind": "philosopher",
+          "number": 4
+        },
+        {
+          "id": "PH-EC-05",
+          "title": "동양현대-5 현대 동양철학 총정리",
+          "subtitle": "전통은 오늘 어떻게 다시 읽히는가",
+          "kind": "summary",
+          "number": 5
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "units": 5,
+    "check_questions": 30,
+    "passage_questions": 20,
+    "questions": 50
+  }
+}

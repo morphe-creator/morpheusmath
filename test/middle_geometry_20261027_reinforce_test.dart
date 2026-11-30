@@ -579,7 +579,7 @@ void main() {
 
     List<String> lane(CurriculumProgressTab tab, String title) =>
         CurriculumProgressTree.lanesFor(tab).firstWhere((item) => item.title == title).levelIds;
-    expect(lane(CurriculumProgressTab.middle1Term2, '평면도형'), contains('M-GEO-73'));
+    expect(lane(CurriculumProgressTab.middle1Term2, '평면도형의 성질'), contains('M-GEO-73'));
     final triangles = lane(CurriculumProgressTab.middle2Term2, '삼각형의 성질');
     expect(triangles, contains('M-GEO-76'));
     expect(triangles, isNot(contains('M-GEO-26')));

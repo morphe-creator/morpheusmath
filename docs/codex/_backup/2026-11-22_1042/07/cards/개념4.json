@@ -1,0 +1,20 @@
+{
+  "id": "개념4",
+  "printed_label": "개념 4",
+  "goal": "보강 유형",
+  "stem": "방 전체를 데우려면 난방기를 방의 위쪽에 두는 것이 대류에 유리하다. (O/X)",
+  "options": [],
+  "answer": "X",
+  "solution": "데워진 공기는 밀도가 작아져 위로 올라가고, 찬 공기는 아래로 내려온다. 난방기를 아래쪽에 두어야 방 전체에 대류가 일어난다. 냉방기는 반대로 위쪽에 둔다.",
+  "distractor_reasons": "데워진 공기가 아래로 내려간다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "방 전체를 데우려면 난방기를 방의 위쪽에 두는 것이 대류에 유리하다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,1245 @@
+add_01	Lv 덧셈
+한자리 덧셈	impl=true	numbersAndExpressions
+add_02	Lv 덧셈
+한자리 덧셈 (올림)	impl=true	numbersAndExpressions
+add_04	Lv 덧셈
+연속 덧셈	impl=true	numbersAndExpressions
+add_05	Lv 덧셈
+두자리+한자리	impl=true	numbersAndExpressions
+add_06	Lv 덧셈
+두자리+한자리 (올림)	impl=true	numbersAndExpressions
+add_08	Lv 덧셈
+2+1 연속 덧셈	impl=true	numbersAndExpressions
+add_09	Lv 덧셈
+두자리 덧셈	impl=true	numbersAndExpressions
+add_10	Lv 덧셈
+두자리 덧셈 (올림)	impl=true	numbersAndExpressions
+add_11	Lv 덧셈
+세자리+두자리	impl=true	numbersAndExpressions
+add_12	Lv 덧셈
+세자리+세자리	impl=true	numbersAndExpressions
+add_13	Lv 덧셈
+자연수+소수(한 자리)	impl=true	numbersAndExpressions
+add_14	Lv 덧셈
+소수+소수(한 자리)	impl=true	numbersAndExpressions
+add_15	Lv 덧셈
+소수 자릿수 맞추기(덧셈)	impl=true	numbersAndExpressions
+add_16	Lv 덧셈
+진분수 덧셈	impl=true	numbersAndExpressions
+add_17	Lv 덧셈
+가분수 덧셈	impl=true	numbersAndExpressions
+add_18	Lv 덧셈
+분수 덧셈 (약분)	impl=true	numbersAndExpressions
+add_19	Lv 덧셈
+분수 덧셈 (통분)	impl=true	numbersAndExpressions
+add_20	Lv 덧셈
+대분수 덧셈	impl=true	numbersAndExpressions
+sub_01	Lv 뺄셈
+한자리 뺄셈	impl=true	numbersAndExpressions
+sub_02	Lv 뺄셈
+십몇−한자리 (받아내림)	impl=true	numbersAndExpressions
+sub_03	Lv 뺄셈
+연속 뺄셈 (도우미)	impl=true	numbersAndExpressions
+sub_04	Lv 뺄셈
+연속 뺄셈	impl=true	numbersAndExpressions
+sub_05	Lv 뺄셈
+두자리−한자리	impl=true	numbersAndExpressions
+sub_06	Lv 뺄셈
+두자리−한자리 (받아내림)	impl=true	numbersAndExpressions
+sub_07	Lv 뺄셈
+2−1−1 뺄셈 (도우미)	impl=true	numbersAndExpressions
+sub_08	Lv 뺄셈
+2−1 연속 뺄셈	impl=true	numbersAndExpressions
+sub_09	Lv 뺄셈
+두자리 뺄셈	impl=true	numbersAndExpressions
+sub_10	Lv 뺄셈
+두자리 뺄셈 (받아내림)	impl=true	numbersAndExpressions
+sub_11	Lv 뺄셈
+세자리−두자리	impl=true	numbersAndExpressions
+sub_12	Lv 뺄셈
+세자리−세자리	impl=true	numbersAndExpressions
+sub_13	Lv 뺄셈
+자연수−소수(한 자리)	impl=true	numbersAndExpressions
+sub_14	Lv 뺄셈
+소수−소수(한 자리)	impl=true	numbersAndExpressions
+sub_15	Lv 뺄셈
+소수 자릿수 맞추기(뺄셈)	impl=true	numbersAndExpressions
+sub_16	Lv 뺄셈
+진분수 뺄셈	impl=true	numbersAndExpressions
+sub_17	Lv 뺄셈
+가분수 뺄셈	impl=true	numbersAndExpressions
+sub_18	Lv 뺄셈
+분수 뺄셈 (약분)	impl=true	numbersAndExpressions
+sub_19	Lv 뺄셈
+분수 뺄셈 (통분)	impl=true	numbersAndExpressions
+sub_20	Lv 뺄셈
+대분수 뺄셈 (받아내림 포함)	impl=true	numbersAndExpressions
+mul_02	Lv1 곱셈(줄넘김)
+2단	impl=true	numbersAndExpressions
+mul_03	Lv2 곱셈(줄넘김)
+3단	impl=true	numbersAndExpressions
+mul_04	Lv3 곱셈(줄넘김)
+4단	impl=true	numbersAndExpressions
+mul_05	Lv4 곱셈(줄넘김)
+5단	impl=true	numbersAndExpressions
+mul_06	Lv5 곱셈(줄넘김)
+6단	impl=true	numbersAndExpressions
+mul_07	Lv6 곱셈(줄넘김)
+7단	impl=true	numbersAndExpressions
+mul_08	Lv7 곱셈(줄넘김)
+8단	impl=true	numbersAndExpressions
+mul_09	Lv8 곱셈(줄넘김)
+9단	impl=true	numbersAndExpressions
+mul_10	Lv9 곱셈(줄넘김)
+10단	impl=true	numbersAndExpressions
+mul_11	Lv10 곱셈(줄넘김)
+11단	impl=true	numbersAndExpressions
+mul_12	Lv11 곱셈(줄넘김)
+12단	impl=true	numbersAndExpressions
+mul_13	Lv12 곱셈(줄넘김)
+13단	impl=true	numbersAndExpressions
+mul_14	Lv13 곱셈(줄넘김)
+14단	impl=true	numbersAndExpressions
+mul_15	Lv14 곱셈(줄넘김)
+15단	impl=true	numbersAndExpressions
+mul_16	Lv15 곱셈(줄넘김)
+16단	impl=true	numbersAndExpressions
+mul_17	Lv16 곱셈(줄넘김)
+17단	impl=true	numbersAndExpressions
+mul_18	Lv17 곱셈(줄넘김)
+18단	impl=true	numbersAndExpressions
+mul_19	Lv18 곱셈(줄넘김)
+19단	impl=true	numbersAndExpressions
+mul_20	Lv19 곱셈(줄넘김)
+20단	impl=true	numbersAndExpressions
+div_02	Lv1 나눗셈(줄넘김)
+2단	impl=true	numbersAndExpressions
+div_03	Lv2 나눗셈(줄넘김)
+3단	impl=true	numbersAndExpressions
+div_04	Lv3 나눗셈(줄넘김)
+4단	impl=true	numbersAndExpressions
+div_05	Lv4 나눗셈(줄넘김)
+5단	impl=true	numbersAndExpressions
+div_06	Lv5 나눗셈(줄넘김)
+6단	impl=true	numbersAndExpressions
+div_07	Lv6 나눗셈(줄넘김)
+7단	impl=true	numbersAndExpressions
+div_08	Lv7 나눗셈(줄넘김)
+8단	impl=true	numbersAndExpressions
+div_09	Lv8 나눗셈(줄넘김)
+9단	impl=true	numbersAndExpressions
+div_10	Lv9 나눗셈(줄넘김)
+10단	impl=true	numbersAndExpressions
+div_11	Lv10 나눗셈(줄넘김)
+11단	impl=true	numbersAndExpressions
+div_12	Lv11 나눗셈(줄넘김)
+12단	impl=true	numbersAndExpressions
+div_13	Lv12 나눗셈(줄넘김)
+13단	impl=true	numbersAndExpressions
+div_14	Lv13 나눗셈(줄넘김)
+14단	impl=true	numbersAndExpressions
+div_15	Lv14 나눗셈(줄넘김)
+15단	impl=true	numbersAndExpressions
+div_16	Lv15 나눗셈(줄넘김)
+16단	impl=true	numbersAndExpressions
+div_17	Lv16 나눗셈(줄넘김)
+17단	impl=true	numbersAndExpressions
+div_18	Lv17 나눗셈(줄넘김)
+18단	impl=true	numbersAndExpressions
+div_19	Lv18 나눗셈(줄넘김)
+19단	impl=true	numbersAndExpressions
+div_20	Lv19 나눗셈(줄넘김)
+20단	impl=true	numbersAndExpressions
+div_adv_01	Lv 나눗셈
+두자리÷한자리	impl=true	numbersAndExpressions
+div_adv_02	Lv 나눗셈
+두자리÷한자리 (나머지)	impl=true	numbersAndExpressions
+div_adv_03	Lv 나눗셈
+세자리÷한자리	impl=true	numbersAndExpressions
+div_adv_04	Lv 나눗셈
+세자리÷한자리 (나머지)	impl=true	numbersAndExpressions
+E-NUM-01	Lv 여러가지 수
+억·조 단위까지 큰 수의 자리값	impl=true	numbersAndExpressions
+E-NUM-02	Lv 여러가지 수
+소수자리값 찾기	impl=true	numbersAndExpressions
+E-NUM-03	Lv 여러가지 수
+분수와 소수의 자유로운 변환	impl=true	numbersAndExpressions
+E-NUM-04	Lv 여러가지 수
+음수의 의미와 수직선	impl=true	numbersAndExpressions
+E-NUM-05	Lv 여러가지 수
+절댓값의 의미와 활용	impl=true	numbersAndExpressions
+E-NUM-06	Lv 여러가지 수
+자연수의 크기비교	impl=true	numbersAndExpressions
+E-NUM-07	Lv 여러가지 수
+대분수를 소수로 변환	impl=true	numbersAndExpressions
+E-NUM-08	Lv 여러가지 수
+가분수를 소수로 변환	impl=true	numbersAndExpressions
+E-ADD-20	Lv 덧셈
+4자리 이상 덧셈의 전략적 계산	impl=true	numbersAndExpressions
+E-SUB-20	Lv 뺄셈
+뺄셈에서 0의 전략적 활용	impl=true	numbersAndExpressions
+E-SUB-21	Lv 뺄셈
+받아내림의 의미와 과정 (시각 지원)	impl=true	numbersAndExpressions
+E-SUB-22	Lv 뺄셈
+받아내림 연습 (시각 + 계산)	impl=true	numbersAndExpressions
+E-SUB-23	Lv 뺄셈
+받아내림 줄여가기	impl=true	numbersAndExpressions
+E-ADD-21	Lv 덧셈과 뺄셈
+괄호가 있는 복잡한 덧셈·뺄셈	impl=true	numbersAndExpressions
+E-ADD-22	Lv 덧셈과 뺄셈
+덧셈·뺄셈의 성질(교환·결합) 활용	impl=true	numbersAndExpressions
+E-ADD-23	Lv 덧셈과 뺄셈
+괄호 없는 긴 식의 계산 순서	impl=true	numbersAndExpressions
+E-ADD-24	Lv 덧셈과 뺄셈
+문장제를 식으로 바꾸기 (덧셈·뺄셈)	impl=true	numbersAndExpressions
+E-ADD-25	Lv 덧셈
+받아올림의 의미와 과정 (시각 지원)	impl=true	numbersAndExpressions
+E-ADD-26	Lv 덧셈
+받아올림 연습 (시각 + 계산)	impl=true	numbersAndExpressions
+E-ADD-27	Lv 덧셈
+받아올림 줄여가기	impl=true	numbersAndExpressions
+E-ADD-28	Lv 덧셈
+받아올림 없이 암산하기	impl=true	numbersAndExpressions
+E-MUL-10	Lv 곱셈
+2~3자리 곱셈의 완전한 절차	impl=true	numbersAndExpressions
+E-DIV-10	Lv 나눗셈
+나눗셈의 몫과 나머지, 검산까지	impl=true	numbersAndExpressions
+E-MUL-11	Lv 여러가지 수
+약수와 배수의 개념과 찾기	impl=true	numbersAndExpressions
+E-MUL-12	Lv 여러가지 수
+최대공약수와 최소공배수 (개념)	impl=true	numbersAndExpressions
+E-PAT-01	Lv 여러가지 수
+규칙 찾기와 다음 항 예측	impl=true	numbersAndExpressions
+E-PAT-02	Lv 여러가지 수
+규칙을 식으로 표현하기 (기초)	impl=true	numbersAndExpressions
+E-DM-01	Lv 곱셈
+소수 × 자연수 (한 자리)	impl=true	numbersAndExpressions
+E-DM-02	Lv 곱셈
+소수 × 소수 (한 자리)	impl=true	numbersAndExpressions
+E-DM-03	Lv 곱셈
+소수(둘째 자리) × 자연수	impl=true	numbersAndExpressions
+E-DD-01	Lv 나눗셈
+소수(한 자리) ÷ 자연수	impl=true	numbersAndExpressions
+E-DD-02	Lv 나눗셈
+자연수 ÷ 소수(한 자리)	impl=true	numbersAndExpressions
+E-DD-03	Lv 나눗셈
+소수 ÷ 소수 (자릿수 맞추기)	impl=true	numbersAndExpressions
+E-FM-01	Lv 곱셈
+자연수 × 진분수 (그림·색칠·계산)	impl=true	numbersAndExpressions
+E-FM-07	Lv 곱셈
+단위분수 × 자연수 (1/n × k)	impl=true	numbersAndExpressions
+E-FM-02	Lv 곱셈
+자연수 × 가분수 (대분수로 답)	impl=true	numbersAndExpressions
+E-FM-03	Lv 곱셈
+진분수 × 진분수 (분자·분모 각각 곱)	impl=true	numbersAndExpressions
+E-FM-04	Lv 곱셈
+진분수 × 진분수 (공약수 약분)	impl=true	numbersAndExpressions
+E-FM-05	Lv 곱셈
+대분수 × 자연수 (가분수로 바꿔 계산)	impl=true	numbersAndExpressions
+E-FM-06	Lv 곱셈
+분수 곱셈 문장제 (실생활)	impl=true	numbersAndExpressions
+E-FD-01	Lv 나눗셈
+자연수 ÷ 진분수 (역수로 곱하기)	impl=true	numbersAndExpressions
+E-FD-02	Lv 나눗셈
+진분수 ÷ 자연수 (분모에 자연수 곱)	impl=true	numbersAndExpressions
+E-FD-03	Lv 나눗셈
+대분수·가분수 ÷ 자연수	impl=true	numbersAndExpressions
+E-FD-04	Lv 나눗셈
+분수 ÷ 분수 (역수·곱셈으로 바꾸기)	impl=true	numbersAndExpressions
+E-FD-05	Lv 나눗셈
+분수 ÷ 분수 (약분·기약분수)	impl=true	numbersAndExpressions
+E-FD-06	Lv 나눗셈
+분수 나눗셈 문장제 (실생활)	impl=true	numbersAndExpressions
+E-RT-01	Lv 비율
+비의 뜻과 간단한 표현	impl=true	numbersAndExpressions
+E-RT-02	Lv 비율
+등가비율과 단순비	impl=true	numbersAndExpressions
+E-RT-03	Lv 비율
+비례식과 비례식 풀기	impl=true	numbersAndExpressions
+E-RT-04	Lv 비율
+비례 배분	impl=true	numbersAndExpressions
+E-RT-05	Lv 비율
+비율 문장제 (실생활)	impl=true	numbersAndExpressions
+E-PCT-01	Lv 백분율
+백분율의 의미와 100칸 색칠	impl=true	numbersAndExpressions
+E-PCT-02	Lv 백분율
+할인율과 판매가	impl=true	numbersAndExpressions
+E-PCT-03	Lv 백분율
+인상률과 원가	impl=true	numbersAndExpressions
+E-PCT-04	Lv 백분율
+농도와 혼합	impl=true	numbersAndExpressions
+E-PCT-05	Lv 백분율
+여러 가지 백분율 문장제	impl=true	numbersAndExpressions
+E-PCT-06	Lv 백분율
+백분율 ↔ 분수·소수 변환	impl=true	numbersAndExpressions
+E-RT-06	Lv 비율
+비례식 고급 문장제	impl=true	numbersAndExpressions
+E-RT-07	Lv 비율
+비율과 속력·농도	impl=true	numbersAndExpressions
+E-RT-08	Lv 비율
+지도 비율과 실제 거리	impl=true	numbersAndExpressions
+E-RT-09	Lv 비율
+비례 배분 고급	impl=true	numbersAndExpressions
+E-RT-10	Lv 비율
+비와 비례식 종합	impl=true	numbersAndExpressions
+E-RT-11	속력·시간·거리의 비율 문제	impl=true	numbersAndExpressions
+E-RT-12	비율 문장제 최종 종합	impl=true	numbersAndExpressions
+E-PCT-07	퍼센트 오차와 비교	impl=true	numbersAndExpressions
+E-PCT-08	연속 퍼센트 변화	impl=true	numbersAndExpressions
+E-PCT-09	할인율과 정가 역산	impl=true	numbersAndExpressions
+E-PCT-10	인상 후 할인, 최종 가격 계산	impl=true	numbersAndExpressions
+E-PCT-11	퍼센트로 비교하기	impl=true	numbersAndExpressions
+E-PCT-12	퍼센트 오차와 정확도	impl=true	numbersAndExpressions
+E-PCT-13	실생활 퍼센트 종합 문제	impl=true	numbersAndExpressions
+E-PCT-14	퍼센트와 비율의 연결	impl=true	numbersAndExpressions
+E-QUAD-01	정사각형 둘레	impl=true	geometry
+E-QUAD-02	직사각형 둘레	impl=true	geometry
+E-QUAD-03	둘레→정사각형 한 변	impl=true	geometry
+E-QUAD-04	둘레→직사각형 빠진 변	impl=true	geometry
+E-QUAD-05	정사각형 넓이	impl=true	geometry
+E-QUAD-06	직사각형 넓이	impl=true	geometry
+E-QUAD-07	넓이→직사각형 한 변	impl=true	geometry
+E-QUAD-08	평행사변형 둘레	impl=true	geometry
+E-QUAD-09	평행사변형 넓이	impl=true	geometry
+E-QUAD-10	사다리꼴 넓이	impl=true	geometry
+E-QUAD-11	문장제: 길이→둘레·넓이	impl=true	geometry
+E-QUAD-12	문장제: 둘레·넓이→길이	impl=true	geometry
+E-QUAD-13	마름모 넓이	impl=true	geometry
+E-QUAD-14	넓이 단위	impl=true	geometry
+E-QUAD-15	복합도형 넓이·둘레	impl=true	geometry
+E-TRM-01	삼각형 둘레 (세 변)	impl=true	geometry
+E-TRM-02	정삼각형 둘레	impl=true	geometry
+E-TRM-03	둘레→빠진 변	impl=true	geometry
+E-TRM-04	이등변삼각형 둘레	impl=true	geometry
+E-TRM-05	삼각형 넓이	impl=true	geometry
+E-TRM-06	넓이→밑변	impl=true	geometry
+E-TRM-07	넓이→높이	impl=true	geometry
+E-TRM-08	직각삼각형 넓이	impl=true	geometry
+E-TRM-09	문장제: 길이→둘레·넓이	impl=true	geometry
+E-TRM-10	문장제: 둘레·넓이→길이	impl=true	geometry
+E-CIR-01	반지름→둘레	impl=true	geometry
+E-CIR-02	지름→둘레	impl=true	geometry
+E-CIR-03	둘레→반지름	impl=true	geometry
+E-CIR-04	둘레→지름	impl=true	geometry
+E-CIR-05	반지름→넓이	impl=true	geometry
+E-CIR-06	지름→넓이	impl=true	geometry
+E-CIR-07	넓이→반지름	impl=true	geometry
+E-CIR-08	넓이→지름	impl=true	geometry
+E-CIR-09	문장제: 길이→둘레·넓이	impl=true	geometry
+E-CIR-10	문장제: 둘레·넓이→길이	impl=true	geometry
+E-CIR-11	원주율의 뜻	impl=true	geometry
+E-SOL-01	직육면체 부피	impl=true	geometry
+E-SOL-02	정육면체 부피	impl=true	geometry
+E-SOL-03	부피·겉넓이 개념	impl=true	geometry
+E-SOL-04	원기둥 부피	impl=true	geometry
+E-SOL-05	부피→빠진 한 변	impl=true	geometry
+E-SOL-06	정육면체 겉넓이	impl=true	geometry
+E-SOL-07	직육면체 겉넓이	impl=true	geometry
+E-SOL-08	원기둥 겉넓이	impl=true	geometry
+E-SOL-09	겉넓이→한 변	impl=true	geometry
+E-SOL-10	문장제: 부피	impl=true	geometry
+E-SOL-11	문장제: 겉넓이	impl=true	geometry
+E-SOL-12	문장제: 부피·겉넓이 혼합	impl=true	geometry
+E-SOL-13	직육면체 구성요소·겨냥도	impl=true	geometry
+E-SOL-14	직육면체 전개도	impl=true	geometry
+E-SOL-15	각기둥·각뿔	impl=true	geometry
+E-SOL-16	원기둥·원뿔·구	impl=true	geometry
+E-SOL-17	쌓기나무	impl=true	geometry
+E-SOL-18	부피 단위	impl=true	geometry
+E-SHP-01	1~2학년 모양 찾기	impl=true	geometry
+E-CMP-01	1~2학년 양의 비교	impl=true	geometry
+E-SYM-01	합동	impl=true	geometry
+E-SYM-02	선대칭도형	impl=true	geometry
+E-SYM-03	점대칭도형	impl=true	geometry
+E-EQ-01	Lv 방정식
+네모와 덧셈1	impl=true	equations
+E-EQ-02	Lv 방정식
+네모와 뺄셈1	impl=true	equations
+E-EQ-03	Lv 방정식
+네모와 곱셈1	impl=true	equations
+E-EQ-04	Lv 방정식
+네모와 나눗셈1	impl=true	equations
+E-EQ-05	Lv 방정식
+네모와 혼합1	impl=true	equations
+E-EQ-10	Lv 방정식
+네모와 덧셈2 (더 큰 수)	impl=true	equations
+E-EQ-11	Lv 방정식
+네모와 뺄셈2	impl=true	equations
+E-EQ-12	Lv 방정식
+네모와 곱셈2	impl=true	equations
+E-EQ-13	Lv 방정식
+네모와 덧셈 문장제1	impl=true	equations
+E-EQ-14	Lv 방정식
+네모와 뺄셈 문장제1	impl=true	equations
+E-EQ-15	Lv 방정식
+네모와 곱셈 문장제1	impl=true	equations
+E-EQ-16	Lv 방정식
+네모와 나눗셈 문장제1	impl=true	equations
+E-EQ-17	Lv 방정식
+네모와 혼합 문장제1	impl=true	equations
+E-EQ-06	Lv 방정식
+네모두개1 (두 네모 방정식)	impl=true	equations
+E-EQ-07	Lv 방정식
+네모문자1 (네모를 문자로)	impl=true	equations
+E-EQ-08	Lv 방정식
+네모문자2 (문자를 네모로)	impl=true	equations
+E-EQ-09	Lv 방정식
+네모혼합1 (네모와 문자 혼합)	impl=true	equations
+E-EX-01	문장으로 식 만들기 (기초)	impl=true	equations
+E-EX-02	문자에 숫자 대입하기 (화살표 시각)	impl=true	equations
+E-EX-03	대입 후 계산하기	impl=true	equations
+E-EX-04	복합 문장 → 식 + 대입	impl=true	equations
+E-EX-05	식 만들기와 대입 문장제	impl=true	equations
+E-EX-06	다단계 식과 대입	impl=true	equations
+E-EX-07	연산 우선순위와 괄호의 의미	impl=true	equations
+E-EX-08	식의 구조 이해 (항, 계수, 상수)	impl=true	equations
+E-EX-09	여러 가지 상황에서 식 만들기	impl=true	equations
+E-EX-10	대입을 통한 식의 값 비교	impl=true	equations
+E-EX-11	식과 문장의 대응 관계	impl=true	equations
+E-EX-12	복잡한 문장 → 다단계 식 만들기	impl=true	equations
+E-EX-13	대입 후 식 간단히 하기	impl=true	equations
+E-EX-14	식 만들기와 대입 종합 문제	impl=true	equations
+E-EX-15	식의 값이 같은지 판단하기	impl=true	equations
+E-EX-16	거꾸로: 결과로부터 식 추측하기	impl=true	equations
+E-EX-17	일상생활 속 다단계 식 만들기	impl=true	equations
+E-EX-18	식과 표·그래프의 관계	impl=true	equations
+E-EX-19	조건에 맞는 식 찾기	impl=true	equations
+E-EX-20	식 만들기와 대입 최종 종합	impl=true	equations
+E-INEQ-01	Lv 부등식
+1의 자리 대소비교	impl=true	equations
+E-INEQ-02	Lv 부등식
+10의 자리 대소비교	impl=true	equations
+E-INEQ-03	Lv 부등식
+100의 자리 대소비교	impl=true	equations
+E-INEQ-04	Lv 부등식
+덧셈이 있는 대소비교	impl=true	equations
+E-INEQ-05	Lv 부등식
+뺄셈이 있는 대소비교	impl=true	equations
+E-INEQ-06	Lv 부등식
+곱셈이 있는 대소비교	impl=true	equations
+E-INEQ-07	Lv 부등식
+나눗셈이 있는 대소비교	impl=true	equations
+E-RND-01	Lv 여러가지 수
+이상·이하·초과·미만	impl=true	numbersAndExpressions
+E-RND-02	Lv 여러가지 수
+올림	impl=true	numbersAndExpressions
+E-RND-03	Lv 여러가지 수
+버림	impl=true	numbersAndExpressions
+E-RND-04	Lv 여러가지 수
+반올림	impl=true	numbersAndExpressions
+E-RND-05	Lv 여러가지 수
+어림(올림·버림·반올림) 종합	impl=true	numbersAndExpressions
+E-MIX-01	Lv 여러가지 수
+사칙 혼합 (×÷ 우선)	impl=true	numbersAndExpressions
+E-MIX-02	Lv 여러가지 수
+괄호가 있는 사칙 혼합	impl=true	numbersAndExpressions
+E-MIX-03	Lv 여러가지 수
+사칙 혼합 문장제	impl=true	numbersAndExpressions
+E-TIME-01	시·분 관계와 환산	impl=true	geometry
+E-TIME-02	초 단위와 시간 환산	impl=true	geometry
+E-TIME-03	몇 분 후·전 시각	impl=true	geometry
+E-TIME-04	시간의 덧셈·뺄셈	impl=true	geometry
+E-TIME-05	시간 문장제	impl=true	geometry
+E-UNIT-01	길이 단위 환산 (mm·cm·m·km)	impl=true	geometry
+E-UNIT-02	들이 단위 환산 (mL·L)	impl=true	geometry
+E-UNIT-03	무게 단위 환산 (g·kg·t)	impl=true	geometry
+E-UNIT-04	길이의 덧셈·뺄셈	impl=true	geometry
+E-UNIT-05	들이·무게의 덧셈·뺄셈	impl=true	geometry
+E-UNIT-06	단위 환산 문장제	impl=true	geometry
+E-ANG-01	각·직각·예각·둔각	impl=true	geometry
+E-ANG-02	각도의 합과 차 (직선·평각)	impl=true	geometry
+E-ANG-03	삼각형 내각의 합	impl=true	geometry
+E-ANG-04	사각형 내각의 합	impl=true	geometry
+E-ANG-05	수직과 평행	impl=true	geometry
+E-DATA-01	분류와 개수 세기	impl=true	probability
+E-DATA-02	표 읽고 해석하기	impl=true	probability
+E-DATA-03	막대그래프 해석	impl=true	probability
+E-DATA-04	꺾은선그래프 해석	impl=true	probability
+E-DATA-05	평균 구하기	impl=true	probability
+E-DATA-06	가능성 말로 나타내기	impl=true	probability
+E-DATA-07	가능성을 분수로 나타내기	impl=true	probability
+E-DATA-08	자료와 가능성 종합	impl=true	probability
+M-INT-01	정수로 표현하기	impl=true	numbersAndExpressions
+M-ABS-01	절댓값의 뜻	impl=true	numbersAndExpressions
+M-ADD-01	괄호 2항	impl=true	numbersAndExpressions
+M-ADD-02	괄호 3~5항	impl=true	numbersAndExpressions
+M-ADD-03	정수 2항	impl=true	numbersAndExpressions
+M-ADD-04	정수 3~5항	impl=true	numbersAndExpressions
+M-ADD-05	유리수 2항	impl=true	numbersAndExpressions
+M-ADD-06	유리수 3~4항	impl=true	numbersAndExpressions
+M-ADD-07	무리수 혼합	impl=true	numbersAndExpressions
+M-ADD-08	동류 무리수 덧셈 (5√2 + 4√2 등)	impl=true	numbersAndExpressions
+M-ADD-09	제곱 인수분해 후 무리수 덧셈 (√50 + √8)	impl=true	numbersAndExpressions
+M-ADD-10	다양한 무리수 혼합 덧셈	impl=true	numbersAndExpressions
+M-ADD-11	유리수·무리수 혼합 덧셈	impl=true	numbersAndExpressions
+M-ADD-12	순환소수와 분수	impl=true	numbersAndExpressions
+M-SUB-01	괄호 2항	impl=true	numbersAndExpressions
+M-SUB-02	괄호 3~5항	impl=true	numbersAndExpressions
+M-SUB-03	정수 2항	impl=true	numbersAndExpressions
+M-SUB-04	정수 3~5항	impl=true	numbersAndExpressions
+M-SUB-05	유리수 2항	impl=true	numbersAndExpressions
+M-SUB-06	유리수 3~4항	impl=true	numbersAndExpressions
+M-SUB-07	무리수 혼합	impl=true	numbersAndExpressions
+M-SUB-08	동류 무리수 뺄셈 (5√2 - 3√2 등)	impl=true	numbersAndExpressions
+M-SUB-09	제곱 인수분해 후 무리수 뺄셈	impl=true	numbersAndExpressions
+M-SUB-10	다양한 무리수 혼합 뺄셈	impl=true	numbersAndExpressions
+M-SUB-11	유리수·무리수 혼합 뺄셈	impl=true	numbersAndExpressions
+M-MUL-01	괄호 2항	impl=true	numbersAndExpressions
+M-MUL-02	괄호 3~5항	impl=true	numbersAndExpressions
+M-MUL-03	정수 2항	impl=true	numbersAndExpressions
+M-MUL-04	정수 3~5항	impl=true	numbersAndExpressions
+M-MUL-05	유리수 2항	impl=true	numbersAndExpressions
+M-MUL-06	유리수 3~4항	impl=true	numbersAndExpressions
+M-MUL-07	무리수 혼합	impl=true	numbersAndExpressions
+M-MUL-08	무리수 동류항 곱셈 (같은 근호)	impl=true	numbersAndExpressions
+M-MUL-09	계수 있는 무리수 곱셈 간단화	impl=true	numbersAndExpressions
+M-MUL-10	다중 무리수 곱셈	impl=true	numbersAndExpressions
+M-MUL-11	유리수·무리수 혼합 곱셈	impl=true	numbersAndExpressions
+M-DIV-01	괄호 2항	impl=true	numbersAndExpressions
+M-DIV-02	괄호 3~5항	impl=true	numbersAndExpressions
+M-DIV-03	정수 2항	impl=true	numbersAndExpressions
+M-DIV-04	정수 3~5항	impl=true	numbersAndExpressions
+M-DIV-05	유리수 2항	impl=true	numbersAndExpressions
+M-DIV-06	유리수 3~4항	impl=true	numbersAndExpressions
+M-DIV-07	무리수 혼합	impl=true	numbersAndExpressions
+M-DIV-08	무리수 동류항 나눗셈 (같은 근호)	impl=true	numbersAndExpressions
+M-DIV-09	제곱 인수 후 무리수 나눗셈	impl=true	numbersAndExpressions
+M-DIV-10	다중 무리수 나눗셈	impl=true	numbersAndExpressions
+M-DIV-11	유리수·무리수 혼합 나눗셈	impl=true	numbersAndExpressions
+M-EXP-01	거듭제곱의 뜻	impl=true	numbersAndExpressions
+M-EXP-02	같은 밑의 곱	impl=true	numbersAndExpressions
+M-EXP-03	같은 밑의 나눗셈	impl=true	numbersAndExpressions
+M-EXP-04	거듭제곱의 거듭제곱	impl=true	numbersAndExpressions
+M-EXP-05	곱의 거듭제곱	impl=true	numbersAndExpressions
+M-EXP-06	지수가 0인 거듭제곱	impl=true	numbersAndExpressions
+M-EXP-07	한 문자 지수법칙 혼합	impl=true	numbersAndExpressions
+M-EXP-08	계수 있는 지수법칙	impl=true	numbersAndExpressions
+M-EXP-09	여러 문자 지수법칙	impl=true	numbersAndExpressions
+M-EXP-10	부호와 여러 문자	impl=true	numbersAndExpressions
+M-EXP-11	음수의 거듭제곱	impl=true	numbersAndExpressions
+M-EXP-12	음수 지수	impl=true	numbersAndExpressions
+M-POLY-12	1. (a±b)² · (a+b)(a−b)	impl=true	numbersAndExpressions
+M-POLY-18	2. (x+a)(x+b) 전개	impl=true	numbersAndExpressions
+M-POLY-13	3. 활용1 · 곱셈공식으로 수 계산	impl=true	numbersAndExpressions
+M-POLY-19	4. 활용2 · 식으로 간단히	impl=true	numbersAndExpressions
+M-POLY-23	5. 활용3 · 곱셈공식의 변형 · 식의 값	impl=true	numbersAndExpressions
+M-POLY-20	6. 활용4 · 두 근의 제곱의 합·차	impl=true	numbersAndExpressions
+M-POLY-14	7. 공통인수 묶기	impl=true	numbersAndExpressions
+M-POLY-16	8. 완전제곱식 인수분해	impl=true	numbersAndExpressions
+M-POLY-15	9. 합차 a²−b² 인수분해	impl=true	numbersAndExpressions
+M-POLY-17	10. (x±a)(x±b) · 합과 곱	impl=true	numbersAndExpressions
+M-POLY-21	11. ax²+bx+c 인수분해	impl=true	numbersAndExpressions
+M-POLY-22	12. 인수분해 종합	impl=true	numbersAndExpressions
+M-MONO-01	문자의 곱셈	impl=true	equations
+M-MONO-02	단항식의 계수·차수	impl=true	equations
+M-MONO-03	단항식 곱셈 (부호·다변수 포함)	impl=true	equations
+M-MONO-04	단항식 나눗셈 (부호·다변수)	impl=true	equations
+M-MONO-05	단항식 거듭제곱 (괄호·다변수)	impl=true	equations
+M-MONO-06	곱셈·나눗셈 혼합 (부호·괄호)	impl=true	equations
+M-MONO-07	식의 값	impl=true	equations
+M-MONO-08	단항식 활용	impl=true	equations
+M-POLY-01	동류항 찾기	impl=true	equations
+M-POLY-02	동류항 정리	impl=true	equations
+M-POLY-03	다항식 덧셈	impl=true	equations
+M-POLY-04	다항식 뺄셈	impl=true	equations
+M-POLY-05	괄호 풀기	impl=true	equations
+M-POLY-06	분배법칙	impl=true	equations
+M-POLY-07	분배법칙 (괄호 2개)	impl=true	equations
+M-POLY-08	분배법칙 Lv5 (−상수)	impl=true	equations
+M-POLY-09	분배법칙 Lv6 (−상수)	impl=true	equations
+M-POLY-10	일차식의 곱셈	impl=true	equations
+M-POLY-11	다항식 식의 값	impl=true	equations
+M-IRR-01	무리수의 개념	impl=true	numbersAndExpressions
+M-IRR-02	제곱근의 뜻 (~의 제곱근 / 제곱근~)	impl=true	numbersAndExpressions
+M-IRR-03	제곱근의 간단화	impl=true	numbersAndExpressions
+M-IRR-04	무리수의 덧셈	impl=true	numbersAndExpressions
+M-IRR-05	무리수의 곱셈	impl=true	numbersAndExpressions
+M-IRR-06	유리수와 무리수의 혼합 계산	impl=true	numbersAndExpressions
+M-IRR-07	분모의 유리화	impl=true	numbersAndExpressions
+M-IRR-12	√(x+a)·√(a−x)가 자연수가 되는 a	impl=true	numbersAndExpressions
+M-IRR-13	√(a/x)·√(ax)가 자연수가 되는 x	impl=true	numbersAndExpressions
+M-IRR-14	√(n²)=|n|과 무리식의 덧셈	impl=true	numbersAndExpressions
+M-IRR-08	무리수 대소 비교 Lv1 (기본)	impl=true	numbersAndExpressions
+M-IRR-09	무리수 대소 비교 Lv2 (계수)	impl=true	numbersAndExpressions
+M-IRR-10	무리수 대소 비교 Lv3 (정수+무리수)	impl=true	numbersAndExpressions
+M-IRR-11	무리수 대소 비교 Lv4 (복합)	impl=true	numbersAndExpressions
+M-DIVM-01	자연수의 구분	impl=true	numbersAndExpressions
+M-DIVM-02	소인수분해	impl=true	numbersAndExpressions
+M-DIVM-03	약수의 뜻	impl=true	numbersAndExpressions
+M-DIVM-04	배수의 뜻	impl=true	numbersAndExpressions
+M-DIVM-05	약수 나열하기	impl=true	numbersAndExpressions
+M-DIVM-06	약수의 개수	impl=true	numbersAndExpressions
+M-DIVM-07	배수의 개수	impl=true	numbersAndExpressions
+M-DIVM-08	약수·배수 구분	impl=true	numbersAndExpressions
+M-DIVM-09	약수·배수 응용	impl=true	numbersAndExpressions
+M-DIVM-11	공약수의 뜻	impl=true	numbersAndExpressions
+M-DIVM-12	최대공약수의 뜻	impl=true	numbersAndExpressions
+M-DIVM-13	공약수 나열·개수	impl=true	numbersAndExpressions
+M-DIVM-14	두 수의 최대공약수	impl=true	numbersAndExpressions
+M-DIVM-15	소인수분해로 최대공약수	impl=true	numbersAndExpressions
+M-DIVM-16	세 수의 최대공약수	impl=true	numbersAndExpressions
+M-DIVM-17	최대공약수로 약분	impl=true	numbersAndExpressions
+M-DIVM-18	최대공약수 응용	impl=true	numbersAndExpressions
+M-DIVM-19	최대공약수 연산 종합	impl=true	numbersAndExpressions
+M-DIVM-20	공배수의 뜻	impl=true	numbersAndExpressions
+M-DIVM-21	최소공배수의 뜻	impl=true	numbersAndExpressions
+M-DIVM-22	공배수 나열·개수	impl=true	numbersAndExpressions
+M-DIVM-23	두 수의 최소공배수	impl=true	numbersAndExpressions
+M-DIVM-24	소인수분해로 최소공배수	impl=true	numbersAndExpressions
+M-DIVM-25	세 수의 최소공배수	impl=true	numbersAndExpressions
+M-DIVM-26	최대공약수·최소공배수 관계	impl=true	numbersAndExpressions
+M-DIVM-27	통분 (공통분모)	impl=true	numbersAndExpressions
+M-DIVM-28	최소공배수 응용	impl=true	numbersAndExpressions
+M-DIVM-29	최소공배수 연산 종합	impl=true	numbersAndExpressions
+M-EQ-01	x계수 없음	impl=true	equations
+M-EQ-02	x계수 있음	impl=true	equations
+M-EQ-04	분배법칙	impl=true	equations
+M-EQ-11	괄호 앞 −상수	impl=true	equations
+M-EQ-03	x항 양변	impl=true	equations
+M-EQ-05	분수·소수	impl=true	equations
+M-EQ-06	분자 다항	impl=true	equations
+M-EQ-07	분모에 미지수가 있는 분수방정식	impl=true	equations
+M-EQ-18	절댓값 일차방정식	impl=true	equations
+M-EQ-08	연립일차 1	impl=true	equations
+M-EQ-16	연립 가감법	impl=true	equations
+M-EQ-17	연립 대입법	impl=true	equations
+M-EQ-09	연립일차 2 (괄호)	impl=true	equations
+M-EQ-10	연립일차 3 (분수)	impl=true	equations
+M-EQ-12	해 검산	impl=true	equations
+M-EQ-13	문장제	impl=true	equations
+M-EQ-14	일차방정식+특수해	impl=true	equations
+M-EQ-15	비례식 방정식	impl=true	equations
+M-INEQ-01	부등호의 의미	impl=true	equations
+M-INEQ-02	수직선에서 해 읽기	impl=true	equations
+M-INEQ-03	양변에 더하기·빼기	impl=true	equations
+M-INEQ-04	양수 곱하기·나누기	impl=true	equations
+M-INEQ-05	음수 곱하기·나누기	impl=true	equations
+M-INEQ-06	x+a>b	impl=true	equations
+M-INEQ-07	ax>b	impl=true	equations
+M-INEQ-08	ax+b>c	impl=true	equations
+M-INEQ-09	ax+b>cx+d	impl=true	equations
+M-INEQ-10	괄호가 있는 부등식	impl=true	equations
+M-INEQ-11	분수가 있는 부등식	impl=true	equations
+M-INEQ-12	해를 수직선으로	impl=true	equations
+M-INEQ-13	수직선 보고 식 고르기	impl=true	equations
+M-INEQ-18	절댓값 부등식	impl=true	equations
+M-INEQ-19	연립부등식	impl=true	equations
+M-INEQ-14	정수해의 개수	impl=true	equations
+M-INEQ-15	가장 큰·작은 정수해	impl=true	equations
+M-INEQ-16	최소·최대 조건 활용	impl=true	equations
+M-INEQ-17	가격·개수 조건 활용	impl=true	equations
+M-QUAD-01	이차방정식 구분	impl=true	equations
+M-QUAD-02	식을 전개하기	impl=true	equations
+M-QUAD-03	인수분해형	impl=true	equations
+M-QUAD-27	합·곱 인수분해	impl=true	equations
+M-QUAD-04	공통인수	impl=true	equations
+M-QUAD-05	완전제곱식 인수분해	impl=true	equations
+M-QUAD-06	(a+b)(a−b)	impl=true	equations
+M-QUAD-07	제곱근 이용	impl=true	equations
+M-QUAD-08	(x+a)²=b	impl=true	equations
+M-QUAD-09	완전제곱식 만들기	impl=true	equations
+M-QUAD-10	근의 공식	impl=true	equations
+M-QUAD-26	다항식=다항식 구분	impl=true	equations
+M-QUAD-11	판별식	impl=true	equations
+M-QUAD-13	두 근의 합과 곱	impl=true	equations
+M-QUAD-12	해가 주어진 상수	impl=true	equations
+M-QUAD-28	이차방정식 종합	impl=true	equations
+M-QUAD-14	넓이 기본	impl=true	equations
+M-QUAD-15	넓이 변형	impl=true	equations
+M-QUAD-16	테두리·길 문제	impl=true	equations
+M-QUAD-17	연속하는 수	impl=true	equations
+M-QUAD-18	두 수의 관계	impl=true	equations
+M-QUAD-19	속력·시간·거리	impl=true	equations
+M-QUAD-20	물체의 운동1 (바닥에 도달하는 시간)	impl=true	equations
+M-QUAD-21	물체의 운동2 (최고점에 도달하는 시간)	impl=true	equations
+M-QUAD-22	물체의 운동3 (일정한 높이에 도달하는 시간)	impl=true	equations
+M-QUAD-23	포물선과 x절편	impl=true	equations
+M-QUAD-24	최대·최소 활용	impl=true	equations
+M-QUAD-25	조건에 맞는 해	impl=true	equations
+E-GEO-01	삼각형의 요소	impl=true	geometry
+E-GEO-02	변과 각 찾기	impl=true	geometry
+E-GEO-03	내각의 합	impl=true	geometry
+E-GEO-04	외각의 크기	impl=true	geometry
+E-GEO-05	외각과 두 내각	impl=true	geometry
+E-GEO-06	삼각형 가능 여부	impl=true	geometry
+E-GEO-07	빠진 변의 범위	impl=true	geometry
+E-GEO-08	자연수 길이 개수	impl=true	geometry
+E-GEO-09	될 수 있는 길이	impl=true	geometry
+E-GEO-10	될 수 없는 길이	impl=true	geometry
+E-GEO-11	직선·선분·반직선	impl=true	geometry
+E-GEO-12	원의 구성 요소	impl=true	geometry
+E-GEO-13	삼각형 분류	impl=true	geometry
+E-GEO-14	사각형 분류·포함관계	impl=true	geometry
+E-GEO-15	다각형·정다각형·대각선	impl=true	geometry
+E-GEO-16	평면도형의 이동	impl=true	geometry
+M-GEO-01	기본도형1 (점·선·면과 기호)	impl=true	geometry
+M-GEO-02	기본도형2 (선분·반직선·직선)	impl=true	geometry
+M-GEO-03	기본도형3 (거리·선분의 합·중점·비)	impl=true	geometry
+M-GEO-04	기본도형4 (각의 뜻과 종류)	impl=true	geometry
+M-GEO-05	기본도형5 (맞꼭지각·동위각·엇각)	impl=true	geometry
+M-GEO-06	기본도형6 (수직·수선의 발·거리)	impl=true	geometry
+M-GEO-07	기본도형7 (평면에서 점·두 직선)	impl=true	geometry
+M-GEO-08	기본도형8 (공간의 두 직선·꼬인 위치)	impl=true	geometry
+M-GEO-09	기본도형9 (직선과 평면)	impl=true	geometry
+M-GEO-10	기본도형10 (두 평면·교선)	impl=true	geometry
+M-GEO-11	기본도형11 (평행선의 성질과 판정)	impl=true	geometry
+M-GEO-12	기본도형12 (작도의 뜻과 기본 작도)	impl=true	geometry
+M-GEO-13	기본도형13 (이등분 작도)	impl=true	geometry
+M-GEO-14	기본도형14 (삼각형 명칭과 작도)	impl=true	geometry
+M-GEO-58	삼각형1 (합동조건 구분)	impl=true	geometry
+M-GEO-59	삼각형2 (합동조건 완성)	impl=true	geometry
+M-GEO-60	삼각형3 (합동이 아닌 경우)	impl=true	geometry
+M-GEO-61	삼각형4 (직각삼각형의 합동)	impl=true	geometry
+M-GEO-15	삼각형5 (빗변·밑변·높이)	impl=true	geometry
+M-GEO-18	삼각형6 (같은 변과 같은 각)	impl=true	geometry
+M-GEO-19	삼각형7 (같은 각과 같은 변)	impl=true	geometry
+M-GEO-20	삼각형8 (꼭지각·밑각 계산)	impl=true	geometry
+M-GEO-21	삼각형9 (이등변삼각형 판단)	impl=true	geometry
+M-GEO-22	삼각형10 (외심과 수직이등분선)	impl=true	geometry
+M-GEO-23	삼각형11 (외심 위치)	impl=true	geometry
+M-GEO-24	삼각형12 (외심 거리 성질)	impl=true	geometry
+M-GEO-25	삼각형13 (직각삼각형의 외심)	impl=true	geometry
+M-GEO-26	삼각형14 (외심과 원주각)	impl=true	geometry
+M-GEO-27	삼각형15 (내심과 각의 이등분선)	impl=true	geometry
+M-GEO-28	삼각형16 (내심 거리 성질)	impl=true	geometry
+M-GEO-29	삼각형17 (내심 각 계산)	impl=true	geometry
+M-GEO-30	삼각형18 (무게중심)	impl=true	geometry
+M-GEO-31	삼각형19 (중선·중점연결)	impl=true	geometry
+M-GEO-32	삼각형20 (삼각형 넓이)	impl=true	geometry
+M-GEO-34	삼각형21 (피타고라스1)	impl=true	geometry
+M-GEO-35	삼각형22 (피타고라스1 · 역)	impl=true	geometry
+M-GEO-67	삼각형23 (피타고라스2)	impl=true	geometry
+M-GEO-36	삼각형24 (피타고라스2 · 특수각)	impl=true	geometry
+M-GEO-37	삼각형25 (삼각비 대응변)	impl=true	geometry
+M-GEO-38	삼각형26 (삼각비 길이 계산)	impl=true	geometry
+M-GEO-39	삼각형27 (삼각형 닮음조건)	impl=true	geometry
+M-GEO-40	삼각형28 (닮음비 길이 계산)	impl=true	geometry
+M-GEO-41	사각형1 (다각형의 내각과 외각)	impl=true	geometry
+M-GEO-42	사각형2 (평행사변형 성질)	impl=true	geometry
+M-GEO-43	사각형3 (평행사변형 조건)	impl=true	geometry
+M-GEO-44	사각형4 (특수 사각형)	impl=true	geometry
+M-GEO-45	사각형5 (사각형의 대각선)	impl=true	geometry
+M-GEO-46	사각형6 (사각형 넓이 활용)	impl=true	geometry
+M-GEO-47	원1 (원의 현과 중심)	impl=true	geometry
+M-GEO-48	원2 (접선과 반지름)	impl=true	geometry
+M-GEO-49	원3 (원주각 활용)	impl=true	geometry
+M-GEO-50	원4 (원 안의 사각형)	impl=true	geometry
+M-GEO-51	원5 (접선 길이)	impl=true	geometry
+M-GEO-52	입체1 (삼각·사각·원기둥 겉넓이)	impl=true	geometry
+M-GEO-53	입체2 (삼각·사각·원기둥 부피)	impl=true	geometry
+M-GEO-54	입체3 (삼각·사각·원뿔)	impl=true	geometry
+M-GEO-55	입체4 (원기둥·원뿔 심화)	impl=true	geometry
+M-GEO-56	입체5 (구의 겉넓이와 부피)	impl=true	geometry
+M-GEO-57	입체6 (전개도)	impl=true	geometry
+M-GEO-62	입체7 (정다면체)	impl=true	geometry
+M-GEO-63	입체8 (회전체)	impl=true	geometry
+M-GEO-64	원6 (원과 부채꼴)	impl=true	geometry
+M-GEO-66	원7 (원의 부분)	impl=true	geometry
+M-GEO-65	사각형7 (다각형의 대각선)	impl=true	geometry
+M-GEO-68	입체9 (다면체의 구성)	impl=true	geometry
+M-GEO-69	원8 (부채꼴 중심각의 성질)	impl=true	geometry
+M-GEO-70	원9 (색칠한 부분)	impl=true	geometry
+M-GEO-71	입체10 (원뿔 전개도·원뿔대)	impl=true	geometry
+M-GEO-72	입체11 (구와 원기둥)	impl=true	geometry
+M-GEO-73	사각형8 (정다각형의 한 내각·한 외각)	impl=true	geometry
+M-GEO-74	삼각형29 (넓이비·부피비)	impl=true	geometry
+M-GEO-75	삼각형30 (평행선과 선분의 비)	impl=true	geometry
+M-GEO-76	삼각형31 (무게중심과 넓이)	impl=true	geometry
+M-GEO-77	삼각형32 (특수각의 삼각비)	impl=true	geometry
+M-GEO-78	삼각형33 (삼각비의 활용)	impl=true	geometry
+M-GEO-79	원10 (현의 길이)	impl=true	geometry
+M-GEO-80	사각형9 (사각형이 되는 조건, 평행선과 넓이)	impl=true	geometry
+M-GEO-81	삼각형34 (외심과 내심 함께)	impl=true	geometry
+M-GEO-82	삼각형35 (피타고라스 심화)	impl=false	geometry
+M-GEO-83	삼각형36 (무게중심 심화)	impl=false	geometry
+H-GEO-01	Lv1 호도법	impl=true	geometry
+H-GEO-61	Lv2. 일반각의 크기 (동경)	impl=true	geometry
+H-GEO-62	Lv3. 몇 사분면의 각	impl=true	geometry
+H-GEO-63	Lv4. 몇 사분면의 각 2	impl=true	geometry
+H-GEO-64	Lv5. 다른 각 찾기	impl=true	geometry
+H-GEO-65	Lv6. θ와 nθ (범위·동경·대칭)	impl=true	geometry
+H-GEO-02	Lv7. 부채꼴 (호의 길이·넓이)	impl=true	geometry
+H-GEO-03	Lv8. 삼각형의 넓이 (½ab sinC)	impl=true	geometry
+H-GEO-04	Lv9. 사인법칙	impl=true	geometry
+H-GEO-05	Lv10. 코사인법칙	impl=true	geometry
+H-GEO-53	삼각함수 상호관계·특수각	impl=true	geometry
+H-GEO-67	미적분 · 삼각함수 덧셈정리	impl=true	geometry
+H-GEO-68	미적분 · 배각·반각 공식	impl=true	geometry
+H-GEO-69	미적분 · asinθ+bcosθ 합성 · 최대최소	impl=true	geometry
+H-GEO-06	y=sin x 기본 그래프	impl=true	geometry
+H-GEO-07	y=a sin x (진폭)	impl=true	geometry
+H-GEO-08	y=sin(ax) (주기)	impl=true	geometry
+H-GEO-09	y=sin(x−p) (좌우 이동)	impl=true	geometry
+H-GEO-10	y=sin x + q (상하 이동)	impl=true	geometry
+H-GEO-11	y=a sin b(x−p)+q 종합	impl=true	geometry
+H-GEO-12	y=cos x 기본 그래프	impl=true	geometry
+H-GEO-13	y=a cos x (진폭)	impl=true	geometry
+H-GEO-14	y=cos(ax) (주기)	impl=true	geometry
+H-GEO-15	y=cos(x−p) (좌우 이동)	impl=true	geometry
+H-GEO-16	y=cos x + q (상하 이동)	impl=true	geometry
+H-GEO-17	y=a cos b(x−p)+q 종합	impl=true	geometry
+H-GEO-18	y=tan x의 그래프	impl=true	geometry
+H-GEO-19	y=a tan x의 그래프	impl=true	geometry
+H-GEO-20	y=tan(bx)의 그래프	impl=true	geometry
+H-GEO-21	y=a tan b(x−p)+q의 그래프	impl=true	geometry
+H-GEO-54	삼각함수 방정식	impl=true	geometry
+H-GEO-70	삼각함수 부등식	impl=true	geometry
+H-GEO-22	Lv1. 수직선 위 두 점 거리	impl=true	geometry
+H-GEO-23	Lv2. 좌표평면 두 점 거리	impl=true	geometry
+H-GEO-24	Lv3. 거리·미지 좌표 (이차)	impl=true	geometry
+H-GEO-25	Lv4. 축 위 등거리 점	impl=true	geometry
+H-GEO-26	Lv5. 최소 경로 AP+BP	impl=true	geometry
+H-GEO-27	Lv6. 최소 AP²+BP²	impl=true	geometry
+H-GEO-32	Lv7. 중점 기본	impl=true	geometry
+H-GEO-33	Lv8. 중점 응용	impl=true	geometry
+H-GEO-66	Lv9. 내분점 기본1	impl=true	geometry
+H-GEO-28	Lv10. 내분점 기본2	impl=true	geometry
+H-GEO-29	Lv11. 내분점 응용	impl=true	geometry
+H-GEO-30	Lv12. 외분점 기본 (내분 응용)	impl=true	geometry
+H-GEO-31	Lv13. 외분점 응용	impl=true	geometry
+H-GEO-34	Lv14. 무게중심 기본	impl=true	geometry
+H-GEO-35	Lv15. 무게중심 응용	impl=true	geometry
+H-GEO-71	Lv17. 좌표 삼각형 넓이	impl=true	geometry
+H-GEO-55	Lv18. 점·기울기 형태	impl=true	geometry
+H-GEO-56	Lv19. 두 점을 지나는 직선	impl=true	geometry
+H-GEO-57	Lv20. 직선의 일반형·표준형	impl=true	geometry
+H-GEO-36	Lv21. 수직인 직선의 기울기	impl=true	geometry
+H-GEO-37	Lv22. 수직인 직선의 방정식	impl=true	geometry
+H-GEO-58	Lv23. 두 직선의 교점	impl=true	geometry
+H-GEO-59	Lv24. 평행·수직 종합	impl=true	geometry
+H-GEO-39	Lv25. 점과 직선 사이의 거리	impl=true	geometry
+H-GEO-40	Lv26. 원의 표준형	impl=true	geometry
+H-GEO-41	Lv27. 중심·반지름 → 방정식	impl=true	geometry
+H-GEO-42	Lv28. 전개형 → 표준형	impl=true	geometry
+H-GEO-43	Lv29. 원 조건·k·반지름·넓이	impl=true	geometry
+H-GEO-44	Lv30. 원과 직선의 위치 관계	impl=true	geometry
+H-GEO-45	Lv31. 원과 직선의 교점	impl=true	geometry
+H-GEO-46	Lv34. 두 원의 위치 관계	impl=true	geometry
+H-GEO-47	Lv35. 두 원의 교점	impl=true	geometry
+H-GEO-48	Lv36. 두 원의 공통현	impl=true	geometry
+H-GEO-49	Lv32. 원의 접선의 방정식	impl=true	geometry
+H-GEO-72	Lv33. 접선의 길이	impl=true	geometry
+H-GEO-73	Lv37. 두 원의 공통접선	impl=true	geometry
+H-GEO-74	Lv38. 현의 방정식	impl=true	geometry
+H-GEO-50	Lv39. 평행이동	impl=true	geometry
+H-GEO-51	Lv40. 대칭이동 (원점·축·y=x)	impl=true	geometry
+H-GEO-60	Lv41. 이동 종합·실생활	impl=true	geometry
+H-GEO-38	Lv16. 파푸스의 중선정리	impl=true	geometry
+H-GEO-52	주기함수의 표현	impl=true	geometry
+M-ST-01	자료 읽기	impl=true	probability
+M-ST-11	줄기와 잎 그림	impl=true	probability
+M-ST-02	도수분포표	impl=true	probability
+M-ST-03	히스토그램	impl=true	probability
+M-ST-12	도수분포다각형	impl=true	probability
+M-ST-04	상대도수	impl=true	probability
+M-ST-05	평균	impl=true	probability
+M-ST-06	중앙값과 최빈값	impl=true	probability
+M-ST-07	분산	impl=true	probability
+M-ST-08	표준편차	impl=true	probability
+M-ST-09	분산·표준편차 비교	impl=true	probability
+M-ST-10	산점도와 상관관계	impl=true	probability
+M-PR-01	사건과 경우의 수	impl=true	probability
+M-PR-02	연습 · 나무그림으로 세기	impl=true	probability
+M-PR-03	합의 법칙	impl=true	probability
+M-PR-04	곱의 법칙	impl=true	probability
+M-PR-05	한 줄로 세우기	impl=true	probability
+M-PR-06	대표 뽑기	impl=true	probability
+M-PR-07	확률의 뜻과 성질	impl=true	probability
+M-PR-08	연습 · 주사위·동전 확률	impl=true	probability
+M-PR-09	연습 · 카드·구슬 확률	impl=true	probability
+M-PR-10	어떤 사건이 일어나지 않을 확률	impl=true	probability
+M-PR-11	사건 A 또는 B가 일어날 확률	impl=true	probability
+M-PR-12	연습 · 실생활 확률 판단	impl=true	probability
+M-PR-13	연습 · 합·곱 혼합 경우의 수	impl=true	probability
+M-PR-14	두 사건이 동시에 일어날 확률	impl=true	probability
+M-PR-15	경우의 수와 확률 종합 [기본 모의]	impl=true	probability
+M-PR-16	연속하여 꺼내는 경우의 확률	impl=true	probability
+M-PR-17	기댓값 — 실생활의 평균 [심화]	impl=true	probability
+M-PR-18	숫자 카드로 수 만들기	impl=true	probability
+M-PR-19	색칠하는 방법	impl=true	probability
+H-PR-01	Lv1. 합·곱 법칙 1	impl=true	probability
+H-PR-02	Lv2. 합·곱 법칙 2	impl=true	probability
+H-PR-03	Lv3. 합·곱 법칙 3 (약수의 개수)	impl=true	probability
+H-PR-04	Lv4. 합·곱 법칙 4 (전개·동류항)	impl=true	probability
+H-PR-05	Lv5. 합·곱 법칙 5	impl=true	probability
+H-PR-06	Lv6. 확률의 뜻	impl=true	probability
+H-PR-07	Lv7. 여사건	impl=true	probability
+H-PR-08	Lv8. 합사건	impl=true	probability
+H-PR-09	Lv9. 조건부확률	impl=true	probability
+H-PR-10	Lv10. 독립과 종속	impl=true	probability
+H-PR-11	Lv11. 독립시행	impl=true	probability
+H-PD-01	Lv1. 확률변수의 뜻	impl=true	probability
+H-PD-02	Lv2. 확률분포표	impl=true	probability
+H-PD-03	Lv3. 기댓값 E(X)	impl=true	probability
+H-PD-04	Lv4. 분산·표준편차	impl=true	probability
+H-PD-05	Lv5. 일차변환	impl=true	probability
+H-PD-06	Lv6. 이항분포의 뜻	impl=true	probability
+H-PD-07	Lv7. 이항확률	impl=true	probability
+H-PD-08	Lv8. 이항 기댓·분산	impl=true	probability
+H-ND-01	Lv1. 연속확률변수·정규분포의 뜻	impl=true	probability
+H-ND-02	Lv2. 표준정규분포	impl=true	probability
+H-ND-03	Lv3. 정규확률 68-95-99.7	impl=true	probability
+H-EST-01	Lv1. 모집단과 표본	impl=true	probability
+H-EST-02	Lv2. 표본의 크기·표본평균	impl=true	probability
+H-EST-03	Lv3. 모평균의 추정·신뢰구간	impl=true	probability
+H-PE-01	Lv1. 순열의 기본 계산	impl=true	probability
+H-PE-02	Lv2. 순열 공식 응용	impl=true	probability
+H-PE-03	Lv3. 특정 위치 고정 순열	impl=true	probability
+H-PE-04	Lv4. 남녀를 번갈아 세우는 순열	impl=true	probability
+H-PE-05	Lv5. 특정 사람 사이에 특정 사람이 오는 순열	impl=true	probability
+H-PE-06	Lv6. 특정 사람 인접/비인접	impl=true	probability
+H-PE-07	Lv7. 복합 조건 순열 1 (인접+배제·비인접)	impl=true	probability
+H-PE-08	Lv8. 복합 조건 순열 2 (인접+슬롯 배제 등)	impl=true	probability
+H-PE-09	Lv9. 원순열 (원형 배치)	impl=true	probability
+H-PE-10	Lv10. 중복순열	impl=true	probability
+H-PE-11	Lv11. 일부 같은 물건의 순열	impl=true	probability
+H-PE-12	Lv12. 줄 세우기·자리 배치 응용	impl=true	probability
+H-PE-13	Lv13. 비밀번호·번호판·단어 만들기	impl=true	probability
+H-PE-14	Lv14. 팀·대표 선출 응용	impl=true	probability
+H-PE-15	Lv15. 순열을 이용한 확률 1	impl=true	probability
+H-PE-16	Lv16. 순열을 이용한 확률 2	impl=true	probability
+H-CB-01	Lv1. 조합과 순열의 구분	impl=true	probability
+H-CB-02	Lv2. 조합의 기본 계산	impl=true	probability
+H-CB-03	Lv3. 조건있는 조합 1 (특정 포함/제외)	impl=true	probability
+H-CB-04	Lv4. 조건있는 조합 2 (여러 조건)	impl=true	probability
+H-CB-05	Lv5. 중복조합	impl=true	probability
+H-CB-06	Lv6. 같은 물건의 배열	impl=true	probability
+H-CB-07	Lv7. 팀 구성·위원회 선발	impl=true	probability
+H-CB-08	Lv8. 로또·복권·당첨 확률 응용	impl=true	probability
+H-CB-09	Lv9. 카드·물건 선택 응용	impl=true	probability
+H-CB-10	Lv10. 그룹 나누기·배분 응용	impl=true	probability
+H-CB-11	Lv11. 이항계수와 이항정리	impl=true	probability
+H-CB-12	Lv12. 조합을 이용한 확률 1	impl=true	probability
+H-CB-13	Lv13. 조합을 이용한 확률 2 (복합)	impl=true	probability
+H-POLY-01	다항식의 뜻	impl=true	numbersAndExpressions
+H-POLY-02	내림차순·오름차순	impl=true	numbersAndExpressions
+H-POLY-03	동류항 정리	impl=true	numbersAndExpressions
+H-POLY-04	다항식의 덧셈·뺄셈	impl=true	numbersAndExpressions
+H-POLY-05	다항식의 곱셈	impl=true	numbersAndExpressions
+H-POLY-06	곱셈공식 1 (전개)	impl=true	numbersAndExpressions
+H-POLY-07	곱셈공식 2 (전개)	impl=true	numbersAndExpressions
+H-POLY-23	곱셈공식 3 (전개)	impl=true	numbersAndExpressions
+H-POLY-24	곱셈공식 4 (전개)	impl=true	numbersAndExpressions
+H-POLY-09	공식역 1	impl=true	numbersAndExpressions
+H-POLY-27	공식역 2	impl=true	numbersAndExpressions
+H-POLY-28	공식역 3	impl=true	numbersAndExpressions
+H-POLY-10	공식역 4 · 응용	impl=true	numbersAndExpressions
+H-POLY-30	직육면체응용1	impl=true	numbersAndExpressions
+H-POLY-31	직육면체응용2	impl=true	numbersAndExpressions
+H-POLY-08	다항식의 나눗셈	impl=true	numbersAndExpressions
+H-POLY-29	수치대입법	impl=true	numbersAndExpressions
+H-POLY-16	인수정리	impl=true	numbersAndExpressions
+H-POLY-14	나머지정리	impl=true	numbersAndExpressions
+H-POLY-15	나머지정리 2	impl=true	numbersAndExpressions
+H-POLY-17	조립제법 1	impl=true	numbersAndExpressions
+H-POLY-18	조립제법 2	impl=true	numbersAndExpressions
+H-POLY-19	조립제법 3	impl=true	numbersAndExpressions
+H-POLY-26	계수비교법	impl=true	numbersAndExpressions
+H-POLY-11	항등식	impl=true	numbersAndExpressions
+H-POLY-12	미정계수법 1	impl=true	numbersAndExpressions
+H-POLY-13	미정계수법 2	impl=true	numbersAndExpressions
+H-POLY-25	미정계수법 3	impl=true	numbersAndExpressions
+H-POLY-20	3차 미정계수	impl=true	numbersAndExpressions
+H-POLY-21	4차 미정계수	impl=true	numbersAndExpressions
+H-POLY-22	다항식 종합	impl=true	numbersAndExpressions
+H-POLY-32	매개변수와 관계없이 일정한 식	impl=true	numbersAndExpressions
+M-FN-01	Lv1. 좌표평면 구분	impl=true	functions
+M-FN-02	Lv2. 좌표 찍기	impl=true	functions
+M-FN-29	Lv3. 좌표 읽기	impl=true	functions
+M-FN-30	Lv4. 변화량 읽기	impl=true	functions
+M-FN-03	Lv1. 정비례·비례·반비례	impl=true	functions
+M-FN-47	Lv2. 정비례·반비례 그래프 비교	impl=true	functions
+M-FN-04	Lv3. 기울기 순위	impl=true	functions
+M-FN-05	Lv4. 일차함수 구분	impl=true	functions
+M-FN-06	Lv5. 일차함수 기울기	impl=true	functions
+M-FN-07	Lv6. 절편(식)	impl=true	functions
+M-FN-08	Lv7. 절편(그래프)	impl=true	functions
+M-FN-09	Lv8. 일차함수 식	impl=true	functions
+M-FN-10	Lv9. 절편→기울기	impl=true	functions
+M-FN-11	Lv10. 절편→일차함수	impl=true	functions
+M-FN-31	Lv11. 정비례·반비례 구분	impl=true	functions
+M-FN-32	Lv12. 반비례 그래프	impl=true	functions
+M-FN-33	Lv13. 일차함수 활용식	impl=true	functions
+M-FN-34	Lv14. 일차함수 값 계산	impl=true	functions
+M-FN-35	Lv15. 교점과 연립방정식	impl=true	functions
+M-FN-36	Lv16. 그래프 상황 해석	impl=true	functions
+M-FN-37	Lv17. 일차함수 활용 종합	impl=true	functions
+M-FN-39	Lv18. 두 직선→사각형 넓이	impl=true	functions
+M-FN-40	Lv19. 절편→삼각형 넓이	impl=true	functions
+M-FN-41	Lv20. 넓이→절편	impl=true	functions
+M-FN-42	Lv21. 두 직선→삼각형 넓이	impl=true	functions
+M-FN-12	Lv1. 이차함수의 뜻	impl=true	functions
+M-FN-13	Lv2. y=ax²	impl=true	functions
+M-FN-14	Lv3. 점으로 a 구하기	impl=true	functions
+M-FN-16	Lv4. y=ax²+q	impl=true	functions
+M-FN-17	Lv5. y=a(x-p)²	impl=true	functions
+M-FN-18	Lv6. 꼭짓점형 y=a(x-p)²+q	impl=true	functions
+M-FN-19	Lv7. 일반형의 축	impl=true	functions
+M-FN-20	Lv8. 일반형의 꼭짓점	impl=true	functions
+M-FN-15	Lv9. y=ax²+bx (c=0)	impl=true	functions
+M-FN-21	Lv10. x절편과 이차방정식	impl=true	functions
+M-FN-22	Lv11. 판별식과 그래프 (심화)	impl=true	functions
+M-FN-43	Lv12. 증가·감소와 함숫값의 범위	impl=true	functions
+M-FN-23	Lv13. 최대·최소	impl=true	functions
+M-FN-24	Lv14. 정의역 제한에서 최대·최소 (심화)	impl=true	functions
+M-FN-44	Lv15. 대칭축과 좌표 관계	impl=true	functions
+M-FN-25	Lv16. 꼭짓점과 한 점으로 식 구하기	impl=true	functions
+M-FN-26	Lv17. 두 x절편과 한 점으로 식 구하기	impl=true	functions
+M-FN-27	Lv18. 그래프·조건으로 식 구하기	impl=true	functions
+M-FN-45	Lv19. 직선·수평선과의 교점	impl=true	functions
+M-FN-46	Lv20. 매개변수와 그래프 조건	impl=true	functions
+M-FN-28	Lv21. 이차함수 활용	impl=true	functions
+M-FN-38	Lv22. 절편·꼭짓점 삼각형 넓이	impl=true	functions
+H-FN-23	함수1 (함수의 정의)	impl=true	functions
+H-FN-23-1	함수의 정의 [심화]	impl=false	functions
+H-FN-24	함수2 (일대일함수)	impl=true	functions
+H-FN-24-1	일대일함수와 일차함수의 관계 [심화]	impl=false	functions
+H-FN-24-2	일대일함수와 이차함수의 관계 [심화]	impl=false	functions
+H-FN-25	함수3 (일대일대응)	impl=true	functions
+H-FN-25-1	일대일대응과 일차함수의 관계 [심화]	impl=false	functions
+H-FN-25-2	일대일대응과 이차함수의 관계 [심화]	impl=false	functions
+H-FN-26	함수4 (상수함수)	impl=true	functions
+H-FN-27	함수5 (항등함수)	impl=true	functions
+H-FN-27-1	상수함수와 항등함수 [심화]	impl=false	functions
+H-FN-28	함수6 (합성함수)	impl=true	functions
+H-FN-28-1	합성함수 [심화]	impl=false	functions
+H-FN-29	함수7 (역함수)	impl=true	functions
+H-FN-29-1	역함수 [심화]	impl=false	functions
+H-FN-30	함수8 (일반 종합)	impl=true	functions
+H-FN-53	함수일반 실전(4점 초반) [심화]	impl=false	functions
+H-FN-01	유리식1 (유리식의 뜻)	impl=true	functions
+H-FN-02	유리식2 (곱셈·나눗셈)	impl=true	functions
+H-FN-47	유리식3 (덧셈·뺄셈)	impl=true	functions
+H-FN-48	유리식4 (부분분수)	impl=true	functions
+H-FN-03	유리함수1 (유리함수 찾기)	impl=true	functions
+H-FN-04	유리함수2 (기본형 y=a/x)	impl=true	functions
+H-FN-05	유리함수3 (평행이동)	impl=true	functions
+H-FN-06	유리함수4 (절편·사분면)	impl=true	functions
+H-FN-07	유리함수5 (사분면 조건)	impl=true	functions
+H-FN-49	유리함수6 (점근선식으로 바꾸기)	impl=true	functions
+H-FN-08	유리함수7 (겹치는 조건)	impl=true	functions
+H-FN-09	유리함수8 (역함수)	impl=true	functions
+H-FN-10	유리함수9 (직선과의 교점1)	impl=true	functions
+H-FN-50	유리함수10 (직선과의 교점2)	impl=true	functions
+H-FN-11	유리함수11 (종합)	impl=true	functions
+H-FN-51	유리함수12 (문장형)	impl=true	functions
+H-FN-12	무리식1 (무리식의 뜻)	impl=true	functions
+H-FN-13	무리식2 (정의역 · 제곱근 안 ≥0)	impl=true	functions
+H-FN-14	무리함수1 (y=√x 기본 그래프)	impl=true	functions
+H-FN-15	무리함수2 (상수 a · y=a√x)	impl=true	functions
+H-FN-16	무리함수3 (좌우 이동 · p, 시작점)	impl=true	functions
+H-FN-17	무리함수4 (상하 이동 · q)	impl=true	functions
+H-FN-18	무리함수5 (표준형 y=a√(x−p)+q)	impl=true	functions
+H-FN-19	무리함수6 (시작점·정의역)	impl=true	functions
+H-FN-20	무리함수7 (식 → 그래프)	impl=true	functions
+H-FN-21	무리함수8 (그래프 → 식)	impl=true	functions
+H-FN-22	무리함수9 (종합)	impl=true	functions
+H-FN-31	지수1 (지수의 뜻·거듭제곱)	impl=true	functions
+H-FN-32	지수2 (지수법칙)	impl=true	functions
+H-FN-33	지수3 (거듭제곱근·유리수 지수)	impl=true	functions
+H-FN-34	지수함수1 (y=aˣ 정의)	impl=true	functions
+H-FN-35	지수함수2 (그래프 성질)	impl=true	functions
+H-FN-36	지수방정식 (밑 통일·치환)	impl=true	functions
+H-FN-37	로그1 (로그의 뜻)	impl=true	functions
+H-FN-38	로그2 (로그의 성질)	impl=true	functions
+H-FN-39	로그3 (밑 변환·상용로그·자리수)	impl=true	functions
+H-FN-40	로그함수1 (y=log_a x 정의)	impl=true	functions
+H-FN-41	로그함수2 (그래프·같은 밑 역함수)	impl=true	functions
+H-FN-42	지수로그 종합	impl=true	functions
+H-FN-43	로그방정식 (진수·치환·밑 통일)	impl=true	functions
+H-FN-44	지수·로그 크기비교·부등식	impl=true	functions
+H-FN-45	그래프 이동·대칭·교점	impl=true	functions
+H-FN-46	지수로그 실전 종합	impl=true	functions
+H-CPX-01	복소수의 정의 · 실수부·허수부	impl=true	numbersAndExpressions
+H-CPX-02	복소수의 덧셈과 뺄셈	impl=true	numbersAndExpressions
+H-CPX-03	복소수방정식1	impl=true	numbersAndExpressions
+H-CPX-11	복소수방정식2	impl=true	numbersAndExpressions
+H-CPX-04	복소수의 곱셈	impl=true	numbersAndExpressions
+H-CPX-13	켤레복소수	impl=true	numbersAndExpressions
+H-CPX-14	복소수의 나눗셈	impl=true	numbersAndExpressions
+H-CPX-15	절댓값 |z|	impl=true	numbersAndExpressions
+H-CPX-12	제곱과 양·음 · 순실수·순허수	impl=true	numbersAndExpressions
+H-CPX-05	복소수의 응용1 (iⁿ 추론)	impl=true	numbersAndExpressions
+H-CPX-06	복소수의 응용2 (iᵏ 합)	impl=true	numbersAndExpressions
+H-CPX-07	복소수의 응용3 (k·iᵏ 합)	impl=true	numbersAndExpressions
+H-CPX-08	복소수와 고차방정식	impl=true	numbersAndExpressions
+H-CPX-09	복소수근을 이용한 이차방정식의 계수 구하기	impl=true	numbersAndExpressions
+H-CPX-10	복소수와 유리식	impl=true	numbersAndExpressions
+H-MAT-01	Lv1. 행렬의 정의	impl=true	matrices
+H-MAT-02	Lv2. 행렬의 덧셈과 뺄셈	impl=true	matrices
+H-MAT-03	Lv3. 행렬의 곱셈	impl=true	matrices
+H-MAT-04	Lv4. 실수배와 행렬식 정리	impl=true	matrices
+H-MAT-05	Lv5. 영행렬과 단위행렬	impl=true	matrices
+H-MAT-06	Lv6. 행렬의 거듭제곱	impl=true	matrices
+H-MAT-07	Lv7. 성분 규칙으로 행렬 채우기	impl=true	matrices
+H-MAT-08	Lv8. 행렬방정식	impl=true	matrices
+H-MAT-09	Lv9. 행렬과 연립방정식	impl=true	matrices
+H-MAT-10	Lv10. 역행렬	impl=true	matrices
+H-SET-01	Lv1. 집합이란? (뜻·원소·특정)	impl=true	sets
+H-SET-02	Lv2. 표현방법 (나열·조건)	impl=true	sets
+H-SET-03	Lv3. 포함·상등·부분집합 개수	impl=true	sets
+H-SET-04	Lv4. 합집합·교집합·설문	impl=true	sets
+H-SET-05	Lv5. 여집합·차집합·적어도 하나	impl=true	sets
+H-SET-06	Lv6. 드모르간 법칙·벤 다이어그램	impl=true	sets
+H-SET-07	Lv7. 개수 역산·세 칸	impl=true	sets
+H-SET-08	Lv8. 서로소·종합 문장제	impl=true	sets
+H-PROP-01	Lv1. 명제 판별 (참거짓·실생활)	impl=true	sets
+H-PROP-02	Lv2. 진리집합·수직선·방정식	impl=true	sets
+H-PROP-03	Lv3. 모든·어떤 (반례·예)	impl=true	sets
+H-PROP-04	Lv4. 부정 (모든·어떤·이중)	impl=true	sets
+H-PROP-05	Lv5. 역·이·대우·동치	impl=true	sets
+H-PROP-06	Lv6. 충분·필요·화살표	impl=true	sets
+H-PROP-07	Lv7. 대우·귀류·증명 전략	impl=true	sets
+H-PROP-08	Lv8. 절대부등식 응용	impl=true	sets
+H-PROP-09	Lv9. 명제 종합 [심화]	impl=true	sets
+H-PROP-10	Lv10. 명제 통합 모의	impl=true	sets
+H-EQ-01	이차 이상 연립방정식 (대입법·인수분해·차 이용)	impl=true	equations
+H-EQ-02	고차 방정식 인수분해 (조립제법·인수정리)	impl=true	equations
+H-EQ-03	부등식의 영역과 그래프	impl=true	equations
+H-EQ-04	행렬을 이용한 연립방정식	impl=true	equations
+H-EQ-05	이차 부등식	impl=true	equations
+H-EQ-06	절댓값 부등식 (1) 단일	impl=true	equations
+H-EQ-07	절댓값 부등식 (2) 두 개	impl=true	equations
+H-EQ-08	절댓값 부등식 (2) 두 개의 부등식2	impl=true	equations
+H-EQ-09	절댓값 부등식 (3) 두 개 + 일차	impl=true	equations
+H-EQ-10	절댓값 부등식 (4) 세 개	impl=true	equations
+H-EQ-11	분수 부등식 (1) 기본	impl=true	equations
+H-EQ-12	분수 부등식 (2) 이항	impl=true	equations
+H-EQ-13	분수 부등식 (3) 이차 인수	impl=true	equations
+H-EQ-14	연립 부등식	impl=true	equations
+H-EQ-15	부등식의 활용	impl=true	equations
+H-EQ-16	조립제법을 이용한 다항식의 나눗셈	impl=true	equations
+H-EQ-17	고차방정식 인수분해와 근 구하기 (조립제법)	impl=true	equations
+H-EQ-18	판별식과 근의 종류·매개변수	impl=true	equations
+H-EQ-19	근과 계수의 관계	impl=true	equations
+H-EQ-20	이차방정식과 이차함수의 연결	impl=true	equations
+H-EQ-21	이차함수와 직선의 위치 관계	impl=true	equations
+H-EQ-22	이차함수의 최대·최소	impl=true	equations
+H-EQ-23	연립이차부등식	impl=true	equations
+SEQ-01	등차1 (a·d와 나열)	impl=true	sequences
+SEQ-02	등차2 (나열에서 a·d)	impl=true	sequences
+SEQ-03	등차3 (n번째 항)	impl=true	sequences
+SEQ-04	등차4 (일반항)	impl=true	sequences
+SEQ-05	등차5 (등차중항)	impl=true	sequences
+SEQ-06	등차6 (연립)	impl=true	sequences
+SEQ-07	등차7 (합 · 짝수 항)	impl=true	sequences
+SEQ-09	등차8 (합 · 첫·끝 항)	impl=true	sequences
+SEQ-08	등차9 (부호가 바뀌는 항)	impl=true	sequences
+SEQ-10	등차10 (합의 최대·최소)	impl=true	sequences
+SEQ-11	등차11 (Sₙ으로 항 구하기)	impl=true	sequences
+SEQ-12	등차12 (Sₙ으로 일반항)	impl=true	sequences
+SEQ-13	등차13 (상수항 있는 Sₙ)	impl=true	sequences
+SEQ-14	등비1 (a·r와 n번째 항)	impl=true	sequences
+SEQ-18	등비2 (공비 구하기)	impl=true	sequences
+SEQ-19	등비3 (a₁과 r)	impl=true	sequences
+SEQ-15	등비4 (등비중항)	impl=true	sequences
+SEQ-16	등비5 (등비수열의 합)	impl=true	sequences
+SEQ-17	등비6 (Sₙ으로 등비항)	impl=true	sequences
+SEQ-24	등비7 (Sₙ = arⁿ−b)	impl=true	sequences
+SEQ-20	등비8 (합에서 공비)	impl=true	sequences
+SEQ-21	등비9 (무한등비급수)	impl=true	sequences
+SEQ-22	등비10 (등비 활용)	impl=true	sequences
+SEQ-23	등비11 (원리합계)	impl=true	sequences
+SEQ-25	등비12 (원리합계2)	impl=true	sequences
+SEQ-26	점화식 (aₙ₊₁=f(aₙ))	impl=true	sequences
+SEQ-27	수학적 귀납법	impl=true	sequences
+SIG-01	시그마1 (시그마의 의미)	impl=true	sequences
+SIG-02	시그마2 (시그마 전개)	impl=true	sequences
+SIG-03	시그마3 (상수의 합)	impl=true	sequences
+SIG-19	시그마4 (항의 개수)	impl=true	sequences
+SIG-04	시그마5 (Σk 계산)	impl=true	sequences
+SIG-18	시그마6 (Σk 부분범위)	impl=true	sequences
+SIG-07	시그마7 (시작값이 다른 합)	impl=true	sequences
+SIG-20	시그마8 (시그마 분할)	impl=true	sequences
+SIG-15	시그마9 (시그마의 정수배)	impl=true	sequences
+SIG-09	시그마10 (시그마 성질)	impl=true	sequences
+SIG-24	시그마11 (시그마 합·차)	impl=true	sequences
+SIG-13	시그마12 (첨자 변경)	impl=true	sequences
+SIG-08	시그마13 (등차수열과 Σ)	impl=true	sequences
+SIG-06	시그마14 (Σ(ak+b))	impl=true	sequences
+SIG-12	시그마15 (홀수의 합)	impl=true	sequences
+SIG-21	시그마16 (짝수의 합)	impl=true	sequences
+SIG-05	시그마17 (Σk² 계산)	impl=true	sequences
+SIG-22	시그마18 (Σk² 정수배)	impl=true	sequences
+SIG-23	시그마19 (Σk² 부분범위)	impl=true	sequences
+SIG-11	시그마20 (Σk³ 계산)	impl=true	sequences
+SIG-16	시그마21 (시그마 다항식)	impl=true	sequences
+SIG-17	시그마22 (같은 합 표현)	impl=true	sequences
+SIG-10	시그마23 (오류 찾기)	impl=true	sequences
+SIG-14	시그마24 (합에서 n 구하기)	impl=true	sequences
+H-LIM-01	극한1 (유리함수의 극한)	impl=true	calculus
+H-LIM-02	극한2 ((ax+b)/(cx+d)의 극한)	impl=true	calculus
+H-LIM-03	극한3 (무리함수의 극한)	impl=true	calculus
+H-LIM-05	극한5 (구간함수 · 그래프 읽기)	impl=true	calculus
+H-LIM-04	극한4 (연속함수의 극한)	impl=true	calculus
+H-LIM-14	극한14 (극한의 사칙연산)	impl=true	calculus
+H-LIM-09	극한9 (다항함수의 극한1)	impl=true	calculus
+H-LIM-10	극한10 (0/0 · 다항 약분)	impl=true	calculus
+H-LIM-11	극한11 (∞−∞ · 무리함수 유리화)	impl=true	calculus
+H-LIM-12	극한12 (0·∞ · 일차×(분수−분수))	impl=true	calculus
+H-LIM-06	극한6 (합성함수의 극한)	impl=true	calculus
+H-LIM-07	극한7 (합성·유리·이차·무리)	impl=true	calculus
+H-LIM-08	극한8 (절댓값과 극한)	impl=true	calculus
+H-LIM-13	극한13 (샌드위치 정리)	impl=true	calculus
+H-LIM-15	극한15 (sin x/x 와 삼각 극한 · 심화)	impl=true	calculus
+H-CONT-01	연속1 (연속의 뜻)	impl=true	calculus
+H-CONT-02	연속2 (연속 여부 판정)	impl=true	calculus
+H-CONT-03	연속3 (구간함수의 연속)	impl=true	calculus
+H-CONT-04	연속4 (불연속의 종류)	impl=true	calculus
+H-CONT-05	연속5 (연속 확장)	impl=true	calculus
+H-CONT-06	연속6 (사이값 정리)	impl=true	calculus
+H-CONT-07	연속7 (사이값 정리 활용)	impl=true	calculus
+H-CONT-08	연속8 (최대·최소 정리)	impl=true	calculus
+H-CONT-09	연속9 (연속의 사칙·합성)	impl=true	calculus
+H-CONT-10	연속10 (극한·연속 종합 응용)	impl=true	calculus
+H-DER-01	미분1 (미분계수의 뜻)	impl=true	calculus
+H-DER-02	미분2 (도함수)	impl=true	calculus
+H-DER-03	미분3 (미분가능과 연속)	impl=true	calculus
+H-DER-17	미분4 (그래프에서 극한·연속·미분가능 판정)	impl=true	calculus
+H-DER-18	미분5 (그래프로 보는 변화율 비교)	impl=true	calculus
+H-DER-04	미분6 (다항함수의 미분법)	impl=true	calculus
+H-DER-05	미분7 (곱의 미분법)	impl=true	calculus
+H-DER-07	미분8 (다항식 합성의 미분)	impl=true	calculus
+H-DER-08	미분9 (접선의 방정식과 접하는 조건)	impl=true	calculus
+H-DER-09	미분10 (롤의 정리와 평균값 정리)	impl=true	calculus
+H-DER-10	미분11 (증가·감소와 극대·극소)	impl=true	calculus
+H-DER-22	미분12 (삼차함수의 그래프와 계수)	impl=true	calculus
+H-DER-23	미분13 (사차함수의 그래프와 계수)	impl=true	calculus
+H-DER-16	미분14 (그래프와 실근의 개수)	impl=true	calculus
+H-DER-11	미분15 (최대·최소와 방정식·부등식 활용)	impl=true	calculus
+H-DER-12	미분16 (속도·가속도와 미분 종합)	impl=true	calculus
+H-DER-13	미분17 (곡선 밖 점에서의 접선) [심화]	impl=true	calculus
+H-DER-14	미분18 (접선의 개수와 기울기 조건) [심화]	impl=true	calculus
+H-DER-15	미분19 (삼차함수 조건과 그래프 종합) [심화]	impl=true	calculus
+H-DER-19	미분20 (변화율 비교 종합) [심화]	impl=true	calculus
+H-DER-06	미분21 (몫의 미분법) [심화·미적분Ⅰ 선행]	impl=true	calculus
+H-DER-20	미분22 (미분 기본 통합 모의)	impl=true	calculus
+H-DER-21	미분23 (미분 심화 통합 모의) [심화]	impl=true	calculus
+H-DER-06-H3	미분6-고3 (몫의 미분법 응용)	impl=true	calculus
+H-DER-07-H3	미분7-고3 (합성함수 미분 응용)	impl=true	calculus
+H-INT-01	적분1 (부정적분의 뜻)	impl=true	calculus
+H-INT-02	적분2 (다항함수의 부정적분)	impl=true	calculus
+H-INT-03	적분3 (부정적분의 성질)	impl=true	calculus
+H-INT-13	적분4 (도함수로 함수 구하기)	impl=true	calculus
+H-INT-14	적분5 (관계식·구간식으로 함수 구하기)	impl=true	calculus
+H-INT-14-1	적분6 (부정적분과 함수 결정) [심화]	impl=true	calculus
+H-INT-04	적분7 (정적분의 뜻)	impl=true	calculus
+H-INT-05	적분8 (다항함수의 정적분)	impl=true	calculus
+H-INT-06	적분9 (미적분학의 기본정리)	impl=true	calculus
+H-INT-07	적분10 (정적분의 성질)	impl=true	calculus
+H-INT-15	적분11 (구간별·절댓값·대칭·주기 함수의 정적분)	impl=true	calculus
+H-INT-15-1	적분12 (정적분 계산 종합) [심화]	impl=true	calculus
+H-INT-08	적분13 (정적분으로 정의된 함수)	impl=true	calculus
+H-INT-16	적분14 (정적분을 포함한 등식)	impl=true	calculus
+H-INT-17	적분15 (정의된 함수의 극값·최대최소·극한)	impl=true	calculus
+H-INT-17-1	적분16 (정적분으로 정의된 함수) [심화]	impl=true	calculus
+H-INT-09	적분17 (곡선과 x축 사이 넓이)	impl=true	calculus
+H-INT-10	적분18 (두 곡선 사이 넓이)	impl=true	calculus
+H-INT-18	적분19 (접선과 넓이·넓이가 같은 경우)	impl=true	calculus
+H-INT-18-1	적분20 (넓이 활용) [심화]	impl=true	calculus
+H-INT-11	적분21 (속도와 거리)	impl=true	calculus
+H-INT-19	적분22 (방향 전환·되돌아옴·속도 그래프·던진 물체)	impl=true	calculus
+H-INT-19-1	적분23 (속도와 거리) [심화]	impl=true	calculus
+H-INT-12	적분24 (적분 종합)	impl=true	calculus
+H-INT-20	적분25 (적분 통합 모의 · 기본)	impl=true	calculus
+H-INT-20-1	적분26 (적분 통합 모의) [심화]	impl=true	calculus

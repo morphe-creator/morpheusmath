@@ -1,0 +1,61 @@
+{
+  "id": "T-12",
+  "printed_label": "T-12",
+  "goal": "보강 유형",
+  "stem": "질량 $4\\,\\mathrm{kg}$인 물체가 반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동한다. 알짜힘의 크기와 방향으로 옳은 것은?",
+  "options": [
+    "크기는 $0$, 방향 없음",
+    "크기는 $80\\,\\mathrm{N}$, 방향은 접선",
+    "크기는 $40\\,\\mathrm{N}$, 방향은 원의 중심",
+    "크기는 $20\\,\\mathrm{N}$, 방향은 원의 바깥",
+    "크기는 $80\\,\\mathrm{N}$, 방향은 원의 중심"
+  ],
+  "answer": "⑤",
+  "solution": "$F=m\\dfrac{v^{2}}{r}=4\\cdot 20=80\\,\\mathrm{N}$이고, 가속도의 방향과 같이 중심을 향한다.",
+  "distractor_reasons": "①속력이 일정하면 알짜힘이 $0$이라고 보았다. ②알짜힘은 가속도의 방향, 곧 중심 방향이다. ③질량 $2\\,\\mathrm{kg}$의 값을 적었다. ④가속도와 방향을 모두 잘못 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량 $4\\,\\mathrm{kg}$인 물체가 반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m\\,s^{-1}}$로 등속 원운동한다. 알짜힘의 크기와 방향으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "속력이 일정하면 알짜힘이 $0$이라고 보았다.",
+    "알짜힘은 가속도의 방향, 곧 중심 방향이다.",
+    "질량 $2\\,\\mathrm{kg}$의 값을 적었다.",
+    "가속도와 방향을 모두 잘못 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 4,
+      "r": 5,
+      "v": 10
+    },
+    "params": {
+      "m": [
+        2,
+        4
+      ],
+      "r": [
+        5
+      ],
+      "v": [
+        10
+      ]
+    },
+    "answer_rule": "F=mv^2/r toward center"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

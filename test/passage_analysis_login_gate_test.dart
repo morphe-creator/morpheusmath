@@ -10,6 +10,7 @@ void main() {
   Future<void> pumpGate(
     WidgetTester tester, {
     required bool isLoggedIn,
+    Future<bool> Function()? onLogin,
   }) async {
     results = [];
     final router = GoRouter(
@@ -24,6 +25,7 @@ void main() {
                 final ok = await ensurePassageAnalysisSignedIn(
                   context,
                   isLoggedIn: isLoggedIn,
+                  onLogin: onLogin,
                 );
                 results.add(ok);
               },
@@ -62,14 +64,43 @@ void main() {
     expect(find.text('shop-login'), findsNothing);
   });
 
-  testWidgets('안내창에서 로그인하기를 누르면 기존 매점 로그인 화면으로 이동한다', (tester) async {
-    await pumpGate(tester, isLoggedIn: false);
+  testWidgets('안내창에서 로그인하기를 누르면 구글 로그인을 실행하고 매점으로 가지 않는다', (tester) async {
+    var loginCalls = 0;
+    await pumpGate(
+      tester,
+      isLoggedIn: false,
+      onLogin: () async {
+        loginCalls += 1;
+        return true;
+      },
+    );
     await tester.tap(find.byKey(const ValueKey('start-analysis')));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('passage-analysis-login-button')));
     await tester.pumpAndSettle();
 
-    expect(find.text('shop-login'), findsOneWidget);
+    expect(find.text('shop-login'), findsNothing);
+    expect(loginCalls, 1);
+    expect(results, [true]);
+  });
+
+  testWidgets('로그인에 실패하면 분석을 시작하지 않는다', (tester) async {
+    var loginCalls = 0;
+    await pumpGate(
+      tester,
+      isLoggedIn: false,
+      onLogin: () async {
+        loginCalls += 1;
+        return false;
+      },
+    );
+    await tester.tap(find.byKey(const ValueKey('start-analysis')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('passage-analysis-login-button')));
+    await tester.pumpAndSettle();
+
+    expect(find.text('shop-login'), findsNothing);
+    expect(loginCalls, 1);
     expect(results, [false]);
   });
 

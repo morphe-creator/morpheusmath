@@ -1,0 +1,69 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "그림은 오른쪽으로 일정한 속력으로 움직이는 음원에서 나온 파면을 나타낸 것이다. 정지한 관찰자 A는 음원의 왼쪽, B는 오른쪽에 있다. 이에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. B가 듣는 소리의 파장은 A가 듣는 소리의 파장보다 짧다.\nㄴ. A가 듣는 소리의 진동수는 음원의 진동수보다 크다.\nㄷ. A와 B가 듣는 소리의 속력은 같다.",
+  "options": [
+    "ㄱ, ㄷ",
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄴ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "음원이 다가가는 B 쪽은 파면 간격이 좁아 파장이 짧고 진동수가 크다. 음원이 멀어지는 A 쪽은 진동수가 작다. 공기에 대한 음속은 어느 쪽이든 같다.",
+  "distractor_reasons": "②ㄷ도 옳다. ③A 쪽에서는 진동수가 작아진다. ④ㄴ은 옳지 않다. ⑤ㄴ은 옳지 않다.",
+  "kind": "선택",
+  "resource_id": "P-T05",
+  "function_domain": "",
+  "given_conditions": "그림은 오른쪽으로 일정한 속력으로 움직이는 음원에서 나온 파면을 나타낸 것이다. 정지한 관찰자 A는 음원의 왼쪽, B는 오른쪽에 있다. 이에 대한 설명으로 옳은 것만을 있는 대로 고른 것은?\nㄱ. B가 듣는 소리의 파장은 A가 듣는 소리의 파장보다 짧다.\nㄴ. A가 듣는 소리의 진동수는 음원의 진동수보다 크다.\nㄷ. A와 B가 듣는 소리의 속력은 같다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄷ도 옳다.",
+    "A 쪽에서는 진동수가 작아진다.",
+    "ㄴ은 옳지 않다.",
+    "ㄴ은 옳지 않다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "case": "wavefront"
+    },
+    "params": {
+      "case": "wavefront"
+    },
+    "answer_rule": "ㄱ,ㄷ"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T05.png",
+      "alt_text": "움직이는 음원, 관찰자 A·B",
+      "caption": "오른쪽으로 움직이는 음원에서 나온 파면. 정지한 관찰자 A는 왼쪽, B는 오른쪽에 있어요.",
+      "sha256": "8bbbab5eec3afdc3cff11d2324714bb4ff57954ad61fb62d48b973ff91dafefd",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "오른쪽으로 움직이는 음원에서 나온 파면. 정지한 관찰자 A는 왼쪽, B는 오른쪽에 있어요.",
+      "given_conditions": "움직이는 음원, 관찰자 A·B",
+      "construction_only": {},
+      "sha256": "8bbbab5eec3afdc3cff11d2324714bb4ff57954ad61fb62d48b973ff91dafefd",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

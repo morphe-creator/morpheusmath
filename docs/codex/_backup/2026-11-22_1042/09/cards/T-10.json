@@ -1,0 +1,50 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "T-09에서 기체의 압력이 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정하고 피스톤의 단면적이 $0.01\\,\\mathrm{m^{2}}$이면, 피스톤이 움직인 거리는?",
+  "options": [
+    "$2\\,\\mathrm{m}$",
+    "$0.02\\,\\mathrm{m}$",
+    "$0.3\\,\\mathrm{m}$",
+    "$0.5\\,\\mathrm{m}$",
+    "$0.2\\,\\mathrm{m}$"
+  ],
+  "answer": "⑤",
+  "solution": "$W=P\\Delta V=PAd$이므로 $d=\\dfrac{W}{PA}=\\dfrac{400}{2\\times 10^{5}\\times 0.01}=0.2\\,\\mathrm{m}$이다. $d$는 피스톤이 움직인 거리이다.",
+  "distractor_reasons": "①지수를 잘못 계산하였다. ②지수를 잘못 계산하였다. ③내부 에너지 변화 $600\\,\\mathrm{J}$로 계산하였다. ④흡수한 열 $1000\\,\\mathrm{J}$로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "T-09에서 기체의 압력이 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정하고 피스톤의 단면적이 $0.01\\,\\mathrm{m^{2}}$이면, 피스톤이 움직인 거리는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지수를 잘못 계산하였다.",
+    "지수를 잘못 계산하였다.",
+    "내부 에너지 변화 $600\\,\\mathrm{J}$로 계산하였다.",
+    "흡수한 열 $1000\\,\\mathrm{J}$로 계산하였다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "A": 0.01
+    },
+    "params": {
+      "A": 0.01
+    },
+    "answer_rule": "W/(PA)"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

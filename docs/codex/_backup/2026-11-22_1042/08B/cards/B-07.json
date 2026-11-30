@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "일정량의 기체가 압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $3\\,\\mathrm{L}$, 온도 $300\\,\\mathrm{K}$인 상태에서 압력 $2\\times 10^{5}\\,\\mathrm{Pa}$, 온도 $400\\,\\mathrm{K}$인 상태로 변하였다. 나중 부피는?",
+  "options": [
+    "$1.5\\,\\mathrm{L}$",
+    "$4\\,\\mathrm{L}$",
+    "$8\\,\\mathrm{L}$",
+    "$1.125\\,\\mathrm{L}$",
+    "$2\\,\\mathrm{L}$"
+  ],
+  "answer": "⑤",
+  "solution": "$\\dfrac{P_{1}V_{1}}{T_{1}}=\\dfrac{P_{2}V_{2}}{T_{2}}$에서 $V_{2}=3\\times\\dfrac{1}{2}\\times\\dfrac{400}{300}=2\\,\\mathrm{L}$이다.",
+  "distractor_reasons": "①온도 변화를 고려하지 않았다. ②압력 변화를 고려하지 않았다. ③압력 비를 거꾸로 적용하였다. ④온도 비를 거꾸로 적용하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "일정량의 기체가 압력 $1\\times 10^{5}\\,\\mathrm{Pa}$, 부피 $3\\,\\mathrm{L}$, 온도 $300\\,\\mathrm{K}$인 상태에서 압력 $2\\times 10^{5}\\,\\mathrm{Pa}$, 온도 $400\\,\\mathrm{K}$인 상태로 변하였다. 나중 부피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "온도 변화를 고려하지 않았다.",
+    "압력 변화를 고려하지 않았다.",
+    "압력 비를 거꾸로 적용하였다.",
+    "온도 비를 거꾸로 적용하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

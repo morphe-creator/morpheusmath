@@ -2632,12 +2632,12 @@ class MathProblemGenerator {
               cre = nre;
               cim = nim;
             }
-            final correct = '$sre${sim >= 0 ? '+' : ''}${sim}i';
+            final correct = _formatComplex(sre, sim);
             final stem = 'i + i² + ⋯ + i${mmSup(n)} = ?';
             final wrongs = [
-              '${sre + 1}${sim}i',
-              '${sre}${sim + 1}i',
-              '${(sre - 1)}${sim}i',
+              _formatComplex(sre + 1, sim),
+              _formatComplex(sre, sim + 1),
+              _formatComplex(sre - 1, sim),
             ];
             final reason =
                 '4개씩 합=0 (i-1-i+1). n=$n (${n ~/ 4} full + r=${n % 4} prefix). prefix 합은 주기 따름.';
@@ -3326,7 +3326,7 @@ class MathProblemGenerator {
     final col = rng.nextInt(2);
     final value = a[row * 2] * b[col] + a[row * 2 + 1] * b[col + 2];
     return _matrixSubjective(
-      'A=${_matrixText(a)}, B=${_matrixText(b)} 일 때 AB의 (${row + 1},${col + 1}) 성분은?',
+      'A=${_matrixText(a)}, B=${_matrixText(b)} 일 때 행렬의 곱 (A×B)의 (${row + 1},${col + 1}) 성분은?',
       '$value',
       '${row + 1}행과 ${col + 1}열을 곱해 더합니다. ${a[row * 2]}×${b[col]} + ${a[row * 2 + 1]}×${b[col + 2]} = $value',
     );
@@ -5551,7 +5551,11 @@ class MathProblemGenerator {
     return out;
   }
 
-  List<MathProblem> _generateHighEquation(String levelId, int count, {String? typeId}) {
+  List<MathProblem> _generateHighEquation(
+    String levelId,
+    int count, {
+    String? typeId,
+  }) {
     // H-EQ-01~04,16~17: 고등 방정식 (이차 연립 + 고차 인수분해 with 조립제법 + 다항식 나눗셈 + 인수정리)
     //   02: 고차방정식 인수분해 (조립제법)
     //   16: 조립제법 다항식 나눗셈 (몫/나머지, (x-r) 인수)
@@ -5751,7 +5755,7 @@ class MathProblemGenerator {
               ];
               pts = [GridPoint(a, 0), GridPoint(0, a), const GridPoint(0, 0)];
             } else {
-              stem = '부등식 y≥x, 0≤x≤$a 이 나타내는 영역으로 알맞은 것은?';
+              stem = '부등식 y≥x, 0≤x≤$a 이 나타내는 영역을 고르세요.';
               correct = '직선 y=x 위쪽, 0≤x≤$a 인 띠(경계 포함)';
               distractors = ['직선 y=x 아래쪽 전체', '제4사분면만', 'x=$a 수직선만'];
               left = 'y=x 위\n0≤x≤$a';
@@ -5768,7 +5772,10 @@ class MathProblemGenerator {
               ];
               pts = [const GridPoint(0, 0), GridPoint(a, a), GridPoint(a, 0)];
             }
-            final opts = [correct, ...distractors]..shuffle(rng);
+            final visualStrip = kind == 3;
+            final opts = visualStrip
+                ? [...distractors, correct]
+                : ([correct, ...distractors]..shuffle(rng));
             final idx = opts.indexOf(correct) + 1;
             return MathProblem(
               question:
@@ -5778,6 +5785,9 @@ class MathProblemGenerator {
               explanation: DualPaneText.encode(left, right),
               horizontalLayout: true,
               multipleChoiceGridLayout: true,
+              practiceTypeId: visualStrip
+                  ? 'plane-inequality-region-visual'
+                  : null,
               functionExtras: FunctionProblemExtras(
                 kind: FunctionQuizKind.slopeFromGraph,
                 graphLines: lines,
@@ -6111,7 +6121,7 @@ class MathProblemGenerator {
 
     // 3연속 금지, 2연속 구간 ≤2
     var pairRuns = 0;
-    for (var i = 0; i < slots.length; ) {
+    for (var i = 0; i < slots.length;) {
       var j = i + 1;
       while (j < slots.length && slots[j] == slots[i]) {
         j++;
@@ -6172,6 +6182,7 @@ class MathProblemGenerator {
     }
     return out;
   }
+
   MathProblem _polishHighEquationProblem(MathProblem problem) {
     final explanation = problem.explanation
         .replaceAll('입니다.', '이야.')
@@ -6295,7 +6306,11 @@ class MathProblemGenerator {
   // 14: 연립, 15: 활용
   // rich expl + graph/교점 for abs, MC shuffle.
   // H-EQ-08: JSON for advanced two-abs varieties.
-  List<MathProblem> _generateHighInequality(String levelId, int count, {String? typeId}) {
+  List<MathProblem> _generateHighInequality(
+    String levelId,
+    int count, {
+    String? typeId,
+  }) {
     final suffix = levelId.substring('H-EQ-'.length);
     final n = int.tryParse(suffix) ?? 5;
     final baseSeed = levelId.hashCode;
@@ -6424,9 +6439,7 @@ class MathProblemGenerator {
           final outside = withEq
               ? 'x ≤ $root1 또는 x ≥ $root2'
               : 'x < $root1 또는 x > $root2';
-          final inside = withEq
-              ? '$root1 ≤ x ≤ $root2'
-              : '$root1 < x < $root2';
+          final inside = withEq ? '$root1 ≤ x ≤ $root2' : '$root1 < x < $root2';
           final correctOpt = wantOutside ? outside : inside;
           var opts = <String>[
             outside,
@@ -6525,7 +6538,9 @@ class MathProblemGenerator {
         } else if (kind == 3) {
           // 중근
           final r = 1 + rng.nextInt(5);
-          final mode = rng.nextInt(4); // 0 ≥ all, 1 > except, 2 ≤ {r}, 3 < empty
+          final mode = rng.nextInt(
+            4,
+          ); // 0 ≥ all, 1 > except, 2 ≤ {r}, 3 < empty
           late String sign;
           late String correctOpt;
           late String why;
@@ -6604,13 +6619,7 @@ class MathProblemGenerator {
               correctOpt = '해 없음';
               why = '항상 양수라서 ≤0 은 불가능.';
           }
-          var opts = <String>[
-            correctOpt,
-            '모든 실수',
-            '해 없음',
-            'x = 0',
-            'x > 0',
-          ];
+          var opts = <String>[correctOpt, '모든 실수', '해 없음', 'x = 0', 'x > 0'];
           opts = sanitize(opts, correctOpt);
           final slot = i % 4;
           final correctAt = opts.indexOf(correctOpt);
@@ -6695,7 +6704,6 @@ class MathProblemGenerator {
         );
         continue;
       } else if (n == 6) {
-
         // 절댓값 부등식 (1) 단일 (h 이동 + inside/out, format fix)
         int h;
         do {

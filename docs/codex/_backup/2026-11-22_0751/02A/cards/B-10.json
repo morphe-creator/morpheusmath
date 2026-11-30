@@ -1,0 +1,40 @@
+{
+  "id": "B-10",
+  "printed_label": "B-10",
+  "goal": "보강 유형",
+  "stem": "수평으로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던진 물체의, 던진 뒤 $1\\,\\mathrm{s}$일 때 수평 변위는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$5\\,\\mathrm{m}$",
+    "$20\\,\\mathrm{m}$",
+    "$10\\,\\mathrm{m}$",
+    "$15\\,\\mathrm{m}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "수평은 등속이다. $x=v_{0x}t=20\\times 1=20\\,\\mathrm{m}$이다. 같은 시각의 연직 변위는 $\\dfrac{1}{2}\\cdot 10\\cdot 1^{2}=5\\,\\mathrm{m}$로, 수평 변위와 다르다.",
+  "distractor_reasons": "①연직 변위 $\\dfrac{1}{2}gt^{2}$를 답했다. ③수평 속력을 $10\\,\\mathrm{m\\,s^{-1}}$로 보았다. ④수평과 연직 변위를 섞었다. ⑤수평으로는 움직이지 않는다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "수평으로 $20\\,\\mathrm{m\\,s^{-1}}$의 속력으로 던진 물체의, 던진 뒤 $1\\,\\mathrm{s}$일 때 수평 변위는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "연직 변위 $\\dfrac{1}{2}gt^{2}$를 답했다.",
+    "수평 속력을 $10\\,\\mathrm{m\\,s^{-1}}$로 보았다.",
+    "수평과 연직 변위를 섞었다.",
+    "수평으로는 움직이지 않는다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

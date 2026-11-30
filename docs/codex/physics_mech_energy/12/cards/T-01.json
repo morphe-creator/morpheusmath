@@ -1,0 +1,73 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "그림은 용수철 상수 $50\\,\\mathrm{N/m}$인 용수철에 연결된 질량 $2\\,\\mathrm{kg}$의 물체가 마찰 없는 수평면에서 단진동하는 모습이다. 물체가 평형 위치 O에서 오른쪽으로 $0.2\\,\\mathrm{m}$인 점 P를 지날 때 가속도는?",
+  "options": [
+    "오른쪽으로 $5\\,\\mathrm{m/s^{2}}$",
+    "왼쪽으로 $5\\,\\mathrm{m/s^{2}}$",
+    "왼쪽으로 $10\\,\\mathrm{m/s^{2}}$",
+    "오른쪽으로 $10\\,\\mathrm{m/s^{2}}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "$a=\\dfrac{k}{m}x=\\dfrac{50}{2}\\times 0.2=5\\,\\mathrm{m/s^{2}}$이고, 방향은 평형 위치 O를 향하는 왼쪽이다.",
+  "distractor_reasons": "①가속도가 변위와 같은 방향이라고 보았다. ③질량으로 나누지 않았다. ④방향과 크기를 모두 잘못 구하였다. ⑤단진동의 가속도가 0이라고 보았다.",
+  "kind": "선택",
+  "resource_id": "P-T01",
+  "function_domain": "",
+  "given_conditions": "그림은 용수철 상수 $50\\,\\mathrm{N/m}$인 용수철에 연결된 질량 $2\\,\\mathrm{kg}$의 물체가 마찰 없는 수평면에서 단진동하는 모습이다. 물체가 평형 위치 O에서 오른쪽으로 $0.2\\,\\mathrm{m}$인 점 P를 지날 때 가속도는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "가속도가 변위와 같은 방향이라고 보았다.",
+    "질량으로 나누지 않았다.",
+    "방향과 크기를 모두 잘못 구하였다.",
+    "단진동의 가속도가 0이라고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "k": 50,
+      "m": 2,
+      "x": 0.2
+    },
+    "params": {
+      "k": 50,
+      "m": 2,
+      "x": 0.2
+    },
+    "answer_rule": "a=kx/m toward O"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T01.png",
+      "alt_text": "평형 위치 O, 점 P",
+      "caption": "마찰 없는 수평면 위의 용수철 진자. O는 평형 위치, P는 O에서 오른쪽에 있는 점이에요.",
+      "sha256": "d5d5baf1b3be38f998686c8033331d1bab61e62fdac3049ee2609c756fc82702",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T01.png",
+      "description": "마찰 없는 수평면 위의 용수철 진자. O는 평형 위치, P는 O에서 오른쪽에 있는 점이에요.",
+      "given_conditions": "평형 위치 O, 점 P",
+      "construction_only": {},
+      "sha256": "d5d5baf1b3be38f998686c8033331d1bab61e62fdac3049ee2609c756fc82702",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

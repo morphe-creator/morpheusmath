@@ -1,0 +1,40 @@
+{
+  "id": "B-03",
+  "printed_label": "B-03",
+  "goal": "보강 유형",
+  "stem": "길이가 $1\\,\\mathrm{m}$이고 양 끝이 고정된 줄이 기본 진동을 한다. 이 정상파의 파장은?",
+  "options": [
+    "$1\\,\\mathrm{m}$",
+    "$0.5\\,\\mathrm{m}$",
+    "$4\\,\\mathrm{m}$",
+    "$2\\,\\mathrm{m}$",
+    "$3\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "기본 진동에서 $l=\\dfrac{\\lambda}{2}$이므로 $\\lambda=2l=2\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①줄 길이를 한 파장으로 보았다. ②반으로 나누었다. ③한쪽 닫힌 관의 식을 썼다. ⑤관계없는 값이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "길이가 $1\\,\\mathrm{m}$이고 양 끝이 고정된 줄이 기본 진동을 한다. 이 정상파의 파장은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "줄 길이를 한 파장으로 보았다.",
+    "반으로 나누었다.",
+    "한쪽 닫힌 관의 식을 썼다.",
+    "관계없는 값이다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

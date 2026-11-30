@@ -1,0 +1,45 @@
+{
+  "id": "M1-11",
+  "printed_label": "11",
+  "goal": "분자 운동과 압력",
+  "stem": "일정량의 이상 기체를 온도를 일정하게 유지하며 부피를 줄일 때 압력이 커지는 까닭은?",
+  "options": [
+    "분자의 평균 운동 에너지가 커지기 때문이다",
+    "분자의 수가 많아지기 때문이다",
+    "분자 하나의 크기가 커지기 때문이다",
+    "벽에 충돌하는 분자의 횟수가 많아지기 때문이다",
+    "분자가 벽에 더 이상 충돌하지 않기 때문이다"
+  ],
+  "answer": "④",
+  "solution": "온도가 일정하면 분자의 평균 운동 에너지는 그대로이다. 부피가 줄면 같은 넓이의 벽에 분자가 더 자주 충돌하여 압력이 커진다.",
+  "distractor_reasons": "①온도가 일정하므로 평균 운동 에너지는 그대로이다. ②기체의 양은 그대로이다. ③분자의 크기는 변하지 않는다. ⑤분자가 벽에 충돌하는 것이 압력의 원인이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "일정량의 이상 기체를 온도를 일정하게 유지하며 부피를 줄일 때 압력이 커지는 까닭은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "온도가 일정하므로 평균 운동 에너지는 그대로이다.",
+    "기체의 양은 그대로이다.",
+    "분자의 크기는 변하지 않는다.",
+    "분자가 벽에 충돌하는 것이 압력의 원인이다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

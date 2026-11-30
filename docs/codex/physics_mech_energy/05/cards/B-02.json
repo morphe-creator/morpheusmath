@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "같은 위치에서 탈출 속력과 원 궤도 속력의 비 $v_{\\text{탈출}}:v$는?",
+  "options": [
+    "$2:1$",
+    "$1:\\sqrt{2}$",
+    "$\\sqrt{2}:1$",
+    "$1:2$",
+    "$1:1$"
+  ],
+  "answer": "③",
+  "solution": "$v_{\\text{탈출}}=\\sqrt{\\dfrac{2GM}{r}}$, $v=\\sqrt{\\dfrac{GM}{r}}$이므로 비는 $\\sqrt{2}:1$이다.",
+  "distractor_reasons": "①제곱근을 빠뜨렸다. ②비를 거꾸로 적었다. ④비를 거꾸로 적고 제곱근을 빠뜨렸다. ⑤두 속력이 같다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위치에서 탈출 속력과 원 궤도 속력의 비 $v_{\\text{탈출}}:v$는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "제곱근을 빠뜨렸다.",
+    "비를 거꾸로 적었다.",
+    "비를 거꾸로 적고 제곱근을 빠뜨렸다.",
+    "두 속력이 같다고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

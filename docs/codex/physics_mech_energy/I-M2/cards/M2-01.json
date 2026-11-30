@@ -1,0 +1,67 @@
+{
+  "id": "M2-01",
+  "printed_label": "1",
+  "goal": "빗면에서 중력 분해 후 가속도·속력",
+  "stem": "마찰이 없는 기울기 $30^{\\circ}$ 빗면에서 정지해 있던 물체를 놓았다. $4\\,\\mathrm{s}$ 뒤 속력의 크기는? ($g=10\\,\\mathrm{m/s^{2}}$)",
+  "options": [
+    "$40\\,\\mathrm{m/s}$",
+    "$20\\,\\mathrm{m/s}$",
+    "$10\\,\\mathrm{m/s}$",
+    "$5\\,\\mathrm{m/s}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "중력의 빗면 성분 $mg\\sin 30^{\\circ}$가 알짜힘이므로 $a=5\\,\\mathrm{m/s^{2}}$이다. 정지에서 출발하면 $v=at=20\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①$a=g$로 계산하였다. $a=g\\sin 30^{\\circ}=5\\,\\mathrm{m/s^{2}}$이다. ③$v=gt\\sin 30^{\\circ}$에서 $4$ 대신 $2$를 넣은 값이거나 $a=2.5$로 두었다. ④가속도만 구하고 시간을 곱하지 않았다. ⑤수직항력이 운동을 막는다고 보았다.",
+  "kind": "선택",
+  "resource_id": "P-M2-01",
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 기울기 $30^{\\circ}$ 빗면에서 정지해 있던 물체를 놓았다. $4\\,\\mathrm{s}$ 뒤 속력의 크기는? ($g=10\\,\\mathrm{m/s^{2}}$)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$a=g$로 계산하였다. $a=g\\sin 30^{\\circ}=5\\,\\mathrm{m/s^{2}}$이다.",
+    "$v=gt\\sin 30^{\\circ}$에서 $4$ 대신 $2$를 넣은 값이거나 $a=2.5$로 두었다.",
+    "가속도만 구하고 시간을 곱하지 않았다.",
+    "수직항력이 운동을 막는다고 보았다."
+  ],
+  "_fresh": true,
+  "units": [
+    "01A",
+    "01B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-M2-01.png",
+      "alt_text": "마찰 없는 빗면 위의 물체와 힘",
+      "caption": "마찰이 없는 빗면에서 알짜힘은 중력의 빗면 성분 $mg\\sin\\theta$이다. 가속도는 $g\\sin\\theta$이다.",
+      "sha256": "a32aa116b776142da49db8ace1db9ee281e5ac0db9eddebf830b6576066bf7d2",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "question",
+      "file": "figures/P-M2-01.png",
+      "description": "마찰이 없는 빗면에서 알짜힘은 중력의 빗면 성분 $mg\\sin\\theta$이다. 가속도는 $g\\sin\\theta$이다.",
+      "given_conditions": "기울기 θ인 마찰 없는 빗면과 물체, 중력·수직항력·빗면 성분.",
+      "construction_only": {},
+      "sha256": "a32aa116b776142da49db8ace1db9ee281e5ac0db9eddebf830b6576066bf7d2",
+      "question_refs": [
+        "P-M2-01"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "상자를 왼쪽과 오른쪽으로 나누어 생각할 때, 서로 구별되는 분자 4개가 왼쪽에 2개, 오른쪽에 2개 있는 경우의 수는?",
+  "options": [
+    "$4$",
+    "$2$",
+    "$6$",
+    "$16$",
+    "$1$"
+  ],
+  "answer": "③",
+  "solution": "4개 가운데 왼쪽에 둘 2개를 고르는 경우는 6가지이다. (AB, AC, AD, BC, BD, CD)",
+  "distractor_reasons": "①한쪽에 1개만 있는 경우의 수를 구하였다. ②왼쪽·오른쪽 두 가지만 세었다. ④전체 경우의 수를 구하였다. ⑤모두 한쪽에 모이는 경우의 수를 구하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "상자를 왼쪽과 오른쪽으로 나누어 생각할 때, 서로 구별되는 분자 4개가 왼쪽에 2개, 오른쪽에 2개 있는 경우의 수는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한쪽에 1개만 있는 경우의 수를 구하였다.",
+    "왼쪽·오른쪽 두 가지만 세었다.",
+    "전체 경우의 수를 구하였다.",
+    "모두 한쪽에 모이는 경우의 수를 구하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

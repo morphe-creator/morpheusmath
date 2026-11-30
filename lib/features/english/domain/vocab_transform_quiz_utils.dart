@@ -1,6 +1,9 @@
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:morpheusmath/features/english/domain/answer_balancer.dart';
+import 'package:morpheusmath/features/english/domain/vocab_underline_n_builder.dart';
+
 /// 고등 모의고사 스타일 「어휘 변형」 문제 생성·DB·종합 출제 유틸.
 ///
 /// 문장당: 핵심 어휘 + 유의어 1~2개 + 반의어 1개 (AI DB)
@@ -10,6 +13,10 @@ class VocabTransformQuizUtils {
 
   static const maxPassageWindow = 8;
   static const underlineCount = 5;
+
+  /// 문장당 반의어 교체 가능 슬롯이 2~3개 있으므로 기본은 문장별 방식이다.
+  /// 5문장 창을 만들 수 없는 아주 짧은 지문(이 문장 수 미만)에서만 「밑줄 N개」 형식으로 보충한다.
+  static const perSentenceMinSentences = underlineCount;
   static const defaultQuizCount = 5;
   static const minWordsPerSentence = 6; // 5개 이하(제목 추정) 제외
 
@@ -186,7 +193,8 @@ class VocabTransformQuizUtils {
     final variantMaps = sentenceVariantsFromBank(bank);
     if (variantMaps.isEmpty) return [];
 
-    final variantByIndex = <int, Map<String, dynamic>>{};
+    // 같은 문장에 슬롯이 여러 개일 수 있다(문장당 2~3개). 문항마다 다른 슬롯을 돌려 쓴다.
+    final variantByIndex = <int, List<Map<String, dynamic>>>{};
     for (final s in variantMaps) {
       final idx = s['sentenceIndex'] as int? ?? -1;
       if (idx < 0 || idx >= sentences.length) continue;
@@ -199,11 +207,22 @@ class VocabTransformQuizUtils {
       normalized['variants'] = _sanitizeVariants(normalized, passageSentence);
 
       if (_hasRequiredVariants(normalized, passageSentence: passageSentence)) {
-        variantByIndex[idx] = normalized;
+        (variantByIndex[idx] ??= []).add(normalized);
       }
     }
 
     final rnd = random ?? Random();
+    // 짧은 지문: 한 지문에서 단어 5개에 밑줄(「밑줄 N개」). 긴 지문은 문장당 1개 방식을 유지한다.
+    if (bank is Map && bank['slots'] is List && sentences.length < perSentenceMinSentences) {
+      final n = VocabUnderlineNBuilder.build(
+        sentences,
+        (bank['slots'] as List).whereType<Map>().map((e) => Map<String, dynamic>.from(e)).toList(),
+        count: limit < 4 ? limit : 4,
+        seed: rnd.nextInt(1 << 30),
+      );
+      if (n.isNotEmpty) return n;
+    }
+    final wantedPos = AnswerBalancer.positions(limit, slots: underlineCount, seed: rnd.nextInt(1 << 30));
     final questions = <Map<String, dynamic>>[];
     final usedWindows = <String>{};
 
@@ -225,27 +244,35 @@ class VocabTransformQuizUtils {
 
       // 앞에서부터 5문장 — ①②③④⑤가 지문 등장 순서와 일치
       final picked = windowEligible.take(underlineCount).toList();
+      final round = questions.length;
+      final chosen = <int, Map<String, dynamic>>{
+        for (final si in picked)
+          si: variantByIndex[si]![round % variantByIndex[si]!.length],
+      };
 
       // 반의어가 실제로 존재하는 위치만 정답(함정) 후보로 사용
       final trapCandidates = <int>[
         for (var m = 0; m < underlineCount; m++)
           if (_hasValidAntonym(
-            variantByIndex[picked[m]]!,
+            chosen[picked[m]]!,
             _targetWord(
-              variantByIndex[picked[m]]!,
-              (variantByIndex[picked[m]]!['variants'] as List).whereType<Map>().toList(),
+              chosen[picked[m]]!,
+              (chosen[picked[m]]!['variants'] as List).whereType<Map>().toList(),
             ),
           ))
             m,
       ];
       if (trapCandidates.isEmpty) continue;
 
-      final trapPos = trapCandidates[rnd.nextInt(trapCandidates.length)];
+      final wanted = wantedPos[questions.length < wantedPos.length ? questions.length : 0];
+      final trapPos = trapCandidates.contains(wanted)
+          ? wanted
+          : trapCandidates[rnd.nextInt(trapCandidates.length)];
       final slots = <VocabUnderlineSlot>[];
 
       for (var m = 0; m < underlineCount; m++) {
         final si = picked[m];
-        final data = variantByIndex[si]!;
+        final data = chosen[si]!;
         final slot = _buildSlot(
           sentenceIndex: si,
           markerIndex: m,
@@ -285,6 +312,15 @@ class VocabTransformQuizUtils {
     }
 
     final filtered = questions.where(isMeaningfulQuestion).toList();
+    if (filtered.isEmpty && bank is Map && bank['slots'] is List) {
+      // 문장별 창을 만들 수 없을 때(문장 수 부족·적격 문장 부족) 「밑줄 N개」로 보충.
+      return VocabUnderlineNBuilder.build(
+        sentences,
+        (bank['slots'] as List).whereType<Map>().map((e) => Map<String, dynamic>.from(e)).toList(),
+        count: limit < 4 ? limit : 4,
+        seed: rnd.nextInt(1 << 30),
+      );
+    }
     return filtered.take(limit).toList();
   }
 
@@ -300,7 +336,7 @@ class VocabTransformQuizUtils {
         {
           ...q,
           '_compositeType': 'vocab_transform',
-          '_typeLabel': '어휘 변형',
+          '_typeLabel': '어휘 변형 찾기',
         },
     ];
   }

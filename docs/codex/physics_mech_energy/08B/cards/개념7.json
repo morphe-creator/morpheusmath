@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "일정량의 이상 기체에서 $\\dfrac{PV}{T}$는 압력, 부피, 온도가 모두 변해도 일정하다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "$PV=nRT$에서 $n$과 $R$이 일정하면 $\\dfrac{PV}{T}=nR$로 일정하다.",
+  "distractor_reasons": "세 변수가 모두 변하면 관계가 성립하지 않는다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "일정량의 이상 기체에서 $\\dfrac{PV}{T}$는 압력, 부피, 온도가 모두 변해도 일정하다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "질량이 $2\\,\\mathrm{kg}$인 물체에 오른쪽으로 $12\\,\\mathrm{N}$, 왼쪽으로 $4\\,\\mathrm{N}$인 힘이 함께 작용한다. 가속도의 크기는?",
+  "options": [
+    "$8\\,\\mathrm{m\\,s^{-2}}$",
+    "$4\\,\\mathrm{m\\,s^{-2}}$",
+    "$6\\,\\mathrm{m\\,s^{-2}}$",
+    "$2\\,\\mathrm{m\\,s^{-2}}$",
+    "$10\\,\\mathrm{m\\,s^{-2}}$"
+  ],
+  "answer": "②",
+  "solution": "알짜힘 $12-4=8\\,\\mathrm{N}$(오른쪽), $a=\\dfrac{8}{2}=4\\,\\mathrm{m\\,s^{-2}}$이다.",
+  "distractor_reasons": "①알짜힘만 구하고 질량으로 나누지 않았다. ③큰 힘만 넣고 나누었다. ④두 힘을 더한 뒤 나누었다. ⑤$g$와 혼동했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "질량이 $2\\,\\mathrm{kg}$인 물체에 오른쪽으로 $12\\,\\mathrm{N}$, 왼쪽으로 $4\\,\\mathrm{N}$인 힘이 함께 작용한다. 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "알짜힘만 구하고 질량으로 나누지 않았다.",
+    "큰 힘만 넣고 나누었다.",
+    "두 힘을 더한 뒤 나누었다.",
+    "$g$와 혼동했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

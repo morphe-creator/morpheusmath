@@ -55,6 +55,8 @@ class DuelStageTrees {
       HomeworkSubject.science => scienceTree(),
       HomeworkSubject.history => historyTree(),
       HomeworkSubject.social => socialTree(),
+      // 비문학은 숙제 전용(대결 과목 아님).
+      HomeworkSubject.nonfiction => const <HomeworkTreeNode>[],
     };
   }
 

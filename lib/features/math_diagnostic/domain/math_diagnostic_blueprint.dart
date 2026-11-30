@@ -67,6 +67,7 @@ MathDiagnosticBlueprint buildDiagnosticBlueprint({
   Random? random,
   Set<CurriculumProgressTab>? high3Electives,
   bool immediateOnly = false,
+  bool orderByGradeProgression = false,
 }) {
   // seed만 있으면 Random(seed). random만 넘기면 그 생성기를 그대로 쓴다(시드를 위해 nextInt하지 않음).
   final resolvedSeed = seed ?? 1;
@@ -89,6 +90,14 @@ MathDiagnosticBlueprint buildDiagnosticBlueprint({
       requestedCount: requested,
       capped: true,
       seed: resolvedSeed,
+    );
+  }
+  if (orderByGradeProgression) {
+    return _buildGradeProgressionBlueprint(
+      pool: pool,
+      requested: requested,
+      seed: resolvedSeed,
+      rng: rng,
     );
   }
 
@@ -423,4 +432,117 @@ List<MathDiagnosticAssignment> _interleaveAxes(
     if (!added) break;
   }
   return out;
+}
+
+MathDiagnosticBlueprint _buildGradeProgressionBlueprint({
+  required List<MathDiagnosticCandidate> pool,
+  required int requested,
+  required int seed,
+  required Random rng,
+}) {
+  final byTab = <CurriculumProgressTab, List<MathDiagnosticCandidate>>{};
+  for (final candidate in pool) {
+    byTab.putIfAbsent(candidate.tab, () => []).add(candidate);
+  }
+  final tabs = byTab.keys.toList()..sort((a, b) => a.index.compareTo(b.index));
+  if (tabs.isEmpty) {
+    return MathDiagnosticBlueprint(
+      items: const [],
+      requestedCount: requested,
+      capped: true,
+      seed: seed,
+    );
+  }
+
+  final capacity = {for (final tab in tabs) tab: byTab[tab]!.length};
+  final quota = _evenQuotaForTabs(requested, capacity);
+  final picked = <MathDiagnosticCandidate>[];
+  final used = <String>{};
+  for (final tab in tabs) {
+    final want = quota[tab] ?? 0;
+    if (want <= 0) continue;
+    final chosen = _roundRobinLanes(
+      candidates: byTab[tab]!,
+      want: want,
+      rng: rng,
+    );
+    for (final c in chosen) {
+      if (!used.add(c.levelId)) continue;
+      picked.add(c);
+    }
+  }
+  if (picked.length < requested) {
+    final leftovers = pool.where((c) => !used.contains(c.levelId)).toList()
+      ..sort(_compareCandidateGrade);
+    for (final c in leftovers) {
+      if (picked.length >= requested) break;
+      picked.add(c);
+      used.add(c.levelId);
+    }
+  }
+
+  picked.sort(_compareCandidateGrade);
+  final items = <MathDiagnosticAssignment>[];
+  var speedLeft = speedBlockCountFor(requested);
+  for (final c in picked.take(requested)) {
+    final asSpeed = speedLeft > 0 && c.speedEligible;
+    if (asSpeed) speedLeft -= 1;
+    items.add(MathDiagnosticAssignment(candidate: c, speedBlock: asSpeed));
+  }
+
+  // 속도 문항은 앞쪽 학년 묶음 맨 앞에만 두고, 학년 순서는 유지한다.
+  final grouped = <CurriculumProgressTab, List<MathDiagnosticAssignment>>{};
+  for (final item in items) {
+    grouped.putIfAbsent(item.candidate.tab, () => []).add(item);
+  }
+  final ordered = <MathDiagnosticAssignment>[];
+  for (final tab in tabs) {
+    final group = grouped[tab];
+    if (group == null || group.isEmpty) continue;
+    final speed = group.where((e) => e.speedBlock).toList();
+    final rest = group.where((e) => !e.speedBlock).toList();
+    ordered.addAll([...speed, ...rest]);
+  }
+
+  return MathDiagnosticBlueprint(
+    items: ordered,
+    requestedCount: requested,
+    capped: ordered.length < requested,
+    seed: seed,
+  );
+}
+
+int _compareCandidateGrade(MathDiagnosticCandidate a, MathDiagnosticCandidate b) {
+  final tab = a.tab.index.compareTo(b.tab.index);
+  if (tab != 0) return tab;
+  final lane = a.laneTitle.compareTo(b.laneTitle);
+  if (lane != 0) return lane;
+  final diff = a.difficulty.compareTo(b.difficulty);
+  if (diff != 0) return diff;
+  return a.levelId.compareTo(b.levelId);
+}
+
+Map<CurriculumProgressTab, int> _evenQuotaForTabs(
+  int want,
+  Map<CurriculumProgressTab, int> capacity,
+) {
+  final tabs = capacity.keys.toList()..sort((a, b) => a.index.compareTo(b.index));
+  final quota = {for (final tab in tabs) tab: 0};
+  var left = want;
+  var changed = true;
+  while (left > 0 && changed) {
+    changed = false;
+    final active = [
+      for (final tab in tabs)
+        if (quota[tab]! < capacity[tab]!) tab,
+    ];
+    if (active.isEmpty) break;
+    for (final tab in active) {
+      if (left <= 0) break;
+      quota[tab] = quota[tab]! + 1;
+      left -= 1;
+      changed = true;
+    }
+  }
+  return quota;
 }

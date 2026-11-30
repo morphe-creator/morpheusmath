@@ -10,6 +10,8 @@ import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_forest.
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/social/data/social_integrated1_catalog.dart';
 import 'package:morpheusmath/features/social/data/social_integrated2_catalog.dart';
+import 'package:morpheusmath/features/nonfiction/data/nonfiction_catalog.dart';
+import 'package:morpheusmath/features/staged_reading/data/staged_reading_catalog.dart';
 
 /// 입장 요금과 그 챕터 키.
 class LessonEntryPlan {
@@ -74,6 +76,10 @@ int lessonChapterNumber(LessonTrack track, String levelId) {
     LessonTrack.history => _historyChapter(levelId),
     LessonTrack.koreanGrammar => _koreanChapter(levelId),
     LessonTrack.historyWorld => historyWorldById(levelId)?.number ?? 1,
+    LessonTrack.nonfiction => NonfictionCatalog.chapterNumber(levelId),
+    LessonTrack.stagedReading => StagedReadingCatalog.chapterNumberForId(
+      levelId,
+    ),
   };
 }
 
@@ -81,7 +87,9 @@ String lessonChapterKey(LessonTrack track, String levelId) {
   return switch (track) {
     LessonTrack.socialInt1 ||
     LessonTrack.socialInt2 ||
-    LessonTrack.historyWorld => levelId,
+    LessonTrack.historyWorld ||
+    LessonTrack.nonfiction => levelId,
+    LessonTrack.stagedReading => StagedReadingCatalog.chapterKeyForId(levelId),
     LessonTrack.enGrammar => 'u${_englishUnitIndex(levelId) ?? 0}',
     LessonTrack.history => _historyChapterKey(levelId),
     LessonTrack.koreanGrammar => 'u${_koreanChapter(levelId)}',
@@ -97,6 +105,7 @@ Future<bool> chargeLessonEntry({
   required LessonStage stage,
   required StarLedgerCategory category,
   required String labelKo,
+  int? costOverride,
 }) async {
   final plan = lessonEntryPlan(
     store: store,
@@ -104,10 +113,11 @@ Future<bool> chargeLessonEntry({
     levelId: levelId,
     stage: stage,
   );
-  if (plan.cost <= 0) return true;
+  final cost = costOverride ?? plan.cost;
+  if (cost <= 0) return true;
   return wallet.spendStars(
     StarKind.blue,
-    plan.cost,
+    cost,
     category: category,
     labelKo: labelKo,
     contentId: levelId,

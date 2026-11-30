@@ -1,0 +1,45 @@
+{
+  "id": "M1-05",
+  "printed_label": "5",
+  "goal": "단진동의 역학적 에너지",
+  "stem": "용수철 상수 $100\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.2\\,\\mathrm{m}$로 단진동한다. 이 진자의 역학적 에너지는? (마찰은 무시한다.)",
+  "options": [
+    "$2\\,\\mathrm{J}$",
+    "$20\\,\\mathrm{J}$",
+    "$4\\,\\mathrm{J}$",
+    "$10\\,\\mathrm{J}$",
+    "$1\\,\\mathrm{J}$"
+  ],
+  "answer": "①",
+  "solution": "양 끝에서 운동 에너지가 0이므로 $E=\\dfrac{1}{2}kA^{2}=\\dfrac{1}{2}\\times 100\\times 0.2^{2}=2\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "②변위를 한 번만 곱하였다. ③$\\dfrac{1}{2}$을 곱하지 않았다. ④제곱하지 않았다. ⑤절반으로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "용수철 상수 $100\\,\\mathrm{N/m}$인 용수철 진자가 진폭 $0.2\\,\\mathrm{m}$로 단진동한다. 이 진자의 역학적 에너지는? (마찰은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "변위를 한 번만 곱하였다.",
+    "$\\dfrac{1}{2}$을 곱하지 않았다.",
+    "제곱하지 않았다.",
+    "절반으로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "12"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

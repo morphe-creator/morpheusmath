@@ -1,0 +1,50 @@
+{
+  "id": "T-14",
+  "printed_label": "T-14",
+  "goal": "보강 유형",
+  "stem": "추운 겨울에 호수의 물이 수면부터 얼고, 깊은 곳의 물은 약 $4\\,^{\\circ}\\mathrm{C}$로 유지되는 까닭으로 옳은 것은?",
+  "options": [
+    "물은 온도가 낮을수록 언제나 밀도가 커지기 때문이다",
+    "얼음의 밀도가 물보다 커서 바닥에 가라앉기 때문이다",
+    "깊은 곳일수록 태양의 복사를 많이 받기 때문이다",
+    "호수 바닥에서 대류가 가장 활발하기 때문이다",
+    "물은 약 $4\\,^{\\circ}\\mathrm{C}$에서 부피가 가장 작아 밀도가 가장 크므로, 그 물이 바닥 쪽에 모이기 때문이다"
+  ],
+  "answer": "⑤",
+  "solution": "물은 약 $4\\,^{\\circ}\\mathrm{C}$에서 부피가 가장 작다. 이 물은 밀도가 가장 커 바닥 쪽에 모이고, 그보다 차가운 물과 얼음은 위에 머문다. 그래서 수면부터 얼고, 얼음층이 아래 물을 단열하여 깊은 곳의 물은 얼지 않는다.",
+  "distractor_reasons": "①물은 $4\\,^{\\circ}\\mathrm{C}$보다 낮아지면 오히려 부피가 늘어난다. ②얼음은 물보다 밀도가 작아 물 위에 뜬다. ③깊은 곳은 복사를 적게 받는다. ④$4\\,^{\\circ}\\mathrm{C}$의 물이 바닥에 모이면 그 아래로는 대류가 거의 일어나지 않는다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "추운 겨울에 호수의 물이 수면부터 얼고, 깊은 곳의 물은 약 $4\\,^{\\circ}\\mathrm{C}$로 유지되는 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "물은 $4\\,^{\\circ}\\mathrm{C}$보다 낮아지면 오히려 부피가 늘어난다.",
+    "얼음은 물보다 밀도가 작아 물 위에 뜬다.",
+    "깊은 곳은 복사를 적게 받는다.",
+    "$4\\,^{\\circ}\\mathrm{C}$의 물이 바닥에 모이면 그 아래로는 대류가 거의 일어나지 않는다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "set": "water4C"
+    },
+    "params": {
+      "set": "water4C"
+    },
+    "answer_rule": "max density at 4C"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

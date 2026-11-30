@@ -1,0 +1,40 @@
+{
+  "id": "B-02",
+  "printed_label": "B-02",
+  "goal": "보강 유형",
+  "stem": "파장이 $2\\,\\mathrm{m}$인 파동이 만든 정상파에서 마디와 이웃한 배 사이의 거리는?",
+  "options": [
+    "$0.5\\,\\mathrm{m}$",
+    "$1\\,\\mathrm{m}$",
+    "$2\\,\\mathrm{m}$",
+    "$0.25\\,\\mathrm{m}$",
+    "$4\\,\\mathrm{m}$"
+  ],
+  "answer": "①",
+  "solution": "마디와 이웃한 배 사이는 $\\dfrac{\\lambda}{4}=\\dfrac{2}{4}=0.5\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "②이웃한 두 마디 사이의 거리이다. ③한 파장이다. ④파장의 8분의 1로 계산하였다. ⑤두 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "파장이 $2\\,\\mathrm{m}$인 파동이 만든 정상파에서 마디와 이웃한 배 사이의 거리는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "이웃한 두 마디 사이의 거리이다.",
+    "한 파장이다.",
+    "파장의 8분의 1로 계산하였다.",
+    "두 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

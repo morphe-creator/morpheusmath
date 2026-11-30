@@ -1,0 +1,45 @@
+{
+  "id": "M1-20",
+  "printed_label": "20",
+  "goal": "등가 원리·블랙홀·GPS(정성)",
+  "stem": "등가 원리에 대한 설명으로 옳은 것은?",
+  "options": [
+    "등가 원리는 역학적 에너지가 보존된다는 뜻이다",
+    "관성력은 두 물체가 서로 주고받는 실제 힘이다",
+    "엘리베이터가 등속일 때도 저울 눈금이 등가 원리 때문에 달라진다",
+    "닫힌 방 안에서는 중력과 그 방의 가속을 국소적으로 구별할 수 없다",
+    "빛은 질량이 없어 중력의 영향을 전혀 받지 않는다"
+  ],
+  "answer": "④",
+  "solution": "등가 원리는 중력 질량과 관성 질량이 같다는 것을 원리로 올린 것이다. 닫힌 방 안에서는 중력과 가속을 국소적으로 구별할 수 없다.",
+  "distractor_reasons": "①에너지 보존과 등가 원리는 다른 내용이다. ②관성력은 가속 좌표계에서 쓰는 가상의 힘이다. ③등속일 때는 관성력이 없고 눈금은 $mg$이다. ⑤등가 원리로 중력 근처에서도 빛의 경로가 휜다고 본다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "등가 원리에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "에너지 보존과 등가 원리는 다른 내용이다.",
+    "관성력은 가속 좌표계에서 쓰는 가상의 힘이다.",
+    "등속일 때는 관성력이 없고 눈금은 $mg$이다.",
+    "등가 원리로 중력 근처에서도 빛의 경로가 휜다고 본다."
+  ],
+  "_fresh": true,
+  "units": [
+    "06"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

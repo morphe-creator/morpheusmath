@@ -1,0 +1,40 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "서로 직각인 두 힘 $3\\,\\mathrm{N}$과 $4\\,\\mathrm{N}$의 합력의 크기는?",
+  "options": [
+    "$7\\,\\mathrm{N}$",
+    "$1\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$",
+    "$4\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "직각이면 피타고라스 정리로 $ \\sqrt{3^{2}+4^{2}}=\\sqrt{25}=5\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "①같은 방향으로 더했다. ②빼 버렸다. ④곱했다. ⑤큰 힘만 답했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "서로 직각인 두 힘 $3\\,\\mathrm{N}$과 $4\\,\\mathrm{N}$의 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "같은 방향으로 더했다.",
+    "빼 버렸다.",
+    "곱했다.",
+    "큰 힘만 답했다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

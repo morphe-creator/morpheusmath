@@ -1,0 +1,71 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 구리($\\alpha=1.7\\times 10^{-5}\\,\\mathrm{K^{-1}}$)를 위에, 철($\\alpha=1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$)을 아래에 붙인 곧은 바이메탈이 있다. 이 바이메탈을 가열할 때와 냉각할 때 휘는 방향을 바르게 짝지은 것은?",
+  "options": [
+    "가열: 위쪽, 냉각: 아래쪽",
+    "가열: 아래쪽, 냉각: 아래쪽",
+    "가열: 아래쪽, 냉각: 위쪽",
+    "가열: 위쪽, 냉각: 위쪽",
+    "가열: 휘지 않음, 냉각: 위쪽"
+  ],
+  "answer": "③",
+  "solution": "가열하면 선팽창 계수가 큰 구리가 더 많이 늘어나 바깥(볼록한 쪽)이 되므로 철이 있는 아래쪽으로 휜다. 냉각하면 구리가 더 많이 줄어들어 안쪽이 되므로 위쪽으로 휜다.",
+  "distractor_reasons": "①가열하면 더 많이 늘어나는 구리가 바깥(위쪽 볼록)이 되어 아래쪽으로 휜다. ②냉각하면 구리가 더 많이 줄어들어 위쪽으로 휜다. ④가열과 냉각의 휘는 방향은 반대이다. ⑤가열할 때도 두 금속이 늘어나는 길이가 달라 휜다.",
+  "kind": "선택",
+  "resource_id": "P-T11",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 구리($\\alpha=1.7\\times 10^{-5}\\,\\mathrm{K^{-1}}$)를 위에, 철($\\alpha=1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$)을 아래에 붙인 곧은 바이메탈이 있다. 이 바이메탈을 가열할 때와 냉각할 때 휘는 방향을 바르게 짝지은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "가열하면 더 많이 늘어나는 구리가 바깥(위쪽 볼록)이 되어 아래쪽으로 휜다.",
+    "냉각하면 구리가 더 많이 줄어들어 위쪽으로 휜다.",
+    "가열과 냉각의 휘는 방향은 반대이다.",
+    "가열할 때도 두 금속이 늘어나는 길이가 달라 휜다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "top": "Cu",
+      "bottom": "Fe"
+    },
+    "params": {
+      "top": "Cu",
+      "bottom": "Fe"
+    },
+    "answer_rule": "larger alpha outside when heated"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T11.png",
+      "alt_text": "위 구리, 아래 철, 처음에는 곧은 상태",
+      "caption": "구리(위)와 철(아래)을 붙인 곧은 바이메탈.",
+      "sha256": "2ddde8c0d2f892972786f2f55390e6c1e3cb5c0a39722870921b702e8a97386e",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T11.png",
+      "description": "구리(위)와 철(아래)을 붙인 곧은 바이메탈.",
+      "given_conditions": "위 구리, 아래 철, 처음에는 곧은 상태",
+      "construction_only": {},
+      "sha256": "2ddde8c0d2f892972786f2f55390e6c1e3cb5c0a39722870921b702e8a97386e",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,42 @@
+dev_tts_voices_20261129
+시각: 2026-11-29 22:33 (Asia/Seoul, UTC+9)
+작업: 개발자 계정 전용 TTS 목소리 확인 화면
+
+백업: _backup\dev_tts_voices_20261129\
+
+목적
+- 개발자 Google 계정에서만, 기기의 flutter_tts 목소리 목록을 보고 들어볼 수 있게 함
+- 나중에 앱 기본 목소리로 넣을 수 있도록 이름·locale을 화면에 보여주고 복사 가능하게 함
+- 이번 작업에서는 앱 기본 음성(WordTtsService)에 적용하지 않음
+
+개발자 판별
+- 기존 AdminConfig.isAdminEmail / googleAccountProvider 재사용
+- 설정 시트의 관리자 버튼은 googleAccount?.isAdmin
+- 라우트 redirect와 화면 가드는 AdminConfig.isAdminEmail(email)
+- 일반 학생 계정에는 버튼이 보이지 않음. URL로 들어와도 메인으로 보냄
+
+버튼 위치
+- 설정 시트(쇼트컷) 관리자 영역
+- 기존 「관리자 · 선물 보내기」「관리자 · 받은 쪽지함」「관리자 · 별 사용 요약」 아래
+- 「관리자 · TTS 목소리 확인」
+
+화면
+- 신규 라우트: /admin/tts-voices (AppRoutes.adminTtsVoices)
+- 수업실 원칙: 가로 고정(앱 전역) + 왼쪽 목록 / 오른쪽 테스트 패널
+- getVoices로 목록(name, locale, 있으면 gender·quality·identifier)
+- 전체 개수, 언어별 개수, 기기 기본 목소리
+- 언어 칩(전체 / en-US / en-GB / ko-KR + 기기에 있는 나머지), 검색
+- 테스트 문장(영어·한국어 예문 버튼), 속도·음높이 슬라이더
+- 목소리 탭 시 setVoice 후 재생, 정지 버튼
+- 선택한 목소리 JSON(name, locale, 있으면 identifier) 표시·복사
+
+파일
+- 신규: lib\features\settings\presentation\developer_tts_voices_screen.dart
+- 수정: lib\features\settings\presentation\settings_sheet.dart
+- 수정: lib\core\router\app_router.dart
+- 미변경: lib\core\services\word_tts_service.dart, lib\features\english\ 전체
+
+분석: 변경 파일 flutter analyze --no-pub 이슈 0
+테스트: 이번 작업은 작은 UI라 전체 테스트 생략
+커밋·실행·설치·ColorBurst 없음
+폰에서 확인하려면 설치(또는 flutter run)가 필요하며, 승인 후 진행

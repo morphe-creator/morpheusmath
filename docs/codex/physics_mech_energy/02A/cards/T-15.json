@@ -1,0 +1,58 @@
+{
+  "id": "T-15",
+  "printed_label": "T-15",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체가, 던진 높이와 같은 높이를 다시 지날 때 속력의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$10\\,\\mathrm{m/s}$",
+    "$10\\sqrt{3}\\,\\mathrm{m/s}$",
+    "$0$",
+    "$20\\,\\mathrm{m/s}$",
+    "$10\\sqrt{2}\\,\\mathrm{m/s}$"
+  ],
+  "answer": "④",
+  "solution": "같은 높이에서는 연직 속력의 크기가 처음과 같고 방향만 아래이다. $v_{x}$는 그대로이므로 속력의 크기는 처음과 같은 $20\\,\\mathrm{m/s}$이다. (역학적 에너지로 보아도 높이가 같으면 속력이 같다.)",
+  "distractor_reasons": "①연직 성분만 남았다고 보았다. ②수평 성분만 남았다고 보았다. ③땅에 닿으면 속력이 $0$이라고 보았다. ⑤$45^{\\circ}$ 값을 가져왔다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체가, 던진 높이와 같은 높이를 다시 지날 때 속력의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "연직 성분만 남았다고 보았다.",
+    "수평 성분만 남았다고 보았다.",
+    "땅에 닿으면 속력이 $0$이라고 보았다.",
+    "$45^{\\circ}$ 값을 가져왔다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "theta": 30
+    },
+    "params": {
+      "v0": [
+        20
+      ],
+      "theta": [
+        30,
+        45,
+        60
+      ]
+    },
+    "answer_rule": "speed at launch height = v0"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,62 @@
+reading_tracks_20261124 (t2181u)
+Asia/Seoul 2026-11-24
+
+결정: 철학 단계별 훈련 1~5단계는 초등독해 훈련소, 6~7단계는 중등독해 훈련소로 국어 교실에 별도 입구. 기존 비문학 훈련소는 고등 비문학 훈련소로 이름만 변경(ID·라우트·진도 키 유지).
+
+백업: C:\Users\janghwi\StudioProjects\morpheusmath\_backup\reading_tracks_20261124\
+
+신규
+- lib\features\nonfiction\data\nonfiction_labels.dart
+- lib\features\staged_reading\data\staged_reading_track.dart
+- lib\features\staged_reading\presentation\staged_reading_track_handoff_card.dart
+- test\staged_reading_track_test.dart
+
+수정
+- lib\features\staged_reading\data\staged_reading_routes.dart  (?track=elementary|middle, 기존 경로 유지)
+- lib\core\router\app_router.dart
+- lib\features\staged_reading\presentation\nonfiction_corner_hub_screen.dart  (제목 고등 비문학 훈련소, 단계별 훈련 카드 제거, 철학 계보만)
+- lib\features\staged_reading\presentation\staged_reading_field_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_stairs_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_unit_list_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_unit_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_quiz_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_writing_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_daily_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_stage_diagnostic_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_lobby_card.dart
+- lib\features\staged_reading\presentation\staged_reading_pass.dart
+- lib\features\staged_reading\data\staged_reading_lock.dart
+- lib\features\nonfiction\presentation\nonfiction_training_screen.dart
+- lib\features\nonfiction\presentation\nonfiction_manuscript_save.dart
+- lib\core\services\lesson_mastery_store.dart  (이용권 학생 이름만)
+- lib\features\entrance_exam\presentation\entrance_subject_open.dart
+- lib\features\main\presentation\classroom_hub_screen.dart  (국어 칠판만: 초등·중등 입구 추가, 고등 이름 변경, 좁은 폰에서 국어 메뉴만 보이는 칠판 영역으로 클립. 수학/다른 과목 미변경)
+- test\classroom_korean_nonfiction_board_test.dart
+- test\nonfiction_lock_popup_test.dart
+
+유지
+- 진도 키 philosophy|unitId, 별, 잠금, nonfiction_tree_owned 공유
+- 라우트 /nonfiction-training, /nonfiction-training/staged/:field/...
+- Word 원고, ColorBurst, 수학 교실/elem_course 미변경
+- flutter run / 설치 / 커밋 하지 않음
+
+테스트 (flutter test, 81 passed)
+- test/staged_reading_track_test.dart
+- test/classroom_korean_nonfiction_board_test.dart
+- test/nonfiction_lock_popup_test.dart
+- test/staged_reading_adaptive_test.dart
+- test/staged_reading_catalog_test.dart
+- test/staged_reading_progress_test.dart
+- test/staged_reading_daily_test.dart
+- test/nonfiction_layout_test.dart
+- test/nonfiction_star_charge_test.dart
+
+flutter analyze: error 0, warning 0, info 1004 (기존과 동일 수준)
+
+이용권 학생 노출 이름: 비문학 트리자유이용권 (고등 계보 + 초등·중등독해에 공유이므로 "고등"을 붙이지 않음)
+
+남은 결정
+- 고등 허브를 거쳐 철학 계보로 가는 한 탭을 남길지, 바로 계보로 보낼지
+- 고등 학년이고 배치가 없으면 매일학습 카드 기본을 초등독해로 둘지
+- 칠판 6칸을 좁은 폰에서 보이는 칠판 영역으로 클립한 배치를 유지할지
+- 매일학습을 수학 study_plan 주간 계획과 합칠지(합치지 않음)

@@ -30,12 +30,23 @@ class LobbyStarClaim extends ConsumerStatefulWidget {
     super.key,
     this.includeDailyLogin = false,
     this.roomId = LobbyStarRooms.mainLobby,
+    this.remainingCountRight = 12,
+    this.showRemainingCountBadge = true,
+    this.onRemainingCountChanged,
   });
 
   final bool includeDailyLogin;
 
   /// 서버가 활성 별을 특정 방에 배치할 때 사용하는 안정적인 방 ID.
   final String roomId;
+
+  /// 숨은 별 남은 개수 배지의 오른쪽 여백. 지갑 별 카운터와 겹치지 않게 둔다.
+  final double remainingCountRight;
+
+  /// false이면 부모가 지갑 별 표시와 같은 행에 남은 별 배지를 직접 배치한다.
+  final bool showRemainingCountBadge;
+
+  final ValueChanged<int>? onRemainingCountChanged;
 
   /// 아직 찾지 못한 개수를 이 화면 오른쪽 위에 그릴지.
   /// 1층 로비만 그린다. 교실에서는 별을 찾는 쪽만 남긴다.
@@ -72,6 +83,7 @@ class LobbyStarRooms {
   static const mainLobby = 'main-lobby';
   static const floor2Lobby = 'floor2-lobby';
   static const floor3Lobby = 'floor3-lobby';
+  static const floor4Lobby = 'floor4-lobby';
   static const dorm = 'dorm';
   static const teachersOffice = 'teachers-office';
   static const classroomMath = 'classroom-math';
@@ -85,6 +97,7 @@ class LobbyStarRooms {
     mainLobby,
     floor2Lobby,
     floor3Lobby,
+    floor4Lobby,
     dorm,
     teachersOffice,
     classroomMath,
@@ -174,7 +187,9 @@ class LobbyStarPockets {
   static List<Rect> forRoom(String roomId) {
     return switch (roomId) {
       LobbyStarRooms.mainLobby => mainLobby,
-      LobbyStarRooms.floor2Lobby || LobbyStarRooms.floor3Lobby => floorLobby,
+      LobbyStarRooms.floor2Lobby ||
+      LobbyStarRooms.floor3Lobby ||
+      LobbyStarRooms.floor4Lobby => floorLobby,
       LobbyStarRooms.dorm => dorm,
       LobbyStarRooms.teachersOffice => teachersOffice,
       LobbyStarRooms.classroomMath => classroomMath,
@@ -259,10 +274,7 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
     const cycleMs = 2 * 60 * 60 * 1000;
     final nowMs = DateTime.now().millisecondsSinceEpoch;
     final nextMs = ((nowMs ~/ cycleMs) + 1) * cycleMs + 5 * 1000;
-    _cycleTimer = Timer(
-      Duration(milliseconds: nextMs - nowMs),
-      _refreshStatus,
-    );
+    _cycleTimer = Timer(Duration(milliseconds: nextMs - nowMs), _refreshStatus);
   }
 
   Future<void> _refreshStatus() async {
@@ -318,6 +330,11 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
     // 반환해도 클라이언트에서 여러 별이 한 화면에 겹치지 않게 한 번 더 제한한다.
     _slots = grant.slots.take(LobbyStarLimits.maxStars).toList();
     _hiddenStarCount = grant.hiddenStarCount.clamp(0, 1).toInt();
+    _notifyRemainingCount();
+  }
+
+  void _notifyRemainingCount() {
+    widget.onRemainingCountChanged?.call(_remainingHiddenStars);
   }
 
   Future<void> _noticeOfflineDailyOnce() async {
@@ -358,6 +375,7 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
   }
 
   bool get _showRemainingCount =>
+      widget.showRemainingCountBadge &&
       LobbyStarClaim.showsRemainingCount(widget.roomId) &&
       _remainingHiddenStars > 0;
 
@@ -399,7 +417,7 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
             if (_showRemainingCount)
               Positioned(
                 top: MediaQuery.paddingOf(context).top + 8,
-                right: 12,
+                right: widget.remainingCountRight,
                 child: IgnorePointer(
                   child: Semantics(
                     label: '숨겨진 하늘 별 $_remainingHiddenStars개',
@@ -466,6 +484,7 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
   /// 서버에 slot 하나를 줍겠다고 요청한다. 실패하면 null (별은 제자리로 돌아간다).
   Future<StarKind?> _pick(int slot) async {
     if (!_online || !_collecting.add(slot)) return null;
+    _notifyRemainingCount();
     try {
       final grant = await StarRewardClaim().claim(
         'lobby-pick',
@@ -485,6 +504,7 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
     } catch (e, st) {
       debugPrint('LobbyStarClaim pick $slot: $e\n$st');
       _collecting.remove(slot);
+      _notifyRemainingCount();
       _syncEntry();
       if (mounted) {
         if (!await NetworkCheck.isOnline()) {
@@ -506,6 +526,7 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
     _collecting.remove(slot);
     _slots = _slots.where((s) => s != slot).toList();
     _hiddenStarCount = 0;
+    _notifyRemainingCount();
     _syncEntry();
     // 서버가 수집을 확인한 뒤에만 재생해, 실패한 터치가 보상처럼 들리지 않게 한다.
     unawaited(ref.read(quizSoundServiceProvider).playStarTap());
@@ -530,6 +551,43 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
 
   @override
   Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+/// 1층 로비에서 지갑 별 표시 바로 왼쪽에 놓는 숨은 하늘 별 개수.
+class LobbyRemainingStarBadge extends StatelessWidget {
+  const LobbyRemainingStarBadge({super.key, required this.count});
+
+  final int count;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      key: const ValueKey('lobby-remaining-star-badge'),
+      label: '숨겨진 하늘 별 $count개',
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: const Color(0xCC10233B),
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(color: const Color(0x6638BDF8), width: 1),
+          boxShadow: const [
+            BoxShadow(
+              color: Color(0x55000000),
+              blurRadius: 8,
+              offset: Offset(0, 2),
+            ),
+          ],
+        ),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+          child: StarCountBadge(
+            count: count,
+            compact: true,
+            kind: StarKind.blue,
+          ),
+        ),
+      ),
+    );
+  }
 }
 
 class _DroppedStar extends StatefulWidget {

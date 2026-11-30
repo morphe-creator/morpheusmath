@@ -1,0 +1,69 @@
+{
+  "id": "T-01",
+  "printed_label": "T-01",
+  "goal": "보강 유형",
+  "stem": "같은 방향으로 크기 $5\\,\\mathrm{N}$과 $3\\,\\mathrm{N}$인 두 힘이 한 물체에 작용한다. 합력의 크기는?",
+  "options": [
+    "$8\\,\\mathrm{N}$",
+    "$2\\,\\mathrm{N}$",
+    "$15\\,\\mathrm{N}$",
+    "$5\\,\\mathrm{N}$",
+    "$4\\,\\mathrm{N}$"
+  ],
+  "answer": "①",
+  "solution": "같은 방향이므로 크기를 더한다. $5+3=8\\,\\mathrm{N}$이다.",
+  "distractor_reasons": "②빼 버렸다. ③곱했다. ④큰 힘만 답했다. ⑤평균을 구했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 방향으로 크기 $5\\,\\mathrm{N}$과 $3\\,\\mathrm{N}$인 두 힘이 한 물체에 작용한다. 합력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "빼 버렸다.",
+    "곱했다.",
+    "큰 힘만 답했다.",
+    "평균을 구했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "F1": 5,
+      "F2": 3
+    },
+    "params": {
+      "F1": {
+        "values": [
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        "unit": "N"
+      },
+      "F2": {
+        "values": [
+          2,
+          3,
+          4
+        ],
+        "unit": "N"
+      },
+      "relation": "same_direction"
+    },
+    "answer_rule": "F1+F2"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

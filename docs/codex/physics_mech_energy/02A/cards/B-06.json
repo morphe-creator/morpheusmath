@@ -1,0 +1,40 @@
+{
+  "id": "B-06",
+  "printed_label": "B-06",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체가 최고점에 있을 때, 속력의 크기는?",
+  "options": [
+    "$0$",
+    "$10\\sqrt{3}\\,\\mathrm{m/s}$",
+    "$10\\,\\mathrm{m/s}$",
+    "$20\\,\\mathrm{m/s}$",
+    "$5\\,\\mathrm{m/s}$"
+  ],
+  "answer": "②",
+  "solution": "최고점에서 $v_{y}=0$이고 $v_{x}=v_{0x}=10\\sqrt{3}\\,\\mathrm{m/s}$가 그대로 남는다. 속력은 $10\\sqrt{3}\\,\\mathrm{m/s}$이다.",
+  "distractor_reasons": "①최고점에서 속력이 $0$이라고 보았다. ③처음 연직 속력을 답했다. ④처음 속력이 그대로라고 보았다. ⑤최고점 높이를 속력으로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체가 최고점에 있을 때, 속력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점에서 속력이 $0$이라고 보았다.",
+    "처음 연직 속력을 답했다.",
+    "처음 속력이 그대로라고 보았다.",
+    "최고점 높이를 속력으로 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

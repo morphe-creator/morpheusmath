@@ -1,0 +1,45 @@
+{
+  "id": "M2-15",
+  "printed_label": "15",
+  "goal": "상쇄 간섭을 일으키는 진동수",
+  "stem": "같은 위상으로 소리를 내는 두 스피커에서 점 Q까지의 경로 차가 $1\\,\\mathrm{m}$이다. 두 스피커의 진동수를 함께 바꿀 때 Q에서 상쇄 간섭이 일어나는 가장 낮은 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "options": [
+    "$340\\,\\mathrm{Hz}$",
+    "$85\\,\\mathrm{Hz}$",
+    "$510\\,\\mathrm{Hz}$",
+    "$680\\,\\mathrm{Hz}$",
+    "$170\\,\\mathrm{Hz}$"
+  ],
+  "answer": "⑤",
+  "solution": "가장 낮은 진동수는 가장 긴 파장이다. $1=\\dfrac{\\lambda}{2}$에서 $\\lambda=2\\,\\mathrm{m}$, $f=170\\,\\mathrm{Hz}$이다.",
+  "distractor_reasons": "①보강 간섭 조건이다. ②경로 차를 파장의 4분의 1로 보았다. ③두 번째 상쇄 진동수이다. ④네 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "같은 위상으로 소리를 내는 두 스피커에서 점 Q까지의 경로 차가 $1\\,\\mathrm{m}$이다. 두 스피커의 진동수를 함께 바꿀 때 Q에서 상쇄 간섭이 일어나는 가장 낮은 진동수는? (공기 중 음속은 $340\\,\\mathrm{m/s}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "보강 간섭 조건이다.",
+    "경로 차를 파장의 4분의 1로 보았다.",
+    "두 번째 상쇄 진동수이다.",
+    "네 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "15"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

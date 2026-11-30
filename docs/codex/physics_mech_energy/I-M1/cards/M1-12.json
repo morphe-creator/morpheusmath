@@ -1,0 +1,45 @@
+{
+  "id": "M1-12",
+  "printed_label": "12",
+  "goal": "양 끝 속력 $0$, 최하점에서 속력 최대",
+  "stem": "단진자가 양 끝과 최하점을 오갈 때, 속력에 대한 설명으로 옳은 것은? (저항 없음)",
+  "options": [
+    "양 끝에서 속력이 가장 크다",
+    "모든 위치에서 속력이 같다",
+    "최하점에서 속력이 $0$이다",
+    "최고점(양 끝)에서만 역학적 에너지가 있다",
+    "양 끝에서 속력은 $0$이고, 최하점에서 속력이 가장 크다"
+  ],
+  "answer": "⑤",
+  "solution": "저항이 없으면 역학적 에너지가 보존된다. 양 끝에서 속력은 $0$, 최하점에서 속력이 가장 크다.",
+  "distractor_reasons": "①양 끝은 위치 에너지가 가장 크고 속력은 $0$이다. ②진자에서는 속력이 변한다. 등속 원운동과 구별한다. ③최하점에서 운동 에너지가 가장 크다. ④역학적 에너지는 보존되고, 형태만 바뀐다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "단진자가 양 끝과 최하점을 오갈 때, 속력에 대한 설명으로 옳은 것은? (저항 없음)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "양 끝은 위치 에너지가 가장 크고 속력은 $0$이다.",
+    "진자에서는 속력이 변한다. 등속 원운동과 구별한다.",
+    "최하점에서 운동 에너지가 가장 크다.",
+    "역학적 에너지는 보존되고, 형태만 바뀐다."
+  ],
+  "_fresh": true,
+  "units": [
+    "03B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

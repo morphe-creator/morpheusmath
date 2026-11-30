@@ -1,6 +1,6 @@
 import 'package:flutter/painting.dart';
 
-/// UV windows into [school_gate_sprite.png] (1774×887).
+/// UV windows into [school_gate_sprite.webp] (1774×887).
 ///
 /// The PNG has transparent padding. Slicing the full bitmap at 6.5% treated
 /// that padding as the posts, so each swinging leaf still held both doors.

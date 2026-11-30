@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "반지름 $5\\,\\mathrm{m}$, 각속도 $2\\,\\mathrm{rad/s}$인 등속 원운동의 가속도의 크기는?",
+  "options": [
+    "$2\\,\\mathrm{m/s^{2}}$",
+    "$20\\,\\mathrm{m/s^{2}}$",
+    "$4\\,\\mathrm{m/s^{2}}$",
+    "$10\\,\\mathrm{m/s^{2}}$",
+    "$0$"
+  ],
+  "answer": "②",
+  "solution": "$a=r\\omega^{2}=5\\cdot 4=20\\,\\mathrm{m/s^{2}}$이다. $v=10\\,\\mathrm{m/s}$로 $\\dfrac{v^{2}}{r}$을 써도 같다.",
+  "distractor_reasons": "①각속도를 적었다. ③$\\omega^{2}$만 적었다. ④$v=r\\omega$만 구했다. ⑤속력이 일정하면 가속도가 $0$이라고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $5\\,\\mathrm{m}$, 각속도 $2\\,\\mathrm{rad/s}$인 등속 원운동의 가속도의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "각속도를 적었다.",
+    "$\\omega^{2}$만 적었다.",
+    "$v=r\\omega$만 구했다.",
+    "속력이 일정하면 가속도가 $0$이라고 보았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

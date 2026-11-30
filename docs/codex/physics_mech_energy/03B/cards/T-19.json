@@ -1,0 +1,73 @@
+{
+  "id": "T-19",
+  "printed_label": "T-19",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 실에 매단 물체를 최저점 B보다 $0.8\\,\\mathrm{m}$ 높은 점 A에서 가만히 놓았더니, 물체가 B를 지나 반대쪽에서 B보다 $0.6\\,\\mathrm{m}$ 높은 점 C를 지났다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항과 실의 질량은 무시한다.)\n<보기>\nㄱ. B에서 물체의 속력은 $4\\,\\mathrm{m/s}$이다.\nㄴ. C에서 물체의 속력은 B에서의 $\\dfrac{1}{2}$이다.\nㄷ. 물체가 반대쪽에서 올라가는 최고점의 높이는 B보다 $0.8\\,\\mathrm{m}$ 높은 곳보다 낮다.",
+  "options": [
+    "ㄱ, ㄴ",
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ"
+  ],
+  "answer": "①",
+  "solution": "ㄱ. $\\dfrac{1}{2}mv^{2}=mgh$에서 $v=\\sqrt{2\\times 10\\times 0.8}=4\\,\\mathrm{m/s}$이다. ㄴ. C는 A보다 $0.2\\,\\mathrm{m}$ 낮으므로 $v=\\sqrt{2\\times 10\\times 0.2}=2\\,\\mathrm{m/s}$이고, B에서의 $\\dfrac{1}{2}$이다. ㄷ. 역학적 에너지가 보존되므로 반대쪽에서도 A와 같은 높이인 B보다 $0.8\\,\\mathrm{m}$ 높은 곳까지 올라간다.",
+  "distractor_reasons": "②ㄴ도 옳다. C는 A보다 $0.2\\,\\mathrm{m}$ 낮으므로 $v=\\sqrt{2\\times 10\\times 0.2}=2\\,\\mathrm{m/s}$이고, B에서의 $\\dfrac{1}{2}$이다. ③ㄱ도 옳다. $\\dfrac{1}{2}mv^{2}=mgh$에서 $v=\\sqrt{2\\times 10\\times 0.8}=4\\,\\mathrm{m/s}$이다. ④ㄷ은 옳지 않다. 역학적 에너지가 보존되므로 반대쪽에서도 A와 같은 높이인 B보다 $0.8\\,\\mathrm{m}$ 높은 곳까지 올라간다. ⑤ㄴ도 옳다. C는 A보다 $0.2\\,\\mathrm{m}$ 낮으므로 $v=\\sqrt{2\\times 10\\times 0.2}=2\\,\\mathrm{m/s}$이고, B에서의 $\\dfrac{1}{2}$이다. ㄷ은 옳지 않다. 역학적 에너지가 보존되므로 반대쪽에서도 A와 같은 높이인 B보다 $0.8\\,\\mathrm{m}$ 높은 곳까지 올라간다.",
+  "kind": "선택",
+  "resource_id": "P-T19",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 실에 매단 물체를 최저점 B보다 $0.8\\,\\mathrm{m}$ 높은 점 A에서 가만히 놓았더니, 물체가 B를 지나 반대쪽에서 B보다 $0.6\\,\\mathrm{m}$ 높은 점 C를 지났다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g=10\\,\\mathrm{m/s^{2}}$이고, 공기 저항과 실의 질량은 무시한다.)\\n<보기>\\nㄱ. B에서 물체의 속력은 $4\\,\\mathrm{m/s}$이다.\\nㄴ. C에서 물체의 속력은 B에서의 $\\dfrac{1}{2}$이다.\\nㄷ. 물체가 반대쪽에서 올라가는 최고점의 높이는 B보다 $0.8\\,\\mathrm{m}$ 높은 곳보다 낮다.",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "ㄴ도 옳다. C는 A보다 $0.2\\,\\mathrm{m}$ 낮으므로 $v=\\sqrt{2\\times 10\\times 0.2}=2\\,\\mathrm{m/s}$이고, B에서의 $\\dfrac{1}{2}$이다.",
+    "ㄱ도 옳다. $\\dfrac{1}{2}mv^{2}=mgh$에서 $v=\\sqrt{2\\times 10\\times 0.8}=4\\,\\mathrm{m/s}$이다.",
+    "ㄷ은 옳지 않다. 역학적 에너지가 보존되므로 반대쪽에서도 A와 같은 높이인 B보다 $0.8\\,\\mathrm{m}$ 높은 곳까지 올라간다.",
+    "ㄴ도 옳다. C는 A보다 $0.2\\,\\mathrm{m}$ 낮으므로 $v=\\sqrt{2\\times 10\\times 0.2}=2\\,\\mathrm{m/s}$이고, B에서의 $\\dfrac{1}{2}$이다. ㄷ은 옳지 않다. 역학적 에너지가 보존되므로 반대쪽에서도 A와 같은 높이인 B보다 $0.8\\,\\mathrm{m}$ 높은 곳까지 올라간다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "hA": 0.8,
+      "hC": 0.6
+    },
+    "params": {
+      "hA": 0.8,
+      "hC": 0.6
+    },
+    "answer_rule": "v=sqrt(2gΔh)"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T19.png",
+      "alt_text": "진자 높이 그림",
+      "caption": "실에 매단 물체: 최저점 B, B보다 0.8 m 높은 출발점 A, 반대쪽 B보다 0.6 m 높은 점 C.",
+      "sha256": "234d99f059b322db6550be00db272d68c7cfc88fdf33f7fa7e89bf24de688973",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "problem_popup",
+      "file": "figures/P-T19.png",
+      "description": "실에 매단 물체: 최저점 B, B보다 0.8 m 높은 출발점 A, 반대쪽 B보다 0.6 m 높은 점 C.",
+      "given_conditions": "진자 높이 그림",
+      "construction_only": {},
+      "sha256": "234d99f059b322db6550be00db272d68c7cfc88fdf33f7fa7e89bf24de688973",
+      "question_refs": [
+        "T-19"
+      ]
+    }
+  },
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T-19",
+  "printed_label": "T-19",
+  "goal": "보강 유형",
+  "stem": "반지름 $R$인 행성 표면에서 높이 $2R$인 곳을 원 궤도로 도는 위성에 대한 설명으로 옳은 것은?",
+  "options": [
+    "궤도 반지름은 $2R$이다",
+    "궤도 속력은 표면 바로 위 원 궤도 속력과 같다",
+    "주기는 $r=2R$인 원 궤도와 같다",
+    "궤도 반지름은 $3R$이다",
+    "만유인력의 크기는 표면에서와 같다"
+  ],
+  "answer": "④",
+  "solution": "궤도 반지름 $r$은 행성 중심에서 위성까지의 거리이다. 표면 위 고도가 $h$이면 $r=R+h$이므로, 높이 $2R$이면 $r=3R$이다.",
+  "distractor_reasons": "①높이는 표면에서 잰 값이므로 $r=R+h=R+2R=3R$이다. $r=2R$로 두면 안 된다. ②궤도 반지름이 달라지면 속력도 달라진다. ③$r=3R$과 $r=2R$은 주기가 다르다. ⑤거리가 $R$에서 $3R$로 달라지므로 만유인력의 크기도 달라진다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $R$인 행성 표면에서 높이 $2R$인 곳을 원 궤도로 도는 위성에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "높이는 표면에서 잰 값이므로 $r=R+h=R+2R=3R$이다. $r=2R$로 두면 안 된다.",
+    "궤도 반지름이 달라지면 속력도 달라진다.",
+    "$r=3R$과 $r=2R$은 주기가 다르다.",
+    "거리가 $R$에서 $3R$로 달라지므로 만유인력의 크기도 달라진다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "h": "2R"
+    },
+    "params": {
+      "h": "2R"
+    },
+    "answer_rule": "r=R+h=3R when height is 2R"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

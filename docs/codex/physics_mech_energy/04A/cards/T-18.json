@@ -1,0 +1,50 @@
+{
+  "id": "T-18",
+  "printed_label": "T-18",
+  "goal": "보강 유형",
+  "stem": "지구 표면에서 중력 가속도가 $g$일 때, 지구 중심에서 $2R$만큼 떨어진 곳에서 중력 가속도의 크기는? (지구를 질점으로 본다)",
+  "options": [
+    "$\\dfrac{g}{2}$",
+    "$2g$",
+    "$4g$",
+    "$\\dfrac{g}{4}$",
+    "$g$"
+  ],
+  "answer": "④",
+  "solution": "표면에서 $g=\\dfrac{GM}{R^{2}}$이다. 거리 $2R$에서는 $g^{\\prime}=\\dfrac{GM}{(2R)^{2}}=\\dfrac{g}{4}$이다.",
+  "distractor_reasons": "①거리에 반비례한다고 보았다. ②거리에 비례한다고 보았다. ③거리의 제곱에 비례한다고 보았다. ⑤높이만 달라져도 표면의 $g$를 그대로 쓴다고 보았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지구 표면에서 중력 가속도가 $g$일 때, 지구 중심에서 $2R$만큼 떨어진 곳에서 중력 가속도의 크기는? (지구를 질점으로 본다)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "거리에 반비례한다고 보았다.",
+    "거리에 비례한다고 보았다.",
+    "거리의 제곱에 비례한다고 보았다.",
+    "높이만 달라져도 표면의 $g$를 그대로 쓴다고 보았다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r_factor": 2
+    },
+    "params": {
+      "r_factor": 2
+    },
+    "answer_rule": "g' = g/4 at r=2R"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

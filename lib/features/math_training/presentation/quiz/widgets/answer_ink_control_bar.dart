@@ -117,9 +117,15 @@ class AnswerInkControlBar extends StatelessWidget {
           if (packWithTrailing)
             controls
           else
-            Flexible(
-              fit: FlexFit.loose,
-              child: Align(alignment: Alignment.centerLeft, child: controls),
+            Expanded(
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: controls,
+                ),
+              ),
             ),
           if (trailing != null) ...[
             SizedBox(width: quizSpacing(context, 6)),

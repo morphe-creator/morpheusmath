@@ -1,0 +1,69 @@
+{
+  "id": "T-05",
+  "printed_label": "T-05",
+  "goal": "보강 유형",
+  "stem": "그림과 같이 위로 볼록한 펄스가 벽에 고정된 줄의 끝을 향해 진행한다. 반사된 펄스에 대한 설명으로 옳은 것은?",
+  "options": [
+    "위로 볼록한 모양으로, 처음과 반대 방향으로 진행한다",
+    "아래로 볼록한 모양으로, 처음과 같은 방향으로 진행한다",
+    "위로 볼록한 모양으로, 벽을 지나 계속 진행한다",
+    "모양이 사라지고 반사되지 않는다",
+    "아래로 볼록한 모양으로, 처음과 반대 방향으로 진행한다"
+  ],
+  "answer": "⑤",
+  "solution": "고정단에서는 위상이 반대로 반사되므로 아래로 볼록한 펄스가 되어 되돌아온다.",
+  "distractor_reasons": "①자유단의 경우이다. ②반사파는 되돌아온다. ③고정된 벽을 지나지 않는다. ④반사파가 생긴다.",
+  "kind": "선택",
+  "resource_id": "P-T05",
+  "function_domain": "",
+  "given_conditions": "그림과 같이 위로 볼록한 펄스가 벽에 고정된 줄의 끝을 향해 진행한다. 반사된 펄스에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "자유단의 경우이다.",
+    "반사파는 되돌아온다.",
+    "고정된 벽을 지나지 않는다.",
+    "반사파가 생긴다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "end": "fixed"
+    },
+    "params": {
+      "end": "fixed"
+    },
+    "answer_rule": "inverted"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T05.png",
+      "alt_text": "벽에 고정된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+      "caption": "벽에 고정된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+      "sha256": "7e3fcf90542b05cdc7564b4092e5a907042e874e72ff5424c59856a3c847f70b",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T05.png",
+      "description": "벽에 고정된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+      "given_conditions": "벽에 고정된 줄의 끝을 향해 진행하는 위로 볼록한 펄스",
+      "construction_only": {},
+      "sha256": "7e3fcf90542b05cdc7564b4092e5a907042e874e72ff5424c59856a3c847f70b",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}

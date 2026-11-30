@@ -1,0 +1,50 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "겉보기 무중량에 대한 설명으로 옳은 것은?",
+  "options": [
+    "무중력이라는 것은 그 자리에 중력이 전혀 없다는 뜻이다",
+    "등속 직선 운동하는 엘리베이터 안에서만 나타난다",
+    "원 궤도 위성 안에서는 만유인력이 $0$이라서 뜬다",
+    "저울 눈금이 $mg$일 때를 겉보기 무중량이라고 한다",
+    "자유 낙하하는 엘리베이터와, 원 궤도를 도는 위성 안에서 모두 받치는 힘이 거의 없어 무게가 없는 것처럼 느낀다"
+  ],
+  "answer": "⑤",
+  "solution": "자유 낙하에서는 $N=0$이다. 4B의 원 궤도에서도 위성과 사람이 함께 떨어져 받치는 힘이 거의 없다. 중력이 없는 것이 아니라, 겉보기 무게가 $0$에 가깝다는 뜻이다.",
+  "distractor_reasons": "①지구 주위 원 궤도에도 만유인력은 있다. 받치는 힘이 거의 없을 뿐이다. ②등속에서는 $N=mg$이다. 겉보기 무중량은 자유 낙하처럼 $a=g$일 때이다. ③만유인력이 구심력 역할을 한다. 위성과 사람이 같이 떨어진다. ④겉보기 무중량은 $N=0$인 상황이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "겉보기 무중량에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지구 주위 원 궤도에도 만유인력은 있다. 받치는 힘이 거의 없을 뿐이다.",
+    "등속에서는 $N=mg$이다. 겉보기 무중량은 자유 낙하처럼 $a=g$일 때이다.",
+    "만유인력이 구심력 역할을 한다. 위성과 사람이 같이 떨어진다.",
+    "겉보기 무중량은 $N=0$인 상황이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "weightless": true
+    },
+    "params": {
+      "weightless": true
+    },
+    "answer_rule": "free fall and orbit, N≈0, gravity still there"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

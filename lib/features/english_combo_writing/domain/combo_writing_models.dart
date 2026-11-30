@@ -1,4 +1,4 @@
-// 영어 복합작문 — 한 문장에 문법 둘 이상을 함께 쓰는 작문 모델.
+// 영어 실전영작훈련 — 한 문장에 문법 둘 이상을 함께 쓰는 작문 모델.
 // 설계: docs/codex/reading_writing_plan_20261113.md §2
 
 import 'dart:math' as math;
@@ -76,7 +76,7 @@ class ComboWritingChunk {
   }
 }
 
-/// 카드 묶음(W2): ① 내용어 ② 문법 형태 ③ 함정·다른 표현.
+/// Card groups: content and grammar. Traps mix into the group they imitate.
 enum ComboCardGroup { content, grammar, trap }
 
 extension ComboCardGroupLabel on ComboCardGroup {
@@ -143,7 +143,8 @@ class ComboWritingItem {
   /// 정답(인정 답 포함)을 만들 수 있는 카드 + 함정 카드.
   ///
   /// 같은 단어는 인정 답 가운데 가장 많이 쓰인 수만큼 둔다.
-  /// 목표 열(targets)에 든 단어는 ② 문법 형태, 나머지는 ① 내용어, 함정은 ③.
+  /// 목표 열(targets)에 든 단어는 ② 문법 형태.
+  /// Traps join the group they imitate (grammar or content).
   List<ComboCard> buildCards() {
     final maxCount = <String, int>{};
     final order = <String>[];
@@ -173,7 +174,13 @@ class ComboWritingItem {
       }
     }
     for (final trap in traps) {
-      cards.add(ComboCard(id: id++, text: trap, group: ComboCardGroup.trap));
+      cards.add(
+        ComboCard(
+          id: id++,
+          text: trap,
+          group: comboGroupForTrap(trap, grammarWords),
+        ),
+      );
     }
     return cards;
   }
@@ -202,8 +209,7 @@ class ComboWritingItem {
         for (final w in answer)
           if (words.contains(w)) w,
       ];
-      if (inAnswer.length == words.length &&
-          _sameList(inAnswer, words)) {
+      if (inAnswer.length == words.length && _sameList(inAnswer, words)) {
         return true;
       }
     }
@@ -234,9 +240,7 @@ class ComboWritingItem {
       itemId: id,
       builtTokens: List.unmodifiable(builtTokens),
       sentenceCorrect: ok,
-      slotResults: {
-        for (final c in chunks) c.id: ok || c.matches(builtTokens),
-      },
+      slotResults: {for (final c in chunks) c.id: ok || c.matches(builtTokens)},
     );
   }
 }
@@ -373,6 +377,69 @@ String comboNormalizeToken(String token) =>
 String comboNormalizeSentence(String text) =>
     comboTokenize(text).map(comboNormalizeToken).join(' ');
 
+/// Decide which visible group a trap card should join.
+///
+/// Same stem as a grammar target, or a form of that word, goes to grammar.
+/// Function or grammar words (modals, be, prepositions like for, etc.) also
+/// go to grammar. Otherwise content. When unsure, default to grammar.
+ComboCardGroup comboGroupForTrap(String trap, Set<String> grammarWords) {
+  final norm = comboNormalizeToken(trap);
+  if (norm.isEmpty) return ComboCardGroup.grammar;
+  if (grammarWords.contains(norm)) return ComboCardGroup.grammar;
+  for (final word in grammarWords) {
+    if (_stemsMatch(norm, word)) return ComboCardGroup.grammar;
+  }
+  if (_isFunctionOrGrammarWord(norm)) return ComboCardGroup.grammar;
+  return ComboCardGroup.content;
+}
+
+bool _isFunctionOrGrammarWord(String token) {
+  const raw =
+      "a an the i you he she it we they me him her us them "
+      "my your his its our their am is are was were be been being "
+      "do does did done don't doesn't didn't have has had haven't hasn't hadn't "
+      "will would can could shall should may might must need "
+      "won't wouldn't can't couldn't shouldn't mustn't "
+      "to for of in on at by from with about into over as than "
+      "and but or so because if when while although that which who whom whose "
+      'not no never this these those';
+  return raw.split(' ').contains(token);
+}
+
+String _tokenStem(String token) {
+  var t = comboNormalizeToken(token);
+  if (t.length > 4 && t.endsWith("n't")) {
+    t = t.substring(0, t.length - 3);
+  }
+  const suffixes = ['ing', 'ied', 'ies', 'ed', 'es', 's'];
+  for (final suffix in suffixes) {
+    if (t.length < suffix.length + 2) continue;
+    if (!t.endsWith(suffix)) continue;
+    var stem = t.substring(0, t.length - suffix.length);
+    if (suffix == 'ied' || suffix == 'ies') {
+      stem = '${stem}y';
+    }
+    if (stem.length >= 3 &&
+        stem[stem.length - 1] == stem[stem.length - 2] &&
+        !_isVowelChar(stem[stem.length - 1])) {
+      stem = stem.substring(0, stem.length - 1);
+    }
+    return stem;
+  }
+  return t;
+}
+
+bool _isVowelChar(String ch) => 'aeiou'.contains(ch);
+
+bool _stemsMatch(String a, String b) {
+  final sa = _tokenStem(a);
+  final sb = _tokenStem(b);
+  if (sa == sb) return true;
+  String dropE(String s) =>
+      (s.length > 2 && s.endsWith('e')) ? s.substring(0, s.length - 1) : s;
+  return dropE(sa) == dropE(sb) || sa == dropE(sb) || sb == dropE(sa);
+}
+
 /// 마지막 글자 받침에 따라 조사를 붙인다.
 String _josa(String word, String withBatchim, String withoutBatchim) {
   if (word.isEmpty) return word;
@@ -389,7 +456,8 @@ String _joinKo(List<String> names) {
   for (var i = 1; i < names.length; i++) {
     final prev = names[i - 1];
     final code = prev.codeUnitAt(prev.length - 1);
-    final batchim = code >= 0xAC00 && code <= 0xD7A3 && (code - 0xAC00) % 28 != 0;
+    final batchim =
+        code >= 0xAC00 && code <= 0xD7A3 && (code - 0xAC00) % 28 != 0;
     buf
       ..write(batchim ? '과 ' : '와 ')
       ..write(names[i]);

@@ -1,0 +1,13 @@
+﻿--------- beginning of main
+11-29 11:16:25.422  9049  9163 I flutter : The Dart VM service is listening on http://127.0.0.1:45243/OEBljjIgKtg=/
+11-29 11:16:25.758  9049  9155 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+11-29 11:16:26.099  9049  9049 I flutter : main._configureQuizAudio: platform=android, kIsWeb=false (just_audio - no special context needed for assets)
+11-29 11:16:26.550  9049  9049 I flutter : FirebaseBootstrap: ready
+11-29 11:16:27.459  9049  9049 I flutter : QuizSoundService: init platform=android, kIsWeb=false
+11-29 11:16:27.751  9049  9049 I flutter : CloudSyncService.onSignedIn: uid=RloNTgvWHXRQXdjiuihw2EMEANj1 email=morpheschool@gmail.com
+11-29 11:16:27.779  9049  9049 I flutter : AdMob: testDeviceIds=1 registered
+11-29 11:16:28.185  9049  9049 I flutter : AdMob initialized · preferTestAds=true useTestAds=false unit=ca-app-pub-3940256099942544/5224354917
+11-29 11:16:28.942  9049  9049 I flutter : CloudSyncService.onSignedIn: inviteCode=Z4VVXU
+11-29 11:16:29.404  9049  9049 I flutter : CloudSyncService.saveProgressToSettings: math=3 word=13 grammar=0
+11-29 11:16:30.156  9049  9049 I flutter : IapService restore: seatPackSeen=false packs=0
+11-29 11:16:30.157  9049  9049 I flutter : IapService ready: 6 products (stars_75, stars_150, stars_300, stars_600, teacher_monthly, teacher_seats_10) teacherSub=false

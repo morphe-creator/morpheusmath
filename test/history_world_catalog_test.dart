@@ -205,8 +205,9 @@ void main() {
     expect(lessonChapterNumber(LessonTrack.historyWorld, 'nope'), 1);
     expect(lessonChapterKey(LessonTrack.historyWorld, 'HST3-211'), 'HST3-211');
     // LessonTrack은 새 값을 항상 맨 끝에 붙인다.
-    expect(LessonTrack.values.last, LessonTrack.historyWorld);
+    expect(LessonTrack.values.last, LessonTrack.nonfiction);
     expect(LessonTrack.historyWorld.index, 5);
+    expect(LessonTrack.nonfiction.index, 6);
   });
 
   test('1·2단원만 무료이고 이용권 비용은 통합사회와 같다', () {

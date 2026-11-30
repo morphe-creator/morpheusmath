@@ -1,0 +1,200 @@
+﻿{
+    "slots":  [
+                  {
+                      "n":  1,
+                      "span":  "improving",
+                      "pos":  "verb",
+                      "synonyms":  [
+                                       {
+                                           "text":  "enhancing",
+                                           "ko":  "향상시키는"
+                                       },
+                                       {
+                                           "text":  "boosting",
+                                           "ko":  "증대시키는"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "worsening",
+                                      "ko":  "악화시키는"
+                                  },
+                      "lookalike":  {
+                                        "text":  "removing",
+                                        "ko":  "제거하는"
+                                    }
+                  },
+                  {
+                      "n":  1,
+                      "span":  "wellbeing",
+                      "pos":  "noun",
+                      "synonyms":  [
+                                       {
+                                           "text":  "welfare",
+                                           "ko":  "복지"
+                                       },
+                                       {
+                                           "text":  "health",
+                                           "ko":  "건강"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "suffering",
+                                      "ko":  "고통"
+                                  }
+                  },
+                  {
+                      "n":  2,
+                      "span":  "improvements",
+                      "pos":  "noun",
+                      "synonyms":  [
+                                       {
+                                           "text":  "enhancements",
+                                           "ko":  "개선"
+                                       },
+                                       {
+                                           "text":  "advancements",
+                                           "ko":  "진전"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "deteriorations",
+                                      "ko":  "악화"
+                                  }
+                  },
+                  {
+                      "n":  3,
+                      "span":  "attractiveness",
+                      "pos":  "noun",
+                      "synonyms":  [
+                                       {
+                                           "text":  "appeal",
+                                           "ko":  "매력"
+                                       },
+                                       {
+                                           "text":  "allure",
+                                           "ko":  "유혹"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "unattractiveness",
+                                      "ko":  "비매력"
+                                  }
+                  },
+                  {
+                      "n":  3,
+                      "span":  "desirable",
+                      "pos":  "adj",
+                      "synonyms":  [
+                                       {
+                                           "text":  "attractive",
+                                           "ko":  "매력적인"
+                                       },
+                                       {
+                                           "text":  "appealing",
+                                           "ko":  "호감을 주는"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "undesirable",
+                                      "ko":  "원치 않는"
+                                  }
+                  },
+                  {
+                      "n":  4,
+                      "span":  "rise",
+                      "pos":  "verb",
+                      "synonyms":  [
+                                       {
+                                           "text":  "increase",
+                                           "ko":  "증가하다"
+                                       },
+                                       {
+                                           "text":  "grow",
+                                           "ko":  "자라다"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "fall",
+                                      "ko":  "떨어지다"
+                                  }
+                  },
+                  {
+                      "n":  4,
+                      "span":  "able",
+                      "pos":  "adj",
+                      "synonyms":  [
+                                       {
+                                           "text":  "capable",
+                                           "ko":  "할 수 있는"
+                                       },
+                                       {
+                                           "text":  "competent",
+                                           "ko":  "유능한"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "unable",
+                                      "ko":  "할 수 없는"
+                                  }
+                  },
+                  {
+                      "n":  5,
+                      "span":  "exclusion",
+                      "pos":  "noun",
+                      "synonyms":  [
+                                       {
+                                           "text":  "expulsion",
+                                           "ko":  "추방"
+                                       },
+                                       {
+                                           "text":  "omission",
+                                           "ko":  "생략"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "inclusion",
+                                      "ko":  "포함"
+                                  }
+                  },
+                  {
+                      "n":  5,
+                      "span":  "displacement",
+                      "pos":  "noun",
+                      "synonyms":  [
+                                       {
+                                           "text":  "relocation",
+                                           "ko":  "이전"
+                                       },
+                                       {
+                                           "text":  "eviction",
+                                           "ko":  "퇴거"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "retention",
+                                      "ko":  "유지"
+                                  }
+                  },
+                  {
+                      "n":  6,
+                      "span":  "afford",
+                      "pos":  "verb",
+                      "synonyms":  [
+                                       {
+                                           "text":  "manage",
+                                           "ko":  "감당하다"
+                                       },
+                                       {
+                                           "text":  "bear",
+                                           "ko":  "견디다"
+                                       }
+                                   ],
+                      "antonym":  {
+                                      "text":  "cannot afford",
+                                      "ko":  "감당하지 못하다"
+                                  }
+                  }
+              ],
+    "kept":  10,
+    "rejected":  0
+}

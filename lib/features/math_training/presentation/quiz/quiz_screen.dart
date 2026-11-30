@@ -40,6 +40,7 @@ import 'package:morpheusmath/features/math_training/data/math_problem_generator.
 import 'package:morpheusmath/features/math_training/data/middle_equation_theory_pages.dart';
 import 'package:morpheusmath/features/math_training/data/middle_function_theory_pages.dart';
 import 'package:morpheusmath/features/math_training/data/middle_probability_theory_pages.dart';
+import 'package:morpheusmath/features/math_training/data/probability_theory_p1.dart';
 import 'package:morpheusmath/features/math_training/data/middle_statistics_theory_pages.dart';
 import 'package:morpheusmath/features/math_training/data/middle_number_theory_pages.dart';
 import 'package:morpheusmath/features/math_training/data/middle_irrational_theory_pages.dart';
@@ -79,6 +80,7 @@ import 'package:morpheusmath/features/math_training/domain/rational_arithmetic_p
 import 'package:morpheusmath/features/math_training/domain/theory_mc_page.dart';
 import 'package:morpheusmath/features/math_training/domain/theory_chat_page.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/theory_chat_view.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/popup_figure_button.dart';
 import 'package:morpheusmath/features/math_training/data/function_definition_progress.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/function_definition_type_sheet.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/partial_fraction_type_sheet.dart';
@@ -128,6 +130,7 @@ import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/tr
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/chalkboard_frame.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/countdown_overlay.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/inline_question_display.dart';
+import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/inequality_region_choice_panel.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/intermediate_helper_inputs.dart';
 import 'package:morpheusmath/features/math_training/domain/counting_diagram_layout.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/alternative_routes_diagram.dart';
@@ -161,6 +164,21 @@ import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/bl
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/practice_mode_tab_bar.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
+import 'package:morpheusmath/features/math_training/data/integral_word_manuscripts.dart';
+import 'package:morpheusmath/features/math_training/presentation/integral_word_export.dart';
+
+/// 진단·입학시험에서 한 문항을 풀거나 나갈 때 진행을 알린다.
+class DiagnosticQuizProgress {
+  const DiagnosticQuizProgress({
+    required this.nextIndex,
+    required this.attempts,
+    required this.finished,
+  });
+
+  final int nextIndex;
+  final List<ProblemAttempt> attempts;
+  final bool finished;
+}
 
 class QuizScreen extends ConsumerStatefulWidget {
   const QuizScreen({
@@ -173,6 +191,12 @@ class QuizScreen extends ConsumerStatefulWidget {
     this.isDiagnosticMode = false,
     this.diagnosticSpeedCount = 0,
     this.diagnosticLevelIds,
+    this.initialIndex = 0,
+    this.initialAttempts,
+    this.onDiagnosticProgress,
+    this.diagnosticTitle,
+    this.saveProgressOnLeave = false,
+    this.timeLimit,
   });
 
   final String levelId;
@@ -183,6 +207,12 @@ class QuizScreen extends ConsumerStatefulWidget {
   final bool isDiagnosticMode;
   final int diagnosticSpeedCount;
   final List<String>? diagnosticLevelIds;
+  final int initialIndex;
+  final List<ProblemAttempt>? initialAttempts;
+  final ValueChanged<DiagnosticQuizProgress>? onDiagnosticProgress;
+  final String? diagnosticTitle;
+  final bool saveProgressOnLeave;
+  final Duration? timeLimit;
 
   @override
   ConsumerState<QuizScreen> createState() => _QuizScreenState();
@@ -218,6 +248,8 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
       AnswerInputMode.ink; // default start with handwriting (필기입력)
   var _elapsedDisplay = '0.0';
   var _loading = true;
+  Timer? _entranceLimitTimer;
+
   var _submitting = false;
   GridPoint? _functionUserPoint;
   PlaneRegion? _functionSelectedRegion;
@@ -265,14 +297,19 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     if (digitalInkSupported) {
       unawaited(DigitalInkService.instance.ensureReady());
     }
-    _attempts = [];
+    _attempts = List<ProblemAttempt>.from(widget.initialAttempts ?? const []);
     if (widget.retryProblems != null) {
       _problems = widget.retryProblems!;
       final ids = widget.diagnosticLevelIds;
       _problemLevelIds = (ids != null && ids.length == _problems.length)
           ? List<String>.from(ids)
           : List.filled(_problems.length, widget.levelId);
+      _index = widget.initialIndex.clamp(0, _problems.length);
+      if (_index >= _problems.length && _problems.isNotEmpty) {
+        _index = _problems.length - 1;
+      }
       _loading = false;
+      _armEntranceTimeLimit();
     } else {
       _problems = [];
       final lid = widget.levelId;
@@ -292,7 +329,9 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         _loadProblems();
       }
     }
-    if (widget.isRetryMode || widget.isWrongPoolMode || widget.isDiagnosticMode) {
+    if (widget.isRetryMode ||
+        widget.isWrongPoolMode ||
+        widget.isDiagnosticMode) {
       _showCountdown = false;
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (_problems.isNotEmpty) {
@@ -371,7 +410,10 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
       });
       return;
     }
-    final shouldConsume = !widget.isWrongPoolMode && !widget.isRetryMode && !widget.isDiagnosticMode;
+    final shouldConsume =
+        !widget.isWrongPoolMode &&
+        !widget.isRetryMode &&
+        !widget.isDiagnosticMode;
     setState(() {
       _problems = problems;
       _problemLevelIds = List.filled(problems.length, widget.levelId);
@@ -390,6 +432,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
 
   @override
   void dispose() {
+    _entranceLimitTimer?.cancel();
     _timerTicker?.cancel();
     _centerWarningTimer?.cancel();
     _stopwatch.stop();
@@ -795,13 +838,20 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
   bool _hidesAnswerInputTabs(MathProblem problem) =>
       hidesAnswerInputTabs(problem);
 
-  int _computeInitialRightTab(MathProblem problem, bool hasGraph) {
+  int _computeInitialRightTab(
+    MathProblem problem,
+    bool hasGraph, {
+    required bool elementaryOperationMode,
+  }) {
     // 객관식·OX: 탭 = [그래프?] + 연습장 (필기·키패드 없음)
     // - 그래프 있음 → 그래프 탭(0) 우선
     // - 그래프 없음 → 연습장만 있으므로 연습장(0) 우선
     if (_hidesAnswerInputTabs(problem)) {
       return 0;
     }
+    // 초등은 그림이 없으면 풀이용 필기판, 그림이 있으면 그림을 먼저 연다.
+    // 초등 탭 순서는 (그림) · 필기판 · 답 쓰기 · 키패드이다.
+    if (elementaryOperationMode) return 0;
     if (problem.blackboardPages.isNotEmpty) {
       // 일반 레이아웃: (그래프) 필기 키패드 연습장 → 연습장 인덱스
       return hasGraph ? 3 : 2;
@@ -822,10 +872,16 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     if (problem.blackboardPages.isNotEmpty)
       return; // don't override pref on scratch-forced
     final hasGraph = _buildGraphTabChild(problem) != null;
+    final elementaryOperationMode =
+        _currentLevel?.gradeBand == GradeBand.elementary;
     final kind = problem.functionExtras?.kind;
     final isFunctionGraphVisual = hasGraph && _isFunctionGraphVisualKind(kind);
-    final inkTab = hasGraph ? 1 : 0;
-    final keypadTab = hasGraph ? 2 : 1;
+    final inkTab = elementaryOperationMode
+        ? (hasGraph ? 2 : 1)
+        : (hasGraph ? 1 : 0);
+    final keypadTab = elementaryOperationMode
+        ? (hasGraph ? 3 : 2)
+        : (hasGraph ? 2 : 1);
     if (isFunctionGraphVisual && tabIndex == 0) {
       // 그래프 탭 유지 (시각 문제)
     } else if (tabIndex == inkTab) {
@@ -975,8 +1031,14 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         elapsedMs: _stopwatch.elapsedMilliseconds,
       ),
     );
+    _notifyDiagnosticProgress(finished: _index + 1 >= _problems.length);
 
-    if (correct || widget.isDiagnosticMode) {
+    if (widget.isDiagnosticMode) {
+      setState(() {
+        _answered = true;
+        _regionReviewing = false;
+      });
+    } else if (correct) {
       if (_index + 1 >= _problems.length) {
         setState(() => _regionReviewing = false);
         await _finishSession();
@@ -1054,8 +1116,14 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         elapsedMs: _stopwatch.elapsedMilliseconds,
       ),
     );
+    _notifyDiagnosticProgress(finished: _index + 1 >= _problems.length);
 
-    if (correct || widget.isDiagnosticMode) {
+    if (widget.isDiagnosticMode) {
+      setState(() {
+        _answered = true;
+        _plotPointReviewing = false;
+      });
+    } else if (correct) {
       if (_index + 1 >= _problems.length) {
         setState(() => _plotPointReviewing = false);
         await _finishSession();
@@ -1328,6 +1396,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
       if (!mounted) return;
 
       _attempts.add(attempt);
+      _notifyDiagnosticProgress(finished: _index + 1 >= _problems.length);
       _scratchKey.currentState?.clear();
 
       // For ALL correct answers (MC, input, auto, manual): set answered+isCorrect so the green circle (동그라미) shows,
@@ -1344,7 +1413,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         if (!mounted) return;
 
         final shouldAutoAdvance =
-            widget.isDiagnosticMode ||
+            !widget.isDiagnosticMode &&
             (autoAdvanceOnCorrect &&
                 _explanationMode != ExplanationDisplayMode.all);
         if (shouldAutoAdvance) {
@@ -1368,11 +1437,6 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         return;
       }
 
-      if (widget.isDiagnosticMode) {
-        await Future<void>.delayed(const Duration(milliseconds: 400));
-        if (!mounted) return;
-        _nextProblem();
-      }
       // For wrong: stay with answered=true, isCorrect=false for feedback (no circle, shows wrong state).
     } finally {
       _submitting = false;
@@ -1399,18 +1463,63 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
   bool get _isDiagnosticSpeedItem =>
       widget.isDiagnosticMode && _index < widget.diagnosticSpeedCount;
 
+  void _notifyDiagnosticProgress({required bool finished, int? nextIndex}) {
+    final cb = widget.onDiagnosticProgress;
+    if (!widget.isDiagnosticMode || cb == null) return;
+    cb(
+      DiagnosticQuizProgress(
+        nextIndex:
+            nextIndex ??
+            (finished
+                ? _problems.length
+                : (_index + 1).clamp(0, _problems.length)),
+        attempts: List<ProblemAttempt>.from(_attempts),
+        finished: finished,
+      ),
+    );
+  }
+
+  void _armEntranceTimeLimit() {
+    final limit = widget.timeLimit;
+    _entranceLimitTimer?.cancel();
+    if (limit == null) return;
+    _entranceLimitTimer = Timer(limit, _onEntranceTimeUp);
+  }
+
+  void _onEntranceTimeUp() {
+    if (!mounted || !widget.isDiagnosticMode) return;
+    final answered = {for (final a in _attempts) a.problemIndex};
+    for (var i = 0; i < _problems.length; i++) {
+      if (answered.contains(i)) continue;
+      _attempts.add(
+        ProblemAttempt(
+          problemIndex: i,
+          problem: _problems[i],
+          userAnswer: '',
+          isCorrect: false,
+          elapsedMs: 0,
+        ),
+      );
+    }
+    unawaited(_finishSession());
+  }
+
   Future<void> _confirmLeaveDiagnostic() async {
+    final save = widget.saveProgressOnLeave;
     final leave = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
         backgroundColor: const Color(0xFFF4FBFF),
-        title: const Text(
-          '나가면 진단이 저장되지 않아요',
-          style: TextStyle(color: Color(0xFF12345B), fontWeight: FontWeight.w900),
+        title: Text(
+          save ? '지금은 여기까지 저장할까요?' : '나가면 진단이 저장되지 않아요',
+          style: const TextStyle(
+            color: Color(0xFF12345B),
+            fontWeight: FontWeight.w900,
+          ),
         ),
-        content: const Text(
-          '지금까지 푼 내용은 저장되지 않아요. 별도 돌려주지 않아요.',
-          style: TextStyle(color: Color(0xFF294966), height: 1.45),
+        content: Text(
+          save ? '다시 들어오면 이어서 풀 수 있어요.' : '지금까지 푼 내용은 저장되지 않아요. 별도 돌려주지 않아요.',
+          style: const TextStyle(color: Color(0xFF294966), height: 1.45),
         ),
         actions: [
           TextButton(
@@ -1419,12 +1528,15 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
           ),
           FilledButton(
             onPressed: () => Navigator.pop(ctx, true),
-            child: const Text('나가기'),
+            child: Text(save ? '저장하고 나가기' : '나가기'),
           ),
         ],
       ),
     );
     if (leave == true && mounted) {
+      if (save) {
+        _notifyDiagnosticProgress(finished: false, nextIndex: _index);
+      }
       context.pop();
     }
   }
@@ -1442,11 +1554,17 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         elapsedMs: 0,
       ),
     );
-    _nextProblem();
+    _notifyDiagnosticProgress(finished: _index + 1 >= _problems.length);
+    setState(() {
+      _answer = '';
+      _answered = true;
+      _isCorrect = false;
+    });
   }
 
   Future<void> _finishSession() async {
     if (widget.isDiagnosticMode) {
+      _notifyDiagnosticProgress(finished: true, nextIndex: _problems.length);
       if (context.canPop()) {
         context.pop(_attempts);
       }
@@ -1471,20 +1589,26 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
       attempts: _attempts,
       localeCode: locale,
     );
+    final perfectAccuracy =
+        result.totalCount > 0 && result.correctCount == result.totalCount;
     var recordLevelScore = true;
     if (widget.levelId == 'H-FN-02' || widget.levelId == 'H-FN-48') {
       // 부분 유형 연습은 다음 길이 해금 기록에 반영하지 않는다.
       // 전체 통합 테스트만 A/S일 때 다음 길이로 진행할 수 있다.
       recordLevelScore =
           _problemTypeId == null &&
-          (result.grade == MathGrade.s || result.grade == MathGrade.a);
+          (perfectAccuracy ||
+              result.grade == MathGrade.s ||
+              result.grade == MathGrade.a);
     }
     if (widget.levelId.startsWith('H-PROP-') || widget.levelId == 'H-EQ-05') {
       // 부분 유형 연습은 다음 길이 해금 기록에 반영하지 않는다.
       // 전체 유형으로 A/S일 때만 다음으로 진행할 수 있다.
       recordLevelScore =
           _problemTypeId == null &&
-          (result.grade == MathGrade.s || result.grade == MathGrade.a);
+          (perfectAccuracy ||
+              result.grade == MathGrade.s ||
+              result.grade == MathGrade.a);
     }
     if (_usesFunctionTypeSheet(widget.levelId)) {
       final store = ref.read(functionDefinitionProgressProvider);
@@ -1495,18 +1619,21 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
               typeId: _problemTypeId,
               questionCount: _attempts.length,
               grade: result.grade,
+              perfectAccuracy: perfectAccuracy,
             )
           : IntegralPractice.handlesLevel(widget.levelId)
           ? IntegralPractice.recordsLevelUnlock(
               typeId: _problemTypeId,
               questionCount: _attempts.length,
               grade: result.grade,
+              perfectAccuracy: perfectAccuracy,
             )
           : FunctionDefinitionPractice.recordsLevelUnlock(
-          typeId: _problemTypeId,
-          questionCount: _attempts.length,
-          grade: result.grade,
-        );
+              typeId: _problemTypeId,
+              questionCount: _attempts.length,
+              grade: result.grade,
+              perfectAccuracy: perfectAccuracy,
+            );
     }
     if (recordLevelScore) {
       await ref
@@ -1532,7 +1659,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     // 별 소모: 시작 시 1개 차감 + A/S 등급 시 결과 후 gainStar로 회복 (net 0).
     // 사용자에게는 결과 화면에서 "등급에 따른 소모 여부" 메시지로 명확히 안내 (요청 반영).
     if (!widget.isWrongPoolMode && !widget.isRetryMode) {
-      if (result.grade == MathGrade.s || result.grade == MathGrade.a) {
+      if (mathGradeRefundsStar(result.grade)) {
         gamification.gainStar();
         ref.invalidate(gamificationRepositoryProvider);
       }
@@ -1585,7 +1712,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         : _rationalClassificationExamples(problem);
     final isOxQuiz = problem.isOxQuiz;
     final displayQuestion = mcCount == null
-        ? problem.question
+        ? visibleQuestionStem(problem)
         : _multipleChoiceStem(problem);
     final useTrailingAnswer =
         mcCount == null &&
@@ -1678,14 +1805,25 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
               ),
             ],
           );
-    final numberLineHint = _numberLineMovementHint(problem);
+    // 객관식·OX: 수직선·동물 그림 같은 자료는 오른쪽 참고 탭으로 보낸다.
+    // 왼쪽에는 발문 바로 아래에 보기가 보이도록 한다.
+    final visualOnRight = choiceVisualGoesRight(problem);
+    final numberLineHint = visualOnRight
+        ? null
+        : _numberLineMovementHint(problem);
     final countingDiagram = countingOnLeft ? _countingDiagram(problem) : null;
-    final earlyOpNumberLine = _buildEarlyOperationNumberLine(problem, level);
+    final earlyOpNumberLine = visualOnRight
+        ? null
+        : _buildEarlyOperationNumberLine(problem, level);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         questionBlock,
+        if (problem.popupFigureRef != null) ...[
+          SizedBox(height: scaledSpacing(context, 8)),
+          PopupFigureButton(figureRef: problem.popupFigureRef!),
+        ],
         // 주관식 경우의 수 도형: 문제 본문 바로 아래.
         // 객관식·OX 도형은 오른쪽 그래프 탭.
         if (countingDiagram != null)
@@ -1704,7 +1842,8 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
             padding: const EdgeInsets.only(top: 4, bottom: 6),
             child: earlyOpNumberLine,
           )
-        else if (problem.animalCounter != null &&
+        else if (!visualOnRight &&
+            problem.animalCounter != null &&
             level.gradeBand == GradeBand.elementary)
           // 초등 한자리 덧셈 시각화: A 그룹 + B 그룹(다른 동물) 두 줄 표시
           Padding(
@@ -1994,6 +2133,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     // 중등 함수 챕터 전체 (좌표·일차·이차) — 좌우 2단 개념정리
     if (MiddleFunctionTheoryPages.hasTheory(lid)) return true;
     // 중등 경우의 수·확률·통계 (좌우 2단 개념정리)
+    if (ProbabilityTheoryP1.handles(lid)) return true;
     if (MiddleProbabilityTheoryPages.hasTheory(lid)) return true;
     if (MiddleStatisticsTheoryPages.hasTheory(lid)) return true;
     // 고등 합·곱·확률 H-PR-01~11 · 순열 H-PE · 조합 H-CB
@@ -2522,6 +2662,9 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     if (MiddleStatisticsTheoryPages.hasTheory(levelId)) {
       return MiddleStatisticsTheoryPages.pagesFor(levelId);
     }
+    if (ProbabilityTheoryP1.handles(levelId)) {
+      return ProbabilityTheoryP1.pagesFor(levelId);
+    }
     if (levelId.startsWith('M-PR-')) {
       if (MiddleProbabilityTheoryPages.hasTheory(levelId)) {
         return MiddleProbabilityTheoryPages.pagesFor(levelId);
@@ -2557,6 +2700,9 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     if (MiddleEquationTheoryPages.hasTheory(levelId)) {
       final pages = MiddleEquationTheoryPages.pagesFor(levelId);
       if (pages.isNotEmpty) return pages;
+    }
+    if (ProbabilityTheoryP1.handles(levelId)) {
+      return ProbabilityTheoryP1.pagesFor(levelId);
     }
     if (MiddleProbabilityTheoryPages.hasTheory(levelId)) {
       return MiddleProbabilityTheoryPages.pagesFor(levelId);
@@ -3934,19 +4080,20 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
           IntegralPractice.countsForGate(widget.levelId, typeId);
     } else {
       counts = switch (widget.levelId) {
-      OneToOnePractice.levelId => OneToOnePractice.countsForGate,
-      CorrespondencePractice.levelId => CorrespondencePractice.countsForGate,
-      ConstantFunctionPractice.levelId =>
-        ConstantFunctionPractice.countsForGate,
-      IdentityFunctionPractice.levelId =>
-        IdentityFunctionPractice.countsForGate,
-      CompositeFunctionPractice.levelId =>
-        CompositeFunctionPractice.countsForGate,
-      InverseFunctionPractice.levelId => InverseFunctionPractice.countsForGate,
-      ReviewFunctionPractice.levelId => ReviewFunctionPractice.countsForGate,
-      _ =>
-        AdvancedFunctionUnits.byLevel(widget.levelId)?.countsForGate ??
-            FunctionDefinitionPractice.countsForGate,
+        OneToOnePractice.levelId => OneToOnePractice.countsForGate,
+        CorrespondencePractice.levelId => CorrespondencePractice.countsForGate,
+        ConstantFunctionPractice.levelId =>
+          ConstantFunctionPractice.countsForGate,
+        IdentityFunctionPractice.levelId =>
+          IdentityFunctionPractice.countsForGate,
+        CompositeFunctionPractice.levelId =>
+          CompositeFunctionPractice.countsForGate,
+        InverseFunctionPractice.levelId =>
+          InverseFunctionPractice.countsForGate,
+        ReviewFunctionPractice.levelId => ReviewFunctionPractice.countsForGate,
+        _ =>
+          AdvancedFunctionUnits.byLevel(widget.levelId)?.countsForGate ??
+              FunctionDefinitionPractice.countsForGate,
       };
     }
     for (final attempt in _attempts) {
@@ -4192,8 +4339,8 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         ReviewFunctionPractice.types.map((type) => type.id).toSet(),
       _ =>
         AdvancedFunctionUnits.byLevel(
-          _theoryLevelId,
-        )?.types.map((type) => type.id).toSet() ??
+              _theoryLevelId,
+            )?.types.map((type) => type.id).toSet() ??
             FunctionDefinitionPractice.types.map((type) => type.id).toSet(),
     };
     final allSelected =
@@ -10083,6 +10230,9 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     if (MiddleStatisticsTheoryPages.hasTheory(levelId)) {
       return MiddleStatisticsTheoryPages.headerTitle(levelId);
     }
+    if (ProbabilityTheoryP1.handles(levelId)) {
+      return ProbabilityTheoryP1.titleFor(levelId)!;
+    }
     if (MiddleProbabilityTheoryPages.hasTheory(levelId)) {
       return MiddleProbabilityTheoryPages.headerTitle(levelId);
     }
@@ -10636,6 +10786,8 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                 style: TextStyle(color: Colors.white70, fontSize: pageNumSize),
               ),
               SizedBox(width: scaledSpacing(context, 6)),
+              if (IntegralWordManuscripts.has(_theoryLevelId))
+                IntegralWordSaveButton(levelId: _theoryLevelId),
               if (linearProblemTypesFor(_theoryLevelId).isNotEmpty ||
                   _usesQuadraticTypeDialog(_theoryLevelId) ||
                   _usesFunctionTypeSheet(_theoryLevelId) ||
@@ -11767,6 +11919,18 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
   );
 
   Widget? _buildGraphTabChild(MathProblem problem) {
+    if (problem.popupFigureRef != null) {
+      return Padding(
+        padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
+        child: SingleChildScrollView(
+          child: Image.asset(
+            PopupFigureButton.assetPathOf(problem.popupFigureRef!),
+            fit: BoxFit.contain,
+            errorBuilder: (_, _, _) => const SizedBox.shrink(),
+          ),
+        ),
+      );
+    }
     if (_activeLevelId == 'M-GEO-15') return null;
     if (problem.geometryExtras?.kind ==
         GeometryDiagramKind.numberLineInternalDivision) {
@@ -11797,6 +11961,8 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         );
       }
     }
+    final choiceVisual = _choiceReferenceVisual(problem);
+    if (choiceVisual != null) return choiceVisual;
     if (!_functionQuizHasGraph(problem)) return null;
     // 주관식 함수 그래프는 문제 아래에 이미 표시 → 여기서는 null
     // ( _functionQuizHasGraph 가 prefersLeft 시 false )
@@ -11822,6 +11988,26 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [Expanded(child: _buildFunctionGrid(problem))],
+    );
+  }
+
+  /// 객관식·OX 문항의 수직선·동물 그림 자료. 왼쪽 대신 오른쪽 참고 탭에 둔다.
+  Widget? _choiceReferenceVisual(MathProblem problem) {
+    if (!choiceVisualGoesRight(problem)) return null;
+    final level = _currentLevel;
+    if (level == null) return null;
+    final visual =
+        _buildEarlyOperationNumberLine(problem, level) ??
+        _numberLineMovementHint(problem) ??
+        (problem.animalCounter != null &&
+                level.gradeBand == GradeBand.elementary
+            ? _buildAnimalCounter(problem.animalCounter!)
+            : null);
+    if (visual == null) return null;
+    return Padding(
+      key: const ValueKey('quiz-choice-reference-visual'),
+      padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
+      child: Center(child: SingleChildScrollView(child: visual)),
     );
   }
 
@@ -11928,9 +12114,11 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     final header = _buildChalkboardHeader(problem);
     final graphChild = _buildGraphTabChild(problem);
     final diagramOnRight =
+        problem.popupFigureRef != null ||
         problem.geometryExtras != null ||
         (!countingDiagramPrefersLeft(problem) &&
-            _countingDiagram(problem) != null);
+            _countingDiagram(problem) != null) ||
+        _choiceReferenceVisual(problem) != null;
     // 수열 탭: a₁·d 등 전용 입력 UI 사용 — abxy 문자 키 불필요
     final showVariableKeys =
         level.gradeBand != GradeBand.elementary &&
@@ -11938,13 +12126,33 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     // 사용자 요청: 중등(수와 연산)에서 문자 입력 버튼(abxy)의 위치를 키패드 상단으로.
     // 기존 non-elem은 하단 유지. variableKeysAtTop 으로 전달.
     final variableKeysAtTop = level.gradeBand == GradeBand.middle;
+    final elementaryOperationMode = level.gradeBand == GradeBand.elementary;
 
     // OX + blackboard 문제(무리수 구분)에서는 오른쪽 칠판에 설명이 보이므로 scratch 탭(인덱스 3) 선호
     // 사용자 요청: 기본 시작은 필기입력(ink), 다음 문제로 갈 때 기존 선택(ink/keypad) 유지
     final initialTabForRight = _computeInitialRightTab(
       problem,
       graphChild != null,
+      elementaryOperationMode: elementaryOperationMode,
     );
+
+    Widget elementaryVisualWithScratch(Widget visual) {
+      return QuizRightChalkboardPanel(
+        key: ValueKey('elementary-visual-right-$_index'),
+        problemIndex: _index,
+        inkSessionKey: _inkSessionKey,
+        scratchPadKey: _scratchKey,
+        value: _answer,
+        onChanged: _onAnswerChanged,
+        enabled: !_answered && !_submitting,
+        graphChild: visual,
+        initialTabIndex: 0,
+        hideAnswerInputTabs: true,
+        graphIsDiagram: true,
+        elementaryOperationMode: true,
+        levelId: _activeLevelId,
+      );
+    }
 
     if (_activeLevelId == 'E-GEO-02') {
       final correctCode = int.tryParse(problem.answer) ?? 1;
@@ -11960,19 +12168,21 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
               SizedBox(height: quizSpacing(context, 6)),
             ],
             Expanded(
-              child: Padding(
-                padding: const EdgeInsets.all(12),
-                child: Center(
-                  child: TriangleTouchPanel(
-                    enabled: !_answered && !_submitting,
-                    selectedCode: int.tryParse(_answer),
-                    correctCode: correctCode,
-                    answered: _answered,
-                    onSelected: (code) {
-                      if (_answered || _submitting) return;
-                      setState(() => _answer = '$code');
-                      unawaited(_submitAnswer(autoAdvanceOnCorrect: true));
-                    },
+              child: elementaryVisualWithScratch(
+                Padding(
+                  padding: const EdgeInsets.all(12),
+                  child: Center(
+                    child: TriangleTouchPanel(
+                      enabled: !_answered && !_submitting,
+                      selectedCode: int.tryParse(_answer),
+                      correctCode: correctCode,
+                      answered: _answered,
+                      onSelected: (code) {
+                        if (_answered || _submitting) return;
+                        setState(() => _answer = '$code');
+                        unawaited(_submitAnswer(autoAdvanceOnCorrect: true));
+                      },
+                    ),
                   ),
                 ),
               ),
@@ -11998,36 +12208,44 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
               SizedBox(height: quizSpacing(context, 6)),
             ],
             Expanded(
-              child: Center(
-                child: SingleChildScrollView(
-                  child: Padding(
-                    padding: const EdgeInsets.all(12),
-                    child: FractionShadingWidget(
-                      numerator: vis.numerator,
-                      denominator: vis.denominator,
-                      style: vis.visualStyle,
-                      enabled: !_answered,
-                      onShadedChanged: (count) {
-                        if (!_answered && !_submitting) {
-                          setState(() => _visualShaded = count);
-                        }
-                      },
+              child: elementaryVisualWithScratch(
+                Column(
+                  children: [
+                    Expanded(
+                      child: Center(
+                        child: SingleChildScrollView(
+                          child: Padding(
+                            padding: const EdgeInsets.all(12),
+                            child: FractionShadingWidget(
+                              numerator: vis.numerator,
+                              denominator: vis.denominator,
+                              style: vis.visualStyle,
+                              enabled: !_answered,
+                              onShadedChanged: (count) {
+                                if (!_answered && !_submitting) {
+                                  setState(() => _visualShaded = count);
+                                }
+                              },
+                            ),
+                          ),
+                        ),
+                      ),
                     ),
-                  ),
+                    if (!_answered)
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+                        child: Center(
+                          child: AnswerConfirmButton(
+                            onPressed: _submitVisualAnswer,
+                            enabled: true,
+                            label: '정답 확인',
+                          ),
+                        ),
+                      ),
+                  ],
                 ),
               ),
             ),
-            if (!_answered)
-              Padding(
-                padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-                child: Center(
-                  child: AnswerConfirmButton(
-                    onPressed: _submitVisualAnswer,
-                    enabled: true,
-                    label: '정답 확인',
-                  ),
-                ),
-              ),
             // 다음 문제: AppBar로 이동
           ],
         ),
@@ -12049,34 +12267,42 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
               SizedBox(height: quizSpacing(context, 6)),
             ],
             Expanded(
-              child: Center(
-                child: SingleChildScrollView(
-                  child: Padding(
-                    padding: const EdgeInsets.all(12),
-                    child: PercentGridWidget(
-                      targetPercent: int.tryParse(problem.answer) ?? 50,
-                      enabled: !_answered,
-                      onShadedChanged: (count) {
-                        if (!_answered && !_submitting) {
-                          setState(() => _percentShaded = count);
-                        }
-                      },
+              child: elementaryVisualWithScratch(
+                Column(
+                  children: [
+                    Expanded(
+                      child: Center(
+                        child: SingleChildScrollView(
+                          child: Padding(
+                            padding: const EdgeInsets.all(12),
+                            child: PercentGridWidget(
+                              targetPercent: int.tryParse(problem.answer) ?? 50,
+                              enabled: !_answered,
+                              onShadedChanged: (count) {
+                                if (!_answered && !_submitting) {
+                                  setState(() => _percentShaded = count);
+                                }
+                              },
+                            ),
+                          ),
+                        ),
+                      ),
                     ),
-                  ),
+                    if (!_answered)
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+                        child: Center(
+                          child: AnswerConfirmButton(
+                            onPressed: _submitPercentAnswer,
+                            enabled: true,
+                            label: '정답 확인',
+                          ),
+                        ),
+                      ),
+                  ],
                 ),
               ),
             ),
-            if (!_answered)
-              Padding(
-                padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-                child: Center(
-                  child: AnswerConfirmButton(
-                    onPressed: _submitPercentAnswer,
-                    enabled: true,
-                    label: '정답 확인',
-                  ),
-                ),
-              ),
             // 다음 문제: AppBar로 이동
           ],
         ),
@@ -12260,6 +12486,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                 initialTabIndex: initialTabForRight,
                 hideAnswerInputTabs: _hidesAnswerInputTabs(problem),
                 graphIsDiagram: diagramOnRight,
+                elementaryOperationMode: elementaryOperationMode,
                 levelId: _activeLevelId,
                 onTabChanged: _handleRightTabChange,
                 showRemainderHint: remainderMode,
@@ -12321,6 +12548,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
               initialTabIndex: initialTabForRight,
               hideAnswerInputTabs: _hidesAnswerInputTabs(problem),
               graphIsDiagram: diagramOnRight,
+              elementaryOperationMode: elementaryOperationMode,
               levelId: _activeLevelId,
               onTabChanged: _handleRightTabChange,
               showRemainderHint: remainderMode,
@@ -12365,6 +12593,16 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
   }
 
   Widget _buildLeftQuestion(MathProblem problem, SkillLevelDefinition level) {
+    if (isVisualInequalityRegionProblem(problem.practiceTypeId)) {
+      return InequalityRegionChoicePanel(
+        question: problem.question,
+        enabled: !_answered && !_submitting,
+        selected: int.tryParse(_answer),
+        answered: _answered,
+        correctIndex: int.tryParse(problem.answer) ?? 4,
+        onSelected: _onMultipleChoiceSelected,
+      );
+    }
     if (problem.isFunctionQuiz) {
       // 주관식 + 그래프: 문제 아래 (키패드가 오른쪽을 씀)
       if (_functionGraphPrefersLeft(problem)) {
@@ -12402,6 +12640,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
           answered: _answered,
           isCorrect: _isCorrect,
           expectedIndex: _answered ? int.tryParse(problem.answer) : null,
+          showEquations: widget.isDiagnosticMode,
           onSelected: _onMultipleChoiceSelected,
         );
       }
@@ -12532,7 +12771,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                               ? 0
                               : scaledSpacing(context, 68),
                         ),
-                        child: _buildExplanationContent(problem),
+                        child: _buildDiagnosticExplanation(problem),
                       ),
                     ),
                     if (bottomActions != null)
@@ -12569,6 +12808,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     required bool reviewingRegion,
   }) {
     if (!_answered) return false;
+    if (widget.isDiagnosticMode) return true;
     if (_explanationMode == ExplanationDisplayMode.skipAll) return false;
     // 점·영역 정답 리뷰 중에는 해설 대신 그리드 피드백 우선
     if ((reviewingPlot || reviewingRegion) && _isCorrect) return false;
@@ -12576,6 +12816,75 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
       return false;
     }
     return true;
+  }
+
+  String _diagnosticCorrectAnswerText(MathProblem problem) {
+    final count = _multipleChoiceCount(problem);
+    final index = int.tryParse(problem.answer.trim());
+    if (count != null && index != null && index >= 1 && index <= count) {
+      final options = _multipleChoiceOptions(problem, count);
+      if (index <= options.length) {
+        return '${QuizChoicePanel.circledIndex(index)} ${options[index - 1]}';
+      }
+    }
+    return problem.answer;
+  }
+
+  Widget _buildDiagnosticExplanation(MathProblem problem) {
+    final explanation = _buildExplanationContent(problem);
+    if (!widget.isDiagnosticMode || !_answered) return explanation;
+    final correct = _isCorrect;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Container(
+          key: const ValueKey('diagnostic-answer-feedback'),
+          margin: EdgeInsets.fromLTRB(
+            scaledSpacing(context, 8),
+            scaledSpacing(context, 6),
+            scaledSpacing(context, 8),
+            scaledSpacing(context, 6),
+          ),
+          padding: EdgeInsets.all(scaledSpacing(context, 12)),
+          decoration: BoxDecoration(
+            color: correct ? const Color(0xFF1D5438) : const Color(0xFF653631),
+            border: Border.all(
+              color: correct
+                  ? const Color(0xFF82D59B)
+                  : const Color(0xFFFF9B91),
+            ),
+            borderRadius: BorderRadius.circular(12),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                correct ? '정답입니다.' : '오답입니다.',
+                style: TextStyle(
+                  color: correct
+                      ? const Color(0xFFBDF3CA)
+                      : const Color(0xFFFFC4BE),
+                  fontWeight: FontWeight.w900,
+                  fontSize: scaledFont(context, 16),
+                ),
+              ),
+              if (!correct) ...[
+                SizedBox(height: scaledSpacing(context, 6)),
+                BoxAwareMathText(
+                  text: '정답: ${_diagnosticCorrectAnswerText(problem)}',
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontWeight: FontWeight.w800,
+                    fontSize: scaledFont(context, 15),
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+        Expanded(child: explanation),
+      ],
+    );
   }
 
   Widget _buildExplanationContent(MathProblem problem) {
@@ -12608,6 +12917,37 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
           ),
           Expanded(child: child),
         ],
+      );
+    }
+
+    if (problem.popupFigureRef != null) {
+      return wrapHelp(
+        _ExplanationTabs(
+          key: ValueKey('explain-popup-${problem.question}'),
+          graphLabel: '도형',
+          graph: Padding(
+            padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
+            child: Image.asset(
+              PopupFigureButton.assetPathOf(problem.popupFigureRef!),
+              fit: BoxFit.contain,
+              errorBuilder: (_, _, _) => const SizedBox.shrink(),
+            ),
+          ),
+          keyPoints: _ExplanationPanel(
+            levelId: _activeLevelId,
+            explanation: problem.explanation,
+            question: problem.question,
+            preferDualPane: preferDual,
+            forcePane: _ExplanationForcePane.keyPoints,
+          ),
+          detail: _ExplanationPanel(
+            levelId: _activeLevelId,
+            explanation: problem.explanation,
+            question: problem.question,
+            preferDualPane: preferDual,
+            forcePane: _ExplanationForcePane.detail,
+          ),
+        ),
       );
     }
 
@@ -12931,35 +13271,35 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         ),
         SizedBox(width: scaledSpacing(context, 8)),
         if (!widget.isDiagnosticMode || _isDiagnosticSpeedItem) ...[
-        Icon(
-          Icons.timer_outlined,
-          color: Colors.white54,
-          size: scaled(context, 16),
-        ),
-        SizedBox(width: scaledSpacing(context, 4)),
-        if (widget.isDiagnosticMode && _isDiagnosticSpeedItem)
-          SizedBox(
-            width: 72,
-            child: LinearProgressIndicator(
-              value: () {
-                final limitMs = (_currentLevel?.cGradeThreshold ?? 15) * 1000;
-                if (limitMs <= 0) return 0.0;
-                final left = 1 - (_stopwatch.elapsedMilliseconds / limitMs);
-                return left.clamp(0.0, 1.0);
-              }(),
-              minHeight: 8,
-              backgroundColor: Colors.white24,
-              color: const Color(0xFFFBBF24),
-            ),
-          )
-        else
-        Text(
-          '${_elapsedDisplay}s',
-          style: TextStyle(
-            color: Colors.white,
-            fontSize: scaledFont(context, 13),
+          Icon(
+            Icons.timer_outlined,
+            color: Colors.white54,
+            size: scaled(context, 16),
           ),
-        ),
+          SizedBox(width: scaledSpacing(context, 4)),
+          if (widget.isDiagnosticMode && _isDiagnosticSpeedItem)
+            SizedBox(
+              width: 72,
+              child: LinearProgressIndicator(
+                value: () {
+                  final limitMs = (_currentLevel?.cGradeThreshold ?? 15) * 1000;
+                  if (limitMs <= 0) return 0.0;
+                  final left = 1 - (_stopwatch.elapsedMilliseconds / limitMs);
+                  return left.clamp(0.0, 1.0);
+                }(),
+                minHeight: 8,
+                backgroundColor: Colors.white24,
+                color: const Color(0xFFFBBF24),
+              ),
+            )
+          else
+            Text(
+              '${_elapsedDisplay}s',
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: scaledFont(context, 13),
+              ),
+            ),
         ],
       ],
     );
@@ -13051,180 +13391,180 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         }
       },
       child: StarryBackground(
-      child: Scaffold(
-        backgroundColor: Colors.transparent,
-        appBar: AppBar(
-          title: Text(
-            widget.isDiagnosticMode
-                ? '${_isDiagnosticSpeedItem ? '계산 속도' : '이해'}  ${_index + 1}/${_problems.length}'
-                : widget.isWrongPoolMode
-                ? l10n.mathWrongPoolTitle
-                : level.titleForLocale(
-                    Localizations.localeOf(context).languageCode,
-                  ),
-          ),
-          leading: StarBurstButton(
-            scale: ButtonScale.small,
-            onPressed: widget.isDiagnosticMode
-                ? _confirmLeaveDiagnostic
-                : () => context.pop(),
-            padding: const EdgeInsets.all(8),
-            borderRadius: 10,
-            child: const Icon(Icons.close, size: 18),
-          ),
-          actions: [
-            if (widget.isDiagnosticMode &&
-                !_isDiagnosticSpeedItem &&
-                !_answered)
-              Padding(
-                padding: const EdgeInsets.only(right: 6),
-                child: TextButton(
-                  onPressed: _skipDiagnosticUnknown,
-                  child: const Text(
-                    '모르겠어요',
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontWeight: FontWeight.w800,
+        child: Scaffold(
+          backgroundColor: Colors.transparent,
+          appBar: AppBar(
+            title: Text(
+              widget.isDiagnosticMode
+                  ? '${widget.diagnosticTitle ?? (_isDiagnosticSpeedItem ? '계산 속도' : '이해')}  ${_index + 1}/${_problems.length}'
+                  : widget.isWrongPoolMode
+                  ? l10n.mathWrongPoolTitle
+                  : level.titleForLocale(
+                      Localizations.localeOf(context).languageCode,
                     ),
-                  ),
-                ),
-              ),
-            if (!widget.isDiagnosticMode)
-            // 별 개수: 헤더에 다음문제 버튼이 들어가므로 살짝 축소
-            Transform.scale(
-              scale: 0.9,
-              alignment: Alignment.centerRight,
-              child: const WalletStarAppBarAction(focus: StarKind.blue),
             ),
-            // 채점 후에만: 다음 문제(초록) — '해설·오답만' 버튼 왼쪽
-            if (_answered)
-              Padding(
-                padding: const EdgeInsets.only(right: 4),
-                child: StarBurstButton(
-                  scale: ButtonScale.small,
-                  onPressed: _nextProblem,
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 10,
-                    vertical: 6,
-                  ),
-                  borderRadius: 10,
-                  backgroundColor: const Color(0xFF2E7D32),
-                  borderColor: const Color(0xFF81C784),
-                  child: Text(
-                    (_index + 1 >= _problems.length)
-                        ? l10n.viewResults
-                        : l10n.nextProblem,
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: scaledFont(context, 12),
-                      fontWeight: FontWeight.w800,
-                    ),
-                  ),
-                ),
-              ),
-            if (!widget.isDiagnosticMode)
-            Tooltip(
-              message: _explanationMode.tooltip,
-              child: Padding(
-                padding: const EdgeInsets.only(right: 8),
-                child: StarBurstButton(
-                  scale: ButtonScale.small,
-                  onPressed: () {
-                    setState(() {
-                      _explanationMode = _explanationMode.next;
-                    });
-                    ScaffoldMessenger.of(context).hideCurrentSnackBar();
-                    ScaffoldMessenger.of(context).showSnackBar(
-                      SnackBar(
-                        content: Text(_explanationMode.tooltip),
-                        duration: const Duration(seconds: 2),
-                        behavior: SnackBarBehavior.floating,
+            leading: StarBurstButton(
+              scale: ButtonScale.small,
+              onPressed: widget.isDiagnosticMode
+                  ? _confirmLeaveDiagnostic
+                  : () => context.pop(),
+              padding: const EdgeInsets.all(8),
+              borderRadius: 10,
+              child: const Icon(Icons.close, size: 18),
+            ),
+            actions: [
+              if (widget.isDiagnosticMode &&
+                  !_isDiagnosticSpeedItem &&
+                  !_answered)
+                Padding(
+                  padding: const EdgeInsets.only(right: 6),
+                  child: TextButton(
+                    onPressed: _skipDiagnosticUnknown,
+                    child: const Text(
+                      '모르겠어요',
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontWeight: FontWeight.w800,
                       ),
-                    );
-                  },
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 10,
-                    vertical: 6,
+                    ),
                   ),
-                  borderRadius: 10,
-                  backgroundColor: Colors.white.withValues(alpha: 0.12),
-                  borderColor: Colors.white54,
-                  child: Text(
-                    _explanationMode.buttonLabel,
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: scaledFont(context, 12),
-                      fontWeight: FontWeight.w700,
+                ),
+              if (!widget.isDiagnosticMode)
+                // 별 개수: 헤더에 다음문제 버튼이 들어가므로 살짝 축소
+                Transform.scale(
+                  scale: 0.9,
+                  alignment: Alignment.centerRight,
+                  child: const WalletStarAppBarAction(focus: StarKind.blue),
+                ),
+              // 채점 후에만: 다음 문제(초록) — '해설·오답만' 버튼 왼쪽
+              if (_answered)
+                Padding(
+                  padding: const EdgeInsets.only(right: 4),
+                  child: StarBurstButton(
+                    scale: ButtonScale.small,
+                    onPressed: _nextProblem,
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 10,
+                      vertical: 6,
+                    ),
+                    borderRadius: 10,
+                    backgroundColor: const Color(0xFF2E7D32),
+                    borderColor: const Color(0xFF81C784),
+                    child: Text(
+                      (_index + 1 >= _problems.length)
+                          ? l10n.viewResults
+                          : l10n.nextProblem,
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontSize: scaledFont(context, 12),
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ),
+                ),
+              if (!widget.isDiagnosticMode)
+                Tooltip(
+                  message: _explanationMode.tooltip,
+                  child: Padding(
+                    padding: const EdgeInsets.only(right: 8),
+                    child: StarBurstButton(
+                      scale: ButtonScale.small,
+                      onPressed: () {
+                        setState(() {
+                          _explanationMode = _explanationMode.next;
+                        });
+                        ScaffoldMessenger.of(context).hideCurrentSnackBar();
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(
+                            content: Text(_explanationMode.tooltip),
+                            duration: const Duration(seconds: 2),
+                            behavior: SnackBarBehavior.floating,
+                          ),
+                        );
+                      },
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 6,
+                      ),
+                      borderRadius: 10,
+                      backgroundColor: Colors.white.withValues(alpha: 0.12),
+                      borderColor: Colors.white54,
+                      child: Text(
+                        _explanationMode.buttonLabel,
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: scaledFont(context, 12),
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+            ],
+          ),
+          body: Stack(
+            children: [
+              SafeArea(
+                child: Padding(
+                  padding: quizFramePadding(context),
+                  child: ChalkboardFrame(
+                    child: QuizChalkboardShell(
+                      child: _buildQuizBody(context, l10n, level, problem),
                     ),
                   ),
                 ),
               ),
-            ),
-          ],
-        ),
-        body: Stack(
-          children: [
-            SafeArea(
-              child: Padding(
-                padding: quizFramePadding(context),
-                child: ChalkboardFrame(
-                  child: QuizChalkboardShell(
-                    child: _buildQuizBody(context, l10n, level, problem),
-                  ),
-                ),
-              ),
-            ),
-            if (_showCountdown &&
-                !widget.isRetryMode &&
-                !widget.isWrongPoolMode &&
-                !widget.isDiagnosticMode)
-              CountdownOverlay(onFinished: _onCountdownFinished),
-            if (_centerWarningMessage != null)
-              Positioned.fill(
-                child: IgnorePointer(
-                  child: Center(
-                    child: Material(
-                      color: Colors.transparent,
-                      child: Container(
-                        margin: const EdgeInsets.symmetric(horizontal: 32),
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 22,
-                          vertical: 16,
-                        ),
-                        decoration: BoxDecoration(
-                          color: Colors.black.withValues(alpha: 0.82),
-                          borderRadius: BorderRadius.circular(14),
-                          border: Border.all(
-                            color: Colors.amberAccent.withValues(alpha: 0.85),
-                            width: 1.5,
+              if (_showCountdown &&
+                  !widget.isRetryMode &&
+                  !widget.isWrongPoolMode &&
+                  !widget.isDiagnosticMode)
+                CountdownOverlay(onFinished: _onCountdownFinished),
+              if (_centerWarningMessage != null)
+                Positioned.fill(
+                  child: IgnorePointer(
+                    child: Center(
+                      child: Material(
+                        color: Colors.transparent,
+                        child: Container(
+                          margin: const EdgeInsets.symmetric(horizontal: 32),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 22,
+                            vertical: 16,
                           ),
-                          boxShadow: [
-                            BoxShadow(
-                              color: Colors.black.withValues(alpha: 0.45),
-                              blurRadius: 16,
-                              offset: const Offset(0, 6),
+                          decoration: BoxDecoration(
+                            color: Colors.black.withValues(alpha: 0.82),
+                            borderRadius: BorderRadius.circular(14),
+                            border: Border.all(
+                              color: Colors.amberAccent.withValues(alpha: 0.85),
+                              width: 1.5,
                             ),
-                          ],
-                        ),
-                        child: Text(
-                          _centerWarningMessage!,
-                          textAlign: TextAlign.center,
-                          style: TextStyle(
-                            color: Colors.amber.shade100,
-                            fontSize: scaledFont(context, 16),
-                            fontWeight: FontWeight.w700,
-                            height: 1.35,
+                            boxShadow: [
+                              BoxShadow(
+                                color: Colors.black.withValues(alpha: 0.45),
+                                blurRadius: 16,
+                                offset: const Offset(0, 6),
+                              ),
+                            ],
+                          ),
+                          child: Text(
+                            _centerWarningMessage!,
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              color: Colors.amber.shade100,
+                              fontSize: scaledFont(context, 16),
+                              fontWeight: FontWeight.w700,
+                              height: 1.35,
+                            ),
                           ),
                         ),
                       ),
                     ),
                   ),
                 ),
-              ),
-          ],
+            ],
+          ),
         ),
       ),
-    ),
     );
   }
 }
@@ -13343,12 +13683,14 @@ class _ExplanationTabs extends StatefulWidget {
   const _ExplanationTabs({
     super.key,
     this.graph,
+    this.graphLabel = '그래프',
     this.header,
     required this.keyPoints,
     required this.detail,
   });
 
   final Widget? graph;
+  final String graphLabel;
   final Widget? header;
   final Widget keyPoints;
   final Widget detail;
@@ -13379,7 +13721,11 @@ class _ExplanationTabsState extends State<_ExplanationTabs>
   Widget build(BuildContext context) {
     final tabs = <Tab>[
       if (_hasGraph)
-        practiceModeTab(context, icon: Icons.show_chart_outlined, label: '그래프'),
+        practiceModeTab(
+          context,
+          icon: Icons.show_chart_outlined,
+          label: widget.graphLabel,
+        ),
       practiceModeTab(context, icon: Icons.lightbulb_outline, label: '요점'),
       practiceModeTab(context, icon: Icons.menu_book_outlined, label: '풀이'),
     ];

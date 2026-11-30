@@ -1,0 +1,57 @@
+{
+  "id": "T-11",
+  "printed_label": "T-11",
+  "goal": "보강 유형",
+  "stem": "위치 에너지의 기준면을 지면에서 $5\\,\\mathrm{m}$ 높은 곳으로 바꾸었다. 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$로 던진 물체가 다시 지면에 닿을 때 속력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "options": [
+    "$20\\,\\mathrm{m\\,s^{-1}}$",
+    "$0$",
+    "$10\\,\\mathrm{m\\,s^{-1}}$",
+    "$10\\sqrt{2}\\,\\mathrm{m\\,s^{-1}}$",
+    "$30\\,\\mathrm{m\\,s^{-1}}$"
+  ],
+  "answer": "①",
+  "solution": "기준면을 바꾸어도 던진 곳과 닿는 곳의 높이 차는 $0$이다. $E_{p}$의 차는 $0$이므로 속력은 처음과 같은 $20\\,\\mathrm{m\\,s^{-1}}$이다.",
+  "distractor_reasons": "②기준면을 바꾸면 속력이 $0$이 된다고 보았다. ③기준면 높이 $5\\,\\mathrm{m}$를 속력으로 섞었다. ④$v^{2}=v_{0}^{2}-2gh$에 $h=5\\,\\mathrm{m}$를 잘못 넣었다. 던진 곳과 닿는 곳의 높이 차는 $0$이다. ⑤기준면 이동을 속력에 더했다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "위치 에너지의 기준면을 지면에서 $5\\,\\mathrm{m}$ 높은 곳으로 바꾸었다. 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$로 던진 물체가 다시 지면에 닿을 때 속력은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "기준면을 바꾸면 속력이 $0$이 된다고 보았다.",
+    "기준면 높이 $5\\,\\mathrm{m}$를 속력으로 섞었다.",
+    "$v^{2}=v_{0}^{2}-2gh$에 $h=5\\,\\mathrm{m}$를 잘못 넣었다. 던진 곳과 닿는 곳의 높이 차는 $0$이다.",
+    "기준면 이동을 속력에 더했다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "v0": 20,
+      "h_ref": 5
+    },
+    "params": {
+      "v0": [
+        10,
+        20
+      ],
+      "h_ref": [
+        5
+      ]
+    },
+    "answer_rule": "changing reference does not change speed"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

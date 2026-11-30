@@ -16,6 +16,7 @@ import 'package:morpheusmath/core/widgets/starry_background.dart';
 import 'package:morpheusmath/features/english/data/english_passage_repository.dart';
 import 'package:morpheusmath/features/english/domain/ai_problem_bank_utils.dart';
 import 'package:morpheusmath/features/english/domain/analysis_data_utils.dart';
+import 'package:morpheusmath/features/english/domain/direct_reading_repeat_player.dart';
 import 'package:morpheusmath/features/english/domain/english_ai_json_utils.dart';
 import 'package:morpheusmath/features/english/domain/direct_reading_utils.dart';
 import 'package:morpheusmath/features/english/domain/analysis_difficulty.dart';
@@ -102,6 +103,7 @@ class _EnglishPassageAnalysisScreenState
   int _backgroundProgressTotal = 0;
 
   bool _directReadingRepeating = false;
+  int _directReadingPlaybackId = 0;
 
   /// 전경 파이프라인(generateOnly·AI 보충) 실행 중. 문장 사이 짧은 공백에도 경고를 유지한다.
   bool _foregroundPipelineRunning = false;
@@ -239,8 +241,9 @@ class _EnglishPassageAnalysisScreenState
 
   Future<void> _persistAnalysisToDb() async {
     if (_analyses.isEmpty &&
-        (_passageSummary == null || _passageSummary!.isEmpty))
+        (_passageSummary == null || _passageSummary!.isEmpty)) {
       return;
+    }
 
     final repo = ref.read(englishPassageRepositoryProvider);
     final banks = Map<String, dynamic>.from(
@@ -355,7 +358,7 @@ class _EnglishPassageAnalysisScreenState
   Future<void> _runIncrementalAiPipeline({bool background = false}) async {
     // 바로 진입(캐시만)에서는 로그인 팝업·AI 파이프라인을 시작하지 않는다.
     if (widget.useCachedOnly && !widget.forceRegenerate) return;
-    if (!await ensurePassageAnalysisSignedIn(context)) return;
+    if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return;
     if (!mounted) return;
     if (background) {
       await _runIncrementalAiPipelineInner(background: true);
@@ -480,7 +483,7 @@ class _EnglishPassageAnalysisScreenState
       return;
     }
 
-    if (!await ensurePassageAnalysisSignedIn(context)) return;
+    if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return;
     if (!mounted) return;
 
     setState(() => _foregroundPipelineRunning = true);
@@ -622,7 +625,7 @@ class _EnglishPassageAnalysisScreenState
       return true;
     }
     if (_isSummaryLoading) return false;
-    if (!await ensurePassageAnalysisSignedIn(context)) return false;
+    if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return false;
     if (!mounted) return false;
 
     setState(() => _isSummaryLoading = true);
@@ -705,7 +708,7 @@ ${koreanLines.isNotEmpty ? '한국어 해석 참고:\n$koreanLines' : ''}
           _setBackgroundRetryLabel('정리요약', retries);
         } catch (e) {
           if (isPassageAnalysisLoginRequiredError(e)) {
-            if (mounted) await ensurePassageAnalysisSignedIn(context);
+            if (mounted) await ensurePassageAnalysisSignedIn(context, ref: ref);
             if (retryUntilSuccess) _autoRetryGaveUp = true;
             return false;
           }
@@ -901,7 +904,7 @@ ${koreanLines.isNotEmpty ? '한국어 해석 참고:\n$koreanLines' : ''}
       return true;
     }
     if (index < 0 || index >= widget.sentences.length) return false;
-    if (!await ensurePassageAnalysisSignedIn(context)) return false;
+    if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return false;
     if (!mounted) return false;
 
     setState(() => _isAnalyzing = true);
@@ -975,7 +978,7 @@ ${widget.passage.displayText}
           _setBackgroundRetryLabel('문장 ${index + 1} · 어휘·문법·직독직해', retries);
         } catch (e) {
           if (isPassageAnalysisLoginRequiredError(e)) {
-            if (mounted) await ensurePassageAnalysisSignedIn(context);
+            if (mounted) await ensurePassageAnalysisSignedIn(context, ref: ref);
             if (retryUntilSuccess) _autoRetryGaveUp = true;
             return false;
           }
@@ -1262,7 +1265,10 @@ ${widget.passage.displayText}
                       padding: EdgeInsets.all(scaledSpacing(context, 8)),
                       child: LayoutBuilder(
                         builder: (context, constraints) {
-                          final horizontal = useSideBySideLearningLayout(context, constraints.maxWidth);
+                          final horizontal = useSideBySideLearningLayout(
+                            context,
+                            constraints.maxWidth,
+                          );
                           if (!horizontal) {
                             return Column(
                               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1716,38 +1722,21 @@ ${widget.passage.displayText}
     if (drItems.isEmpty) return;
 
     _directReadingRepeating = true;
+    final playbackId = ++_directReadingPlaybackId;
     if (mounted) setState(() {});
 
-    while (_directReadingRepeating && mounted) {
-      // 직독직해 하나씩 읽기 (영어 → 한국어)
-      for (final item in drItems) {
-        if (!_directReadingRepeating || !mounted) break;
-        await _speakDirectReadingChunk(item);
-        await Future.delayed(const Duration(milliseconds: 350));
-      }
+    await repeatDirectReadingChunks(
+      items: drItems,
+      shouldContinue: () =>
+          mounted &&
+          _directReadingRepeating &&
+          _directReadingPlaybackId == playbackId,
+      speakEnglish: tts.speakEnglish,
+      speakKorean: tts.speakKorean,
+      normalizeText: _stripParens,
+    );
 
-      if (!_directReadingRepeating || !mounted) break;
-
-      // 마지막에 전체문장 읽기 (영어 + 한국어)
-      final fullEng = _stripParens(widget.sentences[_sentenceIndex]);
-      final fullKo = _sentenceIndex < widget.koreanTranslations.length
-          ? _stripParens(widget.koreanTranslations[_sentenceIndex])
-          : '';
-
-      if (fullEng.isNotEmpty) {
-        await tts.speakEnglish(fullEng);
-      }
-      if (fullKo.isNotEmpty) {
-        await Future.delayed(const Duration(milliseconds: 250));
-        await tts.speakKorean(fullKo);
-      }
-
-      if (!_directReadingRepeating || !mounted) break;
-
-      await Future.delayed(const Duration(milliseconds: 700));
-    }
-
-    if (mounted) {
+    if (mounted && _directReadingPlaybackId == playbackId) {
       _directReadingRepeating = false;
       setState(() {});
     }
@@ -2090,7 +2079,7 @@ ${widget.passage.displayText}
     _directReadingRepeating = false;
 
     final provider = _activeCloudProvider();
-    if (!await ensurePassageAnalysisSignedIn(context)) return;
+    if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return;
     if (!mounted) return;
     if (!await _ensureCloudApiKey(provider)) return;
     if (!mounted) return;
@@ -2156,20 +2145,20 @@ ${widget.passage.displayText}
       if (mounted) setState(() => _isAnalyzing = false);
       if (refund) {
         try {
-          await ref.read(gamificationRepositoryProvider).addStars(
-            StarKind.yellow,
-            StarEconomy.vocabReanalysisYellowCost,
-            category: StarLedgerCategory.refund,
-            labelKo: '어휘 재분석 실패 환급',
-            contentId: 'sentence-$index',
-          );
+          await ref
+              .read(gamificationRepositoryProvider)
+              .addStars(
+                StarKind.yellow,
+                StarEconomy.vocabReanalysisYellowCost,
+                category: StarLedgerCategory.refund,
+                labelKo: '어휘 재분석 실패 환급',
+                contentId: 'sentence-$index',
+              );
           ref.invalidate(gamificationRepositoryProvider);
         } catch (_) {}
         if (mounted) {
           ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(
-              content: Text('어휘를 다시 만들지 못해서 노랑 별 1개를 돌려드렸어요.'),
-            ),
+            const SnackBar(content: Text('어휘를 다시 만들지 못해서 노랑 별 1개를 돌려드렸어요.')),
           );
         }
       }
@@ -2186,9 +2175,9 @@ ${widget.passage.displayText}
     }
     if (entries.isEmpty) {
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('넣을 단어가 없어요.')),
-        );
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(const SnackBar(content: Text('넣을 단어가 없어요.')));
       }
       return;
     }
@@ -2239,7 +2228,10 @@ ${widget.passage.displayText}
     }
   }
 
-  Future<void> _saveVocabTheme(List<WordEntry> entries, String themeTitle) async {
+  Future<void> _saveVocabTheme(
+    List<WordEntry> entries,
+    String themeTitle,
+  ) async {
     final repo = WordRepository();
     final themeId = 'my_${DateTime.now().millisecondsSinceEpoch}';
     List<WordGroup> carriedGroups = [];
@@ -2269,9 +2261,9 @@ ${widget.passage.displayText}
     if (entries.isEmpty) return;
     await _saveVocabTheme(entries, '지문 어휘: $w 외 ${entries.length - 1}');
     if (mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('$w 및 유의/반의어 단어장에 추가됨')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text('$w 및 유의/반의어 단어장에 추가됨')));
     }
   }
 }

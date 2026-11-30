@@ -1,4 +1,5 @@
 import 'package:morpheusmath/features/math_training/domain/dual_pane_text.dart';
+import 'package:morpheusmath/features/math_training/domain/theory_progress_title.dart';
 
 /// 중등 자료와 통계(M-ST-01~12) 개념 정리 — 좌 요점 / 우 설명.
 ///
@@ -66,21 +67,10 @@ class MiddleStatisticsTheoryPages {
     return n != null && n >= 1 && n <= 12;
   }
 
-  static String headerTitle(String levelId) => switch (levelId) {
-    'M-ST-01' => '자료와 통계 Lv1 — 자료 읽기',
-    'M-ST-02' => '자료와 통계 Lv2 — 도수분포표',
-    'M-ST-03' => '자료와 통계 Lv3 — 히스토그램',
-    'M-ST-04' => '자료와 통계 Lv4 — 상대도수',
-    'M-ST-05' => '자료와 통계 Lv5 — 평균',
-    'M-ST-06' => '자료와 통계 Lv6 — 중앙값과 최빈값',
-    'M-ST-07' => '자료와 통계 Lv7 — 분산',
-    'M-ST-08' => '자료와 통계 Lv8 — 표준편차',
-    'M-ST-09' => '자료와 통계 Lv9 — 분산·표준편차 비교',
-    'M-ST-10' => '자료와 통계 Lv10 — 산점도와 상관관계',
-    'M-ST-11' => '자료와 통계 Lv11 — 줄기와 잎 그림',
-    'M-ST-12' => '자료와 통계 Lv12 — 도수분포다각형',
-    _ => '자료와 통계 — 개념 정리',
-  };
+  /// 진도별 트리와 같은 학년·단원·칸 번호. ID 번호(Lv5)가 아니라
+  /// 예: 「중3 통계 Lv1 — 평균」.
+  static String headerTitle(String levelId) =>
+      theoryTitleFromProgressLane(levelId) ?? '자료와 통계 — 개념 정리';
 
   static List<String> pagesFor(String levelId) => switch (levelId) {
     'M-ST-01' => st01,

@@ -1,0 +1,46 @@
+단계별 훈련 적응형 진단·저학년 호기심 UI 작업 기록
+시각: 2026-11-24 19:25 (A3ia-Seoul)
+프로젝트: C:\Users\janghwi\StudioProjects\morpheusmath
+백업: C:\Users\janghwi\StudioProjects\morpheusmath\_backup\staged_reading_adaptive_20261124\
+인코딩: 배포 파일은 UTF-8(BOM 없음), [System.IO.File]::WriteAllText + UTF8Encoding $false
+금지: flutter run, adb install, commit, uninstall, ColorBurst 미변경
+
+1) 적응형 진단 (docs/staged_reading/adaptive_plan_20261124.md)
+- 기준값 한곳: lib\features\staged_reading\data\staged_reading_adaptive.dart
+  highAccuracy=0.80, midAccuracy=0.60, foundationAccuracy=0.40,
+  denseFrontUnitCount=4, reviewAfterConsecutiveLowStars=2, recoverStarThreshold=2,
+  curiosityStages={1,2,3}
+- 국어 입학시험(본시험, 승급 시험 제외) complete() 뒤에 비문학 영역 정답률로 출발점을 저장
+- 권장 단계가 둘이면: 80% 이상=높은 단계 천천히, 60~80%=낮은 단계 앞부분 촘촘히, 60% 미만=낮은 단계보다 하나 아래
+- 초1·2는 1단계가 바닥. 고등·학년 없음은 출발점을 정하지 않음(기존 계보 유지)
+- 그 뒤 학습은 같은 단계 단원 → 통합 평가 → 다음 단계 순서로만 제시. 단계를 건너뛰지 않음
+- 별 2개 이상=다음, 별 1개=같은 단원 다시, 별 1개 두 번 연속=바로 앞 단원, 별 0개=한 단계 아래(적응 안내 단원은 임시 해금)
+- 생각 쓰기는 채점하지 않으며 적응 판단에 쓰지 않음
+
+2) 1~3단계 호기심 UI
+- 단원 목록: 시작 단원 제목은 보이고, 아직 열지 않은 다음 단원은 '?' 카드(다음 이야기). 열면 제목이 드러남
+- 단원 화면: 사연 전에 '오늘의 궁금한 질문' 카드 → '이야기 열어 보기'
+- 결과 화면: '다음 이야기 예고' 한 줄. 아직 안 연 1~3단계 단원은 제목을 가림
+- 새 이미지 자산 없음. 아이콘·색만 사용. 학생 화면에 내부 코드(SR-, philosophy 등) 없음
+- 초등 수학 코드는 이번 범위에서 변경하지 않음
+
+3) 검사
+- flutter analyze: error 0 (기존 info만 있고, 이번 변경 파일에는 이슈 없음)
+- flutter test test/staged_reading_adaptive_test.dart test/staged_reading_catalog_test.dart test/staged_reading_progress_test.dart
+  → All tests passed! (31)
+- flutter run / adb install 하지 않음
+
+4) 바꾼 파일
+- lib\core\constants\storage_keys.dart
+- lib\features\entrance_exam\presentation\entrance_subject_exam_screen.dart
+- lib\features\staged_reading\data\staged_reading_adaptive.dart (신규)
+- lib\features\staged_reading\data\staged_reading_placement_store.dart (신규)
+- lib\features\staged_reading\data\staged_reading_progress.dart
+- lib\features\staged_reading\data\staged_reading_lock.dart
+- lib\features\staged_reading\presentation\staged_reading_pass.dart
+- lib\features\staged_reading\presentation\staged_reading_stairs_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_unit_list_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_unit_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_quiz_screen.dart
+- lib\features\staged_reading\presentation\staged_reading_writing_screen.dart
+- test\staged_reading_adaptive_test.dart (신규)

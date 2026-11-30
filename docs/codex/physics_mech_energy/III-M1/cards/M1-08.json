@@ -1,0 +1,45 @@
+{
+  "id": "M1-08",
+  "printed_label": "8",
+  "goal": "반사를 이용한 거리 측정",
+  "stem": "바다 위 배의 음파 탐지기에서 속력 $1500\\,\\mathrm{m/s}$인 파동을 보내고 $0.4\\,\\mathrm{s}$ 뒤에 반사파를 받았다. 반사면까지의 거리는?",
+  "options": [
+    "$600\\,\\mathrm{m}$",
+    "$300\\,\\mathrm{m}$",
+    "$150\\,\\mathrm{m}$",
+    "$1200\\,\\mathrm{m}$",
+    "$900\\,\\mathrm{m}$"
+  ],
+  "answer": "②",
+  "solution": "파동이 왕복하므로 $d=\\dfrac{vt}{2}=\\dfrac{1500\\times 0.4}{2}=300\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①왕복 거리를 답으로 보았다. ③네 번 나누었다. ④두 배로 계산하였다. ⑤세 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "바다 위 배의 음파 탐지기에서 속력 $1500\\,\\mathrm{m/s}$인 파동을 보내고 $0.4\\,\\mathrm{s}$ 뒤에 반사파를 받았다. 반사면까지의 거리는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "왕복 거리를 답으로 보았다.",
+    "네 번 나누었다.",
+    "두 배로 계산하였다.",
+    "세 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "13"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

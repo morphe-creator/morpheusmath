@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
 import 'package:morpheusmath/features/math_training/data/math_problem_generator.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/domain/quiz_answer_mode.dart';
@@ -8,10 +9,7 @@ import 'package:morpheusmath/features/study_plan/domain/study_plan_models.dart';
 import 'package:morpheusmath/features/study_plan/presentation/study_plan_theme.dart';
 
 class StudyPlanDiagnosticResult {
-  const StudyPlanDiagnosticResult({
-    required this.scores,
-    this.skipped = false,
-  });
+  const StudyPlanDiagnosticResult({required this.scores, this.skipped = false});
 
   final Map<String, UnitDiagnosticScore> scores;
   final bool skipped;
@@ -33,10 +31,7 @@ class StudyPlanDiagnosticScreen extends StatefulWidget {
 }
 
 class _StudyPlanDiagnosticItem {
-  _StudyPlanDiagnosticItem({
-    required this.unit,
-    required this.problem,
-  });
+  _StudyPlanDiagnosticItem({required this.unit, required this.problem});
 
   final StudyPlanCatalogUnit unit;
   final MathProblem problem;
@@ -156,28 +151,39 @@ class _StudyPlanDiagnosticScreenState extends State<StudyPlanDiagnosticScreen> {
         );
       }
     }
-    Navigator.of(context).pop(
-      StudyPlanDiagnosticResult(scores: scores, skipped: skipped),
-    );
+    Navigator.of(
+      context,
+    ).pop(StudyPlanDiagnosticResult(scores: scores, skipped: skipped));
   }
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: DecoratedBox(
-        decoration: StudyPlanTheme.background,
-        child: SafeArea(
-          child: _loading
-              ? const Center(
-                  child: CircularProgressIndicator(
-                    color: StudyPlanTheme.accent,
-                  ),
-                )
-              : _items.isEmpty
-              ? _EmptyDiag(onSkip: () => _finish(skipped: true))
-              : _buildBody(),
+    var title = '단원 진단';
+    List<Widget>? actions;
+    if (!_loading && _items.isNotEmpty) {
+      final item = _items[_index];
+      title = '진단 ${item.unit.title}';
+      final unitIds = widget.units.map((u) => u.unitId).toList();
+      final unitPos = unitIds.indexOf(item.unit.unitId) + 1;
+      actions = [
+        Text(
+          '단원 $unitPos/${widget.units.length} · ${_index + 1}/${_items.length}',
+          overflow: TextOverflow.ellipsis,
+          style: const TextStyle(color: StudyPlanTheme.muted, fontSize: 12),
         ),
-      ),
+      ];
+    }
+    return MathDiagnosticPaperScaffold(
+      title: title,
+      onBack: () => Navigator.of(context).maybePop(),
+      actions: actions,
+      body: _loading
+          ? const Center(
+              child: CircularProgressIndicator(color: StudyPlanTheme.accent),
+            )
+          : _items.isEmpty
+          ? _EmptyDiag(onSkip: () => _finish(skipped: true))
+          : _buildBody(),
     );
   }
 
@@ -185,38 +191,9 @@ class _StudyPlanDiagnosticScreenState extends State<StudyPlanDiagnosticScreen> {
     final item = _items[_index];
     final problem = item.problem;
     final mcCount = multipleChoiceOptionCount(problem);
-    final unitIds = widget.units.map((u) => u.unitId).toList();
-    final unitPos = unitIds.indexOf(item.unit.unitId) + 1;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(8, 4, 16, 0),
-          child: Row(
-            children: [
-              IconButton(
-                onPressed: () => Navigator.of(context).maybePop(),
-                icon: const Icon(Icons.close, color: StudyPlanTheme.text),
-              ),
-              Expanded(
-                child: Text(
-                  '진단 ${item.unit.title}',
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    color: StudyPlanTheme.text,
-                    fontWeight: FontWeight.w800,
-                    fontSize: 16,
-                  ),
-                ),
-              ),
-              Text(
-                '단원 $unitPos/${widget.units.length} · ${_index + 1}/${_items.length}',
-                style: const TextStyle(color: StudyPlanTheme.muted, fontSize: 12),
-              ),
-            ],
-          ),
-        ),
         Expanded(
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
@@ -317,7 +294,7 @@ class _StudyPlanDiagnosticScreenState extends State<StudyPlanDiagnosticScreen> {
                         : () => _submit(_input),
                     style: FilledButton.styleFrom(
                       backgroundColor: StudyPlanTheme.accent,
-                      foregroundColor: StudyPlanTheme.bgTop,
+                      foregroundColor: StudyPlanTheme.onAccent,
                     ),
                     child: const Text('확인'),
                   ),
@@ -329,11 +306,9 @@ class _StudyPlanDiagnosticScreenState extends State<StudyPlanDiagnosticScreen> {
                     onPressed: _goNext,
                     style: FilledButton.styleFrom(
                       backgroundColor: StudyPlanTheme.accent,
-                      foregroundColor: StudyPlanTheme.bgTop,
+                      foregroundColor: StudyPlanTheme.onAccent,
                     ),
-                    child: Text(
-                      _index + 1 < _items.length ? '다음' : '진단 마치기',
-                    ),
+                    child: Text(_index + 1 < _items.length ? '다음' : '진단 마치기'),
                   ),
                 ),
               Row(

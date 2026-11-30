@@ -1,0 +1,40 @@
+{
+  "id": "개념6",
+  "printed_label": "개념 6",
+  "goal": "보강 유형",
+  "stem": "냉장고의 작동에 대한 설명으로 옳은 것은?",
+  "options": [
+    "외부에서 일을 받아 내부(저온)의 열을 흡수하여 바깥(고온)으로 방출한다",
+    "외부에서 일을 받지 않고도 열을 저온에서 고온으로 옮긴다",
+    "바깥의 열을 흡수하여 내부로 방출한다",
+    "내부의 열을 모두 일로 바꾼다",
+    "바깥으로 방출하는 열은 내부에서 흡수한 열보다 작다"
+  ],
+  "answer": "①",
+  "solution": "냉장고는 열기관을 거꾸로 작동시킨 장치이다. 압축기가 하는 일을 받아 냉매가 내부의 열을 흡수하고, 바깥의 응축기에서 흡수한 열과 받은 일의 합을 방출한다.",
+  "distractor_reasons": "②열을 저온에서 고온으로 옮기려면 외부에서 일을 해야 한다. ③방향이 반대이다. ④냉장고는 열을 옮기는 장치이다. ⑤방출하는 열은 흡수한 열과 받은 일의 합으로 더 크다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "냉장고의 작동에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "열을 저온에서 고온으로 옮기려면 외부에서 일을 해야 한다.",
+    "방향이 반대이다.",
+    "냉장고는 열을 옮기는 장치이다.",
+    "방출하는 열은 흡수한 열과 받은 일의 합으로 더 크다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

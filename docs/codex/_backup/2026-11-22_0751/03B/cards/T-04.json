@@ -1,0 +1,52 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "추가 최하점을 지날 때 복원력의 크기는?",
+  "options": [
+    "$mg$",
+    "장력과 같다",
+    "최댓값이다",
+    "정할 수 없다",
+    "$0$"
+  ],
+  "answer": "⑤",
+  "solution": "최하점에서 $\\theta=0$이므로 복원력은 $0$이다. 그래도 속력은 가장 크고, 장력은 $mg+\\dfrac{mv^{2}}{L}$로 가장 크다. 복원력과 장력을 구별해야 한다.",
+  "distractor_reasons": "①최하점에서 중력은 모두 실 방향이다. 접선 성분은 $0$이다. ②장력은 실 방향이다. ③복원력 $mg\\sin\\theta$는 $\\theta=0$에서 $0$이다. 장력이 최댓값인 것과 구별한다. ④$\\theta=0$이면 $mg\\sin\\theta=0$이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "추가 최하점을 지날 때 복원력의 크기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최하점에서 중력은 모두 실 방향이다. 접선 성분은 $0$이다.",
+    "장력은 실 방향이다.",
+    "복원력 $mg\\sin\\theta$는 $\\theta=0$에서 $0$이다. 장력이 최댓값인 것과 구별한다.",
+    "$\\theta=0$이면 $mg\\sin\\theta=0$이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "theta": 0
+    },
+    "params": {
+      "theta": [
+        0
+      ]
+    },
+    "answer_rule": "restoring force 0 at bottom"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

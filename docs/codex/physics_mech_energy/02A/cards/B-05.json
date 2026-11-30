@@ -1,0 +1,40 @@
+{
+  "id": "B-05",
+  "printed_label": "B-05",
+  "goal": "보강 유형",
+  "stem": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체의 최고점 높이는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 던진 높이를 $0$으로 한다.)",
+  "options": [
+    "$10\\,\\mathrm{m}$",
+    "$20\\,\\mathrm{m}$",
+    "$15\\,\\mathrm{m}$",
+    "$2\\,\\mathrm{m}$",
+    "$5\\,\\mathrm{m}$"
+  ],
+  "answer": "⑤",
+  "solution": "$H=\\dfrac{v_{0y}^{2}}{2g}=\\dfrac{100}{20}=5\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①$v_{0y}$를 높이에 그대로 썼거나 $g$만 한 번 나누었다. ②$v_{0}$를 그대로 썼다. ③$60^{\\circ}$의 높이를 구했다. ④체공 시간을 높이로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "지면과 $30^{\\circ}$로 $20\\,\\mathrm{m/s}$의 속력으로 던진 물체의 최고점 높이는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 던진 높이를 $0$으로 한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$v_{0y}$를 높이에 그대로 썼거나 $g$만 한 번 나누었다.",
+    "$v_{0}$를 그대로 썼다.",
+    "$60^{\\circ}$의 높이를 구했다.",
+    "체공 시간을 높이로 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

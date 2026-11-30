@@ -29,6 +29,12 @@ class KoreanHangulActivity {
   /// 별관 「1·2학년 어휘」. 표시 단계는 14개(0·1~12·14단계, 13단계는 출제에서 뺌).
   static const annexVocab = 'annex_vocab';
 
+  /// 별관 한글 길의 문장 받아쓰기. 은행은 20단계까지 있으나, 이 길에서는 12단계까지 연다.
+  static const sentenceDictation = 'sentence_dictation';
+
+  /// 별관 한글 길에 올리는 문장 받아쓰기 단계 수.
+  static const annexSentenceDictationLevelCount = 12;
+
   static int levelCount(String activity) => switch (activity) {
     concept => 6,
     pronounce => 6,
@@ -37,6 +43,7 @@ class KoreanHangulActivity {
     word => 4,
     speech => 3,
     annexVocab => 14,
+    sentenceDictation => annexSentenceDictationLevelCount,
     _ => 0,
   };
 

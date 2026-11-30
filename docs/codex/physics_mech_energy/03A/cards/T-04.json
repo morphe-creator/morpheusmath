@@ -1,0 +1,59 @@
+{
+  "id": "T-04",
+  "printed_label": "T-04",
+  "goal": "보강 유형",
+  "stem": "반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m/s}$로 도는 물체의 주기는?",
+  "options": [
+    "$\\pi\\,\\mathrm{s}$",
+    "$2\\pi\\,\\mathrm{s}$",
+    "$\\dfrac{1}{2}\\,\\mathrm{s}$",
+    "$2\\,\\mathrm{s}$",
+    "$\\dfrac{\\pi}{2}\\,\\mathrm{s}$"
+  ],
+  "answer": "①",
+  "solution": "$T=\\dfrac{2\\pi r}{v}=\\dfrac{2\\pi\\cdot 5}{10}=\\pi\\,\\mathrm{s}$이다. $\\omega=\\dfrac{v}{r}=2\\,\\mathrm{rad/s}$로 $T=\\dfrac{2\\pi}{\\omega}$를 써도 같다.",
+  "distractor_reasons": "②$T=\\dfrac{2\\pi r}{v}$에서 $2$를 빠뜨리거나 $v=5$로 두었다. ③$\\dfrac{v}{r}$를 주기로 보았다. 그것은 각속도이다. ④각속도를 주기로 적었다. ⑤반 바퀴 시간을 주기로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $5\\,\\mathrm{m}$인 원 위를 속력 $10\\,\\mathrm{m/s}$로 도는 물체의 주기는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$T=\\dfrac{2\\pi r}{v}$에서 $2$를 빠뜨리거나 $v=5$로 두었다.",
+    "$\\dfrac{v}{r}$를 주기로 보았다. 그것은 각속도이다.",
+    "각속도를 주기로 적었다.",
+    "반 바퀴 시간을 주기로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": 5,
+      "v": 10
+    },
+    "params": {
+      "r": [
+        5,
+        4
+      ],
+      "v": [
+        10,
+        8
+      ],
+      "constraint": "v/r=2 so T=pi"
+    },
+    "answer_rule": "T=2πr/v"
+  },
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

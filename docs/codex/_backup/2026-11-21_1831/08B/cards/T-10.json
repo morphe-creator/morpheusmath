@@ -1,0 +1,50 @@
+{
+  "id": "T-10",
+  "printed_label": "T-10",
+  "goal": "보강 유형",
+  "stem": "부피가 일정한 용기 속 기체를 가열할 때 압력이 커지는 까닭으로 옳은 것은?",
+  "options": [
+    "분자의 수가 많아지기 때문이다",
+    "분자의 평균 속력이 작아지기 때문이다",
+    "분자의 평균 속력이 커져 벽에 더 세게, 더 자주 충돌하기 때문이다",
+    "분자 사이의 거리가 줄어들기 때문이다",
+    "기체의 무게가 커지기 때문이다"
+  ],
+  "answer": "③",
+  "solution": "온도가 높아지면 분자의 평균 운동 에너지와 평균 속력이 커진다. 분자가 벽에 더 세게, 더 자주 충돌하므로 압력이 커진다.",
+  "distractor_reasons": "①용기가 닫혀 있으므로 분자 수는 그대로이다. ②온도가 높아지면 평균 속력은 커진다. ④부피가 일정하므로 평균 거리는 그대로이다. ⑤가열해도 기체의 질량은 그대로이다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "부피가 일정한 용기 속 기체를 가열할 때 압력이 커지는 까닭으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "용기가 닫혀 있으므로 분자 수는 그대로이다.",
+    "온도가 높아지면 평균 속력은 커진다.",
+    "부피가 일정하므로 평균 거리는 그대로이다.",
+    "가열해도 기체의 질량은 그대로이다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "process": "isochoric heat"
+    },
+    "params": {
+      "process": "isochoric heat"
+    },
+    "answer_rule": "speed up"
+  },
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

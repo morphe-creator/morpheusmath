@@ -1,0 +1,54 @@
+{
+  "id": "T-07",
+  "printed_label": "T-07",
+  "goal": "보강 유형",
+  "stem": "반지름 $5\\,\\mathrm{m}$인 원 위를 주기 $\\pi\\,\\mathrm{s}$로 도는 물체가 한 바퀴를 돌 때, 변위와 이동 거리로 옳은 것은?",
+  "options": [
+    "변위와 이동 거리가 모두 $10\\pi\\,\\mathrm{m}$",
+    "변위는 $0$, 이동 거리는 $10\\pi\\,\\mathrm{m}$",
+    "변위와 이동 거리가 모두 $0$",
+    "변위는 $10\\pi\\,\\mathrm{m}$, 이동 거리는 $0$",
+    "변위는 $5\\,\\mathrm{m}$, 이동 거리는 $10\\,\\mathrm{m}$"
+  ],
+  "answer": "②",
+  "solution": "한 바퀴를 돌면 위치는 처음과 같아 변위는 $0$이다. 이동 거리는 궤적의 길이 $2\\pi r=10\\pi\\,\\mathrm{m}$이다. 속력과 변위, 이동 거리를 구분해 적는다.",
+  "distractor_reasons": "①한 바퀴를 돌면 출발점으로 돌아와 변위는 $0$이다. ③이동 거리는 원둘레 $2\\pi r$이다. ④변위와 이동 거리를 바꾸어 적었다. ⑤반지름과 속력을 거리로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "반지름 $5\\,\\mathrm{m}$인 원 위를 주기 $\\pi\\,\\mathrm{s}$로 도는 물체가 한 바퀴를 돌 때, 변위와 이동 거리로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "한 바퀴를 돌면 출발점으로 돌아와 변위는 $0$이다.",
+    "이동 거리는 원둘레 $2\\pi r$이다.",
+    "변위와 이동 거리를 바꾸어 적었다.",
+    "반지름과 속력을 거리로 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "r": 5,
+      "T": "pi"
+    },
+    "params": {
+      "r": [
+        5
+      ],
+      "T": "pi"
+    },
+    "answer_rule": "one lap: displacement 0, distance 2πr"
+  },
+  "_perm": [
+    1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

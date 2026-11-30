@@ -136,7 +136,7 @@ class ScienceFigureNote {
 
 /// 개념 쪽 그림 한 장. 이야기 칸 제목 줄 오른쪽의 「그림1」「그림2」 버튼으로 연다.
 /// [asset] 파일이 없으면 「[그림 자리: [placeholder]]」 설명 카드를 대신 보여 준다.
-/// 경로 규칙: `assets/science/img/<단원 id>/<쪽 두 자리>_<번호>.png`.
+/// 경로 규칙: `assets/science/img/<단원 id>/<쪽 두 자리>_<번호>.webp`.
 class ScienceFigure {
   const ScienceFigure({
     required this.asset,
@@ -318,6 +318,9 @@ class SciencePredictItem {
     this.materials = const [],
     this.wrongReasons,
     this.keepChoiceOrder = false,
+    this.popupFigureAsset,
+    this.popupFigureCaption = '',
+    this.choiceImageAssets,
   });
 
   final String id;
@@ -357,6 +360,23 @@ class SciencePredictItem {
   /// 장면 삽화. 둘 다 있으면 연습에서 탭으로 고른다.
   final String? sceneAsset;
 
+  /// 팝업으로만 여는 문항 그림(도형). 본문에는 그리지 않고 문제 칸 머리글의
+  /// [도형 보기] 버튼으로 연다. 비어 있으면 버튼이 없다. [imageAsset]과 따로 쓴다.
+  final String? popupFigureAsset;
+
+  /// [popupFigureAsset] 아래에 붙는 그림 설명(글자 표기).
+  final String popupFigureCaption;
+
+  bool get hasPopupFigure =>
+      popupFigureAsset != null && popupFigureAsset!.trim().isNotEmpty;
+
+  /// 보기가 그래프인 문항: [choices]와 같은 순서의 보기 그림. [choices]는 그림 설명으로 쓴다.
+  /// [shuffledChoices]가 보기와 함께 섞는다.
+  final List<String>? choiceImageAssets;
+
+  bool get hasChoiceImages =>
+      choiceImageAssets != null && choiceImageAssets!.length == choices.length;
+
   SciencePredictItem shuffledChoices([Random? random]) {
     if (keepChoiceOrder) return this;
     final entries = [
@@ -378,6 +398,11 @@ class SciencePredictItem {
           ? null
           : [for (final entry in entries) reasons[entry.key]],
       keepChoiceOrder: keepChoiceOrder,
+      popupFigureAsset: popupFigureAsset,
+      popupFigureCaption: popupFigureCaption,
+      choiceImageAssets: hasChoiceImages
+          ? [for (final entry in entries) choiceImageAssets![entry.key]]
+          : choiceImageAssets,
     );
   }
 }

@@ -1,4 +1,8 @@
 import 'package:morpheusmath/features/social/data/school_record_repository.dart';
+import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
+import 'package:morpheusmath/features/entrance_exam/data/horong_daily_mission_repository.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_teacher_summary.dart';
+import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/features/science/data/science_score_repository.dart';
 import 'dart:async';
 import 'dart:convert';
@@ -23,6 +27,8 @@ import 'package:morpheusmath/features/profile/data/profile_repository.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_score_repository.dart';
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_cloud_progress.dart';
+import 'package:morpheusmath/core/services/lesson_mastery_store.dart';
+import 'package:morpheusmath/features/nonfiction/data/nonfiction_cloud_progress.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/math_training/data/training_score_repository.dart';
 import 'package:morpheusmath/features/social/data/private_progress_uploader.dart';
@@ -48,13 +54,31 @@ final cloudSyncServiceProvider = Provider<CloudSyncService>((ref) {
     service.markKoreanVocabularyChanged();
   }
 
+  void onNonfictionChanged() {
+    service.markNonfictionChanged();
+  }
+
+  void onLessonStarsChanged(String key) {
+    if (key.startsWith(NonfictionCloudProgress.keyPrefix)) {
+      service.markNonfictionChanged();
+    }
+  }
+
   KoreanVocabularyCloudProgress.onChanged = onKoreanVocabularyChanged;
+  NonfictionCloudProgress.onChanged = onNonfictionChanged;
+  LessonMasteryStore.onBestStarsChanged = onLessonStarsChanged;
   ref.onDispose(() {
     if (identical(
       KoreanVocabularyCloudProgress.onChanged,
       onKoreanVocabularyChanged,
     )) {
       KoreanVocabularyCloudProgress.onChanged = null;
+    }
+    if (identical(NonfictionCloudProgress.onChanged, onNonfictionChanged)) {
+      NonfictionCloudProgress.onChanged = null;
+    }
+    if (identical(LessonMasteryStore.onBestStarsChanged, onLessonStarsChanged)) {
+      LessonMasteryStore.onBestStarsChanged = null;
     }
     service.dispose();
   });
@@ -175,6 +199,11 @@ class CloudSyncService {
   /// 국어 어휘 로컬 기록 변경을 공개 요약과 계정 전용 전체 백업에 함께 예약한다.
   void markKoreanVocabularyChanged() {
     _setKoreanVocabDirty(true);
+    schedulePush();
+  }
+
+  void markNonfictionChanged() {
+    _setDirty(true);
     schedulePush();
   }
 
@@ -304,6 +333,11 @@ class CloudSyncService {
   Set<String> _localDirectUnlocks() =>
       ContentProgression.directUnlockIds(_prefs);
 
+  Set<String> _localElemLabTrees() =>
+      EntitlementSyncCodec.normalizeElemLabTrees(
+        _prefs.getStringList(StorageKeys.elemLabTreeOwnedIds),
+      );
+
   EntitlementSetSyncState _syncedEntitlementSets() =>
       EntitlementSyncCodec.decodeSyncState(
         _prefs.getString(entitlementSetsSyncedKey),
@@ -339,11 +373,20 @@ class CloudSyncService {
     );
   }
 
+  Set<String> _pendingElemLabTrees() {
+    final synced = _syncedEntitlementSets();
+    return EntitlementSyncCodec.pendingElemLabTrees(
+      local: _localElemLabTrees(),
+      synced: synced.elemLabTrees,
+    );
+  }
+
   /// 테스트·화면에서 "아직 못 올린 이용권이 있는지" 볼 때 쓴다.
   bool get hasPendingTreePasses =>
       _pendingTreePassFields().isNotEmpty ||
       _pendingHangulPaid().isNotEmpty ||
-      _pendingDirectUnlocks().isNotEmpty;
+      _pendingDirectUnlocks().isNotEmpty ||
+      _pendingElemLabTrees().isNotEmpty;
 
   /// 기기에 있는 트리 이용권을 users/{uid}.treePasses 에 올린다(merge, 여러 번 불러도 안전).
   /// 오프라인이면 false 를 돌려주고, 올리지 못한 이용권은 다음 flushPushNow/로그인 때 다시 올린다.
@@ -357,19 +400,25 @@ class CloudSyncService {
     final pendingHangul = _pendingHangulPaid();
     final localDirect = _localDirectUnlocks();
     final pendingDirect = _pendingDirectUnlocks();
+    final localElem = _localElemLabTrees();
+    final pendingElem = _pendingElemLabTrees();
     if (localDirect.length > EntitlementSyncCodec.maxDirectUnlocks) {
       debugPrint(
         'CloudSyncService.pushTreePasses: direct unlock cap '
         '${EntitlementSyncCodec.maxDirectUnlocks}/${localDirect.length}',
       );
     }
-    if (pending.isEmpty && pendingHangul.isEmpty && pendingDirect.isEmpty) {
+    if (pending.isEmpty &&
+        pendingHangul.isEmpty &&
+        pendingDirect.isEmpty &&
+        pendingElem.isEmpty) {
       return true;
     }
     try {
       if (!await _progressAllowed(user)) return false;
       final userRef = db.collection('users').doc(user.uid);
       var uploadedHangul = <String, int>{};
+      var uploadedElem = <String>{};
       await db
           .runTransaction<void>((transaction) async {
             final snapshot = await transaction.get(userRef);
@@ -384,12 +433,24 @@ class CloudSyncService {
               ),
               localHangul,
             );
+            uploadedElem = EntitlementSyncCodec.mergeElemLabTrees(
+              EntitlementSyncCodec.normalizeElemLabTrees(
+                serverTree['elemLabTrees'] is Iterable
+                    ? serverTree['elemLabTrees'] as Iterable<Object?>
+                    : null,
+              ),
+              localElem,
+            );
             final now = DateTime.now().toIso8601String();
             final write = <String, dynamic>{};
-            if (pending.isNotEmpty || pendingHangul.isNotEmpty) {
+            if (pending.isNotEmpty ||
+                pendingHangul.isNotEmpty ||
+                pendingElem.isNotEmpty) {
               write['treePasses'] = <String, dynamic>{
                 for (final field in pending) field: true,
                 if (pendingHangul.isNotEmpty) 'hangulPaid': uploadedHangul,
+                if (pendingElem.isNotEmpty)
+                  'elemLabTrees': (uploadedElem.toList()..sort()),
               };
               write['treePassesUpdatedAt'] = now;
             }
@@ -419,6 +480,9 @@ class CloudSyncService {
                   uploadedHangul,
                 ),
           directUnlocks: <String>{...synced.directUnlocks, ...pendingDirect},
+          elemLabTrees: pendingElem.isEmpty
+              ? synced.elemLabTrees
+              : <String>{...synced.elemLabTrees, ...uploadedElem},
         ),
       );
       return true;
@@ -443,11 +507,13 @@ class CloudSyncService {
     final localOwned = _localTreePasses();
     final localHangul = _localHangulPaid();
     final localDirect = _localDirectUnlocks();
+    final localElem = _localElemLabTrees();
     final plan = EntitlementSyncCodec.restorePlan(
       localOwnedByStorageKey: localOwned,
       localHangulPaid: localHangul,
       localDirectUnlocks: localDirect,
       serverData: data,
+      localElemLabTrees: localElem,
     );
     for (final entry in plan.ownedByStorageKey.entries) {
       if (entry.value && !(localOwned[entry.key] ?? false)) {
@@ -462,6 +528,10 @@ class CloudSyncService {
     }
     if (plan.directUnlocks.isNotEmpty) {
       await ContentProgression.addDirectUnlocks(_prefs, plan.directUnlocks);
+    }
+
+    if (plan.elemLabTrees.isNotEmpty) {
+      await LessonMasteryStore(_prefs).addElemLabOwnedTreeIds(plan.elemLabTrees);
     }
     if (plan.restoredBoolFields.isNotEmpty) {
       await _prefs.setString(
@@ -481,6 +551,11 @@ class CloudSyncService {
     final serverDirect = EntitlementSyncCodec.normalizeDirectUnlocks(
       rawDirect is Iterable ? rawDirect.cast<Object?>() : null,
     );
+    final serverElem = EntitlementSyncCodec.normalizeElemLabTrees(
+      tree['elemLabTrees'] is Iterable
+          ? tree['elemLabTrees'] as Iterable<Object?>
+          : null,
+    );
     final synced = _syncedEntitlementSets();
     await _saveSyncedEntitlementSets(
       EntitlementSetSyncState(
@@ -489,6 +564,7 @@ class CloudSyncService {
           serverHangul,
         ),
         directUnlocks: <String>{...synced.directUnlocks, ...serverDirect},
+        elemLabTrees: <String>{...synced.elemLabTrees, ...serverElem},
       ),
     );
   }
@@ -861,6 +937,8 @@ class CloudSyncService {
               )
               .toList(),
     );
+    final entranceState = EntranceExamRepository(_prefs).load();
+    final grade = LearnerGradeRepository(_prefs).load();
     return ProgressSummary(
       totalXp: _gamification.totalXP,
       streak: _gamification.currentStreak,
@@ -877,6 +955,11 @@ class CloudSyncService {
       koreanVocab: koreanVocab,
       history: extra.summary('history'),
       social: extra.summary('social'),
+      entranceExam: buildEntranceExamTeacherSummary(
+        state: entranceState,
+        grade: grade,
+      ),
+      memoryOrbCount: HorongDailyMissionRepository(_prefs).load().orbCount,
       updatedAt: now,
     );
   }
@@ -1014,6 +1097,7 @@ class CloudSyncService {
       final science = privateBySubject['science'];
       final school = privateBySubject['school'];
       final koreanVocab = privateBySubject['koreanVocab'];
+      final nonfiction = privateBySubject['nonfiction'];
       final schoolRepo = SchoolRecordRepository(_prefs);
       if (math?['records'] is Map) {
         await _scores.mergeStoredRecords(
@@ -1047,6 +1131,9 @@ class CloudSyncService {
       }
       if (koreanVocab != null) {
         await KoreanVocabularyCloudProgress.mergeRemote(_prefs, koreanVocab);
+      }
+      if (nonfiction != null) {
+        await NonfictionCloudProgress.mergeRemote(_prefs, nonfiction);
       }
 
       // privateProgress가 아직 없는 기존 계정은 공개 요약에서 복원 가능한
@@ -1130,6 +1217,14 @@ class CloudSyncService {
               ))) {
         markKoreanVocabularyChanged();
       }
+      if (NonfictionCloudProgress.hasLocalData(_prefs) &&
+          (nonfiction == null ||
+              !NonfictionCloudProgress.remoteMatchesLocal(
+                _prefs,
+                nonfiction,
+              ))) {
+        markNonfictionChanged();
+      }
     } catch (e, st) {
       // 복구 실패가 로그인·오프라인 학습을 막지 않도록 기존 로컬 기록을 유지한다.
       debugPrint('CloudSyncService.pullAndMergeProgress: $e\n$st');
@@ -1181,9 +1276,12 @@ class CloudSyncService {
       s.history,
       s.social,
     ];
+    final entranceEmpty =
+        s.entranceExam == null || !s.entranceExam!.hasAnyCompleted;
     return s.mathLevelsCompleted == 0 &&
         s.recentLevels.isEmpty &&
-        subjects.every((p) => p.levelsCompleted == 0 && p.recentLevels.isEmpty);
+        subjects.every((p) => p.levelsCompleted == 0 && p.recentLevels.isEmpty) &&
+        entranceEmpty;
   }
 
   /// 로컬 진도(점수·레벨·이론 완료)가 비었는데 서버 요약에는 진도가 있으면 true.
@@ -1310,6 +1408,9 @@ class CloudSyncService {
         if (doc.id == 'koreanVocab') {
           await KoreanVocabularyCloudProgress.mergeRemote(_prefs, data);
         }
+        if (doc.id == 'nonfiction') {
+          await NonfictionCloudProgress.mergeRemote(_prefs, data);
+        }
         final records = data['records'];
         if (records is Map) {
           final stored = Map<String, dynamic>.from(records);
@@ -1370,6 +1471,7 @@ class CloudSyncService {
       },
       'school': {'records': SchoolRecordRepository(_prefs).exportAll()},
       'koreanVocab': KoreanVocabularyCloudProgress.export(_prefs),
+      'nonfiction': NonfictionCloudProgress.export(_prefs),
     };
     final stamp = DateTime.now().toIso8601String();
     final sizes = await const PrivateProgressUploader().upload(

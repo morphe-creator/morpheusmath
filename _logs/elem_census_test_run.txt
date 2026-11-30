@@ -1,0 +1,276 @@
+Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.77 (1.4.0 available)
+  archive 3.6.1 (4.7.1 available)
+  audio_session 0.1.25 (0.2.4 available)
+  cel 0.6.0 (0.6.1 available)
+  cloud_firestore 6.10.0 (7.2.0 available)
+  cloud_firestore_platform_interface 8.0.7 (8.2.0 available)
+  cloud_firestore_web 5.7.3 (5.9.0 available)
+  cloud_functions 6.5.0 (7.1.0 available)
+  cloud_functions_platform_interface 6.0.7 (6.2.0 available)
+  cloud_functions_web 5.1.13 (5.2.0 available)
+  code_assets 2.1.0 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  equatable 2.1.0 (3.0.0 available)
+  fake_cloud_firestore 4.3.0 (4.5.0 available)
+  fetch_api 2.3.1 (2.3.2 available)
+  file_selector_macos 0.9.5+1 (0.9.5+2 available)
+  firebase_auth 6.7.0 (7.1.0 available)
+  firebase_auth_mocks 0.15.2 (0.16.0 available)
+  firebase_auth_platform_interface 9.1.0 (9.2.0 available)
+  firebase_auth_web 6.3.0 (6.4.0 available)
+  firebase_core 4.15.0 (5.2.0 available)
+  firebase_core_platform_interface 8.1.1 (8.2.0 available)
+  firebase_core_web 3.12.0 (4.2.0 available)
+  firebase_messaging 16.7.0 (17.1.0 available)
+  firebase_messaging_platform_interface 4.10.0 (4.12.0 available)
+  firebase_messaging_web 4.2.5 (4.4.0 available)
+  firebase_storage 13.6.0 (14.1.0 available)
+  firebase_storage_platform_interface 6.0.7 (6.1.0 available)
+  firebase_storage_web 3.11.13 (3.12.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  freezed_annotation 2.4.4 (3.1.0 available)
+  go_router 17.5.0 (18.1.4 available)
+  google_mlkit_commons 0.13.0 (1.0.3 available)
+  google_mlkit_digital_ink_recognition 0.16.1 (1.0.3 available)
+  google_mlkit_text_recognition 0.17.1 (1.0.3 available)
+  google_mlkit_translation 0.15.1 (1.0.3 available)
+  google_mobile_ads 9.1.0 (9.2.0 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.19 available)
+  google_sign_in_ios 5.9.0 (6.4.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.3 available)
+  image_picker_ios 0.8.13+12 (0.8.13+16 available)
+  in_app_purchase_android 0.5.4 (0.5.5 available)
+  in_app_purchase_storekit 0.4.14 (0.4.17 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  just_audio 0.9.46 (0.10.6 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  more 4.7.0 (4.10.0 available)
+  objective_c 9.6.2 (9.6.4 available)
+  openai_dart 0.4.5 (13.0.0 available)
+  permission_handler 11.4.0 (13.0.2 available)
+  permission_handler_android 12.1.0 (14.1.1 available)
+  permission_handler_apple 9.6.2 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  record 7.1.2 (7.2.0 available)
+  record_android 2.2.0 (2.3.0 available)
+  record_linux 2.1.3 (2.2.0 available)
+  record_platform_interface 2.1.0 (2.2.0 available)
+  record_web 2.1.3 (2.2.0 available)
+  record_windows 2.3.0 (2.4.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  shared_preferences_android 2.4.28 (2.5.5 available)
+  shared_preferences_foundation 2.6.0 (2.6.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_math 2.4.3 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter_wkwebview 3.27.0 (3.27.2 available)
+Got dependencies!
+72 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/Users/janghwi/AppData/Local/Temp/elem_census_test.dart
+00:00 +0: elem type difficulty census
+===== 초1 =====
+대단원: 11 (1학기 5, 2학기 6)
+  단원: 1-9까지의 수 / 1-여러 가지 모양 / 1-덧셈과 뺄셈 / 1-비교하기 / 1-50까지의 수 / 2-100까지의 수 / 2-덧셈과 뺄셈(1) / 2-모양과 시각 / 2-덧셈과 뺄셈(2) / 2-규칙 찾기 / 2-덧셈과 뺄셈(3)
+트리: 36 (1순환 기초 25, 2순환 응용·심화 11)
+단계(스테이지): 104
+유형 ID: 104개(모두 단계와 1:1), 고유 104개
+유형 ID 종류별: C=25, W1=8, W2=8, W3=8, A1=11, A2=11, A3=11, A4=11, A5=11
+단계 kind: compute(연산 반복)=25, applied(응용·심화)=55, wordPicture(문장제 1단계 · 그림)=8, wordHint(문장제 2단계 · 힌트)=8, wordText(문장제 3단계 · 문장만)=8
+난이도 구분(순환·단계·유형 접미사 근거):
+  기초 연산(C): 25단계, 통과 평균시간 4.0~9.0초(중앙값 6.0)
+  문장제W1(그림): 8단계, 통과 평균시간 8.0초
+  문장제W2(힌트): 8단계, 통과 평균시간 10.0초
+  문장제W3(문장만): 8단계, 통과 평균시간 12.0초
+  응용A1(□가 앞에 있는 식): 11단계, 통과 평균시간 8.0초
+  응용A2(거꾸로 생각하기): 11단계, 통과 평균시간 12.0초
+  응용A3(세 수 섞어 계산): 11단계, 통과 평균시간 8.0초
+  응용A4(두 단계 문장제): 11단계, 통과 평균시간 14.0초
+  응용A5(시간 단축 도전): 11단계, 통과 평균시간 3.0~6.0초(중앙값 4.0)
+식 고르기가 섞인 단계: 19/104 (별도 유형 ID 없음. 짝수 번호 문항에 보기 고르기로 넣음)
+쉬운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 세어 보기] typeId=E1-N9-01-C, 통과시간=6.0초, kind=연산 반복
+    문제: 그림의 과자는 몇 개일까요?
+    정답: 6
+    풀이: 하나씩 세면 6개예요.
+어려운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 두 단계 문장제] typeId=E1-AS4X-A4, 통과시간=14.0초, kind=응용·심화
+    문제: 형은 구슬 11개, 나는 형보다 9개 적게 가졌어요. 내가 9개를 더 받으면 몇 개일까요?
+    정답: 11
+    풀이: 나 11 − 9 = 2, 2 + 9 = 11
+
+===== 초2 =====
+대단원: 12 (1학기 6, 2학기 6)
+  단원: 1-세 자리 수 / 1-여러 가지 도형 / 1-덧셈과 뺄셈 / 1-길이 재기 / 1-분류하기 / 1-곱셈 / 2-네 자리 수 / 2-곱셈구구 / 2-길이 재기 / 2-시각과 시간 / 2-표와 그래프 / 2-규칙 찾기
+트리: 48 (1순환 기초 36, 2순환 응용·심화 12)
+단계(스테이지): 129
+유형 ID: 129개(모두 단계와 1:1), 고유 129개
+유형 ID 종류별: C=36, W1=11, W2=11, W3=11, A1=12, A2=12, A3=12, A4=12, A5=12
+단계 kind: compute(연산 반복)=36, applied(응용·심화)=60, wordPicture(문장제 1단계 · 그림)=11, wordHint(문장제 2단계 · 힌트)=11, wordText(문장제 3단계 · 문장만)=11
+난이도 구분(순환·단계·유형 접미사 근거):
+  기초 연산(C): 36단계, 통과 평균시간 5.0~12.0초(중앙값 8.0)
+  문장제W1(그림): 11단계, 통과 평균시간 8.0초
+  문장제W2(힌트): 11단계, 통과 평균시간 10.0초
+  문장제W3(문장만): 11단계, 통과 평균시간 12.0초
+  응용A1(□가 앞에 있는 식): 12단계, 통과 평균시간 8.0초
+  응용A2(거꾸로 생각하기): 12단계, 통과 평균시간 12.0초
+  응용A3(세 수 섞어 계산): 12단계, 통과 평균시간 8.0초
+  응용A4(두 단계 문장제): 12단계, 통과 평균시간 14.0초
+  응용A5(시간 단축 도전): 12단계, 통과 평균시간 3.0~7.0초(중앙값 6.0)
+식 고르기가 섞인 단계: 27/129 (별도 유형 ID 없음. 짝수 번호 문항에 보기 고르기로 넣음)
+쉬운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 백과 몇백] typeId=E2-N3-01-C, 통과시간=6.0초, kind=연산 반복
+    문제: 300은 100이 몇 개?
+    정답: 3
+    풀이: 300은 100이 3개예요.
+어려운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 두 단계 규칙 문제] typeId=E2-PATX-A4, 통과시간=14.0초, kind=응용·심화
+    문제: 첫째 날 줄넘기를 3번 하고, 날마다 5번씩 늘려요. 넷째 날은 몇 번일까요?
+    정답: 18
+    풀이: 3 → 8 → 13 → 18
+
+===== 초3 =====
+대단원: 12 (1학기 6, 2학기 6)
+  단원: 1-덧셈과 뺄셈 / 1-평면도형 / 1-나눗셈 / 1-곱셈 / 1-길이와 시간 / 1-분수와 소수 / 2-곱셈 / 2-나눗셈 / 2-원 / 2-분수 / 2-들이와 무게 / 2-그림그래프
+트리: 42 (1순환 기초 30, 2순환 응용·심화 12)
+단계(스테이지): 123
+유형 ID: 123개(모두 단계와 1:1), 고유 123개
+유형 ID 종류별: C=30, W1=9, W2=9, W3=9, A1=12, A2=12, A3=12, A4=12, A5=12, OTHER:K=3, OTHER:S=1, OTHER:T=2
+단계 kind: compute(연산 반복)=36, wordPicture(문장제 1단계 · 그림)=9, wordHint(문장제 2단계 · 힌트)=9, wordText(문장제 3단계 · 문장만)=9, applied(응용·심화)=60
+난이도 구분(순환·단계·유형 접미사 근거):
+  기초 연산(C): 36단계, 통과 평균시간 5.0~15.0초(중앙값 9.0)
+  문장제W1(그림): 9단계, 통과 평균시간 12.0~14.0초(중앙값 12.0)
+  문장제W2(힌트): 9단계, 통과 평균시간 14.0~16.0초(중앙값 14.0)
+  문장제W3(문장만): 9단계, 통과 평균시간 16.0~18.0초(중앙값 16.0)
+  응용A1(□가 앞에 있는 식): 12단계, 통과 평균시간 8.0초
+  응용A2(거꾸로 생각하기): 12단계, 통과 평균시간 12.0초
+  응용A3(세 수 섞어 계산): 12단계, 통과 평균시간 8.0초
+  응용A4(두 단계 문장제): 12단계, 통과 평균시간 14.0초
+  응용A5(시간 단축 도전): 12단계, 통과 평균시간 3.0~8.0초(중앙값 5.0)
+식 고르기가 섞인 단계: 31/123 (별도 유형 ID 없음. 짝수 번호 문항에 보기 고르기로 넣음)
+쉬운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 세 자리 수의 덧셈] typeId=E3-ADD-01-C, 통과시간=10.0초, kind=연산 반복
+    문제: 392 + 413 = □
+    정답: 805
+    풀이: 일의 자리부터 더해요. 392 + 413 = 805
+어려운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 두 단계 문제] typeId=E3-PGX-A4, 통과시간=14.0초, kind=응용·심화
+    문제: 라 마을의 수만큼 한 개에 200원인 물건을 사면 모두 몇 원일까요?
+    정답: 4400
+    풀이: 22 × 200 = 4400
+
+===== 초4 =====
+대단원: 12 (1학기 6, 2학기 6)
+  단원: 1-큰 수 / 1-각도 / 1-곱셈과 나눗셈 / 1-평면도형의 이동 / 1-막대그래프 / 1-규칙과 관계 / 2-분수의 덧셈과 뺄셈 / 2-삼각형 / 2-소수의 덧셈과 뺄셈 / 2-사각형 / 2-꺾은선그래프 / 2-다각형
+트리: 35 (1순환 기초 23, 2순환 응용·심화 12)
+단계(스테이지): 98
+유형 ID: 98개(모두 단계와 1:1), 고유 98개
+유형 ID 종류별: C=23, W1=4, W2=4, W3=4, A1=12, A2=12, A3=12, A4=12, A5=12, OTHER:T=1, OTHER:W=2
+단계 kind: compute(연산 반복)=26, applied(응용·심화)=60, wordPicture(문장제 1단계 · 그림)=4, wordHint(문장제 2단계 · 힌트)=4, wordText(문장제 3단계 · 문장만)=4
+난이도 구분(순환·단계·유형 접미사 근거):
+  기초 연산(C): 26단계, 통과 평균시간 6.0~20.0초(중앙값 10.0)
+  문장제W1(그림): 4단계, 통과 평균시간 12.0~16.0초(중앙값 16.0)
+  문장제W2(힌트): 4단계, 통과 평균시간 14.0~18.0초(중앙값 18.0)
+  문장제W3(문장만): 4단계, 통과 평균시간 16.0~20.0초(중앙값 20.0)
+  응용A1(□가 앞에 있는 식): 12단계, 통과 평균시간 8.0초
+  응용A2(거꾸로 생각하기): 12단계, 통과 평균시간 12.0초
+  응용A3(세 수 섞어 계산): 12단계, 통과 평균시간 8.0초
+  응용A4(두 단계 문장제): 12단계, 통과 평균시간 14.0초
+  응용A5(시간 단축 도전): 12단계, 통과 평균시간 4.0~7.0초(중앙값 5.0)
+식 고르기가 섞인 단계: 13/98 (별도 유형 ID 없음. 짝수 번호 문항에 보기 고르기로 넣음)
+쉬운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 만 · 다섯 자리 수] typeId=E4-NUM-01-C, 통과시간=9.0초, kind=연산 반복
+    문제: 88805에서 십의 자리 숫자가 나타내는 값은?
+    정답: 0
+    풀이: 0 × 10 = 0
+어려운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 모양 조각 채우기] typeId=E4-POLYX-A4, 통과시간=14.0초, kind=응용·심화
+    문제: 정육각형 하나를 마름모(정삼각형 2개) 모양 조각 3개로 채울 수 있어요. 정육각형 13개를 채우려면 조각이 몇 개 필요할까요?
+    정답: 39
+    풀이: 3 × 13 = 39
+
+===== 초5 =====
+대단원: 12 (1학기 6, 2학기 6)
+  단원: 1-자연수의 혼합 계산 / 1-약수와 배수 / 1-대응 관계 / 1-약분과 통분 / 1-분수의 덧셈과 뺄셈 / 1-다각형의 둘레와 넓이 / 2-수의 범위와 어림하기 / 2-분수의 곱셈 / 2-합동과 대칭 / 2-소수의 곱셈 / 2-직육면체와 정육면체 / 2-평균과 가능성
+트리: 36 (1순환 기초 24, 2순환 응용·심화 12)
+단계(스테이지): 106
+유형 ID: 106개(모두 단계와 1:1), 고유 106개
+유형 ID 종류별: C=24, W1=7, W2=7, W3=7, A1=12, A2=12, A3=12, A4=12, A5=12, OTHER:R=1
+단계 kind: compute(연산 반복)=25, wordPicture(문장제 1단계 · 그림)=7, wordHint(문장제 2단계 · 힌트)=7, wordText(문장제 3단계 · 문장만)=7, applied(응용·심화)=60
+난이도 구분(순환·단계·유형 접미사 근거):
+  기초 연산(C): 25단계, 통과 평균시간 10.0~20.0초(중앙값 12.0)
+  문장제W1(그림): 7단계, 통과 평균시간 12.0초
+  문장제W2(힌트): 7단계, 통과 평균시간 14.0초
+  문장제W3(문장만): 7단계, 통과 평균시간 16.0초
+  응용A1(□가 앞에 있는 식): 12단계, 통과 평균시간 8.0초
+  응용A2(거꾸로 생각하기): 12단계, 통과 평균시간 12.0초
+  응용A3(세 수 섞어 계산): 12단계, 통과 평균시간 8.0초
+  응용A4(두 단계 문장제): 12단계, 통과 평균시간 14.0초
+  응용A5(시간 단축 도전): 12단계, 통과 평균시간 5.0~8.0초(중앙값 5.0)
+식 고르기가 섞인 단계: 23/106 (별도 유형 ID 없음. 짝수 번호 문항에 보기 고르기로 넣음)
+쉬운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 두 가지 연산 · 괄호] typeId=E5-MIX-01-C, 통과시간=14.0초, kind=연산 반복
+    문제: 77 − (2 + 26) = ?
+    정답: 49
+    풀이: 괄호 먼저: 2 + 26 = 28, 77 − 28 = 49
+어려운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 평균의 변화] typeId=E5-AVGX-A4, 통과시간=14.0초, kind=응용·심화
+    문제: 5명의 평균 키가 149cm예요. 한 명이 더 들어와 평균이 150cm가 되었어요. 새로 들어온 사람의 키는 몇 cm일까요?
+    정답: 155
+    풀이: 150 × 6 − 149 × 5 = 155
+
+===== 초6 =====
+대단원: 12 (1학기 6, 2학기 6)
+  단원: 1-분수의 나눗셈 / 1-각기둥과 각뿔 / 1-소수의 나눗셈 / 1-비와 비율 / 1-여러 가지 그래프 / 1-직육면체의 부피와 겉넓이 / 2-분수의 나눗셈 / 2-공간과 입체 / 2-소수의 나눗셈 / 2-비례식과 비례배분 / 2-원의 둘레와 넓이 / 2-원기둥, 원뿔, 구
+트리: 35 (1순환 기초 23, 2순환 응용·심화 12)
+단계(스테이지): 107
+유형 ID: 107개(모두 단계와 1:1), 고유 107개
+유형 ID 종류별: C=23, W1=8, W2=8, W3=8, A1=12, A2=12, A3=12, A4=12, A5=12
+단계 kind: compute(연산 반복)=23, wordPicture(문장제 1단계 · 그림)=8, wordHint(문장제 2단계 · 힌트)=8, wordText(문장제 3단계 · 문장만)=8, applied(응용·심화)=60
+난이도 구분(순환·단계·유형 접미사 근거):
+  기초 연산(C): 23단계, 통과 평균시간 10.0~15.0초(중앙값 14.0)
+  문장제W1(그림): 8단계, 통과 평균시간 12.0초
+  문장제W2(힌트): 8단계, 통과 평균시간 14.0초
+  문장제W3(문장만): 8단계, 통과 평균시간 16.0초
+  응용A1(□가 앞에 있는 식): 12단계, 통과 평균시간 8.0초
+  응용A2(거꾸로 생각하기): 12단계, 통과 평균시간 12.0초
+  응용A3(세 수 섞어 계산): 12단계, 통과 평균시간 8.0초
+  응용A4(두 단계 문장제): 12단계, 통과 평균시간 14.0초
+  응용A5(시간 단축 도전): 12단계, 통과 평균시간 5.0~8.0초(중앙값 5.0)
+식 고르기가 섞인 단계: 25/107 (별도 유형 ID 없음. 짝수 번호 문항에 보기 고르기로 넣음)
+쉬운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 몫을 분수로] typeId=E6-FD-01-C, 통과시간=10.0초, kind=연산 반복
+    문제: 9 ÷ 15의 몫을 분수로 나타내면?
+    정답: 3/5
+    풀이: 9 ÷ 15 = 9/15 = 3/5
+어려운 예:
+  [Instance of 'ElemUnit'.title / Instance of 'ElemTree'.title / 옆면의 둘레] typeId=E6-SOL16X-A4, 통과시간=14.0초, kind=응용·심화
+    문제: 밑면 반지름 16cm, 높이 30cm인 원기둥의 전개도에서 옆면(직사각형)의 둘레는 몇 cm일까요? (원주율 3.14)
+    정답: 260.96
+    풀이: 가로 32 × 3.14 = 100.48, 세로 30, (100.48 + 30) × 2 = 260.96
+
+===== 1~6학년 합계 =====
+대단원 71, 트리 232, 단계 667, 고유 유형 ID 667
+유형 ID 종류별: C=161, W1=47, W2=47, W3=47, A1=71, A2=71, A3=71, A4=71, A5=71
+기타 접미사: OTHER:K=3, OTHER:S=1, OTHER:T=3, OTHER:W=2, OTHER:R=1
+난이도 합계:
+  기초 연산(C): 171
+  응용A1(□가 앞에 있는 식): 71
+  응용A2(거꾸로 생각하기): 71
+  응용A3(세 수 섞어 계산): 71
+  응용A4(두 단계 문장제): 71
+  응용A5(시간 단축 도전): 71
+  문장제W1(그림): 47
+  문장제W2(힌트): 47
+  문장제W3(문장만): 47
+식 고르기가 섞인 단계 합계: 138/667
+준비 학년: 1,2,3,4,5,6
+00:00 +1: All tests passed!

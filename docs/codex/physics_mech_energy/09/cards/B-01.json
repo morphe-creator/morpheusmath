@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "압력 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정한 기체의 부피가 $0.03\\,\\mathrm{m^{3}}$ 늘어났다. 기체가 외부에 한 일은?",
+  "options": [
+    "$6\\times 10^{5}\\,\\mathrm{J}$",
+    "$6.7\\times 10^{6}\\,\\mathrm{J}$",
+    "$0\\,\\mathrm{J}$",
+    "$1.5\\times 10^{-7}\\,\\mathrm{J}$",
+    "$6\\times 10^{3}\\,\\mathrm{J}$"
+  ],
+  "answer": "⑤",
+  "solution": "$W=P\\Delta V=2\\times 10^{5}\\times 0.03=6\\times 10^{3}\\,\\mathrm{J}$이다.",
+  "distractor_reasons": "①지수를 잘못 계산하였다. ②압력을 부피 변화로 나누었다. ③압력이 일정하면 일이 없다고 보았다. ④부피 변화를 압력으로 나누었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "압력 $2\\times 10^{5}\\,\\mathrm{Pa}$로 일정한 기체의 부피가 $0.03\\,\\mathrm{m^{3}}$ 늘어났다. 기체가 외부에 한 일은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "지수를 잘못 계산하였다.",
+    "압력을 부피 변화로 나누었다.",
+    "압력이 일정하면 일이 없다고 보았다.",
+    "부피 변화를 압력으로 나누었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

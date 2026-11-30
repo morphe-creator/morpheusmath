@@ -1,0 +1,40 @@
+{
+  "id": "B-08",
+  "printed_label": "B-08",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 수평면의 물체 A($3\\,\\mathrm{kg}$)와 연직으로 매달린 물체 B($2\\,\\mathrm{kg}$)가 가벼운 실로 연결되어 있다. 실의 장력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "options": [
+    "$20\\,\\mathrm{N}$",
+    "$8\\,\\mathrm{N}$",
+    "$12\\,\\mathrm{N}$",
+    "$30\\,\\mathrm{N}$",
+    "$4\\,\\mathrm{N}$"
+  ],
+  "answer": "③",
+  "solution": "앞서와 같이 $a=\\dfrac{20}{5}=4\\,\\mathrm{m\\,s^{-2}}$이다. B에 대해 $2g-F_{\\text{장력}}=2a$, $F_{\\text{장력}}=20-8=12\\,\\mathrm{N}$이다. A에 대해 $F_{\\text{장력}}=3a=12\\,\\mathrm{N}$으로도 같다.",
+  "distractor_reasons": "①장력을 $B$의 무게와 같다고 보았다. ②$F_{\\text{장력}}=ma$만 계산했다. ④A의 무게를 답했다. ⑤가속도만 답한 값을 힘으로 적었다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 수평면의 물체 A($3\\,\\mathrm{kg}$)와 연직으로 매달린 물체 B($2\\,\\mathrm{kg}$)가 가벼운 실로 연결되어 있다. 실의 장력의 크기는? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$이다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "장력을 $B$의 무게와 같다고 보았다.",
+    "$F_{\\text{장력}}=ma$만 계산했다.",
+    "A의 무게를 답했다.",
+    "가속도만 답한 값을 힘으로 적었다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    0,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

@@ -1,0 +1,45 @@
+{
+  "id": "M1-09",
+  "printed_label": "9",
+  "goal": "샤를 법칙과 절대 온도",
+  "stem": "일정량의 기체를 압력이 일정하게 유지하며 $27\\,^{\\circ}\\mathrm{C}$에서 부피 $2\\,\\mathrm{L}$인 상태로부터 $327\\,^{\\circ}\\mathrm{C}$로 가열하면 부피는?",
+  "options": [
+    "$\\dfrac{218}{9}\\,\\mathrm{L}$",
+    "$2\\,\\mathrm{L}$",
+    "$1\\,\\mathrm{L}$",
+    "$4\\,\\mathrm{L}$",
+    "$302\\,\\mathrm{L}$"
+  ],
+  "answer": "④",
+  "solution": "절대 온도는 $300\\,\\mathrm{K}$에서 $600\\,\\mathrm{K}$이므로 $V_{2}=2\\times\\dfrac{600}{300}=4\\,\\mathrm{L}$이다.",
+  "distractor_reasons": "①섭씨 온도의 비로 계산하였다. ②부피가 변하지 않는다고 보았다. ③비를 거꾸로 적용하였다. ⑤온도 차만큼 부피를 더하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "일정량의 기체를 압력이 일정하게 유지하며 $27\\,^{\\circ}\\mathrm{C}$에서 부피 $2\\,\\mathrm{L}$인 상태로부터 $327\\,^{\\circ}\\mathrm{C}$로 가열하면 부피는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "섭씨 온도의 비로 계산하였다.",
+    "부피가 변하지 않는다고 보았다.",
+    "비를 거꾸로 적용하였다.",
+    "온도 차만큼 부피를 더하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "08B"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

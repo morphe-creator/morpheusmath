@@ -1,0 +1,20 @@
+{
+  "id": "개념7",
+  "printed_label": "개념 7",
+  "goal": "보강 유형",
+  "stem": "마찰이 없는 용수철 진자에서 운동 에너지와 탄성 퍼텐셜 에너지의 합은 일정하다. (O/X)",
+  "options": [],
+  "answer": "O",
+  "solution": "역학적 에너지는 보존되며 그 값은 $\\dfrac{1}{2}kA^{2}$이다. 여기서 $A$는 진폭이다.",
+  "distractor_reasons": "평형 위치에서 역학적 에너지가 가장 크다고 보았다.",
+  "kind": "OX",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "마찰이 없는 용수철 진자에서 운동 에너지와 탄성 퍼텐셜 에너지의 합은 일정하다. (O/X)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "OX",
+  "resource": null,
+  "app_import_or_render_verified": false
+}

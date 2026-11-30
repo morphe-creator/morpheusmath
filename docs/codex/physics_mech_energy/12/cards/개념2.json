@@ -1,0 +1,40 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "단진동하는 물체의 가속도와 변위의 관계로 옳은 것은?",
+  "options": [
+    "가속도는 변위와 같은 방향이다",
+    "가속도는 언제나 일정하다",
+    "가속도는 평형 위치에서 가장 크다",
+    "가속도의 크기는 변위의 크기에 비례하고, 방향은 변위와 반대이다",
+    "가속도의 크기는 속력에 비례한다"
+  ],
+  "answer": "④",
+  "solution": "$a=-\\dfrac{k}{m}x$이므로 가속도는 변위에 비례하고 방향은 반대이다. 여기서 $k$는 용수철 상수, $m$은 질량, $x$는 평형 위치로부터의 변위이다.",
+  "distractor_reasons": "①복원력이 평형 위치를 향하므로 반대이다. ②변위에 따라 달라진다. ③평형 위치에서 0이다. ⑤변위에 비례한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "단진동하는 물체의 가속도와 변위의 관계로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "복원력이 평형 위치를 향하므로 반대이다.",
+    "변위에 따라 달라진다.",
+    "평형 위치에서 0이다.",
+    "변위에 비례한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

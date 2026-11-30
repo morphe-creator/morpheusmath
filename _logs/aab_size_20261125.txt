@@ -1,0 +1,119 @@
+모페스쿨 AAB 용량·서명 실패 분석
+일시: 2026-11-25 (Asia/Seoul)
+범위: 읽기 전용. 빌드 재실행·파일 삭제·코드 수정 없음.
+대상: C:\Users\janghwi\StudioProjects\morpheusmath
+현재 pubspec 버전: 0.1.5+35 (마지막 커밋 7dcdce5는 0.1.4+33, 2026-11-13)
+
+1. 남은 서명 프로세스
+- PID 45968(gradlew :app:signReleaseBundle --no-daemon)과 자식 프로세스만 taskkill /T /F로 종료함.
+- 다른 java/Android Studio 프로세스는 건드리지 않음.
+- 이 재시도 로그(_logs\release_20261125_sign_stacktrace.txt.stdout)는 서명 단계 전에 끊겨 Caused by가 없음.
+
+2. 파일 크기 (2026-11-25 15:34~15:35, Asia/Seoul)
+- intermediary-bundle.aab: 911,014,775바이트 (868.81 MiB, 탐색기 표기 약 911MB). 항목 합계 압축 전/후 모두 868.17 MiB(거의 비압축 저장).
+- base.zip: 538,580,236바이트 (513.63 MiB). 압축 전 514.15 MiB, 압축 후 513 MiB.
+- 최종 app-release.aab는 없음(서명 실패).
+- 비교용: 오늘 14:58 debug APK 462.7 MiB. 이전 릴리스 aab는 프로젝트/_logs에서 찾지 못함. git은 초기 스냅샷(2026-05-29)과 2026-11-13 대량 반영 커밋 두 개뿐이라 용량 추이는 커밋으로 비교하기 어려움.
+
+3. aab가 base.zip보다 큰 이유 (약 +354 MiB)
+intermediary-bundle.aab 구성:
+- base/                         514.15 MiB  (base.zip과 동일 내용)
+- BUNDLE-METADATA/              354.01 MiB
+  - native debug symbols(.so.sym) 265.17 MiB  (arm64 88.32, armeabi-v7a 87.21, x86_64 89.63)
+    예: libapp.so.sym만 ABI 3개 합약 173 MiB, libflutter.so.sym 약 48 MiB
+  - obfuscation/proguard.map     88.82 MiB
+- 이 354 MiB는 Play 콘솔용 심볼/매핑이지 설치 APK에는 들어가지 않음.
+- 다만 서명 단계에서 868 MiB 통째로 다루게 되어 실패 가능성을 키움.
+- 패키지된 .so 자체는 스트립된 릴리스 바이너리. 이름에 .debug/unstripped는 없음.
+- 디스크의 merged_native_libs(릴리스 언스트립 787 MiB 등)는 중간 산출물이지 aab의 base/lib에는 안 들어감.
+
+4. base 모듈(설치본에 해당하는 514.15 MiB) 상위 원인
+폴더                              압축 전 MiB
+base/lib/ (네이티브 3 ABI)              288.20
+  x86_64                                 101.71
+  arm64-v8a                               95.94
+  armeabi-v7a                             90.55
+base/assets/flutter_assets/              206.86
+base/dex/                                 15.39
+기타(res, manifest, mlkit 모델 등)         약 3.7
+  mlkit-google-ocr-models                  1.42
+
+네이티브 lib (ABI 3개, 각 7개 .so, 합 21개, 288.20 MiB)
+- libapp.so (Dart AOT): v7a 60.45, x86_64 53.13, arm64 51.88. 앱 본문이 커서 이례적으로 큼. 스트립 전후 차이가 약 12 MiB뿐이라 디버그 심볼이 아니라 실제 코드/데이터.
+- ML Kit 번역 libtranslate_jni.so: ABI 합 약 43.2 (기기당 약 11~17)
+- ML Kit OCR libmlkit_google_ocr_pipeline.so: ABI 합 약 28.1 (기기당 약 6.5~11)
+- Flutter 엔진 libflutter.so: ABI 합 약 31.9
+- 필기 libdigitalink.so: ABI 합 약 19.2
+- x86(32비트)는 디스크 중간물에는 있으나 aab에는 없음. ABI는 3개.
+
+flutter_assets 206.86 MiB (pubspec 폴더 단위)
+- assets/social/          85.13  (444개)  ← 거의 전부 pdf/docx/bak
+- assets/science/         39.39  (771개)
+- assets/image/           30.95  (420개)  이 중 history 웹프 약 18.6, intro 약 3.3
+- assets/words/           25.36  (84개)   grade4_5.json 14.47, grade1_3.json 7.45
+- docs/history/            8.59  (61개)
+- docs/english_grammar/    8.59  (185개)
+- assets/sound/            4.22  (background_morning_sunlight.mp3 4.14)
+- assets/questions/        3.02
+- docs/korean_grammar/     0.77
+- assets/math_docs/        0.40
+
+들어가면 안 되는 것(실제 번들에 포함됨)
+- .bak* 60.24 MiB, 463개. 주로 assets/social/int2/ 아래 백업과 영문법 원고 .bak. pubspec이 폴더 단위라 함께 들어감.
+- .pdf 34.19 MiB, 87개 (사회 int1/int2 문제은행·개념 PDF).
+- .docx 18.05 MiB, 288개 (사회 개념 원고 + docs 문법/한국사 원고).
+- docs/ 원고 자체: pubspec에 docs/english_grammar/applied_manuscripts/, 국어 문법 원고 6개 폴더, docs/history/concept_notes/고등한국사/, assets/math_docs/integral/가 선언되어 있음. 학생 앱에 저자용 원고가 들어감.
+- PNG/JPG 12.47 MiB(486+4개)는 치명적이진 않으나 웹프가 이미 있는 원본일 수 있음.
+- _backup, _logs, 동영상, 전체 docs(디스크 926.9 MiB)는 번들에 없음.
+- assets/words의 xlsx(5.9 MiB)는 개별 json만 선언되어 번들에 없음.
+- 고등한국사 폴더는 디스크 31.4 MiB(docx 8.6 + pdf 18.8 + zip 4.0)인데, 번들에는 docx로 보이는 8.59 MiB(61개)만 들어 있음.
+
+참고: assets/social 85.13 MiB는 bak 약 47 + pdf 34.2 + docx 4.0으로 거의 설명됨. 사회 본문이 Dart에 있다면 이 폴더 전체가 앱에 없어도 될 가능성이 큼(워드 동기화는 미뤄 둔 상태).
+
+5. 서명 실패 원인 추정
+- 본 빌드 로그(_logs\release_20261125_build.txt): 2026-11-25 15:15:47 시작, 15:35:57 종료(exit 1).
+  What went wrong: Execution failed for task ':app:signReleaseBundle'.
+  A failure occurred while executing com.android.build.gradle.internal.tasks.FinalizeBundleTask$BundleToolRunnable
+  --stacktrace가 없어 Caused by 줄은 이 로그에 없음.
+- 같은 시각(15:35:54) android\java_pid37128.hprof 1,539.5 MiB 생성. gradle.properties에 -XX:+HeapDumpOnOutOfMemoryError, org.gradle.jvmargs=-Xmx2G.
+- 868 MiB aab를 heap 2G bundletool 서명으로 처리하다 Java heap 부족(OOM)이 났을 가능성이 가장 큼.
+- 재시도 스택트레이스는 서명 태스크 전에 중단되어 원인 확정 로그는 아님.
+- 비밀값(키스토어 비밀번호 등)은 로그에 노출되지 않았음.
+
+6. flutter clean을 하면 달라질까?
+- 다음 릴리스 aab를 줄여 주지는 않음. 용량은 캐시가 아니라 실제 자산·네이티브 라이브러리·번들 메타데이터 때문.
+- 효과: build\ 중간물 삭제(언스트립 네이티브, 869 MiB aab 등)로 디스크만 회복.
+- 지워지지 않는 것: android\java_pid37128.hprof(약 1.54 GiB). flutter clean 대상이 아님.
+- 자산/심볼을 줄이지 않고 2G 힙 그대로 다시 빌드하면 같은 서명 실패가 반복될 가능성이 큼.
+- 서명만 다시 시도할 때도 clean은 필수 아님.
+
+7. 줄이는 방법 제안 (수정은 하지 않음, 예상 절감은 대략치)
+
+A. 서명만 통과시키려면 (용량 근본 해결은 아님)
+- 힙을 4~6G로 잠시 올리거나, 심볼을 뺀 뒤 서명. 이 PC는 예전 4G 힙에서 네이티브 메모리 부족 주석이 있어 workers.max=1과 함께 올리는 편이 안전.
+- 서명 성공해도 설치용 base는 여전히 약 514 MiB. Play 기본 다운로드 한도(압축 약 200MB)를 넘길 가능성이 큼. 기기당 대략 lib 96 + assets 207 + dex 15 ≈ 320 MiB(비압축, arm64).
+
+B. aab 파일만 줄이기 (설치 용량은 거의 그대로)
+- 네이티브 디버그 심볼을 aab에 넣지 않고 Play에 따로 올리기: 약 265 MiB
+- proguard.map 분리 업로드: 약 89 MiB
+- 합계 약 354 MiB. 서명 부담도 함께 줄어듦.
+
+C. 설치/다운로드 용량 줄이기 (우선순위 높음)
+- pubspec에서 .bak 제외 또는 백업을 자산 폴더 밖으로: 약 60 MiB
+- docs 원고(영문법·국어문법·고등한국사·적분 docx)를 앱 자산에서 제거: 약 18 MiB
+- assets/social/의 pdf·docx·bak 제거(앱 본문이 Dart라면 폴더 전체): 약 85 MiB
+  위 세 항목은 겹치는 bak가 있어 합치면 약 103 MiB 전후.
+- PNG/JPG를 WebP로 바꾸거나 중복 원본 제외: 대략 6~10 MiB
+- 배경 mp3 재인코딩/스트리밍: 최대 약 4 MiB
+- 국어 어휘 JSON 압축·트리밍 또는 첫 실행 다운로드: 최대 약 22 MiB
+- 과학/역사 이미지·인포그래픽을 Firebase Storage 등에서 받기: 과학 39 + 이미지 일부(역사 18 등)까지 가능. 작업 큼.
+- ABI를 arm64-v8a만 남기면 aab에서 v7a 90.55 + x86_64 101.71 ≈ 192 MiB 감소. 32비트 기기·x86 에뮬레이터는 설치 불가. 실제 폰(arm64) 설치 용량은 그대로.
+- ML Kit 번역/OCR/필기가 일부 기능에만 필요하면 온디맨드 또는 미사용 플러그인 제거: 기기당 약 20~35 MiB, aab에서는 ABI 배수.
+- android.bundle.enableUncompressedNativeLibs=true는 실행 즉시 종료 방지용이라, 용량 때문에 끄지 않는 편이 좋음(.so가 aab에서 안 줄어드는 이유이기도 함).
+
+현실적인 1차 목표: bak+docs+social 원고 제외(약 100 MiB) + 심볼/매핑 분리(약 354 MiB, aab만) + 힙 조정 → 서명 가능한 크기와, arm64 설치 본문을 대략 200 MiB대 초반(비압축)까지 줄일 수 있음. Play 한도를 여유 있게 맞추려면 어휘 JSON·대형 이미지·ML Kit까지 다음 단계로 보는 것이 좋음.
+
+8. 참고 경로
+- 상세 zip 집계: _logs\_aab_size_raw_20261125.txt
+- 본 빌드 실패: _logs\release_20261125_build.txt
+- OOM 힙덤프(삭제만 하면 됨, 앱과 무관): android\java_pid37128.hprof (1,539.5 MiB, 15:35:54)

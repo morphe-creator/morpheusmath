@@ -1,0 +1,40 @@
+{
+  "id": "B-07",
+  "printed_label": "B-07",
+  "goal": "보강 유형",
+  "stem": "가벼운 실로 연결된 질량 $4\\,\\mathrm{kg}$과 $2\\,\\mathrm{kg}$인 두 물체가 도르래를 사이에 두고 연직으로 매달려 있다(아트우드 장치). 가속도의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 도르래의 질량과 마찰은 무시한다.)",
+  "options": [
+    "$10\\,\\mathrm{m/s^{2}}$",
+    "$5\\,\\mathrm{m/s^{2}}$",
+    "$20\\,\\mathrm{m/s^{2}}$",
+    "$2\\,\\mathrm{m/s^{2}}$",
+    "$\\dfrac{10}{3}\\,\\mathrm{m/s^{2}}$"
+  ],
+  "answer": "⑤",
+  "solution": "알짜힘 $(4-2)g=20\\,\\mathrm{N}$, 움직임의 질량 $6\\,\\mathrm{kg}$이므로 $a=\\dfrac{20}{6}=\\dfrac{10}{3}\\,\\mathrm{m/s^{2}}$이다.",
+  "distractor_reasons": "①무거운 쪽이 자유낙하한다고 보았다. ②$\\dfrac{(4-2)g}{4}$처럼 한 질량만 분모에 넣었다. ③알짜힘만 구하고 나누지 않았다. ④$g$를 쓰지 않았다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "가벼운 실로 연결된 질량 $4\\,\\mathrm{kg}$과 $2\\,\\mathrm{kg}$인 두 물체가 도르래를 사이에 두고 연직으로 매달려 있다(아트우드 장치). 가속도의 크기는? (단, $g=10\\,\\mathrm{m/s^{2}}$, 도르래의 질량과 마찰은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "무거운 쪽이 자유낙하한다고 보았다.",
+    "$\\dfrac{(4-2)g}{4}$처럼 한 질량만 분모에 넣었다.",
+    "알짜힘만 구하고 나누지 않았다.",
+    "$g$를 쓰지 않았다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

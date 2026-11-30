@@ -1,0 +1,45 @@
+{
+  "id": "M1-20",
+  "printed_label": "20",
+  "goal": "마디·배와 파장",
+  "stem": "정상파에서 이웃한 두 마디 사이의 거리가 $0.4\\,\\mathrm{m}$이다. 정상파를 만드는 파동의 파장은?",
+  "options": [
+    "$0.4\\,\\mathrm{m}$",
+    "$0.2\\,\\mathrm{m}$",
+    "$1.6\\,\\mathrm{m}$",
+    "$0.8\\,\\mathrm{m}$",
+    "$2.4\\,\\mathrm{m}$"
+  ],
+  "answer": "④",
+  "solution": "이웃한 마디 사이는 $\\dfrac{\\lambda}{2}$이므로 $\\lambda=0.8\\,\\mathrm{m}$이다.",
+  "distractor_reasons": "①마디 사이를 한 파장으로 보았다. ②반으로 나누었다. ③네 배로 계산하였다. ⑤세 배로 계산하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "정상파에서 이웃한 두 마디 사이의 거리가 $0.4\\,\\mathrm{m}$이다. 정상파를 만드는 파동의 파장은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "마디 사이를 한 파장으로 보았다.",
+    "반으로 나누었다.",
+    "네 배로 계산하였다.",
+    "세 배로 계산하였다."
+  ],
+  "_fresh": true,
+  "units": [
+    "16"
+  ],
+  "variant_index": 0,
+  "bank_size": 3,
+  "_perm": [
+    1,
+    2,
+    3,
+    0,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

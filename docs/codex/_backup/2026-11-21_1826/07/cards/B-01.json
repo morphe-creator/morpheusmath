@@ -1,0 +1,40 @@
+{
+  "id": "B-01",
+  "printed_label": "B-01",
+  "goal": "보강 유형",
+  "stem": "선팽창 계수가 $1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$인 철 막대의 처음 길이가 $10\\,\\mathrm{m}$이다. 온도가 $50\\,\\mathrm{K}$ 올라갈 때 늘어난 길이는?",
+  "options": [
+    "$6.0\\times 10^{-3}\\,\\mathrm{m}$",
+    "$6.0\\times 10^{-4}\\,\\mathrm{m}$",
+    "$1.2\\times 10^{-2}\\,\\mathrm{m}$",
+    "$6.0\\times 10^{-2}\\,\\mathrm{m}$",
+    "$5.0\\times 10^{-4}\\,\\mathrm{m}$"
+  ],
+  "answer": "①",
+  "solution": "$\\Delta l=\\alpha l_{0}\\Delta T=1.2\\times 10^{-5}\\times 10\\times 50=6.0\\times 10^{-3}\\,\\mathrm{m}$, 곧 $6\\,\\mathrm{mm}$이다.",
+  "distractor_reasons": "②$10$을 곱하지 않았다. ③온도 변화를 $100\\,\\mathrm{K}$로 계산하였다. ④지수를 한 자리 잘못 계산하였다. ⑤$\\alpha$ 대신 $10^{-5}$만 곱하였다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "선팽창 계수가 $1.2\\times 10^{-5}\\,\\mathrm{K^{-1}}$인 철 막대의 처음 길이가 $10\\,\\mathrm{m}$이다. 온도가 $50\\,\\mathrm{K}$ 올라갈 때 늘어난 길이는?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "$10$을 곱하지 않았다.",
+    "온도 변화를 $100\\,\\mathrm{K}$로 계산하였다.",
+    "지수를 한 자리 잘못 계산하였다.",
+    "$\\alpha$ 대신 $10^{-5}$만 곱하였다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

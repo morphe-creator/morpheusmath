@@ -1,0 +1,40 @@
+{
+  "id": "개념2",
+  "printed_label": "개념 2",
+  "goal": "보강 유형",
+  "stem": "공기 중에서 소리(음파)에 대한 설명으로 옳은 것은?",
+  "options": [
+    "매질의 진동 방향과 파동의 진행 방향이 나란한 종파이다",
+    "매질의 진동 방향과 진행 방향이 수직인 횡파이다",
+    "매질 없이 진공에서도 전달된다",
+    "매질의 입자가 소리와 함께 멀리 이동한다",
+    "진동수가 매질에 따라 달라진다"
+  ],
+  "answer": "①",
+  "solution": "공기 중 음파는 공기 입자가 진행 방향과 나란하게 진동하여 빽빽한 곳(밀)과 성긴 곳(소)이 전달되는 종파이다.",
+  "distractor_reasons": "②공기 중 음파는 종파이다. ③음파는 매질이 필요하다. ④입자는 제자리에서 진동한다. ⑤진동수는 파원이 정한다.",
+  "kind": "선택",
+  "resource_id": null,
+  "function_domain": "",
+  "given_conditions": "공기 중에서 소리(음파)에 대한 설명으로 옳은 것은?",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "공기 중 음파는 종파이다.",
+    "음파는 매질이 필요하다.",
+    "입자는 제자리에서 진동한다.",
+    "진동수는 파원이 정한다."
+  ],
+  "_fresh": true,
+  "_perm": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "resource": null,
+  "app_import_or_render_verified": false
+}

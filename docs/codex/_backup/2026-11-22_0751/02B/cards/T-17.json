@@ -1,0 +1,82 @@
+{
+  "id": "T-17",
+  "printed_label": "T-17",
+  "goal": "보강 유형",
+  "stem": "그림의 에너지 막대는 질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $30^{\\circ}$로 던졌을 때 최고점의 것이다. 회색 막대가 위치 에너지일 때, 그 값은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "options": [
+    "$0$",
+    "$300\\,\\mathrm{J}$",
+    "$400\\,\\mathrm{J}$",
+    "$200\\,\\mathrm{J}$",
+    "$100\\,\\mathrm{J}$"
+  ],
+  "answer": "⑤",
+  "solution": "최고점 $H=5\\,\\mathrm{m}$이므로 $E_{p}=2\\cdot 10\\cdot 5=100\\,\\mathrm{J}$이다. 막대의 나머지 $300\\,\\mathrm{J}$은 운동 에너지이다.",
+  "distractor_reasons": "①최고점에서 $E_{p}=0$이라고 보았다. ②운동 에너지 막대를 읽었다. ③역학적 에너지 전체를 위치 에너지로 보았다. ④$45^{\\circ}$의 값을 적었다.",
+  "kind": "선택",
+  "resource_id": "P-T17",
+  "function_domain": "",
+  "given_conditions": "그림의 에너지 막대는 질량 $2\\,\\mathrm{kg}$인 물체를 지면에서 $20\\,\\mathrm{m\\,s^{-1}}$, $30^{\\circ}$로 던졌을 때 최고점의 것이다. 회색 막대가 위치 에너지일 때, 그 값은? (단, $g=10\\,\\mathrm{m\\,s^{-2}}$, 기준면은 지면, 공기 저항은 무시한다.)",
+  "independent_card": true,
+  "answer_rubric": null,
+  "authoring_bundle_not_student_payload": true,
+  "response_type": "선택",
+  "_wrong_reasons": [
+    "최고점에서 $E_{p}=0$이라고 보았다.",
+    "운동 에너지 막대를 읽었다.",
+    "역학적 에너지 전체를 위치 에너지로 보았다.",
+    "$45^{\\circ}$의 값을 적었다."
+  ],
+  "_fresh": true,
+  "template": {
+    "kind": "parametrized",
+    "instance": {
+      "m": 2,
+      "v0": 20,
+      "theta": 30
+    },
+    "params": {
+      "m": [
+        2
+      ],
+      "v0": [
+        20
+      ],
+      "theta": [
+        30
+      ]
+    },
+    "answer_rule": "E_{p}=mgH at apex"
+  },
+  "_perm": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "resource": {
+    "student_visible": {
+      "kind": "image",
+      "file": "figures/P-T17.png",
+      "alt_text": "2 kg, 20 m/s 30° 최고점 E_{k}=300 E_{p}=100.",
+      "caption": "최고점의 에너지 막대예요. 짧은 쪽이 위치 에너지 $100\\,\\mathrm{J}$예요.",
+      "sha256": "fe5f24259e6feb32855e70836d8771d993cde56b0303d8093c33c75b1d3c78ff",
+      "plot_x_range": null
+    },
+    "construction_only": {
+      "kind": "image",
+      "role": "explanation",
+      "file": "figures/P-T17.png",
+      "description": "최고점의 에너지 막대예요. 짧은 쪽이 위치 에너지 $100\\,\\mathrm{J}$예요.",
+      "given_conditions": "2 kg, 20 m/s 30° 최고점 E_{k}=300 E_{p}=100.",
+      "construction_only": {
+        "E_{k}": 300,
+        "E_{p}": 100
+      },
+      "sha256": "fe5f24259e6feb32855e70836d8771d993cde56b0303d8093c33c75b1d3c78ff",
+      "question_refs": []
+    }
+  },
+  "app_import_or_render_verified": false
+}
