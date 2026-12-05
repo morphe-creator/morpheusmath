@@ -112,6 +112,7 @@ class EyChrome {
       TextStyle(
         fontWeight: FontWeight.w800,
         fontSize: 14,
+        fontFamily: 'Roboto',
         fontFamilyFallback: AppTypography.fontFallback,
       ),
     ),
@@ -145,6 +146,7 @@ class EyChrome {
       TextStyle(
         fontWeight: FontWeight.w800,
         fontSize: 14,
+        fontFamily: 'Roboto',
         fontFamilyFallback: AppTypography.fontFallback,
       ),
     ),

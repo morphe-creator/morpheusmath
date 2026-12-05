@@ -56,6 +56,7 @@ class ElemConceptFigures {
           note: '3 × 4는 한 덩어리예요. 덧셈을 먼저 하려면 괄호를 쳐요.',
           caption: caption ?? '왼쪽은 32, 오른쪽은 92.',
         ),
+      _ when key.startsWith('ext:') => _external(key, caption),
       _ => _parametric(key, caption),
     };
   }
@@ -67,7 +68,7 @@ class ElemConceptFigures {
   /// - `numberline:115,125,120` 수직선(최소, 최대, 동그라미 표시할 수들)
   /// - `ineqline:-1,7,x≥4` 부등식의 해를 나타낸 수직선(최소, 최대, 해). 해는 `x>2` · `x≤-1` · `-2<x≤3` 꼴
   ///   (≥ · ≤ 는 `>=` · `<=` 로 써도 된다). 경계를 포함하면 속이 찬 점, 아니면 속이 빈 점
-  /// - `lines:ray,A,B` 직선·반직선·선분·수직·평행, `lines:transversal,a,b,c,d,e,f,g,h` 평행선과 맞선(각 표시 8곳)
+  /// - `lines:ray,A,B` 직선·반직선·선분·수직·평행, `lines:transversal,a,b,c,d,e,f,g,h` 평행선과 가로선(각 표시 8곳), `lines:intersect,a,b,c,d` 맞꼭지각(한 교점의 각 4곳)
   /// - `angle:60,show` 각, `circle:r=3cm,d=6cm` 원, `triangle:3cm,4cm,5cm,A,B,C` 실제 비율 삼각형(세 변)
   /// - `polygon:6,diag` 정n각형(diag: 한 꼭짓점에서 그은 대각선)
   /// - `table:계급;도수,0~10;3,10~20;5` 표(첫 묶음이 머리글, 칸은 `;`)
@@ -89,12 +90,35 @@ class ElemConceptFigures {
   /// - `gridmove:6x4,1,3,4,1` 모눈 점 이동(가로x세로, 출발 열,행, 도착 열,행)
   /// - `linegraph:9시=12,10시=14,unit=°C,step=2` 꺾은선그래프
   /// - `plane:…,vlin=2` 좌표평면에 y축에 평행한 직선 x = 2
+  /// - `plane:6,rat=2:1:1:a` 유리함수 y = {2/x − 1} + 1(`a` 점근선 점선), `root=1:2:1:d` 무리함수 y = √{x − 2} + 1(`n` 근호 앞 −, `d` 시작점),
+  ///   `side=1:0:0` 누운 포물선 x = y²(함수가 아닌 그래프),
+  ///   `seg=-4:1:1:3:nc` 선분(고2 극한 · 연속 그래프, 끝 점 n 없음 · c 속이 찬 점 · o 속이 빈 점)
+  ///   `exp=2:1:-1:a` 지수함수 y = 2^{x − 1} − 1, `log=1/2:0:0:a` 로그함수 y = log_{1/2} x(밑은 분수도 된다, `a` 점근선 점선)
+  ///   `sin=2:1:0:0` 삼각함수 y = 2sin θ, `cos=1:2:0:1` y = cos 2θ + 1, `tan=1:1:0:0:a` y = tan θ(`a` 점근선 점선),
+  ///   `pi` x축 눈금을 π/2 단위로(삼각함수 그래프는 x 한 눈금이 θ = π/2)
   /// - `geo:A=0:3,B=-2:0,C=2:0,poly=ABC,tick=AB:1,tick=AC:1,ang=ABC:x,ang=BAC:40°` 도형(중등 기하).
   ///   점은 `이름=x:y`(소문자 이름은 이름표 없는 보조점), 나머지는 점 이름(한 글자씩)으로 가리킨다:
   ///   `poly=ABC` 색칠한 다각형, `seg=AD` 실선, `dash=OA` 점선, `tick=AB:2` 같은 길이 눈금,
   ///   `side=BC:8 cm` 변 글자, `ang=BAC:40°` 각 표시(가운데 글자가 꼭짓점, 글자 없으면 호만),
   ///   `right=ADB` 직각 표시(가운데가 꼭짓점), `circle=O:A` 중심 O 를 지나 A 까지의 원(`circle=O:2.5` 반지름),
   ///   `dot=O` 점 찍기
+  /// - `scatter:x=40~100~10,y=40~100~10,50:60,70:80,xl=수학(점),yl=과학(점),diag` 산점도(중3 통계).
+  ///   축은 `최소~최대~눈금`, 점은 `x:y`, `xl` · `yl` 축 이름, `diag` 는 x = y 점선
+  /// - `box:0~50~5,1반=10:20:25:35:45,2반=15:20:30:40:50,unit=점` 상자그림(다섯 수치, 이름 없이 `10:20:25:35:45` 도 된다).
+  ///   `novalue` 면 상자 둘레에 수를 적지 않는다
+  /// - `venn:A,B,shade=A+AB,A=1 3,AB=5,B=2 4,out=7` 벤 다이어그램(고1 집합). `=` 없는 칸은 집합 이름(1~3개),
+  ///   영역 이름은 속한 집합 이름을 이어 쓴 글이고 바깥은 `out`. 원소는 빈칸으로 나눈다. `uni=U` 전체집합 이름(`uni=` 이면 안 적음)
+  /// `ext:이름` 또는 `ext:이름:값1,값2` — 다른 과목이 [ElemExternalFigures]에 등록한 그림.
+  /// 등록되지 않은 이름이면 null(원고 검사에서 「알 수 없는 그림 아이디」).
+  static ElemFigure? _external(String key, String? caption) {
+    final rest = key.substring(4);
+    final at = rest.indexOf(':');
+    final name = (at < 0 ? rest : rest.substring(0, at)).trim();
+    if (!ElemExternalFigureNames.known(name)) return null;
+    final args = at < 0 ? const <String>[] : [for (final a in rest.substring(at + 1).split(',')) if (a.trim().isNotEmpty) a.trim()];
+    return ElemExternalFigure(name, args: args, caption: caption ?? '');
+  }
+
   static ElemFigure? _parametric(String key, String? caption) {
     final at = key.indexOf(":");
     if (at <= 0) return null;
@@ -106,6 +130,25 @@ class ElemConceptFigures {
     ];
     try {
       switch (kind) {
+        case "venn":
+          final sets = [for (final a in args) if (!a.contains("=")) a];
+          if (sets.isEmpty || sets.length > 3) return null;
+          var uni = "U";
+          final shaded = <String>{};
+          final regions = <String, List<String>>{};
+          for (final a in args.where((a) => a.contains("="))) {
+            final eq = a.indexOf("=");
+            final k = a.substring(0, eq).trim();
+            final v = a.substring(eq + 1).trim();
+            if (k == "uni") {
+              uni = v;
+            } else if (k == "shade") {
+              shaded.addAll([for (final s in v.split("+")) s.trim() == "out" ? "" : s.trim()]);
+            } else {
+              regions[k == "out" ? "" : k] = [for (final s in v.split(" ")) if (s.isNotEmpty) s];
+            }
+          }
+          return ElemVennFigure(sets: sets, universe: uni, shaded: shaded, regions: regions, caption: cap);
         case "fraction":
           final parts = args.first.split("/");
           final n = int.parse(parts[0]);
@@ -154,18 +197,115 @@ class ElemConceptFigures {
         case "plane":
           // plane:5,A:2:3,B:-3:2,line=2,hyper=6,lin=1/2:-1,vlin=2
           // (눈금 범위, 점 이름:x:y, 직선 y=ax, 반비례 y=k/x, 일차함수 y=ax+b 의 a:b — a 는 분수 p/q 도 된다,
-          //  y축에 평행한 직선 x=k)
+          //  y축에 평행한 직선 x=k, 포물선 para=a:p:q[:vaxy],
+          //  유리함수 rat=k:p:q[:a] (y = k/(x − p) + q, a 점근선 점선), 무리함수 root=k:p:q[:nd] (y = ±√(k(x − p)) + q, n 근호 앞 −, d 시작점),
+          //  누운 포물선 side=k:p:q (x = k(y − q)^{2} + p, 함수가 아닌 그래프))
           final pts = <(String, int, int)>[];
+          final curves = <ElemPlaneCurve>[];
           final slopes = <double>[];
           final hypers = <double>[];
           final lins = <(double, double)>[];
           final verts = <double>[];
+          final paras = <ElemParabola>[];
+          final circs = <(double, double, double)>[];
+          var piTicks = false;
+          (double, double, double, double)? view;
+          final segs = <ElemPlaneSeg>[];
+          final tris = <ElemPlaneTri>[];
+          final rights = <(double, double, int, int)>[];
+          final notes = <(String, double, double, int)>[];
+          final dots = <ElemPlaneDot>[];
+          var guideBoard = false;
+          var numberLine = false;
+          const colorKeys = 'bogrpk';
+          int colorOf(String t) => t.isEmpty ? 0 : (colorKeys.contains(t[0]) ? colorKeys.indexOf(t[0]) : 0);
+          // 안내 그래프 글: `~` 는 쉼표(원고 인자 구분 쉼표와 겹치지 않게), `_` 는 빈칸, `¦` 는 절댓값 막대 |(원고의 캡션 구분 `|`와 겹치지 않게).
+          String guideText(String t) => t.replaceAll("~", ", ").replaceAll("_", " ").replaceAll("¦", "|");
           double num(String t) {
             final q = t.split("/");
             return q.length == 2 ? double.parse(q[0]) / double.parse(q[1]) : double.parse(t);
           }
           for (final a in args.skip(1)) {
-            if (a.startsWith("vlin=")) {
+            if (a == "bd") {
+              guideBoard = true;
+            } else if (a == "nl") {
+              numberLine = true;
+            } else if (a.startsWith("view=")) {
+              // view=xmin:xmax:ymin:ymax 눈금 범위를 잘라 보인다(안내 그래프).
+              final t = a.substring(5).split(":");
+              view = (num(t[0]), num(t[1]), num(t[2]), num(t[3]));
+            } else if (a.startsWith("sg=")) {
+              // sg=x1:y1:x2:y2[:스타일 s·d·b[:색 b·o·g·r·p·k[:이름표[:쪽 1·-1·0]]]] 선분.
+              final t = a.substring(3).split(":");
+              final st = t.length > 4 ? t[4] : "s";
+              segs.add(ElemPlaneSeg(num(t[0]), num(t[1]), num(t[2]), num(t[3]),
+                  style: st == "d" ? ElemSegStyle.dash : (st == "b" ? ElemSegStyle.bold : ElemSegStyle.solid),
+                  color: colorOf(t.length > 5 ? t[5] : ""),
+                  label: t.length > 6 ? guideText(t[6]) : "",
+                  labelAt: t.length > 7 ? int.parse(t[7]) : 1));
+            } else if (a.startsWith("tri=")) {
+              final t = a.substring(4).split(":");
+              tris.add(ElemPlaneTri(num(t[0]), num(t[1]), num(t[2]), num(t[3]), num(t[4]), num(t[5]), color: colorOf(t.length > 6 ? t[6] : "")));
+            } else if (a.startsWith("rt=")) {
+              final t = a.substring(3).split(":");
+              rights.add((num(t[0]), num(t[1]), int.parse(t[2]), int.parse(t[3])));
+            } else if (a.startsWith("tx=")) {
+              // tx=글:x:y[:색] 그림 위 글(근호 · 첨자 가능).
+              final t = a.substring(3).split(":");
+              notes.add((guideText(t[0]), num(t[1]), num(t[2]), colorOf(t.length > 3 ? t[3] : "k")));
+            } else if (a.startsWith("dot=")) {
+              // dot=이름:x:y[:색[:h]] 소수 좌표도 되는 점(h 속이 빈 점).
+              final t = a.substring(4).split(":");
+              dots.add(ElemPlaneDot(guideText(t[0]), num(t[1]), num(t[2]),
+                  color: colorOf(t.length > 3 ? t[3] : "r"), hollow: t.length > 4 && t[4].contains("h")));
+            } else if (a.startsWith("para=")) {
+              // para=a:p:q[:vaxy] 포물선 y = a(x − p)^{2} + q. v 꼭짓점 · a 축 · x x절편 · y y절편 이름표(좌표 글).
+              final t = a.substring(5).split(":");
+              final pa = ElemParabola(num(t[0]), num(t[1]), num(t[2]));
+              final fl = t.length > 3 ? t[3] : "";
+              String n(double v) => (v == v.roundToDouble() ? v.round().toString() : v.toStringAsFixed(1)).replaceFirst("-", "−");
+              final c = pa.at(0);
+              paras.add(ElemParabola(pa.a, pa.p, pa.q,
+                  vertexLabel: fl.contains("v") ? "(${n(pa.p)}, ${n(pa.q)})" : null,
+                  axisLabel: fl.contains("a") ? "x = ${n(pa.p)}" : null,
+                  xIntLabels: fl.contains("x") ? [for (final x in pa.xIntercepts) "(${n(x)}, 0)"] : const [],
+                  yIntLabel: fl.contains("y") ? "(0, ${n(c)})" : null));
+            } else if (a.startsWith("rat=")) {
+              final t = a.substring(4).split(":");
+              curves.add(ElemPlaneCurve.rational(num(t[0]), num(t[1]), num(t[2]), asymptotes: t.length > 3 && t[3].contains("a")));
+            } else if (a.startsWith("root=")) {
+              final t = a.substring(5).split(":");
+              final fl = t.length > 3 ? t[3] : "";
+              curves.add(ElemPlaneCurve.root(num(t[0]), num(t[1]), num(t[2]), sign: fl.contains("n") ? -1 : 1, startDot: fl.contains("d")));
+            } else if (a.startsWith("exp=") || a.startsWith("log=")) {
+              // exp=k:p:q[:a] 지수함수 y = k^{x − p} + q, log=k:p:q[:a] 로그함수 y = log_{k}(x − p) + q (k는 분수 1/2도 된다, a 점근선 점선).
+              final t = a.substring(4).split(":");
+              final asy = t.length > 3 && t[3].contains("a");
+              curves.add(a.startsWith("exp=")
+                  ? ElemPlaneCurve.exp(num(t[0]), num(t[1]), num(t[2]), asymptotes: asy)
+                  : ElemPlaneCurve.log(num(t[0]), num(t[1]), num(t[2]), asymptotes: asy));
+            } else if (a.startsWith("sin=") || a.startsWith("cos=") || a.startsWith("tan=")) {
+              // sin=a:b:c:d[:a] 삼각함수 y = a·sin(bθ + c) + d (cos · tan 도 같다). c 는 π 의 배수(1/2 → π/2), x 한 눈금 = π/2.
+              final t = a.substring(4).split(":");
+              final fn = a.startsWith("sin=") ? 0 : (a.startsWith("cos=") ? 1 : 2);
+              curves.add(ElemPlaneCurve.trig(fn, num(t[0]), num(t[1]), num(t[2]) * math.pi, num(t[3]), asymptotes: t.length > 4 && t[4].contains("a")));
+            } else if (a == "pi") {
+              piTicks = true;
+            } else if (a.startsWith("side=")) {
+              final t = a.substring(5).split(":");
+              curves.add(ElemPlaneCurve.sideways(num(t[0]), num(t[1]), num(t[2])));
+            } else if (a.startsWith("seg=")) {
+              // seg=x1:y1:x2:y2[:ab] 선분(고2 극한 · 연속). a · b는 두 끝 점 모양: n 없음, c 속이 찬 점, o 속이 빈 점.
+              final t = a.substring(4).split(":");
+              final fl = t.length > 4 ? t[4] : "nn";
+              int mark(String ch) => ch == "c" ? 1 : (ch == "o" ? 2 : 0);
+              curves.add(ElemPlaneCurve.segment(num(t[0]), num(t[1]), num(t[2]), num(t[3]),
+                  startMark: mark(fl.isNotEmpty ? fl[0] : "n"), endMark: mark(fl.length > 1 ? fl[1] : "n")));
+            } else if (a.startsWith("circ=")) {
+              // circ=a:b:k 원 (x − a)^{2} + (y − b)^{2} = k (k는 반지름의 제곱).
+              final t = a.substring(5).split(":");
+              circs.add((num(t[0]), num(t[1]), math.sqrt(num(t[2]))));
+            } else if (a.startsWith("vlin=")) {
               verts.add(num(a.substring(5)));
             } else if (a.startsWith("lin=")) {
               final ab = a.substring(4).split(":");
@@ -186,15 +326,71 @@ class ElemConceptFigures {
             hyperbolas: hypers,
             lines: lins,
             verticals: verts,
+            parabolas: paras,
+            curves: curves,
+            circles: circs,
+            piTicks: piTicks,
+            view: view,
+            segs: segs,
+            tris: tris,
+            rights: rights,
+            notes: notes,
+            dots: dots,
+            guideBoard: guideBoard,
+            numberLine: numberLine,
             caption: cap,
           );
         case "geo":
           return _geo(args, cap);
+        case "scatter":
+          // scatter:x=40~100~10,y=40~100~10,50:60,…,xl=…,yl=…,diag
+          List<int> axis(String t) => [for (final v in t.split("~")) int.parse(v.replaceAll("−", "-"))];
+          var xa = const [0, 10, 1], ya = const [0, 10, 1];
+          var xl = "", yl = "";
+          final pts = <(int, int)>[];
+          for (final a in args) {
+            if (a.startsWith("x=")) {
+              xa = axis(a.substring(2));
+            } else if (a.startsWith("y=")) {
+              ya = axis(a.substring(2));
+            } else if (a.startsWith("xl=")) {
+              xl = a.substring(3);
+            } else if (a.startsWith("yl=")) {
+              yl = a.substring(3);
+            } else if (a != "diag") {
+              final q = a.split(":");
+              pts.add((int.parse(q[0]), int.parse(q[1])));
+            }
+          }
+          return ElemScatterFigure(pts,
+              xMin: xa[0], xMax: xa[1], xStep: xa.length > 2 ? xa[2] : 1,
+              yMin: ya[0], yMax: ya[1], yStep: ya.length > 2 ? ya[2] : 1,
+              xLabel: xl, yLabel: yl, diagonal: args.contains("diag"), caption: cap);
+        case "box":
+          // box:0~50~5,1반=10:20:25:35:45,…,unit=점,novalue
+          final ax = [for (final v in args.first.split("~")) int.parse(v)];
+          var unit = "";
+          final boxes = <ElemBox>[];
+          for (final a in args.skip(1)) {
+            if (a.startsWith("unit=")) {
+              unit = a.substring(5);
+            } else if (a != "novalue") {
+              final eq = a.indexOf("=");
+              final v = [for (final t in a.substring(eq + 1).split(":")) int.parse(t)];
+              boxes.add((eq < 0 ? "" : a.substring(0, eq), v[0], v[1], v[2], v[3], v[4]));
+            }
+          }
+          return ElemBoxPlotFigure(boxes,
+              min: ax[0], max: ax[1], step: ax.length > 2 ? ax[2] : 5, unit: unit, values: !args.contains("novalue"), caption: cap);
         case "lines":
-          // lines:line|segment|ray|perpendicular|parallel|transversal[,라벨…]
+          // lines:line|segment|ray|perpendicular|parallel|transversal|intersect|foot[,라벨…]
+          final lineKind = args.first;
+          final defaultLabs = lineKind == 'intersect'
+              ? const ['a', 'b', 'c', 'd']
+              : const ['ㄱ', 'ㄴ'];
           return ElemLinesFigure(
-            args.first,
-            labels: args.length > 1 ? args.sublist(1) : const ['ㄱ', 'ㄴ'],
+            lineKind,
+            labels: args.length > 1 ? args.sublist(1) : defaultLabs,
             caption: cap,
           );
         case "angle":

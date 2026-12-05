@@ -3,6 +3,7 @@ library;
 
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_solve_aid.dart';
 
 /// 트리 하나의 스텝 수업.
 class ElemLessonPlan {
@@ -107,6 +108,7 @@ class ElemStepPrompt {
     this.reactions = const {},
     this.boardFill = '',
     this.maxTries = 3,
+    this.aid,
   });
 
   final String question;
@@ -117,6 +119,9 @@ class ElemStepPrompt {
   final Map<String, String> reactions;
   final String boardFill;
   final int maxTries;
+
+  /// 풀이 도움 자료(예제 · 참고 칸 · 힌트 그림). 없으면 기존 물음 그대로.
+  final ElemSolveAid? aid;
 
   bool get isChoice => choices.isNotEmpty;
 

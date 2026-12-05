@@ -6,9 +6,14 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_external_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view_upper.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_plane_guide.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view_info.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view_stat.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view_venn.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view_objects.dart';
 
 const Color _ink = Color(0xFF2A241C);
 const Color _plateFill = Color(0xFFFFFFFF);
@@ -16,6 +21,9 @@ const Color _plateLine = Color(0xFFD4C4A8);
 const Color _blank = Color(0xFF8A7B66);
 const Color _tensBlue = Color(0xFF3F7CC4);
 const Color _onesOrange = Color(0xFFF0A030);
+
+/// 이보다 낮은 그림 칸은 「낮은 칸」으로 보고 그림 설명을 줄인다([ElemFigureView]).
+const double kElemFigureShortBox = 240;
 
 /// 그림 하나. 주어진 공간에 맞게 비율을 지켜 늘리거나 줄인다.
 class ElemFigureView extends StatelessWidget {
@@ -26,23 +34,51 @@ class ElemFigureView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final body = SizedBox.expand(
-      child: FittedBox(fit: BoxFit.contain, child: _build(figure)),
-    );
+    final f = figure;
+    // 안내 그래프는 칸을 가득 쓰고 글자 크기를 칸에 맞춘다(FittedBox 로 줄이지 않는다).
+    // 다른 과목이 등록한 그림은 칸을 가득 쓴다(조작 카드 · 움직임 그림).
+    final body = f is ElemExternalFigure
+        ? ElemExternalFigures.build(context, f)
+        : f is ElemPlaneFigure && f.isGuide
+        ? ElemPlaneGuideView(f)
+        : SizedBox.expand(
+            child: FittedBox(fit: BoxFit.contain, child: _build(figure)),
+          );
     if (!showCaption || figure.caption.trim().isEmpty) {
       return body;
     }
-    return Column(
-      children: [
-        Expanded(child: body),
-        const SizedBox(height: 6),
-        elemMathText(
-          figure.caption,
-          textAlign: TextAlign.center,
-          style: const TextStyle(color: _ink, fontSize: 18, fontWeight: FontWeight.w700),
-        ),
-      ],
-    );
+    return LayoutBuilder(builder: (context, c) {
+      // 낮은 칸(가로 폰 · 큰 글자)에서는 설명을 두 줄 안쪽 띠로 줄여 그림이 칸 높이의 8할 이상을 쓰게 한다(2026-12-05).
+      final short = c.hasBoundedHeight && c.maxHeight < kElemFigureShortBox;
+      final maxH = !c.hasBoundedHeight
+          ? double.infinity
+          : short
+              ? (c.maxHeight * 0.2).clamp(16.0, 34.0)
+              : c.maxHeight * 0.38;
+      final maxW = c.hasBoundedWidth ? c.maxWidth : double.infinity;
+      return Column(
+        children: [
+          Expanded(child: body),
+          SizedBox(height: short ? 3 : 6),
+          // 칸이 낮으면 그림 설명이 그림을 밀어내지 않도록 글자를 줄인다.
+          ConstrainedBox(
+            constraints: BoxConstraints(maxHeight: maxH, maxWidth: maxW),
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: maxW),
+                child: elemMathText(
+                  figure.caption,
+                  textAlign: TextAlign.center,
+                  maxLines: short ? 2 : null,
+                  style: TextStyle(color: _ink, fontSize: short ? 15 : 18, fontWeight: FontWeight.w700),
+                ),
+              ),
+            ),
+          ),
+        ],
+      );
+    });
   }
 
   static Widget _build(ElemFigure f) => switch (f) {
@@ -57,6 +93,7 @@ class ElemFigureView extends StatelessWidget {
             child: CustomPaint(painter: ElemClockPainter(f.hour, f.minute, second: f.second)),
           ),
         ElemShapesFigure() => _ShapesView(f),
+        ElemObjectsFigure() => elemObjectsFigureView(f),
         ElemCompareFigure() => _CompareView(f),
         ElemPatternFigure() => _PatternView(f),
         ElemDotsFigure() => _DotsView(f),
@@ -77,6 +114,9 @@ class ElemFigureView extends StatelessWidget {
         ElemOrderFlowFigure() ||
         ElemVerticalCalcFigure() =>
           elemInfoFigure(f)!,
+        ElemScatterFigure() || ElemBoxPlotFigure() => elemStatFigure(f)!,
+        ElemVennFigure() => ElemVennView(f),
+        ElemExternalFigure() => const SizedBox(width: 320, height: 200),
         ElemFractionFigure() ||
         ElemPolyFigure() ||
         ElemLinesFigure() ||
@@ -1587,7 +1627,13 @@ class _TableView extends StatelessWidget {
                 height: 34,
                 decoration: BoxDecoration(border: Border.all(color: _blank, width: 2.5)),
               )
-            : Text(t, style: TextStyle(fontSize: 22, color: _ink, fontWeight: head ? FontWeight.w900 : FontWeight.w700)),
+            : t.contains('√') || t.contains('{') || t.contains('^')
+                // 근호 · 쌓은 분수 · 지수가 든 칸(중3~)만 수식으로 그린다. 다른 칸은 예전 그대로.
+                ? DefaultTextStyle.merge(
+                    style: TextStyle(fontSize: 22, color: _ink, fontWeight: head ? FontWeight.w900 : FontWeight.w700),
+                    child: elemMathText(t, style: TextStyle(fontSize: 22, color: _ink, fontWeight: head ? FontWeight.w900 : FontWeight.w700)),
+                  )
+                : Text(t, style: TextStyle(fontSize: 22, color: _ink, fontWeight: head ? FontWeight.w900 : FontWeight.w700)),
       );
 
   @override

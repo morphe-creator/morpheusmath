@@ -17,6 +17,7 @@ class ElemPageContext {
     required this.board,
     required this.chat,
     this.figure,
+    this.aidLeft,
   });
 
   final ElemConceptStep step;
@@ -31,6 +32,13 @@ class ElemPageContext {
 
   /// 이 페이지의 그림(없으면 null).
   final ElemFigure? figure;
+
+  /// 풀이 도움 자료(참고 칸 · 힌트 탭)가 있는 장면이면, 왼쪽 판을 받아 감싸 주는 함수. 없으면 null.
+  /// 템플릿은 왼쪽 판을 [leftPane] 으로 한 번 감싸기만 하면 된다.
+  final Widget Function(Widget base)? aidLeft;
+
+  /// 왼쪽 판 [base] 에 참고 칸 · 힌트 탭을 입힌다(자료가 없으면 [base] 그대로).
+  Widget leftPane(Widget base) => aidLeft?.call(base) ?? base;
 
   /// 형식 전용 필드. 없으면 [fallback].
   String field(String key, [String fallback = '']) => step.fields[key] ?? fallback;

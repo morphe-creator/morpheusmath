@@ -6,6 +6,7 @@ import 'package:morpheusmath/features/math_training/elementary/domain/elem_cours
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_lesson.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_page_types.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_solve_aid.dart';
 
 /// 트리 하나 분량의 개념 원고.
 class ElemConceptLesson {
@@ -334,6 +335,10 @@ class ElemConceptMarkdown {
       } else if (tag == '채움' || tag == '결과식') {
         cur!.boardFill = value;
       } else if (tag == '물음') {
+        // 한 장면에 물음이 이미 있으면 새 장면으로 나눠, 두 번째 확인문제가 앞 문제를 덮어쓰지 않게 한다.
+        if (cur!.question.isNotEmpty) {
+          start(speech: '', student: false);
+        }
         cur!.question = value;
       } else if (tag == '보기') {
         cur!.choices = value.split(RegExp(r'\s*\|\s*')).map((s) => s.trim()).where((s) => s.isNotEmpty).toList();
@@ -343,6 +348,23 @@ class ElemConceptMarkdown {
         cur!.hint = value;
       } else if (tag == '풀이') {
         cur!.reveal = value;
+      } else if (tag == '예제') {
+        cur!.workedFlag = RegExp(r'^(예|네|true|yes|y|1)$', caseSensitive: false).hasMatch(value);
+      } else if (tag == '예제식') {
+        cur!.workedExpr = value;
+      } else if (tag == '풀이단계') {
+        final cut = value.indexOf('|');
+        cur!.workedSteps.add(cut < 0
+            ? ElemWorkedStep(say: value)
+            : ElemWorkedStep(say: value.substring(0, cut).trim(), board: value.substring(cut + 1).trim()));
+      } else if (tag == '참고제목') {
+        cur!.refTitle = value;
+      } else if (tag == '참고식') {
+        cur!.refLines = [for (final l in value.split(RegExp(r'\s;\s'))) if (l.trim().isNotEmpty) l.trim()];
+      } else if (tag == '참고') {
+        cur!.refFigure = _lookupFigure(value);
+      } else if (tag == '힌트그림') {
+        cur!.hintFigure = _lookupFigure(value);
       } else if (tag.startsWith('반응')) {
         final key = tag.substring(2).trim();
         if (key.isNotEmpty) cur!.reactions[key] = value;
@@ -368,12 +390,17 @@ class ElemConceptMarkdown {
       if (id == null) return;
       chunks.add(_TreeChunk(unitId: unitId, treeId: id, title: title, body: buf.toString(), docTitle: docTitle));
       buf.clear();
+      treeId = null;
+      title = '';
     }
 
     for (final rawLine in lines) {
       final line = rawLine.trimRight();
       final trimmed = line.trim();
       if (trimmed.startsWith('# ') && !trimmed.startsWith('##')) {
+        // `# 제목`은 이어지는 트리의 왼쪽 단원 제목이다. 현재 트리를 먼저 닫아야
+        // 다음 소단원 제목(예: 원과 부채꼴)이 이전 트리 인트로에 붙지 않는다.
+        flush();
         docTitle = trimmed.substring(2).trim();
         continue;
       }
@@ -564,6 +591,30 @@ class _BeatDraft {
   Map<String, String> reactions = {};
   ElemFigure? figure;
 
+  // 풀이 도움 자료(예제 · 참고 칸 · 힌트 그림), 원고 줄은 elem_solve_aid.dart 머리말 참고.
+  bool workedFlag = false;
+  String workedExpr = '';
+  final workedSteps = <ElemWorkedStep>[];
+  String refTitle = '';
+  List<String> refLines = const [];
+  ElemFigure? refFigure;
+  ElemFigure? hintFigure;
+
+  ElemSolveAid? _aid() {
+    if (workedFlag && workedSteps.length < 2) {
+      throw FormatException('"예제: 예" 물음에는 "풀이단계:" 줄이 2개 이상 필요해요. (물음: $question)');
+    }
+    if (!workedFlag && workedSteps.isNotEmpty) {
+      throw FormatException('"풀이단계:" 줄은 "예제: 예" 물음에서만 써요. (물음: $question)');
+    }
+    final ElemReference? ref = (refLines.isEmpty && refFigure == null)
+        ? null
+        : ElemReference(title: refTitle.isEmpty ? '참고' : refTitle, lines: refLines, figure: refFigure);
+    final worked = workedFlag ? ElemWorkedExample(steps: List.of(workedSteps), expr: workedExpr) : null;
+    if (worked == null && ref == null && hintFigure == null) return null;
+    return ElemSolveAid(worked: worked, reference: ref, hintFigure: hintFigure);
+  }
+
   ElemStepBeat toBeat() {
     ElemStepPrompt? prompt;
     if (question.isNotEmpty && answerRaw != null) {
@@ -582,7 +633,10 @@ class _BeatDraft {
         reveal: reveal,
         reactions: Map<String, String>.from(reactions),
         boardFill: boardFill,
+        aid: _aid(),
       );
+    } else if (workedFlag || workedSteps.isNotEmpty || refLines.isNotEmpty || refFigure != null || hintFigure != null) {
+      throw FormatException('풀이 도움 줄(예제 · 풀이단계 · 참고 · 힌트그림)은 "물음:"과 "정답:"이 있는 장면에서만 써요.');
     }
     return ElemStepBeat(
       speech: speech,

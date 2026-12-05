@@ -4,10 +4,10 @@
 /// 단계 기준 이하이면 통과.
 /// 숫자 입력은 아래 한 줄 숫자판, 보기 문항은 아래 한 줄 보기 버튼으로 답한다.
 ///
-/// 읽어주기: 뒤로가기 옆 토글(저장됨). 켜면 문제가 나올 때 문제를 읽어 주고([elemSpeechText]로
-/// 수식·단위를 우리말로 바꿔 읽는다), 보기는 한 번 누르면 읽어 주며 고른 표시만 하고
-/// 같은 보기를 한 번 더 눌러야 답으로 정한다. 끄면 예전처럼 한 번 누르면 바로 답이 된다.
-/// 읽어 주는 동안은 문제 시간을 멈춘다(읽기 때문에 시간 기준에서 손해 보지 않게).
+/// 읽어주기: 상단 「사운드 설정」에서 켜고 끈다(기존 키 `elem_course_v1:read_aloud`).
+/// 켜면 문제가 나올 때 문제를 읽어 주고([elemSpeechText]로 수식·단위를 우리말로 바꿔 읽는다),
+/// 보기는 한 번 누르면 읽어 주며 고른 표시만 하고 같은 보기를 한 번 더 눌러야 답으로 정한다.
+/// 끄면 예전처럼 한 번 누르면 바로 답이 된다. 읽어 주는 동안은 문제 시간을 멈춘다.
 ///
 /// 결과: 기존 통과 판정·진도 저장은 그대로 두고 등급(S·A·B·C·D)과 호롱 대사를 얹는다.
 /// 같은 대단원 D가 누적 2번 이상이면 아랫단계(선수 단원)를 팝업으로 권한다([ElemPrereqMap]).
@@ -19,23 +19,34 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/services/word_tts_service.dart';
+import 'package:morpheusmath/features/horong_mission/data/mid_mission_store.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_grade_lines.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_prereq_map.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_grade.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_fraction_policy.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_speech.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_grade_result_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_hollong.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_two_pass_view.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
+import 'package:morpheusmath/features/horong_orb/data/grade_reward_policy.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_advanced_ladder_view.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_paren_problem.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_paren_picker.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_scroll_hint.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_problem.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_sfx.dart';
 
@@ -49,6 +60,7 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
     this.enableSound = true,
     this.autoAdvance = const Duration(milliseconds: 800),
     this.questionCount,
+    this.onRunReward,
   });
 
   final ElemTree tree;
@@ -63,6 +75,10 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
   /// 한 회 문항 수(10·20·30). 없으면 저장된 값, 그것도 없으면 10.
   final int? questionCount;
 
+  /// 한 회가 끝나면 통과 여부를 넘겨 부른다. 글을 돌려주면 결과 화면에 보상 배지로 보여 준다
+  /// (예: 심화 Lv 3·4 최초 클리어 「별빛 결정 +N 획득!」). 진도 저장은 그대로다.
+  final Future<String?> Function(bool passed)? onRunReward;
+
   @override
   ConsumerState<ElemPracticeScreen> createState() => _ElemPracticeScreenState();
 }
@@ -76,14 +92,30 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   var _fracDen = '';
   var _fracField = 1;
   var _fracNeg = false;
+
+  /// 괄호 두 곳 고르기 문항([ElemParenProblem])에서 고른 여는 · 닫는 자리(항 번호).
+  int? _parenOpen;
+  int? _parenClose;
   String? _picked;
   var _answered = false;
   final List<bool> _results = [];
+
+  /// 호롱이 「두 번 풀이」 안내([ElemProblem.twoPass])를 이미 본(또는 건너뛴) 문제 번호.
+  final Set<int> _guided = {};
+
+  /// O/X 문항에서 「잘 모르겠다」를 고른 문항 번호. 고른 즉시 오답노트에 남겼으므로
+  /// 한 회 끝([_finish])에는 다시 넘기지 않는다.
+  final Set<int> _unsureIdx = {};
+
+  /// 「잘 모르겠다」 보기 · 피드백 바탕(맞음 · 틀림과 다른 차분한 색).
+  static const Color _unsureFill = Color(0xFFFFF1CC);
+  static const Color _unsureInk = Color(0xFF7A5200);
   final List<double> _times = [];
   final Stopwatch _watch = Stopwatch();
   Timer? _advance;
   var _finished = false;
   ElemVerdict? _verdict;
+  String? _rewardText;
   ElemProgressStore? _store;
   late int _count;
 
@@ -110,6 +142,9 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     _store = widget.store;
     _count = widget.questionCount ?? _store?.questionCount ?? 10;
     _readAloud = _store?.readAloud ?? false;
+    try {
+      _readAloud = ref.read(elemReadAloudEnabledProvider);
+    } catch (_) {}
     if (_store == null) {
       ElemProgressStore.open().then((s) {
         if (!mounted) return;
@@ -144,7 +179,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
 
   void _speakPrompt() {
     if (!_readAloud || _finished || !mounted) return;
-    unawaited(_say(_problem.prompt));
+    unawaited(_say(_spokenPrompt));
   }
 
   /// 읽어 주는 동안 문제 시간을 멈추고, 다 읽으면 다시 잰다.
@@ -156,7 +191,11 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       _pausedForSpeech = true;
     }
     try {
-      await _ttsService?.speakKorean(elemSpeechText(text));
+      double? volume;
+      try {
+        volume = ref.read(hollongTtsVolumeProvider);
+      } catch (_) {}
+      await _ttsService?.speakKorean(elemSpeechText(text), volume: volume);
     } catch (_) {
       // 읽기 실패는 조용히 넘긴다.
     }
@@ -175,24 +214,29 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     _resumeAfterSpeech(_index);
   }
 
-  void _toggleReadAloud() {
-    final on = !_readAloud;
-    setState(() {
-      _readAloud = on;
-      _pending = null;
-    });
-    unawaited(_store?.setReadAloud(on));
-    if (on) {
-      _speakPrompt();
-    } else {
-      _stopSpeech();
-    }
+  void _listenReadAloud() {
+    try {
+      ref.listen<bool>(elemReadAloudEnabledProvider, (prev, next) {
+        if (next == _readAloud) return;
+        setState(() {
+          _readAloud = next;
+          _pending = null;
+        });
+        unawaited(_store?.setReadAloud(next));
+        if (next) {
+          _speakPrompt();
+        } else {
+          _stopSpeech();
+        }
+      });
+    } catch (_) {}
   }
 
   /// 보기 누르기: 읽어주기가 켜져 있으면 첫 번째는 읽고 고르기만, 같은 보기를 다시 누르면 확정.
   void _tapChoice(String c) {
     if (_answered) return;
-    if (!_readAloud || _pending == c) {
+    // 「잘 모르겠다」는 읽어주기 중에도 한 번에 확정한다(고민을 길게 끌지 않게).
+    if (!_readAloud || _pending == c || _problem.isUnsure(c)) {
       _submit(c);
       return;
     }
@@ -201,37 +245,13 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   }
 
   List<Widget> _topActions() => [
-        Tooltip(
-          message: _readAloud ? '읽어주기 끄기' : '문제 읽어주기 켜기',
-          child: TextButton.icon(
-            key: const ValueKey('elem-read-toggle'),
-            style: TextButton.styleFrom(
-              foregroundColor: _readAloud ? EyChrome.seal : EyChrome.inkSoft,
-              backgroundColor: _readAloud ? EyChrome.choiceSelected : Colors.transparent,
-              padding: const EdgeInsets.symmetric(horizontal: 10),
-              minimumSize: const Size(0, 36),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(18),
-                side: BorderSide(color: _readAloud ? EyChrome.seal : EyChrome.line),
-              ),
-            ),
-            onPressed: _toggleReadAloud,
-            icon: Icon(_readAloud ? Icons.volume_up_rounded : Icons.volume_off_rounded, size: 20),
-            label: Text(
-              _readAloud ? '읽어주기 켬' : '읽어주기 끔',
-              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800),
-            ),
-          ),
-        ),
-        if (_readAloud && !_finished) ...[
-          const SizedBox(width: 4),
+        if (_readAloud && !_finished)
           IconButton(
             key: const ValueKey('elem-read-replay'),
             tooltip: '문제 다시 듣기',
-            onPressed: () => unawaited(_say(_problem.prompt)),
+            onPressed: () => unawaited(_say(_spokenPrompt)),
             icon: const Icon(Icons.replay_rounded, color: EyChrome.seal),
           ),
-        ],
       ];
 
   void _start() {
@@ -239,10 +259,13 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     _index = 0;
     _input = '';
     _clearFrac();
+    _clearParen();
     _picked = null;
     _pending = null;
     _answered = false;
     _results.clear();
+    _unsureIdx.clear();
+    _guided.clear();
     _times.clear();
     _finished = false;
     _verdict = null;
@@ -267,6 +290,12 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     }
   }
 
+  /// 이 트리의 학년(초1~6, 중1=7 …). 분수 답 채점 정책에 쓴다.
+  int? get _treeGrade => ElemPrereqMap.unitOfTree(widget.tree.id)?.unit.grade;
+
+  /// 읽어 주는 문제 글: 중등은 화면처럼 분수 답 끝에 「(기약분수로)」를 붙인다.
+  String get _spokenPrompt => elemUpperTreeId(widget.tree.id) ? ElemFractionPolicy.notedPrompt(_problem) : _problem.prompt;
+
   void _submit(String value) {
     if (_answered || value.isEmpty) return;
     _watch.stop();
@@ -276,13 +305,29 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       _sayToken++;
       unawaited(_tts?.stop());
     }
-    final ok = _problem.isCorrect(value);
+    // O/X 「잘 모르겠다」는 오답으로 센다. 풀이(반례)는 바로 아래 피드백에서 보여 준다.
+    final unsure = _problem.isUnsure(value);
+    final ok = !unsure && ElemFractionPolicy.accepts(grade: _treeGrade, problem: _problem, input: value);
     setState(() {
       _answered = true;
       _picked = value;
       _results.add(ok);
+      if (unsure) _unsureIdx.add(_results.length - 1);
       _times.add(_watch.elapsedMilliseconds / 1000);
     });
+    if (unsure) {
+      // 틀림 효과음 대신 조용히 넘기고, 고른 즉시 오답노트(미션함)에 남긴다.
+      unawaited(
+        MidMissionRecorder.recordWrongNow(
+          prefs: _prefsOrNull(),
+          treeId: widget.tree.id,
+          stageId: _stage.id,
+          prompt: _problem.prompt,
+          unsure: true,
+        ),
+      );
+      return;
+    }
     _sound(ok);
     ElemPageSfx.play(ok ? ElemSfxEvent.correct : ElemSfxEvent.wrong);
     if (ok) {
@@ -302,6 +347,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       _index += 1;
       _input = '';
       _clearFrac();
+      _clearParen();
       _picked = null;
       _pending = null;
       _answered = false;
@@ -358,6 +404,48 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       correct: _correct,
       averageSeconds: _avg,
     ));
+    // 내 학년보다 아래 학년 콘텐츠: 학습은 자유, 구슬·별빛 결정 보상은 없음(학년 미설정·선생님·개발자는 제외).
+    final rewardEligible = GradeRewardPolicy.eligibleForId(_prefsOrNull(), widget.tree.id);
+    _rewardText = rewardEligible ? null : GradeRewardPolicy.reviewOnlyNote;
+    final reward = widget.onRunReward;
+    if (reward != null) {
+      unawaited(() async {
+        final text = await reward(verdict == ElemVerdict.passed);
+        if (mounted && text != null && text.isNotEmpty) setState(() => _rewardText = text);
+      }());
+    }
+    unawaited(
+      ElemHomework.notifyIfAssigned(
+        ref,
+        treeId: widget.tree.id,
+        correct: _correct,
+        total: _results.length,
+      ),
+    );
+    // 오늘의 미션함(매일학습 횟수 · 새 학습소 오답)에 남긴다. 진도·별 키는 건드리지 않는다.
+    unawaited(
+      MidMissionRecorder.recordPracticeFinished(
+        prefs: _prefsOrNull(),
+        treeId: widget.tree.id,
+        stageId: _stage.id,
+        passed: verdict == ElemVerdict.passed,
+        rewardEligible: rewardEligible,
+        // 「잘 모르겠다」 문항은 고른 순간 이미 남겼으니 빼고, 그 수만 알려 준다(두 번 세지 않기).
+        wrongPrompts: [
+          for (var i = 0; i < _results.length && i < _problems.length; i++)
+            if (!_results[i] && !_unsureIdx.contains(i)) _problems[i].prompt,
+        ],
+        loggedLive: _unsureIdx.length,
+      ),
+    );
+  }
+
+  SharedPreferences? _prefsOrNull() {
+    try {
+      return ref.read(sharedPreferencesProvider);
+    } catch (_) {
+      return null;
+    }
   }
 
   /// 문장제 2·3단계에서 한 단계 아래(그림이 더 많은 단계).
@@ -394,7 +482,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
               const ElemHollongAvatar(size: 56),
               const SizedBox(width: 12),
               Expanded(
-                child: Text(
+                child: elemMathText(
                   '「${widget.tree.title}」 단원이 자꾸 어렵게 느껴지면 아랫단계부터 다시 다져 봐요.\n'
                   '기초를 연습하고 오면 훨씬 쉬워질 거예요!',
                   style: const TextStyle(color: EyChrome.ink, fontSize: 18, fontWeight: FontWeight.w800, height: 1.4),
@@ -426,51 +514,157 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    _listenReadAloud();
     final title = '${widget.tree.title} · ${_stage.title}';
     if (_finished) {
       return ElemPageScaffold(
         title: title,
         right: '결과',
         actions: _topActions(),
-        body: _resultBody(),
+        showRightScale: false,
+        body: ElemTextScalePane.left(child: _resultBody()),
         bottom: _resultButtons(),
       );
     }
-    final mid = widget.tree.id.startsWith('중');
+    final guide = _problem.twoPass;
+    if (guide != null && !_guided.contains(_index)) {
+      return ElemPageScaffold(
+        title: title,
+        right: '${_index + 1} / ${_problems.length} · 호롱이와 먼저',
+        actions: _topActions(),
+        showRightScale: true,
+        body: ElemTwoPassView(
+          key: ValueKey('elem-twopass-$_index'),
+          problem: _problem,
+          guide: guide,
+          onDone: () {
+            setState(() => _guided.add(_index));
+            // 안내를 보는 시간은 풀이 시간에 넣지 않는다.
+            _watch
+              ..reset()
+              ..start();
+            _speakPrompt();
+          },
+        ),
+      );
+    }
+    final mid = elemUpperTreeId(widget.tree.id);
     return ElemPageScaffold(
       title: title,
       right: '${_index + 1} / ${_problems.length} · 기준 ${_stage.seconds.toStringAsFixed(0)}초',
       actions: _topActions(),
+      showRightScale: !mid,
       body: mid
           ? ElemProblemPracticeBody(
               problem: _problem,
               padKey: '$_index',
-              kindLabel: _stage.kind.labelKo,
+              // 중등은 「연산 반복」 대신 단계 제목을 보여 준다(stage id·진도 키는 그대로).
+              kindLabel: _stage.kind == ElemStageKind.compute ? _stage.title : _stage.kind.labelKo,
               answerBox: _problem.isChoice ? null : _answerBox(),
+              choiceBox: _problem.isChoice ? _choiceBox() : null,
               feedback: _answered ? _feedback() : null,
             )
           : Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Expanded(flex: 52, child: _questionCard()),
+                Expanded(flex: 52, child: ElemTextScalePane.left(child: _questionCard())),
                 const SizedBox(width: 10),
                 Expanded(
                   flex: 48,
-                  child: ElemFigurePanel(
-                    key: ValueKey('elem-practice-figure-$_index'),
-                    figure: _problem.figure,
-                    label: _stage.kind == ElemStageKind.wordHint ? '힌트 그림' : '그림',
-                    emptyText: _stage.kind == ElemStageKind.wordText
-                        ? '그림 없이 문장만 읽고 풀어요.'
-                        : '머릿속으로 빠르게 계산해요.',
+                  child: ElemTextScalePane.right(
+                    child: _problem is ElemParenProblem && _problem.figure == null
+                        ? _parenPane(_problem as ElemParenProblem)
+                        : ElemFigurePanel(
+                      key: ValueKey('elem-practice-figure-$_index'),
+                      figure: _problem.figure,
+                      label: _stage.kind == ElemStageKind.wordHint ? '힌트 그림' : '그림',
+                      emptyText: _stage.kind == ElemStageKind.wordText
+                          ? '그림 없이 문장만 읽고 풀어요.'
+                          : '머릿속으로 빠르게 계산해요.',
+                    ),
                   ),
                 ),
               ],
             ),
-      bottom: _answered && !_results.last ? _nextRow() : _answerRow(),
+      bottom: _answered && !_results.last
+          ? _nextRow()
+          : (mid && _problem.isChoice ? null : _answerRow()),
     );
   }
 
+
+  void _clearParen() {
+    _parenOpen = null;
+    _parenClose = null;
+  }
+
+  void _pickParenOpen(int i) {
+    if (_answered) return;
+    final p = _problem;
+    if (p is! ElemParenProblem) return;
+    setState(() {
+      _parenOpen = i;
+      final c = _parenClose;
+      if (c != null && !ElemParenProblem.isValidPair(p.terms.length, i, c)) _parenClose = null;
+    });
+  }
+
+  void _pickParenClose(int i) {
+    if (_answered) return;
+    final p = _problem;
+    final o = _parenOpen;
+    if (p is! ElemParenProblem || o == null || !ElemParenProblem.isValidPair(p.terms.length, o, i)) return;
+    setState(() => _parenClose = i);
+  }
+
+  Widget _parenPicker(ElemParenProblem p) => ElemParenPicker(
+        key: ValueKey('elem-paren-$_index'),
+        problem: p,
+        open: _parenOpen,
+        close: _parenClose,
+        enabled: !_answered,
+        onOpen: _pickParenOpen,
+        onClose: _pickParenClose,
+      );
+
+  /// 괄호 문항 오른쪽 판: 그림 대신 괄호 자리 고르기를 크게 보여 준다(가로 화면에서도 가려지지 않게).
+  Widget _parenPane(ElemParenProblem p) => EyPaperCard(
+        key: const ValueKey('elem-paren-pane'),
+        padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+        child: ElemScrollHint(
+          child: ListView(
+            padding: EdgeInsets.zero,
+            children: [
+              const Align(alignment: Alignment.centerLeft, child: ElemPaneLabel('괄호 넣기')),
+              const SizedBox(height: 10),
+              _parenPicker(p),
+            ],
+          ),
+        ),
+      );
+
+  /// 괄호 문항 아래 줄: 다시 고르기 · 확인.
+  Widget _parenRow(ElemParenProblem p) {
+    final o = _parenOpen, c = _parenClose;
+    return Row(
+      children: [
+        const Spacer(),
+        OutlinedButton(
+          key: const ValueKey('elem-paren-clear'),
+          style: elemOutlined().copyWith(minimumSize: const WidgetStatePropertyAll(Size(110, 50))),
+          onPressed: _answered || (o == null && c == null) ? null : () => setState(_clearParen),
+          child: const Text('다시 고르기'),
+        ),
+        const SizedBox(width: 8),
+        FilledButton(
+          key: const ValueKey('elem-paren-ok'),
+          style: elemFilled().copyWith(minimumSize: const WidgetStatePropertyAll(Size(96, 50))),
+          onPressed: !_answered && o != null && c != null ? () => _submit(p.submission(o, c)) : null,
+          child: const Text('확인'),
+        ),
+      ],
+    );
+  }
 
   void _clearFrac() {
     _fracNum = '';
@@ -552,10 +746,14 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
           borderRadius: BorderRadius.circular(10),
           border: Border.all(color: EyChrome.seal, width: 2.5),
         ),
-        child: Text(
-          _input.isEmpty ? '?' : _input,
-          textAlign: TextAlign.center,
+        // 근호 답(중3)은 친 그대로 `2√3` 이 아니라 가로 막대가 있는 근호로 보여 준다. 근호가 없으면 예전처럼 글자 그대로.
+        child: DefaultTextStyle.merge(
           style: const TextStyle(color: EyChrome.ink, fontSize: 36, fontWeight: FontWeight.w900),
+          child: elemMathText(
+            _input.isEmpty ? '?' : elemRadicalInput(_input),
+            textAlign: TextAlign.center,
+            style: const TextStyle(color: EyChrome.ink, fontSize: 36, fontWeight: FontWeight.w900),
+          ),
         ),
       ),
     );
@@ -613,7 +811,8 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     return EyPaperCard(
       key: ValueKey('elem-question-$_index'),
       padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
-      child: ListView(
+      child: ElemScrollHint(
+        child: ListView(
         padding: EdgeInsets.zero,
         children: [
           Align(alignment: Alignment.centerLeft, child: ElemPaneLabel(_stage.kind.labelKo)),
@@ -628,7 +827,13 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
               fontWeight: FontWeight.w900,
             ),
           ),
-          if (!p.isChoice) ...[
+          if (p is ElemParenProblem) ...[
+            // 그림이 있는 괄호 문항만 문제 카드 안에서 고른다(보통은 오른쪽 판).
+            if (p.figure != null) ...[
+              const SizedBox(height: 12),
+              _parenPicker(p),
+            ],
+          ] else if (!p.isChoice) ...[
             const SizedBox(height: 12),
             _answerBox(),
           ],
@@ -638,29 +843,48 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
           ],
         ],
       ),
+      ),
     );
   }
 
+  bool get _lastUnsure => _results.isNotEmpty && _unsureIdx.contains(_results.length - 1);
+
   Widget _feedback() {
     final ok = _results.last;
+    final unsure = _lastUnsure;
+    final reduceHint = unsure
+        ? null
+        : ElemFractionPolicy.feedbackHint(grade: _treeGrade, problem: _problem, input: _picked ?? '', correct: ok);
     return Container(
-      key: const ValueKey('elem-feedback'),
+      key: ValueKey(unsure ? 'elem-feedback-unsure' : 'elem-feedback'),
       padding: const EdgeInsets.fromLTRB(12, 8, 12, 10),
       decoration: BoxDecoration(
-        color: ok ? EyChrome.choiceCorrect : EyChrome.choiceWrong,
+        color: unsure ? _unsureFill : ok ? EyChrome.choiceCorrect : EyChrome.choiceWrong,
         borderRadius: BorderRadius.circular(10),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           elemMathText(
-            ok ? '맞았어요!' : '정답은 ${_problem.answer}',
+            unsure
+                ? '솔직하게 골라 줘서 좋아요! 정답은 ${_problem.answer}예요. 오답노트에 담아 두었어요.'
+                : ok
+                    ? '맞았어요!'
+                    : '정답은 ${_problem.answer}',
             style: TextStyle(
-              color: ok ? EyChrome.correctInk : EyChrome.wrongInk,
+              color: unsure ? _unsureInk : ok ? EyChrome.correctInk : EyChrome.wrongInk,
               fontSize: 20,
               fontWeight: FontWeight.w900,
             ),
           ),
+          if (reduceHint != null) ...[
+            const SizedBox(height: 4),
+            elemMathText(
+              reduceHint,
+              key: const ValueKey('elem-reduce-hint'),
+              style: const TextStyle(color: EyChrome.ink, fontSize: 19, height: 1.35, fontWeight: FontWeight.w900),
+            ),
+          ],
           const SizedBox(height: 4),
           elemMathText(
             _problem.explanation,
@@ -672,33 +896,163 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   }
 
   /// 그림 객관식 보기 단추 안: 번호와 그림(보기 글은 보이지 않는다).
+  /// 그래프 · 도형을 읽을 수 있게 화면 높이의 40%(112~200)까지 키우고, 번호는 그림 왼쪽 위에 겹쳐 그림 칸을 넓힌다.
   Widget _figureChoice(int i, ElemFigure figure, {required bool pending}) {
     const marks = ['①', '②', '③', '④', '⑤'];
+    final height = (MediaQuery.sizeOf(context).height * 0.4).clamp(112.0, 200.0);
     return SizedBox(
       key: ValueKey('elem-choice-figure-$i'),
-      height: 112,
-      child: Column(
+      height: height,
+      child: Stack(
         children: [
-          Text(
-            pending ? '${marks[i % marks.length]}  한 번 더 누르면 답!' : marks[i % marks.length],
-            key: pending ? const ValueKey('elem-choice-confirm-hint') : null,
-            style: TextStyle(
-              color: pending ? EyChrome.keyTitle : EyChrome.ink,
-              fontSize: pending ? 13 : 18,
-              fontWeight: FontWeight.w900,
-            ),
-          ),
-          const SizedBox(height: 2),
-          Expanded(
+          Positioned.fill(
             child: ColoredBox(color: Colors.white, child: ElemFigureView(figure, showCaption: false)),
+          ),
+          Positioned(
+            left: 2,
+            top: 0,
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              color: pending ? EyChrome.paper : const Color(0xD9FFFFFF),
+              child: Text(
+                pending ? '${marks[i % marks.length]}  한 번 더 누르면 답!' : marks[i % marks.length],
+                key: pending ? const ValueKey('elem-choice-confirm-hint') : null,
+                style: TextStyle(
+                  color: pending ? EyChrome.keyTitle : EyChrome.ink,
+                  fontSize: pending ? 13 : 18,
+                  fontWeight: FontWeight.w900,
+                ),
+              ),
+            ),
           ),
         ],
       ),
     );
   }
 
+  /// O/X 문항: O · X · 잘 모르겠다 세 단추(번호 없음). 위 학년 카드 안 · 초등 아래 줄 모두 이 줄을 쓴다.
+  Widget _oxRow() {
+    final p = _problem;
+    Widget button(String c, String key, {required bool unsure}) {
+      final pending = !_answered && c == _pending;
+      return Expanded(
+        flex: unsure ? 4 : 3,
+        child: OutlinedButton(
+          key: ValueKey(key),
+          style: elemOutlined().copyWith(
+            minimumSize: const WidgetStatePropertyAll(Size(64, 56)),
+            backgroundColor: WidgetStatePropertyAll(_choiceFill(c)),
+            foregroundColor: WidgetStatePropertyAll(unsure ? _unsureInk : EyChrome.ink),
+            side: pending ? const WidgetStatePropertyAll(BorderSide(color: EyChrome.keyBorder, width: 3)) : null,
+          ),
+          onPressed: _answered ? null : () => _tapChoice(c),
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  c,
+                  style: TextStyle(fontSize: unsure ? 18 : 28, fontWeight: FontWeight.w900),
+                ),
+                if (pending)
+                  const Text(
+                    '한 번 더 누르면 답!',
+                    key: ValueKey('elem-choice-confirm-hint'),
+                    style: TextStyle(color: EyChrome.keyTitle, fontSize: 12, fontWeight: FontWeight.w800),
+                  ),
+              ],
+            ),
+          ),
+        ),
+      );
+    }
+
+    return Row(
+      key: const ValueKey('elem-ox-row'),
+      children: [
+        for (final (i, c) in p.choices!.indexed) ...[
+          if (i > 0) const SizedBox(width: 8),
+          button(
+            c,
+            c == ElemProblem.oxO
+                ? 'elem-ox-o'
+                : c == ElemProblem.oxX
+                    ? 'elem-ox-x'
+                    : 'elem-ox-unsure',
+            unsure: p.isUnsure(c),
+          ),
+        ],
+      ],
+    );
+  }
+
+  /// 중등 객관식: 왼쪽 카드 안, 문제 글 아래의 ①~⑤ 보기(아래 줄 단추 없음).
+  Widget _choiceBox() {
+    final p = _problem;
+    if (p.isOx) return _oxRow();
+    const marks = ['①', '②', '③', '④', '⑤'];
+    return Column(
+      key: const ValueKey('elem-choice-box'),
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        for (var i = 0; i < p.choices!.length; i++) ...[
+          if (i > 0) const SizedBox(height: 8),
+          OutlinedButton(
+            key: ValueKey('elem-choice-$i'),
+            style: elemOutlined().copyWith(
+              alignment: Alignment.centerLeft,
+              padding: WidgetStatePropertyAll(
+                p.choiceFigures != null ? const EdgeInsets.all(4) : const EdgeInsets.fromLTRB(12, 10, 12, 10),
+              ),
+              backgroundColor: WidgetStatePropertyAll(_choiceFill(p.choices![i])),
+              foregroundColor: const WidgetStatePropertyAll(EyChrome.ink),
+              side: !_answered && p.choices![i] == _pending
+                  ? const WidgetStatePropertyAll(BorderSide(color: EyChrome.keyBorder, width: 3))
+                  : null,
+            ),
+            onPressed: _answered ? null : () => _tapChoice(p.choices![i]),
+            child: p.choiceFigures != null
+                ? _figureChoice(i, p.choiceFigures![i], pending: !_answered && p.choices![i] == _pending)
+                : Row(
+                    children: [
+                      Text(
+                        marks[i % marks.length],
+                        style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w900),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: Alignment.centerLeft,
+                          child: !_answered && p.choices![i] == _pending
+                              ? Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    elemMathText(p.choices![i]),
+                                    const Text(
+                                      '한 번 더 누르면 답!',
+                                      key: ValueKey('elem-choice-confirm-hint'),
+                                      style: TextStyle(color: EyChrome.keyTitle, fontSize: 12, fontWeight: FontWeight.w800),
+                                    ),
+                                  ],
+                                )
+                              : elemMathText(p.choices![i]),
+                        ),
+                      ),
+                    ],
+                  ),
+          ),
+        ],
+      ],
+    );
+  }
+
   Widget _answerRow() {
     final p = _problem;
+    if (p is ElemParenProblem) return _parenRow(p);
+    if (p.isOx) return _oxRow();
     if (p.isChoice) {
       return Row(
         children: [
@@ -708,6 +1062,8 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
               child: OutlinedButton(
                 key: ValueKey('elem-choice-$i'),
                 style: elemOutlined().copyWith(
+                  // 그림 보기는 단추 안 여백을 줄여 그림을 크게 보인다.
+                  padding: p.choiceFigures != null ? const WidgetStatePropertyAll(EdgeInsets.all(4)) : null,
                   backgroundColor: WidgetStatePropertyAll(_choiceFill(p.choices![i])),
                   foregroundColor: const WidgetStatePropertyAll(EyChrome.ink),
                   side: !_answered && p.choices![i] == _pending
@@ -789,7 +1145,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   Color _choiceFill(String c) {
     if (!_answered) return c == _pending ? EyChrome.keyFill : EyChrome.paperCard;
     if (c == _problem.answer) return EyChrome.choiceCorrect;
-    if (c == _picked) return EyChrome.choiceWrong;
+    if (c == _picked) return _problem.isUnsure(c) ? _unsureFill : EyChrome.choiceWrong;
     return EyChrome.paperCard;
   }
 
@@ -831,13 +1187,19 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
           fontWeight: FontWeight.w900,
         ),
       ),
-      footer: ElemCountPicker(
-        label: '다음 회 문제 수',
-        value: _count,
-        onChanged: (n) {
-          setState(() => _count = n);
-          unawaited(_store?.setQuestionCount(n));
-        },
+      footer: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (_rewardText != null) ElemCrystalRewardBadge(text: _rewardText!),
+          ElemCountPicker(
+            label: '다음 회 문제 수',
+            value: _count,
+            onChanged: (n) {
+              setState(() => _count = n);
+              unawaited(_store?.setQuestionCount(n));
+            },
+          ),
+        ],
       ),
       onGradeShown: _onGradeShown,
       onFinished: () => unawaited(_onResultShown()),
@@ -878,7 +1240,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
             key: const ValueKey('elem-result-next'),
             style: elemFilled(),
             onPressed: () => _goStage(next),
-            child: Text('다음: ${widget.tree.stages[next].title}'),
+            child: elemMathText('다음: ${widget.tree.stages[next].title}'),
           ),
         ],
       ],

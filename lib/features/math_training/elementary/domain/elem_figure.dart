@@ -5,6 +5,8 @@
 /// 숫자(개수)만 바꾸면 그림이 따라 바뀐다.
 library;
 
+import 'dart:math' as math;
+
 /// 사물 묶음에 쓰는 생활 사물.
 enum ElemThing {
   cookie('과자', '개'),
@@ -66,6 +68,28 @@ sealed class ElemFigure {
 
   /// 그림 아래 짧은 설명(학생이 읽는 글이 아니어도 됨).
   final String caption;
+}
+
+/// 다른 과목(과학 등)이 등록한 그림. 원고 `그림: ext:이름:값1,값2` 로 쓴다.
+/// 그리는 쪽은 `presentation/elem_external_figure.dart` 의 [ElemExternalFigures] 등록표.
+/// 수학 그림 사양은 건드리지 않고, 과목별 그림(움직임 · 조작 카드)을 같은 개념 틀에 끼워 넣기 위한 칸이다.
+class ElemExternalFigure extends ElemFigure {
+  const ElemExternalFigure(this.name, {this.args = const [], super.caption});
+
+  /// 등록 이름(예: `sci_layers`).
+  final String name;
+
+  /// 이름 뒤 `:` 다음을 쉼표로 나눈 값.
+  final List<String> args;
+}
+
+/// 등록된 [ElemExternalFigure] 이름표(데이터 쪽에서 원고 검사에 쓴다). 그리는 쪽이 등록할 때 함께 채운다.
+abstract final class ElemExternalFigureNames {
+  static final Set<String> _names = {};
+
+  static void add(String name) => _names.add(name);
+
+  static bool known(String name) => _names.contains(name);
 }
 
 /// 사물 묶음. [joiner] 가 있으면 묶음 사이에 기호(+, −, →)를 둔다.
@@ -157,6 +181,54 @@ class ElemShapesFigure extends ElemFigure {
   const ElemShapesFigure(this.shapes, {this.labels = false, super.caption});
 
   final List<ElemShape> shapes;
+  final bool labels;
+}
+
+/// 초1 도형에서 쓰는 일상 물건. 모양이 여러 가지일 수 있는 물건(필통·연필꽂이 등)은
+/// 글만으로 내지 않고 이 그림과 함께 낸다.
+enum ElemEverydayObject {
+  dice('주사위', ElemShape.box),
+  tissueBox('휴지 상자', ElemShape.box),
+  giftBox('선물 상자', ElemShape.box),
+  pencilCase('필통', ElemShape.box),
+  fridge('냉장고', ElemShape.box),
+  drinkCan('음료 캔', ElemShape.cylinder),
+  toiletPaper('두루마리 휴지', ElemShape.cylinder),
+  glueStick('딱풀', ElemShape.cylinder),
+  drum('북', ElemShape.cylinder),
+  pencilHolder('연필꽂이 통', ElemShape.cylinder),
+  soccerBall('축구공', ElemShape.sphere),
+  marble('구슬', ElemShape.sphere),
+  watermelon('수박', ElemShape.sphere),
+  basketball('농구공', ElemShape.sphere),
+  baseball('야구공', ElemShape.sphere),
+  setSquare('삼각자', ElemShape.triangle),
+  sandwich('샌드위치 조각', ElemShape.triangle),
+  triangleKimbap('삼각김밥', ElemShape.triangle),
+  trafficSign('세모 표지판', ElemShape.triangle),
+  notebook('공책', ElemShape.square),
+  window('창문', ElemShape.square),
+  frame('액자', ElemShape.square),
+  sketchbook('스케치북', ElemShape.square),
+  coin('동전', ElemShape.circle),
+  plate('접시', ElemShape.circle),
+  clock('시계', ElemShape.circle),
+  button('단추', ElemShape.circle);
+
+  const ElemEverydayObject(this.labelKo, this.shape);
+
+  final String labelKo;
+  final ElemShape shape;
+
+  static ElemEverydayObject byLabel(String label) =>
+      values.firstWhere((o) => o.labelKo == label);
+}
+
+/// 일상 물건 아이콘을 나란히. [labels] 가 true 면 물건 이름을 아래에 적는다.
+class ElemObjectsFigure extends ElemFigure {
+  const ElemObjectsFigure(this.items, {this.labels = true, super.caption});
+
+  final List<ElemEverydayObject> items;
   final bool labels;
 }
 
@@ -362,7 +434,7 @@ class ElemPolyFigure extends ElemFigure {
   final bool fill;
 }
 
-/// 직선·선분·반직선. [kind] 는 'line' · 'segment' · 'ray' · 'perpendicular' · 'parallel'.
+/// 직선·선분·반직선. [kind] 는 'line' · 'segment' · 'ray' · 'perpendicular' · 'parallel' · 'transversal' · 'intersect' · 'foot'.
 class ElemLinesFigure extends ElemFigure {
   const ElemLinesFigure(this.kind, {this.labels = const ['ㄱ', 'ㄴ'], super.caption});
 
@@ -534,6 +606,7 @@ class ElemOrderFlowFigure extends ElemFigure {
 /// [slopes] 는 원점을 지나는 직선 y = a·x 의 a, [hyperbolas] 는 반비례 y = k/x 의 k,
 /// [lines] 는 일차함수 y = a·x + b 의 (a, b)(눈금 범위 밖은 잘라 그린다),
 /// [verticals] 는 y축에 평행한 직선 x = k 의 k. 직선이 여럿이면 [lines] → [verticals] 순서로 색을 바꿔 그린다.
+/// [curves] 는 고1 유리함수 · 무리함수 곡선([ElemPlaneCurve]).
 class ElemPlaneFigure extends ElemFigure {
   const ElemPlaneFigure({
     this.range = 5,
@@ -542,15 +615,285 @@ class ElemPlaneFigure extends ElemFigure {
     this.hyperbolas = const [],
     this.lines = const [],
     this.verticals = const [],
+    this.parabolas = const [],
+    this.curves = const [],
+    this.circles = const [],
+    this.grid = true,
+    this.labels = const [],
+    this.piTicks = false,
+    this.view,
+    this.segs = const [],
+    this.tris = const [],
+    this.rights = const [],
+    this.notes = const [],
+    this.dots = const [],
+    this.guideBoard = false,
+    this.numberLine = false,
     super.caption,
   });
 
   final int range;
+
+  /// 안내 그래프(개념 화면 왼쪽 판): 눈금 범위를 (xmin, xmax, ymin, ymax)로 잘라 보이고(눈금 −[range]~[range] 대신),
+  /// 아래 선분 · 삼각형 · 직각 표시 · 글 · 소수 점을 그린다. null 이면 예전 그림 그대로.
+  final (double, double, double, double)? view;
+
+  /// 안내 그래프 선분(색 · 실선/점선/굵은선 · 이름표). 두 끝점은 소수도 된다.
+  final List<ElemPlaneSeg> segs;
+
+  /// 안내 그래프 색칠한 삼각형(꼭짓점 세 개, 색 번호).
+  final List<ElemPlaneTri> tris;
+
+  /// 안내 그래프 직각 표시: (꼭짓점 x, y, 한 변 방향 dx, 다른 변 방향 dy) — 방향은 ±1.
+  final List<(double, double, int, int)> rights;
+
+  /// 안내 그래프 글자(근호 · 첨자 포함 가능): (글, x, y, 색 번호).
+  final List<(String, double, double, int)> notes;
+
+  /// 안내 그래프 점(이름은 `A(x₁, y₁)` 처럼 길어도 된다): [ElemPlaneDot].
+  final List<ElemPlaneDot> dots;
+
+  /// 참이면 개념 화면에서 이 그림과 칠판 식 · 규칙 · 계산 줄을 한 판에 함께 보인다.
+  final bool guideBoard;
+
+  /// 참이면 안내 그래프를 수직선(가로축 하나, 모눈 · y축 없음)으로 그린다.
+  final bool numberLine;
+
+  bool get isGuide => view != null || segs.isNotEmpty || tris.isNotEmpty || rights.isNotEmpty || notes.isNotEmpty || dots.isNotEmpty;
+
+  /// 거짓이면 모의고사처럼 모눈(격자)과 정수 눈금 글자를 그리지 않는다(축 · 화살표 · x · y · O 는 그린다).
+  /// 문제 글에 없는 좌표를 그림에서 읽히지 않게 할 때 쓴다. 기본값 참(예전 그림 그대로).
+  final bool grid;
+
+  /// 그림 위 글자 이름표: (글, x, y). 곡선 이름(`y = f(x)`, `y = 2ˣ`)이나 점근선 이름(`y = −1`)처럼
+  /// 문제 글에 나온 것만 적는다(정답 · 미지 좌표 금지).
+  final List<(String, double, double)> labels;
+
+  /// 참이면 x축 눈금 글자를 {π/2} 단위(π/2, π, 3π/2, 2π, …)로 단다(삼각함수 그래프, 고2 대수).
+  final bool piTicks;
   final List<(String, int, int)> points;
   final List<double> slopes;
   final List<double> hyperbolas;
   final List<(double, double)> lines;
   final List<double> verticals;
+
+  /// 이차함수 y = a(x − p)^{2} + q 의 그래프(중3). 이름표는 [ElemParabola] 에 적는다.
+  final List<ElemParabola> parabolas;
+
+  /// 유리함수 · 무리함수 곡선(고1). 점근선 · 시작점 표시는 [ElemPlaneCurve] 에 적는다.
+  final List<ElemPlaneCurve> curves;
+
+  /// 원(고1 원의 방정식): (중심 x, 중심 y, 반지름). 좌표 눈금 범위 안쪽만 그린다.
+  final List<(double, double, double)> circles;
+}
+
+/// 안내 그래프 색 번호: 0 파랑 · 1 주황 · 2 초록 · 3 빨강 · 4 보라 · 5 먹색.
+const int kElemPlaneColors = 6;
+
+enum ElemSegStyle { solid, dash, bold }
+
+/// 안내 그래프 선분 (x1, y1) – (x2, y2). [label] 은 선분 가운데 옆에 적는다(`√{…}` 근호 가능).
+class ElemPlaneSeg {
+  const ElemPlaneSeg(this.x1, this.y1, this.x2, this.y2, {this.style = ElemSegStyle.solid, this.color = 0, this.label = '', this.labelAt = 1});
+
+  final double x1, y1, x2, y2;
+  final ElemSegStyle style;
+  final int color;
+  final String label;
+
+  /// 이름표를 선분의 어느 쪽에 둘지: 1 · −1 (선분 진행 방향의 왼쪽/오른쪽 위쪽), 0 선 위.
+  final int labelAt;
+
+  @override
+  String toString() => '$x1,$y1,$x2,$y2,${style.index},$color,$label,$labelAt';
+}
+
+/// 안내 그래프 색칠한 삼각형.
+class ElemPlaneTri {
+  const ElemPlaneTri(this.x1, this.y1, this.x2, this.y2, this.x3, this.y3, {this.color = 0});
+  final double x1, y1, x2, y2, x3, y3;
+  final int color;
+  @override
+  String toString() => '$x1,$y1,$x2,$y2,$x3,$y3,$color';
+}
+
+/// 안내 그래프 점: 소수 좌표도 되고, [hollow] 면 속이 빈 점, [name] 은 점 옆에 적는다.
+class ElemPlaneDot {
+  const ElemPlaneDot(this.name, this.x, this.y, {this.color = 3, this.hollow = false});
+  final String name;
+  final double x, y;
+  final int color;
+  final bool hollow;
+  @override
+  String toString() => '$name,$x,$y,$color,$hollow';
+}
+
+/// [ElemPlaneCurve] 의 꼴.
+enum ElemPlaneCurveKind { rational, root, sideways, segment, exp, log, trig }
+
+/// 좌표평면 위 고1 함수 곡선. 점근선 · 시작점은 켤 때만 그린다(문제 그림이 답을 미리 보여 주지 않게).
+/// - [ElemPlaneCurve.rational] 유리함수 y = k/(x − p) + q. [asymptotes] 가 참이면 점근선 x = p, y = q 를 점선으로 그린다.
+/// - [ElemPlaneCurve.root] 무리함수 y = s√(k(x − p)) + q (s = [sign], ±1). [startDot] 이 참이면 시작점 (p, q) 에 점을 찍는다.
+/// - [ElemPlaneCurve.sideways] 누운 포물선 x = k(y − q)^{2} + p (함수가 아닌 그래프의 예).
+/// - [ElemPlaneCurve.segment] 선분 (p, q) – ([x2], [y2]) (고2 극한 · 연속의 그래프 읽기). 두 끝에 [startMark] · [endMark]로
+///   점을 찍는다(0 없음, 1 속이 찬 점 = 그 점의 함숫값, 2 속이 빈 점 = 빠진 점). 두 끝이 같으면 점 하나만 찍는다.
+/// - [ElemPlaneCurve.exp] 지수함수 y = k^{x − p} + q (k > 0, k ≠ 1). [asymptotes] 가 참이면 점근선 y = q 를 점선으로 그린다.
+/// - [ElemPlaneCurve.log] 로그함수 y = log_{k}(x − p) + q (k > 0, k ≠ 1). [asymptotes] 가 참이면 점근선 x = p 를 점선으로 그린다.
+/// - [ElemPlaneCurve.trig] 삼각함수 y = a·f(bθ + c) + d (f = sin · cos · tan, 고2 대수). 그림의 x 한 눈금은 θ = {π/2}이다
+///   ([ElemPlaneFigure.piTicks] 로 눈금 글자를 π/2 · π · …로 단다). [asymptotes] 가 참이면 tan 의 점근선을 점선으로 그린다.
+class ElemPlaneCurve {
+  const ElemPlaneCurve.rational(this.k, this.p, this.q, {this.asymptotes = false})
+      : kind = ElemPlaneCurveKind.rational,
+        sign = 1,
+        startDot = false,
+        x2 = 0,
+        y2 = 0,
+        startMark = 0,
+        endMark = 0;
+
+  const ElemPlaneCurve.root(this.k, this.p, this.q, {this.sign = 1, this.startDot = false})
+      : kind = ElemPlaneCurveKind.root,
+        asymptotes = false,
+        x2 = 0,
+        y2 = 0,
+        startMark = 0,
+        endMark = 0;
+
+  const ElemPlaneCurve.sideways(this.k, this.p, this.q)
+      : kind = ElemPlaneCurveKind.sideways,
+        sign = 1,
+        asymptotes = false,
+        startDot = false,
+        x2 = 0,
+        y2 = 0,
+        startMark = 0,
+        endMark = 0;
+
+  /// 지수함수 y = k^{x − p} + q (고2 대수).
+  const ElemPlaneCurve.exp(this.k, this.p, this.q, {this.asymptotes = false})
+      : kind = ElemPlaneCurveKind.exp,
+        sign = 1,
+        startDot = false,
+        x2 = 0,
+        y2 = 0,
+        startMark = 0,
+        endMark = 0;
+
+  /// 로그함수 y = log_{k}(x − p) + q (고2 대수).
+  const ElemPlaneCurve.log(this.k, this.p, this.q, {this.asymptotes = false})
+      : kind = ElemPlaneCurveKind.log,
+        sign = 1,
+        startDot = false,
+        x2 = 0,
+        y2 = 0,
+        startMark = 0,
+        endMark = 0;
+
+  /// 삼각함수 y = [k]·f([p]θ + [x2]) + [q] (θ = x·π/2). [fn]: 0 sin, 1 cos, 2 tan (고2 대수).
+  const ElemPlaneCurve.trig(int fn, this.k, this.p, this.x2, this.q, {this.asymptotes = false})
+      : kind = ElemPlaneCurveKind.trig,
+        sign = 1,
+        startDot = false,
+        y2 = 0,
+        startMark = fn,
+        endMark = 0;
+
+  /// 선분 (x1, y1) – (x2, y2). [startMark] · [endMark]: 0 점 없음, 1 속이 찬 점, 2 속이 빈 점.
+  const ElemPlaneCurve.segment(double x1, double y1, this.x2, this.y2, {this.startMark = 0, this.endMark = 0})
+      : kind = ElemPlaneCurveKind.segment,
+        k = 0,
+        p = x1,
+        q = y1,
+        sign = 1,
+        asymptotes = false,
+        startDot = false;
+
+  final ElemPlaneCurveKind kind;
+
+  /// 유리함수의 k, 무리함수 근호 안 x의 계수, 누운 포물선의 계수.
+  final double k;
+  final double p;
+  final double q;
+
+  /// 무리함수 근호 앞 부호(1 또는 −1).
+  final int sign;
+  final bool asymptotes;
+  final bool startDot;
+
+  /// 선분의 끝점(선분일 때만 씀. 시작점은 ([p], [q])).
+  final double x2;
+  final double y2;
+
+  /// 선분 두 끝의 점 모양: 0 없음, 1 속이 찬 점, 2 속이 빈 점.
+  final int startMark;
+  final int endMark;
+
+  /// x에서의 y값(정의되지 않으면 null). 누운 포물선은 함수가 아니라 늘 null.
+  double? at(double x) {
+    switch (kind) {
+      case ElemPlaneCurveKind.rational:
+        return x == p ? null : k / (x - p) + q;
+      case ElemPlaneCurveKind.root:
+        final t = k * (x - p);
+        return t < 0 ? null : sign * math.sqrt(t) + q;
+      case ElemPlaneCurveKind.sideways:
+        return null;
+      case ElemPlaneCurveKind.segment:
+        final lo = math.min(p, x2), hi = math.max(p, x2);
+        if (x < lo || x > hi) return null;
+        if (x2 == p) return q;
+        return q + (y2 - q) * (x - p) / (x2 - p);
+      case ElemPlaneCurveKind.exp:
+        return math.pow(k, x - p) + q;
+      case ElemPlaneCurveKind.log:
+        return x <= p ? null : math.log(x - p) / math.log(k) + q;
+      case ElemPlaneCurveKind.trig:
+        final u = p * x * math.pi / 2 + x2;
+        if (startMark == 2) {
+          final c = math.cos(u);
+          return c.abs() < 1e-9 ? null : k * math.sin(u) / c + q;
+        }
+        return k * (startMark == 0 ? math.sin(u) : math.cos(u)) + q;
+    }
+  }
+
+  @override
+  String toString() => kind == ElemPlaneCurveKind.segment
+      ? 'Cvsegment($p,$q)-($x2,$y2)/$startMark$endMark'
+      : kind == ElemPlaneCurveKind.trig
+          ? 'Cvtrig$startMark:$k/$p/$x2/$q/$asymptotes'
+          : 'Cv${kind.name}$k/$p/$q/$sign/$asymptotes/$startDot';
+}
+
+/// 좌표평면 위 포물선 y = a(x − p)^{2} + q (중3 이차함수).
+/// 이름표가 null 이면 그 점 · 선을 그리지 않는다(문제의 답을 그림이 미리 보여 주지 않게).
+/// - [vertexLabel] 꼭짓점 점과 이름표, [axisLabel] 축(점선 x = p)과 이름표
+/// - [xIntLabels] x축과 만나는 점(작은 것부터)의 이름표. 빈 목록이면 그리지 않고, 빈 글자이면 점만 찍는다.
+/// - [yIntLabel] y축과 만나는 점의 이름표
+class ElemParabola {
+  const ElemParabola(this.a, this.p, this.q, {this.vertexLabel, this.axisLabel, this.xIntLabels = const [], this.yIntLabel});
+
+  final double a;
+  final double p;
+  final double q;
+  final String? vertexLabel;
+  final String? axisLabel;
+  final List<String> xIntLabels;
+  final String? yIntLabel;
+
+  /// x축과 만나는 점의 x좌표(작은 것부터). 만나지 않으면 빈 목록, 접하면 하나.
+  List<double> get xIntercepts {
+    final t = -q / a;
+    if (t < -1e-9) return const [];
+    if (t.abs() < 1e-9) return [p];
+    final d = math.sqrt(t);
+    return [p - d, p + d];
+  }
+
+  double at(double x) => a * (x - p) * (x - p) + q;
+
+  @override
+  String toString() => 'Pa$a/$p/$q/$vertexLabel/$axisLabel/$xIntLabels/$yIntLabel';
 }
 
 /// 도형 그림(중등 기하: 삼각형의 성질 · 외심 · 내심). [points] 는 (이름, x, y) 실제 좌표(y 는 위쪽)이고,
@@ -635,6 +978,96 @@ class ElemVerticalCalcFigure extends ElemFigure {
   final int? step;
 }
 
+/// 산점도(중3 통계): 두 변량의 순서쌍 [points] 를 좌표평면 위의 점으로 찍는다.
+/// 가로축은 [xMin]~[xMax]([xStep] 눈금), 세로축은 [yMin]~[yMax]([yStep] 눈금), 축 이름은 [xLabel] · [yLabel].
+/// [diagonal] 이면 두 값이 같은 점을 잇는 점선(x = y)을 긋는다(「x보다 y가 큰」 물음용).
+class ElemScatterFigure extends ElemFigure {
+  const ElemScatterFigure(
+    this.points, {
+    required this.xMin,
+    required this.xMax,
+    this.xStep = 1,
+    required this.yMin,
+    required this.yMax,
+    this.yStep = 1,
+    this.xLabel = '',
+    this.yLabel = '',
+    this.diagonal = false,
+    super.caption,
+  });
+
+  final List<(int, int)> points;
+  final int xMin;
+  final int xMax;
+  final int xStep;
+  final int yMin;
+  final int yMax;
+  final int yStep;
+  final String xLabel;
+  final String yLabel;
+  final bool diagonal;
+}
+
+/// 상자그림 한 줄: 이름과 다섯 수치(최솟값, 제1사분위수, 중앙값, 제3사분위수, 최댓값).
+typedef ElemBox = (String name, int min, int q1, int median, int q3, int max);
+
+/// 상자그림(중3 통계). [boxes] 가 둘 이상이면 집단을 위아래로 견준다.
+/// 가로축은 [min]~[max], [step] 눈금마다 수를 적는다. [values] 이면 다섯 수치를 상자 둘레에 적는다.
+class ElemBoxPlotFigure extends ElemFigure {
+  const ElemBoxPlotFigure(
+    this.boxes, {
+    required this.min,
+    required this.max,
+    this.step = 5,
+    this.unit = '',
+    this.values = true,
+    super.caption,
+  });
+
+  final List<ElemBox> boxes;
+  final int min;
+  final int max;
+  final int step;
+  final String unit;
+  final bool values;
+}
+
+/// 벤 다이어그램(고1 집합). 집합 1~3개([sets], 예: `['A', 'B']`)를 전체집합 [universe] 직사각형 안에 그린다.
+///
+/// 영역 이름은 그 영역이 속한 집합 이름을 [sets] 순서대로 이어 쓴 글이다.
+/// 예(두 집합): `'A'` = A에만, `'AB'` = A∩B, `'B'` = B에만, `''` = 어느 집합에도 없음(전체집합 안 바깥).
+/// - [regions]: 영역마다 적을 원소(또는 개수) 글.
+/// - [shaded]: 색칠할 영역 이름들.
+///
+/// 문제 그림에는 문제에 주어진 자료만 넣는다(정답이 되는 색칠 · 원소는 넣지 않는다).
+/// 정답 그림은 채점 뒤 풀이 그림([ElemProblem.solutionFigure])에만 쓴다.
+class ElemVennFigure extends ElemFigure {
+  const ElemVennFigure({
+    required this.sets,
+    this.universe = 'U',
+    this.regions = const {},
+    this.shaded = const {},
+    super.caption,
+  }) : assert(sets.length >= 1 && sets.length <= 3);
+
+  final List<String> sets;
+
+  /// 전체집합 이름. 빈 글이면 직사각형 이름을 적지 않는다.
+  final String universe;
+  final Map<String, List<String>> regions;
+  final Set<String> shaded;
+
+  /// 이 그림에서 쓸 수 있는 영역 이름(바깥 `''` 포함).
+  List<String> get regionCodes {
+    final out = <String>[''];
+    final n = sets.length;
+    for (var mask = 1; mask < (1 << n); mask++) {
+      out.add([for (var i = 0; i < n; i++) if (mask & (1 << i) != 0) sets[i]].join());
+    }
+    return out;
+  }
+}
+
 /// 같은 문항인지 가리는 그림 요약(문제 · 답과 함께 비교한다).
 String elemFigureKey(ElemFigure? f) => switch (f) {
       null => '',
@@ -647,6 +1080,8 @@ String elemFigureKey(ElemFigure? f) => switch (f) {
         'L$min/$max/$start/$jumps/$marks',
       ElemClockFigure(:final hour, :final minute, :final second) => 'C$hour:$minute:$second',
       ElemShapesFigure(:final shapes) => 'S${shapes.map((s) => s.name).join(',')}',
+      ElemObjectsFigure(:final items, :final labels) =>
+        'Ob${items.map((o) => o.name).join(',')}$labels',
       ElemCompareFigure(:final kind, :final values, :final names) => 'K${kind.name}$values$names',
       ElemPatternFigure(:final tokens, :final blank) => 'R$tokens$blank',
       ElemDotsFigure(:final counts, :final op, :final fadedLast) => 'D$counts$op$fadedLast',
@@ -684,12 +1119,20 @@ String elemFigureKey(ElemFigure? f) => switch (f) {
         'Xc$leftExpr/$rightExpr/$leftResult/$rightResult$stacked',
       ElemOrderFlowFigure(:final layers, :final example, :final exampleResult) =>
         'Xf$layers$example$exampleResult',
-      ElemPlaneFigure(:final range, :final points, :final slopes, :final hyperbolas, :final lines, :final verticals) =>
-        'Pl$range$points$slopes$hyperbolas$lines${verticals.isEmpty ? '' : 'v$verticals'}',
+      ElemPlaneFigure(:final grid, :final labels, :final range, :final points, :final slopes, :final hyperbolas, :final lines, :final verticals, :final parabolas, :final curves, :final circles, :final view, :final segs, :final tris, :final rights, :final notes, :final dots, :final numberLine) =>
+        '${view == null && segs.isEmpty && tris.isEmpty && rights.isEmpty && notes.isEmpty && dots.isEmpty ? '' : 'G${numberLine ? 'n' : ''}$view$segs$tris$rights$notes$dots'}Pl$range$points$slopes$hyperbolas$lines${verticals.isEmpty ? '' : 'v$verticals'}${parabolas.isEmpty ? '' : 'q$parabolas'}${curves.isEmpty ? '' : 'c$curves'}${circles.isEmpty ? '' : 'o$circles'}${grid ? '' : 'g0'}${labels.isEmpty ? '' : 'L$labels'}',
       ElemGeoFigure(:final points, :final polygon, :final segments, :final dashed, :final ticks, :final sideLabels, :final angles, :final rightAngles, :final circles) =>
         'Ge${[for (final (n, x, y) in points) '$n${x.toStringAsFixed(2)}:${y.toStringAsFixed(2)}'].join(',')}$polygon$segments$dashed$ticks$sideLabels$angles$rightAngles$circles',
       ElemIneqLineFigure(:final min, :final max, :final from, :final to, :final fromClosed, :final toClosed) =>
         'Iq$min/$max/$from$fromClosed/$to$toClosed',
       ElemVerticalCalcFigure(:final op, :final a, :final b, :final step) =>
         'Vc$op/$a/$b/$step',
+      ElemScatterFigure(:final points, :final xMin, :final xMax, :final xStep, :final yMin, :final yMax, :final yStep, :final xLabel, :final yLabel, :final diagonal) =>
+        'Sc$points$xMin/$xMax/$xStep/$yMin/$yMax/$yStep$xLabel/$yLabel$diagonal',
+      ElemBoxPlotFigure(:final boxes, :final min, :final max, :final step, :final unit, :final values) =>
+        'Bx$boxes$min/$max/$step$unit$values',
+      ElemExternalFigure(:final name, :final args) => 'Ex$name$args',
+      ElemVennFigure(:final sets, :final universe, :final regions, :final shaded) =>
+        'Vn$sets$universe${[for (final k in (regions.keys.toList()..sort())) '$k:${regions[k]}'].join(';')}'
+            '${(shaded.toList()..sort()).join(',')}',
     };

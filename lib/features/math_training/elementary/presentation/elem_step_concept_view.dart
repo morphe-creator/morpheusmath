@@ -1,12 +1,25 @@
 /// 스텝 개념 화면: 왼쪽 정보 판(종이 카드), 오른쪽 호롱이 대사·입력, 아래 Step 단계.
 library;
 
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart' show elemTypeKey;
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart' show elemTypeKey, elemUpperTreeId;
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_lesson.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_page_types.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_solve_aid.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_prereq_map.dart';
 
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_branch.dart' show ElemBranches;
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_concept_speech.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_external_figure.dart' show ElemExternalFigures;
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_graph_recall.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_guide_board.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_scroll_hint.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_solve_aid_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_infographic.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_motion.dart';
@@ -16,6 +29,8 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/page
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_choice_mark.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_two_tap.dart';
 
 class ElemStepConceptView extends StatefulWidget {
   const ElemStepConceptView({
@@ -24,6 +39,13 @@ class ElemStepConceptView extends StatefulWidget {
     required this.plan,
     this.finishLabel = '이 유형으로 연습',
     this.onFinish,
+    this.showRightScale,
+    this.koreanSteps = false,
+    this.wideChoices = false,
+    this.figureCanAdvance = false,
+    this.stepPicker = false,
+    this.twoTapConfirm = false,
+    this.numberedChoices = false,
   });
 
   final String title;
@@ -31,8 +53,48 @@ class ElemStepConceptView extends StatefulWidget {
   final String finishLabel;
   final VoidCallback? onFinish;
 
+  /// null 이면 오른쪽이 연습장일 때만 숨긴다. 과학 수학 흐름은 false(글자 크기 단추 한 줄만).
+  final bool? showRightScale;
+
+  /// true 이면 칩·오른쪽 글을 「1단계」처럼 한글로(과학 수학 흐름). 기본은 수학의 「Step 1」.
+  final bool koreanSteps;
+
+  /// true 이면 보기 글이 긴 물음(8자 이상 보기가 하나라도)은 한 줄에 하나씩 넓게 놓는다(사회 수학 흐름).
+  /// 기본 false: 수학 · 과학은 예전처럼 80칸 보기 그대로.
+  final bool wideChoices;
+
+  /// true 이면 그림 칸의 부품(갈림 카드 [ElemBranchCard] 등)이 [ElemStepAdvance.maybeOf] 로 「다음」을 대신 누를 수 있다.
+  /// 기본 false: 수학은 예전 그대로(부품이 넘기지 않는다).
+  final bool figureCanAdvance;
+
+  /// true 이면 아래 단계 칩 줄 대신 상단 바(뒤로가기와 설정 사이)에 「2/4 단계 이름 ▾」 칩 하나만 두고,
+  /// 누르면 단계 목록이 팝업으로 열린다(과학 v2 · 2026-12-05 t3232u, 사회 MidSocLessonPicker 와 같은 방식).
+  /// 기본 false: 수학은 예전 그대로(아래 칩 줄).
+  final bool stepPicker;
+
+  /// true 이면 보기(①~⑤ · ㄱㄴㄷ 번호 선지 포함)를 두 번 터치해 확정한다: 첫 터치는 강조 + 「한 번 더 누르면 확정」(처음 3번만),
+  /// 같은 보기를 다시 터치하면 채점, 다른 보기는 선택만 옮긴다(과학 v2 문제 화면 · 2026-12-05 t3258u). 기본 false: 한 번 터치로 바로 답한다.
+  final bool twoTapConfirm;
+
+  /// true 이면 객관식 보기에 원문자(① ② ③ …)를 붙여 보인다(시험지 형식 · 과학 v2 · 2026-12-05 t3260u).
+  /// 선지 데이터는 그대로 두고 [elemMarkedChoice] 로 붙인다. 기본 false.
+  final bool numberedChoices;
+
   @override
   State<ElemStepConceptView> createState() => _ElemStepConceptViewState();
+}
+
+/// 그림 칸 부품이 개념 틀의 「다음」을 부르는 통로([ElemStepConceptView.figureCanAdvance] 가 켜졌을 때만 있다).
+class ElemStepAdvance extends InheritedWidget {
+  const ElemStepAdvance({super.key, required this.next, required super.child});
+
+  /// 지금 대사에서 다음으로(물음이 풀리지 않았으면 아무것도 하지 않는다).
+  final VoidCallback next;
+
+  static ElemStepAdvance? maybeOf(BuildContext context) => context.dependOnInheritedWidgetOfExactType<ElemStepAdvance>();
+
+  @override
+  bool updateShouldNotify(ElemStepAdvance old) => false;
 }
 
 class _BoardView {
@@ -49,7 +111,7 @@ class _BoardView {
   final String current;
 }
 
-class _ElemStepConceptViewState extends State<ElemStepConceptView> {
+class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoTapState<ElemStepConceptView> {
   static const _circ = '①②③④⑤⑥⑦⑧⑨⑩';
 
   var _step = 0;
@@ -69,15 +131,68 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
   final _done = <String>{};
   var _inSupplement = false;
   var _suppStep = 0;
+
+  /// 아래 단계 칩: 지금 칩이 「다음」 단추 옆에서 잘리지 않게 보이는 곳으로 굴린다(2026-12-05).
+  final _chipKeys = <int, GlobalKey>{};
+  String? _chipShown;
+
+  GlobalKey _chipKey(int i) => _chipKeys.putIfAbsent(i, () => GlobalKey(debugLabel: 'elem-step-chip-$i'));
+
+  void _keepChipVisible() {
+    final tag = '${_inSupplement ? 's' : 'm'}$_index';
+    if (_chipShown == tag) return;
+    _chipShown = tag;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final ctx = _chipKeys[_index]?.currentContext;
+      if (ctx == null) return;
+      final reduce = ElemPageMotion.off(context);
+      Scrollable.ensureVisible(ctx, alignment: .5, duration: reduce ? Duration.zero : const Duration(milliseconds: 220), curve: Curves.easeOutCubic);
+    });
+  }
   var _returnStep = 0;
   var _returnBeat = 0;
+  final _ink = ElemInkSession();
+  final _inkByStep = <String, ElemInkController>{};
+
+  /// 풀이 도움 자료: 예제로 보인 걸음 수 · 힌트 그림 위 필기(장면마다) · 칠판 글 높이 재기용 키.
+  final _workedShown = <String, int>{};
+  final _hintInk = <String, ElemInkController>{};
+  final _boardContentKey = GlobalKey();
+  final _boardWorkKey = GlobalKey();
+
+  String get _inkKey => '${_inSupplement ? 's' : 'm'}-$_index';
+
+  void _bindInk({bool notify = false}) {
+    final ink = _inkByStep.putIfAbsent(_inkKey, ElemInkController.new);
+    _ink.bind(ink, notify: notify);
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _bindInk();
+    if (widget.twoTapConfirm) initTwoTap();
+  }
+
+  @override
+  void dispose() {
+    for (final c in _inkByStep.values) {
+      c.dispose();
+    }
+    for (final c in _hintInk.values) {
+      c.dispose();
+    }
+    _ink.dispose();
+    super.dispose();
+  }
 
   ElemLessonPlan get _plan => widget.plan;
   List<ElemConceptStep> get _track => _inSupplement ? _plan.supplements : _plan.steps;
   int get _index => _inSupplement ? _suppStep : _step;
   ElemConceptStep get step => _track[_index];
   ElemStepBeat get beat => step.beats[_beat];
-  String get _key => (_inSupplement ? 's' : 'm') + '-$_index-$_beat';
+  String get _key => '${_inSupplement ? 's' : 'm'}-$_index-$_beat';
   bool get _last {
     if (_inSupplement) {
       return _suppStep >= _plan.supplements.length - 1 && _beat >= step.beats.length - 1;
@@ -97,6 +212,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
     _input = '';
     _clearFraction();
     _picked = null;
+    twoTapClear();
     _tries = 0;
     final already = keepDone && _done.contains(_key);
     _resolved = already;
@@ -113,6 +229,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
       }
       _beat = beat;
       _resetBeat(keepDone: true);
+      _bindInk();
     });
   }
 
@@ -126,6 +243,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
       _forward = true;
       _beat = 0;
       _resetBeat(keepDone: true);
+      _bindInk();
     });
   }
 
@@ -137,6 +255,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
       _step = _returnStep;
       _beat = _returnBeat;
       _resetBeat(keepDone: true);
+      _bindInk();
     });
   }
 
@@ -226,7 +345,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
   }
 
   /// 중등 트리(중… ID)는 음수 답이 있어 숫자판에 - 키를 늘 보여 준다.
-  bool get _signedKey => _plan.treeId.startsWith('중');
+  bool get _signedKey => elemUpperTreeId(_plan.treeId);
 
   /// 소수로 답하는 물음이 있는 트리에서만 소수점 키를 보여 준다(초등 정수 화면 배치는 그대로).
   bool get _decimalKey => _plan.usesDecimalKey;
@@ -245,7 +364,54 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
     return b.boardWork;
   }
 
+  /// 지금 장면이 호롱이 풀어 주는 예제면 그 풀이 도움 자료, 아니면 null.
+  ElemWorkedExample? get _worked => beat.prompt?.aid?.worked;
+
+  int get _workedCount => _workedShown[_key] ?? 0;
+
+  void _workedNext() {
+    final w = _worked;
+    if (w == null) return;
+    ElemPageSfx.play(ElemSfxEvent.tap);
+    setState(() {
+      final n = (_workedCount + 1).clamp(0, w.steps.length);
+      _workedShown[_key] = n;
+      if (n >= w.steps.length) {
+        _resolved = true;
+        _correct = true;
+        _done.add(_key);
+      }
+    });
+    // 폰처럼 칠판이 낮으면 새로 쌓인 풀이 줄이 아래로 밀려 가려지므로, 그 줄이 보이게 끌어온다.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final ctx = _boardWorkKey.currentContext;
+      if (ctx == null || !mounted) return;
+      Scrollable.ensureVisible(
+        ctx,
+        duration: ElemPageMotion.off(context) ? Duration.zero : const Duration(milliseconds: 160),
+        alignment: 1.0,
+      );
+    });
+  }
+
+  /// 예제 칠판: 맨 위 큰 줄 + 지금까지 보인 풀이 줄(마지막 줄이 강조).
+  _BoardView _workedBoard(ElemWorkedExample w, ElemStepPrompt prompt) {
+    final lines = [
+      for (final s in w.steps.take(_workedCount))
+        if (s.board.isNotEmpty) s.board,
+    ];
+    final labeled = [for (var i = 0; i < lines.length; i++) _labelWork(i + 1, lines[i])];
+    return _BoardView(
+      expr: w.expr.isNotEmpty ? w.expr : prompt.question,
+      rule: '',
+      done: labeled.length > 1 ? labeled.sublist(0, labeled.length - 1) : const [],
+      current: labeled.isEmpty ? '' : labeled.last,
+    );
+  }
+
   _BoardView _boardView() {
+    final w = _worked;
+    if (w != null) return _workedBoard(w, beat.prompt!);
     var expr = '';
     var rule = '';
     var groupStart = 0;
@@ -293,28 +459,62 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
         visualDensity: VisualDensity.compact,
       );
 
+  /// 아래 줄 「이전」 · 「보충학습」 · 그래프 다시 보기: 글자가 테두리에 붙지 않게 양옆 여백을 둔다(2026-12-05).
+  ButtonStyle _sideKey(ButtonStyle base) => base.copyWith(
+        padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 14)),
+        minimumSize: const WidgetStatePropertyAll(Size(64, 40)),
+        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        visualDensity: VisualDensity.compact,
+      );
+
+  /// 「다음」만 가로를 조금 넓혀 누르기 쉽게 한다.
+  ButtonStyle _nextKey(ButtonStyle base) => base.copyWith(
+        padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 20)),
+        minimumSize: const WidgetStatePropertyAll(Size(96, 40)),
+        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        visualDensity: VisualDensity.compact,
+      );
+
   @override
   Widget build(BuildContext context) {
-    return ElemPageScaffold(
-      title: widget.title,
-      right: _inSupplement
-          ? '보충 ${_suppStep + 1} / ${_plan.supplements.length}'
-          : (step.isIntro ? '시작' : 'Step ${_stepNumber(_step)} / $_stepTotal'),
-      body: ElemPageTransition(
-        key: ValueKey('elem-page-${_inSupplement ? "s" : "m"}-$_index'),
-        forward: _forward,
-        child: ElemPageRegistry.build(
-          ElemPageContext(
-            step: step,
-            stepIndex: _index,
-            beatIndex: _beat,
-            figure: _stepFigure,
-            board: _board,
-            chat: _talk,
+    final page = _buildPage(context);
+    return widget.figureCanAdvance ? ElemStepAdvance(next: () => _next(), child: page) : page;
+  }
+
+  Widget _buildPage(BuildContext context) {
+    return ElemConceptSpeechHost(
+      grade: ElemPrereqMap.unitOfTree(_plan.treeId)?.grade,
+      step: step,
+      beatIndex: _beat,
+      child: ElemPageScaffold(
+        title: widget.title,
+        right: widget.stepPicker
+            ? ''
+            : _inSupplement
+            ? '보충 ${_suppStep + 1} / ${_plan.supplements.length}'
+            : (step.isIntro ? '시작' : (widget.koreanSteps ? '${_stepNumber(_step)} / $_stepTotal단계' : 'Step ${_stepNumber(_step)} / $_stepTotal')),
+        showRightScale: widget.showRightScale ?? !_isScratchRight,
+        actions: widget.stepPicker ? [_stepPickerChip()] : const [],
+        body: ElemInkScope(
+          session: _ink,
+          child: ElemPageTransition(
+            key: ValueKey('elem-page-${_inSupplement ? "s" : "m"}-$_index'),
+            forward: _forward,
+            child: ElemPageRegistry.build(
+              ElemPageContext(
+                step: step,
+                stepIndex: _index,
+                beatIndex: _beat,
+                figure: _stepFigure,
+                board: _board,
+                chat: _talk,
+                aidLeft: _aidLeft,
+              ),
+            ),
           ),
         ),
+        bottom: _bottom(),
       ),
-      bottom: _bottom(),
     );
   }
 
@@ -323,33 +523,68 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
 
   int get _stepTotal => _plan.steps.where((s) => !s.isIntro).length;
 
+  /// 오른쪽이 연습장뿐인 문제 틀이면 오른쪽 글자 크기 단추를 숨긴다.
+  bool get _isScratchRight {
+    const problem = {
+      ElemPageTypes.choice,
+      ElemPageTypes.choiceFigure,
+      ElemPageTypes.input,
+      ElemPageTypes.inputFigure,
+    };
+    return problem.contains(ElemPageTypes.resolve(step.type));
+  }
+
   /// 이 페이지에 속한 그림(어느 장면에 붙었든 처음 것).
   ElemFigure? get _stepFigure {
     for (final b in step.beats) {
-      if (b.figure != null) return b.figure;
+      if (b.figure != null && !ElemBranches.isFigure(b.figure)) return b.figure;
     }
     return null;
   }
 
 
-  bool get _calculating {
-    final view = _boardView();
-    return view.done.isNotEmpty || view.current.isNotEmpty;
-  }
+  /// 그래프 · 도형이 지금 화면에 안 보이면 다시 볼 직전 그림(중등 도형 단원, elem_graph_recall.dart). 없으면 null.
+  ElemFigure? get _graphRecall => elemFigureRecall(_track, _index, _beat,
+      shown: elemShownFigure(step.type, stepFigure: _stepFigure, boardFigure: _boardFigure), treeId: _plan.treeId);
 
-  /// 계산 줄이 있는 동안은 그림을 숨기고, 그림 전용 단계에서는 이전 장면의 그림을 유지한다.
+
+  /// 같은 Step의 이전 장면 도형을 참고용으로 유지하고, 중등 도형 단원에서는 이전 Step의 도형도 이어 보여 준다.
+  /// 새 그림이 나오면 그것을 쓰고, 지금 장면의 계산 줄(중간식·채움)이 칠판을 차지할 때만 잠시 숨긴다.
   ElemFigure? get _boardFigure {
-    if (_calculating) return null;
+    // 호롱이 풀어 주는 예제는 늘 글 칠판에 풀이 줄을 쌓는다(그림은 참고 칸에서 본다).
+    if (_worked != null) return null;
     ElemFigure? fig;
-    for (var i = 0; i <= _beat && i < step.beats.length; i++) {
-      if (step.beats[i].figure != null) fig = step.beats[i].figure;
+    if (elemCarryGeometryFigure(_plan.treeId)) {
+      for (var s = 0; s < _index && s < _track.length; s++) {
+        if (_track[s].isIntro) continue;
+        for (final b in _track[s].beats) {
+          if (b.figure != null && !ElemBranches.isFigure(b.figure)) fig = b.figure;
+        }
+      }
     }
+    for (var i = 0; i <= _beat && i < step.beats.length; i++) {
+      if (step.beats[i].figure != null && !ElemBranches.isFigure(step.beats[i].figure)) fig = step.beats[i].figure;
+    }
+    if (fig == null) return null;
+    final view = _boardView();
+    // 안내 그래프 판은 계산 줄이 나와도 그림을 그대로 두고 한 판에 함께 보인다.
+    if (view.current.isNotEmpty && !(fig is ElemPlaneFigure && fig.guideBoard)) return null;
     return fig;
   }
 
   Widget _board() {
     final view = _boardView();
     final figure = _boardFigure;
+    if (figure is ElemPlaneFigure && figure.guideBoard) {
+      return ElemGuideBoard(
+        figure: figure,
+        label: step.title,
+        expr: view.expr,
+        rule: view.rule,
+        done: view.done,
+        current: view.current,
+      );
+    }
     if (figure != null) {
       return ElemFigureCard(
         cardKey: const ValueKey('elem-chalkboard'),
@@ -362,11 +597,17 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
       child: LayoutBuilder(
               builder: (context, c) {
-                return SingleChildScrollView(
+                return ElemScrollHint(
+                  child: SingleChildScrollView(
                   child: ConstrainedBox(
                     constraints: BoxConstraints(minHeight: c.maxHeight),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Column(
+                      key: _boardContentKey,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      mainAxisSize: MainAxisSize.min,
                       children: [
                         ElemPaneLabel(step.title),
                         if (view.expr.isNotEmpty) ...[
@@ -406,7 +647,9 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
                               ),
                             ),
                           if (view.current.isNotEmpty)
-                            Container(
+                            KeyedSubtree(
+                              key: _boardWorkKey,
+                              child: Container(
                               key: const ValueKey('elem-board-work'),
                               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
                               decoration: BoxDecoration(
@@ -420,10 +663,14 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
                                 style: const TextStyle(color: EyChrome.ink, fontSize: 24, fontWeight: FontWeight.w900, height: 1.25),
                               ),
                             ),
+                            ),
                         ],
+                      ],
+                        ),
                       ],
                     ),
                   ),
+                ),
                 );
               },
             ),
@@ -435,7 +682,8 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
       padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
       child: LayoutBuilder(
         builder: (context, c) {
-          return SingleChildScrollView(
+          return ElemScrollHint(
+            child: SingleChildScrollView(
             child: ConstrainedBox(
               constraints: BoxConstraints(minHeight: c.maxHeight),
               child: Column(
@@ -462,16 +710,50 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
                                   ? ElemPageMotion.studentTyping
                                   : ElemPageMotion.typing) +
                           ElemPageMotion.afterMessage,
-                      child: _promptPane(beat.prompt!),
+                      child: beat.prompt!.aid?.worked != null ? _workedPane(beat.prompt!, c.maxWidth) : _promptPane(beat.prompt!),
+                    ),
+                  ],
+                  // 갈림 카드는 큰 그림 칸 대신 말풍선 아래 작은 카드로(왼쪽 판에는 앞에서 보던 그림이 그대로 남는다).
+                  if (ElemBranches.isFigure(beat.figure)) ...[
+                    const SizedBox(height: 10),
+                    ElemAppear(
+                      key: ValueKey('elem-branch-$_step-$_beat'),
+                      delay: (beat.speech.isEmpty ? Duration.zero : ElemPageMotion.typing) + ElemPageMotion.afterMessage,
+                      child: Builder(builder: (bc) => ElemExternalFigures.buildLoose(bc, beat.figure! as ElemExternalFigure)),
                     ),
                   ],
                 ],
               ),
             ),
+          ),
           );
         },
       ),
     );
+  }
+
+  Widget _workedPane(ElemStepPrompt prompt, double maxWidth) {
+    return ElemWorkedPane(
+      example: prompt.aid!.worked!,
+      question: prompt.question,
+      answer: prompt.answer,
+      shown: _workedCount,
+      onNext: _workedNext,
+      maxWidth: maxWidth,
+    );
+  }
+
+  /// 왼쪽 판에 참고 칸 · 힌트 탭을 입힌다(이 장면에 풀이 도움 자료가 있을 때만).
+  Widget Function(Widget base)? get _aidLeft {
+    final aid = beat.prompt?.aid;
+    if (aid == null || !aid.hasPanel) return null;
+    return (base) => ElemAidPane(
+          aid: aid,
+          board: base,
+          hintInk: _hintInk.putIfAbsent(_key, ElemInkController.new),
+          resetKey: _key,
+          contentKey: _boardContentKey,
+        );
   }
 
   Widget _promptPane(ElemStepPrompt prompt) {
@@ -486,7 +768,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
           style: const TextStyle(color: EyChrome.ink, fontSize: 18, fontWeight: FontWeight.w900),
         ),
         const SizedBox(height: 6),
-        if (prompt.isChoice) _choices(prompt) else _keypad(),
+        if (prompt.isChoice) _choicesWithHint(prompt) else _keypad(),
         if (_tries > 0 && !_correct) ...[
           const SizedBox(height: 8),
           Text(
@@ -525,7 +807,117 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
     );
   }
 
+  /// 보기 글이 긴 물음(사회 · 과학의 문장형 보기): 80칸에 줄여 넣으면 글씨가 읽을 수 없이 작아지므로
+  /// 한 줄에 하나씩, 칸 너비 그대로 늘리고 글이 길면 줄을 바꾼다(2026-12-05, [ElemStepConceptView.wideChoices] 일 때만).
+  static bool longChoices(ElemStepPrompt prompt) => prompt.choices.any((c) => c.characters.length > 7);
+
+  /// 두 번 터치 방식(twoTapConfirm)이 켜졌을 때 첫 터치로 강조된 보기에 굵은 테두리를 준다.
+  WidgetStateProperty<BorderSide?>? _armedSide(String c) =>
+      widget.twoTapConfirm && !_resolved && tapArmed == c ? WidgetStatePropertyAll(BorderSide(color: EyChrome.ink, width: 3)) : null;
+
+  /// 방금 확정한 보기를 한 번 튀게 한다.
+  Widget _popWrap(String c, Widget button) => widget.twoTapConfirm ? ElemTwoTapPop(active: _picked == c && (_resolved || _tries > 0), child: button) : button;
+
+  /// 보기를 터치했다: 두 번 터치 방식이면 첫 터치는 강조, 같은 보기를 다시 터치하면 확정한다.
+  void _tapChoice(String c) {
+    if (_resolved) return;
+    if (!widget.twoTapConfirm) {
+      _submit(c);
+      return;
+    }
+    if (twoTap(c, _key)) _submit(c);
+  }
+
+  Widget _choicesWithHint(ElemStepPrompt prompt) {
+    final cs = _choices(prompt);
+    if (!widget.twoTapConfirm) return cs;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      cs,
+      if (tapHintOn && tapArmed != null && !_resolved) const Align(alignment: Alignment.centerLeft, child: ElemTwoTapHint()),
+    ]);
+  }
+
+  /// 보기에 보여 줄 글(원문자 붙임 여부는 [ElemStepConceptView.numberedChoices]).
+  String _label(ElemStepPrompt prompt, int i) => widget.numberedChoices ? elemMarkedChoice(i, prompt.choices[i]) : prompt.choices[i];
+
+  /// 시험지 ㄱㄴㄷ 보기(짧은 선지 5개 이하)는 스크롤 없이 한눈에 들어오게 촘촘히 놓는다.
+  static bool examChoices(ElemStepPrompt prompt) => prompt.choices.length >= 3 && prompt.choices.every((c) => RegExp(r'^[ㄱㄴㄷㄹ, ]+$').hasMatch(c));
+
   Widget _choices(ElemStepPrompt prompt) {
+    if (widget.numberedChoices && examChoices(prompt)) {
+      return Wrap(
+        spacing: 6,
+        runSpacing: 6,
+        children: [
+          for (var i = 0; i < prompt.choices.length; i++)
+            _popWrap(
+              prompt.choices[i],
+              SizedBox(
+                height: 38,
+                child: OutlinedButton(
+                  key: ValueKey('elem-step-choice-$i'),
+                  style: _compactKey(elemOutlined()).copyWith(
+                    padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 12, vertical: 4)),
+                    backgroundColor: WidgetStatePropertyAll(_choiceFill(prompt, prompt.choices[i])),
+                    foregroundColor: const WidgetStatePropertyAll(EyChrome.ink),
+                    side: _armedSide(prompt.choices[i]),
+                  ),
+                  onPressed: _resolved ? null : () => _tapChoice(prompt.choices[i]),
+                  child: FittedBox(fit: BoxFit.scaleDown, child: elemMathText(_label(prompt, i), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, height: 1.1))),
+                ),
+              ),
+            ),
+        ],
+      );
+    }
+    if (widget.wideChoices && longChoices(prompt)) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (var i = 0; i < prompt.choices.length; i++)
+            Padding(
+              padding: EdgeInsets.only(bottom: i == prompt.choices.length - 1 ? 0 : 6),
+              child: _popWrap(prompt.choices[i], OutlinedButton(
+                key: ValueKey('elem-step-choice-$i'),
+                style: _compactKey(elemOutlined()).copyWith(
+                  padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 12, vertical: 7)),
+                  alignment: Alignment.centerLeft,
+                  backgroundColor: WidgetStatePropertyAll(_choiceFill(prompt, prompt.choices[i])),
+                  foregroundColor: const WidgetStatePropertyAll(EyChrome.ink),
+                  side: _armedSide(prompt.choices[i]),
+                ),
+                onPressed: _resolved ? null : () => _tapChoice(prompt.choices[i]),
+                child: elemMathText(_label(prompt, i), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, height: 1.25)),
+              )),
+            ),
+        ],
+      );
+    }
+    // 짧은 낱말 보기(4~7자, 예: 「초록과 파랑」): 80칸에 줄여 넣으면 글이 테두리에 붙으므로
+    // 글 너비 + 안쪽 여백 14로 늘린다(최소 80). 수 보기(1~3자)와 수학(wideChoices: false)은 80칸 그대로(2026-12-05 rest).
+    if (widget.wideChoices && prompt.choices.any((c) => c.characters.length > 3)) {
+      return Wrap(
+        spacing: 8,
+        runSpacing: 8,
+        children: [
+          for (var i = 0; i < prompt.choices.length; i++)
+            ConstrainedBox(
+              constraints: const BoxConstraints(minWidth: 80, minHeight: 44),
+              child: _popWrap(prompt.choices[i], OutlinedButton(
+                key: ValueKey('elem-step-choice-$i'),
+                style: _compactKey(elemOutlined()).copyWith(
+                  padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 14, vertical: 8)),
+                  backgroundColor: WidgetStatePropertyAll(_choiceFill(prompt, prompt.choices[i])),
+                  foregroundColor: const WidgetStatePropertyAll(EyChrome.ink),
+                  side: _armedSide(prompt.choices[i]),
+                ),
+                onPressed: _resolved ? null : () => _tapChoice(prompt.choices[i]),
+                child: elemMathText(_label(prompt, i), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, height: 1.2)),
+              )),
+            ),
+        ],
+      );
+    }
     return Wrap(
       spacing: 6,
       runSpacing: 6,
@@ -534,21 +926,23 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
           SizedBox(
             width: 80,
             height: 40,
-            child: OutlinedButton(
+            child: _popWrap(prompt.choices[i], OutlinedButton(
               key: ValueKey('elem-step-choice-$i'),
               style: _compactKey(elemOutlined()).copyWith(
                 backgroundColor: WidgetStatePropertyAll(_choiceFill(prompt, prompt.choices[i])),
                 foregroundColor: const WidgetStatePropertyAll(EyChrome.ink),
+                  side: _armedSide(prompt.choices[i]),
               ),
-              onPressed: _resolved ? null : () => _submit(prompt.choices[i]),
-              child: FittedBox(fit: BoxFit.scaleDown, child: elemMathText(prompt.choices[i], style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800))),
-            ),
+              onPressed: _resolved ? null : () => _tapChoice(prompt.choices[i]),
+              child: FittedBox(fit: BoxFit.scaleDown, child: elemMathText(_label(prompt, i), style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800))),
+            )),
           ),
       ],
     );
   }
 
   Color _choiceFill(ElemStepPrompt prompt, String c) {
+    if (widget.twoTapConfirm && !_resolved && tapArmed == c) return kElemTwoTapArmedFill;
     if (!_resolved && _picked != c) return EyChrome.paperCard;
     if (prompt.accepts(c) && (_resolved || _picked == c)) return EyChrome.choiceCorrect;
     if (_picked == c) return EyChrome.choiceWrong;
@@ -779,12 +1173,83 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
     return prompt.reactions[_picked!];
   }
 
+  /// 단계 이름(칩 · 목록 공용).
+  String _trackName(int i) {
+    final st = _track[i];
+    if (_inSupplement) return '보충 ${i + 1}';
+    if (st.isIntro) return '시작';
+    final t = st.title.replaceFirst(RegExp(r'^Step\s*\d+\s*[·:.-]?\s*'), '').trim();
+    return t.isEmpty ? '${_stepNumber(i)}단계' : t;
+  }
+
+  /// 상단 바의 「지금 단계 ▾」 칩([ElemStepConceptView.stepPicker]).
+  Widget _stepPickerChip() {
+    final n = _track.length;
+    final w = MediaQuery.maybeOf(context)?.size.width ?? 1000;
+    final maxW = math.min(math.min(w * .34, 380.0), math.max(64.0, w - 420));
+    final short = maxW < 130;
+    final numbered = _inSupplement ? '${_index + 1}/$n' : (step.isIntro ? '시작' : '${_stepNumber(_index)}/$_stepTotal');
+    final label = short || step.isIntro ? numbered : '$numbered ${_trackName(_index)}';
+    const ink = EyChrome.ink;
+    return PopupMenuButton<int>(
+      key: const ValueKey('elem-step-picker'),
+      tooltip: '단계 고르기',
+      position: PopupMenuPosition.under,
+      constraints: BoxConstraints(minWidth: 220, maxWidth: (w * .5).clamp(260.0, 440.0)),
+      initialValue: _index,
+      onSelected: (i) {
+        ElemPageSfx.play(ElemSfxEvent.tap);
+        _goto(step: i, beat: 0);
+      },
+      itemBuilder: (context) => [
+        for (var i = 0; i < n; i++)
+          PopupMenuItem<int>(
+            key: ValueKey('elem-step-chip-$i'),
+            value: i,
+            height: 40,
+            child: Row(children: [
+              Container(
+                width: 24,
+                height: 24,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(shape: BoxShape.circle, color: i == _index ? EyChrome.ink : (i < _index ? const Color(0xFF3E8E5A) : const Color(0xFFD5CFD2))),
+                child: Text(i < _index ? '✓' : (_track[i].isIntro && !_inSupplement ? '•' : '${_inSupplement ? i + 1 : _stepNumber(i)}'),
+                    textScaler: TextScaler.noScaling, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w900, color: Colors.white)),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(_trackName(i),
+                    maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 15, fontWeight: i == _index ? FontWeight.w900 : FontWeight.w600, color: ink)),
+              ),
+            ]),
+          ),
+      ],
+      child: ConstrainedBox(
+        constraints: BoxConstraints(maxWidth: maxW),
+        child: Container(
+          margin: const EdgeInsets.symmetric(horizontal: 4),
+          padding: const EdgeInsets.fromLTRB(12, 5, 4, 5),
+          decoration: BoxDecoration(color: const Color(0xFFF3EEE4), borderRadius: BorderRadius.circular(18), border: Border.all(color: ink.withValues(alpha: .3))),
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            Flexible(
+              child: Text(label,
+                  key: const ValueKey('elem-step-current'), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: ink)),
+            ),
+            const Icon(Icons.arrow_drop_down_rounded, color: ink, size: 24),
+          ]),
+        ),
+      ),
+    );
+  }
+
   Widget _bottom() {
+    _keepChipVisible();
+    final tight = (MediaQuery.maybeOf(context)?.textScaler.scale(10) ?? 10) > 11.5 || (MediaQuery.maybeOf(context)?.size.width ?? 1000) < 900;
     return Row(
       children: [
         OutlinedButton(
           key: const ValueKey('elem-concept-prev'),
-          style: _compactKey(elemOutlined()),
+          style: _sideKey(elemOutlined()),
           onPressed: _index == 0 && _beat == 0 ? null : _prev,
           child: const Text('이전'),
         ),
@@ -792,12 +1257,24 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
           const SizedBox(width: 8),
           OutlinedButton(
             key: ValueKey(_inSupplement ? 'elem-concept-main' : 'elem-concept-supplement'),
-            style: _compactKey(elemOutlined()),
+            style: _sideKey(elemOutlined()),
             onPressed: _inSupplement ? _leaveSupplement : _enterSupplement,
             child: Text(_inSupplement ? '본편으로' : '보충학습'),
           ),
         ],
+        if (_graphRecall case final graph?) ...[
+          const SizedBox(width: 8),
+          OutlinedButton(
+            key: const ValueKey('elem-concept-graph-recall'),
+            style: _sideKey(elemOutlined()),
+            onPressed: () => showElemFigureZoom(context, graph, title: '${elemRecallLabel(graph)} 다시 보기'),
+            child: Text(elemRecallLabel(graph)),
+          ),
+        ],
         const SizedBox(width: 8),
+        if (widget.stepPicker)
+          const Spacer()
+        else
         Expanded(
           child: SingleChildScrollView(
             key: const ValueKey('elem-step-bar'),
@@ -806,11 +1283,13 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
               children: [
                 for (var i = 0; i < _track.length; i++)
                   Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 3),
+                    key: _chipKey(i),
+                    padding: EdgeInsets.symmetric(horizontal: tight ? 2 : 3),
                     child: _StepChip(
+                      tight: tight,
                       label: _inSupplement
                           ? '보충 ${i + 1}'
-                          : (_track[i].isIntro ? '시작' : 'Step ${_stepNumber(i)}'),
+                          : (_track[i].isIntro ? '시작' : (widget.koreanSteps ? '${_stepNumber(i)}단계' : 'Step ${_stepNumber(i)}')),
                       current: i == _index,
                       onTap: () {
                         ElemPageSfx.play(ElemSfxEvent.tap);
@@ -826,7 +1305,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
         const SizedBox(width: 8),
         FilledButton(
           key: ValueKey(_last ? (_inSupplement ? 'elem-concept-main-next' : 'elem-concept-finish') : 'elem-concept-next'),
-          style: _compactKey(elemFilled()),
+          style: _nextKey(elemFilled()),
           onPressed: _canNext ? _next : null,
           child: Text(_last ? (_inSupplement ? '본편으로' : widget.finishLabel) : '다음'),
         ),
@@ -836,7 +1315,10 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> {
 }
 
 class _StepChip extends StatelessWidget {
-  const _StepChip({required this.label, required this.current, required this.onTap, required this.index});
+  const _StepChip({required this.label, required this.current, required this.onTap, required this.index, this.tight = false});
+
+  /// 좁은 화면 · 큰 글자: 칩 양옆 여백을 줄여 더 많은 칩이 「다음」 앞에 들어가게.
+  final bool tight;
 
   final String label;
   final bool current;
@@ -853,7 +1335,7 @@ class _StepChip extends StatelessWidget {
         borderRadius: BorderRadius.circular(8),
         onTap: onTap,
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+          padding: EdgeInsets.symmetric(horizontal: tight ? 6 : 8, vertical: 6),
           child: Text(
             label,
             style: TextStyle(

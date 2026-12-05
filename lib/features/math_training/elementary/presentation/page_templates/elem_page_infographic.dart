@@ -15,6 +15,9 @@ library;
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_dialogue.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_sfx.dart';
@@ -31,10 +34,12 @@ Widget buildElemPageInfographic(ElemPageContext c, {int figureFlex = 12, int cha
     children: [
       Expanded(
         flex: figureFlex,
-        child: ElemFigureCard(figure: figure, label: '$labelPrefix${c.step.title}'),
+        child: ElemTextScalePane.left(
+          child: ElemInkLayer(child: ElemFigureCard(figure: figure, label: '$labelPrefix${c.step.title}')),
+        ),
       ),
       const SizedBox(width: 10),
-      Expanded(flex: chatFlex, child: c.chat()),
+      Expanded(flex: chatFlex, child: ElemTextScalePane.right(child: c.chat())),
     ],
   );
 }
@@ -49,55 +54,81 @@ class ElemFigureCard extends StatelessWidget {
   /// 종이 카드에 붙일 키(기존 화면 키를 이어 받을 때).
   final Key? cardKey;
 
+  /// 카드가 이보다 낮으면(가로 폰 · 큰 글자) 머리 줄을 한 줄로 줄이고 여백을 좁혀 그림 칸을 넓힌다(2026-12-05).
+  static const compactBelow = 300.0;
+
   @override
   Widget build(BuildContext context) {
-    return EyPaperCard(
-      key: cardKey,
-      padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Row(
-            children: [
-              Flexible(child: ElemPaneLabel(label)),
-              const Spacer(),
-              const Icon(Icons.zoom_out_map_rounded, size: 18, color: EyChrome.inkSoft),
-              const SizedBox(width: 4),
-              const Text(
-                '눌러서 크게',
-                style: TextStyle(color: EyChrome.inkSoft, fontSize: 13, fontWeight: FontWeight.w800),
-              ),
-            ],
-          ),
-          const SizedBox(height: 10),
-          Expanded(
-            child: Material(
-              color: Colors.white,
-              borderRadius: BorderRadius.circular(12),
-              child: InkWell(
-                key: const ValueKey('elem-figure-tap'),
-                borderRadius: BorderRadius.circular(12),
-                onTap: () {
-                  ElemPageSfx.play(ElemSfxEvent.infographicOpen);
-                  showElemFigureZoom(context, figure, title: label);
-                },
-                child: Ink(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(12),
-                    border: Border.all(color: EyChrome.line),
+    return LayoutBuilder(builder: (context, c) {
+      final compact = c.hasBoundedHeight && c.maxHeight < compactBelow;
+      return EyPaperCard(
+        key: cardKey,
+        padding: compact ? const EdgeInsets.fromLTRB(10, 7, 10, 8) : const EdgeInsets.fromLTRB(14, 12, 14, 12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Row(
+              children: [
+                Flexible(child: compact ? _OneLineLabel(label) : ElemPaneLabel(label)),
+                const Spacer(),
+                const Icon(Icons.zoom_out_map_rounded, size: 18, color: EyChrome.inkSoft),
+                if (!compact) ...[
+                  const SizedBox(width: 4),
+                  const Text(
+                    '눌러서 크게',
+                    style: TextStyle(color: EyChrome.inkSoft, fontSize: 13, fontWeight: FontWeight.w800),
                   ),
-                  child: Padding(
-                    padding: const EdgeInsets.all(10),
-                    child: ElemFigureView(figure, key: const ValueKey('elem-board-figure')),
+                ],
+              ],
+            ),
+            SizedBox(height: compact ? 5 : 10),
+            Expanded(
+              child: Material(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(12),
+                child: InkWell(
+                  key: const ValueKey('elem-figure-tap'),
+                  borderRadius: BorderRadius.circular(12),
+                  onTap: () {
+                    ElemPageSfx.play(ElemSfxEvent.infographicOpen);
+                    showElemFigureZoom(context, figure, title: label);
+                  },
+                  child: Ink(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: EyChrome.line),
+                    ),
+                    child: Padding(
+                      padding: EdgeInsets.all(compact ? 4 : 10),
+                      child: ElemFigureView(figure, key: const ValueKey('elem-board-figure')),
+                    ),
                   ),
                 ),
               ),
             ),
-          ),
-        ],
-      ),
-    );
+          ],
+        ),
+      );
+    });
   }
+}
+
+/// 낮은 카드용 이름표: 한 줄, 넘치면 말줄임(큰 글자에서 두 줄로 그림 칸을 먹지 않게).
+class _OneLineLabel extends StatelessWidget {
+  const _OneLineLabel(this.text);
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 2),
+        decoration: BoxDecoration(color: EyChrome.seal, borderRadius: BorderRadius.circular(6)),
+        child: elemMathText(
+          text,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: const TextStyle(color: Colors.white, fontSize: 13, fontWeight: FontWeight.w900),
+        ),
+      );
 }
 
 /// 그림을 별도 전체 화면 창으로 크게 보여 준다. 두 손가락으로 확대·이동, 닫기 버튼.
@@ -143,7 +174,7 @@ class _ElemFigureZoomPage extends StatelessWidget {
                   child: Row(
                     children: [
                       Expanded(
-                        child: Text(
+                        child: elemMathText(
                           title,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,

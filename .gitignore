@@ -87,3 +87,12 @@ functions/node_modules/
 # OS
 .DS_Store
 Thumbs.db
+# 루트 작업 백업·임시·로그 (2026-12-05)
+/_backup/
+/tmp/
+/.codex_tmp/
+/_logs/
+/.tmp_passive/
+/.codex-attachments/
+/.codex-remote-attachments/
+/build_backup_*/

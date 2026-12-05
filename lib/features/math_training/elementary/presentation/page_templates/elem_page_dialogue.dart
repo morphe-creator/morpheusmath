@@ -6,6 +6,8 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_template.dart';
 
 Widget buildElemPageDialogue(ElemPageContext c) {
@@ -13,9 +15,9 @@ Widget buildElemPageDialogue(ElemPageContext c) {
     key: const ValueKey('elem-page-dialogue'),
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      Expanded(flex: 12, child: c.board()),
+      Expanded(flex: 12, child: ElemTextScalePane.left(child: c.leftPane(ElemInkLayer(child: c.board())))),
       const SizedBox(width: 10),
-      Expanded(flex: 9, child: c.chat()),
+      Expanded(flex: 9, child: ElemTextScalePane.right(child: c.chat())),
     ],
   );
 }

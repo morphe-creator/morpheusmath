@@ -7,15 +7,19 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view.dart';
-import 'package:morpheusmath/features/math_training/elementary/presentation/elem_scratch_pad.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink_pages.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_hollong.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/popup_figure_button.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_sound_settings.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 
 /// 저학년 글자 크기.
 abstract final class ElemText {
@@ -29,14 +33,14 @@ abstract final class ElemText {
 /// 저학년용으로 글씨를 키운 버튼 모양(색 쌍은 EyChrome 그대로).
 ButtonStyle elemFilled() => EyChrome.filled().copyWith(
       textStyle: const WidgetStatePropertyAll(
-        TextStyle(fontWeight: FontWeight.w900, fontSize: ElemText.button),
+        TextStyle(fontWeight: FontWeight.w900, fontSize: ElemText.button, fontFamily: 'Roboto', fontFamilyFallback: AppTypography.fontFallback),
       ),
       minimumSize: const WidgetStatePropertyAll(Size(72, 46)),
     );
 
 ButtonStyle elemOutlined() => EyChrome.outlined().copyWith(
       textStyle: const WidgetStatePropertyAll(
-        TextStyle(fontWeight: FontWeight.w900, fontSize: ElemText.button),
+        TextStyle(fontWeight: FontWeight.w900, fontSize: ElemText.button, fontFamily: 'Roboto', fontFamilyFallback: AppTypography.fontFallback),
       ),
       minimumSize: const WidgetStatePropertyAll(Size(64, 46)),
     );
@@ -51,6 +55,8 @@ class ElemPageScaffold extends StatelessWidget {
     this.bottom,
     this.onBack,
     this.actions = const [],
+    this.showLeftScale = true,
+    this.showRightScale = true,
   });
 
   final String title;
@@ -62,67 +68,119 @@ class ElemPageScaffold extends StatelessWidget {
   /// 뒤로가기 버튼 바로 옆에 놓는 작은 버튼들(예: 읽어주기 켬/끔).
   final List<Widget> actions;
 
+  /// 상단 줄 왼쪽(뒤로가기 옆) 글자 크기 단추.
+  final bool showLeftScale;
+
+  /// 상단 줄 오른쪽 글자 크기 단추. 오른쪽이 연습장뿐이면 끈다.
+  final bool showRightScale;
+
   @override
   Widget build(BuildContext context) {
-    return Theme(
-      data: EyChrome.theme(Theme.of(context)),
-      child: Scaffold(
-        backgroundColor: EyChrome.paper,
-        body: SafeArea(
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                SizedBox(
-                  height: 42,
-                  child: Row(
-                    children: [
-                      IconButton(
-                        tooltip: '뒤로',
-                        onPressed: onBack ?? () => Navigator.of(context).maybePop(),
-                        icon: const Icon(Icons.arrow_back, color: EyChrome.ink),
-                      ),
-                      ...actions,
-                      const SizedBox(width: 4),
-                      Expanded(
-                        child: Text(
-                          title,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
-                            color: EyChrome.ink,
-                            fontSize: ElemText.title,
-                            fontWeight: FontWeight.w900,
+    return ElemTextScaleHost(
+      child: Theme(
+        data: EyChrome.theme(Theme.of(context)),
+        child: Scaffold(
+          backgroundColor: EyChrome.paper,
+          body: SafeArea(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  SizedBox(
+                    height: 42,
+                    child: Row(
+                      children: [
+                        IconButton(
+                          tooltip: '뒤로',
+                          onPressed: onBack ?? () => Navigator.of(context).maybePop(),
+                          icon: const Icon(Icons.arrow_back, color: EyChrome.ink),
+                        ),
+                        if (showLeftScale) const ElemTextScaleButtons(side: ElemTextScaleSide.left),
+                        ...actions,
+                        const ElemSoundSettingsButton(),
+                        const SizedBox(width: 4),
+                        Expanded(
+                          // 제목의 지수 · 분수 · 근호(`y = ax^{2}`)는 수식으로 그린다.
+                          child: elemMathText(
+                            title,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                              color: EyChrome.ink,
+                              fontSize: ElemText.title,
+                              fontWeight: FontWeight.w900,
+                            ),
                           ),
                         ),
-                      ),
-                      if (right.isNotEmpty)
-                        Text(
-                          right,
-                          style: const TextStyle(
-                            color: EyChrome.inkSoft,
-                            fontSize: 15,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                      const SizedBox(width: 8),
-                    ],
+                        if (showRightScale) const ElemTextScaleButtons(side: ElemTextScaleSide.right),
+                        if (right.isNotEmpty)
+                          ElemBaseTextScale.chipAtEndOf(context)
+                              // 사회 화면: 칩을 상단 바 오른쪽 끝에 붙인다(제목이 남는 칸을 다 차지).
+                              ? ConstrainedBox(
+                                  constraints: const BoxConstraints(maxWidth: 190),
+                                  child: Text(
+                                    right,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    textAlign: TextAlign.end,
+                                    style: const TextStyle(color: EyChrome.inkSoft, fontSize: 15, fontWeight: FontWeight.w800),
+                                  ),
+                                )
+                              : Flexible(
+                                  child: Text(
+                                    right,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    textAlign: TextAlign.end,
+                                    style: const TextStyle(
+                                      color: EyChrome.inkSoft,
+                                      fontSize: 15,
+                                      fontWeight: FontWeight.w800,
+                                    ),
+                                  ),
+                                ),
+                        const SizedBox(width: 8),
+                      ],
+                    ),
                   ),
-                ),
-                const SizedBox(height: 4),
-                Expanded(child: body),
-                if (bottom != null) ...[
-                  const SizedBox(height: 8),
-                  bottom!,
+                  const SizedBox(height: 4),
+                  Expanded(child: body),
+                  if (bottom != null) ...[
+                    const SizedBox(height: 8),
+                    bottom!,
+                  ],
                 ],
-              ],
+              ),
             ),
           ),
         ),
       ),
     );
   }
+}
+
+/// 지금 읽어 주는 대사. 말풍선이 이 값과 같으면 살짝 강조한다.
+class ElemSpeechHighlightScope extends InheritedWidget {
+  const ElemSpeechHighlightScope({
+    super.key,
+    required this.text,
+    required this.student,
+    required super.child,
+  });
+
+  final String? text;
+  final bool student;
+
+  static ElemSpeechHighlightScope? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<ElemSpeechHighlightScope>();
+
+  bool matches(String line, bool isStudent) =>
+      text != null && text!.isNotEmpty && text == line && student == isStudent;
+
+  @override
+  bool updateShouldNotify(ElemSpeechHighlightScope old) =>
+      text != old.text || student != old.student;
 }
 
 /// 메신저 말풍선. 호롱(선생님)은 왼쪽, 학생 프로필은 오른쪽. 색은 EyChrome 을 쓴다.
@@ -157,6 +215,7 @@ class _ElemBubbleState extends State<ElemBubble> {
     const avatarSize = 44.0;
     const gapW = 8.0;
     final student = widget.student;
+    final highlighted = ElemSpeechHighlightScope.maybeOf(context)?.matches(widget.text, student) ?? false;
     final bubbleMax = (widget.maxWidth - avatarSize - gapW).clamp(96.0, widget.maxWidth);
     final bubble = Container(
       constraints: BoxConstraints(maxWidth: bubbleMax),
@@ -169,6 +228,10 @@ class _ElemBubbleState extends State<ElemBubble> {
           bottomLeft: student ? r : tight,
           bottomRight: student ? tight : r,
         ),
+        border: highlighted ? Border.all(color: EyChrome.seal, width: 2) : null,
+        boxShadow: highlighted
+            ? [BoxShadow(color: EyChrome.seal.withValues(alpha: 0.28), blurRadius: 8, spreadRadius: 1)]
+            : null,
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -330,14 +393,23 @@ class ElemFigurePanel extends StatefulWidget {
 
 class _ElemFigurePanelState extends State<ElemFigurePanel> {
   late bool _pad = widget.figure == null || !widget.initiallyOpen;
-  final _padKey = GlobalKey<ElemScratchPadState>();
+  final _padInk = ElemInkPages();
+  final _figInk = ElemInkController();
+
+  @override
+  void dispose() {
+    _padInk.dispose();
+    _figInk.dispose();
+    super.dispose();
+  }
 
   @override
   void didUpdateWidget(covariant ElemFigurePanel oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.figure != widget.figure) {
       _pad = widget.figure == null;
-      _padKey.currentState?.clear();
+      _padInk.reset();
+      _figInk.reset();
     }
   }
 
@@ -397,14 +469,36 @@ class _ElemFigurePanelState extends State<ElemFigurePanel> {
             ],
           ),
           const SizedBox(height: 6),
+          // 연습장은 쪽 넘김 도구 줄을 스스로 가진다. 그림 위 필기만 바깥 도구 줄을 쓴다.
+          if (!(fig == null || showPad)) ...[
+            ElemInkToolbar(controller: _figInk),
+            const SizedBox(height: 6),
+          ],
           Expanded(
             child: fig == null || showPad
-                ? ElemScratchPad(key: _padKey)
-                : ColoredBox(
-                    color: Colors.white,
-                    child: Padding(
-                      padding: const EdgeInsets.all(8),
-                      child: ElemFigureView(fig),
+                ? ElemPagedScratchPad(pages: _padInk, surfaceKey: const ValueKey('elem-scratch-pad'))
+                : DecoratedBox(
+                    decoration: BoxDecoration(
+                      color: Colors.white,
+                      borderRadius: BorderRadius.circular(10),
+                      border: Border.all(color: EyChrome.line),
+                    ),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(10),
+                      child: Stack(
+                        fit: StackFit.expand,
+                        children: [
+                          Padding(
+                            padding: const EdgeInsets.all(8),
+                            child: ElemFigureView(fig),
+                          ),
+                          ElemInkSurface(
+                            controller: _figInk,
+                            paper: false,
+                            surfaceKey: const ValueKey('elem-figure-ink'),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
           ),

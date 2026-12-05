@@ -10,6 +10,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
 import 'package:morpheusmath/features/profile/domain/profile_catalog.dart';
 import 'package:morpheusmath/features/profile/widgets/profile_composer.dart';
@@ -34,6 +35,19 @@ abstract final class ElemHollong {
   );
 }
 
+/// 로비 자른 그림 대신 쓸 얼굴 그림(과학 단원 호롱이 등). 없으면 로비 그림을 자른다.
+class ElemHollongFaceScope extends InheritedWidget {
+  const ElemHollongFaceScope({super.key, required this.asset, required super.child});
+
+  final String asset;
+
+  static String? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<ElemHollongFaceScope>()?.asset;
+
+  @override
+  bool updateShouldNotify(ElemHollongFaceScope old) => old.asset != asset;
+}
+
 /// 로비 호롱을 동그랗게 잘라 보여 준다.
 class ElemHollongAvatar extends StatelessWidget {
   const ElemHollongAvatar({super.key, this.size = 48});
@@ -42,6 +56,30 @@ class ElemHollongAvatar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final face = ElemHollongFaceScope.maybeOf(context);
+    if (face != null) {
+      return Semantics(
+        label: '호롱',
+        child: SizedBox(
+          width: size,
+          height: size,
+          child: ClipOval(
+            child: ColoredBox(
+              color: const Color(0xFFE8F0F4),
+              child: Image.asset(
+                face,
+                fit: BoxFit.cover,
+                filterQuality: FilterQuality.medium,
+                errorBuilder: (_, _, _) => const ColoredBox(
+                  color: Color(0xFFE8F0F4),
+                  child: Center(child: Icon(Icons.nightlight_round, color: EyChrome.ink, size: 28)),
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+    }
     final crop = ElemHollong.bustNorm;
     final imgW = size / crop.width;
     final imgH = size / crop.height;
@@ -266,7 +304,8 @@ class ElemRiddleBanner extends StatelessWidget {
                     '오늘의 수수께끼',
                     style: TextStyle(color: EyChrome.ink, fontSize: 14, fontWeight: FontWeight.w900),
                   ),
-                  Text(
+                  // 문제 글의 지수 · 근호 · 분수는 수식으로 그린다(날것 ^{ · √{ 가 보이지 않게).
+                  elemMathText(
                     pick.problem.prompt.replaceAll('\n', ' '),
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,

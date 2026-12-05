@@ -6,6 +6,7 @@ library;
 
 import 'package:flutter/widgets.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_page_types.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_ai_lab.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_compare.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_dialogue.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_infographic.dart';
@@ -21,6 +22,7 @@ abstract final class ElemPageRegistry {
     ElemPageTypes.infographic: (c) => buildElemPageInfographic(c),
     ElemPageTypes.compare: buildElemPageCompare,
     ElemPageTypes.supplement: buildElemPageSupplement,
+    ElemPageTypes.aiLab: buildElemPageAiLab,
     ElemPageTypes.choice: buildElemPageChoice,
     ElemPageTypes.choiceFigure: buildElemPageChoiceFigure,
     ElemPageTypes.input: buildElemPageInput,
@@ -30,7 +32,17 @@ abstract final class ElemPageRegistry {
   /// 등록된 형식 이름들.
   static Iterable<String> get keys => _builders.keys;
 
+  /// 다른 과목이 더한 형식(예: 과학 v2 실전 `sciExam`). 기본 형식 이름과 겹치면 무시한다(2026-12-05).
+  static final Map<String, ElemPageBuilder> _extra = {};
+
+  /// 과목 전용 페이지 형식을 더한다. 원고 파서([ElemPageTypes])는 모르는 이름이라 원고에서는 못 쓰고,
+  /// 코드로 만든 [ElemConceptStep.type] 에서만 쓰인다.
+  static void registerExtra(String key, ElemPageBuilder builder) {
+    if (!_builders.containsKey(key)) _extra[key] = builder;
+  }
+
   static ElemPageBuilder builderFor(String? type) {
+    if (_extra[type] case final b?) return b;
     final key = ElemPageTypes.resolve(type);
     return _builders[key] ?? buildElemPageDialogue;
   }
