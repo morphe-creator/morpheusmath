@@ -230,3 +230,6 @@ flutter:
     - assets/math_docs/integral/
     - assets/elementary_concepts/
     - docs/elementary_concepts/
+    - docs/informatics_pilot/INF-01.txt
+    - docs/informatics_pilot/INF-01.practice.txt
+    - docs/informatics_pilot/units/

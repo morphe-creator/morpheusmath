@@ -10,11 +10,13 @@ import 'package:morpheusmath/features/language/presentation/language_selection_s
 import 'package:morpheusmath/features/main/presentation/classroom_hub_screen.dart';
 import 'package:morpheusmath/features/main/presentation/children_learning_annex_screen.dart';
 import 'package:morpheusmath/features/main/presentation/floor2_hub_screen.dart';
+import 'package:morpheusmath/features/informatics/presentation/informatics_classroom_screen.dart';
 import 'package:morpheusmath/features/counsel/domain/counsel_character.dart';
 import 'package:morpheusmath/features/counsel/presentation/counsel_desk_screen.dart';
 import 'package:morpheusmath/features/counsel/presentation/counsel_room_screen.dart';
 import 'package:morpheusmath/features/counsel/presentation/floor3_hub_screen.dart';
 import 'package:morpheusmath/features/floor4/presentation/floor4_hub_screen.dart';
+import 'package:morpheusmath/features/floor5/presentation/floor5_hub_screen.dart';
 import 'package:morpheusmath/features/lounge/presentation/lounge_screen.dart';
 import 'package:morpheusmath/features/iq_lab/domain/iq_result.dart';
 import 'package:morpheusmath/features/iq_lab/domain/iq_session.dart';
@@ -171,6 +173,7 @@ abstract final class AppRoutes {
   static const lobbyFloor2 = '/lobby/floor2';
   static const lobbyFloor3 = '/lobby/floor3';
   static const lobbyFloor4 = '/lobby/floor4';
+  static const lobbyFloor5 = '/lobby/floor5';
   static const lounge = '/lobby/floor4/lounge';
   static const iqLab = '/lobby/floor4/iq';
   static const iqSession = '/lobby/floor4/iq/session';
@@ -435,6 +438,13 @@ final routerProvider = Provider<GoRouter>((ref) {
         ),
       ),
       GoRoute(
+        path: AppRoutes.lobbyFloor5,
+        pageBuilder: (context, state) => classroomHubPage(
+          key: state.pageKey,
+          child: const Floor5HubScreen(),
+        ),
+      ),
+      GoRoute(
         path: AppRoutes.lounge,
         builder: (context, state) => const LoungeScreen(),
       ),
@@ -588,6 +598,13 @@ final routerProvider = Provider<GoRouter>((ref) {
           backRoute: state.uri.queryParameters['from'] == 'annex'
               ? AppRoutes.childrenLearning
               : null,
+        ),
+      ),
+      GoRoute(
+        path: InformaticsClassroomScreen.route,
+        pageBuilder: (context, state) => classroomHubPage(
+          key: state.pageKey,
+          child: const InformaticsClassroomScreen(),
         ),
       ),
       GoRoute(
