@@ -10,6 +10,7 @@ import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/widgets/apple_sign_in_button.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/app_sound_apply.dart';
 import 'package:morpheusmath/core/widgets/sound_toggle_volume_tile.dart';
@@ -103,13 +104,17 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
     ).showSnackBar(SnackBar(content: Text('표시 이름을 저장했습니다: $shown')));
   }
 
-  Future<void> _handleGoogleAuth({required bool signIn}) async {
+  Future<void> _handleGoogleAuth({required bool signIn, bool apple = false}) =>
+      _handleAuth(signIn: signIn, apple: apple);
+
+  /// Google·Apple 공통 로그인/로그아웃 처리 (성공 뒤 동기화·아이디코드 흐름 동일).
+  Future<void> _handleAuth({required bool signIn, bool apple = false}) async {
     if (_googleBusy) return;
     final l10n = AppLocalizations.of(context)!;
     setState(() => _googleBusy = true);
     final auth = ref.read(googleAuthServiceProvider);
     if (signIn) {
-      final result = await auth.signIn();
+      final result = apple ? await auth.signInWithApple() : await auth.signIn();
       if (mounted) {
         ref.invalidate(googleAccountProvider);
         if (result.success) {
@@ -150,7 +155,10 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
           if (!mounted) return;
           ScaffoldMessenger.of(context).showSnackBar(
             SnackBar(
-              content: Text(result.errorMessage ?? l10n.googleSignInFailed),
+              content: Text(
+                result.errorMessage ??
+                    (apple ? 'Apple 로그인에 실패했어요.' : l10n.googleSignInFailed),
+              ),
             ),
           );
         }
@@ -261,9 +269,17 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
       }
       setState(() => _googleBusy = false);
       messenger.showSnackBar(
-        const SnackBar(content: Text('보안을 위해 Google 로그인을 다시 진행합니다.')),
+        SnackBar(
+          content: Text(
+            auth.isAppleUser
+                ? '보안을 위해 Apple 로그인을 다시 진행합니다.'
+                : '보안을 위해 Google 로그인을 다시 진행합니다.',
+          ),
+        ),
       );
-      final reauth = await auth.reauthenticateWithGoogle();
+      final reauth = auth.isAppleUser
+          ? await auth.reauthenticateWithAppleForDeletion()
+          : await auth.reauthenticateWithGoogle();
       if (!mounted) return;
       if (reauth.success) {
         ref.invalidate(googleAccountProvider);
@@ -408,6 +424,15 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                         : l10n.googleSignOut,
                                   ),
                                 ),
+                              if (!_googleBusy &&
+                                  googleAccount == null &&
+                                  GoogleAuthService.isAppleSignInAvailable) ...[
+                                const SizedBox(height: 10),
+                                AppleSignInButton(
+                                  onPressed: () =>
+                                      _handleAuth(signIn: true, apple: true),
+                                ),
+                              ],
                               if (googleAccount != null) ...[
                                 const SizedBox(height: 8),
                                 if (_inviteCode != null)

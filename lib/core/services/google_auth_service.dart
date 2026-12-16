@@ -186,6 +186,192 @@ class GoogleAuthService {
     }
   }
 
+  // ---------------------------------------------------------------------------
+  // Apple 로그인 (iOS 전용, 2026-12-16 App Store 등록)
+  //
+  // firebase_auth의 네이티브 [AppleAuthProvider] 흐름(signInWithProvider)을 쓴다.
+  // 새 패키지가 필요 없고, Android·Windows 빌드에는 영향이 없다.
+  // 로그인 뒤에는 Google과 같은 [_persistFirebase]로 저장하므로 이후 흐름
+  // (클라우드 동기화·아이디코드 생성·진도 이전)은 호출한 화면이 Google과 똑같이 처리한다.
+  // ---------------------------------------------------------------------------
+
+  /// Apple 로그인 버튼을 보여 줄 수 있는 플랫폼인지 (iOS만).
+  static bool get isAppleSignInAvailable =>
+      !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
+
+  /// 지금 로그인한 Firebase 사용자가 Apple로 로그인했는지.
+  bool get isAppleUser {
+    if (!FirebaseBootstrap.isReady) return false;
+    final user = FirebaseAuth.instance.currentUser;
+    if (user == null) return false;
+    return user.providerData.any((info) => info.providerId == 'apple.com');
+  }
+
+  AppleAuthProvider _appleProvider() =>
+      AppleAuthProvider()
+        ..addScope('email')
+        ..addScope('name');
+
+  static bool _isAppleCancel(FirebaseAuthException e) {
+    final code = e.code.toLowerCase();
+    final msg = (e.message ?? '').toLowerCase();
+    return code.contains('cancel') ||
+        msg.contains('canceled') ||
+        msg.contains('cancelled') ||
+        msg.contains('error 1001');
+  }
+
+  static String _appleErrorMessage(FirebaseAuthException e) {
+    switch (e.code) {
+      case 'operation-not-allowed':
+        return 'Apple 로그인이 아직 준비되지 않았어요. 잠시 후 다시 시도해 주세요.';
+      case 'account-exists-with-different-credential':
+        return '같은 이메일로 다른 방법(Google)으로 가입한 계정이 있어요. 그 방법으로 로그인해 주세요.';
+      case 'network-request-failed':
+        return '인터넷 연결을 확인한 뒤 다시 시도해 주세요.';
+      case 'user-disabled':
+        return '이 계정은 사용할 수 없어요. 고객 지원으로 문의해 주세요.';
+      case 'unsupported-platform':
+        return '이 기기에서는 Apple 로그인을 사용할 수 없어요.';
+      default:
+        return 'Apple 로그인에 실패했어요. 잠시 후 다시 시도해 주세요.';
+    }
+  }
+
+  /// Apple이 이름을 처음 한 번만 주므로, 받은 이름이 있으면 표시 이름으로 저장한다.
+  Future<void> _keepAppleName(UserCredential cred) async {
+    final user = cred.user;
+    if (user == null) return;
+    if ((user.displayName ?? '').trim().isNotEmpty) return;
+    final profile = cred.additionalUserInfo?.profile;
+    if (profile == null) return;
+    String pick(List<String> keys) {
+      for (final k in keys) {
+        final v = profile[k];
+        if (v is String && v.trim().isNotEmpty) return v.trim();
+      }
+      return '';
+    }
+
+    var name = pick(const ['name', 'displayName']);
+    if (name.isEmpty) {
+      final given = pick(const ['given_name', 'givenName', 'firstName']);
+      final family = pick(const ['family_name', 'familyName', 'lastName']);
+      name = '$family$given'.trim();
+    }
+    if (name.isEmpty) return;
+    try {
+      await user.updateDisplayName(name);
+      await user.reload();
+    } catch (e, st) {
+      debugPrint('GoogleAuthService._keepAppleName: $e\n$st');
+    }
+  }
+
+  /// Apple로 로그인 (iOS).
+  Future<GoogleSignInResult> signInWithApple() async {
+    if (!isAppleSignInAvailable) {
+      return GoogleSignInResult.failed(
+        failureStage: 'Apple 로그인',
+        errorCode: 'UNSUPPORTED_PLATFORM',
+        errorMessage: 'Apple 로그인은 iPhone·iPad에서만 사용할 수 있어요.',
+      );
+    }
+    if (!FirebaseBootstrap.isReady) {
+      return GoogleSignInResult.failed(
+        failureStage: 'Apple 로그인',
+        errorCode: 'FIREBASE_NOT_READY',
+        errorMessage: '로그인 서버가 아직 준비되지 않았어요. 잠시 후 다시 시도해 주세요.',
+      );
+    }
+    try {
+      final cred = await FirebaseAuth.instance.signInWithProvider(
+        _appleProvider(),
+      );
+      if (cred.user == null) {
+        return GoogleSignInResult.failed(
+          failureStage: 'Apple 로그인',
+          errorCode: 'NO_USER',
+          errorMessage: 'Apple 로그인에 실패했어요. 잠시 후 다시 시도해 주세요.',
+        );
+      }
+      await _keepAppleName(cred);
+      await _persistFirebase(FirebaseAuth.instance.currentUser ?? cred.user!);
+      debugPrint(
+        'GoogleAuthService.signInWithApple: SUCCESS uid=\${cred.user!.uid}',
+      );
+      return GoogleSignInResult(success: true, account: currentAccount);
+    } on FirebaseAuthException catch (e, st) {
+      debugPrint('GoogleAuthService.signInWithApple: \${e.code} \${e.message}\n$st');
+      if (_isAppleCancel(e)) {
+        return const GoogleSignInResult(success: false, canceled: true);
+      }
+      return GoogleSignInResult.failed(
+        failureStage: 'Apple 로그인',
+        errorCode: e.code,
+        errorMessage: _appleErrorMessage(e),
+      );
+    } catch (e, st) {
+      debugPrint('GoogleAuthService.signInWithApple: FAILED $e\n$st');
+      final text = e.toString().toLowerCase();
+      if (text.contains('canceled') || text.contains('cancelled')) {
+        return const GoogleSignInResult(success: false, canceled: true);
+      }
+      return GoogleSignInResult.failed(
+        failureStage: 'Apple 로그인',
+        errorCode: 'APPLE_SIGN_IN_FAILED',
+        errorMessage: 'Apple 로그인에 실패했어요. 잠시 후 다시 시도해 주세요.',
+      );
+    }
+  }
+
+  /// 계정 삭제 전 Apple 재인증 + Apple 토큰 폐기.
+  ///
+  /// Apple은 Sign in with Apple 사용자가 계정을 삭제할 때 토큰을 폐기하도록 요구한다.
+  /// 성공하면 새 authorization code로 [FirebaseAuth.revokeTokenWithAuthorizationCode]를
+  /// 호출한다(폐기 실패는 기록만 하고 삭제는 계속). 취소하면 canceled 결과를 돌려준다.
+  Future<GoogleSignInResult> reauthenticateWithAppleForDeletion() async {
+    final user = FirebaseAuth.instance.currentUser;
+    if (user == null) {
+      return const GoogleSignInResult(
+        success: false,
+        errorMessage: '로그인된 사용자가 없습니다.',
+      );
+    }
+    try {
+      final cred = await user.reauthenticateWithProvider(_appleProvider());
+      final code = cred.additionalUserInfo?.authorizationCode;
+      if (code != null && code.isNotEmpty) {
+        try {
+          await FirebaseAuth.instance.revokeTokenWithAuthorizationCode(code);
+        } catch (e, st) {
+          debugPrint('GoogleAuthService apple revoke: $e\n$st');
+        }
+      }
+      await _persistFirebase(FirebaseAuth.instance.currentUser ?? user);
+      return GoogleSignInResult(success: true, account: currentAccount);
+    } on FirebaseAuthException catch (e, st) {
+      debugPrint(
+        'GoogleAuthService.reauthenticateWithAppleForDeletion: \${e.code} \${e.message}\n$st',
+      );
+      if (_isAppleCancel(e)) {
+        return const GoogleSignInResult(success: false, canceled: true);
+      }
+      return GoogleSignInResult.failed(
+        failureStage: 'Apple 재인증',
+        errorCode: e.code,
+        errorMessage: _appleErrorMessage(e),
+      );
+    } catch (e, st) {
+      debugPrint('GoogleAuthService.reauthenticateWithAppleForDeletion: $e\n$st');
+      return GoogleSignInResult.failed(
+        failureStage: 'Apple 재인증',
+        errorCode: 'APPLE_REAUTH_FAILED',
+        errorMessage: 'Apple 로그인 확인에 실패했어요. 잠시 후 다시 시도해 주세요.',
+      );
+    }
+  }
+
   Future<void> signOut() async {
     // 이용권·진도·별을 계정 몫으로 보관한 뒤 게스트 진도를 되살린다.
     await _releaseEntitlements();
@@ -408,6 +594,18 @@ class GoogleAuthService {
     }
 
     final deletedUid = user.uid;
+    // Apple 로그인 계정: 삭제 전에 Apple 재인증을 하고 토큰을 폐기한다.
+    if (isAppleUser && isAppleSignInAvailable) {
+      final apple = await reauthenticateWithAppleForDeletion();
+      if (!apple.success) {
+        return AccountDeleteResult.failed(
+          apple.canceled
+              ? '로그인이 취소되어 계정 삭제를 중단했습니다.'
+              : (apple.errorMessage ?? 'Apple 로그인 확인에 실패했습니다.'),
+        );
+      }
+      user = FirebaseAuth.instance.currentUser ?? user;
+    }
     try {
       await wipeCloud();
     } catch (e, st) {

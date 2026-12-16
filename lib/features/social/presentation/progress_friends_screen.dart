@@ -18,6 +18,7 @@ import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/widgets/apple_sign_in_button.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/core/widgets/star_burst_button.dart';
@@ -662,9 +663,15 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
     });
   }
 
-  Future<void> _signIn() async {
+  Future<void> _signIn() =>
+      _signInWith(() => ref.read(googleAuthServiceProvider).signIn());
+
+  Future<void> _signInApple() =>
+      _signInWith(() => ref.read(googleAuthServiceProvider).signInWithApple());
+
+  Future<void> _signInWith(Future<GoogleSignInResult> Function() run) async {
     setState(() => _busy = true);
-    final result = await ref.read(googleAuthServiceProvider).signIn();
+    final result = await run();
     if (result.success) {
       await ref.read(cloudSyncServiceProvider).onSignedIn(claimDevice: true);
       if (mounted) {
@@ -1274,6 +1281,12 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
                             onPressed: _busy ? null : _signIn,
                             child: Text(_busy ? '로그인 중…' : 'Google 로그인'),
                           ),
+                          if (GoogleAuthService.isAppleSignInAvailable) ...[
+                            const SizedBox(height: 10),
+                            AppleSignInButton(
+                              onPressed: _busy ? null : _signInApple,
+                            ),
+                          ],
                         ],
                       ),
                     ),

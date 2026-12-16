@@ -8,6 +8,7 @@ import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/widgets/apple_sign_in_button.dart';
 import 'package:morpheusmath/core/services/installed_app_version.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/theme/app_typography.dart';
@@ -129,7 +130,8 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
 
   String _labelForStep(_SetupStep step) {
     return switch (step) {
-      _SetupStep.google => '구글 로그인',
+      _SetupStep.google =>
+        GoogleAuthService.isAppleSignInAvailable ? '로그인' : '구글 로그인',
       _SetupStep.character => '캐릭터',
       _SetupStep.look => '배경·액자',
       _SetupStep.nickname => '닉네임',
@@ -154,19 +156,40 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
         ProfileCatalog.backgrounds.first.assetPath;
   }
 
-  Future<void> _signInGoogle() async {
+  Future<void> _signInGoogle() => _signInWith(
+    () => ref.read(googleAuthServiceProvider).signIn(),
+    apple: false,
+  );
+
+  Future<void> _signInApple() => _signInWith(
+    () => ref.read(googleAuthServiceProvider).signInWithApple(),
+    apple: true,
+  );
+
+  /// Google·Apple 공통 로그인 처리. 성공 뒤 흐름(프로필 복원·클라우드 동기화·아이디코드)은 같다.
+  Future<void> _signInWith(
+    Future<GoogleSignInResult> Function() run, {
+    required bool apple,
+  }) async {
     if (_busy) return;
     setState(() => _busy = true);
-    final result = await ref.read(googleAuthServiceProvider).signIn();
+    final result = await run();
     if (!mounted) return;
     setState(() {
       _busy = false;
-      _googleFailure = result.success ? null : result;
+      _googleFailure = result.success || apple ? null : result;
     });
     ref.invalidate(googleAccountProvider);
     if (!result.success) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(result.errorMessage ?? '구글 로그인에 실패했어요.')),
+        SnackBar(
+          content: Text(
+            result.canceled
+                ? '로그인이 취소되었어요.'
+                : (result.errorMessage ??
+                      (apple ? 'Apple 로그인에 실패했어요.' : '구글 로그인에 실패했어요.')),
+          ),
+        ),
       );
       return;
     }
@@ -406,7 +429,9 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
   String _subtitleForStep() {
     switch (_step) {
       case _SetupStep.google:
-        return '구글로 로그인하면 진도와 별이 안전하게 따라와요.';
+        return GoogleAuthService.isAppleSignInAvailable
+            ? '로그인하면 진도와 별이 안전하게 따라와요.'
+            : '구글로 로그인하면 진도와 별이 안전하게 따라와요.';
       case _SetupStep.character:
         return '왼쪽에서 내 모습을 확인하고, 오른쪽으로 밀어 친구를 골라 주세요.';
       case _SetupStep.look:
@@ -463,6 +488,10 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
                     icon: Icons.login,
                     label: _busy ? '연결 중…' : '구글로 시작하기',
                   ),
+                  if (GoogleAuthService.isAppleSignInAvailable) ...[
+                    const SizedBox(height: 12),
+                    AppleSignInButton(onPressed: _busy ? null : _signInApple),
+                  ],
                   if (_googleFailure != null) ...[
                     const SizedBox(height: 18),
                     GoogleSignInDiagnosticBody(result: _googleFailure),
