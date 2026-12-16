@@ -46,13 +46,13 @@ abstract final class AdConfig {
       'ca-app-pub-3812507967094744~8655971326';
 
   /// iOS 앱을 AdMob에 추가하면 교체
-  static const productionIosAppId = 'ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY';
+  static const productionIosAppId = 'ca-app-pub-3812507967094744~6122715209';
 
   /// Rewarded 유닛 (콘솔에서 SDK/광고 단위 ID로 표시)
   static const productionAndroidRewardedUnitId =
       'ca-app-pub-3812507967094744/3730947709';
   static const productionIosRewardedUnitId =
-      'ca-app-pub-XXXXXXXXXXXXXXXX/ZZZZZZZZZZ';
+      'ca-app-pub-3812507967094744/7096197161';
 
   static bool get isMobileAdsSupported {
     if (kIsWeb) return false;

@@ -73,7 +73,7 @@
 	<true/>
 	<!-- AdMob App ID (Google 테스트 ID — 출시 시 실제 ID로 교체) -->
 	<key>GADApplicationIdentifier</key>
-	<string>ca-app-pub-3940256099942544~1458002511</string>
+	<string>ca-app-pub-3812507967094744~6122715209</string>
 	<key>SKAdNetworkItems</key>
 	<array>
 		<dict>
