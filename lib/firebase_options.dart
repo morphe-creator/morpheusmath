@@ -57,12 +57,12 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'REPLACE_ME',
-    appId: '1:440900790104:ios:REPLACE_ME',
+    apiKey: 'AIzaSyBeN-kTPanw1WJJliLUxI30hE263bjmfbg',
+    appId: '1:440900790104:ios:7441a89a9cf61b1e45e72d',
     messagingSenderId: '440900790104',
     projectId: 'morphetrainning',
     storageBucket: 'morphetrainning.firebasestorage.app',
-    iosBundleId: 'com.morpheus_academy.app',
+    iosBundleId: 'com.morpheus-academy.app',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
